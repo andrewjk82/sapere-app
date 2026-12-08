@@ -2771,6 +2771,128 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "kinross2023-e1-q14bii",
+          "type": "mc",
+          "stem": "A drone, which is hovering at a height of 5 km, releases a target object which falls under gravity. At the same time, a jet, which is at a height of 3.6 km and is 5km west of the drone, fires a projectile at a speed of 400 m/s at an angle of \\(\\theta^{\\circ}\\) to the horizontal toward the target. Using a point on the ground directly below the jet as the origin, the positions of the projectile and target at time \\(t\\) seconds after the projectile is launched are as follows: Projectile \\(\\underset{\\sim}{p}(t)=\\begin{pmatrix}400t\\cos\\theta\\\\ 3600+400t\\sin\\theta-5t^{2}\\end{pmatrix}\\), Drone Target \\(\\underset{\\sim}{d}(t)=\\begin{pmatrix}5000\\\\ 5000-5t^{2}\\end{pmatrix}\\). Determine how many seconds after the projectile is fired that it hits the target, and the height of the target at that time.",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 314\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"20.0\" y1=\"262.0\" x2=\"360.0\" y2=\"262.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"2 3\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"118.0\" x2=\"60.0\" y2=\"262.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><line x1=\"310.0\" y1=\"62.0\" x2=\"310.0\" y2=\"262.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"294.0\" y1=\"56.0\" x2=\"326.0\" y2=\"56.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"310.0\" y1=\"56.0\" x2=\"310.0\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"298.0\" y1=\"50.0\" x2=\"322.0\" y2=\"50.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"310.0\" y1=\"50.0\" x2=\"310.0\" y2=\"56.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polyline points=\"60,118.0 64,116.0 68,114.2 72,112.5 76,110.9 80,109.4 84,108.0 88,106.8 92,105.6 96,104.6 100,103.7 104,102.9 108,102.2 112,101.7 116,101.2 120,100.9 124,100.6 128,100.5 132,100.5 136,100.6 140,100.9 144,101.2 148,101.7 152,102.2 156,102.9 160,103.7 164,104.6 168,105.6 172,106.8 176,108.0 180,109.4 184,110.9 188,112.5 192,114.2 196,116.0 200,118.0 204,120.0 208,122.2 212,124.5 216,126.9 220,129.4 224,132.0 228,134.7 232,137.6 236,140.5 240,143.6 244,146.8 248,150.1 252,153.5 256,157.1 260,160.7 264,164.5 268,168.4 272,172.4 276,176.5 280,180.7 284,185.0 288,189.5 292,194.0 296,198.7 300,203.5 304,208.4 308,213.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-dasharray=\"3 3\"/><polygon points=\"42,120 62,114 66,121 54,124\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"118.0\" x2=\"170.0\" y2=\"118.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"118.0\" x2=\"154.0\" y2=\"72.1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"158.9,69.8 153.0,76.6 149.9,70.3\" fill=\"#1e293b\"/><path d=\"M124.0,118.0 A64,64 0 0 0 117.5,89.9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"140.0\" y=\"120.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ°</text><text x=\"101.4\" y=\"85.9\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" transform=\"rotate(-26 101.4 85.9)\">400 m/s</text><circle cx=\"310.0\" cy=\"216.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"318.0\" y=\"220.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Drone</text><text x=\"318.0\" y=\"234.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Target</text><text x=\"52\" y=\"190.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" transform=\"rotate(-90 52 190.0)\">3.6 km</text><text x=\"302\" y=\"135\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" transform=\"rotate(-90 302 135)\">5 km</text><line x1=\"60.0\" y1=\"276.0\" x2=\"310.0\" y2=\"276.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"271.0\" x2=\"60.0\" y2=\"281.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"310.0\" y1=\"271.0\" x2=\"310.0\" y2=\"281.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"185.0\" y=\"292.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5 km</text></svg>"
+          },
+          "options": [
+            "\\(t\\approx12.98\\) s; height \\(\\approx4157.5\\) m",
+            "\\(t=12.5\\) s; height \\(\\approx4218.75\\) m",
+            "\\(t\\approx12.98\\) s; height \\(=5000\\) m",
+            "\\(t=168.5\\) s; height \\(\\approx4157.5\\) m"
+          ],
+          "answer": 0,
+          "hint": "From part (i) you know \\(400t\\cos\\theta=5000\\) and \\(400t\\sin\\theta=1400\\). Square and add (\\(\\cos^{2}\\theta+\\sin^{2}\\theta=1\\)) to get \\(t\\), then put \\(t\\) in the target's height \\(5000-5t^{2}\\).",
+          "steps": [
+            {
+              "explain": "Keep the two hit-conditions from part (i), but divide by 400 to simplify.",
+              "work": "\\(\\begin{aligned}t\\cos\\theta&=\\dfrac{5000}{400}=12.5\\\\ t\\sin\\theta&=\\dfrac{1400}{400}=3.5\\end{aligned}\\)"
+            },
+            {
+              "explain": "Square both and add. The identity \\(\\cos^{2}\\theta+\\sin^{2}\\theta=1\\) removes \\(\\theta\\).",
+              "work": "\\(\\begin{aligned}t^{2}\\cos^{2}\\theta+t^{2}\\sin^{2}\\theta&=12.5^{2}+3.5^{2}\\\\ t^{2}&=156.25+12.25=168.5\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take the positive square root (time cannot be negative).",
+              "work": "\\(\\begin{aligned}t&=\\sqrt{168.5}\\approx12.98\\ \\text{seconds}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Height of the target at this time: use the \\(y\\)-component of \\(\\underset{\\sim}{d}(t)\\) and \\(t^{2}=168.5\\) directly (no need for the rounded \\(t\\)).",
+              "work": "\\(\\begin{aligned}y&=5000-5t^{2}=5000-5(168.5)\\\\ &=5000-842.5=4157.5\\ \\text{m}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Cross-check with the projectile: \\(y=3600+400t\\sin\\theta-5t^{2}=3600+400(3.5)-842.5=3600+1400-842.5=4157.5\\) \\(\\checkmark\\). The projectile hits the target about 4.16 km above the ground.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B takes \\(t=12.5\\), which is only \\(t\\cos\\theta\\). C forgets the \\(-5t^{2}\\) (height of the drone stays 5000). D uses \\(t^{2}=168.5\\) as if it were \\(t\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "how many seconds after the projectile is fired",
+              "note": "Find \\(t\\) from \\(t\\cos\\theta=12.5\\) and \\(t\\sin\\theta=3.5\\): \\(t^{2}=12.5^{2}+3.5^{2}\\)."
+            },
+            {
+              "text": "the height of the target at that time",
+              "note": "Height \\(=5000-5t^{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Kinross Wolaroi School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kings2021-e1-q11eii",
+          "type": "mc",
+          "stem": "A projectile is fired from horizontal ground such that horizontal and vertical displacements (in metres) from the point of projection, at time \\(t\\) seconds, are given by \\(x=30\\sqrt{3}\\,t\\) and \\(y=30t-5t^{2}\\). Find the speed at which the projectile was fired.",
+          "difficulty": "easy",
+          "options": [
+            "\\(30\\ \\text{m/s}\\)",
+            "\\(30\\sqrt{3}\\ \\text{m/s}\\)",
+            "\\(60\\ \\text{m/s}\\)",
+            "\\(90\\ \\text{m/s}\\)"
+          ],
+          "answer": 2,
+          "hint": "Speed is the length (magnitude) of the initial velocity vector. Use Pythagoras on the initial horizontal and vertical velocity components.",
+          "steps": [
+            {
+              "explain": "From part (i), the initial velocity components are <span style=\"color:#047857;font-weight:700\">\\(\\dot{x}(0)=30\\sqrt{3}\\)</span> and <span style=\"color:#d97706;font-weight:700\">\\(\\dot{y}(0)=30\\)</span>.",
+              "work": "\\(\\begin{aligned}\\dot{x}&=30\\sqrt{3},\\qquad\\dot{y}=30-10t\\ \\Rightarrow\\ \\dot{y}(0)=30\\end{aligned}\\)"
+            },
+            {
+              "explain": "Speed \\(=\\) magnitude of velocity. The two components are the legs of a right-angled triangle, and the speed is the <span style=\"color:#dc2626;font-weight:700\">hypotenuse</span>.",
+              "work": "\\(\\begin{aligned}\\text{speed}&=\\sqrt{\\dot{x}^{2}+\\dot{y}^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Square each component: \\(\\left(30\\sqrt{3}\\right)^{2}=900\\times3=2700\\) and \\(30^{2}=900\\).",
+              "work": "\\(\\begin{aligned}\\text{speed}&=\\sqrt{\\left(30\\sqrt{3}\\right)^{2}+30^{2}}\\\\ &=\\sqrt{2700+900}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add and take the square root: \\(2700+900=3600\\) and \\(\\sqrt{3600}=60\\).",
+              "work": "\\(\\begin{aligned}\\text{speed}&=\\sqrt{3600}=60\\ \\text{m/s}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"40.0\" y1=\"200.0\" x2=\"154.3\" y2=\"200.0\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"154.3\" y1=\"200.0\" x2=\"154.3\" y2=\"134.0\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"200.0\" x2=\"154.3\" y2=\"134.0\" stroke=\"#dc2626\" stroke-width=\"3.8\" stroke-linecap=\"round\"/><path d=\"M144.3,200.0 L144.3,190.0 L154.3,190.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><path d=\"M96.0,200.0 A56,56 0 0 0 88.5,172.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><text x=\"106.0\" y=\"192.0\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ = 30°</text><text x=\"97.2\" y=\"220.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">horizontal speed 30√3</text><text x=\"162.3\" y=\"171.0\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">vertical speed 30</text><text x=\"83.2\" y=\"153.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">speed = 60</text><text x=\"170.0\" y=\"28.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">at t = 0:  dx/dt = 30√3 ,  dy/dt = 30 − 10t = 30</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: A and B are single components, not the resultant. D adds the components instead of using Pythagoras.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "speed at which the projectile was fired",
+              "note": "Speed \\(=\\sqrt{\\dot{x}^{2}+\\dot{y}^{2}}\\) at \\(t=0\\), i.e. \\(\\sqrt{2700+900}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The King's School 2021 Year 12 Mathematics Extension 1 Alternative HSC Trial Examination",
+            "school": "The King's School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -3854,6 +3976,131 @@
           "meta": {
             "source": "Killara High School 2020 Trial HSC Examination Mathematics Extension 1",
             "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kinross2023-e1-q14bi",
+          "type": "mc",
+          "stem": "A drone, which is hovering at a height of 5 km, releases a target object which falls under gravity. At the same time, a jet, which is at a height of 3.6 km and is 5km west of the drone, fires a projectile at a speed of 400 m/s at an angle of \\(\\theta^{\\circ}\\) to the horizontal toward the target. Using a point on the ground directly below the jet as the origin, the positions of the projectile and target at time \\(t\\) seconds after the projectile is launched are as follows: Projectile \\(\\underset{\\sim}{p}(t)=\\begin{pmatrix}400t\\cos\\theta\\\\ 3600+400t\\sin\\theta-5t^{2}\\end{pmatrix}\\), Drone Target \\(\\underset{\\sim}{d}(t)=\\begin{pmatrix}5000\\\\ 5000-5t^{2}\\end{pmatrix}\\). Calculate the size of angle \\(\\theta\\), if the projectile is to hit the target. Answer to the nearest minute.",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 314\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"20.0\" y1=\"262.0\" x2=\"360.0\" y2=\"262.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"2 3\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"118.0\" x2=\"60.0\" y2=\"262.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><line x1=\"310.0\" y1=\"62.0\" x2=\"310.0\" y2=\"262.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"294.0\" y1=\"56.0\" x2=\"326.0\" y2=\"56.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"310.0\" y1=\"56.0\" x2=\"310.0\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"298.0\" y1=\"50.0\" x2=\"322.0\" y2=\"50.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"310.0\" y1=\"50.0\" x2=\"310.0\" y2=\"56.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polyline points=\"60,118.0 64,116.0 68,114.2 72,112.5 76,110.9 80,109.4 84,108.0 88,106.8 92,105.6 96,104.6 100,103.7 104,102.9 108,102.2 112,101.7 116,101.2 120,100.9 124,100.6 128,100.5 132,100.5 136,100.6 140,100.9 144,101.2 148,101.7 152,102.2 156,102.9 160,103.7 164,104.6 168,105.6 172,106.8 176,108.0 180,109.4 184,110.9 188,112.5 192,114.2 196,116.0 200,118.0 204,120.0 208,122.2 212,124.5 216,126.9 220,129.4 224,132.0 228,134.7 232,137.6 236,140.5 240,143.6 244,146.8 248,150.1 252,153.5 256,157.1 260,160.7 264,164.5 268,168.4 272,172.4 276,176.5 280,180.7 284,185.0 288,189.5 292,194.0 296,198.7 300,203.5 304,208.4 308,213.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-dasharray=\"3 3\"/><polygon points=\"42,120 62,114 66,121 54,124\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"118.0\" x2=\"170.0\" y2=\"118.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"118.0\" x2=\"154.0\" y2=\"72.1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"158.9,69.8 153.0,76.6 149.9,70.3\" fill=\"#1e293b\"/><path d=\"M124.0,118.0 A64,64 0 0 0 117.5,89.9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"140.0\" y=\"120.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ°</text><text x=\"101.4\" y=\"85.9\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" transform=\"rotate(-26 101.4 85.9)\">400 m/s</text><circle cx=\"310.0\" cy=\"216.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"318.0\" y=\"220.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Drone</text><text x=\"318.0\" y=\"234.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Target</text><text x=\"52\" y=\"190.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" transform=\"rotate(-90 52 190.0)\">3.6 km</text><text x=\"302\" y=\"135\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" transform=\"rotate(-90 302 135)\">5 km</text><line x1=\"60.0\" y1=\"276.0\" x2=\"310.0\" y2=\"276.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"271.0\" x2=\"60.0\" y2=\"281.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"310.0\" y1=\"271.0\" x2=\"310.0\" y2=\"281.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"185.0\" y=\"292.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5 km</text></svg>"
+          },
+          "options": [
+            "\\(15^{\\circ}39'\\)",
+            "\\(16^{\\circ}16'\\)",
+            "\\(74^{\\circ}21'\\)",
+            "\\(21^{\\circ}48'\\)"
+          ],
+          "answer": 0,
+          "hint": "To HIT, the two position vectors must be EQUAL at the same time \\(t\\): set \\(x\\)-components equal and \\(y\\)-components equal. The \\(-5t^{2}\\) terms cancel in the \\(y\\)-equation, leaving a clean \\(\\tan\\theta\\).",
+          "steps": [
+            {
+              "explain": "The projectile hits the target when \\(\\underset{\\sim}{p}(t)=\\underset{\\sim}{d}(t)\\) for the same \\(t\\). Equate the two components separately.",
+              "work": "\\(\\begin{aligned}400t\\cos\\theta&=5000\\qquad(1)\\\\ 3600+400t\\sin\\theta-5t^{2}&=5000-5t^{2}\\qquad(2)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify equation (2). The \\(-5t^{2}\\) on each side CANCELS (both objects fall the same distance under gravity). Then subtract 3600.",
+              "work": "\\(\\begin{aligned}3600+400t\\sin\\theta&=5000\\\\ 400t\\sin\\theta&=1400\\qquad(2')\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide (2') by (1). The unknown time \\(t\\) and the 400 cancel, leaving \\(\\tan\\theta\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{400t\\sin\\theta}{400t\\cos\\theta}&=\\dfrac{1400}{5000}\\\\ \\tan\\theta&=0.28\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take \\(\\tan^{-1}\\) and convert the decimal part of the degree to minutes. \\(0.6422^{\\circ}\\times60\\approx38.5'\\), which rounds to 39 minutes.",
+              "work": "\\(\\begin{aligned}\\theta&=\\tan^{-1}(0.28)=15.642^{\\circ}\\\\ &\\approx15^{\\circ}39'\\end{aligned}\\)"
+            },
+            {
+              "explain": "Picture: the jet aims straight at the target's STARTING position. The right triangle has horizontal side \\(5000\\) m and vertical side \\(5000-3600=1400\\) m, so \\(\\tan\\theta=\\dfrac{1400}{5000}\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"50.0\" y1=\"190.0\" x2=\"350.0\" y2=\"190.0\" stroke=\"#047857\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"190.0\" x2=\"350.0\" y2=\"120.0\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"190.0\" x2=\"350.0\" y2=\"120.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"194.0\" x2=\"50.0\" y2=\"220.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><path d=\"M104.0,190.0 A54,54 0 0 0 102.6,177.7\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><path d=\"M340.0,190.0 L340.0,180.0 L350.0,180.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"200.0\" y=\"208.0\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">horizontal: 5000 m</text><text x=\"342.0\" y=\"180.0\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">vertical: 5000 − 3600 = 1400 m</text><text x=\"112.0\" y=\"180.0\" font-size=\"15\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"200.0\" y=\"132.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">line of sight</text><circle cx=\"50.0\" cy=\"190.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"44.0\" y=\"206.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">jet</text><circle cx=\"350.0\" cy=\"120.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"350.0\" y=\"108.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">target at t = 0</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B (\\(16^{\\circ}16'\\)) comes from \\(\\sin\\theta=0.28\\). C (\\(74^{\\circ}21'\\)) is the complement \\(90^{\\circ}-\\theta\\) (from \\(\\tan\\theta=\\dfrac{5000}{1400}\\)). D comes from \\(\\tan\\theta=0.4\\), using 2000 instead of 1400.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "if the projectile is to hit the target",
+              "note": "Hit \\(\\Rightarrow\\) \\(\\underset{\\sim}{p}(t)=\\underset{\\sim}{d}(t)\\): equal \\(x\\) and equal \\(y\\) at the same time."
+            },
+            {
+              "text": "Answer to the nearest minute.",
+              "note": "\\(0.642^{\\circ}\\times60=38.5'\\to39'\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Kinross Wolaroi School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kings2021-e1-q11ei",
+          "type": "mc",
+          "stem": "A projectile is fired from horizontal ground such that horizontal and vertical displacements (in metres) from the point of projection, at time \\(t\\) seconds, are given by \\(x=30\\sqrt{3}\\,t\\) and \\(y=30t-5t^{2}\\). Find the angle at which the projectile was fired.",
+          "difficulty": "medium",
+          "options": [
+            "\\(30^{\\circ}\\)",
+            "\\(45^{\\circ}\\)",
+            "\\(60^{\\circ}\\)",
+            "\\(15^{\\circ}\\)"
+          ],
+          "answer": 0,
+          "hint": "The firing angle comes from the INITIAL velocity. Differentiate \\(x\\) and \\(y\\), put \\(t=0\\), then use \\(\\tan\\theta=\\dfrac{\\text{vertical}}{\\text{horizontal}}\\).",
+          "steps": [
+            {
+              "explain": "Velocity is the derivative of displacement. Differentiate both components with respect to \\(t\\).",
+              "work": "\\(\\begin{aligned}\\dot{x}&=30\\sqrt{3}\\\\ \\dot{y}&=30-10t\\end{aligned}\\)"
+            },
+            {
+              "explain": "At the moment of firing \\(t=0\\), so the initial velocity components are <span style=\"color:#047857;font-weight:700\">\\(30\\sqrt{3}\\)</span> (horizontal) and <span style=\"color:#d97706;font-weight:700\">\\(30\\)</span> (vertical).",
+              "work": "\\(\\begin{aligned}\\dot{x}(0)&=30\\sqrt{3}\\\\ \\dot{y}(0)&=30-10(0)=30\\end{aligned}\\)"
+            },
+            {
+              "explain": "The velocity vector makes an angle \\(\\theta\\) with the horizontal. In the right-angled triangle \\(\\tan\\theta=\\dfrac{\\text{opposite}}{\\text{adjacent}}\\).",
+              "work": "\\(\\begin{aligned}\\tan\\theta&=\\dfrac{30}{30\\sqrt{3}}=\\dfrac{1}{\\sqrt{3}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\tan30^{\\circ}=\\dfrac{1}{\\sqrt{3}}\\), and the angle must be acute, so <span style=\"color:#2563eb;font-weight:700\">\\(\\theta=30^{\\circ}\\)</span>.",
+              "work": "\\(\\begin{aligned}\\theta&=\\tan^{-1}\\left(\\dfrac{1}{\\sqrt{3}}\\right)=30^{\\circ}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"40.0\" y1=\"200.0\" x2=\"154.3\" y2=\"200.0\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"154.3\" y1=\"200.0\" x2=\"154.3\" y2=\"134.0\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"200.0\" x2=\"154.3\" y2=\"134.0\" stroke=\"#dc2626\" stroke-width=\"3.8\" stroke-linecap=\"round\"/><path d=\"M144.3,200.0 L144.3,190.0 L154.3,190.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><path d=\"M96.0,200.0 A56,56 0 0 0 88.5,172.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><text x=\"106.0\" y=\"192.0\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ = 30°</text><text x=\"97.2\" y=\"220.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">horizontal speed 30√3</text><text x=\"162.3\" y=\"171.0\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">vertical speed 30</text><text x=\"83.2\" y=\"153.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">speed = 60</text><text x=\"170.0\" y=\"28.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">at t = 0:  dx/dt = 30√3 ,  dy/dt = 30 − 10t = 30</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B uses \\(\\tan45^{\\circ}=1\\), which needs equal components. C (60°) uses \\(\\tan\\theta=\\sqrt{3}\\) (the ratio upside down: horizontal over vertical). D has no link to the ratio \\(\\dfrac{1}{\\sqrt{3}}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(x=30\\sqrt{3}\\,t\\)",
+              "note": "Initial velocity: \\(\\dot{x}(0)=30\\sqrt{3}\\), \\(\\dot{y}(0)=30\\); \\(\\tan\\theta=\\dfrac{30}{30\\sqrt{3}}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The King's School 2021 Year 12 Mathematics Extension 1 Alternative HSC Trial Examination",
+            "school": "The King's School",
             "grade": "12",
             "origin": "teacher"
           }

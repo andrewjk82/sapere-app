@@ -1942,6 +1942,42 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "kinross2023-e1-q12fi",
+          "type": "review",
+          "stem": "Show that \\(x^{2}+2x+2\\) can be expressed as \\((x+1)^{2}+1\\).",
+          "difficulty": "easy",
+          "answer": "\\((x+1)^{2}+1=x^{2}+2x+1+1=x^{2}+2x+2\\). Alternatively complete the square: \\(x^{2}+2x+2=\\left(x^{2}+2x+1\\right)+1=(x+1)^{2}+1\\).",
+          "hint": "Expand \\((x+1)^{2}\\) as \\(x^{2}+2x+1\\) and add the remaining 1. (Or: halve the coefficient of \\(x\\) and square it.)",
+          "steps": [
+            {
+              "explain": "Start with the right-hand side and expand the bracket. \\((x+1)^{2}=(x+1)(x+1)=x^{2}+x+x+1\\).",
+              "work": "\\(\\begin{aligned}(x+1)^{2}&=x^{2}+2x+1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add the extra \\(+1\\) that is outside the bracket.",
+              "work": "\\(\\begin{aligned}(x+1)^{2}+1&=x^{2}+2x+1+1\\\\ &=x^{2}+2x+2\\end{aligned}\\)"
+            },
+            {
+              "explain": "This equals the original expression, so \\(x^{2}+2x+2=(x+1)^{2}+1\\). (Completing the square: half of 2 is 1, and \\(1^{2}=1\\) is added and subtracted; \\(2-1=1\\) is left over.)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(x^{2}+2x+2\\) can be expressed as \\((x+1)^{2}+1\\)",
+              "note": "Expand the right side to match the left, or complete the square."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Kinross Wolaroi School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

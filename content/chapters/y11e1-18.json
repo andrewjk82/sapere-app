@@ -235,6 +235,109 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "kinross2023-e1-q14d",
+          "type": "review",
+          "stem": "Using the expansion of \\((1+x)^{3}(1+x)^{6}\\) show that: \\(\\dbinom{3}{0}\\dbinom{6}{6}+\\dbinom{3}{1}\\dbinom{6}{5}+\\dbinom{3}{2}\\dbinom{6}{4}+\\dbinom{3}{3}\\dbinom{6}{3}=\\dbinom{9}{6}\\)",
+          "difficulty": "hard",
+          "answer": "Since \\((1+x)^{3}(1+x)^{6}=(1+x)^{9}\\), the coefficients of \\(x^{6}\\) on both sides are equal. RHS: \\(\\dbinom{9}{6}\\). LHS: \\(\\left(\\dbinom{3}{0}+\\dbinom{3}{1}x+\\dbinom{3}{2}x^{2}+\\dbinom{3}{3}x^{3}\\right)\\left(\\dbinom{6}{0}+\\dots+\\dbinom{6}{6}x^{6}\\right)\\). The \\(x^{6}\\) term arises from \\(x^{i}\\cdot x^{j}\\) with \\(i+j=6\\): \\(\\dbinom{3}{0}\\dbinom{6}{6}+\\dbinom{3}{1}\\dbinom{6}{5}+\\dbinom{3}{2}\\dbinom{6}{4}+\\dbinom{3}{3}\\dbinom{6}{3}\\). Equating coefficients gives the result.",
+          "hint": "Two ways to write the same polynomial: \\((1+x)^{3}(1+x)^{6}=(1+x)^{9}\\). Compare the coefficient of \\(x^{6}\\) on both sides. On the left, pair up \\(x^{i}\\) from the first bracket with \\(x^{j}\\) from the second so that \\(i+j=6\\).",
+          "steps": [
+            {
+              "explain": "Combine the powers on the left: \\((1+x)^{3}(1+x)^{6}=(1+x)^{9}\\). Both sides are the same polynomial, so every coefficient matches. We will compare the coefficient of \\(x^{6}\\).",
+              "work": "\\(\\begin{aligned}(1+x)^{3}(1+x)^{6}&=(1+x)^{9}\\end{aligned}\\)"
+            },
+            {
+              "explain": "RIGHT side: by the binomial theorem the coefficient of \\(x^{6}\\) in \\((1+x)^{9}\\) is \\(\\dbinom{9}{6}\\).",
+              "work": "\\(\\begin{aligned}(1+x)^{9}&=\\sum_{r=0}^{9}\\dbinom{9}{r}x^{r}\\ \\Rightarrow\\ \\text{coeff of }x^{6}=\\dbinom{9}{6}\\end{aligned}\\)"
+            },
+            {
+              "explain": "LEFT side: expand each bracket with the binomial theorem.",
+              "work": "\\(\\begin{aligned}(1+x)^{3}&=\\dbinom{3}{0}+\\dbinom{3}{1}x+\\dbinom{3}{2}x^{2}+\\dbinom{3}{3}x^{3}\\\\ (1+x)^{6}&=\\dbinom{6}{0}+\\dbinom{6}{1}x+\\dots+\\dbinom{6}{6}x^{6}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Find every way to get \\(x^{6}\\) when multiplying: choose \\(x^{i}\\) from the first bracket (\\(i=0,1,2,3\\)) and \\(x^{j}\\) from the second so that \\(i+j=6\\). That forces \\(j=6-i\\).",
+              "work": "\\(\\begin{aligned}(i,j)&=(0,6),\\ (1,5),\\ (2,4),\\ (3,3)\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 252\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><text x=\"170.0\" y=\"20.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x⁶ term: i from (1+x)³ and j from (1+x)⁶</text><text x=\"170.0\" y=\"38.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">with i + j = 6</text><text x=\"40.0\" y=\"64.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">i</text><text x=\"100.0\" y=\"64.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">j</text><text x=\"190.0\" y=\"64.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C(3,i)</text><text x=\"280.0\" y=\"64.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C(6,j)</text><rect x=\"14\" y=\"74\" width=\"312\" height=\"26\" rx=\"6\" fill=\"#dbeafe\"/><text x=\"40.0\" y=\"92.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><text x=\"100.0\" y=\"92.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"190.0\" y=\"92.0\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C(3,0) = 1</text><text x=\"280.0\" y=\"92.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C(6,6) = 1</text><rect x=\"14\" y=\"104\" width=\"312\" height=\"26\" rx=\"6\" fill=\"#dcfce7\"/><text x=\"40.0\" y=\"122.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"100.0\" y=\"122.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"190.0\" y=\"122.0\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C(3,1) = 3</text><text x=\"280.0\" y=\"122.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C(6,5) = 6</text><rect x=\"14\" y=\"134\" width=\"312\" height=\"26\" rx=\"6\" fill=\"#dbeafe\"/><text x=\"40.0\" y=\"152.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"100.0\" y=\"152.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"190.0\" y=\"152.0\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C(3,2) = 3</text><text x=\"280.0\" y=\"152.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C(6,4) = 15</text><rect x=\"14\" y=\"164\" width=\"312\" height=\"26\" rx=\"6\" fill=\"#dcfce7\"/><text x=\"40.0\" y=\"182.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"100.0\" y=\"182.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"190.0\" y=\"182.0\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C(3,3) = 1</text><text x=\"280.0\" y=\"182.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C(6,3) = 20</text><text x=\"170.0\" y=\"214.0\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1·1 + 3·6 + 3·15 + 1·20 = 84</text><text x=\"170.0\" y=\"236.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">= C(9,6): the x⁶ coefficient of (1+x)⁹</text></svg>"
+              }
+            },
+            {
+              "explain": "Add these four products to get the coefficient of \\(x^{6}\\) on the left.",
+              "work": "\\(\\begin{aligned}\\text{coeff of }x^{6}&=\\dbinom{3}{0}\\dbinom{6}{6}+\\dbinom{3}{1}\\dbinom{6}{5}+\\dbinom{3}{2}\\dbinom{6}{4}+\\dbinom{3}{3}\\dbinom{6}{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Equate the two coefficients of \\(x^{6}\\). Check with numbers: \\(1\\cdot1+3\\cdot6+3\\cdot15+1\\cdot20=1+18+45+20=84=\\dbinom{9}{6}\\) \\(\\checkmark\\).",
+              "work": "\\(\\begin{aligned}\\dbinom{3}{0}\\dbinom{6}{6}+\\dbinom{3}{1}\\dbinom{6}{5}+\\dbinom{3}{2}\\dbinom{6}{4}+\\dbinom{3}{3}\\dbinom{6}{3}&=\\dbinom{9}{6}\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Using the expansion of \\((1+x)^{3}(1+x)^{6}\\)",
+              "note": "\\((1+x)^{3}(1+x)^{6}=(1+x)^{9}\\); compare the coefficient of \\(x^{6}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Kinross Wolaroi School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kings2021-e1-q14ai",
+          "type": "review",
+          "stem": "Use the identity \\((1+x)^{m+n}=(1+x)^{n}(1+x)^{m}\\) to show that, if \\(m>n\\), \\(\\dbinom{n}{0}\\dbinom{m}{n}+\\dbinom{n}{1}\\dbinom{m}{n-1}+\\dbinom{n}{2}\\dbinom{m}{n-2}+\\cdots+\\dbinom{n}{n}\\dbinom{m}{0}=\\dbinom{m+n}{n}\\).",
+          "difficulty": "hard",
+          "answer": "The coefficient of \\(x^{n}\\) in \\((1+x)^{m+n}\\) is \\(\\dbinom{m+n}{n}\\). In \\((1+x)^{n}(1+x)^{m}\\), a term \\(\\dbinom{n}{k}x^{k}\\) from the first bracket multiplies the term \\(\\dbinom{m}{n-k}x^{n-k}\\) from the second to give \\(x^{n}\\); adding over \\(k=0,1,\\dots,n\\) gives \\(\\dbinom{n}{0}\\dbinom{m}{n}+\\dbinom{n}{1}\\dbinom{m}{n-1}+\\cdots+\\dbinom{n}{n}\\dbinom{m}{0}\\). The two expressions are the same polynomial, so their \\(x^{n}\\) coefficients are equal.",
+          "hint": "Compare the coefficient of \\(x^{n}\\) on both sides of the identity. On the right, multiply the two expansions and collect the pairs of powers that add to \\(n\\).",
+          "steps": [
+            {
+              "explain": "Write out the two expansions that are multiplied (binomial theorem).",
+              "work": "\\(\\begin{aligned}(1+x)^{n}&=\\dbinom{n}{0}+\\dbinom{n}{1}x+\\dbinom{n}{2}x^{2}+\\cdots+\\dbinom{n}{n}x^{n}\\\\ (1+x)^{m}&=\\dbinom{m}{0}+\\dbinom{m}{1}x+\\dbinom{m}{2}x^{2}+\\cdots+\\dbinom{m}{n}x^{n}+\\cdots+\\dbinom{m}{m}x^{m}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Since \\(m>n\\), the second expansion has more terms than the first, so every power from \\(x^{0}\\) up to \\(x^{n}\\) is available in both.",
+              "work": ""
+            },
+            {
+              "explain": "LEFT side of the identity: the coefficient of <span style=\"color:#dc2626;font-weight:700\">\\(x^{n}\\)</span> in \\((1+x)^{m+n}\\) is directly the binomial coefficient.",
+              "work": "\\(\\begin{aligned}\\left[x^{n}\\right](1+x)^{m+n}&=\\dbinom{m+n}{n}\\end{aligned}\\)"
+            },
+            {
+              "explain": "RIGHT side: to get \\(x^{n}\\) in the product, multiply a term \\(x^{k}\\) from the first bracket by \\(x^{n-k}\\) from the second (powers add to \\(n\\)). List all the pairs for \\(k=0,1,2,\\dots,n\\).",
+              "work": "\\(\\begin{aligned}\\dbinom{n}{0}\\cdot\\dbinom{m}{n}x^{n},\\ \\ \\dbinom{n}{1}x\\cdot\\dbinom{m}{n-1}x^{n-1},\\ \\dots,\\ \\dbinom{n}{n}x^{n}\\cdot\\dbinom{m}{0}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add up all of these to get the coefficient of \\(x^{n}\\) in \\((1+x)^{n}(1+x)^{m}\\).",
+              "work": "\\(\\begin{aligned}\\dbinom{n}{0}\\dbinom{m}{n}+\\dbinom{n}{1}\\dbinom{m}{n-1}+\\dbinom{n}{2}\\dbinom{m}{n-2}+\\cdots+\\dbinom{n}{n}\\dbinom{m}{0}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The two sides of the identity are the SAME polynomial, so their coefficients of \\(x^{n}\\) must be equal.",
+              "work": "\\(\\begin{aligned}\\dbinom{n}{0}\\dbinom{m}{n}+\\dbinom{n}{1}\\dbinom{m}{n-1}+\\cdots+\\dbinom{n}{n}\\dbinom{m}{0}&=\\dbinom{m+n}{n}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Conclusion: shown. (This is the Vandermonde identity.)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\((1+x)^{m+n}=(1+x)^{n}(1+x)^{m}\\)",
+              "note": "Equate the coefficients of \\(x^{n}\\) on both sides."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The King's School 2021 Year 12 Mathematics Extension 1 Alternative HSC Trial Examination",
+            "school": "The King's School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     }

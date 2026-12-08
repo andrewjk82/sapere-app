@@ -453,6 +453,136 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "kinross2023-e1-q9",
+          "type": "mc",
+          "stem": "Find the term independent of \\(x\\) in the expansion of \\(\\left(x-\\dfrac{2}{x^{2}}\\right)^{6}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(12\\)",
+            "\\(30\\)",
+            "\\(60\\)",
+            "\\(160\\)"
+          ],
+          "answer": 2,
+          "hint": "Write the general term \\(\\binom{6}{k}x^{6-k}\\left(-\\dfrac{2}{x^{2}}\\right)^{k}\\), combine the powers of \\(x\\), and set the power equal to \\(0\\).",
+          "steps": [
+            {
+              "explain": "The general term of \\((a+b)^{n}\\) is \\(\\displaystyle\\binom{n}{k}a^{n-k}b^{k}\\). Here \\(a=x\\), \\(b=-\\dfrac{2}{x^{2}}\\), \\(n=6\\).",
+              "work": "\\(\\begin{aligned}T_{k+1}&=\\binom{6}{k}\\,x^{6-k}\\left(-\\dfrac{2}{x^{2}}\\right)^{k}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Pull the number and the power of \\(x\\) apart: \\(\\left(-\\dfrac{2}{x^{2}}\\right)^{k}=(-2)^{k}x^{-2k}\\).",
+              "work": "\\(\\begin{aligned}T_{k+1}&=\\binom{6}{k}(-2)^{k}\\,x^{6-k}\\,x^{-2k}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add the powers of \\(x\\): \\(6-k-2k=6-3k\\).",
+              "work": "\\(\\begin{aligned}T_{k+1}&=\\binom{6}{k}(-2)^{k}\\,x^{6-3k}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Independent of \\(x\\) means the power of \\(x\\) is <span style=\"color:#dc2626;font-weight:700\">0</span>.",
+              "work": "\\(\\begin{aligned}6-3k&=0\\\\ k&=2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(k=2\\): \\(\\displaystyle\\binom{6}{2}=15\\) and \\((-2)^{2}=4\\).",
+              "work": "\\(\\begin{aligned}T_{3}&=\\binom{6}{2}(-2)^{2}=15\\times4=60\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 270\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><text x=\"165.0\" y=\"20.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">general term  T(k+1) = C(6,k)·x^(6−k)·(−2/x²)^k</text><text x=\"36.0\" y=\"46.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k</text><text x=\"130.0\" y=\"46.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x-power</text><text x=\"260.0\" y=\"46.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">term</text><text x=\"36.0\" y=\"78.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><text x=\"130.0\" y=\"78.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x⁶</text><text x=\"260.0\" y=\"78.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">+1</text><text x=\"36.0\" y=\"106.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"130.0\" y=\"106.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x³</text><text x=\"260.0\" y=\"106.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−12</text><rect x=\"12\" y=\"116\" width=\"306\" height=\"26\" rx=\"6\" fill=\"#dcfce7\" stroke=\"#047857\" stroke-width=\"1.8\"/><text x=\"36.0\" y=\"134.0\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"130.0\" y=\"134.0\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x⁰</text><text x=\"260.0\" y=\"134.0\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">+60</text><text x=\"36.0\" y=\"162.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"130.0\" y=\"162.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x⁻³</text><text x=\"260.0\" y=\"162.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−160</text><text x=\"36.0\" y=\"190.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"130.0\" y=\"190.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x⁻⁶</text><text x=\"260.0\" y=\"190.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">+240</text><text x=\"36.0\" y=\"218.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"130.0\" y=\"218.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x⁻⁹</text><text x=\"260.0\" y=\"218.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−192</text><text x=\"36.0\" y=\"246.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"130.0\" y=\"246.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x⁻¹²</text><text x=\"260.0\" y=\"246.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">+64</text><text x=\"165.0\" y=\"264.0\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">power of x is 6 − 3k = 0  ⇒  k = 2</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: 12 and 30 appear if the factor \\((-2)^{k}\\) is miscalculated (\\(15\\times2=30\\)). 160 is the \\(k=3\\) term \\(\\binom{6}{3}(-2)^{3}=-160\\) in size, but its power of \\(x\\) is \\(x^{-3}\\), not \\(x^{0}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "term independent of \\(x\\)",
+              "note": "Independent of \\(x\\) = the power of \\(x\\) is 0: solve \\(6-3k=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Kinross Wolaroi School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kings2021-e1-q2",
+          "type": "mc",
+          "stem": "Which of the following is the correct expansion of \\((2x-1)^{3}\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(8x^{3}+12x^{2}+6x-1\\)",
+            "\\(8x^{3}-12x^{2}+6x-1\\)",
+            "\\(8x^{3}-4x^{2}+2x-1\\)",
+            "\\(2x^{3}-12x^{2}+6x-1\\)"
+          ],
+          "answer": 1,
+          "hint": "Binomial theorem with \\(a=2x\\) and \\(b=-1\\): the coefficients are \\(1,3,3,1\\). Remember to cube the 2 and keep the signs of the \\((-1)\\) powers.",
+          "steps": [
+            {
+              "explain": "Use \\((a+b)^{3}=a^{3}+3a^{2}b+3ab^{2}+b^{3}\\) with <span style=\"color:#2563eb;font-weight:700\">\\(a=2x\\)</span> and <span style=\"color:#dc2626;font-weight:700\">\\(b=-1\\)</span>.",
+              "work": "\\(\\begin{aligned}(2x-1)^{3}&=(2x)^{3}+3(2x)^{2}(-1)+3(2x)(-1)^{2}+(-1)^{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Term 1: cube \\(2x\\). Remember \\((2x)^{3}=2^{3}x^{3}\\).",
+              "work": "\\(\\begin{aligned}(2x)^{3}&=8x^{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Term 2: \\(3\\times(2x)^{2}\\times(-1)\\). First \\((2x)^{2}=4x^{2}\\), then multiply by 3 and by \\(-1\\).",
+              "work": "\\(\\begin{aligned}3(4x^{2})(-1)&=-12x^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Term 3: \\(3\\times(2x)\\times(-1)^{2}\\). \\((-1)^{2}=+1\\).",
+              "work": "\\(\\begin{aligned}3(2x)(1)&=+6x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Term 4: \\((-1)^{3}=-1\\).",
+              "work": "\\(\\begin{aligned}(-1)^{3}&=-1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add the four terms (the table shows each term, its binomial coefficient and where each part comes from).",
+              "work": "\\(\\begin{aligned}(2x-1)^{3}&=8x^{3}-12x^{2}+6x-1\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><text x=\"170.0\" y=\"20.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(a + b)³ with a = 2x, b = −1</text><text x=\"34.0\" y=\"46.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">term</text><text x=\"100.0\" y=\"46.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">coefficient</text><text x=\"170.0\" y=\"46.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2x)ᵖ</text><text x=\"230.0\" y=\"46.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−1)ᵠ</text><text x=\"295.0\" y=\"46.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">value</text><rect x=\"12\" y=\"58\" width=\"316\" height=\"28\" rx=\"6\" fill=\"#dbeafe\"/><text x=\"34.0\" y=\"77.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"100.0\" y=\"77.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"170.0\" y=\"77.0\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2x)³</text><text x=\"230.0\" y=\"77.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−1)⁰</text><text x=\"295.0\" y=\"77.0\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8x³</text><rect x=\"12\" y=\"92\" width=\"316\" height=\"28\" rx=\"6\" fill=\"#dcfce7\"/><text x=\"34.0\" y=\"111.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"100.0\" y=\"111.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"170.0\" y=\"111.0\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2x)²</text><text x=\"230.0\" y=\"111.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−1)¹</text><text x=\"295.0\" y=\"111.0\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−12x²</text><rect x=\"12\" y=\"126\" width=\"316\" height=\"28\" rx=\"6\" fill=\"#dbeafe\"/><text x=\"34.0\" y=\"145.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"100.0\" y=\"145.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"170.0\" y=\"145.0\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2x)¹</text><text x=\"230.0\" y=\"145.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−1)²</text><text x=\"295.0\" y=\"145.0\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">+6x</text><rect x=\"12\" y=\"160\" width=\"316\" height=\"28\" rx=\"6\" fill=\"#dcfce7\"/><text x=\"34.0\" y=\"179.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"100.0\" y=\"179.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"170.0\" y=\"179.0\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2x)⁰</text><text x=\"230.0\" y=\"179.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−1)³</text><text x=\"295.0\" y=\"179.0\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"170.0\" y=\"206.0\" font-size=\"15\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8x³ − 12x² + 6x − 1</text></svg>"
+              }
+            },
+            {
+              "explain": "Check with \\(x=1\\): \\((2-1)^{3}=1\\) and \\(8-12+6-1=1\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A ignores the minus sign (signs must alternate). C forgets to square/cube the 2 and the coefficient 3. D leaves \\(2x^{3}\\) (the 2 must also be cubed: \\(2^{3}=8\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\((2x-1)^{3}\\)",
+              "note": "Binomial coefficients \\(1,3,3,1\\) with \\(a=2x\\), \\(b=-1\\); signs alternate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The King's School 2021 Year 12 Mathematics Extension 1 Alternative HSC Trial Examination",
+            "school": "The King's School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -4914,6 +5044,267 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "kinross2023-e1-q11g",
+          "type": "mc",
+          "stem": "A committee containing 5 men and 3 women is to be formed from a group of 9 men and 7 women. In how many different ways can the committee be formed?",
+          "difficulty": "easy",
+          "options": [
+            "\\(161\\)",
+            "\\(4410\\)",
+            "\\(12\\,870\\)",
+            "\\(3\\,175\\,200\\)"
+          ],
+          "answer": 1,
+          "hint": "The order of the people on a committee does not matter, so use combinations \\({}^{n}C_{r}\\). Choose the men and the women SEPARATELY and MULTIPLY (and then).",
+          "steps": [
+            {
+              "explain": "A committee is a group, order does not matter: use combinations. The job has two independent parts: choose the men <span style=\"color:#dc2626;font-weight:700\">AND</span> choose the women.",
+              "work": ""
+            },
+            {
+              "explain": "Choose 5 men from 9, then 3 women from 7.",
+              "work": "\\(\\begin{aligned}{}^{9}C_{5}&=\\dfrac{9\\times8\\times7\\times6\\times5}{5\\times4\\times3\\times2\\times1}=126\\\\ {}^{7}C_{3}&=\\dfrac{7\\times6\\times5}{3\\times2\\times1}=35\\end{aligned}\\)"
+            },
+            {
+              "explain": "Independent choices multiply (multiplication principle).",
+              "work": "\\(\\begin{aligned}126\\times35&=4410\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><text x=\"90.0\" y=\"20.0\" font-size=\"13\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9 men: choose 5</text><text x=\"250.0\" y=\"20.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7 women: choose 3</text><circle cx=\"28\" cy=\"50\" r=\"11\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><circle cx=\"58\" cy=\"50\" r=\"11\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><circle cx=\"88\" cy=\"50\" r=\"11\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><circle cx=\"118\" cy=\"50\" r=\"11\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><circle cx=\"148\" cy=\"50\" r=\"11\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><circle cx=\"28\" cy=\"84\" r=\"11\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><circle cx=\"58\" cy=\"84\" r=\"11\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><circle cx=\"88\" cy=\"84\" r=\"11\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><circle cx=\"118\" cy=\"84\" r=\"11\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><circle cx=\"190\" cy=\"50\" r=\"11\" fill=\"#dc2626\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><circle cx=\"222\" cy=\"50\" r=\"11\" fill=\"#dc2626\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><circle cx=\"254\" cy=\"50\" r=\"11\" fill=\"#dc2626\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><circle cx=\"286\" cy=\"50\" r=\"11\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><circle cx=\"190\" cy=\"84\" r=\"11\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><circle cx=\"222\" cy=\"84\" r=\"11\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><circle cx=\"254\" cy=\"84\" r=\"11\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"90.0\" y=\"128.0\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">⁹C₅ = 126 ways</text><text x=\"250.0\" y=\"128.0\" font-size=\"14\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">⁷C₃ = 35 ways</text><text x=\"170.0\" y=\"160.0\" font-size=\"16\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">126 × 35 = 4410</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: A adds (\\(126+35=161\\)) but 'and' means multiply. C is \\({}^{16}C_{8}\\) (ignores the 5 men and 3 women requirement). D uses permutations \\({}^{9}P_{5}\\times{}^{7}P_{3}\\), which counts different orders of the same committee.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "5 men and 3 women",
+              "note": "Choose each gender separately: \\({}^{9}C_{5}\\times{}^{7}C_{3}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Kinross Wolaroi School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kinross2023-e1-q12e",
+          "type": "review",
+          "stem": "At a film festival there are nine feature films. On the opening night there are three sessions, at 6 pm, 8 pm and 10 pm. Every feature film is shown at each of the three sessions. There are 200 film critics at the festival and each one attends three different films on the opening night and writes a review of each. Use the pigeonhole principle to show that at least one combination of three films will be reviewed by at least three different critics.",
+          "difficulty": "medium",
+          "answer": "The number of combinations of 3 different films from 9 is \\({}^{9}C_{3}=84\\) (the sessions do not matter because every film is shown at every session). Each critic reviews one such combination, so we have 200 critics (pigeons) in 84 combinations (pigeonholes). If every combination were reviewed by at most 2 critics, there would be at most \\(2\\times84=168\\) critics. But \\(200>168\\), a contradiction. So at least one combination is reviewed by at least 3 critics.",
+          "hint": "Pigeons = the 200 critics. Pigeonholes = the DIFFERENT combinations of 3 films. Count the holes with \\({}^{9}C_{3}\\), then ask: what if every hole had at most 2 pigeons?",
+          "steps": [
+            {
+              "explain": "Identify the pigeonholes. Each critic sees 3 DIFFERENT films, so the choice of films is an unordered group of 3 from 9. The sessions at 6, 8 and 10 pm do not create more possibilities because every film is on at every session.",
+              "work": "\\(\\begin{aligned}{}^{9}C_{3}&=\\dfrac{9\\times8\\times7}{3\\times2\\times1}=84\\end{aligned}\\)"
+            },
+            {
+              "explain": "Identify the pigeons: the 200 critics, each assigned to exactly one combination (the three films they review).",
+              "work": ""
+            },
+            {
+              "explain": "Proof by contradiction. Suppose NO combination is reviewed by three or more critics, i.e. every combination has at most 2 critics.",
+              "work": "\\(\\begin{aligned}\\text{critics}&\\le2\\times84=168\\end{aligned}\\)"
+            },
+            {
+              "explain": "But there are 200 critics, and \\(200>168\\). This contradicts the supposition.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><text x=\"170.0\" y=\"18.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">84 boxes = combinations of 3 films</text><rect x=\"22\" y=\"34\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"35.0\" cy=\"48.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"47.0\" cy=\"48.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"66\" y=\"34\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"79.0\" cy=\"48.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"91.0\" cy=\"48.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"110\" y=\"34\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"123.0\" cy=\"48.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"135.0\" cy=\"48.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"154\" y=\"34\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"167.0\" cy=\"48.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"179.0\" cy=\"48.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"198\" y=\"34\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"211.0\" cy=\"48.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"223.0\" cy=\"48.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"242\" y=\"34\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"255.0\" cy=\"48.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"267.0\" cy=\"48.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"286\" y=\"34\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"299.0\" cy=\"48.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"311.0\" cy=\"48.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"22\" y=\"68\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"35.0\" cy=\"82.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"47.0\" cy=\"82.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"66\" y=\"68\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"79.0\" cy=\"82.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"91.0\" cy=\"82.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"110\" y=\"68\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"123.0\" cy=\"82.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"135.0\" cy=\"82.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"154\" y=\"68\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"167.0\" cy=\"82.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"179.0\" cy=\"82.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"198\" y=\"68\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"211.0\" cy=\"82.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"223.0\" cy=\"82.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"242\" y=\"68\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"255.0\" cy=\"82.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"267.0\" cy=\"82.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"286\" y=\"68\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"299.0\" cy=\"82.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"311.0\" cy=\"82.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"22\" y=\"102\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"35.0\" cy=\"116.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"47.0\" cy=\"116.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"66\" y=\"102\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"79.0\" cy=\"116.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"91.0\" cy=\"116.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"110\" y=\"102\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"123.0\" cy=\"116.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"135.0\" cy=\"116.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"154\" y=\"102\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"167.0\" cy=\"116.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"179.0\" cy=\"116.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"198\" y=\"102\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"211.0\" cy=\"116.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"223.0\" cy=\"116.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"242\" y=\"102\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"255.0\" cy=\"116.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"267.0\" cy=\"116.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"286\" y=\"102\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"299.0\" cy=\"116.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"311.0\" cy=\"116.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"22\" y=\"136\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"35.0\" cy=\"150.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"47.0\" cy=\"150.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"66\" y=\"136\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"79.0\" cy=\"150.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"91.0\" cy=\"150.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"110\" y=\"136\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"123.0\" cy=\"150.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"135.0\" cy=\"150.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"154\" y=\"136\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"167.0\" cy=\"150.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"179.0\" cy=\"150.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"198\" y=\"136\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"211.0\" cy=\"150.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"223.0\" cy=\"150.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"242\" y=\"136\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"255.0\" cy=\"150.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"267.0\" cy=\"150.0\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"286\" y=\"136\" width=\"38\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"299.0\" cy=\"150.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"311.0\" cy=\"150.0\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"170.0\" y=\"182.0\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 critics in every box uses 2 × 84 = 168</text><text x=\"170.0\" y=\"204.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">200 − 168 = 32 left over → a box gets a 3rd</text></svg>"
+              }
+            },
+            {
+              "explain": "Conclusion: by the pigeonhole principle, at least one combination of three films is reviewed by at least three different critics. (Equivalently, \\(\\left\\lceil\\dfrac{200}{84}\\right\\rceil=3\\).)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the pigeonhole principle",
+              "note": "Count the holes (84 combinations) and compare \\(2\\times84\\) with 200."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Kinross Wolaroi School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kings2021-e1-q11di",
+          "type": "review",
+          "stem": "Ten members of a sporting team have the numbers 1 to 10 on the back of their jumpers. Explain why, if six players are randomly chosen, there must be at least one pair of players whose numbers add to 11.",
+          "difficulty": "medium",
+          "answer": "Make 5 boxes (pigeonholes), each holding two numbers that add to 11: \\(\\{1,10\\},\\{2,9\\},\\{3,8\\},\\{4,7\\},\\{5,6\\}\\). Every player belongs to exactly one box. Six players (pigeons) are put in 5 boxes, so by the pigeonhole principle at least one box contains two players. Those two players' numbers add to 11.",
+          "hint": "Pigeons = the 6 chosen players. Pigeonholes = pairs of numbers adding to 11. How many such pairs can you make from 1 to 10?",
+          "steps": [
+            {
+              "explain": "Pair up the numbers 1 to 10 so that each pair adds to 11. These are the <span style=\"color:#dc2626;font-weight:700\">pigeonholes</span>.",
+              "work": "\\(\\begin{aligned}1+10&=11,\\ \\ 2+9=11,\\ \\ 3+8=11\\\\ 4+7&=11,\\ \\ 5+6=11\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 144\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><text x=\"170.0\" y=\"18.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5 pairs that add to 11 (5 boxes)</text><rect x=\"14\" y=\"32\" width=\"56\" height=\"44\" rx=\"7\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"42.0\" y=\"59.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 & 10</text><rect x=\"78\" y=\"32\" width=\"56\" height=\"44\" rx=\"7\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"106.0\" y=\"59.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 & 9</text><rect x=\"142\" y=\"32\" width=\"56\" height=\"44\" rx=\"7\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"170.0\" y=\"59.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 & 8</text><rect x=\"206\" y=\"32\" width=\"56\" height=\"44\" rx=\"7\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"234.0\" y=\"59.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 & 7</text><rect x=\"270\" y=\"32\" width=\"56\" height=\"44\" rx=\"7\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"298.0\" y=\"59.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5 & 6</text><text x=\"170.0\" y=\"96.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 players, only 5 boxes → two share a box</text><text x=\"170.0\" y=\"116.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">so those two players add to 11</text></svg>"
+              }
+            },
+            {
+              "explain": "Every number from 1 to 10 lies in exactly ONE pair, so there are exactly <span style=\"color:#2563eb;font-weight:700\">5 pigeonholes</span>.",
+              "work": ""
+            },
+            {
+              "explain": "The 6 chosen players are the <span style=\"color:#d97706;font-weight:700\">pigeons</span>, each put in the box containing his number. 6 pigeons in 5 holes.",
+              "work": "\\(\\begin{aligned}6>5\\end{aligned}\\)"
+            },
+            {
+              "explain": "By the pigeonhole principle, some box holds at least TWO players. The two numbers in a box add to 11.",
+              "work": ""
+            },
+            {
+              "explain": "Conclusion: at least one pair of the chosen players has numbers adding to 11. (If no box held two players, at most \\(5\\) players could be chosen, a contradiction.)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "six players are randomly chosen",
+              "note": "Build 5 boxes of pairs summing to 11; 6 players cannot fit one per box."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The King's School 2021 Year 12 Mathematics Extension 1 Alternative HSC Trial Examination",
+            "school": "The King's School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kings2021-e1-q11dii",
+          "type": "mc",
+          "stem": "Ten members of a sporting team have the numbers 1 to 10 on the back of their jumpers. What is the minimum number of players that need to be chosen to ensure that at least one pair of players have numbers that add to 12?",
+          "difficulty": "hard",
+          "options": [
+            "\\(6\\)",
+            "\\(7\\)",
+            "\\(8\\)",
+            "\\(9\\)"
+          ],
+          "answer": 1,
+          "hint": "Build the pigeonholes: pairs that add to 12 (such as \\(\\{2,10\\}\\)). Which numbers have NO partner among 1 to 10? Those players can be chosen safely, so count them too.",
+          "steps": [
+            {
+              "explain": "List the pairs of numbers from 1 to 10 that add to 12.",
+              "work": "\\(\\begin{aligned}2+10&=12,\\ \\ 3+9=12,\\ \\ 4+8=12,\\ \\ 5+7=12\\end{aligned}\\)"
+            },
+            {
+              "explain": "Look for numbers with no partner. \\(6\\) would need another 6 (but each number appears once). \\(1\\) would need \\(11\\) (not on a jumper). So <span style=\"color:#d97706;font-weight:700\">1 and 6</span> belong to no pair; they can be chosen without ever making a sum of 12.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><text x=\"170.0\" y=\"18.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 boxes: 4 pairs adding to 12 + 2 singles</text><rect x=\"14\" y=\"32\" width=\"100\" height=\"44\" rx=\"7\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"64.0\" y=\"59.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 & 10</text><rect x=\"122\" y=\"32\" width=\"100\" height=\"44\" rx=\"7\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"172.0\" y=\"59.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 & 9</text><rect x=\"230\" y=\"32\" width=\"100\" height=\"44\" rx=\"7\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"280.0\" y=\"59.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 & 8</text><rect x=\"14\" y=\"88\" width=\"100\" height=\"44\" rx=\"7\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"64.0\" y=\"115.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5 & 7</text><rect x=\"122\" y=\"88\" width=\"100\" height=\"44\" rx=\"7\" fill=\"#fef3c7\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"172.0\" y=\"115.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 alone</text><rect x=\"230\" y=\"88\" width=\"100\" height=\"44\" rx=\"7\" fill=\"#fef3c7\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"280.0\" y=\"115.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 alone</text><text x=\"170.0\" y=\"152.0\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 and 6 have no partner in 1–10</text><text x=\"170.0\" y=\"172.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 players can avoid a pair → need 7</text></svg>"
+              }
+            },
+            {
+              "explain": "Worst case (the largest group with NO pair adding to 12): choose 1 and 6, and only ONE number from each of the 4 pairs.",
+              "work": "\\(\\begin{aligned}\\text{largest 'safe' group}&=2+4=6\\end{aligned}\\)"
+            },
+            {
+              "explain": "One more player has to come from a pair already used, and then both members of that pair are chosen, so their sum is 12. Add 1 to the largest safe group.",
+              "work": "\\(\\begin{aligned}6+1&=7\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A (6) is the largest group that can still avoid a pair (for example \\(1,6,2,3,4,5\\)). C and D choose more than needed.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "add to 12",
+              "note": "4 pairs give 12, but 1 and 6 are free; safe group \\(=6\\), so 7 guarantees a pair."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The King's School 2021 Year 12 Mathematics Extension 1 Alternative HSC Trial Examination",
+            "school": "The King's School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kings2021-e1-q14aii",
+          "type": "mc",
+          "stem": "Simon has \\(n\\) white canaries and \\(m\\) yellow canaries, where \\(m>n\\). He wants to move \\(n\\) canaries, with at least one of each colour, to a new cage. What is the number of ways this could be done?",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dbinom{m+n}{n}-\\dbinom{m}{n}-1\\)",
+            "\\(\\dbinom{m+n}{n}-\\dbinom{m}{n}\\)",
+            "\\(\\dbinom{m+n}{n}-2\\)",
+            "\\(\\dbinom{m+n}{n}-\\dbinom{m}{n}-n\\)"
+          ],
+          "answer": 0,
+          "hint": "Count ALL the ways to choose \\(n\\) canaries from the \\(m+n\\), then subtract the unwanted ways: all yellow, or all white.",
+          "steps": [
+            {
+              "explain": "There are \\(m+n\\) canaries altogether. Choosing any \\(n\\) of them (order is irrelevant) can be done in <span style=\"color:#2563eb;font-weight:700\">\\(\\dbinom{m+n}{n}\\)</span> ways. (By part (i) this equals the sum over every split of white and yellow.)",
+              "work": "\\(\\begin{aligned}\\text{all selections}&=\\dbinom{m+n}{n}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><text x=\"170.0\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n white + m yellow canaries</text><circle cx=\"26\" cy=\"50\" r=\"11\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"56\" cy=\"50\" r=\"11\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"86\" cy=\"50\" r=\"11\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"116\" cy=\"50\" r=\"11\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"146\" cy=\"50\" r=\"11\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"176\" cy=\"50\" r=\"11\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"86\" r=\"11\" fill=\"#fde047\" stroke=\"#a16207\" stroke-width=\"2\"/><circle cx=\"56\" cy=\"86\" r=\"11\" fill=\"#fde047\" stroke=\"#a16207\" stroke-width=\"2\"/><circle cx=\"86\" cy=\"86\" r=\"11\" fill=\"#fde047\" stroke=\"#a16207\" stroke-width=\"2\"/><circle cx=\"116\" cy=\"86\" r=\"11\" fill=\"#fde047\" stroke=\"#a16207\" stroke-width=\"2\"/><circle cx=\"146\" cy=\"86\" r=\"11\" fill=\"#fde047\" stroke=\"#a16207\" stroke-width=\"2\"/><circle cx=\"176\" cy=\"86\" r=\"11\" fill=\"#fde047\" stroke=\"#a16207\" stroke-width=\"2\"/><circle cx=\"206\" cy=\"86\" r=\"11\" fill=\"#fde047\" stroke=\"#a16207\" stroke-width=\"2\"/><text x=\"250.0\" y=\"54.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n white</text><text x=\"250.0\" y=\"90.0\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m yellow</text><text x=\"170.0\" y=\"128.0\" font-size=\"13\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">all ways to move n:  ᵐ⁺ⁿCₙ</text><text x=\"170.0\" y=\"150.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">− all yellow:  ᵐCₙ     − all white:  1</text><text x=\"170.0\" y=\"176.0\" font-size=\"15\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">= ᵐ⁺ⁿCₙ − ᵐCₙ − 1</text></svg>"
+              }
+            },
+            {
+              "explain": "Remove the selections with NO white canary, i.e. all \\(n\\) are yellow: choose \\(n\\) of the \\(m\\) yellow canaries. There are <span style=\"color:#dc2626;font-weight:700\">\\(\\dbinom{m}{n}\\)</span> ways.",
+              "work": "\\(\\begin{aligned}\\text{all yellow}&=\\dbinom{m}{n}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Remove the selections with NO yellow canary, i.e. all \\(n\\) are white: choose all \\(n\\) of the \\(n\\) white canaries. There is only <span style=\"color:#d97706;font-weight:700\">\\(\\dbinom{n}{n}=1\\)</span> way.",
+              "work": "\\(\\begin{aligned}\\text{all white}&=\\dbinom{n}{n}=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "These two unwanted cases cannot happen together (the cage can't be all yellow AND all white), so subtract both.",
+              "work": "\\(\\begin{aligned}\\text{required}&=\\dbinom{m+n}{n}-\\dbinom{m}{n}-1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets the all-white case. C subtracts only 2 (it treats each unwanted case as a single way, but there are \\(\\dbinom{m}{n}\\) all-yellow ways). D subtracts \\(n\\) (no reason: only ONE way to take all the white canaries).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at least one of each colour",
+              "note": "Total \\(\\dbinom{m+n}{n}\\) minus all-yellow \\(\\dbinom{m}{n}\\) minus all-white \\(1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The King's School 2021 Year 12 Mathematics Extension 1 Alternative HSC Trial Examination",
+            "school": "The King's School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -5977,6 +6368,63 @@
           "meta": {
             "source": "Killara High School 2020 Trial HSC Examination Mathematics Extension 1",
             "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kings2021-e1-q8",
+          "type": "mc",
+          "stem": "A bag contains 5 identical blue marbles, 6 identical black marbles and 3 identical red marbles. Three marbles are drawn at random. Which expression below gives the correct probability that exactly two blue marbles are drawn?",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{{}^{5}C_{2}}{{}^{14}C_{3}}\\)",
+            "\\(\\dfrac{{}^{5}C_{2}\\times{}^{9}C_{1}}{{}^{14}C_{3}}\\)",
+            "\\(\\dfrac{2}{5}\\times\\dfrac{1}{9}\\)",
+            "\\(\\dfrac{2}{14}\\times\\dfrac{1}{9}\\)"
+          ],
+          "answer": 1,
+          "hint": "Probability \\(=\\dfrac{\\text{favourable groups}}{\\text{all groups}}\\). Count unordered groups of 3 with \\(\\binom{n}{r}\\). For \\\"exactly 2 blue\\\": choose 2 of the 5 blue AND 1 of the 9 non-blue.",
+          "steps": [
+            {
+              "explain": "Total marbles: \\(5+6+3=14\\). Total ways to draw 3 (order does not matter): <span style=\"color:#2563eb;font-weight:700\">\\({}^{14}C_{3}\\)</span>.",
+              "work": "\\(\\begin{aligned}n(S)&={}^{14}C_{3}=364\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 204\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><text x=\"170.0\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">14 marbles in the bag</text><circle cx=\"26\" cy=\"48\" r=\"15\" fill=\"#2563eb\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><circle cx=\"70\" cy=\"48\" r=\"15\" fill=\"#2563eb\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><circle cx=\"114\" cy=\"48\" r=\"15\" fill=\"#2563eb\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><circle cx=\"158\" cy=\"48\" r=\"15\" fill=\"#2563eb\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><circle cx=\"202\" cy=\"48\" r=\"15\" fill=\"#2563eb\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><circle cx=\"246\" cy=\"48\" r=\"15\" fill=\"#475569\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"290\" cy=\"48\" r=\"15\" fill=\"#475569\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"26\" cy=\"92\" r=\"15\" fill=\"#475569\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"70\" cy=\"92\" r=\"15\" fill=\"#475569\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"114\" cy=\"92\" r=\"15\" fill=\"#475569\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"158\" cy=\"92\" r=\"15\" fill=\"#475569\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"202\" cy=\"92\" r=\"15\" fill=\"#dc2626\" stroke=\"#991b1b\" stroke-width=\"1.6\"/><circle cx=\"246\" cy=\"92\" r=\"15\" fill=\"#dc2626\" stroke=\"#991b1b\" stroke-width=\"1.6\"/><circle cx=\"290\" cy=\"92\" r=\"15\" fill=\"#dc2626\" stroke=\"#991b1b\" stroke-width=\"1.6\"/><text x=\"88.0\" y=\"142.0\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5 blue</text><text x=\"170.0\" y=\"142.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 black + 3 red = 9 not blue</text><text x=\"170.0\" y=\"172.0\" font-size=\"14\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ways = ⁵C₂ × ⁹C₁</text><text x=\"170.0\" y=\"192.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">total = ¹⁴C₃</text></svg>"
+              }
+            },
+            {
+              "explain": "Favourable: exactly 2 blue and so exactly 1 NOT blue. Choose the 2 blue from 5: <span style=\"color:#d97706;font-weight:700\">\\({}^{5}C_{2}\\)</span>.",
+              "work": "\\(\\begin{aligned}{}^{5}C_{2}&=10\\end{aligned}\\)"
+            },
+            {
+              "explain": "The third marble must be non-blue: there are \\(6+3=9\\) non-blue marbles, so <span style=\"color:#047857;font-weight:700\">\\({}^{9}C_{1}\\)</span> ways.",
+              "work": "\\(\\begin{aligned}{}^{9}C_{1}&=9\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply the independent choices (blue pair AND non-blue single) and divide by the total.",
+              "work": "\\(\\begin{aligned}P(\\text{exactly 2 blue})&=\\dfrac{{}^{5}C_{2}\\times{}^{9}C_{1}}{{}^{14}C_{3}}=\\dfrac{10\\times9}{364}=\\dfrac{45}{182}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A counts only the two blue marbles and forgets the third marble. C and D multiply fractions like \\(\\dfrac{2}{5}\\times\\dfrac{1}{9}\\), which does not correspond to any sequence of draws.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exactly two blue marbles",
+              "note": "\\({}^{5}C_{2}\\) blue pairs \\(\\times\\) \\({}^{9}C_{1}\\) non-blue, over \\({}^{14}C_{3}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The King's School 2021 Year 12 Mathematics Extension 1 Alternative HSC Trial Examination",
+            "school": "The King's School",
             "grade": "12",
             "origin": "teacher"
           }

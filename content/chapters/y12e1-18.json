@@ -1360,6 +1360,96 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "kings2021-e1-q12ci",
+          "type": "mc",
+          "stem": "The probability that a certain drug cures a disease is \\(0.8\\). The drug is administered to \\(10\\,000\\) patients. Let \\(X\\) be the binomial random variable representing the number of patients cured. Find \\(E(X)\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(800\\)",
+            "\\(8000\\)",
+            "\\(2000\\)",
+            "\\(10\\,000\\)"
+          ],
+          "answer": 1,
+          "hint": "For a binomial random variable with \\(n\\) trials and success probability \\(p\\), \\(E(X)=np\\). Here \\(n=10\\,000\\) patients and \\(p=0.8\\).",
+          "steps": [
+            {
+              "explain": "\\(X\\) is binomial: \\(n=\\) <span style=\"color:#2563eb;font-weight:700\">10 000</span> trials (patients), \\(p=\\) <span style=\"color:#047857;font-weight:700\">0.8</span> (cure probability). Write \\(X\\sim B(10\\,000,\\ 0.8)\\).",
+              "work": "\\(\\begin{aligned}X&\\sim B(10\\,000,\\ 0.8)\\end{aligned}\\)"
+            },
+            {
+              "explain": "The expected value of a binomial variable is \\(E(X)=np\\).",
+              "work": "\\(\\begin{aligned}E(X)&=np=10\\,000\\times0.8\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(10\\,000\\times0.8=8000\\). So we expect 8000 of the 10 000 patients to be cured.",
+              "work": "\\(\\begin{aligned}E(X)&=8000\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A (800) uses \\(p=0.08\\). C (2000) is \\(n\\times q=10\\,000\\times0.2\\), the expected number NOT cured. D is \\(n\\) itself.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(E(X)\\)",
+              "note": "\\(E(X)=np=10\\,000\\times0.8\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The King's School 2021 Year 12 Mathematics Extension 1 Alternative HSC Trial Examination",
+            "school": "The King's School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kings2021-e1-q12cii",
+          "type": "review",
+          "stem": "The probability that a certain drug cures a disease is \\(0.8\\). The drug is administered to \\(10\\,000\\) patients. Let \\(X\\) be the binomial random variable representing the number of patients cured. Show that \\(X\\) has a standard deviation of \\(40\\).",
+          "difficulty": "easy",
+          "answer": "\\(X\\sim B(10\\,000,\\,0.8)\\), so \\(\\operatorname{Var}(X)=npq=10\\,000\\times0.8\\times0.2=1600\\). Standard deviation \\(=\\sqrt{1600}=40\\).",
+          "hint": "For a binomial variable \\(\\operatorname{Var}(X)=npq\\) with \\(q=1-p\\). Standard deviation is the square root of the variance.",
+          "steps": [
+            {
+              "explain": "For a binomial variable, \\(\\operatorname{Var}(X)=npq\\) where <span style=\"color:#d97706;font-weight:700\">\\(q=1-p=1-0.8=0.2\\)</span>.",
+              "work": "\\(\\begin{aligned}n&=10\\,000,\\ \\ p=0.8,\\ \\ q=0.2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute into the variance formula. \\(10\\,000\\times0.8=8000\\), and \\(8000\\times0.2=1600\\).",
+              "work": "\\(\\begin{aligned}\\operatorname{Var}(X)&=npq=10\\,000\\times0.8\\times0.2=1600\\end{aligned}\\)"
+            },
+            {
+              "explain": "Standard deviation \\(=\\sqrt{\\operatorname{Var}(X)}\\).",
+              "work": "\\(\\begin{aligned}\\sigma&=\\sqrt{1600}=40\\end{aligned}\\)"
+            },
+            {
+              "explain": "Conclusion: the standard deviation of \\(X\\) is 40, as required.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "standard deviation of \\(40\\)",
+              "note": "\\(\\sigma=\\sqrt{npq}=\\sqrt{10\\,000\\times0.8\\times0.2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The King's School 2021 Year 12 Mathematics Extension 1 Alternative HSC Trial Examination",
+            "school": "The King's School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -1828,6 +1918,63 @@
           "meta": {
             "source": "Killara High School 2020 Trial HSC Examination Mathematics Extension 1",
             "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kings2021-e1-q12ciii",
+          "type": "mc",
+          "stem": "The probability that a certain drug cures a disease is \\(0.8\\). The drug is administered to \\(10\\,000\\) patients. Let \\(X\\) be the binomial random variable representing the number of patients cured, with \\(E(X)=8000\\) and standard deviation \\(40\\). Use a normal approximation to find the probability that \\(X\\) is less than \\(8040\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(0.16\\)",
+            "\\(0.34\\)",
+            "\\(0.68\\)",
+            "\\(0.84\\)"
+          ],
+          "answer": 3,
+          "hint": "Find the z-score \\(z=\\dfrac{x-\\mu}{\\sigma}\\) of 8040. Then use the 68–95–99.7 rule: \\(P(Z<1)=0.5+0.34\\).",
+          "steps": [
+            {
+              "explain": "With 10 000 trials the binomial is very close to a normal distribution with <span style=\"color:#047857;font-weight:700\">mean \\(\\mu=8000\\)</span> and <span style=\"color:#2563eb;font-weight:700\">standard deviation \\(\\sigma=40\\)</span>.",
+              "work": ""
+            },
+            {
+              "explain": "Convert 8040 to a z-score: how many standard deviations above the mean is it?",
+              "work": "\\(\\begin{aligned}z&=\\dfrac{8040-8000}{40}=\\dfrac{40}{40}=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "So we need \\(P(Z<1)\\): the whole LEFT half (0.5) plus the part between the mean and one standard deviation above it. By the 68% rule, \\(\\mu\\) to \\(\\mu+\\sigma\\) holds about \\(\\dfrac{68}{2}=34\\%\\).",
+              "work": "\\(\\begin{aligned}P(Z<1)&=0.5+0.34=0.84\\end{aligned}\\)"
+            },
+            {
+              "explain": "Shaded in orange on the bell curve, the area to the left of \\(x=8040\\) is about \\(0.84\\).",
+              "work": "\\(\\begin{aligned}P(X<8040)&\\approx0.84\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"20.0\" y1=\"207.0\" x2=\"323.8\" y2=\"207.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"328.0,207.0 321.6,209.7 321.6,204.3\" fill=\"#1e293b\"/><line x1=\"-8401.4\" y1=\"242.0\" x2=\"-8401.4\" y2=\"14.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"-8401.4,10.0 -8398.7,16.4 -8404.2,16.4\" fill=\"#1e293b\"/><text x=\"328.0\" y=\"222.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"-8391.4\" y=\"12.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><line x1=\"20.0\" y1=\"207.0\" x2=\"323.8\" y2=\"207.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"328.0,207.0 321.6,209.7 321.6,204.3\" fill=\"#1e293b\"/><line x1=\"-8401.4\" y1=\"242.0\" x2=\"-8401.4\" y2=\"14.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"-8401.4,10.0 -8398.7,16.4 -8404.2,16.4\" fill=\"#1e293b\"/><text x=\"328.0\" y=\"222.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"-8391.4\" y=\"12.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><polygon points=\"41.4,207.0 41.4,205.1 43.6,204.8 45.7,204.4 47.9,204.0 50.0,203.5 52.1,203.0 54.3,202.4 56.4,201.8 58.6,201.1 60.7,200.2 62.9,199.3 65.0,198.3 67.1,197.2 69.3,196.0 71.4,194.6 73.6,193.1 75.7,191.5 77.9,189.7 80.0,187.8 82.1,185.7 84.3,183.4 86.4,180.9 88.6,178.3 90.7,175.5 92.9,172.5 95.0,169.3 97.1,165.9 99.3,162.3 101.4,158.5 103.6,154.5 105.7,150.3 107.9,146.0 110.0,141.5 112.1,136.8 114.3,132.0 116.4,127.1 118.6,122.0 120.7,116.9 122.9,111.7 125.0,106.4 127.1,101.1 129.3,95.8 131.4,90.6 133.6,85.4 135.7,80.3 137.9,75.3 140.0,70.4 142.1,65.7 144.3,61.2 146.4,57.0 148.6,53.0 150.7,49.3 152.9,45.9 155.0,42.8 157.1,40.1 159.3,37.8 161.4,35.9 163.6,34.4 165.7,33.3 167.9,32.7 170.0,32.5 172.1,32.7 174.3,33.3 176.4,34.4 178.6,35.9 180.7,37.8 182.9,40.1 185.0,42.8 187.1,45.9 189.3,49.3 191.4,53.0 193.6,57.0 195.7,61.2 197.9,65.7 200.0,70.4 202.1,75.3 204.3,80.3 206.4,85.4 208.6,90.6 210.7,95.8 212.9,101.1 212.9,207.0\" fill=\"#d97706\" fill-opacity=\"0.45\" stroke=\"none\" stroke-width=\"1.5\"/><polyline points=\"20.0,206.6 21.0,206.6 22.0,206.6 23.0,206.5 24.0,206.5 25.0,206.4 26.0,206.4 27.0,206.3 28.0,206.3 29.0,206.2 30.0,206.2 31.0,206.1 32.0,206.0 33.0,205.9 34.0,205.9 35.0,205.8 36.0,205.7 37.0,205.6 38.0,205.5 39.0,205.4 40.0,205.2 41.0,205.1 42.0,205.0 43.0,204.8 44.0,204.7 45.0,204.5 46.0,204.3 47.0,204.2 48.0,204.0 49.0,203.8 50.0,203.5 51.0,203.3 52.0,203.1 53.0,202.8 54.0,202.5 55.0,202.2 56.0,201.9 57.0,201.6 58.0,201.3 59.0,200.9 60.0,200.5 61.0,200.1 62.0,199.7 63.0,199.3 64.0,198.8 65.0,198.3 66.0,197.8 67.0,197.3 68.0,196.7 69.0,196.1 70.0,195.5 71.0,194.9 72.0,194.2 73.0,193.5 74.0,192.8 75.0,192.0 76.0,191.3 77.0,190.4 78.0,189.6 79.0,188.7 80.0,187.8 81.0,186.8 82.0,185.8 83.0,184.8 84.0,183.7 85.0,182.6 86.0,181.4 87.0,180.2 88.0,179.0 89.0,177.7 90.0,176.4 91.0,175.1 92.0,173.7 93.0,172.3 94.0,170.8 95.0,169.3 96.0,167.7 97.0,166.1 98.0,164.4 99.0,162.7 100.0,161.0 101.0,159.2 102.0,157.4 103.0,155.6 104.0,153.7 105.0,151.7 106.0,149.8 107.0,147.8 108.0,145.7 109.0,143.6 110.0,141.5 111.0,139.3 112.0,137.1 113.0,134.9 114.0,132.7 115.0,130.4 116.0,128.1 117.0,125.8 118.0,123.4 119.0,121.0 120.0,118.6 121.0,116.2 122.0,113.8 123.0,111.3 124.0,108.9 125.0,106.4 126.0,104.0 127.0,101.5 128.0,99.0 129.0,96.6 130.0,94.1 131.0,91.6 132.0,89.2 133.0,86.8 134.0,84.3 135.0,82.0 136.0,79.6 137.0,77.2 138.0,74.9 139.0,72.6 140.0,70.4 141.0,68.2 142.0,66.0 143.0,63.9 144.0,61.8 145.0,59.8 146.0,57.8 147.0,55.9 148.0,54.0 149.0,52.2 150.0,50.5 151.0,48.8 152.0,47.2 153.0,45.7 154.0,44.2 155.0,42.8 156.0,41.5 157.0,40.3 158.0,39.2 159.0,38.1 160.0,37.1 161.0,36.3 162.0,35.5 163.0,34.8 164.0,34.2 165.0,33.6 166.0,33.2 167.0,32.9 168.0,32.7 169.0,32.5 170.0,32.5 171.0,32.5 172.0,32.7 173.0,32.9 174.0,33.2 175.0,33.6 176.0,34.2 177.0,34.8 178.0,35.5 179.0,36.3 180.0,37.1 181.0,38.1 182.0,39.2 183.0,40.3 184.0,41.5 185.0,42.8 186.0,44.2 187.0,45.7 188.0,47.2 189.0,48.8 190.0,50.5 191.0,52.2 192.0,54.0 193.0,55.9 194.0,57.8 195.0,59.8 196.0,61.8 197.0,63.9 198.0,66.0 199.0,68.2 200.0,70.4 201.0,72.6 202.0,74.9 203.0,77.2 204.0,79.6 205.0,82.0 206.0,84.3 207.0,86.8 208.0,89.2 209.0,91.6 210.0,94.1 211.0,96.6 212.0,99.0 213.0,101.5 214.0,104.0 215.0,106.4 216.0,108.9 217.0,111.3 218.0,113.8 219.0,116.2 220.0,118.6 221.0,121.0 222.0,123.4 223.0,125.8 224.0,128.1 225.0,130.4 226.0,132.7 227.0,134.9 228.0,137.1 229.0,139.3 230.0,141.5 231.0,143.6 232.0,145.7 233.0,147.8 234.0,149.8 235.0,151.7 236.0,153.7 237.0,155.6 238.0,157.4 239.0,159.2 240.0,161.0 241.0,162.7 242.0,164.4 243.0,166.1 244.0,167.7 245.0,169.3 246.0,170.8 247.0,172.3 248.0,173.7 249.0,175.1 250.0,176.4 251.0,177.7 252.0,179.0 253.0,180.2 254.0,181.4 255.0,182.6 256.0,183.7 257.0,184.8 258.0,185.8 259.0,186.8 260.0,187.8 261.0,188.7 262.0,189.6 263.0,190.4 264.0,191.3 265.0,192.0 266.0,192.8 267.0,193.5 268.0,194.2 269.0,194.9 270.0,195.5 271.0,196.1 272.0,196.7 273.0,197.3 274.0,197.8 275.0,198.3 276.0,198.8 277.0,199.3 278.0,199.7 279.0,200.1 280.0,200.5 281.0,200.9 282.0,201.3 283.0,201.6 284.0,201.9 285.0,202.2 286.0,202.5 287.0,202.8 288.0,203.1 289.0,203.3 290.0,203.5 291.0,203.8 292.0,204.0 293.0,204.2 294.0,204.3 295.0,204.5 296.0,204.7 297.0,204.8 298.0,205.0 299.0,205.1 300.0,205.2 301.0,205.4 302.0,205.5 303.0,205.6 304.0,205.7 305.0,205.8 306.0,205.9 307.0,205.9 308.0,206.0 309.0,206.1 310.0,206.2 311.0,206.2 312.0,206.3 313.0,206.3 314.0,206.4 315.0,206.4 316.0,206.5 317.0,206.5 318.0,206.6 319.0,206.6 320.0,206.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"127.1\" y1=\"204.0\" x2=\"127.1\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"127.1\" y=\"224.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7960</text><line x1=\"170.0\" y1=\"204.0\" x2=\"170.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"224.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8000</text><line x1=\"212.9\" y1=\"204.0\" x2=\"212.9\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"212.9\" y=\"224.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8040</text><line x1=\"255.7\" y1=\"204.0\" x2=\"255.7\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"255.7\" y=\"224.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8080</text><line x1=\"212.9\" y1=\"207.0\" x2=\"212.9\" y2=\"101.1\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"207.0\" x2=\"170.0\" y2=\"32.5\" stroke=\"#047857\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><text x=\"68.2\" y=\"133.5\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(X < 8040)</text><text x=\"68.2\" y=\"149.5\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">≈ 0.84</text><text x=\"314.6\" y=\"40.8\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mean 8000, σ = 40</text><text x=\"314.6\" y=\"56.8\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8040 is z = 1</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: A (0.16) is the right tail, \\(P(Z>1)\\). B (0.34) is only the slice between the mean and 8040. C (0.68) is the area within one standard deviation on BOTH sides of the mean.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "normal approximation",
+              "note": "\\(z=\\dfrac{8040-8000}{40}=1\\); \\(P(Z<1)\\approx0.84\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The King's School 2021 Year 12 Mathematics Extension 1 Alternative HSC Trial Examination",
+            "school": "The King's School",
             "grade": "12",
             "origin": "teacher"
           }

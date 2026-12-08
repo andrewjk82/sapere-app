@@ -704,6 +704,117 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "kinross2023-e1-q11e",
+          "type": "review",
+          "stem": "Use the principle of mathematical induction to prove that for all positive integers \\(n\\ge1\\): \\(1+5+25+\\dots+5^{n-1}=\\dfrac{1}{4}\\left(5^{n}-1\\right)\\)",
+          "difficulty": "medium",
+          "answer": "Let \\(S(n)\\) be the statement. n = 1: LHS = 1, RHS = \\(\\dfrac{1}{4}(5-1)=1\\), true. Assume \\(S(k)\\): \\(1+5+\\dots+5^{k-1}=\\dfrac{1}{4}(5^{k}-1)\\). Then LHS of \\(S(k+1)\\) \\(=\\dfrac{1}{4}(5^{k}-1)+5^{k}=\\dfrac{5^{k}-1+4\\cdot5^{k}}{4}=\\dfrac{5\\cdot5^{k}-1}{4}=\\dfrac{1}{4}(5^{k+1}-1)\\), which is the RHS of \\(S(k+1)\\). So \\(S(k)\\Rightarrow S(k+1)\\); by induction \\(S(n)\\) is true for all \\(n\\ge1\\).",
+          "hint": "Four stages: (1) test \\(n=1\\); (2) ASSUME it is true for \\(n=k\\); (3) PROVE it for \\(n=k+1\\) by adding the next term \\(5^{k}\\) to your assumption; (4) write the conclusion sentence.",
+          "steps": [
+            {
+              "explain": "Name the statement so you can refer to it. Let \\(S(n)\\): \\(1+5+25+\\dots+5^{n-1}=\\dfrac{1}{4}(5^{n}-1)\\).",
+              "work": ""
+            },
+            {
+              "explain": "STEP 1 (Basis). Test \\(n=1\\). The sum has just one term, \\(5^{0}=1\\).",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=1\\\\ \\text{RHS}&=\\dfrac{1}{4}(5^{1}-1)=\\dfrac{4}{4}=1\\\\ \\text{LHS}&=\\text{RHS}\\ \\Rightarrow S(1)\\text{ is true}\\end{aligned}\\)"
+            },
+            {
+              "explain": "STEP 2 (Assumption). Assume \\(S(k)\\) is true for some integer \\(k\\ge1\\). Write this down in full, you will use it in the next step.",
+              "work": "\\(\\begin{aligned}1+5+25+\\dots+5^{k-1}&=\\dfrac{1}{4}\\left(5^{k}-1\\right)\\quad(\\ast)\\end{aligned}\\)"
+            },
+            {
+              "explain": "STEP 3 (Prove \\(S(k+1)\\)). We want: \\(1+5+\\dots+5^{k-1}+5^{k}=\\dfrac{1}{4}\\left(5^{k+1}-1\\right)\\). Start with the LHS. The <span style=\"color:#2563eb;font-weight:700\">first \\(k\\) terms</span> are the sum in \\((\\ast)\\); the NEW term is \\(5^{k}\\).",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=\\underbrace{1+5+\\dots+5^{k-1}}_{\\text{use }(\\ast)}+5^{k}\\\\ &=\\dfrac{1}{4}\\left(5^{k}-1\\right)+5^{k}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Write \\(5^{k}\\) over a denominator of 4 and combine: \\(5^{k}=\\dfrac{4\\cdot5^{k}}{4}\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{5^{k}-1+4\\cdot5^{k}}{4}\\\\ &=\\dfrac{5\\cdot5^{k}-1}{4}\\\\ &=\\dfrac{1}{4}\\left(5^{k+1}-1\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "This equals the RHS of \\(S(k+1)\\). So if \\(S(k)\\) is true then \\(S(k+1)\\) is true.",
+              "work": ""
+            },
+            {
+              "explain": "STEP 4 (Conclusion). \\(S(1)\\) is true, and \\(S(k)\\Rightarrow S(k+1)\\). Hence by the principle of mathematical induction \\(S(n)\\) is true for all positive integers \\(n\\ge1\\).",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the principle of mathematical induction to prove",
+              "note": "Show all four stages: basis, assumption, proof for \\(k+1\\), conclusion."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Kinross Wolaroi School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kings2021-e1-q12e",
+          "type": "review",
+          "stem": "Use mathematical induction to prove \\(\\dfrac{1}{2}+\\dfrac{2}{2^{2}}+\\dfrac{3}{2^{3}}+\\cdots+\\dfrac{n}{2^{n}}=2-\\dfrac{n+2}{2^{n}}\\) for integers \\(n\\ge1\\).",
+          "difficulty": "hard",
+          "answer": "Step 1 (\\(n=1\\)): LHS \\(=\\dfrac{1}{2}\\), RHS \\(=2-\\dfrac{3}{2}=\\dfrac{1}{2}\\). True. Step 2: assume true for \\(n=k\\): \\(\\dfrac{1}{2}+\\cdots+\\dfrac{k}{2^{k}}=2-\\dfrac{k+2}{2^{k}}\\). Step 3 (\\(n=k+1\\)): add \\(\\dfrac{k+1}{2^{k+1}}\\) to both sides: LHS \\(=2-\\dfrac{k+2}{2^{k}}+\\dfrac{k+1}{2^{k+1}}=2-\\dfrac{2(k+2)-(k+1)}{2^{k+1}}=2-\\dfrac{k+3}{2^{k+1}}=2-\\dfrac{(k+1)+2}{2^{k+1}}\\), which is the statement for \\(n=k+1\\). Step 4: true for \\(n=1\\) and true for \\(k+1\\) whenever true for \\(k\\), so by induction true for all integers \\(n\\ge1\\).",
+          "hint": "Four steps: (1) test \\(n=1\\); (2) assume \\(n=k\\); (3) prove \\(n=k+1\\) by adding the next term \\(\\dfrac{k+1}{2^{k+1}}\\) and putting everything over \\(2^{k+1}\\); (4) conclude.",
+          "steps": [
+            {
+              "explain": "Let \\(S(n)\\) be the statement \\(\\dfrac{1}{2}+\\dfrac{2}{2^{2}}+\\cdots+\\dfrac{n}{2^{n}}=2-\\dfrac{n+2}{2^{n}}\\).",
+              "work": ""
+            },
+            {
+              "explain": "STEP 1 (base case): test \\(n=1\\). The left side has one term.",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=\\dfrac{1}{2}\\\\ \\text{RHS}&=2-\\dfrac{1+2}{2^{1}}=2-\\dfrac{3}{2}=\\dfrac{1}{2}\\\\ \\text{LHS}&=\\text{RHS}\\ \\checkmark\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><text x=\"170.0\" y=\"18.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S(n) = 1/2 + 2/4 + ... + n/2ⁿ  →  2</text><rect x=\"30\" y=\"175.0\" width=\"34\" height=\"35.0\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"47.0\" y=\"189.0\" font-size=\"10.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5</text><text x=\"47.0\" y=\"225.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n=1</text><rect x=\"80\" y=\"140.0\" width=\"34\" height=\"70.0\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"97.0\" y=\"154.0\" font-size=\"10.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"97.0\" y=\"225.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n=2</text><rect x=\"130\" y=\"113.8\" width=\"34\" height=\"96.2\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"147.0\" y=\"127.8\" font-size=\"10.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.375</text><text x=\"147.0\" y=\"225.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n=3</text><rect x=\"180\" y=\"96.2\" width=\"34\" height=\"113.8\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"197.0\" y=\"110.2\" font-size=\"10.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.625</text><text x=\"197.0\" y=\"225.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n=4</text><rect x=\"230\" y=\"85.3\" width=\"34\" height=\"124.7\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"247.0\" y=\"99.3\" font-size=\"10.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.781</text><text x=\"247.0\" y=\"225.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n=5</text><rect x=\"280\" y=\"78.8\" width=\"34\" height=\"131.2\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"297.0\" y=\"92.8\" font-size=\"10.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.875</text><text x=\"297.0\" y=\"225.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n=6</text><line x1=\"20.0\" y1=\"70.0\" x2=\"330.0\" y2=\"70.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><text x=\"330.0\" y=\"65.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text></svg>"
+              }
+            },
+            {
+              "explain": "STEP 2 (assumption): assume \\(S(k)\\) is true for some integer \\(k\\ge1\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{1}{2}+\\dfrac{2}{2^{2}}+\\cdots+\\dfrac{k}{2^{k}}&=2-\\dfrac{k+2}{2^{k}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "STEP 3 (what to prove): we must show \\(S(k+1)\\): replace \\(n\\) by \\(k+1\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{1}{2}+\\cdots+\\dfrac{k}{2^{k}}+\\dfrac{k+1}{2^{k+1}}&=2-\\dfrac{k+3}{2^{k+1}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Start from the left side of \\(S(k+1)\\). The first \\(k\\) terms equal the assumption, so replace them. Then add the new term.",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=\\left(2-\\dfrac{k+2}{2^{k}}\\right)+\\dfrac{k+1}{2^{k+1}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Put the two fractions over the common denominator \\(2^{k+1}\\): multiply the top and bottom of \\(\\dfrac{k+2}{2^{k}}\\) by 2.",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=2-\\dfrac{2(k+2)}{2^{k+1}}+\\dfrac{k+1}{2^{k+1}}\\\\ &=2-\\dfrac{2k+4-(k+1)}{2^{k+1}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify the numerator: \\(2k+4-k-1=k+3\\).",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=2-\\dfrac{k+3}{2^{k+1}}=\\text{RHS of }S(k+1)\\end{aligned}\\)"
+            },
+            {
+              "explain": "STEP 4 (conclusion): \\(S(1)\\) is true, and \\(S(k)\\Rightarrow S(k+1)\\). By mathematical induction \\(S(n)\\) is true for all integers \\(n\\ge1\\).",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "mathematical induction",
+              "note": "Base case \\(n=1\\); assume \\(n=k\\); add \\(\\dfrac{k+1}{2^{k+1}}\\); common denominator \\(2^{k+1}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The King's School 2021 Year 12 Mathematics Extension 1 Alternative HSC Trial Examination",
+            "school": "The King's School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -1387,6 +1498,58 @@
           "meta": {
             "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
             "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kinross2023-e1-q14c",
+          "type": "review",
+          "stem": "Use Mathematical Induction to prove that \\(13^{n}+6^{n-1}\\) is divisible by 7 for all positive integers \\(n\\ge1\\).",
+          "difficulty": "hard",
+          "answer": "Let \\(S(n)\\): \\(13^{n}+6^{n-1}=7M\\) for some integer \\(M\\). n = 1: \\(13+1=14=7\\times2\\), true. Assume \\(S(k)\\): \\(13^{k}+6^{k-1}=7M\\), so \\(6^{k-1}=7M-13^{k}\\). Then \\(13^{k+1}+6^{k}=13\\cdot13^{k}+6\\cdot6^{k-1}=13\\cdot13^{k}+6\\left(7M-13^{k}\\right)=7\\cdot13^{k}+42M=7\\left(13^{k}+6M\\right)\\), divisible by 7. So \\(S(k)\\Rightarrow S(k+1)\\). By induction \\(S(n)\\) is true for all \\(n\\ge1\\).",
+          "hint": "Divisibility induction: write the assumption as \\(13^{k}+6^{k-1}=7M\\). For \\(k+1\\), split \\(13^{k+1}=13\\cdot13^{k}\\) and \\(6^{k}=6\\cdot6^{k-1}\\), then replace \\(6^{k-1}\\) by \\(7M-13^{k}\\) so that everything has a factor of 7.",
+          "steps": [
+            {
+              "explain": "Statement: \\(S(n)\\): \\(13^{n}+6^{n-1}\\) is divisible by 7. Equivalently, \\(13^{n}+6^{n-1}=7M\\) for some integer \\(M\\).",
+              "work": ""
+            },
+            {
+              "explain": "STEP 1 (Basis). Test \\(n=1\\): \\(13^{1}+6^{0}=13+1=14=7\\times2\\). Divisible by 7, so \\(S(1)\\) is true.",
+              "work": "\\(\\begin{aligned}13^{1}+6^{0}&=14=7\\times2\\end{aligned}\\)"
+            },
+            {
+              "explain": "STEP 2 (Assumption). Assume \\(S(k)\\) is true for some integer \\(k\\ge1\\). Write it with an integer \\(M\\), and rearrange it for later.",
+              "work": "\\(\\begin{aligned}13^{k}+6^{k-1}&=7M\\\\ 6^{k-1}&=7M-13^{k}\\quad(\\ast)\\end{aligned}\\)"
+            },
+            {
+              "explain": "STEP 3 (Prove \\(S(k+1)\\)). Show \\(13^{k+1}+6^{k}\\) is divisible by 7. Split each power so that \\(13^{k}\\) and \\(6^{k-1}\\) appear.",
+              "work": "\\(\\begin{aligned}13^{k+1}+6^{k}&=13\\cdot13^{k}+6\\cdot6^{k-1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\((\\ast)\\) for \\(6^{k-1}\\), expand and collect: \\(13-6=7\\).",
+              "work": "\\(\\begin{aligned}&=13\\cdot13^{k}+6\\left(7M-13^{k}\\right)\\\\ &=13\\cdot13^{k}+42M-6\\cdot13^{k}\\\\ &=7\\cdot13^{k}+42M\\\\ &=7\\left(13^{k}+6M\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(13^{k}+6M\\) is an integer, so the expression is 7 times an integer, i.e. divisible by 7. So if \\(S(k)\\) is true then \\(S(k+1)\\) is true.",
+              "work": ""
+            },
+            {
+              "explain": "STEP 4 (Conclusion). \\(S(1)\\) is true and \\(S(k)\\Rightarrow S(k+1)\\), so by mathematical induction \\(13^{n}+6^{n-1}\\) is divisible by 7 for all positive integers \\(n\\ge1\\).",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use Mathematical Induction to prove",
+              "note": "Basis \\(n=1\\), assume \\(7M\\), rewrite \\(6^{k-1}=7M-13^{k}\\), factor out 7, conclude."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Kinross Wolaroi School",
             "grade": "12",
             "origin": "teacher"
           }
