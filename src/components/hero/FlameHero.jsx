@@ -6,11 +6,11 @@ import '../FlameBuddy.css';
 
 /** What the flame can wear. Ids are the pixel hero's own, so a bought item works on both. */
 export const FLAME_ITEMS = {
-  head: ['none', 'crown', 'wizard', 'headphones', 'gradcap', 'halo', 'party'],
-  face: ['none', 'glasses', 'shades', 'blush'],
-  hand: ['none', 'staff', 'wand', 'balloon'],
-  off: ['none', 'boba'],
-  back: ['none', 'cape', 'angel'],
+  head: ['none', 'crown', 'wizard', 'headphones', 'gradcap', 'halo', 'party', 'catears', 'bunny', 'beanie', 'flower', 'bow', 'horns', 'pirate', 'chef', 'santa', 'cowboy', 'tophat', 'viking'],
+  face: ['none', 'glasses', 'round', 'shades', 'starshades', 'heartshades', 'monocle', 'patch', 'blush', 'freckles', 'mustache', 'clown'],
+  hand: ['none', 'staff', 'wand', 'balloon', 'sword', 'lollipop', 'pencil', 'icecream', 'flag', 'trophy'],
+  off: ['none', 'boba', 'apple', 'donut', 'potion', 'shield'],
+  back: ['none', 'cape', 'angel', 'devil', 'fairy', 'butterfly', 'balloons'],
 };
 
 const OUTER = [
@@ -27,6 +27,8 @@ const PALETTES = {
   green: { outer: ['#1F3D08', '#3B6D11 30', '#7CBF2E 60', '#EFFAC0'], inner: ['#3B6D11', '#7CBF2E 45', '#C7EE7E 75', '#FBFFEF'], aura: '124,191,46' },
   purple: { outer: ['#26084A', '#53189A 30', '#8E48D6 60', '#EBD6FF'], inner: ['#53189A', '#9A55E0 45', '#CFA6F7 75', '#FBF5FF'], aura: '154,85,224' },
   red: { outer: ['#4A0E0E', '#8E1F1F 30', '#D63838 60', '#FFC7B0'], inner: ['#8E1F1F', '#D63838 45', '#FF8A65 75', '#FFF0E6'], aura: '214,56,56' },
+  pink: { outer: ['#5A0B33', '#A3215E 30', '#E8559A 60', '#FFD6EA'], inner: ['#A3215E', '#E8559A 45', '#FFA8CF 75', '#FFF5FA'], aura: '232,85,154' },
+  teal: { outer: ['#053B38', '#0F6B63 30', '#22B5A4 60', '#C9FBF3'], inner: ['#0F6B63', '#22B5A4 45', '#86ECDD 75', '#F2FFFD'], aura: '34,181,164' },
   gold: { outer: ['#C99A1E', '#F2C13B 30', '#FFDE7A 60', '#FFFCE8'], inner: ['#F2C13B', '#FFE38A 45', '#FFFFF6'], aura: '255,225,120' },
 };
 // A mood recolours the flame, as it always did; idle shows the student's own colour.
@@ -60,6 +62,62 @@ function Defs({ u, p }) {
   );
 }
 
+const star = (cx, cy, r) => Array.from({ length: 10 }, (_, i) => {
+  const a = (Math.PI / 5) * i - Math.PI / 2;
+  const d = i % 2 ? r * 0.45 : r;
+  return `${(cx + d * Math.cos(a)).toFixed(1)},${(cy + d * Math.sin(a)).toFixed(1)}`;
+}).join(' ');
+const heart = (x, y, k) => `M${x},${y + 6 * k} C${x - 13 * k},${y - 2 * k} ${x - 7 * k},${y - 11 * k} ${x},${y - 4 * k} C${x + 7 * k},${y - 11 * k} ${x + 13 * k},${y - 2 * k} ${x},${y + 6 * k}Z`;
+const BAT = 'M26,84 C12,58 -12,54 -16,64 C-9,68 -12,77 -8,82 C-3,78 0,87 4,92 C8,86 13,93 18,96 C20,90 25,92 26,88Z';
+const mirror = (el) => <>{el}<g transform="translate(101 0) scale(-1 1)">{el}</g></>;
+
+// Extra items, by slot. Hats sit on the upper flame, hand items at the right fist, off-hand at the left.
+const HEAD = {
+  catears: () => mirror(<><path d="M27,60 L22,30 L43,46Z" fill="#ff9f43" stroke="#8a3b12" strokeWidth="1.5" strokeLinejoin="round" /><path d="M28,53 L26,37 L37,46Z" fill="#ffc6d6" /></>),
+  bunny: () => <g transform="translate(0 4)">{mirror(<g transform="rotate(-12 38 26)"><ellipse cx="38" cy="22" rx="8" ry="23" fill="#fff" stroke="#c8b8d0" strokeWidth="1.5" /><ellipse cx="38" cy="24" rx="3.6" ry="15" fill="#ffc6d6" /></g>)}</g>,
+  beanie: () => <g transform="rotate(-5 50 42)"><path d="M27,54 Q27,24 50,22 Q73,24 73,54Z" fill="#e0413a" /><path d="M38,26 V50 M50,23 V50 M62,26 V50" stroke="#b62f29" strokeWidth="2" /><rect x="24" y="47" width="52" height="11" rx="5.5" fill="#f3f4f6" /><circle cx="50" cy="19" r="6.5" fill="#f3f4f6" /></g>,
+  flower: () => <g>{[0, 72, 144, 216, 288].map((a) => <circle key={a} cx={68 + 7 * Math.cos((a * Math.PI) / 180)} cy={42 + 7 * Math.sin((a * Math.PI) / 180)} r="5.5" fill="#ff8fb3" />)}<circle cx="68" cy="42" r="4.5" fill="#ffd23b" /></g>,
+  bow: () => <g><path d="M50,42 L33,31 Q29,42 33,53Z M50,42 L67,31 Q71,42 67,53Z" fill="#ec4899" stroke="#9d174d" strokeWidth="1.3" strokeLinejoin="round" /><circle cx="50" cy="42" r="5" fill="#be185d" /></g>,
+  horns: () => mirror(<path d="M36,52 Q24,40 27,22 Q34,36 45,44Z" fill="#c0392b" stroke="#7f1d1d" strokeWidth="1.3" strokeLinejoin="round" />),
+  pirate: () => <g transform="rotate(-5 50 44)"><path d="M14,54 Q24,30 50,24 Q76,30 86,54 Q50,44 14,54Z" fill="#23242e" /><path d="M20,51 Q50,42 80,51" fill="none" stroke="#f2c13b" strokeWidth="2.5" /><circle cx="50" cy="35" r="5" fill="#fff" /><path d="M45,43 L55,40 M45,40 L55,43" stroke="#fff" strokeWidth="2" /></g>,
+  chef: () => <g><g fill="#fff" stroke="#cbd5e1" strokeWidth="1.5"><circle cx="37" cy="33" r="10" /><circle cx="63" cy="33" r="10" /><circle cx="50" cy="26" r="12.5" /></g><rect x="33" y="36" width="34" height="17" rx="3" fill="#fff" stroke="#cbd5e1" strokeWidth="1.5" /></g>,
+  santa: () => <g><path d="M27,52 Q36,16 68,20 Q80,24 84,44 Q72,32 73,52Z" fill="#dc2626" /><circle cx="84" cy="46" r="6.5" fill="#fff" /><rect x="23" y="47" width="54" height="11" rx="5.5" fill="#fff" /></g>,
+  cowboy: () => <g transform="rotate(-6 50 46)"><path d="M10,52 Q50,64 90,52 Q92,58 84,60 Q50,68 16,60 Q8,58 10,52Z" fill="#8a5a2b" /><path d="M31,54 Q30,26 42,28 Q50,33 58,28 Q70,26 69,54Z" fill="#a8743f" /><path d="M31,47 Q50,51 69,47 L69,52 Q50,56 31,52Z" fill="#5a3a1a" /></g>,
+  tophat: () => <g transform="rotate(-6 50 40)"><ellipse cx="50" cy="52" rx="28" ry="6" fill="#1d1b26" /><rect x="35" y="14" width="30" height="38" rx="2" fill="#2b2a36" /><rect x="35" y="40" width="30" height="7" fill="#e0413a" /></g>,
+  viking: () => <g><g fill="#f5efe0" stroke="#a8a29e" strokeWidth="1.3">{mirror(<path d="M31,44 Q12,38 14,14 Q22,32 36,36Z" />)}</g><path d="M27,56 Q27,26 50,26 Q73,26 73,56Z" fill="#9ca3af" stroke="#4b5563" strokeWidth="1.5" /><path d="M50,26 V54" stroke="#6b7280" strokeWidth="3" /><rect x="25" y="50" width="50" height="8" rx="4" fill="#b45309" /></g>,
+};
+const FACE = {
+  round: () => <g fill="none" stroke="#8a5a2b" strokeWidth="2.2"><circle cx="35.5" cy="87" r="9.5" /><circle cx="63" cy="87" r="9.5" /><path d="M45,86 Q49,83 53.5,86" /></g>,
+  starshades: () => <g><polygon points={star(35.5, 87, 13)} fill="#facc15" stroke="#a16207" strokeWidth="1.3" /><polygon points={star(63, 87, 13)} fill="#facc15" stroke="#a16207" strokeWidth="1.3" /><path d="M45,86 Q49,83 53.5,86" stroke="#a16207" strokeWidth="2.5" fill="none" /></g>,
+  heartshades: () => <g><path d={heart(35.5, 87, 1.15)} fill="#ec4899" stroke="#9d174d" strokeWidth="1.3" /><path d={heart(63, 87, 1.15)} fill="#ec4899" stroke="#9d174d" strokeWidth="1.3" /><path d="M45,85 Q49,82 53.5,85" stroke="#9d174d" strokeWidth="2.5" fill="none" /></g>,
+  monocle: () => <g><circle cx="63" cy="87" r="10" fill="rgba(255,255,255,.18)" stroke="#d4a017" strokeWidth="2.5" /><path d="M72,92 Q78,106 70,118" fill="none" stroke="#d4a017" strokeWidth="1.3" /></g>,
+  patch: () => <g><path d="M22,74 L80,80" stroke="#1d1b26" strokeWidth="2" /><ellipse cx="63" cy="87" rx="10" ry="9" fill="#1d1b26" /></g>,
+  freckles: () => <g fill="#8a4a1a" opacity=".55">{[[24, 95], [29, 99], [27, 92], [71, 95], [76, 99], [74, 92]].map(([x, y]) => <circle key={x + y} cx={x} cy={y} r="1.6" />)}</g>,
+  mustache: () => <path d="M50,98 Q42,90 33,96 Q36,103 45,101 Q49,100 50,99 Q51,100 55,101 Q64,103 67,96 Q58,90 50,98Z" fill="#3b2a1a" />,
+  clown: () => <g><circle cx="50" cy="94" r="6" fill="#ef4444" /><circle cx="48" cy="92" r="1.8" fill="#fff" opacity=".7" /></g>,
+};
+const HAND = {
+  sword: () => <><path d="M90,46 L95,46 L94.5,96 L90.5,96Z M90,46 L92.5,40 L95,46Z" fill="#e2e8f0" stroke="#64748b" strokeWidth="1.2" strokeLinejoin="round" /><rect x="83" y="95" width="19" height="5" rx="2.5" fill="#b45309" /><circle cx="92.5" cy="111" r="3" fill="#f2c13b" /></>,
+  lollipop: () => <><path d="M87,104 L92,64" stroke="#f8fafc" strokeWidth="3.5" strokeLinecap="round" /><circle cx="93" cy="54" r="12" fill="#f472b6" /><path d="M93,54 m-7,0 a7,7 0 1,1 7,7 a4,4 0 1,1 -4,-4" fill="none" stroke="#fff" strokeWidth="2.2" /></>,
+  pencil: () => <g transform="rotate(18 90 84)"><rect x="86" y="58" width="10" height="44" fill="#fbbf24" stroke="#b45309" strokeWidth="1" /><path d="M86,102 L96,102 L91,113Z" fill="#f5d0a9" /><path d="M89.5,109 L92.5,109 L91,113Z" fill="#334155" /><rect x="86" y="52" width="10" height="7" rx="1.5" fill="#f472b6" /></g>,
+  icecream: () => <><path d="M82,88 L98,88 L90,112Z" fill="#d6a15e" stroke="#9a6a2c" strokeWidth="1.2" strokeLinejoin="round" /><circle cx="90" cy="82" r="9" fill="#fbcfe8" /><circle cx="90" cy="72" r="7" fill="#a7f3d0" /><circle cx="90" cy="64" r="2.8" fill="#e0413a" /></>,
+  flag: () => <><path d="M89,116 L89,40" stroke="#8a5a2b" strokeWidth="3" strokeLinecap="round" /><path d="M89,40 Q100,36 112,42 L112,60 Q100,54 89,58Z" fill="#3b82f6" /><polygon points={star(100, 49, 5)} fill="#fff" /></>,
+  trophy: () => <><path d="M76,74 Q68,74 70,82 Q72,88 80,88 M100,74 Q108,74 106,82 Q104,88 96,88" fill="none" stroke="#d79a10" strokeWidth="2.5" /><path d="M76,70 L100,70 Q100,92 88,94 Q76,92 76,70Z" fill="#ffd23b" stroke="#b47c0a" strokeWidth="1.3" /><rect x="85" y="93" width="6" height="7" fill="#d79a10" /><rect x="79" y="99" width="18" height="6" rx="1.5" fill="#8a5a2b" /></>,
+};
+const HAND_FIST = { sword: [92, 104], lollipop: [87, 104], pencil: [86, 102], icecream: [90, 108], flag: [89, 100], trophy: [76, 104] };
+const OFF = {
+  apple: () => <><circle cx="15" cy="104" r="10" fill="#ef4444" /><path d="M15,94 Q16,89 19,87" stroke="#5a3a1a" strokeWidth="2" fill="none" /><path d="M17,92 Q24,86 26,92 Q21,95 17,92Z" fill="#22c55e" /><ellipse cx="11" cy="100" rx="2.5" ry="4" fill="#fff" opacity=".45" /></>,
+  donut: () => <><circle cx="15" cy="104" r="8" fill="none" stroke="#d6a15e" strokeWidth="9" /><circle cx="15" cy="104" r="8" fill="none" stroke="#f472b6" strokeWidth="6" /><g stroke="#fff" strokeWidth="1.6" strokeLinecap="round"><path d="M9,98 l2,1 M20,98 l1,2 M10,110 l2,-1 M21,108 l1,-2" /></g></>,
+  potion: () => <><rect x="11" y="86" width="10" height="6" rx="1" fill="#8a5a2b" /><path d="M12,92 L20,92 L20,97 Q29,103 25,114 Q16,122 7,114 Q3,103 12,97Z" fill="#a855f7" stroke="#6b21a8" strokeWidth="1.3" /><ellipse cx="11" cy="106" rx="2" ry="4" fill="#fff" opacity=".5" /></>,
+  shield: () => <><path d="M3,88 L29,88 L29,103 Q29,118 16,125 Q3,118 3,103Z" fill="#3b82f6" stroke="#1e3a8a" strokeWidth="2" strokeLinejoin="round" /><path d="M16,92 V120 M7,103 H25" stroke="#fbbf24" strokeWidth="3" /></>,
+};
+const BACK = {
+  devil: () => mirror(<path d={BAT} fill="#4c1d95" stroke="#2e1065" strokeWidth="1.3" strokeLinejoin="round" />),
+  fairy: () => mirror(<g fill="#a5f3fc" opacity=".75" stroke="#22d3ee" strokeWidth="1.2"><ellipse cx="12" cy="70" rx="13" ry="23" transform="rotate(-35 12 70)" /><ellipse cx="14" cy="100" rx="8" ry="14" transform="rotate(35 14 100)" /></g>),
+  butterfly: () => mirror(<g stroke="#7c2d12" strokeWidth="1.3"><ellipse cx="12" cy="70" rx="14" ry="22" transform="rotate(-35 12 70)" fill="#fb923c" /><ellipse cx="14" cy="101" rx="9" ry="14" transform="rotate(35 14 101)" fill="#f472b6" /><circle cx="6" cy="66" r="4" fill="#fff" opacity=".8" /></g>),
+  balloons: () => <g><path d="M74,96 Q72,60 66,30 M74,96 Q82,60 88,22 M74,96 Q80,70 100,40" fill="none" stroke="#64748b" strokeWidth="1.2" /><ellipse cx="66" cy="20" rx="10" ry="12" fill="#60a5fa" /><ellipse cx="88" cy="12" rx="10" ry="12" fill="#f472b6" /><ellipse cx="100" cy="30" rx="10" ry="12" fill="#facc15" /></g>,
+};
+
 const WING = 'M26,88 C6,56 -16,60 -14,72 C-4,73 -14,82 -9,86 C0,86 -8,96 -1,99 C8,98 4,108 12,108 C20,108 26,100 26,96Z';
 
 function Back({ look, u }) {
@@ -68,7 +126,7 @@ function Back({ look, u }) {
     const wing = <path d={WING} fill="#fff" stroke="#b9c6e0" strokeWidth="1.5" />;
     return <>{wing}<g transform="translate(101 0) scale(-1 1)">{wing}</g></>;
   }
-  return null;
+  return BACK[look.back]?.() || null;
 }
 
 function Front({ look, u }) {
@@ -91,6 +149,10 @@ function Front({ look, u }) {
       {hand === 'wand' && <><path d="M84,102 L98,74" stroke="#8a5a2b" strokeWidth="4" strokeLinecap="round" /><path d="M99,58 l3.5,9 9.5,1 -7,6.5 2,9.5 -8,-5 -8,5 2,-9.5 -7,-6.5 9.5,-1z" fill={`url(#${u}gold)`} stroke="#c8920c" />{fist(86, 100)}</>}
       {hand === 'balloon' && <><path d="M84,108 Q96,80 93,52" fill="none" stroke="#64748b" strokeWidth="1.3" /><ellipse cx="93" cy="32" rx="15" ry="19" fill={`url(#${u}ball)`} /><path d="M90,50 h7 l-3.5,5z" fill="#c02a55" />{fist(83, 108)}</>}
       {off === 'boba' && <><g transform="translate(2 4)"><path d="M17,92 L22,74" stroke="#e8436f" strokeWidth="3.5" strokeLinecap="round" /><path d="M6,91 L28,91 L25,122 Q17,126 9,122Z" fill="#efd3ab" stroke="#b98a55" /><rect x="4" y="88" width="26" height="5" rx="2.5" fill="#fff" /><g fill="#4a2e1a"><circle cx="12" cy="116" r="2.6" /><circle cx="19" cy="118" r="2.6" /><circle cx="22" cy="111" r="2.6" /><circle cx="15" cy="109" r="2.6" /></g></g>{fist(28, 111)}</>}
+      {HEAD[head]?.()}
+      {FACE[face]?.()}
+      {HAND[hand] && <>{HAND[hand]()}{fist(...HAND_FIST[hand])}</>}
+      {OFF[off] && <>{OFF[off]()}{fist(26, 111)}</>}
     </>
   );
 }
