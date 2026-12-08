@@ -8177,6 +8177,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hornsbygirls2020-e1-q3",
+          "type": "mc",
+          "stem": "What is the solution of \\(5^{x}=4\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(x=\\dfrac{\\ln 4}{5}\\)",
+            "\\(x=\\dfrac{4}{\\ln 5}\\)",
+            "\\(x=\\dfrac{\\ln 4}{\\ln 5}\\)",
+            "\\(x=\\ln\\left(\\dfrac{4}{5}\\right)\\)"
+          ],
+          "answer": 2,
+          "hint": "The unknown is in the INDEX. Take the natural log of both sides, then use the log law \\(\\ln a^{x}=x\\ln a\\) to bring the index down.",
+          "steps": [
+            {
+              "explain": "Take \\(\\ln\\) of both sides.",
+              "work": "\\(\\begin{aligned}5^{x}&=4\\\\ \\ln 5^{x}&=\\ln 4\\end{aligned}\\)"
+            },
+            {
+              "explain": "Log law: \\(\\ln a^{x}=x\\ln a\\). The index \\(x\\) comes down in front.",
+              "work": "\\(\\begin{aligned}x\\ln 5&=\\ln 4\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(\\ln 5\\) (a number, about \\(1.609\\)).",
+              "work": "\\(\\begin{aligned}x&=\\dfrac{\\ln 4}{\\ln 5}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{\\ln 4}{\\ln 5}\\approx0.861\\) and \\(5^{0.861}\\approx4\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A divides by \\(5\\) instead of \\(\\ln 5\\) (the \\(5\\) is the BASE, not a multiplier of \\(x\\)). B has the fraction upside-down and puts \\(4\\) on top without a log. D is \\(\\ln\\dfrac{4}{5}\\), which would come from the (wrong) idea \\(5^{x}=4\\Rightarrow x=\\ln\\dfrac{4}{5}\\); \\(\\ln\\dfrac{4}{5}<0\\) but \\(x\\) must be positive since \\(5^{x}=4>1\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(5^{x}=4\\)",
+              "note": "Unknown in the index: take \\(\\ln\\) of both sides, \\(x\\ln 5=\\ln 4\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Year 11 Mathematics Extension 1 Assessment 3 Term 3",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

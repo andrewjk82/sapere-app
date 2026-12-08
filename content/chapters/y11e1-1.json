@@ -1888,6 +1888,60 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hornsbygirls2020-e1-q6b",
+          "type": "mc",
+          "stem": "Make the \\(r\\) subject of the formula \\(A=P\\left(1+\\dfrac{r}{100}\\right)^{n}\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\(r=100\\left(\\left(\\dfrac{A}{P}\\right)^{\\frac{1}{n}}-1\\right)\\)",
+            "\\(r=100\\left(\\dfrac{A}{P}\\right)^{\\frac{1}{n}}-1\\)",
+            "\\(r=\\dfrac{100(A-P)}{nP}\\)",
+            "\\(r=100\\left(\\left(\\dfrac{A}{P}\\right)^{n}-1\\right)\\)"
+          ],
+          "answer": 0,
+          "hint": "Undo the operations in the REVERSE order they were applied to \\(r\\): divide by \\(P\\), take the \\(n\\)th root (power \\(\\dfrac{1}{n}\\)), subtract \\(1\\), then multiply by \\(100\\).",
+          "steps": [
+            {
+              "explain": "Divide both sides by \\(P\\) to isolate the bracket.",
+              "work": "\\(\\begin{aligned}\\dfrac{\\mathit{A}}{P}&=\\left(1+\\dfrac{r}{100}\\right)^{n}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Undo the power \\(n\\) by raising both sides to the power \\(\\dfrac{1}{n}\\) (the \\(n\\)th root).",
+              "work": "\\(\\begin{aligned}\\left(\\dfrac{\\mathit{A}}{P}\\right)^{\\frac{1}{n}}&=1+\\dfrac{r}{100}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Subtract \\(1\\) from both sides.",
+              "work": "\\(\\begin{aligned}\\left(\\dfrac{\\mathit{A}}{P}\\right)^{\\frac{1}{n}}-1&=\\dfrac{r}{100}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply BOTH terms on the left by \\(100\\) (use a bracket).",
+              "work": "\\(\\begin{aligned}r&=100\\left(\\left(\\dfrac{\\mathit{A}}{P}\\right)^{\\frac{1}{n}}-1\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B multiplies only the first term by \\(100\\) and leaves the \\(-1\\) outside the factor \\(100\\). C is the simple-interest rearrangement \\(A=P(1+nr)\\); this is compound interest, so the power \\(n\\) must be undone by a root. D raises to the power \\(n\\) instead of \\(\\dfrac{1}{n}\\), which makes the exponent bigger rather than undoing it.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Make the \\(r\\) subject",
+              "note": "Reverse the order of operations: \\(\\div P\\), root, \\(-1\\), \\(\\times100\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Year 11 Mathematics Extension 1 Assessment 3 Term 3",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

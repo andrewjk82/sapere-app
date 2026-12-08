@@ -2711,6 +2711,106 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hornsbygirls2020-e1-q6e-i",
+          "type": "mc",
+          "stem": "For the polynomial \\(P(x)=x^{3}-7x^{2}+16x-12\\), Find \\(P'(x)\\)",
+          "difficulty": "easy",
+          "options": [
+            "\\(P'(x)=3x^{2}-14x+16\\)",
+            "\\(P'(x)=3x^{2}-7x+16\\)",
+            "\\(P'(x)=x^{2}-14x+16\\)",
+            "\\(P'(x)=3x^{2}-14x-12\\)"
+          ],
+          "answer": 0,
+          "hint": "Differentiate term by term with the power rule \\(\\dfrac{d}{dx}x^{n}=nx^{n-1}\\); a constant differentiates to \\(0\\).",
+          "steps": [
+            {
+              "explain": "Differentiate each term: bring the power down and reduce it by \\(1\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{d}{dx}x^{3}&=3x^{2}\\\\ \\dfrac{d}{dx}(-7x^{2})&=-14x\\\\ \\dfrac{d}{dx}(16x)&=16\\\\ \\dfrac{d}{dx}(-12)&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add the results.",
+              "work": "\\(\\begin{aligned}P'(x)&=3x^{2}-14x+16\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses \\(-7x\\) (forgot to multiply \\(-7\\) by the power \\(2\\)). C leaves \\(x^{3}\\to x^{2}\\) with coefficient \\(1\\) (forgot the \\(3\\)). D keeps the constant \\(-12\\) instead of the coefficient \\(16\\) (a constant disappears, and \\(16x\\) becomes \\(16\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find \\(P'(x)\\)",
+              "note": "Power rule term by term; constants vanish."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Year 11 Mathematics Extension 1 Assessment 3 Term 3",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsbygirls2020-e1-q6e-ii",
+          "type": "mc",
+          "stem": "For the polynomial \\(P(x)=x^{3}-7x^{2}+16x-12\\), Solve \\(P(x)=0\\), given that the polynomial has a root of multiplicity 2 (i.e. double root).",
+          "difficulty": "hard",
+          "options": [
+            "\\(x=2\\) (double root) and \\(x=3\\)",
+            "\\(x=3\\) (double root) and \\(x=2\\)",
+            "\\(x=\\dfrac{8}{3}\\) (double root) and \\(x=\\dfrac{5}{3}\\)",
+            "\\(x=1,\\ x=2\\) and \\(x=4\\)"
+          ],
+          "answer": 0,
+          "hint": "A DOUBLE root is also a root of the derivative \\(P'(x)\\). Solve \\(P'(x)=0\\) (part (i)), test each answer in \\(P(x)\\), then divide or use the sum of the roots \\(=7\\) to find the third root.",
+          "steps": [
+            {
+              "explain": "A double root \\(a\\) satisfies \\(P(a)=0\\) AND \\(P'(a)=0\\) (the curve touches the \\(x\\)-axis). So solve \\(P'(x)=0\\) from part (i).",
+              "work": "\\(\\begin{aligned}3x^{2}-14x+16&=0\\\\ (3x-8)(x-2)&=0\\\\ x&=2\\ \\text{ or }\\ x=\\dfrac{8}{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Test the candidates in \\(P(x)\\). \\(P(2)=8-28+32-12=0\\), so \\(2\\) is a root. \\(P\\left(\\dfrac{8}{3}\\right)\\ne0\\), so \\(\\dfrac{8}{3}\\) is not.",
+              "work": "\\(\\begin{aligned}P(2)&=2^{3}-7(2)^{2}+16(2)-12\\\\ &=8-28+32-12=0\\ \\checkmark\\end{aligned}\\)"
+            },
+            {
+              "explain": "So the double root is \\(x=2\\). Use the sum of the roots \\(=-\\dfrac{b}{a}=7\\): if the roots are \\(2,\\,2,\\,c\\) then \\(2+2+c=7\\).",
+              "work": "\\(\\begin{aligned}2+2+c&=7\\\\ c&=3\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with the product of the roots \\(=-\\dfrac{d}{a}=12\\): \\(2\\times2\\times3=12\\ \\checkmark\\). Equivalently \\(P(x)=(x-2)^{2}(x-3)\\).",
+              "work": "\\(\\begin{aligned}(x-2)^{2}(x-3)&=(x^{2}-4x+4)(x-3)\\\\ &=x^{3}-7x^{2}+16x-12\\ \\checkmark\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B has the double root and the simple root swapped: \\(P'(3)=27-42+16=1\\ne0\\), so \\(3\\) is not a double root. C uses the OTHER root of \\(P'\\), but \\(P\\left(\\dfrac{8}{3}\\right)\\ne0\\) so it is not a root of \\(P\\) at all. D has roots \\(1,2,4\\) with product \\(8\\ne12\\) and no repeated root.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "double root",
+              "note": "A double root of \\(P\\) is a root of \\(P'\\) as well. Solve \\(P'(x)=0\\) and test in \\(P\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Year 11 Mathematics Extension 1 Assessment 3 Term 3",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -4946,6 +5046,152 @@
           "xp": 1,
           "meta": {
             "source": "Hornsby Girls High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsbygirls2020-e1-q6d-i",
+          "type": "mc",
+          "stem": "If \\(\\alpha,\\beta\\) and \\(\\gamma\\) are the roots of the cubic equation \\(5x^{3}+2x^{2}-x-3=0\\), find the value of: \\(\\alpha+\\beta+\\gamma\\)",
+          "difficulty": "easy",
+          "options": [
+            "\\(-\\dfrac{2}{5}\\)",
+            "\\(\\dfrac{2}{5}\\)",
+            "\\(-\\dfrac{1}{5}\\)",
+            "\\(\\dfrac{3}{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "For \\(ax^{3}+bx^{2}+cx+d=0\\): \\(\\alpha+\\beta+\\gamma=-\\dfrac{b}{a}\\), \\(\\alpha\\beta+\\beta\\gamma+\\alpha\\gamma=\\dfrac{c}{a}\\), \\(\\alpha\\beta\\gamma=-\\dfrac{d}{a}\\). Read off \\(a,b,c,d\\) first.",
+          "steps": [
+            {
+              "explain": "Read the coefficients of \\(5x^{3}+2x^{2}-x-3=0\\).",
+              "work": "\\(\\begin{aligned}\\mathit{a}&=5,\\ b=2,\\ c=-1,\\ d=-3\\end{aligned}\\)"
+            },
+            {
+              "explain": "Sum of the roots: \\(\\alpha+\\beta+\\gamma=-\\dfrac{b}{a}\\).",
+              "work": "\\(\\begin{aligned}\\alpha+\\beta+\\gamma&=-\\dfrac{2}{5}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B drops the minus sign of \\(-\\dfrac{b}{a}\\). C is \\(\\dfrac{c}{a}\\), the sum of PAIRS. D is \\(-\\dfrac{d}{a}\\), the PRODUCT of the roots.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(5x^{3}+2x^{2}-x-3=0\\)",
+              "note": "Roots of a cubic: sum \\(=-\\dfrac{b}{a}\\), pairs \\(=\\dfrac{c}{a}\\), product \\(=-\\dfrac{d}{a}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Year 11 Mathematics Extension 1 Assessment 3 Term 3",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsbygirls2020-e1-q6d-ii",
+          "type": "mc",
+          "stem": "If \\(\\alpha,\\beta\\) and \\(\\gamma\\) are the roots of the cubic equation \\(5x^{3}+2x^{2}-x-3=0\\), find the value of: \\(\\alpha\\beta+\\beta\\gamma+\\alpha\\gamma\\)",
+          "difficulty": "easy",
+          "options": [
+            "\\(-\\dfrac{1}{5}\\)",
+            "\\(\\dfrac{1}{5}\\)",
+            "\\(\\dfrac{3}{5}\\)",
+            "\\(-\\dfrac{3}{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Sum of the products of the roots taken two at a time is \\(\\dfrac{c}{a}\\). Here \\(c\\) is the coefficient of \\(x\\), including its sign.",
+          "steps": [
+            {
+              "explain": "Coefficients: \\(a=5\\), \\(b=2\\), \\(c=-1\\), \\(d=-3\\).",
+              "work": "\\(\\begin{aligned}\\mathit{a}&=5,\\ c=-1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Pairs: \\(\\alpha\\beta+\\beta\\gamma+\\alpha\\gamma=\\dfrac{c}{a}\\).",
+              "work": "\\(\\begin{aligned}\\alpha\\beta+\\beta\\gamma+\\alpha\\gamma&=\\dfrac{-1}{5}=-\\dfrac{1}{5}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B loses the sign of \\(c\\). C is the product \\(\\alpha\\beta\\gamma=-\\dfrac{d}{a}=\\dfrac{3}{5}\\). D is \\(\\dfrac{d}{a}\\), the product with the wrong sign.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(\\alpha\\beta+\\beta\\gamma+\\alpha\\gamma\\)",
+              "note": "Pairs of roots: \\(\\dfrac{c}{a}\\) (keep the sign of \\(c\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Year 11 Mathematics Extension 1 Assessment 3 Term 3",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsbygirls2020-e1-q6d-iii",
+          "type": "mc",
+          "stem": "If \\(\\alpha,\\beta\\) and \\(\\gamma\\) are the roots of the cubic equation \\(5x^{3}+2x^{2}-x-3=0\\), find the value of: \\(\\alpha^{2}+\\beta^{2}+\\gamma^{2}\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{14}{25}\\)",
+            "\\(\\dfrac{4}{25}\\)",
+            "\\(-\\dfrac{6}{25}\\)",
+            "\\(\\dfrac{2}{25}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the identity \\((\\alpha+\\beta+\\gamma)^{2}=\\alpha^{2}+\\beta^{2}+\\gamma^{2}+2(\\alpha\\beta+\\beta\\gamma+\\alpha\\gamma)\\) and rearrange. You already know both brackets from parts (i) and (ii).",
+          "steps": [
+            {
+              "explain": "Expand the square of the sum.",
+              "work": "\\(\\begin{aligned}(\\alpha+\\beta+\\gamma)^{2}&=\\alpha^{2}+\\beta^{2}+\\gamma^{2}+2(\\alpha\\beta+\\beta\\gamma+\\alpha\\gamma)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Rearrange to make \\(\\alpha^{2}+\\beta^{2}+\\gamma^{2}\\) the subject.",
+              "work": "\\(\\begin{aligned}\\alpha^{2}+\\beta^{2}+\\gamma^{2}&=(\\alpha+\\beta+\\gamma)^{2}-2(\\alpha\\beta+\\beta\\gamma+\\alpha\\gamma)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(\\alpha+\\beta+\\gamma=-\\dfrac{2}{5}\\) and \\(\\alpha\\beta+\\beta\\gamma+\\alpha\\gamma=-\\dfrac{1}{5}\\).",
+              "work": "\\(\\begin{aligned}\\alpha^{2}+\\beta^{2}+\\gamma^{2}&=\\left(-\\dfrac{2}{5}\\right)^{2}-2\\left(-\\dfrac{1}{5}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Evaluate: \\(\\left(-\\dfrac{2}{5}\\right)^{2}=\\dfrac{4}{25}\\) and \\(-2\\times\\left(-\\dfrac{1}{5}\\right)=+\\dfrac{2}{5}=\\dfrac{10}{25}\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{4}{25}+\\dfrac{10}{25}\\\\ &=\\dfrac{14}{25}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B only squares the sum (forgets the \\(-2\\times\\) pairs term). C subtracts \\(\\dfrac{10}{25}\\) instead of ADDING it (a sign error: minus a negative is plus). D is not from any valid step.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(\\alpha^{2}+\\beta^{2}+\\gamma^{2}\\)",
+              "note": "\\(\\alpha^{2}+\\beta^{2}+\\gamma^{2}=(\\text{sum})^{2}-2(\\text{pairs})\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Year 11 Mathematics Extension 1 Assessment 3 Term 3",
             "school": "Hornsby Girls High School",
             "grade": "12",
             "origin": "teacher"

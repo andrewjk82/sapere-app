@@ -6165,6 +6165,225 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hornsbygirls2020-e1-q8d-i",
+          "type": "mc",
+          "stem": "Bilbies and dingoes are Australian animals. A forest contains a number of bilbies. At a certain time, 8 dingoes are introduced into the forest and start eating the bilbies. As a consequence, the number of bilbies, \\(B\\), decreases according to the formula: \\(B=240-e^{0.6t}\\) where \\(t\\) is the time in months after the dingoes are introduced. When will the population of bilbies be zero? Answer correct to the nearest month.",
+          "difficulty": "easy",
+          "options": [
+            "\\(9\\) months",
+            "\\(5\\) months",
+            "\\(10\\) months",
+            "\\(400\\) months"
+          ],
+          "answer": 0,
+          "hint": "Set \\(B=0\\) and solve for \\(t\\): isolate \\(e^{0.6t}\\), take \\(\\ln\\), divide by \\(0.6\\). Round to the nearest whole month.",
+          "steps": [
+            {
+              "explain": "Put \\(B=0\\).",
+              "work": "\\(\\begin{aligned}240-e^{0.6t}&=0\\\\ e^{0.6t}&=240\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take \\(\\ln\\) of both sides (\\(\\ln e^{0.6t}=0.6t\\)).",
+              "work": "\\(\\begin{aligned}0.6t&=\\ln240\\\\ t&=\\dfrac{\\ln240}{0.6}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\ln240\\approx5.4806\\), so \\(t\\approx9.134\\). The curve in the picture meets the \\(t\\)-axis at the red value.",
+              "work": "\\(\\begin{aligned}t&\\approx\\dfrac{5.4806}{0.6}\\approx9.13\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 290\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"241.8\" x2=\"309.8\" y2=\"241.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,241.8 307.6,244.5 307.6,239.1\" fill=\"#1e293b\"/><line x1=\"56.7\" y1=\"266.0\" x2=\"56.7\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"56.7,16.0 59.4,22.4 53.9,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"256.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"66.7\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">number</text><line x1=\"102.0\" y1=\"238.8\" x2=\"102.0\" y2=\"244.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"102.0\" y=\"257.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"147.3\" y1=\"238.8\" x2=\"147.3\" y2=\"244.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"147.3\" y=\"257.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"192.7\" y1=\"238.8\" x2=\"192.7\" y2=\"244.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"192.7\" y=\"257.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"238.0\" y1=\"238.8\" x2=\"238.0\" y2=\"244.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"238.0\" y=\"257.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"283.3\" y1=\"238.8\" x2=\"283.3\" y2=\"244.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"283.3\" y=\"257.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><line x1=\"53.7\" y1=\"161.1\" x2=\"59.7\" y2=\"161.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"48.7\" y=\"165.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100</text><line x1=\"53.7\" y1=\"80.5\" x2=\"59.7\" y2=\"80.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"48.7\" y=\"84.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">200</text><line x1=\"53.7\" y1=\"48.2\" x2=\"59.7\" y2=\"48.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"48.7\" y=\"52.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">240</text><polyline points=\"56.7,49.0 58.0,49.0 59.3,49.1 60.5,49.1 61.8,49.1 63.1,49.2 64.4,49.2 65.7,49.2 67.0,49.3 68.3,49.3 69.6,49.3 70.9,49.4 72.2,49.4 73.5,49.5 74.8,49.5 76.1,49.5 77.4,49.6 78.7,49.6 80.0,49.7 81.3,49.7 82.5,49.8 83.8,49.9 85.1,49.9 86.4,50.0 87.7,50.0 89.0,50.1 90.3,50.2 91.6,50.2 92.9,50.3 94.2,50.4 95.5,50.5 96.8,50.5 98.1,50.6 99.4,50.7 100.7,50.8 102.0,50.9 103.3,51.0 104.5,51.1 105.8,51.2 107.1,51.3 108.4,51.4 109.7,51.5 111.0,51.6 112.3,51.7 113.6,51.8 114.9,52.0 116.2,52.1 117.5,52.2 118.8,52.4 120.1,52.5 121.4,52.7 122.7,52.8 124.0,53.0 125.3,53.2 126.5,53.3 127.8,53.5 129.1,53.7 130.4,53.9 131.7,54.1 133.0,54.3 134.3,54.5 135.6,54.7 136.9,54.9 138.2,55.2 139.5,55.4 140.8,55.7 142.1,55.9 143.4,56.2 144.7,56.5 146.0,56.8 147.2,57.1 148.5,57.4 149.8,57.7 151.1,58.0 152.4,58.4 153.7,58.7 155.0,59.1 156.3,59.5 157.6,59.9 158.9,60.3 160.2,60.7 161.5,61.1 162.8,61.6 164.1,62.0 165.4,62.5 166.7,63.0 168.0,63.5 169.2,64.1 170.5,64.6 171.8,65.2 173.1,65.8 174.4,66.4 175.7,67.1 177.0,67.7 178.3,68.4 179.6,69.1 180.9,69.8 182.2,70.6 183.5,71.4 184.8,72.2 186.1,73.0 187.4,73.9 188.7,74.8 190.0,75.7 191.2,76.6 192.5,77.6 193.8,78.6 195.1,79.7 196.4,80.8 197.7,81.9 199.0,83.1 200.3,84.3 201.6,85.6 202.9,86.9 204.2,88.2 205.5,89.6 206.8,91.1 208.1,92.6 209.4,94.1 210.7,95.7 212.0,97.4 213.2,99.1 214.5,100.9 215.8,102.7 217.1,104.6 218.4,106.6 219.7,108.6 221.0,110.7 222.3,112.9 223.6,115.1 224.9,117.5 226.2,119.9 227.5,122.4 228.8,125.0 230.1,127.7 231.4,130.4 232.7,133.3 234.0,136.3 235.2,139.3 236.5,142.5 237.8,145.8 239.1,149.2 240.4,152.7 241.7,156.3 243.0,160.1 244.3,164.0 245.6,168.0 246.9,172.2 248.2,176.5 249.5,181.0 250.8,185.6 252.1,190.4 253.4,195.4 254.7,200.5 255.9,205.8 257.2,211.3 258.5,217.0 259.8,222.9 261.1,229.0 262.4,235.3 263.7,241.8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><circle cx=\"56.7\" cy=\"49.0\" r=\"5\" fill=\"#1e293b\"/><circle cx=\"263.7\" cy=\"241.8\" r=\"5\" fill=\"#1e293b\"/><text x=\"66.7\" y=\"40.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 239)</text><text x=\"267.7\" y=\"231.8\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(9.13, 0)</text><text x=\"83.9\" y=\"128.9\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B = 240 − e^(0.6t)</text></svg>"
+              }
+            },
+            {
+              "explain": "To the nearest month the population reaches zero after \\(9\\) months.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B forgets to divide by \\(0.6\\) (that is \\(\\ln240\\approx5.5\\)). C rounds \\(9.13\\) the wrong way. D divides \\(240\\) by \\(0.6\\) instead of taking a log.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "population of bilbies be zero",
+              "note": "Put \\(B=0\\): \\(e^{0.6t}=240\\), then \\(\\ln\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Year 11 Mathematics Extension 1 Assessment 3 Term 3",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsbygirls2020-e1-q8d-ii",
+          "type": "review",
+          "stem": "Bilbies and dingoes are Australian animals. A forest contains a number of bilbies. At a certain time, 8 dingoes are introduced into the forest and start eating the bilbies. As a consequence, the number of bilbies, \\(B\\), decreases according to the formula: \\(B=240-e^{0.6t}\\) where \\(t\\) is the time in months after the dingoes are introduced. Sketch the number of bilbies as a function of time. Show all important features.",
+          "difficulty": "medium",
+          "answer": "Starts at \\((0,239)\\) (when \\(t=0\\), \\(B=240-1=239\\)), decreasing and concave down, crossing the \\(t\\)-axis at \\(t\\approx9.13\\) (the population is zero from then, so the graph stops there). Domain \\(0\\le t\\le9.13\\).",
+          "hint": "At \\(t=0\\), \\(e^{0}=1\\) so find the starting number. The graph is \\(-e^{0.6t}\\) shifted up \\(240\\): it is falling faster and faster. It stops at the \\(t\\)-axis (a population cannot be negative).",
+          "steps": [
+            {
+              "explain": "Starting value: \\(t=0\\), \\(B=240-e^{0}=240-1=239\\).",
+              "work": "\\(\\begin{aligned}B(0)&=239\\end{aligned}\\)"
+            },
+            {
+              "explain": "End point: \\(B=0\\) at \\(t=\\dfrac{\\ln240}{0.6}\\approx9.13\\) months (part (i)).",
+              "work": "\\(\\begin{aligned}t&\\approx9.13\\end{aligned}\\)"
+            },
+            {
+              "explain": "Shape: \\(B'=-0.6e^{0.6t}<0\\) (always decreasing) and \\(B''=-0.36e^{0.6t}<0\\) (concave down, falling faster and faster). Join \\((0,239)\\) to \\((9.13,0)\\) with a decreasing, concave-down curve, and stop at the axis (a population cannot be negative).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 290\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"241.8\" x2=\"309.8\" y2=\"241.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,241.8 307.6,244.5 307.6,239.1\" fill=\"#1e293b\"/><line x1=\"56.7\" y1=\"266.0\" x2=\"56.7\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"56.7,16.0 59.4,22.4 53.9,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"256.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"66.7\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">number</text><line x1=\"102.0\" y1=\"238.8\" x2=\"102.0\" y2=\"244.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"102.0\" y=\"257.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"147.3\" y1=\"238.8\" x2=\"147.3\" y2=\"244.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"147.3\" y=\"257.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"192.7\" y1=\"238.8\" x2=\"192.7\" y2=\"244.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"192.7\" y=\"257.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"238.0\" y1=\"238.8\" x2=\"238.0\" y2=\"244.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"238.0\" y=\"257.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"283.3\" y1=\"238.8\" x2=\"283.3\" y2=\"244.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"283.3\" y=\"257.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><line x1=\"53.7\" y1=\"161.1\" x2=\"59.7\" y2=\"161.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"48.7\" y=\"165.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100</text><line x1=\"53.7\" y1=\"80.5\" x2=\"59.7\" y2=\"80.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"48.7\" y=\"84.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">200</text><line x1=\"53.7\" y1=\"48.2\" x2=\"59.7\" y2=\"48.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"48.7\" y=\"52.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">240</text><polyline points=\"56.7,49.0 58.0,49.0 59.3,49.1 60.5,49.1 61.8,49.1 63.1,49.2 64.4,49.2 65.7,49.2 67.0,49.3 68.3,49.3 69.6,49.3 70.9,49.4 72.2,49.4 73.5,49.5 74.8,49.5 76.1,49.5 77.4,49.6 78.7,49.6 80.0,49.7 81.3,49.7 82.5,49.8 83.8,49.9 85.1,49.9 86.4,50.0 87.7,50.0 89.0,50.1 90.3,50.2 91.6,50.2 92.9,50.3 94.2,50.4 95.5,50.5 96.8,50.5 98.1,50.6 99.4,50.7 100.7,50.8 102.0,50.9 103.3,51.0 104.5,51.1 105.8,51.2 107.1,51.3 108.4,51.4 109.7,51.5 111.0,51.6 112.3,51.7 113.6,51.8 114.9,52.0 116.2,52.1 117.5,52.2 118.8,52.4 120.1,52.5 121.4,52.7 122.7,52.8 124.0,53.0 125.3,53.2 126.5,53.3 127.8,53.5 129.1,53.7 130.4,53.9 131.7,54.1 133.0,54.3 134.3,54.5 135.6,54.7 136.9,54.9 138.2,55.2 139.5,55.4 140.8,55.7 142.1,55.9 143.4,56.2 144.7,56.5 146.0,56.8 147.2,57.1 148.5,57.4 149.8,57.7 151.1,58.0 152.4,58.4 153.7,58.7 155.0,59.1 156.3,59.5 157.6,59.9 158.9,60.3 160.2,60.7 161.5,61.1 162.8,61.6 164.1,62.0 165.4,62.5 166.7,63.0 168.0,63.5 169.2,64.1 170.5,64.6 171.8,65.2 173.1,65.8 174.4,66.4 175.7,67.1 177.0,67.7 178.3,68.4 179.6,69.1 180.9,69.8 182.2,70.6 183.5,71.4 184.8,72.2 186.1,73.0 187.4,73.9 188.7,74.8 190.0,75.7 191.2,76.6 192.5,77.6 193.8,78.6 195.1,79.7 196.4,80.8 197.7,81.9 199.0,83.1 200.3,84.3 201.6,85.6 202.9,86.9 204.2,88.2 205.5,89.6 206.8,91.1 208.1,92.6 209.4,94.1 210.7,95.7 212.0,97.4 213.2,99.1 214.5,100.9 215.8,102.7 217.1,104.6 218.4,106.6 219.7,108.6 221.0,110.7 222.3,112.9 223.6,115.1 224.9,117.5 226.2,119.9 227.5,122.4 228.8,125.0 230.1,127.7 231.4,130.4 232.7,133.3 234.0,136.3 235.2,139.3 236.5,142.5 237.8,145.8 239.1,149.2 240.4,152.7 241.7,156.3 243.0,160.1 244.3,164.0 245.6,168.0 246.9,172.2 248.2,176.5 249.5,181.0 250.8,185.6 252.1,190.4 253.4,195.4 254.7,200.5 255.9,205.8 257.2,211.3 258.5,217.0 259.8,222.9 261.1,229.0 262.4,235.3 263.7,241.8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><circle cx=\"56.7\" cy=\"49.0\" r=\"5\" fill=\"#1e293b\"/><circle cx=\"263.7\" cy=\"241.8\" r=\"5\" fill=\"#1e293b\"/><text x=\"66.7\" y=\"40.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 239)</text><text x=\"267.7\" y=\"231.8\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(9.13, 0)</text><text x=\"83.9\" y=\"128.9\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B = 240 − e^(0.6t)</text></svg>"
+              }
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show all important features",
+              "note": "Starting value, where it reaches zero, and the shape (decreasing, concave down)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Year 11 Mathematics Extension 1 Assessment 3 Term 3",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsbygirls2020-e1-q8d-iii",
+          "type": "mc",
+          "stem": "Bilbies and dingoes are Australian animals. A forest contains a number of bilbies. At a certain time, 8 dingoes are introduced into the forest and start eating the bilbies. As a consequence, the number of bilbies, \\(B\\), decreases according to the formula: \\(B=240-e^{0.6t}\\) where \\(t\\) is the time in months after the dingoes are introduced. The number of dingoes is increasing according to the formula: \\(D=8e^{0.3t}\\). When is the rate of increase of dingoes equal to the rate of decrease of bilbies? Answer correct to the nearest month.",
+          "difficulty": "hard",
+          "options": [
+            "\\(5\\) months",
+            "\\(4\\) months",
+            "\\(9\\) months",
+            "\\(2\\) months"
+          ],
+          "answer": 0,
+          "hint": "Rates mean DERIVATIVES. Find \\(\\dfrac{dD}{dt}\\) and \\(\\dfrac{dB}{dt}\\). The bilby population is DEcreasing, so the rate of DEcrease is \\(-\\dfrac{dB}{dt}\\) (a positive number). Set them equal.",
+          "steps": [
+            {
+              "explain": "Differentiate both formulas (chain rule on each exponential).",
+              "work": "\\(\\begin{aligned}\\dfrac{dD}{dt}&=8\\times0.3e^{0.3t}=2.4e^{0.3t}\\\\ \\dfrac{dB}{dt}&=-0.6e^{0.6t}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The rate of DECREASE of the bilbies is \\(-\\dfrac{dB}{dt}=0.6e^{0.6t}\\) (positive). Set it equal to the dingoes' rate of increase.",
+              "work": "\\(\\begin{aligned}2.4e^{0.3t}&=0.6e^{0.6t}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(0.6e^{0.3t}\\). Use \\(\\dfrac{e^{0.6t}}{e^{0.3t}}=e^{0.3t}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{2.4}{0.6}&=e^{0.3t}\\\\ e^{0.3t}&=4\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take \\(\\ln\\): \\(0.3t=\\ln4\\).",
+              "work": "\\(\\begin{aligned}t&=\\dfrac{\\ln4}{0.3}\\\\ &\\approx4.62\\end{aligned}\\)"
+            },
+            {
+              "explain": "To the nearest month, \\(t=5\\) months.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B truncates \\(4.62\\) down instead of rounding to the nearest month. C is when the bilbies die out (part (i)). D comes from forgetting that the rate of decrease is \\(-\\dfrac{dB}{dt}\\) with the factor \\(0.6\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "rate of increase of dingoes equal to the rate of decrease of bilbies",
+              "note": "Rates = derivatives. Rate of DEcrease of \\(B\\) is \\(-\\dfrac{dB}{dt}\\). Set \\(\\dfrac{dD}{dt}=-\\dfrac{dB}{dt}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Year 11 Mathematics Extension 1 Assessment 3 Term 3",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsbygirls2020-e1-q8d-iv",
+          "type": "mc",
+          "stem": "Bilbies and dingoes are Australian animals. A forest contains a number of bilbies. At a certain time, 8 dingoes are introduced into the forest and start eating the bilbies. As a consequence, the number of bilbies, \\(B\\), decreases according to the formula: \\(B=240-e^{0.6t}\\) where \\(t\\) is the time in months after the dingoes are introduced. The number of dingoes is increasing according to the formula: \\(D=8e^{0.3t}\\). When is the number of dingoes equal to the number of bilbies?",
+          "difficulty": "hard",
+          "options": [
+            "\\(t\\approx8.3\\) months",
+            "\\(t\\approx4.1\\) months",
+            "\\(t\\approx10.0\\) months",
+            "\\(t\\approx40\\) months"
+          ],
+          "answer": 0,
+          "hint": "Set \\(D=B\\): \\(8e^{0.3t}=240-e^{0.6t}\\). Notice \\(e^{0.6t}=\\left(e^{0.3t}\\right)^{2}\\), so substitute \\(u=e^{0.3t}\\) to get a QUADRATIC in \\(u\\).",
+          "steps": [
+            {
+              "explain": "Set the two populations equal.",
+              "work": "\\(\\begin{aligned}8e^{0.3t}&=240-e^{0.6t}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Write \\(e^{0.6t}=\\left(e^{0.3t}\\right)^{2}\\) and let \\(u=e^{0.3t}\\) (note \\(u>0\\)). Move everything to one side.",
+              "work": "\\(\\begin{aligned}8u&=240-u^{2}\\\\ u^{2}+8u-240&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factorise: find two numbers with product \\(-240\\) and sum \\(8\\): \\(20\\) and \\(-12\\).",
+              "work": "\\(\\begin{aligned}(u+20)(u-12)&=0\\\\ u&=-20\\ \\text{ or }\\ u=12\\end{aligned}\\)"
+            },
+            {
+              "explain": "Reject \\(u=-20\\) because \\(u=e^{0.3t}>0\\). So \\(e^{0.3t}=12\\).",
+              "work": "\\(\\begin{aligned}e^{0.3t}&=12\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take \\(\\ln\\): \\(0.3t=\\ln12\\approx2.4849\\).",
+              "work": "\\(\\begin{aligned}t&=\\dfrac{\\ln12}{0.3}\\\\ &\\approx8.28\\ \\text{months}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(D=8\\times12=96\\) and \\(B=240-12^{2}=240-144=96\\ \\checkmark\\). The green point is where the blue (dingoes) and red (bilbies) curves cross.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 290\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"241.8\" x2=\"309.8\" y2=\"241.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,241.8 307.6,244.5 307.6,239.1\" fill=\"#1e293b\"/><line x1=\"56.7\" y1=\"266.0\" x2=\"56.7\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"56.7,16.0 59.4,22.4 53.9,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"256.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"66.7\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">number</text><line x1=\"102.0\" y1=\"238.8\" x2=\"102.0\" y2=\"244.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"102.0\" y=\"257.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"147.3\" y1=\"238.8\" x2=\"147.3\" y2=\"244.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"147.3\" y=\"257.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"192.7\" y1=\"238.8\" x2=\"192.7\" y2=\"244.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"192.7\" y=\"257.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"238.0\" y1=\"238.8\" x2=\"238.0\" y2=\"244.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"238.0\" y=\"257.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"283.3\" y1=\"238.8\" x2=\"283.3\" y2=\"244.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"283.3\" y=\"257.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><line x1=\"53.7\" y1=\"161.1\" x2=\"59.7\" y2=\"161.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"48.7\" y=\"165.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100</text><line x1=\"53.7\" y1=\"80.5\" x2=\"59.7\" y2=\"80.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"48.7\" y=\"84.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">200</text><line x1=\"53.7\" y1=\"48.2\" x2=\"59.7\" y2=\"48.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"48.7\" y=\"52.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">240</text><polyline points=\"56.7,49.0 58.0,49.0 59.3,49.1 60.5,49.1 61.8,49.1 63.1,49.2 64.4,49.2 65.7,49.2 67.0,49.3 68.3,49.3 69.6,49.3 70.9,49.4 72.2,49.4 73.5,49.5 74.8,49.5 76.1,49.5 77.4,49.6 78.7,49.6 80.0,49.7 81.3,49.7 82.5,49.8 83.8,49.9 85.1,49.9 86.4,50.0 87.7,50.0 89.0,50.1 90.3,50.2 91.6,50.2 92.9,50.3 94.2,50.4 95.5,50.5 96.8,50.5 98.1,50.6 99.4,50.7 100.7,50.8 102.0,50.9 103.3,51.0 104.5,51.1 105.8,51.2 107.1,51.3 108.4,51.4 109.7,51.5 111.0,51.6 112.3,51.7 113.6,51.8 114.9,52.0 116.2,52.1 117.5,52.2 118.8,52.4 120.1,52.5 121.4,52.7 122.7,52.8 124.0,53.0 125.3,53.2 126.5,53.3 127.8,53.5 129.1,53.7 130.4,53.9 131.7,54.1 133.0,54.3 134.3,54.5 135.6,54.7 136.9,54.9 138.2,55.2 139.5,55.4 140.8,55.7 142.1,55.9 143.4,56.2 144.7,56.5 146.0,56.8 147.2,57.1 148.5,57.4 149.8,57.7 151.1,58.0 152.4,58.4 153.7,58.7 155.0,59.1 156.3,59.5 157.6,59.9 158.9,60.3 160.2,60.7 161.5,61.1 162.8,61.6 164.1,62.0 165.4,62.5 166.7,63.0 168.0,63.5 169.2,64.1 170.5,64.6 171.8,65.2 173.1,65.8 174.4,66.4 175.7,67.1 177.0,67.7 178.3,68.4 179.6,69.1 180.9,69.8 182.2,70.6 183.5,71.4 184.8,72.2 186.1,73.0 187.4,73.9 188.7,74.8 190.0,75.7 191.2,76.6 192.5,77.6 193.8,78.6 195.1,79.7 196.4,80.8 197.7,81.9 199.0,83.1 200.3,84.3 201.6,85.6 202.9,86.9 204.2,88.2 205.5,89.6 206.8,91.1 208.1,92.6 209.4,94.1 210.7,95.7 212.0,97.4 213.2,99.1 214.5,100.9 215.8,102.7 217.1,104.6 218.4,106.6 219.7,108.6 221.0,110.7 222.3,112.9 223.6,115.1 224.9,117.5 226.2,119.9 227.5,122.4 228.8,125.0 230.1,127.7 231.4,130.4 232.7,133.3 234.0,136.3 235.2,139.3 236.5,142.5 237.8,145.8 239.1,149.2 240.4,152.7 241.7,156.3 243.0,160.1 244.3,164.0 245.6,168.0 246.9,172.2 248.2,176.5 249.5,181.0 250.8,185.6 252.1,190.4 253.4,195.4 254.7,200.5 255.9,205.8 257.2,211.3 258.5,217.0 259.8,222.9 261.1,229.0 262.4,235.3 263.7,241.8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><polyline points=\"56.7,235.3 58.2,235.2 59.7,235.1 61.2,235.0 62.7,234.8 64.2,234.7 65.7,234.5 67.2,234.4 68.7,234.2 70.2,234.1 71.7,233.9 73.2,233.8 74.7,233.6 76.2,233.4 77.7,233.3 79.2,233.1 80.7,232.9 82.2,232.8 83.7,232.6 85.2,232.4 86.7,232.2 88.2,232.0 89.7,231.8 91.2,231.6 92.7,231.4 94.2,231.2 95.7,231.0 97.2,230.8 98.7,230.5 100.2,230.3 101.7,230.1 103.2,229.9 104.7,229.6 106.2,229.4 107.7,229.1 109.2,228.9 110.7,228.6 112.2,228.3 113.7,228.1 115.2,227.8 116.7,227.5 118.2,227.2 119.7,226.9 121.2,226.6 122.7,226.3 124.2,226.0 125.7,225.7 127.2,225.4 128.7,225.0 130.2,224.7 131.8,224.4 133.3,224.0 134.8,223.7 136.3,223.3 137.8,222.9 139.3,222.5 140.8,222.2 142.3,221.8 143.8,221.4 145.3,221.0 146.8,220.5 148.3,220.1 149.8,219.7 151.3,219.2 152.8,218.8 154.3,218.3 155.8,217.8 157.3,217.4 158.8,216.9 160.3,216.4 161.8,215.9 163.3,215.3 164.8,214.8 166.3,214.3 167.8,213.7 169.3,213.1 170.8,212.6 172.3,212.0 173.8,211.4 175.3,210.8 176.8,210.2 178.3,209.5 179.8,208.9 181.3,208.2 182.8,207.5 184.3,206.8 185.8,206.1 187.3,205.4 188.8,204.7 190.3,204.0 191.8,203.2 193.3,202.4 194.8,201.6 196.3,200.8 197.8,200.0 199.3,199.2 200.8,198.3 202.3,197.4 203.8,196.5 205.3,195.6 206.8,194.7 208.3,193.8 209.8,192.8 211.3,191.8 212.8,190.8 214.3,189.8 215.8,188.7 217.3,187.7 218.8,186.6 220.3,185.5 221.8,184.4 223.4,183.2 224.9,182.0 226.4,180.8 227.9,179.6 229.4,178.4 230.9,177.1 232.4,175.8 233.9,174.5 235.4,173.1 236.9,171.7 238.4,170.3 239.9,168.9 241.4,167.4 242.9,165.9 244.4,164.4 245.9,162.8 247.4,161.3 248.9,159.6 250.4,158.0 251.9,156.3 253.4,154.6 254.9,152.8 256.4,151.1 257.9,149.2 259.4,147.4 260.9,145.5 262.4,143.6 263.9,141.6 265.4,139.6 266.9,137.5 268.4,135.4 269.9,133.3 271.4,131.1 272.9,128.9 274.4,126.6 275.9,124.3 277.4,122.0 278.9,119.5 280.4,117.1 281.9,114.6 283.4,112.0 284.9,109.4 286.4,106.8 287.9,104.1 289.4,101.3 290.9,98.5 292.4,95.6 293.9,92.7 295.4,89.7 296.9,86.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"244.4\" cy=\"164.4\" r=\"5.5\" fill=\"#047857\"/><line x1=\"244.4\" y1=\"164.4\" x2=\"244.4\" y2=\"241.8\" stroke=\"#047857\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><text x=\"244.4\" y=\"272.8\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t ≈ 8.28 months</text><text x=\"64.7\" y=\"92.6\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"292.4\" y=\"87.7\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B is \\(\\dfrac{\\ln12}{0.6}\\) (divided by the wrong rate). C is \\(\\dfrac{\\ln20}{0.3}\\), from using the rejected root \\(u=\\pm20\\) idea. D is \\(\\dfrac{12}{0.3}\\), forgetting the \\(\\ln\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "number of dingoes equal to the number of bilbies",
+              "note": "Set \\(D=B\\); substitute \\(u=e^{0.3t}\\) to turn it into the quadratic \\(u^{2}+8u-240=0\\); reject the negative root."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Year 11 Mathematics Extension 1 Assessment 3 Term 3",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     }

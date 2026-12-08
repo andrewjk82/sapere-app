@@ -6093,6 +6093,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hornsbygirls2020-e1-q4",
+          "type": "mc",
+          "stem": "The derivative of \\(y=\\dfrac{e^{2x}}{2x+1}\\) is:",
+          "difficulty": "medium",
+          "options": [
+            "\\(y'=\\dfrac{xe^{2x}}{(2x+1)^{2}}\\)",
+            "\\(y'=\\dfrac{4xe^{2x}}{(2x+1)^{2}}\\)",
+            "\\(y'=4e^{2x}(x+1)\\)",
+            "\\(y'=2e^{2x}(x+1)\\)"
+          ],
+          "answer": 1,
+          "hint": "Quotient rule: \\(\\dfrac{d}{dx}\\dfrac{u}{v}=\\dfrac{u'v-uv'}{v^{2}}\\) with \\(u=e^{2x}\\) and \\(v=2x+1\\). Remember \\(\\dfrac{d}{dx}e^{2x}=2e^{2x}\\) (chain rule). Take out the common factor \\(2e^{2x}\\) before simplifying.",
+          "steps": [
+            {
+              "explain": "Name the top and bottom and differentiate each. The derivative of \\(e^{2x}\\) is \\(2e^{2x}\\) (chain rule: the \\(2\\) from the exponent).",
+              "work": "\\(\\begin{aligned}u&=e^{2x}\\ \\Rightarrow\\ u'=2e^{2x}\\\\ v&=2x+1\\ \\Rightarrow\\ v'=2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Quotient rule: \\(y'=\\dfrac{u'v-uv'}{v^{2}}\\).",
+              "work": "\\(\\begin{aligned}y'&=\\dfrac{2e^{2x}(2x+1)-e^{2x}\\times2}{(2x+1)^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factor \\(2e^{2x}\\) out of the numerator.",
+              "work": "\\(\\begin{aligned}y'&=\\dfrac{2e^{2x}\\left[(2x+1)-1\\right]}{(2x+1)^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify the bracket: \\((2x+1)-1=2x\\).",
+              "work": "\\(\\begin{aligned}y'&=\\dfrac{2e^{2x}\\times2x}{(2x+1)^{2}}\\\\ &=\\dfrac{4xe^{2x}}{(2x+1)^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A forgets the chain-rule factor \\(2\\) in \\(u'\\) and the \\(2\\) in the final product. C and D multiply instead of dividing: they have no \\((2x+1)^{2}\\) denominator, so the quotient rule was not used.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Quotient rule \\(\\dfrac{u'v-uv'}{v^{2}}\\); \\(\\dfrac{d}{dx}e^{2x}=2e^{2x}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Year 11 Mathematics Extension 1 Assessment 3 Term 3",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

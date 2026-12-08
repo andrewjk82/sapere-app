@@ -1506,6 +1506,100 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hornsbygirls2020-e1-q1",
+          "type": "mc",
+          "stem": "\\(\\sin(A+3B)=\\)",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\sin A\\cos 3B-\\cos A\\sin 3B\\)",
+            "\\(\\sin 3B\\cos A+\\cos A\\sin 3B\\)",
+            "\\(\\sin A\\cos 3B+\\cos A\\sin 3B\\)",
+            "\\(\\sin A\\cos 3B+\\cos 3B\\sin A\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the compound-angle formula for \\(\\sin(X+Y)\\). Treat \\(3B\\) as ONE angle (\\(Y=3B\\)). The two terms must be 'sin of first \\(\\times\\) cos of second' and 'cos of first \\(\\times\\) sin of second'.",
+          "steps": [
+            {
+              "explain": "Recall the compound-angle formula: \\(\\sin(X+Y)=\\sin X\\cos Y+\\cos X\\sin Y\\).",
+              "work": "\\(\\begin{aligned}\\sin(X+Y)&=\\sin X\\cos Y+\\cos X\\sin Y\\end{aligned}\\)"
+            },
+            {
+              "explain": "Match the pattern: \\(X=A\\) and \\(Y=3B\\) (the \\(3\\) stays with \\(B\\); \\(3B\\) is a single angle).",
+              "work": "\\(\\begin{aligned}X&=\\mathit{A}\\\\ Y&=3B\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\begin{aligned}\\sin(\\mathit{A}+3B)&=\\sin \\mathit{A}\\cos 3B+\\cos \\mathit{A}\\sin 3B\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A has a MINUS sign (that is the formula for \\(\\sin(A-3B)\\)). B has \\(\\sin 3B\\cos A\\) and \\(\\cos A\\sin 3B\\), which are the SAME product written twice. D has \\(\\sin A\\cos 3B\\) and \\(\\cos 3B\\sin A\\), again the same product twice, so the \\(\\cos A\\sin 3B\\) term is missing.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\sin(A+3B)",
+              "note": "Compound angle: \\(\\sin(X+Y)=\\sin X\\cos Y+\\cos X\\sin Y\\). The two terms are DIFFERENT products."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Year 11 Mathematics Extension 1 Assessment 3 Term 3",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsbygirls2020-e1-q8b",
+          "type": "review",
+          "stem": "Show that \\(\\dfrac{\\tan\\left(\\dfrac{\\pi}{4}+\\theta\\right)}{\\tan\\left(\\dfrac{\\pi}{4}-\\theta\\right)}=\\left(\\dfrac{1+\\tan\\theta}{1-\\tan\\theta}\\right)^{2}\\)",
+          "difficulty": "medium",
+          "answer": "Using \\(\\tan\\dfrac{\\pi}{4}=1\\): \\(\\tan\\left(\\dfrac{\\pi}{4}+\\theta\\right)=\\dfrac{1+\\tan\\theta}{1-\\tan\\theta}\\) and \\(\\tan\\left(\\dfrac{\\pi}{4}-\\theta\\right)=\\dfrac{1-\\tan\\theta}{1+\\tan\\theta}\\). Dividing, LHS \\(=\\dfrac{1+\\tan\\theta}{1-\\tan\\theta}\\times\\dfrac{1+\\tan\\theta}{1-\\tan\\theta}=\\left(\\dfrac{1+\\tan\\theta}{1-\\tan\\theta}\\right)^{2}=\\) RHS.",
+          "hint": "Expand each tangent with the compound-angle formula \\(\\tan(A\\pm B)=\\dfrac{\\tan A\\pm\\tan B}{1\\mp\\tan A\\tan B}\\), using \\(\\tan\\dfrac{\\pi}{4}=1\\). The bottom one is the RECIPROCAL of the top one, so dividing squares the fraction.",
+          "steps": [
+            {
+              "explain": "Compound-angle formulas for tangent: \\(\\tan(A+B)=\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}\\) and \\(\\tan(A-B)=\\dfrac{\\tan A-\\tan B}{1+\\tan A\\tan B}\\). Also \\(\\tan\\dfrac{\\pi}{4}=1\\).",
+              "work": ""
+            },
+            {
+              "explain": "Numerator: put \\(A=\\dfrac{\\pi}{4}\\), \\(B=\\theta\\).",
+              "work": "\\(\\begin{aligned}\\tan\\left(\\dfrac{\\pi}{4}+\\theta\\right)&=\\dfrac{1+\\tan\\theta}{1-1\\times\\tan\\theta}\\\\ &=\\dfrac{1+\\tan\\theta}{1-\\tan\\theta}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Denominator: the same with a minus sign.",
+              "work": "\\(\\begin{aligned}\\tan\\left(\\dfrac{\\pi}{4}-\\theta\\right)&=\\dfrac{1-\\tan\\theta}{1+1\\times\\tan\\theta}\\\\ &=\\dfrac{1-\\tan\\theta}{1+\\tan\\theta}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide: dividing by a fraction means multiplying by its reciprocal.",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=\\dfrac{1+\\tan\\theta}{1-\\tan\\theta}\\div\\dfrac{1-\\tan\\theta}{1+\\tan\\theta}\\\\ &=\\dfrac{1+\\tan\\theta}{1-\\tan\\theta}\\times\\dfrac{1+\\tan\\theta}{1-\\tan\\theta}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Combine the two equal factors into a square.",
+              "work": "\\(\\begin{aligned}&=\\left(\\dfrac{1+\\tan\\theta}{1-\\tan\\theta}\\right)^{2}=\\text{RHS}\\ \\checkmark\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Expand both tangents with \\(\\tan(A\\pm B)\\) and \\(\\tan\\dfrac{\\pi}{4}=1\\); dividing by a reciprocal squares it."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Year 11 Mathematics Extension 1 Assessment 3 Term 3",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

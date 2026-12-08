@@ -1436,6 +1436,114 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hornsbygirls2020-e1-q8c-i",
+          "type": "mc",
+          "stem": "What is the radius of a sphere with surface area \\(1\\,500\\pi\\ cm^{2}\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(5\\sqrt{15}\\) cm",
+            "\\(375\\) cm",
+            "\\(10\\sqrt{15}\\) cm",
+            "\\(5\\sqrt{30}\\) cm"
+          ],
+          "answer": 0,
+          "hint": "Surface area of a sphere: \\(S=4\\pi r^{2}\\). Set it equal to \\(1500\\pi\\), cancel the \\(\\pi\\), then take the positive square root. Simplify the surd.",
+          "steps": [
+            {
+              "explain": "Write the surface area formula and substitute.",
+              "work": "\\(\\begin{aligned}4\\pi r^{2}&=1500\\pi\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(4\\pi\\).",
+              "work": "\\(\\begin{aligned}r^{2}&=\\dfrac{1500\\pi}{4\\pi}=375\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take the positive square root (a radius is positive) and simplify the surd: \\(375=25\\times15\\).",
+              "work": "\\(\\begin{aligned}r&=\\sqrt{375}\\\\ &=\\sqrt{25\\times15}\\\\ &=5\\sqrt{15}\\ \\text{cm}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(5\\sqrt{15}\\approx19.36\\) and \\(4\\pi(19.36)^{2}\\approx4712\\approx1500\\pi\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B stops at \\(r^{2}=375\\) (forgot the square root). C divides by \\(\\pi\\) only (\\(r^{2}=1500\\)), forgetting the \\(4\\). D uses \\(2\\pi r^{2}\\) (\\(r^{2}=750\\)), which is the wrong formula.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "surface area",
+              "note": "\\(S=4\\pi r^{2}\\); cancel \\(\\pi\\), then \\(\\sqrt{\\ }\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Year 11 Mathematics Extension 1 Assessment 3 Term 3",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsbygirls2020-e1-q8c-ii",
+          "type": "mc",
+          "stem": "A spherical bubble is expanding so that its volume is increasing at a rate of \\(6\\ cm^{3}\\)/s. Find the rate of increase of its radius when the surface area is \\(1\\,500\\pi\\ cm^{2}\\). Answer correct to 2 significant figures.",
+          "difficulty": "medium",
+          "options": [
+            "\\(0.0013\\) cm/s",
+            "\\(0.025\\) cm/s",
+            "\\(0.0040\\) cm/s",
+            "\\(790\\) cm/s"
+          ],
+          "answer": 0,
+          "hint": "Related rates: \\(\\dfrac{dr}{dt}=\\dfrac{dV}{dt}\\times\\dfrac{dr}{dV}\\). With \\(V=\\dfrac{4}{3}\\pi r^{3}\\) we get \\(\\dfrac{dV}{dr}=4\\pi r^{2}\\), which is exactly the SURFACE AREA, \\(1500\\pi\\).",
+          "steps": [
+            {
+              "explain": "Volume of a sphere \\(V=\\dfrac{4}{3}\\pi r^{3}\\), so \\(\\dfrac{dV}{dr}=4\\pi r^{2}\\). We are given \\(\\dfrac{dV}{dt}=6\\).",
+              "work": "\\(\\begin{aligned}V&=\\dfrac{4}{3}\\pi r^{3}\\\\ \\dfrac{dV}{dr}&=4\\pi r^{2}\\\\ \\dfrac{dV}{dt}&=6\\end{aligned}\\)"
+            },
+            {
+              "explain": "Chain rule for related rates: \\(\\dfrac{dr}{dt}=\\dfrac{dV}{dt}\\div\\dfrac{dV}{dr}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{dr}{dt}&=\\dfrac{6}{4\\pi r^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "When the surface area is \\(1500\\pi\\), \\(4\\pi r^{2}=1500\\pi\\) (this is just the denominator; no need to find \\(r\\) again).",
+              "work": "\\(\\begin{aligned}\\dfrac{dr}{dt}&=\\dfrac{6}{1500\\pi}\\\\ &=\\dfrac{1}{250\\pi}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Evaluate and round to \\(2\\) significant figures.",
+              "work": "\\(\\begin{aligned}\\dfrac{dr}{dt}&\\approx0.0012732\\\\ &\\approx0.0013\\ \\text{cm s}^{-1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses \\(\\dfrac{dV}{dr}=4\\pi r\\) (wrong derivative of \\(r^{3}\\)). C divides by \\(1500\\) and forgets the \\(\\pi\\). D INVERTS the fraction (\\(\\dfrac{1500\\pi}{6}\\approx785\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "rate of increase of its radius",
+              "note": "\\(\\dfrac{dr}{dt}=\\dfrac{dV}{dt}\\div\\dfrac{dV}{dr}\\), and \\(\\dfrac{dV}{dr}=4\\pi r^{2}=\\) surface area."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Year 11 Mathematics Extension 1 Assessment 3 Term 3",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

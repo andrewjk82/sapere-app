@@ -3107,6 +3107,46 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hornsbygirls2020-e1-q8a",
+          "type": "review",
+          "stem": "Show that the function \\(y=x^{3}-2x^{2}+11x-8\\) is increasing for all values of \\(x\\).",
+          "difficulty": "medium",
+          "answer": "\\(y'=3x^{2}-4x+11\\). This is an upward parabola (\\(a=3>0\\)) with discriminant \\(\\Delta=(-4)^{2}-4(3)(11)=16-132=-116<0\\), so \\(y'>0\\) for all \\(x\\). Hence the function is increasing for all \\(x\\).",
+          "hint": "A function is increasing where \\(y'>0\\). Differentiate, then show the quadratic \\(y'\\) is ALWAYS positive: positive leading coefficient and negative discriminant (no \\(x\\)-intercepts).",
+          "steps": [
+            {
+              "explain": "Differentiate term by term.",
+              "work": "\\(\\begin{aligned}y&=x^{3}-2x^{2}+11x-8\\\\ y'&=3x^{2}-4x+11\\end{aligned}\\)"
+            },
+            {
+              "explain": "A function is increasing for all \\(x\\) when \\(y'>0\\) for all \\(x\\). \\(y'\\) is a quadratic, so check its discriminant \\(\\Delta=b^{2}-4ac\\) with \\(a=3,\\ b=-4,\\ c=11\\).",
+              "work": "\\(\\begin{aligned}\\Delta&=(-4)^{2}-4(3)(11)\\\\ &=16-132\\\\ &=-116\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\Delta<0\\) means \\(y'\\) has NO real roots, so its graph never touches the \\(x\\)-axis. Since \\(a=3>0\\), the parabola opens upward, so it lies entirely ABOVE the \\(x\\)-axis: \\(y'>0\\) for all \\(x\\).",
+              "work": ""
+            },
+            {
+              "explain": "Conclusion: \\(y'>0\\) for all real \\(x\\), so \\(y=x^{3}-2x^{2}+11x-8\\) is increasing for all values of \\(x\\). \\(\\checkmark\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "increasing for all values of",
+              "note": "Increasing \\(\\Leftrightarrow y'>0\\). Positive leading coefficient AND \\(\\Delta<0\\) means always positive."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Year 11 Mathematics Extension 1 Assessment 3 Term 3",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

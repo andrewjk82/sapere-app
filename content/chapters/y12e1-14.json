@@ -4853,6 +4853,160 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hornsbygirls2020-e1-q7c-i",
+          "type": "review",
+          "stem": "Newton’s law of cooling states that for an object placed in surroundings at a constant temperature, the rate of change of the temperature of the object is proportional to the difference between the temperature of the object at any time, \\(T\\), and its surroundings, \\(A\\). i.e. \\(\\dfrac{dT}{dt}=-k(T-A)\\). Show that \\(T=A+Be^{-kt}\\) is a solution to the equation \\(\\dfrac{dT}{dt}=-k(T-A)\\).",
+          "difficulty": "easy",
+          "answer": "\\(\\dfrac{dT}{dt}=-kBe^{-kt}\\) and \\(T-A=Be^{-kt}\\), so \\(\\dfrac{dT}{dt}=-k(T-A)\\), as required.",
+          "hint": "Differentiate \\(T=A+Be^{-kt}\\) (A and B are constants) using \\(\\dfrac{d}{dt}e^{-kt}=-ke^{-kt}\\). Then rewrite \\(Be^{-kt}\\) as \\(T-A\\).",
+          "steps": [
+            {
+              "explain": "Differentiate. \\(A\\) and \\(B\\) are constants: \\(A\\) differentiates to \\(0\\), and \\(\\dfrac{d}{dt}e^{-kt}=-ke^{-kt}\\) (chain rule).",
+              "work": "\\(\\begin{aligned}T&=\\mathit{A}+Be^{-kt}\\\\ \\dfrac{dT}{dt}&=-kBe^{-kt}\\end{aligned}\\)"
+            },
+            {
+              "explain": "From the original equation, \\(T-A=Be^{-kt}\\). Substitute this into the derivative.",
+              "work": "\\(\\begin{aligned}T-\\mathit{A}&=Be^{-kt}\\\\ \\dfrac{dT}{dt}&=-k\\left(Be^{-kt}\\right)\\\\ &=-k(T-\\mathit{A})\\ \\checkmark\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Differentiate, then replace \\(Be^{-kt}\\) by \\(T-A\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Year 11 Mathematics Extension 1 Assessment 3 Term 3",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsbygirls2020-e1-q7c-ii",
+          "type": "mc",
+          "stem": "Newton’s law of cooling states that for an object placed in surroundings at a constant temperature, the rate of change of the temperature of the object is proportional to the difference between the temperature of the object at any time, \\(T\\), and its surroundings, \\(A\\). i.e. \\(\\dfrac{dT}{dt}=-k(T-A)\\). The room in which the liquid has been placed has a constant temperature of \\(8^{\\circ}C\\). A liquid drops in temperature from \\(80^{\\circ}C\\) to \\(55^{\\circ}C\\) in 45 minutes. What are the values of \\(A\\), \\(B\\) and \\(k\\)? Express \\(k\\) in exact form.",
+          "difficulty": "hard",
+          "options": [
+            "\\(A=8,\\ B=72,\\ k=\\dfrac{1}{45}\\ln\\dfrac{72}{47}\\)",
+            "\\(A=8,\\ B=80,\\ k=\\dfrac{1}{45}\\ln\\dfrac{80}{55}\\)",
+            "\\(A=8,\\ B=72,\\ k=\\dfrac{1}{45}\\ln\\dfrac{47}{72}\\)",
+            "\\(A=72,\\ B=8,\\ k=\\dfrac{1}{45}\\ln\\dfrac{72}{47}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(A\\) is the room temperature. Use \\(T=80\\) at \\(t=0\\) to find \\(B\\) (since \\(e^{0}=1\\)), then \\(T=55\\) at \\(t=45\\) to find \\(k\\) using \\(\\ln\\). Keep \\(k\\) as an exact logarithm.",
+          "steps": [
+            {
+              "explain": "The surroundings are at \\(8^{\\circ}C\\), so \\(A=8\\). Write the model \\(T=8+Be^{-kt}\\).",
+              "work": "\\(\\begin{aligned}\\mathit{A}&=8\\\\ T&=8+Be^{-kt}\\end{aligned}\\)"
+            },
+            {
+              "explain": "At \\(t=0\\), \\(T=80\\). Since \\(e^{0}=1\\): \\(80=8+B\\). In the graph the starting point \\((0,80)\\) is the red dot.",
+              "work": "\\(\\begin{aligned}80&=8+B\\times1\\\\ B&=72\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 270\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"233.4\" x2=\"299.8\" y2=\"233.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,233.4 297.6,236.2 297.6,230.7\" fill=\"#1e293b\"/><line x1=\"48.2\" y1=\"246.0\" x2=\"48.2\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"48.2,16.0 50.9,22.4 45.4,22.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"248.4\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"58.2\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"154.4\" y1=\"230.4\" x2=\"154.4\" y2=\"236.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"154.4\" y=\"249.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45</text><line x1=\"260.6\" y1=\"230.4\" x2=\"260.6\" y2=\"236.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"260.6\" y=\"249.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">90</text><line x1=\"45.2\" y1=\"216.7\" x2=\"51.2\" y2=\"216.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"40.2\" y=\"220.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"45.2\" y1=\"149.7\" x2=\"51.2\" y2=\"149.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"40.2\" y=\"153.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40</text><line x1=\"45.2\" y1=\"118.2\" x2=\"51.2\" y2=\"118.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"40.2\" y=\"122.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">55</text><line x1=\"45.2\" y1=\"65.9\" x2=\"51.2\" y2=\"65.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"40.2\" y=\"69.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">80</text><polyline points=\"48.2,65.9 49.7,66.8 51.3,67.8 52.8,68.7 54.4,69.6 55.9,70.5 57.5,71.4 59.0,72.3 60.6,73.2 62.1,74.1 63.7,75.0 65.2,75.9 66.8,76.7 68.3,77.6 69.8,78.5 71.4,79.3 72.9,80.2 74.5,81.0 76.0,81.9 77.6,82.7 79.1,83.5 80.7,84.4 82.2,85.2 83.8,86.0 85.3,86.8 86.9,87.6 88.4,88.4 90.0,89.2 91.5,90.0 93.1,90.8 94.6,91.6 96.2,92.3 97.7,93.1 99.3,93.9 100.8,94.6 102.4,95.4 103.9,96.1 105.5,96.9 107.0,97.6 108.6,98.4 110.1,99.1 111.7,99.8 113.2,100.6 114.8,101.3 116.3,102.0 117.9,102.7 119.4,103.4 121.0,104.1 122.5,104.8 124.1,105.5 125.6,106.2 127.2,106.9 128.7,107.6 130.3,108.2 131.8,108.9 133.4,109.6 134.9,110.2 136.5,110.9 138.0,111.6 139.6,112.2 141.1,112.9 142.7,113.5 144.2,114.1 145.7,114.8 147.3,115.4 148.8,116.0 150.4,116.7 151.9,117.3 153.5,117.9 155.0,118.5 156.6,119.1 158.1,119.7 159.7,120.3 161.2,120.9 162.8,121.5 164.3,122.1 165.9,122.7 167.4,123.3 169.0,123.9 170.5,124.4 172.1,125.0 173.6,125.6 175.2,126.1 176.7,126.7 178.3,127.3 179.8,127.8 181.4,128.4 182.9,128.9 184.5,129.5 186.0,130.0 187.6,130.5 189.1,131.1 190.7,131.6 192.2,132.1 193.8,132.6 195.3,133.2 196.9,133.7 198.4,134.2 200.0,134.7 201.5,135.2 203.1,135.7 204.6,136.2 206.2,136.7 207.7,137.2 209.3,137.7 210.8,138.2 212.4,138.7 213.9,139.2 215.5,139.7 217.0,140.1 218.6,140.6 220.1,141.1 221.6,141.5 223.2,142.0 224.7,142.5 226.3,142.9 227.8,143.4 229.4,143.8 230.9,144.3 232.5,144.7 234.0,145.2 235.6,145.6 237.1,146.1 238.7,146.5 240.2,147.0 241.8,147.4 243.3,147.8 244.9,148.2 246.4,148.7 248.0,149.1 249.5,149.5 251.1,149.9 252.6,150.3 254.2,150.7 255.7,151.2 257.3,151.6 258.8,152.0 260.4,152.4 261.9,152.8 263.5,153.2 265.0,153.6 266.6,153.9 268.1,154.3 269.7,154.7 271.2,155.1 272.8,155.5 274.3,155.9 275.9,156.2 277.4,156.6 279.0,157.0 280.5,157.4 282.1,157.7 283.6,158.1 285.2,158.5 286.7,158.8 288.3,159.2 289.8,159.5 291.4,159.9 292.9,160.2 294.5,160.6 296.0,160.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"48.2\" y1=\"216.7\" x2=\"296.0\" y2=\"216.7\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><text x=\"67.0\" y=\"210.7\" font-size=\"11.5\" fill=\"#94a3b8\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T = A = 8</text><circle cx=\"48.2\" cy=\"65.9\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"154.4\" cy=\"118.2\" r=\"5\" fill=\"#dc2626\"/><line x1=\"154.4\" y1=\"118.2\" x2=\"154.4\" y2=\"233.4\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"48.2\" y1=\"118.2\" x2=\"154.4\" y2=\"118.2\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><text x=\"57.2\" y=\"53.9\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 80):  B = 72</text><text x=\"163.4\" y=\"110.2\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(45, 55)</text></svg>"
+              }
+            },
+            {
+              "explain": "At \\(t=45\\), \\(T=55\\). Substitute \\(A=8\\), \\(B=72\\).",
+              "work": "\\(\\begin{aligned}55&=8+72e^{-45k}\\\\ 47&=72e^{-45k}\\\\ e^{-45k}&=\\dfrac{47}{72}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take \\(\\ln\\) of both sides: \\(\\ln e^{-45k}=-45k\\).",
+              "work": "\\(\\begin{aligned}-45k&=\\ln\\dfrac{47}{72}\\\\ k&=-\\dfrac{1}{45}\\ln\\dfrac{47}{72}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use \\(-\\ln\\dfrac{a}{b}=\\ln\\dfrac{b}{a}\\) to make it positive (the liquid is cooling, so \\(k>0\\)). Numerically \\(k\\approx0.00948\\).",
+              "work": "\\(\\begin{aligned}k&=\\dfrac{1}{45}\\ln\\dfrac{72}{47}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses \\(B=80\\) (that is \\(T(0)\\), not \\(T(0)-A\\)). C has \\(\\ln\\dfrac{47}{72}\\), which is NEGATIVE, so \\(k<0\\) and the temperature would rise instead of cool. D swaps \\(A\\) and \\(B\\): the constant \\(A\\) is the room temperature \\(8\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What are the values of \\(A\\), \\(B\\) and \\(k\\)?",
+              "note": "\\(A\\)= room temperature; \\(B=T(0)-A\\); use the second reading to find \\(k\\) with \\(\\ln\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Year 11 Mathematics Extension 1 Assessment 3 Term 3",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsbygirls2020-e1-q7c-iii",
+          "type": "mc",
+          "stem": "Newton’s law of cooling states that for an object placed in surroundings at a constant temperature, the rate of change of the temperature of the object is proportional to the difference between the temperature of the object at any time, \\(T\\), and its surroundings, \\(A\\). i.e. \\(\\dfrac{dT}{dt}=-k(T-A)\\). The room in which the liquid has been placed has a constant temperature of \\(8^{\\circ}C\\). A liquid drops in temperature from \\(80^{\\circ}C\\) to \\(55^{\\circ}C\\) in 45 minutes. How long will it take the liquid to reach a temperature of \\(40^{\\circ}C\\)? Answer correct to the nearest minute.",
+          "difficulty": "medium",
+          "options": [
+            "\\(86\\) minutes",
+            "\\(83\\) minutes",
+            "\\(110\\) minutes",
+            "\\(70\\) minutes"
+          ],
+          "answer": 0,
+          "hint": "Use the model from (ii): \\(T=8+72e^{-kt}\\) with \\(k=\\dfrac{1}{45}\\ln\\dfrac{72}{47}\\approx0.009477\\). Put \\(T=40\\), isolate \\(e^{-kt}\\), take \\(\\ln\\), and divide by \\(k\\).",
+          "steps": [
+            {
+              "explain": "Use \\(T=8+72e^{-kt}\\) with \\(k=\\dfrac{1}{45}\\ln\\dfrac{72}{47}\\approx0.009477\\). Put \\(T=40\\).",
+              "work": "\\(\\begin{aligned}40&=8+72e^{-kt}\\\\ 32&=72e^{-kt}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide by \\(72\\): \\(\\dfrac{32}{72}=\\dfrac{4}{9}\\).",
+              "work": "\\(\\begin{aligned}e^{-kt}&=\\dfrac{4}{9}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take \\(\\ln\\) of both sides and rearrange; use \\(-\\ln\\dfrac{4}{9}=\\ln\\dfrac{9}{4}\\).",
+              "work": "\\(\\begin{aligned}-kt&=\\ln\\dfrac{4}{9}\\\\ t&=\\dfrac{\\ln\\left(\\dfrac{9}{4}\\right)}{k}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(k\\). \\(\\ln\\dfrac{9}{4}\\approx0.81093\\) and \\(k\\approx0.009477\\).",
+              "work": "\\(\\begin{aligned}t&=\\dfrac{0.81093}{0.009477}\\\\ &\\approx85.57\\end{aligned}\\)"
+            },
+            {
+              "explain": "To the nearest minute, \\(t\\approx86\\) minutes. The red point on the cooling curve is \\(T=40\\).",
+              "work": "\\(\\begin{aligned}t&\\approx86\\ \\text{minutes}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 270\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"233.4\" x2=\"299.8\" y2=\"233.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,233.4 297.6,236.2 297.6,230.7\" fill=\"#1e293b\"/><line x1=\"48.2\" y1=\"246.0\" x2=\"48.2\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"48.2,16.0 50.9,22.4 45.4,22.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"248.4\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"58.2\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"154.4\" y1=\"230.4\" x2=\"154.4\" y2=\"236.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"154.4\" y=\"249.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45</text><line x1=\"260.6\" y1=\"230.4\" x2=\"260.6\" y2=\"236.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"260.6\" y=\"249.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">90</text><line x1=\"45.2\" y1=\"216.7\" x2=\"51.2\" y2=\"216.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"40.2\" y=\"220.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"45.2\" y1=\"149.7\" x2=\"51.2\" y2=\"149.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"40.2\" y=\"153.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40</text><line x1=\"45.2\" y1=\"118.2\" x2=\"51.2\" y2=\"118.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"40.2\" y=\"122.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">55</text><line x1=\"45.2\" y1=\"65.9\" x2=\"51.2\" y2=\"65.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"40.2\" y=\"69.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">80</text><polyline points=\"48.2,65.9 49.7,66.8 51.3,67.8 52.8,68.7 54.4,69.6 55.9,70.5 57.5,71.4 59.0,72.3 60.6,73.2 62.1,74.1 63.7,75.0 65.2,75.9 66.8,76.7 68.3,77.6 69.8,78.5 71.4,79.3 72.9,80.2 74.5,81.0 76.0,81.9 77.6,82.7 79.1,83.5 80.7,84.4 82.2,85.2 83.8,86.0 85.3,86.8 86.9,87.6 88.4,88.4 90.0,89.2 91.5,90.0 93.1,90.8 94.6,91.6 96.2,92.3 97.7,93.1 99.3,93.9 100.8,94.6 102.4,95.4 103.9,96.1 105.5,96.9 107.0,97.6 108.6,98.4 110.1,99.1 111.7,99.8 113.2,100.6 114.8,101.3 116.3,102.0 117.9,102.7 119.4,103.4 121.0,104.1 122.5,104.8 124.1,105.5 125.6,106.2 127.2,106.9 128.7,107.6 130.3,108.2 131.8,108.9 133.4,109.6 134.9,110.2 136.5,110.9 138.0,111.6 139.6,112.2 141.1,112.9 142.7,113.5 144.2,114.1 145.7,114.8 147.3,115.4 148.8,116.0 150.4,116.7 151.9,117.3 153.5,117.9 155.0,118.5 156.6,119.1 158.1,119.7 159.7,120.3 161.2,120.9 162.8,121.5 164.3,122.1 165.9,122.7 167.4,123.3 169.0,123.9 170.5,124.4 172.1,125.0 173.6,125.6 175.2,126.1 176.7,126.7 178.3,127.3 179.8,127.8 181.4,128.4 182.9,128.9 184.5,129.5 186.0,130.0 187.6,130.5 189.1,131.1 190.7,131.6 192.2,132.1 193.8,132.6 195.3,133.2 196.9,133.7 198.4,134.2 200.0,134.7 201.5,135.2 203.1,135.7 204.6,136.2 206.2,136.7 207.7,137.2 209.3,137.7 210.8,138.2 212.4,138.7 213.9,139.2 215.5,139.7 217.0,140.1 218.6,140.6 220.1,141.1 221.6,141.5 223.2,142.0 224.7,142.5 226.3,142.9 227.8,143.4 229.4,143.8 230.9,144.3 232.5,144.7 234.0,145.2 235.6,145.6 237.1,146.1 238.7,146.5 240.2,147.0 241.8,147.4 243.3,147.8 244.9,148.2 246.4,148.7 248.0,149.1 249.5,149.5 251.1,149.9 252.6,150.3 254.2,150.7 255.7,151.2 257.3,151.6 258.8,152.0 260.4,152.4 261.9,152.8 263.5,153.2 265.0,153.6 266.6,153.9 268.1,154.3 269.7,154.7 271.2,155.1 272.8,155.5 274.3,155.9 275.9,156.2 277.4,156.6 279.0,157.0 280.5,157.4 282.1,157.7 283.6,158.1 285.2,158.5 286.7,158.8 288.3,159.2 289.8,159.5 291.4,159.9 292.9,160.2 294.5,160.6 296.0,160.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"48.2\" y1=\"216.7\" x2=\"296.0\" y2=\"216.7\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><text x=\"67.0\" y=\"210.7\" font-size=\"11.5\" fill=\"#94a3b8\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T = A = 8</text><circle cx=\"250.1\" cy=\"149.7\" r=\"5\" fill=\"#dc2626\"/><line x1=\"250.1\" y1=\"149.7\" x2=\"250.1\" y2=\"233.4\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"48.2\" y1=\"149.7\" x2=\"250.1\" y2=\"149.7\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><text x=\"259.1\" y=\"140.7\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(85.6, 40)</text><text x=\"250.1\" y=\"264.4\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t ≈ 86 min</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B takes \\(T-A\\) as \\(40\\) (forgets to subtract the room temperature \\(8\\)). C uses \\(B=80\\) and \\(k=\\dfrac{1}{45}\\ln\\dfrac{80}{55}\\). D has no valid working: \\(70\\) minutes would give about \\(T\\approx45^{\\circ}C\\), not \\(40^{\\circ}C\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "How long will it take",
+              "note": "Solve \\(40=8+72e^{-kt}\\) for \\(t\\) using \\(\\ln\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Year 11 Mathematics Extension 1 Assessment 3 Term 3",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     }
