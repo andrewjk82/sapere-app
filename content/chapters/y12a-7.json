@@ -3088,6 +3088,202 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "loreto2020-adv-q38a",
+          "type": "mc",
+          "stem": "A particle is moving along the \\(x\\)-axis. Its displacement \\(x\\) centimetres at time \\(t\\) seconds is given by \\(x=2t^{3}-5t^{2}-2t+1\\) for \\(t\\ge0\\). What is the initial displacement of the particle?",
+          "difficulty": "easy",
+          "options": [
+            "\\(1\\) cm",
+            "\\(0\\) cm",
+            "\\(-2\\) cm",
+            "\\(2\\) cm"
+          ],
+          "answer": 0,
+          "hint": "'Initial' means at the START: \\(t=0\\). Substitute \\(t=0\\) into the DISPLACEMENT formula.",
+          "steps": [
+            {
+              "explain": "Initial means \\(t=0\\). Substitute into \\(x=2t^{3}-5t^{2}-2t+1\\).",
+              "work": "\\(\\begin{aligned}x(0)&=2(0)^{3}-5(0)^{2}-2(0)+1\\end{aligned}\\)"
+            },
+            {
+              "explain": "All terms with \\(t\\) vanish.",
+              "work": "\\(\\begin{aligned}x(0)&=1\\ \\text{cm}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B (\\(0\\)) assumes the particle starts at the origin. C (\\(-2\\)) is the initial VELOCITY (part b). D is the coefficient of \\(t^{3}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "initial displacement",
+              "note": "Initial \\(=\\) at \\(t=0\\); use the displacement formula \\(x(t)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
+            "school": "Loreto Kirribilli",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "loreto2020-adv-q38b",
+          "type": "mc",
+          "stem": "A particle is moving along the \\(x\\)-axis. Its displacement \\(x\\) centimetres at time \\(t\\) seconds is given by \\(x=2t^{3}-5t^{2}-2t+1\\) for \\(t\\ge0\\). What is the particle's initial velocity?",
+          "difficulty": "easy",
+          "options": [
+            "\\(-2\\) cm/s",
+            "\\(1\\) cm/s",
+            "\\(6\\) cm/s",
+            "\\(-10\\) cm/s"
+          ],
+          "answer": 0,
+          "hint": "Velocity is the DERIVATIVE of displacement: \\(v=\\dfrac{dx}{dt}\\). Differentiate first, THEN substitute \\(t=0\\).",
+          "steps": [
+            {
+              "explain": "Velocity \\(v=\\dfrac{dx}{dt}\\). Differentiate each term (power rule).",
+              "work": "\\(\\begin{aligned}x&=2t^{3}-5t^{2}-2t+1\\\\ v&=6t^{2}-10t-2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Initial velocity: put \\(t=0\\) in \\(v\\).",
+              "work": "\\(\\begin{aligned}v(0)&=6(0)^{2}-10(0)-2\\\\ &=-2\\ \\text{cm per s}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The negative sign means the particle starts by moving in the NEGATIVE direction.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B (\\(1\\)) is the initial displacement, not velocity. C (\\(6\\)) is the coefficient of \\(t^{2}\\) in \\(v\\). D (\\(-10\\)) is the coefficient of \\(t\\) in \\(v\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "initial velocity",
+              "note": "\\(v=\\dfrac{dx}{dt}\\); differentiate, then put \\(t=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
+            "school": "Loreto Kirribilli",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "loreto2020-adv-q38c",
+          "type": "mc",
+          "stem": "A particle is moving along the \\(x\\)-axis. Its displacement \\(x\\) centimetres at time \\(t\\) seconds is given by \\(x=2t^{3}-5t^{2}-2t+1\\) for \\(t\\ge0\\). How many times after \\(t=0\\) is the particle stationary? Justify your answer with calculations.",
+          "difficulty": "medium",
+          "options": [
+            "Once",
+            "Twice",
+            "Never",
+            "Three times"
+          ],
+          "answer": 0,
+          "hint": "STATIONARY means velocity \\(=0\\). Solve \\(v=0\\) (use the velocity from part (b)). A quadratic can give up to 2 roots, but time \\(t\\) must be POSITIVE (\\(t>0\\)), so check each root.",
+          "steps": [
+            {
+              "explain": "Stationary means \\(v=0\\). Put the velocity from (b) equal to zero.",
+              "work": "\\(\\begin{aligned}6t^{2}-10t-2&=0\\\\ 3t^{2}-5t-1&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Quadratic formula with \\(a=3\\), \\(b=-5\\), \\(c=-1\\): \\(\\Delta=b^{2}-4ac=25+12=37\\).",
+              "work": "\\(\\begin{aligned}t&=\\dfrac{5\\pm\\sqrt{37}}{6}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Evaluate both roots: \\(\\sqrt{37}\\approx6.083\\).",
+              "work": "\\(\\begin{aligned}t&=\\dfrac{5+6.083}{6}\\approx1.85\\\\ t&=\\dfrac{5-6.083}{6}\\approx-0.18\\end{aligned}\\)"
+            },
+            {
+              "explain": "Only \\(t\\approx1.85\\) is positive (the other is BEFORE the motion starts, \\(t<0\\)). So the particle is stationary exactly ONCE after \\(t=0\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B counts both roots (ignores \\(t\\ge0\\)). C is wrong because a positive root exists. D is impossible: a quadratic has at most two roots.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "stationary",
+              "note": "Stationary: \\(v=0\\). Solve, then reject \\(t<0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
+            "school": "Loreto Kirribilli",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "loreto2020-adv-q38d",
+          "type": "mc",
+          "stem": "A particle is moving along the \\(x\\)-axis. Its displacement \\(x\\) centimetres at time \\(t\\) seconds is given by \\(x=2t^{3}-5t^{2}-2t+1\\) for \\(t\\ge0\\). Calculate the average velocity of the particle during the first two seconds.",
+          "difficulty": "medium",
+          "options": [
+            "\\(-4\\) cm/s",
+            "\\(-8\\) cm/s",
+            "\\(2\\) cm/s",
+            "\\(4\\) cm/s"
+          ],
+          "answer": 0,
+          "hint": "AVERAGE velocity \\(=\\dfrac{\\text{change in displacement}}{\\text{change in time}}\\). It is NOT the instantaneous velocity \\(v(2)\\) from the derivative. Find \\(x(0)\\) and \\(x(2)\\).",
+          "steps": [
+            {
+              "explain": "Displacement at \\(t=0\\): \\(x(0)=1\\) (from part a). Displacement at \\(t=2\\):",
+              "work": "\\(\\begin{aligned}x(2)&=2(8)-5(4)-2(2)+1\\\\ &=16-20-4+1=-7\\end{aligned}\\)"
+            },
+            {
+              "explain": "Average velocity \\(=\\dfrac{x(2)-x(0)}{2-0}\\).",
+              "work": "\\(\\begin{aligned}v_{\\text{av}}&=\\dfrac{-7-1}{2}\\\\ &=\\dfrac{-8}{2}=-4\\ \\text{cm per s}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B (\\(-8\\)) forgets to divide by \\(2\\). C (\\(2\\)) is the INSTANTANEOUS velocity \\(v(2)=24-20-2\\). D (\\(4\\)) has the wrong sign.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "average velocity",
+              "note": "Average velocity \\(=\\dfrac{\\Delta x}{\\Delta t}\\), not \\(v\\) at one time."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
+            "school": "Loreto Kirribilli",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

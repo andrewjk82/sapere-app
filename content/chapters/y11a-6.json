@@ -15379,6 +15379,60 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "loreto2020-adv-q8",
+          "type": "mc",
+          "stem": "Which of the following is always true for \\(0^{\\circ}<\\theta<90^{\\circ}\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\sin(90-\\theta)=\\sin\\theta\\)",
+            "\\(\\sin(180-\\theta)=\\sin\\theta\\)",
+            "\\(\\sin(180+\\theta)=\\sin\\theta\\)",
+            "\\(\\sin(360-\\theta)=\\sin\\theta\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the related-angle (CAST) rules. Sine is positive in quadrants 1 and 2, negative in 3 and 4. Decide which quadrant each angle lies in and what the sign of \\(\\sin\\) is there.",
+          "steps": [
+            {
+              "explain": "\\(180^{\\circ}-\\theta\\) lies in QUADRANT 2 (sine positive) and its related acute angle is \\(\\theta\\), so \\(\\sin(180^{\\circ}-\\theta)=+\\sin\\theta\\). This is always true.",
+              "work": "\\(\\begin{aligned}\\sin(180-\\theta)&=\\sin\\theta\\ \\checkmark\\end{aligned}\\)"
+            },
+            {
+              "explain": "Option A: \\(90^{\\circ}-\\theta\\) is the COMPLEMENT, and \\(\\sin(90-\\theta)=\\cos\\theta\\), not \\(\\sin\\theta\\) (e.g. \\(\\theta=30^{\\circ}\\): \\(\\sin60^{\\circ}\\ne\\sin30^{\\circ}\\)).",
+              "work": "\\(\\begin{aligned}\\sin(90-\\theta)&=\\cos\\theta\\end{aligned}\\)"
+            },
+            {
+              "explain": "Option C: \\(180^{\\circ}+\\theta\\) is in QUADRANT 3 where sine is NEGATIVE, so \\(\\sin(180+\\theta)=-\\sin\\theta\\).",
+              "work": "\\(\\begin{aligned}\\sin(180+\\theta)&=-\\sin\\theta\\end{aligned}\\)"
+            },
+            {
+              "explain": "Option D: \\(360^{\\circ}-\\theta\\) is in QUADRANT 4 where sine is NEGATIVE, so \\(\\sin(360-\\theta)=-\\sin\\theta\\).",
+              "work": "\\(\\begin{aligned}\\sin(360-\\theta)&=-\\sin\\theta\\end{aligned}\\)"
+            },
+            {
+              "explain": "Only B is always true.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "always true",
+              "note": "Quadrant 2: \\(\\sin(180^{\\circ}-\\theta)=\\sin\\theta\\). Quadrants 3 and 4 give \\(-\\sin\\theta\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
+            "school": "Loreto Kirribilli",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -18742,6 +18796,59 @@
           "meta": {
             "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
             "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "loreto2020-adv-q19",
+          "type": "mc",
+          "stem": "Given \\(\\sin\\theta=\\dfrac{5}{6}\\) and \\(90^{\\circ}\\le\\theta\\le180^{\\circ}\\), find the exact value of \\(\\cos\\theta\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(-\\dfrac{\\sqrt{11}}{6}\\)",
+            "\\(\\dfrac{\\sqrt{11}}{6}\\)",
+            "\\(-\\dfrac{1}{6}\\)",
+            "\\(-\\dfrac{\\sqrt{11}}{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Draw a right triangle with opposite \\(=5\\), hypotenuse \\(=6\\). Find the adjacent side with Pythagoras. Then decide the SIGN: \\(\\theta\\) is in the 2nd quadrant, where cosine is NEGATIVE.",
+          "steps": [
+            {
+              "explain": "Draw the reference triangle: opposite \\(=5\\), hypotenuse \\(=6\\). Find the adjacent side with Pythagoras.",
+              "work": "\\(\\begin{aligned}\\text{adj}^{2}+5^{2}&=6^{2}\\\\ \\text{adj}^{2}&=36-25=11\\\\ \\text{adj}&=\\sqrt{11}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\theta\\) is between \\(90^{\\circ}\\) and \\(180^{\\circ}\\) (quadrant 2). There the \\(x\\)-coordinate is NEGATIVE, so the adjacent side is \\(-\\sqrt{11}\\) (green, pointing left).",
+              "work": "\\(\\begin{aligned}\\cos\\theta&=\\dfrac{\\text{adj}}{\\text{hyp}}=\\dfrac{-\\sqrt{11}}{6}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 185\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"150.0\" x2=\"255.8\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"260.0,150.0 253.6,152.7 253.6,147.3\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"170.0\" x2=\"190.0\" y2=\"16.2\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"190.0,12.0 192.7,18.4 187.3,18.4\" fill=\"#1e293b\"/><path d=\"M123.7,50.0 L190,150 L123.7,150 Z\" fill=\"#bfdbfe\" fill-opacity=\"0.6\"/><polyline points=\"190.0,150.0 123.7,50.0 123.7,150.0 190.0,150.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"123.7\" y2=\"50.0\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"123.7\" y1=\"50.0\" x2=\"123.7\" y2=\"150.0\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"123.7\" y1=\"150.0\" x2=\"190.0\" y2=\"150.0\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"123.7\" cy=\"50.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"117.7\" y=\"44.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"198.0\" y=\"100.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 (hyp)</text><text x=\"115.7\" y=\"104.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5 (opp)</text><text x=\"156.8\" y=\"166.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−√11 (adj)</text><text x=\"164.0\" y=\"136.0\" font-size=\"15\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text></svg>"
+              }
+            },
+            {
+              "explain": "Alternative check: \\(\\sin^{2}\\theta+\\cos^{2}\\theta=1\\) gives \\(\\cos^{2}\\theta=1-\\dfrac{25}{36}=\\dfrac{11}{36}\\), so \\(\\cos\\theta=\\pm\\dfrac{\\sqrt{11}}{6}\\); quadrant 2 chooses the NEGATIVE.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B ignores the quadrant (positive). C is \\(\\sqrt{1-\\dfrac{5}{6}}\\) (forgot to square). D is \\(\\dfrac{\\text{adj}}{\\text{opp}}\\), the cotangent, not the cosine.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact value of \\(\\cos\\theta\\)",
+              "note": "Pythagoras for the missing side; quadrant 2 means cosine is negative."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
+            "school": "Loreto Kirribilli",
             "grade": "12",
             "origin": "teacher"
           }
@@ -24097,6 +24204,60 @@
           "meta": {
             "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
             "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "loreto2020-adv-q9",
+          "type": "mc",
+          "stem": "What are the solutions to \\(\\sin x=-\\dfrac{1}{2}\\) for \\(0\\le x\\le360^{\\circ}\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(x=30^{\\circ}\\)",
+            "\\(x=30^{\\circ}\\) and \\(x=150^{\\circ}\\)",
+            "\\(x=150^{\\circ}\\) and \\(x=210^{\\circ}\\)",
+            "\\(x=210^{\\circ}\\) and \\(x=330^{\\circ}\\)"
+          ],
+          "answer": 3,
+          "hint": "Ignore the minus sign first: find the related acute angle with \\(\\sin\\alpha=\\dfrac{1}{2}\\). Then use CAST: sine is NEGATIVE in quadrants 3 and 4.",
+          "steps": [
+            {
+              "explain": "Related acute angle: \\(\\sin\\alpha=\\dfrac{1}{2}\\Rightarrow\\alpha=30^{\\circ}\\).",
+              "work": "\\(\\begin{aligned}\\alpha&=30^{\\circ}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\sin x\\) is negative, so \\(x\\) is in quadrant 3 or 4 (CAST: only Sine is positive in Q1 and Q2).",
+              "work": ""
+            },
+            {
+              "explain": "Quadrant 3: \\(x=180^{\\circ}+\\alpha=210^{\\circ}\\). Quadrant 4: \\(x=360^{\\circ}-\\alpha=330^{\\circ}\\).",
+              "work": "\\(\\begin{aligned}x&=180+30=210^{\\circ}\\\\ x&=360-30=330^{\\circ}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(\\sin210^{\\circ}=-\\dfrac{1}{2}\\) and \\(\\sin330^{\\circ}=-\\dfrac{1}{2}\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A and B use the POSITIVE solutions \\(30^{\\circ},150^{\\circ}\\) (for \\(\\sin x=+\\dfrac{1}{2}\\)). C mixes \\(150^{\\circ}\\) (positive sine) with \\(210^{\\circ}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(\\sin x=-\\dfrac{1}{2}\\)",
+              "note": "Related angle \\(30^{\\circ}\\); sine negative in quadrants 3 and 4: \\(210^{\\circ},330^{\\circ}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
+            "school": "Loreto Kirribilli",
             "grade": "12",
             "origin": "teacher"
           }
@@ -29851,6 +30012,126 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "loreto2020-adv-q31",
+          "type": "mc",
+          "stem": "The diagram shows an obtuse triangle with side lengths \\(6.2\\) cm and \\(9.8\\) cm, and angles \\(24^{\\circ}\\) and \\(\\theta\\), where \\(\\theta\\) is the largest angle. Find the value of \\(\\theta\\) to the nearest degree.",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 165\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><polyline points=\"30.0,12.0 96.0,138.0 250.0,108.0 30.0,12.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M121.5,133.0 A26,26 0 0 0 83.9,115.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><path d=\"M213.3,92.0 A40,40 0 0 0 210.7,115.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><text x=\"108.0\" y=\"124.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"192.0\" y=\"107.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">24°</text><text x=\"45.0\" y=\"83.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" transform=\"rotate(-62.0 45.0 83.0)\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6.2 cm</text><text x=\"144.0\" y=\"48.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" transform=\"rotate(20.0 144.0 48.0)\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9.8 cm</text></svg>"
+          },
+          "options": [
+            "\\(140^{\\circ}\\)",
+            "\\(40^{\\circ}\\)",
+            "\\(116^{\\circ}\\)",
+            "\\(64^{\\circ}\\)"
+          ],
+          "answer": 0,
+          "hint": "Sine rule: \\(\\dfrac{\\sin\\theta}{9.8}=\\dfrac{\\sin24^{\\circ}}{6.2}\\) (each angle is OPPOSITE its side). \\(\\sin^{-1}\\) gives an ACUTE angle, but \\(\\theta\\) is the LARGEST angle and the triangle is obtuse, so use \\(180^{\\circ}-\\)(calculator answer).",
+          "steps": [
+            {
+              "explain": "Match each side to the angle OPPOSITE it: the side \\(9.8\\) cm (green) is opposite \\(\\theta\\); the side \\(6.2\\) cm (red) is opposite the \\(24^{\\circ}\\) angle.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 165\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><polyline points=\"30.0,12.0 96.0,138.0 250.0,108.0 30.0,12.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"12.0\" x2=\"250.0\" y2=\"108.0\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"12.0\" x2=\"96.0\" y2=\"138.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><path d=\"M121.5,133.0 A26,26 0 0 0 83.9,115.0\" fill=\"none\" stroke=\"#047857\" stroke-width=\"2.2\"/><path d=\"M213.3,92.0 A40,40 0 0 0 210.7,115.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><text x=\"108.0\" y=\"124.0\" font-size=\"15\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"192.0\" y=\"107.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">24°</text><text x=\"45.0\" y=\"83.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" transform=\"rotate(-62.0 45.0 83.0)\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6.2 cm</text><text x=\"144.0\" y=\"48.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" transform=\"rotate(20.0 144.0 48.0)\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9.8 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Sine rule with the unknown angle on top.",
+              "work": "\\(\\begin{aligned}\\dfrac{\\sin\\theta}{9.8}&=\\dfrac{\\sin24^{\\circ}}{6.2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(9.8\\).",
+              "work": "\\(\\begin{aligned}\\sin\\theta&=\\dfrac{9.8\\sin24^{\\circ}}{6.2}\\\\ &\\approx\\dfrac{9.8\\times0.40674}{6.2}\\approx0.6429\\end{aligned}\\)"
+            },
+            {
+              "explain": "Inverse sine gives the ACUTE solution \\(\\sin^{-1}(0.6429)\\approx40^{\\circ}\\). But \\(\\sin\\theta\\) is also positive for the obtuse angle \\(180^{\\circ}-40^{\\circ}\\). The question says \\(\\theta\\) is the largest (obtuse) angle, so choose the obtuse one.",
+              "work": "\\(\\begin{aligned}\\theta&=180^{\\circ}-40^{\\circ}=140^{\\circ}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: the angles sum to \\(180^{\\circ}\\): the third angle is \\(180-140-24=16^{\\circ}\\), which is positive, so the triangle exists.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B (\\(40^{\\circ}\\)) is the acute calculator value (the ambiguous case). C is \\(180-24-40\\), which would be the third angle if \\(\\theta\\) were \\(40^{\\circ}\\). D is not from any valid step.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "obtuse triangle",
+              "note": "Sine rule, then the obtuse angle: \\(180^{\\circ}-\\sin^{-1}(\\ldots)\\) because \\(\\theta\\) is the largest angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
+            "school": "Loreto Kirribilli",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "loreto2020-adv-q35b",
+          "type": "mc",
+          "stem": "Triangles \\(PQS\\) and \\(QRS\\) have a common side \\(QS\\), as shown. Hence or otherwise find the area of \\(\\triangle PQR\\) correct to the nearest square kilometre.",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 235\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><polyline points=\"30.0,170.0 220.0,24.0 350.0,170.0 30.0,170.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"24.0\" x2=\"168.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><circle cx=\"30.0\" cy=\"170.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"220.0\" cy=\"24.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"350.0\" cy=\"170.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"168.0\" cy=\"170.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"18.0\" y=\"184.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"222.0\" y=\"15.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"362.0\" y=\"184.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"168.0\" y=\"188.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><path d=\"M88.0,170.0 A58,58 0 0 0 76.0,134.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><text x=\"104.0\" y=\"156.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">36°</text><path d=\"M204.6,67.3 A46,46 0 0 0 250.6,58.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><text x=\"236.0\" y=\"94.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">58°</text><text x=\"109.0\" y=\"91.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" transform=\"rotate(-37.6 109.0 91.0)\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">86 km</text><text x=\"301.0\" y=\"93.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" transform=\"rotate(48.0 301.0 93.0)\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">64 km</text><line x1=\"32.0\" y1=\"200.0\" x2=\"161.8\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"166.0,200.0 159.6,202.7 159.6,197.3\" fill=\"#1e293b\"/><line x1=\"166.0\" y1=\"200.0\" x2=\"36.2\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"32.0,200.0 38.4,197.3 38.4,202.7\" fill=\"#1e293b\"/><text x=\"99.0\" y=\"216.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50 km</text></svg>"
+          },
+          "options": [
+            "\\(2735\\ km^{2}\\)",
+            "\\(1264\\ km^{2}\\)",
+            "\\(1471\\ km^{2}\\)",
+            "\\(2334\\ km^{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Split \\(\\triangle PQR\\) into \\(\\triangle PQS\\) and \\(\\triangle QRS\\) (they share \\(QS\\)). Use the area formula \\(\\dfrac{1}{2}ab\\sin C\\) on each (two sides and the INCLUDED angle) and ADD. Use \\(QS=54.2\\) from part (a).",
+          "steps": [
+            {
+              "explain": "\\(\\triangle PQR=\\triangle PQS+\\triangle QRS\\). First \\(\\triangle PQS\\) (blue): sides \\(86\\) and \\(50\\) with the included angle \\(36^{\\circ}\\).",
+              "work": "\\(\\begin{aligned}\\mathit{A}_{PQS}&=\\dfrac{1}{2}(86)(50)\\sin36^{\\circ}\\\\ &=2150\\times0.58779\\approx1263.7\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 235\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><path d=\"M168,170 L220,24 L350,170 Z\" fill=\"#bbf7d0\" fill-opacity=\"0.8\"/><path d=\"M30,170 L220,24 L168,170 Z\" fill=\"#bfdbfe\" fill-opacity=\"0.7\"/><polyline points=\"30.0,170.0 220.0,24.0 350.0,170.0 30.0,170.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"24.0\" x2=\"168.0\" y2=\"170.0\" stroke=\"#d97706\" stroke-width=\"2.2\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><circle cx=\"30.0\" cy=\"170.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"220.0\" cy=\"24.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"350.0\" cy=\"170.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"168.0\" cy=\"170.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"18.0\" y=\"184.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"222.0\" y=\"15.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"362.0\" y=\"184.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"168.0\" y=\"188.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><path d=\"M88.0,170.0 A58,58 0 0 0 76.0,134.7\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><text x=\"104.0\" y=\"156.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">36°</text><path d=\"M204.6,67.3 A46,46 0 0 0 250.6,58.4\" fill=\"none\" stroke=\"#047857\" stroke-width=\"2.2\"/><text x=\"236.0\" y=\"94.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">58°</text><text x=\"109.0\" y=\"91.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" transform=\"rotate(-37.6 109.0 91.0)\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">86 km</text><text x=\"301.0\" y=\"93.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" transform=\"rotate(48.0 301.0 93.0)\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">64 km</text><line x1=\"32.0\" y1=\"200.0\" x2=\"161.8\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"166.0,200.0 159.6,202.7 159.6,197.3\" fill=\"#1e293b\"/><line x1=\"166.0\" y1=\"200.0\" x2=\"36.2\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"32.0,200.0 38.4,197.3 38.4,202.7\" fill=\"#1e293b\"/><text x=\"99.0\" y=\"216.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50 km</text><text x=\"184.0\" y=\"127.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">QS</text></svg>"
+              }
+            },
+            {
+              "explain": "\\(\\triangle QRS\\) (green): sides \\(QS=54.2\\) and \\(QR=64\\) with the included angle at \\(Q\\), which is \\(58^{\\circ}\\).",
+              "work": "\\(\\begin{aligned}\\mathit{A}_{QRS}&=\\dfrac{1}{2}(54.2)(64)\\sin58^{\\circ}\\\\ &=1734.4\\times0.84805\\approx1470.9\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add the two areas.",
+              "work": "\\(\\begin{aligned}\\mathit{A}_{PQR}&=1263.7+1470.9\\\\ &\\approx2734.6\\approx2735\\ \\text{km}^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B is only \\(\\triangle PQS\\). C is only \\(\\triangle QRS\\). D uses \\(\\dfrac{1}{2}(86)(64)\\sin58^{\\circ}\\), treating \\(PQ\\) and \\(QR\\) as sides with the \\(58^{\\circ}\\) angle (but \\(58^{\\circ}\\) is the angle \\(SQR\\), not the whole angle \\(PQR\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "area of \\(\\triangle PQR\\)",
+              "note": "Split into two triangles; \\(\\dfrac{1}{2}ab\\sin C\\) needs the INCLUDED angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
+            "school": "Loreto Kirribilli",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -33280,6 +33561,52 @@
           "meta": {
             "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
             "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "loreto2020-adv-q35a",
+          "type": "review",
+          "stem": "Triangles \\(PQS\\) and \\(QRS\\) have a common side \\(QS\\), as shown. Show that the length \\(QS=54.2\\) km correct to 3 significant figures.",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 235\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><polyline points=\"30.0,170.0 220.0,24.0 350.0,170.0 30.0,170.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"24.0\" x2=\"168.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><circle cx=\"30.0\" cy=\"170.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"220.0\" cy=\"24.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"350.0\" cy=\"170.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"168.0\" cy=\"170.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"18.0\" y=\"184.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"222.0\" y=\"15.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"362.0\" y=\"184.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"168.0\" y=\"188.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><path d=\"M88.0,170.0 A58,58 0 0 0 76.0,134.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><text x=\"104.0\" y=\"156.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">36°</text><path d=\"M204.6,67.3 A46,46 0 0 0 250.6,58.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><text x=\"236.0\" y=\"94.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">58°</text><text x=\"109.0\" y=\"91.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" transform=\"rotate(-37.6 109.0 91.0)\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">86 km</text><text x=\"301.0\" y=\"93.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" transform=\"rotate(48.0 301.0 93.0)\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">64 km</text><line x1=\"32.0\" y1=\"200.0\" x2=\"161.8\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"166.0,200.0 159.6,202.7 159.6,197.3\" fill=\"#1e293b\"/><line x1=\"166.0\" y1=\"200.0\" x2=\"36.2\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"32.0,200.0 38.4,197.3 38.4,202.7\" fill=\"#1e293b\"/><text x=\"99.0\" y=\"216.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50 km</text></svg>"
+          },
+          "answer": "In \\(\\triangle PQS\\): \\(PQ=86\\), \\(PS=50\\), \\(\\angle P=36^{\\circ}\\). Cosine rule: \\(QS^{2}=86^{2}+50^{2}-2(86)(50)\\cos36^{\\circ}\\approx2938.5\\), so \\(QS\\approx54.2\\) km.",
+          "hint": "Triangle \\(PQS\\) has TWO sides and the INCLUDED angle at \\(P\\) (\\(86\\), \\(50\\), \\(36^{\\circ}\\)). That is the cosine-rule situation: \\(c^{2}=a^{2}+b^{2}-2ab\\cos C\\), with the unknown side opposite the known angle.",
+          "steps": [
+            {
+              "explain": "Look at \\(\\triangle PQS\\) (blue): \\(PQ=86\\) km, \\(PS=50\\) km and the included angle at \\(P\\) is \\(36^{\\circ}\\). The side \\(QS\\) is OPPOSITE the \\(36^{\\circ}\\) angle.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 235\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><path d=\"M30,170 L220,24 L168,170 Z\" fill=\"#bfdbfe\" fill-opacity=\"0.7\"/><polyline points=\"30.0,170.0 220.0,24.0 350.0,170.0 30.0,170.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"24.0\" x2=\"168.0\" y2=\"170.0\" stroke=\"#d97706\" stroke-width=\"2.2\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><circle cx=\"30.0\" cy=\"170.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"220.0\" cy=\"24.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"350.0\" cy=\"170.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"168.0\" cy=\"170.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"18.0\" y=\"184.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"222.0\" y=\"15.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"362.0\" y=\"184.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"168.0\" y=\"188.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><path d=\"M88.0,170.0 A58,58 0 0 0 76.0,134.7\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><text x=\"104.0\" y=\"156.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">36°</text><path d=\"M204.6,67.3 A46,46 0 0 0 250.6,58.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><text x=\"236.0\" y=\"94.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">58°</text><text x=\"109.0\" y=\"91.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" transform=\"rotate(-37.6 109.0 91.0)\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">86 km</text><text x=\"301.0\" y=\"93.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" transform=\"rotate(48.0 301.0 93.0)\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">64 km</text><line x1=\"32.0\" y1=\"200.0\" x2=\"161.8\" y2=\"200.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"166.0,200.0 159.6,202.7 159.6,197.3\" fill=\"#dc2626\"/><line x1=\"166.0\" y1=\"200.0\" x2=\"36.2\" y2=\"200.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"32.0,200.0 38.4,197.3 38.4,202.7\" fill=\"#dc2626\"/><text x=\"99.0\" y=\"216.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50 km</text><text x=\"184.0\" y=\"127.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">QS</text></svg>"
+              }
+            },
+            {
+              "explain": "Cosine rule: \\(QS^{2}=PQ^{2}+PS^{2}-2(PQ)(PS)\\cos P\\).",
+              "work": "\\(\\begin{aligned}QS^{2}&=86^{2}+50^{2}-2(86)(50)\\cos36^{\\circ}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Evaluate: \\(86^{2}=7396\\), \\(50^{2}=2500\\), \\(2\\times86\\times50=8600\\), \\(\\cos36^{\\circ}\\approx0.80902\\).",
+              "work": "\\(\\begin{aligned}QS^{2}&=7396+2500-8600(0.80902)\\\\ &=9896-6957.5\\\\ &\\approx2938.5\\end{aligned}\\)"
+            },
+            {
+              "explain": "Square root and round to \\(3\\) significant figures.",
+              "work": "\\(\\begin{aligned}QS&=\\sqrt{2938.5}\\approx54.21\\approx54.2\\ \\text{km}\\ \\checkmark\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Cosine rule on \\(\\triangle PQS\\): two sides and the included angle \\(36^{\\circ}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
+            "school": "Loreto Kirribilli",
             "grade": "12",
             "origin": "teacher"
           }
@@ -39043,6 +39370,66 @@
           "meta": {
             "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Advanced (Assessment Task 4)",
             "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "loreto2020-adv-q39",
+          "type": "mc",
+          "stem": "A 48-metre high, vertical pole \\(AB\\) stands in the middle of a flat sporting ground. Diana starts from the base of the pole and walks 50 m due east to a point \\(C\\) where she places a peg. She attaches a 120 m long string to the peg and walks in a roughly south-westerly direction until the string is taut, at point \\(D\\). She then measures the angle of elevation of the pole to be \\(28^{\\circ}\\). Use the information provided to find the actual bearing on which she was walking from \\(C\\) to \\(D\\), correct to the nearest degree.",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 225\" width=\"100%\" style=\"max-width:370px;height:auto\" font-family=\"system-ui,sans-serif\"><polyline points=\"135.0,104.0 338.0,104.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><polyline points=\"135.0,10.0 338.0,104.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><polyline points=\"135.0,10.0 24.0,198.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><polyline points=\"135.0,104.0 24.0,198.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><polyline points=\"24.0,198.0 338.0,104.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"135.0\" y1=\"10.0\" x2=\"135.0\" y2=\"104.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"135.0\" cy=\"10.0\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"135.0\" cy=\"104.0\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"338.0\" cy=\"104.0\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"24.0\" cy=\"198.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"135.0\" y=\"4.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"145.0\" y=\"122.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"348.0\" y=\"108.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"14.0\" y=\"210.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"143.0\" y=\"61.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">48 m</text><text x=\"236.5\" y=\"96.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50 m</text><text x=\"185.0\" y=\"173.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" transform=\"rotate(-9.0 185.0 173.0)\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">120 m</text><path d=\"M71.3,157.9 A62,62 0 0 0 55.5,144.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"82.0\" y=\"168.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">28°</text></svg>"
+          },
+          "options": [
+            "\\(227^{\\circ}\\)",
+            "\\(313^{\\circ}\\)",
+            "\\(133^{\\circ}\\)",
+            "\\(47^{\\circ}\\)"
+          ],
+          "answer": 0,
+          "hint": "Work in 3 stages: (1) right triangle \\(ABD\\) gives the horizontal distance \\(BD\\); (2) the flat triangle \\(BCD\\) has all three sides, so the COSINE RULE gives the angle at \\(C\\); (3) turn that angle into a BEARING from north (clockwise). \\(B\\) is due WEST of \\(C\\).",
+          "steps": [
+            {
+              "explain": "Stage 1: in the vertical right triangle \\(ABD\\), the angle of elevation at \\(D\\) is \\(28^{\\circ}\\): opposite \\(AB=48\\), adjacent \\(BD\\).",
+              "work": "\\(\\begin{aligned}\\tan28^{\\circ}&=\\dfrac{48}{BD}\\\\ BD&=\\dfrac{48}{\\tan28^{\\circ}}\\approx90.28\\ \\text{m}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Stage 2: look at the flat triangle \\(BCD\\) from above (plan view). Its sides are \\(BC=50\\), \\(CD=120\\), \\(BD\\approx90.28\\). Find the angle at \\(C\\) with the cosine rule (the angle is OPPOSITE \\(BD\\)).",
+              "work": "\\(\\begin{aligned}\\cos C&=\\dfrac{BC^{2}+CD^{2}-BD^{2}}{2(BC)(CD)}\\\\ &=\\dfrac{2500+14400-8150.3}{12000}\\approx0.7291\\\\ C&\\approx43.2^{\\circ}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 235\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"270.0\" y1=\"60.0\" x2=\"270.0\" y2=\"14.0\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><text x=\"270.0\" y=\"8.0\" font-size=\"13\" fill=\"#64748b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><polyline points=\"182.5,64.0 270.0,64.0 116.9,207.7 182.5,64.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"270.0\" y1=\"64.0\" x2=\"116.9\" y2=\"207.7\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"182.5\" y1=\"64.0\" x2=\"270.0\" y2=\"64.0\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"182.5\" y1=\"64.0\" x2=\"116.9\" y2=\"207.7\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><circle cx=\"182.5\" cy=\"64.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"270.0\" cy=\"64.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"116.9\" cy=\"207.7\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"182.5\" y=\"55.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"282.0\" y=\"78.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"108.9\" y=\"221.7\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"226.2\" y=\"54.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50 m</text><text x=\"209.4\" y=\"143.9\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" transform=\"rotate(43.2 209.4 143.9)\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">120 m</text><text x=\"135.7\" y=\"135.9\" font-size=\"11.5\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" transform=\"rotate(-62.0 135.7 135.9)\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">BD ≈ 90.3 m</text><path d=\"M236.0,64.0 A34,34 0 0 0 245.2,87.3\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><text x=\"212.0\" y=\"86.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">43.2°</text><path d=\"M239.4,92.8 A42,42 0 1 0 270.0,22.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.2\"/><text x=\"326.0\" y=\"148.0\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">bearing 227°</text></svg>"
+              }
+            },
+            {
+              "explain": "Stage 3: Diana walked from \\(C\\) towards \\(D\\). \\(B\\) is due WEST of \\(C\\) (bearing \\(270^{\\circ}\\)). \\(D\\) is further round towards the south, \\(43.2^{\\circ}\\) from the line \\(CB\\), so the bearing is SMALLER than \\(270^{\\circ}\\) (south is \\(180^{\\circ}\\)).",
+              "work": "\\(\\begin{aligned}\\text{bearing}&=270^{\\circ}-43.2^{\\circ}\\\\ &=226.8^{\\circ}\\approx227^{\\circ}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(227^{\\circ}\\) is between south (\\(180^{\\circ}\\)) and west (\\(270^{\\circ}\\)), i.e. SOUTH-WESTERLY, as the question says.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B (\\(313^{\\circ}\\)) adds \\(43^{\\circ}\\) to \\(270^{\\circ}\\) (north-west). C (\\(133^{\\circ}\\)) and D (\\(47^{\\circ}\\)) are south-east / north-east bearings, not south-west.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "actual bearing",
+              "note": "Bearing = clockwise angle from NORTH. Use plan view: \\(B\\) is due west of \\(C\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
+            "school": "Loreto Kirribilli",
             "grade": "12",
             "origin": "teacher"
           }

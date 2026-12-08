@@ -2526,6 +2526,118 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "loreto2020-adv-q37a",
+          "type": "mc",
+          "stem": "The decibel, dB, is a logarithmic unit used to measure sound level. The formula to find the decibel level of a sound is \\(dB=10\\log_{10}\\left(\\dfrac{I}{I_{o}}\\right)\\) where \\(I\\) is the intensity of the sound, and \\(I_{o}\\) is the intensity of the threshold of sound (sound which can barely be perceived). According to Safe Work Australia, workers should wear ear protection if they are exposed to sound levels of 85 dB or more for an extended period of time. A machine produces sound at an intensity of \\((1.8\\times10^{10})I_{o}\\). Should workers who spend time near this machine wear ear protection? Justify your answer with calculations.",
+          "difficulty": "medium",
+          "options": [
+            "Yes: the level is about \\(102.6\\) dB, which is above \\(85\\) dB",
+            "No: the level is about \\(10.3\\) dB, which is below \\(85\\) dB",
+            "Yes: the level is \\(1.8\\times10^{10}\\) dB",
+            "No: the level is about \\(64\\) dB, which is below \\(85\\) dB"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(I=(1.8\\times10^{10})I_{o}\\) into the formula. The \\(I_{o}\\) CANCELS in \\(\\dfrac{I}{I_{o}}\\). Then use your calculator for \\(\\log_{10}\\) and compare the answer with \\(85\\) dB.",
+          "steps": [
+            {
+              "explain": "Find \\(\\dfrac{I}{I_{o}}\\): the \\(I_{o}\\) cancels.",
+              "work": "\\(\\begin{aligned}\\dfrac{I}{I_{o}}&=\\dfrac{(1.8\\times10^{10})I_{o}}{I_{o}}=1.8\\times10^{10}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute into the decibel formula.",
+              "work": "\\(\\begin{aligned}dB&=10\\log_{10}\\left(1.8\\times10^{10}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use the log law \\(\\log(ab)=\\log a+\\log b\\): \\(\\log_{10}\\left(1.8\\times10^{10}\\right)=\\log_{10}1.8+10\\).",
+              "work": "\\(\\begin{aligned}&=10\\left(\\log_{10}1.8+10\\right)\\\\ &\\approx10(0.2553+10)=102.55\\approx102.6\\end{aligned}\\)"
+            },
+            {
+              "explain": "Compare: \\(102.6>85\\). The sound level is above the safe limit, so workers SHOULD wear ear protection.",
+              "work": "\\(\\begin{aligned}102.6\\ \\text{dB}&>85\\ \\text{dB}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets the \\(\\times10^{10}\\) power (uses \\(10\\log_{10}1.8\\approx2.6\\) or mis-adds). C reads the intensity ratio as decibels (skips the log). D has no valid calculation behind \\(64\\) dB.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Justify your answer with calculations",
+              "note": "\\(I_{o}\\) cancels; \\(dB=10\\log_{10}(1.8\\times10^{10})\\approx102.6\\); compare with \\(85\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
+            "school": "Loreto Kirribilli",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "loreto2020-adv-q37b",
+          "type": "mc",
+          "stem": "The decibel, dB, is a logarithmic unit used to measure sound level. The formula to find the decibel level of a sound is \\(dB=10\\log_{10}\\left(\\dfrac{I}{I_{o}}\\right)\\) where \\(I\\) is the intensity of the sound, and \\(I_{o}\\) is the intensity of the threshold of sound (sound which can barely be perceived). If a cat's purr is about 25 dB, approximately how many times as intense is a cat's purr relative to the threshold of sound?",
+          "difficulty": "medium",
+          "options": [
+            "\\(316\\)",
+            "\\(250\\)",
+            "\\(2.5\\)",
+            "\\(100\\)"
+          ],
+          "answer": 0,
+          "hint": "Put \\(dB=25\\) in the formula and solve for \\(\\dfrac{I}{I_{o}}\\), which is exactly 'how many times as intense as the threshold'. Divide by \\(10\\) first, then convert the log to an index: \\(\\log_{10}N=c\\iff N=10^{c}\\).",
+          "steps": [
+            {
+              "explain": "Substitute \\(dB=25\\).",
+              "work": "\\(\\begin{aligned}25&=10\\log_{10}\\left(\\dfrac{I}{I_{o}}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(10\\).",
+              "work": "\\(\\begin{aligned}2.5&=\\log_{10}\\left(\\dfrac{I}{I_{o}}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Convert to index form with base \\(10\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{I}{I_{o}}&=10^{2.5}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Evaluate: \\(10^{2.5}=10^{2}\\times10^{0.5}=100\\times3.162\\).",
+              "work": "\\(\\begin{aligned}&\\approx316\\end{aligned}\\)"
+            },
+            {
+              "explain": "The cat's purr is about \\(316\\) times as intense as the threshold of sound.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B multiplies \\(10\\times25=250\\) (misreads the formula). C stops at \\(\\log\\) (\\(2.5\\)). D uses \\(10^{2}\\) (rounds \\(2.5\\) down to \\(2\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "how many times as intense",
+              "note": "Solve \\(25=10\\log_{10}\\left(\\dfrac{I}{I_{o}}\\right)\\) for the ratio: \\(\\dfrac{I}{I_{o}}=10^{2.5}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
+            "school": "Loreto Kirribilli",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

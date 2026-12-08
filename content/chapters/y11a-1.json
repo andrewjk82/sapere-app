@@ -22222,6 +22222,114 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "loreto2020-adv-q11",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{2x^{2}-5x-12}{x-4}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(2x+3\\)",
+            "\\(2x-3\\)",
+            "\\(2x^{2}-5x-8\\)",
+            "\\(2x-8\\)"
+          ],
+          "answer": 0,
+          "hint": "You cannot cancel terms of a sum. FACTORISE the numerator first, then cancel the COMMON FACTOR \\((x-4)\\) with the denominator.",
+          "steps": [
+            {
+              "explain": "Factorise \\(2x^{2}-5x-12\\). Multiply \\(a\\times c=2\\times(-12)=-24\\); find two numbers with product \\(-24\\) and sum \\(-5\\): \\(-8\\) and \\(+3\\).",
+              "work": "\\(\\begin{aligned}2x^{2}-5x-12&=2x^{2}-8x+3x-12\\end{aligned}\\)"
+            },
+            {
+              "explain": "Group in pairs and factor each pair.",
+              "work": "\\(\\begin{aligned}&=2x(x-4)+3(x-4)\\\\ &=(x-4)(2x+3)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Put the factored numerator over the denominator and cancel \\((x-4)\\) (valid for \\(x\\ne4\\)).",
+              "work": "\\(\\begin{aligned}\\dfrac{(x-4)(2x+3)}{x-4}&=2x+3\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with \\(x=5\\): \\(\\dfrac{50-25-12}{1}=13\\) and \\(2(5)+3=13\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B has the wrong sign in the factor. C only cancels the \\(-4\\) and \\(x\\) separately (you may not cancel terms). D has \\(-8\\) from a wrong factor pair.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Factorise the numerator, then cancel the common FACTOR (never a term)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
+            "school": "Loreto Kirribilli",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "loreto2020-adv-q12",
+          "type": "mc",
+          "stem": "Write \\(\\dfrac{20}{x^{2}+5x}-\\dfrac{4}{x}\\) as a single fraction in simplest form.",
+          "difficulty": "medium",
+          "options": [
+            "\\(-\\dfrac{4}{x+5}\\)",
+            "\\(\\dfrac{16}{x^{2}+5x}\\)",
+            "\\(-\\dfrac{4x}{x^{2}+5x}\\)",
+            "\\(\\dfrac{20-4x}{x^{2}+5x}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise the denominator \\(x^{2}+5x=x(x+5)\\). The lowest common denominator is \\(x(x+5)\\). Multiply the SECOND fraction top and bottom by \\((x+5)\\). Combine, then simplify.",
+          "steps": [
+            {
+              "explain": "Factorise the first denominator: \\(x^{2}+5x=x(x+5)\\). The common denominator is \\(x(x+5)\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{20}{x(x+5)}-\\dfrac{4}{x}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Write the second fraction over the common denominator by multiplying top and bottom by \\((x+5)\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{20}{x(x+5)}-\\dfrac{4(x+5)}{x(x+5)}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Combine the numerators and expand: \\(4(x+5)=4x+20\\). Careful with the minus: it applies to BOTH terms.",
+              "work": "\\(\\begin{aligned}&=\\dfrac{20-(4x+20)}{x(x+5)}\\\\ &=\\dfrac{20-4x-20}{x(x+5)}\\\\ &=\\dfrac{-4x}{x(x+5)}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Cancel the common factor \\(x\\).",
+              "work": "\\(\\begin{aligned}&=-\\dfrac{4}{x+5}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B subtracts \\(4\\) without multiplying by \\((x+5)\\), giving \\(20-4=16\\). C is correct before cancelling but is not in SIMPLEST form. D multiplies the second numerator by \\(x\\) instead of \\((x+5)\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "single fraction in simplest form",
+              "note": "Common denominator \\(x(x+5)\\); brackets around the second numerator; cancel at the end."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
+            "school": "Loreto Kirribilli",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

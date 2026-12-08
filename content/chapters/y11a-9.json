@@ -1732,6 +1732,52 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "loreto2020-adv-q34",
+          "type": "review",
+          "stem": "The diagram shows the graph of the curve \\(y=f(x)\\). Sketch the graph of the gradient function on the number plane below.",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 290\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"199.1\" x2=\"299.8\" y2=\"199.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,199.1 297.6,201.9 297.6,196.4\" fill=\"#1e293b\"/><line x1=\"90.1\" y1=\"266.0\" x2=\"90.1\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"90.1,16.0 92.9,22.4 87.4,22.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"214.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"100.1\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"127.6\" y1=\"196.1\" x2=\"127.6\" y2=\"202.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"127.6\" y=\"215.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"202.4\" y1=\"196.1\" x2=\"202.4\" y2=\"202.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"202.4\" y=\"215.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><polyline points=\"75.4,271.4 76.0,267.9 76.6,264.4 77.2,260.9 77.8,257.6 78.4,254.2 78.9,251.0 79.5,247.8 80.1,244.6 80.7,241.5 81.3,238.4 81.9,235.4 82.5,232.5 83.1,229.6 83.7,226.8 84.3,224.0 84.9,221.3 85.5,218.6 86.1,215.9 86.6,213.4 87.2,210.8 87.8,208.3 88.4,205.9 89.0,203.5 89.6,201.2 90.2,198.9 90.8,196.7 91.4,194.5 92.0,192.3 92.6,190.2 93.2,188.2 93.8,186.2 94.4,184.2 94.9,182.3 95.5,180.4 96.1,178.6 96.7,176.8 97.3,175.1 97.9,173.4 98.5,171.7 99.1,170.1 99.7,168.5 100.3,167.0 100.9,165.5 101.5,164.1 102.1,162.7 102.7,161.3 103.2,160.0 103.8,158.7 104.4,157.5 105.0,156.3 105.6,155.1 106.2,154.0 106.8,152.9 107.4,151.8 108.0,150.8 108.6,149.8 109.2,148.9 109.8,148.0 110.4,147.1 110.9,146.3 111.5,145.5 112.1,144.7 112.7,144.0 113.3,143.3 113.9,142.6 114.5,141.9 115.1,141.3 115.7,140.8 116.3,140.2 116.9,139.7 117.5,139.2 118.1,138.8 118.7,138.4 119.2,138.0 119.8,137.6 120.4,137.3 121.0,137.0 121.6,136.7 122.2,136.5 122.8,136.3 123.4,136.1 124.0,135.9 124.6,135.8 125.2,135.6 125.8,135.6 126.4,135.5 126.9,135.5 127.5,135.4 128.1,135.5 128.7,135.5 129.3,135.5 129.9,135.6 130.5,135.7 131.1,135.9 131.7,136.0 132.3,136.2 132.9,136.4 133.5,136.6 134.1,136.8 134.7,137.0 135.2,137.3 135.8,137.6 136.4,137.9 137.0,138.2 137.6,138.6 138.2,138.9 138.8,139.3 139.4,139.7 140.0,140.1 140.6,140.5 141.2,141.0 141.8,141.4 142.4,141.9 142.9,142.4 143.5,142.9 144.1,143.4 144.7,143.9 145.3,144.5 145.9,145.0 146.5,145.6 147.1,146.2 147.7,146.8 148.3,147.4 148.9,148.0 149.5,148.6 150.1,149.2 150.7,149.9 151.2,150.5 151.8,151.2 152.4,151.9 153.0,152.5 153.6,153.2 154.2,153.9 154.8,154.6 155.4,155.3 156.0,156.0 156.6,156.7 157.2,157.4 157.8,158.2 158.4,158.9 158.9,159.6 159.5,160.4 160.1,161.1 160.7,161.9 161.3,162.6 161.9,163.4 162.5,164.1 163.1,164.9 163.7,165.6 164.3,166.4 164.9,167.1 165.5,167.9 166.1,168.6 166.7,169.4 167.2,170.2 167.8,170.9 168.4,171.7 169.0,172.4 169.6,173.2 170.2,173.9 170.8,174.6 171.4,175.4 172.0,176.1 172.6,176.8 173.2,177.6 173.8,178.3 174.4,179.0 174.9,179.7 175.5,180.4 176.1,181.1 176.7,181.8 177.3,182.4 177.9,183.1 178.5,183.8 179.1,184.4 179.7,185.1 180.3,185.7 180.9,186.3 181.5,186.9 182.1,187.6 182.7,188.1 183.2,188.7 183.8,189.3 184.4,189.9 185.0,190.4 185.6,190.9 186.2,191.5 186.8,192.0 187.4,192.5 188.0,192.9 188.6,193.4 189.2,193.8 189.8,194.3 190.4,194.7 191.0,195.1 191.5,195.5 192.1,195.9 192.7,196.2 193.3,196.5 193.9,196.8 194.5,197.1 195.1,197.4 195.7,197.7 196.3,197.9 196.9,198.1 197.5,198.3 198.1,198.5 198.7,198.7 199.2,198.8 199.8,198.9 200.4,199.0 201.0,199.1 201.6,199.1 202.2,199.1 202.8,199.1 203.4,199.1 204.0,199.0 204.6,199.0 205.2,198.9 205.8,198.7 206.4,198.6 207.0,198.4 207.5,198.2 208.1,198.0 208.7,197.7 209.3,197.4 209.9,197.1 210.5,196.7 211.1,196.4 211.7,196.0 212.3,195.5 212.9,195.1 213.5,194.6 214.1,194.0 214.7,193.5 215.2,192.9 215.8,192.3 216.4,191.6 217.0,190.9 217.6,190.2 218.2,189.4 218.8,188.7 219.4,187.8 220.0,187.0 220.6,186.1 221.2,185.2 221.8,184.2 222.4,183.2 223.0,182.1 223.5,181.1 224.1,180.0 224.7,178.8 225.3,177.6 225.9,176.4 226.5,175.1 227.1,173.8 227.7,172.5 228.3,171.1 228.9,169.7 229.5,168.2 230.1,166.7 230.7,165.1 231.2,163.5 231.8,161.9 232.4,160.2 233.0,158.5 233.6,156.7 234.2,154.9 234.8,153.1 235.4,151.2 236.0,149.3 236.6,147.3 237.2,145.2 237.8,143.2 238.4,141.0 239.0,138.9 239.5,136.6 240.1,134.4 240.7,132.1 241.3,129.7 241.9,127.3 242.5,124.8 243.1,122.3 243.7,119.7 244.3,117.1 244.9,114.5 245.5,111.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><circle cx=\"127.6\" cy=\"135.4\" r=\"4.6\" fill=\"#1e293b\"/><circle cx=\"202.4\" cy=\"199.1\" r=\"4.6\" fill=\"#1e293b\"/><text x=\"135.6\" y=\"126.4\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, 4)</text><text x=\"202.4\" y=\"229.1\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(3, 0)</text></svg>"
+          },
+          "answer": "The gradient function \\(y=f'(x)\\) is an upward parabola with \\(x\\)-intercepts at \\(x=1\\) and \\(x=3\\) (where \\(f\\) has its turning points, gradient \\(0\\)). It is positive for \\(x<1\\) (f rising), negative for \\(1<x<3\\) (f falling) and positive for \\(x>3\\) (f rising). Its minimum is halfway at \\(x=2\\).",
+          "hint": "Read the GRADIENT of \\(f\\): zero at the two turning points \\((1,4)\\) and \\((3,0)\\); positive when \\(f\\) rises; negative when \\(f\\) falls. A cubic's derivative is a quadratic parabola.",
+          "steps": [
+            {
+              "explain": "Turning points of \\(f\\): a maximum at \\((1,4)\\) and a minimum at \\((3,0)\\). The gradient is ZERO there, so \\(f'\\) has \\(x\\)-intercepts at \\(x=1\\) and \\(x=3\\).",
+              "work": "\\(\\begin{aligned}f'(1)&=0,\\ \\ f'(3)=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Sign of the gradient: for \\(x<1\\) the curve RISES, so \\(f'>0\\). Between \\(x=1\\) and \\(x=3\\) the curve FALLS, so \\(f'<0\\). For \\(x>3\\) the curve RISES again, so \\(f'>0\\).",
+              "work": ""
+            },
+            {
+              "explain": "Positive, negative, positive with two roots: an UPWARD parabola whose lowest point is halfway at \\(x=2\\) (where \\(f\\) is falling fastest). Here \\(f(x)=x(x-3)^{2}\\) so \\(f'(x)=3(x-1)(x-3)\\), \\(f'(0)=9\\), \\(f'(2)=-3\\).",
+              "work": "\\(\\begin{aligned}f'(x)&=3(x-1)(x-3)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Draw the red parabola through \\((1,0)\\), \\((3,0)\\), the minimum \\((2,-3)\\) and \\((0,9)\\) (grey: the original \\(f\\)).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 290\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"199.1\" x2=\"299.8\" y2=\"199.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,199.1 297.6,201.9 297.6,196.4\" fill=\"#1e293b\"/><line x1=\"90.1\" y1=\"266.0\" x2=\"90.1\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"90.1,16.0 92.9,22.4 87.4,22.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"214.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"100.1\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"75.4,271.4 76.0,267.9 76.6,264.4 77.2,260.9 77.8,257.6 78.4,254.2 78.9,251.0 79.5,247.8 80.1,244.6 80.7,241.5 81.3,238.4 81.9,235.4 82.5,232.5 83.1,229.6 83.7,226.8 84.3,224.0 84.9,221.3 85.5,218.6 86.1,215.9 86.6,213.4 87.2,210.8 87.8,208.3 88.4,205.9 89.0,203.5 89.6,201.2 90.2,198.9 90.8,196.7 91.4,194.5 92.0,192.3 92.6,190.2 93.2,188.2 93.8,186.2 94.4,184.2 94.9,182.3 95.5,180.4 96.1,178.6 96.7,176.8 97.3,175.1 97.9,173.4 98.5,171.7 99.1,170.1 99.7,168.5 100.3,167.0 100.9,165.5 101.5,164.1 102.1,162.7 102.7,161.3 103.2,160.0 103.8,158.7 104.4,157.5 105.0,156.3 105.6,155.1 106.2,154.0 106.8,152.9 107.4,151.8 108.0,150.8 108.6,149.8 109.2,148.9 109.8,148.0 110.4,147.1 110.9,146.3 111.5,145.5 112.1,144.7 112.7,144.0 113.3,143.3 113.9,142.6 114.5,141.9 115.1,141.3 115.7,140.8 116.3,140.2 116.9,139.7 117.5,139.2 118.1,138.8 118.7,138.4 119.2,138.0 119.8,137.6 120.4,137.3 121.0,137.0 121.6,136.7 122.2,136.5 122.8,136.3 123.4,136.1 124.0,135.9 124.6,135.8 125.2,135.6 125.8,135.6 126.4,135.5 126.9,135.5 127.5,135.4 128.1,135.5 128.7,135.5 129.3,135.5 129.9,135.6 130.5,135.7 131.1,135.9 131.7,136.0 132.3,136.2 132.9,136.4 133.5,136.6 134.1,136.8 134.7,137.0 135.2,137.3 135.8,137.6 136.4,137.9 137.0,138.2 137.6,138.6 138.2,138.9 138.8,139.3 139.4,139.7 140.0,140.1 140.6,140.5 141.2,141.0 141.8,141.4 142.4,141.9 142.9,142.4 143.5,142.9 144.1,143.4 144.7,143.9 145.3,144.5 145.9,145.0 146.5,145.6 147.1,146.2 147.7,146.8 148.3,147.4 148.9,148.0 149.5,148.6 150.1,149.2 150.7,149.9 151.2,150.5 151.8,151.2 152.4,151.9 153.0,152.5 153.6,153.2 154.2,153.9 154.8,154.6 155.4,155.3 156.0,156.0 156.6,156.7 157.2,157.4 157.8,158.2 158.4,158.9 158.9,159.6 159.5,160.4 160.1,161.1 160.7,161.9 161.3,162.6 161.9,163.4 162.5,164.1 163.1,164.9 163.7,165.6 164.3,166.4 164.9,167.1 165.5,167.9 166.1,168.6 166.7,169.4 167.2,170.2 167.8,170.9 168.4,171.7 169.0,172.4 169.6,173.2 170.2,173.9 170.8,174.6 171.4,175.4 172.0,176.1 172.6,176.8 173.2,177.6 173.8,178.3 174.4,179.0 174.9,179.7 175.5,180.4 176.1,181.1 176.7,181.8 177.3,182.4 177.9,183.1 178.5,183.8 179.1,184.4 179.7,185.1 180.3,185.7 180.9,186.3 181.5,186.9 182.1,187.6 182.7,188.1 183.2,188.7 183.8,189.3 184.4,189.9 185.0,190.4 185.6,190.9 186.2,191.5 186.8,192.0 187.4,192.5 188.0,192.9 188.6,193.4 189.2,193.8 189.8,194.3 190.4,194.7 191.0,195.1 191.5,195.5 192.1,195.9 192.7,196.2 193.3,196.5 193.9,196.8 194.5,197.1 195.1,197.4 195.7,197.7 196.3,197.9 196.9,198.1 197.5,198.3 198.1,198.5 198.7,198.7 199.2,198.8 199.8,198.9 200.4,199.0 201.0,199.1 201.6,199.1 202.2,199.1 202.8,199.1 203.4,199.1 204.0,199.0 204.6,199.0 205.2,198.9 205.8,198.7 206.4,198.6 207.0,198.4 207.5,198.2 208.1,198.0 208.7,197.7 209.3,197.4 209.9,197.1 210.5,196.7 211.1,196.4 211.7,196.0 212.3,195.5 212.9,195.1 213.5,194.6 214.1,194.0 214.7,193.5 215.2,192.9 215.8,192.3 216.4,191.6 217.0,190.9 217.6,190.2 218.2,189.4 218.8,188.7 219.4,187.8 220.0,187.0 220.6,186.1 221.2,185.2 221.8,184.2 222.4,183.2 223.0,182.1 223.5,181.1 224.1,180.0 224.7,178.8 225.3,177.6 225.9,176.4 226.5,175.1 227.1,173.8 227.7,172.5 228.3,171.1 228.9,169.7 229.5,168.2 230.1,166.7 230.7,165.1 231.2,163.5 231.8,161.9 232.4,160.2 233.0,158.5 233.6,156.7 234.2,154.9 234.8,153.1 235.4,151.2 236.0,149.3 236.6,147.3 237.2,145.2 237.8,143.2 238.4,141.0 239.0,138.9 239.5,136.6 240.1,134.4 240.7,132.1 241.3,129.7 241.9,127.3 242.5,124.8 243.1,122.3 243.7,119.7 244.3,117.1 244.9,114.5 245.5,111.8\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><polyline points=\"83.2,18.9 83.8,22.0 84.3,25.1 84.9,28.2 85.5,31.2 86.0,34.2 86.6,37.3 87.1,40.3 87.7,43.2 88.3,46.2 88.8,49.1 89.4,52.0 90.0,54.9 90.5,57.7 91.1,60.6 91.6,63.4 92.2,66.2 92.8,69.0 93.3,71.7 93.9,74.5 94.4,77.2 95.0,79.9 95.6,82.5 96.1,85.2 96.7,87.8 97.3,90.4 97.8,93.0 98.4,95.6 98.9,98.1 99.5,100.6 100.1,103.1 100.6,105.6 101.2,108.0 101.7,110.5 102.3,112.9 102.9,115.3 103.4,117.6 104.0,120.0 104.6,122.3 105.1,124.6 105.7,126.9 106.2,129.2 106.8,131.4 107.4,133.6 107.9,135.8 108.5,138.0 109.0,140.1 109.6,142.3 110.2,144.4 110.7,146.5 111.3,148.5 111.9,150.6 112.4,152.6 113.0,154.6 113.5,156.6 114.1,158.6 114.7,160.5 115.2,162.4 115.8,164.3 116.3,166.2 116.9,168.0 117.5,169.9 118.0,171.7 118.6,173.5 119.2,175.2 119.7,177.0 120.3,178.7 120.8,180.4 121.4,182.1 122.0,183.7 122.5,185.4 123.1,187.0 123.6,188.6 124.2,190.1 124.8,191.7 125.3,193.2 125.9,194.7 126.4,196.2 127.0,197.7 127.6,199.1 128.1,200.6 128.7,202.0 129.3,203.3 129.8,204.7 130.4,206.0 130.9,207.3 131.5,208.6 132.1,209.9 132.6,211.2 133.2,212.4 133.7,213.6 134.3,214.8 134.9,215.9 135.4,217.1 136.0,218.2 136.6,219.3 137.1,220.4 137.7,221.4 138.2,222.5 138.8,223.5 139.4,224.5 139.9,225.5 140.5,226.4 141.0,227.3 141.6,228.2 142.2,229.1 142.7,230.0 143.3,230.8 143.9,231.6 144.4,232.4 145.0,233.2 145.5,234.0 146.1,234.7 146.7,235.4 147.2,236.1 147.8,236.8 148.3,237.4 148.9,238.1 149.5,238.7 150.0,239.3 150.6,239.8 151.2,240.4 151.7,240.9 152.3,241.4 152.8,241.8 153.4,242.3 154.0,242.7 154.5,243.2 155.1,243.5 155.6,243.9 156.2,244.3 156.8,244.6 157.3,244.9 157.9,245.2 158.5,245.4 159.0,245.7 159.6,245.9 160.1,246.1 160.7,246.3 161.3,246.4 161.8,246.5 162.4,246.7 162.9,246.8 163.5,246.8 164.1,246.9 164.6,246.9 165.2,246.9 165.7,246.9 166.3,246.8 166.9,246.8 167.4,246.7 168.0,246.6 168.6,246.5 169.1,246.3 169.7,246.1 170.2,246.0 170.8,245.7 171.4,245.5 171.9,245.3 172.5,245.0 173.0,244.7 173.6,244.4 174.2,244.0 174.7,243.7 175.3,243.3 175.9,242.9 176.4,242.5 177.0,242.0 177.5,241.5 178.1,241.0 178.7,240.5 179.2,240.0 179.8,239.4 180.3,238.9 180.9,238.3 181.5,237.6 182.0,237.0 182.6,236.3 183.2,235.7 183.7,235.0 184.3,234.2 184.8,233.5 185.4,232.7 186.0,231.9 186.5,231.1 187.1,230.3 187.6,229.4 188.2,228.5 188.8,227.6 189.3,226.7 189.9,225.8 190.5,224.8 191.0,223.8 191.6,222.8 192.1,221.8 192.7,220.7 193.3,219.7 193.8,218.6 194.4,217.5 194.9,216.3 195.5,215.2 196.1,214.0 196.6,212.8 197.2,211.6 197.8,210.3 198.3,209.1 198.9,207.8 199.4,206.5 200.0,205.1 200.6,203.8 201.1,202.4 201.7,201.0 202.2,199.6 202.8,198.2 203.4,196.7 203.9,195.2 204.5,193.7 205.0,192.2 205.6,190.7 206.2,189.1 206.7,187.5 207.3,185.9 207.9,184.3 208.4,182.6 209.0,181.0 209.5,179.3 210.1,177.5 210.7,175.8 211.2,174.0 211.8,172.3 212.3,170.5 212.9,168.6 213.5,166.8 214.0,164.9 214.6,163.0 215.2,161.1 215.7,159.2 216.3,157.2 216.8,155.3 217.4,153.3 218.0,151.3 218.5,149.2 219.1,147.2 219.6,145.1 220.2,143.0 220.8,140.9 221.3,138.7 221.9,136.5 222.5,134.4 223.0,132.1 223.6,129.9 224.1,127.7 224.7,125.4 225.3,123.1 225.8,120.8 226.4,118.4 226.9,116.1 227.5,113.7 228.1,111.3 228.6,108.9 229.2,106.4 229.8,103.9 230.3,101.5 230.9,98.9 231.4,96.4 232.0,93.9 232.6,91.3 233.1,88.7 233.7,86.1 234.2,83.4 234.8,80.8 235.4,78.1 235.9,75.4 236.5,72.6 237.1,69.9 237.6,67.1 238.2,64.3 238.7,61.5 239.3,58.7 239.9,55.8 240.4,53.0 241.0,50.1 241.5,47.1 242.1,44.2 242.7,41.2 243.2,38.3 243.8,35.3 244.3,32.2 244.9,29.2 245.5,26.1 246.0,23.0 246.6,19.9 247.2,16.8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"127.6\" cy=\"199.1\" r=\"4.8\" fill=\"#dc2626\"/><circle cx=\"202.4\" cy=\"199.1\" r=\"4.8\" fill=\"#dc2626\"/><circle cx=\"90.1\" cy=\"55.8\" r=\"4.8\" fill=\"#dc2626\"/><circle cx=\"165.0\" cy=\"246.9\" r=\"4.8\" fill=\"#dc2626\"/><text x=\"173.0\" y=\"262.9\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, −3)</text><text x=\"100.1\" y=\"51.8\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 9)</text><text x=\"119.6\" y=\"215.1\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 1</text><text x=\"210.4\" y=\"215.1\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 3</text><text x=\"165.0\" y=\"215.1\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f′(x)</text><text x=\"153.8\" y=\"119.5\" font-size=\"12\" fill=\"#64748b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = f(x)</text></svg>"
+              }
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "gradient function",
+              "note": "\\(f'=0\\) at turning points; positive where \\(f\\) rises, negative where it falls."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
+            "school": "Loreto Kirribilli",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -2585,6 +2631,64 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "loreto2020-adv-q36",
+          "type": "mc",
+          "stem": "Use the formula \\(f'(x)=\\lim_{h\\to0}\\dfrac{f(x+h)-f(x)}{h}\\) to find \\(f'(x)\\) given \\(f(x)=x^{2}-2x\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(2x-2\\)",
+            "\\(2x+h-2\\)",
+            "\\(x^{2}-2\\)",
+            "\\(2x\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(f(x+h)\\) and \\(f(x)\\) into the limit formula. EXPAND \\((x+h)^{2}\\) carefully, cancel what you can, divide through by \\(h\\), and ONLY THEN let \\(h\\to0\\).",
+          "steps": [
+            {
+              "explain": "Find \\(f(x+h)\\) by replacing every \\(x\\) with \\((x+h)\\).",
+              "work": "\\(\\begin{aligned}f(x+h)&=(x+h)^{2}-2(x+h)\\\\ &=x^{2}+2xh+h^{2}-2x-2h\\end{aligned}\\)"
+            },
+            {
+              "explain": "Form the difference \\(f(x+h)-f(x)\\): the \\(x^{2}\\) and \\(-2x\\) terms cancel.",
+              "work": "\\(\\begin{aligned}f(x+h)-f(x)&=x^{2}+2xh+h^{2}-2x-2h-x^{2}+2x\\\\ &=2xh+h^{2}-2h\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide by \\(h\\) (every term has a factor \\(h\\)).",
+              "work": "\\(\\begin{aligned}\\dfrac{f(x+h)-f(x)}{h}&=\\dfrac{h(2x+h-2)}{h}=2x+h-2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Let \\(h\\to0\\): the \\(h\\) term vanishes.",
+              "work": "\\(\\begin{aligned}f'(x)&=\\lim_{h\\to0}(2x+h-2)=2x-2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with the power rule: \\(\\dfrac{d}{dx}(x^{2}-2x)=2x-2\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B is the expression BEFORE taking the limit. C comes from a wrong expansion. D forgets the \\(-2\\) from the term \\(-2x\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the formula",
+              "note": "First principles: expand, subtract, divide by \\(h\\), THEN take \\(h\\to0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
+            "school": "Loreto Kirribilli",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -3307,6 +3411,52 @@
             "source": "International Grammar School 2020 Assessment Task 3 Mathematics Advanced",
             "school": "International Grammar School",
             "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "loreto2020-adv-q29a",
+          "type": "mc",
+          "stem": "Differentiate the following with respect to \\(x\\). \\(y=2x(x+7)\\)",
+          "difficulty": "easy",
+          "options": [
+            "\\(4x+14\\)",
+            "\\(2x+14\\)",
+            "\\(4x+7\\)",
+            "\\(2x^{2}+14\\)"
+          ],
+          "answer": 0,
+          "hint": "EXPAND the brackets first to get a sum of powers of \\(x\\), then differentiate each term with the power rule \\(\\dfrac{d}{dx}x^{n}=nx^{n-1}\\).",
+          "steps": [
+            {
+              "explain": "Expand: multiply \\(2x\\) by each term in the bracket.",
+              "work": "\\(\\begin{aligned}y&=2x(x+7)=2x^{2}+14x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Power rule term by term: \\(\\dfrac{d}{dx}2x^{2}=4x\\) and \\(\\dfrac{d}{dx}14x=14\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{dy}{dx}&=4x+14\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B only differentiates \\(x(x+7)\\) without the factor \\(2\\) in the first term. C forgets to multiply \\(14\\) correctly (uses \\(7\\)). D is the expanded function itself, not the derivative.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Expand first, then use the power rule on each term."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
+            "school": "Loreto Kirribilli",
+            "grade": "12",
             "origin": "teacher"
           }
         }
@@ -5145,6 +5295,67 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "loreto2020-adv-q25a",
+          "type": "mc",
+          "stem": "Find the equation of the tangent to the curve \\(y=3x^{3}-10x^{2}+1\\) at the point where \\(x=2\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(y=-4x-7\\)",
+            "\\(y=4x-23\\)",
+            "\\(y=-4x+9\\)",
+            "\\(y=-15x+15\\)"
+          ],
+          "answer": 0,
+          "hint": "Three jobs: (1) the POINT: substitute \\(x=2\\) into \\(y\\); (2) the GRADIENT: differentiate and substitute \\(x=2\\) into \\(\\dfrac{dy}{dx}\\); (3) use \\(y-y_{1}=m(x-x_{1})\\).",
+          "steps": [
+            {
+              "explain": "The point: substitute \\(x=2\\) into the curve.",
+              "work": "\\(\\begin{aligned}y&=3(2)^{3}-10(2)^{2}+1\\\\ &=24-40+1=-15\\\\ \\text{point}&=(2,-15)\\end{aligned}\\)"
+            },
+            {
+              "explain": "The gradient: differentiate with the power rule (bring the power down, reduce it by \\(1\\)).",
+              "work": "\\(\\begin{aligned}\\dfrac{dy}{dx}&=9x^{2}-20x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(x=2\\) into the derivative to get the gradient of the tangent.",
+              "work": "\\(\\begin{aligned}m&=9(2)^{2}-20(2)\\\\ &=36-40=-4\\end{aligned}\\)"
+            },
+            {
+              "explain": "Point-gradient form \\(y-y_{1}=m(x-x_{1})\\) with \\((2,-15)\\) and \\(m=-4\\).",
+              "work": "\\(\\begin{aligned}y-(-15)&=-4(x-2)\\\\ y+15&=-4x+8\\\\ y&=-4x-7\\end{aligned}\\)"
+            },
+            {
+              "explain": "The red line touches the blue curve at \\((2,-15)\\) with gradient \\(-4\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 300\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"112.2\" x2=\"299.8\" y2=\"112.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,112.2 297.6,114.9 297.6,109.5\" fill=\"#1e293b\"/><line x1=\"90.1\" y1=\"276.0\" x2=\"90.1\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"90.1,16.0 92.9,22.4 87.4,22.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"127.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"100.1\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"127.6\" y1=\"109.2\" x2=\"127.6\" y2=\"115.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"127.6\" y=\"128.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"165.0\" y1=\"109.2\" x2=\"165.0\" y2=\"115.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"165.0\" y=\"128.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"202.4\" y1=\"109.2\" x2=\"202.4\" y2=\"115.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"202.4\" y=\"128.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"239.9\" y1=\"109.2\" x2=\"239.9\" y2=\"115.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"239.9\" y=\"128.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"277.3\" y1=\"109.2\" x2=\"277.3\" y2=\"115.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"277.3\" y=\"128.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"87.1\" y1=\"175.2\" x2=\"93.1\" y2=\"175.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"82.1\" y=\"179.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−10</text><line x1=\"87.1\" y1=\"238.2\" x2=\"93.1\" y2=\"238.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"82.1\" y=\"242.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−20</text><polyline points=\"45.2,229.3 46.5,221.3 47.8,213.6 49.2,206.3 50.5,199.2 51.8,192.4 53.1,186.0 54.4,179.8 55.7,173.9 57.0,168.3 58.3,163.0 59.6,158.0 60.9,153.2 62.3,148.7 63.6,144.4 64.9,140.4 66.2,136.7 67.5,133.1 68.8,129.9 70.1,126.8 71.4,124.0 72.7,121.4 74.0,119.1 75.4,116.9 76.7,114.9 78.0,113.2 79.3,111.7 80.6,110.3 81.9,109.2 83.2,108.2 84.5,107.4 85.8,106.8 87.1,106.3 88.5,106.0 89.8,105.9 91.1,105.9 92.4,106.1 93.7,106.5 95.0,106.9 96.3,107.5 97.6,108.3 98.9,109.1 100.2,110.1 101.6,111.2 102.9,112.4 104.2,113.8 105.5,115.2 106.8,116.7 108.1,118.3 109.4,120.0 110.7,121.8 112.0,123.7 113.3,125.6 114.7,127.6 116.0,129.7 117.3,131.8 118.6,134.0 119.9,136.2 121.2,138.5 122.5,140.8 123.8,143.2 125.1,145.5 126.4,147.9 127.8,150.3 129.1,152.8 130.4,155.2 131.7,157.7 133.0,160.1 134.3,162.6 135.6,165.0 136.9,167.4 138.2,169.8 139.5,172.2 140.9,174.5 142.2,176.9 143.5,179.1 144.8,181.4 146.1,183.6 147.4,185.7 148.7,187.8 150.0,189.8 151.3,191.7 152.6,193.6 154.0,195.4 155.3,197.1 156.6,198.7 157.9,200.2 159.2,201.7 160.5,203.0 161.8,204.2 163.1,205.3 164.4,206.3 165.7,207.2 167.1,207.9 168.4,208.5 169.7,209.0 171.0,209.4 172.3,209.6 173.6,209.6 174.9,209.5 176.2,209.2 177.5,208.8 178.8,208.2 180.2,207.4 181.5,206.4 182.8,205.3 184.1,203.9 185.4,202.4 186.7,200.7 188.0,198.7 189.3,196.6 190.6,194.2 191.9,191.7 193.3,188.9 194.6,185.8 195.9,182.6 197.2,179.1 198.5,175.3 199.8,171.3 201.1,167.1 202.4,162.6 203.7,157.8 205.0,152.8 206.4,147.5 207.7,141.9 209.0,136.1 210.3,129.9 211.6,123.5 212.9,116.7 214.2,109.7 215.5,102.4 216.8,94.7 218.1,86.7 219.5,78.5 220.8,69.8 222.1,60.9 223.4,51.6 224.7,42.0 226.0,32.0 227.3,21.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polyline points=\"34.0,118.5 35.3,119.4 36.6,120.2 37.9,121.1 39.1,122.0 40.4,122.8 41.7,123.7 43.0,124.6 44.3,125.4 45.6,126.3 46.9,127.2 48.2,128.0 49.4,128.9 50.7,129.8 52.0,130.6 53.3,131.5 54.6,132.4 55.9,133.2 57.2,134.1 58.4,135.0 59.7,135.8 61.0,136.7 62.3,137.6 63.6,138.4 64.9,139.3 66.2,140.2 67.5,141.0 68.7,141.9 70.0,142.8 71.3,143.6 72.6,144.5 73.9,145.4 75.2,146.2 76.5,147.1 77.7,148.0 79.0,148.8 80.3,149.7 81.6,150.6 82.9,151.4 84.2,152.3 85.5,153.2 86.8,154.0 88.0,154.9 89.3,155.7 90.6,156.6 91.9,157.5 93.2,158.3 94.5,159.2 95.8,160.1 97.0,160.9 98.3,161.8 99.6,162.7 100.9,163.5 102.2,164.4 103.5,165.3 104.8,166.1 106.1,167.0 107.3,167.9 108.6,168.7 109.9,169.6 111.2,170.5 112.5,171.3 113.8,172.2 115.1,173.1 116.3,173.9 117.6,174.8 118.9,175.7 120.2,176.5 121.5,177.4 122.8,178.3 124.1,179.1 125.3,180.0 126.6,180.9 127.9,181.7 129.2,182.6 130.5,183.5 131.8,184.3 133.1,185.2 134.4,186.1 135.6,186.9 136.9,187.8 138.2,188.7 139.5,189.5 140.8,190.4 142.1,191.3 143.4,192.1 144.6,193.0 145.9,193.9 147.2,194.7 148.5,195.6 149.8,196.5 151.1,197.3 152.4,198.2 153.7,199.1 154.9,199.9 156.2,200.8 157.5,201.7 158.8,202.5 160.1,203.4 161.4,204.3 162.7,205.1 163.9,206.0 165.2,206.9 166.5,207.7 167.8,208.6 169.1,209.5 170.4,210.3 171.7,211.2 173.0,212.1 174.2,212.9 175.5,213.8 176.8,214.7 178.1,215.5 179.4,216.4 180.7,217.3 182.0,218.1 183.2,219.0 184.5,219.9 185.8,220.7 187.1,221.6 188.4,222.4 189.7,223.3 191.0,224.2 192.3,225.0 193.5,225.9 194.8,226.8 196.1,227.6 197.4,228.5 198.7,229.4 200.0,230.2 201.3,231.1 202.5,232.0 203.8,232.8 205.1,233.7 206.4,234.6 207.7,235.4 209.0,236.3 210.3,237.2 211.6,238.0 212.8,238.9 214.1,239.8 215.4,240.6 216.7,241.5 218.0,242.4 219.3,243.2 220.6,244.1 221.8,245.0 223.1,245.8 224.4,246.7 225.7,247.6 227.0,248.4 228.3,249.3 229.6,250.2 230.9,251.0 232.1,251.9 233.4,252.8 234.7,253.6 236.0,254.5 237.3,255.4 238.6,256.2 239.9,257.1\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><circle cx=\"165.0\" cy=\"206.7\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"155.0\" y=\"224.7\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, −15)</text><text x=\"209.9\" y=\"187.8\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">tangent</text><text x=\"209.9\" y=\"202.8\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = −4x − 7</text><text x=\"37.7\" y=\"36.6\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 3x³ − 10x² + 1</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B uses \\(m=+4\\) (sign slip). C uses \\(y=1\\) for the point (forgot to evaluate \\(y\\) at \\(x=2\\)). D uses \\(y=-15\\) as the gradient.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equation of the tangent",
+              "note": "Point from \\(y\\), gradient from \\(\\dfrac{dy}{dx}\\) at \\(x=2\\), then \\(y-y_{1}=m(x-x_{1})\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
+            "school": "Loreto Kirribilli",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -6147,6 +6358,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "loreto2020-adv-q29d",
+          "type": "mc",
+          "stem": "Differentiate the following with respect to \\(x\\). \\(y=\\dfrac{2x^{3}}{x^{2}-5}\\)",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{2x^{4}-30x^{2}}{(x^{2}-5)^{2}}\\)",
+            "\\(3x\\)",
+            "\\(\\dfrac{2x^{4}+30x^{2}}{(x^{2}-5)^{2}}\\)",
+            "\\(\\dfrac{10x^{4}-30x^{2}}{(x^{2}-5)^{2}}\\)"
+          ],
+          "answer": 0,
+          "hint": "Quotient rule: \\(y=\\dfrac{u}{v}\\Rightarrow y'=\\dfrac{u'v-uv'}{v^{2}}\\). Here \\(u=2x^{3}\\), \\(v=x^{2}-5\\). Keep the order: \\(u'v\\) MINUS \\(uv'\\). Expand and simplify the numerator.",
+          "steps": [
+            {
+              "explain": "Identify \\(u\\) and \\(v\\) and differentiate each.",
+              "work": "\\(\\begin{aligned}u&=2x^{3}\\ \\Rightarrow\\ u'=6x^{2}\\\\ v&=x^{2}-5\\ \\Rightarrow\\ v'=2x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute into \\(\\dfrac{u'v-uv'}{v^{2}}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{dy}{dx}&=\\dfrac{6x^{2}(x^{2}-5)-2x^{3}(2x)}{(x^{2}-5)^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Expand the numerator: \\(6x^{2}(x^{2}-5)=6x^{4}-30x^{2}\\) and \\(2x^{3}(2x)=4x^{4}\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{6x^{4}-30x^{2}-4x^{4}}{(x^{2}-5)^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Collect like terms: \\(6x^{4}-4x^{4}=2x^{4}\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{2x^{4}-30x^{2}}{(x^{2}-5)^{2}}=\\dfrac{2x^{2}(x^{2}-15)}{(x^{2}-5)^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B divides the derivatives separately (\\(\\dfrac{6x^{2}}{2x}\\)); that is not the quotient rule. C has \\(-30x^{2}\\) with a sign error. D ADDS \\(uv'\\) instead of subtracting.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(y=\\dfrac{2x^{3}}{x^{2}-5}\\)",
+              "note": "Quotient rule \\(\\dfrac{u'v-uv'}{v^{2}}\\); do the subtraction in the right order."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
+            "school": "Loreto Kirribilli",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -6785,6 +7050,52 @@
             "source": "Knox Grammar School 2020 Year 11 Mathematics Advanced Yearly Examination",
             "school": "Knox Grammar School",
             "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "loreto2020-adv-q29c",
+          "type": "mc",
+          "stem": "Differentiate the following with respect to \\(x\\). \\(y=2x\\sqrt{x}\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\(3\\sqrt{x}\\)",
+            "\\(2\\sqrt{x}\\)",
+            "\\(\\dfrac{3}{2}\\sqrt{x}\\)",
+            "\\(3x\\sqrt{x}\\)"
+          ],
+          "answer": 0,
+          "hint": "Write the root as an INDEX: \\(\\sqrt{x}=x^{\\frac{1}{2}}\\). Then \\(x\\cdot x^{\\frac{1}{2}}=x^{\\frac{3}{2}}\\) (add the indices). Differentiate with the power rule.",
+          "steps": [
+            {
+              "explain": "Convert the root to an index and combine the powers: \\(x\\times x^{\\frac{1}{2}}=x^{1+\\dfrac{1}{2}}\\).",
+              "work": "\\(\\begin{aligned}y&=2x\\cdot x^{\\frac{1}{2}}=2x^{\\frac{3}{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Power rule: multiply by the index, then subtract \\(1\\) from the index: \\(2\\times\\dfrac{3}{2}=3\\) and \\(\\dfrac{3}{2}-1=\\dfrac{1}{2}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{dy}{dx}&=2\\times\\dfrac{3}{2}x^{\\frac{1}{2}}\\\\ &=3x^{\\frac{1}{2}}=3\\sqrt{x}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B only differentiates one of the two factors (\\(2\\sqrt{x}\\)). C forgets the factor \\(2\\) in front. D leaves the index unchanged at \\(\\dfrac{3}{2}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(y=2x\\sqrt{x}\\)",
+              "note": "\\(\\sqrt{x}=x^{\\frac{1}{2}}\\); then \\(x\\cdot x^{\\frac{1}{2}}=x^{\\frac{3}{2}}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
+            "school": "Loreto Kirribilli",
+            "grade": "12",
             "origin": "teacher"
           }
         }
@@ -7615,6 +7926,52 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "loreto2020-adv-q29b",
+          "type": "mc",
+          "stem": "Differentiate the following with respect to \\(x\\). \\(y=3(x^{2}-1)^{3}\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\(18x(x^{2}-1)^{2}\\)",
+            "\\(9(x^{2}-1)^{2}\\)",
+            "\\(6x(x^{2}-1)^{2}\\)",
+            "\\(18x(x^{2}-1)^{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "This is a function of a function: chain rule. Differentiate the OUTSIDE (power), keep the inside, then MULTIPLY by the derivative of the INSIDE \\(x^{2}-1\\).",
+          "steps": [
+            {
+              "explain": "Let \\(u=x^{2}-1\\), so \\(y=3u^{3}\\). Then \\(\\dfrac{dy}{du}=9u^{2}\\) and \\(\\dfrac{du}{dx}=2x\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{dy}{du}&=9u^{2}\\\\ \\dfrac{du}{dx}&=2x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Chain rule: \\(\\dfrac{dy}{dx}=\\dfrac{dy}{du}\\times\\dfrac{du}{dx}\\). Replace \\(u\\) by \\(x^{2}-1\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{dy}{dx}&=9(x^{2}-1)^{2}\\times2x\\\\ &=18x(x^{2}-1)^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets the factor \\(2x\\) from the inside. C multiplies \\(3\\times2x\\) only (forgets the power \\(3\\) comes down too). D keeps the power \\(3\\) instead of reducing it to \\(2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(y=3(x^{2}-1)^{3}\\)",
+              "note": "Chain rule: \\(n\\,u^{n-1}\\times u'\\), with \\(u'=2x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
+            "school": "Loreto Kirribilli",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -8419,6 +8776,64 @@
           "meta": {
             "source": "Killara High School 2026 Year 12 Mathematics Advanced Task 1",
             "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "loreto2020-adv-q32",
+          "type": "mc",
+          "stem": "The function \\(f(x)=2x(x-4)^{3}\\) has two horizontal tangents. Given that one horizontal tangent touches the curve at \\((4,0)\\), find the coordinates of the other point on the curve at which the tangent is horizontal.",
+          "difficulty": "hard",
+          "options": [
+            "\\((1,-54)\\)",
+            "\\((1,54)\\)",
+            "\\((2,-32)\\)",
+            "\\((0,0)\\)"
+          ],
+          "answer": 0,
+          "hint": "A HORIZONTAL tangent means gradient \\(=0\\), i.e. \\(f'(x)=0\\). Use the PRODUCT RULE for \\(f'(x)\\), FACTORISE the common factor \\((x-4)^{2}\\), solve, then find the \\(y\\)-value of the other point by substituting back into \\(f\\).",
+          "steps": [
+            {
+              "explain": "Product rule \\(f'=u'v+uv'\\) with \\(u=2x\\), \\(v=(x-4)^{3}\\). Then \\(u'=2\\) and \\(v'=3(x-4)^{2}\\) (chain rule).",
+              "work": "\\(\\begin{aligned}f'(x)&=2(x-4)^{3}+2x\\cdot3(x-4)^{2}\\\\ &=2(x-4)^{3}+6x(x-4)^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factor out the common factor \\(2(x-4)^{2}\\).",
+              "work": "\\(\\begin{aligned}f'(x)&=2(x-4)^{2}\\left[(x-4)+3x\\right]\\\\ &=2(x-4)^{2}(4x-4)=8(x-4)^{2}(x-1)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Horizontal tangents: set \\(f'(x)=0\\).",
+              "work": "\\(\\begin{aligned}8(x-4)^{2}(x-1)&=0\\\\ x&=4\\ \\text{ or }\\ x=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(x=4\\) is the given point \\((4,0)\\). The OTHER one is \\(x=1\\). Find its \\(y\\)-value from \\(f\\).",
+              "work": "\\(\\begin{aligned}f(1)&=2(1)(1-4)^{3}\\\\ &=2\\times(-27)=-54\\end{aligned}\\)"
+            },
+            {
+              "explain": "So the other horizontal tangent touches the curve at \\((1,-54)\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B has the wrong sign \\((-3)^{3}=-27\\), negative. C is \\(f(2)\\) (midpoint guess, \\(f'(2)\\ne0\\)). D is \\((0,0)\\), an \\(x\\)-intercept where the gradient is \\(f'(0)=8\\cdot16\\cdot(-1)=-128\\ne0\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "horizontal tangents",
+              "note": "Horizontal tangent \\(\\Rightarrow f'(x)=0\\). Product rule, factorise, then find \\(y\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
+            "school": "Loreto Kirribilli",
             "grade": "12",
             "origin": "teacher"
           }
