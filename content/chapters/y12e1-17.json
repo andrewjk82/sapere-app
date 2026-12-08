@@ -358,6 +358,158 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "killara2020-e1-q11ei",
+          "type": "mc",
+          "stem": "The continuous random variable \\(X\\) has the following probability density function: \\(f(x)=\\begin{cases}ax^{2}(4-x) & 1\\le x\\le4\\\\ 0 & x<1\\text{ or }x>4\\end{cases}\\) Find the value of \\(a\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(a=\\dfrac{4}{81}\\)",
+            "\\(a=\\dfrac{81}{4}\\)",
+            "\\(a=\\dfrac{3}{64}\\)",
+            "\\(a=\\dfrac{1}{81}\\)"
+          ],
+          "answer": 0,
+          "hint": "A probability density function must have TOTAL AREA \\(1\\): \\(\\displaystyle\\int_{-\\infty}^{\\infty}f(x)\\,dx=1\\). Only \\(1\\le x\\le4\\) contributes. Solve for \\(a\\).",
+          "steps": [
+            {
+              "explain": "Total probability is \\(1\\).",
+              "work": "\\(\\begin{aligned}\\int_{1}^{4}ax^{2}(4-x)\\,dx&=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Expand \\(x^{2}(4-x)=4x^{2}-x^{3}\\) and integrate.",
+              "work": "\\(\\begin{aligned}\\mathit{a}\\int_{1}^{4}\\left(4x^{2}-x^{3}\\right)dx&=\\mathit{a}\\left[\\dfrac{4x^{3}}{3}-\\dfrac{x^{4}}{4}\\right]_{1}^{4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "At \\(x=4\\): \\(\\dfrac{4(64)}{3}-\\dfrac{256}{4}=\\dfrac{256}{3}-64=\\dfrac{64}{3}\\). At \\(x=1\\): \\(\\dfrac43-\\dfrac14=\\dfrac{13}{12}\\).",
+              "work": "\\(\\begin{aligned}\\mathit{a}\\left(\\dfrac{64}{3}-\\dfrac{13}{12}\\right)&=\\mathit{a}\\left(\\dfrac{256-13}{12}\\right)=\\mathit{a}\\cdot\\dfrac{243}{12}=\\dfrac{81}{4}\\mathit{a}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Set equal to \\(1\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{81}{4}\\mathit{a}&=1\\\\ \\mathit{a}&=\\dfrac{4}{81}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B is the reciprocal (\\(\\dfrac{81}{4}\\)). C (\\(\\dfrac{3}{64}\\)) is the answer if the range were \\(0\\le x\\le4\\) (\\(\\int_{0}^{4}=\\dfrac{64}{3}\\)). D (\\(\\dfrac1{81}\\)) loses the factor \\(4\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the value of \\(a\\)",
+              "note": "Area under a pdf \\(=1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2020-e1-q11eii",
+          "type": "mc",
+          "stem": "The continuous random variable \\(X\\) has the following probability density function: \\(f(x)=\\begin{cases}ax^{2}(4-x) & 1\\le x\\le4\\\\ 0 & x<1\\text{ or }x>4\\end{cases}\\) Write an expression that could be used to correctly calculate \\(P(3<x<4)\\). (Do not evaluate your expression)",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\displaystyle\\int_{3}^{4}\\dfrac{4}{81}x^{2}(4-x)\\,dx\\)",
+            "\\(\\displaystyle\\int_{1}^{3}\\dfrac{4}{81}x^{2}(4-x)\\,dx\\)",
+            "\\(f(4)-f(3)\\)",
+            "\\(\\displaystyle\\int_{3}^{4}x\\cdot\\dfrac{4}{81}x^{2}(4-x)\\,dx\\)"
+          ],
+          "answer": 0,
+          "hint": "For a continuous random variable, a PROBABILITY is the AREA under the pdf between the two values: \\(P(a<X<b)=\\displaystyle\\int_{a}^{b}f(x)\\,dx\\). Use \\(a=\\dfrac{4}{81}\\) from part (i) (or leave \\(a\\)).",
+          "steps": [
+            {
+              "explain": "\\(P(3<X<4)\\) is the area under \\(f(x)\\) between \\(x=3\\) and \\(x=4\\).",
+              "work": "\\(\\begin{aligned}P(3<X<4)&=\\int_{3}^{4}f(x)\\,dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(f(x)=\\dfrac{4}{81}x^{2}(4-x)\\) (valid for \\(1\\le x\\le4\\)).",
+              "work": "\\(P(3<X<4)=\\int_{3}^{4}\\dfrac{4}{81}x^{2}(4-x)\\,dx\\)"
+            },
+            {
+              "explain": "Why not the others: B has the wrong interval (\\(1\\) to \\(3\\)). C uses heights \\(f(4)-f(3)\\) (a density is not a probability; a difference of heights is not an area). D has the extra factor \\(x\\), which is the integrand for the MEAN \\(E(X)\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Write an expression",
+              "note": "\\(P(a<X<b)=\\int_{a}^{b}f(x)\\,dx\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2020-e1-q11eiii",
+          "type": "mc",
+          "stem": "The continuous random variable \\(X\\) has the following probability density function: \\(f(x)=\\begin{cases}ax^{2}(4-x) & 1\\le x\\le4\\\\ 0 & x<1\\text{ or }x>4\\end{cases}\\) The graph of the probability density function \\(f(x)\\) is shown below. The line \\(x=2.4\\) creates an area of \\(0.5\\) square units to the right of the line and under the curve, as shown. Explain what measure the value of \\(x=2.4\\) represents in relation to \\(f(x)\\).",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"20.0\" y1=\"225.0\" x2=\"365.8\" y2=\"225.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"370.0,225.0 363.6,227.7 363.6,222.3\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"250.0\" x2=\"70.0\" y2=\"14.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"70.0,10.0 72.7,16.4 67.3,16.4\" fill=\"#1e293b\"/><text x=\"366.0\" y=\"241.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"78.0\" y=\"18.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polygon points=\"218.8,225.0 218.8,40.3 220.5,39.3 222.1,38.5 223.8,37.7 225.4,37.0 227.1,36.4 228.7,35.9 230.4,35.5 232.0,35.2 233.7,35.1 235.3,35.0 237.0,35.1 238.6,35.2 240.3,35.5 241.9,35.9 243.6,36.5 245.3,37.1 246.9,37.9 248.6,38.8 250.2,39.9 251.9,41.1 253.5,42.4 255.2,43.9 256.8,45.5 258.5,47.2 260.1,49.1 261.8,51.1 263.4,53.3 265.1,55.7 266.7,58.2 268.4,60.8 270.1,63.7 271.7,66.6 273.4,69.8 275.0,73.1 276.7,76.6 278.3,80.2 280.0,84.0 281.6,88.0 283.3,92.2 284.9,96.6 286.6,101.1 288.2,105.8 289.9,110.7 291.5,115.8 293.2,121.1 294.9,126.6 296.5,132.3 298.2,138.2 299.8,144.2 301.5,150.5 303.1,157.0 304.8,163.7 306.4,170.6 308.1,177.7 309.7,185.1 311.4,192.6 313.0,200.4 314.7,208.4 316.3,216.6 318.0,225.0\" fill=\"#64748b\" fill-opacity=\"0.45\"/><polyline points=\"35.9,197.4 37.3,199.8 38.7,202.0 40.1,204.2 41.5,206.2 43.0,208.1 44.4,209.9 45.8,211.6 47.2,213.1 48.6,214.6 50.0,216.0 51.4,217.3 52.8,218.4 54.2,219.5 55.6,220.5 57.1,221.3 58.5,222.1 59.9,222.8 61.3,223.4 62.7,223.9 64.1,224.3 65.5,224.6 66.9,224.8 68.3,224.9 69.8,225.0 71.2,225.0 72.6,224.9 74.0,224.7 75.4,224.4 76.8,224.1 78.2,223.6 79.6,223.1 81.0,222.6 82.4,221.9 83.9,221.2 85.3,220.4 86.7,219.6 88.1,218.7 89.5,217.7 90.9,216.7 92.3,215.5 93.7,214.4 95.1,213.2 96.6,211.9 98.0,210.5 99.4,209.1 100.8,207.7 102.2,206.2 103.6,204.6 105.0,203.0 106.4,201.4 107.8,199.7 109.2,198.0 110.7,196.2 112.1,194.4 113.5,192.5 114.9,190.6 116.3,188.6 117.7,186.7 119.1,184.7 120.5,182.6 121.9,180.5 123.4,178.4 124.8,176.3 126.2,174.1 127.6,171.9 129.0,169.7 130.4,167.4 131.8,165.2 133.2,162.9 134.6,160.6 136.0,158.3 137.5,155.9 138.9,153.6 140.3,151.2 141.7,148.8 143.1,146.4 144.5,144.0 145.9,141.6 147.3,139.2 148.7,136.8 150.2,134.3 151.6,131.9 153.0,129.5 154.4,127.0 155.8,124.6 157.2,122.2 158.6,119.8 160.0,117.4 161.4,114.9 162.8,112.5 164.3,110.2 165.7,107.8 167.1,105.4 168.5,103.1 169.9,100.7 171.3,98.4 172.7,96.1 174.1,93.8 175.5,91.6 176.9,89.3 178.4,87.1 179.8,85.0 181.2,82.8 182.6,80.7 184.0,78.6 185.4,76.5 186.8,74.5 188.2,72.5 189.6,70.5 191.1,68.6 192.5,66.7 193.9,64.8 195.3,63.0 196.7,61.3 198.1,59.6 199.5,57.9 200.9,56.3 202.3,54.7 203.7,53.2 205.2,51.7 206.6,50.3 208.0,48.9 209.4,47.6 210.8,46.3 212.2,45.1 213.6,44.0 215.0,42.9 216.4,41.9 217.9,40.9 219.3,40.0 220.7,39.2 222.1,38.5 223.5,37.8 224.9,37.2 226.3,36.6 227.7,36.2 229.1,35.8 230.5,35.5 232.0,35.2 233.4,35.1 234.8,35.0 236.2,35.0 237.6,35.1 239.0,35.3 240.4,35.6 241.8,35.9 243.2,36.3 244.7,36.9 246.1,37.5 247.5,38.2 248.9,39.0 250.3,40.0 251.7,41.0 253.1,42.1 254.5,43.3 255.9,44.6 257.3,46.0 258.8,47.5 260.2,49.2 261.6,50.9 263.0,52.7 264.4,54.7 265.8,56.8 267.2,58.9 268.6,61.2 270.0,63.6 271.5,66.2 272.9,68.8 274.3,71.6 275.7,74.5 277.1,77.5 278.5,80.6 279.9,83.9 281.3,87.3 282.7,90.8 284.1,94.5 285.6,98.3 287.0,102.2 288.4,106.2 289.8,110.4 291.2,114.7 292.6,119.2 294.0,123.8 295.4,128.6 296.8,133.5 298.3,138.5 299.7,143.7 301.1,149.0 302.5,154.5 303.9,160.1 305.3,165.9 306.7,171.8 308.1,177.9 309.5,184.2 310.9,190.6 312.4,197.1 313.8,203.9 315.2,210.7 316.6,217.8 318.0,225.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"218.8\" y1=\"225.0\" x2=\"218.8\" y2=\"40.3\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"70.0\" y=\"242.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><text x=\"218.8\" y=\"242.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2.4</text><text x=\"318.0\" y=\"242.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.0</text><text x=\"274.6\" y=\"182.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Shaded</text><text x=\"274.6\" y=\"197.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Area = 0.5</text></svg>"
+          },
+          "options": [
+            "The median",
+            "The mean",
+            "The mode",
+            "The upper quartile"
+          ],
+          "answer": 0,
+          "hint": "Think about what is special about a value that cuts the total probability (area \\(=1\\)) into two halves: the area to the LEFT and the area to the RIGHT are equal.",
+          "steps": [
+            {
+              "explain": "Total area under a pdf is \\(1\\). The shaded area to the right of \\(x=2.4\\) is \\(0.5\\), so the area to the left must also be \\(1-0.5=0.5\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"20.0\" y1=\"225.0\" x2=\"365.8\" y2=\"225.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"370.0,225.0 363.6,227.7 363.6,222.3\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"250.0\" x2=\"70.0\" y2=\"14.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"70.0,10.0 72.7,16.4 67.3,16.4\" fill=\"#1e293b\"/><text x=\"366.0\" y=\"241.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"78.0\" y=\"18.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polygon points=\"218.8,225.0 218.8,40.3 220.5,39.3 222.1,38.5 223.8,37.7 225.4,37.0 227.1,36.4 228.7,35.9 230.4,35.5 232.0,35.2 233.7,35.1 235.3,35.0 237.0,35.1 238.6,35.2 240.3,35.5 241.9,35.9 243.6,36.5 245.3,37.1 246.9,37.9 248.6,38.8 250.2,39.9 251.9,41.1 253.5,42.4 255.2,43.9 256.8,45.5 258.5,47.2 260.1,49.1 261.8,51.1 263.4,53.3 265.1,55.7 266.7,58.2 268.4,60.8 270.1,63.7 271.7,66.6 273.4,69.8 275.0,73.1 276.7,76.6 278.3,80.2 280.0,84.0 281.6,88.0 283.3,92.2 284.9,96.6 286.6,101.1 288.2,105.8 289.9,110.7 291.5,115.8 293.2,121.1 294.9,126.6 296.5,132.3 298.2,138.2 299.8,144.2 301.5,150.5 303.1,157.0 304.8,163.7 306.4,170.6 308.1,177.7 309.7,185.1 311.4,192.6 313.0,200.4 314.7,208.4 316.3,216.6 318.0,225.0\" fill=\"#64748b\" fill-opacity=\"0.3\"/><polygon points=\"132.0,225.0 132.0,164.9 133.4,162.5 134.9,160.2 136.3,157.8 137.8,155.4 139.2,153.0 140.7,150.5 142.1,148.1 143.6,145.6 145.0,143.1 146.5,140.7 147.9,138.2 149.4,135.7 150.8,133.2 152.3,130.7 153.7,128.2 155.1,125.7 156.6,123.2 158.0,120.8 159.5,118.3 160.9,115.8 162.4,113.3 163.8,110.9 165.3,108.4 166.7,106.0 168.2,103.6 169.6,101.2 171.1,98.8 172.5,96.5 174.0,94.1 175.4,91.8 176.8,89.5 178.3,87.2 179.7,85.0 181.2,82.8 182.6,80.6 184.1,78.5 185.5,76.3 187.0,74.3 188.4,72.2 189.9,70.2 191.3,68.2 192.8,66.3 194.2,64.4 195.7,62.6 197.1,60.8 198.5,59.0 200.0,57.3 201.4,55.7 202.9,54.1 204.3,52.5 205.8,51.0 207.2,49.6 208.7,48.2 210.1,46.9 211.6,45.6 213.0,44.5 214.5,43.3 215.9,42.3 217.4,41.3 218.8,40.3 218.8,225.0\" fill=\"#2563eb\" fill-opacity=\".18\"/><polyline points=\"35.9,197.4 37.3,199.8 38.7,202.0 40.1,204.2 41.5,206.2 43.0,208.1 44.4,209.9 45.8,211.6 47.2,213.1 48.6,214.6 50.0,216.0 51.4,217.3 52.8,218.4 54.2,219.5 55.6,220.5 57.1,221.3 58.5,222.1 59.9,222.8 61.3,223.4 62.7,223.9 64.1,224.3 65.5,224.6 66.9,224.8 68.3,224.9 69.8,225.0 71.2,225.0 72.6,224.9 74.0,224.7 75.4,224.4 76.8,224.1 78.2,223.6 79.6,223.1 81.0,222.6 82.4,221.9 83.9,221.2 85.3,220.4 86.7,219.6 88.1,218.7 89.5,217.7 90.9,216.7 92.3,215.5 93.7,214.4 95.1,213.2 96.6,211.9 98.0,210.5 99.4,209.1 100.8,207.7 102.2,206.2 103.6,204.6 105.0,203.0 106.4,201.4 107.8,199.7 109.2,198.0 110.7,196.2 112.1,194.4 113.5,192.5 114.9,190.6 116.3,188.6 117.7,186.7 119.1,184.7 120.5,182.6 121.9,180.5 123.4,178.4 124.8,176.3 126.2,174.1 127.6,171.9 129.0,169.7 130.4,167.4 131.8,165.2 133.2,162.9 134.6,160.6 136.0,158.3 137.5,155.9 138.9,153.6 140.3,151.2 141.7,148.8 143.1,146.4 144.5,144.0 145.9,141.6 147.3,139.2 148.7,136.8 150.2,134.3 151.6,131.9 153.0,129.5 154.4,127.0 155.8,124.6 157.2,122.2 158.6,119.8 160.0,117.4 161.4,114.9 162.8,112.5 164.3,110.2 165.7,107.8 167.1,105.4 168.5,103.1 169.9,100.7 171.3,98.4 172.7,96.1 174.1,93.8 175.5,91.6 176.9,89.3 178.4,87.1 179.8,85.0 181.2,82.8 182.6,80.7 184.0,78.6 185.4,76.5 186.8,74.5 188.2,72.5 189.6,70.5 191.1,68.6 192.5,66.7 193.9,64.8 195.3,63.0 196.7,61.3 198.1,59.6 199.5,57.9 200.9,56.3 202.3,54.7 203.7,53.2 205.2,51.7 206.6,50.3 208.0,48.9 209.4,47.6 210.8,46.3 212.2,45.1 213.6,44.0 215.0,42.9 216.4,41.9 217.9,40.9 219.3,40.0 220.7,39.2 222.1,38.5 223.5,37.8 224.9,37.2 226.3,36.6 227.7,36.2 229.1,35.8 230.5,35.5 232.0,35.2 233.4,35.1 234.8,35.0 236.2,35.0 237.6,35.1 239.0,35.3 240.4,35.6 241.8,35.9 243.2,36.3 244.7,36.9 246.1,37.5 247.5,38.2 248.9,39.0 250.3,40.0 251.7,41.0 253.1,42.1 254.5,43.3 255.9,44.6 257.3,46.0 258.8,47.5 260.2,49.2 261.6,50.9 263.0,52.7 264.4,54.7 265.8,56.8 267.2,58.9 268.6,61.2 270.0,63.6 271.5,66.2 272.9,68.8 274.3,71.6 275.7,74.5 277.1,77.5 278.5,80.6 279.9,83.9 281.3,87.3 282.7,90.8 284.1,94.5 285.6,98.3 287.0,102.2 288.4,106.2 289.8,110.4 291.2,114.7 292.6,119.2 294.0,123.8 295.4,128.6 296.8,133.5 298.3,138.5 299.7,143.7 301.1,149.0 302.5,154.5 303.9,160.1 305.3,165.9 306.7,171.8 308.1,177.9 309.5,184.2 310.9,190.6 312.4,197.1 313.8,203.9 315.2,210.7 316.6,217.8 318.0,225.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"218.8\" y1=\"225.0\" x2=\"218.8\" y2=\"40.3\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"70.0\" y=\"242.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><text x=\"218.8\" y=\"242.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2.4</text><text x=\"318.0\" y=\"242.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.0</text><text x=\"175.4\" y=\"184.9\" font-size=\"13\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5</text><text x=\"277.7\" y=\"176.9\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5</text><text x=\"132.0\" y=\"242.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"222.8\" y=\"32.3\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">median</text></svg>"
+              }
+            },
+            {
+              "explain": "A value with \\(50\\%\\) of the probability on each side is the MEDIAN: \\(P(X\\le2.4)=P(X\\ge2.4)=0.5\\).",
+              "work": "\\(x=2.4\\ \\text{is the median}\\)"
+            },
+            {
+              "explain": "Why not the others: the MEAN is the balance point \\(E(X)=\\int xf(x)dx\\) (for a skewed curve it is not the median). The MODE is the peak (the highest point of the curve is at \\(x=\\dfrac83\\approx2.67\\), to the right of \\(2.4\\)). The UPPER QUARTILE would leave only \\(0.25\\) to the right.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "area of \\(0.5\\) square units to the right",
+              "note": "\\(50\\%\\) on each side of the line = median."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     }

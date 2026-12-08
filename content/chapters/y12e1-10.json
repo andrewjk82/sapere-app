@@ -1078,6 +1078,163 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 240\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"10.0\" y1=\"212.0\" x2=\"320.0\" y2=\"212.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"118,110 118,212 295,212\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"175.0\" y=\"200.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><rect x=\"40\" y=\"166\" width=\"78\" height=\"46\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"79.0\" y=\"196.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><rect x=\"76\" y=\"128\" width=\"36\" height=\"38\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"91.0\" y=\"152.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"118\" cy=\"104\" r=\"7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><polygon points=\"187.3,150.0 221.9,170.0 232.9,150.9 198.3,130.9\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"212.1\" y=\"155.5\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><path d=\"M111,128 L111,104 A7,7 0 0 1 121.5,97.9 L192.8,140.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M262.1,193.0 A38,38 0 0 0 257.0,212.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"243.0\" y=\"206.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><line x1=\"20.0\" y1=\"58.0\" x2=\"45.2\" y2=\"58.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"50.0,58.0 42.6,61.1 42.6,54.9\" fill=\"#1e293b\"/><line x1=\"20.0\" y1=\"58.0\" x2=\"20.0\" y2=\"32.8\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"20.0,28.0 23.1,35.4 16.9,35.4\" fill=\"#1e293b\"/><text x=\"54.0\" y=\"52.0\" font-size=\"13\" fill=\"#1e293b\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">i</text><text x=\"12.0\" y=\"28.0\" font-size=\"13\" fill=\"#1e293b\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">j</text></svg>"
           }
+        },
+        {
+          "id": "killara2020-e1-q13ci",
+          "type": "review",
+          "stem": "Sienna intends to row her boat from the south bank of a river to meet with her friends on the north bank. The river is \\(100\\) metres wide. Sienna's rowing speed is \\(5\\) metres per second when the water is still. The river is flowing east at a rate of \\(4\\) metres per second. Sienna's boat is also being impacted by a wind blowing from the south-west, which pushed the boat at \\(8\\) metres per second. She starts rowing across the river by steering the boat such that it is perpendicular to the south bank. Show that the velocity of Sienna's boat can be expressed as the component vector: \\(\\left(4+4\\sqrt{2}\\right)\\underset{\\sim}{i}+\\left(5+4\\sqrt{2}\\right)\\underset{\\sim}{j}\\)",
+          "difficulty": "medium",
+          "answer": "Take \\(\\underset{\\sim}{i}\\) east and \\(\\underset{\\sim}{j}\\) north. Rowing: \\(5\\underset{\\sim}{j}\\). Current: \\(4\\underset{\\sim}{i}\\). Wind from the south-west pushes toward the north-east at \\(8\\): \\(8\\cos45^\\circ\\underset{\\sim}{i}+8\\sin45^\\circ\\underset{\\sim}{j}=4\\sqrt2\\underset{\\sim}{i}+4\\sqrt2\\underset{\\sim}{j}\\). Sum: \\(\\left(4+4\\sqrt2\\right)\\underset{\\sim}{i}+\\left(5+4\\sqrt2\\right)\\underset{\\sim}{j}\\).",
+          "hint": "Set \\(\\underset{\\sim}{i}=\\) east, \\(\\underset{\\sim}{j}=\\) north. Write each effect (rowing, current, wind) as a vector, then ADD them. The wind from the SOUTH-WEST pushes toward the NORTH-EAST, \\(45^\\circ\\) from both axes.",
+          "steps": [
+            {
+              "explain": "Choose axes: \\(\\underset{\\sim}{i}\\) points east, \\(\\underset{\\sim}{j}\\) points north. The boat is steered perpendicular to the south bank, i.e. north.",
+              "work": ""
+            },
+            {
+              "explain": "Rowing velocity: \\(5\\) m/s north.",
+              "work": "\\(\\underset{\\sim}{v}_{\\text{row}}=5\\underset{\\sim}{j}\\)"
+            },
+            {
+              "explain": "Current: \\(4\\) m/s east.",
+              "work": "\\(\\underset{\\sim}{v}_{\\text{current}}=4\\underset{\\sim}{i}\\)"
+            },
+            {
+              "explain": "Wind: it BLOWS FROM the south-west, so it pushes the boat TOWARD the north-east, at \\(45^\\circ\\) to east and north. Resolve the \\(8\\) m/s into components.",
+              "work": "\\(\\begin{aligned}\\underset{\\sim}{v}_{\\text{wind}}&=8\\cos45^\\circ\\,\\underset{\\sim}{i}+8\\sin45^\\circ\\,\\underset{\\sim}{j}\\\\ &=8\\times\\dfrac{\\sqrt{2}}{2}\\underset{\\sim}{i}+8\\times\\dfrac{\\sqrt{2}}{2}\\underset{\\sim}{j}=4\\sqrt{2}\\,\\underset{\\sim}{i}+4\\sqrt{2}\\,\\underset{\\sim}{j}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"100.0\" y1=\"270.0\" x2=\"174.0\" y2=\"270.0\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"180.0,270.0 170.8,273.9 170.8,266.1\" fill=\"#047857\"/><line x1=\"180.0\" y1=\"270.0\" x2=\"180.0\" y2=\"176.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"180.0,170.0 183.9,179.2 176.1,179.2\" fill=\"#2563eb\"/><line x1=\"180.0\" y1=\"170.0\" x2=\"288.9\" y2=\"61.1\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"293.1,56.9 289.4,66.1 283.9,60.6\" fill=\"#d97706\"/><line x1=\"180.0\" y1=\"170.0\" x2=\"293.1\" y2=\"170.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"293.1\" y1=\"170.0\" x2=\"293.1\" y2=\"56.9\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"270.0\" x2=\"288.7\" y2=\"61.8\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"293.1,56.9 289.5,67.2 283.2,61.5\" fill=\"#dc2626\"/><circle cx=\"100.0\" cy=\"270.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"140.0\" y=\"288.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">current 4 (east)</text><text x=\"188.0\" y=\"224.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">rowing 5 (north)</text><text x=\"224.6\" y=\"101.4\" font-size=\"12\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">wind 8</text><text x=\"236.6\" y=\"186.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4√2</text><text x=\"301.1\" y=\"117.4\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4√2</text><text x=\"130.0\" y=\"216.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">boat velocity</text></svg>"
+              }
+            },
+            {
+              "explain": "Add the three velocities: collect the \\(\\underset{\\sim}{i}\\) terms and the \\(\\underset{\\sim}{j}\\) terms.",
+              "work": "\\(\\begin{aligned}\\underset{\\sim}{v}&=4\\underset{\\sim}{i}+5\\underset{\\sim}{j}+4\\sqrt{2}\\underset{\\sim}{i}+4\\sqrt{2}\\underset{\\sim}{j}\\\\ &=\\left(4+4\\sqrt{2}\\right)\\underset{\\sim}{i}+\\left(5+4\\sqrt{2}\\right)\\underset{\\sim}{j}\\ \\checkmark\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that the velocity",
+              "note": "Resolve each effect into \\(\\underset{\\sim}{i}\\), \\(\\underset{\\sim}{j}\\) and add."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2020-e1-q13cii",
+          "type": "mc",
+          "stem": "Sienna intends to row her boat from the south bank of a river to meet with her friends on the north bank. The river is \\(100\\) metres wide. Sienna's rowing speed is \\(5\\) metres per second when the water is still. The river is flowing east at a rate of \\(4\\) metres per second. Sienna's boat is also being impacted by a wind blowing from the south-west, which pushed the boat at \\(8\\) metres per second. She starts rowing across the river by steering the boat such that it is perpendicular to the south bank. Calculate the speed of the boat, correct to \\(2\\) decimal places.",
+          "difficulty": "medium",
+          "options": [
+            "\\(14.38\\) m/s",
+            "\\(20.32\\) m/s",
+            "\\(206.82\\) m/s",
+            "\\(6.40\\) m/s"
+          ],
+          "answer": 0,
+          "hint": "Speed is the MAGNITUDE of the velocity vector from part (i): \\(\\sqrt{(\\text{i-component})^{2}+(\\text{j-component})^{2}}\\). Use \\(4+4\\sqrt2\\approx9.657\\) and \\(5+4\\sqrt2\\approx10.657\\).",
+          "steps": [
+            {
+              "explain": "The velocity is \\(\\left(4+4\\sqrt{2}\\right)\\underset{\\sim}{i}+\\left(5+4\\sqrt{2}\\right)\\underset{\\sim}{j}\\), so the two perpendicular components form a right-angled triangle whose hypotenuse is the speed.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"40.0\" y1=\"210.0\" x2=\"233.1\" y2=\"210.0\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"233.1\" y1=\"210.0\" x2=\"233.1\" y2=\"-3.1\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"210.0\" x2=\"226.7\" y2=\"3.8\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"231.1,-1.1 227.5,9.2 221.2,3.5\" fill=\"#dc2626\"/><rect x=\"223.1370849898476\" y=\"200\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"136.6\" y=\"228.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 + 4√2  (east)</text><text x=\"241.1\" y=\"103.4\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5 + 4√2</text><text x=\"126.6\" y=\"97.4\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">speed</text></svg>"
+              }
+            },
+            {
+              "explain": "Pythagoras: square each component. \\((4+4\\sqrt2)^{2}=16+32\\sqrt2+32\\) and \\((5+4\\sqrt2)^{2}=25+40\\sqrt2+32\\).",
+              "work": "\\(\\begin{aligned}|\\underset{\\sim}{v}|^{2}&=\\left(48+32\\sqrt{2}\\right)+\\left(57+40\\sqrt{2}\\right)\\\\ &=105+72\\sqrt{2}\\approx206.82\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take the square root.",
+              "work": "\\(\\begin{aligned}|\\underset{\\sim}{v}|&=\\sqrt{105+72\\sqrt{2}}\\approx14.38\\ \\text{ms}^{-1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B (\\(20.32\\)) ADDS the components (\\(9.66+10.66\\)) instead of using Pythagoras. C (\\(206.82\\)) forgets the square root. D (\\(6.40\\)) is the speed with NO wind: \\(\\sqrt{4^{2}+5^{2}}=\\sqrt{41}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Calculate the speed",
+              "note": "Speed \\(=|\\underset{\\sim}{v}|\\) (magnitude), 2 d.p."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2020-e1-q13ciii",
+          "type": "mc",
+          "stem": "Sienna intends to row her boat from the south bank of a river to meet with her friends on the north bank. The river is \\(100\\) metres wide. Sienna's rowing speed is \\(5\\) metres per second when the water is still. The river is flowing east at a rate of \\(4\\) metres per second. Sienna's boat is also being impacted by a wind blowing from the south-west, which pushed the boat at \\(8\\) metres per second. She starts rowing across the river by steering the boat such that it is perpendicular to the south bank. Determine the distance rowed from Sienna's starting point to her landing point and how long it will take her to reach the north bank.",
+          "difficulty": "hard",
+          "options": [
+            "Distance \\(\\approx134.95\\) m, time \\(\\approx9.38\\) s",
+            "Distance \\(=100\\) m, time \\(\\approx9.38\\) s",
+            "Distance \\(\\approx128.06\\) m, time \\(=20\\) s",
+            "Distance \\(\\approx134.95\\) m, time \\(=20\\) s"
+          ],
+          "answer": 0,
+          "hint": "Only the NORTH component of the velocity carries the boat across the \\(100\\) m width, so \\(\\text{time}=\\dfrac{100}{5+4\\sqrt2}\\). Then the boat travels along its velocity vector: \\(\\text{distance}=\\text{speed}\\times\\text{time}\\).",
+          "steps": [
+            {
+              "explain": "Time to cross: the width of \\(100\\) m is covered by the north (\\(\\underset{\\sim}{j}\\)) component only, \\(5+4\\sqrt2\\approx10.657\\) m/s.",
+              "work": "\\(\\begin{aligned}t&=\\dfrac{100}{5+4\\sqrt{2}}\\approx9.38\\ \\text{s}\\end{aligned}\\)"
+            },
+            {
+              "explain": "East drift during that time uses the \\(\\underset{\\sim}{i}\\) component \\(4+4\\sqrt2\\approx9.657\\) m/s.",
+              "work": "\\(\\begin{aligned}\\text{drift}&=9.657\\times9.384\\approx90.62\\ \\text{m}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The path from start to landing point is the hypotenuse of a right-angled triangle with legs \\(100\\) m (across) and \\(90.62\\) m (downstream).",
+              "work": "\\(\\begin{aligned}d&=\\sqrt{100^{2}+90.62^{2}}\\approx\\sqrt{18\\,212}\\approx134.95\\ \\text{m}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"20\" y=\"60.0\" width=\"340\" height=\"170.0\" fill=\"#dbeafe\" fill-opacity=\".35\"/><line x1=\"20.0\" y1=\"230.0\" x2=\"360.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"60.0\" x2=\"360.0\" y2=\"60.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"230.0\" x2=\"183.2\" y2=\"230.0\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"183.2\" y1=\"230.0\" x2=\"183.2\" y2=\"60.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"230.0\" x2=\"177.4\" y2=\"67.4\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"181.2,62.0 178.8,72.7 171.8,67.7\" fill=\"#dc2626\"/><text x=\"121.6\" y=\"248.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">drift east ≈ 90.62 m</text><text x=\"191.2\" y=\"145.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100 m</text><text x=\"111.6\" y=\"139.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">distance rowed</text><text x=\"355.0\" y=\"248.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">south bank</text><text x=\"355.0\" y=\"52.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">north bank</text></svg>"
+              }
+            },
+            {
+              "explain": "Check: speed \\(\\times\\) time \\(=14.38\\times9.384\\approx134.95\\) m. Same answer.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B takes the distance as the width \\(100\\) m (ignores the downstream drift). C uses no wind: time \\(\\dfrac{100}{5}=20\\) s and speed \\(\\sqrt{41}\\). D mixes the right distance with the no-wind time.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "how long it will take her",
+              "note": "Time \\(=\\dfrac{100}{\\text{north component}}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -3563,6 +3720,140 @@
           "meta": {
             "source": "Hills Grammar 2025 Trial HSC Mathematics Extension 1",
             "school": "The Hills Grammar School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2020-e1-q14ci",
+          "type": "review",
+          "stem": "A particle is projected from \\(O\\), with speed \\(V\\ \\text{ms}^{-1}\\) at an angle of elevation of \\(\\alpha\\) to the horizontal on a flat plane. You may assume the following equations of motion of the projectile: \\(\\ddot{\\underset{\\sim}{r}}=-g\\underset{\\sim}{j}\\), \\(\\dot{\\underset{\\sim}{r}}=(V\\cos\\alpha)\\underset{\\sim}{i}+(-gt+V\\sin\\alpha)\\underset{\\sim}{j}\\), \\(\\underset{\\sim}{r}=(Vt\\cos\\alpha)\\underset{\\sim}{i}+\\left(-\\dfrac{gt^{2}}{2}+Vt\\sin\\alpha\\right)\\underset{\\sim}{j}\\). Prove that the horizontal range of the projectile is given by \\(\\dfrac{V^{2}\\sin2\\alpha}{g}\\) metres",
+          "difficulty": "medium",
+          "answer": "The particle lands when the \\(\\underset{\\sim}{j}\\)-component of \\(\\underset{\\sim}{r}\\) is \\(0\\): \\(t\\left(-\\dfrac{gt}{2}+V\\sin\\alpha\\right)=0\\Rightarrow t=\\dfrac{2V\\sin\\alpha}{g}\\). Then range \\(=Vt\\cos\\alpha=\\dfrac{2V^{2}\\sin\\alpha\\cos\\alpha}{g}=\\dfrac{V^{2}\\sin2\\alpha}{g}\\).",
+          "hint": "The RANGE is the horizontal distance when the particle is back on the ground, i.e. when the VERTICAL component of the position is \\(0\\) (\\(t\\ne0\\)). Find that time first, then put it into the horizontal component.",
+          "steps": [
+            {
+              "explain": "Position components: \\(x=Vt\\cos\\alpha\\) and \\(y=-\\dfrac{gt^{2}}{2}+Vt\\sin\\alpha\\).",
+              "work": ""
+            },
+            {
+              "explain": "Back on the ground: \\(y=0\\). Factorise \\(t\\) and reject \\(t=0\\) (the launch).",
+              "work": "\\(\\begin{aligned}t\\left(-\\dfrac{gt}{2}+V\\sin\\alpha\\right)&=0\\\\ t&=\\dfrac{2V\\sin\\alpha}{g}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute into \\(x=Vt\\cos\\alpha\\).",
+              "work": "\\(\\begin{aligned}x&=V\\cos\\alpha\\cdot\\dfrac{2V\\sin\\alpha}{g}\\\\ &=\\dfrac{2V^{2}\\sin\\alpha\\cos\\alpha}{g}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use the double angle formula \\(2\\sin\\alpha\\cos\\alpha=\\sin2\\alpha\\).",
+              "work": "\\(\\begin{aligned}x&=\\dfrac{V^{2}\\sin2\\alpha}{g}\\ \\text{metres}\\ \\checkmark\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove that the horizontal range",
+              "note": "Range: set \\(y=0\\), \\(t\\ne0\\), then \\(x=Vt\\cos\\alpha\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2020-e1-q14cii",
+          "type": "review",
+          "stem": "A particle is projected from \\(O\\), with speed \\(V\\ \\text{ms}^{-1}\\) at an angle of elevation of \\(\\alpha\\) to the horizontal on a flat plane. You may assume the following equations of motion of the projectile: \\(\\ddot{\\underset{\\sim}{r}}=-g\\underset{\\sim}{j}\\), \\(\\dot{\\underset{\\sim}{r}}=(V\\cos\\alpha)\\underset{\\sim}{i}+(-gt+V\\sin\\alpha)\\underset{\\sim}{j}\\), \\(\\underset{\\sim}{r}=(Vt\\cos\\alpha)\\underset{\\sim}{i}+\\left(-\\dfrac{gt^{2}}{2}+Vt\\sin\\alpha\\right)\\underset{\\sim}{j}\\). A garden sprinkler sprays water symmetrically about a vertical axis at a constant speed \\(V\\ \\text{ms}^{-1}\\). The initial direction of spray varies continuously between angles of \\(15^\\circ\\) and \\(60^\\circ\\) to the horizontal. Prove that, from the fixed position \\(O\\) on the level ground, the sprinkler will wet the surface of an annular region with internal and external radii \\(\\dfrac{V^{2}}{2g}\\) metres and \\(\\dfrac{V^{2}}{g}\\) metres respectively.",
+          "difficulty": "hard",
+          "answer": "Range \\(R(\\alpha)=\\dfrac{V^{2}\\sin2\\alpha}{g}\\) for \\(15^\\circ\\le\\alpha\\le60^\\circ\\), so \\(30^\\circ\\le2\\alpha\\le120^\\circ\\). \\(\\sin2\\alpha\\) increases from \\(\\sin30^\\circ=\\dfrac12\\) to \\(\\sin90^\\circ=1\\) (at \\(\\alpha=45^\\circ\\)) then decreases to \\(\\sin120^\\circ=\\dfrac{\\sqrt3}{2}>\\dfrac12\\). So the minimum range is \\(\\dfrac{V^{2}}{2g}\\) (at \\(15^\\circ\\)) and the maximum is \\(\\dfrac{V^{2}}{g}\\) (at \\(45^\\circ\\)). The angle varies continuously, so every distance between is reached: an annulus with these radii.",
+          "hint": "Use the range formula from (i). Check \\(\\sin2\\alpha\\) over \\(2\\alpha\\in[30^\\circ,120^\\circ]\\): where is it smallest, where largest? Compare the two ENDS (\\(30^\\circ\\) and \\(120^\\circ\\)) and the peak.",
+          "steps": [
+            {
+              "explain": "Range formula (part (i)): the water lands at distance \\(R(\\alpha)=\\dfrac{V^{2}\\sin2\\alpha}{g}\\) from \\(O\\). Here \\(15^\\circ\\le\\alpha\\le60^\\circ\\), so \\(30^\\circ\\le2\\alpha\\le120^\\circ\\).",
+              "work": ""
+            },
+            {
+              "explain": "MAXIMUM: \\(\\sin2\\alpha\\) has its greatest value \\(1\\) at \\(2\\alpha=90^\\circ\\), i.e. \\(\\alpha=45^\\circ\\) (inside the allowed interval).",
+              "work": "\\(\\begin{aligned}R_{\\max}&=\\dfrac{V^{2}\\sin90^\\circ}{g}=\\dfrac{V^{2}}{g}\\end{aligned}\\)"
+            },
+            {
+              "explain": "MINIMUM: \\(\\sin2\\alpha\\) rises to \\(1\\) then falls, so the smallest value is at one of the ENDS: \\(\\sin30^\\circ=\\dfrac12\\) or \\(\\sin120^\\circ=\\dfrac{\\sqrt3}{2}\\approx0.87\\). The smaller is \\(\\dfrac12\\), at \\(\\alpha=15^\\circ\\).",
+              "work": "\\(\\begin{aligned}R_{\\min}&=\\dfrac{V^{2}\\sin30^\\circ}{g}=\\dfrac{V^{2}}{2g}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The angle varies continuously, so the range takes every value from \\(R_{\\min}\\) to \\(R_{\\max}\\). The sprinkler is symmetric about its vertical axis, so the wet region is a ring (annulus) centred at \\(O\\).",
+              "work": "\\(\\text{internal radius }\\dfrac{V^{2}}{2g},\\quad\\text{external radius }\\dfrac{V^{2}}{g}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"180\" cy=\"150\" r=\"130\" fill=\"#2563eb\" fill-opacity=\".18\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"180\" cy=\"150\" r=\"65.0\" fill=\"#fff\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><line x1=\"180.0\" y1=\"150.0\" x2=\"245.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"180.0\" cy=\"150.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"172.0\" y=\"166.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"180.0\" y1=\"150.0\" x2=\"50.0\" y2=\"150.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"212.5\" y=\"181.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V²</text><line x1=\"205.1\" y1=\"184.0\" x2=\"219.9\" y2=\"184.0\" stroke=\"#dc2626\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"212.5\" y=\"195.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2g</text><text x=\"212.5\" y=\"170.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">internal</text><text x=\"83.0\" y=\"171.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V²</text><line x1=\"75.6\" y1=\"174.0\" x2=\"90.4\" y2=\"174.0\" stroke=\"#2563eb\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"83.0\" y=\"185.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">g</text><text x=\"83.0\" y=\"142.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">external</text></svg>"
+              }
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "internal and external radii",
+              "note": "Min range at \\(15^\\circ\\) (\\(\\sin30^\\circ=\\dfrac12\\)), max at \\(45^\\circ\\) (\\(\\sin90^\\circ=1\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2020-e1-q14ciii",
+          "type": "review",
+          "stem": "A particle is projected from \\(O\\), with speed \\(V\\ \\text{ms}^{-1}\\) at an angle of elevation of \\(\\alpha\\) to the horizontal on a flat plane. You may assume the following equations of motion of the projectile: \\(\\ddot{\\underset{\\sim}{r}}=-g\\underset{\\sim}{j}\\), \\(\\dot{\\underset{\\sim}{r}}=(V\\cos\\alpha)\\underset{\\sim}{i}+(-gt+V\\sin\\alpha)\\underset{\\sim}{j}\\), \\(\\underset{\\sim}{r}=(Vt\\cos\\alpha)\\underset{\\sim}{i}+\\left(-\\dfrac{gt^{2}}{2}+Vt\\sin\\alpha\\right)\\underset{\\sim}{j}\\). A garden sprinkler sprays water symmetrically about a vertical axis at a constant speed \\(V\\ \\text{ms}^{-1}\\). The initial direction of spray varies continuously between angles of \\(15^\\circ\\) and \\(60^\\circ\\) to the horizontal. Deduce that by locating the sprinkler at \\(O\\), a rectangular garden bed of size \\(6\\)m by \\(3\\)m can be completely watered only if \\(\\dfrac{V^{2}}{2g}\\ge1+\\sqrt{7}\\)",
+          "difficulty": "hard",
+          "answer": "Place the bed symmetrically about the line \\(ON\\) with its nearer \\(6\\) m side outside the dry inner disc and its far side \\(3\\) m deeper: \\(ON\\ge\\dfrac{V^{2}}{2g}+3\\), \\(NP=3\\), and the far corner \\(P\\) must satisfy \\(OP\\le\\dfrac{V^{2}}{g}\\). In right triangle \\(ONP\\): \\(OP^{2}=ON^{2}+9\\). So \\(\\left(\\dfrac{V^{2}}{g}\\right)^{2}-9\\ge\\left(\\dfrac{V^{2}}{2g}+3\\right)^{2}\\). Let \\(k=\\dfrac{V^{2}}{2g}\\): \\(4k^{2}-9\\ge k^{2}+6k+9\\Rightarrow k^{2}-2k-6\\ge0\\Rightarrow k\\ge1+\\sqrt7\\) (\\(k>0\\)).",
+          "hint": "The sprinkler only wets points whose distance from \\(O\\) is BETWEEN \\(\\dfrac{V^{2}}{2g}\\) and \\(\\dfrac{V^{2}}{g}\\). Draw the bed in that ring, use the right-angled triangle \\(ONP\\) (Pythagoras) and let \\(k=\\dfrac{V^{2}}{2g}\\) to get a quadratic inequality.",
+          "steps": [
+            {
+              "explain": "From (ii), the wet region is the ring \\(\\dfrac{V^{2}}{2g}\\le\\text{distance from }O\\le\\dfrac{V^{2}}{g}\\). The whole \\(6\\times3\\) bed must lie inside this ring.",
+              "work": ""
+            },
+            {
+              "explain": "Draw the bed symmetric about the line \\(ON\\) (\\(N\\) the midpoint of the far side, \\(NP=3\\)). Its nearer side must be outside the inner circle, so \\(ON\\ge\\dfrac{V^{2}}{2g}+3\\). The farthest point is the corner \\(P\\) and must satisfy \\(OP\\le\\dfrac{V^{2}}{g}\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" width=\"100%\" style=\"max-width:420px;height:auto\" font-family=\"system-ui,sans-serif\"><path d=\"M20.4,235 A189.6,189.6 0 0 1 399.6,235\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><path d=\"M115.2,235 A94.8,94.8 0 0 1 304.8,235\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><rect x=\"132\" y=\"62.2\" width=\"156\" height=\"78\" fill=\"#bbf7d0\" fill-opacity=\".6\" stroke=\"#047857\" stroke-width=\"2.2\"/><line x1=\"210.0\" y1=\"235.0\" x2=\"210.0\" y2=\"62.2\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"235.0\" x2=\"288.0\" y2=\"62.2\" stroke=\"#d97706\" stroke-width=\"2.2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"62.2\" x2=\"288.0\" y2=\"62.2\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"235.0\" r=\"4.2\" fill=\"#1e293b\"/><circle cx=\"210.0\" cy=\"62.2\" r=\"3.8\" fill=\"#1e293b\"/><circle cx=\"288.0\" cy=\"62.2\" r=\"4.2\" fill=\"#1e293b\"/><text x=\"202.0\" y=\"251.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"202.0\" y=\"54.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"296.0\" y=\"56.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"249.0\" y=\"54.2\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"200.0\" y=\"180.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ON</text><text x=\"246.0\" y=\"179.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">OP</text></svg>"
+              }
+            },
+            {
+              "explain": "Right-angled triangle \\(ONP\\) (right angle at \\(N\\)): Pythagoras.",
+              "work": "\\(\\begin{aligned}ON^{2}&=OP^{2}-NP^{2}\\le\\left(\\dfrac{V^{2}}{g}\\right)^{2}-9\\end{aligned}\\)"
+            },
+            {
+              "explain": "Combine with \\(ON\\ge\\dfrac{V^{2}}{2g}+3\\).",
+              "work": "\\(\\begin{aligned}\\left(\\dfrac{V^{2}}{g}\\right)^{2}-9&\\ge\\left(\\dfrac{V^{2}}{2g}+3\\right)^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Let \\(k=\\dfrac{V^{2}}{2g}\\) so \\(\\dfrac{V^{2}}{g}=2k\\), and expand.",
+              "work": "\\(\\begin{aligned}4k^{2}-9&\\ge k^{2}+6k+9\\\\ 3k^{2}-6k-18&\\ge0\\\\ k^{2}-2k-6&\\ge0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Roots of \\(k^{2}-2k-6=0\\): \\(k=\\dfrac{2\\pm\\sqrt{4+24}}{2}=1\\pm\\sqrt{7}\\). The parabola opens upward, so \\(k\\le1-\\sqrt7\\) or \\(k\\ge1+\\sqrt7\\). Since \\(k=\\dfrac{V^{2}}{2g}>0\\) and \\(1-\\sqrt7<0\\):",
+              "work": "\\(\\begin{aligned}\\dfrac{V^{2}}{2g}&\\ge1+\\sqrt{7}\\ \\checkmark\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "completely watered only if",
+              "note": "Bed inside the ring: \\(ON\\ge\\dfrac{V^{2}}{2g}+3\\), \\(OP\\le\\dfrac{V^{2}}{g}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Killara High School",
             "grade": "12",
             "origin": "teacher"
           }

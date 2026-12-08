@@ -943,6 +943,67 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "killara2020-e1-q6",
+          "type": "mc",
+          "stem": "\\(P,Q\\) and \\(R\\) are three collinear points with position vectors \\(\\underset{\\sim}{p},\\underset{\\sim}{q}\\) and \\(\\underset{\\sim}{r}\\) respectively, where \\(Q\\) lies between \\(P\\) and \\(R\\). If \\(\\left|\\overrightarrow{QR}\\right|=\\dfrac12\\left|\\overrightarrow{PQ}\\right|\\), then \\(\\underset{\\sim}{r}\\) is equal to:",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac32\\underset{\\sim}{q}-\\dfrac12\\underset{\\sim}{p}\\)",
+            "\\(\\dfrac32\\underset{\\sim}{p}+\\dfrac12\\underset{\\sim}{q}\\)",
+            "\\(\\dfrac32\\underset{\\sim}{q}-\\dfrac32\\underset{\\sim}{p}\\)",
+            "\\(\\dfrac12\\underset{\\sim}{p}-\\dfrac32\\underset{\\sim}{q}\\)"
+          ],
+          "answer": 0,
+          "hint": "Because \\(Q\\) is BETWEEN \\(P\\) and \\(R\\), the vectors \\(\\overrightarrow{PQ}\\) and \\(\\overrightarrow{QR}\\) point the same way, so \\(\\overrightarrow{QR}=\\dfrac12\\overrightarrow{PQ}\\). Write \\(\\overrightarrow{OR}=\\overrightarrow{OQ}+\\overrightarrow{QR}\\).",
+          "steps": [
+            {
+              "explain": "Vector from \\(P\\) to \\(Q\\): \\(\\overrightarrow{PQ}=\\underset{\\sim}{q}-\\underset{\\sim}{p}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Same direction, half the length: \\(\\overrightarrow{QR}=\\dfrac12\\overrightarrow{PQ}=\\dfrac12\\left(\\underset{\\sim}{q}-\\underset{\\sim}{p}\\right)\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"40.0\" y1=\"200.0\" x2=\"56.9\" y2=\"126.7\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"58.0,122.0 59.4,129.9 53.3,128.5\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"200.0\" x2=\"174.4\" y2=\"85.1\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"178.0,82.0 174.4,89.2 170.4,84.4\" fill=\"#2563eb\"/><line x1=\"40.0\" y1=\"200.0\" x2=\"234.1\" y2=\"64.7\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"238.0,62.0 233.7,68.8 230.2,63.7\" fill=\"#dc2626\"/><line x1=\"60.0\" y1=\"120.0\" x2=\"240.0\" y2=\"60.0\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"60.0\" cy=\"120.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"180.0\" cy=\"80.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"240.0\" cy=\"60.0\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"50.0\" y=\"114.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"180.0\" y=\"68.0\" font-size=\"13\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"248.0\" y=\"56.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"36.0\" y=\"160.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p</text><text x=\"124.0\" y=\"148.0\" font-size=\"13\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">q</text><text x=\"170.0\" y=\"154.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><circle cx=\"40.0\" cy=\"200.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"32.0\" y=\"206.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"90.0\" y=\"84.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">PQ = q − p  (2 parts)</text><text x=\"246.0\" y=\"30.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">QR = 0.5 PQ  (1 part)</text></svg>"
+              }
+            },
+            {
+              "explain": "Go from \\(O\\) to \\(Q\\) and then along \\(\\overrightarrow{QR}\\).",
+              "work": "\\(\\begin{aligned}\\underset{\\sim}{r}&=\\underset{\\sim}{q}+\\dfrac12\\left(\\underset{\\sim}{q}-\\underset{\\sim}{p}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Expand and collect \\(\\underset{\\sim}{q}\\) terms.",
+              "work": "\\(\\begin{aligned}\\underset{\\sim}{r}&=\\underset{\\sim}{q}+\\dfrac12\\underset{\\sim}{q}-\\dfrac12\\underset{\\sim}{p}=\\dfrac32\\underset{\\sim}{q}-\\dfrac12\\underset{\\sim}{p}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with numbers: \\(p=0,q=2\\Rightarrow\\) \\(R\\) is \\(1\\) beyond \\(Q\\), \\(r=3\\); formula \\(\\dfrac32(2)-0=3\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B (sum) is not along the line. C is \\(\\dfrac32\\left(\\underset{\\sim}{q}-\\underset{\\sim}{p}\\right)\\), a vector of length \\(\\dfrac32|PQ|\\) measured from \\(O\\) (it forgets to start from \\(q\\) and \\(p\\) separately). D has the wrong signs (it would put \\(R\\) on the other side of \\(P\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(Q\\) lies between \\(P\\) and \\(R\\)",
+              "note": "Between: \\(\\overrightarrow{QR}\\) is in the SAME direction as \\(\\overrightarrow{PQ}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -1900,6 +1961,63 @@
           "meta": {
             "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
             "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2020-e1-q11ci",
+          "type": "mc",
+          "stem": "Consider vectors \\(\\underset{\\sim}{a}=4\\underset{\\sim}{i}-5\\underset{\\sim}{j}\\) and \\(\\underset{\\sim}{b}=-2\\underset{\\sim}{i}+4\\underset{\\sim}{j}\\). Find the magnitude and direction of \\(\\underset{\\sim}{a}+\\underset{\\sim}{b}\\).",
+          "difficulty": "medium",
+          "options": [
+            "Magnitude \\(\\sqrt5\\); direction \\(26^{\\circ}34'\\) below the positive \\(x\\)-axis (\\(\\theta=-26^{\\circ}34'\\))",
+            "Magnitude \\(\\sqrt5\\); direction \\(26^{\\circ}34'\\) above the positive \\(x\\)-axis",
+            "Magnitude \\(3\\); direction \\(26^{\\circ}34'\\) below the positive \\(x\\)-axis",
+            "Magnitude \\(\\sqrt5\\); direction \\(63^{\\circ}26'\\) below the positive \\(x\\)-axis"
+          ],
+          "answer": 0,
+          "hint": "Add the vectors component by component. Magnitude: \\(\\sqrt{x^{2}+y^{2}}\\). Direction: the angle \\(\\theta\\) with \\(\\tan\\theta=\\dfrac{y}{x}\\); look at the signs to decide whether it is above or below the \\(x\\)-axis.",
+          "steps": [
+            {
+              "explain": "Add the components.",
+              "work": "\\(\\begin{aligned}\\underset{\\sim}{\\mathit{a}}+\\underset{\\sim}{b}&=(4-2)\\underset{\\sim}{i}+(-5+4)\\underset{\\sim}{j}=2\\underset{\\sim}{i}-\\underset{\\sim}{j}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Magnitude (Pythagoras).",
+              "work": "\\(\\begin{aligned}\\left|\\underset{\\sim}{\\mathit{a}}+\\underset{\\sim}{b}\\right|&=\\sqrt{2^{2}+(-1)^{2}}=\\sqrt5\\end{aligned}\\)"
+            },
+            {
+              "explain": "Direction: \\(\\tan\\theta=\\dfrac{-1}{2}\\), with \\(x=2>0\\) and \\(y=-1<0\\) (fourth quadrant, below the \\(x\\)-axis).",
+              "work": "\\(\\begin{aligned}\\theta&=\\tan^{-1}\\left(-\\dfrac12\\right)\\approx-26.57^{\\circ}=-26^{\\circ}34'\\end{aligned}\\)"
+            },
+            {
+              "explain": "The diagram shows \\(a\\) (blue), \\(b\\) (green) placed head-to-tail and the resultant \\(a+b\\) (red) from the origin.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 320\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"38.8\" y1=\"298.0\" x2=\"38.8\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"70.8\" y1=\"298.0\" x2=\"70.8\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"102.8\" y1=\"298.0\" x2=\"102.8\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"134.8\" y1=\"298.0\" x2=\"134.8\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"166.8\" y1=\"298.0\" x2=\"166.8\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"198.8\" y1=\"298.0\" x2=\"198.8\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"230.8\" y1=\"298.0\" x2=\"230.8\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"262.8\" y1=\"298.0\" x2=\"262.8\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"294.8\" y1=\"298.0\" x2=\"294.8\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"288.8\" x2=\"314.0\" y2=\"288.8\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"265.8\" x2=\"314.0\" y2=\"265.8\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"242.8\" x2=\"314.0\" y2=\"242.8\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"219.8\" x2=\"314.0\" y2=\"219.8\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"196.8\" x2=\"314.0\" y2=\"196.8\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"173.8\" x2=\"314.0\" y2=\"173.8\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"150.8\" x2=\"314.0\" y2=\"150.8\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"127.8\" x2=\"314.0\" y2=\"127.8\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"104.8\" x2=\"314.0\" y2=\"104.8\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"81.8\" x2=\"314.0\" y2=\"81.8\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"58.8\" x2=\"314.0\" y2=\"58.8\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"35.8\" x2=\"314.0\" y2=\"35.8\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"150.8\" x2=\"317.8\" y2=\"150.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"322.0,150.8 315.6,153.5 315.6,148.1\" fill=\"#1e293b\"/><line x1=\"134.8\" y1=\"298.0\" x2=\"134.8\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"134.8,14.0 137.5,20.4 132.1,20.4\" fill=\"#1e293b\"/><text x=\"322.0\" y=\"165.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"144.8\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"134.8\" y1=\"150.8\" x2=\"256.8\" y2=\"264.1\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"260.8,267.8 252.3,264.7 257.1,259.6\" fill=\"#2563eb\"/><line x1=\"262.8\" y1=\"265.8\" x2=\"203.8\" y2=\"176.3\" stroke=\"#047857\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"200.8,171.8 208.3,176.8 202.4,180.6\" fill=\"#047857\"/><line x1=\"134.8\" y1=\"150.8\" x2=\"191.2\" y2=\"173.6\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"196.8,175.8 186.8,176.0 189.7,168.7\" fill=\"#dc2626\"/><text x=\"184.4\" y=\"208.3\" font-size=\"13\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"246.8\" y=\"210.6\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b = (−2, 4)</text><text x=\"210.0\" y=\"163.4\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a + b = (2, −1)</text><path d=\"M170.6,168.7 A40,40 0 0 0 174.8,150.8\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.2\"/><text x=\"150.8\" y=\"134.7\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−26°34′</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B ignores the minus sign (above the axis). C adds the magnitudes of the components \\(2+1=3\\) (it is \\(\\sqrt{2^{2}+1^{2}}\\)). D uses \\(\\tan^{-1}2\\) (the angle from the \\(y\\)-axis, not the \\(x\\)-axis).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "magnitude and direction",
+              "note": "Resultant by components; direction \\(\\tan\\theta=\\dfrac yx\\) and check the quadrant."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Killara High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -3812,6 +3930,99 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "killara2020-e1-q11cii",
+          "type": "mc",
+          "stem": "Consider vectors \\(\\underset{\\sim}{a}=4\\underset{\\sim}{i}-5\\underset{\\sim}{j}\\) and \\(\\underset{\\sim}{b}=-2\\underset{\\sim}{i}+4\\underset{\\sim}{j}\\). Calculate the dot product \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(-28\\)",
+            "\\(-12\\)",
+            "\\(12\\)",
+            "\\(28\\)"
+          ],
+          "answer": 0,
+          "hint": "Dot product: multiply the \\(\\underset{\\sim}{i}\\) components, multiply the \\(\\underset{\\sim}{j}\\) components and ADD the two products.",
+          "steps": [
+            {
+              "explain": "\\(\\underset{\\sim}{a}=(4,-5)\\) and \\(\\underset{\\sim}{b}=(-2,4)\\).",
+              "work": "\\(\\begin{aligned}\\underset{\\sim}{\\mathit{a}}\\cdot\\underset{\\sim}{b}&=(4)(-2)+(-5)(4)\\\\ &=-8-20=-28\\end{aligned}\\)"
+            },
+            {
+              "explain": "A negative dot product means the angle between the vectors is obtuse (\\(>90^{\\circ}\\)), which matches the diagram (\\(a\\) points down-right, \\(b\\) up-left).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B (\\(-12\\)) and C (\\(12\\)) come from slips with the second product (for example \\(-8+20=12\\)). D (\\(28\\)) loses the overall minus sign.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "dot product",
+              "note": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=a_{1}b_{1}+a_{2}b_{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2020-e1-q14b",
+          "type": "review",
+          "stem": "If the sum of two unit vectors is a unit vector, (\\(\\underset{\\sim}{a}\\), \\(\\underset{\\sim}{b}\\) and \\(\\underset{\\sim}{a}+\\underset{\\sim}{b}\\) are all unit vectors) prove using vector properties that the magnitude of their difference \\(\\left|\\underset{\\sim}{a}-\\underset{\\sim}{b}\\right|=\\sqrt{3}\\)",
+          "difficulty": "hard",
+          "answer": "\\(|\\mathbf{a}|=|\\mathbf{b}|=|\\mathbf{a}+\\mathbf{b}|=1\\). \\(|\\mathbf{a}+\\mathbf{b}|^{2}=|\\mathbf{a}|^{2}+2\\mathbf{a}\\cdot\\mathbf{b}+|\\mathbf{b}|^{2}\\Rightarrow1=2+2\\mathbf{a}\\cdot\\mathbf{b}\\Rightarrow\\mathbf{a}\\cdot\\mathbf{b}=-\\dfrac12\\). \\(|\\mathbf{a}-\\mathbf{b}|^{2}=|\\mathbf{a}|^{2}-2\\mathbf{a}\\cdot\\mathbf{b}+|\\mathbf{b}|^{2}=1+1+1=3\\), so \\(|\\mathbf{a}-\\mathbf{b}|=\\sqrt3\\).",
+          "hint": "Use \\(|\\mathbf{v}|^{2}=\\mathbf{v}\\cdot\\mathbf{v}\\). Expand \\(|\\mathbf{a}+\\mathbf{b}|^{2}\\) to find \\(\\mathbf{a}\\cdot\\mathbf{b}\\), then expand \\(|\\mathbf{a}-\\mathbf{b}|^{2}\\) with the same dot product.",
+          "steps": [
+            {
+              "explain": "Unit vectors have magnitude \\(1\\). Given: \\(|\\mathbf{a}|=1\\), \\(|\\mathbf{b}|=1\\), \\(|\\mathbf{a}+\\mathbf{b}|=1\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"200.0\" y1=\"200.0\" x2=\"145.0\" y2=\"104.7\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"35.0\" y1=\"104.7\" x2=\"145.0\" y2=\"104.7\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"200.0\" x2=\"194.0\" y2=\"200.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"200.0,200.0 190.8,203.9 190.8,196.1\" fill=\"#2563eb\"/><line x1=\"90.0\" y1=\"200.0\" x2=\"39.0\" y2=\"111.9\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"36.0,106.7 44.0,112.8 37.2,116.7\" fill=\"#047857\"/><line x1=\"90.0\" y1=\"200.0\" x2=\"141.0\" y2=\"112.9\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"144.0,107.7 142.7,117.7 136.0,113.7\" fill=\"#dc2626\"/><line x1=\"35.0\" y1=\"104.7\" x2=\"192.3\" y2=\"195.3\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"197.0,198.0 188.1,196.9 191.6,190.8\" fill=\"#d97706\"/><circle cx=\"90.0\" cy=\"200.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"145.0\" y=\"220.0\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"52.5\" y=\"156.4\" font-size=\"14\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"153.0\" y=\"96.7\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a + b</text><text x=\"208.0\" y=\"170.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a − b</text></svg>"
+              }
+            },
+            {
+              "explain": "Square the magnitude of the sum and expand using \\(|\\mathbf{v}|^{2}=\\mathbf{v}\\cdot\\mathbf{v}\\).",
+              "work": "\\(\\begin{aligned}|\\mathbf{\\mathit{a}}+\\mathbf{b}|^{2}&=(\\mathbf{\\mathit{a}}+\\mathbf{b})\\cdot(\\mathbf{\\mathit{a}}+\\mathbf{b})\\\\ &=|\\mathbf{\\mathit{a}}|^{2}+2\\,\\mathbf{\\mathit{a}}\\cdot\\mathbf{b}+|\\mathbf{b}|^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute the known magnitudes and solve for the dot product.",
+              "work": "\\(\\begin{aligned}1&=1+2\\,\\mathbf{\\mathit{a}}\\cdot\\mathbf{b}+1\\\\ \\mathbf{\\mathit{a}}\\cdot\\mathbf{b}&=-\\dfrac{1}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Now expand the magnitude of the DIFFERENCE the same way (the middle term changes sign).",
+              "work": "\\(\\begin{aligned}|\\mathbf{\\mathit{a}}-\\mathbf{b}|^{2}&=|\\mathbf{\\mathit{a}}|^{2}-2\\,\\mathbf{\\mathit{a}}\\cdot\\mathbf{b}+|\\mathbf{b}|^{2}\\\\ &=1-2\\left(-\\dfrac{1}{2}\\right)+1=3\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take the (positive) square root: \\(|\\mathbf{a}-\\mathbf{b}|=\\sqrt{3}\\). \\(\\checkmark\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "prove using vector properties",
+              "note": "Expand \\(|\\mathbf{a}\\pm\\mathbf{b}|^{2}\\) with dot products."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -4586,6 +4797,63 @@
           "meta": {
             "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
             "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2020-e1-q11ciii",
+          "type": "mc",
+          "stem": "Consider vectors \\(\\underset{\\sim}{a}=4\\underset{\\sim}{i}-5\\underset{\\sim}{j}\\) and \\(\\underset{\\sim}{b}=-2\\underset{\\sim}{i}+4\\underset{\\sim}{j}\\). Find the projection of \\(\\underset{\\sim}{a}\\) in the direction of \\(\\underset{\\sim}{b}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{14}{5}\\underset{\\sim}{i}-\\dfrac{28}{5}\\underset{\\sim}{j}\\)",
+            "\\(-\\dfrac{14}{5}\\underset{\\sim}{i}+\\dfrac{28}{5}\\underset{\\sim}{j}\\)",
+            "\\(-\\dfrac{28}{5}\\underset{\\sim}{i}+\\dfrac{14}{5}\\underset{\\sim}{j}\\)",
+            "\\(-\\dfrac{28}{\\sqrt{20}}\\)"
+          ],
+          "answer": 0,
+          "hint": "Vector projection of \\(\\mathbf a\\) onto \\(\\mathbf b\\): \\(\\dfrac{\\mathbf a\\cdot\\mathbf b}{|\\mathbf b|^{2}}\\,\\mathbf b\\). It lies ALONG \\(\\mathbf b\\) (a multiple of \\(\\mathbf b\\)); the sign comes from the dot product.",
+          "steps": [
+            {
+              "explain": "From part (ii), \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=-28\\). Also \\(|\\underset{\\sim}{b}|^{2}=(-2)^{2}+4^{2}=20\\).",
+              "work": ""
+            },
+            {
+              "explain": "Scalar factor: \\(\\dfrac{-28}{20}=-\\dfrac75\\).",
+              "work": "\\(\\begin{aligned}\\text{proj}_{b}\\,\\mathit{a}&=\\dfrac{-28}{20}\\left(-2\\underset{\\sim}{i}+4\\underset{\\sim}{j}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply through: \\(-\\dfrac75\\times(-2)=\\dfrac{14}{5}\\) and \\(-\\dfrac75\\times4=-\\dfrac{28}{5}\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{14}{5}\\underset{\\sim}{i}-\\dfrac{28}{5}\\underset{\\sim}{j}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 330\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"32.0\" y1=\"308.0\" x2=\"32.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"308.0\" x2=\"62.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"92.0\" y1=\"308.0\" x2=\"92.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"122.0\" y1=\"308.0\" x2=\"122.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"152.0\" y1=\"308.0\" x2=\"152.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"182.0\" y1=\"308.0\" x2=\"182.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"212.0\" y1=\"308.0\" x2=\"212.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"242.0\" y1=\"308.0\" x2=\"242.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"272.0\" y1=\"308.0\" x2=\"272.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"302.0\" y1=\"308.0\" x2=\"302.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"303.5\" x2=\"314.0\" y2=\"303.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"281.2\" x2=\"314.0\" y2=\"281.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"258.8\" x2=\"314.0\" y2=\"258.8\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"236.5\" x2=\"314.0\" y2=\"236.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"214.2\" x2=\"314.0\" y2=\"214.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"191.8\" x2=\"314.0\" y2=\"191.8\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"169.5\" x2=\"314.0\" y2=\"169.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"147.1\" x2=\"314.0\" y2=\"147.1\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"124.8\" x2=\"314.0\" y2=\"124.8\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"102.4\" x2=\"314.0\" y2=\"102.4\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"80.1\" x2=\"314.0\" y2=\"80.1\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"57.8\" x2=\"314.0\" y2=\"57.8\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"35.4\" x2=\"314.0\" y2=\"35.4\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"147.1\" x2=\"317.8\" y2=\"147.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"322.0,147.1 315.6,149.9 315.6,144.4\" fill=\"#1e293b\"/><line x1=\"152.0\" y1=\"308.0\" x2=\"152.0\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"152.0,14.0 154.7,20.4 149.3,20.4\" fill=\"#1e293b\"/><text x=\"322.0\" y=\"162.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"162.0\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"92.0\" y1=\"144.1\" x2=\"92.0\" y2=\"150.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"92.0\" y=\"163.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"212.0\" y1=\"144.1\" x2=\"212.0\" y2=\"150.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"212.0\" y=\"163.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"272.0\" y1=\"144.1\" x2=\"272.0\" y2=\"150.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"272.0\" y=\"163.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"149.0\" y1=\"281.2\" x2=\"155.0\" y2=\"281.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"144.0\" y=\"285.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−6</text><line x1=\"149.0\" y1=\"236.5\" x2=\"155.0\" y2=\"236.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"144.0\" y=\"240.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><line x1=\"149.0\" y1=\"191.8\" x2=\"155.0\" y2=\"191.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"144.0\" y=\"195.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"149.0\" y1=\"102.4\" x2=\"155.0\" y2=\"102.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"144.0\" y=\"106.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"149.0\" y1=\"57.8\" x2=\"155.0\" y2=\"57.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"144.0\" y=\"61.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"152.0\" y1=\"147.1\" x2=\"97.0\" y2=\"64.2\" stroke=\"#047857\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"94.0,59.8 101.5,64.7 95.7,68.6\" fill=\"#047857\"/><line x1=\"152.0\" y1=\"147.1\" x2=\"266.1\" y2=\"257.1\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"270.0,260.8 261.6,257.6 266.5,252.6\" fill=\"#2563eb\"/><line x1=\"272.0\" y1=\"258.8\" x2=\"236.0\" y2=\"272.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"152.0\" y1=\"147.1\" x2=\"230.7\" y2=\"269.2\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"234.0,274.2 225.7,268.6 232.3,264.4\" fill=\"#dc2626\"/><line x1=\"92.0\" y1=\"57.8\" x2=\"56.0\" y2=\"4.1\" stroke=\"#047857\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"84.0\" y=\"61.8\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"278.0\" y=\"254.8\" font-size=\"13\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"228.0\" y=\"288.2\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">projection</text></svg>"
+              }
+            },
+            {
+              "explain": "The projection points OPPOSITE to \\(b\\) (negative factor \\(-\\dfrac75\\)), because the angle between \\(a\\) and \\(b\\) is obtuse.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B is the negative (a wrong sign). C swaps the components. D is \\(\\dfrac{\\mathbf a\\cdot\\mathbf b}{|\\mathbf b|}\\), the SCALAR projection, not a vector.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "projection of \\(\\underset{\\sim}{a}\\) in the direction of \\(\\underset{\\sim}{b}\\)",
+              "note": "\\(\\dfrac{\\mathbf a\\cdot\\mathbf b}{|\\mathbf b|^{2}}\\mathbf b\\); sign from the dot product."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Killara High School",
             "grade": "12",
             "origin": "teacher"
           }

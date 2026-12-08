@@ -399,6 +399,60 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "killara2020-e1-q12a",
+          "type": "mc",
+          "stem": "Find the constant term in the expansion: \\(\\left(4x^{4}-\\dfrac{2}{x^{2}}\\right)^{9}\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\(344\\,064\\)",
+            "\\(-344\\,064\\)",
+            "\\(5376\\)",
+            "\\(21\\,504\\)"
+          ],
+          "answer": 0,
+          "hint": "Write the general term \\(\\dbinom{9}{k}(4x^{4})^{9-k}\\left(-\\dfrac{2}{x^{2}}\\right)^{k}\\). The constant term is where the power of \\(x\\) is \\(0\\): solve for \\(k\\) first.",
+          "steps": [
+            {
+              "explain": "General term of \\((P+Q)^{9}\\) with \\(P=4x^{4}\\), \\(Q=-\\dfrac{2}{x^{2}}=-2x^{-2}\\).",
+              "work": "\\(\\begin{aligned}T_{k+1}&=\\dbinom{9}{k}(4x^{4})^{9-k}(-2x^{-2})^{k}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Collect the powers of \\(x\\): \\((x^{4})^{9-k}=x^{36-4k}\\) and \\((x^{-2})^{k}=x^{-2k}\\).",
+              "work": "\\(\\begin{aligned}T_{k+1}&=\\dbinom{9}{k}4^{9-k}(-2)^{k}\\,x^{36-4k-2k}\\\\ &=\\dbinom{9}{k}4^{9-k}(-2)^{k}\\,x^{36-6k}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Constant term: the power of \\(x\\) must be \\(0\\).",
+              "work": "\\(\\begin{aligned}36-6k&=0\\\\ k&=6\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(k=6\\): \\(\\dbinom{9}{6}=\\dbinom{9}{3}=84\\), \\(4^{3}=64\\), \\((-2)^{6}=64\\) (even power, so positive).",
+              "work": "\\(\\begin{aligned}T_{7}&=84\\times64\\times64\\\\ &=84\\times4096=344\\,064\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B (\\(-344\\,064\\)) uses an odd power of \\((-2)\\) by mistake. C (\\(5376\\)) is \\(84\\times64\\): it forgets the factor \\((-2)^{6}=64\\). D (\\(21\\,504\\)) is \\(84\\times256\\): it uses \\(4^{4}\\) instead of \\(4^{3}\\), i.e. \\(k=5\\) instead of \\(k=6\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "constant term",
+              "note": "Constant term: power of \\(x\\) is \\(0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -5863,6 +5917,66 @@
           "meta": {
             "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
             "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2020-e1-q1",
+          "type": "mc",
+          "stem": "Quentin, Elliott and five friends arrange themselves at random in a circle. What is the probability that Quentin and Elliott are not together?",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"150\" cy=\"130\" r=\"85\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><circle cx=\"150.0\" cy=\"45.0\" r=\"14\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"150.0\" y=\"49.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\">Q</text><circle cx=\"216.5\" cy=\"77.0\" r=\"14\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"216.5\" y=\"81.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\">E</text><circle cx=\"232.9\" cy=\"148.9\" r=\"14\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"232.9\" y=\"152.9\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\">F₁</text><circle cx=\"186.9\" cy=\"206.6\" r=\"14\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"186.9\" y=\"210.6\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\">F₂</text><circle cx=\"113.1\" cy=\"206.6\" r=\"14\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"113.1\" y=\"210.6\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\">F₃</text><circle cx=\"67.1\" cy=\"148.9\" r=\"14\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"67.1\" y=\"152.9\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\">F₄</text><circle cx=\"83.5\" cy=\"77.0\" r=\"14\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"83.5\" y=\"81.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\">F₅</text><text x=\"150.0\" y=\"134.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7 people</text></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{2}{3}\\)",
+            "\\(\\dfrac{5}{6}\\)",
+            "\\(\\dfrac{20}{21}\\)"
+          ],
+          "answer": 1,
+          "hint": "Count arrangements in a CIRCLE: \\(n\\) people give \\((n-1)!\\) arrangements (rotations are the same). Use the complement: find the probability they ARE together, then subtract from \\(1\\).",
+          "steps": [
+            {
+              "explain": "Total arrangements of \\(7\\) people in a circle: fix one person's position and arrange the other \\(6\\).",
+              "work": "\\(\\text{total}=(7-1)!=6!=720\\)"
+            },
+            {
+              "explain": "Quentin and Elliott TOGETHER: glue them into one block. Now there are \\(6\\) objects in a circle, so \\((6-1)!=5!=120\\) arrangements; inside the block they can swap (\\(Q\\,E\\) or \\(E\\,Q\\)): \\(\\times2\\).",
+              "work": "\\(\\text{together}=2\\times5!=240\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"150\" cy=\"130\" r=\"85\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><circle cx=\"150.0\" cy=\"45.0\" r=\"14\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"150.0\" y=\"49.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\">Q</text><circle cx=\"216.5\" cy=\"77.0\" r=\"14\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"216.5\" y=\"81.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\">E</text><circle cx=\"232.9\" cy=\"148.9\" r=\"14\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"232.9\" y=\"152.9\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">F₁</text><circle cx=\"186.9\" cy=\"206.6\" r=\"14\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"186.9\" y=\"210.6\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">F₂</text><circle cx=\"113.1\" cy=\"206.6\" r=\"14\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"113.1\" y=\"210.6\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">F₃</text><circle cx=\"67.1\" cy=\"148.9\" r=\"14\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"67.1\" y=\"152.9\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">F₄</text><circle cx=\"83.5\" cy=\"77.0\" r=\"14\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"83.5\" y=\"81.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">F₅</text><text x=\"158.0\" y=\"17.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">treat Q, E as ONE block</text><text x=\"150.0\" y=\"134.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7 people</text></svg>"
+              }
+            },
+            {
+              "explain": "Probability they are together.",
+              "work": "\\(\\begin{aligned}P(\\text{together})&=\\dfrac{240}{720}=\\dfrac13\\end{aligned}\\)"
+            },
+            {
+              "explain": "Complement: not together.",
+              "work": "\\(\\begin{aligned}P(\\text{not together})&=1-\\dfrac13=\\dfrac23\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A (\\(\\dfrac12\\)) is a guess with no counting. C (\\(\\dfrac56\\)) uses \\(\\dfrac{1}{6}\\) for ‘together’ (forgetting the \\(\\times2\\) swap and the block). D (\\(\\dfrac{20}{21}\\)) treats the seats as a line of \\(7\\) distinguishable places incorrectly.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "not together",
+              "note": "Complement rule: \\(P(\\text{not})=1-P(\\text{together})\\); circular arrangements: \\((n-1)!\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Killara High School",
             "grade": "12",
             "origin": "teacher"
           }
