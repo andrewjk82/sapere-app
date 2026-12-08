@@ -16,7 +16,7 @@ const EXAM_NAME = { 'sch-oc': 'OC', 'sch-selective': 'Selective', 'sch-acer': 'S
 const weekText = (w) => new Date(`${w}T12:00:00`).toLocaleDateString('en-AU', { day: 'numeric', month: 'short' });
 
 // Full screen: one missed question at a time, question on the left, notepad on the right.
-function ReviewPage({ items, onDone, onClose }) {
+export function ReviewPage({ items, onDone, onClose }) {
   const { layout, canChoose, setLayoutChoice, split, setSplit } = useSplitLayout();
   const [index, setIndex] = useState(0);
   const [showAnswer, setShowAnswer] = useState(false);

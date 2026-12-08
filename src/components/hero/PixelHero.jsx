@@ -49,7 +49,7 @@ export default function PixelHero({ config, mood, view = 'full', blinking = fals
 const PET_MOTION = {
   bunny: 'bound', frog: 'bound', slime: 'bound', chick: 'bound',
   penguin: 'waddle', duck: 'waddle',
-  ghost: 'float', bee: 'float', dragon: 'float', owl: 'float', unicorn: 'float',
+  ghost: 'float', flamelet: 'float', bee: 'float', dragon: 'float', owl: 'float', unicorn: 'float',
   turtle: 'crawl', hedgehog: 'crawl', koala: 'crawl',
   mouse: 'scurry', hamster: 'scurry',
   octopus: 'wiggle', axolotl: 'wiggle',
