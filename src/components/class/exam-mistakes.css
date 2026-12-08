@@ -16,3 +16,9 @@
 .exm-note > * { flex: 1; min-height: 0; }
 .exm-muted { color: #7a6a64; font-weight: 700; }
 .exm-empty { text-align: center; padding-top: 80px; }
+
+.exm-btn.exm-btn--hl { background: #fde047; color: #713f12; }
+.exm-hl { position: relative; }
+.exm-hl__layer { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; mix-blend-mode: multiply; }
+.exm-hl__layer.is-active { pointer-events: auto; touch-action: none; cursor: crosshair; }
+.exm-hl__layer polyline { fill: none; stroke: #fde047; stroke-width: 20; stroke-linecap: round; stroke-linejoin: round; opacity: .65; }

@@ -9,6 +9,7 @@ import { useSplitLayout } from '../../utils/useSplitLayout';
 import { SplitPanes, SplitLayoutToggle } from '../SplitPanes';
 import WorkingOutCanvas from '../WorkingOutCanvas';
 import { QuestionBody } from '../ScholarshipTest';
+import HighlightLayer from './HighlightLayer';
 import './exam-mistakes.css';
 
 const EXAM_NAME = { 'sch-oc': 'OC', 'sch-selective': 'Selective', 'sch-acer': 'Scholarship' };
@@ -21,7 +22,11 @@ function ReviewPage({ items, onDone, onClose }) {
   const [showAnswer, setShowAnswer] = useState(false);
   const [pane, setPane] = useState('question');
   const [loaded, setLoaded] = useState({ id: '', question: null });
+  const [highlighting, setHighlighting] = useState(false);
+  const [marks, setMarks] = useState({}); // { questionId: strokes } — kept only while this page is open
   const item = items[Math.min(index, items.length - 1)];
+  const strokes = (item && marks[item.id]) || [];
+  const setStrokes = (next) => setMarks((cur) => ({ ...cur, [item.id]: next }));
 
   useEffect(() => {
     if (!item) return undefined;
@@ -36,7 +41,9 @@ function ReviewPage({ items, onDone, onClose }) {
   const questionPane = (
     <div className="exm-question">
       {!ready ? <p className="exm-muted">Loading…</p> : loaded.question ? (
-        <QuestionBody key={`${item.id}:${showAnswer}`} q={loaded.question} review={showAnswer} />
+        <HighlightLayer key={item.id} active={highlighting} strokes={strokes} onChange={setStrokes}>
+          <QuestionBody key={`${item.id}:${showAnswer}`} q={loaded.question} review={showAnswer} />
+        </HighlightLayer>
       ) : <p className="exm-muted">This question is no longer in the question bank ({item.id}).</p>}
     </div>
   );
@@ -60,6 +67,9 @@ function ReviewPage({ items, onDone, onClose }) {
         {layout === 'tabs' && <button type="button" className="exm-btn" onClick={() => setPane(pane === 'question' ? 'note' : 'question')}>{pane === 'question' ? 'Notes' : 'Question'}</button>}
         {item && (
           <>
+            <button type="button" className={`exm-btn${highlighting ? ' exm-btn--hl' : ''}`} aria-pressed={highlighting} onClick={() => setHighlighting((v) => !v)}>🖍 Highlight</button>
+            {strokes.length > 0 && <button type="button" className="exm-btn" onClick={() => setStrokes(strokes.slice(0, -1))}>Undo</button>}
+            {strokes.length > 0 && <button type="button" className="exm-btn" onClick={() => setStrokes([])}>Clear</button>}
             <button type="button" className="exm-btn" disabled={index === 0} onClick={() => go(-1)}>‹ Prev</button>
             <button type="button" className="exm-btn" disabled={index >= items.length - 1} onClick={() => go(1)}>Next ›</button>
             <button type="button" className="exm-btn exm-btn--primary" onClick={() => setShowAnswer((v) => !v)}>{showAnswer ? 'Hide answer' : 'Show answer'}</button>
