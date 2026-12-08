@@ -59,6 +59,29 @@
   88.1%, 100% { left: 62%; transform: scaleX(1); }
 }
 @keyframes hero-pet-hop { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6%); } }
+/* Each pet's own gait: the span walks, the canvas does the moving about. */
+.hero-pet--bound canvas { animation: hero-pet-bound .7s cubic-bezier(.3, 0, .4, 1) infinite; transform-origin: 50% 100%; }
+@keyframes hero-pet-bound {
+  0%, 100% { transform: translateY(0) scale(1.08, .9); }
+  15% { transform: translateY(0) scale(.94, 1.08); }
+  50% { transform: translateY(-26%) scale(.96, 1.04); }
+  85% { transform: translateY(0) scale(1, 1); }
+}
+.hero-pet--waddle canvas { animation: hero-pet-waddle .5s ease-in-out infinite; transform-origin: 50% 100%; }
+@keyframes hero-pet-waddle { 0%, 100% { transform: rotate(-9deg); } 50% { transform: rotate(9deg) translateY(-3%); } }
+.hero-pet--float { bottom: 14%; }
+.hero-pet--float canvas { animation: hero-pet-float 1.6s ease-in-out infinite; }
+@keyframes hero-pet-float { 0%, 100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-16%) rotate(4deg); } }
+.hero-pet--crawl { animation-duration: 18s; }
+.hero-pet--crawl canvas { animation: hero-pet-crawl 1.2s ease-in-out infinite; transform-origin: 50% 100%; }
+@keyframes hero-pet-crawl { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.06, .94); } }
+.hero-pet--scurry { animation-duration: 5s; }
+.hero-pet--scurry canvas { animation: hero-pet-hop .2s linear infinite; }
+.hero-pet--wiggle canvas { animation: hero-pet-wiggle .9s ease-in-out infinite; transform-origin: 50% 100%; }
+@keyframes hero-pet-wiggle { 0%, 100% { transform: scale(1, 1) skewX(0); } 25% { transform: scale(.92, 1.1) skewX(6deg); } 75% { transform: scale(1.08, .92) skewX(-6deg); } }
+.hero-pet--robot { animation-timing-function: steps(18); }
+.hero-pet--robot canvas { animation: hero-pet-robot .6s steps(2) infinite; }
+@keyframes hero-pet-robot { 0% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-4%) rotate(3deg); } 100% { transform: translateY(0) rotate(0); } }
 @media (prefers-reduced-motion: reduce) { .hero-pet, .hero-pet canvas { animation: none; } }
 
 /* The student's hero head used as their profile picture. */

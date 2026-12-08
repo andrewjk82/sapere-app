@@ -40,10 +40,21 @@ export default function PixelHero({ config, mood, view = 'full', blinking = fals
   return (
     <div className="hero-walk">
       {body}
-      <span className="hero-pet" aria-hidden="true"><canvas ref={petRef} className="hero-canvas" /></span>
+      <span className={`hero-pet hero-pet--${PET_MOTION[look.pet] || 'trot'}`} aria-hidden="true"><canvas ref={petRef} className="hero-canvas" /></span>
     </div>
   );
 }
+
+// How each pet moves while it walks (classes in hero.css). Unlisted pets trot.
+const PET_MOTION = {
+  bunny: 'bound', frog: 'bound', slime: 'bound', chick: 'bound',
+  penguin: 'waddle', duck: 'waddle',
+  ghost: 'float', bee: 'float', dragon: 'float', owl: 'float', unicorn: 'float',
+  turtle: 'crawl', hedgehog: 'crawl', koala: 'crawl',
+  mouse: 'scurry', hamster: 'scurry',
+  octopus: 'wiggle', axolotl: 'wiggle',
+  robot: 'robot',
+};
 
 /** The signed-in student's own hero. */
 export function MyHero(props) {
