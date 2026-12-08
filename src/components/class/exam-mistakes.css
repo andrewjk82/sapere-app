@@ -22,3 +22,5 @@
 .exm-hl__layer { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; mix-blend-mode: multiply; }
 .exm-hl__layer.is-active { pointer-events: auto; touch-action: none; cursor: crosshair; }
 .exm-hl__layer polyline { fill: none; stroke: #fde047; stroke-width: 20; stroke-linecap: round; stroke-linejoin: round; opacity: .65; }
+/* Bigger question text for reading together; the highlighter layer sits outside, so its coordinates are unaffected. */
+.exm-zoom { zoom: 1.3; }

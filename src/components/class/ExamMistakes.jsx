@@ -42,7 +42,9 @@ export function ReviewPage({ items, onDone, onClose }) {
     <div className="exm-question">
       {!ready ? <p className="exm-muted">Loading…</p> : loaded.question ? (
         <HighlightLayer key={item.id} active={highlighting} strokes={strokes} onChange={setStrokes}>
-          <QuestionBody key={`${item.id}:${showAnswer}`} q={loaded.question} review={showAnswer} />
+          <div className="exm-zoom">
+            <QuestionBody key={`${item.id}:${showAnswer}`} q={loaded.question} review={showAnswer} />
+          </div>
         </HighlightLayer>
       ) : <p className="exm-muted">This question is no longer in the question bank ({item.id}).</p>}
     </div>
