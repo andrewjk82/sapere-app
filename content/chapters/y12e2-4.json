@@ -2254,6 +2254,106 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2024-ext2-q11ci",
+          "type": "mc",
+          "stem": "The points \\(A(1,-2,3)\\) and \\(B(-5,4,-1)\\) lie on the line \\(l\\). Find a vector equation for \\(l\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\mathbf{r}=\\begin{pmatrix}1\\\\ -2\\\\ 3\\end{pmatrix}+\\lambda\\begin{pmatrix}-6\\\\ 6\\\\ -4\\end{pmatrix}\\)",
+            "\\(\\mathbf{r}=\\begin{pmatrix}1\\\\ -2\\\\ 3\\end{pmatrix}+\\lambda\\begin{pmatrix}4\\\\ 2\\\\ 2\\end{pmatrix}\\)",
+            "\\(\\mathbf{r}=\\begin{pmatrix}1\\\\ -2\\\\ 3\\end{pmatrix}+\\lambda\\begin{pmatrix}-6\\\\ 6\\\\ 4\\end{pmatrix}\\)",
+            "\\(\\mathbf{r}=\\begin{pmatrix}-5\\\\ 4\\\\ -1\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\\\ -2\\\\ 3\\end{pmatrix}\\)"
+          ],
+          "answer": 0,
+          "hint": "A line needs a point and a DIRECTION. Direction \\(=\\overrightarrow{AB}=B-A\\); use \\(A\\) as the point.",
+          "steps": [
+            {
+              "explain": "Direction vector: \\(\\overrightarrow{AB}=B-A\\).",
+              "work": "\\(\\begin{aligned}\\overrightarrow{AB}&=\\begin{pmatrix}-5-1\\\\ 4-(-2)\\\\ -1-3\\end{pmatrix}=\\begin{pmatrix}-6\\\\ 6\\\\ -4\\end{pmatrix}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take the point \\(A(1,-2,3)\\) as the position vector.",
+              "work": "\\(\\begin{aligned}\\mathbf{r}&=\\begin{pmatrix}1\\\\ -2\\\\ 3\\end{pmatrix}+\\lambda\\begin{pmatrix}-6\\\\ 6\\\\ -4\\end{pmatrix}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(\\lambda=1\\) gives \\((1-6,\\ -2+6,\\ 3-4)=(-5,4,-1)=B\\ \\checkmark\\). (Equivalent answers: direction \\((-3,3,-2)\\), or any non-zero multiple.)",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B uses \\(B+A\\) (a sum, not a difference) as the direction. C has a sign slip in the \\(z\\)-component (\\(+4\\) instead of \\(-4\\)). D uses the position vector of \\(A\\) as the direction.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find a vector equation for \\(l\\)",
+              "note": "Point \\(A\\), direction \\(B-A\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q11cii",
+          "type": "mc",
+          "stem": "The points \\(A(1,-2,3)\\) and \\(B(-5,4,-1)\\) lie on the line \\(l\\). Does the point \\(C(43,-44,29)\\) lie on \\(l\\)?",
+          "difficulty": "medium",
+          "options": [
+            "No: the \\(x\\)- and \\(y\\)-equations give \\(\\lambda=-7\\) but the \\(z\\)-equation gives \\(\\lambda=-6.5\\).",
+            "Yes: \\(\\lambda=-7\\) satisfies all three components.",
+            "No: the \\(x\\)- and \\(y\\)-equations give different values of \\(\\lambda\\).",
+            "Yes: \\(\\lambda=7\\) satisfies all three components."
+          ],
+          "answer": 0,
+          "hint": "Put \\((43,-44,29)\\) equal to \\((1-6\\lambda,\\ -2+6\\lambda,\\ 3-4\\lambda)\\) and solve for \\(\\lambda\\) from EACH component. All three must give the same \\(\\lambda\\).",
+          "steps": [
+            {
+              "explain": "Use \\(\\mathbf{r}=\\begin{pmatrix}1\\\\ -2\\\\ 3\\end{pmatrix}+\\lambda\\begin{pmatrix}-6\\\\ 6\\\\ -4\\end{pmatrix}\\) and equate to \\(C\\).",
+              "work": "\\(\\begin{aligned}1-6\\lambda&=43\\\\ -2+6\\lambda&=-44\\\\ 3-4\\lambda&=29\\end{aligned}\\)"
+            },
+            {
+              "explain": "Solve each equation.",
+              "work": "\\(\\begin{aligned}x:&\\ -6\\lambda=42\\Rightarrow\\lambda=-7\\\\ y:&\\ 6\\lambda=-42\\Rightarrow\\lambda=-7\\\\ z:&\\ -4\\lambda=26\\Rightarrow\\lambda=-6.5\\end{aligned}\\)"
+            },
+            {
+              "explain": "The \\(x\\)- and \\(y\\)-components agree (\\(\\lambda=-7\\)), but the \\(z\\)-component gives \\(-6.5\\ne-7\\). So \\(C\\) is NOT on the line.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B and D claim a single \\(\\lambda\\) works (it does not). C says \\(x\\) and \\(y\\) disagree, but both give \\(-7\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Does the point \\(C(43,-44,29)\\) lie on \\(l\\)",
+              "note": "One \\(\\lambda\\) must satisfy ALL three components."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -3700,6 +3800,118 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2024-ext2-q5",
+          "type": "mc",
+          "stem": "The line \\(l_{1}\\) has vector equation \\(\\mathbf{r}_{1}=\\mathbf{i}+\\lambda(\\mathbf{j}-\\mathbf{k})\\) and the line \\(l_{2}\\) has vector equation \\(\\mathbf{r}_{2}=(3\\mathbf{i}+2\\mathbf{j}-\\mathbf{k})+\\mu(2\\mathbf{i}+\\mathbf{k})\\). Which of the following statements is correct?",
+          "difficulty": "medium",
+          "options": [
+            "\\(l_{1}\\) and \\(l_{2}\\) are parallel",
+            "\\(l_{1}\\) and \\(l_{2}\\) are perpendicular",
+            "\\(l_{1}\\) and \\(l_{2}\\) intersect at a point",
+            "\\(l_{1}\\) and \\(l_{2}\\) are skew."
+          ],
+          "answer": 2,
+          "hint": "Check in order: (1) parallel? compare direction vectors; (2) intersect? equate the components and solve for \\(\\lambda,\\mu\\); if consistent, they meet. (Perpendicular needs a zero dot product of directions.)",
+          "steps": [
+            {
+              "explain": "Write both lines in components. \\(l_{1}\\): point \\((1,0,0)\\), direction \\(\\mathbf{d}_{1}=(0,1,-1)\\). \\(l_{2}\\): point \\((3,2,-1)\\), direction \\(\\mathbf{d}_{2}=(2,0,1)\\).",
+              "work": "\\(\\begin{aligned}l_{1}:&\\ (1,\\ \\lambda,\\ -\\lambda)\\\\ l_{2}:&\\ (3+2\\mu,\\ 2,\\ -1+\\mu)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Parallel? \\(\\mathbf{d}_{1}\\) is not a multiple of \\(\\mathbf{d}_{2}\\) (\\(\\mathbf{d}_{1}\\) has a 0 in the \\(x\\)-slot where \\(\\mathbf{d}_{2}\\) has a 2). Not parallel.",
+              "work": ""
+            },
+            {
+              "explain": "Equate \\(x\\), \\(y\\), \\(z\\). From \\(x\\): \\(1=3+2\\mu\\Rightarrow\\mu=-1\\). From \\(y\\): \\(\\lambda=2\\).",
+              "work": "\\(\\begin{aligned}x:&\\ 1=3+2\\mu\\Rightarrow\\mu=-1\\\\ y:&\\ \\lambda=2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Test in \\(z\\): left \\(-\\lambda=-2\\); right \\(-1+\\mu=-2\\). They agree, so all three equations hold: the lines intersect.",
+              "work": "\\(\\begin{aligned}z:&\\ -2=-2\\ \\checkmark\\\\ \\text{Point}&=(1,\\ 2,\\ -2)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Perpendicular? \\(\\mathbf{d}_{1}\\cdot\\mathbf{d}_{2}=0\\cdot2+1\\cdot0+(-1)(1)=-1\\ne0\\), so not perpendicular (they meet but not at a right angle).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A (not parallel), B (dot product \\(\\ne0\\)), D (skew lines never meet, but these do).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Which of the following statements is correct",
+              "note": "Not parallel; equate components: \\(\\mu=-1,\\ \\lambda=2\\) satisfy all three, so they intersect at \\((1,2,-2)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q12ci",
+          "type": "mc",
+          "stem": "Consider the vector lines \\(\\mathbf{a}=\\begin{pmatrix}8\\\\ 16\\\\ 6\\end{pmatrix}+\\lambda\\begin{pmatrix}2\\\\ 4\\\\ 2\\end{pmatrix}\\) and \\(\\mathbf{b}=\\begin{pmatrix}14\\\\ 12\\\\ 10\\end{pmatrix}+\\phi\\begin{pmatrix}12\\\\ 8\\\\ 10\\end{pmatrix}\\). Find the point where the lines intersect.",
+          "difficulty": "medium",
+          "options": [
+            "\\((2,4,0)\\)",
+            "\\((14,12,10)\\)",
+            "\\((8,16,6)\\)",
+            "\\((-2,4,0)\\)"
+          ],
+          "answer": 0,
+          "hint": "At an intersection the two position vectors are EQUAL: set the \\(x\\), \\(y\\), \\(z\\) components equal. Use two equations to find \\(\\lambda,\\phi\\) and check the third.",
+          "steps": [
+            {
+              "explain": "Equate the components.",
+              "work": "\\(\\begin{aligned}8+2\\lambda&=14+12\\phi\\quad(1)\\\\ 16+4\\lambda&=12+8\\phi\\quad(2)\\\\ 6+2\\lambda&=10+10\\phi\\quad(3)\\end{aligned}\\)"
+            },
+            {
+              "explain": "From \\((1)\\): \\(2\\lambda=6+12\\phi\\), so \\(\\lambda=3+6\\phi\\). Substitute into \\((2)\\).",
+              "work": "\\(\\begin{aligned}16+4(3+6\\phi)&=12+8\\phi\\\\ 28+24\\phi&=12+8\\phi\\\\ 16\\phi&=-16\\Rightarrow\\phi=-1,\\ \\lambda=-3\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check in \\((3)\\): left \\(6+2(-3)=0\\); right \\(10+10(-1)=0\\). They agree, so the lines really do intersect.",
+              "work": "\\(\\begin{aligned}0=0\\ \\checkmark\\end{aligned}\\)"
+            },
+            {
+              "explain": "Point: substitute \\(\\lambda=-3\\) into line \\(\\mathbf{a}\\) (or \\(\\phi=-1\\) into \\(\\mathbf{b}\\)).",
+              "work": "\\(\\begin{aligned}\\mathbf{\\mathit{a}}&=\\begin{pmatrix}8-6\\\\ 16-12\\\\ 6-6\\end{pmatrix}=\\begin{pmatrix}2\\\\ 4\\\\ 0\\end{pmatrix}\\\\ \\mathbf{b}&=\\begin{pmatrix}14-12\\\\ 12-8\\\\ 10-10\\end{pmatrix}=\\begin{pmatrix}2\\\\ 4\\\\ 0\\end{pmatrix}\\ \\checkmark\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B and C are just the starting points of the lines (\\(\\phi=0\\) or \\(\\lambda=0\\)). D has a sign error in the \\(x\\)-coordinate.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the point where the lines intersect",
+              "note": "Equate components; \\(\\phi=-1\\), \\(\\lambda=-3\\); point \\((2,4,0)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -4427,6 +4639,118 @@
           "meta": {
             "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
             "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q9",
+          "type": "mc",
+          "stem": "If \\(\\mathbf{a}=-2\\mathbf{i}-\\mathbf{j}+3\\mathbf{k}\\) and \\(\\mathbf{b}=-m\\mathbf{i}+\\mathbf{j}+2\\mathbf{k}\\), where \\(m\\) is a real constant, the vector \\(\\mathbf{a}-\\mathbf{b}\\) will be perpendicular to vector \\(\\mathbf{b}\\) where \\(m\\) equals:",
+          "difficulty": "medium",
+          "options": [
+            "0 only",
+            "2 only",
+            "0 or 2",
+            "0 or \\(-2\\)"
+          ],
+          "answer": 2,
+          "hint": "Perpendicular vectors have DOT PRODUCT \\(=0\\). Find \\(\\mathbf{a}-\\mathbf{b}\\) in components, dot it with \\(\\mathbf{b}\\), and solve the resulting quadratic in \\(m\\).",
+          "steps": [
+            {
+              "explain": "Compute \\(\\mathbf{a}-\\mathbf{b}\\), component by component.",
+              "work": "\\(\\begin{aligned}\\mathbf{\\mathit{a}}-\\mathbf{b}&=\\left(-2+m,\\ -1-1,\\ 3-2\\right)=\\left(m-2,\\ -2,\\ 1\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Dot with \\(\\mathbf{b}=(-m,1,2)\\) and set to zero.",
+              "work": "\\(\\begin{aligned}(\\mathbf{\\mathit{a}}-\\mathbf{b})\\cdot\\mathbf{b}&=(m-2)(-m)+(-2)(1)+(1)(2)=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Expand: \\(-m^{2}+2m-2+2=-m^{2}+2m\\).",
+              "work": "\\(\\begin{aligned}-m^{2}+2m&=0\\\\ -m(m-2)&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Solve: \\(m=0\\) or \\(m=2\\). Both give a perpendicular pair.",
+              "work": "\\(\\begin{aligned}m=0\\ \\text{or}\\ m=2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check \\(m=2\\): \\(\\mathbf{a}-\\mathbf{b}=(0,-2,1)\\), \\(\\mathbf{b}=(-2,1,2)\\): \\(0-2+2=0\\ \\checkmark\\). Check \\(m=0\\): \\((-2,-2,1)\\cdot(0,1,2)=0-2+2=0\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A and B each find only one root (you must keep both factors). D has \\(m=-2\\), which gives \\(-4-4=-8\\ne0\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "will be perpendicular to vector",
+              "note": "\\((\\mathbf{a}-\\mathbf{b})\\cdot\\mathbf{b}=0\\) gives \\(-m^{2}+2m=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q12cii",
+          "type": "mc",
+          "stem": "Consider the vector lines \\(\\mathbf{a}=\\begin{pmatrix}8\\\\ 16\\\\ 6\\end{pmatrix}+\\lambda\\begin{pmatrix}2\\\\ 4\\\\ 2\\end{pmatrix}\\) and \\(\\mathbf{b}=\\begin{pmatrix}14\\\\ 12\\\\ 10\\end{pmatrix}+\\phi\\begin{pmatrix}12\\\\ 8\\\\ 10\\end{pmatrix}\\). Find the acute angle between the lines (to the nearest degree).",
+          "difficulty": "medium",
+          "options": [
+            "\\(28^{\\circ}\\)",
+            "\\(62^{\\circ}\\)",
+            "\\(32^{\\circ}\\)",
+            "\\(152^{\\circ}\\)"
+          ],
+          "answer": 0,
+          "hint": "The angle between two lines is the angle between their DIRECTION vectors: \\(\\cos\\theta=\\dfrac{|\\mathbf{d}_{1}\\cdot\\mathbf{d}_{2}|}{|\\mathbf{d}_{1}||\\mathbf{d}_{2}|}\\). Taking the absolute value of the dot product gives the ACUTE angle.",
+          "steps": [
+            {
+              "explain": "Direction vectors: \\(\\mathbf{d}_{1}=(2,4,2)\\), \\(\\mathbf{d}_{2}=(12,8,10)\\).",
+              "work": "\\(\\begin{aligned}\\mathbf{d}_{1}\\cdot\\mathbf{d}_{2}&=24+32+20=76\\end{aligned}\\)"
+            },
+            {
+              "explain": "Lengths.",
+              "work": "\\(\\begin{aligned}|\\mathbf{d}_{1}|&=\\sqrt{4+16+4}=\\sqrt{24}\\\\ |\\mathbf{d}_{2}|&=\\sqrt{144+64+100}=\\sqrt{308}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Cosine of the angle.",
+              "work": "\\(\\begin{aligned}\\cos\\theta&=\\dfrac{76}{\\sqrt{24}\\sqrt{308}}=\\dfrac{76}{\\sqrt{7392}}\\approx0.8839\\end{aligned}\\)"
+            },
+            {
+              "explain": "Inverse cosine.",
+              "work": "\\(\\begin{aligned}\\theta&=\\cos^{-1}(0.8839)\\approx27.9^{\\circ}\\approx28^{\\circ}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B is \\(90^{\\circ}-28^{\\circ}\\) (used \\(\\sin\\)). C comes from an arithmetic slip in \\(|\\mathbf{d}_{2}|\\). D is \\(180^{\\circ}-28^{\\circ}\\), the obtuse angle (the question wants the ACUTE one).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the acute angle between the lines",
+              "note": "\\(\\cos\\theta=\\dfrac{|\\mathbf{d}_{1}\\cdot\\mathbf{d}_{2}|}{|\\mathbf{d}_{1}||\\mathbf{d}_{2}|}\\) with the direction vectors."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
             "grade": "12",
             "origin": "teacher"
           }
@@ -6076,6 +6400,158 @@
           "meta": {
             "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
             "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q11d",
+          "type": "review",
+          "stem": "Two spheres have vector equations \\(\\left|\\mathbf{r}-\\begin{pmatrix}-3\\\\ -5\\\\ 10\\end{pmatrix}\\right|=2\\sqrt{14}\\) and \\(\\left|\\mathbf{r}-\\begin{pmatrix}-9\\\\ 4\\\\ 7\\end{pmatrix}\\right|=\\sqrt{14}\\). Prove that the spheres touch each other at a single point.",
+          "difficulty": "medium",
+          "answer": "Centres \\(C_{1}(-3,-5,10)\\), \\(C_{2}(-9,4,7)\\); radii \\(r_{1}=2\\sqrt{14}\\), \\(r_{2}=\\sqrt{14}\\). \\(\\overrightarrow{C_{1}C_{2}}=(-6,9,-3)\\), \\(|C_{1}C_{2}|=\\sqrt{36+81+9}=\\sqrt{126}=3\\sqrt{14}=r_{1}+r_{2}\\). The distance between the centres equals the sum of the radii, so the spheres touch externally at exactly one point.",
+          "hint": "Two spheres touch at one point when the distance between centres equals \\(r_{1}+r_{2}\\) (touching from outside) or \\(|r_{1}-r_{2}|\\) (one inside the other). Find the centres from the equations, then the distance.",
+          "steps": [
+            {
+              "explain": "Read the centres and radii: \\(\\left|\\mathbf{r}-\\mathbf{c}\\right|=\\rho\\) is a sphere with centre \\(\\mathbf{c}\\) and radius \\(\\rho\\).",
+              "work": "\\(\\begin{aligned}C_{1}&=(-3,-5,10),\\ r_{1}=2\\sqrt{14}\\\\ C_{2}&=(-9,4,7),\\ r_{2}=\\sqrt{14}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Vector between the centres: \\(\\overrightarrow{C_{1}C_{2}}=C_{2}-C_{1}\\).",
+              "work": "\\(\\begin{aligned}\\overrightarrow{C_{1}C_{2}}&=\\begin{pmatrix}-9+3\\\\ 4+5\\\\ 7-10\\end{pmatrix}=\\begin{pmatrix}-6\\\\ 9\\\\ -3\\end{pmatrix}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Distance between centres.",
+              "work": "\\(\\begin{aligned}d&=\\sqrt{(-6)^{2}+9^{2}+(-3)^{2}}=\\sqrt{36+81+9}=\\sqrt{126}\\\\ &=\\sqrt{9\\times14}=3\\sqrt{14}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Sum of the radii: \\(2\\sqrt{14}+\\sqrt{14}=3\\sqrt{14}\\). This equals \\(d\\).",
+              "work": "\\(\\begin{aligned}r_{1}+r_{2}&=3\\sqrt{14}=d\\end{aligned}\\)"
+            },
+            {
+              "explain": "Conclusion: if \\(d>r_{1}+r_{2}\\) the spheres miss; if \\(d<r_{1}+r_{2}\\) they cut in a circle; if \\(d=r_{1}+r_{2}\\) they touch at exactly one point (externally). Here \\(d=r_{1}+r_{2}\\), so they touch at a single point. \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove that the spheres touch each other at a single point",
+              "note": "Compare the distance between centres with \\(r_{1}+r_{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q16ai",
+          "type": "mc",
+          "stem": "The point \\(\\mathbf{r}\\) is a point on the surface of a sphere with centre \\(P(1,3,1)\\) and radius 14 units. Write down the vector equation of the sphere.",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\left|\\mathbf{r}-\\begin{pmatrix}1\\\\ 3\\\\ 1\\end{pmatrix}\\right|=14\\)",
+            "\\(\\left|\\mathbf{r}+\\begin{pmatrix}1\\\\ 3\\\\ 1\\end{pmatrix}\\right|=14\\)",
+            "\\(\\left|\\mathbf{r}-\\begin{pmatrix}1\\\\ 3\\\\ 1\\end{pmatrix}\\right|=\\sqrt{14}\\)",
+            "\\(\\left|\\mathbf{r}-\\begin{pmatrix}1\\\\ 3\\\\ 1\\end{pmatrix}\\right|^{2}=14\\)"
+          ],
+          "answer": 0,
+          "hint": "A sphere is every point at a FIXED DISTANCE from a centre: \\(|\\mathbf{r}-\\mathbf{c}|=\\text{radius}\\), where \\(\\mathbf{c}\\) is the position vector of the centre.",
+          "steps": [
+            {
+              "explain": "The distance from a general point \\(\\mathbf{r}\\) to the centre \\(\\mathbf{c}=(1,3,1)\\) is \\(|\\mathbf{r}-\\mathbf{c}|\\).",
+              "work": "\\(\\begin{aligned}\\left|\\mathbf{r}-\\mathbf{c}\\right|=\\text{radius}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Here the radius is 14.",
+              "work": "\\(\\begin{aligned}\\left|\\mathbf{r}-\\begin{pmatrix}1\\\\ 3\\\\ 1\\end{pmatrix}\\right|&=14\\end{aligned}\\)"
+            },
+            {
+              "explain": "In coordinates this is \\((x-1)^{2}+(y-3)^{2}+(z-1)^{2}=196\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B uses \\(\\mathbf{r}+\\mathbf{c}\\) (centre at \\((-1,-3,-1)\\)). C has radius \\(\\sqrt{14}\\). D squares only the left side (radius \\(\\sqrt{14}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "(Note on the paper: the point \\(Q(2,1,4)\\) in part (ii) is \\(\\sqrt{1+4+9}=\\sqrt{14}\\) from \\(P\\), so the paper's radius 14 looks like a misprint for \\(\\sqrt{14}\\). The tangent plane in (ii) does not depend on the radius.)",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Write down the vector equation of the sphere",
+              "note": "\\(|\\mathbf{r}-\\mathbf{c}|=\\) radius."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q16aii",
+          "type": "mc",
+          "stem": "The point \\(\\mathbf{r}\\) is a point on the surface of a sphere with centre \\(P(1,3,1)\\) and radius 14 units. Find the \\(\\textbf{Cartesian}\\) equation of the tangent plane to the sphere at \\(Q(2,1,4)\\). (You may assume that the radius drawn to the point of contact of the tangent is perpendicular to the tangent.)",
+          "difficulty": "medium",
+          "options": [
+            "\\(x-2y+3z=12\\)",
+            "\\(x-2y+3z=14\\)",
+            "\\(x-2y+3z=2\\)",
+            "\\(2x+y+4z=21\\)"
+          ],
+          "answer": 0,
+          "hint": "The radius \\(\\overrightarrow{PQ}\\) is PERPENDICULAR to the tangent plane, so \\(\\overrightarrow{PQ}\\) is a NORMAL vector. A plane with normal \\((a,b,c)\\) through \\(Q\\) is \\(ax+by+cz=\\mathbf{n}\\cdot\\mathbf{q}\\).",
+          "steps": [
+            {
+              "explain": "Normal vector: \\(\\mathbf{n}=\\overrightarrow{PQ}=Q-P\\).",
+              "work": "\\(\\begin{aligned}\\mathbf{n}&=\\begin{pmatrix}2-1\\\\ 1-3\\\\ 4-1\\end{pmatrix}=\\begin{pmatrix}1\\\\ -2\\\\ 3\\end{pmatrix}\\end{aligned}\\)"
+            },
+            {
+              "explain": "A plane with normal \\((1,-2,3)\\) has the form \\(x-2y+3z=d\\).",
+              "work": "\\(\\begin{aligned}x-2y+3z&=d\\end{aligned}\\)"
+            },
+            {
+              "explain": "The plane passes through \\(Q(2,1,4)\\): substitute to find \\(d\\).",
+              "work": "\\(\\begin{aligned}d&=2-2(1)+3(4)=2-2+12=12\\end{aligned}\\)"
+            },
+            {
+              "explain": "Cartesian equation of the tangent plane.",
+              "work": "\\(\\begin{aligned}x-2y+3z&=12\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses the radius 14 as the constant. C has \\(d=2\\) (forgot the \\(3z\\) term). D uses \\(Q\\) itself as the normal vector.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "tangent plane to the sphere",
+              "note": "Normal \\(=\\overrightarrow{PQ}=(1,-2,3)\\); plane through \\(Q\\): \\(d=\\mathbf{n}\\cdot\\mathbf{q}=12\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
             "grade": "12",
             "origin": "teacher"
           }
@@ -9917,6 +10393,56 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "scots2021-ext2-q4",
+          "type": "mc",
+          "stem": "The scalar projection of \\(\\mathbf{a}=3\\mathbf{i}-\\mathbf{k}\\) onto \\(\\mathbf{b}=2\\mathbf{i}-\\mathbf{j}-2\\mathbf{k}\\) is:",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\dfrac{8}{\\sqrt{10}}\\)",
+            "\\(\\dfrac{8}{\\sqrt{10}}\\left(2\\mathbf{i}-\\mathbf{j}-2\\mathbf{k}\\right)\\)",
+            "\\(\\dfrac{4}{5}\\left(3\\mathbf{i}-\\mathbf{k}\\right)\\)",
+            "\\(\\dfrac{8}{3}\\)"
+          ],
+          "answer": 3,
+          "hint": "Scalar projection of \\(\\mathbf{a}\\) onto \\(\\mathbf{b}\\) \\(=\\dfrac{\\mathbf{a}\\cdot\\mathbf{b}}{|\\mathbf{b}|}\\): it is a NUMBER (not a vector), and the denominator is the length of the vector you project ONTO.",
+          "steps": [
+            {
+              "explain": "Dot product: multiply matching components and add. \\(\\mathbf{a}=(3,0,-1)\\), \\(\\mathbf{b}=(2,-1,-2)\\).",
+              "work": "\\(\\begin{aligned}\\mathbf{\\mathit{a}}\\cdot\\mathbf{b}&=3(2)+0(-1)+(-1)(-2)=6+0+2=8\\end{aligned}\\)"
+            },
+            {
+              "explain": "Length of \\(\\mathbf{b}\\) (the vector projected ONTO).",
+              "work": "\\(\\begin{aligned}|\\mathbf{b}|&=\\sqrt{2^{2}+(-1)^{2}+(-2)^{2}}=\\sqrt{9}=3\\end{aligned}\\)"
+            },
+            {
+              "explain": "Scalar projection.",
+              "work": "\\(\\begin{aligned}\\dfrac{\\mathbf{\\mathit{a}}\\cdot\\mathbf{b}}{|\\mathbf{b}|}&=\\dfrac{8}{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A divides by \\(|\\mathbf{a}|=\\sqrt{10}\\) (projection of \\(\\mathbf{b}\\) onto \\(\\mathbf{a}\\)). B is that number times \\(\\mathbf{b}\\) (a vector, and the wrong magnitude). C is the VECTOR projection of \\(\\mathbf{b}\\) onto \\(\\mathbf{a}\\): \\(\\dfrac{8}{10}\\mathbf{a}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "The scalar projection of",
+              "note": "\\(\\dfrac{\\mathbf{a}\\cdot\\mathbf{b}}{|\\mathbf{b}|}\\): dot product \\(=8\\), \\(|\\mathbf{b}|=3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -12400,6 +12926,211 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2024-ext2-q15c",
+          "type": "review",
+          "stem": "\\(ABCD\\) is a parallelogram and \\(E\\) is the midpoint of \\(AB\\) as shown in the diagram. Let the side \\(AB\\) be represented by vector \\(\\mathbf{a}\\) and side \\(AD\\) be represented by vector \\(\\mathbf{b}\\). Using vectors, show that any line joining any vertex of a parallelogram to the midpoint of a side not passing through that vertex divides the opposite diagonal in the ratio \\(1:2\\). That is, show \\(DE\\) divides \\(AC\\) in the ratio \\(1:2\\).",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 282\" width=\"100%\" style=\"max-width:410px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"24,232 288,232 380,32 116,32\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"24.0\" y1=\"232.0\" x2=\"380.0\" y2=\"32.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"32.0\" x2=\"156.0\" y2=\"232.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"137.5\" y1=\"232.0\" x2=\"172.3\" y2=\"232.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"177.1,232.0 169.8,235.1 169.8,228.9\" fill=\"#2563eb\"/><line x1=\"229.5\" y1=\"32.0\" x2=\"264.3\" y2=\"32.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"269.1,32.0 261.8,35.1 261.8,28.9\" fill=\"#2563eb\"/><line x1=\"63.6\" y1=\"146.0\" x2=\"75.4\" y2=\"120.4\" stroke=\"#047857\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"77.4,116.0 77.1,124.0 71.5,121.4\" fill=\"#047857\"/><line x1=\"327.6\" y1=\"146.0\" x2=\"339.4\" y2=\"120.4\" stroke=\"#047857\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"341.4,116.0 341.1,124.0 335.5,121.4\" fill=\"#047857\"/><text x=\"144.0\" y=\"262.0\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"246.0\" y=\"22.0\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"58.0\" y=\"136.0\" font-size=\"14\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"342.0\" y=\"136.0\" font-size=\"14\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><circle cx=\"24.0\" cy=\"232.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"12.0\" y=\"238.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"288.0\" cy=\"232.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"296.0\" y=\"248.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"380.0\" cy=\"32.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"390.0\" y=\"30.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"116.0\" cy=\"32.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"110.0\" y=\"24.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"156.0\" cy=\"232.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"156.0\" y=\"252.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><circle cx=\"142.7\" cy=\"165.3\" r=\"4.2\" fill=\"#1e293b\"/><text x=\"158.7\" y=\"181.3\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text></svg>"
+          },
+          "answer": "Let \\(F\\) be where \\(DE\\) meets \\(AC\\). \\(\\overrightarrow{AC}=\\mathbf{a}+\\mathbf{b}\\), \\(\\overrightarrow{DE}=\\dfrac{1}{2}\\mathbf{a}-\\mathbf{b}\\). \\(F\\) on \\(AC\\): \\(\\overrightarrow{AF}=\\lambda(\\mathbf{a}+\\mathbf{b})\\). \\(F\\) on \\(DE\\): \\(\\overrightarrow{AF}=\\mathbf{b}+\\mu\\left(\\dfrac{1}{2}\\mathbf{a}-\\mathbf{b}\\right)=\\dfrac{\\mu}{2}\\mathbf{a}+(1-\\mu)\\mathbf{b}\\). Since \\(\\mathbf{a},\\mathbf{b}\\) are not parallel, equate coefficients: \\(\\lambda=\\dfrac{\\mu}{2}\\), \\(\\lambda=1-\\mu\\Rightarrow\\mu=\\dfrac{2}{3},\\ \\lambda=\\dfrac{1}{3}\\). So \\(AF=\\dfrac{1}{3}AC\\): \\(AF:FC=1:2\\).",
+          "hint": "Write \\(\\overrightarrow{AF}\\) in TWO ways using \\(\\mathbf{a}\\) and \\(\\mathbf{b}\\) — once along \\(AC\\), once along \\(AD\\) then \\(DE\\). Because \\(\\mathbf{a}\\) and \\(\\mathbf{b}\\) are independent you can equate coefficients.",
+          "steps": [
+            {
+              "explain": "Express the key vectors with \\(\\mathbf{a}=\\overrightarrow{AB}\\), \\(\\mathbf{b}=\\overrightarrow{AD}\\). \\(\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}=\\mathbf{a}+\\mathbf{b}\\). \\(E\\) is the midpoint of \\(AB\\): \\(\\overrightarrow{AE}=\\dfrac{1}{2}\\mathbf{a}\\). So \\(\\overrightarrow{DE}=\\overrightarrow{AE}-\\overrightarrow{AD}=\\dfrac{1}{2}\\mathbf{a}-\\mathbf{b}\\).",
+              "work": "\\(\\begin{aligned}\\overrightarrow{AC}&=\\mathbf{\\mathit{a}}+\\mathbf{b},\\quad\\overrightarrow{DE}=\\dfrac{1}{2}\\mathbf{\\mathit{a}}-\\mathbf{b}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 282\" width=\"100%\" style=\"max-width:410px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"24,232 288,232 380,32 116,32\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"24.0\" y1=\"232.0\" x2=\"380.0\" y2=\"32.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"32.0\" x2=\"156.0\" y2=\"232.0\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"137.5\" y1=\"232.0\" x2=\"172.3\" y2=\"232.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"177.1,232.0 169.8,235.1 169.8,228.9\" fill=\"#2563eb\"/><line x1=\"229.5\" y1=\"32.0\" x2=\"264.3\" y2=\"32.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"269.1,32.0 261.8,35.1 261.8,28.9\" fill=\"#2563eb\"/><line x1=\"63.6\" y1=\"146.0\" x2=\"75.4\" y2=\"120.4\" stroke=\"#047857\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"77.4,116.0 77.1,124.0 71.5,121.4\" fill=\"#047857\"/><line x1=\"327.6\" y1=\"146.0\" x2=\"339.4\" y2=\"120.4\" stroke=\"#047857\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"341.4,116.0 341.1,124.0 335.5,121.4\" fill=\"#047857\"/><text x=\"144.0\" y=\"262.0\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"246.0\" y=\"22.0\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"58.0\" y=\"136.0\" font-size=\"14\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"342.0\" y=\"136.0\" font-size=\"14\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><circle cx=\"24.0\" cy=\"232.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"12.0\" y=\"238.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"288.0\" cy=\"232.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"296.0\" y=\"248.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"380.0\" cy=\"32.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"390.0\" y=\"30.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"116.0\" cy=\"32.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"110.0\" y=\"24.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"156.0\" cy=\"232.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"156.0\" y=\"252.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><circle cx=\"142.7\" cy=\"165.3\" r=\"4.2\" fill=\"#dc2626\"/><text x=\"158.7\" y=\"181.3\" font-size=\"14\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text></svg>"
+              }
+            },
+            {
+              "explain": "Let \\(F\\) be the intersection of \\(DE\\) and \\(AC\\). Since \\(F\\) is on \\(AC\\), \\(\\overrightarrow{AF}=\\lambda\\overrightarrow{AC}\\) for some \\(\\lambda\\).",
+              "work": "\\(\\begin{aligned}\\overrightarrow{AF}&=\\lambda\\mathbf{\\mathit{a}}+\\lambda\\mathbf{b}\\quad(1)\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 282\" width=\"100%\" style=\"max-width:410px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"24,232 156,232 142.7,165.3\" fill=\"#fef3c7\" fill-opacity=\"0.6\"/><polygon points=\"24,232 288,232 380,32 116,32\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"24.0\" y1=\"232.0\" x2=\"380.0\" y2=\"32.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"32.0\" x2=\"156.0\" y2=\"232.0\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"137.5\" y1=\"232.0\" x2=\"172.3\" y2=\"232.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"177.1,232.0 169.8,235.1 169.8,228.9\" fill=\"#2563eb\"/><line x1=\"229.5\" y1=\"32.0\" x2=\"264.3\" y2=\"32.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"269.1,32.0 261.8,35.1 261.8,28.9\" fill=\"#2563eb\"/><line x1=\"63.6\" y1=\"146.0\" x2=\"75.4\" y2=\"120.4\" stroke=\"#047857\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"77.4,116.0 77.1,124.0 71.5,121.4\" fill=\"#047857\"/><line x1=\"327.6\" y1=\"146.0\" x2=\"339.4\" y2=\"120.4\" stroke=\"#047857\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"341.4,116.0 341.1,124.0 335.5,121.4\" fill=\"#047857\"/><text x=\"144.0\" y=\"262.0\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"246.0\" y=\"22.0\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"58.0\" y=\"136.0\" font-size=\"14\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"342.0\" y=\"136.0\" font-size=\"14\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><circle cx=\"24.0\" cy=\"232.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"12.0\" y=\"238.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"288.0\" cy=\"232.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"296.0\" y=\"248.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"380.0\" cy=\"32.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"390.0\" y=\"30.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"116.0\" cy=\"32.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"110.0\" y=\"24.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"156.0\" cy=\"232.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"156.0\" y=\"252.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><circle cx=\"142.7\" cy=\"165.3\" r=\"4.2\" fill=\"#dc2626\"/><text x=\"158.7\" y=\"181.3\" font-size=\"14\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"106.7\" y=\"195.3\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"208.7\" y=\"131.3\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"220.0\" y=\"150.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">AF : FC = 1 : 2</text></svg>"
+              }
+            },
+            {
+              "explain": "Since \\(F\\) is on \\(DE\\), go from \\(A\\) to \\(D\\), then along \\(DE\\) by a fraction \\(\\mu\\): \\(\\overrightarrow{AF}=\\overrightarrow{AD}+\\mu\\overrightarrow{DE}\\).",
+              "work": "\\(\\begin{aligned}\\overrightarrow{AF}&=\\mathbf{b}+\\mu\\left(\\dfrac{1}{2}\\mathbf{\\mathit{a}}-\\mathbf{b}\\right)=\\dfrac{\\mu}{2}\\mathbf{\\mathit{a}}+(1-\\mu)\\mathbf{b}\\quad(2)\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\mathbf{a}\\) and \\(\\mathbf{b}\\) are not parallel, so equate coefficients of \\(\\mathbf{a}\\) and of \\(\\mathbf{b}\\) in \\((1)\\) and \\((2)\\).",
+              "work": "\\(\\begin{aligned}\\lambda&=\\dfrac{\\mu}{2}\\\\ \\lambda&=1-\\mu\\end{aligned}\\)"
+            },
+            {
+              "explain": "Solve: \\(\\dfrac{\\mu}{2}=1-\\mu\\Rightarrow\\dfrac{3\\mu}{2}=1\\Rightarrow\\mu=\\dfrac{2}{3}\\), and \\(\\lambda=\\dfrac{1}{3}\\).",
+              "work": "\\(\\begin{aligned}\\overrightarrow{AF}=\\dfrac{1}{3}\\overrightarrow{AC}\\end{aligned}\\)"
+            },
+            {
+              "explain": "So \\(F\\) is one third of the way from \\(A\\) to \\(C\\): \\(AF:FC=\\dfrac{1}{3}:\\dfrac{2}{3}=1:2\\). The same working applies to any vertex and midpoint by symmetry. \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show \\(DE\\) divides \\(AC\\) in the ratio \\(1:2\\)",
+              "note": "\\(\\overrightarrow{AF}=\\lambda(\\mathbf{a}+\\mathbf{b})\\) and \\(\\overrightarrow{AF}=\\mathbf{b}+\\mu\\left(\\dfrac{1}{2}\\mathbf{a}-\\mathbf{b}\\right)\\); equate coefficients."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q12di",
+          "type": "review",
+          "stem": "The diagonals of a parallelogram are given by the vectors \\(\\mathbf{a}=3\\mathbf{i}-4\\mathbf{j}-\\mathbf{k}\\) and \\(\\mathbf{b}=2\\mathbf{i}+3\\mathbf{j}-6\\mathbf{k}\\). Show that the parallelogram is a rhombus.",
+          "difficulty": "easy",
+          "answer": "A parallelogram is a rhombus exactly when its diagonals are perpendicular. \\(\\mathbf{a}\\cdot\\mathbf{b}=3(2)+(-4)(3)+(-1)(-6)=6-12+6=0\\). The diagonals are perpendicular, so the parallelogram is a rhombus. (Equivalently, the sides \\(\\dfrac{1}{2}(\\mathbf{a}\\pm\\mathbf{b})\\) have equal length: \\(|\\mathbf{a}+\\mathbf{b}|^{2}=|\\mathbf{a}-\\mathbf{b}|^{2}=75\\).)",
+          "hint": "A parallelogram is a RHOMBUS when its diagonals are PERPENDICULAR (dot product 0). Compute \\(\\mathbf{a}\\cdot\\mathbf{b}\\).",
+          "steps": [
+            {
+              "explain": "Fact: the diagonals of a rhombus are perpendicular, and conversely a parallelogram with perpendicular diagonals is a rhombus.",
+              "work": ""
+            },
+            {
+              "explain": "Dot product of the diagonals \\(\\mathbf{a}=(3,-4,-1)\\) and \\(\\mathbf{b}=(2,3,-6)\\).",
+              "work": "\\(\\begin{aligned}\\mathbf{\\mathit{a}}\\cdot\\mathbf{b}&=3(2)+(-4)(3)+(-1)(-6)\\\\ &=6-12+6=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Dot product 0 means the diagonals are perpendicular, so the parallelogram is a rhombus. \\(\\blacksquare\\)",
+              "work": ""
+            },
+            {
+              "explain": "Second check (sides equal): \\(\\mathbf{a}+\\mathbf{b}=(5,-1,-7)\\) and \\(\\mathbf{a}-\\mathbf{b}=(1,-7,5)\\), both of squared length \\(75\\) (twice the side vectors).",
+              "work": "\\(\\begin{aligned}|\\mathbf{\\mathit{a}}+\\mathbf{b}|^{2}&=25+1+49=75,\\quad|\\mathbf{\\mathit{a}}-\\mathbf{b}|^{2}=1+49+25=75\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that the parallelogram is a rhombus",
+              "note": "Rhombus \\(\\Leftrightarrow\\) perpendicular diagonals: \\(\\mathbf{a}\\cdot\\mathbf{b}=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q12dii",
+          "type": "mc",
+          "stem": "The diagonals of a parallelogram are given by the vectors \\(\\mathbf{a}=3\\mathbf{i}-4\\mathbf{j}-\\mathbf{k}\\) and \\(\\mathbf{b}=2\\mathbf{i}+3\\mathbf{j}-6\\mathbf{k}\\). Find the length of the sides.",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{5\\sqrt{3}}{2}\\)",
+            "\\(5\\sqrt{3}\\)",
+            "\\(\\dfrac{75}{4}\\)",
+            "\\(\\dfrac{\\sqrt{26}}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "The sides of the parallelogram are \\(\\dfrac{1}{2}(\\mathbf{a}+\\mathbf{b})\\) and \\(\\dfrac{1}{2}(\\mathbf{a}-\\mathbf{b})\\) (the diagonals are \\(\\mathbf{s}_{1}+\\mathbf{s}_{2}\\) and \\(\\mathbf{s}_{1}-\\mathbf{s}_{2}\\)). Find the length of one of them.",
+          "steps": [
+            {
+              "explain": "If the sides are \\(\\mathbf{s}_{1},\\mathbf{s}_{2}\\), the diagonals are \\(\\mathbf{a}=\\mathbf{s}_{1}+\\mathbf{s}_{2}\\) and \\(\\mathbf{b}=\\mathbf{s}_{1}-\\mathbf{s}_{2}\\) (or the reverse). Add and subtract to solve for the sides.",
+              "work": "\\(\\begin{aligned}\\mathbf{s}_{1}&=\\dfrac{\\mathbf{\\mathit{a}}+\\mathbf{b}}{2}=\\dfrac{1}{2}(5,-1,-7)\\\\ \\mathbf{s}_{2}&=\\dfrac{\\mathbf{\\mathit{a}}-\\mathbf{b}}{2}=\\dfrac{1}{2}(1,-7,5)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Length of \\(\\mathbf{s}_{1}\\).",
+              "work": "\\(\\begin{aligned}|\\mathbf{s}_{1}|&=\\dfrac{1}{2}\\sqrt{25+1+49}=\\dfrac{\\sqrt{75}}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify: \\(\\sqrt{75}=5\\sqrt{3}\\).",
+              "work": "\\(\\begin{aligned}|\\mathbf{s}_{1}|&=\\dfrac{5\\sqrt{3}}{2}\\approx4.33\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check \\(\\mathbf{s}_{2}\\): \\(\\dfrac{1}{2}\\sqrt{1+49+25}=\\dfrac{\\sqrt{75}}{2}\\), the same (it is a rhombus).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B forgets the \\(\\dfrac{1}{2}\\) (that is the diagonal-sum length). C forgets the square root. D is half of \\(|\\mathbf{a}|\\) only.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the length of the sides",
+              "note": "Sides \\(=\\dfrac{\\mathbf{a}\\pm\\mathbf{b}}{2}\\); length \\(\\dfrac{\\sqrt{75}}{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q12diii",
+          "type": "mc",
+          "stem": "The diagonals of a parallelogram are given by the vectors \\(\\mathbf{a}=3\\mathbf{i}-4\\mathbf{j}-\\mathbf{k}\\) and \\(\\mathbf{b}=2\\mathbf{i}+3\\mathbf{j}-6\\mathbf{k}\\). Calculate the internal angles between the sides (nearest degree).",
+          "difficulty": "hard",
+          "options": [
+            "\\(108^{\\circ}\\) and \\(72^{\\circ}\\)",
+            "\\(72^{\\circ}\\) only",
+            "\\(103^{\\circ}\\) and \\(77^{\\circ}\\)",
+            "\\(90^{\\circ}\\) and \\(90^{\\circ}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the dot product of the two SIDE vectors \\(\\mathbf{s}_{1}=\\dfrac{\\mathbf{a}+\\mathbf{b}}{2}\\), \\(\\mathbf{s}_{2}=\\dfrac{\\mathbf{a}-\\mathbf{b}}{2}\\). A negative cosine means an OBTUSE angle; the adjacent angle is \\(180^{\\circ}\\) minus it.",
+          "steps": [
+            {
+              "explain": "Side vectors: \\(\\mathbf{s}_{1}=\\dfrac{1}{2}(5,-1,-7)\\), \\(\\mathbf{s}_{2}=\\dfrac{1}{2}(1,-7,5)\\). Dot product: \\(\\dfrac{1}{4}(5+7-35)\\).",
+              "work": "\\(\\begin{aligned}\\mathbf{s}_{1}\\cdot\\mathbf{s}_{2}&=\\dfrac{1}{4}(5\\cdot1+(-1)(-7)+(-7)(5))=\\dfrac{-23}{4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Both lengths are \\(\\dfrac{\\sqrt{75}}{2}\\), so \\(|\\mathbf{s}_{1}||\\mathbf{s}_{2}|=\\dfrac{75}{4}\\).",
+              "work": "\\(\\begin{aligned}\\cos\\theta&=\\dfrac{-23}{4}\\div\\dfrac{75}{4}=-\\dfrac{23}{75}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\theta=\\cos^{-1}\\left(-\\dfrac{23}{75}\\right)\\approx107.9^{\\circ}\\approx108^{\\circ}\\). Adjacent angles of a parallelogram add to \\(180^{\\circ}\\).",
+              "work": "\\(\\begin{aligned}\\theta&\\approx108^{\\circ},\\quad180^{\\circ}-108^{\\circ}=72^{\\circ}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The parallelogram (rhombus) has two angles of \\(108^{\\circ}\\) and two angles of \\(72^{\\circ}\\). Quick check with the diagonals: \\(\\cos\\theta=\\dfrac{|\\mathbf{a}|^{2}-|\\mathbf{b}|^{2}}{|\\mathbf{a}|^{2}+|\\mathbf{b}|^{2}}=\\dfrac{26-49}{75}=-\\dfrac{23}{75}\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B gives only one angle. C comes from a slip in the dot product. D would need perpendicular sides (a square), but the dot product is \\(-\\dfrac{23}{4}\\ne0\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Calculate the internal angles between the sides",
+              "note": "\\(\\cos\\theta=\\dfrac{\\mathbf{s}_{1}\\cdot\\mathbf{s}_{2}}{|\\mathbf{s}_{1}||\\mathbf{s}_{2}|}=-\\dfrac{23}{75}\\); the other angle is \\(180^{\\circ}-\\theta\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -13811,6 +14542,238 @@
           "meta": {
             "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
             "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q9",
+          "type": "mc",
+          "stem": "What is the angle made between the line \\(\\mathbf{r}=\\lambda\\begin{pmatrix}a\\\\ b\\\\ c\\end{pmatrix}\\), where \\(\\lambda\\in R\\), and the \\(xy\\)-plane? You may assume \\(a,b,c>0\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\sin^{-1}\\left(\\dfrac{a}{\\sqrt{a^{2}+b^{2}+c^{2}}}\\right)\\)",
+            "\\(\\sin^{-1}\\left(\\dfrac{b}{\\sqrt{a^{2}+b^{2}+c^{2}}}\\right)\\)",
+            "\\(\\tan^{-1}\\left(\\dfrac{b}{\\sqrt{a^{2}+c^{2}}}\\right)\\)",
+            "\\(\\tan^{-1}\\left(\\dfrac{c}{\\sqrt{a^{2}+b^{2}}}\\right)\\)"
+          ],
+          "answer": 3,
+          "hint": "The angle between a line and a plane is the angle between the line and its SHADOW in the plane. The height of the direction vector above the \\(xy\\)-plane is \\(c\\); its shadow has length \\(\\sqrt{a^{2}+b^{2}}\\). Use a right triangle.",
+          "steps": [
+            {
+              "explain": "Drop a perpendicular from the tip \\((a,b,c)\\) of the direction vector to the \\(xy\\)-plane: the foot is \\((a,b,0)\\). The vertical side is \\(c\\) and the horizontal side (the shadow) is \\(\\sqrt{a^{2}+b^{2}}\\).",
+              "work": "\\(\\begin{aligned}\\text{opposite}=c,\\quad\\text{adjacent}=\\sqrt{\\mathit{a}^{2}+b^{2}}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 190\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"40.0\" y1=\"150.0\" x2=\"300.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"150.0\" x2=\"260.0\" y2=\"40.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"40.0\" x2=\"260.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"150.0\" x2=\"250.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"140.0\" x2=\"260.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M100.0,150.0 A60,60 0 0 0 93.7,123.2\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.6\"/><text x=\"112.0\" y=\"138.0\" font-size=\"15\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">φ</text><text x=\"140.0\" y=\"84.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">direction (a, b, c)</text><text x=\"270.0\" y=\"100.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><text x=\"150.0\" y=\"170.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√(a² + b²)  (shadow in the xy-plane)</text></svg>"
+              }
+            },
+            {
+              "explain": "The angle \\(\\varphi\\) between the line and the plane is at the base of this right triangle, so \\(\\tan\\varphi=\\dfrac{\\text{opp}}{\\text{adj}}\\).",
+              "work": "\\(\\begin{aligned}\\tan\\varphi=\\dfrac{c}{\\sqrt{\\mathit{a}^{2}+b^{2}}}\\\\ \\varphi=\\tan^{-1}\\left(\\dfrac{c}{\\sqrt{\\mathit{a}^{2}+b^{2}}}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Equivalent form with sine: hypotenuse \\(=\\sqrt{a^{2}+b^{2}+c^{2}}\\), so \\(\\sin\\varphi=\\dfrac{c}{\\sqrt{a^{2}+b^{2}+c^{2}}}\\). Option A and B use \\(a\\) or \\(b\\) in the numerator, which is wrong because the plane is \\(z=0\\) and only \\(c\\) is the height.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A and B put \\(a\\) or \\(b\\) on top (those are NOT heights above the \\(xy\\)-plane). C uses \\(b\\) over \\(\\sqrt{a^{2}+c^{2}}\\), which is the angle with the \\(xz\\)-plane.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "angle made between the line",
+              "note": "Angle with a plane = angle with its shadow. Height \\(c\\), shadow \\(\\sqrt{a^{2}+b^{2}}\\): \\(\\tan\\varphi=\\dfrac{c}{\\sqrt{a^{2}+b^{2}}}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q11bi",
+          "type": "mc",
+          "stem": "\\(\\text{Let }ABC\\text{ be a triangle with vertices }A(1,0,0),\\ B(0,1,0)\\text{ and }C(0,0,k)\\text{ for some constant }k>0\\text{, as shown in the diagram.}\\)  Express \\(\\overrightarrow{AC}\\) and \\(\\overrightarrow{BC}\\) as column vectors.",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 235\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"123.2\" y1=\"178.0\" x2=\"78.3\" y2=\"230.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"75.6,234.0 77.7,227.3 81.9,230.9\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"237.8\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"242.0,170.0 235.6,172.7 235.6,167.3\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"130.0\" y2=\"26.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"130.0,22.0 132.7,28.4 127.3,28.4\" fill=\"#1e293b\"/><text x=\"71.6\" y=\"248.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"250.0\" y=\"175.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"140.0\" y=\"26.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><line x1=\"130.0\" y1=\"170.0\" x2=\"130.0\" y2=\"46.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"2 3\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"210.0\" y2=\"170.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"2 3\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"96.0\" y2=\"210.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"2 3\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"46.0\" x2=\"96.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"46.0\" x2=\"210.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"96.0\" y1=\"210.0\" x2=\"210.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"96.0\" cy=\"210.0\" r=\"3.8\" fill=\"#1e293b\"/><circle cx=\"210.0\" cy=\"170.0\" r=\"3.8\" fill=\"#1e293b\"/><circle cx=\"130.0\" cy=\"46.0\" r=\"3.8\" fill=\"#1e293b\"/><text x=\"86.0\" y=\"226.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"218.0\" y=\"186.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"116.0\" y=\"42.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text></svg>"
+          },
+          "options": [
+            "\\(\\overrightarrow{AC}=\\begin{pmatrix}-1\\\\ 0\\\\ k\\end{pmatrix},\\ \\overrightarrow{BC}=\\begin{pmatrix}0\\\\ -1\\\\ k\\end{pmatrix}\\)",
+            "\\(\\overrightarrow{AC}=\\begin{pmatrix}1\\\\ 0\\\\ -k\\end{pmatrix},\\ \\overrightarrow{BC}=\\begin{pmatrix}0\\\\ 1\\\\ -k\\end{pmatrix}\\)",
+            "\\(\\overrightarrow{AC}=\\begin{pmatrix}-1\\\\ 0\\\\ k\\end{pmatrix},\\ \\overrightarrow{BC}=\\begin{pmatrix}0\\\\ 1\\\\ k\\end{pmatrix}\\)",
+            "\\(\\overrightarrow{AC}=\\begin{pmatrix}1\\\\ 0\\\\ k\\end{pmatrix},\\ \\overrightarrow{BC}=\\begin{pmatrix}0\\\\ -1\\\\ k\\end{pmatrix}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(\\overrightarrow{AC}=C-A\\): END point minus START point, component by component.",
+          "steps": [
+            {
+              "explain": "Write the coordinates: \\(A=(1,0,0)\\), \\(B=(0,1,0)\\), \\(C=(0,0,k)\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\overrightarrow{AC}=C-A\\) (red arrow from A to C).",
+              "work": "\\(\\begin{aligned}\\overrightarrow{AC}&=\\begin{pmatrix}0\\\\ 0\\\\ k\\end{pmatrix}-\\begin{pmatrix}1\\\\ 0\\\\ 0\\end{pmatrix}=\\begin{pmatrix}-1\\\\ 0\\\\ k\\end{pmatrix}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 235\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"123.2\" y1=\"178.0\" x2=\"78.3\" y2=\"230.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"75.6,234.0 77.7,227.3 81.9,230.9\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"237.8\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"242.0,170.0 235.6,172.7 235.6,167.3\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"130.0\" y2=\"26.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"130.0,22.0 132.7,28.4 127.3,28.4\" fill=\"#1e293b\"/><text x=\"71.6\" y=\"248.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"250.0\" y=\"175.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"140.0\" y=\"26.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><line x1=\"130.0\" y1=\"170.0\" x2=\"130.0\" y2=\"46.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"2 3\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"210.0\" y2=\"170.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"2 3\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"96.0\" y2=\"210.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"2 3\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"46.0\" x2=\"96.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"46.0\" x2=\"210.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"96.0\" y1=\"210.0\" x2=\"210.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"96.0\" y1=\"210.0\" x2=\"128.9\" y2=\"51.3\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"130.0,46.0 131.7,54.8 124.9,53.4\" fill=\"#dc2626\"/><line x1=\"210.0\" y1=\"170.0\" x2=\"132.9\" y2=\"50.5\" stroke=\"#047857\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"130.0,46.0 137.4,51.1 131.5,54.9\" fill=\"#047857\"/><text x=\"108.0\" y=\"128.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">AC = (−1, 0, k)</text><text x=\"170.0\" y=\"94.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">BC = (0, −1, k)</text><circle cx=\"96.0\" cy=\"210.0\" r=\"3.8\" fill=\"#1e293b\"/><circle cx=\"210.0\" cy=\"170.0\" r=\"3.8\" fill=\"#1e293b\"/><circle cx=\"130.0\" cy=\"46.0\" r=\"3.8\" fill=\"#1e293b\"/><text x=\"86.0\" y=\"226.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"218.0\" y=\"186.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"116.0\" y=\"42.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text></svg>"
+              }
+            },
+            {
+              "explain": "\\(\\overrightarrow{BC}=C-B\\) (green arrow from B to C).",
+              "work": "\\(\\begin{aligned}\\overrightarrow{BC}&=\\begin{pmatrix}0\\\\ 0\\\\ k\\end{pmatrix}-\\begin{pmatrix}0\\\\ 1\\\\ 0\\end{pmatrix}=\\begin{pmatrix}0\\\\ -1\\\\ k\\end{pmatrix}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 235\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"123.2\" y1=\"178.0\" x2=\"78.3\" y2=\"230.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"75.6,234.0 77.7,227.3 81.9,230.9\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"237.8\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"242.0,170.0 235.6,172.7 235.6,167.3\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"130.0\" y2=\"26.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"130.0,22.0 132.7,28.4 127.3,28.4\" fill=\"#1e293b\"/><text x=\"71.6\" y=\"248.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"250.0\" y=\"175.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"140.0\" y=\"26.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><line x1=\"130.0\" y1=\"170.0\" x2=\"130.0\" y2=\"46.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"2 3\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"210.0\" y2=\"170.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"2 3\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"96.0\" y2=\"210.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"2 3\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"46.0\" x2=\"96.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"46.0\" x2=\"210.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"96.0\" y1=\"210.0\" x2=\"210.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"96.0\" y1=\"210.0\" x2=\"128.9\" y2=\"51.3\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"130.0,46.0 131.7,54.8 124.9,53.4\" fill=\"#dc2626\"/><line x1=\"210.0\" y1=\"170.0\" x2=\"132.9\" y2=\"50.5\" stroke=\"#047857\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"130.0,46.0 137.4,51.1 131.5,54.9\" fill=\"#047857\"/><text x=\"108.0\" y=\"128.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">AC = (−1, 0, k)</text><text x=\"170.0\" y=\"94.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">BC = (0, −1, k)</text><circle cx=\"96.0\" cy=\"210.0\" r=\"3.8\" fill=\"#1e293b\"/><circle cx=\"210.0\" cy=\"170.0\" r=\"3.8\" fill=\"#1e293b\"/><circle cx=\"130.0\" cy=\"46.0\" r=\"3.8\" fill=\"#1e293b\"/><text x=\"86.0\" y=\"226.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"218.0\" y=\"186.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"116.0\" y=\"42.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B is \\(\\overrightarrow{CA}\\) and \\(\\overrightarrow{CB}\\) (start and end swapped). C and D mix the correct sign for one vector with the wrong sign for the other.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Express \\(\\overrightarrow{AC}\\) and \\(\\overrightarrow{BC}\\) as column vectors",
+              "note": "\\(\\overrightarrow{AC}=C-A\\), \\(\\overrightarrow{BC}=C-B\\): END minus START."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q11bii",
+          "type": "mc",
+          "stem": "\\(\\text{Let }ABC\\text{ be a triangle with vertices }A(1,0,0),\\ B(0,1,0)\\text{ and }C(0,0,k)\\text{ for some constant }k>0\\text{, as shown in the diagram.}\\)  Find the value of \\(k\\), correct to 2 decimal places, that will make \\(\\angle ACB=45^{\\circ}\\).",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 235\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"123.2\" y1=\"178.0\" x2=\"78.3\" y2=\"230.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"75.6,234.0 77.7,227.3 81.9,230.9\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"237.8\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"242.0,170.0 235.6,172.7 235.6,167.3\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"130.0\" y2=\"26.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"130.0,22.0 132.7,28.4 127.3,28.4\" fill=\"#1e293b\"/><text x=\"71.6\" y=\"248.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"250.0\" y=\"175.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"140.0\" y=\"26.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><line x1=\"130.0\" y1=\"170.0\" x2=\"130.0\" y2=\"46.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"2 3\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"210.0\" y2=\"170.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"2 3\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"96.0\" y2=\"210.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"2 3\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"46.0\" x2=\"96.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"46.0\" x2=\"210.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"96.0\" y1=\"210.0\" x2=\"210.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"96.0\" cy=\"210.0\" r=\"3.8\" fill=\"#1e293b\"/><circle cx=\"210.0\" cy=\"170.0\" r=\"3.8\" fill=\"#1e293b\"/><circle cx=\"130.0\" cy=\"46.0\" r=\"3.8\" fill=\"#1e293b\"/><text x=\"86.0\" y=\"226.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"218.0\" y=\"186.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"116.0\" y=\"42.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text></svg>"
+          },
+          "options": [
+            "\\(k=1.55\\)",
+            "\\(k=2.41\\)",
+            "\\(k=0.64\\)",
+            "\\(k=1.00\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(\\angle ACB\\) is the angle at \\(C\\), between \\(\\overrightarrow{CA}\\) and \\(\\overrightarrow{CB}\\). Use \\(\\cos\\theta=\\dfrac{\\mathbf{u}\\cdot\\mathbf{v}}{|\\mathbf{u}||\\mathbf{v}|}\\) with \\(\\theta=45^{\\circ}\\), then solve for \\(k^{2}\\).",
+          "steps": [
+            {
+              "explain": "The angle at C uses vectors pointing AWAY from C: \\(\\overrightarrow{CA}=(1,0,-k)\\) and \\(\\overrightarrow{CB}=(0,1,-k)\\).",
+              "work": "\\(\\begin{aligned}\\overrightarrow{CA}=\\begin{pmatrix}1\\\\ 0\\\\ -k\\end{pmatrix},\\quad\\overrightarrow{CB}=\\begin{pmatrix}0\\\\ 1\\\\ -k\\end{pmatrix}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 235\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"123.2\" y1=\"178.0\" x2=\"78.3\" y2=\"230.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"75.6,234.0 77.7,227.3 81.9,230.9\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"237.8\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"242.0,170.0 235.6,172.7 235.6,167.3\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"130.0\" y2=\"26.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"130.0,22.0 132.7,28.4 127.3,28.4\" fill=\"#1e293b\"/><text x=\"71.6\" y=\"248.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"250.0\" y=\"175.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"140.0\" y=\"26.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><line x1=\"130.0\" y1=\"170.0\" x2=\"130.0\" y2=\"46.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"2 3\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"210.0\" y2=\"170.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"2 3\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"96.0\" y2=\"210.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"2 3\" stroke-linecap=\"round\"/><polygon points=\"130.0,46.0 96.0,210.0 210.0,170.0\" fill=\"#fef3c7\" fill-opacity=\"0.5\" stroke=\"none\"/><line x1=\"130.0\" y1=\"46.0\" x2=\"97.1\" y2=\"204.7\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"96.0,210.0 94.3,201.2 101.1,202.6\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"46.0\" x2=\"207.1\" y2=\"165.5\" stroke=\"#047857\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"210.0,170.0 202.6,164.9 208.5,161.1\" fill=\"#047857\"/><line x1=\"96.0\" y1=\"210.0\" x2=\"210.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"108.0\" y=\"122.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">CA = (1, 0, −k)</text><text x=\"164.0\" y=\"86.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">CB = (0, 1, −k)</text><path d=\"M122.2,75.0 A30,30 0 0 0 145.9,71.4\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.6\"/><text x=\"132.0\" y=\"98.0\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text><circle cx=\"96.0\" cy=\"210.0\" r=\"3.8\" fill=\"#1e293b\"/><circle cx=\"210.0\" cy=\"170.0\" r=\"3.8\" fill=\"#1e293b\"/><circle cx=\"130.0\" cy=\"46.0\" r=\"3.8\" fill=\"#1e293b\"/><text x=\"86.0\" y=\"226.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"218.0\" y=\"186.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"116.0\" y=\"42.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text></svg>"
+              }
+            },
+            {
+              "explain": "Dot product and lengths.",
+              "work": "\\(\\begin{aligned}\\overrightarrow{CA}\\cdot\\overrightarrow{CB}&=0+0+k^{2}=k^{2}\\\\ |\\overrightarrow{CA}|&=|\\overrightarrow{CB}|=\\sqrt{1+k^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Put into the cosine formula with \\(\\cos45^{\\circ}=\\dfrac{\\sqrt{2}}{2}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{k^{2}}{1+k^{2}}&=\\dfrac{\\sqrt{2}}{2}\\\\ 2k^{2}&=\\sqrt{2}+\\sqrt{2}k^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Collect \\(k^{2}\\): \\(k^{2}(2-\\sqrt{2})=\\sqrt{2}\\). Rationalise: \\(k^{2}=\\dfrac{\\sqrt{2}}{2-\\sqrt{2}}=\\dfrac{\\sqrt{2}(2+\\sqrt{2})}{2}=1+\\sqrt{2}\\).",
+              "work": "\\(\\begin{aligned}k^{2}&=1+\\sqrt{2}\\approx2.4142\\\\ k&=\\sqrt{1+\\sqrt{2}}\\approx1.5538\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(k=1.55\\): \\(\\dfrac{k^{2}}{1+k^{2}}=\\dfrac{2.414}{3.414}=0.7071=\\cos45^{\\circ}\\ \\checkmark\\). Round to 2 decimal places: \\(1.55\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B is \\(k^{2}=2.41\\) (forgot the square root). C is \\(\\dfrac{1}{k}\\). D gives \\(\\cos=0.5\\), i.e. \\(60^{\\circ}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(\\angle ACB=45^{\\circ}\\)",
+              "note": "Angle at C: use \\(\\overrightarrow{CA}\\) and \\(\\overrightarrow{CB}\\). \\(\\cos45^{\\circ}=\\dfrac{k^{2}}{1+k^{2}}\\Rightarrow k^{2}=1+\\sqrt{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q15d",
+          "type": "review",
+          "stem": "The diagram shows a small cone on top of a larger cone. The two cones have a common axis of symmetry passing through centres \\(R\\) and \\(S\\) of their circular bases and their common apex \\(P\\). The top cone has a radius \\(r\\) and height \\(h\\) and the bottom cone has radius \\(2r\\) and height \\(2h\\). Show that \\(\\overrightarrow{PA}+\\overrightarrow{PB}+\\overrightarrow{PC}+\\overrightarrow{PD}+\\overrightarrow{PE}+\\overrightarrow{PF}+\\overrightarrow{PG}+\\overrightarrow{PH}=2\\overrightarrow{PS}\\).",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 400\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><polyline points=\"230.0,62.0 229.8,60.7 229.4,59.4 228.6,58.1 227.6,56.9 226.3,55.7 224.6,54.5 222.8,53.4 220.6,52.4 218.3,51.4 215.7,50.5 212.9,49.7 210.0,49.0 206.9,48.4 203.7,47.9 200.4,47.5 196.9,47.2 193.5,47.1 190.0,47.0 186.5,47.1 183.1,47.2 179.6,47.5 176.3,47.9 173.1,48.4 170.0,49.0 167.1,49.7 164.3,50.5 161.7,51.4 159.4,52.4 157.2,53.4 155.4,54.5 153.7,55.7 152.4,56.9 151.4,58.1 150.6,59.4 150.2,60.7 150.0,62.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><polyline points=\"150.0,62.0 150.2,63.3 150.6,64.6 151.4,65.9 152.4,67.1 153.7,68.3 155.4,69.5 157.2,70.6 159.4,71.6 161.7,72.6 164.3,73.5 167.1,74.3 170.0,75.0 173.1,75.6 176.3,76.1 179.6,76.5 183.1,76.8 186.5,76.9 190.0,77.0 193.5,76.9 196.9,76.8 200.4,76.5 203.7,76.1 206.9,75.6 210.0,75.0 212.9,74.3 215.7,73.5 218.3,72.6 220.6,71.6 222.8,70.6 224.6,69.5 226.3,68.3 227.6,67.1 228.6,65.9 229.4,64.6 229.8,63.3 230.0,62.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><polyline points=\"274.0,342.0 273.7,339.4 272.7,336.8 271.1,334.2 268.9,331.7 266.1,329.3 262.7,327.0 258.8,324.8 254.3,322.7 249.4,320.8 244.0,319.0 238.2,317.4 232.0,316.0 225.5,314.8 218.7,313.8 211.7,313.0 204.6,312.5 197.3,312.1 190.0,312.0 182.7,312.1 175.4,312.5 168.3,313.0 161.3,313.8 154.5,314.8 148.0,316.0 141.8,317.4 136.0,319.0 130.6,320.8 125.7,322.7 121.2,324.8 117.3,327.0 113.9,329.3 111.1,331.7 108.9,334.2 107.3,336.8 106.3,339.4 106.0,342.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><polyline points=\"106.0,342.0 106.3,344.6 107.3,347.2 108.9,349.8 111.1,352.3 113.9,354.7 117.3,357.0 121.2,359.2 125.7,361.3 130.6,363.2 136.0,365.0 141.8,366.6 148.0,368.0 154.5,369.2 161.3,370.2 168.3,371.0 175.4,371.5 182.7,371.9 190.0,372.0 197.3,371.9 204.6,371.5 211.7,371.0 218.7,370.2 225.5,369.2 232.0,368.0 238.2,366.6 244.0,365.0 249.4,363.2 254.3,361.3 258.8,359.2 262.7,357.0 266.1,354.7 268.9,352.3 271.1,349.8 272.7,347.2 273.7,344.6 274.0,342.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"274.0\" y2=\"342.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"106.0\" y2=\"342.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"121.2\" y2=\"359.2\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"230.0\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"150.0\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"176.3\" y2=\"76.1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"258.8\" y2=\"324.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"203.7\" y2=\"47.9\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"106.0\" y1=\"342.0\" x2=\"274.0\" y2=\"342.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"342.0\" x2=\"258.8\" y2=\"324.8\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"342.0\" x2=\"121.2\" y2=\"359.2\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"62.0\" x2=\"230.0\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"62.0\" x2=\"203.7\" y2=\"47.9\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"62.0\" x2=\"176.3\" y2=\"76.1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"190.0\" y2=\"342.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"62.0\" x2=\"190.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><circle cx=\"274.0\" cy=\"342.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"288.0\" y=\"348.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"106.0\" cy=\"342.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"92.0\" y=\"348.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"258.8\" cy=\"324.8\" r=\"3\" fill=\"#1e293b\"/><text x=\"270.8\" y=\"320.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"121.2\" cy=\"359.2\" r=\"3\" fill=\"#1e293b\"/><text x=\"115.2\" y=\"377.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"230.0\" cy=\"62.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"244.0\" y=\"68.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><circle cx=\"150.0\" cy=\"62.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"136.0\" y=\"68.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><circle cx=\"203.7\" cy=\"47.9\" r=\"3\" fill=\"#1e293b\"/><text x=\"209.7\" y=\"39.9\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><circle cx=\"176.3\" cy=\"76.1\" r=\"3\" fill=\"#1e293b\"/><text x=\"166.3\" y=\"92.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><circle cx=\"190.0\" cy=\"150.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"174.0\" y=\"156.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"190.0\" cy=\"62.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"190.0\" y=\"78.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><circle cx=\"190.0\" cy=\"342.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"198.0\" y=\"358.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"372.0\" y=\"24.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\">top cone: r, h</text><text x=\"372.0\" y=\"42.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\">bottom cone: 2r, 2h</text></svg>"
+          },
+          "answer": "\\(A,C\\) and \\(B,D\\) are opposite ends of diameters of the bottom circle, so their midpoint is \\(S\\): \\(\\overrightarrow{PA}+\\overrightarrow{PC}=2\\overrightarrow{PS}\\) and \\(\\overrightarrow{PB}+\\overrightarrow{PD}=2\\overrightarrow{PS}\\). Similarly \\(\\overrightarrow{PE}+\\overrightarrow{PG}=2\\overrightarrow{PR}\\), \\(\\overrightarrow{PF}+\\overrightarrow{PH}=2\\overrightarrow{PR}\\). Total \\(=4\\overrightarrow{PS}+4\\overrightarrow{PR}\\). \\(R\\) is on the opposite side of \\(P\\) along the same axis at half the distance (\\(h\\) versus \\(2h\\)): \\(\\overrightarrow{PR}=-\\dfrac{1}{2}\\overrightarrow{PS}\\). So total \\(=4\\overrightarrow{PS}-2\\overrightarrow{PS}=2\\overrightarrow{PS}\\).",
+          "hint": "Pair up the points that are OPPOSITE ends of a diameter (midpoint = centre). Each pair adds to twice the vector to the centre. Then relate \\(\\overrightarrow{PR}\\) to \\(\\overrightarrow{PS}\\) using the heights \\(h\\) and \\(2h\\).",
+          "steps": [
+            {
+              "explain": "Bottom circle: \\(A\\) and \\(C\\) are the ends of one diameter, \\(B\\) and \\(D\\) the ends of another; both diameters pass through the centre \\(S\\). If \\(S\\) is the midpoint of \\(AC\\) then \\(\\overrightarrow{PS}=\\dfrac{1}{2}\\left(\\overrightarrow{PA}+\\overrightarrow{PC}\\right)\\).",
+              "work": "\\(\\begin{aligned}\\overrightarrow{PA}+\\overrightarrow{PC}&=2\\overrightarrow{PS}\\\\ \\overrightarrow{PB}+\\overrightarrow{PD}&=2\\overrightarrow{PS}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 400\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><polyline points=\"230.0,62.0 229.8,60.7 229.4,59.4 228.6,58.1 227.6,56.9 226.3,55.7 224.6,54.5 222.8,53.4 220.6,52.4 218.3,51.4 215.7,50.5 212.9,49.7 210.0,49.0 206.9,48.4 203.7,47.9 200.4,47.5 196.9,47.2 193.5,47.1 190.0,47.0 186.5,47.1 183.1,47.2 179.6,47.5 176.3,47.9 173.1,48.4 170.0,49.0 167.1,49.7 164.3,50.5 161.7,51.4 159.4,52.4 157.2,53.4 155.4,54.5 153.7,55.7 152.4,56.9 151.4,58.1 150.6,59.4 150.2,60.7 150.0,62.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><polyline points=\"150.0,62.0 150.2,63.3 150.6,64.6 151.4,65.9 152.4,67.1 153.7,68.3 155.4,69.5 157.2,70.6 159.4,71.6 161.7,72.6 164.3,73.5 167.1,74.3 170.0,75.0 173.1,75.6 176.3,76.1 179.6,76.5 183.1,76.8 186.5,76.9 190.0,77.0 193.5,76.9 196.9,76.8 200.4,76.5 203.7,76.1 206.9,75.6 210.0,75.0 212.9,74.3 215.7,73.5 218.3,72.6 220.6,71.6 222.8,70.6 224.6,69.5 226.3,68.3 227.6,67.1 228.6,65.9 229.4,64.6 229.8,63.3 230.0,62.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><polyline points=\"274.0,342.0 273.7,339.4 272.7,336.8 271.1,334.2 268.9,331.7 266.1,329.3 262.7,327.0 258.8,324.8 254.3,322.7 249.4,320.8 244.0,319.0 238.2,317.4 232.0,316.0 225.5,314.8 218.7,313.8 211.7,313.0 204.6,312.5 197.3,312.1 190.0,312.0 182.7,312.1 175.4,312.5 168.3,313.0 161.3,313.8 154.5,314.8 148.0,316.0 141.8,317.4 136.0,319.0 130.6,320.8 125.7,322.7 121.2,324.8 117.3,327.0 113.9,329.3 111.1,331.7 108.9,334.2 107.3,336.8 106.3,339.4 106.0,342.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><polyline points=\"106.0,342.0 106.3,344.6 107.3,347.2 108.9,349.8 111.1,352.3 113.9,354.7 117.3,357.0 121.2,359.2 125.7,361.3 130.6,363.2 136.0,365.0 141.8,366.6 148.0,368.0 154.5,369.2 161.3,370.2 168.3,371.0 175.4,371.5 182.7,371.9 190.0,372.0 197.3,371.9 204.6,371.5 211.7,371.0 218.7,370.2 225.5,369.2 232.0,368.0 238.2,366.6 244.0,365.0 249.4,363.2 254.3,361.3 258.8,359.2 262.7,357.0 266.1,354.7 268.9,352.3 271.1,349.8 272.7,347.2 273.7,344.6 274.0,342.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"274.0\" y2=\"342.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"106.0\" y2=\"342.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"121.2\" y2=\"359.2\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"230.0\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"150.0\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"176.3\" y2=\"76.1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"258.8\" y2=\"324.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"203.7\" y2=\"47.9\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"106.0\" y1=\"342.0\" x2=\"274.0\" y2=\"342.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"342.0\" x2=\"258.8\" y2=\"324.8\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"342.0\" x2=\"121.2\" y2=\"359.2\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"62.0\" x2=\"230.0\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"62.0\" x2=\"203.7\" y2=\"47.9\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"62.0\" x2=\"176.3\" y2=\"76.1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"190.0\" y2=\"342.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"62.0\" x2=\"190.0\" y2=\"150.0\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"190.0\" y2=\"332.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"190.0,338.0 186.1,328.8 193.9,328.8\" fill=\"#dc2626\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"190.0\" y2=\"72.0\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"190.0,66.0 193.9,75.2 186.1,75.2\" fill=\"#047857\"/><text x=\"200.0\" y=\"246.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">PS</text><text x=\"200.0\" y=\"110.0\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">PR</text><circle cx=\"274.0\" cy=\"342.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"288.0\" y=\"348.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"106.0\" cy=\"342.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"92.0\" y=\"348.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"258.8\" cy=\"324.8\" r=\"3\" fill=\"#1e293b\"/><text x=\"270.8\" y=\"320.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"121.2\" cy=\"359.2\" r=\"3\" fill=\"#1e293b\"/><text x=\"115.2\" y=\"377.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"230.0\" cy=\"62.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"244.0\" y=\"68.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><circle cx=\"150.0\" cy=\"62.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"136.0\" y=\"68.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><circle cx=\"203.7\" cy=\"47.9\" r=\"3\" fill=\"#1e293b\"/><text x=\"209.7\" y=\"39.9\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><circle cx=\"176.3\" cy=\"76.1\" r=\"3\" fill=\"#1e293b\"/><text x=\"166.3\" y=\"92.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><circle cx=\"190.0\" cy=\"150.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"174.0\" y=\"156.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"190.0\" cy=\"62.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"190.0\" y=\"78.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><circle cx=\"190.0\" cy=\"342.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"198.0\" y=\"358.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"372.0\" y=\"24.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\">top cone: r, h</text><text x=\"372.0\" y=\"42.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\">bottom cone: 2r, 2h</text></svg>"
+              }
+            },
+            {
+              "explain": "Top circle: \\(E,G\\) and \\(F,H\\) are the ends of diameters through the centre \\(R\\), so the same idea gives:",
+              "work": "\\(\\begin{aligned}\\overrightarrow{PE}+\\overrightarrow{PG}&=2\\overrightarrow{PR}\\\\ \\overrightarrow{PF}+\\overrightarrow{PH}&=2\\overrightarrow{PR}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 400\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><polyline points=\"230.0,62.0 229.8,60.7 229.4,59.4 228.6,58.1 227.6,56.9 226.3,55.7 224.6,54.5 222.8,53.4 220.6,52.4 218.3,51.4 215.7,50.5 212.9,49.7 210.0,49.0 206.9,48.4 203.7,47.9 200.4,47.5 196.9,47.2 193.5,47.1 190.0,47.0 186.5,47.1 183.1,47.2 179.6,47.5 176.3,47.9 173.1,48.4 170.0,49.0 167.1,49.7 164.3,50.5 161.7,51.4 159.4,52.4 157.2,53.4 155.4,54.5 153.7,55.7 152.4,56.9 151.4,58.1 150.6,59.4 150.2,60.7 150.0,62.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><polyline points=\"150.0,62.0 150.2,63.3 150.6,64.6 151.4,65.9 152.4,67.1 153.7,68.3 155.4,69.5 157.2,70.6 159.4,71.6 161.7,72.6 164.3,73.5 167.1,74.3 170.0,75.0 173.1,75.6 176.3,76.1 179.6,76.5 183.1,76.8 186.5,76.9 190.0,77.0 193.5,76.9 196.9,76.8 200.4,76.5 203.7,76.1 206.9,75.6 210.0,75.0 212.9,74.3 215.7,73.5 218.3,72.6 220.6,71.6 222.8,70.6 224.6,69.5 226.3,68.3 227.6,67.1 228.6,65.9 229.4,64.6 229.8,63.3 230.0,62.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><polyline points=\"274.0,342.0 273.7,339.4 272.7,336.8 271.1,334.2 268.9,331.7 266.1,329.3 262.7,327.0 258.8,324.8 254.3,322.7 249.4,320.8 244.0,319.0 238.2,317.4 232.0,316.0 225.5,314.8 218.7,313.8 211.7,313.0 204.6,312.5 197.3,312.1 190.0,312.0 182.7,312.1 175.4,312.5 168.3,313.0 161.3,313.8 154.5,314.8 148.0,316.0 141.8,317.4 136.0,319.0 130.6,320.8 125.7,322.7 121.2,324.8 117.3,327.0 113.9,329.3 111.1,331.7 108.9,334.2 107.3,336.8 106.3,339.4 106.0,342.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><polyline points=\"106.0,342.0 106.3,344.6 107.3,347.2 108.9,349.8 111.1,352.3 113.9,354.7 117.3,357.0 121.2,359.2 125.7,361.3 130.6,363.2 136.0,365.0 141.8,366.6 148.0,368.0 154.5,369.2 161.3,370.2 168.3,371.0 175.4,371.5 182.7,371.9 190.0,372.0 197.3,371.9 204.6,371.5 211.7,371.0 218.7,370.2 225.5,369.2 232.0,368.0 238.2,366.6 244.0,365.0 249.4,363.2 254.3,361.3 258.8,359.2 262.7,357.0 266.1,354.7 268.9,352.3 271.1,349.8 272.7,347.2 273.7,344.6 274.0,342.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"274.0\" y2=\"342.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"106.0\" y2=\"342.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"121.2\" y2=\"359.2\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"230.0\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"150.0\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"176.3\" y2=\"76.1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"258.8\" y2=\"324.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"203.7\" y2=\"47.9\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"106.0\" y1=\"342.0\" x2=\"274.0\" y2=\"342.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"342.0\" x2=\"258.8\" y2=\"324.8\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"342.0\" x2=\"121.2\" y2=\"359.2\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"62.0\" x2=\"230.0\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"62.0\" x2=\"203.7\" y2=\"47.9\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"62.0\" x2=\"176.3\" y2=\"76.1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"190.0\" y2=\"342.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"62.0\" x2=\"190.0\" y2=\"150.0\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"190.0\" y2=\"332.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"190.0,338.0 186.1,328.8 193.9,328.8\" fill=\"#dc2626\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"190.0\" y2=\"72.0\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"190.0,66.0 193.9,75.2 186.1,75.2\" fill=\"#047857\"/><text x=\"200.0\" y=\"246.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">PS</text><text x=\"200.0\" y=\"110.0\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">PR</text><circle cx=\"274.0\" cy=\"342.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"288.0\" y=\"348.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"106.0\" cy=\"342.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"92.0\" y=\"348.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"258.8\" cy=\"324.8\" r=\"3\" fill=\"#1e293b\"/><text x=\"270.8\" y=\"320.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"121.2\" cy=\"359.2\" r=\"3\" fill=\"#1e293b\"/><text x=\"115.2\" y=\"377.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"230.0\" cy=\"62.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"244.0\" y=\"68.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><circle cx=\"150.0\" cy=\"62.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"136.0\" y=\"68.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><circle cx=\"203.7\" cy=\"47.9\" r=\"3\" fill=\"#1e293b\"/><text x=\"209.7\" y=\"39.9\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><circle cx=\"176.3\" cy=\"76.1\" r=\"3\" fill=\"#1e293b\"/><text x=\"166.3\" y=\"92.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><circle cx=\"190.0\" cy=\"150.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"174.0\" y=\"156.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"190.0\" cy=\"62.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"190.0\" y=\"78.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><circle cx=\"190.0\" cy=\"342.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"198.0\" y=\"358.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"372.0\" y=\"24.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\">top cone: r, h</text><text x=\"372.0\" y=\"42.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\">bottom cone: 2r, 2h</text></svg>"
+              }
+            },
+            {
+              "explain": "Add all four pairs.",
+              "work": "\\(\\begin{aligned}\\text{Sum}&=2\\overrightarrow{PS}+2\\overrightarrow{PS}+2\\overrightarrow{PR}+2\\overrightarrow{PR}=4\\overrightarrow{PS}+4\\overrightarrow{PR}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Relate \\(\\overrightarrow{PR}\\) to \\(\\overrightarrow{PS}\\). \\(R\\) and \\(S\\) are on the same axis, on OPPOSITE sides of \\(P\\) (the cones are on top of each other, apex to apex). \\(|PR|=h\\) and \\(|PS|=2h\\), so \\(\\overrightarrow{PR}\\) is in the opposite direction and half as long.",
+              "work": "\\(\\begin{aligned}\\overrightarrow{PR}&=-\\dfrac{1}{2}\\overrightarrow{PS}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 400\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><polyline points=\"230.0,62.0 229.8,60.7 229.4,59.4 228.6,58.1 227.6,56.9 226.3,55.7 224.6,54.5 222.8,53.4 220.6,52.4 218.3,51.4 215.7,50.5 212.9,49.7 210.0,49.0 206.9,48.4 203.7,47.9 200.4,47.5 196.9,47.2 193.5,47.1 190.0,47.0 186.5,47.1 183.1,47.2 179.6,47.5 176.3,47.9 173.1,48.4 170.0,49.0 167.1,49.7 164.3,50.5 161.7,51.4 159.4,52.4 157.2,53.4 155.4,54.5 153.7,55.7 152.4,56.9 151.4,58.1 150.6,59.4 150.2,60.7 150.0,62.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><polyline points=\"150.0,62.0 150.2,63.3 150.6,64.6 151.4,65.9 152.4,67.1 153.7,68.3 155.4,69.5 157.2,70.6 159.4,71.6 161.7,72.6 164.3,73.5 167.1,74.3 170.0,75.0 173.1,75.6 176.3,76.1 179.6,76.5 183.1,76.8 186.5,76.9 190.0,77.0 193.5,76.9 196.9,76.8 200.4,76.5 203.7,76.1 206.9,75.6 210.0,75.0 212.9,74.3 215.7,73.5 218.3,72.6 220.6,71.6 222.8,70.6 224.6,69.5 226.3,68.3 227.6,67.1 228.6,65.9 229.4,64.6 229.8,63.3 230.0,62.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><polyline points=\"274.0,342.0 273.7,339.4 272.7,336.8 271.1,334.2 268.9,331.7 266.1,329.3 262.7,327.0 258.8,324.8 254.3,322.7 249.4,320.8 244.0,319.0 238.2,317.4 232.0,316.0 225.5,314.8 218.7,313.8 211.7,313.0 204.6,312.5 197.3,312.1 190.0,312.0 182.7,312.1 175.4,312.5 168.3,313.0 161.3,313.8 154.5,314.8 148.0,316.0 141.8,317.4 136.0,319.0 130.6,320.8 125.7,322.7 121.2,324.8 117.3,327.0 113.9,329.3 111.1,331.7 108.9,334.2 107.3,336.8 106.3,339.4 106.0,342.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><polyline points=\"106.0,342.0 106.3,344.6 107.3,347.2 108.9,349.8 111.1,352.3 113.9,354.7 117.3,357.0 121.2,359.2 125.7,361.3 130.6,363.2 136.0,365.0 141.8,366.6 148.0,368.0 154.5,369.2 161.3,370.2 168.3,371.0 175.4,371.5 182.7,371.9 190.0,372.0 197.3,371.9 204.6,371.5 211.7,371.0 218.7,370.2 225.5,369.2 232.0,368.0 238.2,366.6 244.0,365.0 249.4,363.2 254.3,361.3 258.8,359.2 262.7,357.0 266.1,354.7 268.9,352.3 271.1,349.8 272.7,347.2 273.7,344.6 274.0,342.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"274.0\" y2=\"342.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"106.0\" y2=\"342.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"121.2\" y2=\"359.2\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"230.0\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"150.0\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"176.3\" y2=\"76.1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"258.8\" y2=\"324.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"203.7\" y2=\"47.9\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"106.0\" y1=\"342.0\" x2=\"274.0\" y2=\"342.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"342.0\" x2=\"258.8\" y2=\"324.8\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"342.0\" x2=\"121.2\" y2=\"359.2\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"62.0\" x2=\"230.0\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"62.0\" x2=\"203.7\" y2=\"47.9\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"62.0\" x2=\"176.3\" y2=\"76.1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"190.0\" y2=\"342.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"62.0\" x2=\"190.0\" y2=\"150.0\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"190.0\" y2=\"332.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"190.0,338.0 186.1,328.8 193.9,328.8\" fill=\"#dc2626\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"190.0\" y2=\"72.0\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"190.0,66.0 193.9,75.2 186.1,75.2\" fill=\"#047857\"/><text x=\"200.0\" y=\"246.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">PS</text><text x=\"200.0\" y=\"110.0\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">PR</text><circle cx=\"274.0\" cy=\"342.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"288.0\" y=\"348.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"106.0\" cy=\"342.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"92.0\" y=\"348.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"258.8\" cy=\"324.8\" r=\"3\" fill=\"#1e293b\"/><text x=\"270.8\" y=\"320.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"121.2\" cy=\"359.2\" r=\"3\" fill=\"#1e293b\"/><text x=\"115.2\" y=\"377.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"230.0\" cy=\"62.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"244.0\" y=\"68.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><circle cx=\"150.0\" cy=\"62.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"136.0\" y=\"68.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><circle cx=\"203.7\" cy=\"47.9\" r=\"3\" fill=\"#1e293b\"/><text x=\"209.7\" y=\"39.9\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><circle cx=\"176.3\" cy=\"76.1\" r=\"3\" fill=\"#1e293b\"/><text x=\"166.3\" y=\"92.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><circle cx=\"190.0\" cy=\"150.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"174.0\" y=\"156.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"190.0\" cy=\"62.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"190.0\" y=\"78.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><circle cx=\"190.0\" cy=\"342.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"198.0\" y=\"358.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"372.0\" y=\"24.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\">top cone: r, h</text><text x=\"372.0\" y=\"42.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\">bottom cone: 2r, 2h</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\begin{aligned}\\text{Sum}&=4\\overrightarrow{PS}+4\\left(-\\dfrac{1}{2}\\overrightarrow{PS}\\right)=4\\overrightarrow{PS}-2\\overrightarrow{PS}=2\\overrightarrow{PS}\\qquad\\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(\\overrightarrow{PA}+",
+              "note": "Opposite points pair to give \\(2\\overrightarrow{PS}\\) or \\(2\\overrightarrow{PR}\\); \\(\\overrightarrow{PR}=-\\dfrac{1}{2}\\overrightarrow{PS}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
             "grade": "12",
             "origin": "teacher"
           }

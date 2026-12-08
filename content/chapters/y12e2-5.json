@@ -874,6 +874,68 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "scots2021-ext2-q15c",
+          "type": "mc",
+          "stem": "Using the substitution \\(t=\\tan\\dfrac{x}{2}\\) find the primitive of \\(\\dfrac{1}{1+\\cos x-\\sin x}\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(-\\ln\\left|1-\\tan\\dfrac{x}{2}\\right|+c\\)",
+            "\\(\\ln\\left|1-\\tan\\dfrac{x}{2}\\right|+c\\)",
+            "\\(-\\ln\\left|1+\\tan\\dfrac{x}{2}\\right|+c\\)",
+            "\\(-\\dfrac{1}{2}\\ln\\left|1-\\tan\\dfrac{x}{2}\\right|+c\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(t\\)-formulae: \\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}}\\), \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\), \\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\). Substitute, put the denominator over a common fraction, and expect a lot to cancel.",
+          "steps": [
+            {
+              "explain": "\\(t\\)-formulae for \\(t=\\tan\\dfrac{x}{2}\\).",
+              "work": "\\(\\begin{aligned}\\cos x&=\\dfrac{1-t^{2}}{1+t^{2}},\\quad\\sin x=\\dfrac{2t}{1+t^{2}},\\quad dx=\\dfrac{2}{1+t^{2}}dt\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify the denominator: put everything over \\(1+t^{2}\\).",
+              "work": "\\(\\begin{aligned}1+\\cos x-\\sin x&=\\dfrac{(1+t^{2})+(1-t^{2})-2t}{1+t^{2}}=\\dfrac{2-2t}{1+t^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute into the integral: dividing by a fraction multiplies by its reciprocal.",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int\\dfrac{dx}{1+\\cos x-\\sin x}&=\\displaystyle\\int\\dfrac{1+t^{2}}{2-2t}\\cdot\\dfrac{2}{1+t^{2}}\\,dt\\\\ &=\\displaystyle\\int\\dfrac{dt}{1-t}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\displaystyle\\int\\dfrac{dt}{1-t}=-\\ln|1-t|\\) (the derivative of \\(1-t\\) is \\(-1\\)).",
+              "work": "\\(\\begin{aligned}&=-\\ln|1-t|+c\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute back \\(t=\\tan\\dfrac{x}{2}\\).",
+              "work": "\\(\\begin{aligned}&=-\\ln\\left|1-\\tan\\dfrac{x}{2}\\right|+c\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{d}{dx}\\left[-\\ln(1-t)\\right]=\\dfrac{1}{1-t}\\cdot\\dfrac{dt}{dx}\\) with \\(\\dfrac{dt}{dx}=\\dfrac{1+t^{2}}{2}\\); this gives \\(\\dfrac{1+t^{2}}{2(1-t)}=\\dfrac{1}{1+\\cos x-\\sin x}\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B misses the minus sign. C has \\(1+t\\) (sign error in the denominator). D has a stray \\(\\dfrac{1}{2}\\) (the 2's cancelled).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Using the substitution \\(t=\\tan\\dfrac{x}{2}\\)",
+              "note": "\\(1+\\cos x-\\sin x=\\dfrac{2-2t}{1+t^{2}}\\); the integral collapses to \\(\\displaystyle\\int\\dfrac{dt}{1-t}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

@@ -2249,6 +2249,164 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2024-ext2-q2",
+          "type": "mc",
+          "stem": "Consider the statement: \\(\\text{“If } n \\text{ is even then } n^{3}+n \\text{ is even.”}\\) Which of the following are true?",
+          "difficulty": "medium",
+          "options": [
+            "The contrapositive of the original statement but not the converse.",
+            "The converse of the original statement but not the contrapositive.",
+            "Both the contrapositive and the converse of the original statement.",
+            "Neither the contrapositive nor the converse of the original statement"
+          ],
+          "answer": 0,
+          "hint": "A statement and its CONTRAPOSITIVE are always equivalent, so the contrapositive is true. The CONVERSE (swap the two parts) needs checking: look for a counterexample, e.g. an odd \\(n\\).",
+          "steps": [
+            {
+              "explain": "Write the three versions. Original: \\(P\\Rightarrow Q\\) with \\(P\\): \\(n\\) even, \\(Q\\): \\(n^{3}+n\\) even.",
+              "work": "\\(\\begin{aligned}\\text{Contrapositive: }&\\text{If }n^{3}+n\\text{ is odd, then }n\\text{ is odd.}\\\\ \\text{Converse: }&\\text{If }n^{3}+n\\text{ is even, then }n\\text{ is even.}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The contrapositive is logically equivalent to the original, and the original is true (even \\(n\\): \\(n^{3}\\) and \\(n\\) are both even, so the sum is even). So the contrapositive is TRUE.",
+              "work": ""
+            },
+            {
+              "explain": "Test the converse. Factorise: \\(n^{3}+n=n(n^{2}+1)\\). If \\(n\\) is odd then \\(n^{2}\\) is odd, so \\(n^{2}+1\\) is even, and the product is even. So \\(n^{3}+n\\) is ALWAYS even.",
+              "work": "\\(\\begin{aligned}n=1:\\ 1^{3}+1=2\\ \\text{(even) but }n=1\\text{ is odd}\\end{aligned}\\)"
+            },
+            {
+              "explain": "One counterexample is enough: \\(n=1\\) makes the hypothesis of the converse true and its conclusion false. The converse is FALSE.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B reverses which one is true. C says the converse is true, but \\(n=1\\) disproves it. D says the contrapositive is false, impossible since it is equivalent to a true statement.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Which of the following are true",
+              "note": "Contrapositive = always equivalent to the original. Converse: try a counterexample (\\(n=1\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q4",
+          "type": "mc",
+          "stem": "Consider the statement: \\(\\forall a\\in\\mathbb{Z},\\ \\exists b\\in\\mathbb{Z}\\) such that \\(\\dfrac{a}{b}\\in\\mathbb{Z}\\). What does this statement mean?",
+          "difficulty": "medium",
+          "options": [
+            "Every integer has a factor.",
+            "There exists an integer which divides every integer.",
+            "Every integer is also a rational number.",
+            "There exists a rational number corresponding to each pair of integers."
+          ],
+          "answer": 0,
+          "hint": "Read the symbols left to right: \\(\\forall a\\in\\mathbb{Z}\\) = “for every integer \\(a\\)”; \\(\\exists b\\in\\mathbb{Z}\\) = “there is an integer \\(b\\)”; \\(\\dfrac{a}{b}\\in\\mathbb{Z}\\) = “\\(b\\) divides \\(a\\) exactly”.",
+          "steps": [
+            {
+              "explain": "Translate each piece: \\(\\forall a\\in\\mathbb{Z}\\) means “for every integer \\(a\\)”.",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\exists b\\in\\mathbb{Z}\\) means “there is at least one integer \\(b\\)” (which may depend on \\(a\\)). “\\(\\dfrac{a}{b}\\in\\mathbb{Z}\\)” means \\(a\\div b\\) is a whole number, i.e. \\(b\\) is a factor of \\(a\\).",
+              "work": ""
+            },
+            {
+              "explain": "Put together: for every integer \\(a\\) there is an integer \\(b\\) that is a factor of \\(a\\). This is true: take \\(b=1\\) (or \\(b=a\\)).",
+              "work": "\\(\\begin{aligned}\\forall \\mathit{a}\\ \\exists b:\\ b\\mid \\mathit{a}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B puts the quantifiers the other way (\\(\\exists b\\ \\forall a\\), one \\(b\\) for ALL \\(a\\)). C would be \\(\\dfrac{a}{b}\\in\\mathbb{Q}\\) with \\(a,b\\) integers. D talks about pairs of integers, not “each integer \\(a\\)”.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\forall a\\in\\mathbb{Z},\\ \\exists b\\in\\mathbb{Z}",
+              "note": "“For every \\(a\\), there is a \\(b\\)”: the \\(b\\) may change with \\(a\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q8",
+          "type": "mc",
+          "stem": "Consider the statement: \\(n\\) is a multiple of 3 and \\(n\\) is divisible by 7. What is the negation of this statement?",
+          "difficulty": "easy",
+          "options": [
+            "\\(n\\) is not a multiple of 3 and \\(n\\) is not a multiple of 7",
+            "\\(n\\) is either a multiple of 3 or a multiple of 7",
+            "\\(n\\) is not a multiple of 3 or \\(n\\) is not a multiple of 7",
+            "\\(n\\) is a multiple of 7 that is not divisible by 3"
+          ],
+          "answer": 2,
+          "hint": "De Morgan's laws: \\(\\neg(P\\wedge Q)\\equiv\\neg P\\vee\\neg Q\\). The negation of “\\(P\\) AND \\(Q\\)” is “NOT \\(P\\) OR NOT \\(Q\\)”: change the AND to OR and negate each piece.",
+          "steps": [
+            {
+              "explain": "Name the pieces: \\(P\\): “\\(n\\) is a multiple of 3”. \\(Q\\): “\\(n\\) is divisible by 7”. The statement is \\(P\\wedge Q\\).",
+              "work": "\\(\\begin{aligned}P\\wedge Q\\end{aligned}\\)"
+            },
+            {
+              "explain": "Negate using De Morgan: \\(\\neg(P\\wedge Q)=\\neg P\\vee\\neg Q\\).",
+              "work": "\\(\\begin{aligned}\\neg(P\\wedge Q)&=\\neg P\\ \\vee\\ \\neg Q\\end{aligned}\\)"
+            },
+            {
+              "explain": "In words: “\\(n\\) is not a multiple of 3” OR “\\(n\\) is not divisible by 7”. (At least one of the two fails.)",
+              "work": ""
+            },
+            {
+              "explain": "Test with \\(n=9\\): it is a multiple of 3 but not of 7, so the original statement is false and its negation should be TRUE: “not a multiple of 7” is true. \\(\\checkmark\\)",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A keeps AND (that says both fail; \\(n=9\\) is a counterexample). B drops the negations. D is only one specific way the original can fail.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is the negation of this statement",
+              "note": "De Morgan: \\(\\neg(P\\wedge Q)=\\neg P\\vee\\neg Q\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -3771,6 +3929,90 @@
           "meta": {
             "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
             "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q12a",
+          "type": "review",
+          "stem": "Prove that \\(\\sqrt{3}+4\\) is irrational.",
+          "difficulty": "medium",
+          "answer": "Suppose \\(\\sqrt{3}+4=\\dfrac{p}{q}\\) with \\(p,q\\in\\mathbb{Z}\\), \\(q\\ne0\\). Then \\(\\sqrt{3}=\\dfrac{p-4q}{q}\\), a ratio of integers, so \\(\\sqrt{3}\\) would be rational. But \\(\\sqrt{3}\\) is irrational (proof by contradiction: if \\(\\sqrt{3}=\\dfrac{m}{n}\\) in lowest terms then \\(m^{2}=3n^{2}\\Rightarrow3\\mid m\\Rightarrow9\\mid m^{2}\\Rightarrow3\\mid n\\), contradicting lowest terms). Contradiction, so \\(\\sqrt{3}+4\\) is irrational.",
+          "hint": "Use PROOF BY CONTRADICTION. Assume \\(\\sqrt{3}+4\\) is rational, isolate \\(\\sqrt{3}\\), and show that makes \\(\\sqrt{3}\\) rational, contradicting a known fact.",
+          "steps": [
+            {
+              "explain": "Assume the opposite: \\(\\sqrt{3}+4\\) is rational, so \\(\\sqrt{3}+4=\\dfrac{p}{q}\\) with integers \\(p,q\\) and \\(q\\ne0\\).",
+              "work": "\\(\\begin{aligned}\\sqrt{3}+4&=\\dfrac{p}{q}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Subtract 4: \\(\\sqrt{3}=\\dfrac{p}{q}-4=\\dfrac{p-4q}{q}\\). Since \\(p-4q\\) and \\(q\\) are integers, this says \\(\\sqrt{3}\\) is rational.",
+              "work": "\\(\\begin{aligned}\\sqrt{3}&=\\dfrac{p-4q}{q}\\end{aligned}\\)"
+            },
+            {
+              "explain": "But \\(\\sqrt{3}\\) is irrational. (Proof: suppose \\(\\sqrt{3}=\\dfrac{m}{n}\\) in lowest terms. Then \\(m^{2}=3n^{2}\\), so \\(3\\mid m^{2}\\), so \\(3\\mid m\\); write \\(m=3k\\). Then \\(9k^{2}=3n^{2}\\), \\(n^{2}=3k^{2}\\), so \\(3\\mid n\\). Both divisible by 3 contradicts lowest terms.)",
+              "work": ""
+            },
+            {
+              "explain": "So the assumption is false: \\(\\sqrt{3}+4\\) is irrational. \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove that \\(\\sqrt{3}+4\\) is irrational",
+              "note": "Contradiction: assume \\(\\sqrt{3}+4=\\dfrac{p}{q}\\), get \\(\\sqrt{3}\\) rational."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q12a",
+          "type": "review",
+          "stem": "Prove by contradiction that \\(\\log_{4}6\\) is irrational.",
+          "difficulty": "medium",
+          "answer": "Suppose \\(\\log_{4}6=\\dfrac{p}{q}\\) with \\(p,q\\) positive integers (positive since \\(6>1\\)). Then \\(4^{\\frac{p}{q}}=6\\), so \\(4^{p}=6^{q}\\), i.e. \\(2^{2p}=2^{q}3^{q}\\). The left side has only the prime factor 2, but the right side is divisible by \\(3^{q}\\) with \\(q\\ge1\\). This contradicts the uniqueness of prime factorisation. So \\(\\log_{4}6\\) is irrational.",
+          "hint": "Assume \\(\\log_{4}6=\\dfrac{p}{q}\\), convert to INDEX form, and compare prime factors on the two sides.",
+          "steps": [
+            {
+              "explain": "Assume the opposite: \\(\\log_{4}6\\) is rational. \\(\\log_{4}6>0\\), so we may write \\(\\log_{4}6=\\dfrac{p}{q}\\) with positive integers \\(p,q\\).",
+              "work": "\\(\\begin{aligned}\\log_{4}6&=\\dfrac{p}{q}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Convert to index form: \\(\\log_{a}b=c\\iff a^{c}=b\\). Raise both sides to the power \\(q\\).",
+              "work": "\\(\\begin{aligned}4^{\\frac{p}{q}}&=6\\\\ 4^{p}&=6^{q}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Write in prime factors: \\(4=2^{2}\\) and \\(6=2\\times3\\).",
+              "work": "\\(\\begin{aligned}2^{2p}&=2^{q}\\times3^{q}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The left side is a power of 2 only. The right side is divisible by \\(3^{q}\\) (and \\(q\\ge1\\)), so it has the prime factor 3. By the uniqueness of prime factorisation these cannot be equal: CONTRADICTION.",
+              "work": ""
+            },
+            {
+              "explain": "Hence the assumption was false and \\(\\log_{4}6\\) is irrational. \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove by contradiction that",
+              "note": "\\(4^{p}=6^{q}\\Rightarrow2^{2p}=2^{q}3^{q}\\): a factor 3 appears on one side only."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
             "grade": "12",
             "origin": "teacher"
           }
@@ -8766,6 +9008,190 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2024-ext2-q12b",
+          "type": "review",
+          "stem": "Use the fact that \\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\), for \\(x,y>0\\), to prove that \\(\\dfrac{a+b+c+d}{4}\\ge\\sqrt[4]{abcd}\\), for \\(a,b,c,d>0\\).",
+          "difficulty": "medium",
+          "answer": "\\(\\dfrac{a+b+c+d}{4}=\\dfrac{1}{2}\\left(\\dfrac{a+b}{2}+\\dfrac{c+d}{2}\\right)\\ge\\dfrac{1}{2}\\left(\\sqrt{ab}+\\sqrt{cd}\\right)\\ge\\sqrt{\\sqrt{ab}\\sqrt{cd}}=\\sqrt[4]{abcd}\\), applying the given result to \\((a,b)\\), \\((c,d)\\), and then to \\((\\sqrt{ab},\\sqrt{cd})\\).",
+          "hint": "Apply the two-variable result THREE times: to \\(a,b\\); to \\(c,d\\); then to the two square roots you get.",
+          "steps": [
+            {
+              "explain": "Group the four numbers in pairs. Write the average as the average of two averages.",
+              "work": "\\(\\begin{aligned}\\dfrac{\\mathit{a}+b+c+d}{4}=\\dfrac{1}{2}\\left(\\dfrac{\\mathit{a}+b}{2}+\\dfrac{c+d}{2}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Apply \\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\) to \\(a,b\\) and to \\(c,d\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{\\mathit{a}+b}{2}&\\ge\\sqrt{ab},\\quad\\dfrac{c+d}{2}\\ge\\sqrt{cd}\\\\ \\dfrac{\\mathit{a}+b+c+d}{4}&\\ge\\dfrac{\\sqrt{ab}+\\sqrt{cd}}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Apply the result again with \\(x=\\sqrt{ab}\\), \\(y=\\sqrt{cd}\\) (both positive).",
+              "work": "\\(\\begin{aligned}\\dfrac{\\sqrt{ab}+\\sqrt{cd}}{2}&\\ge\\sqrt{\\sqrt{ab}\\cdot\\sqrt{cd}}=\\sqrt{\\sqrt{abcd}}=\\sqrt[4]{abcd}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Chain the inequalities: \\(\\dfrac{a+b+c+d}{4}\\ge\\sqrt[4]{abcd}\\). \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the fact that",
+              "note": "Use the 2-variable AM–GM three times: on \\(a,b\\), on \\(c,d\\), then on \\(\\sqrt{ab},\\sqrt{cd}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q16ai",
+          "type": "review",
+          "stem": "For positive real numbers \\(a,b\\) and \\(c\\): Show that \\(a+\\dfrac{1}{a}\\ge2\\).",
+          "difficulty": "easy",
+          "answer": "\\(a+\\dfrac{1}{a}-2=\\dfrac{a^{2}-2a+1}{a}=\\dfrac{(a-1)^{2}}{a}\\ge0\\) because \\((a-1)^{2}\\ge0\\) and \\(a>0\\). So \\(a+\\dfrac{1}{a}\\ge2\\).",
+          "hint": "Move the 2 across, combine into ONE fraction, and look for a perfect square on top.",
+          "steps": [
+            {
+              "explain": "Form \\(a+\\dfrac{1}{a}-2\\) and put it over the common denominator \\(a\\).",
+              "work": "\\(\\begin{aligned}\\mathit{a}+\\dfrac{1}{\\mathit{a}}-2&=\\dfrac{\\mathit{a}^{2}+1-2\\mathit{a}}{\\mathit{a}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The numerator is a perfect square.",
+              "work": "\\(\\begin{aligned}&=\\dfrac{(\\mathit{a}-1)^{2}}{\\mathit{a}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "A square is never negative, and \\(a>0\\), so the fraction is \\(\\ge0\\). Therefore \\(a+\\dfrac{1}{a}\\ge2\\). Equality holds only when \\(a=1\\). \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(a+\\dfrac{1}{a}\\ge2\\)",
+              "note": "\\(a+\\dfrac{1}{a}-2=\\dfrac{(a-1)^{2}}{a}\\ge0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q16aii",
+          "type": "review",
+          "stem": "For positive real numbers \\(a,b\\) and \\(c\\): Show that \\((a+b)\\left(\\dfrac{1}{a}+\\dfrac{1}{b}\\right)\\ge4\\).",
+          "difficulty": "easy",
+          "answer": "Expand: \\((a+b)\\left(\\dfrac{1}{a}+\\dfrac{1}{b}\\right)=1+\\dfrac{a}{b}+\\dfrac{b}{a}+1=2+\\left(\\dfrac{a}{b}+\\dfrac{b}{a}\\right)\\). By (i) with \\(x=\\dfrac{a}{b}>0\\): \\(\\dfrac{a}{b}+\\dfrac{b}{a}\\ge2\\). So the product is \\(\\ge2+2=4\\).",
+          "hint": "Multiply out. Two of the four terms are \\(1\\); the other two are \\(\\dfrac{a}{b}\\) and its reciprocal \\(\\dfrac{b}{a}\\) — exactly the form in part (i).",
+          "steps": [
+            {
+              "explain": "Expand the brackets term by term.",
+              "work": "\\(\\begin{aligned}(\\mathit{a}+b)\\left(\\dfrac{1}{\\mathit{a}}+\\dfrac{1}{b}\\right)&=\\dfrac{\\mathit{a}}{\\mathit{a}}+\\dfrac{\\mathit{a}}{b}+\\dfrac{b}{\\mathit{a}}+\\dfrac{b}{b}\\\\ &=2+\\dfrac{\\mathit{a}}{b}+\\dfrac{b}{\\mathit{a}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Part (i) says \\(x+\\dfrac{1}{x}\\ge2\\) for every \\(x>0\\). Take \\(x=\\dfrac{a}{b}\\) (positive because \\(a,b>0\\)): \\(\\dfrac{a}{b}+\\dfrac{b}{a}\\ge2\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{\\mathit{a}}{b}+\\dfrac{b}{\\mathit{a}}&\\ge2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add 2 to both sides.",
+              "work": "\\(\\begin{aligned}(\\mathit{a}+b)\\left(\\dfrac{1}{\\mathit{a}}+\\dfrac{1}{b}\\right)&\\ge2+2=4\\qquad\\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\((a+b)",
+              "note": "Expand to \\(2+\\dfrac{a}{b}+\\dfrac{b}{a}\\); use part (i) with \\(x=\\dfrac{a}{b}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q16aiii",
+          "type": "review",
+          "stem": "For positive real numbers \\(a,b\\) and \\(c\\): Hence, or otherwise, show that \\((a+b+c)\\left(\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}\\right)\\ge9\\).",
+          "difficulty": "medium",
+          "answer": "Expand: \\(3+\\left(\\dfrac{a}{b}+\\dfrac{b}{a}\\right)+\\left(\\dfrac{a}{c}+\\dfrac{c}{a}\\right)+\\left(\\dfrac{b}{c}+\\dfrac{c}{b}\\right)\\). By (i), each bracket is \\(\\ge2\\). So the product is \\(\\ge3+2+2+2=9\\).",
+          "hint": "Expand to nine terms: three are \\(1\\), and the other six pair up as \\(x+\\dfrac{1}{x}\\) which part (i) bounds below by 2.",
+          "steps": [
+            {
+              "explain": "Multiply every term of the first bracket by every term of the second: 9 terms.",
+              "work": "\\(\\begin{aligned}&=\\dfrac{\\mathit{a}}{\\mathit{a}}+\\dfrac{\\mathit{a}}{b}+\\dfrac{\\mathit{a}}{c}+\\dfrac{b}{\\mathit{a}}+\\dfrac{b}{b}+\\dfrac{b}{c}+\\dfrac{c}{\\mathit{a}}+\\dfrac{c}{b}+\\dfrac{c}{c}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Group: three 1's, and three reciprocal pairs.",
+              "work": "\\(\\begin{aligned}&=3+\\left(\\dfrac{\\mathit{a}}{b}+\\dfrac{b}{\\mathit{a}}\\right)+\\left(\\dfrac{\\mathit{a}}{c}+\\dfrac{c}{\\mathit{a}}\\right)+\\left(\\dfrac{b}{c}+\\dfrac{c}{b}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "By part (i), each pair is at least 2 (apply with \\(x=\\dfrac{a}{b},\\dfrac{a}{c},\\dfrac{b}{c}\\), all positive).",
+              "work": "\\(\\begin{aligned}&\\ge3+2+2+2=9\\qquad\\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence, or otherwise",
+              "note": "Nine terms: three 1's plus three pairs \\(x+\\dfrac{1}{x}\\ge2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q12b",
+          "type": "review",
+          "stem": "Prove that \\(3x^{2}-4xy+3y^{2}>0\\) for all real \\(x,y\\ne0\\).",
+          "difficulty": "medium",
+          "answer": "\\(3x^{2}-4xy+3y^{2}=2(x-y)^{2}+x^{2}+y^{2}\\). Since \\(2(x-y)^{2}\\ge0\\) and \\(x^{2}+y^{2}>0\\) when \\(x,y\\ne0\\), the sum is strictly positive.",
+          "hint": "Split the expression into SQUARES. The cross term \\(-4xy\\) suggests \\(2(x-y)^{2}=2x^{2}-4xy+2y^{2}\\); what is left over?",
+          "steps": [
+            {
+              "explain": "Use \\(2(x-y)^{2}=2x^{2}-4xy+2y^{2}\\) to capture the \\(-4xy\\) term.",
+              "work": "\\(\\begin{aligned}3x^{2}-4xy+3y^{2}&=\\left(2x^{2}-4xy+2y^{2}\\right)+x^{2}+y^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Rewrite using the perfect square.",
+              "work": "\\(\\begin{aligned}&=2(x-y)^{2}+x^{2}+y^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(2(x-y)^{2}\\ge0\\) for all real \\(x,y\\). Also \\(x^{2}>0\\) and \\(y^{2}>0\\) since \\(x,y\\ne0\\). A non-negative number plus positive numbers is positive. \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove that",
+              "note": "\\(3x^{2}-4xy+3y^{2}=2(x-y)^{2}+x^{2}+y^{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11591,6 +12017,102 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2024-ext2-q13bii",
+          "type": "review",
+          "stem": "Prove by Mathematical induction that for all integers \\(n\\ge2\\), \\(\\dfrac{1}{1^{2}}+\\dfrac{1}{2^{2}}+\\dfrac{1}{3^{2}}+\\cdots+\\dfrac{1}{n^{2}}<2-\\dfrac{1}{n}\\).",
+          "difficulty": "hard",
+          "answer": "Base case \\(n=2\\): LHS \\(=1+\\dfrac{1}{4}=\\dfrac{5}{4}\\), RHS \\(=2-\\dfrac{1}{2}=\\dfrac{3}{2}\\), \\(\\dfrac{5}{4}<\\dfrac{3}{2}\\) true. Assume for \\(n=k\\ge2\\): \\(\\sum_{r=1}^{k}\\dfrac{1}{r^{2}}<2-\\dfrac{1}{k}\\). Then \\(\\sum_{r=1}^{k+1}\\dfrac{1}{r^{2}}<2-\\dfrac{1}{k}+\\dfrac{1}{(k+1)^{2}}\\). By part (i), \\(\\dfrac{1}{(k+1)^{2}}-\\dfrac{1}{k}<-\\dfrac{1}{k+1}\\), so the sum \\(<2-\\dfrac{1}{k+1}\\). True for \\(n=k+1\\); by induction true for all \\(n\\ge2\\).",
+          "hint": "This is an INEQUALITY induction. In the inductive step add \\(\\dfrac{1}{(k+1)^{2}}\\) to both sides of the hypothesis, then use part (i) to compare with \\(2-\\dfrac{1}{k+1}\\).",
+          "steps": [
+            {
+              "explain": "Base case \\(n=2\\): check both sides.",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=\\dfrac{1}{1}+\\dfrac{1}{4}=\\dfrac{5}{4},\\quad\\text{RHS}=2-\\dfrac{1}{2}=\\dfrac{3}{2}\\\\ \\dfrac{5}{4}&<\\dfrac{3}{2}\\ \\checkmark\\end{aligned}\\)"
+            },
+            {
+              "explain": "Assume true for \\(n=k\\) (\\(k\\ge2\\)): \\(\\dfrac{1}{1^{2}}+\\cdots+\\dfrac{1}{k^{2}}<2-\\dfrac{1}{k}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Prove for \\(n=k+1\\): need \\(\\dfrac{1}{1^{2}}+\\cdots+\\dfrac{1}{k^{2}}+\\dfrac{1}{(k+1)^{2}}<2-\\dfrac{1}{k+1}\\). Add \\(\\dfrac{1}{(k+1)^{2}}\\) to the hypothesis.",
+              "work": "\\(\\begin{aligned}\\text{LHS}_{k+1}&<2-\\dfrac{1}{k}+\\dfrac{1}{(k+1)^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Part (i) says \\(\\dfrac{1}{(k+1)^{2}}-\\dfrac{1}{k}+\\dfrac{1}{k+1}<0\\). Move \\(\\dfrac{1}{k+1}\\) across: \\(\\dfrac{1}{(k+1)^{2}}-\\dfrac{1}{k}<-\\dfrac{1}{k+1}\\).",
+              "work": "\\(\\begin{aligned}2-\\dfrac{1}{k}+\\dfrac{1}{(k+1)^{2}}&<2-\\dfrac{1}{k+1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Chain: \\(\\text{LHS}_{k+1}<2-\\dfrac{1}{k}+\\dfrac{1}{(k+1)^{2}}<2-\\dfrac{1}{k+1}\\). So the statement holds for \\(n=k+1\\).",
+              "work": ""
+            },
+            {
+              "explain": "Conclusion: true for \\(n=2\\), and true for \\(k\\Rightarrow\\) true for \\(k+1\\). By mathematical induction it is true for all integers \\(n\\ge2\\). \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove by Mathematical induction",
+              "note": "Inductive step: add \\(\\dfrac{1}{(k+1)^{2}}\\) to the hypothesis, then use part (i)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q15b",
+          "type": "review",
+          "stem": "Prove by induction that \\(\\displaystyle\\sum_{n=1}^{N}\\dfrac{1}{(2n+1)(2n-1)}=\\dfrac{N}{2N+1}\\).",
+          "difficulty": "medium",
+          "answer": "Base \\(N=1\\): LHS \\(=\\dfrac{1}{3\\cdot1}=\\dfrac{1}{3}\\); RHS \\(=\\dfrac{1}{3}\\). Assume true for \\(N=k\\): \\(\\displaystyle\\sum_{n=1}^{k}\\dfrac{1}{(2n+1)(2n-1)}=\\dfrac{k}{2k+1}\\). For \\(N=k+1\\): LHS \\(=\\dfrac{k}{2k+1}+\\dfrac{1}{(2k+3)(2k+1)}=\\dfrac{k(2k+3)+1}{(2k+1)(2k+3)}=\\dfrac{2k^{2}+3k+1}{(2k+1)(2k+3)}=\\dfrac{(2k+1)(k+1)}{(2k+1)(2k+3)}=\\dfrac{k+1}{2k+3}=\\dfrac{k+1}{2(k+1)+1}\\). True for \\(k+1\\). By induction true for all \\(N\\ge1\\).",
+          "hint": "Standard induction: base case \\(N=1\\); assume for \\(N=k\\); add the \\((k+1)\\)th term \\(\\dfrac{1}{(2k+3)(2k+1)}\\) and FACTORISE the numerator to cancel.",
+          "steps": [
+            {
+              "explain": "Base case \\(N=1\\): the sum has one term.",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=\\dfrac{1}{(3)(1)}=\\dfrac{1}{3},\\quad\\text{RHS}=\\dfrac{1}{2(1)+1}=\\dfrac{1}{3}\\ \\checkmark\\end{aligned}\\)"
+            },
+            {
+              "explain": "Assume true for \\(N=k\\): \\(\\displaystyle\\sum_{n=1}^{k}\\dfrac{1}{(2n+1)(2n-1)}=\\dfrac{k}{2k+1}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Prove for \\(N=k+1\\): the new term is \\(n=k+1\\): \\(\\dfrac{1}{(2k+3)(2k+1)}\\). Add it to the assumed sum.",
+              "work": "\\(\\begin{aligned}\\text{Sum}_{k+1}&=\\dfrac{k}{2k+1}+\\dfrac{1}{(2k+3)(2k+1)}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Common denominator \\((2k+1)(2k+3)\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{k(2k+3)+1}{(2k+1)(2k+3)}=\\dfrac{2k^{2}+3k+1}{(2k+1)(2k+3)}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factorise \\(2k^{2}+3k+1=(2k+1)(k+1)\\) and cancel \\((2k+1)\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{(2k+1)(k+1)}{(2k+1)(2k+3)}=\\dfrac{k+1}{2k+3}=\\dfrac{k+1}{2(k+1)+1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "This is the formula with \\(N=k+1\\). Conclusion: true for \\(N=1\\); true for \\(k\\Rightarrow\\) true for \\(k+1\\); so by mathematical induction true for all integers \\(N\\ge1\\). \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove by induction that",
+              "note": "Add the \\((k+1)\\)th term; \\(2k^{2}+3k+1=(2k+1)(k+1)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -13095,6 +13617,42 @@
           "meta": {
             "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
             "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q13bi",
+          "type": "review",
+          "stem": "Show that for \\(k>0\\), \\(\\dfrac{1}{(k+1)^{2}}-\\dfrac{1}{k}+\\dfrac{1}{k+1}<0\\).",
+          "difficulty": "medium",
+          "answer": "\\(\\dfrac{1}{k+1}-\\dfrac{1}{k}=\\dfrac{k-(k+1)}{k(k+1)}=-\\dfrac{1}{k(k+1)}\\). So the expression \\(=\\dfrac{1}{(k+1)^{2}}-\\dfrac{1}{k(k+1)}=\\dfrac{k-(k+1)}{k(k+1)^{2}}=-\\dfrac{1}{k(k+1)^{2}}<0\\) for \\(k>0\\).",
+          "hint": "Combine everything over the common denominator \\(k(k+1)^{2}\\) and look at the sign of the numerator.",
+          "steps": [
+            {
+              "explain": "Common denominator \\(k(k+1)^{2}\\). Rewrite each term.",
+              "work": "\\(\\begin{aligned}\\dfrac{1}{(k+1)^{2}}-\\dfrac{1}{k}+\\dfrac{1}{k+1}&=\\dfrac{k-(k+1)^{2}+k(k+1)}{k(k+1)^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Expand the numerator: \\(k-(k^{2}+2k+1)+k^{2}+k=k-k^{2}-2k-1+k^{2}+k=-1\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{-1}{k(k+1)^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "For \\(k>0\\): \\(k>0\\) and \\((k+1)^{2}>0\\), so the denominator is positive and the whole fraction is \\(-\\dfrac{1}{\\text{positive}}<0\\). \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that for \\(k>0\\)",
+              "note": "Common denominator \\(k(k+1)^{2}\\): the numerator simplifies to \\(-1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
             "grade": "12",
             "origin": "teacher"
           }

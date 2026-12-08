@@ -1845,6 +1845,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2024-ext2-q10",
+          "type": "mc",
+          "stem": "A constant force of magnitude \\(F\\) Newtons accelerates a particle of mass 2 kg in a straight line from rest to \\(12\\ \\text{ms}^{-1}\\) over a distance of 16 metres. It follows that:",
+          "difficulty": "easy",
+          "options": [
+            "\\(F=4.5\\)",
+            "\\(F=9.0\\)",
+            "\\(F=18.0\\)",
+            "\\(F=12.0\\)"
+          ],
+          "answer": 1,
+          "hint": "Constant force means constant acceleration. Use \\(v^{2}=u^{2}+2as\\) to find \\(a\\), then \\(F=ma\\).",
+          "steps": [
+            {
+              "explain": "Data: \\(u=0\\), \\(v=12\\), \\(s=16\\), \\(m=2\\). Use \\(v^{2}=u^{2}+2as\\).",
+              "work": "\\(\\begin{aligned}12^{2}&=0^{2}+2\\mathit{a}(16)\\\\ 144&=32\\mathit{a}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Solve for the acceleration.",
+              "work": "\\(\\begin{aligned}\\mathit{a}=\\dfrac{144}{32}=4.5\\ \\text{m s}^{-2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Newton's second law: \\(F=ma\\).",
+              "work": "\\(\\begin{aligned}F&=2\\times4.5=9.0\\ \\text{N}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with energy: work done \\(=F\\times16=144\\), and kinetic energy gained \\(=\\dfrac{1}{2}(2)(12)^{2}=144\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A is the acceleration \\(a=4.5\\) (forgot to multiply by the mass). C is double the correct force (used \\(F=2ma\\)). D is simply \\(v=12\\) used as if it were the force.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "constant force of magnitude \\(F\\)",
+              "note": "\\(v^{2}=u^{2}+2as\\) gives \\(a=4.5\\); then \\(F=ma\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -3748,6 +3802,159 @@
           "meta": {
             "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
             "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q12d",
+          "type": "mc",
+          "stem": "A particle is performing Simple Harmonic Motion as it moves in a straight line. At time \\(t\\) seconds, it has displacement \\(x\\) metres from a fixed point \\(O\\) on the line, where \\(x\\) is given by \\(x=1+2\\cos\\left(2t-\\dfrac{\\pi}{6}\\right)\\). Find the time taken for the particle to first reach its maximum speed.",
+          "difficulty": "hard",
+          "options": [
+            "\\(t=\\dfrac{\\pi}{3}\\) seconds",
+            "\\(t=\\dfrac{\\pi}{6}\\) seconds",
+            "\\(t=\\dfrac{\\pi}{12}\\) seconds",
+            "\\(t=\\dfrac{\\pi}{2}\\) seconds"
+          ],
+          "answer": 0,
+          "hint": "In SHM the speed is greatest at the CENTRE of motion. The centre is \\(x=1\\) (where the cosine term is 0). Solve \\(\\cos\\left(2t-\\dfrac{\\pi}{6}\\right)=0\\) for the first \\(t\\ge0\\).",
+          "steps": [
+            {
+              "explain": "Centre of motion: \\(x=1\\) (the constant term). The speed is maximum when \\(x=1\\), i.e. \\(\\cos\\left(2t-\\dfrac{\\pi}{6}\\right)=0\\).",
+              "work": "\\(\\begin{aligned}\\cos\\left(2t-\\dfrac{\\pi}{6}\\right)&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with velocity: \\(v=\\dfrac{dx}{dt}=-4\\sin\\left(2t-\\dfrac{\\pi}{6}\\right)\\). \\(|v|\\) is largest (\\(=4\\)) when \\(\\sin=\\pm1\\), which is exactly when \\(\\cos=0\\).",
+              "work": "\\(\\begin{aligned}v=-4\\sin\\left(2t-\\dfrac{\\pi}{6}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Solve: \\(\\cos\\theta=0\\) at \\(\\theta=\\pm\\dfrac{\\pi}{2},\\ \\pm\\dfrac{3\\pi}{2},\\dots\\) with \\(\\theta=2t-\\dfrac{\\pi}{6}\\). Need \\(t\\ge0\\), so \\(\\theta\\ge-\\dfrac{\\pi}{6}\\). The first allowed value is \\(\\theta=\\dfrac{\\pi}{2}\\) (the value \\(-\\dfrac{\\pi}{2}\\) would give \\(t<0\\)).",
+              "work": "\\(\\begin{aligned}2t-\\dfrac{\\pi}{6}&=\\dfrac{\\pi}{2}\\\\ 2t&=\\dfrac{2\\pi}{3}\\\\ t&=\\dfrac{\\pi}{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check the earlier moment: at \\(t=0\\), \\(v=-4\\sin\\left(-\\dfrac{\\pi}{6}\\right)=2<4\\), so the maximum speed has not yet occurred. \\(t=\\dfrac{\\pi}{3}\\approx1.05\\) s.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: \\(\\dfrac{\\pi}{6}\\) solves \\(2t=\\dfrac{\\pi}{3}\\) (forgot the phase shift). \\(\\dfrac{\\pi}{12}\\) gives \\(\\theta=0\\) (that is the maximum DISPLACEMENT, speed 0). \\(\\dfrac{\\pi}{2}\\) is the next-but-one centre crossing.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "first reach its maximum speed",
+              "note": "Max speed at the centre \\(x=1\\): \\(\\cos\\left(2t-\\dfrac{\\pi}{6}\\right)=0\\), smallest \\(t\\ge0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q6",
+          "type": "mc",
+          "stem": "A particle moves 6 cm either side of a central point with Simple Harmonic Motion. The period of the motion is 6 seconds. What is its maximum speed?",
+          "difficulty": "easy",
+          "options": [
+            "\\(0.5\\) cm/s",
+            "\\(1\\) cm/s",
+            "\\(\\pi\\) cm/s",
+            "\\(2\\pi\\) cm/s"
+          ],
+          "answer": 3,
+          "hint": "“6 cm either side” = amplitude \\(a=6\\). Period \\(T=\\dfrac{2\\pi}{n}\\) gives \\(n\\). In SHM the maximum speed is at the centre: \\(v_{\\max}=an\\) (from \\(v^{2}=n^{2}(a^{2}-x^{2})\\) with \\(x=0\\)).",
+          "steps": [
+            {
+              "explain": "Amplitude: the particle goes 6 cm each side of the centre, so \\(a=6\\) cm.",
+              "work": "\\(\\begin{aligned}\\mathit{a}=6\\ \\text{cm}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 80\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"24.0\" y1=\"40.0\" x2=\"313.2\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"318.0,40.0 310.6,43.1 310.6,36.9\" fill=\"#1e293b\"/><line x1=\"57.0\" y1=\"34.0\" x2=\"57.0\" y2=\"46.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"57.0\" y=\"62.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−6</text><line x1=\"165.0\" y1=\"34.0\" x2=\"165.0\" y2=\"46.0\" stroke=\"#047857\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"165.0\" y=\"62.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0 centre</text><line x1=\"273.0\" y1=\"34.0\" x2=\"273.0\" y2=\"46.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"273.0\" y=\"62.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"57.0\" y1=\"24.0\" x2=\"273.0\" y2=\"24.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"165.0\" y=\"16.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">oscillates between ±6 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Angular frequency from the period: \\(T=\\dfrac{2\\pi}{n}\\Rightarrow n=\\dfrac{2\\pi}{T}\\).",
+              "work": "\\(\\begin{aligned}n=\\dfrac{2\\pi}{6}=\\dfrac{\\pi}{3}\\ \\text{rad s}^{-1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Maximum speed at the centre \\((x=0)\\): \\(v^{2}=n^{2}\\left(a^{2}-0\\right)\\Rightarrow v_{\\max}=an\\).",
+              "work": "\\(\\begin{aligned}v_{\\max}&=6\\times\\dfrac{\\pi}{3}=2\\pi\\ \\text{cm s}^{-1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A \\(\\left(\\dfrac{1}{2}\\right)\\) and B \\((1)\\) are not related to \\(an\\). C \\((\\pi)\\) uses \\(a=3\\) (half the total distance) or \\(n=\\dfrac{\\pi}{6}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is its maximum speed",
+              "note": "\\(a=6\\), \\(n=\\dfrac{2\\pi}{T}=\\dfrac{\\pi}{3}\\), \\(v_{\\max}=an\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q13biib",
+          "type": "mc",
+          "stem": "The speed \\(v\\ \\text{m s}^{-1}\\) of a particle moving along the \\(x\\)-axis is given by \\(v^{2}=18+32x-8x^{2}\\), where \\(x\\) is the distance of the point from the origin. For this motion, find the period.",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\dfrac{\\pi}{\\sqrt{2}}\\) seconds",
+            "\\(\\dfrac{\\pi}{2}\\) seconds",
+            "\\(\\pi\\sqrt{2}\\) seconds",
+            "\\(2\\sqrt{2}\\pi\\) seconds"
+          ],
+          "answer": 0,
+          "hint": "From \\(\\ddot{x}=-8(x-2)\\) we have \\(n^{2}=8\\), so \\(n=2\\sqrt{2}\\). Then \\(T=\\dfrac{2\\pi}{n}\\).",
+          "steps": [
+            {
+              "explain": "\\(v^{2}=50-8(x-2)^{2}=8\\left[\\dfrac{25}{4}-(x-2)^{2}\\right]\\), so \\(n^{2}=8\\).",
+              "work": "\\(\\begin{aligned}n=\\sqrt{8}=2\\sqrt{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Period \\(T=\\dfrac{2\\pi}{n}\\).",
+              "work": "\\(\\begin{aligned}T&=\\dfrac{2\\pi}{2\\sqrt{2}}=\\dfrac{\\pi}{\\sqrt{2}}\\approx2.22\\ \\text{s}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses \\(n=4\\). C is \\(\\dfrac{2\\pi}{n}\\) with \\(n=\\sqrt{2}\\). D is \\(2\\pi n\\) (multiplied instead of divided).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find the period",
+              "note": "\\(n^{2}=8\\Rightarrow n=2\\sqrt{2}\\); \\(T=\\dfrac{2\\pi}{n}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
             "grade": "12",
             "origin": "teacher"
           }
@@ -6852,6 +7059,210 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2024-ext2-q6",
+          "type": "mc",
+          "stem": "A particle is moving in a straight line such that its velocity, in metres per second, is given by \\(v^{2}=20-16x-4x^{2}\\), where \\(x\\) is the displacement, in metres, of the particle from a fixed point \\(O\\). Which of the following statements about the particle is true?",
+          "difficulty": "hard",
+          "options": [
+            "The particle moves in simple harmonic motion, oscillating about the centre \\(x=-2\\) with a period of \\(\\pi\\) and an amplitude of 3 metres.",
+            "The particle moves in simple harmonic motion, oscillating about the centre \\(x=-2\\) with a period of \\(\\dfrac{\\pi}{2}\\) and an amplitude of 3 metres.",
+            "The particle moves in simple harmonic motion, oscillating about the centre \\(x=2\\) with a period of \\(\\pi\\) and an amplitude of 3 metres.",
+            "The particle moves in simple harmonic motion, oscillating about the centre \\(x=2\\) with a period of \\(\\dfrac{\\pi}{2}\\) and an amplitude of 3 metres."
+          ],
+          "answer": 0,
+          "hint": "Complete the square to match \\(v^{2}=n^{2}\\left[a^{2}-(x-c)^{2}\\right]\\): then \\(c\\) is the centre, \\(a\\) the amplitude, and the period is \\(\\dfrac{2\\pi}{n}\\).",
+          "steps": [
+            {
+              "explain": "Complete the square on the \\(x\\)-terms: \\(-4x^{2}-16x=-4\\left(x^{2}+4x\\right)=-4\\left[(x+2)^{2}-4\\right]\\).",
+              "work": "\\(\\begin{aligned}v^{2}&=20-4\\left[(x+2)^{2}-4\\right]\\\\ &=36-4(x+2)^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factor out 4 to reach the standard form \\(n^{2}\\left[a^{2}-(x-c)^{2}\\right]\\).",
+              "work": "\\(\\begin{aligned}v^{2}&=4\\left[9-(x+2)^{2}\\right]\\end{aligned}\\)"
+            },
+            {
+              "explain": "Read off the values: \\(n^{2}=4\\Rightarrow n=2\\); \\(a^{2}=9\\Rightarrow a=3\\); \\(c=-2\\) because \\(x+2=x-(-2)\\).",
+              "work": "\\(\\begin{aligned}n=2,\\quad \\mathit{a}=3,\\quad c=-2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Period \\(T=\\dfrac{2\\pi}{n}=\\dfrac{2\\pi}{2}=\\pi\\). The particle oscillates between \\(c-a=-5\\) and \\(c+a=1\\) (green marks on the line).",
+              "work": "\\(\\begin{aligned}T=\\pi\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 80\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"24.0\" y1=\"40.0\" x2=\"313.2\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"318.0,40.0 310.6,43.1 310.6,36.9\" fill=\"#1e293b\"/><line x1=\"58.4\" y1=\"34.0\" x2=\"58.4\" y2=\"46.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"58.4\" y=\"62.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−5</text><line x1=\"165.0\" y1=\"34.0\" x2=\"165.0\" y2=\"46.0\" stroke=\"#047857\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"165.0\" y=\"62.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2 centre</text><line x1=\"271.6\" y1=\"34.0\" x2=\"271.6\" y2=\"46.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"271.6\" y=\"62.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"58.4\" y1=\"24.0\" x2=\"271.6\" y2=\"24.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"165.0\" y=\"16.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">amplitude 3 each side</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: C and D use centre \\(+2\\) (sign error). B and D use \\(T=\\dfrac{\\pi}{2}\\) (that would be \\(n=4\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "v^{2}=20-16x-4x^{2}",
+              "note": "Complete the square: \\(v^{2}=4\\left[9-(x+2)^{2}\\right]\\). Centre \\(-2\\), \\(n=2\\), \\(a=3\\), \\(T=\\dfrac{2\\pi}{n}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q13bi",
+          "type": "review",
+          "stem": "The speed \\(v\\ \\text{m s}^{-1}\\) of a particle moving along the \\(x\\)-axis is given by \\(v^{2}=18+32x-8x^{2}\\), where \\(x\\) is the distance of the point from the origin. Prove that the motion is simple harmonic.",
+          "difficulty": "medium",
+          "answer": "\\(\\ddot{x}=\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^{2}\\right)=\\dfrac{1}{2}(32-16x)=16-8x=-8(x-2)\\). This has the form \\(\\ddot{x}=-n^{2}(x-c)\\) with \\(n^{2}=8\\) and \\(c=2\\), so the motion is simple harmonic (centre \\(x=2\\)).",
+          "hint": "For motion along a line use \\(\\ddot{x}=\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^{2}\\right)\\). SHM means \\(\\ddot{x}=-n^{2}(x-c)\\): acceleration proportional to the displacement from a centre, pointing towards it.",
+          "steps": [
+            {
+              "explain": "Acceleration from \\(v^{2}\\): \\(\\ddot{x}=\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^{2}\\right)\\). First write \\(\\dfrac{1}{2}v^{2}=9+16x-4x^{2}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{1}{2}v^{2}&=9+16x-4x^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Differentiate with respect to \\(x\\).",
+              "work": "\\(\\begin{aligned}\\ddot{x}&=16-8x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factor out \\(-8\\) to see the form \\(-n^{2}(x-c)\\).",
+              "work": "\\(\\begin{aligned}\\ddot{x}&=-8(x-2)\\end{aligned}\\)"
+            },
+            {
+              "explain": "This is \\(\\ddot{x}=-n^{2}(x-c)\\) with \\(n^{2}=8>0\\) and \\(c=2\\): acceleration is proportional to the displacement from \\(x=2\\) and directed towards it. So the motion is simple harmonic. \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove that the motion is simple harmonic",
+              "note": "\\(\\ddot{x}=\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^{2}\\right)=16-8x=-8(x-2)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q13biia",
+          "type": "mc",
+          "stem": "The speed \\(v\\ \\text{m s}^{-1}\\) of a particle moving along the \\(x\\)-axis is given by \\(v^{2}=18+32x-8x^{2}\\), where \\(x\\) is the distance of the point from the origin. For this motion, find the centre of motion.",
+          "difficulty": "easy",
+          "options": [
+            "\\(x=2\\)",
+            "\\(x=-2\\)",
+            "\\(x=4\\)",
+            "\\(x=1\\)"
+          ],
+          "answer": 0,
+          "hint": "The centre is where the acceleration is zero (and the speed is greatest). From the previous part \\(\\ddot{x}=-8(x-2)\\), or complete the square in \\(v^{2}\\): \\(v^{2}=n^{2}\\left[a^{2}-(x-c)^{2}\\right]\\).",
+          "steps": [
+            {
+              "explain": "Complete the square: \\(-8x^{2}+32x=-8\\left(x^{2}-4x\\right)=-8\\left[(x-2)^{2}-4\\right]\\).",
+              "work": "\\(\\begin{aligned}v^{2}&=18-8\\left[(x-2)^{2}-4\\right]=50-8(x-2)^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Compare with \\(n^{2}\\left[a^{2}-(x-c)^{2}\\right]\\): the centre is where \\((x-c)=0\\).",
+              "work": "\\(\\begin{aligned}c=2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: at \\(x=2\\), \\(\\ddot{x}=16-16=0\\) and \\(v^{2}=50\\) (the maximum). \\(\\checkmark\\)",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B has the wrong sign. C is \\(x=4\\), where \\(v^{2}=18\\) (not the maximum). D is where \\(\\ddot{x}=8\\ne0\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find the centre of motion",
+              "note": "Centre where \\(\\ddot{x}=0\\): \\(16-8x=0\\Rightarrow x=2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q13biic",
+          "type": "mc",
+          "stem": "The speed \\(v\\ \\text{m s}^{-1}\\) of a particle moving along the \\(x\\)-axis is given by \\(v^{2}=18+32x-8x^{2}\\), where \\(x\\) is the distance of the point from the origin. For this motion, find the amplitude.",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{5}{2}\\) metres",
+            "\\(5\\) metres",
+            "\\(\\dfrac{25}{4}\\) metres",
+            "\\(\\sqrt{50}\\) metres"
+          ],
+          "answer": 0,
+          "hint": "At the extreme points the particle stops momentarily: \\(v=0\\). Solve \\(v^{2}=0\\) for \\(x\\). The amplitude is half the distance between the two extremes (or the distance from the centre to an extreme).",
+          "steps": [
+            {
+              "explain": "Set \\(v^{2}=0\\): \\(18+32x-8x^{2}=0\\). Divide by 2: \\(4x^{2}-16x-9=0\\).",
+              "work": "\\(\\begin{aligned}4x^{2}-16x-9&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factorise: \\((2x-9)(2x+1)=4x^{2}+2x-18x-9=4x^{2}-16x-9\\ \\checkmark\\).",
+              "work": "\\(\\begin{aligned}x=\\dfrac{9}{2}\\quad\\text{or}\\quad x=-\\dfrac{1}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Amplitude \\(=\\) distance from the centre \\(x=2\\) to an extreme point: \\(4.5-2=2.5\\) (and \\(2-(-0.5)=2.5\\)).",
+              "work": "\\(\\begin{aligned}\\mathit{a}=\\dfrac{9}{2}-2=\\dfrac{5}{2}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 80\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"24.0\" y1=\"40.0\" x2=\"313.2\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"318.0,40.0 310.6,43.1 310.6,36.9\" fill=\"#1e293b\"/><line x1=\"68.6\" y1=\"34.0\" x2=\"68.6\" y2=\"46.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"68.6\" y=\"62.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−½</text><line x1=\"165.0\" y1=\"34.0\" x2=\"165.0\" y2=\"46.0\" stroke=\"#047857\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"165.0\" y=\"62.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 centre</text><line x1=\"261.4\" y1=\"34.0\" x2=\"261.4\" y2=\"46.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"261.4\" y=\"62.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4½</text><line x1=\"165.0\" y1=\"24.0\" x2=\"261.4\" y2=\"24.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"213.2\" y=\"16.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a = 5/2</text></svg>"
+              }
+            },
+            {
+              "explain": "From the completed square: \\(v^{2}=8\\left[\\dfrac{25}{4}-(x-2)^{2}\\right]\\), so \\(a^{2}=\\dfrac{25}{4}\\) and \\(a=\\dfrac{5}{2}\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B is the full distance between extremes (\\(5\\)). C is \\(a^{2}\\). D is \\(\\sqrt{50}\\), from \\(v_{\\max}^{2}=50\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find the amplitude",
+              "note": "Extremes where \\(v=0\\): \\(x=-\\dfrac{1}{2},\\ \\dfrac{9}{2}\\); amplitude \\(=\\dfrac{5}{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -8340,6 +8751,68 @@
           "meta": {
             "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
             "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q10",
+          "type": "mc",
+          "stem": "The acceleration of a particle moving in a straight line with velocity \\(v\\) is given by \\(\\ddot{x}=\\sqrt{v}\\). Initially \\(v=1\\). What is \\(v\\) as a function of \\(t\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\left(\\dfrac{t+2}{2}\\right)^{2}\\)",
+            "\\(\\left(\\dfrac{2-t}{2}\\right)^{2}\\)",
+            "\\(\\left(\\dfrac{1}{1+t}\\right)^{2}\\)",
+            "\\(\\left(\\dfrac{2}{t-2}\\right)^{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Acceleration \\(=\\dfrac{dv}{dt}\\) here (we want \\(v\\) as a function of \\(t\\), so use \\(\\dfrac{dv}{dt}\\), not \\(v\\dfrac{dv}{dx}\\)). Separate variables, integrate, and use \\(v(0)=1\\) to find the constant.",
+          "steps": [
+            {
+              "explain": "Write the acceleration as \\(\\dfrac{dv}{dt}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{dv}{dt}&=\\sqrt{v}=v^{\\frac{1}{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Separate variables: all \\(v\\) on one side, \\(t\\) on the other.",
+              "work": "\\(\\begin{aligned}v^{-\\dfrac{1}{2}}\\,dv&=dt\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate both sides: \\(\\displaystyle\\int v^{-\\dfrac{1}{2}}dv=2v^{\\frac{1}{2}}\\).",
+              "work": "\\(\\begin{aligned}2\\sqrt{v}&=t+C\\end{aligned}\\)"
+            },
+            {
+              "explain": "Initial condition: \\(t=0\\), \\(v=1\\): \\(2=C\\).",
+              "work": "\\(\\begin{aligned}2\\sqrt{v}&=t+2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Solve for \\(v\\): divide by 2 and square.",
+              "work": "\\(\\begin{aligned}v&=\\left(\\dfrac{t+2}{2}\\right)^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{dv}{dt}=2\\left(\\dfrac{t+2}{2}\\right)\\cdot\\dfrac{1}{2}=\\dfrac{t+2}{2}=\\sqrt{v}\\ \\checkmark\\), and \\(v(0)=1\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B has \\(v(0)=1\\) but \\(\\dfrac{dv}{dt}<0\\). C and D do not satisfy \\(\\dfrac{dv}{dt}=\\sqrt{v}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is \\(v\\) as a function of \\(t\\)",
+              "note": "\\(\\dfrac{dv}{dt}=\\sqrt{v}\\): separate, \\(2\\sqrt{v}=t+C\\), \\(v(0)=1\\Rightarrow C=2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
             "grade": "12",
             "origin": "teacher"
           }
@@ -10244,6 +10717,281 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2024-ext2-q14bi",
+          "type": "mc",
+          "stem": "A particle of mass \\(m\\) kg is projected vertically with an initial velocity of \\(u\\ \\text{ms}^{-1}\\). It experiences a force due to air resistance that is equal to \\(\\dfrac{mv^{2}g}{u^{2}}\\) Newtons, where \\(v\\) is the velocity of the particle and \\(g\\) is the acceleration due to gravity. Find the time taken for the particle to reach its maximum height in terms of \\(u\\) and \\(g\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{\\pi u}{4g}\\)",
+            "\\(\\dfrac{\\pi u}{2g}\\)",
+            "\\(\\dfrac{u}{g}\\)",
+            "\\(\\dfrac{u}{g}\\ln2\\)"
+          ],
+          "answer": 0,
+          "hint": "Take UP as positive. Going up, gravity AND air resistance both act DOWN. \\(m\\dfrac{dv}{dt}=-mg-\\dfrac{mv^{2}g}{u^{2}}\\). Separate variables and integrate from \\(v=u\\) to \\(v=0\\).",
+          "steps": [
+            {
+              "explain": "Going up, both forces point down: weight \\(mg\\) and resistance \\(\\dfrac{mv^{2}g}{u^{2}}\\). Newton's second law (up positive):",
+              "work": "\\(\\begin{aligned}m\\dfrac{dv}{dt}&=-mg-\\dfrac{mgv^{2}}{u^{2}}\\\\ \\dfrac{dv}{dt}&=-\\dfrac{g\\left(u^{2}+v^{2}\\right)}{u^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Separate variables: \\(dt=-\\dfrac{u^{2}}{g}\\cdot\\dfrac{dv}{u^{2}+v^{2}}\\). The velocity falls from \\(u\\) (at \\(t=0\\)) to 0 (at the maximum height).",
+              "work": "\\(\\begin{aligned}T&=-\\dfrac{u^{2}}{g}\\displaystyle\\int_{u}^{0}\\dfrac{dv}{u^{2}+v^{2}}=\\dfrac{u^{2}}{g}\\displaystyle\\int_{0}^{u}\\dfrac{dv}{u^{2}+v^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate: \\(\\displaystyle\\int\\dfrac{dv}{u^{2}+v^{2}}=\\dfrac{1}{u}\\tan^{-1}\\dfrac{v}{u}\\).",
+              "work": "\\(\\begin{aligned}T&=\\dfrac{u^{2}}{g}\\cdot\\dfrac{1}{u}\\left[\\tan^{-1}\\dfrac{v}{u}\\right]_{0}^{u}=\\dfrac{u}{g}\\left(\\tan^{-1}1-0\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\tan^{-1}1=\\dfrac{\\pi}{4}\\).",
+              "work": "\\(\\begin{aligned}T&=\\dfrac{\\pi u}{4g}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B misses the factor \\(\\dfrac{1}{4}\\) (\\(\\tan^{-1}1\\) taken as \\(\\dfrac{\\pi}{2}\\)). C is the no-resistance time. D is the form for \\(\\ln\\) integrals (that is for the height, not the time).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the time taken for the particle to reach its maximum height",
+              "note": "\\(\\dfrac{dv}{dt}=-\\dfrac{g(u^{2}+v^{2})}{u^{2}}\\); integrate \\(\\dfrac{1}{u^{2}+v^{2}}\\) to get \\(\\tan^{-1}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q14bii",
+          "type": "review",
+          "stem": "A particle of mass \\(m\\) kg is projected vertically with an initial velocity of \\(u\\ \\text{ms}^{-1}\\). It experiences a force due to air resistance that is equal to \\(\\dfrac{mv^{2}g}{u^{2}}\\) Newtons, where \\(v\\) is the velocity of the particle and \\(g\\) is the acceleration due to gravity. Show that the maximum height, \\(H\\) metres, reached by the particle is given by \\(H=\\dfrac{u^{2}\\ln2}{2g}\\).",
+          "difficulty": "hard",
+          "answer": "Use \\(v\\dfrac{dv}{dx}=-\\dfrac{g\\left(u^{2}+v^{2}\\right)}{u^{2}}\\). Then \\(H=\\displaystyle\\int_{0}^{H}dx=-\\dfrac{u^{2}}{g}\\int_{u}^{0}\\dfrac{v}{u^{2}+v^{2}}dv=\\dfrac{u^{2}}{g}\\int_{0}^{u}\\dfrac{v\\,dv}{u^{2}+v^{2}}=\\dfrac{u^{2}}{2g}\\left[\\ln\\left(u^{2}+v^{2}\\right)\\right]_{0}^{u}=\\dfrac{u^{2}}{2g}\\ln\\dfrac{2u^{2}}{u^{2}}=\\dfrac{u^{2}\\ln2}{2g}\\).",
+          "hint": "This time you want distance, so write the acceleration as \\(v\\dfrac{dv}{dx}\\) and integrate \\(v\\) from \\(u\\) down to 0 while \\(x\\) goes from 0 to \\(H\\).",
+          "steps": [
+            {
+              "explain": "Same equation of motion, but with acceleration \\(v\\dfrac{dv}{dx}\\).",
+              "work": "\\(\\begin{aligned}v\\dfrac{dv}{dx}&=-\\dfrac{g\\left(u^{2}+v^{2}\\right)}{u^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Separate: \\(dx=-\\dfrac{u^{2}}{g}\\cdot\\dfrac{v\\,dv}{u^{2}+v^{2}}\\). At \\(x=0\\), \\(v=u\\); at \\(x=H\\), \\(v=0\\).",
+              "work": "\\(\\begin{aligned}H&=-\\dfrac{u^{2}}{g}\\displaystyle\\int_{u}^{0}\\dfrac{v}{u^{2}+v^{2}}dv=\\dfrac{u^{2}}{g}\\displaystyle\\int_{0}^{u}\\dfrac{v}{u^{2}+v^{2}}dv\\end{aligned}\\)"
+            },
+            {
+              "explain": "The numerator is half the derivative of the denominator: \\(\\displaystyle\\int\\dfrac{v}{u^{2}+v^{2}}dv=\\dfrac{1}{2}\\ln\\left(u^{2}+v^{2}\\right)\\).",
+              "work": "\\(\\begin{aligned}H&=\\dfrac{u^{2}}{2g}\\left[\\ln\\left(u^{2}+v^{2}\\right)\\right]_{0}^{u}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(\\begin{aligned}H&=\\dfrac{u^{2}}{2g}\\left(\\ln2u^{2}-\\ln u^{2}\\right)=\\dfrac{u^{2}}{2g}\\ln2\\qquad\\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that the maximum height",
+              "note": "Use \\(v\\dfrac{dv}{dx}\\): \\(H=\\dfrac{u^{2}}{g}\\displaystyle\\int_{0}^{u}\\dfrac{v}{u^{2}+v^{2}}dv\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q15ai",
+          "type": "review",
+          "stem": "A particle of mass \\(m\\) kg is falling from rest and experiences air resistance of \\(mkv^{2}\\) Newtons, where \\(k\\) is a positive constant and \\(v\\) m/s is the velocity of the particle. Acceleration due to gravity is \\(g\\) m/s\\(^{2}\\). Draw the force diagram and use it to show that the equation of motion of the particle is \\(\\ddot{x}=g-kv^{2}\\), where \\(x\\) metres is the distance the particle fell from its original position.",
+          "difficulty": "easy",
+          "answer": "Take DOWN as positive. Forces: weight \\(mg\\) downwards; air resistance \\(mkv^{2}\\) upwards (opposing the downward motion). Net downward force \\(=mg-mkv^{2}\\). Newton's second law: \\(m\\ddot{x}=mg-mkv^{2}\\), so \\(\\ddot{x}=g-kv^{2}\\).",
+          "hint": "Draw the particle, put in BOTH forces, choose a positive direction (down), then write \\(\\text{net force}=m\\ddot{x}\\). Resistance always opposes the motion.",
+          "steps": [
+            {
+              "explain": "Force diagram (down positive). The particle falls, so resistance acts UP (blue); weight acts DOWN (red).",
+              "work": "\\(\\begin{aligned}\\text{Down: }mg,\\qquad\\text{Up: }mkv^{2}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 230\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"120\" cy=\"115\" r=\"16\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"120.0\" y=\"119.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">m</text><line x1=\"120.0\" y1=\"131.0\" x2=\"120.0\" y2=\"201.0\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"120.0,207.0 116.1,197.8 123.9,197.8\" fill=\"#dc2626\"/><text x=\"130.0\" y=\"183.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><line x1=\"120.0\" y1=\"99.0\" x2=\"120.0\" y2=\"37.0\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"120.0,31.0 123.9,40.2 116.1,40.2\" fill=\"#2563eb\"/><text x=\"130.0\" y=\"63.0\" font-size=\"13\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mkv²</text><line x1=\"210.0\" y1=\"50.0\" x2=\"210.0\" y2=\"164.0\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"210.0,170.0 206.1,160.8 213.9,160.8\" fill=\"#047857\"/><text x=\"222.0\" y=\"112.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x (down)</text><text x=\"222.0\" y=\"128.0\" font-size=\"11\" fill=\"#047857\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">+ve direction</text><text x=\"120.0\" y=\"227.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">falling: v is downward</text></svg>"
+              }
+            },
+            {
+              "explain": "Net force (down positive) \\(=mg-mkv^{2}\\). Newton's second law: net force \\(=m\\ddot{x}\\).",
+              "work": "\\(\\begin{aligned}m\\ddot{x}&=mg-mkv^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide by \\(m\\).",
+              "work": "\\(\\begin{aligned}\\ddot{x}&=g-kv^{2}\\qquad\\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Draw the force diagram",
+              "note": "Weight \\(mg\\) down, resistance \\(mkv^{2}\\) up; net \\(=m\\ddot{x}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q15aii",
+          "type": "mc",
+          "stem": "A particle of mass \\(m\\) kg is falling from rest and experiences air resistance of \\(mkv^{2}\\) Newtons, where \\(k\\) is a positive constant and \\(v\\) m/s is the velocity of the particle. Acceleration due to gravity is \\(g\\) m/s\\(^{2}\\). The equation of motion is \\(\\ddot{x}=g-kv^{2}\\). Explain how the value of the terminal velocity, \\(W\\) m s\\(^{-1}\\), of the particle can be obtained and state its value in terms of \\(k\\) and \\(g\\).",
+          "difficulty": "easy",
+          "options": [
+            "Set \\(\\ddot{x}=0\\) (no acceleration): \\(W=\\sqrt{\\dfrac{g}{k}}\\)",
+            "Set \\(\\ddot{x}=0\\): \\(W=\\dfrac{g}{k}\\)",
+            "Set \\(v=0\\): \\(W=0\\)",
+            "Set \\(\\ddot{x}=g\\): \\(W=\\sqrt{gk}\\)"
+          ],
+          "answer": 0,
+          "hint": "Terminal velocity = the speed at which the forces BALANCE, so the acceleration is zero and the speed stops changing. Put \\(\\ddot{x}=0\\) in the equation of motion and solve for \\(v\\).",
+          "steps": [
+            {
+              "explain": "At terminal velocity the velocity is constant, so \\(\\ddot{x}=0\\) and \\(v=W\\).",
+              "work": "\\(\\begin{aligned}0&=g-kW^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Solve for \\(W\\) (take the positive root since \\(W>0\\)).",
+              "work": "\\(\\begin{aligned}kW^{2}&=g\\\\ W&=\\sqrt{\\dfrac{g}{k}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets the square root. C finds the velocity when it STARTS (from rest), not the terminal velocity. D has the wrong formula (\\(kW^{2}=g\\), not \\(\\dfrac{W^{2}}{k}=g\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Explain how the value of the terminal velocity",
+              "note": "Terminal velocity: \\(\\ddot{x}=0\\Rightarrow kW^{2}=g\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q15aiii",
+          "type": "review",
+          "stem": "A particle of mass \\(m\\) kg is falling from rest and experiences air resistance of \\(mkv^{2}\\) Newtons, where \\(k\\) is a positive constant and \\(v\\) m/s is the velocity of the particle. Acceleration due to gravity is \\(g\\) m/s\\(^{2}\\). Show that the velocity of the particle, \\(v\\) m s\\(^{-1}\\), at \\(t\\) seconds is given by \\(v=W\\left(\\dfrac{e^{2kWt}-1}{e^{2kWt}+1}\\right)\\).",
+          "difficulty": "hard",
+          "answer": "\\(\\dfrac{dv}{dt}=g-kv^{2}=k\\left(W^{2}-v^{2}\\right)\\) with \\(W^{2}=\\dfrac{g}{k}\\). Separate: \\(\\displaystyle\\int\\dfrac{dv}{W^{2}-v^{2}}=\\int k\\,dt\\). Partial fractions: \\(\\dfrac{1}{W^{2}-v^{2}}=\\dfrac{1}{2W}\\left(\\dfrac{1}{W-v}+\\dfrac{1}{W+v}\\right)\\), giving \\(\\dfrac{1}{2W}\\ln\\dfrac{W+v}{W-v}=kt+C\\). \\(v(0)=0\\Rightarrow C=0\\). So \\(\\dfrac{W+v}{W-v}=e^{2kWt}\\), and \\(v=W\\dfrac{e^{2kWt}-1}{e^{2kWt}+1}\\).",
+          "hint": "Write \\(g=kW^{2}\\) so \\(\\dfrac{dv}{dt}=k\\left(W^{2}-v^{2}\\right)\\). Separate variables, use PARTIAL FRACTIONS for \\(\\dfrac{1}{W^{2}-v^{2}}\\), integrate with \\(v(0)=0\\), then solve for \\(v\\).",
+          "steps": [
+            {
+              "explain": "Acceleration \\(=\\dfrac{dv}{dt}\\) (we want \\(v\\) as a function of \\(t\\)). Use \\(g=kW^{2}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{dv}{dt}&=g-kv^{2}=k\\left(W^{2}-v^{2}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Separate variables.",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int\\dfrac{dv}{W^{2}-v^{2}}&=\\displaystyle\\int k\\,dt\\end{aligned}\\)"
+            },
+            {
+              "explain": "Partial fractions: \\(\\dfrac{1}{W^{2}-v^{2}}=\\dfrac{1}{(W-v)(W+v)}=\\dfrac{1}{2W}\\left(\\dfrac{1}{W-v}+\\dfrac{1}{W+v}\\right)\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{1}{2W}\\displaystyle\\int\\left(\\dfrac{1}{W-v}+\\dfrac{1}{W+v}\\right)dv&=\\dfrac{1}{2W}\\left[-\\ln(W-v)+\\ln(W+v)\\right]\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate. Initial condition: \\(t=0\\), \\(v=0\\) gives \\(\\ln\\dfrac{W}{W}=0\\), so \\(C=0\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{1}{2W}\\ln\\dfrac{W+v}{W-v}&=kt\\end{aligned}\\)"
+            },
+            {
+              "explain": "Rearrange: \\(\\ln\\dfrac{W+v}{W-v}=2kWt\\), then take exponentials.",
+              "work": "\\(\\begin{aligned}\\dfrac{W+v}{W-v}&=e^{2kWt}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Solve for \\(v\\): \\(W+v=e^{2kWt}(W-v)\\), so \\(v\\left(1+e^{2kWt}\\right)=W\\left(e^{2kWt}-1\\right)\\).",
+              "work": "\\(\\begin{aligned}v&=W\\left(\\dfrac{e^{2kWt}-1}{e^{2kWt}+1}\\right)\\qquad\\blacksquare\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: as \\(t\\to\\infty\\), \\(e^{2kWt}\\to\\infty\\) so \\(v\\to W\\) (terminal velocity) and at \\(t=0\\), \\(v=0\\ \\checkmark\\).",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that the velocity of the particle",
+              "note": "\\(\\dfrac{dv}{dt}=k(W^{2}-v^{2})\\); partial fractions; \\(v(0)=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q15aiv",
+          "type": "review",
+          "stem": "A particle of mass \\(m\\) kg is falling from rest and experiences air resistance of \\(mkv^{2}\\) Newtons, where \\(k\\) is a positive constant and \\(v\\) m/s is the velocity of the particle. Acceleration due to gravity is \\(g\\) m/s\\(^{2}\\). Show that the position of the particle, \\(x\\) metres, in terms of \\(v\\) is given by \\(x=\\dfrac{1}{2k}\\log_{e}\\left|\\dfrac{g}{g-kv^{2}}\\right|\\).",
+          "difficulty": "hard",
+          "answer": "Use \\(\\ddot{x}=v\\dfrac{dv}{dx}=g-kv^{2}\\). Separate: \\(\\displaystyle\\int\\dfrac{v\\,dv}{g-kv^{2}}=\\int dx\\). Left side \\(=-\\dfrac{1}{2k}\\ln\\left|g-kv^{2}\\right|\\). So \\(x=-\\dfrac{1}{2k}\\ln|g-kv^{2}|+C\\). At \\(x=0\\), \\(v=0\\): \\(C=\\dfrac{1}{2k}\\ln g\\). Then \\(x=\\dfrac{1}{2k}\\left(\\ln g-\\ln|g-kv^{2}|\\right)=\\dfrac{1}{2k}\\ln\\left|\\dfrac{g}{g-kv^{2}}\\right|\\).",
+          "hint": "This time you want distance, so write the acceleration as \\(v\\dfrac{dv}{dx}\\). The numerator \\(v\\) is \\(-\\dfrac{1}{2k}\\) times the derivative of the denominator \\(g-kv^{2}\\).",
+          "steps": [
+            {
+              "explain": "Acceleration in terms of \\(v\\) and \\(x\\): \\(\\ddot{x}=v\\dfrac{dv}{dx}\\).",
+              "work": "\\(\\begin{aligned}v\\dfrac{dv}{dx}&=g-kv^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Separate variables.",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int\\dfrac{v}{g-kv^{2}}dv&=\\displaystyle\\int dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\dfrac{d}{dv}\\left(g-kv^{2}\\right)=-2kv\\), so the left side is \\(-\\dfrac{1}{2k}\\ln\\left|g-kv^{2}\\right|\\).",
+              "work": "\\(\\begin{aligned}-\\dfrac{1}{2k}\\ln\\left|g-kv^{2}\\right|&=x+C\\end{aligned}\\)"
+            },
+            {
+              "explain": "Initial conditions \\(x=0\\), \\(v=0\\): \\(C=-\\dfrac{1}{2k}\\ln g\\).",
+              "work": "\\(\\begin{aligned}x&=-\\dfrac{1}{2k}\\ln\\left|g-kv^{2}\\right|+\\dfrac{1}{2k}\\ln g\\end{aligned}\\)"
+            },
+            {
+              "explain": "Combine the logs: \\(\\ln g-\\ln|g-kv^{2}|=\\ln\\left|\\dfrac{g}{g-kv^{2}}\\right|\\).",
+              "work": "\\(\\begin{aligned}x&=\\dfrac{1}{2k}\\log_{e}\\left|\\dfrac{g}{g-kv^{2}}\\right|\\qquad\\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that the position of the particle",
+              "note": "\\(v\\dfrac{dv}{dx}=g-kv^{2}\\); \\(\\displaystyle\\int\\dfrac{v\\,dv}{g-kv^{2}}=-\\dfrac{1}{2k}\\ln|g-kv^{2}|\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -10716,6 +11464,228 @@
           "meta": {
             "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
             "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q14ci",
+          "type": "review",
+          "stem": "A stone is projected from a point on the ground, and it just clears a fence \\(d\\) metres away. The height of the fence is \\(h\\) metres. The angle of projection to the horizontal is \\(\\theta\\) and the speed of projection is \\(V\\ \\text{ms}^{-1}\\). There is no air resistance. The vector equation for the position of the stone at time \\(t\\) seconds after the initial projection is given by \\(\\mathbf{r}(t)=(Vt\\cos\\theta)\\mathbf{i}+\\left(Vt\\sin\\theta-\\dfrac{1}{2}gt^{2}\\right)\\mathbf{j}\\). Show that \\(V^{2}=\\dfrac{gd^{2}\\sec^{2}\\theta}{2\\left(d\\tan\\theta-h\\right)}\\).",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 215\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"44.0\" y1=\"180.0\" x2=\"323.2\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"328.0,180.0 320.6,183.1 320.6,176.9\" fill=\"#1e293b\"/><line x1=\"44.0\" y1=\"180.0\" x2=\"44.0\" y2=\"28.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"44.0,24.0 47.1,31.4 40.9,31.4\" fill=\"#1e293b\"/><text x=\"328.0\" y=\"196.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"54.0\" y=\"32.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"34.0\" y=\"196.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><polyline points=\"44.0,180.0 48.0,173.2 52.0,166.6 56.0,160.3 60.0,154.1 64.0,148.2 68.0,142.5 72.0,137.0 76.0,131.8 80.0,126.7 84.0,121.9 88.0,117.3 92.0,113.0 96.0,108.8 100.0,104.9 104.0,101.2 108.0,97.7 112.0,94.5 116.0,91.4 120.0,88.6 124.0,86.0 128.0,83.6 132.0,81.5 136.0,79.5 140.0,77.8 144.0,76.3 148.0,75.0 152.0,74.0 156.0,73.2 160.0,72.6 164.0,72.2 168.0,72.0 172.0,72.1 176.0,72.3 180.0,72.8 184.0,73.6 188.0,74.5 192.0,75.7 196.0,77.0 200.0,78.6 204.0,80.5 208.0,82.5 212.0,84.8 216.0,87.3 220.0,90.0 224.0,92.9 228.0,96.1 232.0,99.4 236.0,103.0 240.0,106.8 244.0,110.9 248.0,115.1 252.0,119.6 256.0,124.3 260.0,129.2 264.0,134.4 268.0,139.7 272.0,145.3 276.0,151.1 280.0,157.2 284.0,163.4 288.0,169.9 292.0,176.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"214.0\" y1=\"180.0\" x2=\"214.0\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"214.0\" cy=\"86.0\" r=\"4.5\" fill=\"#dc2626\"/><line x1=\"44.0\" y1=\"188.0\" x2=\"214.0\" y2=\"188.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"129.0\" y=\"206.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><text x=\"224.0\" y=\"137.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"222.0\" y=\"78.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(d, h)</text></svg>"
+          },
+          "answer": "At the fence \\(x=d,\\ y=h\\). \\(d=Vt\\cos\\theta\\Rightarrow t=\\dfrac{d}{V\\cos\\theta}\\). \\(h=Vt\\sin\\theta-\\dfrac{1}{2}gt^{2}=d\\tan\\theta-\\dfrac{gd^{2}}{2V^{2}\\cos^{2}\\theta}\\). So \\(\\dfrac{gd^{2}\\sec^{2}\\theta}{2V^{2}}=d\\tan\\theta-h\\) and \\(V^{2}=\\dfrac{gd^{2}\\sec^{2}\\theta}{2(d\\tan\\theta-h)}\\).",
+          "hint": "The stone is at the top of the fence when \\(x=d\\) and \\(y=h\\). Find \\(t\\) from \\(x\\), substitute into \\(y\\), then solve for \\(V^{2}\\).",
+          "steps": [
+            {
+              "explain": "At the fence \\((x,y)=(d,h)\\). From the \\(\\mathbf{i}\\)-component: \\(d=Vt\\cos\\theta\\).",
+              "work": "\\(\\begin{aligned}t=\\dfrac{d}{V\\cos\\theta}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 215\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"44.0\" y1=\"180.0\" x2=\"323.2\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"328.0,180.0 320.6,183.1 320.6,176.9\" fill=\"#1e293b\"/><line x1=\"44.0\" y1=\"180.0\" x2=\"44.0\" y2=\"28.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"44.0,24.0 47.1,31.4 40.9,31.4\" fill=\"#1e293b\"/><text x=\"328.0\" y=\"196.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"54.0\" y=\"32.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"34.0\" y=\"196.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><polyline points=\"44.0,180.0 48.0,173.2 52.0,166.6 56.0,160.3 60.0,154.1 64.0,148.2 68.0,142.5 72.0,137.0 76.0,131.8 80.0,126.7 84.0,121.9 88.0,117.3 92.0,113.0 96.0,108.8 100.0,104.9 104.0,101.2 108.0,97.7 112.0,94.5 116.0,91.4 120.0,88.6 124.0,86.0 128.0,83.6 132.0,81.5 136.0,79.5 140.0,77.8 144.0,76.3 148.0,75.0 152.0,74.0 156.0,73.2 160.0,72.6 164.0,72.2 168.0,72.0 172.0,72.1 176.0,72.3 180.0,72.8 184.0,73.6 188.0,74.5 192.0,75.7 196.0,77.0 200.0,78.6 204.0,80.5 208.0,82.5 212.0,84.8 216.0,87.3 220.0,90.0 224.0,92.9 228.0,96.1 232.0,99.4 236.0,103.0 240.0,106.8 244.0,110.9 248.0,115.1 252.0,119.6 256.0,124.3 260.0,129.2 264.0,134.4 268.0,139.7 272.0,145.3 276.0,151.1 280.0,157.2 284.0,163.4 288.0,169.9 292.0,176.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"214.0\" y1=\"180.0\" x2=\"214.0\" y2=\"86.0\" stroke=\"#dc2626\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"214.0\" cy=\"86.0\" r=\"4.5\" fill=\"#dc2626\"/><line x1=\"44.0\" y1=\"188.0\" x2=\"214.0\" y2=\"188.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"129.0\" y=\"206.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><text x=\"224.0\" y=\"137.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"222.0\" y=\"78.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(d, h)</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute into the \\(\\mathbf{j}\\)-component with \\(y=h\\).",
+              "work": "\\(\\begin{aligned}h&=V\\sin\\theta\\cdot\\dfrac{d}{V\\cos\\theta}-\\dfrac{1}{2}g\\dfrac{d^{2}}{V^{2}\\cos^{2}\\theta}\\\\ h&=d\\tan\\theta-\\dfrac{gd^{2}\\sec^{2}\\theta}{2V^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Isolate the \\(V\\) term: \\(\\dfrac{gd^{2}\\sec^{2}\\theta}{2V^{2}}=d\\tan\\theta-h\\).",
+              "work": "\\(\\begin{aligned}V^{2}&=\\dfrac{gd^{2}\\sec^{2}\\theta}{2\\left(d\\tan\\theta-h\\right)}\\qquad\\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(V^{2}=",
+              "note": "x=d,\\ y=h\\): eliminate \\(t\\) with \\(t=\\dfrac{d}{V\\cos\\theta}\\) and use \\(\\sec\\theta=\\dfrac{1}{\\cos\\theta}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q14cii",
+          "type": "review",
+          "stem": "A stone is projected from a point on the ground, and it just clears a fence \\(d\\) metres away. The height of the fence is \\(h\\) metres. The angle of projection to the horizontal is \\(\\theta\\) and the speed of projection is \\(V\\ \\text{ms}^{-1}\\). There is no air resistance. The vector equation for the position of the stone at time \\(t\\) seconds after the initial projection is given by \\(\\mathbf{r}(t)=(Vt\\cos\\theta)\\mathbf{i}+\\left(Vt\\sin\\theta-\\dfrac{1}{2}gt^{2}\\right)\\mathbf{j}\\). Show that the maximum height reached is \\(\\dfrac{d^{2}\\tan^{2}\\theta}{4\\left(d\\tan\\theta-h\\right)}\\). (You may use \\(V^{2}=\\dfrac{gd^{2}\\sec^{2}\\theta}{2(d\\tan\\theta-h)}\\) from part (i).)",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 215\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"44.0\" y1=\"180.0\" x2=\"323.2\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"328.0,180.0 320.6,183.1 320.6,176.9\" fill=\"#1e293b\"/><line x1=\"44.0\" y1=\"180.0\" x2=\"44.0\" y2=\"28.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"44.0,24.0 47.1,31.4 40.9,31.4\" fill=\"#1e293b\"/><text x=\"328.0\" y=\"196.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"54.0\" y=\"32.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"34.0\" y=\"196.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><polyline points=\"44.0,180.0 48.0,173.2 52.0,166.6 56.0,160.3 60.0,154.1 64.0,148.2 68.0,142.5 72.0,137.0 76.0,131.8 80.0,126.7 84.0,121.9 88.0,117.3 92.0,113.0 96.0,108.8 100.0,104.9 104.0,101.2 108.0,97.7 112.0,94.5 116.0,91.4 120.0,88.6 124.0,86.0 128.0,83.6 132.0,81.5 136.0,79.5 140.0,77.8 144.0,76.3 148.0,75.0 152.0,74.0 156.0,73.2 160.0,72.6 164.0,72.2 168.0,72.0 172.0,72.1 176.0,72.3 180.0,72.8 184.0,73.6 188.0,74.5 192.0,75.7 196.0,77.0 200.0,78.6 204.0,80.5 208.0,82.5 212.0,84.8 216.0,87.3 220.0,90.0 224.0,92.9 228.0,96.1 232.0,99.4 236.0,103.0 240.0,106.8 244.0,110.9 248.0,115.1 252.0,119.6 256.0,124.3 260.0,129.2 264.0,134.4 268.0,139.7 272.0,145.3 276.0,151.1 280.0,157.2 284.0,163.4 288.0,169.9 292.0,176.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"214.0\" y1=\"180.0\" x2=\"214.0\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"214.0\" cy=\"86.0\" r=\"4.5\" fill=\"#dc2626\"/><line x1=\"44.0\" y1=\"188.0\" x2=\"214.0\" y2=\"188.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"129.0\" y=\"206.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><text x=\"224.0\" y=\"137.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"222.0\" y=\"78.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(d, h)</text></svg>"
+          },
+          "answer": "Maximum height \\(=\\dfrac{V^{2}\\sin^{2}\\theta}{2g}\\) (when \\(\\dot{y}=V\\sin\\theta-gt=0\\)). Substitute \\(V^{2}\\): \\(\\dfrac{\\sin^{2}\\theta}{2g}\\cdot\\dfrac{gd^{2}\\sec^{2}\\theta}{2(d\\tan\\theta-h)}=\\dfrac{d^{2}\\sin^{2}\\theta\\sec^{2}\\theta}{4(d\\tan\\theta-h)}=\\dfrac{d^{2}\\tan^{2}\\theta}{4(d\\tan\\theta-h)}\\).",
+          "hint": "At the top \\(\\dot{y}=0\\): find \\(t\\), put it in \\(y\\) to get \\(H=\\dfrac{V^{2}\\sin^{2}\\theta}{2g}\\), then replace \\(V^{2}\\) using part (i).",
+          "steps": [
+            {
+              "explain": "Vertical velocity \\(\\dot{y}=V\\sin\\theta-gt\\). At the highest point \\(\\dot{y}=0\\), so \\(t=\\dfrac{V\\sin\\theta}{g}\\).",
+              "work": "\\(\\begin{aligned}t_{\\text{top}}=\\dfrac{V\\sin\\theta}{g}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 215\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"44.0\" y1=\"180.0\" x2=\"323.2\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"328.0,180.0 320.6,183.1 320.6,176.9\" fill=\"#1e293b\"/><line x1=\"44.0\" y1=\"180.0\" x2=\"44.0\" y2=\"28.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"44.0,24.0 47.1,31.4 40.9,31.4\" fill=\"#1e293b\"/><text x=\"328.0\" y=\"196.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"54.0\" y=\"32.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"34.0\" y=\"196.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><polyline points=\"44.0,180.0 48.0,173.2 52.0,166.6 56.0,160.3 60.0,154.1 64.0,148.2 68.0,142.5 72.0,137.0 76.0,131.8 80.0,126.7 84.0,121.9 88.0,117.3 92.0,113.0 96.0,108.8 100.0,104.9 104.0,101.2 108.0,97.7 112.0,94.5 116.0,91.4 120.0,88.6 124.0,86.0 128.0,83.6 132.0,81.5 136.0,79.5 140.0,77.8 144.0,76.3 148.0,75.0 152.0,74.0 156.0,73.2 160.0,72.6 164.0,72.2 168.0,72.0 172.0,72.1 176.0,72.3 180.0,72.8 184.0,73.6 188.0,74.5 192.0,75.7 196.0,77.0 200.0,78.6 204.0,80.5 208.0,82.5 212.0,84.8 216.0,87.3 220.0,90.0 224.0,92.9 228.0,96.1 232.0,99.4 236.0,103.0 240.0,106.8 244.0,110.9 248.0,115.1 252.0,119.6 256.0,124.3 260.0,129.2 264.0,134.4 268.0,139.7 272.0,145.3 276.0,151.1 280.0,157.2 284.0,163.4 288.0,169.9 292.0,176.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"169.0\" y1=\"180.0\" x2=\"169.0\" y2=\"72.0\" stroke=\"#dc2626\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"169.0\" cy=\"72.0\" r=\"4.5\" fill=\"#dc2626\"/><line x1=\"44.0\" y1=\"188.0\" x2=\"169.0\" y2=\"188.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"106.5\" y=\"206.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><text x=\"179.0\" y=\"130.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"177.0\" y=\"64.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(d, h)  apex</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute into \\(y=Vt\\sin\\theta-\\dfrac{1}{2}gt^{2}\\).",
+              "work": "\\(\\begin{aligned}H&=\\dfrac{V^{2}\\sin^{2}\\theta}{g}-\\dfrac{1}{2}g\\dfrac{V^{2}\\sin^{2}\\theta}{g^{2}}=\\dfrac{V^{2}\\sin^{2}\\theta}{2g}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Replace \\(V^{2}\\) by the result of part (i).",
+              "work": "\\(\\begin{aligned}H&=\\dfrac{\\sin^{2}\\theta}{2g}\\cdot\\dfrac{gd^{2}\\sec^{2}\\theta}{2\\left(d\\tan\\theta-h\\right)}\\\\ &=\\dfrac{d^{2}\\sin^{2}\\theta\\sec^{2}\\theta}{4\\left(d\\tan\\theta-h\\right)}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\sin^{2}\\theta\\sec^{2}\\theta=\\dfrac{\\sin^{2}\\theta}{\\cos^{2}\\theta}=\\tan^{2}\\theta\\).",
+              "work": "\\(\\begin{aligned}H&=\\dfrac{d^{2}\\tan^{2}\\theta}{4\\left(d\\tan\\theta-h\\right)}\\qquad\\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that the maximum height reached",
+              "note": "\\(H=\\dfrac{V^{2}\\sin^{2}\\theta}{2g}\\), then use part (i) and \\(\\sin^{2}\\theta\\sec^{2}\\theta=\\tan^{2}\\theta\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q14ciii",
+          "type": "review",
+          "stem": "A stone is projected from a point on the ground, and it just clears a fence \\(d\\) metres away. The height of the fence is \\(h\\) metres. The angle of projection to the horizontal is \\(\\theta\\) and the speed of projection is \\(V\\ \\text{ms}^{-1}\\). There is no air resistance. The vector equation for the position of the stone at time \\(t\\) seconds after the initial projection is given by \\(\\mathbf{r}(t)=(Vt\\cos\\theta)\\mathbf{i}+\\left(Vt\\sin\\theta-\\dfrac{1}{2}gt^{2}\\right)\\mathbf{j}\\). Show that the stone will just clear the fence at its maximum height if \\(\\tan\\theta=\\dfrac{2h}{d}\\). (You may use part (ii).)",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 215\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"44.0\" y1=\"180.0\" x2=\"323.2\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"328.0,180.0 320.6,183.1 320.6,176.9\" fill=\"#1e293b\"/><line x1=\"44.0\" y1=\"180.0\" x2=\"44.0\" y2=\"28.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"44.0,24.0 47.1,31.4 40.9,31.4\" fill=\"#1e293b\"/><text x=\"328.0\" y=\"196.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"54.0\" y=\"32.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"34.0\" y=\"196.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><polyline points=\"44.0,180.0 48.0,173.2 52.0,166.6 56.0,160.3 60.0,154.1 64.0,148.2 68.0,142.5 72.0,137.0 76.0,131.8 80.0,126.7 84.0,121.9 88.0,117.3 92.0,113.0 96.0,108.8 100.0,104.9 104.0,101.2 108.0,97.7 112.0,94.5 116.0,91.4 120.0,88.6 124.0,86.0 128.0,83.6 132.0,81.5 136.0,79.5 140.0,77.8 144.0,76.3 148.0,75.0 152.0,74.0 156.0,73.2 160.0,72.6 164.0,72.2 168.0,72.0 172.0,72.1 176.0,72.3 180.0,72.8 184.0,73.6 188.0,74.5 192.0,75.7 196.0,77.0 200.0,78.6 204.0,80.5 208.0,82.5 212.0,84.8 216.0,87.3 220.0,90.0 224.0,92.9 228.0,96.1 232.0,99.4 236.0,103.0 240.0,106.8 244.0,110.9 248.0,115.1 252.0,119.6 256.0,124.3 260.0,129.2 264.0,134.4 268.0,139.7 272.0,145.3 276.0,151.1 280.0,157.2 284.0,163.4 288.0,169.9 292.0,176.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"214.0\" y1=\"180.0\" x2=\"214.0\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"214.0\" cy=\"86.0\" r=\"4.5\" fill=\"#dc2626\"/><line x1=\"44.0\" y1=\"188.0\" x2=\"214.0\" y2=\"188.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"129.0\" y=\"206.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><text x=\"224.0\" y=\"137.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"222.0\" y=\"78.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(d, h)</text></svg>"
+          },
+          "answer": "At the top the stone's height equals the fence height: \\(h=\\dfrac{d^{2}\\tan^{2}\\theta}{4\\left(d\\tan\\theta-h\\right)}\\). So \\(4h(d\\tan\\theta-h)=d^{2}\\tan^{2}\\theta\\), i.e. \\(d^{2}\\tan^{2}\\theta-4hd\\tan\\theta+4h^{2}=0\\), i.e. \\(\\left(d\\tan\\theta-2h\\right)^{2}=0\\). Hence \\(\\tan\\theta=\\dfrac{2h}{d}\\).",
+          "hint": "“Just clears the fence at its maximum height” means the maximum height from (ii) equals \\(h\\). Set them equal and look for a perfect square.",
+          "steps": [
+            {
+              "explain": "The fence top is the highest point of the flight, so the maximum height \\(H\\) equals \\(h\\) (red apex dot).",
+              "work": "\\(\\begin{aligned}\\dfrac{d^{2}\\tan^{2}\\theta}{4\\left(d\\tan\\theta-h\\right)}&=h\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 215\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"44.0\" y1=\"180.0\" x2=\"323.2\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"328.0,180.0 320.6,183.1 320.6,176.9\" fill=\"#1e293b\"/><line x1=\"44.0\" y1=\"180.0\" x2=\"44.0\" y2=\"28.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"44.0,24.0 47.1,31.4 40.9,31.4\" fill=\"#1e293b\"/><text x=\"328.0\" y=\"196.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"54.0\" y=\"32.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"34.0\" y=\"196.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><polyline points=\"44.0,180.0 48.0,173.2 52.0,166.6 56.0,160.3 60.0,154.1 64.0,148.2 68.0,142.5 72.0,137.0 76.0,131.8 80.0,126.7 84.0,121.9 88.0,117.3 92.0,113.0 96.0,108.8 100.0,104.9 104.0,101.2 108.0,97.7 112.0,94.5 116.0,91.4 120.0,88.6 124.0,86.0 128.0,83.6 132.0,81.5 136.0,79.5 140.0,77.8 144.0,76.3 148.0,75.0 152.0,74.0 156.0,73.2 160.0,72.6 164.0,72.2 168.0,72.0 172.0,72.1 176.0,72.3 180.0,72.8 184.0,73.6 188.0,74.5 192.0,75.7 196.0,77.0 200.0,78.6 204.0,80.5 208.0,82.5 212.0,84.8 216.0,87.3 220.0,90.0 224.0,92.9 228.0,96.1 232.0,99.4 236.0,103.0 240.0,106.8 244.0,110.9 248.0,115.1 252.0,119.6 256.0,124.3 260.0,129.2 264.0,134.4 268.0,139.7 272.0,145.3 276.0,151.1 280.0,157.2 284.0,163.4 288.0,169.9 292.0,176.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"169.0\" y1=\"180.0\" x2=\"169.0\" y2=\"72.0\" stroke=\"#dc2626\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"169.0\" cy=\"72.0\" r=\"4.5\" fill=\"#dc2626\"/><line x1=\"44.0\" y1=\"188.0\" x2=\"169.0\" y2=\"188.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"106.5\" y=\"206.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><text x=\"179.0\" y=\"130.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"177.0\" y=\"64.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(d, h)  apex</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply across by \\(4(d\\tan\\theta-h)\\).",
+              "work": "\\(\\begin{aligned}d^{2}\\tan^{2}\\theta&=4h\\left(d\\tan\\theta-h\\right)=4hd\\tan\\theta-4h^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Move everything to one side: it is a perfect square (\\(a^{2}-2ab+b^{2}\\) with \\(a=d\\tan\\theta,\\ b=2h\\)).",
+              "work": "\\(\\begin{aligned}d^{2}\\tan^{2}\\theta-4hd\\tan\\theta+4h^{2}&=0\\\\ \\left(d\\tan\\theta-2h\\right)^{2}&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take the square root: \\(d\\tan\\theta=2h\\).",
+              "work": "\\(\\begin{aligned}\\tan\\theta=\\dfrac{2h}{d}\\qquad\\blacksquare\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check geometrically: the apex is half-way through the flight, at \\(x=\\dfrac{R}{2}=d\\), height \\(h=\\dfrac{d\\tan\\theta}{2}\\) (the parabola passes through the apex at half the range), so \\(\\tan\\theta=\\dfrac{2h}{d}\\ \\checkmark\\).",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that the stone will just clear the fence at its maximum height",
+              "note": "Set \\(H=h\\); you get a perfect square \\(\\left(d\\tan\\theta-2h\\right)^{2}=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q16bi",
+          "type": "review",
+          "stem": "When a projectile is fired with velocity \\(V\\ \\text{ms}^{-1}\\) at an angle \\(\\theta\\) above the horizontal the horizontal and vertical displacements (in metres) from the point of projection at time \\(t\\) seconds are given by \\(x=Vt\\cos\\theta\\) and \\(y=Vt\\sin\\theta-\\dfrac{1}{2}gt^{2}\\) respectively (where \\(g\\) is the acceleration due to gravity). A projectile is fired horizontally with velocity \\(V\\ \\text{ms}^{-1}\\) from the top of a cliff. The projectile hits a fixed target in the water after \\(T\\) seconds. Show that the height of the cliff is given by \\(H=\\dfrac{1}{2}gT^{2}\\) metres.",
+          "difficulty": "easy",
+          "answer": "Fired horizontally: \\(\\theta=0\\). Then \\(y=V t\\sin0-\\dfrac{1}{2}gt^{2}=-\\dfrac{1}{2}gt^{2}\\). The target is at water level, a distance \\(H\\) below the cliff top: \\(y=-H\\) at \\(t=T\\). So \\(-H=-\\dfrac{1}{2}gT^{2}\\), i.e. \\(H=\\dfrac{1}{2}gT^{2}\\).",
+          "hint": "Horizontal firing means \\(\\theta=0^{\\circ}\\). The water is \\(H\\) metres BELOW the point of projection, so \\(y=-H\\).",
+          "steps": [
+            {
+              "explain": "Horizontal projection: \\(\\theta=0\\), \\(\\sin0=0\\).",
+              "work": "\\(\\begin{aligned}y&=Vt\\sin0-\\dfrac{1}{2}gt^{2}=-\\dfrac{1}{2}gt^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The target is at the water, \\(H\\) metres below the top of the cliff (the point of projection), so \\(y=-H\\) when \\(t=T\\).",
+              "work": "\\(\\begin{aligned}-H&=-\\dfrac{1}{2}gT^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Cancel the minus signs.",
+              "work": "\\(\\begin{aligned}H&=\\dfrac{1}{2}gT^{2}\\qquad\\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that the height of the cliff",
+              "note": "\\(\\theta=0\\); target at \\(y=-H\\) when \\(t=T\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q16bii",
+          "type": "review",
+          "stem": "When a projectile is fired with velocity \\(V\\ \\text{ms}^{-1}\\) at an angle \\(\\theta\\) above the horizontal the horizontal and vertical displacements (in metres) from the point of projection at time \\(t\\) seconds are given by \\(x=Vt\\cos\\theta\\) and \\(y=Vt\\sin\\theta-\\dfrac{1}{2}gt^{2}\\) respectively (where \\(g\\) is the acceleration due to gravity). It is found that the target (in the water, below the cliff) can also be hit by firing a projectile from the top of the cliff at an angle \\(\\alpha\\) above the horizontal with the same initial speed \\(\\left(V\\ \\text{ms}^{-1}\\right)\\). Show that \\(\\tan\\alpha=\\dfrac{2V}{gT}\\).",
+          "difficulty": "hard",
+          "answer": "The target is at horizontal distance \\(VT\\) (first projectile: \\(x=VT\\)) and depth \\(H=\\dfrac{1}{2}gT^{2}\\). Second projectile at \\(\\alpha\\): \\(x=Vt\\cos\\alpha=VT\\Rightarrow t=\\dfrac{T}{\\cos\\alpha}\\). Then \\(y=-H\\): \\(V\\sin\\alpha\\cdot\\dfrac{T}{\\cos\\alpha}-\\dfrac{1}{2}g\\dfrac{T^{2}}{\\cos^{2}\\alpha}=-\\dfrac{1}{2}gT^{2}\\). So \\(VT\\tan\\alpha-\\dfrac{1}{2}gT^{2}\\sec^{2}\\alpha+\\dfrac{1}{2}gT^{2}=0\\). With \\(\\sec^{2}\\alpha=1+\\tan^{2}\\alpha\\): \\(VT\\tan\\alpha=\\dfrac{1}{2}gT^{2}\\tan^{2}\\alpha\\). Divide by \\(T\\tan\\alpha\\) (\\(\\ne0\\)): \\(V=\\dfrac{1}{2}gT\\tan\\alpha\\), so \\(\\tan\\alpha=\\dfrac{2V}{gT}\\).",
+          "hint": "The target is the SAME point as in (i): horizontal distance \\(VT\\), height \\(-H=-\\dfrac{1}{2}gT^{2}\\). Use \\(x\\) to find the new time \\(t\\), put it in \\(y\\), and use \\(\\sec^{2}\\alpha=1+\\tan^{2}\\alpha\\).",
+          "steps": [
+            {
+              "explain": "Target position from part (i): \\(x=VT\\) (horizontal speed \\(V\\) for \\(T\\) seconds), \\(y=-H=-\\dfrac{1}{2}gT^{2}\\).",
+              "work": "\\(\\begin{aligned}\\text{Target}=\\left(VT,\\ -\\dfrac{1}{2}gT^{2}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Second projectile: \\(x=Vt\\cos\\alpha=VT\\), so the time taken is \\(t=\\dfrac{T}{\\cos\\alpha}\\).",
+              "work": "\\(\\begin{aligned}t&=\\dfrac{T}{\\cos\\alpha}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Put \\(t\\) into \\(y=Vt\\sin\\alpha-\\dfrac{1}{2}gt^{2}\\) and set \\(y=-\\dfrac{1}{2}gT^{2}\\).",
+              "work": "\\(\\begin{aligned}V\\sin\\alpha\\cdot\\dfrac{T}{\\cos\\alpha}-\\dfrac{1}{2}g\\dfrac{T^{2}}{\\cos^{2}\\alpha}&=-\\dfrac{1}{2}gT^{2}\\\\ VT\\tan\\alpha-\\dfrac{1}{2}gT^{2}\\sec^{2}\\alpha&=-\\dfrac{1}{2}gT^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use \\(\\sec^{2}\\alpha=1+\\tan^{2}\\alpha\\) and move \\(-\\dfrac{1}{2}gT^{2}\\) across.",
+              "work": "\\(\\begin{aligned}VT\\tan\\alpha&=\\dfrac{1}{2}gT^{2}\\left(\\sec^{2}\\alpha-1\\right)=\\dfrac{1}{2}gT^{2}\\tan^{2}\\alpha\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide by \\(T\\tan\\alpha\\) (non-zero because \\(\\alpha\\ne0\\)).",
+              "work": "\\(\\begin{aligned}V&=\\dfrac{1}{2}gT\\tan\\alpha\\end{aligned}\\)"
+            },
+            {
+              "explain": "Solve for \\(\\tan\\alpha\\).",
+              "work": "\\(\\begin{aligned}\\tan\\alpha&=\\dfrac{2V}{gT}\\qquad\\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(\\tan\\alpha=\\dfrac{2V}{gT}\\)",
+              "note": "Same target: \\(x=VT\\), \\(y=-\\dfrac{1}{2}gT^{2}\\); \\(t=\\dfrac{T}{\\cos\\alpha}\\); \\(\\sec^{2}\\alpha=1+\\tan^{2}\\alpha\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
             "grade": "12",
             "origin": "teacher"
           }
@@ -11675,6 +12645,146 @@
           "meta": {
             "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
             "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q13di",
+          "type": "review",
+          "stem": "A particle of mass \\(m\\) is thrown from point \\(O\\) with initial velocity \\(u\\) at an angle of \\(\\theta\\) above the horizontal. The particle experiences the effect of gravity as well as a resistance proportional to its velocity in both horizontal and vertical directions. The equations of motion are given by \\(\\ddot{x}=-k\\dot{x}\\) and \\(\\ddot{y}=-k\\dot{y}-g\\), where \\(k\\) is a constant and \\(g\\) is the acceleration due to gravity. Show, by differentiation, that \\(\\dot{y}=\\dfrac{1}{k}\\left(\\left(ku\\sin\\theta+g\\right)e^{-kt}-g\\right)\\) satisfies the vertical equation of motion.",
+          "difficulty": "medium",
+          "answer": "\\(\\ddot{y}=\\dfrac{d}{dt}\\left[\\dfrac{1}{k}\\left(\\left(ku\\sin\\theta+g\\right)e^{-kt}-g\\right)\\right]=-\\left(ku\\sin\\theta+g\\right)e^{-kt}\\). And \\(-k\\dot{y}-g=-\\left(ku\\sin\\theta+g\\right)e^{-kt}+g-g=-\\left(ku\\sin\\theta+g\\right)e^{-kt}\\). They are equal, so \\(\\ddot{y}=-k\\dot{y}-g\\).",
+          "hint": "Differentiate the given \\(\\dot{y}\\) with respect to \\(t\\) to get \\(\\ddot{y}\\); then compute \\(-k\\dot{y}-g\\) from the same \\(\\dot{y}\\) and compare.",
+          "steps": [
+            {
+              "explain": "Differentiate \\(\\dot{y}=\\dfrac{1}{k}\\left(\\left(ku\\sin\\theta+g\\right)e^{-kt}-g\\right)\\). The constant \\(-g\\) disappears; \\(\\dfrac{d}{dt}e^{-kt}=-ke^{-kt}\\).",
+              "work": "\\(\\begin{aligned}\\ddot{y}&=\\dfrac{1}{k}\\left(ku\\sin\\theta+g\\right)\\left(-k\\right)e^{-kt}\\\\ &=-\\left(ku\\sin\\theta+g\\right)e^{-kt}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Compute the right-hand side \\(-k\\dot{y}-g\\).",
+              "work": "\\(\\begin{aligned}-k\\dot{y}-g&=-\\left(\\left(ku\\sin\\theta+g\\right)e^{-kt}-g\\right)-g\\\\ &=-\\left(ku\\sin\\theta+g\\right)e^{-kt}+g-g\\\\ &=-\\left(ku\\sin\\theta+g\\right)e^{-kt}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Both sides are equal, so \\(\\ddot{y}=-k\\dot{y}-g\\) is satisfied. \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show, by differentiation",
+              "note": "Find \\(\\ddot{y}\\) from the given \\(\\dot{y}\\) and compare with \\(-k\\dot{y}-g\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q13dii",
+          "type": "mc",
+          "stem": "A particle of mass \\(m\\) is thrown from point \\(O\\) with initial velocity \\(u\\) at an angle of \\(\\theta\\) above the horizontal. The particle experiences the effect of gravity as well as a resistance proportional to its velocity in both horizontal and vertical directions. The equations of motion are given by \\(\\ddot{x}=-k\\dot{x}\\) and \\(\\ddot{y}=-k\\dot{y}-g\\), where \\(k\\) is a constant and \\(g\\) is the acceleration due to gravity. Find an expression, in terms of \\(k,g,u\\) and \\(\\theta\\), for \\(t\\) at which the particle reaches its maximum height. (Use \\(\\dot{y}=\\dfrac{1}{k}\\left(\\left(ku\\sin\\theta+g\\right)e^{-kt}-g\\right)\\).)",
+          "difficulty": "hard",
+          "options": [
+            "\\(t=\\dfrac{1}{k}\\ln\\left(\\dfrac{ku\\sin\\theta+g}{g}\\right)\\)",
+            "\\(t=\\dfrac{1}{k}\\ln\\left(\\dfrac{g}{ku\\sin\\theta+g}\\right)\\)",
+            "\\(t=\\dfrac{u\\sin\\theta}{g}\\)",
+            "\\(t=k\\ln\\left(\\dfrac{ku\\sin\\theta+g}{g}\\right)\\)"
+          ],
+          "answer": 0,
+          "hint": "Maximum height means the vertical velocity is zero: \\(\\dot{y}=0\\). Solve for \\(e^{-kt}\\), then take natural logs.",
+          "steps": [
+            {
+              "explain": "Set \\(\\dot{y}=0\\).",
+              "work": "\\(\\begin{aligned}\\left(ku\\sin\\theta+g\\right)e^{-kt}-g&=0\\\\ e^{-kt}&=\\dfrac{g}{ku\\sin\\theta+g}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take the natural log of both sides, \\(\\ln e^{-kt}=-kt\\).",
+              "work": "\\(\\begin{aligned}-kt&=\\ln\\left(\\dfrac{g}{ku\\sin\\theta+g}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use \\(\\ln\\dfrac{a}{b}=-\\ln\\dfrac{b}{a}\\) to remove the minus sign.",
+              "work": "\\(\\begin{aligned}t&=\\dfrac{1}{k}\\ln\\left(\\dfrac{ku\\sin\\theta+g}{g}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Sanity check: as \\(k\\to0\\) (no resistance), \\(\\ln\\left(1+\\dfrac{ku\\sin\\theta}{g}\\right)\\approx\\dfrac{ku\\sin\\theta}{g}\\), so \\(t\\to\\dfrac{u\\sin\\theta}{g}\\), the usual projectile time. \\(\\checkmark\\)",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B has the fraction upside down (negative time). C is the no-resistance result (ignores \\(k\\)). D has \\(k\\) instead of \\(\\dfrac{1}{k}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "reaches its maximum height",
+              "note": "Maximum height \\(\\Leftrightarrow\\dot{y}=0\\); solve \\(e^{-kt}=\\dfrac{g}{ku\\sin\\theta+g}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q13diii",
+          "type": "mc",
+          "stem": "A particle of mass \\(m\\) is thrown from point \\(O\\) with initial velocity \\(u\\) at an angle of \\(\\theta\\) above the horizontal. The particle experiences the effect of gravity as well as a resistance proportional to its velocity in both horizontal and vertical directions. The equations of motion are given by \\(\\ddot{x}=-k\\dot{x}\\) and \\(\\ddot{y}=-k\\dot{y}-g\\), where \\(k\\) is a constant and \\(g\\) is the acceleration due to gravity. Given \\(\\dot{x}=ue^{-kt}\\cos\\theta\\), find the limiting value of the horizontal displacement.",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{u\\cos\\theta}{k}\\)",
+            "\\(\\dfrac{u\\cos\\theta}{k^{2}}\\)",
+            "\\(ku\\cos\\theta\\)",
+            "\\(u\\cos\\theta\\)"
+          ],
+          "answer": 0,
+          "hint": "Integrate \\(\\dot{x}\\) with respect to \\(t\\), using \\(x(0)=0\\). Then let \\(t\\to\\infty\\): \\(e^{-kt}\\to0\\).",
+          "steps": [
+            {
+              "explain": "Integrate: \\(\\displaystyle\\int ue^{-kt}\\cos\\theta\\,dt=-\\dfrac{u\\cos\\theta}{k}e^{-kt}+C\\).",
+              "work": "\\(\\begin{aligned}x&=-\\dfrac{u\\cos\\theta}{k}e^{-kt}+C\\end{aligned}\\)"
+            },
+            {
+              "explain": "Initial condition \\(x(0)=0\\): \\(0=-\\dfrac{u\\cos\\theta}{k}+C\\), so \\(C=\\dfrac{u\\cos\\theta}{k}\\).",
+              "work": "\\(\\begin{aligned}x&=\\dfrac{u\\cos\\theta}{k}\\left(1-e^{-kt}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Let \\(t\\to\\infty\\) (with \\(k>0\\)): \\(e^{-kt}\\to0\\).",
+              "work": "\\(\\begin{aligned}x\\to\\dfrac{u\\cos\\theta}{k}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B has \\(k^{2}\\) (differentiated instead of integrated). C has \\(k\\) multiplied (wrong direction). D is \\(\\dot{x}(0)\\), the initial horizontal speed.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "limiting value of the horizontal displacement",
+              "note": "\\(x=\\dfrac{u\\cos\\theta}{k}\\left(1-e^{-kt}\\right)\\), then \\(t\\to\\infty\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
             "grade": "12",
             "origin": "teacher"
           }
@@ -12778,6 +13888,119 @@
           "meta": {
             "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
             "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q12ei",
+          "type": "review",
+          "stem": "An object with mass 100 kg is initially at rest and then slides down a rough surface inclined at \\(30^{\\circ}\\) to the horizontal. The object experiences a resistive force of \\(R=0.5N\\) Newtons, where \\(N\\) is the normal reaction force exerted by the surface on the object. In order to slow the object down, a constant force \\(F\\) is applied on the object \\(30^{\\circ}\\) to the inclined surface, as shown in the diagram. Assume acceleration due to gravity, \\(g=10\\ \\text{m s}^{-2}\\). By resolving the forces both perpendicular and parallel to the surface, show that the equation of motion of the object down the surface is given by \\(400a=1000(2-\\sqrt{3})+F(1-2\\sqrt{3})\\), where \\(a\\) is the acceleration of the object down the surface.",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 265\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"40.0,88.3 40,250 320,250\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><polygon points=\"124.9,137.3 163.0,159.3 177.0,135.1 138.9,113.1\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M290.6,233.0 A34,34 0 0 0 286.0,250.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"268.0\" y=\"244.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><line x1=\"150.9\" y1=\"136.2\" x2=\"120.6\" y2=\"83.7\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"117.9,79.1 125.1,84.5 119.0,88.0\" fill=\"#1e293b\"/><line x1=\"150.9\" y1=\"136.2\" x2=\"178.2\" y2=\"88.9\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"180.9,84.3 179.8,93.2 173.7,89.7\" fill=\"#1e293b\"/><line x1=\"150.9\" y1=\"136.2\" x2=\"110.6\" y2=\"112.9\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"105.9,110.2 114.8,111.3 111.3,117.4\" fill=\"#1e293b\"/><line x1=\"150.9\" y1=\"136.2\" x2=\"150.9\" y2=\"186.8\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"150.9,192.2 147.4,183.9 154.4,183.9\" fill=\"#1e293b\"/><text x=\"105.9\" y=\"73.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"190.9\" y=\"80.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"93.9\" y=\"106.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"164.9\" y=\"196.2\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><path d=\"M137.9,113.7 A26,26 0 0 0 128.4,123.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"114.9\" y=\"106.2\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><line x1=\"181.7\" y1=\"130.9\" x2=\"343.5\" y2=\"224.3\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"347.1,226.4 340.2,225.5 342.9,220.8\" fill=\"#94a3b8\"/><line x1=\"347.1\" y1=\"226.4\" x2=\"185.3\" y2=\"133.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"181.7,130.9 188.7,131.8 185.9,136.5\" fill=\"#94a3b8\"/><text x=\"278.4\" y=\"170.6\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40 m</text><text x=\"368.0\" y=\"22.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\">DIAGRAM NOT TO SCALE</text></svg>"
+          },
+          "answer": "Perpendicular: \\(N+F\\sin30^{\\circ}=mg\\cos30^{\\circ}\\Rightarrow N=500\\sqrt{3}-\\dfrac{F}{2}\\). Parallel (down slope positive): \\(100a=mg\\sin30^{\\circ}-R-F\\cos30^{\\circ}=500-0.5N-\\dfrac{\\sqrt{3}}{2}F=500-250\\sqrt{3}+\\dfrac{F}{4}-\\dfrac{\\sqrt{3}}{2}F\\). Multiplying by 4: \\(400a=1000(2-\\sqrt{3})+F(1-2\\sqrt{3})\\).",
+          "hint": "Two directions: PERPENDICULAR to the slope (no acceleration, so forces balance, gives \\(N\\)), then PARALLEL (net force \\(=ma\\)). F makes \\(30^{\\circ}\\) with the surface, so its components are \\(F\\cos30^{\\circ}\\) along and \\(F\\sin30^{\\circ}\\) away from the surface.",
+          "steps": [
+            {
+              "explain": "F points up-and-away from the surface at \\(30^{\\circ}\\) to it. Its components: \\(F\\cos30^{\\circ}\\) UP the slope and \\(F\\sin30^{\\circ}\\) perpendicular, away from the surface. Weight \\(mg=1000\\) N: \\(mg\\cos30^{\\circ}\\) into the surface, \\(mg\\sin30^{\\circ}\\) down the slope.",
+              "work": "\\(\\begin{aligned}mg=100\\times10=1000\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 265\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"40.0,88.3 40,250 320,250\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><polygon points=\"124.9,137.3 163.0,159.3 177.0,135.1 138.9,113.1\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M290.6,233.0 A34,34 0 0 0 286.0,250.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"268.0\" y=\"244.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><line x1=\"150.9\" y1=\"136.2\" x2=\"179.2\" y2=\"87.2\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"181.9,82.5 180.8,91.5 174.7,88.0\" fill=\"#047857\"/><line x1=\"150.9\" y1=\"136.2\" x2=\"120.6\" y2=\"83.7\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"117.9,79.1 125.1,84.5 119.0,88.0\" fill=\"#dc2626\"/><line x1=\"150.9\" y1=\"136.2\" x2=\"150.9\" y2=\"186.8\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"150.9,192.2 147.4,183.9 154.4,183.9\" fill=\"#1e293b\"/><line x1=\"150.9\" y1=\"136.2\" x2=\"164.7\" y2=\"112.3\" stroke=\"#d97706\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"167.4,107.6 166.3,116.6 160.2,113.1\" fill=\"#d97706\"/><line x1=\"150.9\" y1=\"136.2\" x2=\"129.6\" y2=\"173.1\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"126.9,177.8 128.0,168.9 134.1,172.4\" fill=\"#2563eb\"/><text x=\"193.9\" y=\"80.5\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"105.9\" y=\"73.1\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"164.9\" y=\"198.2\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><text x=\"370.0\" y=\"40.0\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"end\">F sin 30° (away from surface)</text><text x=\"370.0\" y=\"58.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"end\">mg cos 30° (into surface)</text><text x=\"370.0\" y=\"76.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\">N: normal reaction</text></svg>"
+              }
+            },
+            {
+              "explain": "PERPENDICULAR direction (no acceleration): forces away from the surface = forces into the surface.",
+              "work": "\\(\\begin{aligned}N+F\\sin30^{\\circ}&=1000\\cos30^{\\circ}\\\\ N&=500\\sqrt{3}-\\dfrac{F}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "PARALLEL direction, down slope positive: \\(ma=mg\\sin30^{\\circ}-R-F\\cos30^{\\circ}\\), with \\(R=0.5N\\).",
+              "work": "\\(\\begin{aligned}100\\mathit{a}&=500-0.5N-\\dfrac{\\sqrt{3}}{2}F\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 265\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"40.0,88.3 40,250 320,250\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><polygon points=\"124.9,137.3 163.0,159.3 177.0,135.1 138.9,113.1\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M290.6,233.0 A34,34 0 0 0 286.0,250.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"268.0\" y=\"244.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><line x1=\"150.9\" y1=\"136.2\" x2=\"191.3\" y2=\"159.5\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"196.0,162.2 187.0,161.1 190.5,155.0\" fill=\"#2563eb\"/><line x1=\"150.9\" y1=\"136.2\" x2=\"110.6\" y2=\"112.9\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"105.9,110.2 114.8,111.3 111.3,117.4\" fill=\"#dc2626\"/><line x1=\"150.9\" y1=\"136.2\" x2=\"132.6\" y2=\"125.6\" stroke=\"#d97706\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"128.4,123.2 136.3,124.2 133.2,129.6\" fill=\"#d97706\"/><text x=\"212.0\" y=\"174.2\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg sin 30°</text><text x=\"107.9\" y=\"98.2\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R (friction)</text><text x=\"370.0\" y=\"40.0\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"end\">F cos 30° (up the slope)</text><text x=\"370.0\" y=\"58.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"end\">down slope: mg sin 30°</text><text x=\"370.0\" y=\"76.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\">up slope: R and F cos 30°</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(N\\) from the perpendicular equation.",
+              "work": "\\(\\begin{aligned}100\\mathit{a}&=500-0.5\\left(500\\sqrt{3}-\\dfrac{F}{2}\\right)-\\dfrac{\\sqrt{3}}{2}F\\\\ &=500-250\\sqrt{3}+\\dfrac{F}{4}-\\dfrac{\\sqrt{3}}{2}F\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply by 4 to clear the fractions.",
+              "work": "\\(\\begin{aligned}400\\mathit{a}&=2000-1000\\sqrt{3}+F-2\\sqrt{3}F\\\\ &=1000(2-\\sqrt{3})+F(1-2\\sqrt{3})\\qquad\\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "By resolving the forces both perpendicular and parallel to the surface",
+              "note": "Perpendicular gives \\(N\\); parallel gives \\(ma\\). Remember \\(R=0.5N\\) and F has components \\(F\\cos30^{\\circ}\\), \\(F\\sin30^{\\circ}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q12eii",
+          "type": "mc",
+          "stem": "An object with mass 100 kg is initially at rest and then slides down a rough surface inclined at \\(30^{\\circ}\\) to the horizontal. The object experiences a resistive force of \\(R=0.5N\\) Newtons, where \\(N\\) is the normal reaction force exerted by the surface on the object. In order to slow the object down, a constant force \\(F\\) is applied on the object \\(30^{\\circ}\\) to the inclined surface, as shown in the diagram. Assume acceleration due to gravity, \\(g=10\\ \\text{m s}^{-2}\\). The object slides down 40 metres to reach the bottom of the slope. Find the minimum force \\(F\\) required, correct to the nearest whole number, to ensure that the object speeds up to no more than \\(2\\ \\text{ms}^{-1}\\) at the bottom of the slope. (Use \\(400a=1000(2-\\sqrt{3})+F(1-2\\sqrt{3})\\).)",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 265\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"40.0,88.3 40,250 320,250\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><polygon points=\"124.9,137.3 163.0,159.3 177.0,135.1 138.9,113.1\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M290.6,233.0 A34,34 0 0 0 286.0,250.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"268.0\" y=\"244.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><line x1=\"150.9\" y1=\"136.2\" x2=\"120.6\" y2=\"83.7\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"117.9,79.1 125.1,84.5 119.0,88.0\" fill=\"#1e293b\"/><line x1=\"150.9\" y1=\"136.2\" x2=\"178.2\" y2=\"88.9\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"180.9,84.3 179.8,93.2 173.7,89.7\" fill=\"#1e293b\"/><line x1=\"150.9\" y1=\"136.2\" x2=\"110.6\" y2=\"112.9\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"105.9,110.2 114.8,111.3 111.3,117.4\" fill=\"#1e293b\"/><line x1=\"150.9\" y1=\"136.2\" x2=\"150.9\" y2=\"186.8\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"150.9,192.2 147.4,183.9 154.4,183.9\" fill=\"#1e293b\"/><text x=\"105.9\" y=\"73.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"190.9\" y=\"80.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"93.9\" y=\"106.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"164.9\" y=\"196.2\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><path d=\"M137.9,113.7 A26,26 0 0 0 128.4,123.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"114.9\" y=\"106.2\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><line x1=\"181.7\" y1=\"130.9\" x2=\"343.5\" y2=\"224.3\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"347.1,226.4 340.2,225.5 342.9,220.8\" fill=\"#94a3b8\"/><line x1=\"347.1\" y1=\"226.4\" x2=\"185.3\" y2=\"133.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"181.7,130.9 188.7,131.8 185.9,136.5\" fill=\"#94a3b8\"/><text x=\"278.4\" y=\"170.6\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40 m</text><text x=\"368.0\" y=\"22.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\">DIAGRAM NOT TO SCALE</text></svg>"
+          },
+          "options": [
+            "\\(F=101\\) N",
+            "\\(F=100\\) N",
+            "\\(F=109\\) N",
+            "\\(F=268\\) N"
+          ],
+          "answer": 0,
+          "hint": "First use \\(v^{2}=u^{2}+2as\\) with \\(u=0\\), \\(s=40\\), \\(v\\le2\\) to get the largest allowed acceleration. Then substitute into the equation of motion and solve the inequality for \\(F\\). Careful: \\((1-2\\sqrt{3})\\) is NEGATIVE, so dividing flips the inequality.",
+          "steps": [
+            {
+              "explain": "Largest allowed speed: \\(v^{2}\\le4\\). With \\(u=0\\): \\(v^{2}=2as\\).",
+              "work": "\\(\\begin{aligned}2\\mathit{a}(40)&\\le4\\\\ \\mathit{a}&\\le0.05\\ \\text{m s}^{-2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(a\\le0.05\\) in \\(400a\\): \\(400a\\le20\\).",
+              "work": "\\(\\begin{aligned}1000(2-\\sqrt{3})+F(1-2\\sqrt{3})&\\le20\\\\ 267.949+F(1-3.4641)&\\le20\\\\ 267.949-2.4641F&\\le20\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 265\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"40.0,88.3 40,250 320,250\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><polygon points=\"124.9,137.3 163.0,159.3 177.0,135.1 138.9,113.1\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M290.6,233.0 A34,34 0 0 0 286.0,250.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"268.0\" y=\"244.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><line x1=\"150.9\" y1=\"136.2\" x2=\"191.3\" y2=\"159.5\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"196.0,162.2 187.0,161.1 190.5,155.0\" fill=\"#2563eb\"/><line x1=\"150.9\" y1=\"136.2\" x2=\"110.6\" y2=\"112.9\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"105.9,110.2 114.8,111.3 111.3,117.4\" fill=\"#dc2626\"/><line x1=\"150.9\" y1=\"136.2\" x2=\"132.6\" y2=\"125.6\" stroke=\"#d97706\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"128.4,123.2 136.3,124.2 133.2,129.6\" fill=\"#d97706\"/><text x=\"212.0\" y=\"174.2\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg sin 30°</text><text x=\"107.9\" y=\"98.2\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R (friction)</text><text x=\"370.0\" y=\"40.0\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"end\">F cos 30° (up the slope)</text><text x=\"370.0\" y=\"58.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"end\">down slope: mg sin 30°</text><text x=\"370.0\" y=\"76.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\">up slope: R and F cos 30°</text></svg>"
+              }
+            },
+            {
+              "explain": "Rearrange: \\(-2.4641F\\le20-267.949=-247.949\\). Divide by \\(-2.4641\\) and FLIP the inequality sign.",
+              "work": "\\(\\begin{aligned}F&\\ge\\dfrac{247.949}{2.4641}\\approx100.62\\end{aligned}\\)"
+            },
+            {
+              "explain": "The minimum force is about \\(100.6\\) N; to the nearest whole number the answer is \\(101\\) N. (Check: \\(F=101\\): \\(a=0.0477\\), \\(v^{2}=3.8\\), \\(v\\approx1.95<2\\ \\checkmark\\); \\(F=100\\): \\(v\\approx2.07>2\\), too fast.)",
+              "work": "\\(\\begin{aligned}F_{\\min}\\approx101\\ \\text{N}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B (100) is just under the threshold so the speed is above \\(2\\). C and D come from forgetting the sign of \\((1-2\\sqrt{3})\\) or using \\(a=0.5\\) etc.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "no more than \\(2\\ \\text{ms}^{-1}\\)",
+              "note": "\\(v^{2}=2as\\le4\\Rightarrow a\\le0.05\\); then solve for \\(F\\), flipping the inequality."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
             "grade": "12",
             "origin": "teacher"
           }

@@ -3647,6 +3647,114 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2024-ext2-q15b",
+          "type": "mc",
+          "stem": "Evaluate, in exact form, \\(\\displaystyle\\int_{1}^{\\sqrt{3}}\\dfrac{1}{x^{2}\\sqrt{1+x^{2}}}\\,dx\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\sqrt{2}-\\dfrac{2}{\\sqrt{3}}\\)",
+            "\\(\\dfrac{2}{\\sqrt{3}}-\\sqrt{2}\\)",
+            "\\(\\sqrt{2}-\\dfrac{1}{\\sqrt{3}}\\)",
+            "\\(\\dfrac{\\pi}{12}\\)"
+          ],
+          "answer": 0,
+          "hint": "The \\(\\sqrt{1+x^{2}}\\) suggests the TRIG substitution \\(x=\\tan\\theta\\) (so \\(1+x^{2}=\\sec^{2}\\theta\\)). Change the limits too: \\(x=1\\to\\theta=\\dfrac{\\pi}{4}\\), \\(x=\\sqrt{3}\\to\\theta=\\dfrac{\\pi}{3}\\).",
+          "steps": [
+            {
+              "explain": "Let \\(x=\\tan\\theta\\). Then \\(dx=\\sec^{2}\\theta\\,d\\theta\\) and \\(\\sqrt{1+x^{2}}=\\sec\\theta\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{1}{x^{2}\\sqrt{1+x^{2}}}dx&=\\dfrac{\\sec^{2}\\theta}{\\tan^{2}\\theta\\sec\\theta}d\\theta=\\dfrac{\\sec\\theta}{\\tan^{2}\\theta}d\\theta\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify: \\(\\dfrac{\\sec\\theta}{\\tan^{2}\\theta}=\\dfrac{1}{\\cos\\theta}\\times\\dfrac{\\cos^{2}\\theta}{\\sin^{2}\\theta}=\\dfrac{\\cos\\theta}{\\sin^{2}\\theta}\\). Limits: \\(x=1\\Rightarrow\\theta=\\dfrac{\\pi}{4}\\); \\(x=\\sqrt{3}\\Rightarrow\\theta=\\dfrac{\\pi}{3}\\).",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\dfrac{\\cos\\theta}{\\sin^{2}\\theta}d\\theta\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(s=\\sin\\theta\\), \\(ds=\\cos\\theta\\,d\\theta\\): \\(\\displaystyle\\int\\dfrac{ds}{s^{2}}=-\\dfrac{1}{s}\\). So the antiderivative is \\(-\\dfrac{1}{\\sin\\theta}\\).",
+              "work": "\\(\\begin{aligned}\\left[-\\dfrac{1}{\\sin\\theta}\\right]_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Evaluate: \\(\\sin\\dfrac{\\pi}{3}=\\dfrac{\\sqrt{3}}{2}\\), \\(\\sin\\dfrac{\\pi}{4}=\\dfrac{\\sqrt{2}}{2}\\).",
+              "work": "\\(\\begin{aligned}&=-\\dfrac{2}{\\sqrt{3}}-\\left(-\\dfrac{2}{\\sqrt{2}}\\right)=\\sqrt{2}-\\dfrac{2}{\\sqrt{3}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check numerically: \\(1.4142-1.1547=0.2595\\); the integrand drops from \\(0.707\\) to \\(0.167\\) over a width of \\(0.73\\), consistent with about \\(0.26\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B has the limits swapped (negative). C uses \\(\\dfrac{1}{\\sqrt{3}}\\) (forgot the 2 from \\(\\dfrac{1}{\\sin}=\\dfrac{2}{\\sqrt{3}}\\)). D is the interval length in \\(\\theta\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate, in exact form",
+              "note": "\\(x=\\tan\\theta\\): integrand \\(\\dfrac{\\cos\\theta}{\\sin^{2}\\theta}\\); limits \\(\\dfrac{\\pi}{4}\\) to \\(\\dfrac{\\pi}{3}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q3",
+          "type": "mc",
+          "stem": "Which of the following integrals uses a correct substitution for \\(\\displaystyle\\int_{0}^{\\sqrt{3}}\\dfrac{\\ln\\left(\\tan^{-1}x\\right)}{1+x^{2}}\\,dx\\,\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\displaystyle\\int_{0}^{\\frac{\\pi}{3}}\\ln u\\,du\\)",
+            "\\(\\displaystyle\\int_{0}^{\\frac{\\pi}{3}}\\dfrac{\\ln u}{1+\\tan^{2}u}\\,du\\)",
+            "\\(\\displaystyle\\int_{0}^{\\sqrt{3}}\\ln u\\,du\\)",
+            "\\(\\displaystyle\\int_{0}^{\\sqrt{3}}\\dfrac{\\ln u}{1+\\tan^{2}u}\\,du\\)"
+          ],
+          "answer": 0,
+          "hint": "Look for a function whose DERIVATIVE is also in the integrand: \\(\\dfrac{d}{dx}\\tan^{-1}x=\\dfrac{1}{1+x^{2}}\\). So let \\(u=\\tan^{-1}x\\), and CHANGE the limits.",
+          "steps": [
+            {
+              "explain": "Let \\(u=\\tan^{-1}x\\). Then \\(du=\\dfrac{1}{1+x^{2}}dx\\): the factor \\(\\dfrac{dx}{1+x^{2}}\\) in the integral becomes exactly \\(du\\).",
+              "work": "\\(\\begin{aligned}u&=\\tan^{-1}x,\\quad du=\\dfrac{dx}{1+x^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Change the limits: \\(x=0\\Rightarrow u=\\tan^{-1}0=0\\); \\(x=\\sqrt{3}\\Rightarrow u=\\tan^{-1}\\sqrt{3}=\\dfrac{\\pi}{3}\\).",
+              "work": "\\(\\begin{aligned}x=0\\to u=0,\\qquad x=\\sqrt{3}\\to u=\\dfrac{\\pi}{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Rewrite the integral entirely in \\(u\\).",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int_{0}^{\\sqrt{3}}\\dfrac{\\ln\\left(\\tan^{-1}x\\right)}{1+x^{2}}dx&=\\displaystyle\\int_{0}^{\\frac{\\pi}{3}}\\ln u\\,du\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B leaves an extra \\(\\dfrac{1}{1+\\tan^{2}u}\\) (it already used up \\(\\dfrac{1}{1+x^{2}}\\) in \\(du\\)). C and D keep the \\(x\\)-limit \\(\\sqrt{3}\\) (limits must be converted to \\(u\\)-values).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "uses a correct substitution",
+              "note": "\\(u=\\tan^{-1}x\\) absorbs \\(\\dfrac{dx}{1+x^{2}}\\); convert the limits to \\(0\\) and \\(\\dfrac{\\pi}{3}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -5894,6 +6002,118 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2024-ext2-q11e",
+          "type": "mc",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{3x^{2}+8}{x\\left(x^{2}+4\\right)}\\,dx\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(2\\ln|x|+\\dfrac{1}{2}\\ln\\left(x^{2}+4\\right)+c\\)",
+            "\\(2\\ln|x|+\\ln\\left(x^{2}+4\\right)+c\\)",
+            "\\(\\ln|x|+2\\ln\\left(x^{2}+4\\right)+c\\)",
+            "\\(2\\ln|x|+\\dfrac{1}{2}\\tan^{-1}\\dfrac{x}{2}+c\\)"
+          ],
+          "answer": 0,
+          "hint": "Split with PARTIAL FRACTIONS. The quadratic \\(x^{2}+4\\) does not factorise, so its numerator is a linear term: \\(\\dfrac{A}{x}+\\dfrac{Bx+C}{x^{2}+4}\\).",
+          "steps": [
+            {
+              "explain": "Set up: \\(\\dfrac{3x^{2}+8}{x(x^{2}+4)}=\\dfrac{A}{x}+\\dfrac{Bx+C}{x^{2}+4}\\). Multiply both sides by \\(x(x^{2}+4)\\).",
+              "work": "\\(\\begin{aligned}3x^{2}+8&=\\mathit{A}(x^{2}+4)+(Bx+C)x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Put \\(x=0\\): \\(8=4A\\), so \\(A=2\\). Compare the \\(x^{2}\\) terms: \\(3=A+B\\), so \\(B=1\\). Compare the \\(x\\) terms: \\(0=C\\).",
+              "work": "\\(\\begin{aligned}\\mathit{A}=2,\\quad B=1,\\quad C=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "So the integrand is \\(\\dfrac{2}{x}+\\dfrac{x}{x^{2}+4}\\).",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int\\left(\\dfrac{2}{x}+\\dfrac{x}{x^{2}+4}\\right)dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate each part. \\(\\displaystyle\\int\\dfrac{2}{x}dx=2\\ln|x|\\). For \\(\\displaystyle\\int\\dfrac{x}{x^{2}+4}dx\\) the numerator is half the derivative of the denominator \\((2x)\\), so the result is \\(\\dfrac{1}{2}\\ln(x^{2}+4)\\).",
+              "work": "\\(\\begin{aligned}&=2\\ln|x|+\\dfrac{1}{2}\\ln\\left(x^{2}+4\\right)+c\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check by differentiating: \\(\\dfrac{2}{x}+\\dfrac{1}{2}\\cdot\\dfrac{2x}{x^{2}+4}=\\dfrac{2(x^{2}+4)+x^{2}}{x(x^{2}+4)}=\\dfrac{3x^{2}+8}{x(x^{2}+4)}\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B forgets the factor \\(\\dfrac{1}{2}\\) (from \\(\\dfrac{d}{dx}(x^{2}+4)=2x\\)). C swaps the coefficients. D treats \\(\\dfrac{x}{x^{2}+4}\\) as an inverse-tangent form (it would be \\(\\dfrac{1}{x^{2}+4}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\displaystyle\\int\\dfrac{3x^{2}+8}{x\\left(x^{2}+4\\right)}\\,dx",
+              "note": "Partial fractions: \\(\\dfrac{A}{x}+\\dfrac{Bx+C}{x^{2}+4}\\); \\(A=2,B=1,C=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q2",
+          "type": "mc",
+          "stem": "If \\(\\dfrac{4}{(x+1)(x-1)^{2}}=\\dfrac{a}{x+1}-\\dfrac{1}{x-1}+\\dfrac{b}{(x-1)^{2}}\\), then the values of \\(a\\) and \\(b\\) are:",
+          "difficulty": "medium",
+          "options": [
+            "\\(a=1,\\ b=2\\)",
+            "\\(a=1,\\ b=-2\\)",
+            "\\(a=-1,\\ b=2\\)",
+            "\\(a=-1,\\ b=-2\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply both sides by \\((x+1)(x-1)^{2}\\) to clear the denominators, then substitute CONVENIENT values of \\(x\\) (the roots \\(x=-1\\) and \\(x=1\\)) to isolate \\(a\\) and \\(b\\).",
+          "steps": [
+            {
+              "explain": "Multiply both sides by \\((x+1)(x-1)^{2}\\).",
+              "work": "\\(\\begin{aligned}4&=\\mathit{a}(x-1)^{2}-(x+1)(x-1)+b(x+1)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Put \\(x=-1\\): the terms with \\((x+1)\\) vanish, leaving \\(a\\).",
+              "work": "\\(\\begin{aligned}4&=\\mathit{a}(-2)^{2}=4\\mathit{a}\\\\ \\mathit{a}&=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Put \\(x=1\\): the terms with \\((x-1)\\) vanish, leaving \\(b\\).",
+              "work": "\\(\\begin{aligned}4&=b(2)\\\\ b&=2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with \\(x=0\\): \\(a(1)-(1)(-1)+b(1)=a+1+b=1+1+2=4\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B and D have \\(b=-2\\) (sign error when substituting \\(x=1\\)). C and D have \\(a=-1\\) (sign error when substituting \\(x=-1\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "the values of \\(a\\) and \\(b\\)",
+              "note": "Clear fractions, then \\(x=-1\\) gives \\(a\\) and \\(x=1\\) gives \\(b\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -7443,6 +7663,114 @@
           "meta": {
             "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
             "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q13c",
+          "type": "mc",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{2x+3}{\\sqrt{x^{2}+2x+3}}\\,dx\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(2\\sqrt{x^{2}+2x+3}+\\ln\\left|x+1+\\sqrt{x^{2}+2x+3}\\right|+c\\)",
+            "\\(2\\sqrt{x^{2}+2x+3}+\\sin^{-1}\\left(\\dfrac{x+1}{\\sqrt{2}}\\right)+c\\)",
+            "\\(\\sqrt{x^{2}+2x+3}+\\ln\\left|x+1+\\sqrt{x^{2}+2x+3}\\right|+c\\)",
+            "\\(2\\sqrt{x^{2}+2x+3}+\\dfrac{1}{\\sqrt{2}}\\ln\\left|x+1+\\sqrt{x^{2}+2x+3}\\right|+c\\)"
+          ],
+          "answer": 0,
+          "hint": "Split the numerator: \\(2x+3=(2x+2)+1\\), because \\(2x+2\\) is the derivative of the quadratic under the root. The first piece integrates to \\(2\\sqrt{\\ \\cdot\\ }\\); the second needs completing the square.",
+          "steps": [
+            {
+              "explain": "Note \\(\\dfrac{d}{dx}\\left(x^{2}+2x+3\\right)=2x+2\\). Write \\(2x+3=(2x+2)+1\\).",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int\\dfrac{2x+3}{\\sqrt{x^{2}+2x+3}}dx&=\\displaystyle\\int\\dfrac{2x+2}{\\sqrt{x^{2}+2x+3}}dx+\\displaystyle\\int\\dfrac{1}{\\sqrt{x^{2}+2x+3}}dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "First integral: \\(\\displaystyle\\int\\dfrac{f'(x)}{\\sqrt{f(x)}}dx=2\\sqrt{f(x)}\\).",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int\\dfrac{2x+2}{\\sqrt{x^{2}+2x+3}}dx&=2\\sqrt{x^{2}+2x+3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Second integral: complete the square \\(x^{2}+2x+3=(x+1)^{2}+2\\). Use \\(\\displaystyle\\int\\dfrac{du}{\\sqrt{u^{2}+a^{2}}}=\\ln\\left|u+\\sqrt{u^{2}+a^{2}}\\right|\\) with \\(u=x+1\\), \\(a^{2}=2\\).",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int\\dfrac{dx}{\\sqrt{(x+1)^{2}+2}}&=\\ln\\left|x+1+\\sqrt{(x+1)^{2}+2}\\right|\\\\ &=\\ln\\left|x+1+\\sqrt{x^{2}+2x+3}\\right|\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add the two results.",
+              "work": "\\(\\begin{aligned}&=2\\sqrt{x^{2}+2x+3}+\\ln\\left|x+1+\\sqrt{x^{2}+2x+3}\\right|+c\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses \\(\\sin^{-1}\\) (that is for \\(\\sqrt{a^{2}-u^{2}}\\), but here it is \\(u^{2}+a^{2}\\)). C forgets the factor 2 in the first part. D inserts a \\(\\dfrac{1}{\\sqrt{2}}\\) (that belongs to the \\(\\tan^{-1}\\) formula).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\displaystyle\\int\\dfrac{2x+3}{\\sqrt{x^{2}+2x+3}}\\,dx",
+              "note": "\\(2x+3=(2x+2)+1\\); complete the square for the second part: \\(\\ln\\left|u+\\sqrt{u^{2}+a^{2}}\\right|\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q11a",
+          "type": "mc",
+          "stem": "Evaluate \\(\\displaystyle\\int_{0}^{1}\\dfrac{1+x}{1+x^{2}}\\,dx\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{\\pi}{4}+\\dfrac{1}{2}\\ln2\\)",
+            "\\(\\dfrac{\\pi}{4}+\\ln2\\)",
+            "\\(\\dfrac{\\pi}{2}+\\dfrac{1}{2}\\ln2\\)",
+            "\\(\\dfrac{\\pi}{4}-\\dfrac{1}{2}\\ln2\\)"
+          ],
+          "answer": 0,
+          "hint": "Split the fraction into two: \\(\\dfrac{1}{1+x^{2}}+\\dfrac{x}{1+x^{2}}\\). The first is a standard \\(\\tan^{-1}\\) integral; the second has numerator \\(=\\dfrac{1}{2}\\) of the derivative of the denominator, so it gives a \\(\\ln\\).",
+          "steps": [
+            {
+              "explain": "Split the numerator.",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int_{0}^{1}\\dfrac{1+x}{1+x^{2}}dx&=\\displaystyle\\int_{0}^{1}\\dfrac{1}{1+x^{2}}dx+\\displaystyle\\int_{0}^{1}\\dfrac{x}{1+x^{2}}dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "First integral: standard form \\(\\displaystyle\\int\\dfrac{dx}{1+x^{2}}=\\tan^{-1}x\\).",
+              "work": "\\(\\begin{aligned}\\left[\\tan^{-1}x\\right]_{0}^{1}&=\\dfrac{\\pi}{4}-0=\\dfrac{\\pi}{4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Second integral: \\(\\dfrac{d}{dx}(1+x^{2})=2x\\), so \\(\\displaystyle\\int\\dfrac{x}{1+x^{2}}dx=\\dfrac{1}{2}\\ln\\left(1+x^{2}\\right)\\).",
+              "work": "\\(\\begin{aligned}\\left[\\dfrac{1}{2}\\ln\\left(1+x^{2}\\right)\\right]_{0}^{1}&=\\dfrac{1}{2}\\ln2-\\dfrac{1}{2}\\ln1=\\dfrac{1}{2}\\ln2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add the two parts.",
+              "work": "\\(\\begin{aligned}&=\\dfrac{\\pi}{4}+\\dfrac{1}{2}\\ln2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets the \\(\\dfrac{1}{2}\\) (from \\(2x\\)). C has \\(\\tan^{-1}1=\\dfrac{\\pi}{2}\\) (it is \\(\\dfrac{\\pi}{4}\\)). D subtracts the \\(\\ln\\) term.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Split into \\(\\dfrac{1}{1+x^{2}}+\\dfrac{x}{1+x^{2}}\\): \\(\\tan^{-1}\\) and \\(\\dfrac{1}{2}\\ln\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
             "grade": "12",
             "origin": "teacher"
           }
@@ -9350,6 +9678,104 @@
           "meta": {
             "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
             "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q13a",
+          "type": "mc",
+          "stem": "Evaluate \\(\\displaystyle\\int_{1}^{2}x^{2}\\log_{e}x\\,dx\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{8}{3}\\ln2-\\dfrac{7}{9}\\)",
+            "\\(\\dfrac{8}{3}\\ln2-\\dfrac{8}{9}\\)",
+            "\\(\\dfrac{8}{3}\\ln2+\\dfrac{7}{9}\\)",
+            "\\(\\dfrac{1}{3}\\ln2-\\dfrac{7}{9}\\)"
+          ],
+          "answer": 0,
+          "hint": "Integration BY PARTS: choose \\(u=\\ln x\\) (it gets simpler when differentiated) and \\(dv=x^{2}dx\\). Formula: \\(\\displaystyle\\int u\\,dv=uv-\\displaystyle\\int v\\,du\\).",
+          "steps": [
+            {
+              "explain": "Choose \\(u=\\ln x\\), \\(dv=x^{2}dx\\). Then \\(du=\\dfrac{1}{x}dx\\) and \\(v=\\dfrac{x^{3}}{3}\\).",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int x^{2}\\ln x\\,dx&=\\dfrac{x^{3}}{3}\\ln x-\\displaystyle\\int\\dfrac{x^{3}}{3}\\cdot\\dfrac{1}{x}dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify the remaining integral: \\(\\dfrac{x^{3}}{3}\\cdot\\dfrac{1}{x}=\\dfrac{x^{2}}{3}\\), whose integral is \\(\\dfrac{x^{3}}{9}\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{x^{3}}{3}\\ln x-\\dfrac{x^{3}}{9}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Apply the limits \\(1\\) to \\(2\\).",
+              "work": "\\(\\begin{aligned}\\left[\\dfrac{x^{3}}{3}\\ln x-\\dfrac{x^{3}}{9}\\right]_{1}^{2}&=\\left(\\dfrac{8}{3}\\ln2-\\dfrac{8}{9}\\right)-\\left(0-\\dfrac{1}{9}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Combine: \\(-\\dfrac{8}{9}+\\dfrac{1}{9}=-\\dfrac{7}{9}\\) (and \\(\\ln1=0\\)).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{8}{3}\\ln2-\\dfrac{7}{9}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check numerically: \\(\\dfrac{8}{3}(0.6931)-0.7778=1.8484-0.7778=1.0706\\). The integrand \\(x^{2}\\ln x\\) rises from 0 to \\(2.77\\) over a width of 1, so about 1.07 is reasonable \\(\\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B forgets to subtract the lower limit \\(\\left(-\\dfrac{1}{9}\\right)\\). C has the wrong sign for the lower limit. D uses \\(\\dfrac{1}{3}\\) instead of \\(\\dfrac{8}{3}\\) (forgot \\(x^{3}=8\\) at the upper limit).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "By parts: \\(u=\\ln x\\), \\(dv=x^{2}dx\\); result \\(\\dfrac{x^{3}}{3}\\ln x-\\dfrac{x^{3}}{9}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q16cii",
+          "type": "review",
+          "stem": "The function \\(F(p)\\) is defined as \\(F(p)=\\displaystyle\\lim_{t\\to\\infty}\\int_{0}^{t}x^{p-1}e^{-x}dx\\), for \\(p>0\\). Use integration by parts to show \\(F(p+1)=pF(p)\\).",
+          "difficulty": "hard",
+          "answer": "\\(F(p+1)=\\displaystyle\\lim_{t\\to\\infty}\\int_{0}^{t}x^{p}e^{-x}dx\\). By parts with \\(u=x^{p}\\), \\(dv=e^{-x}dx\\): \\(\\displaystyle\\int_{0}^{t}x^{p}e^{-x}dx=\\left[-x^{p}e^{-x}\\right]_{0}^{t}+p\\int_{0}^{t}x^{p-1}e^{-x}dx=-t^{p}e^{-t}+p\\int_{0}^{t}x^{p-1}e^{-x}dx\\). As \\(t\\to\\infty\\), \\(t^{p}e^{-t}\\to0\\) (exponential beats any power), and the integral tends to \\(F(p)\\). So \\(F(p+1)=pF(p)\\).",
+          "hint": "By parts with \\(u=x^{p}\\) (the power drops by 1 when differentiated), \\(dv=e^{-x}dx\\). The boundary term contains \\(t^{p}e^{-t}\\), which tends to 0.",
+          "steps": [
+            {
+              "explain": "Replace \\(p\\) by \\(p+1\\) in the definition.",
+              "work": "\\(\\begin{aligned}F(p+1)&=\\displaystyle\\lim_{t\\to\\infty}\\int_{0}^{t}x^{p}e^{-x}dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "By parts: \\(u=x^{p}\\), \\(dv=e^{-x}dx\\); \\(du=px^{p-1}dx\\), \\(v=-e^{-x}\\).",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int_{0}^{t}x^{p}e^{-x}dx&=\\left[-x^{p}e^{-x}\\right]_{0}^{t}+p\\displaystyle\\int_{0}^{t}x^{p-1}e^{-x}dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Evaluate the bracket: at \\(t\\) it is \\(-t^{p}e^{-t}\\); at 0 it is \\(0\\) (since \\(p>0\\)).",
+              "work": "\\(\\begin{aligned}&=-t^{p}e^{-t}+p\\displaystyle\\int_{0}^{t}x^{p-1}e^{-x}dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Let \\(t\\to\\infty\\). Exponential decay beats any power: \\(t^{p}e^{-t}\\to0\\). The integral becomes \\(F(p)\\).",
+              "work": "\\(\\begin{aligned}F(p+1)&=0+pF(p)=pF(p)\\qquad\\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use integration by parts to show",
+              "note": "\\(u=x^{p}\\), \\(dv=e^{-x}dx\\); \\(t^{p}e^{-t}\\to0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
             "grade": "12",
             "origin": "teacher"
           }
@@ -13575,6 +14001,206 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2024-ext2-q15ai",
+          "type": "review",
+          "stem": "If \\(I_{n}=\\displaystyle\\int_{0}^{p}\\dfrac{1}{\\left(1+x^{2}\\right)^{n}}\\,dx\\), \\(n=1,2,3,\\dots\\) Show that \\(2nI_{n+1}=(2n-1)I_{n}+\\dfrac{p}{\\left(1+p^{2}\\right)^{n}}\\) for \\(n=1,2,3,\\dots\\)",
+          "difficulty": "hard",
+          "answer": "Integrate by parts with \\(u=(1+x^{2})^{-n}\\), \\(dv=dx\\): \\(I_{n}=\\left[\\dfrac{x}{(1+x^{2})^{n}}\\right]_{0}^{p}+2n\\displaystyle\\int_{0}^{p}\\dfrac{x^{2}}{(1+x^{2})^{n+1}}dx\\). Write \\(x^{2}=(1+x^{2})-1\\): the integral becomes \\(I_{n}-I_{n+1}\\). So \\(I_{n}=\\dfrac{p}{(1+p^{2})^{n}}+2n\\left(I_{n}-I_{n+1}\\right)\\), giving \\(2nI_{n+1}=(2n-1)I_{n}+\\dfrac{p}{(1+p^{2})^{n}}\\).",
+          "hint": "Integration BY PARTS with \\(u=(1+x^{2})^{-n}\\) and \\(dv=dx\\). Then rewrite \\(x^{2}\\) as \\((1+x^{2})-1\\) so the new integral splits into \\(I_{n}\\) and \\(I_{n+1}\\).",
+          "steps": [
+            {
+              "explain": "Choose \\(u=(1+x^{2})^{-n}\\), \\(dv=dx\\). Then \\(du=-n(1+x^{2})^{-n-1}\\cdot2x\\,dx\\) and \\(v=x\\).",
+              "work": "\\(\\begin{aligned}I_{n}&=\\left[\\dfrac{x}{(1+x^{2})^{n}}\\right]_{0}^{p}+2n\\displaystyle\\int_{0}^{p}\\dfrac{x^{2}}{(1+x^{2})^{n+1}}dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Evaluate the bracket: at \\(p\\) it is \\(\\dfrac{p}{(1+p^{2})^{n}}\\); at 0 it is 0.",
+              "work": "\\(\\begin{aligned}I_{n}&=\\dfrac{p}{(1+p^{2})^{n}}+2n\\displaystyle\\int_{0}^{p}\\dfrac{x^{2}}{(1+x^{2})^{n+1}}dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Write \\(x^{2}=(1+x^{2})-1\\) in the numerator and split the fraction.",
+              "work": "\\(\\begin{aligned}\\dfrac{x^{2}}{(1+x^{2})^{n+1}}&=\\dfrac{(1+x^{2})-1}{(1+x^{2})^{n+1}}=\\dfrac{1}{(1+x^{2})^{n}}-\\dfrac{1}{(1+x^{2})^{n+1}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate: \\(\\displaystyle\\int_{0}^{p}\\dfrac{x^{2}}{(1+x^{2})^{n+1}}dx=I_{n}-I_{n+1}\\).",
+              "work": "\\(\\begin{aligned}I_{n}&=\\dfrac{p}{(1+p^{2})^{n}}+2n\\left(I_{n}-I_{n+1}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Rearrange to isolate \\(2nI_{n+1}\\): \\(2nI_{n+1}=2nI_{n}-I_{n}+\\dfrac{p}{(1+p^{2})^{n}}\\).",
+              "work": "\\(\\begin{aligned}2nI_{n+1}&=(2n-1)I_{n}+\\dfrac{p}{(1+p^{2})^{n}}\\qquad\\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(2nI_{n+1}",
+              "note": "By parts with \\(u=(1+x^{2})^{-n}\\); then \\(x^{2}=(1+x^{2})-1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q15aii",
+          "type": "mc",
+          "stem": "If \\(I_{n}=\\displaystyle\\int_{0}^{p}\\dfrac{1}{\\left(1+x^{2}\\right)^{n}}\\,dx\\) and \\(2nI_{n+1}=(2n-1)I_{n}+\\dfrac{p}{\\left(1+p^{2}\\right)^{n}}\\), find the value of \\(I_{2}\\) in terms of \\(p\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{1}{2}\\tan^{-1}p+\\dfrac{p}{2\\left(1+p^{2}\\right)}\\)",
+            "\\(\\tan^{-1}p+\\dfrac{p}{1+p^{2}}\\)",
+            "\\(\\dfrac{1}{2}\\tan^{-1}p-\\dfrac{p}{2\\left(1+p^{2}\\right)}\\)",
+            "\\(\\dfrac{1}{2}\\tan^{-1}p+\\dfrac{p}{2\\left(1+p^{2}\\right)^{2}}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(I_{2}\\) comes from the reduction formula with \\(n=1\\). You also need \\(I_{1}=\\displaystyle\\int_{0}^{p}\\dfrac{dx}{1+x^{2}}=\\tan^{-1}p\\).",
+          "steps": [
+            {
+              "explain": "Put \\(n=1\\) in the formula: \\(2(1)I_{2}=(2-1)I_{1}+\\dfrac{p}{(1+p^{2})^{1}}\\).",
+              "work": "\\(\\begin{aligned}2I_{2}&=I_{1}+\\dfrac{p}{1+p^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Find \\(I_{1}\\) directly (standard integral).",
+              "work": "\\(\\begin{aligned}I_{1}&=\\displaystyle\\int_{0}^{p}\\dfrac{dx}{1+x^{2}}=\\left[\\tan^{-1}x\\right]_{0}^{p}=\\tan^{-1}p\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute and divide by 2.",
+              "work": "\\(\\begin{aligned}2I_{2}&=\\tan^{-1}p+\\dfrac{p}{1+p^{2}}\\\\ I_{2}&=\\dfrac{1}{2}\\tan^{-1}p+\\dfrac{p}{2\\left(1+p^{2}\\right)}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with \\(p=1\\): \\(I_{2}=\\dfrac{\\pi}{8}+\\dfrac{1}{4}\\approx0.643\\). Direct estimate of \\(\\displaystyle\\int_{0}^{1}\\dfrac{dx}{(1+x^{2})^{2}}\\) (it falls from 1 to 0.25) gives about \\(0.64\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B forgets to divide by 2. C has the wrong sign. D squares the bracket (that would be \\(n=2\\) in the last term).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find the value of \\(I_{2}\\)",
+              "note": "Put \\(n=1\\): \\(2I_{2}=I_{1}+\\dfrac{p}{1+p^{2}}\\), with \\(I_{1}=\\tan^{-1}p\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q13ci",
+          "type": "review",
+          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{2}\\left(4-x^{2}\\right)^{n}dx\\), where \\(n\\) is an integer and \\(n\\ge0\\). Show that \\(I_{n}=\\dfrac{8n}{2n+1}I_{n-1}\\).",
+          "difficulty": "hard",
+          "answer": "By parts with \\(u=(4-x^{2})^{n}\\), \\(dv=dx\\): \\(I_{n}=\\left[x(4-x^{2})^{n}\\right]_{0}^{2}+2n\\displaystyle\\int_{0}^{2}x^{2}(4-x^{2})^{n-1}dx\\). The bracket is 0 (at \\(x=2\\) the factor \\(4-x^{2}=0\\); at \\(x=0\\) the factor \\(x=0\\)). Write \\(x^{2}=4-(4-x^{2})\\): the integral \\(=4I_{n-1}-I_{n}\\). So \\(I_{n}=2n(4I_{n-1}-I_{n})=8nI_{n-1}-2nI_{n}\\), giving \\((2n+1)I_{n}=8nI_{n-1}\\), i.e. \\(I_{n}=\\dfrac{8n}{2n+1}I_{n-1}\\).",
+          "hint": "Integrate BY PARTS with \\(u=(4-x^{2})^{n}\\), \\(dv=dx\\). After differentiating you get \\(x^{2}\\); rewrite it as \\(4-(4-x^{2})\\) to produce \\(I_{n-1}\\) and \\(I_{n}\\) again.",
+          "steps": [
+            {
+              "explain": "By parts: \\(u=(4-x^{2})^{n}\\), \\(dv=dx\\), so \\(du=n(4-x^{2})^{n-1}(-2x)\\,dx\\) and \\(v=x\\).",
+              "work": "\\(\\begin{aligned}I_{n}&=\\left[x(4-x^{2})^{n}\\right]_{0}^{2}+2n\\displaystyle\\int_{0}^{2}x^{2}(4-x^{2})^{n-1}dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Evaluate the bracket: at \\(x=2\\), \\((4-4)^{n}=0\\) (for \\(n\\ge1\\)); at \\(x=0\\) the factor \\(x\\) is 0. So the bracket is 0.",
+              "work": "\\(\\begin{aligned}I_{n}&=2n\\displaystyle\\int_{0}^{2}x^{2}(4-x^{2})^{n-1}dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Rewrite \\(x^{2}=4-(4-x^{2})\\) inside the integral.",
+              "work": "\\(\\begin{aligned}x^{2}(4-x^{2})^{n-1}&=\\left[4-(4-x^{2})\\right](4-x^{2})^{n-1}=4(4-x^{2})^{n-1}-(4-x^{2})^{n}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate from 0 to 2: the two pieces are \\(4I_{n-1}\\) and \\(I_{n}\\).",
+              "work": "\\(\\begin{aligned}I_{n}&=2n\\left(4I_{n-1}-I_{n}\\right)=8nI_{n-1}-2nI_{n}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Collect the \\(I_{n}\\) terms on the left.",
+              "work": "\\(\\begin{aligned}(2n+1)I_{n}&=8nI_{n-1}\\\\ I_{n}&=\\dfrac{8n}{2n+1}I_{n-1}\\qquad\\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(I_{n}=",
+              "note": "By parts, then \\(x^{2}=4-(4-x^{2})\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q13cii",
+          "type": "mc",
+          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{2}\\left(4-x^{2}\\right)^{n}dx\\), where \\(n\\) is an integer and \\(n\\ge0\\). Using \\(I_{n}=\\dfrac{8n}{2n+1}I_{n-1}\\), find \\(I_{3}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{2048}{35}\\)",
+            "\\(\\dfrac{2048}{105}\\)",
+            "\\(\\dfrac{512}{35}\\)",
+            "\\(\\dfrac{256}{15}\\)"
+          ],
+          "answer": 0,
+          "hint": "Start from \\(I_{0}=\\displaystyle\\int_{0}^{2}1\\,dx=2\\) and apply the reduction formula three times: \\(I_{0}\\to I_{1}\\to I_{2}\\to I_{3}\\).",
+          "steps": [
+            {
+              "explain": "\\(I_{0}=\\displaystyle\\int_{0}^{2}\\left(4-x^{2}\\right)^{0}dx=\\displaystyle\\int_{0}^{2}1\\,dx=2\\).",
+              "work": "\\(\\begin{aligned}I_{0}=2\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(n=1\\): \\(I_{1}=\\dfrac{8}{3}I_{0}\\).",
+              "work": "\\(\\begin{aligned}I_{1}&=\\dfrac{8}{3}\\times2=\\dfrac{16}{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(n=2\\): \\(I_{2}=\\dfrac{16}{5}I_{1}\\).",
+              "work": "\\(\\begin{aligned}I_{2}&=\\dfrac{16}{5}\\times\\dfrac{16}{3}=\\dfrac{256}{15}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(n=3\\): \\(I_{3}=\\dfrac{24}{7}I_{2}\\).",
+              "work": "\\(\\begin{aligned}I_{3}&=\\dfrac{24}{7}\\times\\dfrac{256}{15}=\\dfrac{6144}{105}=\\dfrac{2048}{35}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check \\(I_{1}\\) directly: \\(\\displaystyle\\int_{0}^{2}(4-x^{2})dx=\\left[4x-\\dfrac{x^{3}}{3}\\right]_{0}^{2}=8-\\dfrac{8}{3}=\\dfrac{16}{3}\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B divides by 3 again (slip in cancelling). C \\(\\left(\\dfrac{512}{35}\\right)\\) uses \\(\\dfrac{16}{7}\\) instead of \\(\\dfrac{24}{7}\\). D is \\(I_{2}\\) (stopped one step early).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find \\(I_{3}\\)",
+              "note": "\\(I_{0}=2\\); \\(I_{1}=\\dfrac{16}{3}\\); \\(I_{2}=\\dfrac{256}{15}\\); \\(I_{3}=\\dfrac{24}{7}I_{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -15197,6 +15823,226 @@
           "meta": {
             "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
             "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q14bi",
+          "type": "review",
+          "stem": "Show that \\(\\displaystyle\\int_{0}^{a}f(x)\\,dx=\\displaystyle\\int_{0}^{a}f(a-x)\\,dx\\).",
+          "difficulty": "medium",
+          "answer": "Let \\(u=a-x\\), so \\(du=-dx\\). When \\(x=0\\), \\(u=a\\); when \\(x=a\\), \\(u=0\\). \\(\\displaystyle\\int_{0}^{a}f(a-x)dx=-\\int_{a}^{0}f(u)du=\\int_{0}^{a}f(u)du=\\int_{0}^{a}f(x)dx\\) (the variable name does not matter).",
+          "hint": "Substitute \\(u=a-x\\) in the RIGHT-hand integral. Remember to change the LIMITS and the sign of \\(dx\\).",
+          "steps": [
+            {
+              "explain": "Let \\(u=a-x\\). Then \\(du=-dx\\), so \\(dx=-du\\).",
+              "work": "\\(\\begin{aligned}x=0\\Rightarrow u=\\mathit{a},\\qquad x=\\mathit{a}\\Rightarrow u=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute into \\(\\displaystyle\\int_{0}^{a}f(a-x)dx\\).",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int_{x=0}^{x=\\mathit{a}}f(\\mathit{a}-x)dx&=\\displaystyle\\int_{u=\\mathit{a}}^{u=0}f(u)(-du)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Swap the limits to remove the minus sign.",
+              "work": "\\(\\begin{aligned}&=\\displaystyle\\int_{0}^{\\mathit{a}}f(u)du\\end{aligned}\\)"
+            },
+            {
+              "explain": "The name of the variable of integration does not matter: \\(\\displaystyle\\int_{0}^{a}f(u)du=\\displaystyle\\int_{0}^{a}f(x)dx\\). \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "\\(u=a-x\\); limits \\(a\\to0\\); swap limits to cancel the minus."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q14bii",
+          "type": "review",
+          "stem": "Hence show that \\(\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\ln(1+\\tan x)\\,dx=\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\ln\\left(\\dfrac{2}{1+\\tan x}\\right)dx\\).",
+          "difficulty": "hard",
+          "answer": "Use part (i) with \\(a=\\dfrac{\\pi}{4}\\): \\(\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\ln(1+\\tan x)dx=\\int_{0}^{\\frac{\\pi}{4}}\\ln\\left(1+\\tan\\left(\\dfrac{\\pi}{4}-x\\right)\\right)dx\\). Now \\(\\tan\\left(\\dfrac{\\pi}{4}-x\\right)=\\dfrac{1-\\tan x}{1+\\tan x}\\), so \\(1+\\tan\\left(\\dfrac{\\pi}{4}-x\\right)=\\dfrac{(1+\\tan x)+(1-\\tan x)}{1+\\tan x}=\\dfrac{2}{1+\\tan x}\\). Hence the result.",
+          "hint": "Apply part (i) with \\(a=\\dfrac{\\pi}{4}\\) and \\(f(x)=\\ln(1+\\tan x)\\), so \\(f\\left(\\dfrac{\\pi}{4}-x\\right)=\\ln\\left(1+\\tan\\left(\\dfrac{\\pi}{4}-x\\right)\\right)\\). Then use the subtraction formula for \\(\\tan\\).",
+          "steps": [
+            {
+              "explain": "By part (i) with \\(a=\\dfrac{\\pi}{4}\\): replace \\(x\\) by \\(\\dfrac{\\pi}{4}-x\\) in the integrand.",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\ln(1+\\tan x)dx&=\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\ln\\left(1+\\tan\\left(\\dfrac{\\pi}{4}-x\\right)\\right)dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Tan subtraction formula with \\(\\tan\\dfrac{\\pi}{4}=1\\): \\(\\tan\\left(\\dfrac{\\pi}{4}-x\\right)=\\dfrac{1-\\tan x}{1+\\tan x}\\).",
+              "work": "\\(\\begin{aligned}1+\\tan\\left(\\dfrac{\\pi}{4}-x\\right)&=1+\\dfrac{1-\\tan x}{1+\\tan x}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Common denominator.",
+              "work": "\\(\\begin{aligned}&=\\dfrac{(1+\\tan x)+(1-\\tan x)}{1+\\tan x}=\\dfrac{2}{1+\\tan x}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute back. \\(\\blacksquare\\)",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\ln(1+\\tan x)dx&=\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\ln\\left(\\dfrac{2}{1+\\tan x}\\right)dx\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence show that",
+              "note": "Part (i) with \\(a=\\dfrac{\\pi}{4}\\); \\(\\tan\\left(\\dfrac{\\pi}{4}-x\\right)=\\dfrac{1-\\tan x}{1+\\tan x}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q14biii",
+          "type": "mc",
+          "stem": "Evaluate \\(\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\ln(1+\\tan x)\\,dx\\). (Use \\(\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\ln(1+\\tan x)dx=\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\ln\\left(\\dfrac{2}{1+\\tan x}\\right)dx\\).)",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{\\pi}{8}\\ln2\\)",
+            "\\(\\dfrac{\\pi}{4}\\ln2\\)",
+            "\\(\\dfrac{\\pi}{2}\\ln2\\)",
+            "\\(\\ln2\\)"
+          ],
+          "answer": 0,
+          "hint": "Call the integral \\(I\\). Split \\(\\ln\\dfrac{2}{1+\\tan x}=\\ln2-\\ln(1+\\tan x)\\). The second part is \\(I\\) again, so you get an equation for \\(I\\).",
+          "steps": [
+            {
+              "explain": "Let \\(I=\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\ln(1+\\tan x)dx\\). By part (ii), \\(I=\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\ln\\left(\\dfrac{2}{1+\\tan x}\\right)dx\\). Use \\(\\ln\\dfrac{A}{B}=\\ln A-\\ln B\\).",
+              "work": "\\(\\begin{aligned}I&=\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\left[\\ln2-\\ln(1+\\tan x)\\right]dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Split into two integrals: the first is a constant, the second is \\(I\\).",
+              "work": "\\(\\begin{aligned}I&=\\ln2\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}dx-I=\\dfrac{\\pi}{4}\\ln2-I\\end{aligned}\\)"
+            },
+            {
+              "explain": "Solve for \\(I\\).",
+              "work": "\\(\\begin{aligned}2I&=\\dfrac{\\pi}{4}\\ln2\\\\ I&=\\dfrac{\\pi}{8}\\ln2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check numerically: \\(\\dfrac{\\pi}{8}\\ln2=0.272\\). The integrand \\(\\ln(1+\\tan x)\\) rises from 0 to \\(\\ln2=0.693\\) over a width of \\(0.785\\); the average is about \\(0.35\\), so \\(0.785\\times0.35\\approx0.27\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B forgets to halve (\\(2I\\) vs \\(I\\)). C and D come from \\(\\displaystyle\\int\\ln2\\,dx\\) with wrong limits.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "\\(I=\\dfrac{\\pi}{4}\\ln2-I\\Rightarrow I=\\dfrac{\\pi}{8}\\ln2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q16ci",
+          "type": "review",
+          "stem": "The function \\(F(p)\\) is defined as \\(F(p)=\\displaystyle\\lim_{t\\to\\infty}\\int_{0}^{t}x^{p-1}e^{-x}dx\\), for \\(p>0\\). Show that \\(F(1)=1\\).",
+          "difficulty": "easy",
+          "answer": "\\(F(1)=\\displaystyle\\lim_{t\\to\\infty}\\int_{0}^{t}e^{-x}dx=\\lim_{t\\to\\infty}\\left[-e^{-x}\\right]_{0}^{t}=\\lim_{t\\to\\infty}\\left(1-e^{-t}\\right)=1-0=1\\).",
+          "hint": "Put \\(p=1\\): the integrand is \\(x^{0}e^{-x}=e^{-x}\\). Integrate, then let \\(t\\to\\infty\\); \\(e^{-t}\\to0\\).",
+          "steps": [
+            {
+              "explain": "Put \\(p=1\\): \\(x^{p-1}=x^{0}=1\\).",
+              "work": "\\(\\begin{aligned}F(1)&=\\displaystyle\\lim_{t\\to\\infty}\\int_{0}^{t}e^{-x}dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate: \\(\\displaystyle\\int e^{-x}dx=-e^{-x}\\).",
+              "work": "\\(\\begin{aligned}&=\\lim_{t\\to\\infty}\\left[-e^{-x}\\right]_{0}^{t}=\\lim_{t\\to\\infty}\\left(-e^{-t}+1\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "As \\(t\\to\\infty\\), \\(e^{-t}\\to0\\).",
+              "work": "\\(\\begin{aligned}F(1)&=1\\qquad\\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(F(1)=1\\)",
+              "note": "\\(p=1\\): integrand \\(e^{-x}\\); \\(e^{-t}\\to0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q16ciii",
+          "type": "mc",
+          "stem": "The function \\(F(p)\\) is defined as \\(F(p)=\\displaystyle\\lim_{t\\to\\infty}\\int_{0}^{t}x^{p-1}e^{-x}dx\\), for \\(p>0\\). Hence find \\(F(n)\\) for integers \\(n\\ge1\\). (Use \\(F(1)=1\\) and \\(F(p+1)=pF(p)\\).)",
+          "difficulty": "medium",
+          "options": [
+            "\\(F(n)=(n-1)!\\)",
+            "\\(F(n)=n!\\)",
+            "\\(F(n)=(n+1)!\\)",
+            "\\(F(n)=n^{n-1}\\)"
+          ],
+          "answer": 0,
+          "hint": "Apply \\(F(p+1)=pF(p)\\) repeatedly starting from \\(F(1)=1\\) and look for the pattern \\(1,1,2,6,24,\\dots\\) (factorials).",
+          "steps": [
+            {
+              "explain": "Start from \\(F(1)=1\\) and use \\(F(p+1)=pF(p)\\) with \\(p=1,2,3,\\dots\\)",
+              "work": "\\(\\begin{aligned}F(2)&=1\\cdot F(1)=1\\\\ F(3)&=2\\cdot F(2)=2\\\\ F(4)&=3\\cdot F(3)=6\\\\ F(5)&=4\\cdot F(4)=24\\end{aligned}\\)"
+            },
+            {
+              "explain": "Pattern: \\(1,1,2,6,24\\) are \\(0!,1!,2!,3!,4!\\). So \\(F(n)=(n-1)!\\).",
+              "work": "\\(\\begin{aligned}F(n)&=(n-1)!\\end{aligned}\\)"
+            },
+            {
+              "explain": "Prove it (induction idea): \\(F(1)=1=0!\\). If \\(F(k)=(k-1)!\\) then \\(F(k+1)=kF(k)=k\\cdot(k-1)!=k!\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B is shifted by one (\\(F(2)=1\\), but \\(2!=2\\)). C is shifted by two. D does not match \\(F(3)=2\\) (it gives 9).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence find \\(F(n)\\)",
+              "note": "\\(F(n+1)=nF(n)\\) with \\(F(1)=1\\) gives factorials: \\(F(n)=(n-1)!\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
             "grade": "12",
             "origin": "teacher"
           }

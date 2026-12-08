@@ -2242,6 +2242,168 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2024-ext2-q12ci",
+          "type": "mc",
+          "stem": "Consider the polynomial \\(P(x)=x^{4}-4x^{3}+11x^{2}-14x+10\\). \\(P(x)\\) has complex roots in the form \\(a+bi\\) and \\(a-2bi\\), where \\(a\\) and \\(b\\) are real. Find the values of \\(a\\) and \\(b\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(a=1,\\ b=\\pm1\\)",
+            "\\(a=2,\\ b=\\pm1\\)",
+            "\\(a=1,\\ b=\\pm2\\)",
+            "\\(a=-1,\\ b=\\pm1\\)"
+          ],
+          "answer": 0,
+          "hint": "Real coefficients: the conjugates \\(a-bi\\) and \\(a+2bi\\) are roots too, giving 4 roots in total. Use the SUM of the roots (\\(=-\\dfrac{-4}{1}=4\\)) to find \\(a\\), then the product (\\(=10\\)) to find \\(b\\).",
+          "steps": [
+            {
+              "explain": "The four roots are \\(a\\pm bi\\) and \\(a\\pm2bi\\) (each given root brings its conjugate).",
+              "work": "\\(\\begin{aligned}\\mathit{a}+bi,\\ \\mathit{a}-bi,\\ \\mathit{a}+2bi,\\ \\mathit{a}-2bi\\end{aligned}\\)"
+            },
+            {
+              "explain": "Sum of roots \\(=-\\dfrac{\\text{coeff of }x^{3}}{\\text{coeff of }x^{4}}=4\\). Imaginary parts cancel.",
+              "work": "\\(\\begin{aligned}4\\mathit{a}&=4\\\\ \\mathit{a}&=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Product of roots \\(=\\dfrac{\\text{constant}}{1}=10\\). Pair the conjugates: \\((a^{2}+b^{2})(a^{2}+4b^{2})=10\\).",
+              "work": "\\(\\begin{aligned}(1+b^{2})(1+4b^{2})&=10\\\\ 4b^{4}+5b^{2}+1&=10\\\\ 4b^{4}+5b^{2}-9&=0\\\\ (4b^{2}+9)(b^{2}-1)&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(4b^{2}+9>0\\), so \\(b^{2}=1\\) and \\(b=\\pm1\\). The roots are \\(1\\pm i\\) and \\(1\\pm2i\\).",
+              "work": "\\(\\begin{aligned}\\mathit{a}=1,\\quad b=\\pm1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\((x^{2}-2x+2)(x^{2}-2x+5)=x^{4}-4x^{3}+11x^{2}-14x+10\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B has \\(4a=8\\) (sum slip). C solves \\(b^{2}=4\\) wrongly. D has the wrong sign for \\(a\\) (sum would be \\(-4\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(a+bi\\) and \\(a-2bi\\)",
+              "note": "Four roots \\(a\\pm bi,\\ a\\pm2bi\\). Sum \\(=4\\Rightarrow a=1\\); product \\(=10\\Rightarrow b^{2}=1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q12cii",
+          "type": "mc",
+          "stem": "Consider the polynomial \\(P(x)=x^{4}-4x^{3}+11x^{2}-14x+10\\). Hence, or otherwise, express \\(P(x)\\) as a product of two quadratic factors.",
+          "difficulty": "medium",
+          "options": [
+            "\\(P(x)=\\left(x^{2}-2x+2\\right)\\left(x^{2}-2x+5\\right)\\)",
+            "\\(P(x)=\\left(x^{2}+2x+2\\right)\\left(x^{2}+2x+5\\right)\\)",
+            "\\(P(x)=\\left(x^{2}-2x+2\\right)\\left(x^{2}-2x+4\\right)\\)",
+            "\\(P(x)=\\left(x^{2}-2x+1\\right)\\left(x^{2}-2x+10\\right)\\)"
+          ],
+          "answer": 0,
+          "hint": "Each conjugate pair \\(p\\pm qi\\) gives the quadratic \\(x^{2}-2px+(p^{2}+q^{2})\\). The roots are \\(1\\pm i\\) and \\(1\\pm2i\\).",
+          "steps": [
+            {
+              "explain": "Pair \\(1\\pm i\\): sum \\(=2\\), product \\(=1^{2}+1^{2}=2\\).",
+              "work": "\\(\\begin{aligned}x^{2}-2x+2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Pair \\(1\\pm2i\\): sum \\(=2\\), product \\(=1^{2}+2^{2}=5\\).",
+              "work": "\\(\\begin{aligned}x^{2}-2x+5\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply to check: let \\(u=x^{2}-2x\\). Then \\((u+2)(u+5)=u^{2}+7u+10=x^{4}-4x^{3}+4x^{2}+7x^{2}-14x+10=x^{4}-4x^{3}+11x^{2}-14x+10\\ \\checkmark\\).",
+              "work": "\\(\\begin{aligned}P(x)&=(x^{2}-2x+2)(x^{2}-2x+5)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B has the wrong sign (roots \\(-1\\pm i\\), \\(-1\\pm2i\\)). C uses constant 4 (roots \\(1\\pm\\sqrt{3}i\\)). D gives roots \\(1\\) (double) and \\(1\\pm3i\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "express \\(P(x)\\) as a product of two quadratic factors",
+              "note": "\\(x^{2}-(\\text{sum})x+(\\text{product})\\) for each conjugate pair."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q7",
+          "type": "mc",
+          "stem": "The polynomial \\(P(z)\\) has real coefficients. Four of the roots are \\(z=1\\), \\(z=1+2i\\), \\(z=1-2i\\) and \\(z=2i\\). The minimum number of roots that the equation could have is:",
+          "difficulty": "medium",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "answer": 1,
+          "hint": "Non-real roots of a polynomial with REAL coefficients come in CONJUGATE PAIRS. Check each non-real root in the list for its conjugate; add any that are missing.",
+          "steps": [
+            {
+              "explain": "List the roots and decide which are real: \\(z=1\\) is real (needs no partner).",
+              "work": "\\(\\begin{aligned}1\\ \\text{(real)}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(1+2i\\) and \\(1-2i\\) are already a conjugate pair: nothing to add.",
+              "work": "\\(\\begin{aligned}1+2i\\ \\leftrightarrow\\ 1-2i\\ \\checkmark\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(2i\\) is non-real, so its conjugate \\(-2i\\) must ALSO be a root, but it is not in the list. We must add it.",
+              "work": "\\(\\begin{aligned}2i\\ \\leftrightarrow\\ -2i\\ \\text{(missing)}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Minimum roots: the four given plus \\(-2i\\).",
+              "work": "\\(\\begin{aligned}\\{1,\\ 1+2i,\\ 1-2i,\\ 2i,\\ -2i\\}\\Rightarrow5\\ \\text{roots}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A (4) leaves \\(2i\\) without its conjugate. C and D would also work (more roots can be added) but the question asks for the MINIMUM.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "The minimum number of roots",
+              "note": "Real coefficients: roots \\(a+bi\\) come with \\(a-bi\\). \\(2i\\) needs \\(-2i\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -3416,6 +3578,64 @@
           "meta": {
             "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
             "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q11c",
+          "type": "mc",
+          "stem": "Use de Moivre's theorem to find the values of \\(n\\) for which \\(\\left(\\sqrt{3}+i\\right)^{n}-\\left(\\sqrt{3}-i\\right)^{n}=0\\), where \\(n\\) is a positive integer.",
+          "difficulty": "hard",
+          "options": [
+            "\\(n=6k\\), for \\(k=1,2,3,\\dots\\)",
+            "\\(n=3k\\), for \\(k=1,2,3,\\dots\\)",
+            "\\(n=12k\\), for \\(k=1,2,3,\\dots\\)",
+            "\\(n=2k\\), for \\(k=1,2,3,\\dots\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(\\sqrt{3}+i\\) and \\(\\sqrt{3}-i\\) in POLAR form (modulus 2, arguments \\(\\pm\\dfrac{\\pi}{6}\\)). Use de Moivre: \\(\\left(r\\operatorname{cis}\\theta\\right)^{n}=r^{n}\\operatorname{cis}n\\theta\\). The difference becomes \\(2^{n}\\cdot2i\\sin\\dfrac{n\\pi}{6}\\).",
+          "steps": [
+            {
+              "explain": "Polar form: \\(|\\sqrt{3}\\pm i|=\\sqrt{3+1}=2\\) and \\(\\arg(\\sqrt{3}+i)=\\tan^{-1}\\dfrac{1}{\\sqrt{3}}=\\dfrac{\\pi}{6}\\).",
+              "work": "\\(\\begin{aligned}\\sqrt{3}+i&=2\\operatorname{cis}\\dfrac{\\pi}{6},\\quad\\sqrt{3}-i=2\\operatorname{cis}\\left(-\\dfrac{\\pi}{6}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "De Moivre's theorem.",
+              "work": "\\(\\begin{aligned}\\left(\\sqrt{3}+i\\right)^{n}&=2^{n}\\operatorname{cis}\\dfrac{n\\pi}{6},\\quad\\left(\\sqrt{3}-i\\right)^{n}=2^{n}\\operatorname{cis}\\left(-\\dfrac{n\\pi}{6}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Subtract: \\(\\operatorname{cis}\\varphi-\\operatorname{cis}(-\\varphi)=(\\cos\\varphi+i\\sin\\varphi)-(\\cos\\varphi-i\\sin\\varphi)=2i\\sin\\varphi\\).",
+              "work": "\\(\\begin{aligned}2^{n}\\left[\\operatorname{cis}\\dfrac{n\\pi}{6}-\\operatorname{cis}\\left(-\\dfrac{n\\pi}{6}\\right)\\right]&=2^{n}\\cdot2i\\sin\\dfrac{n\\pi}{6}\\end{aligned}\\)"
+            },
+            {
+              "explain": "This is 0 only when \\(\\sin\\dfrac{n\\pi}{6}=0\\) (\\(2^{n}\\ne0\\)). \\(\\sin\\varphi=0\\) when \\(\\varphi=k\\pi\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{n\\pi}{6}&=k\\pi\\Rightarrow n=6k\\end{aligned}\\)"
+            },
+            {
+              "explain": "So \\(n\\) must be a positive multiple of 6: \\(6,12,18,\\dots\\). Check \\(n=6\\): \\((\\sqrt{3}+i)^{6}=2^{6}\\operatorname{cis}\\pi=-64\\) and \\((\\sqrt{3}-i)^{6}=2^{6}\\operatorname{cis}(-\\pi)=-64\\); the difference is 0 \\(\\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B (\\(3k\\)) fails at \\(n=3\\): \\(\\sin\\dfrac{\\pi}{2}=1\\ne0\\). C (\\(12k\\)) misses \\(n=6\\). D (\\(2k\\)) fails at \\(n=2\\): \\(\\sin\\dfrac{\\pi}{3}\\ne0\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use de Moivre's theorem",
+              "note": "\\(2^{n}\\cdot2i\\sin\\dfrac{n\\pi}{6}=0\\Rightarrow\\dfrac{n\\pi}{6}=k\\pi\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
             "grade": "12",
             "origin": "teacher"
           }
@@ -6518,6 +6738,93 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2024-ext2-q14ai",
+          "type": "review",
+          "stem": "Let \\(z\\) be the complex number \\(z=e^{\\frac{i\\pi}{4}}\\) and \\(\\omega\\) be the complex number \\(\\omega=e^{\\frac{2i\\pi}{3}}\\). By writing both \\(z\\) and \\(\\omega\\) in cartesian form show that \\(|z+\\omega|^{2}=\\dfrac{4-\\sqrt{2}+\\sqrt{6}}{2}\\).",
+          "difficulty": "medium",
+          "answer": "\\(z=\\dfrac{\\sqrt{2}}{2}+\\dfrac{\\sqrt{2}}{2}i\\), \\(\\omega=-\\dfrac{1}{2}+\\dfrac{\\sqrt{3}}{2}i\\). \\(z+\\omega=\\dfrac{\\sqrt{2}-1}{2}+\\dfrac{\\sqrt{2}+\\sqrt{3}}{2}i\\). \\(|z+\\omega|^{2}=\\dfrac{(\\sqrt{2}-1)^{2}+(\\sqrt{2}+\\sqrt{3})^{2}}{4}=\\dfrac{(3-2\\sqrt{2})+(5+2\\sqrt{6})}{4}=\\dfrac{8-2\\sqrt{2}+2\\sqrt{6}}{4}=\\dfrac{4-\\sqrt{2}+\\sqrt{6}}{2}\\).",
+          "hint": "\\(e^{i\\varphi}=\\cos\\varphi+i\\sin\\varphi\\). Evaluate the exact trig values for \\(\\dfrac{\\pi}{4}\\) and \\(\\dfrac{2\\pi}{3}\\), add real and imaginary parts, then \\(|a+bi|^{2}=a^{2}+b^{2}\\).",
+          "steps": [
+            {
+              "explain": "Convert each to cartesian form: \\(\\cos\\dfrac{\\pi}{4}=\\sin\\dfrac{\\pi}{4}=\\dfrac{\\sqrt{2}}{2}\\); \\(\\cos\\dfrac{2\\pi}{3}=-\\dfrac{1}{2}\\), \\(\\sin\\dfrac{2\\pi}{3}=\\dfrac{\\sqrt{3}}{2}\\).",
+              "work": "\\(\\begin{aligned}z&=\\dfrac{\\sqrt{2}}{2}+\\dfrac{\\sqrt{2}}{2}i\\\\ \\omega&=-\\dfrac{1}{2}+\\dfrac{\\sqrt{3}}{2}i\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add real parts and imaginary parts separately.",
+              "work": "\\(\\begin{aligned}z+\\omega&=\\dfrac{\\sqrt{2}-1}{2}+\\dfrac{\\sqrt{2}+\\sqrt{3}}{2}i\\end{aligned}\\)"
+            },
+            {
+              "explain": "Square the modulus: \\(|a+bi|^{2}=a^{2}+b^{2}\\).",
+              "work": "\\(\\begin{aligned}|z+\\omega|^{2}&=\\dfrac{(\\sqrt{2}-1)^{2}}{4}+\\dfrac{(\\sqrt{2}+\\sqrt{3})^{2}}{4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Expand: \\((\\sqrt{2}-1)^{2}=3-2\\sqrt{2}\\); \\((\\sqrt{2}+\\sqrt{3})^{2}=5+2\\sqrt{6}\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{3-2\\sqrt{2}+5+2\\sqrt{6}}{4}=\\dfrac{8-2\\sqrt{2}+2\\sqrt{6}}{4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide numerator and denominator by 2: \\(=\\dfrac{4-\\sqrt{2}+\\sqrt{6}}{2}\\). \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that",
+              "note": "Cartesian forms, add, then \\(a^{2}+b^{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q14aiii",
+          "type": "review",
+          "stem": "Let \\(z\\) be the complex number \\(z=e^{\\frac{i\\pi}{4}}\\) and \\(\\omega\\) be the complex number \\(\\omega=e^{\\frac{2i\\pi}{3}}\\). Deduce that \\(\\cos\\dfrac{5\\pi}{24}=\\dfrac{\\sqrt{8-2\\sqrt{2}+2\\sqrt{6}}}{4}\\).",
+          "difficulty": "hard",
+          "answer": "In the rhombus \\(OACB\\) with side 1 and \\(\\angle AOC=\\dfrac{5\\pi}{24}\\), the diagonals are perpendicular and bisect each other, so \\(\\dfrac{|OC|}{2}=1\\cdot\\cos\\dfrac{5\\pi}{24}\\), i.e. \\(|z+\\omega|=2\\cos\\dfrac{5\\pi}{24}\\). Hence \\(\\cos^{2}\\dfrac{5\\pi}{24}=\\dfrac{|z+\\omega|^{2}}{4}=\\dfrac{4-\\sqrt{2}+\\sqrt{6}}{8}=\\dfrac{8-2\\sqrt{2}+2\\sqrt{6}}{16}\\). Take the positive square root (the angle is acute): \\(\\cos\\dfrac{5\\pi}{24}=\\dfrac{\\sqrt{8-2\\sqrt{2}+2\\sqrt{6}}}{4}\\).",
+          "hint": "Link the length \\(|z+\\omega|\\) from (i) to the angle in (ii): in the rhombus, half the long diagonal is \\(1\\times\\cos\\dfrac{5\\pi}{24}\\).",
+          "steps": [
+            {
+              "explain": "The diagonals of a rhombus meet at right angles and bisect each other. In the right triangle formed by half of each diagonal, the hypotenuse is the side \\(OA=1\\) and the angle at \\(O\\) is \\(\\dfrac{5\\pi}{24}\\).",
+              "work": "\\(\\begin{aligned}\\cos\\dfrac{5\\pi}{24}=\\dfrac{\\dfrac{1}{2}|OC|}{1}\\ \\Rightarrow\\ |z+\\omega|=2\\cos\\dfrac{5\\pi}{24}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 270\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"208.7\" x2=\"303.8\" y2=\"208.7\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"308.0,208.7 301.6,211.4 301.6,206.0\" fill=\"#1e293b\"/><line x1=\"152.7\" y1=\"248.0\" x2=\"152.7\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"152.7,14.0 155.5,20.4 150.0,20.4\" fill=\"#1e293b\"/><text x=\"308.0\" y=\"223.7\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"162.7\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"314.0\" y=\"213.7\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><polygon points=\"152.7,208.7 222.2,139.2 173.1,54.1 103.6,123.6\" fill=\"#fef3c7\" fill-opacity=\"0.55\" stroke=\"none\"/><line x1=\"222.2\" y1=\"139.2\" x2=\"173.1\" y2=\"54.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"103.6\" y1=\"123.6\" x2=\"173.1\" y2=\"54.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"152.7\" y1=\"208.7\" x2=\"218.3\" y2=\"143.0\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"222.2,139.2 218.8,147.6 213.8,142.6\" fill=\"#2563eb\"/><line x1=\"152.7\" y1=\"208.7\" x2=\"106.3\" y2=\"128.3\" stroke=\"#047857\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"103.6,123.6 110.8,129.0 104.7,132.5\" fill=\"#047857\"/><line x1=\"152.7\" y1=\"208.7\" x2=\"172.4\" y2=\"59.5\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"173.1,54.1 175.5,62.8 168.5,61.9\" fill=\"#dc2626\"/><path d=\"M179.1,182.3 A37.30909090909091,37.30909090909091 0 0 0 157.6,171.7\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.6\"/><circle cx=\"222.2\" cy=\"139.2\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"103.6\" cy=\"123.6\" r=\"4.5\" fill=\"#047857\"/><circle cx=\"173.1\" cy=\"54.1\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"238.2\" y=\"153.2\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A  (z)</text><text x=\"93.6\" y=\"119.6\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B  (ω)</text><text x=\"165.1\" y=\"44.1\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C  (z + ω)</text><text x=\"142.7\" y=\"224.7\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"195.8\" y=\"142.1\" font-size=\"10.3\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5π</text><line x1=\"188.1\" y1=\"144.1\" x2=\"203.4\" y2=\"144.1\" stroke=\"#d97706\" stroke-width=\"1.1\"/><text x=\"195.8\" y=\"153.1\" font-size=\"10.3\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">24</text></svg>"
+              }
+            },
+            {
+              "explain": "Square both sides and use the result of part (i).",
+              "work": "\\(\\begin{aligned}4\\cos^{2}\\dfrac{5\\pi}{24}&=\\dfrac{4-\\sqrt{2}+\\sqrt{6}}{2}\\\\ \\cos^{2}\\dfrac{5\\pi}{24}&=\\dfrac{4-\\sqrt{2}+\\sqrt{6}}{8}=\\dfrac{8-2\\sqrt{2}+2\\sqrt{6}}{16}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\dfrac{5\\pi}{24}\\) is an acute angle, so its cosine is positive. Take the positive square root.",
+              "work": "\\(\\begin{aligned}\\cos\\dfrac{5\\pi}{24}&=\\dfrac{\\sqrt{8-2\\sqrt{2}+2\\sqrt{6}}}{4}\\qquad\\blacksquare\\end{aligned}\\)"
+            },
+            {
+              "explain": "Numerical check: \\(\\dfrac{5\\pi}{24}=37.5^{\\circ}\\), \\(\\cos37.5^{\\circ}=0.7934\\). \\(\\sqrt{8-2.828+4.899}=\\sqrt{10.071}=3.173\\), \\(\\dfrac{3.173}{4}=0.7934\\ \\checkmark\\).",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Deduce that",
+              "note": "\\(|z+\\omega|=2\\cos\\dfrac{5\\pi}{24}\\); square and use (i)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -9525,6 +9832,397 @@
           "meta": {
             "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
             "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q13a",
+          "type": "mc",
+          "stem": "Solve the equation \\(z^{4}=-2-2\\sqrt{3}i\\). Give your answer in exponential form with principal arguments.",
+          "difficulty": "hard",
+          "options": [
+            "\\(z=\\sqrt{2}e^{-\\dfrac{i\\pi}{6}},\\ \\sqrt{2}e^{\\frac{i\\pi}{3}},\\ \\sqrt{2}e^{\\frac{5i\\pi}{6}},\\ \\sqrt{2}e^{-\\dfrac{2i\\pi}{3}}\\)",
+            "\\(z=2e^{-\\dfrac{i\\pi}{6}},\\ 2e^{\\frac{i\\pi}{3}},\\ 2e^{\\frac{5i\\pi}{6}},\\ 2e^{-\\dfrac{2i\\pi}{3}}\\)",
+            "\\(z=\\sqrt{2}e^{\\frac{i\\pi}{6}},\\ \\sqrt{2}e^{\\frac{2i\\pi}{3}},\\ \\sqrt{2}e^{-\\dfrac{5i\\pi}{6}},\\ \\sqrt{2}e^{-\\dfrac{i\\pi}{3}}\\)",
+            "\\(z=\\sqrt{2}e^{-\\dfrac{i\\pi}{6}},\\ \\sqrt{2}e^{\\frac{i\\pi}{3}},\\ \\sqrt{2}e^{\\frac{5i\\pi}{6}},\\ \\sqrt{2}e^{\\frac{4i\\pi}{3}}\\)"
+          ],
+          "answer": 0,
+          "hint": "Write the right-hand side in modulus-argument form \\(re^{i\\varphi}\\) with \\(\\varphi\\) the PRINCIPAL argument. Then \\(z=r^{\\frac{1}{4}}e^{\\frac{i}{4}\\left(\\varphi+2k\\pi\\right)}\\) for \\(k=0,1,2,3\\). Reduce each angle into \\((-\\pi,\\pi]\\).",
+          "steps": [
+            {
+              "explain": "Modulus: \\(\\left|-2-2\\sqrt{3}i\\right|=\\sqrt{4+12}=4\\). The point is in the 3rd quadrant: the reference angle is \\(\\tan^{-1}\\sqrt{3}=\\dfrac{\\pi}{3}\\), so \\(\\arg=-\\pi+\\dfrac{\\pi}{3}=-\\dfrac{2\\pi}{3}\\).",
+              "work": "\\(\\begin{aligned}-2-2\\sqrt{3}i&=4e^{-\\dfrac{2i\\pi}{3}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add \\(2k\\pi\\) to the argument (all these angles give the same number) and take the fourth root: modulus \\(4^{\\frac{1}{4}}=\\sqrt{2}\\), angle divided by 4.",
+              "work": "\\(\\begin{aligned}z&=\\sqrt{2}\\,e^{\\frac{i}{4}\\left(-\\dfrac{2\\pi}{3}+2k\\pi\\right)}=\\sqrt{2}\\,e^{i\\left(-\\dfrac{\\pi}{6}+\\dfrac{k\\pi}{2}\\right)}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Compute for \\(k=0,1,2,3\\): angles \\(-\\dfrac{\\pi}{6},\\ \\dfrac{\\pi}{3},\\ \\dfrac{5\\pi}{6},\\ \\dfrac{4\\pi}{3}\\). The last is not principal: subtract \\(2\\pi\\): \\(\\dfrac{4\\pi}{3}-2\\pi=-\\dfrac{2\\pi}{3}\\).",
+              "work": "\\(\\begin{aligned}k=0:&\\ -\\dfrac{\\pi}{6},\\quad k=1:\\ \\dfrac{\\pi}{3}\\\\ k=2:&\\ \\dfrac{5\\pi}{6},\\quad k=3:\\ \\dfrac{4\\pi}{3}\\to-\\dfrac{2\\pi}{3}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 338\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"316.0\" x2=\"30.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"97.5\" y1=\"316.0\" x2=\"97.5\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"316.0\" x2=\"165.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"232.5\" y1=\"316.0\" x2=\"232.5\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"316.0\" x2=\"300.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"292.3\" x2=\"300.0\" y2=\"292.3\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"224.8\" x2=\"300.0\" y2=\"224.8\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"157.2\" x2=\"300.0\" y2=\"157.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"89.6\" x2=\"300.0\" y2=\"89.6\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"22.0\" x2=\"300.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"157.2\" x2=\"303.8\" y2=\"157.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"308.0,157.2 301.6,159.9 301.6,154.4\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"316.0\" x2=\"165.0\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"165.0,14.0 167.7,20.4 162.3,20.4\" fill=\"#1e293b\"/><text x=\"308.0\" y=\"172.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"175.0\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"97.5\" y1=\"154.2\" x2=\"97.5\" y2=\"160.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"97.5\" y=\"173.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"232.5\" y1=\"154.2\" x2=\"232.5\" y2=\"160.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"232.5\" y=\"173.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"162.0\" y1=\"224.8\" x2=\"168.0\" y2=\"224.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"157.0\" y=\"228.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"162.0\" y1=\"89.6\" x2=\"168.0\" y2=\"89.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"157.0\" y=\"93.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"314.0\" y=\"162.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><circle cx=\"165.0\" cy=\"157.2\" r=\"95.5\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"165.0\" y1=\"157.2\" x2=\"247.7\" y2=\"205.0\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"247.7\" cy=\"205.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"279.0\" y=\"221.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√2 cis(</text><text x=\"311.1\" y=\"215.3\" font-size=\"10.3\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−π</text><line x1=\"303.4\" y1=\"217.3\" x2=\"318.7\" y2=\"217.3\" stroke=\"#dc2626\" stroke-width=\"1.1\"/><text x=\"311.1\" y=\"226.3\" font-size=\"10.3\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"323.1\" y=\"221.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">)</text><line x1=\"165.0\" y1=\"157.2\" x2=\"212.7\" y2=\"74.4\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"212.7\" cy=\"74.4\" r=\"5\" fill=\"#dc2626\"/><text x=\"246.0\" y=\"62.4\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√2 cis(</text><text x=\"274.7\" y=\"56.7\" font-size=\"10.3\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"270.4\" y1=\"58.7\" x2=\"279.1\" y2=\"58.7\" stroke=\"#dc2626\" stroke-width=\"1.1\"/><text x=\"274.7\" y=\"67.7\" font-size=\"10.3\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"283.4\" y=\"62.4\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">)</text><line x1=\"165.0\" y1=\"157.2\" x2=\"82.3\" y2=\"109.4\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"82.3\" cy=\"109.4\" r=\"5\" fill=\"#dc2626\"/><text x=\"26.9\" y=\"101.4\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√2 cis(</text><text x=\"59.0\" y=\"95.7\" font-size=\"10.3\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5π</text><line x1=\"51.3\" y1=\"97.7\" x2=\"66.6\" y2=\"97.7\" stroke=\"#dc2626\" stroke-width=\"1.1\"/><text x=\"59.0\" y=\"106.7\" font-size=\"10.3\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"71.0\" y=\"101.4\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">)</text><line x1=\"165.0\" y1=\"157.2\" x2=\"117.3\" y2=\"239.9\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"117.3\" cy=\"239.9\" r=\"5\" fill=\"#dc2626\"/><text x=\"55.3\" y=\"257.9\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√2 cis(</text><text x=\"90.6\" y=\"252.2\" font-size=\"10.3\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2π</text><line x1=\"79.6\" y1=\"254.2\" x2=\"101.6\" y2=\"254.2\" stroke=\"#dc2626\" stroke-width=\"1.1\"/><text x=\"90.6\" y=\"263.2\" font-size=\"10.3\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"106.0\" y=\"257.9\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">)</text><text x=\"155.0\" y=\"173.2\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"33.4\" y=\"309.2\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">|z| = √2 for every root</text></svg>"
+              }
+            },
+            {
+              "explain": "The four roots are equally spaced by \\(\\dfrac{\\pi}{2}\\) around the circle of radius \\(\\sqrt{2}\\) (red dots).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B has modulus 2 (forgot the fourth root of 4 is \\(\\sqrt{2}\\)). C starts from \\(+\\dfrac{2\\pi}{3}\\) (sign error in the argument). D leaves \\(\\dfrac{4\\pi}{3}\\), which is not a principal argument.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Give your answer in exponential form with principal arguments",
+              "note": "\\(4e^{-\\dfrac{2i\\pi}{3}}\\): \\(r^{\\frac{1}{4}}=\\sqrt{2}\\), angles \\(\\left(-\\dfrac{2\\pi}{3}+2k\\pi\\right)/4\\); keep arguments in \\((-\\pi,\\pi]\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q16ci",
+          "type": "mc",
+          "stem": "By considering the solutions to the equation \\(\\omega^{5}=1\\) where \\(\\omega\\in C\\), or otherwise, solve \\(z^{5}=(z+1)^{5}\\), noting that there are only four solutions and giving your answer in the form \\(a+bi\\cot\\theta\\) where \\(a,b,\\theta\\in R\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(z=-\\dfrac{1}{2}-\\dfrac{1}{2}i\\cot\\dfrac{k\\pi}{5},\\ k=1,2,3,4\\)",
+            "\\(z=\\dfrac{1}{2}-\\dfrac{1}{2}i\\cot\\dfrac{k\\pi}{5},\\ k=1,2,3,4\\)",
+            "\\(z=-\\dfrac{1}{2}-i\\cot\\dfrac{k\\pi}{5},\\ k=1,2,3,4\\)",
+            "\\(z=-\\dfrac{1}{2}-\\dfrac{1}{2}i\\tan\\dfrac{k\\pi}{5},\\ k=1,2,3,4\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide by \\(z^{5}\\): \\(\\left(\\dfrac{z+1}{z}\\right)^{5}=1\\). So \\(\\omega=\\dfrac{z+1}{z}\\) is a fifth root of unity, \\(\\omega\\ne1\\) (that is why only 4 solutions). Solve for \\(z\\) and use the half-angle trick \\(e^{i\\theta}-1=2i\\sin\\dfrac{\\theta}{2}e^{\\frac{i\\theta}{2}}\\).",
+          "steps": [
+            {
+              "explain": "Divide both sides by \\(z^{5}\\) (\\(z=0\\) is not a solution). Let \\(\\omega=\\dfrac{z+1}{z}\\); then \\(\\omega^{5}=1\\), so \\(\\omega=e^{\\frac{2k\\pi i}{5}}\\).",
+              "work": "\\(\\begin{aligned}\\left(\\dfrac{z+1}{z}\\right)^{5}&=1,\\quad\\omega=\\dfrac{z+1}{z}=1+\\dfrac{1}{z}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\omega=1\\) would require \\(\\dfrac{1}{z}=0\\): impossible. So \\(k=1,2,3,4\\) only (4 solutions).",
+              "work": "\\(\\begin{aligned}\\omega=e^{\\frac{2k\\pi i}{5}},\\quad k=1,2,3,4\\end{aligned}\\)"
+            },
+            {
+              "explain": "Solve \\(\\omega=1+\\dfrac{1}{z}\\) for \\(z\\): \\(z=\\dfrac{1}{\\omega-1}\\).",
+              "work": "\\(\\begin{aligned}z&=\\dfrac{1}{e^{i\\theta}-1},\\quad\\theta=\\dfrac{2k\\pi}{5}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Half-angle trick: \\(e^{i\\theta}-1=e^{\\frac{i\\theta}{2}}\\left(e^{\\frac{i\\theta}{2}}-e^{-\\dfrac{i\\theta}{2}}\\right)=e^{\\frac{i\\theta}{2}}\\cdot2i\\sin\\dfrac{\\theta}{2}\\).",
+              "work": "\\(\\begin{aligned}z&=\\dfrac{e^{-\\dfrac{i\\theta}{2}}}{2i\\sin\\dfrac{\\theta}{2}}=\\dfrac{\\cos\\dfrac{\\theta}{2}-i\\sin\\dfrac{\\theta}{2}}{2i\\sin\\dfrac{\\theta}{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Split into two fractions, using \\(\\dfrac{1}{i}=-i\\).",
+              "work": "\\(\\begin{aligned}z&=\\dfrac{\\cos\\dfrac{\\theta}{2}}{2i\\sin\\dfrac{\\theta}{2}}-\\dfrac{i\\sin\\dfrac{\\theta}{2}}{2i\\sin\\dfrac{\\theta}{2}}=-\\dfrac{i}{2}\\cot\\dfrac{\\theta}{2}-\\dfrac{1}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "With \\(\\dfrac{\\theta}{2}=\\dfrac{k\\pi}{5}\\):",
+              "work": "\\(\\begin{aligned}z&=-\\dfrac{1}{2}-\\dfrac{1}{2}i\\cot\\dfrac{k\\pi}{5},\\quad k=1,2,3,4\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check \\(k=1\\): \\(\\cot36^{\\circ}=1.376\\), \\(z=-0.5-0.688i\\). Then \\(\\dfrac{z+1}{z}=\\dfrac{0.5-0.688i}{-0.5-0.688i}=-0.309+\\ldots\\) has modulus 1 and argument \\(72^{\\circ}\\ \\checkmark\\). Why not the others: B has \\(+\\dfrac{1}{2}\\) real part; C lacks the \\(\\dfrac{1}{2}\\) on the imaginary part; D uses \\(\\tan\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "giving your answer in the form \\(a+bi\\cot\\theta\\)",
+              "note": "\\(\\omega=\\dfrac{z+1}{z}\\) is a 5th root of unity (\\(\\ne1\\)); \\(z=\\dfrac{1}{\\omega-1}\\) and \\(e^{i\\theta}-1=2i\\sin\\dfrac{\\theta}{2}e^{\\frac{i\\theta}{2}}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2024-ext2-q16cii",
+          "type": "review",
+          "stem": "Describe the geometrical relationship between the roots of the equation \\(z^{5}=(z+1)^{5}\\) and the roots of the equation \\(iz^{5}=(iz+1)^{5}\\). Provide some mathematical working to justify your answer. (Printed in the paper as \\(iz^{5}=(iz+1)^{5}\\); read as \\((iz)^{5}=(iz+1)^{5}\\).)",
+          "difficulty": "hard",
+          "answer": "Let \\(w=iz\\). The second equation \\((iz)^{5}=(iz+1)^{5}\\) reads \\(w^{5}=(w+1)^{5}\\), which has the same solutions as part (i): \\(w=-\\dfrac{1}{2}-\\dfrac{1}{2}i\\cot\\dfrac{k\\pi}{5}\\). So \\(z=\\dfrac{w}{i}=-iw\\). Multiplying by \\(-i\\) rotates each root of part (i) by \\(90^{\\circ}\\) clockwise about the origin. The new roots are the roots of the first equation rotated \\(90^{\\circ}\\) clockwise: \\(z=-i\\left(-\\dfrac{1}{2}-\\dfrac{1}{2}i\\cot\\dfrac{k\\pi}{5}\\right)=-\\dfrac{1}{2}\\cot\\dfrac{k\\pi}{5}+\\dfrac{1}{2}i\\). They lie on the line \\(\\operatorname{Im}z=\\dfrac{1}{2}\\) (the original roots lie on \\(\\operatorname{Re}z=-\\dfrac{1}{2}\\)).",
+          "hint": "Substitute \\(w=iz\\) so the second equation looks EXACTLY like the first. Then \\(z=\\dfrac{w}{i}\\): what does dividing by \\(i\\) do to a point in the Argand diagram?",
+          "steps": [
+            {
+              "explain": "Let \\(w=iz\\). Then \\((iz)^{5}=(iz+1)^{5}\\) becomes \\(w^{5}=(w+1)^{5}\\), identical to the equation of part (i) (in the variable \\(w\\)).",
+              "work": "\\(\\begin{aligned}w=iz,\\qquad w^{5}=(w+1)^{5}\\end{aligned}\\)"
+            },
+            {
+              "explain": "So \\(w=-\\dfrac{1}{2}-\\dfrac{1}{2}i\\cot\\dfrac{k\\pi}{5}\\) (\\(k=1,\\dots,4\\)): these are the roots of the first equation, all on the vertical line \\(\\operatorname{Re}=-\\dfrac{1}{2}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Return to \\(z\\): \\(z=\\dfrac{w}{i}=-iw\\). Multiplication by \\(-i\\) is a rotation by \\(-90^{\\circ}\\) (clockwise) about the origin; the modulus is unchanged.",
+              "work": "\\(\\begin{aligned}z&=-iw=-i\\left(-\\dfrac{1}{2}-\\dfrac{1}{2}i\\cot\\dfrac{k\\pi}{5}\\right)\\\\ &=\\dfrac{i}{2}+\\dfrac{i^{2}}{2}\\cot\\dfrac{k\\pi}{5}=-\\dfrac{1}{2}\\cot\\dfrac{k\\pi}{5}+\\dfrac{1}{2}i\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 260\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"75.0\" y1=\"238.0\" x2=\"75.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"238.0\" x2=\"165.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"255.0\" y1=\"238.0\" x2=\"255.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"220.0\" x2=\"300.0\" y2=\"220.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"130.0\" x2=\"300.0\" y2=\"130.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"40.0\" x2=\"300.0\" y2=\"40.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"130.0\" x2=\"303.8\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"308.0,130.0 301.6,132.7 301.6,127.3\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"238.0\" x2=\"165.0\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"165.0,14.0 167.7,20.4 162.3,20.4\" fill=\"#1e293b\"/><text x=\"308.0\" y=\"145.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"175.0\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"75.0\" y1=\"127.0\" x2=\"75.0\" y2=\"133.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"75.0\" y=\"146.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"255.0\" y1=\"127.0\" x2=\"255.0\" y2=\"133.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"255.0\" y=\"146.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"162.0\" y1=\"220.0\" x2=\"168.0\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"157.0\" y=\"224.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"162.0\" y1=\"40.0\" x2=\"168.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"157.0\" y=\"44.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"314.0\" y=\"135.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><line x1=\"120.0\" y1=\"229.0\" x2=\"120.0\" y2=\"31.0\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"39.0\" y1=\"85.0\" x2=\"291.0\" y2=\"85.0\" stroke=\"#047857\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><circle cx=\"120.0\" cy=\"191.9\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"103.1\" cy=\"85.0\" r=\"5\" fill=\"#047857\"/><circle cx=\"120.0\" cy=\"144.6\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"150.4\" cy=\"85.0\" r=\"5\" fill=\"#047857\"/><circle cx=\"120.0\" cy=\"115.4\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"179.6\" cy=\"85.0\" r=\"5\" fill=\"#047857\"/><circle cx=\"120.0\" cy=\"68.1\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"226.9\" cy=\"85.0\" r=\"5\" fill=\"#047857\"/><text x=\"124.5\" y=\"29.2\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re z = −½</text><text x=\"291.0\" y=\"77.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im z = ½</text><text x=\"172.2\" y=\"179.5\" font-size=\"10.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">blue: roots of z⁵=(z+1)⁵</text><text x=\"172.2\" y=\"194.8\" font-size=\"10.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">green: turned 90° clockwise</text></svg>"
+              }
+            },
+            {
+              "explain": "Conclusion: the roots of \\((iz)^{5}=(iz+1)^{5}\\) are the roots of \\(z^{5}=(z+1)^{5}\\) rotated \\(90^{\\circ}\\) clockwise about the origin. The line of roots \\(\\operatorname{Re}z=-\\dfrac{1}{2}\\) becomes the horizontal line \\(\\operatorname{Im}z=\\dfrac{1}{2}\\). \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Describe the geometrical relationship",
+              "note": "Put \\(w=iz\\); \\(z=-iw\\) is a \\(90^{\\circ}\\) clockwise rotation."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q14ai",
+          "type": "review",
+          "stem": "In the Argand diagram, point \\(P\\) lies in the first quadrant on the unit circle. \\(P\\) represents the complex number \\(\\omega\\) and \\(z=\\omega\\) is a root of \\(z^{5}-1=0\\). Let \\(\\angle POx=\\theta\\). Show that \\(\\theta=72^{\\circ}\\).",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"150\" cy=\"115\" r=\"84\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"36.0\" y1=\"115.0\" x2=\"264.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"17.0\" x2=\"150.0\" y2=\"213.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"264.0\" y=\"129.0\" font-size=\"10\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><text x=\"240.0\" y=\"129.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"144.0\" y=\"128.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"150.0\" y1=\"115.0\" x2=\"198.2\" y2=\"46.2\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"198.2\" cy=\"46.2\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"206.2\" y=\"42.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><path d=\"M174.0,115.0 A24,24 0 0 0 163.8,95.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"184.0\" y=\"107.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text></svg>"
+          },
+          "answer": "The roots of \\(z^{5}=1\\) are \\(\\operatorname{cis}\\dfrac{2k\\pi}{5}\\), \\(k=0,\\dots,4\\), i.e. arguments \\(0^{\\circ},72^{\\circ},144^{\\circ},216^{\\circ},288^{\\circ}\\). The only one in the FIRST quadrant other than \\(z=1\\) (on the axis) is \\(72^{\\circ}\\). So \\(\\theta=72^{\\circ}\\).",
+          "hint": "Solve \\(z^{5}=1\\) with polar form: \\(1=\\operatorname{cis}(2k\\pi)\\), so the roots are spaced \\(\\dfrac{360^{\\circ}}{5}\\) apart on the unit circle.",
+          "steps": [
+            {
+              "explain": "Write \\(1=\\operatorname{cis}(2k\\pi)\\) and apply de Moivre's theorem in reverse: \\(z=\\operatorname{cis}\\dfrac{2k\\pi}{5}\\).",
+              "work": "\\(\\begin{aligned}z^{5}&=1=\\operatorname{cis}(2k\\pi)\\\\ z&=\\operatorname{cis}\\dfrac{2k\\pi}{5},\\quad k=0,1,2,3,4\\end{aligned}\\)"
+            },
+            {
+              "explain": "The arguments are multiples of \\(\\dfrac{2\\pi}{5}=72^{\\circ}\\): \\(0^{\\circ},72^{\\circ},144^{\\circ},216^{\\circ},288^{\\circ}\\): the five roots are the vertices of a regular pentagon.",
+              "work": "\\(\\begin{aligned}\\arg=0^{\\circ},72^{\\circ},144^{\\circ},216^{\\circ},288^{\\circ}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"165\" cy=\"125\" r=\"84\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"59.0\" y1=\"125.0\" x2=\"270.8\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"275.0,125.0 268.6,127.7 268.6,122.3\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"227.0\" x2=\"165.0\" y2=\"25.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"165.0,21.0 167.7,27.4 162.3,27.4\" fill=\"#1e293b\"/><text x=\"275.0\" y=\"140.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"171.0\" y=\"23.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"165.0\" y1=\"125.0\" x2=\"249.0\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"249.0\" cy=\"125.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"259.0\" y=\"117.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"165.0\" y1=\"125.0\" x2=\"191.0\" y2=\"45.1\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"191.0\" cy=\"45.1\" r=\"4.4\" fill=\"#2563eb\"/><text x=\"201.0\" y=\"37.1\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω</text><line x1=\"165.0\" y1=\"125.0\" x2=\"97.0\" y2=\"75.6\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"97.0\" cy=\"75.6\" r=\"4.4\" fill=\"#94a3b8\"/><text x=\"87.0\" y=\"67.6\" font-size=\"12.5\" fill=\"#94a3b8\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω²</text><line x1=\"165.0\" y1=\"125.0\" x2=\"97.0\" y2=\"174.4\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"97.0\" cy=\"174.4\" r=\"4.4\" fill=\"#94a3b8\"/><text x=\"87.0\" y=\"188.4\" font-size=\"12.5\" fill=\"#94a3b8\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω³</text><line x1=\"165.0\" y1=\"125.0\" x2=\"191.0\" y2=\"204.9\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"191.0\" cy=\"204.9\" r=\"4.4\" fill=\"#94a3b8\"/><text x=\"201.0\" y=\"218.9\" font-size=\"12.5\" fill=\"#94a3b8\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω⁴</text><path d=\"M189.0,125.0 A24,24 0 0 0 172.4,102.2\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.4\"/><text x=\"199.0\" y=\"113.0\" font-size=\"11\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">72°</text><text x=\"61.0\" y=\"141.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
+              }
+            },
+            {
+              "explain": "\\(P\\) is in the first quadrant (\\(0^{\\circ}<\\theta<90^{\\circ}\\)) and is not the point 1. Only \\(72^{\\circ}\\) fits (\\(144^{\\circ}\\) is in the 2nd quadrant).",
+              "work": "\\(\\begin{aligned}\\theta=72^{\\circ}\\qquad\\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(\\theta=72^{\\circ}\\)",
+              "note": "Roots of \\(z^{5}=1\\) are \\(\\operatorname{cis}\\dfrac{2k\\pi}{5}\\): \\(0^{\\circ},72^{\\circ},\\dots\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q14aii",
+          "type": "review",
+          "stem": "In the Argand diagram, point \\(P\\) lies in the first quadrant on the unit circle. \\(P\\) represents the complex number \\(\\omega\\) and \\(z=\\omega\\) is a root of \\(z^{5}-1=0\\). Let \\(\\angle POx=\\theta\\). Show that \\(1+\\omega+\\omega^{2}+\\omega^{3}+\\omega^{4}=0\\).",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"150\" cy=\"115\" r=\"84\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"36.0\" y1=\"115.0\" x2=\"264.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"17.0\" x2=\"150.0\" y2=\"213.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"264.0\" y=\"129.0\" font-size=\"10\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><text x=\"240.0\" y=\"129.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"144.0\" y=\"128.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"150.0\" y1=\"115.0\" x2=\"198.2\" y2=\"46.2\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"198.2\" cy=\"46.2\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"206.2\" y=\"42.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><path d=\"M174.0,115.0 A24,24 0 0 0 163.8,95.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"184.0\" y=\"107.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text></svg>"
+          },
+          "answer": "\\(\\omega^{5}-1=0\\) and \\(\\omega\\ne1\\). Factorise \\(z^{5}-1=(z-1)\\left(z^{4}+z^{3}+z^{2}+z+1\\right)\\). Since \\(\\omega\\ne1\\), \\(\\omega-1\\ne0\\), so \\(\\omega^{4}+\\omega^{3}+\\omega^{2}+\\omega+1=0\\).",
+          "hint": "Factorise \\(z^{5}-1\\) as a DIFFERENCE OF POWERS: \\(z^{5}-1=(z-1)\\left(z^{4}+z^{3}+z^{2}+z+1\\right)\\). \\(\\omega\\) makes the product 0, but \\(\\omega\\ne1\\).",
+          "steps": [
+            {
+              "explain": "Since \\(z=\\omega\\) is a root: \\(\\omega^{5}-1=0\\).",
+              "work": "\\(\\begin{aligned}\\omega^{5}-1&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factorise (check by expanding: \\((z-1)(z^{4}+z^{3}+z^{2}+z+1)=z^{5}-1\\)).",
+              "work": "\\(\\begin{aligned}(\\omega-1)\\left(\\omega^{4}+\\omega^{3}+\\omega^{2}+\\omega+1\\right)&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\omega=\\operatorname{cis}72^{\\circ}\\ne1\\), so the factor \\(\\omega-1\\ne0\\). Divide by it.",
+              "work": "\\(\\begin{aligned}1+\\omega+\\omega^{2}+\\omega^{3}+\\omega^{4}&=0\\qquad\\blacksquare\\end{aligned}\\)"
+            },
+            {
+              "explain": "Geometric reason: the five roots (vertices of a regular pentagon) are balanced about the origin, so their vector sum is 0.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"165\" cy=\"125\" r=\"84\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"59.0\" y1=\"125.0\" x2=\"270.8\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"275.0,125.0 268.6,127.7 268.6,122.3\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"227.0\" x2=\"165.0\" y2=\"25.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"165.0,21.0 167.7,27.4 162.3,27.4\" fill=\"#1e293b\"/><text x=\"275.0\" y=\"140.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"171.0\" y=\"23.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"165.0\" y1=\"125.0\" x2=\"249.0\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"249.0\" cy=\"125.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"259.0\" y=\"117.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"165.0\" y1=\"125.0\" x2=\"191.0\" y2=\"45.1\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"191.0\" cy=\"45.1\" r=\"4.4\" fill=\"#2563eb\"/><text x=\"201.0\" y=\"37.1\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω</text><line x1=\"165.0\" y1=\"125.0\" x2=\"97.0\" y2=\"75.6\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"97.0\" cy=\"75.6\" r=\"4.4\" fill=\"#94a3b8\"/><text x=\"87.0\" y=\"67.6\" font-size=\"12.5\" fill=\"#94a3b8\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω²</text><line x1=\"165.0\" y1=\"125.0\" x2=\"97.0\" y2=\"174.4\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"97.0\" cy=\"174.4\" r=\"4.4\" fill=\"#94a3b8\"/><text x=\"87.0\" y=\"188.4\" font-size=\"12.5\" fill=\"#94a3b8\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω³</text><line x1=\"165.0\" y1=\"125.0\" x2=\"191.0\" y2=\"204.9\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"191.0\" cy=\"204.9\" r=\"4.4\" fill=\"#94a3b8\"/><text x=\"201.0\" y=\"218.9\" font-size=\"12.5\" fill=\"#94a3b8\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω⁴</text><path d=\"M189.0,125.0 A24,24 0 0 0 172.4,102.2\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.4\"/><text x=\"199.0\" y=\"113.0\" font-size=\"11\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">72°</text><text x=\"61.0\" y=\"141.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
+              }
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(1+\\omega+\\omega^{2}+\\omega^{3}+\\omega^{4}=0\\)",
+              "note": "\\(z^{5}-1=(z-1)(z^{4}+z^{3}+z^{2}+z+1)\\) and \\(\\omega\\ne1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q14aiii",
+          "type": "review",
+          "stem": "In the Argand diagram, point \\(P\\) lies in the first quadrant on the unit circle. \\(P\\) represents the complex number \\(\\omega\\) and \\(z=\\omega\\) is a root of \\(z^{5}-1=0\\). Let \\(\\angle POx=\\theta\\). If \\(a=\\omega+\\omega^{4}\\) and \\(b=\\omega^{2}+\\omega^{3}\\) show that \\(a+b=-1\\) and \\(ab=-1\\).",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"150\" cy=\"115\" r=\"84\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"36.0\" y1=\"115.0\" x2=\"264.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"17.0\" x2=\"150.0\" y2=\"213.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"264.0\" y=\"129.0\" font-size=\"10\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><text x=\"240.0\" y=\"129.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"144.0\" y=\"128.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"150.0\" y1=\"115.0\" x2=\"198.2\" y2=\"46.2\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"198.2\" cy=\"46.2\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"206.2\" y=\"42.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><path d=\"M174.0,115.0 A24,24 0 0 0 163.8,95.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"184.0\" y=\"107.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text></svg>"
+          },
+          "answer": "\\(a+b=\\omega+\\omega^{2}+\\omega^{3}+\\omega^{4}=-1\\) by part (ii). \\(ab=(\\omega+\\omega^{4})(\\omega^{2}+\\omega^{3})=\\omega^{3}+\\omega^{4}+\\omega^{6}+\\omega^{7}=\\omega^{3}+\\omega^{4}+\\omega+\\omega^{2}\\) (using \\(\\omega^{5}=1\\)) \\(=-1\\).",
+          "hint": "Use part (ii) for the SUM. For the PRODUCT, expand and reduce powers with \\(\\omega^{5}=1\\) (so \\(\\omega^{6}=\\omega\\), \\(\\omega^{7}=\\omega^{2}\\)).",
+          "steps": [
+            {
+              "explain": "Sum: add \\(a\\) and \\(b\\) and use part (ii): \\(\\omega+\\omega^{2}+\\omega^{3}+\\omega^{4}=-1\\) (since \\(1+\\omega+\\cdots+\\omega^{4}=0\\)). In the diagram \\(a\\) pairs the roots \\(\\omega,\\omega^{4}\\) (blue) and \\(b\\) pairs \\(\\omega^{2},\\omega^{3}\\) (red).",
+              "work": "\\(\\begin{aligned}\\mathit{a}+b&=\\omega+\\omega^{2}+\\omega^{3}+\\omega^{4}=-1\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"165\" cy=\"125\" r=\"84\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"59.0\" y1=\"125.0\" x2=\"270.8\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"275.0,125.0 268.6,127.7 268.6,122.3\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"227.0\" x2=\"165.0\" y2=\"25.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"165.0,21.0 167.7,27.4 162.3,27.4\" fill=\"#1e293b\"/><text x=\"275.0\" y=\"140.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"171.0\" y=\"23.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"165.0\" y1=\"125.0\" x2=\"249.0\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"249.0\" cy=\"125.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"259.0\" y=\"117.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"165.0\" y1=\"125.0\" x2=\"191.0\" y2=\"45.1\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"191.0\" cy=\"45.1\" r=\"4.4\" fill=\"#2563eb\"/><text x=\"201.0\" y=\"37.1\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω</text><line x1=\"165.0\" y1=\"125.0\" x2=\"97.0\" y2=\"75.6\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"97.0\" cy=\"75.6\" r=\"4.4\" fill=\"#dc2626\"/><text x=\"87.0\" y=\"67.6\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω²</text><line x1=\"165.0\" y1=\"125.0\" x2=\"97.0\" y2=\"174.4\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"97.0\" cy=\"174.4\" r=\"4.4\" fill=\"#dc2626\"/><text x=\"87.0\" y=\"188.4\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω³</text><line x1=\"165.0\" y1=\"125.0\" x2=\"191.0\" y2=\"204.9\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"191.0\" cy=\"204.9\" r=\"4.4\" fill=\"#2563eb\"/><text x=\"201.0\" y=\"218.9\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω⁴</text><path d=\"M189.0,125.0 A24,24 0 0 0 172.4,102.2\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.4\"/><text x=\"199.0\" y=\"113.0\" font-size=\"11\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">72°</text><text x=\"61.0\" y=\"141.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
+              }
+            },
+            {
+              "explain": "Product: expand.",
+              "work": "\\(\\begin{aligned}ab&=(\\omega+\\omega^{4})(\\omega^{2}+\\omega^{3})\\\\ &=\\omega^{3}+\\omega^{4}+\\omega^{6}+\\omega^{7}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Reduce: \\(\\omega^{5}=1\\Rightarrow\\omega^{6}=\\omega^{5}\\omega=\\omega\\) and \\(\\omega^{7}=\\omega^{2}\\).",
+              "work": "\\(\\begin{aligned}ab&=\\omega^{3}+\\omega^{4}+\\omega+\\omega^{2}=-1\\qquad\\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that \\(a+b=-1\\) and \\(ab=-1\\)",
+              "note": "Sum from (ii); product: expand and use \\(\\omega^{5}=1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q14aiv",
+          "type": "review",
+          "stem": "In the Argand diagram, point \\(P\\) lies in the first quadrant on the unit circle. \\(P\\) represents the complex number \\(\\omega\\) and \\(z=\\omega\\) is a root of \\(z^{5}-1=0\\). Let \\(\\angle POx=\\theta\\). If \\(a=\\omega+\\omega^{4}\\) and \\(b=\\omega^{2}+\\omega^{3}\\) and \\(a+b=-1\\), \\(ab=-1\\), show that \\(\\left(a-b\\right)^{2}=5\\).",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"150\" cy=\"115\" r=\"84\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"36.0\" y1=\"115.0\" x2=\"264.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"17.0\" x2=\"150.0\" y2=\"213.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"264.0\" y=\"129.0\" font-size=\"10\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><text x=\"240.0\" y=\"129.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"144.0\" y=\"128.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"150.0\" y1=\"115.0\" x2=\"198.2\" y2=\"46.2\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"198.2\" cy=\"46.2\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"206.2\" y=\"42.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><path d=\"M174.0,115.0 A24,24 0 0 0 163.8,95.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"184.0\" y=\"107.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text></svg>"
+          },
+          "answer": "\\((a-b)^{2}=(a+b)^{2}-4ab=(-1)^{2}-4(-1)=1+4=5\\).",
+          "hint": "Use the identity \\((a-b)^{2}=(a+b)^{2}-4ab\\) and substitute the two results from part (iii).",
+          "steps": [
+            {
+              "explain": "Expand: \\((a-b)^{2}=a^{2}-2ab+b^{2}=(a^{2}+2ab+b^{2})-4ab\\).",
+              "work": "\\(\\begin{aligned}(\\mathit{a}-b)^{2}&=(\\mathit{a}+b)^{2}-4ab\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(a+b=-1\\) and \\(ab=-1\\).",
+              "work": "\\(\\begin{aligned}&=(-1)^{2}-4(-1)=1+4=5\\qquad\\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that \\(\\left(a-b\\right)^{2}=5\\)",
+              "note": "\\((a-b)^{2}=(a+b)^{2}-4ab\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q14av",
+          "type": "mc",
+          "stem": "In the Argand diagram, point \\(P\\) lies in the first quadrant on the unit circle. \\(P\\) represents the complex number \\(\\omega\\) and \\(z=\\omega\\) is a root of \\(z^{5}-1=0\\). Let \\(\\angle POx=\\theta\\). Given \\(a=\\omega+\\omega^{4}\\), \\(b=\\omega^{2}+\\omega^{3}\\), \\(a+b=-1\\), \\((a-b)^{2}=5\\) and \\(a-b>0\\), find the exact value of \\(\\cos72^{\\circ}\\).",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"150\" cy=\"115\" r=\"84\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"36.0\" y1=\"115.0\" x2=\"264.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"17.0\" x2=\"150.0\" y2=\"213.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"264.0\" y=\"129.0\" font-size=\"10\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><text x=\"240.0\" y=\"129.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"144.0\" y=\"128.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"150.0\" y1=\"115.0\" x2=\"198.2\" y2=\"46.2\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"198.2\" cy=\"46.2\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"206.2\" y=\"42.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><path d=\"M174.0,115.0 A24,24 0 0 0 163.8,95.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"184.0\" y=\"107.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{\\sqrt{5}-1}{4}\\)",
+            "\\(\\dfrac{\\sqrt{5}+1}{4}\\)",
+            "\\(\\dfrac{\\sqrt{5}-1}{2}\\)",
+            "\\(\\dfrac{1-\\sqrt{5}}{4}\\)"
+          ],
+          "answer": 0,
+          "hint": "Express \\(a\\) with a COSINE: \\(\\omega+\\omega^{4}=\\omega+\\bar{\\omega}=2\\cos72^{\\circ}\\) (since \\(\\omega^{4}=\\omega^{-1}=\\bar{\\omega}\\)). Then solve the simultaneous equations \\(a+b=-1\\), \\(a-b=\\sqrt{5}\\).",
+          "steps": [
+            {
+              "explain": "\\(\\omega^{4}=\\omega^{-1}=\\bar{\\omega}\\) (because \\(\\omega^{5}=1\\) and \\(|\\omega|=1\\)). So \\(a=\\omega+\\bar{\\omega}=2\\operatorname{Re}\\omega=2\\cos72^{\\circ}\\).",
+              "work": "\\(\\begin{aligned}\\mathit{a}=\\omega+\\omega^{4}=2\\cos72^{\\circ}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"165\" cy=\"125\" r=\"84\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"59.0\" y1=\"125.0\" x2=\"270.8\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"275.0,125.0 268.6,127.7 268.6,122.3\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"227.0\" x2=\"165.0\" y2=\"25.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"165.0,21.0 167.7,27.4 162.3,27.4\" fill=\"#1e293b\"/><text x=\"275.0\" y=\"140.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"171.0\" y=\"23.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"165.0\" y1=\"125.0\" x2=\"249.0\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"249.0\" cy=\"125.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"259.0\" y=\"117.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"165.0\" y1=\"125.0\" x2=\"191.0\" y2=\"45.1\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"191.0\" cy=\"45.1\" r=\"4.4\" fill=\"#2563eb\"/><text x=\"201.0\" y=\"37.1\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω</text><line x1=\"165.0\" y1=\"125.0\" x2=\"97.0\" y2=\"75.6\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"97.0\" cy=\"75.6\" r=\"4.4\" fill=\"#dc2626\"/><text x=\"87.0\" y=\"67.6\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω²</text><line x1=\"165.0\" y1=\"125.0\" x2=\"97.0\" y2=\"174.4\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"97.0\" cy=\"174.4\" r=\"4.4\" fill=\"#dc2626\"/><text x=\"87.0\" y=\"188.4\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω³</text><line x1=\"165.0\" y1=\"125.0\" x2=\"191.0\" y2=\"204.9\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"191.0\" cy=\"204.9\" r=\"4.4\" fill=\"#2563eb\"/><text x=\"201.0\" y=\"218.9\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω⁴</text><path d=\"M189.0,125.0 A24,24 0 0 0 172.4,102.2\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.4\"/><text x=\"199.0\" y=\"113.0\" font-size=\"11\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">72°</text><text x=\"61.0\" y=\"141.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
+              }
+            },
+            {
+              "explain": "\\(a-b>0\\) and \\((a-b)^{2}=5\\), so take the positive root: \\(a-b=\\sqrt{5}\\).",
+              "work": "\\(\\begin{aligned}\\mathit{a}-b&=\\sqrt{5}\\\\ \\mathit{a}+b&=-1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add the two equations: \\(2a=\\sqrt{5}-1\\).",
+              "work": "\\(\\begin{aligned}\\mathit{a}&=\\dfrac{\\sqrt{5}-1}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(a=2\\cos72^{\\circ}\\) and divide by 2.",
+              "work": "\\(\\begin{aligned}2\\cos72^{\\circ}&=\\dfrac{\\sqrt{5}-1}{2}\\\\ \\cos72^{\\circ}&=\\dfrac{\\sqrt{5}-1}{4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(\\sqrt{5}=2.236\\), \\(\\dfrac{1.236}{4}=0.309=\\cos72^{\\circ}\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B is \\(\\cos36^{\\circ}\\). C is the value of \\(a\\) (forgot to divide by 2 for \\(\\cos\\)). D has the wrong sign (that is \\(\\cos108^{\\circ}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find the exact value of \\(\\cos72^{\\circ}\\)",
+              "note": "\\(a=2\\cos72^{\\circ}\\); solve \\(a+b=-1\\), \\(a-b=\\sqrt{5}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
             "grade": "12",
             "origin": "teacher"
           }
