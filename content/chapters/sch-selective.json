@@ -56128,6 +56128,1481 @@
             "test": "Test 8",
             "number": 45
           }
+        },
+        {
+          "id": "sch-sel-cm9-q1",
+          "type": "mc",
+          "stem": "If H stands for a number and \\(0.007\\times H=70\\), then H must stand for",
+          "options": [
+            "10",
+            "100",
+            "1 000",
+            "10 000"
+          ],
+          "answer": 3,
+          "hint": "Try each possible answer.",
+          "steps": [
+            {
+              "explain": "\\(0.007\\times10\\,000=70\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q2",
+          "type": "mc",
+          "stem": "The living expenses for a family are represented by the circle graph (pie chart) shown.\n\nThe percentage spent on food is",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 176\" width=\"70%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><path d=\"M100,90 L100.0,20.0 A70,70 0 0 1 160.6,125.0 Z\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"137.6\" y=\"68.3\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">Food</text><path d=\"M100,90 L160.6,125.0 A70,70 0 0 1 46.4,135.0 Z\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"103.8\" y=\"133.2\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">Miscellaneous</text><text x=\"103.8\" y=\"146.2\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">110°</text><path d=\"M100,90 L46.4,135.0 A70,70 0 0 1 46.4,45.0 Z\" fill=\"#dcfce7\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"56.6\" y=\"90.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">Clothing</text><text x=\"56.6\" y=\"103.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">80°</text><path d=\"M100,90 L46.4,45.0 A70,70 0 0 1 100.0,20.0 Z\" fill=\"#fce7f3\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"81.7\" y=\"50.7\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">Rent</text><text x=\"81.7\" y=\"63.7\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">50°</text></svg>"
+          },
+          "options": [
+            "25%",
+            "35%",
+            "\\(66\\dfrac{2}{3}\\%\\)",
+            "\\(33\\dfrac{1}{3}\\%\\)"
+          ],
+          "answer": 3,
+          "hint": "The angles round the centre add to 360°.",
+          "steps": [
+            {
+              "explain": "The other sectors are \\(50^\\circ+80^\\circ+110^\\circ=240^\\circ\\), so the Food sector is \\(360^\\circ-240^\\circ=120^\\circ\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{120}{360}\\times100=33\\dfrac{1}{3}\\%\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 176\" width=\"70%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><path d=\"M100,90 L100.0,20.0 A70,70 0 0 1 160.6,125.0 Z\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"137.6\" y=\"68.3\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">Food</text><text x=\"137.6\" y=\"81.3\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">120°</text><path d=\"M100,90 L160.6,125.0 A70,70 0 0 1 46.4,135.0 Z\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"103.8\" y=\"133.2\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">Miscellaneous</text><text x=\"103.8\" y=\"146.2\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">110°</text><path d=\"M100,90 L46.4,135.0 A70,70 0 0 1 46.4,45.0 Z\" fill=\"#dcfce7\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"56.6\" y=\"90.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">Clothing</text><text x=\"56.6\" y=\"103.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">80°</text><path d=\"M100,90 L46.4,45.0 A70,70 0 0 1 100.0,20.0 Z\" fill=\"#fce7f3\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"81.7\" y=\"50.7\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">Rent</text><text x=\"81.7\" y=\"63.7\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">50°</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q3",
+          "type": "mc",
+          "stem": "(Pie chart as in question 2.) If the total expenses for a week were $360, how much was spent on food?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 176\" width=\"70%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><path d=\"M100,90 L100.0,20.0 A70,70 0 0 1 160.6,125.0 Z\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"137.6\" y=\"68.3\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">Food</text><path d=\"M100,90 L160.6,125.0 A70,70 0 0 1 46.4,135.0 Z\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"103.8\" y=\"133.2\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">Miscellaneous</text><text x=\"103.8\" y=\"146.2\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">110°</text><path d=\"M100,90 L46.4,135.0 A70,70 0 0 1 46.4,45.0 Z\" fill=\"#dcfce7\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"56.6\" y=\"90.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">Clothing</text><text x=\"56.6\" y=\"103.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">80°</text><path d=\"M100,90 L46.4,45.0 A70,70 0 0 1 100.0,20.0 Z\" fill=\"#fce7f3\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"81.7\" y=\"50.7\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">Rent</text><text x=\"81.7\" y=\"63.7\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">50°</text></svg>"
+          },
+          "options": [
+            "$90",
+            "$180",
+            "$120",
+            "$240"
+          ],
+          "answer": 2,
+          "hint": "Food is one third of the total.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{120}{360}\\times360=120\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q4",
+          "type": "mc",
+          "stem": "In the figure given, O is the centre of the circle which has a circumference of 30 cm. If the arc ABC \\(=6\\) cm, then angle AOC is",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 150\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><circle cx=\"70.0\" cy=\"70.0\" r=\"55\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"70.0\" cy=\"70.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"74.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">O</text><line x1=\"70.0\" y1=\"70.0\" x2=\"114.5\" y2=\"37.7\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"70.0\" x2=\"114.5\" y2=\"102.3\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"126.5\" y=\"33.7\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><text x=\"137.0\" y=\"74.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><text x=\"126.5\" y=\"114.3\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">C</text></svg>"
+          },
+          "options": [
+            "84°",
+            "90°",
+            "60°",
+            "72°"
+          ],
+          "answer": 3,
+          "hint": "The arc is a fraction of the circumference, and so is the angle.",
+          "steps": [
+            {
+              "explain": "Arc ABC is \\(\\dfrac{6}{30}=\\dfrac{1}{5}\\) of the circumference.",
+              "work": ""
+            },
+            {
+              "explain": "Angle AOC is \\(\\dfrac{1}{5}\\) of \\(360^\\circ=72^\\circ\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q5",
+          "type": "mc",
+          "stem": "A rectangular paddock is of area 0.24 hectares. If the longest side is 60 m, then the perimeter, in metres, is",
+          "options": [
+            "100",
+            "200",
+            "120",
+            "128"
+          ],
+          "answer": 1,
+          "hint": "Change hectares to square metres.",
+          "steps": [
+            {
+              "explain": "\\(0.24\\text{ ha}=0.24\\times10\\,000=2\\,400\\ \\text{m}^2\\).",
+              "work": ""
+            },
+            {
+              "explain": "Shortest side \\(=2\\,400\\div60=40\\) m. Perimeter \\(=2\\times(60+40)=200\\) m.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q6",
+          "type": "mc",
+          "stem": "247 mm as a percentage of 1 km is",
+          "options": [
+            "2.47%",
+            "24.7%",
+            "0.0247%",
+            "0.247%"
+          ],
+          "answer": 2,
+          "hint": "Put both in millimetres.",
+          "steps": [
+            {
+              "explain": "1 km \\(=1\\,000\\times1\\,000=1\\,000\\,000\\) mm.",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{247}{1\\,000\\,000}\\times100\\%=0.0247\\%\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q7",
+          "type": "mc",
+          "stem": "The value of \\(\\dfrac{4}{100}+\\dfrac{3}{10}\\) is",
+          "options": [
+            "0.0043",
+            "0.0034",
+            "0.34",
+            "0.43"
+          ],
+          "answer": 2,
+          "hint": "Write each as a decimal.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{4}{100}=0.04\\) and \\(\\dfrac{3}{10}=0.3\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(0.04+0.3=0.34\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q8",
+          "type": "mc",
+          "stem": "A girl’s average monthly salary for a certain year was $1 010. If her average monthly salary for the first 11 months was $1 000, then her salary for the month of December must have been",
+          "options": [
+            "$310",
+            "$2 010",
+            "$1 120",
+            "$24 120"
+          ],
+          "answer": 2,
+          "hint": "Work with the yearly total.",
+          "steps": [
+            {
+              "explain": "Salary for 12 months \\(=12\\times1\\,010=12\\,120\\). Salary for the first 11 months \\(=11\\times1\\,000=11\\,000\\).",
+              "work": ""
+            },
+            {
+              "explain": "December \\(=12\\,120-11\\,000=\\$1\\,120\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q9",
+          "type": "mc",
+          "stem": "The difference in the number of axes of symmetry of a rectangle and an equilateral triangle is",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "answer": 1,
+          "hint": "Count the axes for each shape.",
+          "steps": [
+            {
+              "explain": "An equilateral triangle has 3 axes and a rectangle has 2.",
+              "work": ""
+            },
+            {
+              "explain": "\\(3-2=1\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q10",
+          "type": "mc",
+          "stem": "Two points P and Q are 2 000 m apart. The length in centimetres of the join representing PQ on a map drawn to a scale \\(1:25\\,000\\) is",
+          "options": [
+            "\\(\\dfrac{3}{25}\\)",
+            "80",
+            "\\(12\\dfrac{1}{2}\\)",
+            "8"
+          ],
+          "answer": 3,
+          "hint": "1 cm on the map is 25 000 cm in real life.",
+          "steps": [
+            {
+              "explain": "25 000 cm \\(=250\\) m, so 1 cm on the map is 250 m.",
+              "work": ""
+            },
+            {
+              "explain": "\\(2\\,000\\div250=8\\) cm.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q11",
+          "type": "mc",
+          "stem": "An article costs $72.60. If the cost is increased by \\(\\dfrac{1}{3}\\), the new cost is",
+          "options": [
+            "$48.40",
+            "$108.90",
+            "$90.75",
+            "$96.80"
+          ],
+          "answer": 3,
+          "hint": "Find one third of the cost.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{1}{3}\\times72.60=24.20\\).",
+              "work": ""
+            },
+            {
+              "explain": "New cost \\(=72.60+24.20=96.80\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 11
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q12",
+          "type": "mc",
+          "stem": "The cost of a toy was increased by one fifth. If the toy sold for $30, then the cost price was",
+          "options": [
+            "$36",
+            "$24",
+            "$20",
+            "$25"
+          ],
+          "answer": 3,
+          "hint": "The selling price is \\(\\dfrac{6}{5}\\) of the cost price.",
+          "steps": [
+            {
+              "explain": "Selling price \\(=\\dfrac{6}{5}\\times\\) cost price, so cost price \\(=30\\times\\dfrac{5}{6}=25\\).",
+              "work": ""
+            },
+            {
+              "explain": "Check: one fifth of $25 is $5, and \\(25+5=30\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 12
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q13",
+          "type": "mc",
+          "stem": "If you express 0.75 of a kilometre in metres, you get",
+          "options": [
+            "75 m",
+            "7 500 m",
+            "7.5 m",
+            "750 m"
+          ],
+          "answer": 3,
+          "hint": "1 km is 1 000 m.",
+          "steps": [
+            {
+              "explain": "\\(0.75\\times1\\,000=750\\) m.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 13
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q14",
+          "type": "mc",
+          "stem": "What would be paid in council rates on a property valued at $65 000 at the rate of 2.3c in the dollar?",
+          "options": [
+            "$149 500",
+            "$1 505",
+            "$1 495",
+            "$1 395"
+          ],
+          "answer": 2,
+          "hint": "Find how many dollars are in $65 000, then multiply by 2.3 cents.",
+          "steps": [
+            {
+              "explain": "\\(65\\,000\\times2.3\\) cents \\(=149\\,500\\) cents.",
+              "work": ""
+            },
+            {
+              "explain": "\\(149\\,500\\div100=\\$1\\,495\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 14
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q15",
+          "type": "mc",
+          "stem": "The fraction of the rectangle which is shaded is",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 140\" width=\"80%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"20.0\" y=\"20.0\" width=\"200.0\" height=\"90.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"20,20 220,20 45,110\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"14.0\" y=\"16.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><text x=\"226.0\" y=\"16.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><text x=\"230.0\" y=\"118.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">C</text><text x=\"12.0\" y=\"118.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">D</text><text x=\"45.0\" y=\"126.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">E</text></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{1}{4}\\)",
+            "\\(\\dfrac{1}{3}\\)",
+            "none of these"
+          ],
+          "answer": 0,
+          "hint": "Compare the triangle with the rectangle.",
+          "steps": [
+            {
+              "explain": "The shaded triangle and the rectangle have the same base AB and the same height \\(h\\).",
+              "work": ""
+            },
+            {
+              "explain": "Triangle \\(=\\dfrac{1}{2}bh\\) and rectangle \\(=bh\\), so the triangle is \\(\\dfrac{1}{2}\\) of the rectangle.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 140\" width=\"80%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"20.0\" y=\"20.0\" width=\"200.0\" height=\"90.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"20,20 220,20 45,110\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"14.0\" y=\"16.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><text x=\"226.0\" y=\"16.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><text x=\"230.0\" y=\"118.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">C</text><text x=\"12.0\" y=\"118.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">D</text><text x=\"45.0\" y=\"126.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">E</text><line x1=\"45.0\" y1=\"20.0\" x2=\"45.0\" y2=\"110.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"70.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"start\">h</text><text x=\"120.0\" y=\"14.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">b</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 15
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q16",
+          "type": "mc",
+          "stem": "One tap could fill a bucket in 20 minutes. Another tap could fill the same bucket in 30 minutes. If they were both used to fill the bucket at the same time, it would take",
+          "options": [
+            "50 min.",
+            "25 min.",
+            "12 min.",
+            "10 min."
+          ],
+          "answer": 2,
+          "hint": "Find the fraction of the bucket each tap fills in 1 minute.",
+          "steps": [
+            {
+              "explain": "In 1 minute the taps fill \\(\\dfrac{1}{20}\\) and \\(\\dfrac{1}{30}\\) of the bucket. Together: \\(\\dfrac{3}{60}+\\dfrac{2}{60}=\\dfrac{5}{60}=\\dfrac{1}{12}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the bucket fills in 12 minutes.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 16
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q17",
+          "type": "mc",
+          "stem": "15 people are coming to dinner. How many tins of sliced peaches must you buy if each can serves 4 people?",
+          "options": [
+            "60",
+            "3.75",
+            "4",
+            "3"
+          ],
+          "answer": 2,
+          "hint": "Divide, then round up.",
+          "steps": [
+            {
+              "explain": "\\(15\\div4=3\\dfrac{3}{4}\\).",
+              "work": ""
+            },
+            {
+              "explain": "You cannot buy part of a tin, so you need 4 tins.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 17
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q18",
+          "type": "mc",
+          "stem": "\\(77\\div2+9=\\)",
+          "options": [
+            "11",
+            "47.5",
+            "7",
+            "none of these"
+          ],
+          "answer": 1,
+          "hint": "Divide before adding.",
+          "steps": [
+            {
+              "explain": "\\(77\\div2=38.5\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(38.5+9=47.5\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 18
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q19",
+          "type": "mc",
+          "stem": "The digits of the number 4 193 are arranged first in ascending order and then in descending order. The difference between these two results would be",
+          "options": [
+            "8 082",
+            "7 992",
+            "7 785",
+            "2 790"
+          ],
+          "answer": 0,
+          "hint": "Arrange the digits both ways.",
+          "steps": [
+            {
+              "explain": "Ascending: 1349. Descending: 9431.",
+              "work": ""
+            },
+            {
+              "explain": "\\(9\\,431-1\\,349=8\\,082\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 19
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q20",
+          "type": "mc",
+          "stem": "The perimeter of a square is 20 cm. The area of the square in cm² is",
+          "options": [
+            "25",
+            "16",
+            "80",
+            "400"
+          ],
+          "answer": 0,
+          "hint": "Find the side first.",
+          "steps": [
+            {
+              "explain": "Side \\(=20\\div4=5\\) cm.",
+              "work": ""
+            },
+            {
+              "explain": "Area \\(=5\\times5=25\\ \\text{cm}^2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 20
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q21",
+          "type": "mc",
+          "stem": "The smallest number divisible by 2, 5, 6 is",
+          "options": [
+            "12",
+            "60",
+            "30",
+            "24"
+          ],
+          "answer": 2,
+          "hint": "Look for the lowest common multiple.",
+          "steps": [
+            {
+              "explain": "Since 6 is divisible by 2, we need the smallest number divisible by 5 and 6.",
+              "work": ""
+            },
+            {
+              "explain": "That is 30.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 21
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q22",
+          "type": "mc",
+          "stem": "The length of a rectangle is 5 times its breadth. If the area of the rectangle is 80 cm², then the perimeter of the rectangle is",
+          "options": [
+            "48 cm",
+            "24 cm",
+            "36 cm",
+            "none of these"
+          ],
+          "answer": 0,
+          "hint": "Let the breadth be \\(n\\) cm.",
+          "steps": [
+            {
+              "explain": "Length \\(=5n\\), so area \\(=5n\\times n=80\\), giving \\(n\\times n=16\\) and \\(n=4\\).",
+              "work": ""
+            },
+            {
+              "explain": "Perimeter \\(=2\\times(20+4)=48\\) cm.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 22
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q23",
+          "type": "mc",
+          "stem": "A square has the same perimeter as the original rectangle. The difference in cm², in the areas of the original square and the original rectangle is",
+          "options": [
+            "25",
+            "64",
+            "0",
+            "36"
+          ],
+          "answer": 1,
+          "hint": "Find the side of the square.",
+          "steps": [
+            {
+              "explain": "The rectangle has perimeter 48 cm, so the square has side \\(48\\div4=12\\) cm and area \\(144\\ \\text{cm}^2\\).",
+              "work": ""
+            },
+            {
+              "explain": "Difference \\(=144-80=64\\ \\text{cm}^2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 23
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q24",
+          "type": "mc",
+          "stem": "The value of \\(\\dfrac{0.1\\times0.4}{5}\\) is",
+          "options": [
+            "0.08",
+            "0.008",
+            "0.8",
+            "0.0008"
+          ],
+          "answer": 1,
+          "hint": "Multiply the top first.",
+          "steps": [
+            {
+              "explain": "\\(0.1\\times0.4=0.04\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(0.04\\div5=0.008\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 24
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q25",
+          "type": "mc",
+          "stem": "Which of these nets will not fold into an open box?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 170\" width=\"80%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><text x=\"14.0\" y=\"16.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"start\">i)</text><rect x=\"32.0\" y=\"22.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"14.0\" y=\"40.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"32.0\" y=\"40.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"50.0\" y=\"40.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"32.0\" y=\"58.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"110.0\" y=\"16.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"start\">ii)</text><rect x=\"110.0\" y=\"40.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"128.0\" y=\"40.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"146.0\" y=\"40.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"22.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"128.0\" y=\"22.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"206.0\" y=\"16.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"start\">iii)</text><rect x=\"206.0\" y=\"22.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"224.0\" y=\"22.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"242.0\" y=\"22.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"260.0\" y=\"22.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"278.0\" y=\"22.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"14.0\" y=\"94.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"start\">iv)</text><rect x=\"14.0\" y=\"100.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"14.0\" y=\"118.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"32.0\" y=\"118.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"50.0\" y=\"118.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"68.0\" y=\"118.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"110.0\" y=\"94.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"start\">v)</text><rect x=\"110.0\" y=\"100.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"128.0\" y=\"100.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"128.0\" y=\"118.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"146.0\" y=\"118.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"128.0\" y=\"136.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"206.0\" y=\"94.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"start\">vi)</text><rect x=\"206.0\" y=\"100.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"224.0\" y=\"100.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"224.0\" y=\"118.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"242.0\" y=\"118.0\" width=\"18.0\" height=\"18.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/></svg>"
+          },
+          "options": [
+            "i, iv, v",
+            "i, ii, iv",
+            "ii, iii, vi",
+            "iii, v, vi"
+          ],
+          "answer": 2,
+          "hint": "An open box needs 5 squares that fold into 5 different faces of a cube.",
+          "steps": [
+            {
+              "explain": "Net ii: two squares on the same side of 3 squares cover the same face, leaving 2 open faces.",
+              "work": ""
+            },
+            {
+              "explain": "Net iii: the first and last squares overlap. Net vi has only 4 squares, not 5. Nets i, iv and v fold into open boxes.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 25
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q26",
+          "type": "mc",
+          "stem": "If July 31st is a Tuesday, what day of the week is July 13th of the same month?",
+          "options": [
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "answer": 2,
+          "hint": "Count back from the 31st.",
+          "steps": [
+            {
+              "explain": "July 31 is 18 days after July 13. \\(18=2\\times7+4\\), so July 13 is 4 days before a Tuesday.",
+              "work": ""
+            },
+            {
+              "explain": "4 days before Tuesday is Friday.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 26
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q27",
+          "type": "mc",
+          "stem": "How many times does the minute hand of a clock rotate during the month of June?",
+          "options": [
+            "720",
+            "30",
+            "1 800",
+            "43 200"
+          ],
+          "answer": 0,
+          "hint": "The minute hand rotates once every hour.",
+          "steps": [
+            {
+              "explain": "June has 30 days, and \\(30\\times24=720\\) hours.",
+              "work": ""
+            },
+            {
+              "explain": "So the minute hand rotates 720 times.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 27
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q28",
+          "type": "mc",
+          "stem": "How many 45c stamps may be purchased for $10?",
+          "options": [
+            "22",
+            "24",
+            "23",
+            "25"
+          ],
+          "answer": 0,
+          "hint": "Work in cents.",
+          "steps": [
+            {
+              "explain": "$10 \\(=1\\,000\\) cents. \\(1\\,000\\div45=22\\) remainder 10.",
+              "work": ""
+            },
+            {
+              "explain": "Only 22 whole stamps can be bought.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 28
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q29",
+          "type": "mc",
+          "stem": "It takes Julie 30 minutes travelling at 80 km/h to cover the distance from town P to town Q which is due north of P. After completing her business in Q, Julie returns towards P travelling for 20 minutes at 60 km/h. At this stage, where will she be from P?",
+          "options": [
+            "20 km north of P",
+            "20 km south of P",
+            "60 km north of P",
+            "back at P"
+          ],
+          "answer": 0,
+          "hint": "Find each distance.",
+          "steps": [
+            {
+              "explain": "\\(PQ=80\\times\\dfrac{1}{2}=40\\) km.",
+              "work": ""
+            },
+            {
+              "explain": "Returning she covers \\(60\\times\\dfrac{1}{3}=20\\) km. She is \\(40-20=20\\) km north of P.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 29
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q30",
+          "type": "mc",
+          "stem": "A hemisphere is placed flat side down and cut vertically in halves. What shape is the cut surface?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 130\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><text x=\"25.0\" y=\"14.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><path d=\"M12,48 A30,30 0 0 1 72,48 Z\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"115.0\" y=\"14.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><circle cx=\"140.0\" cy=\"32.0\" r=\"22\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"25.0\" y=\"84.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">C</text><path d=\"M12,118 L12,88 A30,30 0 0 1 42,118 Z\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"115.0\" y=\"84.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">D</text><path d=\"M104,118 A34,20 0 0 1 172,118 Z\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/></svg>"
+          },
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 0,
+          "hint": "The cut passes through the centre of the hemisphere.",
+          "steps": [
+            {
+              "explain": "A vertical cut through the centre of a hemisphere gives a flat semicircle.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 30
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q31",
+          "type": "mc",
+          "stem": "A certain number between 50 and 70 when divided by 3 leaves a remainder of 1, and when divided by 5 leaves a remainder 3. The number is",
+          "options": [
+            "54",
+            "68",
+            "61",
+            "58"
+          ],
+          "answer": 3,
+          "hint": "Try each possible answer.",
+          "steps": [
+            {
+              "explain": "\\(54\\div3\\) leaves 0, \\(68\\div3\\) leaves 2 and \\(61\\div5\\) leaves 1. These fail.",
+              "work": ""
+            },
+            {
+              "explain": "\\(58\\div3=19\\) remainder 1 and \\(58\\div5=11\\) remainder 3. So 58.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 31
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q32",
+          "type": "mc",
+          "stem": "In the sequence 2, 3, 7, 16, 32, … the next number is",
+          "options": [
+            "64",
+            "68",
+            "57",
+            "48"
+          ],
+          "answer": 2,
+          "hint": "Look at the differences.",
+          "steps": [
+            {
+              "explain": "The differences are 1, 4, 9, 16, which are \\(1^2,2^2,3^2,4^2\\).",
+              "work": ""
+            },
+            {
+              "explain": "The next difference is \\(5^2=25\\), so the next term is \\(32+25=57\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 32
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q33",
+          "type": "mc",
+          "stem": "If each side of an equilateral triangle is 1 cm, find the perimeter of the figure formed by placing 20 such triangles in a row as shown.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 96\" width=\"80%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"20.0,60.0 38.0,28.7 56.0,60.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"38.0,28.7 56.0,60.0 74.0,28.7\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"56.0,60.0 74.0,28.7 92.0,60.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"74.0,28.7 92.0,60.0 110.0,28.7\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"92.0,60.0 110.0,28.7 128.0,60.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"110.0,28.7 128.0,60.0 146.0,28.7\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"128.0,60.0 146.0,28.7 164.0,60.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"146.0,28.7 164.0,60.0 182.0,28.7\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"164.0,60.0 182.0,28.7 200.0,60.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"200.0\" y1=\"60.0\" x2=\"218.0\" y2=\"28.7\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><text x=\"210.8\" y=\"76.0\" font-size=\"16\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">…</text></svg>"
+          },
+          "options": [
+            "41 cm",
+            "60 cm",
+            "42 cm",
+            "22 cm"
+          ],
+          "answer": 3,
+          "hint": "Make a table with 1, 2, 3, … triangles.",
+          "steps": [
+            {
+              "explain": "1 triangle has perimeter 3 cm, 2 triangles 4 cm, 3 triangles 5 cm, 4 triangles 6 cm. The perimeter is 2 more than the number of triangles.",
+              "work": ""
+            },
+            {
+              "explain": "20 triangles: \\(20+2=22\\) cm.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 33
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q34",
+          "type": "mc",
+          "stem": "The numbers on the faces of this cube are consecutive even numbers. What is the largest possible number on the cube?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 120\" width=\"50%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"75.0,18.0 107.0,36.0 75.0,54.0 43.0,36.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"43.0,36.0 75.0,54.0 75.0,90.0 43.0,72.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"75.0,54.0 107.0,36.0 107.0,72.0 75.0,90.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"75.0\" y=\"41.0\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">28</text><text x=\"59.0\" y=\"68.0\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">22</text><text x=\"91.0\" y=\"68.0\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">30</text></svg>"
+          },
+          "options": [
+            "30",
+            "32",
+            "34",
+            "36"
+          ],
+          "answer": 1,
+          "hint": "The smallest number shown is 22.",
+          "steps": [
+            {
+              "explain": "The cube has 6 faces and the smallest even number is 22.",
+              "work": ""
+            },
+            {
+              "explain": "The faces are 22, 24, 26, 28, 30, 32. The largest is 32.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 34
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q35",
+          "type": "mc",
+          "stem": "A square sheet of paper is cut into half as shown. If each piece has a perimeter of 18 cm, then the perimeter of the original square is:",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 132\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"30.0\" y=\"16.0\" width=\"100.0\" height=\"100.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"30.0\" y1=\"66.0\" x2=\"130.0\" y2=\"66.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/></svg>"
+          },
+          "options": [
+            "24 cm",
+            "28 cm",
+            "20 cm",
+            "32 cm"
+          ],
+          "answer": 0,
+          "hint": "Let the side of the square be \\(a\\) cm.",
+          "steps": [
+            {
+              "explain": "Each half is a rectangle \\(a\\) by \\(\\dfrac{1}{2}a\\), with perimeter \\(a+\\dfrac{1}{2}a+a+\\dfrac{1}{2}a=3a=18\\).",
+              "work": ""
+            },
+            {
+              "explain": "So \\(a=6\\) and the original square has perimeter \\(4\\times6=24\\) cm.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 132\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"30.0\" y=\"16.0\" width=\"100.0\" height=\"100.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"30.0\" y1=\"66.0\" x2=\"130.0\" y2=\"66.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><text x=\"80.0\" y=\"12.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">a</text><text x=\"144.0\" y=\"45.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"start\">a</text><text x=\"144.0\" y=\"95.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"start\">½ a</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 35
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q36",
+          "type": "mc",
+          "stem": "Small equal cubes are used to form the first 3 shapes of a pattern as follows:\n\nHow many small cubes will be used in the 10th shape?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 130\" width=\"85%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"26.0,58.0 40.0,66.0 40.0,81.0 26.0,73.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"40.0,66.0 54.0,58.0 54.0,73.0 40.0,81.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"40.0,50.0 54.0,58.0 40.0,66.0 26.0,58.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"116.0,48.0 130.0,56.0 130.0,71.0 116.0,63.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"130.0,56.0 144.0,48.0 144.0,63.0 130.0,71.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"130.0,40.0 144.0,48.0 130.0,56.0 116.0,48.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"130.0,56.0 144.0,64.0 144.0,79.0 130.0,71.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"144.0,64.0 158.0,56.0 158.0,71.0 144.0,79.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"144.0,48.0 158.0,56.0 144.0,64.0 130.0,56.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"130.0,41.0 144.0,49.0 144.0,64.0 130.0,56.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"144.0,49.0 158.0,41.0 158.0,56.0 144.0,64.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"144.0,33.0 158.0,41.0 144.0,49.0 130.0,41.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"144.0,64.0 158.0,72.0 158.0,87.0 144.0,79.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"158.0,72.0 172.0,64.0 172.0,79.0 158.0,87.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"158.0,56.0 172.0,64.0 158.0,72.0 144.0,64.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"233.0,27.0 245.0,34.0 245.0,47.0 233.0,40.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"245.0,34.0 257.0,27.0 257.0,40.0 245.0,47.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"245.0,20.0 257.0,27.0 245.0,34.0 233.0,27.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"245.0,34.0 257.0,41.0 257.0,54.0 245.0,47.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"257.0,41.0 269.0,34.0 269.0,47.0 257.0,54.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"257.0,27.0 269.0,34.0 257.0,41.0 245.0,34.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"257.0,41.0 269.0,48.0 269.0,61.0 257.0,54.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"269.0,48.0 281.0,41.0 281.0,54.0 269.0,61.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"269.0,34.0 281.0,41.0 269.0,48.0 257.0,41.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"257.0,28.0 269.0,35.0 269.0,48.0 257.0,41.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"269.0,35.0 281.0,28.0 281.0,41.0 269.0,48.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"269.0,21.0 281.0,28.0 269.0,35.0 257.0,28.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"257.0,15.0 269.0,22.0 269.0,35.0 257.0,28.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"269.0,22.0 281.0,15.0 281.0,28.0 269.0,35.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"269.0,8.0 281.0,15.0 269.0,22.0 257.0,15.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"269.0,48.0 281.0,55.0 281.0,68.0 269.0,61.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"281.0,55.0 293.0,48.0 293.0,61.0 281.0,68.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"281.0,41.0 293.0,48.0 281.0,55.0 269.0,48.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"281.0,55.0 293.0,62.0 293.0,75.0 281.0,68.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"293.0,62.0 305.0,55.0 305.0,68.0 293.0,75.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"293.0,48.0 305.0,55.0 293.0,62.0 281.0,55.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/></svg>"
+          },
+          "options": [
+            "27",
+            "28",
+            "30",
+            "31"
+          ],
+          "answer": 1,
+          "hint": "Make a table of shape number and number of cubes.",
+          "steps": [
+            {
+              "explain": "The shapes use 1, 4 and 7 cubes. The number increases by 3 each time, so for shape \\(S\\) the number of cubes is \\(N=3S-2\\).",
+              "work": ""
+            },
+            {
+              "explain": "For the 10th shape, \\(N=3\\times10-2=28\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 36
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q37",
+          "type": "mc",
+          "stem": "The following solids are made of clay: a rectangular prism, a triangular prism, a square pyramid, a triangular pyramid. If each is cut through with a knife which ones could have a triangular section?",
+          "options": [
+            "triangular prism, square pyramid, triangular pyramid only",
+            "triangular prism and triangular pyramid only",
+            "triangular prism and square pyramid only",
+            "all of them"
+          ],
+          "answer": 3,
+          "hint": "Imagine a cut through an edge of each solid.",
+          "steps": [
+            {
+              "explain": "A cut through a pair of opposite edges of a rectangular prism leaves a triangular section. A triangular prism is cut parallel to its ends, a square pyramid through its apex, and a triangular pyramid parallel to a face.",
+              "work": ""
+            },
+            {
+              "explain": "All four solids can have a triangular section.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 37
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q38",
+          "type": "mc",
+          "stem": "The figure shows two lengths of the same timber. If Ben can saw the first length into 3 pieces in 3 minutes, how long should it take him to saw the second length into 9 pieces?",
+          "options": [
+            "9 min.",
+            "12 min.",
+            "10 min.",
+            "15 min."
+          ],
+          "answer": 1,
+          "hint": "Count the cuts, not the pieces.",
+          "steps": [
+            {
+              "explain": "3 pieces need 2 cuts, and 2 cuts take 3 minutes, so each cut takes \\(1\\dfrac{1}{2}\\) minutes.",
+              "work": ""
+            },
+            {
+              "explain": "9 pieces need 8 cuts: \\(8\\times1\\dfrac{1}{2}=12\\) minutes.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 38
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q39",
+          "type": "mc",
+          "stem": "Which of the following operations with whole numbers will always give a whole number?\n\ni) addition ii) multiplication iii) division",
+          "options": [
+            "i) only",
+            "ii) only",
+            "i) and ii) only",
+            "ii) and iii) only"
+          ],
+          "answer": 2,
+          "hint": "Try an example for each operation.",
+          "steps": [
+            {
+              "explain": "Adding or multiplying two whole numbers always gives a whole number.",
+              "work": ""
+            },
+            {
+              "explain": "Division does not: \\(5\\div2=2\\dfrac{1}{2}\\). So only i) and ii).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 39
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q40",
+          "type": "mc",
+          "stem": "A rectangle is 150 cm by 50 cm. The area in m² is:",
+          "options": [
+            "7 500",
+            "75",
+            "7.5",
+            "0.75"
+          ],
+          "answer": 3,
+          "hint": "Change both lengths to metres.",
+          "steps": [
+            {
+              "explain": "150 cm \\(=1.5\\) m and 50 cm \\(=0.5\\) m.",
+              "work": ""
+            },
+            {
+              "explain": "Area \\(=1.5\\times0.5=0.75\\ \\text{m}^2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 40
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q41",
+          "type": "mc",
+          "stem": "Which of the given results is approximately equal to \\(1.97\\times3.142\\)?",
+          "options": [
+            "60",
+            "6",
+            "0.6",
+            "0.06"
+          ],
+          "answer": 1,
+          "hint": "Round each number.",
+          "steps": [
+            {
+              "explain": "\\(1.97\\approx2\\) and \\(3.142\\approx3\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(2\\times3=6\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 41
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q42",
+          "type": "mc",
+          "stem": "Jan and Michelle are given the same amount of pocket money. Jan buys 2 apples and has 70 cents left. Michelle buys 7 apples and has 20 cents left. What amount of money did each receive?",
+          "options": [
+            "90c",
+            "$1.20",
+            "25c",
+            "$1.00"
+          ],
+          "answer": 0,
+          "hint": "The difference in apples explains the difference in money left.",
+          "steps": [
+            {
+              "explain": "Michelle buys 5 more apples and has \\(70-20=50\\) cents less, so each apple costs 10 cents.",
+              "work": ""
+            },
+            {
+              "explain": "Jan's 2 apples cost 20 cents and she has 70 cents left, so she received \\(20+70=90\\) cents.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 42
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q43",
+          "type": "mc",
+          "stem": "A square of side 10 m is to be painted on the concrete quadrangle at a school. By drawing equally spaced vertical and horizontal lines, it is then divided into smaller squares as shown. The total length in metres of all lines to be painted will be:",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 162\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"20.0\" y=\"14.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"54.0\" y=\"14.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"88.0\" y=\"14.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"122.0\" y=\"14.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"20.0\" y=\"48.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"54.0\" y=\"48.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"88.0\" y=\"48.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"122.0\" y=\"48.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"20.0\" y=\"82.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"54.0\" y=\"82.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"88.0\" y=\"82.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"122.0\" y=\"82.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"20.0\" y=\"116.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"54.0\" y=\"116.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"88.0\" y=\"116.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"122.0\" y=\"116.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/></svg>"
+          },
+          "options": [
+            "100",
+            "80",
+            "60",
+            "none of these"
+          ],
+          "answer": 0,
+          "hint": "Count every line, including the border.",
+          "steps": [
+            {
+              "explain": "There are 5 horizontal lines, each 10 m long: 50 m.",
+              "work": ""
+            },
+            {
+              "explain": "There are 5 vertical lines, each 10 m long: 50 m. Total \\(=50+50=100\\) m.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 178\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"20.0\" y=\"14.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"54.0\" y=\"14.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"88.0\" y=\"14.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"122.0\" y=\"14.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"20.0\" y=\"48.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"54.0\" y=\"48.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"88.0\" y=\"48.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"122.0\" y=\"48.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"20.0\" y=\"82.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"54.0\" y=\"82.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"88.0\" y=\"82.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"122.0\" y=\"82.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"20.0\" y=\"116.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"54.0\" y=\"116.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"88.0\" y=\"116.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"122.0\" y=\"116.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"20.0\" y1=\"14.0\" x2=\"156.0\" y2=\"14.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"14.0\" x2=\"20.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"48.0\" x2=\"156.0\" y2=\"48.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"54.0\" y1=\"14.0\" x2=\"54.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"82.0\" x2=\"156.0\" y2=\"82.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"88.0\" y1=\"14.0\" x2=\"88.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"116.0\" x2=\"156.0\" y2=\"116.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"122.0\" y1=\"14.0\" x2=\"122.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"150.0\" x2=\"156.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"156.0\" y1=\"14.0\" x2=\"156.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"88.0\" y=\"168.0\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">5 lines each way, 10 m each</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 43
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q44",
+          "type": "mc",
+          "stem": "A block in the shape of a rectangular prism with dimensions 6 cm \\(\\times\\) 3 cm \\(\\times\\) 2 cm is carefully dropped into a rectangular tank measuring 8 m \\(\\times\\) 6 m \\(\\times\\) 3 m which is full of water. How much water is displaced?",
+          "options": [
+            "36 L",
+            "36 mL",
+            "144 L",
+            "108 mL"
+          ],
+          "answer": 1,
+          "hint": "The water displaced has the same volume as the block.",
+          "steps": [
+            {
+              "explain": "Volume of block \\(=6\\times3\\times2=36\\ \\text{cm}^3\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(1\\ \\text{cm}^3=1\\) mL, so 36 mL of water is displaced.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 44
+          }
+        },
+        {
+          "id": "sch-sel-cm9-q45",
+          "type": "mc",
+          "stem": "Thirty two cubes each of side 1 cm are placed to form four different solids P, Q, R, S as shown in the sketches.\n\nWhat is the difference in surface areas between the solids with the greatest and least surface areas?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 130\" width=\"90%\" height=\"auto\" style=\"max-width:560px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><text x=\"44.0\" y=\"14.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">P</text><polygon points=\"37.0,47.5 50.0,55.0 50.0,69.0 37.0,61.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"50.0,55.0 63.0,47.5 63.0,61.5 50.0,69.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"50.0,40.0 63.0,47.5 50.0,55.0 37.0,47.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"37.0,33.5 50.0,41.0 50.0,55.0 37.0,47.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"50.0,41.0 63.0,33.5 63.0,47.5 50.0,55.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"50.0,26.0 63.0,33.5 50.0,41.0 37.0,33.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"50.0,55.0 63.0,62.5 63.0,76.5 50.0,69.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"63.0,62.5 76.0,55.0 76.0,69.0 63.0,76.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"63.0,47.5 76.0,55.0 63.0,62.5 50.0,55.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"50.0,41.0 63.0,48.5 63.0,62.5 50.0,55.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"63.0,48.5 76.0,41.0 76.0,55.0 63.0,62.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"63.0,33.5 76.0,41.0 63.0,48.5 50.0,41.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"63.0,62.5 76.0,70.0 76.0,84.0 63.0,76.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"76.0,70.0 89.0,62.5 89.0,76.5 76.0,84.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"76.0,55.0 89.0,62.5 76.0,70.0 63.0,62.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"63.0,48.5 76.0,56.0 76.0,70.0 63.0,62.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"76.0,56.0 89.0,48.5 89.0,62.5 76.0,70.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"76.0,41.0 89.0,48.5 76.0,56.0 63.0,48.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"76.0,70.0 89.0,77.5 89.0,91.5 76.0,84.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"89.0,77.5 102.0,70.0 102.0,84.0 89.0,91.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"89.0,62.5 102.0,70.0 89.0,77.5 76.0,70.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"76.0,56.0 89.0,63.5 89.0,77.5 76.0,70.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"89.0,63.5 102.0,56.0 102.0,70.0 89.0,77.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"89.0,48.5 102.0,56.0 89.0,63.5 76.0,56.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"184.0\" y=\"14.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">Q</text><polygon points=\"177.0,37.5 190.0,45.0 190.0,59.0 177.0,51.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"190.0,45.0 203.0,37.5 203.0,51.5 190.0,59.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"190.0,30.0 203.0,37.5 190.0,45.0 177.0,37.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"177.0,23.5 190.0,31.0 190.0,45.0 177.0,37.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"190.0,31.0 203.0,23.5 203.0,37.5 190.0,45.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"190.0,16.0 203.0,23.5 190.0,31.0 177.0,23.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"164.0,45.0 177.0,52.5 177.0,66.5 164.0,59.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"177.0,52.5 190.0,45.0 190.0,59.0 177.0,66.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"177.0,37.5 190.0,45.0 177.0,52.5 164.0,45.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"190.0,45.0 203.0,52.5 203.0,66.5 190.0,59.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"203.0,52.5 216.0,45.0 216.0,59.0 203.0,66.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"203.0,37.5 216.0,45.0 203.0,52.5 190.0,45.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"164.0,31.0 177.0,38.5 177.0,52.5 164.0,45.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"177.0,38.5 190.0,31.0 190.0,45.0 177.0,52.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"177.0,23.5 190.0,31.0 177.0,38.5 164.0,31.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"190.0,31.0 203.0,38.5 203.0,52.5 190.0,45.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"203.0,38.5 216.0,31.0 216.0,45.0 203.0,52.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"203.0,23.5 216.0,31.0 203.0,38.5 190.0,31.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"177.0,52.5 190.0,60.0 190.0,74.0 177.0,66.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"190.0,60.0 203.0,52.5 203.0,66.5 190.0,74.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"190.0,45.0 203.0,52.5 190.0,60.0 177.0,52.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"177.0,38.5 190.0,46.0 190.0,60.0 177.0,52.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"190.0,46.0 203.0,38.5 203.0,52.5 190.0,60.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"190.0,31.0 203.0,38.5 190.0,46.0 177.0,38.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"314.0\" y=\"14.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">R</text><polygon points=\"307.0,67.5 320.0,75.0 320.0,89.0 307.0,81.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"320.0,75.0 333.0,67.5 333.0,81.5 320.0,89.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"320.0,60.0 333.0,67.5 320.0,75.0 307.0,67.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"307.0,53.5 320.0,61.0 320.0,75.0 307.0,67.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"320.0,61.0 333.0,53.5 333.0,67.5 320.0,75.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"320.0,46.0 333.0,53.5 320.0,61.0 307.0,53.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"307.0,39.5 320.0,47.0 320.0,61.0 307.0,53.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"320.0,47.0 333.0,39.5 333.0,53.5 320.0,61.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"320.0,32.0 333.0,39.5 320.0,47.0 307.0,39.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"294.0,75.0 307.0,82.5 307.0,96.5 294.0,89.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"307.0,82.5 320.0,75.0 320.0,89.0 307.0,96.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"307.0,67.5 320.0,75.0 307.0,82.5 294.0,75.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"320.0,75.0 333.0,82.5 333.0,96.5 320.0,89.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"333.0,82.5 346.0,75.0 346.0,89.0 333.0,96.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"333.0,67.5 346.0,75.0 333.0,82.5 320.0,75.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"294.0,61.0 307.0,68.5 307.0,82.5 294.0,75.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"307.0,68.5 320.0,61.0 320.0,75.0 307.0,82.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"307.0,53.5 320.0,61.0 307.0,68.5 294.0,61.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"294.0,47.0 307.0,54.5 307.0,68.5 294.0,61.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"307.0,54.5 320.0,47.0 320.0,61.0 307.0,68.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"307.0,39.5 320.0,47.0 307.0,54.5 294.0,47.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"307.0,82.5 320.0,90.0 320.0,104.0 307.0,96.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"320.0,90.0 333.0,82.5 333.0,96.5 320.0,104.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"320.0,75.0 333.0,82.5 320.0,90.0 307.0,82.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"454.0\" y=\"14.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">S</text><polygon points=\"447.0,77.5 460.0,85.0 460.0,99.0 447.0,91.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"460.0,85.0 473.0,77.5 473.0,91.5 460.0,99.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"460.0,70.0 473.0,77.5 460.0,85.0 447.0,77.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"447.0,63.5 460.0,71.0 460.0,85.0 447.0,77.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"460.0,71.0 473.0,63.5 473.0,77.5 460.0,85.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"460.0,56.0 473.0,63.5 460.0,71.0 447.0,63.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"447.0,49.5 460.0,57.0 460.0,71.0 447.0,63.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"460.0,57.0 473.0,49.5 473.0,63.5 460.0,71.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"460.0,42.0 473.0,49.5 460.0,57.0 447.0,49.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"460.0,85.0 473.0,92.5 473.0,106.5 460.0,99.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"473.0,92.5 486.0,85.0 486.0,99.0 473.0,106.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"473.0,77.5 486.0,85.0 473.0,92.5 460.0,85.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"473.0,92.5 486.0,100.0 486.0,114.0 473.0,106.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"486.0,100.0 499.0,92.5 499.0,106.5 486.0,114.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"486.0,85.0 499.0,92.5 486.0,100.0 473.0,92.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"486.0,100.0 499.0,107.5 499.0,121.5 486.0,114.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"499.0,107.5 512.0,100.0 512.0,114.0 499.0,121.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"499.0,92.5 512.0,100.0 499.0,107.5 486.0,100.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"486.0,86.0 499.0,93.5 499.0,107.5 486.0,100.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"499.0,93.5 512.0,86.0 512.0,100.0 499.0,107.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"499.0,78.5 512.0,86.0 499.0,93.5 486.0,86.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"486.0,72.0 499.0,79.5 499.0,93.5 486.0,86.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"499.0,79.5 512.0,72.0 512.0,86.0 499.0,93.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"499.0,64.5 512.0,72.0 499.0,79.5 486.0,72.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/></svg>"
+          },
+          "options": [
+            "10 cm²",
+            "6 cm²",
+            "4 cm²",
+            "12 cm²"
+          ],
+          "answer": 0,
+          "hint": "Each face of a cube has area 1 cm², so count the exposed faces of each solid.",
+          "steps": [
+            {
+              "explain": "Solid P: \\(2\\times8+2\\times4+2\\times2=28\\ \\text{cm}^2\\). Solid Q: \\(6\\times4=24\\ \\text{cm}^2\\). Solid R: 28 cm². Solid S: 34 cm².",
+              "work": ""
+            },
+            {
+              "explain": "Greatest minus least: \\(34-24=10\\ \\text{cm}^2\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 142\" width=\"90%\" height=\"auto\" style=\"max-width:560px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><text x=\"44.0\" y=\"14.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">P</text><polygon points=\"37.0,47.5 50.0,55.0 50.0,69.0 37.0,61.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"50.0,55.0 63.0,47.5 63.0,61.5 50.0,69.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"50.0,40.0 63.0,47.5 50.0,55.0 37.0,47.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"37.0,33.5 50.0,41.0 50.0,55.0 37.0,47.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"50.0,41.0 63.0,33.5 63.0,47.5 50.0,55.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"50.0,26.0 63.0,33.5 50.0,41.0 37.0,33.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"50.0,55.0 63.0,62.5 63.0,76.5 50.0,69.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"63.0,62.5 76.0,55.0 76.0,69.0 63.0,76.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"63.0,47.5 76.0,55.0 63.0,62.5 50.0,55.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"50.0,41.0 63.0,48.5 63.0,62.5 50.0,55.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"63.0,48.5 76.0,41.0 76.0,55.0 63.0,62.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"63.0,33.5 76.0,41.0 63.0,48.5 50.0,41.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"63.0,62.5 76.0,70.0 76.0,84.0 63.0,76.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"76.0,70.0 89.0,62.5 89.0,76.5 76.0,84.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"76.0,55.0 89.0,62.5 76.0,70.0 63.0,62.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"63.0,48.5 76.0,56.0 76.0,70.0 63.0,62.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"76.0,56.0 89.0,48.5 89.0,62.5 76.0,70.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"76.0,41.0 89.0,48.5 76.0,56.0 63.0,48.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"76.0,70.0 89.0,77.5 89.0,91.5 76.0,84.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"89.0,77.5 102.0,70.0 102.0,84.0 89.0,91.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"89.0,62.5 102.0,70.0 89.0,77.5 76.0,70.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"76.0,56.0 89.0,63.5 89.0,77.5 76.0,70.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"89.0,63.5 102.0,56.0 102.0,70.0 89.0,77.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"89.0,48.5 102.0,56.0 89.0,63.5 76.0,56.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"50.0\" y=\"128.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">28 cm²</text><text x=\"184.0\" y=\"14.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">Q</text><polygon points=\"177.0,37.5 190.0,45.0 190.0,59.0 177.0,51.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"190.0,45.0 203.0,37.5 203.0,51.5 190.0,59.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"190.0,30.0 203.0,37.5 190.0,45.0 177.0,37.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"177.0,23.5 190.0,31.0 190.0,45.0 177.0,37.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"190.0,31.0 203.0,23.5 203.0,37.5 190.0,45.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"190.0,16.0 203.0,23.5 190.0,31.0 177.0,23.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"164.0,45.0 177.0,52.5 177.0,66.5 164.0,59.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"177.0,52.5 190.0,45.0 190.0,59.0 177.0,66.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"177.0,37.5 190.0,45.0 177.0,52.5 164.0,45.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"190.0,45.0 203.0,52.5 203.0,66.5 190.0,59.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"203.0,52.5 216.0,45.0 216.0,59.0 203.0,66.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"203.0,37.5 216.0,45.0 203.0,52.5 190.0,45.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"164.0,31.0 177.0,38.5 177.0,52.5 164.0,45.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"177.0,38.5 190.0,31.0 190.0,45.0 177.0,52.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"177.0,23.5 190.0,31.0 177.0,38.5 164.0,31.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"190.0,31.0 203.0,38.5 203.0,52.5 190.0,45.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"203.0,38.5 216.0,31.0 216.0,45.0 203.0,52.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"203.0,23.5 216.0,31.0 203.0,38.5 190.0,31.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"177.0,52.5 190.0,60.0 190.0,74.0 177.0,66.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"190.0,60.0 203.0,52.5 203.0,66.5 190.0,74.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"190.0,45.0 203.0,52.5 190.0,60.0 177.0,52.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"177.0,38.5 190.0,46.0 190.0,60.0 177.0,52.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"190.0,46.0 203.0,38.5 203.0,52.5 190.0,60.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"190.0,31.0 203.0,38.5 190.0,46.0 177.0,38.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"190.0\" y=\"128.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">24 cm²</text><text x=\"314.0\" y=\"14.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">R</text><polygon points=\"307.0,67.5 320.0,75.0 320.0,89.0 307.0,81.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"320.0,75.0 333.0,67.5 333.0,81.5 320.0,89.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"320.0,60.0 333.0,67.5 320.0,75.0 307.0,67.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"307.0,53.5 320.0,61.0 320.0,75.0 307.0,67.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"320.0,61.0 333.0,53.5 333.0,67.5 320.0,75.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"320.0,46.0 333.0,53.5 320.0,61.0 307.0,53.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"307.0,39.5 320.0,47.0 320.0,61.0 307.0,53.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"320.0,47.0 333.0,39.5 333.0,53.5 320.0,61.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"320.0,32.0 333.0,39.5 320.0,47.0 307.0,39.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"294.0,75.0 307.0,82.5 307.0,96.5 294.0,89.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"307.0,82.5 320.0,75.0 320.0,89.0 307.0,96.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"307.0,67.5 320.0,75.0 307.0,82.5 294.0,75.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"320.0,75.0 333.0,82.5 333.0,96.5 320.0,89.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"333.0,82.5 346.0,75.0 346.0,89.0 333.0,96.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"333.0,67.5 346.0,75.0 333.0,82.5 320.0,75.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"294.0,61.0 307.0,68.5 307.0,82.5 294.0,75.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"307.0,68.5 320.0,61.0 320.0,75.0 307.0,82.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"307.0,53.5 320.0,61.0 307.0,68.5 294.0,61.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"294.0,47.0 307.0,54.5 307.0,68.5 294.0,61.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"307.0,54.5 320.0,47.0 320.0,61.0 307.0,68.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"307.0,39.5 320.0,47.0 307.0,54.5 294.0,47.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"307.0,82.5 320.0,90.0 320.0,104.0 307.0,96.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"320.0,90.0 333.0,82.5 333.0,96.5 320.0,104.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"320.0,75.0 333.0,82.5 320.0,90.0 307.0,82.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"320.0\" y=\"128.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">28 cm²</text><text x=\"454.0\" y=\"14.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">S</text><polygon points=\"447.0,77.5 460.0,85.0 460.0,99.0 447.0,91.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"460.0,85.0 473.0,77.5 473.0,91.5 460.0,99.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"460.0,70.0 473.0,77.5 460.0,85.0 447.0,77.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"447.0,63.5 460.0,71.0 460.0,85.0 447.0,77.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"460.0,71.0 473.0,63.5 473.0,77.5 460.0,85.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"460.0,56.0 473.0,63.5 460.0,71.0 447.0,63.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"447.0,49.5 460.0,57.0 460.0,71.0 447.0,63.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"460.0,57.0 473.0,49.5 473.0,63.5 460.0,71.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"460.0,42.0 473.0,49.5 460.0,57.0 447.0,49.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"460.0,85.0 473.0,92.5 473.0,106.5 460.0,99.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"473.0,92.5 486.0,85.0 486.0,99.0 473.0,106.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"473.0,77.5 486.0,85.0 473.0,92.5 460.0,85.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"473.0,92.5 486.0,100.0 486.0,114.0 473.0,106.5\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"486.0,100.0 499.0,92.5 499.0,106.5 486.0,114.0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"486.0,85.0 499.0,92.5 486.0,100.0 473.0,92.5\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"486.0,100.0 499.0,107.5 499.0,121.5 486.0,114.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"499.0,107.5 512.0,100.0 512.0,114.0 499.0,121.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"499.0,92.5 512.0,100.0 499.0,107.5 486.0,100.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"486.0,86.0 499.0,93.5 499.0,107.5 486.0,100.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"499.0,93.5 512.0,86.0 512.0,100.0 499.0,107.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"499.0,78.5 512.0,86.0 499.0,93.5 486.0,86.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"486.0,72.0 499.0,79.5 499.0,93.5 486.0,86.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"499.0,79.5 512.0,72.0 512.0,86.0 499.0,93.5\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"499.0,64.5 512.0,72.0 499.0,79.5 486.0,72.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"460.0\" y=\"128.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">34 cm²</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 9",
+            "number": 45
+          }
         }
       ]
     },
