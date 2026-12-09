@@ -16,7 +16,7 @@ import {
 } from '../utils/padView';
 
 // ⬆ Bump this every time you modify the canvas so you can confirm the deployed version
-const CANVAS_VERSION = 'v10.13-finger-scroll3';
+const CANVAS_VERSION = 'v10.14-pen-not-gesture';
 
 // Minimum squared distance between captured points (~1.4px).
 const MIN_DIST_SQ = 2;
@@ -1254,6 +1254,11 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
     // A pen is on the screen (a lost pointerup must not block scrolling for ever: the claim expires after 2 s without pen movement).
     const penOnScreen = () => penDownRef.current && performance.now() - lastPenAtRef.current < 2000;
 
+    // Apple Pencil also arrives as a touch, and a resting palm is a big touch: neither is a gesture finger.
+    const fingerTouches = (list) => Array.from(list).filter((t) => t.touchType !== 'stylus' && Math.max(t.radiusX || 0, t.radiusY || 0) < 50);
+    // Pen on the glass or just lifted → two-finger gestures must not start (they discard the stroke being written).
+    const penBusy = () => penOnScreen() || performance.now() - lastPenAtRef.current < 500;
+
     const isInsideBoard = (target) =>
       !!(target && (wrapper === target || wrapper.contains(target)));
 
@@ -1379,9 +1384,11 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
         }
       }
 
-      if (e.touches.length >= 2) {
+      const fingers = fingerTouches(e.touches);
+      if (fingers.length === e.touches.length && e.touches.length === e.changedTouches.length) activeTouches.clear();   // fresh sequence: drop pointers whose up was lost
+      if (fingers.length >= 2 && !penBusy()) {
         oneFinger = null;
-        gestureStart(touchPoints(e.touches));
+        gestureStart(touchPoints(fingers));
         // Stop parent scroll containers (Secret Note left column, etc.)
         if (e.cancelable !== false) e.preventDefault();
       }
@@ -1408,17 +1415,19 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
         }
         return;
       }
-      if (!boardActive || !gesture || e.touches.length < 2) return;
+      if (gesture && penBusy()) { gesture = null; return; }   // the pencil came down: writing wins
+      const fingers = fingerTouches(e.touches);
+      if (!boardActive || !gesture || fingers.length < 2) return;
       if (e.cancelable !== false) e.preventDefault();
-      gestureMove(touchPoints(e.touches));
+      gestureMove(touchPoints(fingers));
     };
 
     const onTouchEnd = (e) => {
       if (e.touches.length === 0) oneFinger = null;
-      if (e.touches.length < 2) {
+      if (fingerTouches(e.touches).length < 2) {
         gesture = null;
       }
-      if (e.touches.length === 0) boardActive = false;
+      if (e.touches.length === 0) { boardActive = false; activeTouches.clear(); }
     };
 
     // ── Pointer path (when first finger is pointer-captured on canvas,
@@ -1432,7 +1441,7 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
       if (!isInsideBoard(e.target)) return;
       boardActive = true;
       activeTouches.set(e.pointerId, { x: e.clientX, y: e.clientY });
-      if (activeTouches.size >= 2) gestureStart([...activeTouches.values()]);
+      if (activeTouches.size >= 2 && !penBusy()) gestureStart([...activeTouches.values()]);
     };
 
     const onPointerMove = (e) => {
@@ -1441,6 +1450,7 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
       if (!activeTouches.has(e.pointerId)) return;
       activeTouches.set(e.pointerId, { x: e.clientX, y: e.clientY });
       if (activeTouches.size < 2 || !gesture) return;
+      if (penBusy()) { gesture = null; return; }
       if (e.cancelable !== false) e.preventDefault();
       gestureMove([...activeTouches.values()]);
     };
