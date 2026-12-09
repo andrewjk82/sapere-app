@@ -66887,6 +66887,818 @@
             "test": "Scholarship Paper 18",
             "number": 25
           }
+        },
+        {
+          "id": "sch-sel-cs19-q1",
+          "type": "mc",
+          "stem": "If \\(\\square\\) is an unknown number and \\(6\\times\\square+4=12\\), then \\(8\\times\\square+5=\\)",
+          "options": [
+            "15",
+            "16",
+            "\\(13\\dfrac{1}{3}\\)",
+            "\\(15\\dfrac{2}{3}\\)"
+          ],
+          "answer": 3,
+          "hint": "First find \\(\\square\\).",
+          "steps": [
+            {
+              "explain": "\\(6\\times\\square=8\\), so \\(\\square=\\dfrac{4}{3}=1\\dfrac{1}{3}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(8\\times\\dfrac{4}{3}+5=10\\dfrac{2}{3}+5=15\\dfrac{2}{3}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 19",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-cs19-q2",
+          "type": "mc",
+          "stem": "The 3 in 231 is how many times larger than the 3 in 491.3?",
+          "options": [
+            "10",
+            "1 000",
+            "100",
+            "10 000"
+          ],
+          "answer": 2,
+          "hint": "Find the value of each 3.",
+          "steps": [
+            {
+              "explain": "The 3 in 231 is worth 30; the 3 in 491.3 is worth 0.3.",
+              "work": ""
+            },
+            {
+              "explain": "\\(30\\div0.3=100\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 19",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-cs19-q3",
+          "type": "mc",
+          "stem": "It takes me \\(\\dfrac{1}{3}\\) of an hour driving at 66km/h to cover a certain distance. How fast, in km/h would I have to travel to cover twice this distance in \\(\\dfrac{1}{2}\\) hour?",
+          "options": [
+            "99",
+            "44",
+            "396",
+            "88"
+          ],
+          "answer": 3,
+          "hint": "Find the original distance first.",
+          "steps": [
+            {
+              "explain": "Distance \\(=66\\times\\dfrac{1}{3}=22\\) km, so twice the distance is 44 km.",
+              "work": ""
+            },
+            {
+              "explain": "Speed \\(=44\\div\\dfrac{1}{2}=88\\) km/h.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 19",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-cs19-q4",
+          "type": "mc",
+          "stem": "The next number in the series 341, 213, 149, 117, 101 is probably",
+          "options": [
+            "83",
+            "95",
+            "99",
+            "93"
+          ],
+          "answer": 3,
+          "hint": "Look at the differences between terms.",
+          "steps": [
+            {
+              "explain": "The differences are 128, 64, 32, 16, so the next difference is 8.",
+              "work": ""
+            },
+            {
+              "explain": "\\(101-8=93\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 19",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-cs19-q5",
+          "type": "mc",
+          "stem": "Everybody in a class plays either football or cricket. Two-fifths of the class plays football. Of those that play football, half also play cricket. If 12 students play cricket, the number of people in the class is",
+          "options": [
+            "30",
+            "60",
+            "15",
+            "20"
+          ],
+          "answer": 2,
+          "hint": "Find the fraction of the class that plays cricket.",
+          "steps": [
+            {
+              "explain": "Football only: \\(\\dfrac{2}{5}\\times\\dfrac{1}{2}=\\dfrac{1}{5}\\); non-football (cricket only): \\(\\dfrac{3}{5}\\). Cricket \\(=\\dfrac{3}{5}+\\dfrac{1}{5}=\\dfrac{4}{5}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{4}{5}\\) of the class is 12, so \\(\\dfrac{1}{5}\\) is 3 and the class is \\(5\\times3=15\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 19",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-cs19-q6",
+          "type": "mc",
+          "stem": "A sheet of paper is 0.30mm thick. The sheet is folded once, then again and so on. How thick would the folded paper be after 7 folds?",
+          "options": [
+            "3.84cm",
+            "2.1mm",
+            "19.2mm",
+            "2.1cm"
+          ],
+          "answer": 0,
+          "hint": "Each fold doubles the thickness.",
+          "steps": [
+            {
+              "explain": "After 1 fold 0.6 mm, 2 folds 1.2 mm, 3 folds 2.4 mm, 4 folds 4.8 mm, 5 folds 9.6 mm, 6 folds 19.2 mm.",
+              "work": ""
+            },
+            {
+              "explain": "After 7 folds \\(38.4\\) mm \\(=3.84\\) cm.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 19",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-cs19-q7",
+          "type": "mc",
+          "stem": "Each card in a deck of playing cards measures 4.5cm by 8.5cm. The total surface area - including the front and back of each card, in a pack of 52 cards is",
+          "options": [
+            "3 978cm\\(^2\\)",
+            "1 989cm\\(^2\\)",
+            "38.25cm\\(^2\\)",
+            "76.5cm\\(^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Each card has a front and a back.",
+          "steps": [
+            {
+              "explain": "Surface area of one card \\(=2\\times4.5\\times8.5=76.5\\) cm\\(^2\\).",
+              "work": ""
+            },
+            {
+              "explain": "52 cards: \\(52\\times76.5=3978\\) cm\\(^2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 19",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-cs19-q8",
+          "type": "mc",
+          "stem": "My bathroom scales show that I weigh 10% more than I actually do. What would my weight be if they show me weighing 92.4kg?",
+          "options": [
+            "83.16kg",
+            "82.4kg",
+            "102.4kg",
+            "84kg"
+          ],
+          "answer": 3,
+          "hint": "The scales show 110% of my weight.",
+          "steps": [
+            {
+              "explain": "110% of my weight is 92.4 kg, so 10% is \\(92.4\\div11=8.4\\) kg.",
+              "work": ""
+            },
+            {
+              "explain": "My weight \\(=10\\times8.4=84\\) kg.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 19",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-cs19-q9",
+          "type": "mc",
+          "stem": "An old way of measuring temperature was the \"Fahrenheit\" scale. To change a measurement in Fahrenheit degrees into Celsius, you multiplied the number of Fahrenheit degrees by 5, subtracted 160 from your answer, and divided that answer by 9. What would 40°Celsius be in Fahrenheit degrees?",
+          "options": [
+            "\\(4\\dfrac{4}{9}\\)",
+            "\\(77\\dfrac{7}{9}\\)",
+            "104",
+            "86"
+          ],
+          "answer": 2,
+          "hint": "Work backwards through the steps: multiply by 9, add 160, divide by 5.",
+          "steps": [
+            {
+              "explain": "\\(40\\times9=360\\), then \\(360+160=520\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(520\\div5=104\\), so \\(40^\\circ\\)C is \\(104^\\circ\\)F. (The book's printed key letter is D, but 104 is option C.)",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 19",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-cs19-q10",
+          "type": "mc",
+          "stem": "The surface area of a cube is 216m\\(^2\\). What is its volume in cubic metres?",
+          "options": [
+            "216",
+            "36",
+            "108",
+            "1 024"
+          ],
+          "answer": 0,
+          "hint": "A cube has 6 equal faces.",
+          "steps": [
+            {
+              "explain": "Each face \\(=216\\div6=36\\) m\\(^2\\), so the edge is \\(\\sqrt{36}=6\\) m.",
+              "work": ""
+            },
+            {
+              "explain": "Volume \\(=6^3=216\\) m\\(^3\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 19",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-cs19-q11",
+          "type": "mc",
+          "stem": "$18 is divided between three children so that the first gets \\(\\dfrac{1}{2}\\) of it, the second gets \\(\\dfrac{1}{3}\\) of it, and the third gets \\(\\dfrac{1}{9}\\) of it. If any of the $18 is left over it is to be given to the child who receives least. That child will receive",
+          "options": [
+            "$2",
+            "$3",
+            "$3.50",
+            "$4"
+          ],
+          "answer": 1,
+          "hint": "Work out each child's share and the amount left over.",
+          "steps": [
+            {
+              "explain": "Shares: \\(\\dfrac{1}{2}\\times18=9\\), \\(\\dfrac{1}{3}\\times18=6\\), \\(\\dfrac{1}{9}\\times18=2\\), a total of $17.",
+              "work": ""
+            },
+            {
+              "explain": "The extra $1 goes to the child with $2, who receives \\(2+1=3\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 19",
+            "number": 11
+          }
+        },
+        {
+          "id": "sch-sel-cs19-q12",
+          "type": "mc",
+          "stem": "Code words of 1 letter, 2 letters and 3 letters are to be made using the letters A, B, C. How many code words can be made if no letter can be used twice in any code word?",
+          "options": [
+            "27",
+            "9",
+            "12",
+            "15"
+          ],
+          "answer": 3,
+          "hint": "Count the code words of each length.",
+          "steps": [
+            {
+              "explain": "1 letter: 3 words. 2 letters: \\(3\\times2=6\\) words. 3 letters: \\(3\\times2\\times1=6\\) words.",
+              "work": ""
+            },
+            {
+              "explain": "Total \\(=3+6+6=15\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 19",
+            "number": 12
+          }
+        },
+        {
+          "id": "sch-sel-cs19-q13",
+          "type": "mc",
+          "stem": "Alan has 14 coins in his pockets. They are 5c, 10c and 20c coins. The total value of the coins is $1.75. He has twice as many 10c coins as 5c coins. How many 20c coins are there?",
+          "options": [
+            "8",
+            "2",
+            "5",
+            "11"
+          ],
+          "answer": 2,
+          "hint": "Let there be \\(a\\) five-cent coins, \\(2a\\) ten-cent coins.",
+          "steps": [
+            {
+              "explain": "Number of 20c coins \\(=14-3a\\). Value: \\(5a+20a+20(14-3a)=175\\), so \\(-35a=-105\\) and \\(a=3\\).",
+              "work": ""
+            },
+            {
+              "explain": "So he has 3 five-cent, 6 ten-cent and \\(14-9=5\\) twenty-cent coins.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 19",
+            "number": 13
+          }
+        },
+        {
+          "id": "sch-sel-cs19-q14",
+          "type": "mc",
+          "stem": "I think of a number and square it. From the answer I subtract the original number. The result could NOT be",
+          "options": [
+            "30",
+            "42",
+            "132",
+            "18"
+          ],
+          "answer": 3,
+          "hint": "The result is \\(x^2-x=x(x-1)\\), a product of two consecutive whole numbers.",
+          "steps": [
+            {
+              "explain": "\\(30=6\\times5\\), \\(42=7\\times6\\), \\(132=12\\times11\\).",
+              "work": ""
+            },
+            {
+              "explain": "18 is not a product of two consecutive numbers (\\(4\\times3=12\\), \\(5\\times4=20\\)), so it could not be the result.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 19",
+            "number": 14
+          }
+        },
+        {
+          "id": "sch-sel-cs19-q15",
+          "type": "mc",
+          "stem": "How many different fractions more than 1 can be formed using the digits 2,3,4,5,6 once only? (Each fraction may use only 2 digits).",
+          "options": [
+            "11",
+            "10",
+            "9",
+            "8"
+          ],
+          "answer": 3,
+          "hint": "List fractions with numerator bigger than denominator, removing equal values.",
+          "steps": [
+            {
+              "explain": "Possible: \\(\\dfrac{3}{2},\\dfrac{4}{2}=2,\\dfrac{5}{2},\\dfrac{6}{2}=3,\\dfrac{4}{3},\\dfrac{5}{3},\\dfrac{6}{3}=2,\\dfrac{5}{4},\\dfrac{6}{4}=\\dfrac{3}{2},\\dfrac{6}{5}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{6}{3}=2\\) and \\(\\dfrac{6}{4}=\\dfrac{3}{2}\\) repeat earlier values, so 8 different fractions.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 19",
+            "number": 15
+          }
+        },
+        {
+          "id": "sch-sel-cs19-q16",
+          "type": "mc",
+          "stem": "The sum of three consecutive odd numbers could NOT be",
+          "options": [
+            "345",
+            "255",
+            "237",
+            "383"
+          ],
+          "answer": 3,
+          "hint": "The sum is 3 times the middle number.",
+          "steps": [
+            {
+              "explain": "The sum of three consecutive odd numbers is 3 times the middle one, so it must be an odd multiple of 3.",
+              "work": ""
+            },
+            {
+              "explain": "345, 255 and 237 are odd multiples of 3 (for example \\(345=113+115+117\\)); 383 is not divisible by 3.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 19",
+            "number": 16
+          }
+        },
+        {
+          "id": "sch-sel-cs19-q17",
+          "type": "mc",
+          "stem": "A centimetre of rain falls on a hectare of land. What would this rain weigh in tonnes?",
+          "options": [
+            "10",
+            "100",
+            "10 000",
+            "1 000"
+          ],
+          "answer": 1,
+          "hint": "1 hectare is 10 000 m\\(^2\\).",
+          "steps": [
+            {
+              "explain": "Volume \\(=10\\,000\\text{ m}^2\\times0.01\\text{ m}=100\\) m\\(^3\\).",
+              "work": ""
+            },
+            {
+              "explain": "1 m\\(^3\\) of water weighs 1 tonne, so the rain weighs 100 tonnes.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 19",
+            "number": 17
+          }
+        },
+        {
+          "id": "sch-sel-cs19-q18",
+          "type": "mc",
+          "stem": "The length of a rectangle is \\(1\\dfrac{1}{2}\\) times its breadth. If its area is 96cm\\(^2\\), its perimeter in centimetres must be",
+          "options": [
+            "40",
+            "24",
+            "48",
+            "36"
+          ],
+          "answer": 0,
+          "hint": "Let the breadth be \\(B\\).",
+          "steps": [
+            {
+              "explain": "\\(1\\dfrac{1}{2}B\\times B=96\\), so \\(B^2=64\\) and \\(B=8\\), \\(L=12\\).",
+              "work": ""
+            },
+            {
+              "explain": "Perimeter \\(=2(12+8)=40\\) cm.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 19",
+            "number": 18
+          }
+        },
+        {
+          "id": "sch-sel-cs19-q19",
+          "type": "mc",
+          "stem": "The symbol 4! means \\(4\\times3\\times2\\times1\\). Using this symbol, the value of \\(\\dfrac{5!+6!}{4!}\\) would be",
+          "options": [
+            "1 663 200",
+            "150",
+            "35",
+            "725"
+          ],
+          "answer": 2,
+          "hint": "Split into two fractions.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{5!}{4!}=5\\) and \\(\\dfrac{6!}{4!}=6\\times5=30\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(5+30=35\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 19",
+            "number": 19
+          }
+        },
+        {
+          "id": "sch-sel-cs19-q20",
+          "type": "mc",
+          "stem": "T is the midpoint of the side PS of the rectangle PQRS. \\(PS=2\\) cm and U is on SR so that \\(SU=2\\) cm, \\(UR=1\\) cm. What fraction of the rectangle is the shaded area?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 190\" width=\"300%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"40,20 250,20 250,160 180,160 40,90\" fill=\"#d1d5db\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"40,90 180,160 40,160\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"40\" y=\"20\" width=\"210\" height=\"140\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"28.0\" y=\"16.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">P</text><text x=\"262.0\" y=\"16.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">Q</text><text x=\"262.0\" y=\"174.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">R</text><text x=\"28.0\" y=\"174.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">S</text><text x=\"26.0\" y=\"94.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">T</text><text x=\"180.0\" y=\"178.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">U</text><text x=\"110.0\" y=\"178.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">2 cm</text><text x=\"215.0\" y=\"178.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">1 cm</text></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{2}{3}\\)",
+            "\\(\\dfrac{3}{4}\\)",
+            "\\(\\dfrac{5}{6}\\)",
+            "\\(\\dfrac{7}{8}\\)"
+          ],
+          "answer": 2,
+          "hint": "Find the area of the unshaded triangle TSU.",
+          "steps": [
+            {
+              "explain": "Rectangle \\(=2\\times3=6\\) cm\\(^2\\). Triangle TSU \\(=\\dfrac{1}{2}\\times2\\times1=1\\) cm\\(^2\\).",
+              "work": ""
+            },
+            {
+              "explain": "Shaded \\(=6-1=5\\) cm\\(^2\\), a fraction \\(\\dfrac{5}{6}\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 190\" width=\"300%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"40,20 250,20 250,160 180,160 40,90\" fill=\"#d1d5db\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"40,90 180,160 40,160\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"2\"/><rect x=\"40\" y=\"20\" width=\"210\" height=\"140\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"28.0\" y=\"16.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">P</text><text x=\"262.0\" y=\"16.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">Q</text><text x=\"262.0\" y=\"174.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">R</text><text x=\"28.0\" y=\"174.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">S</text><text x=\"26.0\" y=\"94.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">T</text><text x=\"180.0\" y=\"178.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">U</text><text x=\"110.0\" y=\"178.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">2 cm</text><text x=\"215.0\" y=\"178.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">1 cm</text><text x=\"96.0\" y=\"139.0\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">1 cm²</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 19",
+            "number": 20
+          }
+        },
+        {
+          "id": "sch-sel-cs19-q21",
+          "type": "mc",
+          "stem": "\"Every even number can be written as the sum of two prime numbers\", e.g. 10 = 3 + 7 = 5 + 5. Noting 1 is not considered to be a prime number, in how many ways can the number 50 be written as the sum of two prime numbers?",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "answer": 0,
+          "hint": "List pairs of primes that add to 50.",
+          "steps": [
+            {
+              "explain": "Pairs summing to 50 where both are prime: \\(3+47\\), \\(7+43\\), \\(13+37\\), \\(19+31\\).",
+              "work": ""
+            },
+            {
+              "explain": "The others (\\(2+48\\), \\(5+45\\), \\(11+39\\), \\(17+33\\), \\(21+29\\), \\(23+27\\)) include a non-prime. So 4 ways.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 19",
+            "number": 21
+          }
+        },
+        {
+          "id": "sch-sel-cs19-q22",
+          "type": "mc",
+          "stem": "For all numbers represented by the letters a, b the operation * means \\(a*b=a^2-a\\div b\\). The value of \\(6*12\\) is",
+          "options": [
+            "11.5",
+            "35.5",
+            "36.5",
+            "2.5"
+          ],
+          "answer": 1,
+          "hint": "Substitute \\(a=6\\), \\(b=12\\).",
+          "steps": [
+            {
+              "explain": "\\(6*12=6^2-6\\div12=36-\\dfrac{1}{2}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(=35.5\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 19",
+            "number": 22
+          }
+        },
+        {
+          "id": "sch-sel-cs19-q23",
+          "type": "mc",
+          "stem": "How many days are there between 24 February 2000 and 11 May 2000?",
+          "options": [
+            "76",
+            "75",
+            "78",
+            "77"
+          ],
+          "answer": 0,
+          "hint": "2000 is a leap year, so February has 29 days.",
+          "steps": [
+            {
+              "explain": "From 25 February to 29 February: 5 days. March has 31 and April 30.",
+              "work": ""
+            },
+            {
+              "explain": "Up to 10 May: 10 days. Total \\(5+31+30+10=76\\) days.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 19",
+            "number": 23
+          }
+        },
+        {
+          "id": "sch-sel-cs19-q24",
+          "type": "mc",
+          "stem": "How many square centimetres are there in the surface area of a solid cube of side 1 metre?",
+          "options": [
+            "600",
+            "6 000",
+            "60 000",
+            "600 000"
+          ],
+          "answer": 2,
+          "hint": "Work in centimetres: \\(1\\text{ m}=100\\text{ cm}\\).",
+          "steps": [
+            {
+              "explain": "Each face is \\(100\\times100=10\\,000\\) cm\\(^2\\).",
+              "work": ""
+            },
+            {
+              "explain": "6 faces: \\(60\\,000\\) cm\\(^2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 19",
+            "number": 24
+          }
+        },
+        {
+          "id": "sch-sel-cs19-q25",
+          "type": "mc",
+          "stem": "The figure shows a square tray of area 400cm\\(^2\\), in which 16 equal sized coins are placed. What is the radius of each coin?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 218 218\" width=\"220%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"14\" y=\"14\" width=\"190\" height=\"190\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"37.75\" cy=\"37.75\" r=\"22.75\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"37.75\" cy=\"85.25\" r=\"22.75\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"37.75\" cy=\"132.75\" r=\"22.75\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"37.75\" cy=\"180.25\" r=\"22.75\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"85.25\" cy=\"37.75\" r=\"22.75\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"85.25\" cy=\"85.25\" r=\"22.75\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"85.25\" cy=\"132.75\" r=\"22.75\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"85.25\" cy=\"180.25\" r=\"22.75\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"132.75\" cy=\"37.75\" r=\"22.75\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"132.75\" cy=\"85.25\" r=\"22.75\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"132.75\" cy=\"132.75\" r=\"22.75\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"132.75\" cy=\"180.25\" r=\"22.75\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"180.25\" cy=\"37.75\" r=\"22.75\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"180.25\" cy=\"85.25\" r=\"22.75\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"180.25\" cy=\"132.75\" r=\"22.75\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"180.25\" cy=\"180.25\" r=\"22.75\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/></svg>"
+          },
+          "options": [
+            "5cm",
+            "4cm",
+            "2cm",
+            "2.5cm"
+          ],
+          "answer": 3,
+          "hint": "Find the side of the tray, then the diameter of one coin.",
+          "steps": [
+            {
+              "explain": "Side \\(=\\sqrt{400}=20\\) cm. There are 4 coins along each side, so each diameter is \\(20\\div4=5\\) cm.",
+              "work": ""
+            },
+            {
+              "explain": "Radius \\(=2.5\\) cm.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 218 230\" width=\"220%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"14\" y=\"14\" width=\"190\" height=\"190\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"37.75\" cy=\"37.75\" r=\"22.75\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"37.75\" cy=\"85.25\" r=\"22.75\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"37.75\" cy=\"132.75\" r=\"22.75\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"37.75\" cy=\"180.25\" r=\"22.75\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"85.25\" cy=\"37.75\" r=\"22.75\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"85.25\" cy=\"85.25\" r=\"22.75\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"85.25\" cy=\"132.75\" r=\"22.75\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"85.25\" cy=\"180.25\" r=\"22.75\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"132.75\" cy=\"37.75\" r=\"22.75\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"132.75\" cy=\"85.25\" r=\"22.75\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"132.75\" cy=\"132.75\" r=\"22.75\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"132.75\" cy=\"180.25\" r=\"22.75\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"180.25\" cy=\"37.75\" r=\"22.75\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"180.25\" cy=\"85.25\" r=\"22.75\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"180.25\" cy=\"132.75\" r=\"22.75\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"180.25\" cy=\"180.25\" r=\"22.75\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"109.0\" y=\"222.0\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">4 coins across 20 cm: diameter 5 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 19",
+            "number": 25
+          }
         }
       ]
     },
