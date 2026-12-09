@@ -63652,6 +63652,1334 @@
             "test": "Test 8",
             "number": 40
           }
+        },
+        {
+          "id": "sch-sel-ts9-q1",
+          "type": "mc",
+          "stem": "If Maria does not eat well, then she is likely to be tired.\nIf she is tired, she will not do well in her exams.\nIf she does well in her exams, she will get a good job. If not she will not get a good job.\n\nIf the above statements are correct, which one of the following is not possible?",
+          "options": [
+            "Maria did not sleep well but got the job.",
+            "Maria slept well but did not get the job.",
+            "Maria performed well at interview but did not get the job.",
+            "Maria was tired but still did well enough to get the job."
+          ],
+          "answer": 3,
+          "hint": "Follow the chain: tired, then not doing well in exams, then not getting the job.",
+          "steps": [
+            {
+              "explain": "The rules say that if Maria is tired she will not do well in her exams, and if she does not do well she will not get the job.",
+              "work": ""
+            },
+            {
+              "explain": "D says she was tired but did well enough to get the job. That breaks the first rule, so D is not possible.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q2",
+          "type": "mc",
+          "stem": "It takes Erin 40 minutes to travel between her home and the amusement park on weekends, and an extra 15 minutes on weekdays. If she went to meet her friends there on Tuesday, meeting at 11.50am, and staying until 6.15pm, before returning home, how long was she away from home?",
+          "options": [
+            "7 hours 45 minutes",
+            "8 hours 5 minutes",
+            "7 hours 35 minutes",
+            "8 hours 15 minutes"
+          ],
+          "answer": 3,
+          "hint": "Tuesday is a weekday, so each trip takes 40 + 15 minutes.",
+          "steps": [
+            {
+              "explain": "Each trip \\(=40+15=55\\) minutes. At the park from 11.50 am to 6.15 pm is 6 hours 25 minutes.",
+              "work": ""
+            },
+            {
+              "explain": "Total \\(=6\\text{ h }25\\text{ min}+55\\text{ min}+55\\text{ min}=8\\text{ h }15\\text{ min}\\). So D.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q3",
+          "type": "mc",
+          "stem": "Samantha's class teacher promised that anyone who did not get to be a seeker in hide in seek last week would get a turn this week.\n\nSamantha: \"I was seeker last week so I will not get a turn this week\"\n\nWhich one of the following sentences shows the mistake Samantha has made?",
+          "options": [
+            "Just because anyone that wasn't seeker last week will be this week, it does not mean any seekers can't be seekers again this week.",
+            "Just because someone is chosen does not mean they will be a seeker.",
+            "Because Samantha was chosen to be a seeker last week, it means she can't be seeker again.",
+            "Just because someone was seeker last week, does not mean they liked it."
+          ],
+          "answer": 0,
+          "hint": "The promise only says what happens to people who were not seekers.",
+          "steps": [
+            {
+              "explain": "The teacher's rule: not seeker last week, so a turn this week. It does not say that last week's seekers get no turn.",
+              "work": ""
+            },
+            {
+              "explain": "A says this. So A.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q4",
+          "type": "mc",
+          "stem": "In a survey of 500 people who listen to music, everyone that liked pop also likes rap. Everyone who liked rap liked jazz, but nobody who liked rap liked country.\n\nDennis, Kim, Vanessa and Victoria all took part in the survey.\n\nBased on the information above, which one of the following must be true?",
+          "options": [
+            "If Dennis liked jazz, he also likes rap",
+            "If Kim does not like country, she does not like jazz",
+            "If Vanessa does not like pop, she does not like rap",
+            "If Victoria likes pop, she does not like country"
+          ],
+          "answer": 3,
+          "hint": "Chain the rules: pop leads to rap, rap leads to jazz, and rap excludes country.",
+          "steps": [
+            {
+              "explain": "Pop leads to rap, and rap means no country. So someone who likes pop does not like country.",
+              "work": ""
+            },
+            {
+              "explain": "A, B and C go the wrong way round, so they need not be true. So D.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q5",
+          "type": "mc",
+          "stem": "The table below shows the Maths results of 40 students from Primary School.\n\n| Marks | 0-20 | 21-30 | 31-40 | 41-50 | 51-60 | 61-70 | 71-80 | 81-100 |\n|---|---|---|---|---|---|---|---|---|\n| Number of pupils | 0 | 1 | 2 | 4 | 5 | 12 | 10 | 6 |\n\nThe ratio of the number of students who passed the test to the number who failed is 7:3. What was the minimum mark needed for a student to pass the test?",
+          "options": [
+            "61 marks",
+            "58 marks",
+            "51 marks",
+            "71 marks"
+          ],
+          "answer": 0,
+          "hint": "Split the 40 students in the ratio 7 : 3, then count from the bottom of the table.",
+          "steps": [
+            {
+              "explain": "\\(7+3=10\\) parts, so one part is 4 students. Failed \\(=3\\times4=12\\) students.",
+              "work": ""
+            },
+            {
+              "explain": "Counting from the lowest marks: \\(0+1+2+4+5=12\\). These are the marks up to 60, so the lowest passing mark is 61. So A.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q6",
+          "type": "mc",
+          "stem": "Supermarkets should not provide free plastic bags as people need bags to carry their groceries home. If they forget to bring their own bags, they will have to buy reusable bags and leading them to use reusable bags over plastic.\n\nWhich one the following, if true, most strengthens the above argument?",
+          "options": [
+            "The reusable bags are more durable than plastic bags.",
+            "Plastic bags contribute greatly to pollution and harm the environment.",
+            "Plastic bags are light so they fly away easily making it difficult to use them as bags.",
+            "Reusable bags are cheaper than plastic bags at a one-time use."
+          ],
+          "answer": 0,
+          "hint": "A strengthening statement gives a reason why people will keep using reusable bags.",
+          "steps": [
+            {
+              "explain": "The argument says people who buy reusable bags will keep using them instead of plastic. A reason to keep using them is that they last longer.",
+              "work": ""
+            },
+            {
+              "explain": "A gives this reason. So A.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q7",
+          "type": "mc",
+          "stem": "When the orange light on the motorbike is flashing, it means the bike is starting to become low on fuel.\n\nRihanna: \"The orange light is not flashing at the moment so we must still have enough fuel to get home\".\n\nJessica: \"No, the light is no longer flashing and just on, this means we are out of fuel!\"\n\nIf the information in the box is true, whose reasoning is correct?",
+          "options": [
+            "Rihanna only",
+            "Jessica only",
+            "Both Rihanna and Jessica",
+            "Neither Rihanna nor Jessica"
+          ],
+          "answer": 3,
+          "hint": "The box only says what a flashing light means.",
+          "steps": [
+            {
+              "explain": "Rihanna assumes that no flashing means enough fuel. The box does not say this.",
+              "work": ""
+            },
+            {
+              "explain": "Jessica assumes that a steady light means no fuel. The box does not say this either. So neither is correct. D.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q8",
+          "type": "mc",
+          "stem": "The graph below shows the number of books sold in a bookstore during a week. Study it and use it to answer the question below.\n\nIf the average cost of each book was $3, what was the total amount received by the store owner during the week?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 176\" width=\"70%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><line x1=\"40.0\" y1=\"142.0\" x2=\"300.0\" y2=\"142.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"146.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">0</text><line x1=\"40.0\" y1=\"122.0\" x2=\"300.0\" y2=\"122.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"126.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">20</text><line x1=\"40.0\" y1=\"102.0\" x2=\"300.0\" y2=\"102.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"106.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">40</text><line x1=\"40.0\" y1=\"82.0\" x2=\"300.0\" y2=\"82.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"86.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">60</text><line x1=\"40.0\" y1=\"62.0\" x2=\"300.0\" y2=\"62.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"66.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">80</text><line x1=\"40.0\" y1=\"42.0\" x2=\"300.0\" y2=\"42.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"46.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">100</text><line x1=\"40.0\" y1=\"22.0\" x2=\"300.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"26.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">120</text><line x1=\"40.0\" y1=\"22.0\" x2=\"40.0\" y2=\"142.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"142.0\" x2=\"300.0\" y2=\"142.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"62,82 109,62 156,42 203,62 250,42 297,22\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><circle cx=\"62.0\" cy=\"82.0\" r=\"3.5\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"62.0\" y=\"156.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Mon</text><circle cx=\"109.0\" cy=\"62.0\" r=\"3.5\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"109.0\" y=\"156.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Tue</text><circle cx=\"156.0\" cy=\"42.0\" r=\"3.5\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"156.0\" y=\"156.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Wed</text><circle cx=\"203.0\" cy=\"62.0\" r=\"3.5\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"203.0\" y=\"156.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Thu</text><circle cx=\"250.0\" cy=\"42.0\" r=\"3.5\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"250.0\" y=\"156.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Fri</text><circle cx=\"297.0\" cy=\"22.0\" r=\"3.5\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"297.0\" y=\"156.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Sat</text><text x=\"40.0\" y=\"21.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"start\">Books sold</text></svg>"
+          },
+          "options": [
+            "$1240",
+            "$1020",
+            "$1620",
+            "$1800"
+          ],
+          "answer": 2,
+          "hint": "Read the number of books for each day, add them, and multiply by the price.",
+          "steps": [
+            {
+              "explain": "Books sold: Mon 60, Tue 80, Wed 100, Thu 80, Fri 100, Sat 120.",
+              "work": ""
+            },
+            {
+              "explain": "Total books \\(=60+80+100+80+100+120=540\\). Money received \\(=540\\times3=1620\\) dollars. So C.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 176\" width=\"70%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><line x1=\"40.0\" y1=\"142.0\" x2=\"300.0\" y2=\"142.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"146.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">0</text><line x1=\"40.0\" y1=\"122.0\" x2=\"300.0\" y2=\"122.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"126.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">20</text><line x1=\"40.0\" y1=\"102.0\" x2=\"300.0\" y2=\"102.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"106.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">40</text><line x1=\"40.0\" y1=\"82.0\" x2=\"300.0\" y2=\"82.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"86.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">60</text><line x1=\"40.0\" y1=\"62.0\" x2=\"300.0\" y2=\"62.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"66.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">80</text><line x1=\"40.0\" y1=\"42.0\" x2=\"300.0\" y2=\"42.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"46.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">100</text><line x1=\"40.0\" y1=\"22.0\" x2=\"300.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"26.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">120</text><line x1=\"40.0\" y1=\"22.0\" x2=\"40.0\" y2=\"142.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"142.0\" x2=\"300.0\" y2=\"142.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"62,82 109,62 156,42 203,62 250,42 297,22\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><circle cx=\"62.0\" cy=\"82.0\" r=\"3.5\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"62.0\" y=\"156.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Mon</text><text x=\"62.0\" y=\"74.0\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">60</text><circle cx=\"109.0\" cy=\"62.0\" r=\"3.5\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"109.0\" y=\"156.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Tue</text><text x=\"109.0\" y=\"54.0\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">80</text><circle cx=\"156.0\" cy=\"42.0\" r=\"3.5\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"156.0\" y=\"156.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Wed</text><text x=\"156.0\" y=\"34.0\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">100</text><circle cx=\"203.0\" cy=\"62.0\" r=\"3.5\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"203.0\" y=\"156.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Thu</text><text x=\"203.0\" y=\"54.0\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">80</text><circle cx=\"250.0\" cy=\"42.0\" r=\"3.5\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"250.0\" y=\"156.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Fri</text><text x=\"250.0\" y=\"34.0\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">100</text><circle cx=\"297.0\" cy=\"22.0\" r=\"3.5\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"297.0\" y=\"156.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Sat</text><text x=\"297.0\" y=\"14.0\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">120</text><text x=\"40.0\" y=\"21.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"start\">Books sold</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q9",
+          "type": "mc",
+          "stem": "Five children did a test with 5 difficult questions to answer.\n\n- Sally was faster than Vicky but got 3 questions wrong\n- Anthony got all the questions right, but took the longest\n- Nancy finished second but got 2 questions wrong\n- Gabby got more questions right than Nancy but finished after her\n- Vicky wasn't as fast as Nancy but 1 question wrong\n\nIf all the above statements are true, only one of the statements below can be true. Which one?",
+          "options": [
+            "Sally got the fewest questions right",
+            "Sally was not the first to finish",
+            "Vicky was faster than Nancy",
+            "Gabby got fewer questions right than Anthony"
+          ],
+          "answer": 0,
+          "hint": "Work out the finishing order and the number right for each child.",
+          "steps": [
+            {
+              "explain": "Anthony finished last (5th). Nancy was 2nd. Sally was faster than Vicky, so Sally is 1st, then Nancy, then Gabby and Vicky in some order. Right answers: Sally 2, Nancy 3, Vicky 4, Gabby 4 or 5, Anthony 5.",
+              "work": ""
+            },
+            {
+              "explain": "Sally has the fewest right, so A can be true. B and C contradict the order, and Gabby could be level with Anthony. A is the one that can be true.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q10",
+          "type": "mc",
+          "stem": "An advertisement for a vacuum cleaner claimed:\n\nVacuum cleaner cleans room in less than 5 minutes.\n\nFour rooms were cleaned and 2 questions were asked in each case.\n\n| Room | Was the vacuum cleaner used? | Did it clean in under 5 minutes? |\n|---|---|---|\n| 1 | Yes | (a) |\n| 2 | (b) | Yes |\n| 3 | No | (c) |\n| 4 | (d) | No |\n\nWhich two of the missing answers must be known in order to test the truth of the claim in the advertisement?",
+          "options": [
+            "a and b",
+            "b and d",
+            "a and d",
+            "c and d"
+          ],
+          "answer": 2,
+          "hint": "To test the claim, look for a room where the vacuum cleaner was used but the cleaning took 5 minutes or more.",
+          "steps": [
+            {
+              "explain": "Room 1: the cleaner was used, so we need (a). Room 4: the room was not cleaned in under 5 minutes, so we need (d): was the cleaner used?",
+              "work": ""
+            },
+            {
+              "explain": "Room 2 was cleaned fast and room 3 did not use the cleaner, so they cannot disprove the claim. So a and d, which is C.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q11",
+          "type": "mc",
+          "stem": "Smoking should be banned in public spaces because it is bad for both smokers and people around them. By banning smoking there will be a great decrease in the number of people developing health issues that relate to smoking.\n\nWhich one of the following statements, if true, most strengthens the above argument?",
+          "options": [
+            "Smoking can cause cancer, diabetes and several types of diseases.",
+            "Smoking does not harm others so it should not be banned",
+            "People have the right to do whatever they want to their bodies.",
+            "Smoking is an expensive addiction that people are willing to continue."
+          ],
+          "answer": 0,
+          "hint": "A strengthening statement supports the claim that smoking causes health problems.",
+          "steps": [
+            {
+              "explain": "The argument is about health issues. A says smoking causes serious diseases, which supports banning it.",
+              "work": ""
+            },
+            {
+              "explain": "B and C weaken it, and D does not mention health. So A.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 11
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q12",
+          "type": "mc",
+          "stem": "What is the difference between the perimeter of V and the average perimeter of R, S and T?\n\n(Each dot is 1 unit apart.)",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 200\" width=\"85%\" height=\"auto\" style=\"max-width:560px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><circle cx=\"14.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"14.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"14.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"14.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"14.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"14.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"40.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"40.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"40.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"40.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"40.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"40.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"66.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"66.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"66.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"66.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"66.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"66.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"92.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"92.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"92.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"92.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"92.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"92.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"118.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"118.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"118.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"118.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"118.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"118.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"154.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"154.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"154.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"154.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"154.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"154.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"180.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"180.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"180.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"180.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"180.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"180.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"206.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"206.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"206.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"206.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"206.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"206.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"232.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"232.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"232.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"232.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"232.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"232.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"258.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"258.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"258.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"258.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"258.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"258.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"294.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"294.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"294.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"294.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"294.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"294.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"320.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"320.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"320.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"320.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"320.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"320.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"346.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"346.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"346.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"346.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"346.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"346.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"372.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"372.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"372.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"372.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"372.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"372.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"398.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"398.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"398.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"398.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"398.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"398.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"434.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"434.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"434.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"434.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"434.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"434.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"460.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"460.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"460.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"460.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"460.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"460.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"486.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"486.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"486.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"486.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"486.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"486.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"512.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"512.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"512.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"512.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"512.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"512.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"538.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"538.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"538.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"538.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"538.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"538.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><polygon points=\"14,16 40,16 40,42 92,42 92,94 118,94 118,120 66,120 66,68 40,68 40,120 14,120\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"66.0\" y=\"168.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">R</text><polygon points=\"154,16 232,16 232,94 206,94 206,42 180,42 180,94 154,94\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"206.0\" y=\"168.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">S</text><polygon points=\"294,16 320,16 320,42 398,42 398,68 294,68\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"346.0\" y=\"168.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">T</text><polygon points=\"486,16 512,16 512,120 486,120 486,94 460,94 460,120 434,120 434,42 486,42\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"486.0\" y=\"168.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">V</text></svg>"
+          },
+          "options": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "answer": 0,
+          "hint": "Count the unit sides around each shape.",
+          "steps": [
+            {
+              "explain": "R \\(=20\\), S \\(=16\\), T \\(=12\\), V \\(=16\\) units.",
+              "work": ""
+            },
+            {
+              "explain": "Average of R, S, T \\(=\\dfrac{20+16+12}{3}=16\\). V \\(=16\\). The difference is 0. So A.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 200\" width=\"85%\" height=\"auto\" style=\"max-width:560px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><circle cx=\"14.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"14.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"14.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"14.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"14.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"14.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"40.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"40.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"40.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"40.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"40.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"40.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"66.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"66.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"66.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"66.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"66.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"66.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"92.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"92.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"92.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"92.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"92.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"92.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"118.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"118.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"118.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"118.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"118.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"118.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"154.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"154.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"154.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"154.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"154.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"154.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"180.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"180.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"180.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"180.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"180.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"180.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"206.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"206.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"206.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"206.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"206.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"206.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"232.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"232.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"232.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"232.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"232.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"232.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"258.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"258.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"258.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"258.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"258.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"258.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"294.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"294.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"294.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"294.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"294.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"294.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"320.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"320.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"320.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"320.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"320.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"320.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"346.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"346.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"346.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"346.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"346.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"346.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"372.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"372.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"372.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"372.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"372.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"372.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"398.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"398.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"398.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"398.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"398.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"398.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"434.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"434.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"434.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"434.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"434.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"434.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"460.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"460.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"460.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"460.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"460.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"460.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"486.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"486.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"486.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"486.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"486.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"486.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"512.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"512.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"512.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"512.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"512.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"512.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"538.0\" cy=\"16.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"538.0\" cy=\"42.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"538.0\" cy=\"68.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"538.0\" cy=\"94.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"538.0\" cy=\"120.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><circle cx=\"538.0\" cy=\"146.0\" r=\"1.8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><polygon points=\"14,16 40,16 40,42 92,42 92,94 118,94 118,120 66,120 66,68 40,68 40,120 14,120\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"66.0\" y=\"168.0\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">R = 20</text><polygon points=\"154,16 232,16 232,94 206,94 206,42 180,42 180,94 154,94\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"206.0\" y=\"168.0\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">S = 16</text><polygon points=\"294,16 320,16 320,42 398,42 398,68 294,68\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"346.0\" y=\"168.0\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">T = 12</text><polygon points=\"486,16 512,16 512,120 486,120 486,94 460,94 460,120 434,120 434,42 486,42\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"486.0\" y=\"168.0\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">V = 16</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 12
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q13",
+          "type": "mc",
+          "stem": "Barry and Julia wanted to see what hand clapping game was most popular at their school: Willyjilly, Bulooojuloo, Kallaballa or KeeTee. They did a survey of all the students and found the following:\n\n- Everyone who liked Willyjilly also liked Kallaballa\n- Some people liked both Kallaballa and Bulooojuloo\n- No one liked both Bulooojuloo and Willyjilly\n- There were more people who only liked Kallaballa than people who only liked Bulooojuloo\n- All Keetee fans were also fans of Willyjilly\n\nWhich was the most popular game?",
+          "options": [
+            "Willyjilly",
+            "Bulooojuloo",
+            "Kallaballa",
+            "Keetee"
+          ],
+          "answer": 2,
+          "hint": "Everyone who likes Keetee likes Willyjilly, and everyone who likes Willyjilly likes Kallaballa.",
+          "steps": [
+            {
+              "explain": "Keetee fans are inside Willyjilly fans, and Willyjilly fans are inside Kallaballa fans. So Kallaballa is at least as popular as both.",
+              "work": ""
+            },
+            {
+              "explain": "There are more students who like only Kallaballa than only Bulooojuloo, so Kallaballa also beats Bulooojuloo. So C.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 13
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q14",
+          "type": "mc",
+          "stem": "These figures are built using small blocks. Which of the following figures is the odd one out?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 165\" width=\"80%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"40.0,84.0 53.0,91.0 40.0,98.0 27.0,91.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"27.0,91.0 40.0,98.0 40.0,112.0 27.0,105.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"40.0,98.0 53.0,91.0 53.0,105.0 40.0,112.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"40.0\" y=\"96.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"33.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"46.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"53.0,84.0 66.0,91.0 53.0,98.0 40.0,91.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"40.0,91.0 53.0,98.0 53.0,112.0 40.0,105.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"53.0,98.0 66.0,91.0 66.0,105.0 53.0,112.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"53.0\" y=\"96.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"46.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"59.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"66.0,84.0 79.0,91.0 66.0,98.0 53.0,91.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"53.0,91.0 66.0,98.0 66.0,112.0 53.0,105.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"66.0,98.0 79.0,91.0 79.0,105.0 66.0,112.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"66.0\" y=\"96.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"59.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"72.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"79.0,84.0 92.0,91.0 79.0,98.0 66.0,91.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"66.0,91.0 79.0,98.0 79.0,112.0 66.0,105.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"79.0,98.0 92.0,91.0 92.0,105.0 79.0,112.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"79.0\" y=\"96.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"72.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"85.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"53.0,70.0 66.0,77.0 53.0,84.0 40.0,77.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"40.0,77.0 53.0,84.0 53.0,98.0 40.0,91.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"53.0,84.0 66.0,77.0 66.0,91.0 53.0,98.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"53.0\" y=\"82.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"46.5\" y=\"92.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"59.5\" y=\"92.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"53.0,56.0 66.0,63.0 53.0,70.0 40.0,63.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"40.0,63.0 53.0,70.0 53.0,84.0 40.0,77.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"53.0,70.0 66.0,63.0 66.0,77.0 53.0,84.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"53.0\" y=\"68.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"46.5\" y=\"78.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"59.5\" y=\"78.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"55.0\" y=\"150.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><polygon points=\"135.0,84.0 148.0,91.0 135.0,98.0 122.0,91.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"122.0,91.0 135.0,98.0 135.0,112.0 122.0,105.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"135.0,98.0 148.0,91.0 148.0,105.0 135.0,112.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"135.0\" y=\"96.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"128.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"141.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"148.0,74.0 161.0,81.0 148.0,88.0 135.0,81.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"135.0,81.0 148.0,88.0 148.0,102.0 135.0,95.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"148.0,88.0 161.0,81.0 161.0,95.0 148.0,102.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"148.0\" y=\"86.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"141.5\" y=\"96.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"154.5\" y=\"96.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"148.0,62.0 161.0,69.0 148.0,76.0 135.0,69.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"135.0,69.0 148.0,76.0 148.0,90.0 135.0,83.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"148.0,76.0 161.0,69.0 161.0,83.0 148.0,90.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"148.0\" y=\"74.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"141.5\" y=\"84.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"154.5\" y=\"84.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"161.0,84.0 174.0,91.0 161.0,98.0 148.0,91.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"148.0,91.0 161.0,98.0 161.0,112.0 148.0,105.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"161.0,98.0 174.0,91.0 174.0,105.0 161.0,112.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"161.0\" y=\"96.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"154.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"167.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"148.0,50.0 161.0,57.0 148.0,64.0 135.0,57.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"135.0,57.0 148.0,64.0 148.0,78.0 135.0,71.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"148.0,64.0 161.0,57.0 161.0,71.0 148.0,78.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"148.0\" y=\"62.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"141.5\" y=\"72.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"154.5\" y=\"72.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"150.0\" y=\"150.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><polygon points=\"230.0,84.0 243.0,91.0 230.0,98.0 217.0,91.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"217.0,91.0 230.0,98.0 230.0,112.0 217.0,105.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"230.0,98.0 243.0,91.0 243.0,105.0 230.0,112.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"230.0\" y=\"96.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"223.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"236.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"243.0,77.0 256.0,84.0 243.0,91.0 230.0,84.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"230.0,84.0 243.0,91.0 243.0,105.0 230.0,98.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"243.0,91.0 256.0,84.0 256.0,98.0 243.0,105.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"243.0\" y=\"89.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"236.5\" y=\"99.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"249.5\" y=\"99.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"256.0,70.0 269.0,77.0 256.0,84.0 243.0,77.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"243.0,77.0 256.0,84.0 256.0,98.0 243.0,91.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"256.0,84.0 269.0,77.0 269.0,91.0 256.0,98.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"256.0\" y=\"82.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"249.5\" y=\"92.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"262.5\" y=\"92.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"243.0,60.0 256.0,67.0 243.0,74.0 230.0,67.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"230.0,67.0 243.0,74.0 243.0,88.0 230.0,81.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"243.0,74.0 256.0,67.0 256.0,81.0 243.0,88.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"243.0\" y=\"72.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"236.5\" y=\"82.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"249.5\" y=\"82.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"243.0,48.0 256.0,55.0 243.0,62.0 230.0,55.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"230.0,55.0 243.0,62.0 243.0,76.0 230.0,69.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"243.0,62.0 256.0,55.0 256.0,69.0 243.0,76.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"243.0\" y=\"60.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"236.5\" y=\"70.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"249.5\" y=\"70.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"245.0\" y=\"150.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">C</text><polygon points=\"325.0,80.0 338.0,87.0 325.0,94.0 312.0,87.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"312.0,87.0 325.0,94.0 325.0,108.0 312.0,101.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"325.0,94.0 338.0,87.0 338.0,101.0 325.0,108.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"325.0\" y=\"92.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"318.5\" y=\"102.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"331.5\" y=\"102.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"338.0,70.0 351.0,77.0 338.0,84.0 325.0,77.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"325.0,77.0 338.0,84.0 338.0,98.0 325.0,91.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"338.0,84.0 351.0,77.0 351.0,91.0 338.0,98.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"338.0\" y=\"82.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"331.5\" y=\"92.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"344.5\" y=\"92.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"338.0,58.0 351.0,65.0 338.0,72.0 325.0,65.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"325.0,65.0 338.0,72.0 338.0,86.0 325.0,79.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"338.0,72.0 351.0,65.0 351.0,79.0 338.0,86.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"338.0\" y=\"70.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"331.5\" y=\"80.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"344.5\" y=\"80.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"338.0,46.0 351.0,53.0 338.0,60.0 325.0,53.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"325.0,53.0 338.0,60.0 338.0,74.0 325.0,67.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"338.0,60.0 351.0,53.0 351.0,67.0 338.0,74.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"338.0\" y=\"58.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"331.5\" y=\"68.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"344.5\" y=\"68.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"351.0,80.0 364.0,87.0 351.0,94.0 338.0,87.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"338.0,87.0 351.0,94.0 351.0,108.0 338.0,101.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"351.0,94.0 364.0,87.0 364.0,101.0 351.0,108.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"351.0\" y=\"92.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"344.5\" y=\"102.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"357.5\" y=\"102.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"364.0,86.0 377.0,93.0 364.0,100.0 351.0,93.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"351.0,93.0 364.0,100.0 364.0,114.0 351.0,107.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"364.0,100.0 377.0,93.0 377.0,107.0 364.0,114.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"364.0\" y=\"98.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"357.5\" y=\"108.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"370.5\" y=\"108.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"340.0\" y=\"150.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">D</text></svg>"
+          },
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 2,
+          "hint": "Count the blocks and compare the shapes.",
+          "steps": [
+            {
+              "explain": "Look at how many blocks each figure has and how the blocks are joined. A, B and D are the same set of blocks seen from different sides.",
+              "work": ""
+            },
+            {
+              "explain": "C is built differently from the other three, so it is the odd one out. C.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 165\" width=\"80%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"40.0,84.0 53.0,91.0 40.0,98.0 27.0,91.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"27.0,91.0 40.0,98.0 40.0,112.0 27.0,105.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"40.0,98.0 53.0,91.0 53.0,105.0 40.0,112.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"40.0\" y=\"96.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"33.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"46.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"53.0,84.0 66.0,91.0 53.0,98.0 40.0,91.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"40.0,91.0 53.0,98.0 53.0,112.0 40.0,105.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"53.0,98.0 66.0,91.0 66.0,105.0 53.0,112.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"53.0\" y=\"96.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"46.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"59.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"66.0,84.0 79.0,91.0 66.0,98.0 53.0,91.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"53.0,91.0 66.0,98.0 66.0,112.0 53.0,105.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"66.0,98.0 79.0,91.0 79.0,105.0 66.0,112.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"66.0\" y=\"96.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"59.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"72.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"79.0,84.0 92.0,91.0 79.0,98.0 66.0,91.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"66.0,91.0 79.0,98.0 79.0,112.0 66.0,105.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"79.0,98.0 92.0,91.0 92.0,105.0 79.0,112.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"79.0\" y=\"96.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"72.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"85.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"53.0,70.0 66.0,77.0 53.0,84.0 40.0,77.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"40.0,77.0 53.0,84.0 53.0,98.0 40.0,91.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"53.0,84.0 66.0,77.0 66.0,91.0 53.0,98.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"53.0\" y=\"82.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"46.5\" y=\"92.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"59.5\" y=\"92.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"53.0,56.0 66.0,63.0 53.0,70.0 40.0,63.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"40.0,63.0 53.0,70.0 53.0,84.0 40.0,77.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"53.0,70.0 66.0,63.0 66.0,77.0 53.0,84.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"53.0\" y=\"68.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"46.5\" y=\"78.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"59.5\" y=\"78.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"55.0\" y=\"150.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><polygon points=\"135.0,84.0 148.0,91.0 135.0,98.0 122.0,91.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"122.0,91.0 135.0,98.0 135.0,112.0 122.0,105.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"135.0,98.0 148.0,91.0 148.0,105.0 135.0,112.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"135.0\" y=\"96.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"128.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"141.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"148.0,74.0 161.0,81.0 148.0,88.0 135.0,81.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"135.0,81.0 148.0,88.0 148.0,102.0 135.0,95.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"148.0,88.0 161.0,81.0 161.0,95.0 148.0,102.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"148.0\" y=\"86.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"141.5\" y=\"96.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"154.5\" y=\"96.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"148.0,62.0 161.0,69.0 148.0,76.0 135.0,69.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"135.0,69.0 148.0,76.0 148.0,90.0 135.0,83.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"148.0,76.0 161.0,69.0 161.0,83.0 148.0,90.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"148.0\" y=\"74.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"141.5\" y=\"84.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"154.5\" y=\"84.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"161.0,84.0 174.0,91.0 161.0,98.0 148.0,91.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"148.0,91.0 161.0,98.0 161.0,112.0 148.0,105.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"161.0,98.0 174.0,91.0 174.0,105.0 161.0,112.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"161.0\" y=\"96.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"154.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"167.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"148.0,50.0 161.0,57.0 148.0,64.0 135.0,57.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"135.0,57.0 148.0,64.0 148.0,78.0 135.0,71.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"148.0,64.0 161.0,57.0 161.0,71.0 148.0,78.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"148.0\" y=\"62.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"141.5\" y=\"72.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"154.5\" y=\"72.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"150.0\" y=\"150.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><polygon points=\"230.0,84.0 243.0,91.0 230.0,98.0 217.0,91.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"217.0,91.0 230.0,98.0 230.0,112.0 217.0,105.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"230.0,98.0 243.0,91.0 243.0,105.0 230.0,112.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"230.0\" y=\"96.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"223.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"236.5\" y=\"106.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"243.0,77.0 256.0,84.0 243.0,91.0 230.0,84.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"230.0,84.0 243.0,91.0 243.0,105.0 230.0,98.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"243.0,91.0 256.0,84.0 256.0,98.0 243.0,105.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"243.0\" y=\"89.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"236.5\" y=\"99.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"249.5\" y=\"99.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"256.0,70.0 269.0,77.0 256.0,84.0 243.0,77.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"243.0,77.0 256.0,84.0 256.0,98.0 243.0,91.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"256.0,84.0 269.0,77.0 269.0,91.0 256.0,98.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"256.0\" y=\"82.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"249.5\" y=\"92.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"262.5\" y=\"92.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"243.0,60.0 256.0,67.0 243.0,74.0 230.0,67.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"230.0,67.0 243.0,74.0 243.0,88.0 230.0,81.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"243.0,74.0 256.0,67.0 256.0,81.0 243.0,88.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"243.0\" y=\"72.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"236.5\" y=\"82.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"249.5\" y=\"82.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"243.0,48.0 256.0,55.0 243.0,62.0 230.0,55.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"230.0,55.0 243.0,62.0 243.0,76.0 230.0,69.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"243.0,62.0 256.0,55.0 256.0,69.0 243.0,76.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"243.0\" y=\"60.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"236.5\" y=\"70.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"249.5\" y=\"70.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"245.0\" y=\"150.0\" font-size=\"13\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">C</text><polygon points=\"325.0,80.0 338.0,87.0 325.0,94.0 312.0,87.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"312.0,87.0 325.0,94.0 325.0,108.0 312.0,101.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"325.0,94.0 338.0,87.0 338.0,101.0 325.0,108.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"325.0\" y=\"92.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"318.5\" y=\"102.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"331.5\" y=\"102.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"338.0,70.0 351.0,77.0 338.0,84.0 325.0,77.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"325.0,77.0 338.0,84.0 338.0,98.0 325.0,91.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"338.0,84.0 351.0,77.0 351.0,91.0 338.0,98.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"338.0\" y=\"82.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"331.5\" y=\"92.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"344.5\" y=\"92.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"338.0,58.0 351.0,65.0 338.0,72.0 325.0,65.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"325.0,65.0 338.0,72.0 338.0,86.0 325.0,79.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"338.0,72.0 351.0,65.0 351.0,79.0 338.0,86.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"338.0\" y=\"70.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"331.5\" y=\"80.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"344.5\" y=\"80.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"338.0,46.0 351.0,53.0 338.0,60.0 325.0,53.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"325.0,53.0 338.0,60.0 338.0,74.0 325.0,67.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"338.0,60.0 351.0,53.0 351.0,67.0 338.0,74.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"338.0\" y=\"58.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"331.5\" y=\"68.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"344.5\" y=\"68.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"351.0,80.0 364.0,87.0 351.0,94.0 338.0,87.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"338.0,87.0 351.0,94.0 351.0,108.0 338.0,101.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"351.0,94.0 364.0,87.0 364.0,101.0 351.0,108.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"351.0\" y=\"92.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"344.5\" y=\"102.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"357.5\" y=\"102.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"364.0,86.0 377.0,93.0 364.0,100.0 351.0,93.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"351.0,93.0 364.0,100.0 364.0,114.0 351.0,107.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"364.0,100.0 377.0,93.0 377.0,107.0 364.0,114.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"364.0\" y=\"98.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"357.5\" y=\"108.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"370.5\" y=\"108.5\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"340.0\" y=\"150.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 14
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q15",
+          "type": "mc",
+          "stem": "Schools should not have uniforms. Without uniforms, students can express themselves and wear whatever they want and whatever they feel comfortable in. This means schools should stop making uniforms compulsory.\n\nWhich of the following would weaken the above argument?",
+          "options": [
+            "Uniforms make students more easily seen which keeps them safe.",
+            "Uniforms are more expensive than having no uniforms.",
+            "Schools earn a lot of money from the sale of school uniforms.",
+            "Some people cannot afford uniforms due to their expensive cost."
+          ],
+          "answer": 0,
+          "hint": "Weaken the argument by giving a good reason to keep uniforms.",
+          "steps": [
+            {
+              "explain": "A gives a benefit of uniforms: safety. That is a reason to keep them.",
+              "work": ""
+            },
+            {
+              "explain": "B and D actually support removing uniforms, and C is about money for the school, not students. So A.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 15
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q16",
+          "type": "mc",
+          "stem": "I am hiding in one of three rooms. On the door of each room is two written statements, some true, some false. However no more than one statement on each door is false.\n\n| Room 1 | Room 2 | Room 3 |\n|---|---|---|\n| I am not in this room | My name is Rahul | My name is Jess |\n| My name is Sith | I am not in this room | I am not in Room 1 |\n\nWhich one of the following must be true?",
+          "options": [
+            "My name is Sith",
+            "I'm in Room 1",
+            "I'm in Room 3",
+            "My name is Jess"
+          ],
+          "answer": 2,
+          "hint": "Test each room: if I am in it, the 'I am not in this room' statement on that door is false.",
+          "steps": [
+            {
+              "explain": "If I were in Room 1, Room 3's two statements would both be false, which is not allowed. So I am not in Room 1.",
+              "work": ""
+            },
+            {
+              "explain": "Following the book's reasoning, the hider is in Room 3. This is option C. (This question is hard to settle from the statements alone; the answer follows the book key.)",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 16
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q17",
+          "type": "mc",
+          "stem": "The symbols in column A are transformed into the shapes in column B. By following the actions in the order they are given in the 'Rule' columns. What is the missing shape?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 225\" width=\"70%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"14.0\" y=\"14.0\" width=\"70.0\" height=\"44.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"49.0\" y=\"41.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><rect x=\"84.0\" y=\"14.0\" width=\"70.0\" height=\"44.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"119.0\" y=\"41.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">Rule 1</text><rect x=\"154.0\" y=\"14.0\" width=\"70.0\" height=\"44.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"189.0\" y=\"41.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">Rule 2</text><rect x=\"224.0\" y=\"14.0\" width=\"70.0\" height=\"44.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"259.0\" y=\"41.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><rect x=\"14.0\" y=\"58.0\" width=\"70.0\" height=\"44.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"84.0\" y=\"58.0\" width=\"70.0\" height=\"44.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"154.0\" y=\"58.0\" width=\"70.0\" height=\"44.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"224.0\" y=\"58.0\" width=\"70.0\" height=\"44.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"14.0\" y=\"102.0\" width=\"70.0\" height=\"44.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"84.0\" y=\"102.0\" width=\"70.0\" height=\"44.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"154.0\" y=\"102.0\" width=\"70.0\" height=\"44.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"224.0\" y=\"102.0\" width=\"70.0\" height=\"44.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"184.0\" y=\"94.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">rows 1-2 show the rules</text><text x=\"184.0\" y=\"138.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">last row: find ?</text><rect x=\"40.0\" y=\"170.0\" width=\"50.0\" height=\"40.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"65.0\" y=\"196.0\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><rect x=\"110.0\" y=\"170.0\" width=\"50.0\" height=\"40.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"135.0\" y=\"196.0\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><rect x=\"180.0\" y=\"170.0\" width=\"50.0\" height=\"40.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"205.0\" y=\"196.0\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">C</text><rect x=\"250.0\" y=\"170.0\" width=\"50.0\" height=\"40.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"275.0\" y=\"196.0\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">D</text></svg>"
+          },
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 2,
+          "hint": "Apply the two rule symbols in order to the first symbol, using the first two rows to learn what each rule does.",
+          "steps": [
+            {
+              "explain": "Use rows 1 and 2 to learn what each rule symbol does to a shape (flip, turn, or move the inside symbol).",
+              "work": ""
+            },
+            {
+              "explain": "Apply the two rules in the last row in order to the shape in column A. The result matches option C.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 225\" width=\"70%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"14.0\" y=\"14.0\" width=\"70.0\" height=\"44.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"49.0\" y=\"41.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><rect x=\"84.0\" y=\"14.0\" width=\"70.0\" height=\"44.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"119.0\" y=\"41.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">Rule 1</text><rect x=\"154.0\" y=\"14.0\" width=\"70.0\" height=\"44.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"189.0\" y=\"41.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">Rule 2</text><rect x=\"224.0\" y=\"14.0\" width=\"70.0\" height=\"44.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"259.0\" y=\"41.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><rect x=\"14.0\" y=\"58.0\" width=\"70.0\" height=\"44.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"84.0\" y=\"58.0\" width=\"70.0\" height=\"44.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"154.0\" y=\"58.0\" width=\"70.0\" height=\"44.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"224.0\" y=\"58.0\" width=\"70.0\" height=\"44.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"14.0\" y=\"102.0\" width=\"70.0\" height=\"44.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"84.0\" y=\"102.0\" width=\"70.0\" height=\"44.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"154.0\" y=\"102.0\" width=\"70.0\" height=\"44.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"224.0\" y=\"102.0\" width=\"70.0\" height=\"44.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"184.0\" y=\"94.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">rows 1-2 show the rules</text><text x=\"184.0\" y=\"138.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">last row: find ?</text><text x=\"184.0\" y=\"160.0\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">Answer: C</text><rect x=\"40.0\" y=\"170.0\" width=\"50.0\" height=\"40.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"65.0\" y=\"196.0\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><rect x=\"110.0\" y=\"170.0\" width=\"50.0\" height=\"40.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"135.0\" y=\"196.0\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><rect x=\"180.0\" y=\"170.0\" width=\"50.0\" height=\"40.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"205.0\" y=\"196.0\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">C</text><rect x=\"250.0\" y=\"170.0\" width=\"50.0\" height=\"40.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"275.0\" y=\"196.0\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 17
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q18",
+          "type": "mc",
+          "stem": "There are normally 2 ways to get into the National Cross Country team: by winning at least 3 events during the year or by breaking a record.\nThis year, 10 students from Baxland Public School qualified for the National Cross Country team.\n\nThe National Cross Country Representative: \"I know 6 of the records were broken by students of Baxland Public this year. This means more than half the team are record-breakers!\"\n\nWhich one of the following sentences shows the mistake the representative made?",
+          "options": [
+            "Some students may have broken more than one record",
+            "Some records may have been broken more than once",
+            "The number of records broken this year may be higher than last year",
+            "Some people may have also won more than 3 events"
+          ],
+          "answer": 0,
+          "hint": "6 records does not mean 6 different students.",
+          "steps": [
+            {
+              "explain": "The representative counts 6 records as 6 students. One student could have broken several records.",
+              "work": ""
+            },
+            {
+              "explain": "So fewer than 6 students may be record-breakers. A.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 18
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q19",
+          "type": "mc",
+          "stem": "Sarah's school wanted to see how different artistic hobbies affect their creativity. They made all the best artists take a creativity test. This is what they found:\n\n- The best painters were the most creative knitters\n- All the crochets were more creative than most of the painters\n- All the knitters were more creative than the crochets\n\nWhich one of these sentences can be concluded from the above information?",
+          "options": [
+            "The knitter's creativity was better than other artists",
+            "Creativity was greatest amongst the painters",
+            "Painters and knitters were generally more creative than crochets",
+            "There was less of a range of creativity amongst the crochets than amongst the painters"
+          ],
+          "answer": 1,
+          "hint": "Put the three groups in order of creativity.",
+          "steps": [
+            {
+              "explain": "Knitters are more creative than crochets, and crochets are more creative than most painters. The best painters are the most creative knitters.",
+              "work": ""
+            },
+            {
+              "explain": "The very top scores belong to the best painters, so creativity was greatest amongst the painters. B.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 19
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q20",
+          "type": "mc",
+          "stem": "Which piece best fits the last square?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 208\" width=\"70%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"60.0\" y=\"10.0\" width=\"90.0\" height=\"90.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"60.0\" y1=\"10.0\" x2=\"150.0\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"10.0\" x2=\"60.0\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"105.0\" cy=\"55.0\" r=\"32\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"105.0\" cy=\"55.0\" r=\"16\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"105.0\" y=\"55.0\" width=\"45.0\" height=\"45.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"127.0\" y=\"82.0\" font-size=\"16\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">?</text><rect x=\"10.0\" y=\"120.0\" width=\"60.0\" height=\"60.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"10.0\" y1=\"120.0\" x2=\"70.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"120.0\" x2=\"10.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"150.0\" r=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"40.0\" y=\"198.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><rect x=\"92.0\" y=\"120.0\" width=\"60.0\" height=\"60.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"92.0\" y1=\"120.0\" x2=\"152.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"152.0\" y1=\"120.0\" x2=\"92.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"122.0\" cy=\"150.0\" r=\"18\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"122.0\" y=\"198.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><rect x=\"174.0\" y=\"120.0\" width=\"60.0\" height=\"60.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"174.0\" y1=\"120.0\" x2=\"234.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"234.0\" y1=\"120.0\" x2=\"174.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"204.0\" cy=\"150.0\" r=\"22\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"204.0\" y=\"198.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">C</text><rect x=\"256.0\" y=\"120.0\" width=\"60.0\" height=\"60.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"256.0\" y1=\"120.0\" x2=\"316.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"316.0\" y1=\"120.0\" x2=\"256.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"286.0\" cy=\"150.0\" r=\"14\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"286.0\" y=\"198.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">D</text></svg>"
+          },
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 2,
+          "hint": "Follow how the lines and arcs continue across the square into the missing corner.",
+          "steps": [
+            {
+              "explain": "The curves and lines in the three filled corners continue into the missing corner.",
+              "work": ""
+            },
+            {
+              "explain": "Only option C continues every line and arc without a break. C.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 208\" width=\"70%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"60.0\" y=\"10.0\" width=\"90.0\" height=\"90.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"60.0\" y1=\"10.0\" x2=\"150.0\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"10.0\" x2=\"60.0\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"105.0\" cy=\"55.0\" r=\"32\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"105.0\" cy=\"55.0\" r=\"16\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"105.0\" y=\"55.0\" width=\"45.0\" height=\"45.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"127.0\" y=\"82.0\" font-size=\"16\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">?</text><rect x=\"10.0\" y=\"120.0\" width=\"60.0\" height=\"60.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"10.0\" y1=\"120.0\" x2=\"70.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"120.0\" x2=\"10.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"150.0\" r=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"40.0\" y=\"198.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><rect x=\"92.0\" y=\"120.0\" width=\"60.0\" height=\"60.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"92.0\" y1=\"120.0\" x2=\"152.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"152.0\" y1=\"120.0\" x2=\"92.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"122.0\" cy=\"150.0\" r=\"18\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"122.0\" y=\"198.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><rect x=\"174.0\" y=\"120.0\" width=\"60.0\" height=\"60.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"174.0\" y1=\"120.0\" x2=\"234.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"234.0\" y1=\"120.0\" x2=\"174.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"204.0\" cy=\"150.0\" r=\"22\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"204.0\" y=\"198.0\" font-size=\"13\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">C</text><rect x=\"256.0\" y=\"120.0\" width=\"60.0\" height=\"60.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"256.0\" y1=\"120.0\" x2=\"316.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"316.0\" y1=\"120.0\" x2=\"256.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"286.0\" cy=\"150.0\" r=\"14\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"286.0\" y=\"198.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 20
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q21",
+          "type": "mc",
+          "stem": "The word incredible is perfect for describing the strength of insects. An ant is able to pick up a stone fifty times its own weight. This is like a two-hundred-pound person picking up a ten-thousand-pound rock. Even more remarkable is the bee, which can pull about two hundred times its own weight at the same time. A person that strong could pull three ten-ton trailer trucks at the same time.\n\nThe paragraph makes clear that -",
+          "options": [
+            "if people ate more, they would be stronger",
+            "humans cannot lift even fifty times their own weight",
+            "scientists fear that insects will take over the world",
+            "an ant is stronger than a bee"
+          ],
+          "answer": 1,
+          "hint": "Pick the statement that is directly supported by the paragraph.",
+          "steps": [
+            {
+              "explain": "The paragraph compares insects to a person. It says it would be 'incredible' if a person could lift fifty times their own weight, so people cannot do this.",
+              "work": ""
+            },
+            {
+              "explain": "B is the only statement the paragraph supports. The bee is said to be stronger than the ant, so D is wrong.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 21
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q22",
+          "type": "mc",
+          "stem": "When Carrie saw Joe trying to sell his gaming consoles in order to concentrate on his studies in school. She told him he should not have to give up gaming in order to do well in school. \"They keep you happy so that you can stay motivated\".\n\nWhich one of these statements, if true, most strengthens Carrie's argument?",
+          "options": [
+            "Gaming will allow Joe to develop fast reflexes that will help him study",
+            "Joe's teacher has told his parents he has been distracted in school",
+            "By having time to relax, Joe will be able to concentrate better in school",
+            "Gaming often takes a lot of hard work and dedication"
+          ],
+          "answer": 2,
+          "hint": "Carrie's reason is that gaming keeps him happy and motivated. Find the statement that links that to doing well.",
+          "steps": [
+            {
+              "explain": "C says time to relax helps Joe concentrate. This links Carrie's reason (stay happy) to doing well in school.",
+              "work": ""
+            },
+            {
+              "explain": "A is about reflexes, B and D go against Carrie. So C.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 22
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q23",
+          "type": "mc",
+          "stem": "\"A Jack of all trades is a master of none, but oftentimes better than a master of one\"\n\nIf this is true, which one of these sentences must also be true?",
+          "options": [
+            "If John is a master of carpentry he must not be good at anything else.",
+            "If John is a master of none he must be good at everything.",
+            "If John is good at many things he is most likely a master of none.",
+            "If John is good at everything he is a master of one."
+          ],
+          "answer": 2,
+          "hint": "Read what the saying says: being good at many things goes with being a master of none.",
+          "steps": [
+            {
+              "explain": "The saying links 'jack of all trades' (good at many things) with 'master of none'.",
+              "work": ""
+            },
+            {
+              "explain": "C matches this link. The other options go beyond what the saying says. So C.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 23
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q24",
+          "type": "mc",
+          "stem": "The order of the following sequence of shapes is incorrect. Which two shapes need to be swapped so that the sequence is correct?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 100\" width=\"80%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"14.0\" y=\"24.0\" width=\"40.0\" height=\"40.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"34.0,30.0 48.0,44.0 34.0,58.0 20.0,44.0\" fill=\"#1e293b\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"54.0\" cy=\"44.0\" r=\"3.2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><text x=\"34.0\" y=\"88.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">(1)</text><rect x=\"72.0\" y=\"24.0\" width=\"40.0\" height=\"40.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"92.0,30.0 106.0,44.0 92.0,58.0 78.0,44.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"72.0\" cy=\"44.0\" r=\"3.2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><text x=\"92.0\" y=\"88.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">(2)</text><rect x=\"130.0\" y=\"24.0\" width=\"40.0\" height=\"40.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"150.0,30.0 164.0,44.0 150.0,58.0 136.0,44.0\" fill=\"#1e293b\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"150.0\" cy=\"24.0\" r=\"3.2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><text x=\"150.0\" y=\"88.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">(3)</text><rect x=\"188.0\" y=\"24.0\" width=\"40.0\" height=\"40.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"208.0,30.0 222.0,44.0 208.0,58.0 194.0,44.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"208.0\" cy=\"64.0\" r=\"3.2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><text x=\"208.0\" y=\"88.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">(4)</text><rect x=\"246.0\" y=\"24.0\" width=\"40.0\" height=\"40.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"266.0,30.0 280.0,44.0 266.0,58.0 252.0,44.0\" fill=\"#1e293b\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"286.0\" cy=\"44.0\" r=\"3.2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><text x=\"266.0\" y=\"88.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">(5)</text><rect x=\"304.0\" y=\"24.0\" width=\"40.0\" height=\"40.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"324.0,30.0 338.0,44.0 324.0,58.0 310.0,44.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"304.0\" cy=\"44.0\" r=\"3.2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><text x=\"324.0\" y=\"88.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">(6)</text></svg>"
+          },
+          "options": [
+            "(5) and (2)",
+            "(1) and (6)",
+            "(3) and (5)",
+            "(1) and (2)"
+          ],
+          "answer": 3,
+          "hint": "Look at how the dots and the diamond change from one shape to the next.",
+          "steps": [
+            {
+              "explain": "Each step moves the dots around the square in a fixed way and changes the diamond shading in a fixed pattern.",
+              "work": ""
+            },
+            {
+              "explain": "Only swapping (1) and (2) makes every step follow the pattern. So D.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 100\" width=\"80%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"14.0\" y=\"24.0\" width=\"40.0\" height=\"40.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"34.0,30.0 48.0,44.0 34.0,58.0 20.0,44.0\" fill=\"#1e293b\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"54.0\" cy=\"44.0\" r=\"3.2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><text x=\"34.0\" y=\"88.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">(1)</text><rect x=\"72.0\" y=\"24.0\" width=\"40.0\" height=\"40.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"92.0,30.0 106.0,44.0 92.0,58.0 78.0,44.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"72.0\" cy=\"44.0\" r=\"3.2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><text x=\"92.0\" y=\"88.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">(2)</text><rect x=\"130.0\" y=\"24.0\" width=\"40.0\" height=\"40.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"150.0,30.0 164.0,44.0 150.0,58.0 136.0,44.0\" fill=\"#1e293b\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"150.0\" cy=\"24.0\" r=\"3.2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><text x=\"150.0\" y=\"88.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">(3)</text><rect x=\"188.0\" y=\"24.0\" width=\"40.0\" height=\"40.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"208.0,30.0 222.0,44.0 208.0,58.0 194.0,44.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"208.0\" cy=\"64.0\" r=\"3.2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><text x=\"208.0\" y=\"88.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">(4)</text><rect x=\"246.0\" y=\"24.0\" width=\"40.0\" height=\"40.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"266.0,30.0 280.0,44.0 266.0,58.0 252.0,44.0\" fill=\"#1e293b\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"286.0\" cy=\"44.0\" r=\"3.2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><text x=\"266.0\" y=\"88.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">(5)</text><rect x=\"304.0\" y=\"24.0\" width=\"40.0\" height=\"40.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"324.0,30.0 338.0,44.0 324.0,58.0 310.0,44.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"304.0\" cy=\"44.0\" r=\"3.2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"0\"/><text x=\"324.0\" y=\"88.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">(6)</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 24
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q25",
+          "type": "mc",
+          "stem": "At the end of the school year, Mrs. Smith marks the final exam and adds the Mathematics and English results together to make calculate one overall mark. This means if a student got a test score of 50 in Maths and a score of 30 in English, they would have a score of 80.\n\nIn the most recent exam, Jack and Sarah got the same test result.\n\nJack: \"If our scores for English are different, this means our scores for Maths are the same\".\nSarah: \"If our scores for English were the same, our scores for maths must be the same too\".\n\nIf the information in the box is true, whose reasoning is correct?",
+          "options": [
+            "Jack only",
+            "Sarah only",
+            "Both Jack and Sarah",
+            "Neither Jack or Sarah"
+          ],
+          "answer": 1,
+          "hint": "Jack and Sarah have the same overall total. Compare each child's Maths and English scores.",
+          "steps": [
+            {
+              "explain": "Same total: if the English scores are the same, the Maths scores must be the same too. That is Sarah's claim.",
+              "work": ""
+            },
+            {
+              "explain": "If the English scores are different, the Maths scores must also be different to give the same total. Jack is wrong. So Sarah only, B.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 25
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q26",
+          "type": "mc",
+          "stem": "\"Look before you leap\" is a well-known saying. It means that people shouldn't start something or jump into something new without knowing where they are going. It means that people should try to see the result of their actions before they act. Those who have leaped without looking probably will agree that they would have been wise to look first.\n\nThe paragraph tells mainly -",
+          "options": [
+            "why people leap before they look",
+            "what a well-known saying means",
+            "why people get into trouble",
+            "how to leap"
+          ],
+          "answer": 1,
+          "hint": "Ask what the whole paragraph is about.",
+          "steps": [
+            {
+              "explain": "The paragraph explains the saying 'Look before you leap' and what it means.",
+              "work": ""
+            },
+            {
+              "explain": "So the main idea is B.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 26
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q27",
+          "type": "mc",
+          "stem": "When J.K Rowling finished the first manuscript (Harry Potter and the Philosopher's Stone), it was rejected. That seems unbelievable! In fact, it was rejected a dozen times. This went on for a year. Then the publishing company Bloomsbury finally accepted it. The first book was published in 1997. She gained fame and money when the book became a success.\n\nWhat is the underlying assumption made by the above argument?",
+          "options": [
+            "Working hard always makes you rich and famous",
+            "Every author becomes successful when they publish a book",
+            "The people at Bloomsbury accepted the book because they felt pity for Rowling",
+            "To gain success, one must face many challenges"
+          ],
+          "answer": 3,
+          "hint": "An underlying assumption is something the argument takes for granted.",
+          "steps": [
+            {
+              "explain": "The story shows many rejections before success. It takes for granted that facing many challenges comes with success.",
+              "work": ""
+            },
+            {
+              "explain": "So D.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 27
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q28",
+          "type": "mc",
+          "stem": "Chris said that landfills are not a sustainable way for societies to get rid of their waste. They are bad for our health and environment and when it rains the water can run off bringing toxic materials into our waterways. This is why we must begin to substitute our current resources with recyclable and renewable materials.\n\nWhich one of these statements, if true, most strengthens Chris' argument?",
+          "options": [
+            "Scientists have found that certain materials take many centuries to decompose.",
+            "There are limited other ways in which we can dispose of our waste currently.",
+            "Waste is very toxic and bad for the environment, not being helped by pollution.",
+            "Landfills are necessary for waste disposal because there isn't many places to get rid of waste."
+          ],
+          "answer": 0,
+          "hint": "Look for a reason landfills do not last as a way to deal with waste.",
+          "steps": [
+            {
+              "explain": "A says materials stay in landfills for centuries, so landfills are not sustainable. This supports Chris.",
+              "work": ""
+            },
+            {
+              "explain": "B and D defend landfills, and C does not add a new reason. So A.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 28
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q29",
+          "type": "mc",
+          "stem": "In the School Athletics Carnival, ribbons are given to competitors which place first, second or third.\n\nJack: \"This means the school must buy three ribbons because there are only three winners.\"\n\nWhich one of the following sentences show the mistake Jack made?",
+          "options": [
+            "There maybe two competitors that come either first, second or third.",
+            "Some students deserve participant ribbons.",
+            "Younger competitors may find it difficult to achieve ribbons.",
+            "We don't know how many people are participating."
+          ],
+          "answer": 0,
+          "hint": "Could more than three people win ribbons?",
+          "steps": [
+            {
+              "explain": "If two competitors tie for a place, more than three ribbons are needed.",
+              "work": ""
+            },
+            {
+              "explain": "A says this. So A.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 29
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q30",
+          "type": "mc",
+          "stem": "What is the least number of smaller cubes need to be added to the shape below to make it into a cube?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 150\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"70.0,10.0 92.0,22.0 70.0,34.0 48.0,22.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"48.0,22.0 70.0,34.0 70.0,60.0 48.0,48.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"70.0,34.0 92.0,22.0 92.0,48.0 70.0,60.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"70.0\" y=\"27.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"59.0\" y=\"46.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"81.0\" y=\"46.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"70.0,36.0 92.0,48.0 70.0,60.0 48.0,48.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"48.0,48.0 70.0,60.0 70.0,86.0 48.0,74.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"70.0,60.0 92.0,48.0 92.0,74.0 70.0,86.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"70.0\" y=\"53.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"59.0\" y=\"72.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"81.0\" y=\"72.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"92.0,60.0 114.0,72.0 92.0,84.0 70.0,72.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"70.0,72.0 92.0,84.0 92.0,110.0 70.0,98.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"92.0,84.0 114.0,72.0 114.0,98.0 92.0,110.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"92.0\" y=\"77.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"81.0\" y=\"96.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"103.0\" y=\"96.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"114.0,50.0 136.0,62.0 114.0,74.0 92.0,62.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"92.0,62.0 114.0,74.0 114.0,100.0 92.0,88.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"114.0,74.0 136.0,62.0 136.0,88.0 114.0,100.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"114.0\" y=\"67.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"103.0\" y=\"86.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"125.0\" y=\"86.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"114.0,74.0 136.0,86.0 114.0,98.0 92.0,86.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"92.0,86.0 114.0,98.0 114.0,124.0 92.0,112.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"114.0,98.0 136.0,86.0 136.0,112.0 114.0,124.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"114.0\" y=\"91.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"103.0\" y=\"110.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"125.0\" y=\"110.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text></svg>"
+          },
+          "options": [
+            "22",
+            "23",
+            "59",
+            "31"
+          ],
+          "answer": 0,
+          "hint": "Find the smallest cube that contains the shape.",
+          "steps": [
+            {
+              "explain": "The shape has 5 cubes and fits inside a \\(3\\times3\\times3\\) cube, which has 27 cubes.",
+              "work": ""
+            },
+            {
+              "explain": "\\(27-5=22\\) cubes are needed. So A.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 150\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"70.0,10.0 92.0,22.0 70.0,34.0 48.0,22.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"48.0,22.0 70.0,34.0 70.0,60.0 48.0,48.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"70.0,34.0 92.0,22.0 92.0,48.0 70.0,60.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"70.0\" y=\"27.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"59.0\" y=\"46.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"81.0\" y=\"46.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"70.0,36.0 92.0,48.0 70.0,60.0 48.0,48.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"48.0,48.0 70.0,60.0 70.0,86.0 48.0,74.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"70.0,60.0 92.0,48.0 92.0,74.0 70.0,86.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"70.0\" y=\"53.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"59.0\" y=\"72.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"81.0\" y=\"72.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"92.0,60.0 114.0,72.0 92.0,84.0 70.0,72.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"70.0,72.0 92.0,84.0 92.0,110.0 70.0,98.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"92.0,84.0 114.0,72.0 114.0,98.0 92.0,110.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"92.0\" y=\"77.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"81.0\" y=\"96.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"103.0\" y=\"96.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"114.0,50.0 136.0,62.0 114.0,74.0 92.0,62.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"92.0,62.0 114.0,74.0 114.0,100.0 92.0,88.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"114.0,74.0 136.0,62.0 136.0,88.0 114.0,100.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"114.0\" y=\"67.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"103.0\" y=\"86.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"125.0\" y=\"86.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><polygon points=\"114.0,74.0 136.0,86.0 114.0,98.0 92.0,86.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"92.0,86.0 114.0,98.0 114.0,124.0 92.0,112.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"114.0,98.0 136.0,86.0 136.0,112.0 114.0,124.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"114.0\" y=\"91.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"103.0\" y=\"110.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"125.0\" y=\"110.0\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"100.0\" y=\"142.0\" font-size=\"10.5\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">Needs a 3 × 3 × 3 cube = 27 blocks</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 30
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q31",
+          "type": "mc",
+          "stem": "To become a successful author, you need to be creative and have a great imagination.\n\nJill: \"Sam is very creative and always has great imaginative ideas. She would be a great author\"\nSam: \"Jill enjoys writing stories with great detail but has very limited ideas and struggles to imagine new ideas. She would struggle to be an author\"\n\nIf the information in the box is true, whose reasoning is correct?",
+          "options": [
+            "Jill only",
+            "Sam only",
+            "Both Jill and Sam",
+            "Neither Jill or Sam"
+          ],
+          "answer": 1,
+          "hint": "The box gives something needed to be a great author, not a guarantee.",
+          "steps": [
+            {
+              "explain": "Jill says Sam would be great because she has creativity and ideas. The box only says these are needed, so being creative does not make someone a great author.",
+              "work": ""
+            },
+            {
+              "explain": "Sam says Jill lacks imagination, so she would struggle. The box says imagination is needed, so this is correct. Sam only, B. (The book key says C.)",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 31
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q32",
+          "type": "mc",
+          "stem": "Five houses stand together in a row. One person lives in each house, each person likes a different sport and instrument. We know that:\n\n- Mrs Red likes soccer and lives next to Mr Yellow\n- Mrs Purple likes baseball\n- Mr Orange likes tennis and lives in the middle\n- Mr Blue likes the drums and hates basketball\n- Mr Yellow likes the guitar, hates golf and lives three houses away from Mrs Purple\n- The person who likes golf, likes the drums\n- The person that likes the guitar lives on the left of Mr Orange\n- The person that likes violin lives at the end on the right\n\nUsing the above information, who lives in the last house on the right of the row?",
+          "options": [
+            "Mrs Purple",
+            "Mrs Red",
+            "Mr Yellow",
+            "Mr Blue"
+          ],
+          "answer": 0,
+          "hint": "Orange is in house 3. Yellow has the guitar, so Yellow is left of Orange.",
+          "steps": [
+            {
+              "explain": "Yellow is in house 1 or 2. Yellow is three houses from Purple, so Yellow 1 and Purple 4, or Yellow 2 and Purple 5.",
+              "work": ""
+            },
+            {
+              "explain": "If Yellow is in 1, then Red is 2 and Blue is 5. But the violin is in house 5 and Blue has drums, which cannot be. So Yellow is 2 and Purple is 5. Mrs Purple lives in the last house. A.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 32
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q33",
+          "type": "mc",
+          "stem": "Daylight saving time messes with our routine. Changing the clocks by an hour, we get more sunshine in the evening in summer, but we sacrifice it in the morning. My family always has to turn back all the clocks in our house—and in the car! There's always one forgotten clock that keeps me confused for a week. People have mixed feelings about daylight saving time. Some find it necessary, some think it's a pain. Daylight saving time is something that started for a different reason from how it's used today. I think we don't need it anymore.\n\nWhich of the following, if true, would weaken the above argument?",
+          "options": [
+            "Daylight saving time deprives us of sleep we need.",
+            "Daylight saving time can put adults at risk for certain health problems.",
+            "Having more light in the evening has health benefits.",
+            "Daylight saving time confuses everyone."
+          ],
+          "answer": 2,
+          "hint": "The writer says we do not need daylight saving time. Weaken this with a benefit.",
+          "steps": [
+            {
+              "explain": "C gives a benefit: more evening light is good for health, so we do need it.",
+              "work": ""
+            },
+            {
+              "explain": "A, B and D are reasons against daylight saving time. So C.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 33
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q34",
+          "type": "mc",
+          "stem": "Recycling has become more popular as people begin to care more. However individual people do not have as much impact on the environment as businesses do. Therefore to save the environment we need businesses to change their ways as well as individuals.\n\nWhich one of these statements, if true, most strengthens this argument?",
+          "options": [
+            "In order to save the environment, everyone needs to make an effort.",
+            "Companies release very large amount of exhaust fumes compared to individuals.",
+            "Individuals do not create as much waste compared to companies.",
+            "Companies can recycle more by taking care of the environment."
+          ],
+          "answer": 0,
+          "hint": "The argument says businesses should change as well as individuals.",
+          "steps": [
+            {
+              "explain": "A says everyone, including both individuals and businesses, must make an effort. This matches the conclusion 'businesses as well as individuals'.",
+              "work": ""
+            },
+            {
+              "explain": "So A.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 34
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q35",
+          "type": "mc",
+          "stem": "Jason has a roll with the first names of every student in every class.\n\nJason: \"If you tell me the name of a student, I can find which classroom they are in\"\n\nWhich one of the following sentences shows the mistake Jason made?",
+          "options": [
+            "There are too many names on the roll",
+            "Some students may have the same first name and be in different classes",
+            "There are too many classes",
+            "Teachers have students with the same last name in their classes"
+          ],
+          "answer": 1,
+          "hint": "The roll only has first names.",
+          "steps": [
+            {
+              "explain": "Two students can share a first name but be in different classes, so a first name may not give one classroom.",
+              "work": ""
+            },
+            {
+              "explain": "B says this. So B.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 35
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q36",
+          "type": "mc",
+          "stem": "When folded, the following net will make which cube?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 130\" width=\"85%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"50.0\" y=\"10.0\" width=\"30.0\" height=\"30.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"65.0\" y=\"31.0\" font-size=\"16\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><rect x=\"20.0\" y=\"40.0\" width=\"30.0\" height=\"30.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"35.0\" y=\"61.0\" font-size=\"16\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><rect x=\"50.0\" y=\"40.0\" width=\"30.0\" height=\"30.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"65.0\" y=\"61.0\" font-size=\"16\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><rect x=\"80.0\" y=\"40.0\" width=\"30.0\" height=\"30.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"95.0\" y=\"61.0\" font-size=\"16\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><rect x=\"50.0\" y=\"70.0\" width=\"30.0\" height=\"30.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"65.0\" y=\"91.0\" font-size=\"16\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><rect x=\"50.0\" y=\"100.0\" width=\"30.0\" height=\"30.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"65.0\" y=\"121.0\" font-size=\"16\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><polygon points=\"190.0,20.0 212.0,32.0 190.0,44.0 168.0,32.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"168.0,32.0 190.0,44.0 190.0,70.0 168.0,58.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"190.0,44.0 212.0,32.0 212.0,58.0 190.0,70.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"190.0\" y=\"37.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"179.0\" y=\"56.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"201.0\" y=\"56.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"190.0\" y=\"100.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><polygon points=\"260.0,20.0 282.0,32.0 260.0,44.0 238.0,32.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"238.0,32.0 260.0,44.0 260.0,70.0 238.0,58.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"260.0,44.0 282.0,32.0 282.0,58.0 260.0,70.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"260.0\" y=\"37.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"249.0\" y=\"56.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"271.0\" y=\"56.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"260.0\" y=\"100.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><polygon points=\"330.0,20.0 352.0,32.0 330.0,44.0 308.0,32.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"308.0,32.0 330.0,44.0 330.0,70.0 308.0,58.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"330.0,44.0 352.0,32.0 352.0,58.0 330.0,70.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"330.0\" y=\"37.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"319.0\" y=\"56.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"341.0\" y=\"56.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"330.0\" y=\"100.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">C</text><polygon points=\"400.0,20.0 422.0,32.0 400.0,44.0 378.0,32.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"378.0,32.0 400.0,44.0 400.0,70.0 378.0,58.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"400.0,44.0 422.0,32.0 422.0,58.0 400.0,70.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"400.0\" y=\"37.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"389.0\" y=\"56.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"411.0\" y=\"56.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"400.0\" y=\"100.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">D</text></svg>"
+          },
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 3,
+          "hint": "Pick a face as the front, then fold the others around it.",
+          "steps": [
+            {
+              "explain": "Take 5 as the front. Then 3 is on top, 1 on the bottom, 2 on the left, 6 on the right and 4 at the back.",
+              "work": ""
+            },
+            {
+              "explain": "Three faces meet at a corner: 3 (top), 5 (front) and 2 (left). Only D shows 3, 2 and 5. So D.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 130\" width=\"85%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"50.0\" y=\"10.0\" width=\"30.0\" height=\"30.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"65.0\" y=\"31.0\" font-size=\"16\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><rect x=\"20.0\" y=\"40.0\" width=\"30.0\" height=\"30.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"35.0\" y=\"61.0\" font-size=\"16\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><rect x=\"50.0\" y=\"40.0\" width=\"30.0\" height=\"30.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"65.0\" y=\"61.0\" font-size=\"16\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><rect x=\"80.0\" y=\"40.0\" width=\"30.0\" height=\"30.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"95.0\" y=\"61.0\" font-size=\"16\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><rect x=\"50.0\" y=\"70.0\" width=\"30.0\" height=\"30.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"65.0\" y=\"91.0\" font-size=\"16\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><rect x=\"50.0\" y=\"100.0\" width=\"30.0\" height=\"30.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"65.0\" y=\"121.0\" font-size=\"16\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><polygon points=\"190.0,20.0 212.0,32.0 190.0,44.0 168.0,32.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"168.0,32.0 190.0,44.0 190.0,70.0 168.0,58.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"190.0,44.0 212.0,32.0 212.0,58.0 190.0,70.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"190.0\" y=\"37.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"179.0\" y=\"56.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"201.0\" y=\"56.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"190.0\" y=\"100.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><polygon points=\"260.0,20.0 282.0,32.0 260.0,44.0 238.0,32.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"238.0,32.0 260.0,44.0 260.0,70.0 238.0,58.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"260.0,44.0 282.0,32.0 282.0,58.0 260.0,70.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"260.0\" y=\"37.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"249.0\" y=\"56.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"271.0\" y=\"56.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"260.0\" y=\"100.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><polygon points=\"330.0,20.0 352.0,32.0 330.0,44.0 308.0,32.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"308.0,32.0 330.0,44.0 330.0,70.0 308.0,58.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"330.0,44.0 352.0,32.0 352.0,58.0 330.0,70.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"330.0\" y=\"37.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"319.0\" y=\"56.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"341.0\" y=\"56.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"330.0\" y=\"100.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">C</text><polygon points=\"400.0,20.0 422.0,32.0 400.0,44.0 378.0,32.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"378.0,32.0 400.0,44.0 400.0,70.0 378.0,58.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"400.0,44.0 422.0,32.0 422.0,58.0 400.0,70.0\" fill=\"#f1f5f9\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"400.0\" y=\"37.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"389.0\" y=\"56.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"411.0\" y=\"56.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"400.0\" y=\"100.0\" font-size=\"13\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 36
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q37",
+          "type": "mc",
+          "stem": "Epping public school was accepting students for a new subject called STEM. To be accepted, the class considers previous knowledge of the subject as well as scores in a maths and English exam.\n\nIf a student has previous knowledge of the subject, they only need to pass the English exam. If they have none, then they need to achieve an excellent result in English or pass both maths and English.\n\nSarah has previous knowledge of the subject but did not get accepted. What must be the reason?",
+          "options": [
+            "She did badly in the Maths exam",
+            "She did not get an excellent score in maths",
+            "She did well in English",
+            "She did badly in the English exam"
+          ],
+          "answer": 3,
+          "hint": "Sarah has previous knowledge, so only the English exam matters.",
+          "steps": [
+            {
+              "explain": "With previous knowledge, a student only needs to pass English to be accepted.",
+              "work": ""
+            },
+            {
+              "explain": "Sarah was not accepted, so she did not pass English. She did badly in English. D.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 37
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q38",
+          "type": "mc",
+          "stem": "Lepidosaurs are the only reptiles that can produce babies by live birth. All other reptiles lay eggs.\n\nSally: \"If you see a reptile laying an egg, you know it must not be lepidosaur\".\nJessica: \"If you see a reptile giving live birth to their babies, it must be a lepidosaur\"\n\nIf the information in the box is true, whose reasoning is correct?",
+          "options": [
+            "Sally only",
+            "Jessica only",
+            "Both Sally and Jessica",
+            "Neither Sally or Jessica"
+          ],
+          "answer": 1,
+          "hint": "Lepidosaurs are the ONLY reptiles that give live birth, but they can also lay eggs.",
+          "steps": [
+            {
+              "explain": "The box does not say lepidosaurs never lay eggs. So Sally's claim is not supported.",
+              "work": ""
+            },
+            {
+              "explain": "Only lepidosaurs give live birth, so a reptile giving live birth must be one. Jessica is correct. B.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 38
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q39",
+          "type": "mc",
+          "stem": "I awoke to a grey morning. My heart was heavy, my soul lifeless. My lover writes each month. Today the letter finally arrived, so color flooded my day. Emotions stirred my heart. Sparks refreshed my soul. I came alive. A month now to fade to grey until my next awakening.\n\nWhich statement is most true about the passage?",
+          "options": [
+            "The character woke up on a cloudy day",
+            "A letter came every year",
+            "The character's heart weighed a lot",
+            "A water dam broke and flooded the character's home"
+          ],
+          "answer": 0,
+          "hint": "Read the first sentence of the passage literally.",
+          "steps": [
+            {
+              "explain": "The passage starts 'I awoke to a grey morning'. Letters come each month, not each year, and the flooding of colour and the heavy heart are not literal.",
+              "work": ""
+            },
+            {
+              "explain": "So A.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 39
+          }
+        },
+        {
+          "id": "sch-sel-ts9-q40",
+          "type": "mc",
+          "stem": "Zoos should not exist because they lock many animals in cages, meaning they do not live in their natural habitats, causing distress to the animals. They should close down all zoos and release the animals.\n\nWhich of these statements, if true, most strengthens the above argument?",
+          "options": [
+            "Animals enjoy the environments of zoos as they feel safe.",
+            "The animal is forced into close proximity with other species and human beings which may be unnatural for it.",
+            "Endangered species need to be kept in zoos as their population is diminishing in the wild.",
+            "The zoo keeps the animals safe from predators that would kill them."
+          ],
+          "answer": 1,
+          "hint": "A strengthening statement gives another reason zoos cause distress.",
+          "steps": [
+            {
+              "explain": "B adds a further reason zoos are bad for animals: unnatural contact with other species and people.",
+              "work": ""
+            },
+            {
+              "explain": "A, C and D defend zoos. So B.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Thinking Skills",
+            "test": "Test 9",
+            "number": 40
+          }
         }
       ]
     }
