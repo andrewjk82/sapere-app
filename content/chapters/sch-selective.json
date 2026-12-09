@@ -64415,6 +64415,836 @@
             "test": "Scholarship Paper 15",
             "number": 25
           }
+        },
+        {
+          "id": "sch-sel-cs16-q1",
+          "type": "mc",
+          "stem": "How many odd numbers less than 60 are exactly divisible by 3?",
+          "options": [
+            "9",
+            "10",
+            "18",
+            "27"
+          ],
+          "answer": 1,
+          "hint": "List the odd multiples of 3.",
+          "steps": [
+            {
+              "explain": "Odd multiples of 3 below 60: 3, 9, 15, 21, 27, 33, 39, 45, 51, 57.",
+              "work": ""
+            },
+            {
+              "explain": "There are 10 of them.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 16",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-cs16-q2",
+          "type": "mc",
+          "stem": "A rectangle has length 24cm and breadth 6cm. The length of the side of a square with the same area as this rectangle is",
+          "options": [
+            "16cm",
+            "12cm",
+            "9cm",
+            "18cm"
+          ],
+          "answer": 1,
+          "hint": "Find the area, then take the square root.",
+          "steps": [
+            {
+              "explain": "Area \\(=24\\times6=144\\) cm\\(^2\\).",
+              "work": ""
+            },
+            {
+              "explain": "Side of square \\(=\\sqrt{144}=12\\) cm.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 16",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-cs16-q3",
+          "type": "mc",
+          "stem": "Four swimmers P, Q, R and S all start a race together. R can swim faster than S. P can swim faster than Q. S can swim faster than Q. R can swim faster than P. Which swimmer should win the race?",
+          "options": [
+            "P",
+            "Q",
+            "R",
+            "S"
+          ],
+          "answer": 2,
+          "hint": "Write each statement with the symbol \\(>\\) meaning \"swims faster than\".",
+          "steps": [
+            {
+              "explain": "\\(R>S\\), \\(P>Q\\), \\(S>Q\\), \\(R>P\\). So \\(R>S>Q\\) and \\(R>P>Q\\).",
+              "work": ""
+            },
+            {
+              "explain": "R is faster than S, P and Q, so R should win.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 16",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-cs16-q4",
+          "type": "mc",
+          "stem": "Car X travels for \\(\\dfrac{1}{2}\\) an hour at a certain speed, whilst car Y travels for 1 hour at half the speed of car X. Car X travels",
+          "options": [
+            "four times as far as car Y.",
+            "twice as far as car Y.",
+            "half as far as car Y.",
+            "the same distance as car Y."
+          ],
+          "answer": 3,
+          "hint": "Let car X's speed be 60 km/h.",
+          "steps": [
+            {
+              "explain": "X: \\(\\dfrac{1}{2}\\times60=30\\) km.",
+              "work": ""
+            },
+            {
+              "explain": "Y travels at 30 km/h for 1 hour: 30 km. They travel the same distance.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 16",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-cs16-q5",
+          "type": "mc",
+          "stem": "Five square pieces of cardboard each have side 1 cm. A pattern is formed using the five pieces by placing each piece flat on a table so that each piece must touch at least one other piece of cardboard. The pattern with the largest perimeter has perimeter",
+          "options": [
+            "12cm",
+            "10cm",
+            "20cm",
+            "24cm"
+          ],
+          "answer": 2,
+          "hint": "Each square has perimeter 4 cm, so the largest possible total is when squares touch only at corners.",
+          "steps": [
+            {
+              "explain": "Squares touching only at a corner lose no perimeter, so the largest perimeter occurs when the squares are joined corner to corner in a chain.",
+              "work": ""
+            },
+            {
+              "explain": "Perimeter \\(=5\\times4=20\\) cm.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 16",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-cs16-q6",
+          "type": "mc",
+          "stem": "A girl has twice as many 20c coins as she has 5c coins. If she changed all the 5c coins for 10c coins, she would then have",
+          "options": [
+            "two thirds as many coins as before.",
+            "five sixths as many coins as before.",
+            "three quarters as many coins as before.",
+            "four fifths as many coins as before."
+          ],
+          "answer": 1,
+          "hint": "Try numbers: 40 twenty-cent coins and 20 five-cent coins.",
+          "steps": [
+            {
+              "explain": "She has \\(40+20=60\\) coins. The 20 five-cent coins (\\(\\$1\\)) are changed for 10 ten-cent coins.",
+              "work": ""
+            },
+            {
+              "explain": "She now has \\(40+10=50\\) coins, which is \\(\\dfrac{50}{60}=\\dfrac{5}{6}\\) as many.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 16",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-cs16-q7",
+          "type": "mc",
+          "stem": "If \\(t\\) and \\(u\\) represent numbers, then the statement \\(t-u=u-t\\) is true",
+          "options": [
+            "only if \\(t=u\\)",
+            "only if \\(t=0\\) or \\(u=0\\)",
+            "for all possible values of \\(t\\) or \\(u\\)",
+            "for no values of \\(t\\) or \\(u\\)"
+          ],
+          "answer": 0,
+          "hint": "Try each answer.",
+          "steps": [
+            {
+              "explain": "If \\(t=u\\), say \\(t=u=5\\): \\(5-5=5-5\\) is true.",
+              "work": ""
+            },
+            {
+              "explain": "If \\(t=0\\), \\(u=5\\): \\(0-5\\neq5-0\\); if \\(t=7\\), \\(u=4\\): \\(7-4\\neq4-7\\). So it is true only when \\(t=u\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 16",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-cs16-q8",
+          "type": "mc",
+          "stem": "A jar full of jam weighs 541g. Half full of jam, it weighs 315g. The empty jar must weigh",
+          "options": [
+            "232g",
+            "116g",
+            "89g",
+            "95g"
+          ],
+          "answer": 2,
+          "hint": "The difference between the two weights is half the jam.",
+          "steps": [
+            {
+              "explain": "Half the jam weighs \\(541-315=226\\) g, so all the jam weighs \\(2\\times226=452\\) g.",
+              "work": ""
+            },
+            {
+              "explain": "The empty jar weighs \\(541-452=89\\) g.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 16",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-cs16-q9",
+          "type": "mc",
+          "stem": "A woman sees the hands of a clock in the mirror, but she cannot see the numbers on the clock face. If the time appears to be 6:45, the time shown on the clock face is",
+          "options": [
+            "5:15",
+            "3:25",
+            "6:15",
+            "6:45"
+          ],
+          "answer": 0,
+          "hint": "A mirror reflects the hands in the vertical line through 12 and 6.",
+          "steps": [
+            {
+              "explain": "In the reflection the hour hand and minute hand each swap sides of the 12-6 line.",
+              "work": ""
+            },
+            {
+              "explain": "A clock reading 5:15 looks like 6:45 in a mirror, so the clock face shows 5:15.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 16",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-cs16-q10",
+          "type": "mc",
+          "stem": "A farmer fences a rectangular area 150m long and 120m wide. The fence posts are spaced 10m apart with a post at each corner. How many posts are there along one of the longer sides of the fence?",
+          "options": [
+            "14",
+            "15",
+            "16",
+            "17"
+          ],
+          "answer": 2,
+          "hint": "Count the 10 m spaces, then add one for the end post.",
+          "steps": [
+            {
+              "explain": "\\(150\\div10=15\\) spaces.",
+              "work": ""
+            },
+            {
+              "explain": "Posts \\(=15+1=16\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 16",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-cs16-q11",
+          "type": "mc",
+          "stem": "A farmer fences a rectangular area 150m long and 120m wide. The fence posts are spaced 10m apart with a post at each corner. How many posts are there altogether in the fence?",
+          "options": [
+            "27",
+            "54",
+            "108",
+            "60"
+          ],
+          "answer": 1,
+          "hint": "Count posts along each side, then take off the 4 corners counted twice.",
+          "steps": [
+            {
+              "explain": "Longer sides: 16 posts each. Shorter sides: \\(120\\div10+1=13\\) posts each.",
+              "work": ""
+            },
+            {
+              "explain": "Total \\(=2\\times16+2\\times13-4=54\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 16",
+            "number": 11
+          }
+        },
+        {
+          "id": "sch-sel-cs16-q12",
+          "type": "mc",
+          "stem": "A boy has 5 blue socks, 4 red socks, 7 yellow socks and 1 odd green sock all mixed up in a drawer. If he cannot see the socks, what is the greatest number of socks he should take out of the drawer to be certain of getting a pair the same colour?",
+          "options": [
+            "18",
+            "4",
+            "2",
+            "5"
+          ],
+          "answer": 3,
+          "hint": "Think of the worst case: one sock of each colour.",
+          "steps": [
+            {
+              "explain": "There are 4 colours, so he can take 4 socks each of a different colour.",
+              "work": ""
+            },
+            {
+              "explain": "The fifth sock must match one of them, so the greatest number needed is 5.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 16",
+            "number": 12
+          }
+        },
+        {
+          "id": "sch-sel-cs16-q13",
+          "type": "mc",
+          "stem": "A bathtub will empty at a uniform rate in 15 minutes. With the plug in, it will fill at a uniform rate in 12 minutes. How long in minutes will it take to fill, if the plug is removed and the tap turned on?",
+          "options": [
+            "30",
+            "60",
+            "80",
+            "90"
+          ],
+          "answer": 1,
+          "hint": "Compare how many bathtubs are filled and emptied in 1 hour.",
+          "steps": [
+            {
+              "explain": "In 1 hour the tap fills \\(60\\div12=5\\) bathtubs; in 1 hour the drain empties \\(60\\div15=4\\) bathtubs.",
+              "work": ""
+            },
+            {
+              "explain": "Together 1 bathtub fills in 1 hour, which is 60 minutes.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 16",
+            "number": 13
+          }
+        },
+        {
+          "id": "sch-sel-cs16-q14",
+          "type": "mc",
+          "stem": "If \\(n\\) stands for a whole number, which of the given numbers must be odd?",
+          "options": [
+            "\\(3\\times n\\)",
+            "\\(2\\times n+1\\)",
+            "\\(n^2\\)",
+            "\\(n\\times n\\times n\\)"
+          ],
+          "answer": 1,
+          "hint": "Test an odd and an even value of \\(n\\).",
+          "steps": [
+            {
+              "explain": "\\(3n\\), \\(n^2\\) and \\(n^3\\) are even when \\(n\\) is even (for example \\(n=4\\): 12, 16, 64).",
+              "work": ""
+            },
+            {
+              "explain": "\\(2n+1\\) is always one more than an even number, so it is always odd.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 16",
+            "number": 14
+          }
+        },
+        {
+          "id": "sch-sel-cs16-q15",
+          "type": "mc",
+          "stem": "One bell rings every 10 minutes, another rings every 12 minutes. If the bells have just rung together, the time, in minutes, until they next ring together is",
+          "options": [
+            "22",
+            "30",
+            "60",
+            "72"
+          ],
+          "answer": 2,
+          "hint": "Find the lowest common multiple of 10 and 12.",
+          "steps": [
+            {
+              "explain": "Bell 1 rings at 10, 20, 30, 40, 50, 60, ... minutes; bell 2 at 12, 24, 36, 48, 60, ...",
+              "work": ""
+            },
+            {
+              "explain": "They next ring together after 60 minutes.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 16",
+            "number": 15
+          }
+        },
+        {
+          "id": "sch-sel-cs16-q16",
+          "type": "mc",
+          "stem": "Which of the given possibilities is the best approximation for \\(\\dfrac{12.3\\times4.8+16.4}{5.9\\times3.6}\\)",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "8"
+          ],
+          "answer": 1,
+          "hint": "Round each number to a simple value.",
+          "steps": [
+            {
+              "explain": "Top \\(\\approx12\\times5+16=76\\). Bottom \\(\\approx6\\times3.5=21\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{76}{21}\\approx3.6\\), nearest to 4.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 16",
+            "number": 16
+          }
+        },
+        {
+          "id": "sch-sel-cs16-q17",
+          "type": "mc",
+          "stem": "Given a two digit number, a new three digit number is made from it by putting the digit 5 after it. The new number is then equal to",
+          "options": [
+            "the old number plus 5.",
+            "ten times the old number plus 5.",
+            "100 plus the old number.",
+            "100 times the old number plus 5."
+          ],
+          "answer": 1,
+          "hint": "Try an example such as 46.",
+          "steps": [
+            {
+              "explain": "46 becomes 465, which is \\(10\\times46+5\\).",
+              "work": ""
+            },
+            {
+              "explain": "67 becomes 675, which is \\(10\\times67+5\\). So the new number is ten times the old number plus 5.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 16",
+            "number": 17
+          }
+        },
+        {
+          "id": "sch-sel-cs16-q18",
+          "type": "mc",
+          "stem": "A 9cm cube is painted blue and cut into 3cm cubes. The minimum number of cuts needed to cut it into 3cm cubes is",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 184\" width=\"190%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"22,50 112,50 145,26 55,26\" fill=\"#e0e7ff\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"112,50 145,26 145,116 112,140\" fill=\"#c7d2fe\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"22\" y=\"50\" width=\"90\" height=\"90\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"52\" y1=\"50\" x2=\"52\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"22\" y1=\"80\" x2=\"112\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"52\" y1=\"50\" x2=\"85\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"112\" y1=\"80\" x2=\"145\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"33\" y1=\"42\" x2=\"123\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"123\" y1=\"42\" x2=\"123\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"82\" y1=\"50\" x2=\"82\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"22\" y1=\"110\" x2=\"112\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"82\" y1=\"50\" x2=\"115\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"112\" y1=\"110\" x2=\"145\" y2=\"86\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"44\" y1=\"34\" x2=\"134\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"134\" y1=\"34\" x2=\"134\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"67.0\" y=\"157.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">9 cm</text></svg>"
+          },
+          "options": [
+            "9",
+            "27",
+            "6",
+            "none of these"
+          ],
+          "answer": 2,
+          "hint": "The 9 cm cube must be cut into 3 pieces along each direction.",
+          "steps": [
+            {
+              "explain": "Each direction needs 2 cuts to make 3 slices of 3 cm.",
+              "work": ""
+            },
+            {
+              "explain": "\\(2+2+2=6\\) cuts.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 16",
+            "number": 18
+          }
+        },
+        {
+          "id": "sch-sel-cs16-q19",
+          "type": "mc",
+          "stem": "A 9cm cube is painted blue and cut into 3cm cubes. The number of 3cm cubes which are painted blue on 3 sides is",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 184\" width=\"190%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"22,50 112,50 145,26 55,26\" fill=\"#e0e7ff\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"112,50 145,26 145,116 112,140\" fill=\"#c7d2fe\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"22\" y=\"50\" width=\"90\" height=\"90\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"52\" y1=\"50\" x2=\"52\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"22\" y1=\"80\" x2=\"112\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"52\" y1=\"50\" x2=\"85\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"112\" y1=\"80\" x2=\"145\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"33\" y1=\"42\" x2=\"123\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"123\" y1=\"42\" x2=\"123\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"82\" y1=\"50\" x2=\"82\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"22\" y1=\"110\" x2=\"112\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"82\" y1=\"50\" x2=\"115\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"112\" y1=\"110\" x2=\"145\" y2=\"86\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"44\" y1=\"34\" x2=\"134\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"134\" y1=\"34\" x2=\"134\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"67.0\" y=\"157.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">9 cm</text></svg>"
+          },
+          "options": [
+            "9",
+            "8",
+            "3",
+            "none of these"
+          ],
+          "answer": 1,
+          "hint": "Cubes with three painted faces are at the corners.",
+          "steps": [
+            {
+              "explain": "A cube has 8 corners, and each corner cube has 3 faces painted.",
+              "work": ""
+            },
+            {
+              "explain": "The answer is 8 (4 at the top, 4 at the base).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 184\" width=\"190%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"22,50 112,50 145,26 55,26\" fill=\"#e0e7ff\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"112,50 145,26 145,116 112,140\" fill=\"#c7d2fe\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"22\" y=\"50\" width=\"90\" height=\"90\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"52\" y1=\"50\" x2=\"52\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"22\" y1=\"80\" x2=\"112\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"52\" y1=\"50\" x2=\"85\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"112\" y1=\"80\" x2=\"145\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"33\" y1=\"42\" x2=\"123\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"123\" y1=\"42\" x2=\"123\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"82\" y1=\"50\" x2=\"82\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"22\" y1=\"110\" x2=\"112\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"82\" y1=\"50\" x2=\"115\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"112\" y1=\"110\" x2=\"145\" y2=\"86\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"44\" y1=\"34\" x2=\"134\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"134\" y1=\"34\" x2=\"134\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"22\" y=\"50\" width=\"30\" height=\"30\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><rect x=\"82\" y=\"50\" width=\"30\" height=\"30\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><rect x=\"22\" y=\"110\" width=\"30\" height=\"30\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><rect x=\"82\" y=\"110\" width=\"30\" height=\"30\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"67.0\" y=\"157.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">9 cm</text><text x=\"96.0\" y=\"174.0\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">4 visible corners</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 16",
+            "number": 19
+          }
+        },
+        {
+          "id": "sch-sel-cs16-q20",
+          "type": "mc",
+          "stem": "A 9cm cube is painted blue and cut into 3cm cubes. The number of 3cm cubes which are painted blue on 1 side is",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 184\" width=\"190%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"22,50 112,50 145,26 55,26\" fill=\"#e0e7ff\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"112,50 145,26 145,116 112,140\" fill=\"#c7d2fe\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"22\" y=\"50\" width=\"90\" height=\"90\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"52\" y1=\"50\" x2=\"52\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"22\" y1=\"80\" x2=\"112\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"52\" y1=\"50\" x2=\"85\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"112\" y1=\"80\" x2=\"145\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"33\" y1=\"42\" x2=\"123\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"123\" y1=\"42\" x2=\"123\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"82\" y1=\"50\" x2=\"82\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"22\" y1=\"110\" x2=\"112\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"82\" y1=\"50\" x2=\"115\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"112\" y1=\"110\" x2=\"145\" y2=\"86\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"44\" y1=\"34\" x2=\"134\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"134\" y1=\"34\" x2=\"134\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"67.0\" y=\"157.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">9 cm</text></svg>"
+          },
+          "options": [
+            "4",
+            "6",
+            "8",
+            "10"
+          ],
+          "answer": 1,
+          "hint": "These are the middle cubes of the faces.",
+          "steps": [
+            {
+              "explain": "Each face of the 3 by 3 by 3 block has one middle cube.",
+              "work": ""
+            },
+            {
+              "explain": "6 faces give 6 cubes.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 184\" width=\"190%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"22,50 112,50 145,26 55,26\" fill=\"#e0e7ff\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"112,50 145,26 145,116 112,140\" fill=\"#c7d2fe\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"22\" y=\"50\" width=\"90\" height=\"90\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"52\" y1=\"50\" x2=\"52\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"22\" y1=\"80\" x2=\"112\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"52\" y1=\"50\" x2=\"85\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"112\" y1=\"80\" x2=\"145\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"33\" y1=\"42\" x2=\"123\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"123\" y1=\"42\" x2=\"123\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"82\" y1=\"50\" x2=\"82\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"22\" y1=\"110\" x2=\"112\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"82\" y1=\"50\" x2=\"115\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"112\" y1=\"110\" x2=\"145\" y2=\"86\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"44\" y1=\"34\" x2=\"134\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"134\" y1=\"34\" x2=\"134\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"52\" y=\"80\" width=\"30\" height=\"30\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"67.0\" y=\"157.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">9 cm</text><text x=\"96.0\" y=\"174.0\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">1 middle cube per face</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 16",
+            "number": 20
+          }
+        },
+        {
+          "id": "sch-sel-cs16-q21",
+          "type": "mc",
+          "stem": "A 9cm cube is painted blue and cut into 3cm cubes. The number of 3cm cubes which are painted blue on no sides is",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 184\" width=\"190%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"22,50 112,50 145,26 55,26\" fill=\"#e0e7ff\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"112,50 145,26 145,116 112,140\" fill=\"#c7d2fe\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"22\" y=\"50\" width=\"90\" height=\"90\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"52\" y1=\"50\" x2=\"52\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"22\" y1=\"80\" x2=\"112\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"52\" y1=\"50\" x2=\"85\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"112\" y1=\"80\" x2=\"145\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"33\" y1=\"42\" x2=\"123\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"123\" y1=\"42\" x2=\"123\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"82\" y1=\"50\" x2=\"82\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"22\" y1=\"110\" x2=\"112\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"82\" y1=\"50\" x2=\"115\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"112\" y1=\"110\" x2=\"145\" y2=\"86\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"44\" y1=\"34\" x2=\"134\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"134\" y1=\"34\" x2=\"134\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"67.0\" y=\"157.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">9 cm</text></svg>"
+          },
+          "options": [
+            "2",
+            "1",
+            "3",
+            "9"
+          ],
+          "answer": 1,
+          "hint": "This cube is hidden at the very centre.",
+          "steps": [
+            {
+              "explain": "The only cube not on any face is the single cube at the centre of the 9 cm cube.",
+              "work": ""
+            },
+            {
+              "explain": "The answer is 1.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 184\" width=\"190%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"22,50 112,50 145,26 55,26\" fill=\"#e0e7ff\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"112,50 145,26 145,116 112,140\" fill=\"#c7d2fe\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"22\" y=\"50\" width=\"90\" height=\"90\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"52\" y1=\"50\" x2=\"52\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"22\" y1=\"80\" x2=\"112\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"52\" y1=\"50\" x2=\"85\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"112\" y1=\"80\" x2=\"145\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"33\" y1=\"42\" x2=\"123\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"123\" y1=\"42\" x2=\"123\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"82\" y1=\"50\" x2=\"82\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"22\" y1=\"110\" x2=\"112\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"82\" y1=\"50\" x2=\"115\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"112\" y1=\"110\" x2=\"145\" y2=\"86\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"44\" y1=\"34\" x2=\"134\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"134\" y1=\"34\" x2=\"134\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"67.0\" y=\"157.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">9 cm</text><text x=\"96.0\" y=\"174.0\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">1 hidden cube in the centre</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 16",
+            "number": 21
+          }
+        },
+        {
+          "id": "sch-sel-cs16-q22",
+          "type": "mc",
+          "stem": "A 9cm cube is painted blue and cut into 3cm cubes. The number of 3cm cubes which are painted blue on 2 sides as a fraction of the number of 3cm cubes is",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 184\" width=\"190%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"22,50 112,50 145,26 55,26\" fill=\"#e0e7ff\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"112,50 145,26 145,116 112,140\" fill=\"#c7d2fe\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"22\" y=\"50\" width=\"90\" height=\"90\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"52\" y1=\"50\" x2=\"52\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"22\" y1=\"80\" x2=\"112\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"52\" y1=\"50\" x2=\"85\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"112\" y1=\"80\" x2=\"145\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"33\" y1=\"42\" x2=\"123\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"123\" y1=\"42\" x2=\"123\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"82\" y1=\"50\" x2=\"82\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"22\" y1=\"110\" x2=\"112\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"82\" y1=\"50\" x2=\"115\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"112\" y1=\"110\" x2=\"145\" y2=\"86\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"44\" y1=\"34\" x2=\"134\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"134\" y1=\"34\" x2=\"134\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"67.0\" y=\"157.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">9 cm</text></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{1}{3}\\)",
+            "\\(\\dfrac{9}{16}\\)",
+            "\\(\\dfrac{4}{9}\\)",
+            "\\(\\dfrac{8}{27}\\)"
+          ],
+          "answer": 2,
+          "hint": "Cubes with two painted faces lie along the edges, between the corners.",
+          "steps": [
+            {
+              "explain": "Each face has 4 such cubes, 24 in all, but each is on two faces, so there are \\(24\\div2=12\\).",
+              "work": ""
+            },
+            {
+              "explain": "Total cubes \\(=3\\times3\\times3=27\\). Fraction \\(=\\dfrac{12}{27}=\\dfrac{4}{9}\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 184\" width=\"190%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"22,50 112,50 145,26 55,26\" fill=\"#e0e7ff\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"112,50 145,26 145,116 112,140\" fill=\"#c7d2fe\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"22\" y=\"50\" width=\"90\" height=\"90\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"52\" y1=\"50\" x2=\"52\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"22\" y1=\"80\" x2=\"112\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"52\" y1=\"50\" x2=\"85\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"112\" y1=\"80\" x2=\"145\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"33\" y1=\"42\" x2=\"123\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"123\" y1=\"42\" x2=\"123\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"82\" y1=\"50\" x2=\"82\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"22\" y1=\"110\" x2=\"112\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"82\" y1=\"50\" x2=\"115\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"112\" y1=\"110\" x2=\"145\" y2=\"86\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"44\" y1=\"34\" x2=\"134\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"134\" y1=\"34\" x2=\"134\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"52\" y=\"50\" width=\"30\" height=\"30\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><rect x=\"22\" y=\"80\" width=\"30\" height=\"30\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><rect x=\"82\" y=\"80\" width=\"30\" height=\"30\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><rect x=\"52\" y=\"110\" width=\"30\" height=\"30\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"67.0\" y=\"157.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">9 cm</text><text x=\"96.0\" y=\"174.0\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">edge cubes (2 painted faces)</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 16",
+            "number": 22
+          }
+        },
+        {
+          "id": "sch-sel-cs16-q23",
+          "type": "mc",
+          "stem": "A 9cm cube is painted blue and cut into 3cm cubes. The number of cubes of sides 3cm or 6cm or 9cm is",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 184\" width=\"190%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"22,50 112,50 145,26 55,26\" fill=\"#e0e7ff\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"112,50 145,26 145,116 112,140\" fill=\"#c7d2fe\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"22\" y=\"50\" width=\"90\" height=\"90\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"52\" y1=\"50\" x2=\"52\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"22\" y1=\"80\" x2=\"112\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"52\" y1=\"50\" x2=\"85\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"112\" y1=\"80\" x2=\"145\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"33\" y1=\"42\" x2=\"123\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"123\" y1=\"42\" x2=\"123\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"82\" y1=\"50\" x2=\"82\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"22\" y1=\"110\" x2=\"112\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"82\" y1=\"50\" x2=\"115\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"112\" y1=\"110\" x2=\"145\" y2=\"86\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"44\" y1=\"34\" x2=\"134\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"134\" y1=\"34\" x2=\"134\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"67.0\" y=\"157.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">9 cm</text></svg>"
+          },
+          "options": [
+            "3",
+            "36",
+            "27",
+            "64"
+          ],
+          "answer": 1,
+          "hint": "Count the cubes of each size inside the 3 by 3 by 3 arrangement.",
+          "steps": [
+            {
+              "explain": "3 cm cubes: 27. 6 cm cubes: \\((3-1)^3=8\\). 9 cm cube: 1.",
+              "work": ""
+            },
+            {
+              "explain": "Total \\(=27+8+1=36\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 16",
+            "number": 23
+          }
+        },
+        {
+          "id": "sch-sel-cs16-q24",
+          "type": "mc",
+          "stem": "Arthur is as much taller than Betty as Betty is taller than Charles. Arthur is 1.28m tall. Betty is 1.12m tall. Charles's height is",
+          "options": [
+            "1.06m",
+            "0.96m",
+            "0.16m",
+            "1.44m"
+          ],
+          "answer": 1,
+          "hint": "Find how much taller Arthur is than Betty.",
+          "steps": [
+            {
+              "explain": "\\(1.28-1.12=0.16\\) m.",
+              "work": ""
+            },
+            {
+              "explain": "Charles is \\(1.12-0.16=0.96\\) m.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 16",
+            "number": 24
+          }
+        },
+        {
+          "id": "sch-sel-cs16-q25",
+          "type": "mc",
+          "stem": "Jim lives in town A and his friend Suzie lives in town B 240 km away. One Saturday he decides to visit her and drives from A to B at an average speed of 80 km/h. He finds Suzie away and returns immediately to A at an average speed of 60 km/h. What is his average speed for the whole trip?",
+          "options": [
+            "70 km/h",
+            "\\(34\\dfrac{2}{7}\\) km/h",
+            "\\(68\\dfrac{4}{7}\\) km/h",
+            "72 km/h"
+          ],
+          "answer": 2,
+          "hint": "Average speed is total distance divided by total time.",
+          "steps": [
+            {
+              "explain": "A to B takes \\(240\\div80=3\\) h and B to A takes \\(240\\div60=4\\) h. Total time 7 h and total distance 480 km.",
+              "work": ""
+            },
+            {
+              "explain": "Average speed \\(=\\dfrac{480}{7}=68\\dfrac{4}{7}\\) km/h.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 16",
+            "number": 25
+          }
         }
       ]
     },
