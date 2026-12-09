@@ -66075,6 +66075,818 @@
             "test": "Scholarship Paper 17",
             "number": 25
           }
+        },
+        {
+          "id": "sch-sel-cs18-q1",
+          "type": "mc",
+          "stem": "How many different pairs of parallel edges are there in a cube?",
+          "options": [
+            "12",
+            "18",
+            "8",
+            "16"
+          ],
+          "answer": 1,
+          "hint": "Count, for each edge, the edges parallel to it.",
+          "steps": [
+            {
+              "explain": "A cube has 12 edges and each is parallel to 3 other edges: \\(12\\times3=36\\).",
+              "work": ""
+            },
+            {
+              "explain": "Each pair is counted twice, so there are \\(36\\div2=18\\) pairs.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 18",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-cs18-q2",
+          "type": "mc",
+          "stem": "If \\(\\square\\) stands for a number greater than 4, which of the following is the greatest number?",
+          "options": [
+            "\\(\\dfrac{2\\times\\square-1}{5}\\)",
+            "\\(\\dfrac{2\\times\\square}{5}\\)",
+            "\\(\\dfrac{5}{2\\times\\square-1}\\)",
+            "\\(\\dfrac{5}{2\\times\\square-2}\\)"
+          ],
+          "answer": 1,
+          "hint": "Try numbers such as 5 and \\(8\\dfrac{1}{2}\\) for \\(\\square\\).",
+          "steps": [
+            {
+              "explain": "For \\(\\square=5\\): the values are \\(\\dfrac{9}{5}\\), \\(2\\), \\(\\dfrac{5}{9}\\), \\(\\dfrac{5}{8}\\); the largest is 2.",
+              "work": ""
+            },
+            {
+              "explain": "For larger \\(\\square\\) the fractions with 5 on top get smaller, and \\(\\dfrac{2\\times\\square}{5}\\) is always bigger than \\(\\dfrac{2\\times\\square-1}{5}\\), so B is greatest.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 18",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-cs18-q3",
+          "type": "mc",
+          "stem": "Exactly 35% of a group of persons said that they agreed with the proposal. What is the smallest number of persons who could have been asked?",
+          "options": [
+            "350",
+            "35",
+            "20",
+            "100"
+          ],
+          "answer": 2,
+          "hint": "35% must be a whole number of people.",
+          "steps": [
+            {
+              "explain": "\\(35\\%=\\dfrac{7}{20}\\), so \\(\\dfrac{7}{20}\\) of the group is a whole number.",
+              "work": ""
+            },
+            {
+              "explain": "The group size must be a multiple of 20 (20, 40, 60, ...). The smallest is 20.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 18",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-cs18-q4",
+          "type": "mc",
+          "stem": "\"The square of a number is less than the number\". This statement is true for",
+          "options": [
+            "all numbers greater than or equal to 1.",
+            "all numbers between 0 and 1.",
+            "all numbers greater than zero.",
+            "none of these."
+          ],
+          "answer": 1,
+          "hint": "Test numbers bigger than 1 and numbers between 0 and 1.",
+          "steps": [
+            {
+              "explain": "For 5: \\(5^2=25>5\\). For 1: \\(1^2=1\\). The square is not less than the number.",
+              "work": ""
+            },
+            {
+              "explain": "For \\(\\dfrac{1}{3}\\): \\(\\left(\\dfrac{1}{3}\\right)^2=\\dfrac{1}{9}<\\dfrac{1}{3}\\). It is true for numbers between 0 and 1.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 18",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-cs18-q5",
+          "type": "mc",
+          "stem": "The sum of three consecutive odd numbers is",
+          "options": [
+            "odd.",
+            "divisible by 3.",
+            "odd and divisible by 3.",
+            "none of these."
+          ],
+          "answer": 2,
+          "hint": "Try some examples.",
+          "steps": [
+            {
+              "explain": "5 + 7 + 9 = 21, which is odd and divisible by 3.",
+              "work": ""
+            },
+            {
+              "explain": "41 + 43 + 45 = 129, also odd and divisible by 3. The sum is always odd and divisible by 3.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 18",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-cs18-q6",
+          "type": "mc",
+          "stem": "If a and b are counting numbers and i) a + b is odd and ii) a x b is odd then",
+          "options": [
+            "a and b are both odd",
+            "a and b are both even",
+            "one of the numbers is odd and the other even",
+            "statements i) and ii) cannot both be true"
+          ],
+          "answer": 3,
+          "hint": "Think about odd and even numbers.",
+          "steps": [
+            {
+              "explain": "If a + b is odd, one of a, b is odd and the other even, so \\(a\\times b\\) is even.",
+              "work": ""
+            },
+            {
+              "explain": "If \\(a\\times b\\) is odd, both are odd and \\(a+b\\) is even. So the two statements cannot both be true.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 18",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-cs18-q7",
+          "type": "mc",
+          "stem": "P, Q and R are whole numbers greater than 1. Which of the following COULD be a prime number?",
+          "options": [
+            "R + R",
+            "3 x P x Q",
+            "P x Q + Q",
+            "P + 1"
+          ],
+          "answer": 3,
+          "hint": "Test each expression.",
+          "steps": [
+            {
+              "explain": "\\(R+R=2R\\) and \\(3PQ\\) are divisible by other numbers, so they are not prime. \\(PQ+Q=Q(P+1)\\) is also not prime.",
+              "work": ""
+            },
+            {
+              "explain": "\\(P+1\\) can be prime, for example \\(P=12\\) gives 13.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 18",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-cs18-q8",
+          "type": "mc",
+          "stem": "One side of a rectangle is increased by 10%. The other side is increased by 20%. The area of the rectangle will increase by",
+          "options": [
+            "15%",
+            "200%",
+            "30%",
+            "32%"
+          ],
+          "answer": 3,
+          "hint": "Use easy numbers such as 20 cm by 15 cm.",
+          "steps": [
+            {
+              "explain": "Original area \\(=20\\times15=300\\); new sides 22 and 18 give \\(22\\times18=396\\).",
+              "work": ""
+            },
+            {
+              "explain": "Increase \\(=96\\), and \\(\\dfrac{96}{300}\\times100\\%=32\\%\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 18",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-cs18-q9",
+          "type": "mc",
+          "stem": "Six children buy presents for each other. How many presents must they buy in total?",
+          "options": [
+            "6",
+            "30",
+            "18",
+            "24"
+          ],
+          "answer": 1,
+          "hint": "Each child buys a present for each of the others.",
+          "steps": [
+            {
+              "explain": "Each child buys \\(6-1=5\\) presents.",
+              "work": ""
+            },
+            {
+              "explain": "Total \\(=6\\times5=30\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 18",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-cs18-q10",
+          "type": "mc",
+          "stem": "In the diagram below, PR and QS are diameters. What fraction of the circle is shaded?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 200\" width=\"220%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><circle cx=\"110\" cy=\"100\" r=\"70\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M110,100 L177.6,81.9 A70,70 0 0 0 42.4,81.9 Z\" fill=\"#d1d5db\" stroke=\"none\"/><path d=\"M110,100 L42.4,118.1 A70,70 0 0 0 177.6,118.1 Z\" fill=\"#d1d5db\" stroke=\"none\"/><line x1=\"42.4\" y1=\"81.9\" x2=\"177.6\" y2=\"118.1\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"177.6\" y1=\"81.9\" x2=\"42.4\" y2=\"118.1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"30.4\" y=\"77.9\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">P</text><text x=\"189.6\" y=\"77.9\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">Q</text><text x=\"189.6\" y=\"130.1\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">R</text><text x=\"30.4\" y=\"130.1\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">S</text><text x=\"152.0\" y=\"104.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">30°</text></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{5}{6}\\)",
+            "\\(\\dfrac{3}{4}\\)",
+            "\\(\\dfrac{2}{3}\\)",
+            "\\(\\dfrac{3}{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Opposite angles at the centre are equal.",
+          "steps": [
+            {
+              "explain": "The two unshaded parts each have angle \\(30^\\circ\\), so the shaded parts have \\(360^\\circ-2\\times30^\\circ=300^\\circ\\).",
+              "work": ""
+            },
+            {
+              "explain": "Fraction shaded \\(=\\dfrac{300}{360}=\\dfrac{5}{6}\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 200\" width=\"220%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><circle cx=\"110\" cy=\"100\" r=\"70\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M110,100 L177.6,81.9 A70,70 0 0 0 42.4,81.9 Z\" fill=\"#fde68a\" stroke=\"none\"/><path d=\"M110,100 L42.4,118.1 A70,70 0 0 0 177.6,118.1 Z\" fill=\"#fde68a\" stroke=\"none\"/><line x1=\"42.4\" y1=\"81.9\" x2=\"177.6\" y2=\"118.1\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"177.6\" y1=\"81.9\" x2=\"42.4\" y2=\"118.1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"30.4\" y=\"77.9\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">P</text><text x=\"189.6\" y=\"77.9\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">Q</text><text x=\"189.6\" y=\"130.1\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">R</text><text x=\"30.4\" y=\"130.1\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">S</text><text x=\"152.0\" y=\"104.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">30°</text><text x=\"110.0\" y=\"72.0\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">150°</text><text x=\"110.0\" y=\"138.0\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">150°</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 18",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-cs18-q11",
+          "type": "mc",
+          "stem": "A bottle and a cork cost together 13 cents. If the bottle costs 12 cents more than the cork, how much does the bottle cost?",
+          "options": [
+            "11 cents",
+            "12 cents",
+            "10 cents",
+            "none of these"
+          ],
+          "answer": 3,
+          "hint": "The usual mistake is to say the bottle costs 12c and the cork 1c.",
+          "steps": [
+            {
+              "explain": "If the bottle is 12c and the cork 1c, the bottle is only 11c more than the cork.",
+              "work": ""
+            },
+            {
+              "explain": "Let the cork cost \\(c\\) cents: \\(c+(c+12)=13\\), so \\(c=\\dfrac{1}{2}\\) and the bottle costs \\(12\\dfrac{1}{2}\\) cents. None of A, B, C is right.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 18",
+            "number": 11
+          }
+        },
+        {
+          "id": "sch-sel-cs18-q12",
+          "type": "mc",
+          "stem": "The average age of ten people at a party is 14 years. When two people leave, the average age rises to 15. If both people were the same age, that age in years must be",
+          "options": [
+            "20",
+            "15",
+            "10",
+            "12"
+          ],
+          "answer": 2,
+          "hint": "Use total ages.",
+          "steps": [
+            {
+              "explain": "Total age of 10 people \\(=10\\times14=140\\). Total of the remaining 8 \\(=8\\times15=120\\).",
+              "work": ""
+            },
+            {
+              "explain": "The two who left total \\(140-120=20\\), so each is \\(10\\) years old.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 18",
+            "number": 12
+          }
+        },
+        {
+          "id": "sch-sel-cs18-q13",
+          "type": "mc",
+          "stem": "I can drive 720km from Sydney to Queensland in 9 hours. If I left an hour later than usual, how much greater must my average speed be if I must arrive at the same time?",
+          "options": [
+            "20km/h",
+            "10km/h",
+            "15km/h",
+            "40km/h"
+          ],
+          "answer": 1,
+          "hint": "Compare the speeds for 9 hours and for 8 hours.",
+          "steps": [
+            {
+              "explain": "In 9 h: \\(720\\div9=80\\) km/h. In 8 h: \\(720\\div8=90\\) km/h.",
+              "work": ""
+            },
+            {
+              "explain": "The speed must be \\(90-80=10\\) km/h greater.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 18",
+            "number": 13
+          }
+        },
+        {
+          "id": "sch-sel-cs18-q14",
+          "type": "mc",
+          "stem": "An 8 litre can filled with cooking oil weighs 42kg. When 5 litres are emptied from the can, the can and the oil weigh 27kg. What is the weight of the empty can?",
+          "options": [
+            "10kg",
+            "18kg",
+            "12kg",
+            "20kg"
+          ],
+          "answer": 1,
+          "hint": "The 5 litres removed weigh \\(42-27\\).",
+          "steps": [
+            {
+              "explain": "5 L of oil weigh \\(42-27=15\\) kg, so 1 L weighs 3 kg and 8 L weigh 24 kg.",
+              "work": ""
+            },
+            {
+              "explain": "The empty can weighs \\(42-24=18\\) kg.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 18",
+            "number": 14
+          }
+        },
+        {
+          "id": "sch-sel-cs18-q15",
+          "type": "mc",
+          "stem": "If 24 men can construct a kit home in 18 days, how many days would it take 27 men, working at the same rate?",
+          "options": [
+            "16",
+            "15",
+            "12",
+            "10"
+          ],
+          "answer": 0,
+          "hint": "More men take fewer days: use man-days.",
+          "steps": [
+            {
+              "explain": "Total work \\(=24\\times18\\) man-days.",
+              "work": ""
+            },
+            {
+              "explain": "27 men need \\(\\dfrac{24\\times18}{27}=16\\) days.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 18",
+            "number": 15
+          }
+        },
+        {
+          "id": "sch-sel-cs18-q16",
+          "type": "mc",
+          "stem": "If one square has twice the perimeter of another, how much larger is its area?",
+          "options": [
+            "twice as large",
+            "four times as large",
+            "eight times as large",
+            "none of these"
+          ],
+          "answer": 1,
+          "hint": "Take squares with sides 1 cm and 2 cm.",
+          "steps": [
+            {
+              "explain": "Perimeters 4 cm and 8 cm give sides 1 cm and 2 cm.",
+              "work": ""
+            },
+            {
+              "explain": "Areas 1 cm\\(^2\\) and 4 cm\\(^2\\): the larger is four times as large.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 18",
+            "number": 16
+          }
+        },
+        {
+          "id": "sch-sel-cs18-q17",
+          "type": "mc",
+          "stem": "A boy spent two fifths of his money and found that two fifths of the remainder was $1.20. How much did he have at first?",
+          "options": [
+            "$4.80",
+            "$7.50",
+            "$5.00",
+            "$6.50"
+          ],
+          "answer": 2,
+          "hint": "After spending \\(\\dfrac{2}{5}\\), he has \\(\\dfrac{3}{5}\\) left.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{2}{5}\\) of \\(\\dfrac{3}{5}=\\dfrac{6}{25}\\) of his money is $1.20.",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{1}{25}\\) is $0.20, so his money was \\(25\\times0.20=5.00\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 18",
+            "number": 17
+          }
+        },
+        {
+          "id": "sch-sel-cs18-q18",
+          "type": "mc",
+          "stem": "A bottle is half full of water. When another 450mL of water is added, the bottle is \\(\\dfrac{2}{3}\\) full. What is the maximum amount of water that the bottle will hold?",
+          "options": [
+            "2 litres",
+            "2 400mL",
+            "3 litres",
+            "2 700mL"
+          ],
+          "answer": 3,
+          "hint": "Find the fraction of the bottle that 450 mL represents.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{2}{3}-\\dfrac{1}{2}=\\dfrac{1}{6}\\), so \\(\\dfrac{1}{6}\\) of the bottle is 450 mL.",
+              "work": ""
+            },
+            {
+              "explain": "The full bottle holds \\(6\\times450=2700\\) mL.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 18",
+            "number": 18
+          }
+        },
+        {
+          "id": "sch-sel-cs18-q19",
+          "type": "mc",
+          "stem": "At my favourite restaurant, I can choose from four entrees, five main courses and three desserts. How many different three course meals are possible?",
+          "options": [
+            "12",
+            "16",
+            "60",
+            "45"
+          ],
+          "answer": 2,
+          "hint": "Multiply the choices for each course.",
+          "steps": [
+            {
+              "explain": "There are 4 choices for the entree, 5 for the main and 3 for the dessert.",
+              "work": ""
+            },
+            {
+              "explain": "\\(4\\times5\\times3=60\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 18",
+            "number": 19
+          }
+        },
+        {
+          "id": "sch-sel-cs18-q20",
+          "type": "mc",
+          "stem": "The diagrams show two balances. In the two diagrams the boxes marked with an \"x\" weigh the same. The other boxes are marked with their weight in kilograms. The weight in kilograms of the unknown box (with the ? in it) must be",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 192\" width=\"300%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"142,50 158,50 150,38\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"64\" y1=\"32\" x2=\"236\" y2=\"32\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"16\" y1=\"76\" x2=\"112\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"64\" y1=\"32\" x2=\"16\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"64\" y1=\"32\" x2=\"112\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"24.0\" y=\"54\" width=\"18\" height=\"22\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"33.0\" y=\"70.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">x</text><rect x=\"44.0\" y=\"54\" width=\"18\" height=\"22\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"53.0\" y=\"70.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">x</text><rect x=\"64.0\" y=\"54\" width=\"18\" height=\"22\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"73.0\" y=\"70.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">x</text><rect x=\"84.0\" y=\"54\" width=\"18\" height=\"22\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"93.0\" y=\"70.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><line x1=\"188\" y1=\"76\" x2=\"284\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"236\" y1=\"32\" x2=\"188\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"236\" y1=\"32\" x2=\"284\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"216.0\" y=\"54\" width=\"18\" height=\"22\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"225.0\" y=\"70.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">x</text><rect x=\"236.0\" y=\"54\" width=\"18\" height=\"22\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"245.0\" y=\"70.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">17</text><polygon points=\"142,140 158,140 150,128\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"64\" y1=\"122\" x2=\"236\" y2=\"122\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"16\" y1=\"166\" x2=\"112\" y2=\"166\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"64\" y1=\"122\" x2=\"16\" y2=\"166\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"64\" y1=\"122\" x2=\"112\" y2=\"166\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"14.0\" y=\"144\" width=\"18\" height=\"22\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"23.0\" y=\"160.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">x</text><rect x=\"34.0\" y=\"144\" width=\"18\" height=\"22\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"43.0\" y=\"160.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">x</text><rect x=\"54.0\" y=\"144\" width=\"18\" height=\"22\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"63.0\" y=\"160.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">x</text><rect x=\"74.0\" y=\"144\" width=\"18\" height=\"22\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"83.0\" y=\"160.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">x</text><rect x=\"94.0\" y=\"144\" width=\"18\" height=\"22\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"103.0\" y=\"160.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">10</text><line x1=\"188\" y1=\"166\" x2=\"284\" y2=\"166\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"236\" y1=\"122\" x2=\"188\" y2=\"166\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"236\" y1=\"122\" x2=\"284\" y2=\"166\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"226.0\" y=\"144\" width=\"18\" height=\"22\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"235.0\" y=\"160.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">?</text></svg>"
+          },
+          "options": [
+            "26",
+            "34",
+            "30",
+            "36"
+          ],
+          "answer": 1,
+          "hint": "First find the weight of one box x from the first balance.",
+          "steps": [
+            {
+              "explain": "First balance: \\(3x+5=x+17\\), so \\(2x=12\\) and \\(x=6\\) kg.",
+              "work": ""
+            },
+            {
+              "explain": "Second balance: \\(?=4x+10=4\\times6+10=34\\) kg.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 210\" width=\"300%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"142,50 158,50 150,38\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"64\" y1=\"32\" x2=\"236\" y2=\"32\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"16\" y1=\"76\" x2=\"112\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"64\" y1=\"32\" x2=\"16\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"64\" y1=\"32\" x2=\"112\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"24.0\" y=\"54\" width=\"18\" height=\"22\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"33.0\" y=\"70.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">6</text><rect x=\"44.0\" y=\"54\" width=\"18\" height=\"22\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"53.0\" y=\"70.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">6</text><rect x=\"64.0\" y=\"54\" width=\"18\" height=\"22\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"73.0\" y=\"70.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">6</text><rect x=\"84.0\" y=\"54\" width=\"18\" height=\"22\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"93.0\" y=\"70.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><line x1=\"188\" y1=\"76\" x2=\"284\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"236\" y1=\"32\" x2=\"188\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"236\" y1=\"32\" x2=\"284\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"216.0\" y=\"54\" width=\"18\" height=\"22\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"225.0\" y=\"70.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">6</text><rect x=\"236.0\" y=\"54\" width=\"18\" height=\"22\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"245.0\" y=\"70.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">17</text><polygon points=\"142,140 158,140 150,128\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"64\" y1=\"122\" x2=\"236\" y2=\"122\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"16\" y1=\"166\" x2=\"112\" y2=\"166\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"64\" y1=\"122\" x2=\"16\" y2=\"166\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"64\" y1=\"122\" x2=\"112\" y2=\"166\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"14.0\" y=\"144\" width=\"18\" height=\"22\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"23.0\" y=\"160.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">6</text><rect x=\"34.0\" y=\"144\" width=\"18\" height=\"22\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"43.0\" y=\"160.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">6</text><rect x=\"54.0\" y=\"144\" width=\"18\" height=\"22\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"63.0\" y=\"160.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">6</text><rect x=\"74.0\" y=\"144\" width=\"18\" height=\"22\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"83.0\" y=\"160.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">6</text><rect x=\"94.0\" y=\"144\" width=\"18\" height=\"22\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"103.0\" y=\"160.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">10</text><line x1=\"188\" y1=\"166\" x2=\"284\" y2=\"166\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"236\" y1=\"122\" x2=\"188\" y2=\"166\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"236\" y1=\"122\" x2=\"284\" y2=\"166\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"226.0\" y=\"144\" width=\"18\" height=\"22\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"235.0\" y=\"160.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">?</text><text x=\"150.0\" y=\"196.0\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">x = 6 kg, so ? = 4×6 + 10 = 34</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 18",
+            "number": 20
+          }
+        },
+        {
+          "id": "sch-sel-cs18-q21",
+          "type": "mc",
+          "stem": "How far in metres will a car travelling at 54km/h go in 12 seconds?",
+          "options": [
+            "180",
+            "240",
+            "672",
+            "512"
+          ],
+          "answer": 0,
+          "hint": "Convert 54 km/h to metres per second.",
+          "steps": [
+            {
+              "explain": "\\(54\\) km/h \\(=54\\,000\\) m in 3600 s \\(=15\\) m/s.",
+              "work": ""
+            },
+            {
+              "explain": "In 12 s the car travels \\(15\\times12=180\\) m.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 18",
+            "number": 21
+          }
+        },
+        {
+          "id": "sch-sel-cs18-q22",
+          "type": "mc",
+          "stem": "In a barnyard, there are only sheep and hens. Altogether there are 37 animals and between them there are 134 legs. How many hens are there?",
+          "options": [
+            "15",
+            "20",
+            "12",
+            "7"
+          ],
+          "answer": 3,
+          "hint": "Let \\(h\\) be the number of hens.",
+          "steps": [
+            {
+              "explain": "\\(2h+4(37-h)=134\\), so \\(148-2h=134\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(h=7\\). Check: 7 hens (14 legs) and 30 sheep (120 legs) give 134.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 18",
+            "number": 22
+          }
+        },
+        {
+          "id": "sch-sel-cs18-q23",
+          "type": "mc",
+          "stem": "Starting at the same time, two boys walk towards each other keeping in step. If the first boy's step is 70cm long and the second boy's step is 80cm, and they meet after taking 224 steps each, how far apart did they start?",
+          "options": [
+            "224m",
+            "360m",
+            "448m",
+            "336m"
+          ],
+          "answer": 3,
+          "hint": "Each pair of steps closes the gap by \\(70+80\\) cm.",
+          "steps": [
+            {
+              "explain": "Each step brings them \\(70+80=150\\) cm closer.",
+              "work": ""
+            },
+            {
+              "explain": "In 224 steps: \\(150\\times224=33\\,600\\) cm \\(=336\\) m.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 18",
+            "number": 23
+          }
+        },
+        {
+          "id": "sch-sel-cs18-q24",
+          "type": "mc",
+          "stem": "The price of a pen is increased by 20% to $5.82. What was the original price?",
+          "options": [
+            "$1.16",
+            "$4.68",
+            "$4.85",
+            "$4.66"
+          ],
+          "answer": 2,
+          "hint": "$5.82 is 120% of the original price.",
+          "steps": [
+            {
+              "explain": "Original price \\(=5.82\\div1.2\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(5.82\\div1.2=4.85\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 18",
+            "number": 24
+          }
+        },
+        {
+          "id": "sch-sel-cs18-q25",
+          "type": "mc",
+          "stem": "A number is increased by 25% and the result is decreased by 25%. If the final number is 15, the original number was",
+          "options": [
+            "15",
+            "12",
+            "20",
+            "16"
+          ],
+          "answer": 3,
+          "hint": "Multiply by 1.25, then by 0.75.",
+          "steps": [
+            {
+              "explain": "The number is multiplied by \\(1.25\\times0.75=0.9375=\\dfrac{15}{16}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{15}{16}\\times\\text{original}=15\\), so the original number is 16.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 18",
+            "number": 25
+          }
         }
       ]
     },
