@@ -65245,6 +65245,836 @@
             "test": "Scholarship Paper 16",
             "number": 25
           }
+        },
+        {
+          "id": "sch-sel-cs17-q1",
+          "type": "mc",
+          "stem": "Twenty students in a class play football and the remaining ten play tennis. How many must change from tennis to football so that the percentage of the class which plays football is approximately 83%?",
+          "options": [
+            "6",
+            "8",
+            "4",
+            "5"
+          ],
+          "answer": 3,
+          "hint": "Try each answer. The class has 30 students.",
+          "steps": [
+            {
+              "explain": "If 5 change, 25 students play football out of 30.",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{25}{30}\\times100\\%=83\\dfrac{1}{3}\\%\\approx83\\%\\). (With 6 changing it would be \\(86\\dfrac{2}{3}\\%\\).)",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 17",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-cs17-q2",
+          "type": "mc",
+          "stem": "When you square a certain number, the answer ends in a 6. The original number must end in",
+          "options": [
+            "2 or 3",
+            "4 or 6",
+            "3 or 4",
+            "not enough information"
+          ],
+          "answer": 1,
+          "hint": "Check which last digits give a square ending in 6.",
+          "steps": [
+            {
+              "explain": "Numbers ending in 2 or 3 have squares ending in 4 or 9.",
+              "work": ""
+            },
+            {
+              "explain": "\\(4^2=16\\) and \\(6^2=36\\) both end in 6, so the number ends in 4 or 6.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 17",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-cs17-q3",
+          "type": "mc",
+          "stem": "Tom, Dick and Harry receive a certain sum of money each. Dick gets half of what Tom gets and Harry gets 50% more than Dick. If Dick gets $30, then the amount that they receive altogether is",
+          "options": [
+            "$135",
+            "$75",
+            "$105",
+            "$100"
+          ],
+          "answer": 0,
+          "hint": "Work out Tom's and Harry's amounts from Dick's $30.",
+          "steps": [
+            {
+              "explain": "Dick \\(=30\\), Tom \\(=2\\times30=60\\), Harry \\(=30+15=45\\).",
+              "work": ""
+            },
+            {
+              "explain": "Total \\(=30+60+45=135\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 17",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-cs17-q4",
+          "type": "mc",
+          "stem": "Which of the given fractions lies between \\(\\dfrac{3}{4}\\) and \\(\\dfrac{3}{5}\\)?",
+          "options": [
+            "\\(\\dfrac{12}{25}\\)",
+            "\\(\\dfrac{17}{20}\\)",
+            "\\(\\dfrac{8}{15}\\)",
+            "\\(\\dfrac{2}{3}\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert to percentages.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{3}{4}=75\\%\\) and \\(\\dfrac{3}{5}=60\\%\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{12}{25}=48\\%\\), \\(\\dfrac{17}{20}=85\\%\\), \\(\\dfrac{8}{15}=53\\dfrac{1}{3}\\%\\), \\(\\dfrac{2}{3}=66\\dfrac{2}{3}\\%\\). Only \\(\\dfrac{2}{3}\\) lies between 60% and 75%.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 17",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-cs17-q5",
+          "type": "mc",
+          "stem": "A naval lighthouse consists of 5 lights, one above the other, one or more of which must be on. How many different signals can be shown by the lighthouse? (One of these possible signals is shown in the diagram.)",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 286\" width=\"80%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"10\" y=\"8\" width=\"60\" height=\"270\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"10\" y1=\"8\" x2=\"70\" y2=\"8\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"40\" cy=\"35\" r=\"17\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"10\" y1=\"62\" x2=\"70\" y2=\"62\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"40\" cy=\"89\" r=\"17\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"10\" y1=\"116\" x2=\"70\" y2=\"116\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"59.0\" y1=\"143.0\" x2=\"65.0\" y2=\"143.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"56.5\" y1=\"152.5\" x2=\"61.7\" y2=\"155.5\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"49.5\" y1=\"159.5\" x2=\"52.5\" y2=\"164.7\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"40.0\" y1=\"162.0\" x2=\"40.0\" y2=\"168.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"30.5\" y1=\"159.5\" x2=\"27.5\" y2=\"164.7\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"23.5\" y1=\"152.5\" x2=\"18.3\" y2=\"155.5\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"21.0\" y1=\"143.0\" x2=\"15.0\" y2=\"143.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"23.5\" y1=\"133.5\" x2=\"18.3\" y2=\"130.5\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"30.5\" y1=\"126.5\" x2=\"27.5\" y2=\"121.3\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"40.0\" y1=\"124.0\" x2=\"40.0\" y2=\"118.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"49.5\" y1=\"126.5\" x2=\"52.5\" y2=\"121.3\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"56.5\" y1=\"133.5\" x2=\"61.7\" y2=\"130.5\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"40\" cy=\"143\" r=\"17\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"10\" y1=\"170\" x2=\"70\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"40\" cy=\"197\" r=\"17\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"10\" y1=\"224\" x2=\"70\" y2=\"224\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"59.0\" y1=\"251.0\" x2=\"65.0\" y2=\"251.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"56.5\" y1=\"260.5\" x2=\"61.7\" y2=\"263.5\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"49.5\" y1=\"267.5\" x2=\"52.5\" y2=\"272.7\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"40.0\" y1=\"270.0\" x2=\"40.0\" y2=\"276.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"30.5\" y1=\"267.5\" x2=\"27.5\" y2=\"272.7\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"23.5\" y1=\"260.5\" x2=\"18.3\" y2=\"263.5\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"21.0\" y1=\"251.0\" x2=\"15.0\" y2=\"251.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"23.5\" y1=\"241.5\" x2=\"18.3\" y2=\"238.5\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"30.5\" y1=\"234.5\" x2=\"27.5\" y2=\"229.3\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"40.0\" y1=\"232.0\" x2=\"40.0\" y2=\"226.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"49.5\" y1=\"234.5\" x2=\"52.5\" y2=\"229.3\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"56.5\" y1=\"241.5\" x2=\"61.7\" y2=\"238.5\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"40\" cy=\"251\" r=\"17\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"2\"/></svg>"
+          },
+          "options": [
+            "32",
+            "10",
+            "25",
+            "31"
+          ],
+          "answer": 3,
+          "hint": "Each light is either on or off.",
+          "steps": [
+            {
+              "explain": "Each of the 5 lights has 2 states: \\(2\\times2\\times2\\times2\\times2=32\\).",
+              "work": ""
+            },
+            {
+              "explain": "This includes all lights off, which is not allowed, so \\(32-1=31\\) signals.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 140 286\" width=\"150%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"10\" y=\"8\" width=\"60\" height=\"270\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"10\" y1=\"8\" x2=\"70\" y2=\"8\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"40\" cy=\"35\" r=\"17\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"10\" y1=\"62\" x2=\"70\" y2=\"62\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"40\" cy=\"89\" r=\"17\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"10\" y1=\"116\" x2=\"70\" y2=\"116\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"40\" cy=\"143\" r=\"17\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"10\" y1=\"170\" x2=\"70\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"40\" cy=\"197\" r=\"17\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"10\" y1=\"224\" x2=\"70\" y2=\"224\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"40\" cy=\"251\" r=\"17\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"112.0\" y=\"39.0\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">on / off</text><text x=\"112.0\" y=\"93.0\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">on / off</text><text x=\"112.0\" y=\"147.0\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">on / off</text><text x=\"112.0\" y=\"201.0\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">on / off</text><text x=\"112.0\" y=\"255.0\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">on / off</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 17",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-cs17-q6",
+          "type": "mc",
+          "stem": "A merchant increased the price of a $50 skirt by 10%, but found that he couldn't sell it at that price. So he reduced it from that price by 10%. The skirt was then priced at",
+          "options": [
+            "$45",
+            "$50",
+            "$49.50",
+            "$55"
+          ],
+          "answer": 2,
+          "hint": "The second 10% is of the new price, not of $50.",
+          "steps": [
+            {
+              "explain": "After the increase: \\(50+5=55\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "After the 10% reduction: \\(55-5.50=49.50\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 17",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-cs17-q7",
+          "type": "mc",
+          "stem": "The volume of a cube is 1m\\(^3\\). The volume of a second cube is 8m\\(^3\\). The side of the second cube is",
+          "options": [
+            "twice as large as the side of the first.",
+            "eight times as large as the side of the first.",
+            "four times as large as the side of the first.",
+            "three times as large as the side of the first."
+          ],
+          "answer": 0,
+          "hint": "Take cube roots of the volumes.",
+          "steps": [
+            {
+              "explain": "Sides: \\(\\sqrt[3]{1}=1\\) m and \\(\\sqrt[3]{8}=2\\) m.",
+              "work": ""
+            },
+            {
+              "explain": "The second side is twice the first.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 17",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-cs17-q8",
+          "type": "mc",
+          "stem": "In the figure below all angles are right angles and all measurements are in centimetres. The area of the figure in cm\\(^2\\) is",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 208\" width=\"190%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"34,24 132,24 132,178 90,178 90,150 34,150\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"83.0\" y=\"17.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"25.0\" y=\"87.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"end\">9</text><text x=\"141.0\" y=\"101.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"start\">11</text><text x=\"62.0\" y=\"166.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">3</text></svg>"
+          },
+          "options": [
+            "78",
+            "69",
+            "71",
+            "not enough information to tell"
+          ],
+          "answer": 2,
+          "hint": "Think of the full rectangle minus the small corner cut out.",
+          "steps": [
+            {
+              "explain": "The full rectangle is \\(7\\times11=77\\) cm\\(^2\\).",
+              "work": ""
+            },
+            {
+              "explain": "The cut-out is 3 wide and \\(11-9=2\\) high: \\(3\\times2=6\\). Area \\(=77-6=71\\) cm\\(^2\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 208\" width=\"190%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"34,24 132,24 132,178 90,178 90,150 34,150\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"83.0\" y=\"17.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"25.0\" y=\"87.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"end\">9</text><text x=\"141.0\" y=\"101.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"start\">11</text><line x1=\"34\" y1=\"150\" x2=\"90\" y2=\"150\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><rect x=\"34\" y=\"150\" width=\"56\" height=\"28\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><text x=\"62.0\" y=\"194.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">cut-out: 3 by 2</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 17",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-cs17-q9",
+          "type": "mc",
+          "stem": "In the rectangle below, the measurements are in metres. The shaded area, in m\\(^2\\) is",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 228 148\" width=\"200%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"20\" y=\"16\" width=\"168\" height=\"112\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"20,16 76,128 20,128\" fill=\"#e5e7eb\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"188,16 76,128 188,128\" fill=\"#e5e7eb\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"104.0\" y=\"146.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">12</text><text x=\"200.0\" y=\"76.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"start\">8</text></svg>"
+          },
+          "options": [
+            "60",
+            "96",
+            "48",
+            "72"
+          ],
+          "answer": 2,
+          "hint": "The unshaded triangle has the same base and height as the rectangle.",
+          "steps": [
+            {
+              "explain": "Unshaded triangle \\(=\\dfrac{1}{2}\\times12\\times8\\), which is half of the rectangle \\(12\\times8=96\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the shaded area is also half the rectangle: \\(\\dfrac{1}{2}\\times96=48\\) m\\(^2\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 228 148\" width=\"200%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"20\" y=\"16\" width=\"168\" height=\"112\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"20,16 76,128 20,128\" fill=\"#e5e7eb\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"188,16 76,128 188,128\" fill=\"#e5e7eb\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"20,16 188,16 76,128\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"104.0\" y=\"49.6\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">unshaded</text><text x=\"104.0\" y=\"146.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">12</text><text x=\"200.0\" y=\"76.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"start\">8</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 17",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-cs17-q10",
+          "type": "mc",
+          "stem": "\\(3\\times2\\dfrac{1}{2}\\) is the same as \\(\\dfrac{1}{4}\\) of what number?",
+          "options": [
+            "24",
+            "22",
+            "30",
+            "26"
+          ],
+          "answer": 2,
+          "hint": "Evaluate the product first.",
+          "steps": [
+            {
+              "explain": "\\(3\\times2\\dfrac{1}{2}=7\\dfrac{1}{2}\\).",
+              "work": ""
+            },
+            {
+              "explain": "If \\(\\dfrac{1}{4}\\) of the number is \\(7\\dfrac{1}{2}\\), the number is \\(4\\times7\\dfrac{1}{2}=30\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 17",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-cs17-q11",
+          "type": "mc",
+          "stem": "How many minutes between 11:47 a.m. and 12:36 p.m.?",
+          "options": [
+            "49",
+            "83",
+            "43",
+            "57"
+          ],
+          "answer": 0,
+          "hint": "Go from 11:47 to 12:00, then to 12:36.",
+          "steps": [
+            {
+              "explain": "11:47 to 12:00 is 13 minutes.",
+              "work": ""
+            },
+            {
+              "explain": "12:00 to 12:36 is 36 minutes. Total \\(13+36=49\\) minutes.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 17",
+            "number": 11
+          }
+        },
+        {
+          "id": "sch-sel-cs17-q12",
+          "type": "mc",
+          "stem": "I spent one third of my pocket money, but then my friend gave me $2. I then had $6. My pocket money was",
+          "options": [
+            "$6",
+            "$12",
+            "$10",
+            "$9"
+          ],
+          "answer": 0,
+          "hint": "Remove the $2 gift first.",
+          "steps": [
+            {
+              "explain": "Before the gift I had \\(6-2=4\\) dollars, which is \\(\\dfrac{2}{3}\\) of my pocket money.",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{1}{3}\\) is $2, so my pocket money was $6.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 17",
+            "number": 12
+          }
+        },
+        {
+          "id": "sch-sel-cs17-q13",
+          "type": "mc",
+          "stem": "This year I paid \\(\\dfrac{2}{5}\\) of my salary in tax. That left me with $17 640. How much was my salary before tax?",
+          "options": [
+            "$10 584",
+            "$7 056",
+            "$44 100",
+            "$29 400"
+          ],
+          "answer": 3,
+          "hint": "What fraction of the salary is left?",
+          "steps": [
+            {
+              "explain": "\\(1-\\dfrac{2}{5}=\\dfrac{3}{5}\\) of my salary was $17 640.",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{1}{5}\\) is \\(17\\,640\\div3=5\\,880\\), so the salary is \\(5\\times5\\,880=29\\,400\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 17",
+            "number": 13
+          }
+        },
+        {
+          "id": "sch-sel-cs17-q14",
+          "type": "mc",
+          "stem": "A man sees a criminal escaping in a car. He sees only part of the number plate of the car: \\(\\square\\)XA\\(\\bigcirc\\)37. He tells the police that he couldn't see the first letter or the first number of the number plate, but that he is certain that the other letters and numbers are correct. How many cars would the police have to check in order to find the criminal?",
+          "options": [
+            "1 000",
+            "260",
+            "510",
+            "26 000"
+          ],
+          "answer": 1,
+          "hint": "Count the possibilities for the missing letter and the missing digit.",
+          "steps": [
+            {
+              "explain": "There are 26 possible letters and 10 possible digits.",
+              "work": ""
+            },
+            {
+              "explain": "\\(26\\times10=260\\) cars.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 17",
+            "number": 14
+          }
+        },
+        {
+          "id": "sch-sel-cs17-q15",
+          "type": "mc",
+          "stem": "The sum of two numbers is 42 and their difference is 8. The product of the numbers is",
+          "options": [
+            "336",
+            "425",
+            "524",
+            "496"
+          ],
+          "answer": 1,
+          "hint": "Find the two numbers.",
+          "steps": [
+            {
+              "explain": "The numbers are 25 and 17 (they add to 42, differ by 8: \\(21+4\\) and \\(21-4\\)).",
+              "work": ""
+            },
+            {
+              "explain": "Product \\(=25\\times17=425\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 17",
+            "number": 15
+          }
+        },
+        {
+          "id": "sch-sel-cs17-q16",
+          "type": "mc",
+          "stem": "I am thinking of a number. Half the sum of that number and 11 is the same as 3 more than the number. What is the number?",
+          "options": [
+            "4",
+            "5",
+            "8",
+            "13"
+          ],
+          "answer": 1,
+          "hint": "Try each answer.",
+          "steps": [
+            {
+              "explain": "Try 5: half of \\((5+11)\\) is 8, and 3 more than 5 is 8. It works.",
+              "work": ""
+            },
+            {
+              "explain": "Try 4: \\(\\dfrac{1}{2}(4+11)=7\\dfrac{1}{2}\\) but \\(4+3=7\\), so 4 does not work.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 17",
+            "number": 16
+          }
+        },
+        {
+          "id": "sch-sel-cs17-q17",
+          "type": "mc",
+          "stem": "Which two numbers on a number line are twice as far from 2 as they are from 5?",
+          "options": [
+            "3 and 6",
+            "4 and 8",
+            "4 and 10",
+            "3 and 5"
+          ],
+          "answer": 1,
+          "hint": "Test each pair.",
+          "steps": [
+            {
+              "explain": "3 is 1 away from 2 but 2 away from 5, the wrong way round, so A and D fail.",
+              "work": ""
+            },
+            {
+              "explain": "4 is 2 from 2 and 1 from 5; 8 is 6 from 2 and 3 from 5. Both are twice as far from 2 as from 5.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 17",
+            "number": 17
+          }
+        },
+        {
+          "id": "sch-sel-cs17-q18",
+          "type": "mc",
+          "stem": "A game is played by 10 people. Nine chairs are arranged in a circle and nine people sit on them. The tenth person starts counting at chair number 1 and counts in a clockwise direction. He taps every fourth seated person on the shoulder and that person must then stand up. The last of the nine persons still seated wins the game. In what position would you sit in order to win the game?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"200%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><circle cx=\"100\" cy=\"100\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"113.3\" y=\"26.1\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"123.3\" y=\"41.1\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><rect x=\"148.9\" y=\"56.0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"158.9\" y=\"71.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><rect x=\"157.0\" y=\"101.8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"167.0\" y=\"116.8\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><rect x=\"133.7\" y=\"142.1\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"143.7\" y=\"157.1\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><rect x=\"90.0\" y=\"158.0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"100.0\" y=\"173.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><rect x=\"46.3\" y=\"142.1\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"56.3\" y=\"157.1\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><rect x=\"23.0\" y=\"101.8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"33.0\" y=\"116.8\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><rect x=\"31.1\" y=\"56.0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"41.1\" y=\"71.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><rect x=\"66.7\" y=\"26.1\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"76.7\" y=\"41.1\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">9</text></svg>"
+          },
+          "options": [
+            "1",
+            "3",
+            "4",
+            "none of these"
+          ],
+          "answer": 0,
+          "hint": "Follow the instructions carefully and record who stands up.",
+          "steps": [
+            {
+              "explain": "Counting 1, 2, 3, 4 from chair 1, the people who stand up in order are 4, 8, 3, 9, 6, 5, 7 and then 2.",
+              "work": ""
+            },
+            {
+              "explain": "The last person seated is in position 1.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"200%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><circle cx=\"100\" cy=\"100\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"113.3\" y=\"26.1\" width=\"20\" height=\"20\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"123.3\" y=\"41.1\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><rect x=\"148.9\" y=\"56.0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"158.9\" y=\"71.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><rect x=\"157.0\" y=\"101.8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"167.0\" y=\"116.8\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><rect x=\"133.7\" y=\"142.1\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"143.7\" y=\"157.1\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><rect x=\"90.0\" y=\"158.0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"100.0\" y=\"173.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><rect x=\"46.3\" y=\"142.1\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"56.3\" y=\"157.1\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><rect x=\"23.0\" y=\"101.8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"33.0\" y=\"116.8\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><rect x=\"31.1\" y=\"56.0\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"41.1\" y=\"71.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><rect x=\"66.7\" y=\"26.1\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"76.7\" y=\"41.1\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">9</text><text x=\"100.0\" y=\"104.0\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">last seated: 1</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 17",
+            "number": 18
+          }
+        },
+        {
+          "id": "sch-sel-cs17-q19",
+          "type": "mc",
+          "stem": "When the two digit number KY is multiplied by itself, the result is the 3 digit number ZLK i.e. (KY) \\(\\times\\) (KY) = ZLK. The number that K stands for is",
+          "options": [
+            "1 or 9",
+            "2 or 6",
+            "3",
+            "1"
+          ],
+          "answer": 3,
+          "hint": "The last digit of KY \\(\\times\\) KY is the digit K, so \\(Y\\times Y\\) ends in K.",
+          "steps": [
+            {
+              "explain": "If \\(K=1\\): \\(Y\\) is 1 or 9, giving \\(11\\times11=121\\) and \\(19\\times19=361\\), both 3-digit numbers of the form ZLK.",
+              "work": ""
+            },
+            {
+              "explain": "If \\(K=9\\): \\(Y\\) is 3 or 7, giving \\(93\\times93=8649\\) and \\(97\\times97=9409\\), which have 4 digits. So \\(K=1\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 17",
+            "number": 19
+          }
+        },
+        {
+          "id": "sch-sel-cs17-q20",
+          "type": "mc",
+          "stem": "Which of the given shapes could not have been obtained by rotating the shape marked K?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 115\" width=\"140%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><g transform=\"translate(70 60) rotate(0)\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"><polyline points=\"-34,18 -8,-8 8,-22\"/><polyline points=\"-34,18 -42,28 -48,22\"/><polygon points=\"-6,-6 40,-2 14,-34\" fill=\"#dbeafe\" fill-opacity=\"0.6\"/></g><text x=\"24.0\" y=\"24.0\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">K</text></svg>"
+          },
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 1,
+          "hint": "A rotation keeps the shape the same way round; a flip does not.",
+          "steps": [
+            {
+              "explain": "Shapes A, C and D can all be obtained by turning K in the plane of the paper.",
+              "work": ""
+            },
+            {
+              "explain": "To obtain shape B, K would have to be flipped over, so B could not be obtained by rotating.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 260\" width=\"260%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><g transform=\"translate(80 70) rotate(100)\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"><polyline points=\"-34,18 -8,-8 8,-22\"/><polyline points=\"-34,18 -42,28 -48,22\"/><polygon points=\"-6,-6 40,-2 14,-34\" fill=\"#dbeafe\" fill-opacity=\"0.6\"/></g><text x=\"30.0\" y=\"30.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><g transform=\"translate(210 70) rotate(-70) scale(-1 1)\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"><polyline points=\"-34,18 -8,-8 8,-22\"/><polyline points=\"-34,18 -42,28 -48,22\"/><polygon points=\"-6,-6 40,-2 14,-34\" fill=\"#dbeafe\" fill-opacity=\"0.6\"/></g><text x=\"160.0\" y=\"30.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><g transform=\"translate(80 190) rotate(200)\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"><polyline points=\"-34,18 -8,-8 8,-22\"/><polyline points=\"-34,18 -42,28 -48,22\"/><polygon points=\"-6,-6 40,-2 14,-34\" fill=\"#dbeafe\" fill-opacity=\"0.6\"/></g><text x=\"30.0\" y=\"150.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">C</text><g transform=\"translate(210 190) rotate(300)\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"><polyline points=\"-34,18 -8,-8 8,-22\"/><polyline points=\"-34,18 -42,28 -48,22\"/><polygon points=\"-6,-6 40,-2 14,-34\" fill=\"#dbeafe\" fill-opacity=\"0.6\"/></g><text x=\"160.0\" y=\"150.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 17",
+            "number": 20
+          }
+        },
+        {
+          "id": "sch-sel-cs17-q21",
+          "type": "mc",
+          "stem": "What is \\(\\dfrac{1}{3}\\) of \\(\\dfrac{1}{3}\\) divided by \\(\\dfrac{1}{3}\\)?",
+          "options": [
+            "\\(\\dfrac{1}{9}\\)",
+            "\\(\\dfrac{1}{27}\\)",
+            "\\(\\dfrac{1}{3}\\)",
+            "\\(\\dfrac{1}{2}\\)"
+          ],
+          "answer": 2,
+          "hint": "\\(\\dfrac{1}{3}\\) of \\(\\dfrac{1}{3}\\) means multiply.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{1}{3}\\times\\dfrac{1}{3}\\div\\dfrac{1}{3}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Cancel the \\(\\dfrac{1}{3}\\)'s: the result is \\(\\dfrac{1}{3}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 17",
+            "number": 21
+          }
+        },
+        {
+          "id": "sch-sel-cs17-q22",
+          "type": "mc",
+          "stem": "A dog weighs 24kg plus one half of its weight. The dog must weigh",
+          "options": [
+            "36kg",
+            "48kg",
+            "32kg",
+            "64kg"
+          ],
+          "answer": 1,
+          "hint": "Half of the dog's weight is 24 kg.",
+          "steps": [
+            {
+              "explain": "24 kg plus half the weight equals the whole weight, so half the weight is 24 kg.",
+              "work": ""
+            },
+            {
+              "explain": "The dog weighs \\(2\\times24=48\\) kg.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 17",
+            "number": 22
+          }
+        },
+        {
+          "id": "sch-sel-cs17-q23",
+          "type": "mc",
+          "stem": "A store advertises a 15% discount sale. I saved $12 on a can of paint. The original price of the can must have been",
+          "options": [
+            "$80",
+            "$180",
+            "$85",
+            "$88"
+          ],
+          "answer": 0,
+          "hint": "$12 is 15% of the original price.",
+          "steps": [
+            {
+              "explain": "5% of the price is \\(12\\div3=4\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "100% \\(=20\\times4=80\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 17",
+            "number": 23
+          }
+        },
+        {
+          "id": "sch-sel-cs17-q24",
+          "type": "mc",
+          "stem": "When thirteen thousand, thirteen hundred and thirteen is written in digits, then the fourth digit from the right will be",
+          "options": [
+            "3",
+            "1",
+            "0",
+            "4"
+          ],
+          "answer": 3,
+          "hint": "Add the three parts.",
+          "steps": [
+            {
+              "explain": "\\(13\\,000+1\\,300+13=14\\,313\\).",
+              "work": ""
+            },
+            {
+              "explain": "The digits from the right are 3, 1, 3, 4, so the fourth is 4.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 17",
+            "number": 24
+          }
+        },
+        {
+          "id": "sch-sel-cs17-q25",
+          "type": "mc",
+          "stem": "The 5 digit number \\(987\\square5\\) is multiplied by 9 and the answer is increased by 3. If the result is 888 888, then the \\(\\square\\) must stand for",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": 3,
+          "hint": "Work backwards from 888 888.",
+          "steps": [
+            {
+              "explain": "\\(888\\,888-3=888\\,885\\) and \\(888\\,885\\div9=98\\,765\\).",
+              "work": ""
+            },
+            {
+              "explain": "So \\(987\\square5=98\\,765\\) and \\(\\square=6\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 17",
+            "number": 25
+          }
         }
       ]
     },
