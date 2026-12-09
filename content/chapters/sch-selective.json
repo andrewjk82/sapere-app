@@ -57603,6 +57603,1474 @@
             "test": "Test 9",
             "number": 45
           }
+        },
+        {
+          "id": "sch-sel-cm10-q1",
+          "type": "mc",
+          "stem": "\\(2^4+4^2\\) simplifies to",
+          "options": [
+            "48",
+            "256",
+            "32",
+            "16"
+          ],
+          "answer": 2,
+          "hint": "Work out each power.",
+          "steps": [
+            {
+              "explain": "\\(2^4=2\\times2\\times2\\times2=16\\) and \\(4^2=4\\times4=16\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(16+16=32\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q2",
+          "type": "mc",
+          "stem": "If \\(\\dfrac{3}{5}\\) of a number is 42, then the number is",
+          "options": [
+            "48",
+            "70",
+            "64",
+            "72"
+          ],
+          "answer": 1,
+          "hint": "Find one fifth first.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{1}{5}\\) of the number is \\(42\\div3=14\\).",
+              "work": ""
+            },
+            {
+              "explain": "The number is \\(14\\times5=70\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q3",
+          "type": "mc",
+          "stem": "Which of the given results has the largest value?",
+          "options": [
+            "\\(\\dfrac{2}{5}\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{9}{20}\\)",
+            "\\(\\dfrac{3}{4}\\)"
+          ],
+          "answer": 3,
+          "hint": "Write all the fractions with denominator 20.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{2}{5}=\\dfrac{8}{20}\\), \\(\\dfrac{1}{2}=\\dfrac{10}{20}\\), \\(\\dfrac{9}{20}\\) and \\(\\dfrac{3}{4}=\\dfrac{15}{20}\\).",
+              "work": ""
+            },
+            {
+              "explain": "The largest is \\(\\dfrac{15}{20}=\\dfrac{3}{4}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q4",
+          "type": "mc",
+          "stem": "If you arrange the numbers 0.41, 0.39, 0.4, 0.49 in ascending order (i.e. from smallest to largest) the correct arrangement would be",
+          "options": [
+            "0.49, 0.41, 0.4, 0.39",
+            "0.49, 0.41, 0.39, 0.4",
+            "0.39, 0.41, 0.4, 0.49",
+            "0.39, 0.4, 0.41, 0.49"
+          ],
+          "answer": 3,
+          "hint": "Write each number to two decimal places.",
+          "steps": [
+            {
+              "explain": "The numbers are 0.41, 0.39, 0.40 and 0.49.",
+              "work": ""
+            },
+            {
+              "explain": "Ascending order: 0.39, 0.40, 0.41, 0.49.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q5",
+          "type": "mc",
+          "stem": "Which of the given numbers is only one tenth as large if you leave out the zero?",
+          "options": [
+            "23.10",
+            "2301",
+            "231.0",
+            "2310"
+          ],
+          "answer": 3,
+          "hint": "Remove the zero and compare.",
+          "steps": [
+            {
+              "explain": "Without the zero, 2310 becomes 231.",
+              "work": ""
+            },
+            {
+              "explain": "\\(231\\) is one tenth of \\(2\\,310\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q6",
+          "type": "mc",
+          "stem": "\\(\\dfrac{2}{5}\\) of 15 is the same as \\(\\dfrac{1}{2}\\) of",
+          "options": [
+            "12",
+            "300",
+            "\\(\\dfrac{1}{4}\\)",
+            "\\(\\dfrac{3}{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Find \\(\\dfrac{2}{5}\\) of 15 first.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{2}{5}\\times15=6\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{1}{2}\\) of 12 is 6, so the number is 12.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q7",
+          "type": "mc",
+          "stem": "It takes me 55 minutes to get to school. When should I leave home if I must be there at 9:12 a.m.?",
+          "options": [
+            "8:37 a.m.",
+            "8:03 a.m.",
+            "8:17 a.m.",
+            "8:22 a.m."
+          ],
+          "answer": 2,
+          "hint": "Count back 55 minutes from 9:12.",
+          "steps": [
+            {
+              "explain": "9:12 minus 12 minutes is 9:00. Then minus the remaining 43 minutes is 8:17.",
+              "work": ""
+            },
+            {
+              "explain": "So I must leave at 8:17 a.m.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q8",
+          "type": "mc",
+          "stem": "What number must be placed in the boxes to make the number sentence true?\n\n\\(\\square\\times8=2\\times(\\square+2)+14\\)",
+          "options": [
+            "4",
+            "2",
+            "5",
+            "3"
+          ],
+          "answer": 3,
+          "hint": "Try each possible answer.",
+          "steps": [
+            {
+              "explain": "Try 4: left \\(=32\\), right \\(=2\\times6+14=26\\). Not equal.",
+              "work": ""
+            },
+            {
+              "explain": "Try 3: left \\(=24\\), right \\(=2\\times5+14=24\\). Equal.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q9",
+          "type": "mc",
+          "stem": "Twelve litres of oil can be bought for $16.20. How many litres of oil could you buy for $4.05?",
+          "options": [
+            "3",
+            "4",
+            "2",
+            "3.5"
+          ],
+          "answer": 0,
+          "hint": "$4.05 is one quarter of $16.20.",
+          "steps": [
+            {
+              "explain": "\\(16.20\\div4=4.05\\), so $4.05 buys one quarter of 12 litres.",
+              "work": ""
+            },
+            {
+              "explain": "\\(12\\div4=3\\) litres.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q10",
+          "type": "mc",
+          "stem": "The most likely number to complete the series 4, 7, 12, 19, 28, □ is",
+          "options": [
+            "42",
+            "40",
+            "36",
+            "39"
+          ],
+          "answer": 3,
+          "hint": "Look at the differences.",
+          "steps": [
+            {
+              "explain": "The differences are 3, 5, 7, 9, so the next difference is 11.",
+              "work": ""
+            },
+            {
+              "explain": "\\(28+11=39\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q11",
+          "type": "mc",
+          "stem": "Concentrated washing powder can be bought in 4 different sizes. Which is the best buy?",
+          "options": [
+            "250 g for $6.25",
+            "375 g for $9.00",
+            "1 kg for $25.50",
+            "1.5 kg for $37.65"
+          ],
+          "answer": 1,
+          "hint": "Find the cost of the same quantity for each size.",
+          "steps": [
+            {
+              "explain": "Cost of 1.5 kg: 250 g size \\(=6\\times6.25=37.50\\); 375 g size \\(=4\\times9.00=36.00\\); 1 kg size \\(=1.5\\times25.50=38.25\\); the last is 37.65.",
+              "work": ""
+            },
+            {
+              "explain": "The cheapest for 1.5 kg is $36.00, so 375 g for $9.00 is the best buy.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 11
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q12",
+          "type": "mc",
+          "stem": "If the digits in the hundreds column and the tenths column of the number 312.4 were interchanged, then compared to the original number, the new number would be",
+          "options": [
+            "smaller by 99.9",
+            "larger by 99.9",
+            "smaller by 0.1",
+            "smaller by 180"
+          ],
+          "answer": 1,
+          "hint": "Write down the new number.",
+          "steps": [
+            {
+              "explain": "The new number is 412.3.",
+              "work": ""
+            },
+            {
+              "explain": "\\(412.3-312.4=99.9\\), so it is larger by 99.9.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 12
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q13",
+          "type": "mc",
+          "stem": "I went shopping with $20. Buying school books took one fifth of it. I spent \\(\\dfrac{3}{4}\\) of what was left on a bag. I was left with",
+          "options": [
+            "$4",
+            "$5",
+            "$7",
+            "$6.50"
+          ],
+          "answer": 0,
+          "hint": "Take it one step at a time.",
+          "steps": [
+            {
+              "explain": "Books cost \\(\\dfrac{1}{5}\\times20=\\$4\\), leaving $16.",
+              "work": ""
+            },
+            {
+              "explain": "The bag cost \\(\\dfrac{3}{4}\\times16=\\$12\\), leaving \\(16-12=\\$4\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 13
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q14",
+          "type": "mc",
+          "stem": "The sum of \\(\\dfrac{3}{4}\\) and \\(\\dfrac{1}{2}\\) is multiplied by 4. The result is",
+          "options": [
+            "\\(2\\dfrac{1}{4}\\)",
+            "\\(3\\dfrac{1}{2}\\)",
+            "\\(2\\dfrac{2}{3}\\)",
+            "5"
+          ],
+          "answer": 3,
+          "hint": "Do the addition first.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{3}{4}+\\dfrac{1}{2}=1\\dfrac{1}{4}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(1\\dfrac{1}{4}\\times4=5\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 14
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q15",
+          "type": "mc",
+          "stem": "Find half the product of \\(3\\dfrac{1}{2}\\) and 4.",
+          "options": [
+            "7",
+            "9",
+            "8",
+            "14"
+          ],
+          "answer": 0,
+          "hint": "Multiply first, then halve.",
+          "steps": [
+            {
+              "explain": "\\(3\\dfrac{1}{2}\\times4=14\\).",
+              "work": ""
+            },
+            {
+              "explain": "Half of 14 is 7.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 15
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q16",
+          "type": "mc",
+          "stem": "One of the given expressions does not equal \\(\\dfrac{2}{5}\\). Which is it?",
+          "options": [
+            "\\(\\dfrac{7\\times2}{5\\times7}\\)",
+            "\\(\\dfrac{2+4}{7+8}\\)",
+            "\\(\\dfrac{2+7}{5+7}\\)",
+            "\\((6+2)\\div(11+3\\times3)\\)"
+          ],
+          "answer": 2,
+          "hint": "Evaluate each expression.",
+          "steps": [
+            {
+              "explain": "A: \\(\\dfrac{14}{35}=\\dfrac{2}{5}\\). B: \\(\\dfrac{6}{15}=\\dfrac{2}{5}\\). D: \\(8\\div(11+9)=\\dfrac{8}{20}=\\dfrac{2}{5}\\).",
+              "work": ""
+            },
+            {
+              "explain": "C: \\(\\dfrac{9}{12}=\\dfrac{3}{4}\\), which is not \\(\\dfrac{2}{5}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 16
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q17",
+          "type": "mc",
+          "stem": "The difference between \\(4\\dfrac{1}{2}\\) and \\(3\\dfrac{1}{4}\\) is",
+          "options": [
+            "\\(1\\dfrac{3}{4}\\)",
+            "\\(1\\dfrac{1}{4}\\)",
+            "\\(\\dfrac{1}{4}\\)",
+            "\\(\\dfrac{1}{2}\\)"
+          ],
+          "answer": 1,
+          "hint": "Subtract the whole numbers and the fractions separately.",
+          "steps": [
+            {
+              "explain": "\\(4-3=1\\) and \\(\\dfrac{1}{2}-\\dfrac{1}{4}=\\dfrac{1}{4}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(1+\\dfrac{1}{4}=1\\dfrac{1}{4}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 17
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q18",
+          "type": "mc",
+          "stem": "How many litres of water would be needed to half fill a cubic metre container?",
+          "options": [
+            "500",
+            "50",
+            "5",
+            "5 000"
+          ],
+          "answer": 0,
+          "hint": "A cubic metre holds 1 000 litres.",
+          "steps": [
+            {
+              "explain": "\\(1\\ \\text{m}^3=1\\,000\\) L, so half of it is 500 L.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 18
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q19",
+          "type": "mc",
+          "stem": "Each time that a ball bounces, it rebounds to \\(\\dfrac{3}{4}\\) of the height of its previous bounce. If the ball is dropped from a window which is 64 m above the ground, how far will it have travelled by the time it hits the ground for the fourth time?",
+          "options": [
+            "175 m",
+            "286 m",
+            "350 m",
+            "192 m"
+          ],
+          "answer": 1,
+          "hint": "After the first drop, each bounce goes up and then down the same distance.",
+          "steps": [
+            {
+              "explain": "It falls 64 m. Then it rebounds to 48 m, 36 m and 27 m (each time \\(\\dfrac{3}{4}\\) of the previous height).",
+              "work": ""
+            },
+            {
+              "explain": "Total \\(=64+2\\times48+2\\times36+2\\times27=64+96+72+54=286\\) m.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 19
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q20",
+          "type": "mc",
+          "stem": "Give the most likely next fraction in the series: \\(\\dfrac{43}{7},\\ \\dfrac{31}{6},\\ \\dfrac{21}{5},\\ \\dfrac{13}{4},\\ \\dfrac{7}{3},\\ \\square\\)",
+          "options": [
+            "1",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{7}{2}\\)",
+            "\\(\\dfrac{3}{2}\\)"
+          ],
+          "answer": 3,
+          "hint": "Look at the numerators and the denominators separately.",
+          "steps": [
+            {
+              "explain": "The numerators decrease by 12, 10, 8, 6 and the denominators decrease by 1.",
+              "work": ""
+            },
+            {
+              "explain": "The next numerator is \\(7-4=3\\) and the next denominator is \\(3-1=2\\), so the term is \\(\\dfrac{3}{2}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 20
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q21",
+          "type": "mc",
+          "stem": "Find the value of \\(3\\times\\$21.57+2\\times\\$93.78\\)",
+          "options": [
+            "$252.27",
+            "$194.31",
+            "$576.75",
+            "$692.10"
+          ],
+          "answer": 0,
+          "hint": "Multiply first, then add.",
+          "steps": [
+            {
+              "explain": "\\(3\\times21.57=64.71\\) and \\(2\\times93.78=187.56\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(64.71+187.56=252.27\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 21
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q22",
+          "type": "mc",
+          "stem": "I bought a bike for $411.23 but I had to sell it for $389.76. I lost",
+          "options": [
+            "$21.57",
+            "$121.47",
+            "$21.27",
+            "$21.47"
+          ],
+          "answer": 3,
+          "hint": "Subtract the selling price from the cost.",
+          "steps": [
+            {
+              "explain": "\\(411.23-389.76=21.47\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 22
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q23",
+          "type": "mc",
+          "stem": "An estate agent gets 7c in the dollar for collecting rents. One property rents for $125 per week. For collecting this rent he would receive",
+          "options": [
+            "$875",
+            "$87.50",
+            "$8.75",
+            "$0.88"
+          ],
+          "answer": 2,
+          "hint": "Work in cents.",
+          "steps": [
+            {
+              "explain": "He receives \\(125\\times7=875\\) cents.",
+              "work": ""
+            },
+            {
+              "explain": "875 cents \\(=\\$8.75\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 23
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q24",
+          "type": "mc",
+          "stem": "The excursion cost each of us $2.93. There were 200 of us altogether, so we paid a total of",
+          "options": [
+            "$5 850",
+            "$493",
+            "$58 600",
+            "$586"
+          ],
+          "answer": 3,
+          "hint": "Multiply \\(2.93\\) by 200.",
+          "steps": [
+            {
+              "explain": "\\(200\\times2.93=2\\times293=586\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 24
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q25",
+          "type": "mc",
+          "stem": "Find the perimeter of the figure below. (all angles are right angles.) Units are in cm.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 162\" width=\"80%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"40,20 168,20 168,84 232,84 232,132 40,132\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"30.0\" y=\"76.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"136.0\" y=\"148.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">12</text></svg>"
+          },
+          "options": [
+            "19 cm",
+            "38 cm",
+            "84 cm",
+            "not enough information to tell"
+          ],
+          "answer": 1,
+          "hint": "Compare the figure with its bounding rectangle.",
+          "steps": [
+            {
+              "explain": "Shift the horizontal sides up and the vertical sides across: the perimeter equals that of the full rectangle 12 cm by 7 cm.",
+              "work": ""
+            },
+            {
+              "explain": "\\(2\\times(12+7)=38\\) cm.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 25
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q26",
+          "type": "mc",
+          "stem": "If X and Y represent digits, then the number 2XY2 is divisible by 8. The values of X and Y must be",
+          "options": [
+            "\\(X=3\\) and \\(Y=7\\)",
+            "\\(X=8\\) and \\(Y=6\\)",
+            "\\(X=9\\) and \\(Y=4\\)",
+            "\\(X=8\\) and \\(Y=7\\)"
+          ],
+          "answer": 3,
+          "hint": "A number is divisible by 8 if its last three digits are.",
+          "steps": [
+            {
+              "explain": "Try \\(X=3,\\ Y=7\\): \\(2\\,372\\div8\\) leaves remainder 4. Not divisible.",
+              "work": ""
+            },
+            {
+              "explain": "Try \\(X=8,\\ Y=7\\): \\(2\\,872\\div8=359\\). Divisible.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 26
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q27",
+          "type": "mc",
+          "stem": "O is the centre of the circle whose radius is 8 cm. The total length of AB, OC and OD is:",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 176\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><circle cx=\"100.0\" cy=\"80.0\" r=\"60\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"100.0\" cy=\"80.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"110.0\" y=\"84.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"start\">O</text><line x1=\"100.0\" y1=\"20.0\" x2=\"100.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"80.0\" x2=\"48.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"80.0\" x2=\"152.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"100.0\" y=\"14.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><text x=\"100.0\" y=\"156.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><text x=\"38.0\" y=\"120.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">C</text><text x=\"162.0\" y=\"120.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">D</text></svg>"
+          },
+          "options": [
+            "16 cm",
+            "12 cm",
+            "32 cm",
+            "24 cm"
+          ],
+          "answer": 2,
+          "hint": "All radii of the circle are 8 cm.",
+          "steps": [
+            {
+              "explain": "AB is a diameter, so \\(AB=2\\times8=16\\) cm. OC and OD are radii of 8 cm each.",
+              "work": ""
+            },
+            {
+              "explain": "Total \\(=16+8+8=32\\) cm.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 176\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><circle cx=\"100.0\" cy=\"80.0\" r=\"60\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"100.0\" cy=\"80.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"110.0\" y=\"84.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"start\">O</text><line x1=\"100.0\" y1=\"20.0\" x2=\"100.0\" y2=\"140.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"80.0\" x2=\"48.0\" y2=\"110.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"80.0\" x2=\"152.0\" y2=\"110.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"100.0\" y=\"14.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><text x=\"100.0\" y=\"156.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><text x=\"38.0\" y=\"120.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">C</text><text x=\"162.0\" y=\"120.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">D</text><text x=\"88.0\" y=\"54.0\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">8</text><text x=\"88.0\" y=\"110.0\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">8</text><text x=\"64.0\" y=\"84.0\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">8</text><text x=\"136.0\" y=\"84.0\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">8</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 27
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q28",
+          "type": "mc",
+          "stem": "All the angles in the figure are right angles. The area in square units is",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 170\" width=\"80%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"30,16 58,16 58,72 72,72 72,16 184,16 184,142 30,142\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"65.0\" y=\"70.4\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"77.6\" y=\"44.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"start\">4</text><text x=\"44.0\" y=\"86.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"194.0\" y=\"79.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"start\">9</text><text x=\"107.0\" y=\"158.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">11</text></svg>"
+          },
+          "options": [
+            "91",
+            "89",
+            "87",
+            "not enough information to tell"
+          ],
+          "answer": 0,
+          "hint": "Break the figure into rectangles, or subtract the notch from the full rectangle.",
+          "steps": [
+            {
+              "explain": "The full rectangle is \\(11\\times9=99\\). The notch is \\(2\\times4=8\\).",
+              "work": ""
+            },
+            {
+              "explain": "Area \\(=99-8=91\\) square units.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 170\" width=\"80%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"30,16 58,16 58,72 72,72 72,16 184,16 184,142 30,142\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"65.0\" y=\"70.4\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"77.6\" y=\"44.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"start\">4</text><text x=\"44.0\" y=\"86.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"194.0\" y=\"79.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"start\">9</text><text x=\"107.0\" y=\"158.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">11</text><line x1=\"30.0\" y1=\"16.0\" x2=\"184.0\" y2=\"16.0\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><text x=\"128.0\" y=\"86.0\" font-size=\"10.5\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">11×9 − 2×4 = 91</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 28
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q29",
+          "type": "mc",
+          "stem": "Rounded off to the nearest thousand, the number 147 681 becomes",
+          "options": [
+            "147 700",
+            "147 000",
+            "148 000",
+            "148 700"
+          ],
+          "answer": 2,
+          "hint": "Look at the hundreds digit.",
+          "steps": [
+            {
+              "explain": "147 681 lies between 147 000 and 148 000, and is nearer to 148 000.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 29
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q30",
+          "type": "mc",
+          "stem": "2 500 divided by 47 is approximately",
+          "options": [
+            "53",
+            "50",
+            "60",
+            "49"
+          ],
+          "answer": 0,
+          "hint": "Divide.",
+          "steps": [
+            {
+              "explain": "\\(2\\,500\\div47=53\\) remainder 9.",
+              "work": ""
+            },
+            {
+              "explain": "So it is approximately 53.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 30
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q31",
+          "type": "mc",
+          "stem": "How many square tiles of side \\(1\\dfrac{1}{3}\\) cm would be needed to tile a row \\(9\\dfrac{1}{3}\\) cm long?",
+          "options": [
+            "6",
+            "7",
+            "9",
+            "49"
+          ],
+          "answer": 1,
+          "hint": "Change both lengths to thirds.",
+          "steps": [
+            {
+              "explain": "\\(9\\dfrac{1}{3}=\\dfrac{28}{3}\\) and \\(1\\dfrac{1}{3}=\\dfrac{4}{3}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{28}{3}\\div\\dfrac{4}{3}=\\dfrac{28}{4}=7\\) tiles.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 31
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q32",
+          "type": "mc",
+          "stem": "The graph shows how a girl's salary is spent. What fraction of her salary is spent on rent?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" width=\"80%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><text x=\"42.0\" y=\"170.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">0</text><line x1=\"48.0\" y1=\"153.5\" x2=\"278.0\" y2=\"153.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"157.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">10</text><line x1=\"48.0\" y1=\"141.0\" x2=\"278.0\" y2=\"141.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"145.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">20</text><line x1=\"48.0\" y1=\"128.5\" x2=\"278.0\" y2=\"128.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"132.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">30</text><line x1=\"48.0\" y1=\"116.0\" x2=\"278.0\" y2=\"116.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"120.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">40</text><line x1=\"48.0\" y1=\"103.5\" x2=\"278.0\" y2=\"103.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"107.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">50</text><line x1=\"48.0\" y1=\"91.0\" x2=\"278.0\" y2=\"91.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"95.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">60</text><line x1=\"48.0\" y1=\"78.5\" x2=\"278.0\" y2=\"78.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"82.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">70</text><line x1=\"48.0\" y1=\"66.0\" x2=\"278.0\" y2=\"66.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"70.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">80</text><line x1=\"48.0\" y1=\"53.5\" x2=\"278.0\" y2=\"53.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"57.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">90</text><line x1=\"48.0\" y1=\"41.0\" x2=\"278.0\" y2=\"41.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"45.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">100</text><line x1=\"48.0\" y1=\"28.5\" x2=\"278.0\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"32.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">110</text><line x1=\"48.0\" y1=\"16.0\" x2=\"278.0\" y2=\"16.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"20.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">120</text><line x1=\"48.0\" y1=\"16.0\" x2=\"48.0\" y2=\"166.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"166.0\" x2=\"278.0\" y2=\"166.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"12.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">$</text><rect x=\"59.8\" y=\"16.0\" width=\"34.0\" height=\"150.0\" rx=\"0\" fill=\"#93c5fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"76.8\" y=\"180.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Rent</text><rect x=\"117.2\" y=\"91.0\" width=\"34.0\" height=\"75.0\" rx=\"0\" fill=\"#93c5fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"134.2\" y=\"180.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Food</text><rect x=\"174.8\" y=\"116.0\" width=\"34.0\" height=\"50.0\" rx=\"0\" fill=\"#93c5fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"191.8\" y=\"180.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Clothes</text><rect x=\"232.2\" y=\"128.5\" width=\"34.0\" height=\"37.5\" rx=\"0\" fill=\"#93c5fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"249.2\" y=\"180.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Savings</text></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{9}{25}\\)",
+            "\\(\\dfrac{12}{25}\\)",
+            "\\(\\dfrac{3}{4}\\)"
+          ],
+          "answer": 2,
+          "hint": "Read the height of each bar to find her total salary.",
+          "steps": [
+            {
+              "explain": "The bars show Rent $120, Food $60, Clothes $40 and Savings $30. Total salary \\(=\\$250\\).",
+              "work": ""
+            },
+            {
+              "explain": "Fraction spent on rent \\(=\\dfrac{120}{250}=\\dfrac{12}{25}\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" width=\"80%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><text x=\"42.0\" y=\"170.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">0</text><line x1=\"48.0\" y1=\"153.5\" x2=\"278.0\" y2=\"153.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"157.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">10</text><line x1=\"48.0\" y1=\"141.0\" x2=\"278.0\" y2=\"141.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"145.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">20</text><line x1=\"48.0\" y1=\"128.5\" x2=\"278.0\" y2=\"128.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"132.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">30</text><line x1=\"48.0\" y1=\"116.0\" x2=\"278.0\" y2=\"116.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"120.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">40</text><line x1=\"48.0\" y1=\"103.5\" x2=\"278.0\" y2=\"103.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"107.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">50</text><line x1=\"48.0\" y1=\"91.0\" x2=\"278.0\" y2=\"91.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"95.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">60</text><line x1=\"48.0\" y1=\"78.5\" x2=\"278.0\" y2=\"78.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"82.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">70</text><line x1=\"48.0\" y1=\"66.0\" x2=\"278.0\" y2=\"66.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"70.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">80</text><line x1=\"48.0\" y1=\"53.5\" x2=\"278.0\" y2=\"53.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"57.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">90</text><line x1=\"48.0\" y1=\"41.0\" x2=\"278.0\" y2=\"41.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"45.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">100</text><line x1=\"48.0\" y1=\"28.5\" x2=\"278.0\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"32.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">110</text><line x1=\"48.0\" y1=\"16.0\" x2=\"278.0\" y2=\"16.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"20.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">120</text><line x1=\"48.0\" y1=\"16.0\" x2=\"48.0\" y2=\"166.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"166.0\" x2=\"278.0\" y2=\"166.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"12.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">$</text><rect x=\"59.8\" y=\"16.0\" width=\"34.0\" height=\"150.0\" rx=\"0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"76.8\" y=\"180.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Rent</text><text x=\"76.8\" y=\"11.0\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">$120</text><rect x=\"117.2\" y=\"91.0\" width=\"34.0\" height=\"75.0\" rx=\"0\" fill=\"#93c5fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"134.2\" y=\"180.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Food</text><rect x=\"174.8\" y=\"116.0\" width=\"34.0\" height=\"50.0\" rx=\"0\" fill=\"#93c5fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"191.8\" y=\"180.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Clothes</text><rect x=\"232.2\" y=\"128.5\" width=\"34.0\" height=\"37.5\" rx=\"0\" fill=\"#93c5fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"249.2\" y=\"180.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Savings</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 32
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q33",
+          "type": "mc",
+          "stem": "(Graph as in question 32.) What percentage of her salary is saved?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" width=\"80%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><text x=\"42.0\" y=\"170.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">0</text><line x1=\"48.0\" y1=\"153.5\" x2=\"278.0\" y2=\"153.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"157.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">10</text><line x1=\"48.0\" y1=\"141.0\" x2=\"278.0\" y2=\"141.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"145.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">20</text><line x1=\"48.0\" y1=\"128.5\" x2=\"278.0\" y2=\"128.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"132.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">30</text><line x1=\"48.0\" y1=\"116.0\" x2=\"278.0\" y2=\"116.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"120.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">40</text><line x1=\"48.0\" y1=\"103.5\" x2=\"278.0\" y2=\"103.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"107.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">50</text><line x1=\"48.0\" y1=\"91.0\" x2=\"278.0\" y2=\"91.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"95.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">60</text><line x1=\"48.0\" y1=\"78.5\" x2=\"278.0\" y2=\"78.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"82.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">70</text><line x1=\"48.0\" y1=\"66.0\" x2=\"278.0\" y2=\"66.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"70.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">80</text><line x1=\"48.0\" y1=\"53.5\" x2=\"278.0\" y2=\"53.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"57.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">90</text><line x1=\"48.0\" y1=\"41.0\" x2=\"278.0\" y2=\"41.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"45.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">100</text><line x1=\"48.0\" y1=\"28.5\" x2=\"278.0\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"32.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">110</text><line x1=\"48.0\" y1=\"16.0\" x2=\"278.0\" y2=\"16.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"20.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">120</text><line x1=\"48.0\" y1=\"16.0\" x2=\"48.0\" y2=\"166.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"166.0\" x2=\"278.0\" y2=\"166.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"12.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">$</text><rect x=\"59.8\" y=\"16.0\" width=\"34.0\" height=\"150.0\" rx=\"0\" fill=\"#93c5fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"76.8\" y=\"180.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Rent</text><rect x=\"117.2\" y=\"91.0\" width=\"34.0\" height=\"75.0\" rx=\"0\" fill=\"#93c5fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"134.2\" y=\"180.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Food</text><rect x=\"174.8\" y=\"116.0\" width=\"34.0\" height=\"50.0\" rx=\"0\" fill=\"#93c5fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"191.8\" y=\"180.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Clothes</text><rect x=\"232.2\" y=\"128.5\" width=\"34.0\" height=\"37.5\" rx=\"0\" fill=\"#93c5fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"249.2\" y=\"180.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Savings</text></svg>"
+          },
+          "options": [
+            "40%",
+            "30%",
+            "12%",
+            "25%"
+          ],
+          "answer": 2,
+          "hint": "Savings is the last bar.",
+          "steps": [
+            {
+              "explain": "Savings are $30 out of a total of $250.",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{30}{250}\\times100=12\\%\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" width=\"80%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><text x=\"42.0\" y=\"170.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">0</text><line x1=\"48.0\" y1=\"153.5\" x2=\"278.0\" y2=\"153.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"157.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">10</text><line x1=\"48.0\" y1=\"141.0\" x2=\"278.0\" y2=\"141.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"145.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">20</text><line x1=\"48.0\" y1=\"128.5\" x2=\"278.0\" y2=\"128.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"132.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">30</text><line x1=\"48.0\" y1=\"116.0\" x2=\"278.0\" y2=\"116.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"120.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">40</text><line x1=\"48.0\" y1=\"103.5\" x2=\"278.0\" y2=\"103.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"107.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">50</text><line x1=\"48.0\" y1=\"91.0\" x2=\"278.0\" y2=\"91.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"95.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">60</text><line x1=\"48.0\" y1=\"78.5\" x2=\"278.0\" y2=\"78.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"82.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">70</text><line x1=\"48.0\" y1=\"66.0\" x2=\"278.0\" y2=\"66.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"70.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">80</text><line x1=\"48.0\" y1=\"53.5\" x2=\"278.0\" y2=\"53.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"57.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">90</text><line x1=\"48.0\" y1=\"41.0\" x2=\"278.0\" y2=\"41.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"45.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">100</text><line x1=\"48.0\" y1=\"28.5\" x2=\"278.0\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"32.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">110</text><line x1=\"48.0\" y1=\"16.0\" x2=\"278.0\" y2=\"16.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"20.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">120</text><line x1=\"48.0\" y1=\"16.0\" x2=\"48.0\" y2=\"166.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"166.0\" x2=\"278.0\" y2=\"166.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"12.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">$</text><rect x=\"59.8\" y=\"16.0\" width=\"34.0\" height=\"150.0\" rx=\"0\" fill=\"#93c5fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"76.8\" y=\"180.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Rent</text><rect x=\"117.2\" y=\"91.0\" width=\"34.0\" height=\"75.0\" rx=\"0\" fill=\"#93c5fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"134.2\" y=\"180.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Food</text><rect x=\"174.8\" y=\"116.0\" width=\"34.0\" height=\"50.0\" rx=\"0\" fill=\"#93c5fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"191.8\" y=\"180.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Clothes</text><rect x=\"232.2\" y=\"128.5\" width=\"34.0\" height=\"37.5\" rx=\"0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"249.2\" y=\"180.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Savings</text><text x=\"249.2\" y=\"123.5\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">$30</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 33
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q34",
+          "type": "mc",
+          "stem": "(Graph as in question 32.) If her salary were to be put on a pie chart, what angle, to the nearest degree, at the centre of the circle would correspond to the money spent on food?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" width=\"80%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><text x=\"42.0\" y=\"170.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">0</text><line x1=\"48.0\" y1=\"153.5\" x2=\"278.0\" y2=\"153.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"157.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">10</text><line x1=\"48.0\" y1=\"141.0\" x2=\"278.0\" y2=\"141.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"145.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">20</text><line x1=\"48.0\" y1=\"128.5\" x2=\"278.0\" y2=\"128.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"132.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">30</text><line x1=\"48.0\" y1=\"116.0\" x2=\"278.0\" y2=\"116.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"120.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">40</text><line x1=\"48.0\" y1=\"103.5\" x2=\"278.0\" y2=\"103.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"107.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">50</text><line x1=\"48.0\" y1=\"91.0\" x2=\"278.0\" y2=\"91.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"95.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">60</text><line x1=\"48.0\" y1=\"78.5\" x2=\"278.0\" y2=\"78.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"82.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">70</text><line x1=\"48.0\" y1=\"66.0\" x2=\"278.0\" y2=\"66.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"70.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">80</text><line x1=\"48.0\" y1=\"53.5\" x2=\"278.0\" y2=\"53.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"57.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">90</text><line x1=\"48.0\" y1=\"41.0\" x2=\"278.0\" y2=\"41.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"45.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">100</text><line x1=\"48.0\" y1=\"28.5\" x2=\"278.0\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"32.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">110</text><line x1=\"48.0\" y1=\"16.0\" x2=\"278.0\" y2=\"16.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"20.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">120</text><line x1=\"48.0\" y1=\"16.0\" x2=\"48.0\" y2=\"166.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"166.0\" x2=\"278.0\" y2=\"166.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"12.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">$</text><rect x=\"59.8\" y=\"16.0\" width=\"34.0\" height=\"150.0\" rx=\"0\" fill=\"#93c5fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"76.8\" y=\"180.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Rent</text><rect x=\"117.2\" y=\"91.0\" width=\"34.0\" height=\"75.0\" rx=\"0\" fill=\"#93c5fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"134.2\" y=\"180.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Food</text><rect x=\"174.8\" y=\"116.0\" width=\"34.0\" height=\"50.0\" rx=\"0\" fill=\"#93c5fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"191.8\" y=\"180.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Clothes</text><rect x=\"232.2\" y=\"128.5\" width=\"34.0\" height=\"37.5\" rx=\"0\" fill=\"#93c5fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"249.2\" y=\"180.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Savings</text></svg>"
+          },
+          "options": [
+            "86°",
+            "60°",
+            "90°",
+            "100°"
+          ],
+          "answer": 0,
+          "hint": "Find the fraction of the salary spent on food.",
+          "steps": [
+            {
+              "explain": "Food is \\(\\dfrac{60}{250}=\\dfrac{6}{25}\\) of her salary.",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{6}{25}\\times360^\\circ=86.4^\\circ\\approx86^\\circ\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" width=\"80%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><text x=\"42.0\" y=\"170.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">0</text><line x1=\"48.0\" y1=\"153.5\" x2=\"278.0\" y2=\"153.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"157.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">10</text><line x1=\"48.0\" y1=\"141.0\" x2=\"278.0\" y2=\"141.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"145.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">20</text><line x1=\"48.0\" y1=\"128.5\" x2=\"278.0\" y2=\"128.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"132.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">30</text><line x1=\"48.0\" y1=\"116.0\" x2=\"278.0\" y2=\"116.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"120.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">40</text><line x1=\"48.0\" y1=\"103.5\" x2=\"278.0\" y2=\"103.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"107.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">50</text><line x1=\"48.0\" y1=\"91.0\" x2=\"278.0\" y2=\"91.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"95.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">60</text><line x1=\"48.0\" y1=\"78.5\" x2=\"278.0\" y2=\"78.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"82.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">70</text><line x1=\"48.0\" y1=\"66.0\" x2=\"278.0\" y2=\"66.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"70.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">80</text><line x1=\"48.0\" y1=\"53.5\" x2=\"278.0\" y2=\"53.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"57.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">90</text><line x1=\"48.0\" y1=\"41.0\" x2=\"278.0\" y2=\"41.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"45.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">100</text><line x1=\"48.0\" y1=\"28.5\" x2=\"278.0\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"32.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">110</text><line x1=\"48.0\" y1=\"16.0\" x2=\"278.0\" y2=\"16.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"20.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">120</text><line x1=\"48.0\" y1=\"16.0\" x2=\"48.0\" y2=\"166.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"166.0\" x2=\"278.0\" y2=\"166.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"12.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">$</text><rect x=\"59.8\" y=\"16.0\" width=\"34.0\" height=\"150.0\" rx=\"0\" fill=\"#93c5fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"76.8\" y=\"180.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Rent</text><rect x=\"117.2\" y=\"91.0\" width=\"34.0\" height=\"75.0\" rx=\"0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"134.2\" y=\"180.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Food</text><text x=\"134.2\" y=\"86.0\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">$60</text><rect x=\"174.8\" y=\"116.0\" width=\"34.0\" height=\"50.0\" rx=\"0\" fill=\"#93c5fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"191.8\" y=\"180.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Clothes</text><rect x=\"232.2\" y=\"128.5\" width=\"34.0\" height=\"37.5\" rx=\"0\" fill=\"#93c5fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"249.2\" y=\"180.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Savings</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 34
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q35",
+          "type": "mc",
+          "stem": "\\(324\\times11=3\\,564\\). If you knew this fact and wanted to use it to find the value of \\(648\\times33\\), you would",
+          "options": [
+            "multiply 648 by 2",
+            "multiply 3 564 by 3",
+            "multiply 648 by 6",
+            "multiply 3 564 by 6"
+          ],
+          "answer": 3,
+          "hint": "Write 648 and 33 using 324 and 11.",
+          "steps": [
+            {
+              "explain": "\\(648=2\\times324\\) and \\(33=3\\times11\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(648\\times33=2\\times3\\times(324\\times11)=6\\times3\\,564\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 35
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q36",
+          "type": "mc",
+          "stem": "The most likely number which should be placed in the empty box to complete the pattern would be",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 100\" width=\"80%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"20.0\" y=\"16.0\" width=\"44.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"42.0\" y=\"39.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><rect x=\"20.0\" y=\"50.0\" width=\"44.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"42.0\" y=\"73.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><rect x=\"64.0\" y=\"16.0\" width=\"44.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"86.0\" y=\"39.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">9</text><rect x=\"64.0\" y=\"50.0\" width=\"44.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"86.0\" y=\"73.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">17</text><rect x=\"108.0\" y=\"16.0\" width=\"44.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"130.0\" y=\"39.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><rect x=\"108.0\" y=\"50.0\" width=\"44.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"130.0\" y=\"73.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><rect x=\"152.0\" y=\"16.0\" width=\"44.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"174.0\" y=\"39.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">12</text><rect x=\"152.0\" y=\"50.0\" width=\"44.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"174.0\" y=\"73.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">23</text><rect x=\"196.0\" y=\"16.0\" width=\"44.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"218.0\" y=\"39.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><rect x=\"196.0\" y=\"50.0\" width=\"44.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"218.0\" y=\"73.0\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\"></text></svg>"
+          },
+          "options": [
+            "13",
+            "33",
+            "83",
+            "271"
+          ],
+          "answer": 0,
+          "hint": "Compare each bottom number with the top number.",
+          "steps": [
+            {
+              "explain": "Double the top number and subtract 1: \\(2\\times2-1=3\\), \\(2\\times9-1=17\\), \\(2\\times4-1=7\\), \\(2\\times12-1=23\\).",
+              "work": ""
+            },
+            {
+              "explain": "The empty box is \\(2\\times7-1=13\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 36
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q37",
+          "type": "mc",
+          "stem": "Four of us spent last Saturday collecting for charity. Our collections were:\n\nFred: $23.06 Emma: $57.81\nSam: $12.88 Me: $24.73\n\nWhat was the average amount that we collected?",
+          "options": [
+            "$29.62",
+            "$31.56",
+            "$29.12",
+            "$28.98"
+          ],
+          "answer": 0,
+          "hint": "Add the four amounts, then divide by 4.",
+          "steps": [
+            {
+              "explain": "Total \\(=23.06+57.81+12.88+24.73=118.48\\).",
+              "work": ""
+            },
+            {
+              "explain": "Average \\(=118.48\\div4=29.62\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 37
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q38",
+          "type": "mc",
+          "stem": "Two whole numbers add to 20. If they are multiplied together, the largest result possible will be",
+          "options": [
+            "100",
+            "19",
+            "99",
+            "112"
+          ],
+          "answer": 0,
+          "hint": "List the pairs that add to 20.",
+          "steps": [
+            {
+              "explain": "The pairs give products \\(1\\times19=19\\), \\(2\\times18=36\\), \\(3\\times17=51\\), \\(\\dots\\), \\(9\\times11=99\\), \\(10\\times10=100\\).",
+              "work": ""
+            },
+            {
+              "explain": "The largest is 100.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 38
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q39",
+          "type": "mc",
+          "stem": "If 8 men can do a piece of work in 15 days, then 10 men could do the same work in",
+          "options": [
+            "12 days",
+            "\\(18\\dfrac{3}{4}\\) days",
+            "8 days",
+            "10 days"
+          ],
+          "answer": 0,
+          "hint": "Find how many days one man would need.",
+          "steps": [
+            {
+              "explain": "1 man would take \\(15\\times8=120\\) days.",
+              "work": ""
+            },
+            {
+              "explain": "10 men take \\(120\\div10=12\\) days.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 39
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q40",
+          "type": "mc",
+          "stem": "A runner covers 4 metres each second. This is the same as",
+          "options": [
+            "40 km/h",
+            "240 km/h",
+            "14.4 km/h",
+            "24.6 km/h"
+          ],
+          "answer": 2,
+          "hint": "Change seconds to hours and metres to kilometres.",
+          "steps": [
+            {
+              "explain": "4 m/s \\(=4\\times60\\times60=14\\,400\\) m/h.",
+              "work": ""
+            },
+            {
+              "explain": "\\(14\\,400\\div1\\,000=14.4\\) km/h.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 40
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q41",
+          "type": "mc",
+          "stem": "In copying a product from the board, a student copied down \\(2\\square7\\times39=11\\,193\\), but couldn’t read the digit where the box is. The digit which should be in the box is",
+          "options": [
+            "0",
+            "7",
+            "4",
+            "8"
+          ],
+          "answer": 3,
+          "hint": "Divide 11 193 by 39.",
+          "steps": [
+            {
+              "explain": "\\(11\\,193\\div39=287\\).",
+              "work": ""
+            },
+            {
+              "explain": "So \\(2\\square7=287\\) and the digit is 8.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 41
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q42",
+          "type": "mc",
+          "stem": "Which number should be used to complete the pattern?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 180\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><circle cx=\"100.0\" cy=\"90.0\" r=\"70\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"30.0\" y1=\"90.0\" x2=\"170.0\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"50.5\" y1=\"139.5\" x2=\"149.5\" y2=\"40.5\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"160.0\" x2=\"100.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"149.5\" y1=\"139.5\" x2=\"50.5\" y2=\"40.5\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"118.2\" y=\"50.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"144.0\" y=\"75.8\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"144.0\" y=\"112.2\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><text x=\"118.2\" y=\"138.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">13</text><text x=\"81.8\" y=\"138.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">9</text><text x=\"56.0\" y=\"112.2\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">25</text><text x=\"56.0\" y=\"75.8\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">64</text><text x=\"81.8\" y=\"50.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">?</text></svg>"
+          },
+          "options": [
+            "21",
+            "144",
+            "1",
+            "169"
+          ],
+          "answer": 3,
+          "hint": "Look at the numbers in opposite sectors.",
+          "steps": [
+            {
+              "explain": "In opposite sectors the larger number is the square of the smaller: \\(64=8^2\\), \\(25=5^2\\), \\(9=3^2\\).",
+              "work": ""
+            },
+            {
+              "explain": "The missing number is opposite 13, so it is \\(13^2=169\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 180\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><circle cx=\"100.0\" cy=\"90.0\" r=\"70\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"30.0\" y1=\"90.0\" x2=\"170.0\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"50.5\" y1=\"139.5\" x2=\"149.5\" y2=\"40.5\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"160.0\" x2=\"100.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"149.5\" y1=\"139.5\" x2=\"50.5\" y2=\"40.5\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"118.2\" y=\"50.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"144.0\" y=\"75.8\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"144.0\" y=\"112.2\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><text x=\"118.2\" y=\"138.0\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">13</text><text x=\"81.8\" y=\"138.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">9</text><text x=\"56.0\" y=\"112.2\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">25</text><text x=\"56.0\" y=\"75.8\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">64</text><text x=\"81.8\" y=\"50.0\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">169</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 42
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q43",
+          "type": "mc",
+          "stem": "Which diagram is the “odd one out”?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" width=\"70%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><g transform=\"translate(50,50) rotate(0) scale(1,1)\"><polygon points=\"-30,-10 30,-10 30,10 -10,10 -10,50 -30,50\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polygon points=\"-30,30 -10,30 -10,50 -30,50\" fill=\"#1e293b\"/></g><text x=\"86.0\" y=\"16.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><g transform=\"translate(150,50) rotate(90) scale(-1,1)\"><polygon points=\"-30,-10 30,-10 30,10 -10,10 -10,50 -30,50\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polygon points=\"-30,30 -10,30 -10,50 -30,50\" fill=\"#1e293b\"/></g><text x=\"186.0\" y=\"16.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><g transform=\"translate(250,50) rotate(180) scale(1,1)\"><polygon points=\"-30,-10 30,-10 30,10 -10,10 -10,50 -30,50\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polygon points=\"-30,30 -10,30 -10,50 -30,50\" fill=\"#1e293b\"/></g><text x=\"286.0\" y=\"16.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">C</text><g transform=\"translate(50,140) rotate(270) scale(1,1)\"><polygon points=\"-30,-10 30,-10 30,10 -10,10 -10,50 -30,50\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polygon points=\"-30,30 -10,30 -10,50 -30,50\" fill=\"#1e293b\"/></g><text x=\"86.0\" y=\"106.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">D</text><g transform=\"translate(150,140) rotate(90) scale(1,1)\"><polygon points=\"-30,-10 30,-10 30,10 -10,10 -10,50 -30,50\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polygon points=\"-30,30 -10,30 -10,50 -30,50\" fill=\"#1e293b\"/></g><text x=\"186.0\" y=\"106.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">E</text></svg>"
+          },
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 1,
+          "hint": "Try turning each diagram round in the plane of the paper.",
+          "steps": [
+            {
+              "explain": "Diagrams A, C, D and E can each be obtained from one another by rotation in the plane of the paper.",
+              "work": ""
+            },
+            {
+              "explain": "Diagram B cannot be obtained by rotating, only by flipping it over. So B is the odd one out.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" width=\"70%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><g transform=\"translate(50,50) rotate(0) scale(1,1)\"><polygon points=\"-30,-10 30,-10 30,10 -10,10 -10,50 -30,50\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polygon points=\"-30,30 -10,30 -10,50 -30,50\" fill=\"#1e293b\"/></g><text x=\"86.0\" y=\"16.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><g transform=\"translate(150,50) rotate(90) scale(-1,1)\"><polygon points=\"-30,-10 30,-10 30,10 -10,10 -10,50 -30,50\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polygon points=\"-30,30 -10,30 -10,50 -30,50\" fill=\"\"/></g><text x=\"186.0\" y=\"16.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">B</text><g transform=\"translate(250,50) rotate(180) scale(1,1)\"><polygon points=\"-30,-10 30,-10 30,10 -10,10 -10,50 -30,50\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polygon points=\"-30,30 -10,30 -10,50 -30,50\" fill=\"#1e293b\"/></g><text x=\"286.0\" y=\"16.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">C</text><g transform=\"translate(50,140) rotate(270) scale(1,1)\"><polygon points=\"-30,-10 30,-10 30,10 -10,10 -10,50 -30,50\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polygon points=\"-30,30 -10,30 -10,50 -30,50\" fill=\"#1e293b\"/></g><text x=\"86.0\" y=\"106.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">D</text><g transform=\"translate(150,140) rotate(90) scale(1,1)\"><polygon points=\"-30,-10 30,-10 30,10 -10,10 -10,50 -30,50\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polygon points=\"-30,30 -10,30 -10,50 -30,50\" fill=\"#1e293b\"/></g><text x=\"186.0\" y=\"106.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">E</text><text x=\"150.0\" y=\"196.0\" font-size=\"10.5\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">B is the mirror image: it needs flipping</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 43
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q44",
+          "type": "mc",
+          "stem": "How many axes of symmetry does a semicircle have?",
+          "options": [
+            "2",
+            "3",
+            "1",
+            "as many as you like"
+          ],
+          "answer": 2,
+          "hint": "Imagine folding a semicircle in half.",
+          "steps": [
+            {
+              "explain": "A semicircle has exactly one axis of symmetry: the line through the centre perpendicular to the diameter.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 44
+          }
+        },
+        {
+          "id": "sch-sel-cm10-q45",
+          "type": "mc",
+          "stem": "I am thinking of a number. When I square it and add the result to twice the original number, I get 99. The original number must be",
+          "options": [
+            "18",
+            "90",
+            "7",
+            "9"
+          ],
+          "answer": 3,
+          "hint": "Try each possible answer.",
+          "steps": [
+            {
+              "explain": "Try 18: \\(18^2+2\\times18=324+36=360\\). Too big.",
+              "work": ""
+            },
+            {
+              "explain": "Try 9: \\(9^2+2\\times9=81+18=99\\). Correct.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Selective Papers",
+            "test": "Test 10",
+            "number": 45
+          }
         }
       ]
     },
