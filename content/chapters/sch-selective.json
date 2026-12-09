@@ -61964,6 +61964,1636 @@
             "test": "Test 12",
             "number": 45
           }
+        },
+        {
+          "id": "sch-sel-cs13-q1",
+          "type": "mc",
+          "stem": "There are certain numbers that give no remainder when divided by 3, but when divided by 2 or 5 give a remainder of 1. How many such numbers are there which are less than 100?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 2,
+          "hint": "Numbers leaving remainder 1 on division by both 2 and 5 are 1 more than a multiple of 10.",
+          "steps": [
+            {
+              "explain": "Numbers leaving remainder 1 when divided by 2 and by 5 are \\(10k+1\\): 11, 21, 31, 41, 51, 61, 71, 81, 91.",
+              "work": ""
+            },
+            {
+              "explain": "Divisible by 3: 21, 51, 81, which is 3 numbers.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 13",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-cs13-q2",
+          "type": "mc",
+          "stem": "Uncle Bill is 6 times as old as John and he will be 4 times as old as John in 4 years' time. If Uncle Bill is less than 60 years of age, how old will he be in 6 years' time?",
+          "options": [
+            "62",
+            "54",
+            "48",
+            "42"
+          ],
+          "answer": 3,
+          "hint": "Let John's age be \\(j\\). Then Bill is \\(6j\\) now and \\(6j+4=4(j+4)\\).",
+          "steps": [
+            {
+              "explain": "Let John be \\(j\\) years old. Uncle Bill is \\(6j\\).",
+              "work": "<p>\\(6j+4=4(j+4)\\)</p>"
+            },
+            {
+              "explain": "\\(6j+4=4j+16\\), so \\(2j=12\\) and \\(j=6\\).",
+              "work": "<p>Bill is \\(36\\) now</p>"
+            },
+            {
+              "explain": "In 6 years' time Uncle Bill will be \\(36+6=42\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 13",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-cs13-q3",
+          "type": "mc",
+          "stem": "A group of seven students buy Christmas presents for each other. How many presents must they buy altogether?",
+          "options": [
+            "13",
+            "14",
+            "42",
+            "49"
+          ],
+          "answer": 2,
+          "hint": "Each student buys a present for each of the other students.",
+          "steps": [
+            {
+              "explain": "Each student gives \\(7-1=6\\) presents.",
+              "work": ""
+            },
+            {
+              "explain": "Altogether \\(7\\times6=42\\) presents.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 13",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-cs13-q4",
+          "type": "mc",
+          "stem": "Julie was given a mathematics test which contained 25 questions. She answered all 25 questions. She scored 4 marks for each correct answer but she lost one mark for each incorrect answer. If her final mark was 65, how many questions did she get right?",
+          "options": [
+            "20",
+            "24",
+            "18",
+            "15"
+          ],
+          "answer": 2,
+          "hint": "Let \\(r\\) be the number right, so \\(25-r\\) are wrong.",
+          "steps": [
+            {
+              "explain": "\\(4r-(25-r)=65\\)",
+              "work": "<p>\\(5r=90\\), so \\(r=18\\)</p>"
+            },
+            {
+              "explain": "Check 18: \\(18\\times4=72\\), \\(7\\) wrong lose \\(7\\), net \\(65\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 13",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-cs13-q5",
+          "type": "mc",
+          "stem": "I think of a number, multiply it by 6, divide the result by 3, then subtract 5 from that answer. I am left with 75. What was the number I first thought of?",
+          "options": [
+            "10",
+            "20",
+            "30",
+            "40"
+          ],
+          "answer": 3,
+          "hint": "Work backwards from 75.",
+          "steps": [
+            {
+              "explain": "Undo each step in reverse: \\(75+5=80\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(80\\times3=240\\), then \\(240\\div6=40\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 13",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-cs13-q6",
+          "type": "mc",
+          "stem": "How many different ways can the letters W, X, Y and Z be arranged so that the X is the third or fourth letter?",
+          "options": [
+            "6",
+            "9",
+            "12",
+            "15"
+          ],
+          "answer": 2,
+          "hint": "Count the arrangements with X third, then with X fourth.",
+          "steps": [
+            {
+              "explain": "With X third: the other three letters fill the remaining 3 places in \\(3\\times2\\times1=6\\) ways (WYXZ, YWXZ, ZYXW, YZXW, WZXY, ZWXY).",
+              "work": ""
+            },
+            {
+              "explain": "With X fourth there are also 6 ways, so the total is \\(6+6=12\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 13",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-cs13-q7",
+          "type": "mc",
+          "stem": "Two proof readers are checking the same material. One finds 70 mistakes and the other 94 mistakes. If 39 of the mistakes were found by both readers, how many mistakes were found?",
+          "options": [
+            "164",
+            "109",
+            "133",
+            "125"
+          ],
+          "answer": 3,
+          "hint": "Don't count the 39 shared mistakes twice.",
+          "steps": [
+            {
+              "explain": "Found only by the first reader: \\(70-39=31\\). Only by the second: \\(94-39=55\\).",
+              "work": ""
+            },
+            {
+              "explain": "Total \\(=31+55+39=125\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 13",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-cs13-q8",
+          "type": "mc",
+          "stem": "George and Ben both decided to swim 10km up a river without leaving the water. Ben swam at an average of 2km per hour. George swam 2km every hour then floated on his back for 10 minutes, but each time he floated the current dragged him back 1km. What was the time difference when they both completed the swim?",
+          "options": [
+            "5h 20min",
+            "6h",
+            "6h 10 min",
+            "5h 30min"
+          ],
+          "answer": 0,
+          "hint": "Find the time for each swimmer; George gains 1 km net for every 1 h 10 min.",
+          "steps": [
+            {
+              "explain": "Ben takes \\(10\\div2=5\\) h.",
+              "work": ""
+            },
+            {
+              "explain": "George needs 1 h 10 min to move forward a net 1 km (swim 2 km, float back 1 km). After \\(8\\times1\\) h 10 min \\(=9\\) h 20 min he is at the 8 km mark.",
+              "work": ""
+            },
+            {
+              "explain": "He then swims the last 2 km in 1 h with no floating, so he takes 10 h 20 min. The difference is \\(10\\text{ h }20\\text{ min}-5\\text{ h}=5\\text{ h }20\\text{ min}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 13",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-cs13-q9",
+          "type": "mc",
+          "stem": "In a concert theatre there is the same number of seats in each row and the rows are straight. My seat is fourteenth from the front and twelfth from the back. It has 7 seats to its left and 9 seats to its right. How many seats are in the theatre?",
+          "options": [
+            "400",
+            "442",
+            "416",
+            "425"
+          ],
+          "answer": 3,
+          "hint": "Count rows and seats per row, counting my own row/seat once.",
+          "steps": [
+            {
+              "explain": "Number of rows \\(=14+12-1=25\\).",
+              "work": ""
+            },
+            {
+              "explain": "Seats in each row \\(=7+9+1=17\\).",
+              "work": ""
+            },
+            {
+              "explain": "Total \\(=25\\times17=425\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 13",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-cs13-q10",
+          "type": "mc",
+          "stem": "Four students can sit at each side of a square table. If 30 of these tables are pushed together end-to-end to make one long straight table, how many students can be seated at it?",
+          "options": [
+            "120",
+            "360",
+            "248",
+            "240"
+          ],
+          "answer": 2,
+          "hint": "Build the pattern with 1, 2, 3 tables.",
+          "steps": [
+            {
+              "explain": "1 table seats \\(4\\times4=16\\); each extra table adds 8 students (4 on each long side).",
+              "work": ""
+            },
+            {
+              "explain": "30 tables seat \\(16+29\\times8=248\\) students. (The book's printed key letter is D, but 248 is option C.)",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 13",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-cs13-q11",
+          "type": "mc",
+          "stem": "A tiler charged $120 to tile a rectangular floor. At the same rate, how much would he charge to tile a rectangular floor which is three times as wide and twice as long as the original floor?",
+          "options": [
+            "$720",
+            "$360",
+            "$240",
+            "$180"
+          ],
+          "answer": 0,
+          "hint": "Compare the areas.",
+          "steps": [
+            {
+              "explain": "The area is \\(3\\times2=6\\) times as large.",
+              "work": ""
+            },
+            {
+              "explain": "Cost \\(=6\\times120=720\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 13",
+            "number": 11
+          }
+        },
+        {
+          "id": "sch-sel-cs13-q12",
+          "type": "mc",
+          "stem": "A bus averages 40km/h for 20km and 60km/h for another 20km. The average speed in km/h for the 40km is:",
+          "options": [
+            "40",
+            "48",
+            "54",
+            "60"
+          ],
+          "answer": 1,
+          "hint": "Average speed is total distance divided by total time, not the mean of the speeds.",
+          "steps": [
+            {
+              "explain": "Time for the first 20 km: \\(\\dfrac{20}{40}=\\dfrac{1}{2}\\) h. Second 20 km: \\(\\dfrac{20}{60}=\\dfrac{1}{3}\\) h.",
+              "work": ""
+            },
+            {
+              "explain": "Total time \\(=\\dfrac{5}{6}\\) h, so the average speed is \\(40\\div\\dfrac{5}{6}=48\\) km/h.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 13",
+            "number": 12
+          }
+        },
+        {
+          "id": "sch-sel-cs13-q13",
+          "type": "mc",
+          "stem": "The sum of 3 odd numbers is 13. The largest value of their product would be:",
+          "options": [
+            "63",
+            "81",
+            "75",
+            "147"
+          ],
+          "answer": 2,
+          "hint": "List the combinations of three odd numbers adding to 13.",
+          "steps": [
+            {
+              "explain": "The combinations are 11,1,1; 9,3,1; 7,5,1; 7,3,3; 5,5,3.",
+              "work": ""
+            },
+            {
+              "explain": "The products are 11, 27, 35, 63 and 75, so the largest is \\(5\\times5\\times3=75\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 13",
+            "number": 13
+          }
+        },
+        {
+          "id": "sch-sel-cs13-q14",
+          "type": "mc",
+          "stem": "A fraction which lies between 0 and 1 has both a numerator and denominator. If 5 is added to both the numerator and the denominator, the original fraction has been",
+          "options": [
+            "unchanged",
+            "decreased by 5",
+            "increased by 5",
+            "made closer to 1"
+          ],
+          "answer": 3,
+          "hint": "Try an example such as \\(\\dfrac{1}{2}\\).",
+          "steps": [
+            {
+              "explain": "Try \\(\\dfrac{1}{2}\\): \\(\\dfrac{1+5}{2+5}=\\dfrac{6}{7}\\), which is larger. Try \\(\\dfrac{3}{4}\\): \\(\\dfrac{8}{9}\\), also larger.",
+              "work": ""
+            },
+            {
+              "explain": "The fraction increases but by less than 5, and it moves closer to 1.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 13",
+            "number": 14
+          }
+        },
+        {
+          "id": "sch-sel-cs13-q15",
+          "type": "mc",
+          "stem": "What percentages of whole numbers from 5 to 24 both inclusive, are exact multiples of 5?",
+          "options": [
+            "20%",
+            "25%",
+            "30%",
+            "35%"
+          ],
+          "answer": 0,
+          "hint": "Count the numbers and the multiples of 5.",
+          "steps": [
+            {
+              "explain": "There are \\(24-4=20\\) numbers from 5 to 24, of which 4 are multiples of 5 (5, 10, 15, 20).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{4}{20}=20\\%\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 13",
+            "number": 15
+          }
+        },
+        {
+          "id": "sch-sel-cs13-q16",
+          "type": "mc",
+          "stem": "Two runners are running around an oval. They start together and one takes 300 seconds to complete exactly one lap while the other takes 1050 seconds. How many laps would the faster runner make before they meet again at the starting point?",
+          "options": [
+            "14",
+            "5",
+            "35",
+            "7"
+          ],
+          "answer": 3,
+          "hint": "Find the lowest common multiple of 300 and 1050.",
+          "steps": [
+            {
+              "explain": "\\(300=2^2\\times3\\times5^2\\) and \\(1050=2\\times3\\times5^2\\times7\\), so the LCM is \\(2100\\) seconds.",
+              "work": ""
+            },
+            {
+              "explain": "The faster runner makes \\(2100\\div300=7\\) laps (the slower runner 2).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 13",
+            "number": 16
+          }
+        },
+        {
+          "id": "sch-sel-cs13-q17",
+          "type": "mc",
+          "stem": "There were 9 people at a party. If each person shook hands exactly once with each of the others, how many handshakes were exchanged?",
+          "options": [
+            "36",
+            "28",
+            "24",
+            "72"
+          ],
+          "answer": 0,
+          "hint": "Each handshake is counted twice if you count per person.",
+          "steps": [
+            {
+              "explain": "Each person shakes hands with 8 others: \\(9\\times8=72\\).",
+              "work": ""
+            },
+            {
+              "explain": "Each handshake has been counted twice, so \\(72\\div2=36\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 13",
+            "number": 17
+          }
+        },
+        {
+          "id": "sch-sel-cs13-q18",
+          "type": "mc",
+          "stem": "In making one revolution a bicycle wheel travels 100cm. How fast are the wheels spinning, in revolutions per minute, when the bicycle is going at 30km/h?",
+          "options": [
+            "100",
+            "250",
+            "500",
+            "750"
+          ],
+          "answer": 2,
+          "hint": "Convert 30 km/h to cm per minute.",
+          "steps": [
+            {
+              "explain": "\\(30\\) km/h \\(=30\\,000\\) m/h \\(=500\\) m/min \\(=50\\,000\\) cm/min.",
+              "work": ""
+            },
+            {
+              "explain": "Revolutions per minute \\(=50\\,000\\div100=500\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 13",
+            "number": 18
+          }
+        },
+        {
+          "id": "sch-sel-cs13-q19",
+          "type": "mc",
+          "stem": "A rectangular garden plot 7 metres by 8 metres is to have a concrete path 50 centimetres wide around it. What is the area of the concrete path in square metres?",
+          "options": [
+            "7.75",
+            "56",
+            "14",
+            "16"
+          ],
+          "answer": 3,
+          "hint": "Add the width of the path on every side to find the outer rectangle.",
+          "steps": [
+            {
+              "explain": "The outer rectangle is \\(8+1=9\\) m by \\(7+1=8\\) m, since \\(50\\text{ cm}=0.5\\) m on each side.",
+              "work": ""
+            },
+            {
+              "explain": "Path area \\(=9\\times8-8\\times7=72-56=16\\) m\\(^2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 13",
+            "number": 19
+          }
+        },
+        {
+          "id": "sch-sel-cs13-q20",
+          "type": "mc",
+          "stem": "On a farm there are only pigs, goats, sheep and cows. Twenty animals are pigs, one tenth are goats, one fifth are sheep and half are cows. How many animals are there on the farm altogether?",
+          "options": [
+            "80",
+            "36",
+            "100",
+            "120"
+          ],
+          "answer": 2,
+          "hint": "Add up the fractions that are not pigs.",
+          "steps": [
+            {
+              "explain": "Goats, sheep and cows make \\(\\dfrac{1}{10}+\\dfrac{1}{5}+\\dfrac{1}{2}=\\dfrac{8}{10}\\) of the animals.",
+              "work": ""
+            },
+            {
+              "explain": "So the 20 pigs are \\(\\dfrac{2}{10}\\) of the animals and the total is \\(20\\times5=100\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 13",
+            "number": 20
+          }
+        },
+        {
+          "id": "sch-sel-cs13-q21",
+          "type": "mc",
+          "stem": "How many squares are there in the following diagram?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 188 188\" width=\"150%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"14\" y=\"14\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"14\" y=\"54\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"14\" y=\"94\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"14\" y=\"134\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"54\" y=\"14\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"54\" y=\"54\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"54\" y=\"94\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"54\" y=\"134\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"94\" y=\"14\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"94\" y=\"54\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"94\" y=\"94\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"94\" y=\"134\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"134\" y=\"14\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"134\" y=\"54\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"134\" y=\"94\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"134\" y=\"134\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/></svg>"
+          },
+          "options": [
+            "16",
+            "24",
+            "28",
+            "30"
+          ],
+          "answer": 3,
+          "hint": "Count squares of every size: 1 by 1, 2 by 2, 3 by 3 and 4 by 4.",
+          "steps": [
+            {
+              "explain": "There are \\(4\\times4=16\\) squares of side 1, \\(3\\times3=9\\) of side 2, \\(2\\times2=4\\) of side 3 and 1 of side 4.",
+              "work": ""
+            },
+            {
+              "explain": "Total \\(=16+9+4+1=30\\). (One 3-by-3 square is shaded as an example.)",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 188 188\" width=\"150%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"14\" y=\"14\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"14\" y=\"54\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"14\" y=\"94\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"14\" y=\"134\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"54\" y=\"14\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"54\" y=\"54\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"54\" y=\"94\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"54\" y=\"134\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"94\" y=\"14\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"94\" y=\"54\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"94\" y=\"94\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"94\" y=\"134\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"134\" y=\"14\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"134\" y=\"54\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"134\" y=\"94\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"134\" y=\"134\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"14\" y=\"14\" width=\"120\" height=\"120\" fill=\"#fde68a\" fill-opacity=\"0.45\" stroke=\"#dc2626\" stroke-width=\"2.5\"/></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 13",
+            "number": 21
+          }
+        },
+        {
+          "id": "sch-sel-cs13-q22",
+          "type": "mc",
+          "stem": "How many diagonals can be drawn from any vertex of a figure (on a flat surface) which has 50 sides?",
+          "options": [
+            "50",
+            "47",
+            "40",
+            "29"
+          ],
+          "answer": 1,
+          "hint": "A vertex cannot be joined by a diagonal to itself or its two neighbours.",
+          "steps": [
+            {
+              "explain": "From any vertex there are 3 vertices (itself and its two neighbours) it cannot be joined to by a diagonal.",
+              "work": ""
+            },
+            {
+              "explain": "\\(50-3=47\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 13",
+            "number": 22
+          }
+        },
+        {
+          "id": "sch-sel-cs13-q23",
+          "type": "mc",
+          "stem": "What is the starting number?  \\(\\square\\div5\\times4+6-2.5=19.9\\)",
+          "options": [
+            "11.5",
+            "16.05",
+            "20.5",
+            "25.5"
+          ],
+          "answer": 2,
+          "hint": "Work backwards through each operation.",
+          "steps": [
+            {
+              "explain": "\\(19.9+2.5=22.4\\), then \\(22.4-6=16.4\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(16.4\\div4=4.1\\), then \\(4.1\\times5=20.5\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 13",
+            "number": 23
+          }
+        },
+        {
+          "id": "sch-sel-cs13-q24",
+          "type": "mc",
+          "stem": "Four girls were asked to think of a two digit number. Each girl wrote the last digit of her number. Who could have thought of a prime number? (i) Fiona wrote 7  (ii) Liz wrote 5  (iii) Joy wrote 2  (iv) Anne wrote 9",
+          "options": [
+            "Fiona, Liz",
+            "Liz, Joy",
+            "Only Anne",
+            "Fiona, Anne"
+          ],
+          "answer": 3,
+          "hint": "A two-digit number ending in 5 or 2 is divisible by 5 or 2.",
+          "steps": [
+            {
+              "explain": "Liz's number ends in 5 so is divisible by 5; Joy's ends in 2 so is even. Neither can be prime.",
+              "work": ""
+            },
+            {
+              "explain": "Fiona could have 17, 37, 47, 67 or 97 and Anne could have 19, 29, 59, 79 or 89, all prime.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 13",
+            "number": 24
+          }
+        },
+        {
+          "id": "sch-sel-cs13-q25",
+          "type": "mc",
+          "stem": "Three pies and two drinks cost $8.80; two pies and three drinks cost $7.20. What would you pay for a pie and a drink?",
+          "options": [
+            "$2.40",
+            "$3.20",
+            "$3.60",
+            "$1.80"
+          ],
+          "answer": 1,
+          "hint": "Add the two statements together.",
+          "steps": [
+            {
+              "explain": "Adding: 5 pies and 5 drinks cost \\(8.80+7.20=16\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "So one pie and one drink cost \\(16\\div5=3.20\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 13",
+            "number": 25
+          }
+        },
+        {
+          "id": "sch-sel-cs14-q1",
+          "type": "mc",
+          "stem": "A \"strange multiplication\" table is shown. Using it gives \\(2\\times3=2\\), \\(3\\times3=1\\) and so on. Which of the given statements is false?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 220\" width=\"230%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"10\" y=\"10\" width=\"40\" height=\"40\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"30.0\" y=\"35.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">×</text><rect x=\"50\" y=\"10\" width=\"40\" height=\"40\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"35.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><rect x=\"90\" y=\"10\" width=\"40\" height=\"40\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"110.0\" y=\"35.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><rect x=\"130\" y=\"10\" width=\"40\" height=\"40\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"150.0\" y=\"35.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><rect x=\"170\" y=\"10\" width=\"40\" height=\"40\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"35.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><rect x=\"10\" y=\"50\" width=\"40\" height=\"40\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"30.0\" y=\"75.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><rect x=\"50\" y=\"50\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"75.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><rect x=\"90\" y=\"50\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"110.0\" y=\"75.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><rect x=\"130\" y=\"50\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"150.0\" y=\"75.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><rect x=\"170\" y=\"50\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"75.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><rect x=\"10\" y=\"90\" width=\"40\" height=\"40\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"30.0\" y=\"115.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><rect x=\"50\" y=\"90\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"115.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><rect x=\"90\" y=\"90\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"110.0\" y=\"115.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><rect x=\"130\" y=\"90\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"150.0\" y=\"115.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><rect x=\"170\" y=\"90\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"115.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><rect x=\"10\" y=\"130\" width=\"40\" height=\"40\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"30.0\" y=\"155.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><rect x=\"50\" y=\"130\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"155.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><rect x=\"90\" y=\"130\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"110.0\" y=\"155.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><rect x=\"130\" y=\"130\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"150.0\" y=\"155.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><rect x=\"170\" y=\"130\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"155.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><rect x=\"10\" y=\"170\" width=\"40\" height=\"40\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"30.0\" y=\"195.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><rect x=\"50\" y=\"170\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"195.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><rect x=\"90\" y=\"170\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"110.0\" y=\"195.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><rect x=\"130\" y=\"170\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"150.0\" y=\"195.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><rect x=\"170\" y=\"170\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"195.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text></svg>"
+          },
+          "options": [
+            "\\((2\\times3)\\times3=2\\)",
+            "\\(2\\times3=2\\times1\\)",
+            "\\(2\\times2=1\\)",
+            "\\(2\\div3=2\\)"
+          ],
+          "answer": 2,
+          "hint": "Look up each product in the table.",
+          "steps": [
+            {
+              "explain": "From the table \\(2\\times3=2\\), so \\((2\\times3)\\times3=2\\times3=2\\) (A is true), and \\(2\\times1=2\\) (B is true).",
+              "work": ""
+            },
+            {
+              "explain": "\\(2\\times2=0\\), not 1, so statement C is false. D is true because \\(3\\times2=2\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 220\" width=\"230%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"10\" y=\"10\" width=\"40\" height=\"40\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"30.0\" y=\"35.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">×</text><rect x=\"50\" y=\"10\" width=\"40\" height=\"40\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"35.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><rect x=\"90\" y=\"10\" width=\"40\" height=\"40\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"110.0\" y=\"35.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><rect x=\"130\" y=\"10\" width=\"40\" height=\"40\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"150.0\" y=\"35.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><rect x=\"170\" y=\"10\" width=\"40\" height=\"40\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"35.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><rect x=\"10\" y=\"50\" width=\"40\" height=\"40\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"30.0\" y=\"75.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><rect x=\"50\" y=\"50\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"75.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><rect x=\"90\" y=\"50\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"110.0\" y=\"75.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><rect x=\"130\" y=\"50\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"150.0\" y=\"75.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><rect x=\"170\" y=\"50\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"75.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><rect x=\"10\" y=\"90\" width=\"40\" height=\"40\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"30.0\" y=\"115.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><rect x=\"50\" y=\"90\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"115.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><rect x=\"90\" y=\"90\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"110.0\" y=\"115.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><rect x=\"130\" y=\"90\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"150.0\" y=\"115.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><rect x=\"170\" y=\"90\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"115.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><rect x=\"10\" y=\"130\" width=\"40\" height=\"40\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"30.0\" y=\"155.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><rect x=\"50\" y=\"130\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"155.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><rect x=\"90\" y=\"130\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"110.0\" y=\"155.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><rect x=\"130\" y=\"130\" width=\"40\" height=\"40\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"150.0\" y=\"155.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><rect x=\"170\" y=\"130\" width=\"40\" height=\"40\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"155.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><rect x=\"10\" y=\"170\" width=\"40\" height=\"40\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"30.0\" y=\"195.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><rect x=\"50\" y=\"170\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"195.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><rect x=\"90\" y=\"170\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"110.0\" y=\"195.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><rect x=\"130\" y=\"170\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"150.0\" y=\"195.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><rect x=\"170\" y=\"170\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"195.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 14",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-cs14-q2",
+          "type": "mc",
+          "stem": "One hundred and twenty five cubes, each of side 1cm, are placed on a table to form a solid cube. The length of the edge of the cube in centimetres is",
+          "options": [
+            "5",
+            "25",
+            "125",
+            "1"
+          ],
+          "answer": 0,
+          "hint": "Volume of the large cube is \\(125\\text{ cm}^3\\).",
+          "steps": [
+            {
+              "explain": "Edge \\(\\times\\) edge \\(\\times\\) edge \\(=125\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(5\\times5\\times5=125\\), so the edge is 5 cm.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 14",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-cs14-q3",
+          "type": "mc",
+          "stem": "One hundred and twenty five cubes, each of side 1cm, are placed on a table to form a solid cube. The top and the four side faces of this large cube are now painted red. The number of the original 1cm cubes which have just one face painted red is",
+          "options": [
+            "36",
+            "57",
+            "24",
+            "54"
+          ],
+          "answer": 1,
+          "hint": "A cube has exactly one painted face when it lies in the middle of a painted face (not on an edge).",
+          "steps": [
+            {
+              "explain": "The cube is 5 by 5 by 5. The top gives \\(3\\times3=9\\) middle cubes with exactly one red face.",
+              "work": ""
+            },
+            {
+              "explain": "On each side face the first and last columns touch another painted face and so does the top row, leaving \\(4\\times3=12\\) cubes (the bottom face sits on the table and is not painted). Total \\(=9+4\\times12=57\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 14",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-cs14-q4",
+          "type": "mc",
+          "stem": "A girl throws 6 dice simultaneously, and writes down the total score. The number of different totals that she could get are",
+          "options": [
+            "36",
+            "31",
+            "30",
+            "none of these"
+          ],
+          "answer": 1,
+          "hint": "Find the lowest and highest totals.",
+          "steps": [
+            {
+              "explain": "Lowest \\(6\\times1=6\\), highest \\(6\\times6=36\\); every total in between is possible.",
+              "work": ""
+            },
+            {
+              "explain": "Number of totals \\(=36-6+1=31\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 14",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-cs14-q5",
+          "type": "mc",
+          "stem": "Two digits are chosen from the digits 1, 2, 3, 4 and 5. Using these two digits a fraction is formed. What is the total number of such fractions which are of different values and are smaller than 1?",
+          "options": [
+            "7",
+            "10",
+            "25",
+            "9"
+          ],
+          "answer": 3,
+          "hint": "List the proper fractions and remove repeats of the same value.",
+          "steps": [
+            {
+              "explain": "The fractions less than 1 are \\(\\dfrac{1}{2},\\dfrac{1}{3},\\dfrac{1}{4},\\dfrac{1}{5},\\dfrac{2}{3},\\dfrac{2}{4},\\dfrac{2}{5},\\dfrac{3}{4},\\dfrac{3}{5},\\dfrac{4}{5}\\), which is 10.",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{2}{4}=\\dfrac{1}{2}\\), so only 9 have different values.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 14",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-cs14-q6",
+          "type": "mc",
+          "stem": "The average of these fractions is (refer to Question 5)",
+          "options": [
+            "\\(\\dfrac{2}{3}\\)",
+            "\\(\\dfrac{3}{4}\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "none of these"
+          ],
+          "answer": 2,
+          "hint": "Add the 9 different fractions in pairs that sum to 1.",
+          "steps": [
+            {
+              "explain": "The 9 fractions are \\(\\dfrac{1}{2},\\dfrac{1}{3},\\dfrac{1}{4},\\dfrac{1}{5},\\dfrac{2}{3},\\dfrac{2}{5},\\dfrac{3}{4},\\dfrac{3}{5},\\dfrac{4}{5}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Pairs summing to 1: \\(\\dfrac{1}{3}+\\dfrac{2}{3}\\), \\(\\dfrac{1}{4}+\\dfrac{3}{4}\\), \\(\\dfrac{1}{5}+\\dfrac{4}{5}\\), \\(\\dfrac{2}{5}+\\dfrac{3}{5}\\), plus \\(\\dfrac{1}{2}\\). Sum \\(=4\\dfrac{1}{2}\\).",
+              "work": "<p>Average \\(=4\\dfrac{1}{2}\\div9=\\dfrac{1}{2}\\)</p>"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 14",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-cs14-q7",
+          "type": "mc",
+          "stem": "The area of a square is 100cm². If the length of each side is decreased by 20%, then the area of the new square in cm² is",
+          "options": [
+            "144",
+            "120",
+            "64",
+            "80"
+          ],
+          "answer": 2,
+          "hint": "Find the side first.",
+          "steps": [
+            {
+              "explain": "Side \\(=\\sqrt{100}=10\\) cm. New side \\(=80\\%\\) of 10 \\(=8\\) cm.",
+              "work": ""
+            },
+            {
+              "explain": "New area \\(=8^2=64\\) cm\\(^2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 14",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-cs14-q8",
+          "type": "mc",
+          "stem": "The area of a square is 100cm². If the length of each side is decreased by 20%, then the area of the original square has been decreased by",
+          "options": [
+            "20%",
+            "36%",
+            "64%",
+            "80%"
+          ],
+          "answer": 1,
+          "hint": "Use the new area from the previous question.",
+          "steps": [
+            {
+              "explain": "Decrease \\(=100-64=36\\) cm\\(^2\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{36}{100}\\times100\\%=36\\%\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 14",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-cs14-q9",
+          "type": "mc",
+          "stem": "The area of a square is 100cm². If the length of each side is decreased by 20%, then the perimeter of the new square as a fraction of the original perimeter is",
+          "options": [
+            "\\(\\dfrac{4}{5}\\)",
+            "\\(\\dfrac{3}{5}\\)",
+            "\\(\\dfrac{1}{5}\\)",
+            "\\(\\dfrac{2}{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Perimeters are in the same ratio as the sides.",
+          "steps": [
+            {
+              "explain": "New perimeter \\(=4\\times8=32\\) cm, original \\(=4\\times10=40\\) cm.",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{32}{40}=\\dfrac{4}{5}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 14",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-cs14-q10",
+          "type": "mc",
+          "stem": "Which of the given numbers has the greatest number of factors?",
+          "options": [
+            "16",
+            "36",
+            "72",
+            "128"
+          ],
+          "answer": 2,
+          "hint": "Count the factors of each number.",
+          "steps": [
+            {
+              "explain": "16 has 5 factors, 36 has 9, 128 has 8.",
+              "work": ""
+            },
+            {
+              "explain": "72 has 12: 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 14",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-cs14-q11",
+          "type": "mc",
+          "stem": "The number of counting numbers from 1 to 200 inclusive, which contain the digit 1 at least twice is",
+          "options": [
+            "20",
+            "19",
+            "21",
+            "18"
+          ],
+          "answer": 0,
+          "hint": "List numbers with two or three 1s.",
+          "steps": [
+            {
+              "explain": "11, 101, 110, 111, 112, ..., 119 (10 numbers 110 to 119), 121, 131, 141, 151, 161, 171, 181, 191.",
+              "work": ""
+            },
+            {
+              "explain": "Count: 11, 101 give 2; 110 to 119 give 10; 121 to 191 give 8. Total \\(=2+10+8=20\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 14",
+            "number": 11
+          }
+        },
+        {
+          "id": "sch-sel-cs14-q12",
+          "type": "mc",
+          "stem": "The number of counting numbers from 1 to 200 inclusive, which contain the digit 1 either once or not at all is",
+          "options": [
+            "182",
+            "181",
+            "179",
+            "180"
+          ],
+          "answer": 3,
+          "hint": "Subtract the numbers with at least two 1s from 200.",
+          "steps": [
+            {
+              "explain": "From the previous question 20 numbers contain the digit 1 at least twice.",
+              "work": ""
+            },
+            {
+              "explain": "\\(200-20=180\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 14",
+            "number": 12
+          }
+        },
+        {
+          "id": "sch-sel-cs14-q13",
+          "type": "mc",
+          "stem": "A boy buys chocolates at 17c each and some sweets at 5c each. If he spends exactly $1, then the numbers of each that he buys are respectively",
+          "options": [
+            "4 and 5",
+            "3 and 5",
+            "6 and 2",
+            "5 and 3"
+          ],
+          "answer": 3,
+          "hint": "Try each pair in the total cost.",
+          "steps": [
+            {
+              "explain": "Total must be 100 cents. Try 5 chocolates and 3 sweets: \\(5\\times17+3\\times5=85+15=100\\).",
+              "work": ""
+            },
+            {
+              "explain": "The other pairs do not work: 4 and 5 give 93 cents, 3 and 5 give 76 cents and 6 and 2 give 112 cents.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 14",
+            "number": 13
+          }
+        },
+        {
+          "id": "sch-sel-cs14-q14",
+          "type": "mc",
+          "stem": "On the Reamur temperature scale, water freezes at 0° and boils at 80°, instead of 0° and 100° on the Celsius scale. If the temperature is 24° Reamur, then the temperature in degrees Celsius is",
+          "options": [
+            "24",
+            "30",
+            "36",
+            "42"
+          ],
+          "answer": 1,
+          "hint": "80 degrees Reamur equals 100 degrees Celsius.",
+          "steps": [
+            {
+              "explain": "\\(1^\\circ\\)R is \\(\\dfrac{100}{80}=\\dfrac{5}{4}\\,^\\circ\\)C.",
+              "work": ""
+            },
+            {
+              "explain": "\\(24\\times\\dfrac{5}{4}=30\\), so \\(30^\\circ\\)C.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 14",
+            "number": 14
+          }
+        },
+        {
+          "id": "sch-sel-cs14-q15",
+          "type": "mc",
+          "stem": "When you multiply the ages in years of two teenagers you get 210. The sum of their ages would be",
+          "options": [
+            "31",
+            "29",
+            "37",
+            "41"
+          ],
+          "answer": 1,
+          "hint": "Factorise 210 into two teen numbers.",
+          "steps": [
+            {
+              "explain": "\\(210=2\\times3\\times5\\times7\\). The only pair both between 13 and 19 is \\(15\\times14\\).",
+              "work": ""
+            },
+            {
+              "explain": "Sum \\(=15+14=29\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 14",
+            "number": 15
+          }
+        },
+        {
+          "id": "sch-sel-cs14-q16",
+          "type": "mc",
+          "stem": "Rocky's Primary volleyball team won 5 out of every 7 games they played last season. They lost 10 games. How many games did they play?",
+          "options": [
+            "35",
+            "50",
+            "70",
+            "350"
+          ],
+          "answer": 0,
+          "hint": "Out of every 7 games they lost 2.",
+          "steps": [
+            {
+              "explain": "Lost 2 out of every 7 games. They lost 10, which is \\(5\\) lots of 2.",
+              "work": ""
+            },
+            {
+              "explain": "So they played \\(5\\times7=35\\) games.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 14",
+            "number": 16
+          }
+        },
+        {
+          "id": "sch-sel-cs14-q17",
+          "type": "mc",
+          "stem": "Alan decided to take a trip to the Gold Coast for a package price of $541.64. The price included airfare and 8 days and 7 nights in a hotel. If the airfare alone was $160, what was the cost of the hotel accommodation per night?",
+          "options": [
+            "$77.38",
+            "$47.71",
+            "$67.71",
+            "$54.52"
+          ],
+          "answer": 3,
+          "hint": "Remove the airfare, then divide by the number of nights (not days).",
+          "steps": [
+            {
+              "explain": "Accommodation \\(=541.64-160=381.64\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "8 days and 7 nights means 7 nights are charged: \\(381.64\\div7=54.52\\) dollars per night.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 14",
+            "number": 17
+          }
+        },
+        {
+          "id": "sch-sel-cs14-q18",
+          "type": "mc",
+          "stem": "Jack is the best mathematician in his class. Once he was asked to add all the whole numbers from 1 to 100 inclusive. He had the answer in a couple of minutes. What was Jack's answer?",
+          "options": [
+            "200",
+            "10 000",
+            "5 000",
+            "5 050"
+          ],
+          "answer": 3,
+          "hint": "Pair the numbers 1+100, 2+99, ...",
+          "steps": [
+            {
+              "explain": "There are 50 pairs, each adding to 101.",
+              "work": ""
+            },
+            {
+              "explain": "\\(50\\times101=5050\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 14",
+            "number": 18
+          }
+        },
+        {
+          "id": "sch-sel-cs14-q19",
+          "type": "mc",
+          "stem": "The school flag is being designed. It is decided that there must be 3 vertical coloured strips on it. Strips next to one another must be different colours. There are 4 different colours to choose from. How many different flags are possible?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 112\" width=\"230%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"10\" y=\"10\" width=\"70\" height=\"90\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"80\" y=\"10\" width=\"70\" height=\"90\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"150\" y=\"10\" width=\"70\" height=\"90\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/></svg>"
+          },
+          "options": [
+            "48",
+            "18",
+            "24",
+            "36"
+          ],
+          "answer": 3,
+          "hint": "Count the colour choices strip by strip.",
+          "steps": [
+            {
+              "explain": "The first strip can be any of 4 colours. The second must differ from the first: 3 choices. The third must differ from the second: 3 choices.",
+              "work": ""
+            },
+            {
+              "explain": "Flags \\(=4\\times3\\times3=36\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 135\" width=\"230%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"10\" y=\"10\" width=\"70\" height=\"90\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"45.0\" y=\"64.0\" font-size=\"24\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">4</text><rect x=\"80\" y=\"10\" width=\"70\" height=\"90\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"115.0\" y=\"64.0\" font-size=\"24\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">3</text><rect x=\"150\" y=\"10\" width=\"70\" height=\"90\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"185.0\" y=\"64.0\" font-size=\"24\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">3</text><text x=\"115.0\" y=\"125.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">4 × 3 × 3 colour choices</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 14",
+            "number": 19
+          }
+        },
+        {
+          "id": "sch-sel-cs14-q20",
+          "type": "mc",
+          "stem": "My father invested his money in some stock. For every $4.50 he invested, he got back $9.50. If he ended up with a total of $228, how much did he invest?",
+          "options": [
+            "$45.60",
+            "$57",
+            "$108",
+            "$223"
+          ],
+          "answer": 2,
+          "hint": "Scale to a simpler ratio.",
+          "steps": [
+            {
+              "explain": "\\(\\$9.50\\) for each \\(\\$4.50\\) means \\(\\$19\\) back for each \\(\\$9\\) invested.",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\$228\\div19=\\$12\\) lots, so he invested \\(12\\times9=\\$108\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 14",
+            "number": 20
+          }
+        },
+        {
+          "id": "sch-sel-cs14-q21",
+          "type": "mc",
+          "stem": "On their trip to Sydney, the football team drove 170km in 3 hours 15 minutes, stopped for 40 minutes and then drove 240km in 4 hours 20 minutes. What was their average speed for the total time of the trip? Round the answer off to the nearest kilometre per hour.",
+          "options": [
+            "50",
+            "65",
+            "55",
+            "45"
+          ],
+          "answer": 0,
+          "hint": "Average speed is total distance divided by total time, including the stop.",
+          "steps": [
+            {
+              "explain": "Distance \\(=170+240=410\\) km.",
+              "work": "<p>Time \\(=3\\text{ h }15+40\\text{ min}+4\\text{ h }20=8\\text{ h }15\\text{ min}=8\\dfrac{1}{4}\\text{ h}\\)</p>"
+            },
+            {
+              "explain": "Speed \\(=410\\div8\\dfrac{1}{4}=\\dfrac{1640}{33}\\approx50\\) km/h.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 14",
+            "number": 21
+          }
+        },
+        {
+          "id": "sch-sel-cs14-q22",
+          "type": "mc",
+          "stem": "The school photographer had to arrange the students P, Q, R and S in order from tallest to shortest. P is shorter than Q, R is taller than S and S is shorter than P. S ended up being 2 students away from R. How did the photographer arrange the students?",
+          "options": [
+            "RQPS",
+            "QRPS",
+            "QPRS",
+            "PQSR"
+          ],
+          "answer": 0,
+          "hint": "Combine the height facts, then test the positions of R and S.",
+          "steps": [
+            {
+              "explain": "\\(S<P<Q\\) and \\(R>S\\), so S is the shortest of P, Q, S. R's position is open, giving RQPS, QRPS or QPRS.",
+              "work": ""
+            },
+            {
+              "explain": "In RQPS there are 2 students (Q and P) between R and S, so S is 2 students away from R. In QRPS and QPRS they are 1 student apart or next to each other.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 14",
+            "number": 22
+          }
+        },
+        {
+          "id": "sch-sel-cs14-q23",
+          "type": "mc",
+          "stem": "Mike and Carol like to ride bicycles. Mike can ride 6km in the same time that Carol can ride 4km. They want to ride 18km and finish together. How much of a start must Carol have?",
+          "options": [
+            "8km",
+            "6km",
+            "12km",
+            "16km"
+          ],
+          "answer": 1,
+          "hint": "Compare how far Carol rides while Mike rides 18 km.",
+          "steps": [
+            {
+              "explain": "Mike takes \\(18\\div6=3\\) units of time; Carol rides \\(4\\times3=12\\) km in that time.",
+              "work": ""
+            },
+            {
+              "explain": "Carol needs a start of \\(18-12=6\\) km.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 14",
+            "number": 23
+          }
+        },
+        {
+          "id": "sch-sel-cs14-q24",
+          "type": "mc",
+          "stem": "Tom has 5 times as many comic books as Deborah. Deborah has 40% of the number of comic books that George has. If the total number of comics owned by the three friends is 204, how many are owned by Tom?",
+          "options": [
+            "120",
+            "180",
+            "165",
+            "175"
+          ],
+          "answer": 0,
+          "hint": "Let Deborah have \\(d\\) comics.",
+          "steps": [
+            {
+              "explain": "Tom \\(=5d\\), and \\(d=0.4g\\) so George \\(g=2.5d\\).",
+              "work": "<p>Total \\(=5d+d+2.5d=8.5d=204\\)</p>"
+            },
+            {
+              "explain": "\\(d=24\\), so Tom has \\(5\\times24=120\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 14",
+            "number": 24
+          }
+        },
+        {
+          "id": "sch-sel-cs14-q25",
+          "type": "mc",
+          "stem": "Four blocks have an average weight of 1.5kg. The weight of the heaviest could be:",
+          "options": [
+            "6kg",
+            "1.5kg",
+            "8kg",
+            "3kg"
+          ],
+          "answer": 3,
+          "hint": "Find the total, then see which values are possible for one block.",
+          "steps": [
+            {
+              "explain": "Total weight \\(=4\\times1.5=6\\) kg.",
+              "work": ""
+            },
+            {
+              "explain": "The heaviest block must weigh less than 6 kg because the other three blocks also have weight, so 6 kg and 8 kg are impossible. It must be above 1.5 kg, since it is at least the average and the blocks are not all equal. Only 3 kg fits (for example 3, 1, 1, 1).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Mathematics Tests for Selective and Independent Schools · Scholarship Papers",
+            "test": "Scholarship Paper 14",
+            "number": 25
+          }
         }
       ]
     },
