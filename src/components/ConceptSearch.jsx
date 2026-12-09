@@ -1,4 +1,5 @@
 import { useState, useMemo, useEffect, useRef } from 'react';
+import GlossaryFormula from './GlossaryFormula';
 import { useAuth } from '../context/AuthContext';
 import { useProfile } from '../context/ProfileContext';
 import { Search } from 'lucide-react';
@@ -49,6 +50,7 @@ export default function ConceptSearch({ yearLevel = '', autoFocus = false }) {
               <div style={{ fontWeight: 800, color: '#0f172a' }}>{h.term} <span style={{ fontWeight: 600, fontSize: '0.7rem', color: '#94a3b8' }}>{h.level}</span></div>
               <div style={{ color: '#334155', fontSize: '0.9rem' }}>{h.def}</div>
               {h.example && <div style={{ color: '#475569', fontSize: '0.85rem', marginTop: 2 }}>e.g. {h.example}</div>}
+              <GlossaryFormula tex={h.formula} />
             </div>
           ))}
         </div>
