@@ -4475,6 +4475,162 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q6a",
+          "type": "mc",
+          "stem": "Expand \\(4(2t - 3)\\).",
+          "options": [
+            "\\(8t - 12\\)",
+            "\\(8t - 3\\)",
+            "\\(6t - 12\\)",
+            "\\(8t + 12\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the outside term \\(4\\) by BOTH terms inside the brackets: \\(4 \\times 2t\\) and \\(4 \\times (-3)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(4(2t - 3)\\)",
+              "note": "Use the distributive law \\(a(b - c) = ab - ac\\) to multiply \\(4\\) by every term inside."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the multiplier outside the brackets (\\(4\\)) and the two terms inside (\\(2t\\) and \\(-3\\)).",
+              "work": "4(2t - 3)"
+            },
+            {
+              "explain": "Multiply \\(4\\) by the first term inside the brackets: \\(4 \\times 2t = 8t\\).",
+              "work": "4 \\times 2t = 8t"
+            },
+            {
+              "explain": "Multiply \\(4\\) by the second term inside the brackets: \\(4 \\times (-3) = -12\\).",
+              "work": "4 \\times (-3) = -12"
+            },
+            {
+              "explain": "Combine both expanded terms.",
+              "work": "8t - 12"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q6b",
+          "type": "mc",
+          "stem": "Expand \\(-m(5 + 6m)\\).",
+          "options": [
+            "\\(-5m + 6m^2\\)",
+            "\\(-5m - 6m^2\\)",
+            "\\(-5m - 6m\\)",
+            "\\(5m - 6m^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply \\(-m\\) by BOTH \\(5\\) and \\(+6m\\). Remember a negative times a positive is negative, and \\(m \\times m = m^2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(-m(5 + 6m)\\)",
+              "note": "Distribute the negative sign along with \\(m\\) to both \\(5\\) and \\(6m\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write out the two products formed by distributing \\(-m\\) across the bracket.",
+              "work": "(-m) \\times 5 + (-m) \\times (6m)"
+            },
+            {
+              "explain": "Multiply the first pair: \\(-m \\times 5 = -5m\\).",
+              "work": "-5m + (-m) \\times (6m)"
+            },
+            {
+              "explain": "Multiply the second pair: \\((-1) \\times 6 = -6\\) and \\(m \\times m = m^2\\), giving \\(-6m^2\\).",
+              "work": "-5m - 6m^2"
+            },
+            {
+              "explain": "Check that \\(-5m\\) and \\(-6m^2\\) are unlike terms, so expansion is complete.",
+              "work": "-5m - 6m^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q6c",
+          "type": "mc",
+          "stem": "Expand and simplify \\(12x + 3(x - 1)\\).",
+          "options": [
+            "\\(12x - 3\\)",
+            "\\(15x - 1\\)",
+            "\\(15x - 3\\)",
+            "\\(15x + 3\\)"
+          ],
+          "answer": 2,
+          "hint": "First expand \\(3(x - 1)\\) completely, then collect the \\(x\\) like terms with \\(12x\\).",
+          "keyPoints": [
+            {
+              "text": "\\(12x + 3(x - 1)\\)",
+              "note": "Expand the brackets \\(3(x - 1)\\) first, then add \\(12x\\) and \\(3x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Keep \\(12x\\) outside and expand the bracket \\(3(x - 1)\\) by multiplying \\(3\\) by both \\(x\\) and \\(-1\\).",
+              "work": "12x + (3 \\times x) + (3 \\times (-1))"
+            },
+            {
+              "explain": "Simplify the products from the bracket expansion.",
+              "work": "12x + 3x - 3"
+            },
+            {
+              "explain": "Collect the like terms \\(12x + 3x\\): \\(12 + 3 = 15\\).",
+              "work": "(12 + 3)x - 3"
+            },
+            {
+              "explain": "Write the final simplified expression.",
+              "work": "15x - 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q6d",
+          "type": "mc",
+          "stem": "Expand and simplify \\(5(2a - 3) + 2(4 + a)\\).",
+          "options": [
+            "\\(11a - 7\\)",
+            "\\(12a + 7\\)",
+            "\\(12a - 23\\)",
+            "\\(12a - 7\\)"
+          ],
+          "answer": 3,
+          "hint": "Expand each pair of brackets separately first, then collect the \\(a\\)-terms together and the constant numbers together.",
+          "keyPoints": [
+            {
+              "text": "\\(5(2a - 3) + 2(4 + a)\\)",
+              "note": "Expand \\(5(2a - 3)\\) and \\(2(4 + a)\\) term by term before combining like terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the first bracket: \\(5 \\times 2a = 10a\\) and \\(5 \\times (-3) = -15\\).",
+              "work": "10a - 15 + 2(4 + a)"
+            },
+            {
+              "explain": "Expand the second bracket: \\(2 \\times 4 = 8\\) and \\(2 \\times a = 2a\\).",
+              "work": "10a - 15 + 8 + 2a"
+            },
+            {
+              "explain": "Group the \\(a\\)-terms together and the constant terms together.",
+              "work": "(10a + 2a) + (-15 + 8)"
+            },
+            {
+              "explain": "Simplify each group: \\(10a + 2a = 12a\\) and \\(-15 + 8 = -7\\).",
+              "work": "12a - 7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

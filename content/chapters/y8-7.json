@@ -4511,6 +4511,268 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q16a",
+          "type": "mc",
+          "stem": "Evaluate \\(20\\%\\) of \\(\\$25\\).",
+          "options": [
+            "\\(\\$2.50\\)",
+            "\\(\\$5\\)",
+            "\\(\\$10\\)",
+            "\\(\\$4\\)"
+          ],
+          "answer": 1,
+          "hint": "Find \\(10\\%\\) of \\(\\$25\\) by dividing by \\(10\\), then double it to get \\(20\\%\\) (or compute \\(\\frac{1}{5} \\times 25\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(20\\%\\)",
+              "note": "\\(20\\% = \\frac{20}{100} = \\frac{1}{5}\\), or twice \\(10\\%\\)."
+            },
+            {
+              "text": "\\(\\$25\\)",
+              "note": "Remember to include the dollar sign in your final answer."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(20\\%\\) as a simplified fraction: \\(\\frac{20}{100} = \\frac{1}{5}\\).",
+              "work": "20\\% = \\frac{20}{100} = \\frac{1}{5}"
+            },
+            {
+              "explain": "Multiply the fraction by the total amount \\(\\$25\\).",
+              "work": "\\frac{1}{5} \\times 25"
+            },
+            {
+              "explain": "Divide \\(25\\) by \\(5\\) to get the value.",
+              "work": "25 \\div 5 = 5"
+            },
+            {
+              "explain": "Attach the dollar unit: \\(20\\%\\) of \\(\\$25\\) is \\(\\$5\\).",
+              "work": "0.20 \\times 25 = 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q16c",
+          "type": "mc",
+          "stem": "Evaluate \\(120\\%\\) of \\(200\\text{ m}\\).",
+          "options": [
+            "\\(24\\text{ m}\\)",
+            "\\(220\\text{ m}\\)",
+            "\\(120\\text{ m}\\)",
+            "\\(240\\text{ m}\\)"
+          ],
+          "answer": 3,
+          "hint": "Since \\(120\\% = 100\\% + 20\\%\\), start with \\(100\\% = 200\\text{ m}\\) and add \\(20\\%\\) of \\(200\\text{ m}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(120\\%\\)",
+              "note": "\\(120\\% = \\frac{120}{100} = 1.2\\), so the result will be larger than \\(200\\text{ m}\\)."
+            },
+            {
+              "text": "\\(200\\text{ m}\\)",
+              "note": "Keep the unit in metres (\\(\\text{m}\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express \\(120\\%\\) as a fraction out of \\(100\\).",
+              "work": "120\\% = \\frac{120}{100}"
+            },
+            {
+              "explain": "Multiply \\(\\frac{120}{100}\\) by \\(200\\).",
+              "work": "\\frac{120}{100} \\times 200"
+            },
+            {
+              "explain": "Simplify \\(\\frac{200}{100} = 2\\), leaving \\(120 \\times 2\\).",
+              "work": "120 \\times 2 = 240"
+            },
+            {
+              "explain": "Include the unit of metres: \\(240\\text{ m}\\).",
+              "work": "1.2 \\times 200 = 240"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q16d",
+          "type": "mc",
+          "stem": "Evaluate \\(2.5\\%\\) of \\(240\\) minutes.",
+          "options": [
+            "\\(6\\text{ minutes}\\)",
+            "\\(60\\text{ minutes}\\)",
+            "\\(12\\text{ minutes}\\)",
+            "\\(2.4\\text{ minutes}\\)"
+          ],
+          "answer": 0,
+          "hint": "Find \\(10\\%\\) of \\(240\\) (which is \\(24\\)), then find \\(5\\%\\) (half of \\(24\\), which is \\(12\\)), and halve again for \\(2.5\\%\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(2.5\\%\\)",
+              "note": "\\(2.5\\% = \\frac{2.5}{100} = \\frac{1}{40}\\), or one-quarter of \\(10\\%\\)."
+            },
+            {
+              "text": "\\(240\\) minutes",
+              "note": "Find \\(10\\% = 24\\) first to calculate \\(2.5\\%\\) easily without a calculator."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(10\\%\\) of \\(240\\) minutes by dividing by \\(10\\).",
+              "work": "240 \\div 10 = 24"
+            },
+            {
+              "explain": "Find \\(5\\%\\) by taking half of \\(10\\%\\).",
+              "work": "24 \\div 2 = 12"
+            },
+            {
+              "explain": "Find \\(2.5\\%\\) by taking half of \\(5\\%\\).",
+              "work": "12 \\div 2 = 6"
+            },
+            {
+              "explain": "Verify directly with fractions: \\(\\frac{2.5}{100} \\times 240 = \\frac{5}{200} \\times 240 = \\frac{1200}{200} = 6\\) minutes.",
+              "work": "0.025 \\times 240 = 6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q17",
+          "type": "mc",
+          "stem": "What is \\(3\\) minutes as a percentage of \\(1\\) hour?",
+          "options": [
+            "\\(3\\%\\)",
+            "\\(5\\%\\)",
+            "\\(20\\%\\)",
+            "\\(0.5\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "Always convert both quantities into the SAME unit first: \\(1\\text{ hour} = 60\\text{ minutes}\\). Then compute \\(\\frac{3}{60} \\times 100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "\\(3\\) minutes",
+              "note": "Place \\(3\\) minutes in the numerator."
+            },
+            {
+              "text": "\\(1\\) hour",
+              "note": "Convert \\(1\\) hour to \\(60\\) minutes so both numbers share the same unit."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(1\\) hour into minutes so both quantities have identical units.",
+              "work": "1 \\text{ hour} = 60 \\text{ minutes}"
+            },
+            {
+              "explain": "Write \\(3\\) minutes out of \\(60\\) minutes as a fraction and simplify.",
+              "work": "\\frac{3}{60} = \\frac{1}{20}"
+            },
+            {
+              "explain": "Multiply the fraction by \\(100\\%\\) to convert it into a percentage.",
+              "work": "\\frac{1}{20} \\times 100 = \\frac{100}{20}"
+            },
+            {
+              "explain": "Divide \\(100\\) by \\(20\\) to find the percentage: \\(5\\%\\).",
+              "work": "100 \\div 20 = 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q18b",
+          "type": "mc",
+          "stem": "Mandy’s wages are \\(\\$480\\) per week. She pays \\(\\$120\\) per week in rent. What percentage of her wages are in rent?",
+          "options": [
+            "\\(12\\%\\)",
+            "\\(20\\%\\)",
+            "\\(40\\%\\)",
+            "\\(25\\%\\)"
+          ],
+          "answer": 3,
+          "hint": "Take the fraction \\(\\frac{120}{480} = \\frac{1}{4}\\) and multiply by \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$480\\) per week",
+              "note": "Total wages go in the denominator."
+            },
+            {
+              "text": "\\(\\$120\\) per week in rent",
+              "note": "Rent goes in the numerator: \\(\\frac{120}{480}\\)."
+            },
+            {
+              "text": "What percentage",
+              "note": "Multiply the fraction \\(\\frac{1}{4}\\) by \\(100\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Form the fraction of wages spent on rent.",
+              "work": "\\frac{120}{480}"
+            },
+            {
+              "explain": "Simplify the fraction by dividing numerator and denominator by \\(120\\).",
+              "work": "\\frac{1}{4}"
+            },
+            {
+              "explain": "Multiply the simplified fraction by \\(100\\) to convert to a percentage.",
+              "work": "\\frac{1}{4} \\times 100 = \\frac{100}{4}"
+            },
+            {
+              "explain": "Divide \\(100\\) by \\(4\\) to get \\(25\\%\\).",
+              "work": "100 \\div 4 = 25"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q24",
+          "type": "mc",
+          "stem": "Chloe sold \\(\\$680\\) worth of goods last week. If she receives \\(5\\%\\) commission on all sales, calculate her commission.",
+          "options": [
+            "\\(\\$3.40\\)",
+            "\\(\\$68\\)",
+            "\\(\\$34\\)",
+            "\\(\\$340\\)"
+          ],
+          "answer": 2,
+          "hint": "Find \\(10\\%\\) of \\(\\$680\\) first by dividing by \\(10\\) (giving \\(\\$68\\)), then halve it to get \\(5\\%\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(\\$680\\) worth of goods",
+              "note": "Total sales amount on which commission is paid."
+            },
+            {
+              "text": "\\(5\\%\\) commission",
+              "note": "\\(5\\%\\) is half of \\(10\\%\\), or \\(\\frac{5}{100} = \\frac{1}{20}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(5\\%\\) of \\(\\$680\\) as a fraction multiplication.",
+              "work": "\\frac{5}{100} \\times 680"
+            },
+            {
+              "explain": "An easy mental method: first find \\(10\\%\\) of \\(\\$680\\) by dividing by \\(10\\).",
+              "work": "680 \\div 10 = 68"
+            },
+            {
+              "explain": "Since \\(5\\%\\) is half of \\(10\\%\\), divide \\(68\\) by \\(2\\).",
+              "work": "68 \\div 2 = 34"
+            },
+            {
+              "explain": "Attach the dollar unit: Chloe’s commission is \\(\\$34\\).",
+              "work": "0.05 \\times 680 = 34"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5622,6 +5884,296 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q15-1",
+          "type": "mc",
+          "stem": "From the conversion table shown, complete Row 1 for \\(45\\%\\) by finding its Decimal and Simplified Fraction.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" width=\"65%\" height=\"auto\" style=\"max-width:546px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"246\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"224\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"275\" y1=\"10\" x2=\"275\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"15\" y1=\"44\" x2=\"405\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"82\" x2=\"405\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"120\" x2=\"405\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"158\" x2=\"405\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"196\" x2=\"405\" y2=\"196\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"80\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Percentage</text><text x=\"210\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Decimal</text><text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Simplified Fraction</text><text x=\"80\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">45%</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.8</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">6</text><line x1=\"327.5\" y1=\"139\" x2=\"352.5\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">25</text><text x=\"80\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">125%</text><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.048</text></svg>"
+          },
+          "options": [
+            "Decimal: \\(0.45\\), Simplified Fraction: \\(\\frac{9}{20}\\)",
+            "Decimal: \\(0.45\\), Simplified Fraction: \\(\\frac{9}{25}\\)",
+            "Decimal: \\(4.5\\), Simplified Fraction: \\(\\frac{9}{20}\\)",
+            "Decimal: \\(0.045\\), Simplified Fraction: \\(\\frac{9}{200}\\)"
+          ],
+          "answer": 0,
+          "hint": "To change a percentage to a decimal, divide by \\(100\\) (move decimal point 2 places left). To change it to a fraction, write over \\(100\\) and divide top and bottom by \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "Row 1 for \\(45\\%\\)",
+              "note": "Row 1 starts with \\(45\\%\\) in the Percentage column."
+            },
+            {
+              "text": "Decimal and Simplified Fraction",
+              "note": "Divide by \\(100\\) for the decimal, and simplify \\(\\frac{45}{100}\\) for the fraction."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate Row 1 in the table, where the Percentage is given as \\(45\\%\\).",
+              "work": "45\\%",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" width=\"65%\" height=\"auto\" style=\"max-width:546px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"246\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"44\" width=\"390\" height=\"38\" fill=\"#eff6ff\"/><rect x=\"15\" y=\"44\" width=\"130\" height=\"38\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"224\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"275\" y1=\"10\" x2=\"275\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"15\" y1=\"44\" x2=\"405\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"82\" x2=\"405\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"120\" x2=\"405\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"158\" x2=\"405\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"196\" x2=\"405\" y2=\"196\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"80\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Percentage</text><text x=\"210\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Decimal</text><text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Simplified Fraction</text><text x=\"80\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#1d4ed8\">45%</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.8</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">6</text><line x1=\"327.5\" y1=\"139\" x2=\"352.5\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">25</text><text x=\"80\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">125%</text><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.048</text></svg>"
+              }
+            },
+            {
+              "explain": "Convert \\(45\\%\\) to a decimal by dividing by \\(100\\) (shifting the decimal point two places to the left).",
+              "work": "45 \\div 100 = 0.45",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" width=\"65%\" height=\"auto\" style=\"max-width:546px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"246\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"44\" width=\"390\" height=\"38\" fill=\"#eff6ff\"/><rect x=\"15\" y=\"44\" width=\"130\" height=\"38\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><rect x=\"145\" y=\"44\" width=\"130\" height=\"38\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"224\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"275\" y1=\"10\" x2=\"275\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"15\" y1=\"44\" x2=\"405\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"82\" x2=\"405\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"120\" x2=\"405\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"158\" x2=\"405\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"196\" x2=\"405\" y2=\"196\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"80\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Percentage</text><text x=\"210\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Decimal</text><text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Simplified Fraction</text><text x=\"80\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#1d4ed8\">45%</text><text x=\"210\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#15803d\">0.45</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.8</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">6</text><line x1=\"327.5\" y1=\"139\" x2=\"352.5\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">25</text><text x=\"80\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">125%</text><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.048</text></svg>"
+              }
+            },
+            {
+              "explain": "Convert \\(45\\%\\) to a fraction over \\(100\\), then simplify by dividing numerator and denominator by their HCF of \\(5\\).",
+              "work": "\\frac{45}{100} = \\frac{45 \\div 5}{100 \\div 5} = \\frac{9}{20}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" width=\"65%\" height=\"auto\" style=\"max-width:546px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"246\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"44\" width=\"390\" height=\"38\" fill=\"#eff6ff\"/><rect x=\"15\" y=\"44\" width=\"130\" height=\"38\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><rect x=\"275\" y=\"44\" width=\"130\" height=\"38\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"224\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"275\" y1=\"10\" x2=\"275\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"15\" y1=\"44\" x2=\"405\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"82\" x2=\"405\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"120\" x2=\"405\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"158\" x2=\"405\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"196\" x2=\"405\" y2=\"196\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"80\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Percentage</text><text x=\"210\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Decimal</text><text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Simplified Fraction</text><text x=\"80\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#1d4ed8\">45%</text><text x=\"210\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#15803d\">0.45</text><text x=\"340\" y=\"59\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#15803d\">9</text><line x1=\"327.5\" y1=\"63\" x2=\"352.5\" y2=\"63\" stroke=\"#15803d\" stroke-width=\"1.3\"/><text x=\"340\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#15803d\">20</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.8</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">6</text><line x1=\"327.5\" y1=\"139\" x2=\"352.5\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">25</text><text x=\"80\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">125%</text><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.048</text></svg>"
+              }
+            },
+            {
+              "explain": "Confirm both completed squares in Row 1 match: Decimal \\(0.45\\) and Simplified Fraction \\(\\frac{9}{20}\\).",
+              "work": "0.45, \\quad \\frac{9}{20}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" width=\"65%\" height=\"auto\" style=\"max-width:546px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"246\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"44\" width=\"390\" height=\"38\" fill=\"#eff6ff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"224\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"275\" y1=\"10\" x2=\"275\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"15\" y1=\"44\" x2=\"405\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"82\" x2=\"405\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"120\" x2=\"405\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"158\" x2=\"405\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"196\" x2=\"405\" y2=\"196\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"80\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Percentage</text><text x=\"210\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Decimal</text><text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Simplified Fraction</text><text x=\"80\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">45%</text><text x=\"210\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#15803d\">0.45</text><text x=\"340\" y=\"59\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#15803d\">9</text><line x1=\"327.5\" y1=\"63\" x2=\"352.5\" y2=\"63\" stroke=\"#15803d\" stroke-width=\"1.3\"/><text x=\"340\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#15803d\">20</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.8</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">6</text><line x1=\"327.5\" y1=\"139\" x2=\"352.5\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">25</text><text x=\"80\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">125%</text><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.048</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q15-2",
+          "type": "mc",
+          "stem": "From the conversion table shown, complete Row 2 for \\(0.8\\) by finding its Percentage and Simplified Fraction.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" width=\"65%\" height=\"auto\" style=\"max-width:546px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"246\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"224\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"275\" y1=\"10\" x2=\"275\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"15\" y1=\"44\" x2=\"405\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"82\" x2=\"405\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"120\" x2=\"405\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"158\" x2=\"405\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"196\" x2=\"405\" y2=\"196\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"80\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Percentage</text><text x=\"210\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Decimal</text><text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Simplified Fraction</text><text x=\"80\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">45%</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.8</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">6</text><line x1=\"327.5\" y1=\"139\" x2=\"352.5\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">25</text><text x=\"80\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">125%</text><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.048</text></svg>"
+          },
+          "options": [
+            "Percentage: \\(8\\%\\), Simplified Fraction: \\(\\frac{4}{5}\\)",
+            "Percentage: \\(80\\%\\), Simplified Fraction: \\(\\frac{4}{5}\\)",
+            "Percentage: \\(80\\%\\), Simplified Fraction: \\(\\frac{2}{5}\\)",
+            "Percentage: \\(0.8\\%\\), Simplified Fraction: \\(\\frac{4}{50}\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply a decimal by \\(100\\) to turn it into a percentage (\\(0.8 = 0.80 = 80\\%\\)). Write \\(0.8\\) as \\(\\frac{8}{10}\\) and simplify.",
+          "keyPoints": [
+            {
+              "text": "Row 2 for \\(0.8\\)",
+              "note": "Row 2 gives \\(0.8\\) in the Decimal column."
+            },
+            {
+              "text": "Percentage and Simplified Fraction",
+              "note": "Multiply \\(0.8\\) by \\(100\\%\\) for Percentage, and simplify \\(\\frac{8}{10}\\) for Simplified Fraction."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate Row 2 in the table, where the Decimal is given as \\(0.8\\).",
+              "work": "0.8",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" width=\"65%\" height=\"auto\" style=\"max-width:546px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"246\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"82\" width=\"390\" height=\"38\" fill=\"#eff6ff\"/><rect x=\"145\" y=\"82\" width=\"130\" height=\"38\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"224\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"275\" y1=\"10\" x2=\"275\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"15\" y1=\"44\" x2=\"405\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"82\" x2=\"405\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"120\" x2=\"405\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"158\" x2=\"405\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"196\" x2=\"405\" y2=\"196\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"80\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Percentage</text><text x=\"210\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Decimal</text><text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Simplified Fraction</text><text x=\"80\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">45%</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#1d4ed8\">0.8</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">6</text><line x1=\"327.5\" y1=\"139\" x2=\"352.5\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">25</text><text x=\"80\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">125%</text><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.048</text></svg>"
+              }
+            },
+            {
+              "explain": "Convert \\(0.8\\) to a percentage by multiplying by \\(100\\) (moving the decimal point two places to the right).",
+              "work": "0.8 \\times 100 = 80",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" width=\"65%\" height=\"auto\" style=\"max-width:546px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"246\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"82\" width=\"390\" height=\"38\" fill=\"#eff6ff\"/><rect x=\"145\" y=\"82\" width=\"130\" height=\"38\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><rect x=\"15\" y=\"82\" width=\"130\" height=\"38\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"224\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"275\" y1=\"10\" x2=\"275\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"15\" y1=\"44\" x2=\"405\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"82\" x2=\"405\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"120\" x2=\"405\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"158\" x2=\"405\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"196\" x2=\"405\" y2=\"196\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"80\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Percentage</text><text x=\"210\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Decimal</text><text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Simplified Fraction</text><text x=\"80\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">45%</text><text x=\"80\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#15803d\">80%</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#1d4ed8\">0.8</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">6</text><line x1=\"327.5\" y1=\"139\" x2=\"352.5\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">25</text><text x=\"80\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">125%</text><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.048</text></svg>"
+              }
+            },
+            {
+              "explain": "Convert \\(0.8\\) to a fraction: \\(8\\) tenths is \\(\\frac{8}{10}\\), then divide numerator and denominator by \\(2\\).",
+              "work": "\\frac{8}{10} = \\frac{8 \\div 2}{10 \\div 2} = \\frac{4}{5}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" width=\"65%\" height=\"auto\" style=\"max-width:546px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"246\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"82\" width=\"390\" height=\"38\" fill=\"#eff6ff\"/><rect x=\"145\" y=\"82\" width=\"130\" height=\"38\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><rect x=\"275\" y=\"82\" width=\"130\" height=\"38\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"224\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"275\" y1=\"10\" x2=\"275\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"15\" y1=\"44\" x2=\"405\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"82\" x2=\"405\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"120\" x2=\"405\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"158\" x2=\"405\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"196\" x2=\"405\" y2=\"196\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"80\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Percentage</text><text x=\"210\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Decimal</text><text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Simplified Fraction</text><text x=\"80\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">45%</text><text x=\"80\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#15803d\">80%</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#1d4ed8\">0.8</text><text x=\"340\" y=\"97\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#15803d\">4</text><line x1=\"331.75\" y1=\"101\" x2=\"348.25\" y2=\"101\" stroke=\"#15803d\" stroke-width=\"1.3\"/><text x=\"340\" y=\"115\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#15803d\">5</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">6</text><line x1=\"327.5\" y1=\"139\" x2=\"352.5\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">25</text><text x=\"80\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">125%</text><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.048</text></svg>"
+              }
+            },
+            {
+              "explain": "Confirm both completed squares in Row 2: Percentage \\(80\\%\\) and Simplified Fraction \\(\\frac{4}{5}\\).",
+              "work": "80\\%, \\quad \\frac{4}{5}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" width=\"65%\" height=\"auto\" style=\"max-width:546px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"246\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"82\" width=\"390\" height=\"38\" fill=\"#eff6ff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"224\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"275\" y1=\"10\" x2=\"275\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"15\" y1=\"44\" x2=\"405\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"82\" x2=\"405\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"120\" x2=\"405\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"158\" x2=\"405\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"196\" x2=\"405\" y2=\"196\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"80\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Percentage</text><text x=\"210\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Decimal</text><text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Simplified Fraction</text><text x=\"80\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">45%</text><text x=\"80\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#15803d\">80%</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.8</text><text x=\"340\" y=\"97\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#15803d\">4</text><line x1=\"331.75\" y1=\"101\" x2=\"348.25\" y2=\"101\" stroke=\"#15803d\" stroke-width=\"1.3\"/><text x=\"340\" y=\"115\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#15803d\">5</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">6</text><line x1=\"327.5\" y1=\"139\" x2=\"352.5\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">25</text><text x=\"80\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">125%</text><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.048</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q15-3",
+          "type": "mc",
+          "stem": "From the conversion table shown, complete Row 3 for \\(\\frac{6}{25}\\) by finding its Percentage and Decimal.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" width=\"65%\" height=\"auto\" style=\"max-width:546px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"246\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"224\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"275\" y1=\"10\" x2=\"275\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"15\" y1=\"44\" x2=\"405\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"82\" x2=\"405\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"120\" x2=\"405\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"158\" x2=\"405\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"196\" x2=\"405\" y2=\"196\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"80\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Percentage</text><text x=\"210\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Decimal</text><text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Simplified Fraction</text><text x=\"80\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">45%</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.8</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">6</text><line x1=\"327.5\" y1=\"139\" x2=\"352.5\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">25</text><text x=\"80\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">125%</text><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.048</text></svg>"
+          },
+          "options": [
+            "Percentage: \\(12\\%\\), Decimal: \\(0.12\\)",
+            "Percentage: \\(6\\%\\), Decimal: \\(0.06\\)",
+            "Percentage: \\(24\\%\\), Decimal: \\(0.24\\)",
+            "Percentage: \\(24\\%\\), Decimal: \\(2.4\\)"
+          ],
+          "answer": 2,
+          "hint": "Scale \\(\\frac{6}{25}\\) to a denominator of \\(100\\) by multiplying top and bottom by \\(4\\) — that immediately gives both the percentage and decimal!",
+          "keyPoints": [
+            {
+              "text": "Row 3 for \\(\\frac{6}{25}\\)",
+              "note": "Row 3 gives \\(\\frac{6}{25}\\) in the Simplified Fraction column."
+            },
+            {
+              "text": "Percentage and Decimal",
+              "note": "Since \\(25 \\times 4 = 100\\), convert \\(\\frac{6}{25}\\) into hundredths first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate Row 3 in the table, where the Simplified Fraction is given as \\(\\frac{6}{25}\\).",
+              "work": "\\frac{6}{25}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" width=\"65%\" height=\"auto\" style=\"max-width:546px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"246\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"120\" width=\"390\" height=\"38\" fill=\"#eff6ff\"/><rect x=\"275\" y=\"120\" width=\"130\" height=\"38\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"224\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"275\" y1=\"10\" x2=\"275\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"15\" y1=\"44\" x2=\"405\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"82\" x2=\"405\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"120\" x2=\"405\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"158\" x2=\"405\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"196\" x2=\"405\" y2=\"196\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"80\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Percentage</text><text x=\"210\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Decimal</text><text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Simplified Fraction</text><text x=\"80\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">45%</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.8</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1d4ed8\">6</text><line x1=\"327.5\" y1=\"139\" x2=\"352.5\" y2=\"139\" stroke=\"#1d4ed8\" stroke-width=\"1.3\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1d4ed8\">25</text><text x=\"80\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">125%</text><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.048</text></svg>"
+              }
+            },
+            {
+              "explain": "Make the denominator \\(100\\) by multiplying numerator and denominator by \\(4\\): \\(\\frac{6 \\times 4}{25 \\times 4} = \\frac{24}{100}\\).",
+              "work": "\\frac{6}{25} = \\frac{24}{100} = 24\\%",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" width=\"65%\" height=\"auto\" style=\"max-width:546px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"246\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"120\" width=\"390\" height=\"38\" fill=\"#eff6ff\"/><rect x=\"275\" y=\"120\" width=\"130\" height=\"38\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><rect x=\"15\" y=\"120\" width=\"130\" height=\"38\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"224\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"275\" y1=\"10\" x2=\"275\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"15\" y1=\"44\" x2=\"405\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"82\" x2=\"405\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"120\" x2=\"405\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"158\" x2=\"405\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"196\" x2=\"405\" y2=\"196\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"80\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Percentage</text><text x=\"210\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Decimal</text><text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Simplified Fraction</text><text x=\"80\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">45%</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.8</text><text x=\"80\" y=\"144\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#15803d\">24%</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1d4ed8\">6</text><line x1=\"327.5\" y1=\"139\" x2=\"352.5\" y2=\"139\" stroke=\"#1d4ed8\" stroke-width=\"1.3\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1d4ed8\">25</text><text x=\"80\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">125%</text><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.048</text></svg>"
+              }
+            },
+            {
+              "explain": "Convert \\(24\\%\\) (or \\(\\frac{24}{100}\\)) to a decimal by dividing \\(24\\) by \\(100\\).",
+              "work": "24 \\div 100 = 0.24",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" width=\"65%\" height=\"auto\" style=\"max-width:546px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"246\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"120\" width=\"390\" height=\"38\" fill=\"#eff6ff\"/><rect x=\"275\" y=\"120\" width=\"130\" height=\"38\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><rect x=\"145\" y=\"120\" width=\"130\" height=\"38\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"224\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"275\" y1=\"10\" x2=\"275\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"15\" y1=\"44\" x2=\"405\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"82\" x2=\"405\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"120\" x2=\"405\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"158\" x2=\"405\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"196\" x2=\"405\" y2=\"196\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"80\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Percentage</text><text x=\"210\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Decimal</text><text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Simplified Fraction</text><text x=\"80\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">45%</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.8</text><text x=\"80\" y=\"144\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#15803d\">24%</text><text x=\"210\" y=\"144\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#15803d\">0.24</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1d4ed8\">6</text><line x1=\"327.5\" y1=\"139\" x2=\"352.5\" y2=\"139\" stroke=\"#1d4ed8\" stroke-width=\"1.3\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1d4ed8\">25</text><text x=\"80\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">125%</text><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.048</text></svg>"
+              }
+            },
+            {
+              "explain": "Confirm both completed squares in Row 3: Percentage \\(24\\%\\) and Decimal \\(0.24\\).",
+              "work": "24\\%, \\quad 0.24",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" width=\"65%\" height=\"auto\" style=\"max-width:546px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"246\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"120\" width=\"390\" height=\"38\" fill=\"#eff6ff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"224\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"275\" y1=\"10\" x2=\"275\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"15\" y1=\"44\" x2=\"405\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"82\" x2=\"405\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"120\" x2=\"405\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"158\" x2=\"405\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"196\" x2=\"405\" y2=\"196\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"80\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Percentage</text><text x=\"210\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Decimal</text><text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Simplified Fraction</text><text x=\"80\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">45%</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.8</text><text x=\"80\" y=\"144\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#15803d\">24%</text><text x=\"210\" y=\"144\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#15803d\">0.24</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">6</text><line x1=\"327.5\" y1=\"139\" x2=\"352.5\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">25</text><text x=\"80\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">125%</text><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.048</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q15-4",
+          "type": "mc",
+          "stem": "From the conversion table shown, complete Row 4 for \\(125\\%\\) by finding its Decimal and Simplified Fraction.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" width=\"65%\" height=\"auto\" style=\"max-width:546px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"246\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"224\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"275\" y1=\"10\" x2=\"275\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"15\" y1=\"44\" x2=\"405\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"82\" x2=\"405\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"120\" x2=\"405\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"158\" x2=\"405\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"196\" x2=\"405\" y2=\"196\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"80\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Percentage</text><text x=\"210\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Decimal</text><text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Simplified Fraction</text><text x=\"80\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">45%</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.8</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">6</text><line x1=\"327.5\" y1=\"139\" x2=\"352.5\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">25</text><text x=\"80\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">125%</text><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.048</text></svg>"
+          },
+          "options": [
+            "Decimal: \\(0.125\\), Simplified Fraction: \\(\\frac{1}{8}\\)",
+            "Decimal: \\(12.5\\), Simplified Fraction: \\(1\\frac{1}{4}\\)",
+            "Decimal: \\(1.25\\), Simplified Fraction: \\(1\\frac{1}{5}\\)",
+            "Decimal: \\(1.25\\), Simplified Fraction: \\(1\\frac{1}{4}\\)"
+          ],
+          "answer": 3,
+          "hint": "Since \\(125\\%\\) is greater than \\(100\\%\\), the decimal is greater than \\(1\\) (\\(1.25\\)), and the simplified fraction is a mixed numeral.",
+          "keyPoints": [
+            {
+              "text": "Row 4 for \\(125\\%\\)",
+              "note": "Row 4 gives \\(125\\%\\), which is \\(1\\) whole (\\(100\\%\\)) plus \\(25\\%\\)."
+            },
+            {
+              "text": "Decimal and Simplified Fraction",
+              "note": "Divide \\(125\\) by \\(100\\) for the decimal, and simplify \\(\\frac{125}{100}\\) to a mixed numeral."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate Row 4 in the table, where the Percentage is given as \\(125\\%\\).",
+              "work": "125\\%",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" width=\"65%\" height=\"auto\" style=\"max-width:546px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"246\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"158\" width=\"390\" height=\"38\" fill=\"#eff6ff\"/><rect x=\"15\" y=\"158\" width=\"130\" height=\"38\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"224\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"275\" y1=\"10\" x2=\"275\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"15\" y1=\"44\" x2=\"405\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"82\" x2=\"405\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"120\" x2=\"405\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"158\" x2=\"405\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"196\" x2=\"405\" y2=\"196\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"80\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Percentage</text><text x=\"210\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Decimal</text><text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Simplified Fraction</text><text x=\"80\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">45%</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.8</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">6</text><line x1=\"327.5\" y1=\"139\" x2=\"352.5\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">25</text><text x=\"80\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#1d4ed8\">125%</text><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.048</text></svg>"
+              }
+            },
+            {
+              "explain": "Divide \\(125\\) by \\(100\\) to convert to a decimal (shift the decimal point two places left).",
+              "work": "125 \\div 100 = 1.25",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" width=\"65%\" height=\"auto\" style=\"max-width:546px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"246\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"158\" width=\"390\" height=\"38\" fill=\"#eff6ff\"/><rect x=\"15\" y=\"158\" width=\"130\" height=\"38\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><rect x=\"145\" y=\"158\" width=\"130\" height=\"38\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"224\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"275\" y1=\"10\" x2=\"275\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"15\" y1=\"44\" x2=\"405\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"82\" x2=\"405\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"120\" x2=\"405\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"158\" x2=\"405\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"196\" x2=\"405\" y2=\"196\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"80\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Percentage</text><text x=\"210\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Decimal</text><text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Simplified Fraction</text><text x=\"80\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">45%</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.8</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">6</text><line x1=\"327.5\" y1=\"139\" x2=\"352.5\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">25</text><text x=\"80\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#1d4ed8\">125%</text><text x=\"210\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#15803d\">1.25</text><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.048</text></svg>"
+              }
+            },
+            {
+              "explain": "Write \\(125\\%\\) as \\(\\frac{125}{100}\\), divide top and bottom by \\(25\\) to get \\(\\frac{5}{4}\\), and convert to a mixed numeral.",
+              "work": "\\frac{125}{100} = \\frac{125 \\div 25}{100 \\div 25} = \\frac{5}{4} = 1\\frac{1}{4}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" width=\"65%\" height=\"auto\" style=\"max-width:546px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"246\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"158\" width=\"390\" height=\"38\" fill=\"#eff6ff\"/><rect x=\"15\" y=\"158\" width=\"130\" height=\"38\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><rect x=\"275\" y=\"158\" width=\"130\" height=\"38\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"224\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"275\" y1=\"10\" x2=\"275\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"15\" y1=\"44\" x2=\"405\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"82\" x2=\"405\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"120\" x2=\"405\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"158\" x2=\"405\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"196\" x2=\"405\" y2=\"196\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"80\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Percentage</text><text x=\"210\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Decimal</text><text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Simplified Fraction</text><text x=\"80\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">45%</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.8</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">6</text><line x1=\"327.5\" y1=\"139\" x2=\"352.5\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">25</text><text x=\"80\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#1d4ed8\">125%</text><text x=\"210\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#15803d\">1.25</text><text x=\"329\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"15\" fill=\"#15803d\">1</text><text x=\"348\" y=\"173\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#15803d\">1</text><line x1=\"339.75\" y1=\"177\" x2=\"356.25\" y2=\"177\" stroke=\"#15803d\" stroke-width=\"1.3\"/><text x=\"348\" y=\"191\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#15803d\">4</text><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.048</text></svg>"
+              }
+            },
+            {
+              "explain": "Confirm both completed squares in Row 4: Decimal \\(1.25\\) and Simplified Fraction \\(1\\frac{1}{4}\\).",
+              "work": "1.25, \\quad 1\\frac{1}{4}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" width=\"65%\" height=\"auto\" style=\"max-width:546px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"246\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"158\" width=\"390\" height=\"38\" fill=\"#eff6ff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"224\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"275\" y1=\"10\" x2=\"275\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"15\" y1=\"44\" x2=\"405\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"82\" x2=\"405\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"120\" x2=\"405\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"158\" x2=\"405\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"196\" x2=\"405\" y2=\"196\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"80\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Percentage</text><text x=\"210\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Decimal</text><text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Simplified Fraction</text><text x=\"80\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">45%</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.8</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">6</text><line x1=\"327.5\" y1=\"139\" x2=\"352.5\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">25</text><text x=\"80\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">125%</text><text x=\"210\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#15803d\">1.25</text><text x=\"329\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"15\" fill=\"#15803d\">1</text><text x=\"348\" y=\"173\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#15803d\">1</text><line x1=\"339.75\" y1=\"177\" x2=\"356.25\" y2=\"177\" stroke=\"#15803d\" stroke-width=\"1.3\"/><text x=\"348\" y=\"191\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#15803d\">4</text><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.048</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q15-5",
+          "type": "mc",
+          "stem": "From the conversion table shown, complete Row 5 for \\(0.048\\) by finding its Percentage and Simplified Fraction.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" width=\"65%\" height=\"auto\" style=\"max-width:546px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"246\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"224\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"275\" y1=\"10\" x2=\"275\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"15\" y1=\"44\" x2=\"405\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"82\" x2=\"405\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"120\" x2=\"405\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"158\" x2=\"405\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"196\" x2=\"405\" y2=\"196\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"80\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Percentage</text><text x=\"210\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Decimal</text><text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Simplified Fraction</text><text x=\"80\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">45%</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.8</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">6</text><line x1=\"327.5\" y1=\"139\" x2=\"352.5\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">25</text><text x=\"80\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">125%</text><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.048</text></svg>"
+          },
+          "options": [
+            "Percentage: \\(4.8\\%\\), Simplified Fraction: \\(\\frac{6}{125}\\)",
+            "Percentage: \\(48\\%\\), Simplified Fraction: \\(\\frac{6}{125}\\)",
+            "Percentage: \\(4.8\\%\\), Simplified Fraction: \\(\\frac{12}{125}\\)",
+            "Percentage: \\(0.48\\%\\), Simplified Fraction: \\(\\frac{3}{625}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply \\(0.048\\) by \\(100\\) for the percentage. For the fraction, \\(0.048\\) has three decimal places so write it over \\(1000\\), and divide by the HCF \\(8\\) all the way down!",
+          "keyPoints": [
+            {
+              "text": "Row 5 for \\(0.048\\)",
+              "note": "Row 5 gives \\(0.048\\) in the Decimal column (thousandths place)."
+            },
+            {
+              "text": "Percentage and Simplified Fraction",
+              "note": "Multiply by \\(100\\) for Percentage, and simplify \\(\\frac{48}{1000}\\) fully by dividing by \\(8\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate Row 5 in the table, where the Decimal is given as \\(0.048\\).",
+              "work": "0.048",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" width=\"65%\" height=\"auto\" style=\"max-width:546px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"246\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"196\" width=\"390\" height=\"38\" fill=\"#eff6ff\"/><rect x=\"145\" y=\"196\" width=\"130\" height=\"38\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"224\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"275\" y1=\"10\" x2=\"275\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"15\" y1=\"44\" x2=\"405\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"82\" x2=\"405\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"120\" x2=\"405\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"158\" x2=\"405\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"196\" x2=\"405\" y2=\"196\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"80\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Percentage</text><text x=\"210\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Decimal</text><text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Simplified Fraction</text><text x=\"80\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">45%</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.8</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">6</text><line x1=\"327.5\" y1=\"139\" x2=\"352.5\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">25</text><text x=\"80\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">125%</text><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#1d4ed8\">0.048</text></svg>"
+              }
+            },
+            {
+              "explain": "Convert \\(0.048\\) to a percentage by multiplying by \\(100\\) (move decimal two places right).",
+              "work": "0.048 \\times 100 = 4.8",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" width=\"65%\" height=\"auto\" style=\"max-width:546px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"246\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"196\" width=\"390\" height=\"38\" fill=\"#eff6ff\"/><rect x=\"145\" y=\"196\" width=\"130\" height=\"38\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><rect x=\"15\" y=\"196\" width=\"130\" height=\"38\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"224\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"275\" y1=\"10\" x2=\"275\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"15\" y1=\"44\" x2=\"405\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"82\" x2=\"405\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"120\" x2=\"405\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"158\" x2=\"405\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"196\" x2=\"405\" y2=\"196\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"80\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Percentage</text><text x=\"210\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Decimal</text><text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Simplified Fraction</text><text x=\"80\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">45%</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.8</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">6</text><line x1=\"327.5\" y1=\"139\" x2=\"352.5\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">25</text><text x=\"80\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">125%</text><text x=\"80\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#15803d\">4.8%</text><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#1d4ed8\">0.048</text></svg>"
+              }
+            },
+            {
+              "explain": "Write \\(0.048\\) as \\(\\frac{48}{1000}\\), then divide numerator and denominator completely by their HCF of \\(8\\) (note \\(\\frac{12}{250}\\) can still divide by \\(2\\)!).",
+              "work": "\\frac{48}{1000} = \\frac{48 \\div 8}{1000 \\div 8} = \\frac{6}{125}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" width=\"65%\" height=\"auto\" style=\"max-width:546px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"246\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"196\" width=\"390\" height=\"38\" fill=\"#eff6ff\"/><rect x=\"145\" y=\"196\" width=\"130\" height=\"38\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><rect x=\"275\" y=\"196\" width=\"130\" height=\"38\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"224\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"275\" y1=\"10\" x2=\"275\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"15\" y1=\"44\" x2=\"405\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"82\" x2=\"405\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"120\" x2=\"405\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"158\" x2=\"405\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"196\" x2=\"405\" y2=\"196\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"80\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Percentage</text><text x=\"210\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Decimal</text><text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Simplified Fraction</text><text x=\"80\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">45%</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.8</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">6</text><line x1=\"327.5\" y1=\"139\" x2=\"352.5\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">25</text><text x=\"80\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">125%</text><text x=\"80\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#15803d\">4.8%</text><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#1d4ed8\">0.048</text><text x=\"340\" y=\"211\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#15803d\">6</text><line x1=\"323.25\" y1=\"215\" x2=\"356.75\" y2=\"215\" stroke=\"#15803d\" stroke-width=\"1.3\"/><text x=\"340\" y=\"229\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#15803d\">125</text></svg>"
+              }
+            },
+            {
+              "explain": "Check that \\(6\\) and \\(125\\) have HCF \\(1\\), confirming Percentage \\(4.8\\%\\) and Simplified Fraction \\(\\frac{6}{125}\\).",
+              "work": "4.8\\%, \\quad \\frac{6}{125}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" width=\"65%\" height=\"auto\" style=\"max-width:546px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"246\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"196\" width=\"390\" height=\"38\" fill=\"#eff6ff\"/><rect x=\"15\" y=\"10\" width=\"390\" height=\"224\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"275\" y1=\"10\" x2=\"275\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"15\" y1=\"44\" x2=\"405\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"82\" x2=\"405\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"120\" x2=\"405\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"158\" x2=\"405\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"15\" y1=\"196\" x2=\"405\" y2=\"196\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"80\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Percentage</text><text x=\"210\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Decimal</text><text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0f172a\">Simplified Fraction</text><text x=\"80\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">45%</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.8</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">6</text><line x1=\"327.5\" y1=\"139\" x2=\"352.5\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"340\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#1e293b\">25</text><text x=\"80\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">125%</text><text x=\"80\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#15803d\">4.8%</text><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14.5\" font-weight=\"normal\" fill=\"#1e293b\">0.048</text><text x=\"340\" y=\"211\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#15803d\">6</text><line x1=\"323.25\" y1=\"215\" x2=\"356.75\" y2=\"215\" stroke=\"#15803d\" stroke-width=\"1.3\"/><text x=\"340\" y=\"229\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" fill=\"#15803d\">125</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5739,6 +6291,53 @@
               "note": "“250% more” is 350% of the amount paid."
             }
           ]
+        },
+        {
+          "id": "wghs23-y8-t2-q20",
+          "type": "mc",
+          "stem": "In a school, \\(40\\%\\) of pupils are girls and the remainder are boys. If the school has \\(700\\) pupils all together, find the number of boys in the school.",
+          "options": [
+            "\\(280\\)",
+            "\\(420\\)",
+            "\\(400\\)",
+            "\\(490\\)"
+          ],
+          "answer": 1,
+          "hint": "Girls are \\(40\\%\\), so boys make up the remaining \\(100\\% - 40\\% = 60\\%\\). Find \\(60\\%\\) of \\(700\\) (or find \\(40\\%\\) first and subtract from \\(700\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(40\\%\\) of pupils are girls",
+              "note": "Since \\(40\\%\\) are girls, the remainder (boys) is \\(100\\% - 40\\% = 60\\%\\)."
+            },
+            {
+              "text": "\\(700\\) pupils",
+              "note": "Total school population representing \\(100\\%\\)."
+            },
+            {
+              "text": "number of boys",
+              "note": "Compute \\(60\\%\\) of \\(700\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the percentage of pupils who are boys by subtracting \\(40\\%\\) from \\(100\\%\\).",
+              "work": "100 - 40 = 60"
+            },
+            {
+              "explain": "Convert \\(60\\%\\) into a fraction out of \\(100\\) and multiply by \\(700\\).",
+              "work": "\\frac{60}{100} \\times 700"
+            },
+            {
+              "explain": "Simplify \\(\\frac{700}{100} = 7\\), leaving \\(60 \\times 7\\).",
+              "work": "60 \\times 7 = 420"
+            },
+            {
+              "explain": "Cross-check by finding girls: \\(40\\%\\) of \\(700 = 280\\), and \\(280 + 420 = 700\\) total pupils.",
+              "work": "700 - 280 = 420"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6878,6 +7477,100 @@
             {
               "explain": "Convert to a mixed numeral: \\(19 \\times 9 = 171\\), remainder \\(9\\), giving \\(9\\frac{9}{19}\\%\\).",
               "work": "9\\frac{9}{19}\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q19",
+          "type": "mc",
+          "stem": "A shirt is priced at \\(\\$60\\). If there is a \\(20\\%\\) discount, find the new price of the shirt.",
+          "options": [
+            "\\(\\$48\\)",
+            "\\(\\$12\\)",
+            "\\(\\$40\\)",
+            "\\(\\$50\\)"
+          ],
+          "answer": 0,
+          "hint": "Careful: the question asks for the NEW price, not just the discount! Find \\(20\\%\\) of \\(\\$60\\) first, then subtract that discount from \\(\\$60\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$60\\)",
+              "note": "Original marked price before discount."
+            },
+            {
+              "text": "\\(20\\%\\) discount",
+              "note": "Discount amount is \\(20\\%\\) of \\(\\$60\\), which reduces the price."
+            },
+            {
+              "text": "new price",
+              "note": "Subtract the discount from \\(\\$60\\) (or compute \\(80\\%\\) of \\(\\$60\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(10\\%\\) of the original price \\(\\$60\\) by dividing by \\(10\\).",
+              "work": "60 \\div 10 = 6"
+            },
+            {
+              "explain": "Double \\(10\\%\\) to find the \\(20\\%\\) discount amount (\\(\\$12\\)).",
+              "work": "6 \\times 2 = 12"
+            },
+            {
+              "explain": "Subtract the \\(\\$12\\) discount from the original \\(\\$60\\) price.",
+              "work": "60 - 12 = 48"
+            },
+            {
+              "explain": "Confirm via remaining percentage: \\(100\\% - 20\\% = 80\\%\\), and \\(0.8 \\times 60 = 48\\), so the new price is \\(\\$48\\).",
+              "work": "0.80 \\times 60 = 48"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q21",
+          "type": "mc",
+          "stem": "A TV cost \\(\\$2500\\) and was later resold for \\(\\$2000\\). Find the discount as a percentage of the cost price.",
+          "options": [
+            "\\(80\\%\\)",
+            "\\(25\\%\\)",
+            "\\(20\\%\\)",
+            "\\(15\\%\\)"
+          ],
+          "answer": 2,
+          "hint": "First calculate the dollar discount (\\(\\$2500 - \\$2000\\)), then divide by the original COST price (\\(\\$2500\\)) and multiply by \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "cost \\(\\$2500\\)",
+              "note": "The cost price \\(\\$2500\\) goes in the denominator."
+            },
+            {
+              "text": "resold for \\(\\$2000\\)",
+              "note": "Subtract \\(2000\\) from \\(2500\\) to find the discount in dollars."
+            },
+            {
+              "text": "percentage of the cost price",
+              "note": "Calculate \\(\\frac{500}{2500} \\times 100\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract the resale price from the cost price to find the dollar discount.",
+              "work": "2500 - 2000 = 500"
+            },
+            {
+              "explain": "Write the \\(\\$500\\) discount as a fraction of the \\(\\$2500\\) cost price.",
+              "work": "\\frac{500}{2500}"
+            },
+            {
+              "explain": "Simplify the fraction by dividing numerator and denominator by \\(500\\).",
+              "work": "\\frac{500 \\div 500}{2500 \\div 500} = \\frac{1}{5}"
+            },
+            {
+              "explain": "Convert \\(\\frac{1}{5}\\) to a percentage by multiplying by \\(100\\%\\).",
+              "work": "\\frac{1}{5} \\times 100 = 20"
             }
           ],
           "timeLimit": 60,
@@ -9218,6 +9911,135 @@
             {
               "explain": "Round to the nearest cent: \\(\\$13\\,636.36\\).",
               "work": "13636.36"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q22",
+          "type": "mc",
+          "stem": "A boy increased his weight by \\(10\\%\\) after a weight lifting course. If his weight increased by \\(5\\text{ kg}\\), find his weight before the course.",
+          "options": [
+            "\\(100\\text{ kg}\\)",
+            "\\(55\\text{ kg}\\)",
+            "\\(45\\text{ kg}\\)",
+            "\\(50\\text{ kg}\\)"
+          ],
+          "answer": 3,
+          "hint": "Here the \\(10\\%\\) increase IS \\(5\\text{ kg}\\). Since \\(10\\% = 5\\text{ kg}\\), multiply both sides by \\(10\\) to get \\(100\\%\\) (his weight before the course).",
+          "keyPoints": [
+            {
+              "text": "increased his weight by \\(10\\%\\)",
+              "note": "Original weight before the course corresponds to \\(100\\%\\)."
+            },
+            {
+              "text": "weight increased by \\(5\\text{ kg}\\)",
+              "note": "So \\(10\\%\\) of the original weight equals \\(5\\text{ kg}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match the percentage increase with the weight increase in kilograms: \\(10\\%\\) corresponds to \\(5\\text{ kg}\\).",
+              "work": "10\\% \\to 5"
+            },
+            {
+              "explain": "Find \\(1\\%\\) by dividing both sides by \\(10\\) (unitary method), or notice directly that \\(10\\% \\times 10 = 100\\%\\).",
+              "work": "1\\% \\to \\frac{5}{10} = 0.5"
+            },
+            {
+              "explain": "Multiply by \\(100\\) (or multiply \\(5\\) by \\(10\\)) to find \\(100\\%\\), the original weight before the course.",
+              "work": "0.5 \\times 100 = 50"
+            },
+            {
+              "explain": "Check: \\(10\\%\\) of \\(50\\text{ kg}\\) is \\(5\\text{ kg}\\), confirming his starting weight was \\(50\\text{ kg}\\).",
+              "work": "5 \\times 10 = 50"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q23a",
+          "type": "mc",
+          "stem": "The price of a mobile phone is \\(\\$770\\) including GST. Calculate the amount of GST included in the price.",
+          "options": [
+            "\\(\\$70\\)",
+            "\\(\\$77\\)",
+            "\\(\\$700\\)",
+            "\\(\\$69.30\\)"
+          ],
+          "answer": 0,
+          "hint": "In Australia, GST is \\(10\\%\\) of the pre-GST price, so the GST-inclusive price equals \\(100\\% + 10\\% = 110\\%\\). Do NOT take \\(10\\%\\) of \\(\\$770\\)! Divide \\(\\$770\\) by \\(11\\) instead.",
+          "keyPoints": [
+            {
+              "text": "\\(\\$770\\) including GST",
+              "note": "Since GST is \\(10\\%\\), \\(\\$770\\) represents \\(110\\%\\) (11 parts of \\(10\\%\\))."
+            },
+            {
+              "text": "amount of GST included",
+              "note": "GST is \\(10\\%\\), which is \\(\\frac{10}{110} = \\frac{1}{11}\\) of the GST-inclusive price."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise that standard GST is \\(10\\%\\), so the GST-inclusive price equals \\(100\\% + 10\\% = 110\\%\\) of the pre-GST price.",
+              "work": "100 + 10 = 110"
+            },
+            {
+              "explain": "Use the unitary method: \\(110\\%\\) corresponds to \\(\\$770\\). Divide by \\(11\\) to find \\(10\\%\\).",
+              "work": "110 \\div 11 = 10"
+            },
+            {
+              "explain": "Divide \\(770\\) by \\(11\\) to find the \\(10\\%\\) GST amount.",
+              "work": "770 \\div 11 = 70"
+            },
+            {
+              "explain": "Confirm: pre-GST price \\(\\$700 + 10\\%\\) GST (\\(\\$70\\)) \\(= \\$770\\), so the GST included is \\(\\$70\\).",
+              "work": "770 \\div 11 = 70"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q23b",
+          "type": "mc",
+          "stem": "The price of a mobile phone is \\(\\$770\\) including GST. Calculate the price of the phone before GST was added.",
+          "options": [
+            "\\(\\$693\\)",
+            "\\(\\$700\\)",
+            "\\(\\$760\\)",
+            "\\(\\$70\\)"
+          ],
+          "answer": 1,
+          "hint": "Since the \\(\\$770\\) price represents \\(110\\%\\) (pre-GST \\(100\\%\\) plus \\(10\\%\\) GST), find \\(10\\% = \\$770 \\div 11 = \\$70\\) first, then find \\(100\\%\\) (or subtract \\(\\$70\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$770\\) including GST",
+              "note": "\\(\\$770\\) represents \\(110\\%\\) of the pre-GST price."
+            },
+            {
+              "text": "before GST was added",
+              "note": "The pre-GST price is \\(100\\%\\), which is \\(\\frac{100}{110} = \\frac{10}{11}\\) of \\(\\$770\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since GST is \\(10\\%\\), the \\(\\$770\\) price represents \\(100\\% + 10\\% = 110\\%\\).",
+              "work": "100 + 10 = 110"
+            },
+            {
+              "explain": "Divide \\(770\\) by \\(11\\) to find the value of \\(10\\%\\) (the GST amount, \\(\\$70\\)).",
+              "work": "770 \\div 11 = 70"
+            },
+            {
+              "explain": "Multiply the \\(10\\%\\) value by \\(10\\) to find \\(100\\%\\) (or subtract \\(70\\) from \\(770\\)).",
+              "work": "70 \\times 10 = 700"
+            },
+            {
+              "explain": "Verify: adding \\(10\\%\\) of \\(\\$700\\) (\\(\\$70\\)) gives \\(\\$700 + \\$70 = \\$770\\).",
+              "work": "770 - 70 = 700"
             }
           ],
           "timeLimit": 60,

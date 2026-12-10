@@ -5629,6 +5629,240 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q2b",
+          "type": "mc",
+          "stem": "Write the expression \\(5t^2\\) in expanded form.",
+          "options": [
+            "\\(5 + t \\times t\\)",
+            "\\(5 \\times t \\times 5 \\times t\\)",
+            "\\(5 \\times 2 \\times t\\)",
+            "\\(5 \\times t \\times t\\)"
+          ],
+          "answer": 3,
+          "hint": "In \\(5t^2\\), the exponent \\(2\\) applies ONLY to the base immediately before it (\\(t\\)), not to the coefficient \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "\\(5t^2\\)",
+              "note": "The index \\(2\\) squares only \\(t\\), giving \\(t \\times t\\), multiplied once by \\(5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Separate the coefficient \\(5\\) from the power \\(t^2\\) with an explicit multiplication sign.",
+              "work": "5 \\times t^2"
+            },
+            {
+              "explain": "Notice that the exponent \\(2\\) sits on \\(t\\) only (unlike \\((5t)^2\\)), so write \\(t^2\\) as repeated multiplication.",
+              "work": "t^2 = t \\times t"
+            },
+            {
+              "explain": "Substitute \\(t \\times t\\) back into the product.",
+              "work": "5 \\times t \\times t"
+            },
+            {
+              "explain": "Confirm with \\(t = 3\\): \\(5(3)^2 = 5 \\times 9 = 45\\) and \\(5 \\times 3 \\times 3 = 45\\).",
+              "work": "5t^2 = 5 \\times t \\times t"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q5g",
+          "type": "mc",
+          "stem": "Simplify the expression \\(3t \\times 2t \\times 5t\\).",
+          "options": [
+            "\\(30t^3\\)",
+            "\\(10t^3\\)",
+            "\\(30t\\)",
+            "\\(30t^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the three coefficients (\\(3 \\times 2 \\times 5\\)), and multiply \\(t \\times t \\times t = t^3\\).",
+          "keyPoints": [
+            {
+              "text": "\\(3t \\times 2t \\times 5t\\)",
+              "note": "Multiply the coefficients and use index notation for \\(t \\times t \\times t\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Separate and group the numerical coefficients and the pronumeral factors.",
+              "work": "(3 \\times 2 \\times 5) \\times (t \\times t \\times t)"
+            },
+            {
+              "explain": "Multiply the coefficients step by step: \\(3 \\times 2 = 6\\), then \\(6 \\times 5 = 30\\).",
+              "work": "30 \\times (t \\times t \\times t)"
+            },
+            {
+              "explain": "Count how many \\(t\\) factors are multiplied together: there are \\(3\\), so write \\(t^3\\).",
+              "work": "t \\times t \\times t = t^3"
+            },
+            {
+              "explain": "Combine the coefficient and the power.",
+              "work": "30t^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q9a",
+          "type": "mc",
+          "stem": "Use index laws to simplify \\(3m^2 \\times 2m^5\\).",
+          "options": [
+            "\\(6m^{10}\\)",
+            "\\(6m^7\\)",
+            "\\(5m^7\\)",
+            "\\(5m^{10}\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply the coefficients (\\(3 \\times 2\\)), and use the multiplication index law (\\(m^a \\times m^b = m^{a+b}\\)) to ADD the indices.",
+          "keyPoints": [
+            {
+              "text": "\\(3m^2 \\times 2m^5\\)",
+              "note": "Multiply the coefficients \\(3\\) and \\(2\\), and add the powers \\(2\\) and \\(5\\) on the same base \\(m\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the numerical coefficients together and the powers of \\(m\\) together.",
+              "work": "(3 \\times 2) \\times (m^2 \\times m^5)"
+            },
+            {
+              "explain": "Multiply the numerical coefficients: \\(3 \\times 2 = 6\\).",
+              "work": "6 \\times (m^2 \\times m^5)"
+            },
+            {
+              "explain": "Apply the first index law \\(a^x \\times a^y = a^{x+y}\\): add the exponents \\(2 + 5\\).",
+              "work": "m^{2 + 5} = m^7"
+            },
+            {
+              "explain": "Combine the coefficient and the simplified power.",
+              "work": "6m^7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q9b",
+          "type": "mc",
+          "stem": "Use index laws to simplify \\(55g^4 \\div 5g\\).",
+          "options": [
+            "\\(11g\\)",
+            "\\(11g^4\\)",
+            "\\(11g^3\\)",
+            "\\(50g^3\\)"
+          ],
+          "answer": 2,
+          "hint": "Divide the coefficients (\\(55 \\div 5\\)), and remember \\(g = g^1\\). Subtract the exponents when dividing powers of the same base: \\(g^4 \\div g^1 = g^{4-1}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(55g^4 \\div 5g\\)",
+              "note": "Divide \\(55\\) by \\(5\\), and subtract the hidden exponent \\(1\\) from \\(4\\) on base \\(g\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the division as a fraction and explicitly write \\(g\\) as \\(g^1\\).",
+              "work": "\\frac{55g^4}{5g^1}"
+            },
+            {
+              "explain": "Divide the numerical coefficients: \\(55 \\div 5 = 11\\).",
+              "work": "11 \\times \\frac{g^4}{g^1}"
+            },
+            {
+              "explain": "Apply the division index law \\(\\frac{a^x}{a^y} = a^{x-y}\\): subtract the exponents \\(4 - 1\\).",
+              "work": "g^{4 - 1} = g^3"
+            },
+            {
+              "explain": "Combine the coefficient and the simplified power to get \\(11g^3\\).",
+              "work": "11g^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q9c",
+          "type": "mc",
+          "stem": "Use index laws to simplify \\((x^2)^4\\).",
+          "options": [
+            "\\(4x^2\\)",
+            "\\(x^6\\)",
+            "\\(x^{16}\\)",
+            "\\(x^8\\)"
+          ],
+          "answer": 3,
+          "hint": "When raising a power to another power \\((a^m)^n\\), MULTIPLY the indices together rather than adding them.",
+          "keyPoints": [
+            {
+              "text": "\\((x^2)^4\\)",
+              "note": "Apply the power-of-a-power index law: \\((a^m)^n = a^{m \\times n}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Notice that \\((x^2)^4\\) means multiplying \\(x^2\\) by itself \\(4\\) times.",
+              "work": "x^2 \\times x^2 \\times x^2 \\times x^2"
+            },
+            {
+              "explain": "Using the power-of-a-power index law \\((a^m)^n = a^{m \\times n}\\), multiply the exponents \\(2\\) and \\(4\\).",
+              "work": "x^{2 \\times 4}"
+            },
+            {
+              "explain": "Compute the product of the exponents: \\(2 \\times 4 = 8\\).",
+              "work": "x^8"
+            },
+            {
+              "explain": "Check by adding exponents from the expanded form: \\(2 + 2 + 2 + 2 = 8\\), confirming \\(x^8\\).",
+              "work": "(x^2)^4 = x^8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q9d",
+          "type": "mc",
+          "stem": "Use index laws to simplify \\((2y^3)^2\\).",
+          "options": [
+            "\\(4y^6\\)",
+            "\\(2y^6\\)",
+            "\\(4y^5\\)",
+            "\\(2y^5\\)"
+          ],
+          "answer": 0,
+          "hint": "Everything inside the brackets gets raised to the outer power \\(2\\): square the coefficient \\(2^2\\) AND multiply the exponent on \\(y\\) by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "\\((2y^3)^2\\)",
+              "note": "Square BOTH the coefficient \\(2\\) and the power \\(y^3\\): \\((ab)^n = a^n b^n\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute the outer exponent \\(2\\) to both factors inside the brackets: \\(2\\) and \\(y^3\\).",
+              "work": "2^2 \\times (y^3)^2"
+            },
+            {
+              "explain": "Evaluate the numerical power: \\(2^2 = 2 \\times 2 = 4\\).",
+              "work": "4 \\times (y^3)^2"
+            },
+            {
+              "explain": "Apply the power-of-a-power law to \\((y^3)^2\\): multiply the indices \\(3 \\times 2 = 6\\).",
+              "work": "4 \\times y^{3 \\times 2}"
+            },
+            {
+              "explain": "Write the final simplified result.",
+              "work": "4y^6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

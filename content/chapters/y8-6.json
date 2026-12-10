@@ -2390,6 +2390,225 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q2a",
+          "type": "mc",
+          "stem": "Write the expression \\(xy - 4\\) in expanded form.",
+          "options": [
+            "\\(x \\times y \\times (-4)\\)",
+            "\\(x + y - 4\\)",
+            "\\(x \\times y - 4\\)",
+            "\\(x - y - 4\\)"
+          ],
+          "answer": 2,
+          "hint": "Expanded form means writing back all hidden multiplication or division signs and writing out powers as repeated multiplication.",
+          "keyPoints": [
+            {
+              "text": "\\(xy - 4\\)",
+              "note": "Terms written side by side like \\(xy\\) mean multiplication (\\(x \\times y\\)); subtraction stays as \\(- 4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Look at the first term \\(xy\\). When two pronumerals are adjacent, there is an implied multiplication sign between them.",
+              "work": "xy = x \\times y"
+            },
+            {
+              "explain": "Look at the constant term \\(- 4\\). Subtraction cannot be expanded further.",
+              "work": "- 4"
+            },
+            {
+              "explain": "Combine the expanded first term with \\(- 4\\).",
+              "work": "x \\times y - 4"
+            },
+            {
+              "explain": "Verify that multiplication takes precedence over subtraction, matching \\(xy - 4\\).",
+              "work": "xy - 4 = x \\times y - 4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q2c",
+          "type": "mc",
+          "stem": "Write the expression \\(\\frac{w}{2}\\) in expanded form.",
+          "options": [
+            "\\(w \\div 2\\)",
+            "\\(2 \\div w\\)",
+            "\\(w \\times 2\\)",
+            "\\(w - 2\\)"
+          ],
+          "answer": 0,
+          "hint": "A fraction bar represents division: numerator divided by denominator.",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{w}{2}\\)",
+              "note": "Fraction notation \\(\\frac{a}{b}\\) means \\(a \\div b\\) in expanded algebraic form."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the numerator \\(w\\) (on top) and the denominator \\(2\\) (on the bottom).",
+              "work": "\\frac{w}{2}"
+            },
+            {
+              "explain": "Replace the fraction bar with the division symbol, keeping the numerator first and denominator second.",
+              "work": "w \\div 2"
+            },
+            {
+              "explain": "Check the order: \\(2 \\div w\\) would be \\(\\frac{2}{w}\\), not \\(\\frac{w}{2}\\).",
+              "work": "w \\div 2 \\neq 2 \\div w"
+            },
+            {
+              "explain": "Conclude that the expanded form is \\(w \\div 2\\).",
+              "work": "\\frac{w}{2} = w \\div 2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q3a",
+          "type": "mc",
+          "stem": "If \\(x = 6\\) and \\(y = -3\\), evaluate \\(2x + y\\).",
+          "options": [
+            "\\(15\\)",
+            "\\(9\\)",
+            "\\(5\\)",
+            "\\(23\\)"
+          ],
+          "answer": 1,
+          "hint": "Substitute \\(x = 6\\) and \\(y = -3\\) using brackets around negative values: \\(2(6) + (-3)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(x = 6\\)",
+              "note": "Replace \\(x\\) with \\(6\\) in the expression."
+            },
+            {
+              "text": "\\(y = -3\\)",
+              "note": "Replace \\(y\\) with \\(-3\\), keeping the minus sign carefully."
+            },
+            {
+              "text": "\\(2x + y\\)",
+              "note": "Multiply \\(2 \\times x\\) first before adding \\(y\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = 6\\) and \\(y = -3\\) into \\(2x + y\\).",
+              "work": "2(6) + (-3)"
+            },
+            {
+              "explain": "Perform the multiplication first using order of operations: \\(2 \\times 6 = 12\\).",
+              "work": "12 + (-3)"
+            },
+            {
+              "explain": "Adding a negative number is the same as subtracting: \\(12 - 3\\).",
+              "work": "12 - 3"
+            },
+            {
+              "explain": "Complete the subtraction to get the final value.",
+              "work": "9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q3b",
+          "type": "mc",
+          "stem": "If \\(x = 6\\) and \\(y = -3\\), evaluate \\(x^2 - y^2\\).",
+          "options": [
+            "\\(3\\)",
+            "\\(45\\)",
+            "\\(27\\)",
+            "\\(9\\)"
+          ],
+          "answer": 2,
+          "hint": "Use brackets when squaring a negative number: \\((-3)^2 = (-3) \\times (-3) = +9\\), then subtract from \\(6^2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(x = 6\\)",
+              "note": "Compute \\(x^2 = 6^2 = 36\\)."
+            },
+            {
+              "text": "\\(y = -3\\)",
+              "note": "Always bracket negative values when squaring: \\((-3)^2 = 9\\)."
+            },
+            {
+              "text": "\\(x^2 - y^2\\)",
+              "note": "Evaluate both squares first, then subtract."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = 6\\) and \\(y = -3\\) into \\(x^2 - y^2\\), placing brackets around \\(-3\\).",
+              "work": "6^2 - (-3)^2"
+            },
+            {
+              "explain": "Evaluate the first square: \\(6^2 = 6 \\times 6 = 36\\).",
+              "work": "36 - (-3)^2"
+            },
+            {
+              "explain": "Evaluate the second square: \\((-3)^2 = (-3) \\times (-3) = 9\\) (negative times negative is positive).",
+              "work": "36 - 9"
+            },
+            {
+              "explain": "Subtract \\(9\\) from \\(36\\) to find the final value.",
+              "work": "27"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q3c",
+          "type": "mc",
+          "stem": "If \\(x = 6\\) and \\(y = -3\\), evaluate \\(4x \\div y\\).",
+          "options": [
+            "\\(-15\\)",
+            "\\(8\\)",
+            "\\(-2\\)",
+            "\\(-8\\)"
+          ],
+          "answer": 3,
+          "hint": "First multiply \\(4 \\times 6\\) in the numerator part, then divide by \\(-3\\). A positive divided by a negative gives a negative result.",
+          "keyPoints": [
+            {
+              "text": "\\(x = 6\\)",
+              "note": "Calculate \\(4x = 4 \\times 6 = 24\\)."
+            },
+            {
+              "text": "\\(y = -3\\)",
+              "note": "Dividing a positive number by a negative number gives a negative answer."
+            },
+            {
+              "text": "\\(4x \\div y\\)",
+              "note": "Evaluate from left to right: multiplication first, then division."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = 6\\) and \\(y = -3\\) into \\(4x \\div y\\).",
+              "work": "(4 \\times 6) \\div (-3)"
+            },
+            {
+              "explain": "Multiply \\(4 \\times 6\\) first.",
+              "work": "24 \\div (-3)"
+            },
+            {
+              "explain": "Divide the magnitudes \\(24 \\div 3 = 8\\), and apply the negative sign since the signs are different.",
+              "work": "-8"
+            },
+            {
+              "explain": "Check by multiplying back: \\((-8) \\times (-3) = 24\\), confirming \\(-8\\).",
+              "work": "4(6) \\div (-3) = -8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7133,6 +7352,513 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q1a",
+          "type": "mc",
+          "stem": "Simplify the expression \\(a \\times 2 \\times b\\).",
+          "options": [
+            "\\(2ab\\)",
+            "\\(2a + b\\)",
+            "\\(ab2\\)",
+            "\\(2 + ab\\)"
+          ],
+          "answer": 0,
+          "hint": "In algebra, numbers (coefficients) are always written first, multiplication signs are omitted, and pronumerals are written in alphabetical order.",
+          "keyPoints": [
+            {
+              "text": "\\(a \\times 2 \\times b\\)",
+              "note": "Multiply the number and pronumerals together, writing the number in front and letters alphabetically without multiplication signs."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the numerical factor and the pronumeral factors being multiplied.",
+              "work": "a \\times 2 \\times b"
+            },
+            {
+              "explain": "Use the commutative property of multiplication to place the number \\(2\\) at the front, followed by the letters in alphabetical order.",
+              "work": "2 \\times a \\times b"
+            },
+            {
+              "explain": "In algebraic notation, omit the multiplication signs between the coefficient and pronumerals.",
+              "work": "2ab"
+            },
+            {
+              "explain": "Verify that adding \\(2a + b\\) or keeping \\(ab2\\) violates algebraic conventions, so the simplified expression is \\(2ab\\).",
+              "work": "a \\times 2 \\times b = 2ab"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q1b",
+          "type": "mc",
+          "stem": "Simplify the expression \\(p \\times (-1)\\).",
+          "options": [
+            "\\(-1p\\)",
+            "\\(-p\\)",
+            "\\(p - 1\\)",
+            "\\(1 - p\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiplying any pronumeral by \\(-1\\) gives its negative, and the coefficient \\(1\\) is not written before a letter.",
+          "keyPoints": [
+            {
+              "text": "\\(p \\times (-1)\\)",
+              "note": "Multiplying a pronumeral by \\(-1\\) changes its sign without needing to write the digit \\(1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Place the numerical coefficient \\(-1\\) in front of the pronumeral \\(p\\).",
+              "work": "p \\times (-1) = (-1) \\times p"
+            },
+            {
+              "explain": "Write the product without the multiplication sign.",
+              "work": "-1p"
+            },
+            {
+              "explain": "By algebraic convention, a coefficient of \\(1\\) or \\(-1\\) drops the numeral \\(1\\), keeping only the sign.",
+              "work": "-1p = -p"
+            },
+            {
+              "explain": "Check with a test value such as \\(p = 5\\): \\(5 \\times (-1) = -5\\), confirming \\(-p\\).",
+              "work": "p \\times (-1) = -p"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q1c",
+          "type": "mc",
+          "stem": "Simplify the expression \\(10e + 5e\\).",
+          "options": [
+            "\\(50e\\)",
+            "\\(15e^2\\)",
+            "\\(15e\\)",
+            "\\(5e\\)"
+          ],
+          "answer": 2,
+          "hint": "Both terms have the exact same pronumeral part \\(e\\), so they are like terms: add their coefficients and keep \\(e\\) unchanged.",
+          "keyPoints": [
+            {
+              "text": "\\(10e + 5e\\)",
+              "note": "Like terms share identical pronumerals and powers, so combine their coefficients."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check whether \\(10e\\) and \\(5e\\) are like terms. Both contain only \\(e\\) to the power of \\(1\\).",
+              "work": "10e + 5e"
+            },
+            {
+              "explain": "Factor out the common pronumeral \\(e\\) by adding the coefficients \\(10\\) and \\(5\\).",
+              "work": "(10 + 5)e"
+            },
+            {
+              "explain": "Compute the sum of the coefficients: \\(10 + 5 = 15\\).",
+              "work": "15e"
+            },
+            {
+              "explain": "Note that the exponent of \\(e\\) stays \\(1\\) when adding like terms (it does not become \\(e^2\\)).",
+              "work": "10e + 5e = 15e"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q1d",
+          "type": "mc",
+          "stem": "Simplify the expression \\(4t - t\\).",
+          "options": [
+            "\\(5t\\)",
+            "\\(4\\)",
+            "\\(3\\)",
+            "\\(3t\\)"
+          ],
+          "answer": 3,
+          "hint": "Remember that a pronumeral written on its own, like \\(t\\), has an invisible coefficient of \\(1\\), so \\(t = 1t\\).",
+          "keyPoints": [
+            {
+              "text": "\\(4t - t\\)",
+              "note": "Rewrite \\(t\\) as \\(1t\\) before subtracting the coefficients."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the second term \\(t\\) explicitly with its hidden coefficient \\(1\\).",
+              "work": "4t - 1t"
+            },
+            {
+              "explain": "Check that both terms are like terms with pronumeral \\(t\\), then group their coefficients.",
+              "work": "(4 - 1)t"
+            },
+            {
+              "explain": "Subtract the coefficients: \\(4 - 1 = 3\\).",
+              "work": "3t"
+            },
+            {
+              "explain": "Confirm with \\(t = 2\\): \\(4(2) - 2 = 6\\) and \\(3(2) = 6\\), so \\(3t\\) is correct.",
+              "work": "4t - t = 3t"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q1e",
+          "type": "mc",
+          "stem": "Simplify the expression \\(2 \\times m \\times 4 \\times n\\).",
+          "options": [
+            "\\(8mn\\)",
+            "\\(6mn\\)",
+            "\\(8 + mn\\)",
+            "\\(24mn\\)"
+          ],
+          "answer": 0,
+          "hint": "Group the numbers together to multiply them first, then write the letters alphabetically without multiplication signs.",
+          "keyPoints": [
+            {
+              "text": "\\(2 \\times m \\times 4 \\times n\\)",
+              "note": "Multiply the numerical coefficients together and then attach the pronumerals alphabetically."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Reorder the factors so the numbers are grouped together and the pronumerals follow alphabetically.",
+              "work": "(2 \\times 4) \\times m \\times n"
+            },
+            {
+              "explain": "Multiply the numerical coefficients: \\(2 \\times 4 = 8\\).",
+              "work": "8 \\times m \\times n"
+            },
+            {
+              "explain": "Omit the multiplication signs between \\(8\\), \\(m\\), and \\(n\\).",
+              "work": "8mn"
+            },
+            {
+              "explain": "Check that \\(m\\) and \\(n\\) are different pronumerals, so they stay side by side as \\(8mn\\).",
+              "work": "2 \\times m \\times 4 \\times n = 8mn"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q1f",
+          "type": "mc",
+          "stem": "Simplify the expression \\(2ab + ab + ba\\).",
+          "options": [
+            "\\(3ab + ba\\)",
+            "\\(4ab\\)",
+            "\\(2ab\\)",
+            "\\(4a^2b^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Since multiplication is commutative (\\(b \\times a = a \\times b\\)), \\(ba\\) is the exact same like term as \\(ab\\). Also remember \\(ab = 1ab\\).",
+          "keyPoints": [
+            {
+              "text": "\\(2ab + ab + ba\\)",
+              "note": "Because \\(ba = ab\\), all three terms are like terms with hidden coefficient \\(1\\) on \\(ab\\) and \\(ba\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(ba\\) in alphabetical order as \\(ab\\) so like terms are easy to spot.",
+              "work": "2ab + ab + ab"
+            },
+            {
+              "explain": "Show the invisible coefficient \\(1\\) in front of the second and third terms.",
+              "work": "2ab + 1ab + 1ab"
+            },
+            {
+              "explain": "Add the coefficients of the like terms together: \\(2 + 1 + 1\\).",
+              "work": "(2 + 1 + 1)ab"
+            },
+            {
+              "explain": "Simplify to obtain the combined single term.",
+              "work": "4ab"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q5a",
+          "type": "mc",
+          "stem": "Simplify the expression \\(6x + 5y + 3x + y\\).",
+          "options": [
+            "\\(9x + 5y\\)",
+            "\\(8x + 6y\\)",
+            "\\(9x + 6y\\)",
+            "\\(15xy\\)"
+          ],
+          "answer": 2,
+          "hint": "Group the \\(x\\)-terms together and the \\(y\\)-terms together. Remember that \\(y = 1y\\) and \\(6x + 3x = 9x\\).",
+          "keyPoints": [
+            {
+              "text": "\\(6x + 5y + 3x + y\\)",
+              "note": "Collect \\(x\\) like terms separately from \\(y\\) like terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the like terms side by side: put the \\(x\\)-terms together and the \\(y\\)-terms together.",
+              "work": "(6x + 3x) + (5y + y)"
+            },
+            {
+              "explain": "Add the coefficients of the \\(x\\)-terms carefully: \\(6 + 3 = 9\\).",
+              "work": "6x + 3x = 9x"
+            },
+            {
+              "explain": "Rewrite \\(y\\) as \\(1y\\) and add the coefficients of the \\(y\\)-terms: \\(5 + 1 = 6\\).",
+              "work": "5y + 1y = 6y"
+            },
+            {
+              "explain": "Write the simplified expression combining both unlike result terms.",
+              "work": "9x + 6y"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q5b",
+          "type": "mc",
+          "stem": "Simplify the expression \\(10k + 4h - 3k + 2h\\).",
+          "options": [
+            "\\(13kh\\)",
+            "\\(13k + 6h\\)",
+            "\\(7k + 2h\\)",
+            "\\(7k + 6h\\)"
+          ],
+          "answer": 3,
+          "hint": "Always move the sign immediately in front of a term with it when grouping like terms: \\(-3k\\) goes with \\(10k\\), and \\(+2h\\) goes with \\(+4h\\).",
+          "keyPoints": [
+            {
+              "text": "\\(10k + 4h - 3k + 2h\\)",
+              "note": "Keep the minus sign attached to \\(3k\\) when rearranging terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rearrange the terms so \\(k\\)-terms are grouped together and \\(h\\)-terms are grouped together, preserving each sign.",
+              "work": "(10k - 3k) + (4h + 2h)"
+            },
+            {
+              "explain": "Simplify the \\(k\\)-terms: \\(10 - 3 = 7\\).",
+              "work": "10k - 3k = 7k"
+            },
+            {
+              "explain": "Simplify the \\(h\\)-terms: \\(4 + 2 = 6\\).",
+              "work": "4h + 2h = 6h"
+            },
+            {
+              "explain": "Combine both simplified results (they are unlike terms so cannot be added further).",
+              "work": "7k + 6h"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q5c",
+          "type": "mc",
+          "stem": "Simplify the expression \\(5a^2 - 10a + 2a^2 - 3a\\).",
+          "options": [
+            "\\(7a^2 - 13a\\)",
+            "\\(7a^2 - 7a\\)",
+            "\\(-6a^3\\)",
+            "\\(7a^4 - 13a^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Notice that \\(a^2\\) and \\(a\\) have different powers so they are NOT like terms. Combine the \\(a^2\\)-terms separately from the \\(a\\)-terms.",
+          "keyPoints": [
+            {
+              "text": "\\(5a^2 - 10a + 2a^2 - 3a\\)",
+              "note": "Group \\(a^2\\)-terms separately from \\(a\\)-terms, and watch \\(-10 - 3 = -13\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the \\(a^2\\) like terms together and the \\(a\\) like terms together with their signs.",
+              "work": "(5a^2 + 2a^2) + (-10a - 3a)"
+            },
+            {
+              "explain": "Add the coefficients of the \\(a^2\\)-terms: \\(5 + 2 = 7\\).",
+              "work": "5a^2 + 2a^2 = 7a^2"
+            },
+            {
+              "explain": "Combine the \\(a\\)-terms carefully: starting at \\(-10\\) and subtracting \\(3\\) gives \\(-13\\).",
+              "work": "-10a - 3a = -13a"
+            },
+            {
+              "explain": "Combine both parts into the simplified expression (leaving \\(a^2\\) and \\(a\\) separate).",
+              "work": "7a^2 - 13a"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q5d",
+          "type": "mc",
+          "stem": "Simplify the expression \\(4mn + 3ab - mn - 2ab\\).",
+          "options": [
+            "\\(3mn + 5ab\\)",
+            "\\(3mn + ab\\)",
+            "\\(4mn + ab\\)",
+            "\\(3 + ab\\)"
+          ],
+          "answer": 1,
+          "hint": "Group the \\(mn\\)-terms together and the \\(ab\\)-terms together. Remember \\(-mn = -1mn\\) and \\(1ab = ab\\).",
+          "keyPoints": [
+            {
+              "text": "\\(4mn + 3ab - mn - 2ab\\)",
+              "note": "Collect \\(mn\\) terms and \\(ab\\) terms separately, treating \\(-mn\\) as \\(-1mn\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group like terms together with their preceding signs.",
+              "work": "(4mn - mn) + (3ab - 2ab)"
+            },
+            {
+              "explain": "Simplify the \\(mn\\)-terms using \\(-mn = -1mn\\): \\(4 - 1 = 3\\).",
+              "work": "4mn - 1mn = 3mn"
+            },
+            {
+              "explain": "Simplify the \\(ab\\)-terms: \\(3 - 2 = 1\\), and write \\(1ab\\) simply as \\(ab\\).",
+              "work": "3ab - 2ab = 1ab = ab"
+            },
+            {
+              "explain": "Write the final simplified expression.",
+              "work": "3mn + ab"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q5e",
+          "type": "mc",
+          "stem": "Simplify the expression \\(2a \\times 7b\\).",
+          "options": [
+            "\\(14a + b\\)",
+            "\\(9ab\\)",
+            "\\(14ab\\)",
+            "\\(14ab^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Unlike addition, you can multiply unlike terms together: multiply the numbers first, then write the letters alphabetically.",
+          "keyPoints": [
+            {
+              "text": "\\(2a \\times 7b\\)",
+              "note": "Multiply the coefficients (\\(2 \\times 7\\)) and combine the pronumerals (\\(a \\times b\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the product showing all multiplication signs explicitly.",
+              "work": "2 \\times a \\times 7 \\times b"
+            },
+            {
+              "explain": "Group the numbers together and the pronumerals together.",
+              "work": "(2 \\times 7) \\times (a \\times b)"
+            },
+            {
+              "explain": "Multiply the numbers: \\(2 \\times 7 = 14\\).",
+              "work": "14 \\times ab"
+            },
+            {
+              "explain": "Remove the multiplication sign to write the simplified term.",
+              "work": "14ab"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q5f",
+          "type": "mc",
+          "stem": "Simplify the expression \\(2 \\times 3c \\times 4d\\).",
+          "options": [
+            "\\(234cd\\)",
+            "\\(9cd\\)",
+            "\\(24c + d\\)",
+            "\\(24cd\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply all three numbers together (\\(2 \\times 3 \\times 4\\)), then place \\(c\\) and \\(d\\) next to the result.",
+          "keyPoints": [
+            {
+              "text": "\\(2 \\times 3c \\times 4d\\)",
+              "note": "Multiply the three numerical factors and keep \\(c\\) and \\(d\\) alphabetically."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the implicit multiplications and group the numbers at the front.",
+              "work": "(2 \\times 3 \\times 4) \\times c \\times d"
+            },
+            {
+              "explain": "Multiply the first two numbers: \\(2 \\times 3 = 6\\).",
+              "work": "(6 \\times 4) \\times c \\times d"
+            },
+            {
+              "explain": "Multiply by the third number: \\(6 \\times 4 = 24\\).",
+              "work": "24 \\times c \\times d"
+            },
+            {
+              "explain": "Write the product without multiplication signs.",
+              "work": "24cd"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q5h",
+          "type": "mc",
+          "stem": "Simplify the expression \\(55a \\div 5\\).",
+          "options": [
+            "\\(50a\\)",
+            "\\(11a\\)",
+            "\\(11\\)",
+            "\\(5a\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide the numerical coefficient \\(55\\) by \\(5\\) and keep the pronumeral \\(a\\).",
+          "keyPoints": [
+            {
+              "text": "\\(55a \\div 5\\)",
+              "note": "Write as a fraction \\(\\frac{55a}{5}\\) and divide \\(55\\) by \\(5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the division as an algebraic fraction.",
+              "work": "\\frac{55a}{5}"
+            },
+            {
+              "explain": "Separate the numerical division from the pronumeral \\(a\\).",
+              "work": "\\left(\\frac{55}{5}\\right) \\times a"
+            },
+            {
+              "explain": "Divide \\(55\\) by \\(5\\): \\(55 \\div 5 = 11\\).",
+              "work": "11 \\times a"
+            },
+            {
+              "explain": "Write the simplified algebraic expression without the multiplication sign.",
+              "work": "11a"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8656,6 +9382,88 @@
             {
               "explain": "Therefore, Claire is \\(32\\) years old and her mother is \\(2 \\times 32 = 64\\) years old.",
               "work": "\\text{Claire } 32, \\quad \\text{Mother } 64"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q4a",
+          "type": "mc",
+          "stem": "Write the statement \"5 more than \\(a\\)\" as an algebraic expression.",
+          "options": [
+            "\\(a + 5\\)",
+            "\\(5a\\)",
+            "\\(a - 5\\)",
+            "\\(\\frac{a}{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "\"More than\" means addition: start with \\(a\\) and add \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "5 more than \\(a\\)",
+              "note": "Start with \\(a\\) and increase it by \\(5\\) using addition."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the starting unknown quantity, which is \\(a\\).",
+              "work": "a"
+            },
+            {
+              "explain": "Interpret the phrase \"5 more than\" as the operation \\(+ 5\\).",
+              "work": "+ 5"
+            },
+            {
+              "explain": "Combine the starting quantity and the addition operation.",
+              "work": "a + 5"
+            },
+            {
+              "explain": "Confirm that \\(5a\\) would mean \"5 times \\(a\\)\" and \\(a - 5\\) would mean \"5 less than \\(a\\)\", so \\(a + 5\\) is correct.",
+              "work": "a + 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q4b",
+          "type": "mc",
+          "stem": "Write the statement \"the triple of \\(t\\) is subtracted from 8\" as an algebraic expression.",
+          "options": [
+            "\\(3t - 8\\)",
+            "\\(8 - 3t\\)",
+            "\\(8 - t^3\\)",
+            "\\(3(8 - t)\\)"
+          ],
+          "answer": 1,
+          "hint": "\"Triple of \\(t\\)\" means \\(3t\\). Watch the wording \"subtracted from 8\": \\(8\\) comes FIRST, and \\(3t\\) is taken away from it.",
+          "keyPoints": [
+            {
+              "text": "the triple of \\(t\\)",
+              "note": "Triple means multiply by \\(3\\), giving \\(3t\\) (not \\(t^3\\))."
+            },
+            {
+              "text": "subtracted from 8",
+              "note": "In \"\\(A\\) subtracted from \\(B\\)\", write \\(B - A\\), so \\(8\\) goes first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Translate \"the triple of \\(t\\)\" into an algebraic term: triple means \\(3\\) times \\(t\\).",
+              "work": "3 \\times t = 3t"
+            },
+            {
+              "explain": "Translate \"is subtracted from 8\": since \\(3t\\) is being taken away from \\(8\\), \\(8\\) must be written first.",
+              "work": "8 - (\\text{quantity})"
+            },
+            {
+              "explain": "Substitute \\(3t\\) into the subtraction expression.",
+              "work": "8 - 3t"
+            },
+            {
+              "explain": "Test with \\(t = 2\\): triple of \\(2\\) is \\(6\\), and \\(6\\) subtracted from \\(8\\) is \\(8 - 6 = 2\\), matching \\(8 - 3t\\) (whereas \\(3t - 8 = -2\\)).",
+              "work": "8 - 3t"
             }
           ],
           "timeLimit": 60,
@@ -12331,6 +13139,84 @@
             {
               "explain": "Subtract the numerators over the common denominator.",
               "work": "= \\frac{2y - 3x}{x^2y^2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q5i",
+          "type": "mc",
+          "stem": "Simplify the algebraic fraction \\(\\frac{20a^2}{5a}\\).",
+          "options": [
+            "\\(15a\\)",
+            "\\(4a^2\\)",
+            "\\(4a\\)",
+            "\\(4\\)"
+          ],
+          "answer": 2,
+          "hint": "Divide the numbers \\(20 \\div 5\\), and cancel one factor of \\(a\\) from both numerator and denominator (since \\(a^2 = a \\times a\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{20a^2}{5a}\\)",
+              "note": "Simplify coefficients first (\\(20 \\div 5\\)), then cancel common factors of \\(a\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write out \\(a^2\\) as \\(a \\times a\\) in the numerator so common factors are clearly visible.",
+              "work": "\\frac{20 \\times a \\times a}{5 \\times a}"
+            },
+            {
+              "explain": "Divide the numerical coefficients: \\(20 \\div 5 = 4\\).",
+              "work": "\\frac{4 \\times a \\times a}{1 \\times a}"
+            },
+            {
+              "explain": "Cancel one common factor of \\(a\\) from the numerator and denominator (leaving one \\(a\\) on top).",
+              "work": "\\frac{4 \\times a}{1}"
+            },
+            {
+              "explain": "Write the simplified result without the denominator of \\(1\\).",
+              "work": "4a"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs23-y8-t2-q5j",
+          "type": "mc",
+          "stem": "Simplify the algebraic fraction \\(\\frac{16x^2y}{6xy}\\).",
+          "options": [
+            "\\(\\frac{10x}{1}\\)",
+            "\\(\\frac{8x^2}{3}\\)",
+            "\\(\\frac{8xy}{3}\\)",
+            "\\(\\frac{8x}{3}\\)"
+          ],
+          "answer": 3,
+          "hint": "Divide \\(16\\) and \\(6\\) by their highest common factor \\(2\\), then cancel \\(x\\) and \\(y\\) from both top and bottom.",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{16x^2y}{6xy}\\)",
+              "note": "Find the HCF of \\(16\\) and \\(6\\) (which is \\(2\\)), and cancel common pronumerals \\(x\\) and \\(y\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand \\(x^2\\) to \\(x \\times x\\) and separate all factors in the numerator and denominator.",
+              "work": "\\frac{16 \\times x \\times x \\times y}{6 \\times x \\times y}"
+            },
+            {
+              "explain": "Divide both \\(16\\) and \\(6\\) by their HCF, which is \\(2\\): \\(16 \\div 2 = 8\\) and \\(6 \\div 2 = 3\\).",
+              "work": "\\frac{8 \\times x \\times x \\times y}{3 \\times x \\times y}"
+            },
+            {
+              "explain": "Cancel one \\(x\\) and the \\(y\\) from both the numerator and denominator (\\(\\frac{x}{x} = 1\\) and \\(\\frac{y}{y} = 1\\)).",
+              "work": "\\frac{8 \\times x}{3}"
+            },
+            {
+              "explain": "Write the simplified algebraic fraction cleanly.",
+              "work": "\\frac{8x}{3}"
             }
           ],
           "timeLimit": 60,
