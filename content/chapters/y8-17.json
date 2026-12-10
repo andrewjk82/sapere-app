@@ -7706,6 +7706,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-a-e",
+          "type": "mc",
+          "stem": "Factorise fully: \\(18c^2 - 14cd\\).",
+          "options": [
+            "\\(2c(9c - 7d)\\)",
+            "\\(2(9c^2 - 7cd)\\)",
+            "\\(c(18c - 14d)\\)",
+            "\\(2c(9c + 7d)\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the HCF of BOTH the numbers (\\(18\\) and \\(14\\), which is \\(2\\)) AND the pronumerals (\\(c^2\\) and \\(cd\\), which share \\(c\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(18c^2 - 14cd\\)",
+              "note": "Factor out the full HCF \\(2c\\) and divide each term by \\(2c\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of the numerical coefficients \\(18\\) and \\(14\\), which is \\(2\\).",
+              "work": "\\text{HCF}(18, 14) = 2"
+            },
+            {
+              "explain": "Identify the common pronumeral factor in \\(c^2\\) and \\(cd\\): both contain at least one \\(c\\), so full HCF is \\(2c\\).",
+              "work": "\\text{HCF} = 2c"
+            },
+            {
+              "explain": "Divide each term by \\(2c\\): \\(\\frac{18c^2}{2c} = 9c\\) and \\(\\frac{-14cd}{2c} = -7d\\).",
+              "work": "2c(9c - 7d)"
+            },
+            {
+              "explain": "Check by expanding: \\(2c \\times 9c - 2c \\times 7d = 18c^2 - 14cd\\).",
+              "work": "2c(9c - 7d)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

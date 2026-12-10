@@ -4787,6 +4787,162 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-a-d",
+          "type": "mc",
+          "stem": "Simplify \\(6 - (1 - m)\\).",
+          "options": [
+            "\\(7 + m\\)",
+            "\\(5 - m\\)",
+            "\\(7 - m\\)",
+            "\\(5 + m\\)"
+          ],
+          "answer": 3,
+          "hint": "Think of \\(-(1 - m)\\) as \\(-1(1 - m)\\): distributing the minus sign flips BOTH signs inside the brackets, so \\(-(-m) = +m\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(6 - (1 - m)\\)",
+              "note": "Distribute the negative sign across both \\(1\\) and \\(-m\\) before combining \\(6 - 1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the minus sign before the brackets explicitly as multiplying by \\(-1\\).",
+              "work": "6 - 1(1 - m)"
+            },
+            {
+              "explain": "Expand \\(-1(1 - m)\\): \\(-1 \\times 1 = -1\\) and \\((-1) \\times (-m) = +m\\).",
+              "work": "6 - 1 + m"
+            },
+            {
+              "explain": "Combine the constant terms: \\(6 - 1 = 5\\).",
+              "work": "5 + m"
+            },
+            {
+              "explain": "Check with \\(m = 4\\): \\(6 - (1 - 4) = 6 - (-3) = 9\\), and \\(5 + 4 = 9\\).",
+              "work": "6 - (1 - m) = 5 + m"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-a-f",
+          "type": "mc",
+          "stem": "Expand \\((2x - y)(3 + y)\\).",
+          "options": [
+            "\\(6x - 3y - y^2\\)",
+            "\\(6x + 2xy - 3y - y^2\\)",
+            "\\(6x + 2xy + 3y - y^2\\)",
+            "\\(6x - 2xy - 3y + y^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Use FOIL (multiply every term in the first bracket by every term in the second bracket): \\(2x(3 + y) - y(3 + y)\\).",
+          "keyPoints": [
+            {
+              "text": "\\((2x - y)(3 + y)\\)",
+              "note": "Multiply \\(2x\\) by \\((3 + y)\\) and \\(-y\\) by \\((3 + y)\\) — four products in total."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split the first bracket to distribute each term across \\((3 + y)\\).",
+              "work": "2x(3 + y) - y(3 + y)"
+            },
+            {
+              "explain": "Expand the first part: \\(2x \\times 3 = 6x\\) and \\(2x \\times y = 2xy\\).",
+              "work": "6x + 2xy - y(3 + y)"
+            },
+            {
+              "explain": "Expand the second part: \\((-y) \\times 3 = -3y\\) and \\((-y) \\times y = -y^2\\).",
+              "work": "6x + 2xy - 3y - y^2"
+            },
+            {
+              "explain": "Check whether any of the four terms (\\(x\\), \\(xy\\), \\(y\\), \\(y^2\\)) are like terms: none are, so the expansion is complete.",
+              "work": "6x + 2xy - 3y - y^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-c-5a",
+          "type": "mc",
+          "stem": "Expand \\((x + a)^2\\).",
+          "options": [
+            "\\(x^2 + 2a + a^2\\)",
+            "\\(x^2 + a^2\\)",
+            "\\(x^2 + ax + a^2\\)",
+            "\\(x^2 + 2ax + a^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Remember \\((x + a)^2\\) means \\((x + a)(x + a)\\) — do NOT forget the middle term \\(2ax\\)!",
+          "keyPoints": [
+            {
+              "text": "\\((x + a)^2\\)",
+              "note": "Write as \\((x + a)(x + a)\\) and expand all four products."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the square as the product of two identical brackets.",
+              "work": "(x + a)(x + a)"
+            },
+            {
+              "explain": "Distribute each term in the first bracket across the second bracket.",
+              "work": "x(x + a) + a(x + a)"
+            },
+            {
+              "explain": "Expand both products: \\(x \\cdot x + x \\cdot a + a \\cdot x + a \\cdot a\\).",
+              "work": "x^2 + ax + ax + a^2"
+            },
+            {
+              "explain": "Combine the two identical middle terms \\(ax + ax = 2ax\\).",
+              "work": "x^2 + 2ax + a^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-c-5b",
+          "type": "mc",
+          "stem": "Given \\(x^2 + 2x - 3 = (x + a)^2 + b\\) where \\(a\\) and \\(b\\) are real numbers, find the values of \\(a\\) and \\(b\\).",
+          "options": [
+            "\\(a = 1,\\; b = -4\\)",
+            "\\(a = 1,\\; b = -2\\)",
+            "\\(a = 2,\\; b = -7\\)",
+            "\\(a = -1,\\; b = -4\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand \\((x + a)^2 + b = x^2 + 2ax + (a^2 + b)\\) and match coefficients with \\(x^2 + 2x - 3\\): first match \\(2a = 2\\) to find \\(a\\), then match \\(a^2 + b = -3\\) to find \\(b\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 + 2x - 3 = (x + a)^2 + b\\)",
+              "note": "Equate the \\(x\\)-coefficient (\\(2a = 2\\)) and constant term (\\(a^2 + b = -3\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the right-hand side using \\((x + a)^2 = x^2 + 2ax + a^2\\).",
+              "work": "x^2 + 2x - 3 = x^2 + 2ax + a^2 + b"
+            },
+            {
+              "explain": "Match the coefficient of \\(x\\) on both sides: \\(2a = 2\\).",
+              "work": "2a = 2 \\implies a = 1"
+            },
+            {
+              "explain": "Match the constant term on both sides using \\(a = 1\\): \\(a^2 + b = -3\\).",
+              "work": "1^2 + b = -3 \\implies 1 + b = -3"
+            },
+            {
+              "explain": "Subtract \\(1\\) from both sides to find \\(b\\), and check \\((x + 1)^2 - 4 = x^2 + 2x + 1 - 4 = x^2 + 2x - 3\\).",
+              "work": "b = -4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

@@ -5863,6 +5863,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-a-b",
+          "type": "mc",
+          "stem": "Evaluate \\((7^0 + 9)^0\\).",
+          "options": [
+            "\\(10\\)",
+            "\\(1\\)",
+            "\\(0\\)",
+            "\\(16\\)"
+          ],
+          "answer": 1,
+          "hint": "Any non-zero number raised to the power of \\(0\\) equals \\(1\\): evaluate inside the brackets first (\\(7^0 + 9 = 1 + 9 = 10\\)), then apply the outer power \\(0\\).",
+          "keyPoints": [
+            {
+              "text": "\\((7^0 + 9)^0\\)",
+              "note": "Use the zero index law \\(a^0 = 1\\) (for \\(a \\neq 0\\)) inside first, then outside."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate \\(7^0\\) inside the brackets using the zero index law (\\(a^0 = 1\\) for \\(a \\neq 0\\)).",
+              "work": "7^0 = 1"
+            },
+            {
+              "explain": "Add inside the brackets: \\(1 + 9 = 10\\).",
+              "work": "(1 + 9)^0 = 10^0"
+            },
+            {
+              "explain": "Apply the zero index law again to the non-zero base \\(10\\).",
+              "work": "10^0 = 1"
+            },
+            {
+              "explain": "Verify that the outer power \\(0\\) applies to the whole bracket \\((10)\\), giving \\(1\\).",
+              "work": "(7^0 + 9)^0 = 1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-a-c",
+          "type": "mc",
+          "stem": "Simplify \\((-5b^4)^2\\).",
+          "options": [
+            "\\(25b^6\\)",
+            "\\(-25b^8\\)",
+            "\\(25b^8\\)",
+            "\\(-10b^8\\)"
+          ],
+          "answer": 2,
+          "hint": "Square BOTH the negative coefficient \\((-5)^2 = +25\\) AND the power \\((b^4)^2 = b^{4 \\times 2} = b^8\\).",
+          "keyPoints": [
+            {
+              "text": "\\((-5b^4)^2\\)",
+              "note": "Raise both \\(-5\\) and \\(b^4\\) to the power of \\(2\\); squaring a negative gives a positive."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute the outer exponent \\(2\\) to both factors inside the brackets: \\(-5\\) and \\(b^4\\).",
+              "work": "(-5)^2 \\times (b^4)^2"
+            },
+            {
+              "explain": "Square \\(-5\\): negative times negative is positive.",
+              "work": "(-5) \\times (-5) = 25"
+            },
+            {
+              "explain": "Apply the power-of-a-power law \\((a^m)^n = a^{m \\times n}\\) to \\((b^4)^2\\).",
+              "work": "b^{4 \\times 2} = b^8"
+            },
+            {
+              "explain": "Combine both parts into the simplified expression.",
+              "work": "25b^8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-b-1",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{x^4y}{3x^2} \\div xy^0\\).",
+          "options": [
+            "\\(\\frac{xy}{3y}\\)",
+            "\\(\\frac{x^3y}{3}\\)",
+            "\\(\\frac{xy}{3}\\)",
+            "\\(\\frac{x^2y}{3}\\)"
+          ],
+          "answer": 2,
+          "hint": "First use \\(y^0 = 1\\) so \\(xy^0 = x\\). Dividing by \\(x\\) means multiplying by \\(\\frac{1}{x}\\), which puts an extra \\(x\\) in the denominator!",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{x^4y}{3x^2} \\div xy^0\\)",
+              "note": "Simplify \\(y^0 = 1\\) first, then divide by \\(x\\) (subtracting exponents on \\(x\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the zero index law \\(y^0 = 1\\) to simplify the divisor \\(xy^0\\).",
+              "work": "xy^0 = x \\times 1 = x"
+            },
+            {
+              "explain": "Rewrite division by \\(x\\) as multiplication by its reciprocal \\(\\frac{1}{x}\\).",
+              "work": "\\frac{x^4y}{3x^2} \\times \\frac{1}{x}"
+            },
+            {
+              "explain": "Combine the denominators using index laws: \\(3x^2 \\times x^1 = 3x^3\\).",
+              "work": "\\frac{x^4y}{3x^3}"
+            },
+            {
+              "explain": "Divide the powers of \\(x\\): \\(\\frac{x^4}{x^3} = x^{4-3} = x\\), leaving \\(\\frac{xy}{3}\\).",
+              "work": "\\frac{xy}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

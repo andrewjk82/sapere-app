@@ -3465,6 +3465,60 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-a-n",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) in the figure below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 165\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"165\" fill=\"#ffffff\"/><line x1=\"20\" y1=\"136\" x2=\"266\" y2=\"136\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"42\" y1=\"136\" x2=\"122\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"210\" y1=\"136\" x2=\"82\" y2=\"46\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"61.1\" y=\"116.5\" width=\"29.8\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"76.0\" y=\"130.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">35°</text><rect x=\"209.4\" y=\"113.5\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"228.0\" y=\"127.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">107°</text><rect x=\"84.7\" y=\"62.5\" width=\"22.6\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"96.0\" y=\"76.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">x°</text></svg>"
+          },
+          "options": [
+            "\\(73\\)",
+            "\\(72\\)",
+            "\\(108\\)",
+            "\\(142\\)"
+          ],
+          "answer": 2,
+          "hint": "Watch carefully: \\(x^\\circ\\) is an EXTERIOR angle at the top vertex! First find the interior angle next to \\(107^\\circ\\) (\\(180^\\circ - 107^\\circ = 73^\\circ\\)), then use the exterior angle theorem: \\(x^\\circ = 35^\\circ + 73^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "value of \\(x\\)",
+              "note": "\\(x^\\circ\\) lies outside the triangle on the extended slant line (exterior angle)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use angles on a straight line at the bottom-right vertex (highlighted) to find the interior angle supplementary to \\(107^\\circ\\).",
+              "work": "180 - 107 = 73",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 165\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"165\" fill=\"#ffffff\"/><path d=\"M 210 136 L 190.3 122.2 A 24 24 0 0 1 234.0 136.0 Z\" fill=\"rgba(37,99,235,0.18)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M 210 136 L 186.0 136.0 A 24 24 0 0 1 190.3 122.2 Z\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><line x1=\"20\" y1=\"136\" x2=\"266\" y2=\"136\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"42\" y1=\"136\" x2=\"122\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"210\" y1=\"136\" x2=\"82\" y2=\"46\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"61.1\" y=\"116.5\" width=\"29.8\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"76.0\" y=\"130.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">35°</text><rect x=\"209.4\" y=\"113.5\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"228.0\" y=\"127.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">107°</text><rect x=\"84.7\" y=\"62.5\" width=\"22.6\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"96.0\" y=\"76.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">x°</text><rect x=\"164.3\" y=\"117.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#16a34a\" stroke-width=\"1\"/><text x=\"178.0\" y=\"129.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">73°</text></svg>"
+              }
+            },
+            {
+              "explain": "Use the angle sum of a triangle (\\(180^\\circ\\)) to find the top interior angle from \\(35^\\circ\\) and \\(73^\\circ\\).",
+              "work": "180 - (35 + 73) = 180 - 108 = 72",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 165\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"165\" fill=\"#ffffff\"/><path d=\"M 42 136 L 63.3 121.1 A 26 26 0 0 1 68.0 136.0 Z\" fill=\"rgba(37,99,235,0.18)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M 210 136 L 186.0 136.0 A 24 24 0 0 1 190.3 122.2 Z\" fill=\"rgba(37,99,235,0.18)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M 122 74 L 140.0 86.6 A 22 22 0 0 1 104.0 86.6 Z\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><line x1=\"20\" y1=\"136\" x2=\"266\" y2=\"136\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"42\" y1=\"136\" x2=\"122\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"210\" y1=\"136\" x2=\"82\" y2=\"46\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"61.1\" y=\"116.5\" width=\"29.8\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"76.0\" y=\"130.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">35°</text><rect x=\"209.4\" y=\"113.5\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"228.0\" y=\"127.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">107°</text><rect x=\"84.7\" y=\"62.5\" width=\"22.6\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"96.0\" y=\"76.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">x°</text><rect x=\"164.3\" y=\"117.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#16a34a\" stroke-width=\"1\"/><text x=\"178.0\" y=\"129.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">73°</text></svg>"
+              }
+            },
+            {
+              "explain": "Notice \\(x^\\circ\\) and the top interior angle \\(72^\\circ\\) lie on a straight line, so they add to \\(180^\\circ\\).",
+              "work": "x = 180 - 72 = 108",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 165\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"165\" fill=\"#ffffff\"/><path d=\"M 122 74 L 102.3 87.8 A 24 24 0 0 1 102.3 60.2 Z\" fill=\"rgba(220,38,38,0.22)\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><line x1=\"20\" y1=\"136\" x2=\"266\" y2=\"136\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"42\" y1=\"136\" x2=\"122\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"210\" y1=\"136\" x2=\"82\" y2=\"46\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"61.1\" y=\"116.5\" width=\"29.8\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"76.0\" y=\"130.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">35°</text><rect x=\"209.4\" y=\"113.5\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"228.0\" y=\"127.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">107°</text><rect x=\"59.2\" y=\"62.5\" width=\"73.5\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"96.0\" y=\"76.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">x° = 108°</text></svg>"
+              }
+            },
+            {
+              "explain": "Verify using the exterior angle theorem directly: \\(x = 35 + 73 = 108\\) (or exterior angles sum to \\(360^\\circ\\): \\(360 - 145 - 107 = 108\\)).",
+              "work": "35 + 73 = 108",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 165\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"165\" fill=\"#ffffff\"/><path d=\"M 122 74 L 102.3 87.8 A 24 24 0 0 1 102.3 60.2 Z\" fill=\"rgba(220,38,38,0.22)\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><line x1=\"20\" y1=\"136\" x2=\"266\" y2=\"136\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"42\" y1=\"136\" x2=\"122\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"210\" y1=\"136\" x2=\"82\" y2=\"46\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"61.1\" y=\"116.5\" width=\"29.8\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"76.0\" y=\"130.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">35°</text><rect x=\"209.4\" y=\"113.5\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"228.0\" y=\"127.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">107°</text><rect x=\"59.2\" y=\"62.5\" width=\"73.5\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"96.0\" y=\"76.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">x° = 108°</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3989,6 +4043,122 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-d-3a",
+          "type": "mc",
+          "stem": "In the diagram, \\(POS\\) and \\(PQR\\) are straight lines with \\(PQ = OQ = OR = r\\text{ cm}\\) and \\(\\angle ROS = 60^\\circ\\). If \\(\\angle OPQ = a\\), express the size of \\(\\angle OQR\\) in terms of \\(a\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 165\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"165\" fill=\"#ffffff\"/><line x1=\"36\" y1=\"134\" x2=\"268\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"36\" y1=\"134\" x2=\"212\" y2=\"70\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"105.5\" y1=\"108.7\" x2=\"175\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"175\" y1=\"134\" x2=\"212\" y2=\"70\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"69.0\" y1=\"116.7\" x2=\"72.5\" y2=\"126.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"142.0\" y1=\"116.7\" x2=\"138.5\" y2=\"126.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"189.2\" y1=\"99.5\" x2=\"197.8\" y2=\"104.5\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"24\" y=\"138\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">P</text><text x=\"99.5\" y=\"98.7\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">Q</text><text x=\"217\" y=\"68\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">R</text><text x=\"171\" y=\"149\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">O</text><text x=\"272\" y=\"138\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">S</text><text x=\"66.75\" y=\"113.35\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">r</text><text x=\"181.5\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">r</text><rect x=\"183.9\" y=\"114.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"198.0\" y=\"127.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">60°</text></svg>"
+          },
+          "options": [
+            "\\(2a\\)",
+            "\\(180^\\circ - 2a\\)",
+            "\\(a\\)",
+            "\\(90^\\circ - a\\)"
+          ],
+          "answer": 0,
+          "hint": "Look at isosceles \\(\\triangle PQO\\) where \\(PQ = OQ\\): its two base angles are equal (\\(\\angle QOP = \\angle OPQ = a\\)). Then \\(\\angle OQR\\) is the EXTERIOR angle of \\(\\triangle PQO\\) at vertex \\(Q\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(PQ = OQ = OR = r\\text{ cm}\\)",
+              "note": "\\(\\triangle PQO\\) is isosceles (\\(PQ = OQ\\)), so \\(\\angle QOP = \\angle OPQ = a\\)."
+            },
+            {
+              "text": "\\(\\angle OQR\\)",
+              "note": "Exterior angle of \\(\\triangle PQO\\) equals the sum of the two opposite interior angles (\\(a + a\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In \\(\\triangle PQO\\), sides \\(PQ\\) and \\(OQ\\) are equal (marked with ticks), so \\(\\triangle PQO\\) is isosceles.",
+              "work": "PQ = OQ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 165\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"165\" fill=\"#ffffff\"/><path d=\"M 36 134 L 62.3 124.4 A 28 28 0 0 1 64.0 134.0 Z\" fill=\"rgba(37,99,235,0.2)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M 175 134 L 149.0 134.0 A 26 26 0 0 1 150.6 125.1 Z\" fill=\"rgba(37,99,235,0.2)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M 105.5 108.7 L 124.3 115.5 A 20 20 0 0 1 86.7 115.5 Z\" fill=\"rgba(22,163,74,0.18)\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><line x1=\"36\" y1=\"134\" x2=\"268\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"36\" y1=\"134\" x2=\"212\" y2=\"70\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"105.5\" y1=\"108.7\" x2=\"175\" y2=\"134\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"175\" y1=\"134\" x2=\"212\" y2=\"70\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"69.0\" y1=\"116.7\" x2=\"72.5\" y2=\"126.0\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"142.0\" y1=\"116.7\" x2=\"138.5\" y2=\"126.0\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"189.2\" y1=\"99.5\" x2=\"197.8\" y2=\"104.5\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"24\" y=\"138\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">P</text><text x=\"99.5\" y=\"98.7\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">Q</text><text x=\"217\" y=\"68\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">R</text><text x=\"171\" y=\"149\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">O</text><text x=\"272\" y=\"138\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">S</text><text x=\"66.75\" y=\"113.35\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">r</text><text x=\"181.5\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">r</text><rect x=\"183.9\" y=\"114.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"198.0\" y=\"127.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">60°</text><rect x=\"57.0\" y=\"118.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"68.0\" y=\"130.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"font-style:italic;\">a</text></svg>"
+              }
+            },
+            {
+              "explain": "Base angles opposite equal sides are equal: \\(\\angle QOP = \\angle OPQ = a\\) (both highlighted in blue).",
+              "work": "\\angle QOP = \\angle OPQ = a",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 165\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"165\" fill=\"#ffffff\"/><path d=\"M 36 134 L 62.3 124.4 A 28 28 0 0 1 64.0 134.0 Z\" fill=\"rgba(37,99,235,0.2)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M 175 134 L 149.0 134.0 A 26 26 0 0 1 150.6 125.1 Z\" fill=\"rgba(37,99,235,0.2)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M 105.5 108.7 L 124.3 115.5 A 20 20 0 0 1 86.7 115.5 Z\" fill=\"rgba(22,163,74,0.18)\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><line x1=\"36\" y1=\"134\" x2=\"268\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"36\" y1=\"134\" x2=\"212\" y2=\"70\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"105.5\" y1=\"108.7\" x2=\"175\" y2=\"134\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"175\" y1=\"134\" x2=\"212\" y2=\"70\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"69.0\" y1=\"116.7\" x2=\"72.5\" y2=\"126.0\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"142.0\" y1=\"116.7\" x2=\"138.5\" y2=\"126.0\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"189.2\" y1=\"99.5\" x2=\"197.8\" y2=\"104.5\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"24\" y=\"138\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">P</text><text x=\"99.5\" y=\"98.7\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">Q</text><text x=\"217\" y=\"68\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">R</text><text x=\"171\" y=\"149\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">O</text><text x=\"272\" y=\"138\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">S</text><text x=\"66.75\" y=\"113.35\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">r</text><text x=\"181.5\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">r</text><rect x=\"183.9\" y=\"114.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"198.0\" y=\"127.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">60°</text><rect x=\"57.0\" y=\"118.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"68.0\" y=\"130.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"font-style:italic;\">a</text></svg>"
+              }
+            },
+            {
+              "explain": "Since \\(PQR\\) is a straight line, \\(\\angle OQR\\) (highlighted in red) is the exterior angle of \\(\\triangle PQO\\) at \\(Q\\).",
+              "work": "\\angle OQR = \\angle OPQ + \\angle QOP",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 165\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"165\" fill=\"#ffffff\"/><path d=\"M 105.5 108.7 L 126.2 101.2 A 22 22 0 0 1 126.2 116.2 Z\" fill=\"rgba(220,38,38,0.2)\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><path d=\"M 212 70 L 201.0 89.1 A 22 22 0 0 1 191.3 77.5 Z\" fill=\"rgba(220,38,38,0.2)\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><line x1=\"36\" y1=\"134\" x2=\"268\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"36\" y1=\"134\" x2=\"212\" y2=\"70\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"105.5\" y1=\"108.7\" x2=\"175\" y2=\"134\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"175\" y1=\"134\" x2=\"212\" y2=\"70\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><line x1=\"69.0\" y1=\"116.7\" x2=\"72.5\" y2=\"126.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"142.0\" y1=\"116.7\" x2=\"138.5\" y2=\"126.0\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"189.2\" y1=\"99.5\" x2=\"197.8\" y2=\"104.5\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"24\" y=\"138\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">P</text><text x=\"99.5\" y=\"98.7\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">Q</text><text x=\"217\" y=\"68\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">R</text><text x=\"171\" y=\"149\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">O</text><text x=\"272\" y=\"138\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">S</text><text x=\"66.75\" y=\"113.35\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">r</text><text x=\"181.5\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">r</text><rect x=\"183.9\" y=\"114.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"198.0\" y=\"127.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">60°</text><rect x=\"57.0\" y=\"118.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"68.0\" y=\"130.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"font-style:italic;\">a</text></svg>"
+              }
+            },
+            {
+              "explain": "Add the two opposite interior angles: \\(a + a = 2a\\).",
+              "work": "\\angle OQR = a + a = 2a",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 165\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"165\" fill=\"#ffffff\"/><path d=\"M 105.5 108.7 L 126.2 101.2 A 22 22 0 0 1 126.2 116.2 Z\" fill=\"rgba(220,38,38,0.2)\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><path d=\"M 212 70 L 201.0 89.1 A 22 22 0 0 1 191.3 77.5 Z\" fill=\"rgba(220,38,38,0.2)\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><line x1=\"36\" y1=\"134\" x2=\"268\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"36\" y1=\"134\" x2=\"212\" y2=\"70\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"105.5\" y1=\"108.7\" x2=\"175\" y2=\"134\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"175\" y1=\"134\" x2=\"212\" y2=\"70\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><line x1=\"69.0\" y1=\"116.7\" x2=\"72.5\" y2=\"126.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"142.0\" y1=\"116.7\" x2=\"138.5\" y2=\"126.0\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"189.2\" y1=\"99.5\" x2=\"197.8\" y2=\"104.5\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"24\" y=\"138\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">P</text><text x=\"99.5\" y=\"98.7\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">Q</text><text x=\"217\" y=\"68\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">R</text><text x=\"171\" y=\"149\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">O</text><text x=\"272\" y=\"138\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">S</text><text x=\"66.75\" y=\"113.35\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">r</text><text x=\"181.5\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">r</text><rect x=\"183.9\" y=\"114.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"198.0\" y=\"127.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">60°</text><rect x=\"57.0\" y=\"118.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"68.0\" y=\"130.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"font-style:italic;\">a</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-d-3b",
+          "type": "mc",
+          "stem": "In the diagram, \\(POS\\) and \\(PQR\\) are straight lines with \\(PQ = OQ = OR = r\\text{ cm}\\) and \\(\\angle ROS = 60^\\circ\\). Given \\(\\angle OPQ = a\\) and \\(\\angle OQR = 2a\\), find the value of \\(a\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 165\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"165\" fill=\"#ffffff\"/><line x1=\"36\" y1=\"134\" x2=\"268\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"36\" y1=\"134\" x2=\"212\" y2=\"70\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"105.5\" y1=\"108.7\" x2=\"175\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"175\" y1=\"134\" x2=\"212\" y2=\"70\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"69.0\" y1=\"116.7\" x2=\"72.5\" y2=\"126.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"142.0\" y1=\"116.7\" x2=\"138.5\" y2=\"126.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"189.2\" y1=\"99.5\" x2=\"197.8\" y2=\"104.5\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"24\" y=\"138\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">P</text><text x=\"99.5\" y=\"98.7\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">Q</text><text x=\"217\" y=\"68\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">R</text><text x=\"171\" y=\"149\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">O</text><text x=\"272\" y=\"138\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">S</text><text x=\"66.75\" y=\"113.35\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">r</text><text x=\"181.5\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">r</text><rect x=\"183.9\" y=\"114.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"198.0\" y=\"127.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">60°</text></svg>"
+          },
+          "options": [
+            "\\(30^\\circ\\)",
+            "\\(20^\\circ\\)",
+            "\\(15^\\circ\\)",
+            "\\(40^\\circ\\)"
+          ],
+          "answer": 1,
+          "hint": "Use isosceles \\(\\triangle OQR\\) (\\(OQ = OR\\)) to get \\(\\angle ORQ = 2a\\). Then look at the large triangle \\(\\triangle OPR\\): \\(\\angle ROS = 60^\\circ\\) is its exterior angle, so \\(a + 2a = 60^\\circ\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(PQ = OQ = OR = r\\text{ cm}\\)",
+              "note": "\\(\\triangle OQR\\) is isosceles (\\(OQ = OR\\)), so \\(\\angle ORQ = \\angle OQR = 2a\\)."
+            },
+            {
+              "text": "\\(\\angle ROS = 60^\\circ\\)",
+              "note": "Exterior angle of \\(\\triangle OPR\\) at \\(O\\) equals \\(\\angle OPR + \\angle ORP = a + 2a\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In \\(\\triangle OQR\\), sides \\(OQ\\) and \\(OR\\) are equal, so the base angles opposite them are equal (highlighted in red).",
+              "work": "\\angle ORQ = \\angle OQR = 2a",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 165\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"165\" fill=\"#ffffff\"/><path d=\"M 105.5 108.7 L 126.2 101.2 A 22 22 0 0 1 126.2 116.2 Z\" fill=\"rgba(220,38,38,0.2)\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><path d=\"M 212 70 L 201.0 89.1 A 22 22 0 0 1 191.3 77.5 Z\" fill=\"rgba(220,38,38,0.2)\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><line x1=\"36\" y1=\"134\" x2=\"268\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"36\" y1=\"134\" x2=\"212\" y2=\"70\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"105.5\" y1=\"108.7\" x2=\"175\" y2=\"134\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"175\" y1=\"134\" x2=\"212\" y2=\"70\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><line x1=\"69.0\" y1=\"116.7\" x2=\"72.5\" y2=\"126.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"142.0\" y1=\"116.7\" x2=\"138.5\" y2=\"126.0\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"189.2\" y1=\"99.5\" x2=\"197.8\" y2=\"104.5\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"24\" y=\"138\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">P</text><text x=\"99.5\" y=\"98.7\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">Q</text><text x=\"217\" y=\"68\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">R</text><text x=\"171\" y=\"149\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">O</text><text x=\"272\" y=\"138\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">S</text><text x=\"66.75\" y=\"113.35\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">r</text><text x=\"181.5\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">r</text><rect x=\"183.9\" y=\"114.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"198.0\" y=\"127.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">60°</text><rect x=\"57.0\" y=\"118.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"68.0\" y=\"130.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"font-style:italic;\">a</text></svg>"
+              }
+            },
+            {
+              "explain": "Now consider \\(\\triangle OPR\\) with straight line \\(POS\\): \\(\\angle ROS = 60^\\circ\\) (blue) is the exterior angle at \\(O\\).",
+              "work": "\\angle ROS = \\angle OPR + \\angle ORP",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 165\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"165\" fill=\"#ffffff\"/><path d=\"M 175 134 L 187.0 113.2 A 24 24 0 0 1 199.0 134.0 Z\" fill=\"rgba(37,99,235,0.2)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M 36 134 L 62.3 124.4 A 28 28 0 0 1 64.0 134.0 Z\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><path d=\"M 212 70 L 201.0 89.1 A 22 22 0 0 1 191.3 77.5 Z\" fill=\"rgba(220,38,38,0.2)\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><line x1=\"36\" y1=\"134\" x2=\"268\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"36\" y1=\"134\" x2=\"212\" y2=\"70\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"105.5\" y1=\"108.7\" x2=\"175\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"175\" y1=\"134\" x2=\"212\" y2=\"70\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><line x1=\"69.0\" y1=\"116.7\" x2=\"72.5\" y2=\"126.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"142.0\" y1=\"116.7\" x2=\"138.5\" y2=\"126.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"189.2\" y1=\"99.5\" x2=\"197.8\" y2=\"104.5\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"24\" y=\"138\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">P</text><text x=\"99.5\" y=\"98.7\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">Q</text><text x=\"217\" y=\"68\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">R</text><text x=\"171\" y=\"149\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">O</text><text x=\"272\" y=\"138\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">S</text><text x=\"66.75\" y=\"113.35\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">r</text><text x=\"181.5\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">r</text><rect x=\"183.9\" y=\"114.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"198.0\" y=\"127.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">60°</text><rect x=\"57.0\" y=\"118.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"68.0\" y=\"130.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"font-style:italic;\">a</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(\\angle OPR = a\\), \\(\\angle ORP = 2a\\), and \\(\\angle ROS = 60^\\circ\\).",
+              "work": "a + 2a = 60 \\implies 3a = 60",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 165\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"165\" fill=\"#ffffff\"/><path d=\"M 175 134 L 187.0 113.2 A 24 24 0 0 1 199.0 134.0 Z\" fill=\"rgba(37,99,235,0.2)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M 36 134 L 62.3 124.4 A 28 28 0 0 1 64.0 134.0 Z\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><path d=\"M 212 70 L 201.0 89.1 A 22 22 0 0 1 191.3 77.5 Z\" fill=\"rgba(220,38,38,0.2)\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><line x1=\"36\" y1=\"134\" x2=\"268\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"36\" y1=\"134\" x2=\"212\" y2=\"70\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"105.5\" y1=\"108.7\" x2=\"175\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"175\" y1=\"134\" x2=\"212\" y2=\"70\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><line x1=\"69.0\" y1=\"116.7\" x2=\"72.5\" y2=\"126.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"142.0\" y1=\"116.7\" x2=\"138.5\" y2=\"126.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"189.2\" y1=\"99.5\" x2=\"197.8\" y2=\"104.5\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"24\" y=\"138\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">P</text><text x=\"99.5\" y=\"98.7\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">Q</text><text x=\"217\" y=\"68\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">R</text><text x=\"171\" y=\"149\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">O</text><text x=\"272\" y=\"138\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">S</text><text x=\"66.75\" y=\"113.35\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">r</text><text x=\"181.5\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">r</text><rect x=\"183.9\" y=\"114.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"198.0\" y=\"127.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">60°</text><rect x=\"57.0\" y=\"118.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"68.0\" y=\"130.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"font-style:italic;\">a</text></svg>"
+              }
+            },
+            {
+              "explain": "Divide both sides by \\(3\\) to find \\(a = 20^\\circ\\).",
+              "work": "a = 60 \\div 3 = 20",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 165\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"165\" fill=\"#ffffff\"/><path d=\"M 175 134 L 187.0 113.2 A 24 24 0 0 1 199.0 134.0 Z\" fill=\"rgba(37,99,235,0.2)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M 36 134 L 62.3 124.4 A 28 28 0 0 1 64.0 134.0 Z\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><path d=\"M 212 70 L 201.0 89.1 A 22 22 0 0 1 191.3 77.5 Z\" fill=\"rgba(220,38,38,0.2)\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><line x1=\"36\" y1=\"134\" x2=\"268\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"36\" y1=\"134\" x2=\"212\" y2=\"70\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"105.5\" y1=\"108.7\" x2=\"175\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"175\" y1=\"134\" x2=\"212\" y2=\"70\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><line x1=\"69.0\" y1=\"116.7\" x2=\"72.5\" y2=\"126.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"142.0\" y1=\"116.7\" x2=\"138.5\" y2=\"126.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"189.2\" y1=\"99.5\" x2=\"197.8\" y2=\"104.5\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"24\" y=\"138\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">P</text><text x=\"99.5\" y=\"98.7\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">Q</text><text x=\"217\" y=\"68\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">R</text><text x=\"171\" y=\"149\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">O</text><text x=\"272\" y=\"138\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">S</text><text x=\"66.75\" y=\"113.35\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">r</text><text x=\"181.5\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">r</text><rect x=\"183.9\" y=\"114.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"198.0\" y=\"127.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">60°</text><rect x=\"57.0\" y=\"118.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"68.0\" y=\"130.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"font-style:italic;\">a</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4444,6 +4614,49 @@
             {
               "explain": "Add \\(\\angle ABE\\) and \\(\\angle EBC\\) to find the full angle \\(b\\).",
               "work": "b = 80 + 30 = 110 \\implies a = 130, b = 110"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-a-o",
+          "type": "mc",
+          "stem": "I am a quadrilateral. My diagonals are equal in length and bisect each other. My diagonals are not perpendicular to each other. What am I?",
+          "options": [
+            "Parallelogram",
+            "Square",
+            "Rhombus",
+            "Rectangle"
+          ],
+          "answer": 3,
+          "hint": "Equal diagonals that bisect each other belong to ONLY rectangles and squares. Since the diagonals are NOT perpendicular, eliminate the square!",
+          "keyPoints": [
+            {
+              "text": "diagonals are equal in length and bisect each other",
+              "note": "Only rectangles and squares have equal diagonals that bisect each other."
+            },
+            {
+              "text": "not perpendicular to each other",
+              "note": "A square’s diagonals meet at \\(90^\\circ\\) (perpendicular), leaving the rectangle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check \"diagonals bisect each other\": this holds for all parallelograms (parallelogram, rectangle, rhombus, square).",
+              "work": "\\text{Parallelogram family}"
+            },
+            {
+              "explain": "Check \"diagonals are equal in length\": a general parallelogram or rhombus has unequal diagonals, leaving only rectangle and square.",
+              "work": "\\text{Rectangle or Square}"
+            },
+            {
+              "explain": "Check \"diagonals are not perpendicular\": a square has perpendicular diagonals (at \\(90^\\circ\\)), while a non-square rectangle does not.",
+              "work": "\\neq 90^\\circ"
+            },
+            {
+              "explain": "Conclude the quadrilateral is a rectangle.",
+              "work": "\\text{Rectangle}"
             }
           ],
           "timeLimit": 60,

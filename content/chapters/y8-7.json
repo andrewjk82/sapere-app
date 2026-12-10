@@ -10958,6 +10958,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-a-g",
+          "type": "mc",
+          "stem": "The price of a barometer increased by \\(14\\%\\) to \\(\\$49\\). Calculate the original price (to the nearest cent).",
+          "options": [
+            "\\(\\$55.86\\)",
+            "\\(\\$42.14\\)",
+            "\\(\\$42.98\\)",
+            "\\(\\$43.10\\)"
+          ],
+          "answer": 2,
+          "hint": "After a \\(14\\%\\) increase, the new price \\(\\$49\\) represents \\(100\\% + 14\\% = 114\\%\\) of the original price! Divide \\(49\\) by \\(1.14\\) (do NOT subtract \\(14\\%\\) of \\(\\$49\\)).",
+          "keyPoints": [
+            {
+              "text": "increased by \\(14\\%\\) to \\(\\$49\\)",
+              "note": "So \\(114\\%\\) of the original price equals \\(\\$49\\)."
+            },
+            {
+              "text": "original price",
+              "note": "Use the unitary method: divide \\(49\\) by \\(114\\), then multiply by \\(100\\) (i.e. \\(49 \\div 1.14\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the percentage of the original price represented by \\(\\$49\\) after a \\(14\\%\\) increase.",
+              "work": "100 + 14 = 114"
+            },
+            {
+              "explain": "Using the unitary method, \\(114\\%\\) corresponds to \\(\\$49\\); divide by \\(114\\) to find \\(1\\%\\).",
+              "work": "49 \\div 114 \\approx 0.4298245"
+            },
+            {
+              "explain": "Multiply by \\(100\\) (equivalently compute \\(49 \\div 1.14\\)) to find \\(100\\%\\), the original price.",
+              "work": "\\frac{49}{114} \\times 100 \\approx 42.98245"
+            },
+            {
+              "explain": "Round to two decimal places (nearest cent): since the third decimal digit is \\(2 < 5\\), round down to \\(\\$42.98\\).",
+              "work": "49 \\div 1.14 \\approx 42.98"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
