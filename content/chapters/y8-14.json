@@ -3986,6 +3986,107 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-a-9",
+          "type": "mc",
+          "stem": "Find the area of a semicircle whose diameter is \\(8\\text{ m}\\), correct to one decimal place.",
+          "options": [
+            "\\(25.1\\text{ m}^2\\)",
+            "\\(50.3\\text{ m}^2\\)",
+            "\\(100.5\\text{ m}^2\\)",
+            "\\(12.6\\text{ m}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Watch out for TWO steps: first halve the diameter (\\(8\\text{ m}\\)) to get radius \\(r = 4\\text{ m}\\), then take HALF of the full circle area (\\(\\frac{1}{2}\\pi r^2\\))!",
+          "keyPoints": [
+            {
+              "text": "semicircle",
+              "note": "A semicircle is half of a circle: \\(A = \\frac{1}{2}\\pi r^2\\)."
+            },
+            {
+              "text": "diameter is \\(8\\text{ m}\\)",
+              "note": "Radius \\(r = \\frac{8}{2} = 4\\text{ m}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the radius by dividing the diameter \\(8\\text{ m}\\) by \\(2\\).",
+              "work": "r = \\frac{8}{2} = 4"
+            },
+            {
+              "explain": "Write the area formula for a semicircle (half a circle).",
+              "work": "A = \\frac{1}{2}\\pi r^2"
+            },
+            {
+              "explain": "Substitute \\(r = 4\\) into the formula: \\(\\frac{1}{2} \\times \\pi \\times 16 = 8\\pi\\).",
+              "work": "A = \\frac{1}{2} \\times \\pi \\times 4^2 = 8\\pi"
+            },
+            {
+              "explain": "Evaluate \\(8\\pi \\approx 25.1327\\) and round to one decimal place.",
+              "work": "8\\pi \\approx 25.1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-c-1",
+          "type": "mc",
+          "stem": "Calculate the area of the shaded/drawn sector shown (with radius \\(3\\text{ cm}\\) and the missing wedge marked \\(108^\\circ\\)), giving your answer correct to \\(2\\) decimal places.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 140\" width=\"65%\" height=\"auto\" style=\"max-width:234px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"180\" height=\"140\" fill=\"#ffffff\"/><path d=\"M 90 74 L 47.9 104.6 A 52 52 0 1 1 132.1 104.6 Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"90\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">108°</text><rect x=\"100.6\" y=\"73.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"118.0\" y=\"86.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">3 cm</text></svg>"
+          },
+          "options": [
+            "\\(18.85\\text{ cm}^2\\)",
+            "\\(8.48\\text{ cm}^2\\)",
+            "\\(28.27\\text{ cm}^2\\)",
+            "\\(19.79\\text{ cm}^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Look carefully at the diagram: \\(108^\\circ\\) is the MISSING wedge, so the sector’s angle is \\(360^\\circ - 108^\\circ = 252^\\circ\\)! Use \\(A = \\frac{252}{360} \\times \\pi \\times 3^2\\).",
+          "keyPoints": [
+            {
+              "text": "missing wedge marked \\(108^\\circ\\)",
+              "note": "Sector angle \\(= 360^\\circ - 108^\\circ = 252^\\circ\\)."
+            },
+            {
+              "text": "radius \\(3\\text{ cm}\\)",
+              "note": "Substitute \\(r = 3\\) into \\(A = \\frac{\\theta}{360} \\times \\pi r^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the central angle \\(\\theta\\) of the drawn major sector by subtracting the missing \\(108^\\circ\\) wedge from \\(360^\\circ\\).",
+              "work": "\\theta = 360 - 108 = 252",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 140\" width=\"65%\" height=\"auto\" style=\"max-width:234px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"180\" height=\"140\" fill=\"#ffffff\"/><path d=\"M 90 74 L 47.9 104.6 A 52 52 0 1 1 132.1 104.6 Z\" fill=\"rgba(37,99,235,0.16)\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"90\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#dc2626\">108°</text><rect x=\"100.6\" y=\"73.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"118.0\" y=\"86.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">3 cm</text><rect x=\"72.0\" y=\"26.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"90.0\" y=\"40.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">252°</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the sector area formula using \\(\\theta = 252^\\circ\\) and radius \\(r = 3\\text{ cm}\\).",
+              "work": "A = \\frac{252}{360} \\times \\pi \\times 3^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 140\" width=\"65%\" height=\"auto\" style=\"max-width:234px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"180\" height=\"140\" fill=\"#ffffff\"/><path d=\"M 90 74 L 47.9 104.6 A 52 52 0 1 1 132.1 104.6 Z\" fill=\"rgba(37,99,235,0.16)\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"90\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">108°</text><rect x=\"100.6\" y=\"73.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"118.0\" y=\"86.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">3 cm</text><rect x=\"72.0\" y=\"26.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"90.0\" y=\"40.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">252°</text></svg>"
+              }
+            },
+            {
+              "explain": "Simplify \\(\\frac{252}{360} = \\frac{7}{10} = 0.7\\) and \\(3^2 = 9\\), giving \\(0.7 \\times 9\\pi = 6.3\\pi\\).",
+              "work": "A = 0.7 \\times 9\\pi = 6.3\\pi",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 140\" width=\"65%\" height=\"auto\" style=\"max-width:234px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"180\" height=\"140\" fill=\"#ffffff\"/><path d=\"M 90 74 L 47.9 104.6 A 52 52 0 1 1 132.1 104.6 Z\" fill=\"rgba(37,99,235,0.16)\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"90\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">108°</text><rect x=\"100.6\" y=\"73.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"118.0\" y=\"86.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">3 cm</text><rect x=\"72.0\" y=\"26.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"90.0\" y=\"40.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">252°</text></svg>"
+              }
+            },
+            {
+              "explain": "Evaluate \\(6.3 \\times \\pi \\approx 19.7920\\) and round to \\(2\\) decimal places.",
+              "work": "6.3\\pi \\approx 19.79",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 140\" width=\"65%\" height=\"auto\" style=\"max-width:234px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"180\" height=\"140\" fill=\"#ffffff\"/><path d=\"M 90 74 L 47.9 104.6 A 52 52 0 1 1 132.1 104.6 Z\" fill=\"rgba(37,99,235,0.16)\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"90\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">108°</text><rect x=\"100.6\" y=\"73.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"118.0\" y=\"86.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">3 cm</text><rect x=\"72.0\" y=\"26.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"90.0\" y=\"40.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">252°</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5851,6 +5952,122 @@
               "work": "A = 6\\pi - 9\\sqrt{3} \\approx 18.8496 - 15.5885 = 3.26 \\text{ cm}^2",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 180\" width=\"65%\" height=\"auto\" style=\"max-width:273px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"210\" height=\"180\" fill=\"#ffffff\"/><path d=\"M 48.0 57.3 A 114 114 0 0 1 162.0 57.3 Z\" fill=\"rgba(220,38,38,0.35)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"105,156 48.0,57.3 162.0,57.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"72.2\" y1=\"109.1\" x2=\"80.8\" y2=\"104.1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"129.2\" y1=\"104.1\" x2=\"137.8\" y2=\"109.1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"105.0\" y1=\"52.3\" x2=\"105.0\" y2=\"62.3\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"94.0\" y=\"160.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"105.0\" y=\"174.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">O</text><rect x=\"140.6\" y=\"105.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"158.0\" y=\"118.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6 cm</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-d-1-i",
+          "type": "mc",
+          "stem": "The cross-section (shaded in the diagram) of a uniform solid is an \\(8\\text{ m} \\times 6\\text{ m}\\) rectangle with four quarter-circles of radius \\(1\\text{ m}\\) removed from each corner. Calculate the area of the shaded region in exact form.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 195\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"195\" fill=\"#ffffff\"/><path d=\"M 64 74 L 160 74 A 16 16 0 0 0 176 90 L 176 154 A 16 16 0 0 0 160 170 L 64 170 A 16 16 0 0 0 48 154 L 48 90 A 16 16 0 0 0 64 74 Z\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 48 90 L 84 56 A 16 16 0 0 0 100 40 L 196 40 A 16 16 0 0 0 212 56 L 212 120 A 16 16 0 0 0 196 136 L 160 170\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"64\" y1=\"74\" x2=\"100\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"160\" y1=\"74\" x2=\"196\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"90\" x2=\"212\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"154\" x2=\"212\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polyline points=\"48,154 48,170 64,170\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-dasharray=\"2,2\"/><line x1=\"84\" y1=\"26\" x2=\"212\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-dasharray=\"3,2\"/><rect x=\"133.9\" y=\"17.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"148.0\" y=\"30.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 m</text><rect x=\"215.9\" y=\"51.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">3 m</text><rect x=\"193.9\" y=\"121.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"208.0\" y=\"134.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6 m</text><text x=\"32\" y=\"166\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text><text x=\"50\" y=\"182\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text></svg>"
+          },
+          "options": [
+            "\\((48 - 4\\pi)\\text{ m}^2\\)",
+            "\\((48 - \\pi)\\text{ m}^2\\)",
+            "\\((48 - 2\\pi)\\text{ m}^2\\)",
+            "\\((28 - \\pi)\\text{ m}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Four quarter-circles of radius \\(1\\text{ m}\\) fit together to make ONE complete circle of radius \\(1\\text{ m}\\)! Subtract that one circle’s area from the \\(8 \\times 6\\) rectangle.",
+          "keyPoints": [
+            {
+              "text": "four quarter-circles of radius \\(1\\text{ m}\\) removed",
+              "note": "\\(4 \\times \\frac{1}{4}\\pi(1^2) = \\pi\\text{ m}^2\\) removed in total."
+            },
+            {
+              "text": "exact form",
+              "note": "Leave \\(\\pi\\) as a symbol: \\(48 - \\pi\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the area of the full \\(8\\text{ m} \\times 6\\text{ m}\\) rectangle before removing the corners.",
+              "work": "A_1 = 8 \\times 6 = 48",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 195\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"195\" fill=\"#ffffff\"/><path d=\"M 64 74 L 160 74 A 16 16 0 0 0 176 90 L 176 154 A 16 16 0 0 0 160 170 L 64 170 A 16 16 0 0 0 48 154 L 48 90 A 16 16 0 0 0 64 74 Z\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 48 90 L 84 56 A 16 16 0 0 0 100 40 L 196 40 A 16 16 0 0 0 212 56 L 212 120 A 16 16 0 0 0 196 136 L 160 170\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"64\" y1=\"74\" x2=\"100\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"160\" y1=\"74\" x2=\"196\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"90\" x2=\"212\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"154\" x2=\"212\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polyline points=\"48,154 48,170 64,170\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-dasharray=\"2,2\"/><line x1=\"84\" y1=\"26\" x2=\"212\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-dasharray=\"3,2\"/><rect x=\"133.9\" y=\"17.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"148.0\" y=\"30.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">8 m</text><rect x=\"215.9\" y=\"51.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">3 m</text><rect x=\"193.9\" y=\"121.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"208.0\" y=\"134.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">6 m</text><text x=\"32\" y=\"166\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text><text x=\"50\" y=\"182\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text></svg>"
+              }
+            },
+            {
+              "explain": "Notice that \\(4\\) quarter-circles of radius \\(1\\text{ m}\\) combine to form \\(1\\) full circle of radius \\(r = 1\\text{ m}\\).",
+              "work": "4 \\times \\frac{1}{4} = 1",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 195\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"195\" fill=\"#ffffff\"/><path d=\"M 64 74 L 160 74 A 16 16 0 0 0 176 90 L 176 154 A 16 16 0 0 0 160 170 L 64 170 A 16 16 0 0 0 48 154 L 48 90 A 16 16 0 0 0 64 74 Z\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 48 90 L 84 56 A 16 16 0 0 0 100 40 L 196 40 A 16 16 0 0 0 212 56 L 212 120 A 16 16 0 0 0 196 136 L 160 170\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"64\" y1=\"74\" x2=\"100\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"160\" y1=\"74\" x2=\"196\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"90\" x2=\"212\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"154\" x2=\"212\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polyline points=\"48,154 48,170 64,170\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-dasharray=\"2,2\"/><line x1=\"84\" y1=\"26\" x2=\"212\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-dasharray=\"3,2\"/><rect x=\"133.9\" y=\"17.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"148.0\" y=\"30.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">8 m</text><rect x=\"215.9\" y=\"51.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">3 m</text><rect x=\"193.9\" y=\"121.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"208.0\" y=\"134.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">6 m</text><text x=\"32\" y=\"166\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text><text x=\"50\" y=\"182\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the area of that removed circle: \\(\\pi r^2 = \\pi(1^2) = \\pi\\).",
+              "work": "A_2 = \\pi \\times 1^2 = \\pi",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 195\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"195\" fill=\"#ffffff\"/><path d=\"M 64 74 L 160 74 A 16 16 0 0 0 176 90 L 176 154 A 16 16 0 0 0 160 170 L 64 170 A 16 16 0 0 0 48 154 L 48 90 A 16 16 0 0 0 64 74 Z\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 48 90 L 84 56 A 16 16 0 0 0 100 40 L 196 40 A 16 16 0 0 0 212 56 L 212 120 A 16 16 0 0 0 196 136 L 160 170\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"64\" y1=\"74\" x2=\"100\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"160\" y1=\"74\" x2=\"196\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"90\" x2=\"212\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"154\" x2=\"212\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polyline points=\"48,154 48,170 64,170\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-dasharray=\"2,2\"/><line x1=\"84\" y1=\"26\" x2=\"212\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-dasharray=\"3,2\"/><rect x=\"133.9\" y=\"17.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"148.0\" y=\"30.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">8 m</text><rect x=\"215.9\" y=\"51.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">3 m</text><rect x=\"193.9\" y=\"121.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"208.0\" y=\"134.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">6 m</text><text x=\"32\" y=\"166\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text><text x=\"50\" y=\"182\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract the removed circle area from the rectangle area in exact form.",
+              "work": "48 - \\pi",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 195\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"195\" fill=\"#ffffff\"/><path d=\"M 64 74 L 160 74 A 16 16 0 0 0 176 90 L 176 154 A 16 16 0 0 0 160 170 L 64 170 A 16 16 0 0 0 48 154 L 48 90 A 16 16 0 0 0 64 74 Z\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 48 90 L 84 56 A 16 16 0 0 0 100 40 L 196 40 A 16 16 0 0 0 212 56 L 212 120 A 16 16 0 0 0 196 136 L 160 170\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"64\" y1=\"74\" x2=\"100\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"160\" y1=\"74\" x2=\"196\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"90\" x2=\"212\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"154\" x2=\"212\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polyline points=\"48,154 48,170 64,170\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-dasharray=\"2,2\"/><line x1=\"84\" y1=\"26\" x2=\"212\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-dasharray=\"3,2\"/><rect x=\"133.9\" y=\"17.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"148.0\" y=\"30.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">8 m</text><rect x=\"215.9\" y=\"51.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">3 m</text><rect x=\"193.9\" y=\"121.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"208.0\" y=\"134.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">6 m</text><text x=\"32\" y=\"166\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text><text x=\"50\" y=\"182\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-d-1-ii",
+          "type": "mc",
+          "stem": "The cross-section (shaded in the diagram) is an \\(8\\text{ m} \\times 6\\text{ m}\\) rectangle with four quarter-circles of radius \\(1\\text{ m}\\) removed from each corner. Calculate the perimeter of the shaded region in exact form.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 195\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"195\" fill=\"#ffffff\"/><path d=\"M 64 74 L 160 74 A 16 16 0 0 0 176 90 L 176 154 A 16 16 0 0 0 160 170 L 64 170 A 16 16 0 0 0 48 154 L 48 90 A 16 16 0 0 0 64 74 Z\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 48 90 L 84 56 A 16 16 0 0 0 100 40 L 196 40 A 16 16 0 0 0 212 56 L 212 120 A 16 16 0 0 0 196 136 L 160 170\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"64\" y1=\"74\" x2=\"100\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"160\" y1=\"74\" x2=\"196\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"90\" x2=\"212\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"154\" x2=\"212\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polyline points=\"48,154 48,170 64,170\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-dasharray=\"2,2\"/><line x1=\"84\" y1=\"26\" x2=\"212\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-dasharray=\"3,2\"/><rect x=\"133.9\" y=\"17.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"148.0\" y=\"30.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 m</text><rect x=\"215.9\" y=\"51.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">3 m</text><rect x=\"193.9\" y=\"121.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"208.0\" y=\"134.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6 m</text><text x=\"32\" y=\"166\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text><text x=\"50\" y=\"182\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text></svg>"
+          },
+          "options": [
+            "\\((20 + \\pi)\\text{ m}\\)",
+            "\\((28 + 2\\pi)\\text{ m}\\)",
+            "\\((20 + 2\\pi)\\text{ m}\\)",
+            "\\((20 - 2\\pi)\\text{ m}\\)"
+          ],
+          "answer": 2,
+          "hint": "Each \\(8\\text{ m}\\) side loses \\(1\\text{ m}\\) at BOTH ends (leaving \\(6\\text{ m}\\)), and each \\(6\\text{ m}\\) side loses \\(1\\text{ m}\\) at BOTH ends (leaving \\(4\\text{ m}\\)). Then add the \\(4\\) quarter-circle arcs (\\(1\\) full circumference \\(2\\pi(1)\\))!",
+          "keyPoints": [
+            {
+              "text": "perimeter of the shaded region",
+              "note": "Sum the 4 shortened straight edges plus 4 quarter-circle arcs (\\(= 1\\) full circumference)."
+            },
+            {
+              "text": "exact form",
+              "note": "Combine straight edges (\\(20\\)) and curved edges (\\(2\\pi\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the two horizontal straight edges: each \\(8\\text{ m}\\) side has two \\(1\\text{ m}\\) corner cuts removed, leaving \\(8 - 1 - 1 = 6\\text{ m}\\) each.",
+              "work": "2 \\times (8 - 2) = 2 \\times 6 = 12",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 195\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"195\" fill=\"#ffffff\"/><path d=\"M 64 74 L 160 74 A 16 16 0 0 0 176 90 L 176 154 A 16 16 0 0 0 160 170 L 64 170 A 16 16 0 0 0 48 154 L 48 90 A 16 16 0 0 0 64 74 Z\" fill=\"#cbd5e1\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><path d=\"M 48 90 L 84 56 A 16 16 0 0 0 100 40 L 196 40 A 16 16 0 0 0 212 56 L 212 120 A 16 16 0 0 0 196 136 L 160 170\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"64\" y1=\"74\" x2=\"100\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"160\" y1=\"74\" x2=\"196\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"90\" x2=\"212\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"154\" x2=\"212\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polyline points=\"48,154 48,170 64,170\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-dasharray=\"2,2\"/><line x1=\"84\" y1=\"26\" x2=\"212\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-dasharray=\"3,2\"/><rect x=\"133.9\" y=\"17.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"148.0\" y=\"30.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 m</text><rect x=\"215.9\" y=\"51.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">3 m</text><rect x=\"193.9\" y=\"121.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"208.0\" y=\"134.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6 m</text><text x=\"32\" y=\"166\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text><text x=\"50\" y=\"182\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the two vertical straight edges: each \\(6\\text{ m}\\) side has two \\(1\\text{ m}\\) corner cuts removed, leaving \\(6 - 1 - 1 = 4\\text{ m}\\) each.",
+              "work": "2 \\times (6 - 2) = 2 \\times 4 = 8",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 195\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"195\" fill=\"#ffffff\"/><path d=\"M 64 74 L 160 74 A 16 16 0 0 0 176 90 L 176 154 A 16 16 0 0 0 160 170 L 64 170 A 16 16 0 0 0 48 154 L 48 90 A 16 16 0 0 0 64 74 Z\" fill=\"#cbd5e1\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><path d=\"M 48 90 L 84 56 A 16 16 0 0 0 100 40 L 196 40 A 16 16 0 0 0 212 56 L 212 120 A 16 16 0 0 0 196 136 L 160 170\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"64\" y1=\"74\" x2=\"100\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"160\" y1=\"74\" x2=\"196\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"90\" x2=\"212\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"154\" x2=\"212\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polyline points=\"48,154 48,170 64,170\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-dasharray=\"2,2\"/><line x1=\"84\" y1=\"26\" x2=\"212\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-dasharray=\"3,2\"/><rect x=\"133.9\" y=\"17.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"148.0\" y=\"30.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 m</text><rect x=\"215.9\" y=\"51.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">3 m</text><rect x=\"193.9\" y=\"121.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"208.0\" y=\"134.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6 m</text><text x=\"32\" y=\"166\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text><text x=\"50\" y=\"182\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the curved length of the four quarter-circle arcs (equal to one full circle circumference of radius \\(1\\text{ m}\\)).",
+              "work": "C = 2\\pi(1) = 2\\pi",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 195\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"195\" fill=\"#ffffff\"/><path d=\"M 64 74 L 160 74 A 16 16 0 0 0 176 90 L 176 154 A 16 16 0 0 0 160 170 L 64 170 A 16 16 0 0 0 48 154 L 48 90 A 16 16 0 0 0 64 74 Z\" fill=\"#cbd5e1\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><path d=\"M 48 90 L 84 56 A 16 16 0 0 0 100 40 L 196 40 A 16 16 0 0 0 212 56 L 212 120 A 16 16 0 0 0 196 136 L 160 170\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"64\" y1=\"74\" x2=\"100\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"160\" y1=\"74\" x2=\"196\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"90\" x2=\"212\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"154\" x2=\"212\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polyline points=\"48,154 48,170 64,170\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-dasharray=\"2,2\"/><line x1=\"84\" y1=\"26\" x2=\"212\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-dasharray=\"3,2\"/><rect x=\"133.9\" y=\"17.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"148.0\" y=\"30.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 m</text><rect x=\"215.9\" y=\"51.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">3 m</text><rect x=\"193.9\" y=\"121.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"208.0\" y=\"134.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6 m</text><text x=\"32\" y=\"166\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text><text x=\"50\" y=\"182\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text></svg>"
+              }
+            },
+            {
+              "explain": "Add the straight edges (\\(12 + 8 = 20\\)) and the curved arcs (\\(2\\pi\\)) in exact form.",
+              "work": "20 + 2\\pi",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 195\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"195\" fill=\"#ffffff\"/><path d=\"M 64 74 L 160 74 A 16 16 0 0 0 176 90 L 176 154 A 16 16 0 0 0 160 170 L 64 170 A 16 16 0 0 0 48 154 L 48 90 A 16 16 0 0 0 64 74 Z\" fill=\"#cbd5e1\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><path d=\"M 48 90 L 84 56 A 16 16 0 0 0 100 40 L 196 40 A 16 16 0 0 0 212 56 L 212 120 A 16 16 0 0 0 196 136 L 160 170\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"64\" y1=\"74\" x2=\"100\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"160\" y1=\"74\" x2=\"196\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"90\" x2=\"212\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"154\" x2=\"212\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polyline points=\"48,154 48,170 64,170\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-dasharray=\"2,2\"/><line x1=\"84\" y1=\"26\" x2=\"212\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-dasharray=\"3,2\"/><rect x=\"133.9\" y=\"17.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"148.0\" y=\"30.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 m</text><rect x=\"215.9\" y=\"51.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">3 m</text><rect x=\"193.9\" y=\"121.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"208.0\" y=\"134.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6 m</text><text x=\"32\" y=\"166\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text><text x=\"50\" y=\"182\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text></svg>"
               }
             }
           ],

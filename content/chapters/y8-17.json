@@ -7745,6 +7745,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-a-1",
+          "type": "mc",
+          "stem": "Fully factorise \\(5t^4k^3 - 10tk^3\\).",
+          "options": [
+            "\\(5tk^3(t^3 - 2)\\)",
+            "\\(5k^3(t^4 - 2t)\\)",
+            "\\(5t(t^3k^3 - 2k^3)\\)",
+            "\\(5tk^3(t^3 - 2t)\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the HCF of BOTH the numbers (\\(5\\)) AND each pronumeral: take the lowest power of \\(t\\) (which is \\(t^1\\)) and the lowest power of \\(k\\) (which is \\(k^3\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(5t^4k^3 - 10tk^3\\)",
+              "note": "Take out the full HCF \\(5tk^3\\), then divide each term by \\(5tk^3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the numerical HCF of \\(5\\) and \\(10\\), which is \\(5\\).",
+              "work": "\\text{HCF}(5, 10) = 5"
+            },
+            {
+              "explain": "Find the highest common powers of \\(t\\) and \\(k\\): \\(t^1\\) divides both \\(t^4\\) and \\(t\\), and \\(k^3\\) divides both terms.",
+              "work": "\\text{HCF} = 5tk^3"
+            },
+            {
+              "explain": "Divide each term by \\(5tk^3\\): \\(\\frac{5t^4k^3}{5tk^3} = t^3\\) and \\(\\frac{-10tk^3}{5tk^3} = -2\\).",
+              "work": "5tk^3(t^3 - 2)"
+            },
+            {
+              "explain": "Check by expanding: \\(5tk^3 \\cdot t^3 - 5tk^3 \\cdot 2 = 5t^4k^3 - 10tk^3\\).",
+              "work": "5tk^3(t^3 - 2)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-b-3",
+          "type": "mc",
+          "stem": "Fully factorise \\(16wx^2 - wy^2\\).",
+          "options": [
+            "\\(w(4x - y)(4x + y)\\)",
+            "\\(w(16x^2 - y^2)\\)",
+            "\\(w(4x - y)^2\\)",
+            "\\((4wx - wy)(4wx + wy)\\)"
+          ],
+          "answer": 0,
+          "hint": "Always check for a common factor FIRST (\\(w\\)), then factorise what remains inside using the difference of two squares: \\(a^2 - b^2 = (a - b)(a + b)\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(16wx^2 - wy^2\\)",
+              "note": "Take out the common factor \\(w\\), then apply difference of two squares to \\((4x)^2 - y^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out the highest common factor \\(w\\) from both terms.",
+              "work": "w(16x^2 - y^2)"
+            },
+            {
+              "explain": "Recognise \\(16x^2 = (4x)^2\\), so inside the brackets is a difference of two squares.",
+              "work": "w((4x)^2 - y^2)"
+            },
+            {
+              "explain": "Apply the difference of two squares identity \\(A^2 - B^2 = (A - B)(A + B)\\) with \\(A = 4x\\) and \\(B = y\\).",
+              "work": "w(4x - y)(4x + y)"
+            },
+            {
+              "explain": "Verify by expanding: \\(w(16x^2 + 4xy - 4xy - y^2) = 16wx^2 - wy^2\\).",
+              "work": "w(4x - y)(4x + y)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

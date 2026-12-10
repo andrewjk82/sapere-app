@@ -5399,6 +5399,68 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-a-4",
+          "type": "mc",
+          "stem": "The line \\(l\\) intersects the \\(x\\)-axis at \\(x = 2\\) and the \\(y\\)-axis at \\(y = -1\\), and passes through \\((4, 1)\\). What is the equation of line \\(l\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 165\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"165\" fill=\"#ffffff\"/><line x1=\"20\" y1=\"96\" x2=\"244\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 238 92 L 246 96 L 238 100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"92\" y1=\"154\" x2=\"92\" y2=\"14\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 88 20 L 92 12 L 96 20\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"32\" y1=\"145.5\" x2=\"224\" y2=\"57.5\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><circle cx=\"188\" cy=\"74\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"80\" y=\"22\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">y</text><text x=\"242\" y=\"110\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"96\" y=\"130\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#1e293b\">−1</text><text x=\"140\" y=\"111\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#1e293b\">2</text><text x=\"188\" y=\"66\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#1e293b\">(4, 1)</text><text x=\"26\" y=\"136\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">Line <tspan font-style=\"italic\">l</tspan></text></svg>"
+          },
+          "options": [
+            "\\(y = -\\frac{1}{2}x - 1\\)",
+            "\\(y = 2x - 1\\)",
+            "\\(y = \\frac{1}{2}x + 2\\)",
+            "\\(y = \\frac{1}{2}x - 1\\)"
+          ],
+          "answer": 3,
+          "hint": "Use \\(y = mx + b\\): read the \\(y\\)-intercept directly (\\(b = -1\\)), and find the gradient \\(m = \\frac{\\text{rise}}{\\text{run}}\\) from \\((2, 0)\\) to \\((4, 1)\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(x\\)-axis at \\(x = 2\\)",
+              "note": "Point \\((2, 0)\\) lies on the line."
+            },
+            {
+              "text": "\\(y\\)-axis at \\(y = -1\\)",
+              "note": "The \\(y\\)-intercept is \\(b = -1\\) at \\((0, -1)\\)."
+            },
+            {
+              "text": "\\((4, 1)\\)",
+              "note": "Use \\((2, 0)\\) and \\((4, 1)\\) to compute gradient \\(m = \\frac{1 - 0}{4 - 2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the \\(y\\)-intercept directly from where line \\(l\\) crosses the \\(y\\)-axis (highlighted in red): \\(b = -1\\).",
+              "work": "b = -1",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 165\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"165\" fill=\"#ffffff\"/><line x1=\"20\" y1=\"96\" x2=\"244\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 238 92 L 246 96 L 238 100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"92\" y1=\"154\" x2=\"92\" y2=\"14\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 88 20 L 92 12 L 96 20\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"32\" y1=\"145.5\" x2=\"224\" y2=\"57.5\" stroke=\"#2563eb\" stroke-width=\"2.3\"/><circle cx=\"188\" cy=\"74\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"92\" cy=\"118\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"140\" cy=\"96\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"80\" y=\"22\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">y</text><text x=\"242\" y=\"110\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"96\" y=\"130\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#dc2626\">−1</text><text x=\"140\" y=\"111\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#2563eb\">2</text><text x=\"188\" y=\"66\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#1e293b\">(4, 1)</text><text x=\"26\" y=\"136\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">Line <tspan font-style=\"italic\">l</tspan></text></svg>"
+              }
+            },
+            {
+              "explain": "Use the points \\((2, 0)\\) and \\((4, 1)\\) to find the rise and run along line \\(l\\).",
+              "work": "\\text{rise} = 1 - 0 = 1, \\quad \\text{run} = 4 - 2 = 2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 165\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"165\" fill=\"#ffffff\"/><line x1=\"20\" y1=\"96\" x2=\"244\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 238 92 L 246 96 L 238 100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"92\" y1=\"154\" x2=\"92\" y2=\"14\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 88 20 L 92 12 L 96 20\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"32\" y1=\"145.5\" x2=\"224\" y2=\"57.5\" stroke=\"#2563eb\" stroke-width=\"2.3\"/><line x1=\"140\" y1=\"96\" x2=\"188\" y2=\"96\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-dasharray=\"4,2\"/><line x1=\"188\" y1=\"96\" x2=\"188\" y2=\"74\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4,2\"/><rect x=\"138.4\" y=\"101.5\" width=\"51.1\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"164.0\" y=\"113.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">run = 2</text><rect x=\"185.4\" y=\"76.5\" width=\"57.3\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"214.0\" y=\"88.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">rise = 1</text><circle cx=\"188\" cy=\"74\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"80\" y=\"22\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">y</text><text x=\"242\" y=\"110\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"96\" y=\"130\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#1e293b\">−1</text><text x=\"140\" y=\"111\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#1e293b\">2</text><text x=\"188\" y=\"66\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#1e293b\">(4, 1)</text><text x=\"26\" y=\"136\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">Line <tspan font-style=\"italic\">l</tspan></text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the gradient \\(m = \\frac{\\text{rise}}{\\text{run}}\\).",
+              "work": "m = \\frac{1}{2}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 165\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"165\" fill=\"#ffffff\"/><line x1=\"20\" y1=\"96\" x2=\"244\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 238 92 L 246 96 L 238 100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"92\" y1=\"154\" x2=\"92\" y2=\"14\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 88 20 L 92 12 L 96 20\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"32\" y1=\"145.5\" x2=\"224\" y2=\"57.5\" stroke=\"#2563eb\" stroke-width=\"2.3\"/><line x1=\"140\" y1=\"96\" x2=\"188\" y2=\"96\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-dasharray=\"4,2\"/><line x1=\"188\" y1=\"96\" x2=\"188\" y2=\"74\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4,2\"/><rect x=\"138.4\" y=\"101.5\" width=\"51.1\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"164.0\" y=\"113.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">run = 2</text><rect x=\"185.4\" y=\"76.5\" width=\"57.3\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"214.0\" y=\"88.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">rise = 1</text><circle cx=\"188\" cy=\"74\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"80\" y=\"22\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">y</text><text x=\"242\" y=\"110\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"96\" y=\"130\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#1e293b\">−1</text><text x=\"140\" y=\"111\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#1e293b\">2</text><text x=\"188\" y=\"66\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#1e293b\">(4, 1)</text><text x=\"26\" y=\"136\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">Line <tspan font-style=\"italic\">l</tspan></text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(m = \\frac{1}{2}\\) and \\(b = -1\\) into \\(y = mx + b\\), and check \\((4, 1)\\): \\(\\frac{1}{2}(4) - 1 = 1\\).",
+              "work": "y = \\frac{1}{2}x - 1",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 165\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"165\" fill=\"#ffffff\"/><line x1=\"20\" y1=\"96\" x2=\"244\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 238 92 L 246 96 L 238 100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"92\" y1=\"154\" x2=\"92\" y2=\"14\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 88 20 L 92 12 L 96 20\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"32\" y1=\"145.5\" x2=\"224\" y2=\"57.5\" stroke=\"#2563eb\" stroke-width=\"2.3\"/><line x1=\"140\" y1=\"96\" x2=\"188\" y2=\"96\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-dasharray=\"4,2\"/><line x1=\"188\" y1=\"96\" x2=\"188\" y2=\"74\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4,2\"/><rect x=\"138.4\" y=\"101.5\" width=\"51.1\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"164.0\" y=\"113.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">run = 2</text><rect x=\"185.4\" y=\"76.5\" width=\"57.3\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"214.0\" y=\"88.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">rise = 1</text><circle cx=\"188\" cy=\"74\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"80\" y=\"22\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">y</text><text x=\"242\" y=\"110\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"96\" y=\"130\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#1e293b\">−1</text><text x=\"140\" y=\"111\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#1e293b\">2</text><text x=\"188\" y=\"66\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#1e293b\">(4, 1)</text><text x=\"26\" y=\"136\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">Line <tspan font-style=\"italic\">l</tspan></text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

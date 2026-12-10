@@ -6346,6 +6346,181 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-a-2",
+          "type": "mc",
+          "stem": "Solve \\(5x^2 = 20\\).",
+          "options": [
+            "\\(x = 2\\) only",
+            "\\(x = 2\\) or \\(x = -2\\)",
+            "\\(x = 4\\) or \\(x = -4\\)",
+            "\\(x = \\sqrt{20}\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide both sides by \\(5\\) to get \\(x^2 = 4\\). Remember that BOTH \\(2^2 = 4\\) and \\((-2)^2 = 4\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(5x^2 = 20\\)",
+              "note": "Divide by \\(5\\) first, then take both positive and negative square roots."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide both sides of the equation by \\(5\\) to isolate \\(x^2\\).",
+              "work": "x^2 = \\frac{20}{5}"
+            },
+            {
+              "explain": "Simplify the right-hand side: \\(20 \\div 5 = 4\\).",
+              "work": "x^2 = 4"
+            },
+            {
+              "explain": "Take the square root of both sides, remembering a squared equation has both \\(+\\) and \\(-\\) solutions.",
+              "work": "x = \\pm\\sqrt{4} = \\pm 2"
+            },
+            {
+              "explain": "Check both roots: \\(5(2)^2 = 20\\) and \\(5(-2)^2 = 20\\).",
+              "work": "x = 2 \\text{ or } x = -2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-b-2a",
+          "type": "mc",
+          "stem": "Solve \\(3j - 5 = 13 - 7j\\).",
+          "options": [
+            "\\(j = -2\\)",
+            "\\(j = \\frac{4}{5}\\)",
+            "\\(j = \\frac{9}{5}\\)",
+            "\\(j = 2\\)"
+          ],
+          "answer": 2,
+          "hint": "Add \\(7j\\) to both sides to collect \\(j\\)-terms on the left (\\(10j\\)), and add \\(5\\) to both sides to collect constants on the right (\\(18\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(3j - 5 = 13 - 7j\\)",
+              "note": "Move \\(-7j\\) to the left as \\(+7j\\) and \\(-5\\) to the right as \\(+5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add \\(7j\\) to both sides so all \\(j\\)-terms are on the left.",
+              "work": "3j + 7j - 5 = 13"
+            },
+            {
+              "explain": "Combine \\(3j + 7j = 10j\\), then add \\(5\\) to both sides.",
+              "work": "10j = 13 + 5 = 18"
+            },
+            {
+              "explain": "Divide both sides by \\(10\\) to isolate \\(j\\).",
+              "work": "j = \\frac{18}{10}"
+            },
+            {
+              "explain": "Simplify the fraction by dividing numerator and denominator by \\(2\\) (also equals \\(1.8\\)).",
+              "work": "j = \\frac{9}{5}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-b-2b",
+          "type": "mc",
+          "stem": "Solve \\(1 - 3x \\ge \\frac{4x + 1}{3}\\).",
+          "options": [
+            "\\(x \\le \\frac{2}{5}\\)",
+            "\\(x \\ge \\frac{2}{13}\\)",
+            "\\(x \\le -\\frac{2}{13}\\)",
+            "\\(x \\le \\frac{2}{13}\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply both sides by positive \\(3\\) first to clear the fraction (sign stays \\(\\ge\\)), collect \\(x\\)-terms, and remember to FLIP the inequality sign if you divide by a negative number!",
+          "keyPoints": [
+            {
+              "text": "\\(1 - 3x \\ge \\frac{4x + 1}{3}\\)",
+              "note": "Multiply by \\(3\\) to get \\(3 - 9x \\ge 4x + 1\\), then solve carefully."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides by positive \\(3\\) to clear the denominator (inequality direction stays unchanged).",
+              "work": "3(1 - 3x) \\ge 4x + 1"
+            },
+            {
+              "explain": "Expand the left-hand side: \\(3 \\times 1 - 3 \\times 3x = 3 - 9x\\).",
+              "work": "3 - 9x \\ge 4x + 1"
+            },
+            {
+              "explain": "Add \\(9x\\) to both sides and subtract \\(1\\) from both sides so the \\(x\\)-coefficient stays positive.",
+              "work": "3 - 1 \\ge 4x + 9x \\implies 2 \\ge 13x"
+            },
+            {
+              "explain": "Divide both sides by positive \\(13\\) and read from \\(x\\): \\(x \\le \\frac{2}{13}\\).",
+              "work": "x \\le \\frac{2}{13}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-e-1-ii",
+          "type": "mc",
+          "stem": "Using the hexagonal paving stone rule \\(w = 4p + 2\\), if \\(98\\text{ metres}\\) of wood are needed for the border, how many hexagonal paving stones are used?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 125\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"125\" fill=\"#ffffff\"/><line x1=\"70.0\" y1=\"44.0\" x2=\"58.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"58.0\" y1=\"64.8\" x2=\"34.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"34.0\" y1=\"64.8\" x2=\"22.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"22.0\" y1=\"44.0\" x2=\"34.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"34.0\" y1=\"23.2\" x2=\"58.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"58.0\" y1=\"23.2\" x2=\"70.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"106.0\" y1=\"64.8\" x2=\"94.0\" y2=\"85.6\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"94.0\" y1=\"85.6\" x2=\"70.0\" y2=\"85.6\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"70.0\" y1=\"85.6\" x2=\"58.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"70.0\" y1=\"44.0\" x2=\"94.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"94.0\" y1=\"44.0\" x2=\"106.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"142.0\" y1=\"44.0\" x2=\"130.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"130.0\" y1=\"64.8\" x2=\"106.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"94.0\" y1=\"44.0\" x2=\"106.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"106.0\" y1=\"23.2\" x2=\"130.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"130.0\" y1=\"23.2\" x2=\"142.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"178.0\" y1=\"64.8\" x2=\"166.0\" y2=\"85.6\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"166.0\" y1=\"85.6\" x2=\"142.0\" y2=\"85.6\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"142.0\" y1=\"85.6\" x2=\"130.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"142.0\" y1=\"44.0\" x2=\"166.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"166.0\" y1=\"44.0\" x2=\"178.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"214.0\" y1=\"44.0\" x2=\"202.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"202.0\" y1=\"64.8\" x2=\"178.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"166.0\" y1=\"44.0\" x2=\"178.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"178.0\" y1=\"23.2\" x2=\"202.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"202.0\" y1=\"23.2\" x2=\"214.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/></svg>"
+          },
+          "options": [
+            "\\(25\\)",
+            "\\(24\\)",
+            "\\(22\\)",
+            "\\(16\\)"
+          ],
+          "answer": 1,
+          "hint": "Substitute \\(w = 98\\) into \\(w = 4p + 2\\), subtract \\(2\\) from both sides, and divide by \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "\\(w = 4p + 2\\)",
+              "note": "Substitute \\(w = 98\\) and solve for \\(p\\)."
+            },
+            {
+              "text": "\\(98\\text{ metres}\\) of wood",
+              "note": "\\(4p + 2 = 98 \\implies 4p = 96\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(w = 98\\) into the border equation \\(w = 4p + 2\\).",
+              "work": "98 = 4p + 2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 125\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"125\" fill=\"#ffffff\"/><line x1=\"70.0\" y1=\"44.0\" x2=\"58.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"58.0\" y1=\"64.8\" x2=\"34.0\" y2=\"64.8\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"34.0\" y1=\"64.8\" x2=\"22.0\" y2=\"44.0\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"22.0\" y1=\"44.0\" x2=\"34.0\" y2=\"23.2\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"34.0\" y1=\"23.2\" x2=\"58.0\" y2=\"23.2\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"58.0\" y1=\"23.2\" x2=\"70.0\" y2=\"44.0\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"106.0\" y1=\"64.8\" x2=\"94.0\" y2=\"85.6\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"94.0\" y1=\"85.6\" x2=\"70.0\" y2=\"85.6\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"70.0\" y1=\"85.6\" x2=\"58.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"70.0\" y1=\"44.0\" x2=\"94.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"94.0\" y1=\"44.0\" x2=\"106.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"142.0\" y1=\"44.0\" x2=\"130.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"130.0\" y1=\"64.8\" x2=\"106.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"94.0\" y1=\"44.0\" x2=\"106.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"106.0\" y1=\"23.2\" x2=\"130.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"130.0\" y1=\"23.2\" x2=\"142.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"178.0\" y1=\"64.8\" x2=\"166.0\" y2=\"85.6\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"166.0\" y1=\"85.6\" x2=\"142.0\" y2=\"85.6\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"142.0\" y1=\"85.6\" x2=\"130.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"142.0\" y1=\"44.0\" x2=\"166.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"166.0\" y1=\"44.0\" x2=\"178.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"214.0\" y1=\"44.0\" x2=\"202.0\" y2=\"64.8\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"202.0\" y1=\"64.8\" x2=\"178.0\" y2=\"64.8\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"166.0\" y1=\"44.0\" x2=\"178.0\" y2=\"23.2\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"178.0\" y1=\"23.2\" x2=\"202.0\" y2=\"23.2\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"202.0\" y1=\"23.2\" x2=\"214.0\" y2=\"44.0\" stroke=\"#2563eb\" stroke-width=\"2.2\"/></svg>"
+              }
+            },
+            {
+              "explain": "Subtract \\(2\\) from both sides (removing the two extra end sides).",
+              "work": "98 - 2 = 4p \\implies 96 = 4p",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 125\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"125\" fill=\"#ffffff\"/><line x1=\"70.0\" y1=\"44.0\" x2=\"58.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"58.0\" y1=\"64.8\" x2=\"34.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"34.0\" y1=\"64.8\" x2=\"22.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"22.0\" y1=\"44.0\" x2=\"34.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"34.0\" y1=\"23.2\" x2=\"58.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"58.0\" y1=\"23.2\" x2=\"70.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"106.0\" y1=\"64.8\" x2=\"94.0\" y2=\"85.6\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"94.0\" y1=\"85.6\" x2=\"70.0\" y2=\"85.6\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"70.0\" y1=\"85.6\" x2=\"58.0\" y2=\"64.8\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"70.0\" y1=\"44.0\" x2=\"94.0\" y2=\"44.0\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"94.0\" y1=\"44.0\" x2=\"106.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"142.0\" y1=\"44.0\" x2=\"130.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"130.0\" y1=\"64.8\" x2=\"106.0\" y2=\"64.8\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"94.0\" y1=\"44.0\" x2=\"106.0\" y2=\"23.2\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"106.0\" y1=\"23.2\" x2=\"130.0\" y2=\"23.2\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"130.0\" y1=\"23.2\" x2=\"142.0\" y2=\"44.0\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"178.0\" y1=\"64.8\" x2=\"166.0\" y2=\"85.6\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"166.0\" y1=\"85.6\" x2=\"142.0\" y2=\"85.6\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"142.0\" y1=\"85.6\" x2=\"130.0\" y2=\"64.8\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"142.0\" y1=\"44.0\" x2=\"166.0\" y2=\"44.0\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"166.0\" y1=\"44.0\" x2=\"178.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"214.0\" y1=\"44.0\" x2=\"202.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"202.0\" y1=\"64.8\" x2=\"178.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"166.0\" y1=\"44.0\" x2=\"178.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"178.0\" y1=\"23.2\" x2=\"202.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"202.0\" y1=\"23.2\" x2=\"214.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/></svg>"
+              }
+            },
+            {
+              "explain": "Divide both sides by \\(4\\) to find the number of pavers \\(p\\).",
+              "work": "p = \\frac{96}{4} = 24",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 125\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"125\" fill=\"#ffffff\"/><line x1=\"70.0\" y1=\"44.0\" x2=\"58.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"58.0\" y1=\"64.8\" x2=\"34.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"34.0\" y1=\"64.8\" x2=\"22.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"22.0\" y1=\"44.0\" x2=\"34.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"34.0\" y1=\"23.2\" x2=\"58.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"58.0\" y1=\"23.2\" x2=\"70.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"106.0\" y1=\"64.8\" x2=\"94.0\" y2=\"85.6\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"94.0\" y1=\"85.6\" x2=\"70.0\" y2=\"85.6\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"70.0\" y1=\"85.6\" x2=\"58.0\" y2=\"64.8\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"70.0\" y1=\"44.0\" x2=\"94.0\" y2=\"44.0\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"94.0\" y1=\"44.0\" x2=\"106.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"142.0\" y1=\"44.0\" x2=\"130.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"130.0\" y1=\"64.8\" x2=\"106.0\" y2=\"64.8\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"94.0\" y1=\"44.0\" x2=\"106.0\" y2=\"23.2\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"106.0\" y1=\"23.2\" x2=\"130.0\" y2=\"23.2\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"130.0\" y1=\"23.2\" x2=\"142.0\" y2=\"44.0\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"178.0\" y1=\"64.8\" x2=\"166.0\" y2=\"85.6\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"166.0\" y1=\"85.6\" x2=\"142.0\" y2=\"85.6\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"142.0\" y1=\"85.6\" x2=\"130.0\" y2=\"64.8\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"142.0\" y1=\"44.0\" x2=\"166.0\" y2=\"44.0\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"166.0\" y1=\"44.0\" x2=\"178.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"214.0\" y1=\"44.0\" x2=\"202.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"202.0\" y1=\"64.8\" x2=\"178.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"166.0\" y1=\"44.0\" x2=\"178.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"178.0\" y1=\"23.2\" x2=\"202.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"202.0\" y1=\"23.2\" x2=\"214.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/></svg>"
+              }
+            },
+            {
+              "explain": "Verify by substituting back: \\(4(24) + 2 = 96 + 2 = 98\\text{ m}\\).",
+              "work": "4(24) + 2 = 98",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 125\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"125\" fill=\"#ffffff\"/><line x1=\"70.0\" y1=\"44.0\" x2=\"58.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"58.0\" y1=\"64.8\" x2=\"34.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"34.0\" y1=\"64.8\" x2=\"22.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"22.0\" y1=\"44.0\" x2=\"34.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"34.0\" y1=\"23.2\" x2=\"58.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"58.0\" y1=\"23.2\" x2=\"70.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"106.0\" y1=\"64.8\" x2=\"94.0\" y2=\"85.6\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"94.0\" y1=\"85.6\" x2=\"70.0\" y2=\"85.6\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"70.0\" y1=\"85.6\" x2=\"58.0\" y2=\"64.8\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"70.0\" y1=\"44.0\" x2=\"94.0\" y2=\"44.0\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"94.0\" y1=\"44.0\" x2=\"106.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"142.0\" y1=\"44.0\" x2=\"130.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"130.0\" y1=\"64.8\" x2=\"106.0\" y2=\"64.8\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"94.0\" y1=\"44.0\" x2=\"106.0\" y2=\"23.2\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"106.0\" y1=\"23.2\" x2=\"130.0\" y2=\"23.2\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"130.0\" y1=\"23.2\" x2=\"142.0\" y2=\"44.0\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"178.0\" y1=\"64.8\" x2=\"166.0\" y2=\"85.6\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"166.0\" y1=\"85.6\" x2=\"142.0\" y2=\"85.6\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"142.0\" y1=\"85.6\" x2=\"130.0\" y2=\"64.8\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"142.0\" y1=\"44.0\" x2=\"166.0\" y2=\"44.0\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"166.0\" y1=\"44.0\" x2=\"178.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"214.0\" y1=\"44.0\" x2=\"202.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"202.0\" y1=\"64.8\" x2=\"178.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"166.0\" y1=\"44.0\" x2=\"178.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"178.0\" y1=\"23.2\" x2=\"202.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"202.0\" y1=\"23.2\" x2=\"214.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -10545,6 +10720,111 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-e-1-i",
+          "type": "mc",
+          "stem": "Regular hexagonal paving stones of side length \\(1\\text{ m}\\) are laid to form a continuous pathway, bordered on the outside by \\(1\\text{ m}\\) lengths of wood (the diagram shows \\(5\\) pavers needing \\(22\\) pieces of wood). If there are \\(p\\) pavers used and \\(w\\) metres of wood used, write an equation in terms of \\(p\\) and \\(w\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 125\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"125\" fill=\"#ffffff\"/><line x1=\"70.0\" y1=\"44.0\" x2=\"58.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"58.0\" y1=\"64.8\" x2=\"34.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"34.0\" y1=\"64.8\" x2=\"22.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"22.0\" y1=\"44.0\" x2=\"34.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"34.0\" y1=\"23.2\" x2=\"58.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"58.0\" y1=\"23.2\" x2=\"70.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"106.0\" y1=\"64.8\" x2=\"94.0\" y2=\"85.6\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"94.0\" y1=\"85.6\" x2=\"70.0\" y2=\"85.6\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"70.0\" y1=\"85.6\" x2=\"58.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"70.0\" y1=\"44.0\" x2=\"94.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"94.0\" y1=\"44.0\" x2=\"106.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"142.0\" y1=\"44.0\" x2=\"130.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"130.0\" y1=\"64.8\" x2=\"106.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"94.0\" y1=\"44.0\" x2=\"106.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"106.0\" y1=\"23.2\" x2=\"130.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"130.0\" y1=\"23.2\" x2=\"142.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"178.0\" y1=\"64.8\" x2=\"166.0\" y2=\"85.6\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"166.0\" y1=\"85.6\" x2=\"142.0\" y2=\"85.6\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"142.0\" y1=\"85.6\" x2=\"130.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"142.0\" y1=\"44.0\" x2=\"166.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"166.0\" y1=\"44.0\" x2=\"178.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"214.0\" y1=\"44.0\" x2=\"202.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"202.0\" y1=\"64.8\" x2=\"178.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"166.0\" y1=\"44.0\" x2=\"178.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"178.0\" y1=\"23.2\" x2=\"202.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"202.0\" y1=\"23.2\" x2=\"214.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/></svg>"
+          },
+          "options": [
+            "\\(w = 4p + 2\\)",
+            "\\(w = 5p + 1\\)",
+            "\\(w = 6p - 2\\)",
+            "\\(w = 4p + 6\\)"
+          ],
+          "answer": 0,
+          "hint": "Look at how each hexagon contributes to the outer border: the two end pavers each have \\(5\\) exposed sides, while each middle paver has \\(4\\) exposed sides (or notice \\(1\\) paver gives \\(6\\), and each extra paver adds \\(4\\)!) Check with \\(p = 5 \\implies w = 22\\).",
+          "keyPoints": [
+            {
+              "text": "\\(5\\) pavers needing \\(22\\) pieces of wood",
+              "note": "Test your formula with \\(p = 5\\): it must give \\(w = 22\\)."
+            },
+            {
+              "text": "equation in terms of \\(p\\) and \\(w\\)",
+              "note": "Each middle paver contributes \\(4\\) outer sides, and the two ends add \\(1\\) extra each (\\(+2\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count the exposed blue outer sides on the \\(2\\) end hexagons: each end shares only \\(1\\) side, so each end has \\(5\\) outer sides (\\(5 + 5 = 10\\)).",
+              "work": "2 \\times 5 = 10",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 125\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"125\" fill=\"#ffffff\"/><line x1=\"70.0\" y1=\"44.0\" x2=\"58.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"58.0\" y1=\"64.8\" x2=\"34.0\" y2=\"64.8\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"34.0\" y1=\"64.8\" x2=\"22.0\" y2=\"44.0\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"22.0\" y1=\"44.0\" x2=\"34.0\" y2=\"23.2\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"34.0\" y1=\"23.2\" x2=\"58.0\" y2=\"23.2\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"58.0\" y1=\"23.2\" x2=\"70.0\" y2=\"44.0\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"106.0\" y1=\"64.8\" x2=\"94.0\" y2=\"85.6\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"94.0\" y1=\"85.6\" x2=\"70.0\" y2=\"85.6\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"70.0\" y1=\"85.6\" x2=\"58.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"70.0\" y1=\"44.0\" x2=\"94.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"94.0\" y1=\"44.0\" x2=\"106.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"142.0\" y1=\"44.0\" x2=\"130.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"130.0\" y1=\"64.8\" x2=\"106.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"94.0\" y1=\"44.0\" x2=\"106.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"106.0\" y1=\"23.2\" x2=\"130.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"130.0\" y1=\"23.2\" x2=\"142.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"178.0\" y1=\"64.8\" x2=\"166.0\" y2=\"85.6\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"166.0\" y1=\"85.6\" x2=\"142.0\" y2=\"85.6\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"142.0\" y1=\"85.6\" x2=\"130.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"142.0\" y1=\"44.0\" x2=\"166.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"166.0\" y1=\"44.0\" x2=\"178.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"214.0\" y1=\"44.0\" x2=\"202.0\" y2=\"64.8\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"202.0\" y1=\"64.8\" x2=\"178.0\" y2=\"64.8\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"166.0\" y1=\"44.0\" x2=\"178.0\" y2=\"23.2\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"178.0\" y1=\"23.2\" x2=\"202.0\" y2=\"23.2\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"202.0\" y1=\"23.2\" x2=\"214.0\" y2=\"44.0\" stroke=\"#2563eb\" stroke-width=\"2.2\"/></svg>"
+              }
+            },
+            {
+              "explain": "Count the exposed green outer sides on each of the \\((p - 2)\\) middle hexagons: each shares \\(2\\) sides, leaving \\(6 - 2 = 4\\) outer sides each.",
+              "work": "4(p - 2) = 4p - 8",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 125\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"125\" fill=\"#ffffff\"/><line x1=\"70.0\" y1=\"44.0\" x2=\"58.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"58.0\" y1=\"64.8\" x2=\"34.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"34.0\" y1=\"64.8\" x2=\"22.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"22.0\" y1=\"44.0\" x2=\"34.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"34.0\" y1=\"23.2\" x2=\"58.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"58.0\" y1=\"23.2\" x2=\"70.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"106.0\" y1=\"64.8\" x2=\"94.0\" y2=\"85.6\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"94.0\" y1=\"85.6\" x2=\"70.0\" y2=\"85.6\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"70.0\" y1=\"85.6\" x2=\"58.0\" y2=\"64.8\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"70.0\" y1=\"44.0\" x2=\"94.0\" y2=\"44.0\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"94.0\" y1=\"44.0\" x2=\"106.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"142.0\" y1=\"44.0\" x2=\"130.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"130.0\" y1=\"64.8\" x2=\"106.0\" y2=\"64.8\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"94.0\" y1=\"44.0\" x2=\"106.0\" y2=\"23.2\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"106.0\" y1=\"23.2\" x2=\"130.0\" y2=\"23.2\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"130.0\" y1=\"23.2\" x2=\"142.0\" y2=\"44.0\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"178.0\" y1=\"64.8\" x2=\"166.0\" y2=\"85.6\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"166.0\" y1=\"85.6\" x2=\"142.0\" y2=\"85.6\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"142.0\" y1=\"85.6\" x2=\"130.0\" y2=\"64.8\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"142.0\" y1=\"44.0\" x2=\"166.0\" y2=\"44.0\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"166.0\" y1=\"44.0\" x2=\"178.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"214.0\" y1=\"44.0\" x2=\"202.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"202.0\" y1=\"64.8\" x2=\"178.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"166.0\" y1=\"44.0\" x2=\"178.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"178.0\" y1=\"23.2\" x2=\"202.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"202.0\" y1=\"23.2\" x2=\"214.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/></svg>"
+              }
+            },
+            {
+              "explain": "Add the end sides and middle sides together to get total wood \\(w\\).",
+              "work": "w = 10 + 4p - 8 = 4p + 2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 125\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"125\" fill=\"#ffffff\"/><line x1=\"70.0\" y1=\"44.0\" x2=\"58.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"58.0\" y1=\"64.8\" x2=\"34.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"34.0\" y1=\"64.8\" x2=\"22.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"22.0\" y1=\"44.0\" x2=\"34.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"34.0\" y1=\"23.2\" x2=\"58.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"58.0\" y1=\"23.2\" x2=\"70.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"106.0\" y1=\"64.8\" x2=\"94.0\" y2=\"85.6\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"94.0\" y1=\"85.6\" x2=\"70.0\" y2=\"85.6\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"70.0\" y1=\"85.6\" x2=\"58.0\" y2=\"64.8\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"70.0\" y1=\"44.0\" x2=\"94.0\" y2=\"44.0\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"94.0\" y1=\"44.0\" x2=\"106.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"142.0\" y1=\"44.0\" x2=\"130.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"130.0\" y1=\"64.8\" x2=\"106.0\" y2=\"64.8\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"94.0\" y1=\"44.0\" x2=\"106.0\" y2=\"23.2\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"106.0\" y1=\"23.2\" x2=\"130.0\" y2=\"23.2\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"130.0\" y1=\"23.2\" x2=\"142.0\" y2=\"44.0\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"178.0\" y1=\"64.8\" x2=\"166.0\" y2=\"85.6\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"166.0\" y1=\"85.6\" x2=\"142.0\" y2=\"85.6\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"142.0\" y1=\"85.6\" x2=\"130.0\" y2=\"64.8\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"142.0\" y1=\"44.0\" x2=\"166.0\" y2=\"44.0\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"166.0\" y1=\"44.0\" x2=\"178.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"214.0\" y1=\"44.0\" x2=\"202.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"202.0\" y1=\"64.8\" x2=\"178.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"166.0\" y1=\"44.0\" x2=\"178.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"178.0\" y1=\"23.2\" x2=\"202.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"202.0\" y1=\"23.2\" x2=\"214.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/></svg>"
+              }
+            },
+            {
+              "explain": "Check with the diagram’s example (\\(p = 5\\)): \\(w = 4(5) + 2 = 22\\), matching the \\(22\\) pieces of wood.",
+              "work": "4(5) + 2 = 22",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 125\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"125\" fill=\"#ffffff\"/><line x1=\"70.0\" y1=\"44.0\" x2=\"58.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"58.0\" y1=\"64.8\" x2=\"34.0\" y2=\"64.8\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"34.0\" y1=\"64.8\" x2=\"22.0\" y2=\"44.0\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"22.0\" y1=\"44.0\" x2=\"34.0\" y2=\"23.2\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"34.0\" y1=\"23.2\" x2=\"58.0\" y2=\"23.2\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"58.0\" y1=\"23.2\" x2=\"70.0\" y2=\"44.0\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"106.0\" y1=\"64.8\" x2=\"94.0\" y2=\"85.6\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"94.0\" y1=\"85.6\" x2=\"70.0\" y2=\"85.6\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"70.0\" y1=\"85.6\" x2=\"58.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"70.0\" y1=\"44.0\" x2=\"94.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"94.0\" y1=\"44.0\" x2=\"106.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"142.0\" y1=\"44.0\" x2=\"130.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"130.0\" y1=\"64.8\" x2=\"106.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"94.0\" y1=\"44.0\" x2=\"106.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"106.0\" y1=\"23.2\" x2=\"130.0\" y2=\"23.2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"130.0\" y1=\"23.2\" x2=\"142.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"178.0\" y1=\"64.8\" x2=\"166.0\" y2=\"85.6\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"166.0\" y1=\"85.6\" x2=\"142.0\" y2=\"85.6\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"142.0\" y1=\"85.6\" x2=\"130.0\" y2=\"64.8\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"142.0\" y1=\"44.0\" x2=\"166.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"166.0\" y1=\"44.0\" x2=\"178.0\" y2=\"64.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"2.5,2.5\"/><line x1=\"214.0\" y1=\"44.0\" x2=\"202.0\" y2=\"64.8\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"202.0\" y1=\"64.8\" x2=\"178.0\" y2=\"64.8\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"166.0\" y1=\"44.0\" x2=\"178.0\" y2=\"23.2\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"178.0\" y1=\"23.2\" x2=\"202.0\" y2=\"23.2\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"202.0\" y1=\"23.2\" x2=\"214.0\" y2=\"44.0\" stroke=\"#2563eb\" stroke-width=\"2.2\"/></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-e-2",
+          "type": "mc",
+          "stem": "A cyclist rides at an initial speed of \\(x\\text{ km/h}\\) for \\(5\\) hours. She then rides for \\(4\\) hours at a speed \\(6\\text{ km/h}\\) faster than her initial speed. If she rides for \\(295\\text{ km}\\) altogether, find her initial speed.",
+          "options": [
+            "\\(29\\frac{4}{9}\\text{ km/h}\\)",
+            "\\(32\\frac{1}{9}\\text{ km/h}\\)",
+            "\\(30\\frac{1}{9}\\text{ km/h}\\)",
+            "\\(36\\frac{1}{9}\\text{ km/h}\\)"
+          ],
+          "answer": 2,
+          "hint": "Use \\(\\text{Distance} = \\text{Speed} \\times \\text{Time}\\) for each leg: first leg is \\(5x\\) and second leg is \\(4(x + 6)\\). Set their sum equal to \\(295\\) and solve for \\(x\\)!",
+          "keyPoints": [
+            {
+              "text": "speed of \\(x\\text{ km/h}\\) for \\(5\\) hours",
+              "note": "First leg distance \\(= 5x\\text{ km}\\)."
+            },
+            {
+              "text": "\\(4\\) hours at a speed \\(6\\text{ km/h}\\) faster",
+              "note": "Second leg distance \\(= 4(x + 6)\\text{ km}\\)."
+            },
+            {
+              "text": "\\(295\\text{ km}\\) altogether",
+              "note": "Solve \\(5x + 4(x + 6) = 295\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the distance travelled in each leg and set their sum equal to \\(295\\).",
+              "work": "5x + 4(x + 6) = 295"
+            },
+            {
+              "explain": "Expand the bracket: \\(4 \\times x + 4 \\times 6 = 4x + 24\\).",
+              "work": "5x + 4x + 24 = 295"
+            },
+            {
+              "explain": "Combine \\(5x + 4x = 9x\\) and subtract \\(24\\) from both sides.",
+              "work": "9x = 295 - 24 = 271"
+            },
+            {
+              "explain": "Divide \\(271\\) by \\(9\\) (\\(9 \\times 30 = 270\\), remainder \\(1\\)) to get \\(30\\frac{1}{9}\\text{ km/h}\\) (\\(\\approx 30.11\\text{ km/h}\\)).",
+              "work": "x = \\frac{271}{9} = 30\\frac{1}{9}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -14333,6 +14613,123 @@
             {
               "explain": "Combine the simplified coefficients and pronumeral parts into one single fraction.",
               "work": "\\frac{a}{8b^2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-a-3",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\frac{f^3(m + 2)}{f(m + 2)^2}\\).",
+          "options": [
+            "\\(\\frac{f^3}{m + 2}\\)",
+            "\\(\\frac{f^2(m + 2)}{1}\\)",
+            "\\(\\frac{f^2}{m + 2}\\)",
+            "\\(\\frac{f^2}{2(m + 2)}\\)"
+          ],
+          "answer": 2,
+          "hint": "Cancel common factors of \\(f\\) (\\(\\frac{f^3}{f} = f^2\\) on top) and cancel one factor of \\((m + 2)\\) (leaving \\(m + 2\\) on the bottom)!",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{f^3(m + 2)}{f(m + 2)^2}\\)",
+              "note": "Treat the bracket \\((m + 2)\\) as a single factor when cancelling powers."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the powers explicitly to show common factors in numerator and denominator.",
+              "work": "\\frac{f^3 \\cdot (m + 2)^1}{f^1 \\cdot (m + 2)^2}"
+            },
+            {
+              "explain": "Simplify the \\(f\\)-powers: \\(\\frac{f^3}{f^1} = f^{3-1} = f^2\\) in the numerator.",
+              "work": "\\frac{f^2(m + 2)}{(m + 2)^2}"
+            },
+            {
+              "explain": "Cancel one factor of \\((m + 2)\\) from top and bottom (leaving power \\(2 - 1 = 1\\) in the denominator).",
+              "work": "\\frac{f^2}{m + 2}"
+            },
+            {
+              "explain": "Verify no common factors remain between \\(f^2\\) and \\((m + 2)\\).",
+              "work": "\\frac{f^2}{m + 2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-b-4a",
+          "type": "mc",
+          "stem": "Write \\(\\frac{3 - y}{6} - \\frac{2 - 3y}{8}\\) as a single fraction in simplest form.",
+          "options": [
+            "\\(\\frac{6 - 13y}{24}\\)",
+            "\\(\\frac{6 + 5y}{24}\\)",
+            "\\(\\frac{18 - 13y}{24}\\)",
+            "\\(\\frac{6 + 5y}{48}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the lowest common denominator \\(24\\). Put brackets around BOTH numerators: \\(\\frac{4(3 - y) - 3(2 - 3y)}{24}\\), and watch \\((-3) \\times (-3y) = +9y\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{3 - y}{6} - \\frac{2 - 3y}{8}\\)",
+              "note": "LCD of \\(6\\) and \\(8\\) is \\(24\\); distribute \\(-3\\) across \\((2 - 3y)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator of \\(6\\) and \\(8\\), which is \\(24\\). Scale each fraction accordingly.",
+              "work": "\\frac{4(3 - y)}{24} - \\frac{3(2 - 3y)}{24}"
+            },
+            {
+              "explain": "Combine into a single fraction over \\(24\\), keeping brackets around both numerators.",
+              "work": "\\frac{4(3 - y) - 3(2 - 3y)}{24}"
+            },
+            {
+              "explain": "Expand the numerator carefully: \\(4(3 - y) = 12 - 4y\\) and \\(-3(2 - 3y) = -6 + 9y\\).",
+              "work": "\\frac{12 - 4y - 6 + 9y}{24}"
+            },
+            {
+              "explain": "Collect like terms in the numerator: \\(12 - 6 = 6\\) and \\(-4y + 9y = +5y\\).",
+              "work": "\\frac{6 + 5y}{24}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-b-4b",
+          "type": "mc",
+          "stem": "Write \\(\\left(\\frac{gh^2}{p}\\right)^3 \\div \\frac{h}{gp^2}\\) as a single fraction in simplest form.",
+          "options": [
+            "\\(\\frac{g^4h^7}{p}\\)",
+            "\\(\\frac{g^2h^5}{p^5}\\)",
+            "\\(\\frac{g^4h^5}{p}\\)",
+            "\\(\\frac{g^4h^4}{p}\\)"
+          ],
+          "answer": 2,
+          "hint": "First cube every factor inside \\(\\left(\\frac{gh^2}{p}\\right)^3\\) to get \\(\\frac{g^3h^6}{p^3}\\), then Keep-Change-Flip to multiply by \\(\\frac{gp^2}{h}\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(\\left(\\frac{gh^2}{p}\\right)^3 \\div \\frac{h}{gp^2}\\)",
+              "note": "Apply power of a quotient first, then multiply by the reciprocal \\(\\frac{gp^2}{h}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Raise every factor inside the first fraction to the power of \\(3\\): \\((h^2)^3 = h^6\\).",
+              "work": "\\frac{g^3 h^6}{p^3} \\div \\frac{h}{gp^2}"
+            },
+            {
+              "explain": "Change division to multiplication by flipping the second fraction (reciprocal).",
+              "work": "\\frac{g^3 h^6}{p^3} \\times \\frac{gp^2}{h}"
+            },
+            {
+              "explain": "Multiply across numerator and denominator, adding exponents on like bases.",
+              "work": "\\frac{g^{3+1} h^6 p^2}{p^3 h^1} = \\frac{g^4 h^6 p^2}{h p^3}"
+            },
+            {
+              "explain": "Cancel common powers: \\(\\frac{h^6}{h^1} = h^5\\) on top and \\(\\frac{p^2}{p^3} = \\frac{1}{p}\\) on the bottom.",
+              "work": "\\frac{g^4 h^5}{p}"
             }
           ],
           "timeLimit": 60,

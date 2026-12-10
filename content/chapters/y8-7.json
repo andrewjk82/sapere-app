@@ -4859,6 +4859,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-a-8",
+          "type": "mc",
+          "stem": "Find \\(42.3\\%\\) of \\(248\\text{ g}\\), writing your answer correct to the nearest gram.",
+          "options": [
+            "\\(100\\text{ g}\\)",
+            "\\(104\\text{ g}\\)",
+            "\\(106\\text{ g}\\)",
+            "\\(105\\text{ g}\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert \\(42.3\\%\\) to \\(0.423\\), multiply by \\(248\\), and round to the nearest whole gram.",
+          "keyPoints": [
+            {
+              "text": "\\(42.3\\%\\) of \\(248\\text{ g}\\)",
+              "note": "Compute \\(0.423 \\times 248 = 104.904\\text{ g}\\)."
+            },
+            {
+              "text": "nearest gram",
+              "note": "Since \\(.904 \\ge 0.5\\), round \\(104.904\\) up to \\(105\\text{ g}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(42.3\\%\\) into a decimal by dividing by \\(100\\).",
+              "work": "42.3\\% = 0.423"
+            },
+            {
+              "explain": "Multiply \\(0.423\\) by \\(248\\).",
+              "work": "0.423 \\times 248 = 104.904"
+            },
+            {
+              "explain": "Check the first decimal digit (\\(9\\)): since \\(9 \\ge 5\\), round up.",
+              "work": "104.904 \\approx 105"
+            },
+            {
+              "explain": "Attach the unit of grams: \\(105\\text{ g}\\).",
+              "work": "105"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -10997,6 +11040,49 @@
             {
               "explain": "Round to two decimal places (nearest cent): since the third decimal digit is \\(2 < 5\\), round down to \\(\\$42.98\\).",
               "work": "49 \\div 1.14 \\approx 42.98"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-a-13",
+          "type": "mc",
+          "stem": "A pair of jeans is on sale \\(15\\%\\) off the original price. The sale price is \\(\\$59.80\\). Find to the nearest cent the original price of the jeans.",
+          "options": [
+            "\\(\\$70.35\\)",
+            "\\(\\$68.77\\)",
+            "\\(\\$50.83\\)",
+            "\\(\\$74.80\\)"
+          ],
+          "answer": 0,
+          "hint": "After \\(15\\%\\) off, the sale price \\(\\$59.80\\) equals \\(100\\% - 15\\% = 85\\%\\) of the original price! Divide \\(59.80\\) by \\(0.85\\) (do NOT add \\(15\\%\\) of \\(\\$59.80\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(15\\%\\) off",
+              "note": "Sale price equals \\(100\\% - 15\\% = 85\\%\\) of the original price."
+            },
+            {
+              "text": "sale price is \\(\\$59.80\\)",
+              "note": "Use the unitary method: divide \\(59.80\\) by \\(0.85\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the percentage of the original price that \\(\\$59.80\\) represents after a \\(15\\%\\) discount.",
+              "work": "100 - 15 = 85"
+            },
+            {
+              "explain": "Using the unitary method, \\(85\\%\\) corresponds to \\(\\$59.80\\). Divide by \\(85\\) to find \\(1\\%\\).",
+              "work": "59.80 \\div 85 \\approx 0.703529"
+            },
+            {
+              "explain": "Multiply by \\(100\\) (equivalently compute \\(59.80 \\div 0.85\\)) to find \\(100\\%\\), the original price.",
+              "work": "\\frac{59.80}{0.85} \\approx 70.3529"
+            },
+            {
+              "explain": "Round to the nearest cent (two decimal places): \\(\\$70.35\\).",
+              "work": "59.80 \\div 0.85 \\approx 70.35"
             }
           ],
           "timeLimit": 60,

@@ -4943,6 +4943,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-b-1a",
+          "type": "mc",
+          "stem": "Expand and simplify \\(3pq - 2pq(p - 5)\\).",
+          "options": [
+            "\\(13pq - 2p^2q\\)",
+            "\\(-7pq - 2p^2q\\)",
+            "\\(13pq + 2p^2q\\)",
+            "\\(pq(p - 5)\\)"
+          ],
+          "answer": 0,
+          "hint": "Do NOT subtract \\(3pq - 2pq\\) first! Multiplication comes before subtraction: expand \\(-2pq(p - 5)\\) first, remembering \\((-2pq) \\times (-5) = +10pq\\), then collect like terms.",
+          "keyPoints": [
+            {
+              "text": "\\(3pq - 2pq(p - 5)\\)",
+              "note": "Expand \\(-2pq(p - 5) = -2p^2q + 10pq\\) first, then add \\(3pq + 10pq\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Keep \\(3pq\\) separate and distribute \\(-2pq\\) across both terms inside \\((p - 5)\\).",
+              "work": "3pq + (-2pq)(p) + (-2pq)(-5)"
+            },
+            {
+              "explain": "Multiply the terms carefully: \\(-2pq \\cdot p = -2p^2q\\) and \\((-2pq)(-5) = +10pq\\).",
+              "work": "3pq - 2p^2q + 10pq"
+            },
+            {
+              "explain": "Group the like \\(pq\\)-terms together.",
+              "work": "(3pq + 10pq) - 2p^2q"
+            },
+            {
+              "explain": "Combine \\(3pq + 10pq = 13pq\\), keeping \\(-2p^2q\\) separate.",
+              "work": "13pq - 2p^2q"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-b-1b",
+          "type": "mc",
+          "stem": "Expand and simplify \\((2p - 3)^2\\).",
+          "options": [
+            "\\(4p^2 - 9\\)",
+            "\\(4p^2 - 12p + 9\\)",
+            "\\(4p^2 + 9\\)",
+            "\\(4p^2 - 6p + 9\\)"
+          ],
+          "answer": 1,
+          "hint": "Write \\((2p - 3)^2\\) as \\((2p - 3)(2p - 3)\\) and expand all four products — don’t drop the middle \\(-12p\\) term!",
+          "keyPoints": [
+            {
+              "text": "\\((2p - 3)^2\\)",
+              "note": "Square of a difference: \\((a - b)^2 = a^2 - 2ab + b^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the square as two identical brackets multiplied together.",
+              "work": "(2p - 3)(2p - 3)"
+            },
+            {
+              "explain": "Distribute \\(2p\\) and \\(-3\\) across the second bracket.",
+              "work": "2p(2p - 3) - 3(2p - 3)"
+            },
+            {
+              "explain": "Expand each product: \\(4p^2 - 6p - 6p + 9\\).",
+              "work": "4p^2 - 6p - 6p + 9"
+            },
+            {
+              "explain": "Combine the two \\(p\\)-terms: \\(-6p - 6p = -12p\\).",
+              "work": "4p^2 - 12p + 9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

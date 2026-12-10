@@ -5527,6 +5527,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-a-10",
+          "type": "mc",
+          "stem": "A car travels a distance of \\(420\\text{ km}\\) at an average speed of \\(93\\text{ km/h}\\). Find the time taken in hours and minutes (to the nearest minute).",
+          "options": [
+            "\\(4\\text{ hours } 52\\text{ minutes}\\)",
+            "\\(4\\text{ hours } 31\\text{ minutes}\\)",
+            "\\(4\\text{ hours } 30\\text{ minutes}\\)",
+            "\\(4\\text{ hours } 16\\text{ minutes}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use \\(\\text{Time} = \\frac{\\text{Distance}}{\\text{Speed}} = \\frac{420}{93}\\text{ hours}\\). Separate the whole hours (\\(4\\)), then multiply the remaining fraction of an hour by \\(60\\) to get minutes (NOT \\(4.52\\) meaning \\(52\\) minutes)!",
+          "keyPoints": [
+            {
+              "text": "distance of \\(420\\text{ km}\\)",
+              "note": "Numerator in \\(T = \\frac{D}{S}\\)."
+            },
+            {
+              "text": "average speed of \\(93\\text{ km/h}\\)",
+              "note": "Divide \\(420 \\div 93 = 4\\frac{16}{31}\\) hours; multiply \\(\\frac{16}{31} \\times 60\\) for minutes."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the speed-distance-time formula \\(T = \\frac{D}{S}\\).",
+              "work": "T = \\frac{420}{93}"
+            },
+            {
+              "explain": "Divide \\(420\\) by \\(93\\) to find whole hours and remainder: \\(93 \\times 4 = 372\\), remainder \\(420 - 372 = 48\\).",
+              "work": "\\frac{420}{93} = 4\\frac{48}{93} = 4\\frac{16}{31}"
+            },
+            {
+              "explain": "Convert the fractional part \\(\\frac{16}{31}\\) of an hour into minutes by multiplying by \\(60\\).",
+              "work": "\\frac{16}{31} \\times 60 = \\frac{960}{31} \\approx 30.97"
+            },
+            {
+              "explain": "Round \\(30.97\\) to the nearest minute (\\(31\\) minutes), giving \\(4\\text{ hours } 31\\text{ minutes}\\).",
+              "work": "4\\text{ h } 31\\text{ min}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8378,6 +8421,88 @@
             {
               "explain": "Divide both sides by their HCF of \\(10\\) (and check \\(25\\,000\\) is not divisible by \\(3\\)).",
               "work": "25000 : 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-a-11",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(2.6 : 3\\).",
+          "options": [
+            "\\(13 : 3\\)",
+            "\\(26 : 30\\)",
+            "\\(13 : 15\\)",
+            "\\(2.6 : 3\\)"
+          ],
+          "answer": 2,
+          "hint": "First multiply both sides by \\(10\\) to clear the decimal (\\(26 : 30\\)), then divide both numbers by their HCF of \\(2\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(2.6 : 3\\)",
+              "note": "Multiply both parts by \\(10\\) to get whole numbers, then divide by \\(2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both parts of the ratio by \\(10\\) to eliminate the decimal.",
+              "work": "(2.6 \\times 10) : (3 \\times 10) = 26 : 30"
+            },
+            {
+              "explain": "Find the HCF of \\(26\\) and \\(30\\), which is \\(2\\).",
+              "work": "\\text{HCF}(26, 30) = 2"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\): \\(26 \\div 2 = 13\\) and \\(30 \\div 2 = 15\\).",
+              "work": "13 : 15"
+            },
+            {
+              "explain": "Confirm \\(13\\) and \\(15\\) share no common factor greater than \\(1\\).",
+              "work": "13 : 15"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-c-3",
+          "type": "mc",
+          "stem": "In a sweets jar there are jellybeans, caramels and honeycombs. The ratio of jellybeans to caramels is \\(3 : 10\\) and the ratio of caramels to honeycombs is \\(9 : 2\\). What is the ratio of jellybeans to honeycombs?",
+          "options": [
+            "\\(3 : 2\\)",
+            "\\(27 : 20\\)",
+            "\\(15 : 10\\)",
+            "\\(9 : 20\\)"
+          ],
+          "answer": 1,
+          "hint": "Caramels are the linking item! Scale both ratios so the caramel number is the LCM of \\(10\\) and \\(9\\) (which is \\(90\\)), then read jellybeans : honeycombs.",
+          "keyPoints": [
+            {
+              "text": "jellybeans to caramels is \\(3 : 10\\)",
+              "note": "Multiply by \\(9\\) so caramels become \\(90\\): \\(27 : 90\\)."
+            },
+            {
+              "text": "caramels to honeycombs is \\(9 : 2\\)",
+              "note": "Multiply by \\(10\\) so caramels become \\(90\\): \\(90 : 20\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the LCM of the two caramel parts (\\(10\\) and \\(9\\)), which is \\(90\\).",
+              "work": "\\text{LCM}(10, 9) = 90"
+            },
+            {
+              "explain": "Scale the first ratio \\(3 : 10\\) by \\(9\\) so caramels equal \\(90\\).",
+              "work": "(3 \\times 9) : (10 \\times 9) = 27 : 90"
+            },
+            {
+              "explain": "Scale the second ratio \\(9 : 2\\) by \\(10\\) so caramels equal \\(90\\).",
+              "work": "(9 \\times 10) : (2 \\times 10) = 90 : 20"
+            },
+            {
+              "explain": "Combine into \\(27 : 90 : 20\\) and read jellybeans : honeycombs (already in simplest form).",
+              "work": "27 : 20"
             }
           ],
           "timeLimit": 60,

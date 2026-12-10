@@ -2728,6 +2728,64 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-e-4",
+          "type": "mc",
+          "stem": "In the diagram below, \\(ABCD\\) is a square with side length \\(5\\text{ cm}\\) and \\(EFGC\\) is a square with side length \\(11\\text{ cm}\\). The perpendicular height of \\(\\triangle DBF\\) is \\(h\\text{ cm}\\). Find the exact value of \\(h\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 210\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"210\" fill=\"#ffffff\"/><rect x=\"36\" y=\"124\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"96\" y=\"52\" width=\"132\" height=\"132\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polygon points=\"36,184 96,124 228,52\" fill=\"rgba(148,163,184,0.5)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"96\" y1=\"124\" x2=\"104.8\" y2=\"136.7\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-dasharray=\"3,2\"/><path d=\"M 110.5 132.8 L 106.6 127.0 L 100.8 131.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"32\" y=\"118\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">A</text><text x=\"84\" y=\"118\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">B</text><text x=\"92\" y=\"199\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">C</text><text x=\"24\" y=\"197\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">D</text><text x=\"92\" y=\"46\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">E</text><text x=\"232\" y=\"46\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">F</text><text x=\"232\" y=\"198\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">G</text><text x=\"66\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#1e293b\">5 cm</text><text x=\"162\" y=\"44\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#1e293b\">11 cm</text><text x=\"110.7552\" y=\"126.73079999999999\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-style=\"italic\" fill=\"#1e293b\">h cm</text></svg>"
+          },
+          "options": [
+            "\\(\\frac{25}{\\sqrt{377}}\\)",
+            "\\(\\frac{55}{\\sqrt{377}}\\)",
+            "\\(\\frac{25}{16}\\)",
+            "\\(\\frac{11}{\\sqrt{377}}\\)"
+          ],
+          "answer": 0,
+          "hint": "First find the area of \\(\\triangle DBF\\) (notice square diagonals \\(BD\\) and \\(CF\\) are both at \\(45^\\circ\\), so \\(BD \\parallel CF\\), meaning \\(\\text{Area}(\\triangle DBF) = \\text{Area}(\\triangle DBC) = 12.5\\text{ cm}^2\\)!). Then use Pythagoras on \\(\\triangle DGF\\) to find base \\(DF = \\sqrt{16^2 + 11^2}\\), and solve \\(\\frac{1}{2} \\times DF \\times h = 12.5\\)!",
+          "keyPoints": [
+            {
+              "text": "square with side length \\(5\\text{ cm}\\) and \\(EFGC\\) is a square with side length \\(11\\text{ cm}\\)",
+              "note": "Horizontal base \\(DG = 5 + 11 = 16\\text{ cm}\\), vertical height \\(FG = 11\\text{ cm}\\)."
+            },
+            {
+              "text": "perpendicular height of \\(\\triangle DBF\\) is \\(h\\text{ cm}\\)",
+              "note": "Use \\(\\frac{1}{2} \\times DF \\times h = \\text{Area}(\\triangle DBF) = 12.5\\text{ cm}^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Observe that \\(BD\\) and \\(CF\\) (both blue) are diagonals of squares at \\(45^\\circ\\) to the horizontal, so \\(BD \\parallel CF\\). Therefore \\(\\triangle DBF\\) and \\(\\triangle DBC\\) (green) share base \\(BD\\) between parallel lines and have equal area.",
+              "work": "\\text{Area}(\\triangle DBF) = \\text{Area}(\\triangle DBC) = \\frac{1}{2} \\times 5 \\times 5 = 12.5",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 210\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"210\" fill=\"#ffffff\"/><line x1=\"36\" y1=\"184\" x2=\"96\" y2=\"124\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"96\" y1=\"184\" x2=\"228\" y2=\"52\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><polygon points=\"36,184 96,124 96,184\" fill=\"rgba(22,163,74,0.22)\"/><rect x=\"36\" y=\"124\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"96\" y=\"52\" width=\"132\" height=\"132\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polygon points=\"36,184 96,124 228,52\" fill=\"rgba(148,163,184,0.5)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"96\" y1=\"124\" x2=\"104.8\" y2=\"136.7\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-dasharray=\"3,2\"/><path d=\"M 110.5 132.8 L 106.6 127.0 L 100.8 131.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"32\" y=\"118\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">A</text><text x=\"84\" y=\"118\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">B</text><text x=\"92\" y=\"199\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">C</text><text x=\"24\" y=\"197\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">D</text><text x=\"92\" y=\"46\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">E</text><text x=\"232\" y=\"46\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">F</text><text x=\"232\" y=\"198\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">G</text><text x=\"66\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#1e293b\">5 cm</text><text x=\"162\" y=\"44\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#1e293b\">11 cm</text><text x=\"110.7552\" y=\"126.73079999999999\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-style=\"italic\" fill=\"#1e293b\">h cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the length of base \\(DF\\) (highlighted in red) using Pythagoras’ theorem on right-angled \\(\\triangle DGF\\) with \\(DG = 5 + 11 = 16\\text{ cm}\\) and \\(FG = 11\\text{ cm}\\).",
+              "work": "DF^2 = 16^2 + 11^2 = 256 + 121 = 377 \\implies DF = \\sqrt{377}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 210\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"210\" fill=\"#ffffff\"/><rect x=\"36\" y=\"124\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"96\" y=\"52\" width=\"132\" height=\"132\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polygon points=\"36,184 96,124 228,52\" fill=\"rgba(148,163,184,0.5)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"36\" y1=\"184\" x2=\"228\" y2=\"52\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><line x1=\"96\" y1=\"124\" x2=\"104.8\" y2=\"136.7\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-dasharray=\"3,2\"/><path d=\"M 110.5 132.8 L 106.6 127.0 L 100.8 131.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"32\" y=\"118\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">A</text><text x=\"84\" y=\"118\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">B</text><text x=\"92\" y=\"199\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">C</text><text x=\"24\" y=\"197\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">D</text><text x=\"92\" y=\"46\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">E</text><text x=\"232\" y=\"46\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">F</text><text x=\"232\" y=\"198\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">G</text><text x=\"66\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#1e293b\">5 cm</text><text x=\"162\" y=\"44\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#1e293b\">11 cm</text><text x=\"110.7552\" y=\"126.73079999999999\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-style=\"italic\" fill=\"#1e293b\">h cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Equate \\(\\frac{1}{2} \\times DF \\times h\\) (using blue altitude \\(h\\) onto red base \\(DF\\)) to the area \\(12.5\\).",
+              "work": "\\frac{1}{2} \\times \\sqrt{377} \\times h = 12.5",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 210\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"210\" fill=\"#ffffff\"/><rect x=\"36\" y=\"124\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"96\" y=\"52\" width=\"132\" height=\"132\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polygon points=\"36,184 96,124 228,52\" fill=\"rgba(22,163,74,0.3)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"36\" y1=\"184\" x2=\"228\" y2=\"52\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><line x1=\"96\" y1=\"124\" x2=\"104.8\" y2=\"136.7\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-dasharray=\"3,2\"/><path d=\"M 110.5 132.8 L 106.6 127.0 L 100.8 131.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><text x=\"32\" y=\"118\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">A</text><text x=\"84\" y=\"118\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">B</text><text x=\"92\" y=\"199\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">C</text><text x=\"24\" y=\"197\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">D</text><text x=\"92\" y=\"46\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">E</text><text x=\"232\" y=\"46\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">F</text><text x=\"232\" y=\"198\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">G</text><text x=\"66\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#1e293b\">5 cm</text><text x=\"162\" y=\"44\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#1e293b\">11 cm</text><text x=\"110.7552\" y=\"126.73079999999999\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-style=\"italic\" fill=\"#2563eb\">h cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply both sides by \\(2\\) (\\(\\sqrt{377} \\cdot h = 25\\)) and divide by \\(\\sqrt{377}\\) (\\(\\approx 1.29\\text{ cm}\\)).",
+              "work": "h = \\frac{25}{\\sqrt{377}}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 210\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"210\" fill=\"#ffffff\"/><rect x=\"36\" y=\"124\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"96\" y=\"52\" width=\"132\" height=\"132\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polygon points=\"36,184 96,124 228,52\" fill=\"rgba(22,163,74,0.3)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"36\" y1=\"184\" x2=\"228\" y2=\"52\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><line x1=\"96\" y1=\"124\" x2=\"104.8\" y2=\"136.7\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-dasharray=\"3,2\"/><path d=\"M 110.5 132.8 L 106.6 127.0 L 100.8 131.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><text x=\"32\" y=\"118\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">A</text><text x=\"84\" y=\"118\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">B</text><text x=\"92\" y=\"199\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">C</text><text x=\"24\" y=\"197\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">D</text><text x=\"92\" y=\"46\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">E</text><text x=\"232\" y=\"46\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">F</text><text x=\"232\" y=\"198\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">G</text><text x=\"66\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#1e293b\">5 cm</text><text x=\"162\" y=\"44\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#1e293b\">11 cm</text><text x=\"110.7552\" y=\"126.73079999999999\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-style=\"italic\" fill=\"#2563eb\">h cm</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4210,6 +4268,64 @@
             {
               "explain": "Therefore, \\(CF = 1\\text{ cm}\\).",
               "work": "CF = 1 \\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-a-5",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) in the right-angled triangle shown, correct to two decimal places.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 140\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"140\" fill=\"#ffffff\"/><polygon points=\"34,112 214,112 174.8,37.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 166.0 42.4 L 170.6 51.2 L 179.5 46.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"83.0\" y=\"54.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"94.0\" y=\"68.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">x</text><rect x=\"197.4\" y=\"64.5\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"216.0\" y=\"78.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">7 cm</text><rect x=\"101.8\" y=\"118.5\" width=\"44.4\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"124.0\" y=\"132.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">15 cm</text></svg>"
+          },
+          "options": [
+            "\\(13.27\\)",
+            "\\(16.55\\)",
+            "\\(14.14\\)",
+            "\\(12.25\\)"
+          ],
+          "answer": 0,
+          "hint": "Check where the right angle is! The \\(15\\text{ cm}\\) side is opposite the right angle, so \\(15\\text{ cm}\\) is the HYPOTENUSE. Subtract squares: \\(x^2 = 15^2 - 7^2\\)!",
+          "keyPoints": [
+            {
+              "text": "value of \\(x\\)",
+              "note": "\\(x\\) is a shorter leg, so subtract \\(7^2\\) from \\(15^2\\)."
+            },
+            {
+              "text": "two decimal places",
+              "note": "Round \\(\\sqrt{176} \\approx 13.2665\\) to \\(13.27\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the hypotenuse opposite the right-angle box (highlighted in blue): \\(15\\text{ cm}\\).",
+              "work": "c = 15, \\quad a = 7",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 140\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"140\" fill=\"#ffffff\"/><polygon points=\"34,112 214,112 174.8,37.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"34\" y1=\"112\" x2=\"214\" y2=\"112\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><path d=\"M 166.0 42.4 L 170.6 51.2 L 179.5 46.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><rect x=\"83.0\" y=\"54.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"94.0\" y=\"68.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">x</text><rect x=\"197.4\" y=\"64.5\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"216.0\" y=\"78.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">7 cm</text><rect x=\"101.8\" y=\"118.5\" width=\"44.4\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"124.0\" y=\"132.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">15 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Write Pythagoras’ theorem for finding a shorter leg \\(x\\) (red) given hypotenuse \\(15\\) and leg \\(7\\) (green).",
+              "work": "x^2 + 7^2 = 15^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 140\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"140\" fill=\"#ffffff\"/><polygon points=\"34,112 214,112 174.8,37.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"214\" y1=\"112\" x2=\"174.8\" y2=\"37.7\" stroke=\"#16a34a\" stroke-width=\"3.2\"/><line x1=\"34\" y1=\"112\" x2=\"174.8\" y2=\"37.7\" stroke=\"#dc2626\" stroke-width=\"3.2\"/><path d=\"M 166.0 42.4 L 170.6 51.2 L 179.5 46.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><rect x=\"57.2\" y=\"54.5\" width=\"73.5\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"94.0\" y=\"68.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">x ≈ 13.27</text><rect x=\"197.4\" y=\"64.5\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#16a34a\" stroke-width=\"1\"/><text x=\"216.0\" y=\"78.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#16a34a\" style=\"\">7 cm</text><rect x=\"101.8\" y=\"118.5\" width=\"44.4\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"124.0\" y=\"132.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">15 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Square both known sides and subtract: \\(x^2 = 225 - 49 = 176\\).",
+              "work": "x^2 = 225 - 49 = 176",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 140\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"140\" fill=\"#ffffff\"/><polygon points=\"34,112 214,112 174.8,37.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"214\" y1=\"112\" x2=\"174.8\" y2=\"37.7\" stroke=\"#16a34a\" stroke-width=\"3.2\"/><line x1=\"34\" y1=\"112\" x2=\"174.8\" y2=\"37.7\" stroke=\"#dc2626\" stroke-width=\"3.2\"/><path d=\"M 166.0 42.4 L 170.6 51.2 L 179.5 46.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><rect x=\"57.2\" y=\"54.5\" width=\"73.5\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"94.0\" y=\"68.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">x ≈ 13.27</text><rect x=\"197.4\" y=\"64.5\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#16a34a\" stroke-width=\"1\"/><text x=\"216.0\" y=\"78.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#16a34a\" style=\"\">7 cm</text><rect x=\"101.8\" y=\"118.5\" width=\"44.4\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"124.0\" y=\"132.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">15 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Take the square root of \\(176\\) and round to two decimal places.",
+              "work": "x = \\sqrt{176} \\approx 13.27",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 140\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"140\" fill=\"#ffffff\"/><polygon points=\"34,112 214,112 174.8,37.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"214\" y1=\"112\" x2=\"174.8\" y2=\"37.7\" stroke=\"#16a34a\" stroke-width=\"3.2\"/><line x1=\"34\" y1=\"112\" x2=\"174.8\" y2=\"37.7\" stroke=\"#dc2626\" stroke-width=\"3.2\"/><path d=\"M 166.0 42.4 L 170.6 51.2 L 179.5 46.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><rect x=\"57.2\" y=\"54.5\" width=\"73.5\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"94.0\" y=\"68.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">x ≈ 13.27</text><rect x=\"197.4\" y=\"64.5\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#16a34a\" stroke-width=\"1\"/><text x=\"216.0\" y=\"78.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#16a34a\" style=\"\">7 cm</text><rect x=\"101.8\" y=\"118.5\" width=\"44.4\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"124.0\" y=\"132.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">15 cm</text></svg>"
+              }
             }
           ],
           "timeLimit": 60,
