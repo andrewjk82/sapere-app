@@ -2173,6 +2173,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-4",
+          "type": "mc",
+          "stem": "A swimming pool can be drained in \\(24\\) hours using \\(2\\) hoses. How long would it take to drain the same pool using \\(3\\) similar hoses?",
+          "options": [
+            "\\(36\\text{ hours}\\)",
+            "\\(16\\text{ hours}\\)",
+            "\\(12\\text{ hours}\\)",
+            "\\(18\\text{ hours}\\)"
+          ],
+          "answer": 1,
+          "hint": "More hoses drain the pool FASTER (inverse proportion)! Total hose-hours \\(= 2 \\times 24 = 48\\). Divide \\(48\\) by \\(3\\) hoses!",
+          "keyPoints": [
+            {
+              "text": "24\\) hours using \\(2\\) hoses",
+              "note": "Total work \\(= 2 \\times 24 = 48\\) hose-hours (time for \\(1\\) hose)."
+            },
+            {
+              "text": "3\\) similar hoses",
+              "note": "Divide \\(48\\) hose-hours by \\(3\\) hoses."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find how long \\(1\\) hose alone would take by doubling \\(24\\) hours (inverse proportion).",
+              "work": "2 \\times 24 = 48\\text{ hours}"
+            },
+            {
+              "explain": "With \\(3\\) hoses working together, divide the \\(48\\) hose-hours by \\(3\\).",
+              "work": "48 \\div 3"
+            },
+            {
+              "explain": "Compute \\(48 \\div 3 = 16\\).",
+              "work": "48 \\div 3 = 16"
+            },
+            {
+              "explain": "Confirm: \\(3\\text{ hoses} \\times 16\\text{ hours} = 48\\) hose-hours, matching \\(2 \\times 24\\).",
+              "work": "3 \\times 16 = 48"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-6",
+          "type": "mc",
+          "stem": "Woolworths has Pepsi \\(1.25\\text{ L}\\) bottles on sale for \\(\\$1.30\\). Pepsi \\(2\\text{ L}\\) bottles are priced at \\(\\$2.04\\). Which is the best buy and why?",
+          "options": [
+            "Both are the same price per litre",
+            "The \\(1.25\\text{ L}\\) bottle (\\(\\$1.02/\\text{L}\\) vs \\(\\$1.04/\\text{L}\\))",
+            "The \\(1.25\\text{ L}\\) bottle because \\(\\$1.30 < \\$2.04\\)",
+            "The \\(2\\text{ L}\\) bottle (\\(\\$1.02/\\text{L}\\) vs \\(\\$1.04/\\text{L}\\))"
+          ],
+          "answer": 3,
+          "hint": "Find the unit price per litre (\\(\\text{price} \\div \\text{litres}\\)) for each bottle: the lower price per litre is the best buy!",
+          "keyPoints": [
+            {
+              "text": "\\(1.25\\text{ L}\\) bottles on sale for \\(\\$1.30\\)",
+              "note": "Unit price \\(= 1.30 \\div 1.25 = \\$1.04/\\text{L}\\)."
+            },
+            {
+              "text": "\\(2\\text{ L}\\) bottles are priced at \\(\\$2.04\\)",
+              "note": "Unit price \\(= 2.04 \\div 2 = \\$1.02/\\text{L}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the cost per litre for the \\(1.25\\text{ L}\\) bottle: \\(1.30 \\div 1.25\\).",
+              "work": "1.30 \\div 1.25 = 1.04"
+            },
+            {
+              "explain": "Calculate the cost per litre for the \\(2\\text{ L}\\) bottle: \\(2.04 \\div 2\\).",
+              "work": "2.04 \\div 2 = 1.02"
+            },
+            {
+              "explain": "Compare the two unit prices: \\(\\$1.02/\\text{L} < \\$1.04/\\text{L}\\).",
+              "work": "1.02 < 1.04"
+            },
+            {
+              "explain": "Conclude the \\(2\\text{ L}\\) bottle is the best buy.",
+              "work": "1.02 < 1.04"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8936,6 +9022,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-1a",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(0.3 : 1.23\\).",
+          "options": [
+            "\\(10 : 41\\)",
+            "\\(3 : 123\\)",
+            "\\(1 : 41\\)",
+            "\\(30 : 123\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply both sides by \\(100\\) (to clear the two decimal places in \\(1.23\\)) to get \\(30 : 123\\), then divide both numbers by their HCF of \\(3\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(0.3 : 1.23\\)",
+              "note": "Multiply by \\(100\\) to clear decimals (\\(30 : 123\\)), then divide by \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both numbers by \\(100\\) so both become whole numbers (note \\(0.3 \\times 100 = 30\\), not \\(3\\)!).",
+              "work": "(0.3 \\times 100) : (1.23 \\times 100) = 30 : 123"
+            },
+            {
+              "explain": "Find the HCF of \\(30\\) and \\(123\\): since \\(1 + 2 + 3 = 6\\) is divisible by \\(3\\), divide both by \\(3\\).",
+              "work": "\\text{HCF}(30, 123) = 3"
+            },
+            {
+              "explain": "Divide each side by \\(3\\): \\(30 \\div 3 = 10\\) and \\(123 \\div 3 = 41\\).",
+              "work": "10 : 41"
+            },
+            {
+              "explain": "Confirm \\(41\\) is prime and does not divide \\(10\\), so \\(10 : 41\\) is in simplest form.",
+              "work": "10 : 41"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-1b",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(\\frac{3}{4} : \\frac{1}{2}\\).",
+          "options": [
+            "\\(3 : 4\\)",
+            "\\(3 : 2\\)",
+            "\\(6 : 2\\)",
+            "\\(1 : 2\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply both fractions by their lowest common denominator (\\(4\\)) to turn the ratio into whole numbers!",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{3}{4} : \\frac{1}{2}\\)",
+              "note": "Multiply both fractions by \\(4\\) to clear denominators."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator of \\(4\\) and \\(2\\), which is \\(4\\).",
+              "work": "\\text{LCD}(4, 2) = 4"
+            },
+            {
+              "explain": "Multiply both sides of the ratio by \\(4\\).",
+              "work": "\\left(\\frac{3}{4} \\times 4\\right) : \\left(\\frac{1}{2} \\times 4\\right)"
+            },
+            {
+              "explain": "Simplify each product: \\(\\frac{3}{4} \\times 4 = 3\\) and \\(\\frac{1}{2} \\times 4 = 2\\).",
+              "work": "3 : 2"
+            },
+            {
+              "explain": "Confirm \\(3\\) and \\(2\\) share no common factor greater than \\(1\\).",
+              "work": "3 : 2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -11207,6 +11371,135 @@
             {
               "explain": "Simplify the new ratio \\(14 : 10\\) by dividing both numbers by \\(2\\).",
               "work": "14 : 10 = 7 : 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-2a",
+          "type": "mc",
+          "stem": "A farmer’s paddock contains sheep, goats and cattle in the ratio \\(5 : 3 : 2\\) respectively. If the farmer has \\(6\\) cattle, how many sheep does he have?",
+          "options": [
+            "\\(10\\)",
+            "\\(9\\)",
+            "\\(15\\)",
+            "\\(30\\)"
+          ],
+          "answer": 2,
+          "hint": "Cattle correspond to \\(2\\) parts in \\(5 : 3 : 2\\). Since \\(2\\) parts \\(= 6\\) cattle, \\(1\\) part \\(= 3\\), so multiply \\(5\\) (sheep parts) by \\(3\\)!",
+          "keyPoints": [
+            {
+              "text": "ratio \\(5 : 3 : 2\\) respectively",
+              "note": "Sheep \\(= 5\\) parts, Goats \\(= 3\\) parts, Cattle \\(= 2\\) parts."
+            },
+            {
+              "text": "\\(6\\) cattle",
+              "note": "\\(2\\) parts \\(= 6\\), so multiply every ratio part by \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match the \\(6\\) cattle to the cattle share in the ratio (\\(2\\) parts).",
+              "work": "2\\text{ parts} = 6"
+            },
+            {
+              "explain": "Divide \\(6\\) by \\(2\\) to find the value of \\(1\\) part.",
+              "work": "6 \\div 2 = 3"
+            },
+            {
+              "explain": "Multiply \\(1\\) part (\\(3\\)) by \\(5\\) (the sheep share).",
+              "work": "5 \\times 3 = 15"
+            },
+            {
+              "explain": "Confirm the full scaled ratio: \\(15 : 9 : 6\\) (\\(15\\) sheep).",
+              "work": "15 : 9 : 6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-2b",
+          "type": "mc",
+          "stem": "A farmer’s paddock contains sheep, goats and cattle in the ratio \\(5 : 3 : 2\\) respectively. If the farmer has a total of \\(70\\) livestock, how many of these are goats?",
+          "options": [
+            "\\(10\\)",
+            "\\(35\\)",
+            "\\(14\\)",
+            "\\(21\\)"
+          ],
+          "answer": 3,
+          "hint": "Add all ratio parts (\\(5 + 3 + 2 = 10\\)) to find total parts, divide \\(70 \\div 10 = 7\\) for \\(1\\) part, then multiply by \\(3\\) for goats!",
+          "keyPoints": [
+            {
+              "text": "ratio \\(5 : 3 : 2\\)",
+              "note": "Total parts \\(= 5 + 3 + 2 = 10\\); goats take \\(3\\) parts."
+            },
+            {
+              "text": "total of \\(70\\) livestock",
+              "note": "\\(1\\) part \\(= 70 \\div 10 = 7\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Sum the parts in the ratio \\(5 : 3 : 2\\) to find the total number of parts.",
+              "work": "5 + 3 + 2 = 10"
+            },
+            {
+              "explain": "Divide the \\(70\\) livestock by \\(10\\) to find the value of \\(1\\) part.",
+              "work": "70 \\div 10 = 7"
+            },
+            {
+              "explain": "Multiply \\(1\\) part (\\(7\\)) by \\(3\\) (the goats share).",
+              "work": "3 \\times 7 = 21"
+            },
+            {
+              "explain": "Check: sheep \\(= 35\\), goats \\(= 21\\), cattle \\(= 14\\), and \\(35 + 21 + 14 = 70\\).",
+              "work": "35 + 21 + 14 = 70"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-3",
+          "type": "mc",
+          "stem": "\\(\\$100\\) Australian dollars can be exchanged for \\(\\$70\\) American dollars. What is \\(\\$260\\) American dollars worth in Australian currency (rounded to the nearest cent)?",
+          "options": [
+            "\\(\\$371.43\\)",
+            "\\(\\$182.00\\)",
+            "\\(\\$371.42\\)",
+            "\\(\\$370.00\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the unitary method: \\(\\$70\\text{ USD} = \\$100\\text{ AUD}\\), so \\(\\$1\\text{ USD} = \\frac{100}{70}\\text{ AUD}\\). Multiply by \\(260\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(\\$100\\) Australian dollars can be exchanged for \\(\\$70\\) American dollars",
+              "note": "\\(\\$1\\text{ USD} = \\frac{100}{70}\\text{ AUD}\\)."
+            },
+            {
+              "text": "\\(\\$260\\) American dollars",
+              "note": "Compute \\(\\frac{100}{70} \\times 260\\) and round to the nearest cent."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the exchange rate equivalence: \\(\\$70\\text{ USD} = \\$100\\text{ AUD}\\).",
+              "work": "70\\text{ USD} = 100\\text{ AUD}"
+            },
+            {
+              "explain": "Find the value of \\(\\$1\\text{ USD}\\) in AUD by dividing by \\(70\\).",
+              "work": "1\\text{ USD} = \\frac{100}{70}\\text{ AUD}"
+            },
+            {
+              "explain": "Multiply by \\(260\\) to convert \\(\\$260\\text{ USD}\\) to AUD.",
+              "work": "\\frac{100}{70} \\times 260 = \\frac{2600}{7} \\approx 371.42857"
+            },
+            {
+              "explain": "Round \\(371.42857\\) to the nearest cent: since the third decimal digit is \\(8 \\ge 5\\), round up to \\(\\$371.43\\).",
+              "work": "371.42857 \\approx 371.43"
             }
           ],
           "timeLimit": 60,

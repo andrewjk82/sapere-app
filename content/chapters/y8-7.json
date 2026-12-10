@@ -7647,6 +7647,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-7",
+          "type": "mc",
+          "stem": "Kim invests \\(\\$3000\\) at \\(6\\%\\text{ p.a.}\\) simple interest. After a period of time she has earned \\(\\$900\\) interest. How long did she invest her money?",
+          "options": [
+            "\\(5\\text{ years}\\)",
+            "\\(3\\text{ years}\\)",
+            "\\(6\\text{ years}\\)",
+            "\\(15\\text{ years}\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(I = 900\\), \\(P = 3000\\), and \\(r = 0.06\\) into \\(I = P \\times r \\times n\\), and solve for \\(n\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(\\$3000\\) at \\(6\\%\\text{ p.a.}\\) simple interest",
+              "note": "Annual interest \\(= 3000 \\times 0.06 = \\$180\\) per year."
+            },
+            {
+              "text": "earned \\(\\$900\\) interest",
+              "note": "Divide \\(900\\) by \\(180\\) to find the number of years \\(n\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the simple interest formula \\(I = P \\times r \\times n\\).",
+              "work": "I = Prn"
+            },
+            {
+              "explain": "Substitute \\(I = 900\\), \\(P = 3000\\), and \\(r = 0.06\\).",
+              "work": "900 = 3000 \\times 0.06 \\times n"
+            },
+            {
+              "explain": "Multiply \\(3000 \\times 0.06 = 180\\) (the interest earned each year).",
+              "work": "900 = 180n"
+            },
+            {
+              "explain": "Divide \\(900\\) by \\(180\\) to find \\(n = 5\\text{ years}\\).",
+              "work": "n = \\frac{900}{180} = 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -11508,6 +11551,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-5",
+          "type": "mc",
+          "stem": "A computer costs \\(\\$1650\\), including \\(10\\%\\) GST. How much GST is included when purchasing the computer?",
+          "options": [
+            "\\(\\$1500\\)",
+            "\\(\\$165\\)",
+            "\\(\\$150\\)",
+            "\\(\\$165.50\\)"
+          ],
+          "answer": 2,
+          "hint": "The \\(\\$1650\\) price includes \\(10\\%\\) GST, so it represents \\(110\\%\\)! Do NOT take \\(10\\%\\) of \\(\\$1650\\); divide \\(1650\\) by \\(11\\) to find \\(10\\%\\) (the GST)!",
+          "keyPoints": [
+            {
+              "text": "\\(\\$1650\\), including \\(10\\%\\) GST",
+              "note": "\\(\\$1650\\) equals \\(110\\%\\) of the pre-GST price."
+            },
+            {
+              "text": "How much GST",
+              "note": "Divide \\(1650\\) by \\(11\\) to find \\(10\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise that the GST-inclusive price represents \\(100\\% + 10\\% = 110\\%\\).",
+              "work": "100 + 10 = 110"
+            },
+            {
+              "explain": "Use the unitary method: divide \\(110\\%\\) by \\(11\\) to find \\(10\\%\\) (the GST).",
+              "work": "110 \\div 11 = 10"
+            },
+            {
+              "explain": "Divide \\(1650\\) by \\(11\\) to find the GST amount.",
+              "work": "1650 \\div 11 = 150"
+            },
+            {
+              "explain": "Check: pre-GST \\(\\$1500 + 10\\%\\) GST (\\(\\$150\\)) \\(= \\$1650\\).",
+              "work": "1500 + 150 = 1650"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-11",
+          "type": "mc",
+          "stem": "A store reduces their prices by \\(25\\%\\), then further discounts their prices by \\(20\\%\\). By what percentage would they have to increase their prices to return to the initial value?",
+          "options": [
+            "\\(66\\frac{2}{3}\\%\\)",
+            "\\(45\\%\\)",
+            "\\(40\\%\\)",
+            "\\(60\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Test with \\(\\$100\\): after \\(25\\%\\) off it becomes \\(\\$75\\), then after \\(20\\%\\) off \\(\\$75\\) it becomes \\(\\$60\\)! To return from \\(\\$60\\) to \\(\\$100\\), you must increase by \\(\\$40\\) out of \\(\\$60\\)!",
+          "keyPoints": [
+            {
+              "text": "reduces their prices by \\(25\\%\\), then further discounts their prices by \\(20\\%\\)",
+              "note": "Combined multiplier \\(= 0.75 \\times 0.80 = 0.60\\) (\\(60\\%\\) of initial value)."
+            },
+            {
+              "text": "increase their prices to return to the initial value",
+              "note": "Increase needed is \\(40\\%\\) of original divided by \\(60\\%\\): \\(\\frac{40}{60} \\times 100\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the initial price be \\(100\\). After a \\(25\\%\\) reduction, multiply by \\(0.75\\).",
+              "work": "100 \\times 0.75 = 75"
+            },
+            {
+              "explain": "After a further \\(20\\%\\) discount, multiply by \\(0.80\\).",
+              "work": "75 \\times 0.80 = 60"
+            },
+            {
+              "explain": "To return from \\(60\\) back to \\(100\\), the required increase is \\(100 - 60 = 40\\) on a base of \\(60\\).",
+              "work": "\\frac{40}{60} = \\frac{2}{3}"
+            },
+            {
+              "explain": "Convert \\(\\frac{2}{3}\\) to a percentage: \\(\\frac{2}{3} \\times 100\\% = 66\\frac{2}{3}\\%\\) (\\(66.\\overline{6}\\%\\)).",
+              "work": "\\frac{2}{3} \\times 100 = 66\\frac{2}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -12044,6 +12173,49 @@
             {
               "explain": "Multiply by \\(250\\,000\\) to find the final value: \\(\\$351\\,232\\).",
               "work": "250000 \\times 1.404928 = 351232"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-8",
+          "type": "mc",
+          "stem": "Ben invests \\(\\$5000\\) into an account earning \\(4\\%\\text{ p.a.}\\) compound interest. How much interest is earned after \\(6\\) years (to the nearest cent)?",
+          "options": [
+            "\\(\\$6326.60\\)",
+            "\\(\\$1326.60\\)",
+            "\\(\\$1200.00\\)",
+            "\\(\\$1265.32\\)"
+          ],
+          "answer": 1,
+          "hint": "First find the final amount using \\(A = P(1 + r)^n = 5000(1.04)^6\\), then SUBTRACT the original \\(\\$5000\\) principal to find the INTEREST earned!",
+          "keyPoints": [
+            {
+              "text": "\\(\\$5000\\) into an account earning \\(4\\%\\text{ p.a.}\\) compound interest",
+              "note": "Final amount \\(A = 5000(1.04)^6 \\approx \\$6326.60\\)."
+            },
+            {
+              "text": "How much interest is earned after \\(6\\) years",
+              "note": "Interest \\(I = A - P\\) (subtract \\(\\$5000\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the compound interest amount formula \\(A = P(1 + r)^n\\).",
+              "work": "A = 5000(1 + 0.04)^6"
+            },
+            {
+              "explain": "Evaluate \\((1.04)^6 \\approx 1.265319\\) and multiply by \\(5000\\).",
+              "work": "A = 5000 \\times 1.265319 = 6326.595..."
+            },
+            {
+              "explain": "Round the final amount to the nearest cent: \\(\\$6326.60\\).",
+              "work": "A \\approx 6326.60"
+            },
+            {
+              "explain": "Subtract the original \\(\\$5000\\) principal to find the compound interest earned: \\(\\$1326.60\\).",
+              "work": "I = 6326.60 - 5000 = 1326.60"
             }
           ],
           "timeLimit": 60,
