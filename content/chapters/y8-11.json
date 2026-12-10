@@ -5337,6 +5337,240 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-t2-11a",
+          "type": "mc",
+          "stem": "Expand \\(3(7 - 6k)\\).",
+          "options": [
+            "\\(21 - 6k\\)",
+            "\\(21 - 18k\\)",
+            "\\(10 - 18k\\)",
+            "\\(21 + 18k\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply \\(3\\) by BOTH \\(7\\) and \\(-6k\\).",
+          "keyPoints": [
+            {
+              "text": "\\(3(7 - 6k)\\)",
+              "note": "Distribute \\(3\\) across both terms inside the brackets."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply \\(3\\) by the first term \\(7\\).",
+              "work": "3 \\times 7 = 21"
+            },
+            {
+              "explain": "Multiply \\(3\\) by the second term \\(-6k\\).",
+              "work": "3 \\times (-6k) = -18k"
+            },
+            {
+              "explain": "Combine both expanded terms.",
+              "work": "21 - 18k"
+            },
+            {
+              "explain": "Check with \\(k = 1\\): \\(3(7 - 6) = 3\\) and \\(21 - 18(1) = 3\\).",
+              "work": "21 - 18k"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-t2-11b",
+          "type": "mc",
+          "stem": "Expand and simplify \\(-5(3t + 2) - t(4 - 5t)\\).",
+          "options": [
+            "\\(5t^2 - 11t - 10\\)",
+            "\\(-5t^2 - 19t - 10\\)",
+            "\\(5t^2 - 19t - 10\\)",
+            "\\(5t^2 - 19t + 10\\)"
+          ],
+          "answer": 2,
+          "hint": "Watch the signs! \\(-5(3t + 2) = -15t - 10\\), and \\(-t(4 - 5t) = -4t + 5t^2\\) (negative times negative is positive!).",
+          "keyPoints": [
+            {
+              "text": "\\(-5(3t + 2) - t(4 - 5t)\\)",
+              "note": "Expand both brackets carefully, then combine \\(-15t - 4t = -19t\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the first bracket: \\(-5 \\times 3t = -15t\\) and \\(-5 \\times 2 = -10\\).",
+              "work": "-15t - 10 - t(4 - 5t)"
+            },
+            {
+              "explain": "Expand the second bracket: \\(-t \\times 4 = -4t\\) and \\((-t) \\times (-5t) = +5t^2\\).",
+              "work": "-15t - 10 - 4t + 5t^2"
+            },
+            {
+              "explain": "Collect like \\(t\\)-terms: \\(-15t - 4t = -19t\\).",
+              "work": "5t^2 + (-15 - 4)t - 10"
+            },
+            {
+              "explain": "Write the simplified quadratic in standard order.",
+              "work": "5t^2 - 19t - 10"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-t2-11c",
+          "type": "mc",
+          "stem": "Expand and simplify \\((x - 6)(x + 10)\\).",
+          "options": [
+            "\\(x^2 - 60\\)",
+            "\\(x^2 - 4x - 60\\)",
+            "\\(x^2 + 16x - 60\\)",
+            "\\(x^2 + 4x - 60\\)"
+          ],
+          "answer": 3,
+          "hint": "Use FOIL: \\(x(x + 10) - 6(x + 10)\\), then combine \\(10x - 6x = +4x\\).",
+          "keyPoints": [
+            {
+              "text": "\\((x - 6)(x + 10)\\)",
+              "note": "Middle term is \\((10 - 6)x = 4x\\); constant is \\(-6 \\times 10 = -60\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(x\\) and \\(-6\\) across \\((x + 10)\\).",
+              "work": "x(x + 10) - 6(x + 10)"
+            },
+            {
+              "explain": "Expand all four products.",
+              "work": "x^2 + 10x - 6x - 60"
+            },
+            {
+              "explain": "Combine the middle like terms: \\(10x - 6x = 4x\\).",
+              "work": "x^2 + (10 - 6)x - 60"
+            },
+            {
+              "explain": "Write the simplified quadratic.",
+              "work": "x^2 + 4x - 60"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-t2-11d",
+          "type": "mc",
+          "stem": "Expand and simplify \\((3s + 10)^2\\).",
+          "options": [
+            "\\(9s^2 + 60s + 100\\)",
+            "\\(9s^2 + 100\\)",
+            "\\(3s^2 + 60s + 100\\)",
+            "\\(9s^2 + 30s + 100\\)"
+          ],
+          "answer": 0,
+          "hint": "Square \\(3s\\) to get \\(9s^2\\), include the middle term \\(2(3s)(10) = 60s\\), and square \\(10\\) to get \\(100\\)!",
+          "keyPoints": [
+            {
+              "text": "\\((3s + 10)^2\\)",
+              "note": "Write as \\((3s + 10)(3s + 10)\\) and expand all four products."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the square as two identical brackets multiplied together.",
+              "work": "(3s + 10)(3s + 10)"
+            },
+            {
+              "explain": "Distribute \\(3s\\) and \\(10\\) across \\((3s + 10)\\).",
+              "work": "3s(3s + 10) + 10(3s + 10)"
+            },
+            {
+              "explain": "Expand all four products: \\(9s^2 + 30s + 30s + 100\\).",
+              "work": "9s^2 + 30s + 30s + 100"
+            },
+            {
+              "explain": "Combine the middle like terms: \\(30s + 30s = 60s\\).",
+              "work": "9s^2 + 60s + 100"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-t2-11e",
+          "type": "mc",
+          "stem": "Expand and simplify \\((11 - m)(11 + m)\\).",
+          "options": [
+            "\\(121 + m^2\\)",
+            "\\(121 - m^2\\)",
+            "\\(121 - 22m - m^2\\)",
+            "\\(22 - m^2\\)"
+          ],
+          "answer": 1,
+          "hint": "This is a difference of two squares: \\((a - b)(a + b) = a^2 - b^2\\) with \\(a = 11\\) and \\(b = m\\)!",
+          "keyPoints": [
+            {
+              "text": "\\((11 - m)(11 + m)\\)",
+              "note": "Middle terms \\(+11m\\) and \\(-11m\\) cancel out, leaving \\(11^2 - m^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand using FOIL: \\(11(11 + m) - m(11 + m)\\).",
+              "work": "121 + 11m - 11m - m^2"
+            },
+            {
+              "explain": "Cancel the opposite middle terms \\(+11m - 11m = 0\\).",
+              "work": "121 + (11 - 11)m - m^2"
+            },
+            {
+              "explain": "Write the simplified difference of two squares.",
+              "work": "121 - m^2"
+            },
+            {
+              "explain": "Confirm with \\(m = 1\\): \\(10 \\times 12 = 120\\) and \\(121 - 1 = 120\\).",
+              "work": "121 - m^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-t2-11f",
+          "type": "mc",
+          "stem": "Expand and simplify \\(-3(2g^2 - 4)(g^2 - 1)\\).",
+          "options": [
+            "\\(-6g^4 + 18g^2 + 12\\)",
+            "\\(-6g^4 - 18g^2 - 12\\)",
+            "\\(-6g^4 + 18g^2 - 12\\)",
+            "\\(-6g^4 + 6g^2 - 12\\)"
+          ],
+          "answer": 2,
+          "hint": "Expand the two brackets \\((2g^2 - 4)(g^2 - 1)\\) FIRST, collect like terms, and THEN multiply every term by \\(-3\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(-3(2g^2 - 4)(g^2 - 1)\\)",
+              "note": "First expand \\((2g^2 - 4)(g^2 - 1) = 2g^4 - 6g^2 + 4\\), then multiply by \\(-3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the two brackets first while keeping \\(-3\\) outside.",
+              "work": "-3(2g^4 - 2g^2 - 4g^2 + 4)"
+            },
+            {
+              "explain": "Combine the like \\(g^2\\)-terms inside the brackets: \\(-2g^2 - 4g^2 = -6g^2\\).",
+              "work": "-3(2g^4 - 6g^2 + 4)"
+            },
+            {
+              "explain": "Distribute \\(-3\\) to every term inside, flipping each sign.",
+              "work": "(-3)(2g^4) + (-3)(-6g^2) + (-3)(4)"
+            },
+            {
+              "explain": "Write the simplified final expression.",
+              "work": "-6g^4 + 18g^2 - 12"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
