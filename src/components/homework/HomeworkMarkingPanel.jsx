@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { CheckCircle2, Loader2 } from 'lucide-react';
+import { CheckCircle2, Loader2, ZoomIn, ZoomOut } from 'lucide-react';
 import { fetchAnswerKeys } from '../../services/homeworkService';
 import { isSafeImageDataUrl } from '../../utils/homework';
 import { nextMark, markKey, scoreMarks, compactMarks, groupPartLabels, commonMark } from '../../utils/homeworkMarking';
@@ -29,6 +29,7 @@ const HomeworkMarkingPanel = ({ topics, layout = 'stack', saving, onSave, active
   const [localTopicIndex, setLocalTopicIndex] = useState(0);
   const [marks, setMarks] = useState({});
   const [comment, setComment] = useState('');
+  const [keyZoom, setKeyZoom] = useState(1);
   const selectedTopicIndex = activeTopicIndex ?? localTopicIndex;
 
   const topicIds = useMemo(() => topics.map((t) => t.id), [topics]);
@@ -66,8 +67,16 @@ const HomeworkMarkingPanel = ({ topics, layout = 'stack', saving, onSave, active
     </div>
   );
 
+  const zoomBtn = { width: 34, height: 34, borderRadius: 10, border: '1px solid #cbd5e1', background: '#fff', color: '#334155', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer' };
   const answersPart = (
-    <div style={{ flex: 1, minHeight: 0, overflowY: 'auto', background: '#fff', padding: 10 }}>
+    <div style={{ flex: 1, minHeight: 0, overflow: 'auto', background: '#fff', padding: 10, position: 'relative', touchAction: 'pan-x pan-y pinch-zoom' }}>
+      {answer && (
+        <div style={{ position: 'sticky', top: 0, left: 0, zIndex: 2, display: 'flex', gap: 6, alignItems: 'center', justifyContent: 'flex-end', marginBottom: 6 }}>
+          <button type="button" aria-label="Zoom out answers" disabled={keyZoom <= 1} onClick={() => setKeyZoom((z) => Math.max(1, z - 0.5))} style={{ ...zoomBtn, opacity: keyZoom <= 1 ? 0.4 : 1 }}><ZoomOut size={18} /></button>
+          <span style={{ fontSize: '0.75rem', fontWeight: 800, color: '#475569', minWidth: 38, textAlign: 'center' }}>{Math.round(keyZoom * 100)}%</span>
+          <button type="button" aria-label="Zoom in answers" disabled={keyZoom >= 4} onClick={() => setKeyZoom((z) => Math.min(4, z + 0.5))} style={{ ...zoomBtn, opacity: keyZoom >= 4 ? 0.4 : 1 }}><ZoomIn size={18} /></button>
+        </div>
+      )}
       {!keys ? (
         <Loader2 size={22} style={{ ...SPIN, display: 'block', margin: '30px auto', color: '#94a3b8' }} />
       ) : loadFailed ? (
@@ -78,7 +87,7 @@ const HomeworkMarkingPanel = ({ topics, layout = 'stack', saving, onSave, active
         answer.sections.map((s) => (
           <div key={s.key} style={{ marginBottom: 12 }}>
             {s.images.filter(isSafeImageDataUrl).map((src, i) => (
-              <img key={i} src={src} alt={`${s.title} answers`} style={{ display: 'block', width: '100%', height: 'auto' }} />
+              <img key={i} src={src} alt={`${s.title} answers`} style={{ display: 'block', width: `${keyZoom * 100}%`, maxWidth: 'none', height: 'auto' }} />
             ))}
           </div>
         ))
