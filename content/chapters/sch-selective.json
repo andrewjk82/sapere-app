@@ -91456,6 +91456,750 @@
             "50%",
             "50"
           ]
+        },
+        {
+          "id": "sch-sel-tp10-a1",
+          "type": "mc",
+          "stem": "What is the angle between the hands of a clock at 5 o'clock?",
+          "options": [
+            "\\(160^\\circ\\)",
+            "\\(135^\\circ\\)",
+            "\\(150^\\circ\\)",
+            "\\(125^\\circ\\)"
+          ],
+          "answer": 2,
+          "hint": "There are \\(12\\) hours on a clock face, so each hour is \\(30^\\circ\\).",
+          "steps": [
+            {
+              "explain": "At \\(5\\) o'clock the hands are \\(5\\) hours apart.",
+              "work": ""
+            },
+            {
+              "explain": "\\(5\\times30^\\circ=150^\\circ\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Average multiple choice",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-tp10-a2",
+          "type": "mc",
+          "stem": "How many degrees clockwise are there from South to North-west?",
+          "options": [
+            "\\(45^\\circ\\)",
+            "\\(135^\\circ\\)",
+            "\\(270^\\circ\\)",
+            "\\(225^\\circ\\)"
+          ],
+          "answer": 1,
+          "hint": "Go clockwise from South: West is next, then North-west.",
+          "steps": [
+            {
+              "explain": "South to West is \\(90^\\circ\\), and West to North-west is \\(45^\\circ\\) more.",
+              "work": ""
+            },
+            {
+              "explain": "\\(90^\\circ+45^\\circ=135^\\circ\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Average multiple choice",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-tp10-a3",
+          "type": "mc",
+          "stem": "If a right angle is bisected, how many degrees is each angle?",
+          "options": [
+            "\\(50^\\circ\\)",
+            "\\(90^\\circ\\)",
+            "\\(45^\\circ\\)",
+            "\\(180^\\circ\\)"
+          ],
+          "answer": 2,
+          "hint": "Bisected means cut into two equal parts.",
+          "steps": [
+            {
+              "explain": "\\(90^\\circ\\div2=45^\\circ\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Average multiple choice",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-tp10-a4",
+          "type": "mc",
+          "stem": "The diagram shows 5 straight lines in a circle. Which line is the longest?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 236\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150.0\" cy=\"118.0\" r=\"88\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2.2\"/><line x1=\"134.7\" y1=\"204.7\" x2=\"67.3\" y2=\"87.9\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"180.1\" y1=\"35.3\" x2=\"222.1\" y2=\"168.5\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"112.8\" y1=\"38.2\" x2=\"232.7\" y2=\"87.9\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"222.1\" y1=\"67.5\" x2=\"157.7\" y2=\"205.7\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"73.8\" y1=\"74.0\" x2=\"226.2\" y2=\"162.0\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"132.3\" y=\"222.5\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >1</text><text x=\"233.6\" y=\"180.5\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >2</text><text x=\"245.8\" y=\"87.1\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >3</text><text x=\"158.9\" y=\"223.6\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >4</text><text x=\"61.7\" y=\"71.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >5</text><circle cx=\"150\" cy=\"118\" r=\"3.5\" fill=\"#1e293b\"/></svg>"
+          },
+          "options": [
+            "3",
+            "2 and 4",
+            "1",
+            "5"
+          ],
+          "answer": 3,
+          "hint": "The longest line in a circle is a diameter, which passes through the centre.",
+          "steps": [
+            {
+              "explain": "Only line \\(5\\) passes through the centre of the circle, so it is a diameter.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 236\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150.0\" cy=\"118.0\" r=\"88\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2.2\"/><line x1=\"134.7\" y1=\"204.7\" x2=\"67.3\" y2=\"87.9\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"180.1\" y1=\"35.3\" x2=\"222.1\" y2=\"168.5\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"112.8\" y1=\"38.2\" x2=\"232.7\" y2=\"87.9\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"222.1\" y1=\"67.5\" x2=\"157.7\" y2=\"205.7\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"73.8\" y1=\"74.0\" x2=\"226.2\" y2=\"162.0\" stroke=\"#dc2626\" stroke-width=\"3.5\"/><text x=\"132.3\" y=\"222.5\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >1</text><text x=\"233.6\" y=\"180.5\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >2</text><text x=\"245.8\" y=\"87.1\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >3</text><text x=\"158.9\" y=\"223.6\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >4</text><text x=\"61.7\" y=\"71.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >5</text><circle cx=\"150\" cy=\"118\" r=\"3.5\" fill=\"#1e293b\"/></svg>"
+              }
+            },
+            {
+              "explain": "A diameter is longer than any other chord, so line \\(5\\) is the longest.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Average multiple choice",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-tp10-a8",
+          "type": "mc",
+          "stem": "The diagram shows a triangle divided into 4 equal small triangles. How many rhombuses are in the diagram?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 190\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"120.0,31.4 80.0,100.7 160.0,100.7\" fill=\"#e0f2fe\" fill-opacity=\"0.7\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"80.0,100.7 40.0,170.0 120.0,170.0\" fill=\"#e0f2fe\" fill-opacity=\"0.7\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"160.0,100.7 120.0,170.0 200.0,170.0\" fill=\"#e0f2fe\" fill-opacity=\"0.7\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"80.0,100.7 160.0,100.7 120.0,170.0\" fill=\"#e0f2fe\" fill-opacity=\"0.7\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/></svg>"
+          },
+          "options": [
+            "3",
+            "4",
+            "2",
+            "1"
+          ],
+          "answer": 0,
+          "hint": "A rhombus is made of 2 small triangles joined along a side.",
+          "steps": [
+            {
+              "explain": "The middle triangle joined to any one of the \\(3\\) corner triangles makes a rhombus.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 190\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"120.0,31.4 80.0,100.7 160.0,100.7\" fill=\"#fecaca\" fill-opacity=\"0.7\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"80.0,100.7 40.0,170.0 120.0,170.0\" fill=\"#e0f2fe\" fill-opacity=\"0.7\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"160.0,100.7 120.0,170.0 200.0,170.0\" fill=\"#e0f2fe\" fill-opacity=\"0.7\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"80.0,100.7 160.0,100.7 120.0,170.0\" fill=\"#fecaca\" fill-opacity=\"0.7\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "There are \\(3\\) rhombuses.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Average multiple choice",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-tp10-a9",
+          "type": "mc",
+          "stem": "The diagram shows a triangle divided into 4 equal small triangles. How many trapeziums are in the diagram?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 190\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"120.0,31.4 80.0,100.7 160.0,100.7\" fill=\"#e0f2fe\" fill-opacity=\"0.7\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"80.0,100.7 40.0,170.0 120.0,170.0\" fill=\"#e0f2fe\" fill-opacity=\"0.7\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"160.0,100.7 120.0,170.0 200.0,170.0\" fill=\"#e0f2fe\" fill-opacity=\"0.7\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"80.0,100.7 160.0,100.7 120.0,170.0\" fill=\"#e0f2fe\" fill-opacity=\"0.7\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/></svg>"
+          },
+          "options": [
+            "4",
+            "0",
+            "2",
+            "3"
+          ],
+          "answer": 3,
+          "hint": "A trapezium is made of 3 small triangles in a row.",
+          "steps": [
+            {
+              "explain": "The middle triangle together with any two of the corner triangles makes a trapezium.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 190\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"120.0,31.4 80.0,100.7 160.0,100.7\" fill=\"#fecaca\" fill-opacity=\"0.7\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"80.0,100.7 40.0,170.0 120.0,170.0\" fill=\"#fecaca\" fill-opacity=\"0.7\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"160.0,100.7 120.0,170.0 200.0,170.0\" fill=\"#e0f2fe\" fill-opacity=\"0.7\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"80.0,100.7 160.0,100.7 120.0,170.0\" fill=\"#fecaca\" fill-opacity=\"0.7\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "There are \\(3\\) ways to choose the two corner triangles, so \\(3\\) trapeziums.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Average multiple choice",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-tp10-e1",
+          "type": "mc",
+          "stem": "What is the angle formed by the hands of a clock after 975 hours when starting from 12 o'clock?",
+          "options": [
+            "\\(60^\\circ\\)",
+            "\\(90^\\circ\\)",
+            "\\(120^\\circ\\)",
+            "\\(180^\\circ\\)"
+          ],
+          "answer": 1,
+          "hint": "The clock repeats every \\(12\\) hours.",
+          "steps": [
+            {
+              "explain": "\\(975\\div12=81\\) remainder \\(3\\), so the clock shows \\(3\\) o'clock.",
+              "work": ""
+            },
+            {
+              "explain": "At \\(3\\) o'clock the hands are \\(3\\times30^\\circ=90^\\circ\\) apart.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Extension multiple choice",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-tp10-e2",
+          "type": "mc",
+          "stem": "A ship sailing North turned anti-clockwise through 135°. In what direction is it sailing now?",
+          "options": [
+            "North-west",
+            "South-east",
+            "South-west",
+            "North-east"
+          ],
+          "answer": 2,
+          "hint": "Anti-clockwise from North goes towards West.",
+          "steps": [
+            {
+              "explain": "North to West is \\(90^\\circ\\) anti-clockwise, then \\(45^\\circ\\) more reaches South-west.",
+              "work": ""
+            },
+            {
+              "explain": "The ship is sailing South-west.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Extension multiple choice",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-tp10-s1",
+          "type": "short",
+          "stem": "Two angles of a triangle are \\(67^\\circ\\) and \\(78^\\circ\\). What is the size of the third angle?",
+          "answer": "\\(35^\\circ\\)",
+          "hint": "The angles of a triangle add up to 180°.",
+          "steps": [
+            {
+              "explain": "\\(67+78=145\\), and \\(180-145=35^\\circ\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Average short answer",
+            "number": 1
+          },
+          "accepted": [
+            "35",
+            "35°"
+          ]
+        },
+        {
+          "id": "sch-sel-tp10-s2",
+          "type": "short",
+          "stem": "If the vertical angle of an isosceles triangle is \\(36^\\circ\\), what is the size of the other angles?",
+          "answer": "\\(72^\\circ\\) each",
+          "hint": "The other two angles are equal.",
+          "steps": [
+            {
+              "explain": "\\(180^\\circ-36^\\circ=144^\\circ\\) is shared by the two base angles.",
+              "work": ""
+            },
+            {
+              "explain": "\\(144^\\circ\\div2=72^\\circ\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Average short answer",
+            "number": 2
+          },
+          "accepted": [
+            "72",
+            "72°",
+            "72 each"
+          ]
+        },
+        {
+          "id": "sch-sel-tp10-s3",
+          "type": "short",
+          "stem": "Write true or false: A triangle with 2 equal sides is an equilateral triangle.",
+          "answer": "False",
+          "hint": "How many equal sides does an equilateral triangle have?",
+          "steps": [
+            {
+              "explain": "A triangle with \\(2\\) equal sides is an isosceles triangle; an equilateral triangle has all \\(3\\) sides equal.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Average short answer",
+            "number": 3
+          },
+          "accepted": [
+            "False",
+            "false",
+            "F"
+          ]
+        },
+        {
+          "id": "sch-sel-tp10-s4",
+          "type": "short",
+          "stem": "Write true or false: The angle sum of a quadrilateral is 360°.",
+          "answer": "True",
+          "hint": "A quadrilateral can be split into 2 triangles.",
+          "steps": [
+            {
+              "explain": "Two triangles make \\(2\\times180^\\circ=360^\\circ\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Average short answer",
+            "number": 4
+          },
+          "accepted": [
+            "True",
+            "true",
+            "T"
+          ]
+        },
+        {
+          "id": "sch-sel-tp10-s5",
+          "type": "short",
+          "stem": "Write true or false: An angle of \\(92^\\circ\\) is an acute angle.",
+          "answer": "False",
+          "hint": "An acute angle is less than 90°.",
+          "steps": [
+            {
+              "explain": "\\(92^\\circ\\) is more than \\(90^\\circ\\), so it is obtuse.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Average short answer",
+            "number": 5
+          },
+          "accepted": [
+            "False",
+            "false",
+            "F"
+          ]
+        },
+        {
+          "id": "sch-sel-tp10-s6",
+          "type": "short",
+          "stem": "Write true or false: 2 angles of a triangle can be obtuse.",
+          "answer": "False",
+          "hint": "An obtuse angle is between 90° and 180°.",
+          "steps": [
+            {
+              "explain": "Two obtuse angles would add to more than \\(180^\\circ\\), but the angles of a triangle add to \\(180^\\circ\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Average short answer",
+            "number": 6
+          },
+          "accepted": [
+            "False",
+            "false",
+            "F"
+          ]
+        },
+        {
+          "id": "sch-sel-tp10-s7",
+          "type": "short",
+          "stem": "The diagram shows a regular hexagon ABCDEF within a circle of radius 6 cm with centre O. What is the angle \\(x\\) (angle AOB)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 250\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150.0\" cy=\"125.0\" r=\"86\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2.2\"/><polygon points=\"150.0,39.0 224.5,82.0 224.5,168.0 150.0,211.0 75.5,168.0 75.5,82.0\" fill=\"#e0f2fe\" fill-opacity=\"0.5\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><text x=\"150.0\" y=\"29.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >A</text><text x=\"235.5\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >F</text><text x=\"235.5\" y=\"178.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >E</text><text x=\"150.0\" y=\"228.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >D</text><text x=\"64.5\" y=\"178.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >C</text><text x=\"64.5\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >B</text><circle cx=\"150\" cy=\"125\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"161.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >O</text><polygon points=\"75.5,168.0 150.0,211.0 224.5,82.0\" fill=\"none\" fill-opacity=\"0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"150.0\" y1=\"125.0\" x2=\"150.0\" y2=\"39.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"150.0\" y1=\"125.0\" x2=\"75.5\" y2=\"82.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><path d=\"M150.0,99.0 A26,26 0 0 0 127.5,112.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"129.0\" y=\"94.4\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >x</text></svg>"
+          },
+          "answer": "\\(60^\\circ\\)",
+          "hint": "The 6 equal triangles around the centre share 360°.",
+          "steps": [
+            {
+              "explain": "\\(360^\\circ\\div6=60^\\circ\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 250\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150.0\" cy=\"125.0\" r=\"86\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2.2\"/><polygon points=\"150.0,39.0 224.5,82.0 224.5,168.0 150.0,211.0 75.5,168.0 75.5,82.0\" fill=\"#e0f2fe\" fill-opacity=\"0.5\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><text x=\"150.0\" y=\"29.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >A</text><text x=\"235.5\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >F</text><text x=\"235.5\" y=\"178.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >E</text><text x=\"150.0\" y=\"228.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >D</text><text x=\"64.5\" y=\"178.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >C</text><text x=\"64.5\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >B</text><circle cx=\"150\" cy=\"125\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"161.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >O</text><polygon points=\"75.5,168.0 150.0,211.0 224.5,82.0\" fill=\"none\" fill-opacity=\"0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"150.0\" y1=\"125.0\" x2=\"150.0\" y2=\"39.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"150.0\" y1=\"125.0\" x2=\"75.5\" y2=\"82.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><path d=\"M150.0,99.0 A26,26 0 0 0 127.5,112.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"129.0\" y=\"94.4\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >x</text><line x1=\"150.0\" y1=\"39.0\" x2=\"75.5\" y2=\"82.0\" stroke=\"#dc2626\" stroke-width=\"4\"/></svg>"
+              }
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Average short answer",
+            "number": 7
+          },
+          "accepted": [
+            "60",
+            "60°"
+          ]
+        },
+        {
+          "id": "sch-sel-tp10-s8",
+          "type": "short",
+          "stem": "The diagram shows a regular hexagon ABCDEF within a circle of radius 6 cm with centre O. What type of triangle is CDF?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 250\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150.0\" cy=\"125.0\" r=\"86\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2.2\"/><polygon points=\"150.0,39.0 224.5,82.0 224.5,168.0 150.0,211.0 75.5,168.0 75.5,82.0\" fill=\"#e0f2fe\" fill-opacity=\"0.5\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><text x=\"150.0\" y=\"29.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >A</text><text x=\"235.5\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >F</text><text x=\"235.5\" y=\"178.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >E</text><text x=\"150.0\" y=\"228.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >D</text><text x=\"64.5\" y=\"178.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >C</text><text x=\"64.5\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >B</text><circle cx=\"150\" cy=\"125\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"161.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >O</text><polygon points=\"75.5,168.0 150.0,211.0 224.5,82.0\" fill=\"none\" fill-opacity=\"0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"150.0\" y1=\"125.0\" x2=\"150.0\" y2=\"39.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"150.0\" y1=\"125.0\" x2=\"75.5\" y2=\"82.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><path d=\"M150.0,99.0 A26,26 0 0 0 127.5,112.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"129.0\" y=\"94.4\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >x</text></svg>"
+          },
+          "answer": "Right angled triangle",
+          "hint": "CF passes through the centre O.",
+          "steps": [
+            {
+              "explain": "C and F are opposite vertices, so CF is a diameter of the circle.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 250\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150.0\" cy=\"125.0\" r=\"86\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2.2\"/><polygon points=\"150.0,39.0 224.5,82.0 224.5,168.0 150.0,211.0 75.5,168.0 75.5,82.0\" fill=\"#e0f2fe\" fill-opacity=\"0.5\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><text x=\"150.0\" y=\"29.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >A</text><text x=\"235.5\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >F</text><text x=\"235.5\" y=\"178.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >E</text><text x=\"150.0\" y=\"228.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >D</text><text x=\"64.5\" y=\"178.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >C</text><text x=\"64.5\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >B</text><circle cx=\"150\" cy=\"125\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"161.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >O</text><polygon points=\"75.5,168.0 150.0,211.0 224.5,82.0\" fill=\"none\" fill-opacity=\"0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"150.0\" y1=\"125.0\" x2=\"150.0\" y2=\"39.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"150.0\" y1=\"125.0\" x2=\"75.5\" y2=\"82.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><path d=\"M150.0,99.0 A26,26 0 0 0 127.5,112.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"129.0\" y=\"94.4\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >x</text><line x1=\"75.5\" y1=\"168.0\" x2=\"224.5\" y2=\"82.0\" stroke=\"#dc2626\" stroke-width=\"3.5\"/></svg>"
+              }
+            },
+            {
+              "explain": "An angle in a semicircle is a right angle, so triangle CDF is right angled at D.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Average short answer",
+            "number": 8
+          },
+          "accepted": [
+            "right angled",
+            "right-angled triangle",
+            "right angled triangle"
+          ]
+        },
+        {
+          "id": "sch-sel-tp10-s9",
+          "type": "short",
+          "stem": "The diagram shows a regular hexagon ABCDEF within a circle of radius 6 cm with centre O. What is the perimeter of the regular hexagon?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 250\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150.0\" cy=\"125.0\" r=\"86\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2.2\"/><polygon points=\"150.0,39.0 224.5,82.0 224.5,168.0 150.0,211.0 75.5,168.0 75.5,82.0\" fill=\"#e0f2fe\" fill-opacity=\"0.5\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><text x=\"150.0\" y=\"29.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >A</text><text x=\"235.5\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >F</text><text x=\"235.5\" y=\"178.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >E</text><text x=\"150.0\" y=\"228.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >D</text><text x=\"64.5\" y=\"178.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >C</text><text x=\"64.5\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >B</text><circle cx=\"150\" cy=\"125\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"161.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >O</text><polygon points=\"75.5,168.0 150.0,211.0 224.5,82.0\" fill=\"none\" fill-opacity=\"0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"150.0\" y1=\"125.0\" x2=\"150.0\" y2=\"39.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"150.0\" y1=\"125.0\" x2=\"75.5\" y2=\"82.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><path d=\"M150.0,99.0 A26,26 0 0 0 127.5,112.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"129.0\" y=\"94.4\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >x</text></svg>"
+          },
+          "answer": "\\(36\\text{ cm}\\)",
+          "hint": "The side of a regular hexagon equals the radius of its circle.",
+          "steps": [
+            {
+              "explain": "Each triangle OAB is equilateral, so \\(AB=OA=6\\text{ cm}\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 250\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150.0\" cy=\"125.0\" r=\"86\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2.2\"/><polygon points=\"150.0,39.0 224.5,82.0 224.5,168.0 150.0,211.0 75.5,168.0 75.5,82.0\" fill=\"#e0f2fe\" fill-opacity=\"0.5\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><text x=\"150.0\" y=\"29.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >A</text><text x=\"235.5\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >F</text><text x=\"235.5\" y=\"178.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >E</text><text x=\"150.0\" y=\"228.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >D</text><text x=\"64.5\" y=\"178.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >C</text><text x=\"64.5\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >B</text><circle cx=\"150\" cy=\"125\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"161.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >O</text><polygon points=\"75.5,168.0 150.0,211.0 224.5,82.0\" fill=\"none\" fill-opacity=\"0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"150.0\" y1=\"125.0\" x2=\"150.0\" y2=\"39.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"150.0\" y1=\"125.0\" x2=\"75.5\" y2=\"82.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><path d=\"M150.0,99.0 A26,26 0 0 0 127.5,112.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"129.0\" y=\"94.4\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >x</text><line x1=\"150.0\" y1=\"39.0\" x2=\"75.5\" y2=\"82.0\" stroke=\"#dc2626\" stroke-width=\"4\"/></svg>"
+              }
+            },
+            {
+              "explain": "Perimeter \\(=6\\times6=36\\text{ cm}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Average short answer",
+            "number": 9
+          },
+          "accepted": [
+            "36",
+            "36 cm"
+          ]
+        },
+        {
+          "id": "sch-sel-tp10-s10",
+          "type": "short",
+          "stem": "Which solid shape does the net form? (The net has two octagons and a strip of 8 rectangles.)",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 210\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"22.0,76.0 46.0,76.0 46.0,122.0 22.0,122.0\" fill=\"#e0f2fe\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"46.0,76.0 70.0,76.0 70.0,122.0 46.0,122.0\" fill=\"#e0f2fe\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"70.0,76.0 94.0,76.0 94.0,122.0 70.0,122.0\" fill=\"#e0f2fe\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"94.0,76.0 118.0,76.0 118.0,122.0 94.0,122.0\" fill=\"#e0f2fe\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"118.0,76.0 142.0,76.0 142.0,122.0 118.0,122.0\" fill=\"#e0f2fe\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"142.0,76.0 166.0,76.0 166.0,122.0 142.0,122.0\" fill=\"#e0f2fe\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"166.0,76.0 190.0,76.0 190.0,122.0 166.0,122.0\" fill=\"#e0f2fe\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"190.0,76.0 214.0,76.0 214.0,122.0 190.0,122.0\" fill=\"#e0f2fe\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"94.0,18.1 111.0,35.0 111.0,59.0 94.0,76.0 70.0,76.0 53.0,59.0 53.0,35.0 70.0,18.1\" fill=\"#fef3c7\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"166.0,122.0 183.0,139.0 183.0,163.0 166.0,179.9 142.0,179.9 125.0,163.0 125.0,139.0 142.0,122.0\" fill=\"#fef3c7\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/></svg>"
+          },
+          "answer": "Octagonal prism",
+          "hint": "Count the faces of each shape.",
+          "steps": [
+            {
+              "explain": "Two octagon ends joined by \\(8\\) rectangles make an octagonal prism.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Average short answer",
+            "number": 10
+          },
+          "accepted": [
+            "octagonal prism"
+          ]
+        },
+        {
+          "id": "sch-sel-tp10-s11",
+          "type": "short",
+          "stem": "Which solid shape does the net form? (The net has a half-circle and a circle.)",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 250\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M106,40 A44,44 0 0 0 194,40 Z\" fill=\"#e0f2fe\" fill-opacity=\".6\" stroke=\"#475569\" stroke-width=\"2.2\"/><circle cx=\"150.0\" cy=\"106.0\" r=\"22\" fill=\"#fef3c7\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2.2\"/></svg>"
+          },
+          "answer": "Cone",
+          "hint": "One curved piece and one circle.",
+          "steps": [
+            {
+              "explain": "A circle base and a curved sector that wraps round it make a cone.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Average short answer",
+            "number": 11
+          },
+          "accepted": [
+            "cone"
+          ]
+        },
+        {
+          "id": "sch-sel-tp10-s12",
+          "type": "short",
+          "stem": "Which solid shape does the net form? (The net has a square and 4 triangles.)",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"120.0,100.0 180.0,100.0 180.0,160.0 120.0,160.0\" fill=\"#fef3c7\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"120.0,100.0 180.0,100.0 150.0,48.0\" fill=\"#e0f2fe\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"120.0,160.0 180.0,160.0 150.0,212.0\" fill=\"#e0f2fe\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"120.0,100.0 120.0,160.0 68.0,130.0\" fill=\"#e0f2fe\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"180.0,100.0 180.0,160.0 232.0,130.0\" fill=\"#e0f2fe\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/></svg>"
+          },
+          "answer": "Square pyramid",
+          "hint": "The triangles meet at one point above the square.",
+          "steps": [
+            {
+              "explain": "A square base with \\(4\\) triangles on its sides folds up into a square pyramid.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Average short answer",
+            "number": 12
+          },
+          "accepted": [
+            "square pyramid"
+          ]
+        },
+        {
+          "id": "sch-sel-tp10-s13",
+          "type": "short",
+          "stem": "Which solid shape does the net form? (The net has a rectangle and 2 circles.)",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 270\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"93.5\" y=\"100\" width=\"113.1\" height=\"56\" fill=\"#e0f2fe\" fill-opacity=\".6\" stroke=\"#475569\" stroke-width=\"2.2\"/><circle cx=\"150.0\" cy=\"82.0\" r=\"18\" fill=\"#fef3c7\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2.2\"/><circle cx=\"150.0\" cy=\"174.0\" r=\"18\" fill=\"#fef3c7\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2.2\"/></svg>"
+          },
+          "answer": "Cylinder",
+          "hint": "Two circles joined by one rectangle.",
+          "steps": [
+            {
+              "explain": "The rectangle wraps round into the curved side, and the \\(2\\) circles are the ends: a cylinder.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Average short answer",
+            "number": 13
+          },
+          "accepted": [
+            "cylinder"
+          ]
+        },
+        {
+          "id": "sch-sel-tp10-s19",
+          "type": "short",
+          "stem": "27 small cubes have been glued together to make one larger cube as shown in the diagram. This large cube is then painted blue all over. How many small cubes will have: 2 sides painted?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 250\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,88.0 184.0,88.0 184.0,232.0 40.0,232.0\" fill=\"#dbeafe\" fill-opacity=\"0.7\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"40.0,88.0 184.0,88.0 256.0,16.0 112.0,16.0\" fill=\"#e0e7ff\" fill-opacity=\"0.75\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"184.0,88.0 256.0,16.0 256.0,160.0 184.0,232.0\" fill=\"#fef3c7\" fill-opacity=\"0.7\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><line x1=\"88.0\" y1=\"88.0\" x2=\"88.0\" y2=\"232.0\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"40.0\" y1=\"136.0\" x2=\"184.0\" y2=\"136.0\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"64.0\" y1=\"64.0\" x2=\"208.0\" y2=\"64.0\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"88.0\" y1=\"88.0\" x2=\"160.0\" y2=\"16.0\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"208.0\" y1=\"64.0\" x2=\"208.0\" y2=\"208.0\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"184.0\" y1=\"136.0\" x2=\"256.0\" y2=\"64.0\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"136.0\" y1=\"88.0\" x2=\"136.0\" y2=\"232.0\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"40.0\" y1=\"184.0\" x2=\"184.0\" y2=\"184.0\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"88.0\" y1=\"40.0\" x2=\"232.0\" y2=\"40.0\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"136.0\" y1=\"88.0\" x2=\"208.0\" y2=\"16.0\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"232.0\" y1=\"40.0\" x2=\"232.0\" y2=\"184.0\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"184.0\" y1=\"184.0\" x2=\"256.0\" y2=\"112.0\" stroke=\"#475569\" stroke-width=\"1.4\"/></svg>"
+          },
+          "answer": "12",
+          "hint": "The cubes on the edges, but not the corners, have 2 painted faces.",
+          "steps": [
+            {
+              "explain": "The big cube has \\(12\\) edges, and each edge has \\(1\\) middle cube that is not a corner.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Average short answer",
+            "number": 19
+          },
+          "accepted": [
+            "12"
+          ]
+        },
+        {
+          "id": "sch-sel-tp10-s20",
+          "type": "short",
+          "stem": "27 small cubes have been glued together to make one larger cube as shown in the diagram. This large cube is then painted blue all over. How many small cubes will have: no sides painted?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 250\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,88.0 184.0,88.0 184.0,232.0 40.0,232.0\" fill=\"#dbeafe\" fill-opacity=\"0.7\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"40.0,88.0 184.0,88.0 256.0,16.0 112.0,16.0\" fill=\"#e0e7ff\" fill-opacity=\"0.75\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"184.0,88.0 256.0,16.0 256.0,160.0 184.0,232.0\" fill=\"#fef3c7\" fill-opacity=\"0.7\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><line x1=\"88.0\" y1=\"88.0\" x2=\"88.0\" y2=\"232.0\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"40.0\" y1=\"136.0\" x2=\"184.0\" y2=\"136.0\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"64.0\" y1=\"64.0\" x2=\"208.0\" y2=\"64.0\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"88.0\" y1=\"88.0\" x2=\"160.0\" y2=\"16.0\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"208.0\" y1=\"64.0\" x2=\"208.0\" y2=\"208.0\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"184.0\" y1=\"136.0\" x2=\"256.0\" y2=\"64.0\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"136.0\" y1=\"88.0\" x2=\"136.0\" y2=\"232.0\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"40.0\" y1=\"184.0\" x2=\"184.0\" y2=\"184.0\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"88.0\" y1=\"40.0\" x2=\"232.0\" y2=\"40.0\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"136.0\" y1=\"88.0\" x2=\"208.0\" y2=\"16.0\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"232.0\" y1=\"40.0\" x2=\"232.0\" y2=\"184.0\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"184.0\" y1=\"184.0\" x2=\"256.0\" y2=\"112.0\" stroke=\"#475569\" stroke-width=\"1.4\"/></svg>"
+          },
+          "answer": "1",
+          "hint": "Only the cube hidden in the centre has no painted face.",
+          "steps": [
+            {
+              "explain": "The big cube is \\(3\\times3\\times3\\); removing the outer layer leaves \\(1\\times1\\times1=1\\) cube.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Average short answer",
+            "number": 20
+          },
+          "accepted": [
+            "1"
+          ]
+        },
+        {
+          "id": "sch-sel-tp10-x4",
+          "type": "short",
+          "stem": "The figure is made up of equilateral triangles (side 4 of the smallest triangles). Find the number of equilateral triangles.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 200\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"120.0,37.4 40.0,176.0 200.0,176.0\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"100.0\" y1=\"72.1\" x2=\"140.0\" y2=\"72.1\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"80.0\" y1=\"106.7\" x2=\"160.0\" y2=\"106.7\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"60.0\" y1=\"141.4\" x2=\"180.0\" y2=\"141.4\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"100.0\" y1=\"72.1\" x2=\"160.0\" y2=\"176.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"140.0\" y1=\"72.1\" x2=\"80.0\" y2=\"176.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"80.0\" y1=\"106.7\" x2=\"120.0\" y2=\"176.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"160.0\" y1=\"106.7\" x2=\"120.0\" y2=\"176.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"60.0\" y1=\"141.4\" x2=\"80.0\" y2=\"176.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"180.0\" y1=\"141.4\" x2=\"160.0\" y2=\"176.0\" stroke=\"#475569\" stroke-width=\"1.6\"/></svg>"
+          },
+          "answer": "27",
+          "hint": "Count by size: 1, 2, 3 and 4 small triangles on a side.",
+          "steps": [
+            {
+              "explain": "Side \\(1\\): \\(16\\) triangles.",
+              "work": ""
+            },
+            {
+              "explain": "Side \\(2\\): \\(6\\) pointing up and \\(1\\) pointing down (the highlighted one) \\(=7\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 200\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"80.0,106.7 160.0,106.7 120.0,176.0\" fill=\"#fecaca\" fill-opacity=\"0.75\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"120.0,37.4 40.0,176.0 200.0,176.0\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"100.0\" y1=\"72.1\" x2=\"140.0\" y2=\"72.1\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"80.0\" y1=\"106.7\" x2=\"160.0\" y2=\"106.7\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"60.0\" y1=\"141.4\" x2=\"180.0\" y2=\"141.4\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"100.0\" y1=\"72.1\" x2=\"160.0\" y2=\"176.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"140.0\" y1=\"72.1\" x2=\"80.0\" y2=\"176.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"80.0\" y1=\"106.7\" x2=\"120.0\" y2=\"176.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"160.0\" y1=\"106.7\" x2=\"120.0\" y2=\"176.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"60.0\" y1=\"141.4\" x2=\"80.0\" y2=\"176.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"180.0\" y1=\"141.4\" x2=\"160.0\" y2=\"176.0\" stroke=\"#475569\" stroke-width=\"1.6\"/></svg>"
+              }
+            },
+            {
+              "explain": "Side \\(3\\): \\(3\\). Side \\(4\\): \\(1\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(16+7+3+1=27\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Extension short answer",
+            "number": 4
+          },
+          "accepted": [
+            "27"
+          ]
+        },
+        {
+          "id": "sch-sel-tp10-x5",
+          "type": "short",
+          "stem": "The figure is made up of equilateral triangles (side 4 of the smallest triangles). Find the number of parallelograms, excluding rhombuses.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 200\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"120.0,37.4 40.0,176.0 200.0,176.0\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"100.0\" y1=\"72.1\" x2=\"140.0\" y2=\"72.1\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"80.0\" y1=\"106.7\" x2=\"160.0\" y2=\"106.7\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"60.0\" y1=\"141.4\" x2=\"180.0\" y2=\"141.4\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"100.0\" y1=\"72.1\" x2=\"160.0\" y2=\"176.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"140.0\" y1=\"72.1\" x2=\"80.0\" y2=\"176.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"80.0\" y1=\"106.7\" x2=\"120.0\" y2=\"176.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"160.0\" y1=\"106.7\" x2=\"120.0\" y2=\"176.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"60.0\" y1=\"141.4\" x2=\"80.0\" y2=\"176.0\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"180.0\" y1=\"141.4\" x2=\"160.0\" y2=\"176.0\" stroke=\"#475569\" stroke-width=\"1.6\"/></svg>"
+          },
+          "answer": "24",
+          "hint": "Count parallelograms by shape and size.",
+          "steps": [
+            {
+              "explain": "A parallelogram with sides of \\(1\\) and \\(2\\) small-triangle lengths is made of \\(4\\) small triangles. There are \\(18\\) of them (\\(9\\) in each of two directions).",
+              "work": ""
+            },
+            {
+              "explain": "A parallelogram with sides \\(1\\) and \\(3\\) is made of \\(6\\) small triangles. There are \\(6\\) of them (\\(3\\) in each of two directions).",
+              "work": ""
+            },
+            {
+              "explain": "Rhombuses (equal sides) are excluded, so the total is \\(18+6=24\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Extension short answer",
+            "number": 5
+          },
+          "accepted": [
+            "24"
+          ]
+        },
+        {
+          "id": "sch-sel-tp10-x10",
+          "type": "short",
+          "stem": "A solid is formed by cutting all the corners of a cube. Find the number of edges of the new solid.",
+          "answer": "36",
+          "hint": "A cube has 12 edges and 8 corners.",
+          "steps": [
+            {
+              "explain": "Each sliced corner adds \\(3\\) new edges.",
+              "work": ""
+            },
+            {
+              "explain": "\\(12+8\\times3=36\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 10 Geometry and Shapes",
+            "test": "Topic 10 · Extension short answer",
+            "number": 10
+          },
+          "accepted": [
+            "36"
+          ]
         }
       ]
     },
