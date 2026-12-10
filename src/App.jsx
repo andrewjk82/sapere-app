@@ -52,6 +52,8 @@ installButtonFeedback();
   } catch (_) { /* sessionStorage unavailable */ }
 })();
 
+if (import.meta.env.PROD) startDeployWatcher();
+
 const lazyWithReload = (importer) => {
   // Convert the importer function to a stable string key for sessionStorage.
   const chunkKey = `sapere:chunk-reload:${importer.toString().replace(/\s+/g, '')}`;
@@ -96,6 +98,7 @@ const Schedule = lazyWithReload(() => import('./components/Schedule'));
 const Library = lazyWithReload(() => import('./components/Library'));
 import { StudyTimerPill } from './components/studyTimer/StudyTimerPill';
 import { reloadWithRepair, chunkUrlsInImporter } from './utils/crashRecovery';
+import { startDeployWatcher, isDeployStale, reloadForNewDeploy } from './utils/deployWatcher';
 import { StudyTimerSessionModal } from './components/studyTimer/StudyTimerSessionModal';
 const StudentList = lazyWithReload(() => import('./components/StudentList'));
 const ClassPage = lazyWithReload(() => import('./components/ClassPage'));
@@ -1569,7 +1572,7 @@ function App() {
             setInitialViewMode={setReportsInitialTab}
             studentFilter={reportsStudent}
             onClearStudentFilter={() => setReportsStudent(null)}
-            onOpenInBank={(id) => { handleTabChange('Curriculum'); writeBankJump(id); setBankJumpId(id); }}
+            onOpenInBank={(id) => { writeBankJump(id); setBankJumpId(id); handleTabChange('Curriculum', { keepJump: true }); }}
           />
         );
       case 'DnaWarmupReview':
@@ -1589,16 +1592,18 @@ function App() {
     }
   };
 
-  const handleTabChange = (tab) => {
+  const handleTabChange = (tab, { keepJump = false } = {}) => {
     if (isLocked) {
       showToast("Please finish your current challenge before switching tabs.", 'warning');
       return;
     }
+    // A newer build is live: this tab's lazy chunks are gone, so refresh now instead of crashing on open.
+    if (isDeployStale()) { reloadForNewDeploy(); return; }
     if (tab === 'Reports') {
       setReportsInitialTab('reports');
       setReportsStudent(null);
     }
-    writeBankJump(null);
+    if (!keepJump) writeBankJump(null);
     setActiveTab(tab);
     setSelectedStudentId(null);
   };
