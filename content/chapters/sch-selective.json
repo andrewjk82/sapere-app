@@ -79866,6 +79866,1660 @@
             "1/2",
             "0.5"
           ]
+        },
+        {
+          "id": "sch-sel-tp3-a1",
+          "type": "mc",
+          "stem": "Write 72 as a product of its prime factors.",
+          "options": [
+            "\\(2\\times4\\times9\\)",
+            "\\(2\\times2\\times2\\times3\\times3\\)",
+            "\\(3\\times4\\times6\\)",
+            "\\(1\\times2\\times2\\times2\\times3\\times3\\)"
+          ],
+          "answer": 1,
+          "hint": "Prime factors are only 2, 3, 5, 7, ... Keep dividing.",
+          "steps": [
+            {
+              "explain": "\\(72=2\\times36=2\\times2\\times18=2\\times2\\times2\\times9=2\\times2\\times2\\times3\\times3\\).",
+              "work": ""
+            },
+            {
+              "explain": "4, 9, 6 and 1 are not prime, so only the second option is a product of primes.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average multiple choice",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-tp3-a2",
+          "type": "mc",
+          "stem": "Which numbers are common factors of 45 and 60?",
+          "options": [
+            "15, 45, 60",
+            "1, 3, 5, 15",
+            "3, 5, 15",
+            "1, 3, 5"
+          ],
+          "answer": 1,
+          "hint": "A common factor divides both numbers exactly.",
+          "steps": [
+            {
+              "explain": "Factors of 45: \\(1,3,5,9,15,45\\). Factors of 60: \\(1,2,3,4,5,6,10,12,15,20,30,60\\).",
+              "work": ""
+            },
+            {
+              "explain": "The common factors are \\(1,3,5,15\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average multiple choice",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-tp3-a3",
+          "type": "mc",
+          "stem": "How many numbers between 0 and 50 are divisible by 3?",
+          "options": [
+            "18",
+            "15",
+            "16",
+            "17"
+          ],
+          "answer": 2,
+          "hint": "The last multiple of 3 below 50 is \\(48\\).",
+          "steps": [
+            {
+              "explain": "\\(48\\div3=16\\), so the multiples are \\(3\\times1\\) up to \\(3\\times16\\).",
+              "work": ""
+            },
+            {
+              "explain": "There are 16 numbers.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average multiple choice",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-tp3-a4",
+          "type": "mc",
+          "stem": "Find two numbers that multiply to give 40, and also add up to 13.",
+          "options": [
+            "5 and 8",
+            "6 and 7",
+            "2 and 11",
+            "4 and 10"
+          ],
+          "answer": 0,
+          "hint": "Check the sum for each pair that multiplies to 40.",
+          "steps": [
+            {
+              "explain": "\\(5\\times8=40\\) and \\(5+8=13\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(6\\times7=42\\), \\(2\\times11=22\\), \\(4\\times10=40\\) but \\(4+10=14\\), so only 5 and 8 work.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average multiple choice",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-tp3-a5",
+          "type": "mc",
+          "stem": "Find the HCF of 27 and 36.",
+          "options": [
+            "1",
+            "108",
+            "3",
+            "9"
+          ],
+          "answer": 3,
+          "hint": "List the factors of each number.",
+          "steps": [
+            {
+              "explain": "Factors of 27: \\(1,3,9,27\\). Factors of 36: \\(1,2,3,4,6,9,12,18,36\\).",
+              "work": ""
+            },
+            {
+              "explain": "The highest common factor is 9.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average multiple choice",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-tp3-a6",
+          "type": "mc",
+          "stem": "Find the HCF of 198 and 306.",
+          "options": [
+            "6",
+            "18",
+            "9",
+            "22"
+          ],
+          "answer": 1,
+          "hint": "Break both numbers into prime factors.",
+          "steps": [
+            {
+              "explain": "\\(198=2\\times3\\times3\\times11\\) and \\(306=2\\times3\\times3\\times17\\).",
+              "work": ""
+            },
+            {
+              "explain": "The common part is \\(2\\times3\\times3=18\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average multiple choice",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-tp3-a7",
+          "type": "mc",
+          "stem": "Find the HCF of 84, 126 and 252.",
+          "options": [
+            "84",
+            "21",
+            "42",
+            "14"
+          ],
+          "answer": 2,
+          "hint": "Prime factorise each number.",
+          "steps": [
+            {
+              "explain": "\\(84=2\\times2\\times3\\times7\\), \\(126=2\\times3\\times3\\times7\\), \\(252=2\\times2\\times3\\times3\\times7\\).",
+              "work": ""
+            },
+            {
+              "explain": "The common part is \\(2\\times3\\times7=42\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average multiple choice",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-tp3-a8",
+          "type": "mc",
+          "stem": "Find the LCM of 24 and 32.",
+          "options": [
+            "1",
+            "192",
+            "8",
+            "96"
+          ],
+          "answer": 3,
+          "hint": "List the multiples of 32 until you reach a multiple of 24.",
+          "steps": [
+            {
+              "explain": "\\(24=2\\times2\\times2\\times3\\) and \\(32=2\\times2\\times2\\times2\\times2\\).",
+              "work": ""
+            },
+            {
+              "explain": "LCM \\(=2^5\\times3=96\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average multiple choice",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-tp3-a9",
+          "type": "mc",
+          "stem": "Find the LCM of 22, 24 and 40.",
+          "options": [
+            "2640",
+            "440",
+            "264",
+            "1320"
+          ],
+          "answer": 3,
+          "hint": "Prime factorise each number and take the highest power of each prime.",
+          "steps": [
+            {
+              "explain": "\\(22=2\\times11\\), \\(24=2^3\\times3\\), \\(40=2^3\\times5\\).",
+              "work": ""
+            },
+            {
+              "explain": "LCM \\(=2^3\\times3\\times5\\times11=1320\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average multiple choice",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-tp3-a10",
+          "type": "mc",
+          "stem": "Find the LCM of 36, 54 and 126.",
+          "options": [
+            "756",
+            "126",
+            "1512",
+            "378"
+          ],
+          "answer": 0,
+          "hint": "Prime factorise each number and take the highest power of each prime.",
+          "steps": [
+            {
+              "explain": "\\(36=2^2\\times3^2\\), \\(54=2\\times3^3\\), \\(126=2\\times3^2\\times7\\).",
+              "work": ""
+            },
+            {
+              "explain": "LCM \\(=2^2\\times3^3\\times7=756\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average multiple choice",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-tp3-a11",
+          "type": "mc",
+          "stem": "If 42 apples and 105 oranges are equally shared, what is the most number of people the fruits could be shared between?",
+          "options": [
+            "21",
+            "3",
+            "7",
+            "42"
+          ],
+          "answer": 0,
+          "hint": "The number of people must divide both 42 and 105. Find the HCF.",
+          "steps": [
+            {
+              "explain": "\\(42=2\\times3\\times7\\) and \\(105=3\\times5\\times7\\).",
+              "work": ""
+            },
+            {
+              "explain": "HCF \\(=3\\times7=21\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average multiple choice",
+            "number": 11
+          }
+        },
+        {
+          "id": "sch-sel-tp3-a12",
+          "type": "mc",
+          "stem": "The same number is multiplied to both \\(\\dfrac{5}{24}\\) and \\(\\dfrac{3}{16}\\). For the fraction to become whole numbers, find the least number.",
+          "options": [
+            "384",
+            "48",
+            "96",
+            "192"
+          ],
+          "answer": 1,
+          "hint": "The number must be a multiple of both denominators.",
+          "steps": [
+            {
+              "explain": "\\(5\\) and \\(24\\) have no common factor, and \\(3\\) and \\(16\\) have none either, so the number must be a multiple of \\(24\\) and of \\(16\\).",
+              "work": ""
+            },
+            {
+              "explain": "LCM of 24 and 16 \\(=48\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average multiple choice",
+            "number": 12
+          }
+        },
+        {
+          "id": "sch-sel-tp3-a13",
+          "type": "mc",
+          "stem": "A rectangle has length 28 cm and breadth 12 cm. What is the area of the least number of these rectangles used to form the smallest square possible?",
+          "options": [
+            "\\(16\\ \\text{cm}^2\\)",
+            "\\(784\\ \\text{cm}^2\\)",
+            "\\(7056\\ \\text{cm}^2\\)",
+            "\\(144\\ \\text{cm}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "The side of the square is the LCM of 28 and 12.",
+          "steps": [
+            {
+              "explain": "LCM of 28 and 12 \\(=84\\), so the square has side 84 cm.",
+              "work": ""
+            },
+            {
+              "explain": "Area \\(=84\\times84=7056\\ \\text{cm}^2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average multiple choice",
+            "number": 13
+          }
+        },
+        {
+          "id": "sch-sel-tp3-a14",
+          "type": "mc",
+          "stem": "Find the number(s) with a remainder of 6 when 42 and 96 is divided by it (them).",
+          "options": [
+            "18 only",
+            "6, 9 and 18",
+            "9 only",
+            "9 and 18"
+          ],
+          "answer": 3,
+          "hint": "Subtract the remainder first, then find common factors that are bigger than 6.",
+          "steps": [
+            {
+              "explain": "\\(42-6=36\\) and \\(96-6=90\\). The divisor must go into both and be larger than 6.",
+              "work": ""
+            },
+            {
+              "explain": "Common factors of 36 and 90: \\(1,2,3,6,9,18\\). Those larger than 6 are 9 and 18.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average multiple choice",
+            "number": 14
+          }
+        },
+        {
+          "id": "sch-sel-tp3-a15",
+          "type": "mc",
+          "stem": "How many 2 digit numbers leave a remainder of 1 when divided by 7?",
+          "options": [
+            "15",
+            "13",
+            "14",
+            "12"
+          ],
+          "answer": 1,
+          "hint": "The numbers have the form \\(7k+1\\).",
+          "steps": [
+            {
+              "explain": "They are \\(15,22,29,\\dots,99\\) (the first is \\(7\\times2+1\\) and the last is \\(7\\times14+1\\)).",
+              "work": ""
+            },
+            {
+              "explain": "\\(k=2\\) to \\(14\\) gives 13 numbers.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average multiple choice",
+            "number": 15
+          }
+        },
+        {
+          "id": "sch-sel-tp3-a16",
+          "type": "mc",
+          "stem": "When divided by 12 or 15, the remainder is 5. Find the smallest number.",
+          "options": [
+            "80",
+            "130",
+            "65",
+            "77"
+          ],
+          "answer": 2,
+          "hint": "Find the LCM of 12 and 15, then add the remainder.",
+          "steps": [
+            {
+              "explain": "LCM of 12 and 15 \\(=60\\).",
+              "work": ""
+            },
+            {
+              "explain": "Smallest number \\(=60+5=65\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average multiple choice",
+            "number": 16
+          }
+        },
+        {
+          "id": "sch-sel-tp3-e1",
+          "type": "mc",
+          "stem": "Find the sum of all the prime numbers from 30 to 50.",
+          "options": [
+            "168",
+            "158",
+            "152",
+            "199"
+          ],
+          "answer": 3,
+          "hint": "List the primes between 30 and 50.",
+          "steps": [
+            {
+              "explain": "The primes are \\(31,37,41,43,47\\).",
+              "work": ""
+            },
+            {
+              "explain": "Sum \\(=31+37+41+43+47=199\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension multiple choice",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-tp3-e2",
+          "type": "mc",
+          "stem": "Find the sum of all the factors of 60.",
+          "options": [
+            "153",
+            "156",
+            "164",
+            "168"
+          ],
+          "answer": 3,
+          "hint": "List all the factors in pairs.",
+          "steps": [
+            {
+              "explain": "Factors: \\(1,2,3,4,5,6,10,12,15,20,30,60\\).",
+              "work": ""
+            },
+            {
+              "explain": "Sum \\(=168\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension multiple choice",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-tp3-e3",
+          "type": "mc",
+          "stem": "A rectangular paddock has an area of \\(240\\ \\text{m}^2\\). Find the length if it is 8 m longer than the breadth.",
+          "options": [
+            "24 m",
+            "12 m",
+            "20 m",
+            "16 m"
+          ],
+          "answer": 2,
+          "hint": "Look for two factors of 240 that differ by 8.",
+          "steps": [
+            {
+              "explain": "Breadth \\(\\times\\) length \\(=240\\) with length \\(=\\) breadth \\(+8\\). Try \\(12\\times20=240\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(20-12=8\\), so the length is 20 m.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension multiple choice",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-tp3-e4",
+          "type": "mc",
+          "stem": "Find the number between 0 and 100 which is odd, a multiple of 3 and whose digits when multiplied equal 18.",
+          "options": [
+            "63",
+            "29",
+            "81",
+            "36"
+          ],
+          "answer": 0,
+          "hint": "Check each option against all three conditions.",
+          "steps": [
+            {
+              "explain": "\\(63\\) is odd, \\(63=3\\times21\\), and \\(6\\times3=18\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(29\\) is not a multiple of 3, \\(81\\) gives \\(8\\times1=8\\), and \\(36\\) is even.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension multiple choice",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-tp3-e5",
+          "type": "mc",
+          "stem": "Find the smallest number which is greater than 2000, a square number and a multiple of 4.",
+          "options": [
+            "2209",
+            "2116",
+            "2015",
+            "2000"
+          ],
+          "answer": 1,
+          "hint": "A square number that is a multiple of 4 is the square of an even number.",
+          "steps": [
+            {
+              "explain": "\\(44^2=1936\\) is too small and \\(45^2=2025\\) is odd. \\(46^2=2116\\) is even and larger than 2000.",
+              "work": ""
+            },
+            {
+              "explain": "\\(2209=47^2\\) is odd, so the answer is 2116.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension multiple choice",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-tp3-e6",
+          "type": "mc",
+          "stem": "How many common multiples of 3, 5 and 7 are there between 1 and 5000?",
+          "options": [
+            "48",
+            "46",
+            "45",
+            "47"
+          ],
+          "answer": 3,
+          "hint": "Find the LCM of 3, 5 and 7 first.",
+          "steps": [
+            {
+              "explain": "LCM \\(=105\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(5000\\div105=47.6\\ldots\\), so there are 47 common multiples.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension multiple choice",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-tp3-e7",
+          "type": "mc",
+          "stem": "What is the fraction between \\(\\dfrac{6}{7}\\) and \\(\\dfrac{7}{9}\\), which has a numerator of 13?",
+          "options": [
+            "\\(\\dfrac{13}{16}\\)",
+            "\\(\\dfrac{13}{15}\\)",
+            "\\(\\dfrac{13}{17}\\)",
+            "\\(\\dfrac{16}{13}\\)"
+          ],
+          "answer": 0,
+          "hint": "Compare the decimal values.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{6}{7}\\approx0.857\\) and \\(\\dfrac{7}{9}\\approx0.778\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{13}{16}=0.8125\\) lies between them. \\(\\dfrac{13}{15}\\approx0.867\\) is too big, \\(\\dfrac{13}{17}\\approx0.765\\) is too small and \\(\\dfrac{16}{13}>1\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension multiple choice",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-tp3-e8",
+          "type": "mc",
+          "stem": "A rectangular piece of paper has sides 48 cm by 60 cm. If equal squares as large as possible are formed inside this rectangle without any gaps, what is the minimum amount?",
+          "options": [
+            "20",
+            "180",
+            "18",
+            "240"
+          ],
+          "answer": 0,
+          "hint": "The side of each square is the HCF of 48 and 60.",
+          "steps": [
+            {
+              "explain": "HCF of 48 and 60 \\(=12\\), so each square has side 12 cm.",
+              "work": ""
+            },
+            {
+              "explain": "\\(48\\div12=4\\) and \\(60\\div12=5\\), so \\(4\\times5=20\\) squares.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension multiple choice",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-tp3-e9",
+          "type": "mc",
+          "stem": "Trees are to be planted equal distance apart, surrounding a rectangular field with sides 12 m by 16 m. If a tree is definitely planted at each corner, what is the least amount of trees planted?",
+          "options": [
+            "56",
+            "12",
+            "14",
+            "28"
+          ],
+          "answer": 2,
+          "hint": "The gap between trees is the HCF of 12 and 16 (largest gap, fewest trees).",
+          "steps": [
+            {
+              "explain": "HCF of 12 and 16 \\(=4\\), so trees are 4 m apart.",
+              "work": ""
+            },
+            {
+              "explain": "Perimeter \\(=2\\times(12+16)=56\\) m, and \\(56\\div4=14\\) trees.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension multiple choice",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-tp3-e10",
+          "type": "mc",
+          "stem": "70 tiles each measure 3 cm by 2 cm. What is the area of the largest square possible using these tiles?",
+          "options": [
+            "\\(36\\ \\text{cm}^2\\)",
+            "\\(324\\ \\text{cm}^2\\)",
+            "\\(576\\ \\text{cm}^2\\)",
+            "\\(144\\ \\text{cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "The side of the square must be a multiple of both 3 and 2, so a multiple of 6.",
+          "steps": [
+            {
+              "explain": "Total area of the tiles \\(=70\\times6=420\\ \\text{cm}^2\\). The square's side is a multiple of 6 and \\(\\text{side}^2\\le420\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(18^2=324\\le420\\) but \\(24^2=576>420\\). Largest area \\(=324\\ \\text{cm}^2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension multiple choice",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-tp3-e11",
+          "type": "mc",
+          "stem": "When 38 is divided by a number, the remainder is 2, and when 63 is divided by the same number, the remainder is 3. Find the largest number.",
+          "options": [
+            "26",
+            "3",
+            "4",
+            "12"
+          ],
+          "answer": 3,
+          "hint": "Subtract the remainders, then find the HCF.",
+          "steps": [
+            {
+              "explain": "\\(38-2=36\\) and \\(63-3=60\\).",
+              "work": ""
+            },
+            {
+              "explain": "HCF of 36 and 60 \\(=12\\), and \\(12\\) is larger than both remainders, so the largest number is 12.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension multiple choice",
+            "number": 11
+          }
+        },
+        {
+          "id": "sch-sel-tp3-e12",
+          "type": "mc",
+          "stem": "A certain number is greater than 200 and when divided by 24 and 30, the remainder is 15. What is the least number?",
+          "options": [
+            "375",
+            "255",
+            "225",
+            "245"
+          ],
+          "answer": 1,
+          "hint": "The number is a multiple of the LCM of 24 and 30, plus 15.",
+          "steps": [
+            {
+              "explain": "LCM of 24 and 30 \\(=120\\), so the number is \\(120k+15\\): \\(135,255,375,\\dots\\)",
+              "work": ""
+            },
+            {
+              "explain": "The first one greater than 200 is 255.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension multiple choice",
+            "number": 12
+          }
+        },
+        {
+          "id": "sch-sel-tp3-s1",
+          "type": "short",
+          "stem": "Write all the prime numbers from 1 to 30.",
+          "answer": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29",
+          "hint": "1 is not prime.",
+          "steps": [
+            {
+              "explain": "A prime has exactly 2 factors. The primes up to 30 are \\(2,3,5,7,11,13,17,19,23,29\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average short answer",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-tp3-s2",
+          "type": "short",
+          "stem": "Which numbers are factors of 36?",
+          "answer": "1, 2, 3, 4, 6, 9, 12, 18, 36",
+          "hint": "Write 36 as products of two numbers.",
+          "steps": [
+            {
+              "explain": "\\(36=1\\times36=2\\times18=3\\times12=4\\times9=6\\times6\\).",
+              "work": ""
+            },
+            {
+              "explain": "Factors: \\(1,2,3,4,6,9,12,18,36\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average short answer",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-tp3-s3",
+          "type": "short",
+          "stem": "How many multiples of 7 are there from 1 to 200?",
+          "answer": "28",
+          "hint": "Divide 200 by 7.",
+          "steps": [
+            {
+              "explain": "\\(200\\div7=28\\) remainder 4, so there are 28 multiples.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average short answer",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-tp3-s4",
+          "type": "short",
+          "stem": "Find the closest number to 500 using the multiples of 17.",
+          "answer": "493",
+          "hint": "Divide 500 by 17 and compare the two nearest multiples.",
+          "steps": [
+            {
+              "explain": "\\(500\\div17\\approx29.4\\). \\(29\\times17=493\\) and \\(30\\times17=510\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(500-493=7\\) and \\(510-500=10\\), so 493 is closer.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average short answer",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-tp3-s5",
+          "type": "short",
+          "stem": "The sum of two numbers is 20 and their product is 91. Find the two numbers.",
+          "answer": "7 and 13",
+          "hint": "Look for factor pairs of 91.",
+          "steps": [
+            {
+              "explain": "\\(91=7\\times13\\) and \\(7+13=20\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average short answer",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-tp3-s6",
+          "type": "short",
+          "stem": "Which of these numbers are divisible by 4? 243, 464, 729, 832, 900, 1012, 1200, 2790",
+          "answer": "464, 832, 900, 1012, 1200",
+          "hint": "Look at the number formed by the last two digits.",
+          "steps": [
+            {
+              "explain": "A number is divisible by 4 if its last 2 digits are divisible by 4.",
+              "work": ""
+            },
+            {
+              "explain": "\\(64,32,00,12,00\\) are divisible by 4. \\(43\\) and \\(29\\) and \\(90\\) are not.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average short answer",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-tp3-s7",
+          "type": "short",
+          "stem": "Which of these numbers are divisible by 6? 243, 464, 729, 832, 900, 1012, 1200, 2790",
+          "answer": "900, 1200, 2790",
+          "hint": "Divisible by 6 means divisible by both 2 and 3.",
+          "steps": [
+            {
+              "explain": "Even numbers: \\(464,832,900,1012,1200,2790\\). Of these the digit sum must be a multiple of 3.",
+              "work": ""
+            },
+            {
+              "explain": "\\(900\\to9\\), \\(1200\\to3\\), \\(2790\\to18\\). (\\(464\\to14\\), \\(832\\to13\\), \\(1012\\to4\\) fail.)",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average short answer",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-tp3-s8",
+          "type": "short",
+          "stem": "Which of these numbers are divisible by 9? 243, 464, 729, 832, 900, 1012, 1200, 2790",
+          "answer": "243, 729, 900, 2790",
+          "hint": "The digit sum must be a multiple of 9.",
+          "steps": [
+            {
+              "explain": "\\(243\\to9\\), \\(729\\to18\\), \\(900\\to9\\), \\(2790\\to18\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(464\\to14\\), \\(832\\to13\\), \\(1012\\to4\\), \\(1200\\to3\\) are not.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average short answer",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-tp3-s9",
+          "type": "short",
+          "stem": "Write the first three common multiples of 16 and 20 in ascending order.",
+          "answer": "80, 160, 240",
+          "hint": "Find the LCM first.",
+          "steps": [
+            {
+              "explain": "LCM of 16 and 20 \\(=80\\).",
+              "work": ""
+            },
+            {
+              "explain": "The common multiples are \\(80,160,240\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average short answer",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-tp3-s10",
+          "type": "short",
+          "stem": "Write the first three common multiples of 15, 6 and 10 in ascending order.",
+          "answer": "30, 60, 90",
+          "hint": "Find the LCM first.",
+          "steps": [
+            {
+              "explain": "LCM of 15, 6 and 10 \\(=30\\).",
+              "work": ""
+            },
+            {
+              "explain": "The common multiples are \\(30,60,90\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average short answer",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-tp3-s11",
+          "type": "short",
+          "stem": "Find the whole number in the box. \\(\\dfrac{22}{7}<\\dfrac{\\square}{4}<\\dfrac{23}{7}\\)",
+          "answer": "13",
+          "hint": "Write all the fractions with denominator 28.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{22}{7}=\\dfrac{88}{28}\\), \\(\\dfrac{\\square}{4}=\\dfrac{\\square\\times7}{28}\\) and \\(\\dfrac{23}{7}=\\dfrac{92}{28}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(88<\\square\\times7<92\\), and \\(13\\times7=91\\), so the number is 13.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average short answer",
+            "number": 11
+          }
+        },
+        {
+          "id": "sch-sel-tp3-s12",
+          "type": "short",
+          "stem": "Square tiles are used for a rectangular floor of 60 cm by 84 cm. Answer the question by using the largest possible tiles. What is the length of one side of the tile?",
+          "answer": "12 cm",
+          "hint": "Find the HCF of 60 and 84.",
+          "steps": [
+            {
+              "explain": "HCF of 60 and 84 \\(=12\\).",
+              "work": ""
+            },
+            {
+              "explain": "So each tile has side 12 cm.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average short answer",
+            "number": 12
+          },
+          "accepted": [
+            "12",
+            "12cm"
+          ]
+        },
+        {
+          "id": "sch-sel-tp3-s13",
+          "type": "short",
+          "stem": "Square tiles are used for a rectangular floor of 60 cm by 84 cm. Answer the question by using the largest possible tiles. How many tiles are used?",
+          "answer": "35",
+          "hint": "Count the tiles along each side.",
+          "steps": [
+            {
+              "explain": "\\(60\\div12=5\\) tiles along one side and \\(84\\div12=7\\) along the other.",
+              "work": ""
+            },
+            {
+              "explain": "\\(5\\times7=35\\) tiles.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average short answer",
+            "number": 13
+          }
+        },
+        {
+          "id": "sch-sel-tp3-s14",
+          "type": "short",
+          "stem": "Two cannons are fired at the same time, then the first one is fired every 96 seconds and the other is fired every 108 seconds. How long after they start will it take until the two cannons are again fired together?",
+          "answer": "864 seconds (14 min 24 s)",
+          "hint": "Find the LCM of 96 and 108.",
+          "steps": [
+            {
+              "explain": "\\(96=2^5\\times3\\) and \\(108=2^2\\times3^3\\).",
+              "work": ""
+            },
+            {
+              "explain": "LCM \\(=2^5\\times3^3=864\\) seconds \\(=14\\) minutes \\(24\\) seconds.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average short answer",
+            "number": 14
+          },
+          "accepted": [
+            "864",
+            "864 seconds",
+            "864 s",
+            "14 min 24 sec",
+            "14 minutes 24 seconds"
+          ]
+        },
+        {
+          "id": "sch-sel-tp3-s15",
+          "type": "short",
+          "stem": "From a station a bus departs every 20 minutes, while the train departs every 25 minutes. At 9:00 am both the train and the bus will depart. At what time will they depart together again?",
+          "answer": "10:40 am",
+          "hint": "Find the LCM of 20 and 25.",
+          "steps": [
+            {
+              "explain": "LCM of 20 and 25 \\(=100\\) minutes \\(=1\\) hour \\(40\\) minutes.",
+              "work": ""
+            },
+            {
+              "explain": "\\(9:00\\ \\text{am}+1\\ \\text{h}\\ 40\\ \\text{min}=10:40\\ \\text{am}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average short answer",
+            "number": 15
+          },
+          "accepted": [
+            "10:40",
+            "10.40 am",
+            "10:40am"
+          ]
+        },
+        {
+          "id": "sch-sel-tp3-s16",
+          "type": "short",
+          "stem": "From a station a bus departs every 20 minutes, while the train departs every 25 minutes. At 9:00 am both the train and the bus will depart. How many times will this occur from 9:00 am to 7:30 pm? (Including 9:00 am.)",
+          "answer": "7",
+          "hint": "Work out the time in minutes and divide by 100.",
+          "steps": [
+            {
+              "explain": "9:00 am to 7:30 pm is \\(10\\) h \\(30\\) min \\(=630\\) minutes.",
+              "work": ""
+            },
+            {
+              "explain": "\\(630\\div100=6\\) remainder 30, so there are \\(6\\) more departures after the first one: \\(6+1=7\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average short answer",
+            "number": 16
+          }
+        },
+        {
+          "id": "sch-sel-tp3-s17",
+          "type": "short",
+          "stem": "When either 103, 127 or 163 is divided by a certain number, the remainder is 7. Find the number.",
+          "answer": "12",
+          "hint": "Subtract 7 from each number and find the HCF.",
+          "steps": [
+            {
+              "explain": "\\(103-7=96\\), \\(127-7=120\\), \\(163-7=156\\).",
+              "work": ""
+            },
+            {
+              "explain": "Common factors of 96, 120 and 156: \\(1,2,3,4,6,12\\). The number must be larger than the remainder 7, so it is 12.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average short answer",
+            "number": 17
+          }
+        },
+        {
+          "id": "sch-sel-tp3-s18",
+          "type": "short",
+          "stem": "Joe was counting the stamps in his collection. He counted them by 2's, 3's and 9's, and found that there was one left over each time. If the number of stamps was definitely between 20 and 50, how many stamps did he have?",
+          "answer": "37",
+          "hint": "The number is one more than a common multiple of 2, 3 and 9.",
+          "steps": [
+            {
+              "explain": "LCM of 2, 3 and 9 \\(=18\\), so the number is \\(18k+1\\): \\(19,37,55,\\dots\\)",
+              "work": ""
+            },
+            {
+              "explain": "The only one between 20 and 50 is 37.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Average short answer",
+            "number": 18
+          }
+        },
+        {
+          "id": "sch-sel-tp3-x1",
+          "type": "short",
+          "stem": "What is the smallest number that 45 can be multiplied by to give a perfect square?",
+          "answer": "5",
+          "hint": "Write 45 as a product of primes.",
+          "steps": [
+            {
+              "explain": "\\(45=3\\times3\\times5\\). The 5 has no partner.",
+              "work": ""
+            },
+            {
+              "explain": "\\(45\\times5=3\\times3\\times5\\times5=15\\times15\\), so the number is 5.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension short answer",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-tp3-x2",
+          "type": "short",
+          "stem": "What is the smallest number that 525 can be divided by to give a perfect square?",
+          "answer": "21",
+          "hint": "Write 525 as a product of primes.",
+          "steps": [
+            {
+              "explain": "\\(525=5\\times5\\times3\\times7\\). The 3 and the 7 have no partners.",
+              "work": ""
+            },
+            {
+              "explain": "\\(525\\div(3\\times7)=25=5\\times5\\), so the number is 21.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension short answer",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-tp3-x3",
+          "type": "short",
+          "stem": "If \\((\\text{i}\\bullet\\text{ii})\\) is the highest common factor of i and ii, then \\(12\\bullet(54\\bullet90)=\\)",
+          "answer": "6",
+          "hint": "Work out the bracket first.",
+          "steps": [
+            {
+              "explain": "\\(54\\bullet90=18\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(12\\bullet18=6\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension short answer",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-tp3-x4",
+          "type": "short",
+          "stem": "Fill in the box with one or more numbers from 0 to 9 so that \\(105\\square\\) is divisible by 3.",
+          "answer": "0, 3, 6, 9",
+          "hint": "Add up the digits.",
+          "steps": [
+            {
+              "explain": "\\(1+0+5=6\\), so the box digit must make the digit sum a multiple of 3.",
+              "work": ""
+            },
+            {
+              "explain": "The box can be \\(0,3,6\\) or \\(9\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension short answer",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-tp3-x5",
+          "type": "short",
+          "stem": "Fill in the box with one or more numbers from 0 to 9 so that \\(32\\square6\\) is divisible by 4.",
+          "answer": "1, 3, 5, 7, 9",
+          "hint": "Look at the last two digits.",
+          "steps": [
+            {
+              "explain": "The last two digits \\(\\square6\\) must be divisible by 4.",
+              "work": ""
+            },
+            {
+              "explain": "\\(16,36,56,76,96\\) are divisible by 4, so the box can be \\(1,3,5,7\\) or \\(9\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension short answer",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-tp3-x6",
+          "type": "short",
+          "stem": "Fill in the box with one or more numbers from 0 to 9 so that \\(71\\square1\\) is divisible by 9.",
+          "answer": "0, 9",
+          "hint": "Add up the digits.",
+          "steps": [
+            {
+              "explain": "\\(7+1+1=9\\), so the box digit must keep the digit sum a multiple of 9.",
+              "work": ""
+            },
+            {
+              "explain": "The box can be \\(0\\) (sum 9) or \\(9\\) (sum 18).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension short answer",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-tp3-x7",
+          "type": "short",
+          "stem": "When a whole number is divided by 17, the answer is between \\(\\dfrac{2}{3}\\) and \\(\\dfrac{3}{4}\\). Find the number.",
+          "answer": "12",
+          "hint": "Write the fractions with denominator 204.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{2}{3}=\\dfrac{136}{204}\\) and \\(\\dfrac{3}{4}=\\dfrac{153}{204}\\), and \\(\\dfrac{\\square}{17}=\\dfrac{\\square\\times12}{204}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(136<\\square\\times12<153\\), and \\(11\\times12=132\\), \\(12\\times12=144\\), \\(13\\times12=156\\). So the number is 12.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension short answer",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-tp3-x8",
+          "type": "short",
+          "stem": "The least possible fraction is multiplied by \\(1\\dfrac{2}{3},\\ 2\\dfrac{1}{7},\\ 2\\dfrac{2}{9}\\) to form a whole number. Find the fraction.",
+          "answer": "\\(12\\dfrac{3}{5}\\)",
+          "hint": "Change the mixed numbers to improper fractions.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{5}{3},\\ \\dfrac{15}{7},\\ \\dfrac{20}{9}\\). The fraction's numerator must be a multiple of the denominators 3, 7 and 9: LCM \\(=63\\).",
+              "work": ""
+            },
+            {
+              "explain": "Its denominator must divide the numerators 5, 15 and 20: HCF \\(=5\\).",
+              "work": ""
+            },
+            {
+              "explain": "Fraction \\(=\\dfrac{63}{5}=12\\dfrac{3}{5}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension short answer",
+            "number": 8
+          },
+          "accepted": [
+            "63/5",
+            "12 3/5"
+          ]
+        },
+        {
+          "id": "sch-sel-tp3-x9",
+          "type": "short",
+          "stem": "A rectangular prism has breadth 48 cm, length 42 cm and height 30 cm. If the cubes have to be as large as possible, how many cubes could fill this rectangular prism?",
+          "answer": "280",
+          "hint": "The side of each cube is the HCF of 30, 42 and 48.",
+          "steps": [
+            {
+              "explain": "HCF of 30, 42 and 48 \\(=6\\), so each cube has side 6 cm.",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{30}{6}\\times\\dfrac{42}{6}\\times\\dfrac{48}{6}=5\\times7\\times8=280\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension short answer",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-tp3-x10",
+          "type": "short",
+          "stem": "Three fireworks are fired at the same time, then the first one is fired every 64 seconds, the second is fired every 84 seconds and the third is fired every 96 seconds. How long after they start will it take until all three fireworks are again fired together?",
+          "answer": "1344 seconds (22 min 24 s)",
+          "hint": "Find the LCM of 64, 84 and 96.",
+          "steps": [
+            {
+              "explain": "\\(64=2^6\\), \\(84=2^2\\times3\\times7\\), \\(96=2^5\\times3\\).",
+              "work": ""
+            },
+            {
+              "explain": "LCM \\(=2^6\\times3\\times7=1344\\) seconds \\(=22\\) minutes \\(24\\) seconds.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension short answer",
+            "number": 10
+          },
+          "accepted": [
+            "1344",
+            "1344 seconds",
+            "1344 s",
+            "22 min 24 sec",
+            "22 minutes 24 seconds"
+          ]
+        },
+        {
+          "id": "sch-sel-tp3-x11",
+          "type": "short",
+          "stem": "Slater attends the library every 6 days, while Randle attends the same library every 8 days. If they met one Monday, in how many days will they next meet on a Monday?",
+          "answer": "168 days",
+          "hint": "They meet again every LCM(6, 8) days. They meet on a Monday only when that is a multiple of 7.",
+          "steps": [
+            {
+              "explain": "LCM of 6 and 8 \\(=24\\) days.",
+              "work": ""
+            },
+            {
+              "explain": "The gap must also be a multiple of 7 (whole weeks): LCM of 6, 8 and 7 \\(=168\\) days.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension short answer",
+            "number": 11
+          },
+          "accepted": [
+            "168"
+          ]
+        },
+        {
+          "id": "sch-sel-tp3-x12",
+          "type": "short",
+          "stem": "The table shows the numbers starting from 1. In which column does 73 appear?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 130\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\"><rect x=\"54\" y=\"8\" width=\"44\" height=\"28\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"76\" y=\"27\">1</text><rect x=\"98\" y=\"8\" width=\"44\" height=\"28\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"120\" y=\"27\">2</text><rect x=\"142\" y=\"8\" width=\"44\" height=\"28\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"164\" y=\"27\">3</text><rect x=\"186\" y=\"8\" width=\"44\" height=\"28\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"208\" y=\"27\">4</text><rect x=\"230\" y=\"8\" width=\"44\" height=\"28\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"252\" y=\"27\">5</text><rect x=\"274\" y=\"8\" width=\"44\" height=\"28\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"296\" y=\"27\">6</text><rect x=\"10\" y=\"36\" width=\"44\" height=\"28\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"32\" y=\"55\">1</text><rect x=\"54\" y=\"36\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"76\" y=\"55\">1</text><rect x=\"98\" y=\"36\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"120\" y=\"55\">2</text><rect x=\"142\" y=\"36\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"164\" y=\"55\">3</text><rect x=\"186\" y=\"36\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"208\" y=\"55\">4</text><rect x=\"230\" y=\"36\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"252\" y=\"55\">5</text><rect x=\"274\" y=\"36\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"296\" y=\"55\">6</text><rect x=\"10\" y=\"64\" width=\"44\" height=\"28\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"32\" y=\"83\">2</text><rect x=\"54\" y=\"64\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"76\" y=\"83\">7</text><rect x=\"98\" y=\"64\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"120\" y=\"83\">8</text><rect x=\"142\" y=\"64\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"164\" y=\"83\">9</text><rect x=\"186\" y=\"64\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"208\" y=\"83\">10</text><rect x=\"230\" y=\"64\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"252\" y=\"83\">…</text><rect x=\"274\" y=\"64\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"296\" y=\"83\">…</text><rect x=\"10\" y=\"92\" width=\"44\" height=\"28\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"32\" y=\"111\">3</text><rect x=\"54\" y=\"92\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"76\" y=\"111\">…</text><rect x=\"98\" y=\"92\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"120\" y=\"111\">…</text><rect x=\"142\" y=\"92\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"164\" y=\"111\">…</text><rect x=\"186\" y=\"92\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"208\" y=\"111\">…</text><rect x=\"230\" y=\"92\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"252\" y=\"111\">…</text><rect x=\"274\" y=\"92\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"296\" y=\"111\">…</text></svg>"
+          },
+          "answer": "column 1",
+          "hint": "Each row holds 6 numbers. Divide 73 by 6.",
+          "steps": [
+            {
+              "explain": "\\(73\\div6=12\\) remainder 1.",
+              "work": ""
+            },
+            {
+              "explain": "A remainder of 1 means the first column, so 73 is in column 1.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension short answer",
+            "number": 12
+          },
+          "accepted": [
+            "1",
+            "Column 1"
+          ]
+        },
+        {
+          "id": "sch-sel-tp3-x13",
+          "type": "short",
+          "stem": "The table shows the numbers starting from 1. What number appears in column 5, row 8?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 130\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\"><rect x=\"54\" y=\"8\" width=\"44\" height=\"28\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"76\" y=\"27\">1</text><rect x=\"98\" y=\"8\" width=\"44\" height=\"28\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"120\" y=\"27\">2</text><rect x=\"142\" y=\"8\" width=\"44\" height=\"28\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"164\" y=\"27\">3</text><rect x=\"186\" y=\"8\" width=\"44\" height=\"28\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"208\" y=\"27\">4</text><rect x=\"230\" y=\"8\" width=\"44\" height=\"28\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"252\" y=\"27\">5</text><rect x=\"274\" y=\"8\" width=\"44\" height=\"28\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"296\" y=\"27\">6</text><rect x=\"10\" y=\"36\" width=\"44\" height=\"28\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"32\" y=\"55\">1</text><rect x=\"54\" y=\"36\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"76\" y=\"55\">1</text><rect x=\"98\" y=\"36\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"120\" y=\"55\">2</text><rect x=\"142\" y=\"36\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"164\" y=\"55\">3</text><rect x=\"186\" y=\"36\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"208\" y=\"55\">4</text><rect x=\"230\" y=\"36\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"252\" y=\"55\">5</text><rect x=\"274\" y=\"36\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"296\" y=\"55\">6</text><rect x=\"10\" y=\"64\" width=\"44\" height=\"28\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"32\" y=\"83\">2</text><rect x=\"54\" y=\"64\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"76\" y=\"83\">7</text><rect x=\"98\" y=\"64\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"120\" y=\"83\">8</text><rect x=\"142\" y=\"64\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"164\" y=\"83\">9</text><rect x=\"186\" y=\"64\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"208\" y=\"83\">10</text><rect x=\"230\" y=\"64\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"252\" y=\"83\">…</text><rect x=\"274\" y=\"64\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"296\" y=\"83\">…</text><rect x=\"10\" y=\"92\" width=\"44\" height=\"28\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"32\" y=\"111\">3</text><rect x=\"54\" y=\"92\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"76\" y=\"111\">…</text><rect x=\"98\" y=\"92\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"120\" y=\"111\">…</text><rect x=\"142\" y=\"92\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"164\" y=\"111\">…</text><rect x=\"186\" y=\"92\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"208\" y=\"111\">…</text><rect x=\"230\" y=\"92\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"252\" y=\"111\">…</text><rect x=\"274\" y=\"92\" width=\"44\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"296\" y=\"111\">…</text></svg>"
+          },
+          "answer": "47",
+          "hint": "Row 8 starts at \\(7\\times6+1\\).",
+          "steps": [
+            {
+              "explain": "Column 5 holds \\(5,11,17,23,29,35,41,47,\\dots\\) (add 6 each row).",
+              "work": ""
+            },
+            {
+              "explain": "Row 8 is the 8th of these: \\(47\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension short answer",
+            "number": 13
+          }
+        },
+        {
+          "id": "sch-sel-tp3-x14",
+          "type": "short",
+          "stem": "A number when divided by 7 leaves a remainder of 3, and when divided by 5 leaves a remainder of 1. Find the smallest number.",
+          "answer": "31",
+          "hint": "List numbers that leave remainder 3 when divided by 7.",
+          "steps": [
+            {
+              "explain": "\\(7k+3\\): \\(3,10,17,24,31,\\dots\\)",
+              "work": ""
+            },
+            {
+              "explain": "Check each for remainder 1 on division by 5: \\(31=6\\times5+1\\). The smallest is 31.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension short answer",
+            "number": 14
+          }
+        },
+        {
+          "id": "sch-sel-tp3-x15",
+          "type": "short",
+          "stem": "What is the least number when divided by 10 leaves a remainder of 7, and when divided by 12 leaves a remainder of 3?",
+          "answer": "27",
+          "hint": "List numbers that leave remainder 7 when divided by 10.",
+          "steps": [
+            {
+              "explain": "\\(10k+7\\): \\(7,17,27,\\dots\\)",
+              "work": ""
+            },
+            {
+              "explain": "\\(27=2\\times12+3\\). The least number is 27.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 3 Factors, Multiples and Remainders",
+            "test": "Topic 3 · Extension short answer",
+            "number": 15
+          }
         }
       ]
     },
