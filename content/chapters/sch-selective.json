@@ -78276,6 +78276,1596 @@
             "2.75",
             "11/4"
           ]
+        },
+        {
+          "id": "sch-sel-tp2-a1",
+          "type": "mc",
+          "stem": "Find the missing number: \\(6.304=6+0.3+4\\times\\square\\)",
+          "options": [
+            "0.0001",
+            "0.01",
+            "0.1",
+            "0.001"
+          ],
+          "answer": 3,
+          "hint": "Take away the 6 and the 0.3 first.",
+          "steps": [
+            {
+              "explain": "\\(6.304-6-0.3=0.004\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(0.004=4\\times0.001\\), so the box holds \\(0.001\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average multiple choice",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-tp2-a2",
+          "type": "mc",
+          "stem": "Find the missing number: \\(34.125=34+\\dfrac{1}{\\square}\\)",
+          "options": [
+            "125",
+            "16",
+            "4",
+            "8"
+          ],
+          "answer": 3,
+          "hint": "What fraction is 0.125?",
+          "steps": [
+            {
+              "explain": "\\(0.125=\\dfrac{1}{8}\\), so the box holds \\(8\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average multiple choice",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-tp2-a3",
+          "type": "mc",
+          "stem": "Find the missing number: \\(216=\\square^3\\)",
+          "options": [
+            "8",
+            "6",
+            "72",
+            "7"
+          ],
+          "answer": 1,
+          "hint": "Which number multiplied by itself three times is 216?",
+          "steps": [
+            {
+              "explain": "\\(6\\times6\\times6=216\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average multiple choice",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-tp2-a4",
+          "type": "mc",
+          "stem": "Find the missing number: \\(\\dfrac{3}{4}=\\dfrac{\\square}{600}\\)",
+          "options": [
+            "599",
+            "45",
+            "450",
+            "150"
+          ],
+          "answer": 2,
+          "hint": "What do you multiply 4 by to get 600?",
+          "steps": [
+            {
+              "explain": "\\(600\\div4=150\\), so \\(\\dfrac{3}{4}=\\dfrac{3\\times150}{600}=\\dfrac{450}{600}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average multiple choice",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-tp2-a5",
+          "type": "mc",
+          "stem": "Find the missing number: \\(4.587+\\square=7.017\\)",
+          "options": [
+            "11.604",
+            "3.53",
+            "2.53",
+            "2.43"
+          ],
+          "answer": 3,
+          "hint": "Subtract to find the missing part.",
+          "steps": [
+            {
+              "explain": "\\(7.017-4.587=2.43\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average multiple choice",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-tp2-a6",
+          "type": "mc",
+          "stem": "Find the missing number: \\(\\square\\div19=21\\)",
+          "options": [
+            "399",
+            "378",
+            "389",
+            "380"
+          ],
+          "answer": 0,
+          "hint": "Multiply to undo the division.",
+          "steps": [
+            {
+              "explain": "\\(21\\times19=399\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average multiple choice",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-tp2-a7",
+          "type": "mc",
+          "stem": "Find the missing number: \\(\\square-\\dfrac{9}{15}=1\\dfrac{7}{12}\\)",
+          "options": [
+            "\\(2\\dfrac{11}{60}\\)",
+            "\\(1\\dfrac{59}{60}\\)",
+            "\\(\\dfrac{59}{60}\\)",
+            "\\(1\\dfrac{11}{60}\\)"
+          ],
+          "answer": 0,
+          "hint": "Add \\(\\dfrac{9}{15}\\) to \\(1\\dfrac{7}{12}\\), using a common denominator of 60.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{9}{15}=\\dfrac{36}{60}\\) and \\(\\dfrac{7}{12}=\\dfrac{35}{60}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(1\\dfrac{35}{60}+\\dfrac{36}{60}=1\\dfrac{71}{60}=2\\dfrac{11}{60}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average multiple choice",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-tp2-a8",
+          "type": "mc",
+          "stem": "Find the missing number: \\(720-(\\square+80)=250\\)",
+          "options": [
+            "380",
+            "390",
+            "550",
+            "400"
+          ],
+          "answer": 1,
+          "hint": "Work out what the bracket must equal.",
+          "steps": [
+            {
+              "explain": "\\(720-250=470\\), so \\(\\square+80=470\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\square=470-80=390\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average multiple choice",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-tp2-a9",
+          "type": "mc",
+          "stem": "Find the missing number: \\((\\square+9)\\div17=5\\)",
+          "options": [
+            "94",
+            "86",
+            "76",
+            "96"
+          ],
+          "answer": 2,
+          "hint": "Undo the division, then the addition.",
+          "steps": [
+            {
+              "explain": "\\(5\\times17=85\\), so \\(\\square+9=85\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\square=76\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average multiple choice",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-tp2-a10",
+          "type": "mc",
+          "stem": "Find the missing number: \\(\\square\\div30=3.3\\) remainder \\(0.1\\)",
+          "options": [
+            "100",
+            "102",
+            "99.1",
+            "990.1"
+          ],
+          "answer": 2,
+          "hint": "Multiply the quotient by 30 and add the remainder.",
+          "steps": [
+            {
+              "explain": "\\(3.3\\times30=99\\), and adding the remainder gives \\(99+0.1=99.1\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average multiple choice",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-tp2-a11",
+          "type": "mc",
+          "stem": "Find the missing number: \\(17^2-15^2=\\square^2\\)",
+          "options": [
+            "32",
+            "8",
+            "2",
+            "64"
+          ],
+          "answer": 1,
+          "hint": "Work out each square.",
+          "steps": [
+            {
+              "explain": "\\(289-225=64\\) and \\(64=8^2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average multiple choice",
+            "number": 11
+          }
+        },
+        {
+          "id": "sch-sel-tp2-a12",
+          "type": "mc",
+          "stem": "Find the missing number: \\(157\\times6=75\\times6+\\square\\times6\\)",
+          "options": [
+            "82",
+            "81",
+            "83",
+            "80"
+          ],
+          "answer": 0,
+          "hint": "Divide everything by 6.",
+          "steps": [
+            {
+              "explain": "\\(157=75+\\square\\), so \\(\\square=157-75=82\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average multiple choice",
+            "number": 12
+          }
+        },
+        {
+          "id": "sch-sel-tp2-a13",
+          "type": "mc",
+          "stem": "Find the missing number: \\(3.14\\times6.28+3.14\\times3.72=\\square\\times10\\)",
+          "options": [
+            "2.56",
+            "31.4",
+            "25.6",
+            "3.14"
+          ],
+          "answer": 3,
+          "hint": "Take out the common factor 3.14.",
+          "steps": [
+            {
+              "explain": "\\(3.14\\times(6.28+3.72)=3.14\\times10\\), so \\(\\square=3.14\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average multiple choice",
+            "number": 13
+          }
+        },
+        {
+          "id": "sch-sel-tp2-a14",
+          "type": "mc",
+          "stem": "Find the missing number: \\(\\square\\times\\square=324\\)",
+          "options": [
+            "18",
+            "162",
+            "81",
+            "19"
+          ],
+          "answer": 0,
+          "hint": "Both boxes are the same number (it is a perfect square).",
+          "steps": [
+            {
+              "explain": "\\(18\\times18=324\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average multiple choice",
+            "number": 14
+          }
+        },
+        {
+          "id": "sch-sel-tp2-a15",
+          "type": "mc",
+          "stem": "Find the missing number (both boxes hold the same number): \\(9\\times\\square-\\square\\times5=32\\)",
+          "options": [
+            "7",
+            "9",
+            "8",
+            "6"
+          ],
+          "answer": 2,
+          "hint": "Combine the two multiples of the same number.",
+          "steps": [
+            {
+              "explain": "\\(9\\times\\square-5\\times\\square=4\\times\\square=32\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\square=8\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average multiple choice",
+            "number": 15
+          }
+        },
+        {
+          "id": "sch-sel-tp2-a16",
+          "type": "mc",
+          "stem": "Find the missing number (both boxes hold the same number): \\(200-(20+\\square)\\times\\square=44\\)",
+          "options": [
+            "5",
+            "4",
+            "6",
+            "8"
+          ],
+          "answer": 2,
+          "hint": "Work out what the product must be.",
+          "steps": [
+            {
+              "explain": "\\(200-44=156\\), so \\((20+\\square)\\times\\square=156\\).",
+              "work": ""
+            },
+            {
+              "explain": "Try 6: \\(26\\times6=156\\). So \\(\\square=6\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average multiple choice",
+            "number": 16
+          }
+        },
+        {
+          "id": "sch-sel-tp2-a17",
+          "type": "mc",
+          "stem": "If \\(\\dfrac{3}{5}\\) of a number is 78, what is the number?",
+          "options": [
+            "13",
+            "46.8",
+            "468",
+            "130"
+          ],
+          "answer": 3,
+          "hint": "Find one fifth first.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{3}{5}=78\\), so \\(\\dfrac{1}{5}=26\\) and the number is \\(5\\times26=130\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average multiple choice",
+            "number": 17
+          }
+        },
+        {
+          "id": "sch-sel-tp2-a18",
+          "type": "mc",
+          "stem": "If \\((A\\,\\Diamond\\,B)=A+B+1\\), \\((\\square\\,\\Diamond\\,4)=7\\). Find the missing number.",
+          "options": [
+            "4",
+            "2",
+            "3",
+            "5"
+          ],
+          "answer": 1,
+          "hint": "Put \\(B=4\\) into the rule.",
+          "steps": [
+            {
+              "explain": "\\(\\square+4+1=7\\), so \\(\\square=2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average multiple choice",
+            "number": 18
+          }
+        },
+        {
+          "id": "sch-sel-tp2-a19",
+          "type": "mc",
+          "stem": "If \\(\\langle M\\bullet N\\rangle=M\\times N-N\\), \\(\\langle\\square\\bullet2\\rangle=\\langle5\\bullet3\\rangle\\). Find the missing number.",
+          "options": [
+            "7",
+            "6",
+            "5",
+            "8"
+          ],
+          "answer": 0,
+          "hint": "Work out the right-hand side first.",
+          "steps": [
+            {
+              "explain": "\\(\\langle5\\bullet3\\rangle=5\\times3-3=12\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\square\\times2-2=12\\), so \\(\\square\\times2=14\\) and \\(\\square=7\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average multiple choice",
+            "number": 19
+          }
+        },
+        {
+          "id": "sch-sel-tp2-e1",
+          "type": "mc",
+          "stem": "Find the missing number: \\(41.08\\div(3.6+\\square)=7.9\\)",
+          "options": [
+            "48.4",
+            "8.8",
+            "1.6",
+            "2.6"
+          ],
+          "answer": 2,
+          "hint": "Work out what the bracket must be.",
+          "steps": [
+            {
+              "explain": "\\(41.08\\div7.9=5.2\\), so \\(3.6+\\square=5.2\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\square=1.6\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Extension multiple choice",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-tp2-e2",
+          "type": "mc",
+          "stem": "Find the missing number: \\((\\square-10.6)\\times0.31=2.914\\)",
+          "options": [
+            "12",
+            "950.6",
+            "20",
+            "104.6"
+          ],
+          "answer": 2,
+          "hint": "Undo the multiplication first.",
+          "steps": [
+            {
+              "explain": "\\(2.914\\div0.31=9.4\\), so \\(\\square-10.6=9.4\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\square=20\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Extension multiple choice",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-tp2-e3",
+          "type": "mc",
+          "stem": "Find the missing number: \\(\\left(\\square-\\dfrac{3}{4}\\right)\\div\\dfrac{5}{12}=\\dfrac{3}{10}\\)",
+          "options": [
+            "\\(\\dfrac{7}{20}\\)",
+            "\\(\\dfrac{37}{40}\\)",
+            "\\(\\dfrac{3}{100}\\)",
+            "\\(\\dfrac{7}{8}\\)"
+          ],
+          "answer": 3,
+          "hint": "Undo the division by multiplying.",
+          "steps": [
+            {
+              "explain": "\\(\\square-\\dfrac{3}{4}=\\dfrac{3}{10}\\times\\dfrac{5}{12}=\\dfrac{1}{8}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\square=\\dfrac{1}{8}+\\dfrac{3}{4}=\\dfrac{7}{8}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Extension multiple choice",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-tp2-e4",
+          "type": "mc",
+          "stem": "Find the missing number: \\(2\\dfrac{2}{5}-\\dfrac{3}{4}\\times\\square=\\dfrac{13}{20}\\)",
+          "options": [
+            "\\(2\\dfrac{1}{3}\\)",
+            "\\(\\dfrac{13}{33}\\)",
+            "\\(1\\dfrac{5}{16}\\)",
+            "\\(2\\dfrac{7}{20}\\)"
+          ],
+          "answer": 0,
+          "hint": "Work out what \\(\\dfrac{3}{4}\\times\\square\\) must be.",
+          "steps": [
+            {
+              "explain": "\\(2\\dfrac{2}{5}-\\dfrac{13}{20}=\\dfrac{48}{20}-\\dfrac{13}{20}=\\dfrac{35}{20}=\\dfrac{7}{4}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\square=\\dfrac{7}{4}\\div\\dfrac{3}{4}=\\dfrac{7}{3}=2\\dfrac{1}{3}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Extension multiple choice",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-tp2-e5",
+          "type": "mc",
+          "stem": "The letters A, B, C and D stand for different numbers. What is the value of D in the multiplication \\(ABCAB\\times9=DDDDDD\\)?",
+          "options": [
+            "6",
+            "3",
+            "9",
+            "4"
+          ],
+          "answer": 0,
+          "hint": "\\(DDDDDD=D\\times111\\,111\\), so \\(ABCAB\\) is a multiple of \\(111\\,111\\div9\\).",
+          "steps": [
+            {
+              "explain": "\\(DDDDDD\\) has digit sum \\(6D\\), and it must be a multiple of 9 because \\(ABCAB\\times9\\) is. Test \\(D=6\\): \\(666\\,666\\div9=74\\,074\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(74\\,074\\) has the pattern \\(ABCAB\\) with \\(A=7\\), \\(B=4\\), \\(C=0\\), so \\(D=6\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Extension multiple choice",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-tp2-e6",
+          "type": "mc",
+          "stem": "The letters A, B, C and D represent 4 different numbers from 1 to 9. Find the value of B, given  A \\(\\times\\) B = B, C \\(\\div\\) D = D and the addition \\(ADC+CCD=AADB\\).",
+          "options": [
+            "3",
+            "9",
+            "2",
+            "1"
+          ],
+          "answer": 2,
+          "hint": "\\(A\\times B=B\\) tells you what A is.",
+          "steps": [
+            {
+              "explain": "\\(A\\times B=B\\) means \\(A=1\\). \\(C\\div D=D\\) means \\(C=D^2\\), so (C, D) is (4, 2) or (9, 3).",
+              "work": ""
+            },
+            {
+              "explain": "Try \\(D=3\\), \\(C=9\\): \\(139+993=1132=AADB\\) with \\(A=1\\), \\(D=3\\), \\(B=2\\). This fits. (\\(D=2\\), \\(C=4\\) gives \\(124+442=566\\), which does not.) So \\(B=2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Extension multiple choice",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-tp2-e7",
+          "type": "mc",
+          "stem": "Find the number at X so that when it is completed using numbers from 5 to 12, the sum of each side is equal.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 262 215.71428571428572\" width=\"70%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><line x1=\"37.0\" y1=\"31.0\" x2=\"131.0\" y2=\"31.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"131.0\" y1=\"31.0\" x2=\"225.0\" y2=\"31.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"225.0\" y1=\"31.0\" x2=\"225.0\" y2=\"107.9\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"225.0\" y1=\"107.9\" x2=\"225.0\" y2=\"184.7\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"225.0\" y1=\"184.7\" x2=\"131.0\" y2=\"184.7\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"131.0\" y1=\"184.7\" x2=\"37.0\" y2=\"184.7\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"37.0\" y1=\"184.7\" x2=\"37.0\" y2=\"107.9\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"37.0\" y1=\"107.9\" x2=\"37.0\" y2=\"31.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"20.0\" y=\"14.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"37.0\" y=\"37.0\" font-size=\"17\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">X</text><rect x=\"114.0\" y=\"14.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"208.0\" y=\"14.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"20.0\" y=\"90.9\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"37.0\" y=\"113.9\" font-size=\"17\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">9</text><rect x=\"208.0\" y=\"90.9\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"20.0\" y=\"167.7\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"114.0\" y=\"167.7\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"208.0\" y=\"167.7\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"225.0\" y=\"190.7\" font-size=\"17\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">6</text></svg>"
+          },
+          "options": [
+            "5",
+            "10",
+            "7",
+            "8"
+          ],
+          "answer": 0,
+          "hint": "Call the common sum S and use the left side \\(X+9+\\square\\).",
+          "steps": [
+            {
+              "explain": "The eight numbers add to \\(5+6+\\dots+12=68\\), and the four corners are counted twice, so \\(4S=68+\\text{(corners)}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Try \\(X=5\\). The left side gives \\(S=14+BL\\), and solving gives \\(BL=10\\). The top row is \\(5,12,7\\), the right side is \\(7,11,6\\) and the bottom row is \\(10,8,6\\), so every side adds to \\(24\\). So \\(X=5\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 262 215.71428571428572\" width=\"70%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><line x1=\"37.0\" y1=\"31.0\" x2=\"131.0\" y2=\"31.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"131.0\" y1=\"31.0\" x2=\"225.0\" y2=\"31.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"225.0\" y1=\"31.0\" x2=\"225.0\" y2=\"107.9\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"225.0\" y1=\"107.9\" x2=\"225.0\" y2=\"184.7\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"225.0\" y1=\"184.7\" x2=\"131.0\" y2=\"184.7\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"131.0\" y1=\"184.7\" x2=\"37.0\" y2=\"184.7\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"37.0\" y1=\"184.7\" x2=\"37.0\" y2=\"107.9\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"37.0\" y1=\"107.9\" x2=\"37.0\" y2=\"31.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"20.0\" y=\"14.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"37.0\" y=\"37.0\" font-size=\"17\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">5</text><rect x=\"114.0\" y=\"14.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"131.0\" y=\"37.0\" font-size=\"17\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">12</text><rect x=\"208.0\" y=\"14.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"225.0\" y=\"37.0\" font-size=\"17\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><rect x=\"20.0\" y=\"90.9\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"37.0\" y=\"113.9\" font-size=\"17\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">9</text><rect x=\"208.0\" y=\"90.9\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"225.0\" y=\"113.9\" font-size=\"17\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">11</text><rect x=\"20.0\" y=\"167.7\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"37.0\" y=\"190.7\" font-size=\"17\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">10</text><rect x=\"114.0\" y=\"167.7\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"131.0\" y=\"190.7\" font-size=\"17\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><rect x=\"208.0\" y=\"167.7\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"225.0\" y=\"190.7\" font-size=\"17\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">6</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Extension multiple choice",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-tp2-e9",
+          "type": "mc",
+          "stem": "I think of a number, square it, halve it, triple it, and I am left with 96. What is the number I first thought of?",
+          "options": [
+            "16",
+            "4",
+            "32",
+            "8"
+          ],
+          "answer": 3,
+          "hint": "Work backwards.",
+          "steps": [
+            {
+              "explain": "Undo tripling: \\(96\\div3=32\\). Undo halving: \\(32\\times2=64\\).",
+              "work": ""
+            },
+            {
+              "explain": "The square is 64, so the number is 8.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Extension multiple choice",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-tp2-e10",
+          "type": "mc",
+          "stem": "The total bus fare for 3 adults and 2 children is \\(\\$15\\). If the children's fare was \\(\\$1.65\\) each, how much is each adult fare?",
+          "options": [
+            "\\(\\$3.95\\)",
+            "\\(\\$2.90\\)",
+            "\\(\\$3.90\\)",
+            "\\(\\$3.65\\)"
+          ],
+          "answer": 2,
+          "hint": "Take away the children's fares first.",
+          "steps": [
+            {
+              "explain": "2 children \\(=2\\times\\$1.65=\\$3.30\\), so 3 adults pay \\(\\$15-\\$3.30=\\$11.70\\).",
+              "work": ""
+            },
+            {
+              "explain": "Each adult \\(=\\$11.70\\div3=\\$3.90\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Extension multiple choice",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-tp2-e11",
+          "type": "mc",
+          "stem": "A fraction is added to 0.25, the sum is divided by \\(\\dfrac{3}{4}\\) and the answer is 2. What is the fraction?",
+          "options": [
+            "\\(1\\dfrac{3}{4}\\)",
+            "\\(2\\dfrac{5}{12}\\)",
+            "\\(1\\dfrac{2}{3}\\)",
+            "\\(1\\dfrac{1}{4}\\)"
+          ],
+          "answer": 3,
+          "hint": "Work backwards from 2.",
+          "steps": [
+            {
+              "explain": "Undo the division: \\(2\\times\\dfrac{3}{4}=1\\dfrac{1}{2}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Undo adding 0.25: \\(1\\dfrac{1}{2}-\\dfrac{1}{4}=1\\dfrac{1}{4}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Extension multiple choice",
+            "number": 11
+          }
+        },
+        {
+          "id": "sch-sel-tp2-e12",
+          "type": "mc",
+          "stem": "When 8 is multiplied by a certain fraction, the answer is 0.5 greater than \\(\\dfrac{1}{3}\\). What is the fraction?",
+          "options": [
+            "\\(\\dfrac{5}{48}\\)",
+            "\\(6\\dfrac{2}{3}\\)",
+            "\\(\\dfrac{1}{48}\\)",
+            "\\(1\\dfrac{1}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "First work out the number that is 0.5 more than one third.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{1}{3}+\\dfrac{1}{2}=\\dfrac{5}{6}\\).",
+              "work": ""
+            },
+            {
+              "explain": "The fraction is \\(\\dfrac{5}{6}\\div8=\\dfrac{5}{48}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Extension multiple choice",
+            "number": 12
+          }
+        },
+        {
+          "id": "sch-sel-tp2-s1",
+          "type": "short",
+          "stem": "Write the missing digits.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 104.32 122.0\" width=\"34%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><text x=\"94.3\" y=\"29.1\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">  16.582</text><text x=\"94.3\" y=\"54.6\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">- □.7□6</text><line x1=\"10.0\" y1=\"73.8\" x2=\"94.3\" y2=\"73.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"94.3\" y=\"105.6\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">   6.□8□</text></svg>"
+          },
+          "answer": "9.796\\ \\text{and}\\ 6.786",
+          "hint": "Subtract the lower number from the top number to find the missing digits.",
+          "steps": [
+            {
+              "explain": "\\(16.582-6.786=9.796\\), so the missing digits are 9 and 9 in the lower number and 6, 7, 8 in the answer.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average short answer",
+            "number": 1
+          },
+          "accepted": [
+            "9.796, 6.786",
+            "9.796 and 6.786"
+          ]
+        },
+        {
+          "id": "sch-sel-tp2-s2",
+          "type": "short",
+          "stem": "Write the missing digits.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 83.24000000000001 147.5\" width=\"27%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><text x=\"73.2\" y=\"29.1\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">  15□</text><text x=\"73.2\" y=\"54.6\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">  3□7</text><text x=\"73.2\" y=\"80.1\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">+ □58</text><line x1=\"10.0\" y1=\"99.2\" x2=\"73.2\" y2=\"99.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"73.2\" y=\"131.1\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">□461</text></svg>"
+          },
+          "answer": "156,\\ 347,\\ 958\\ \\text{and}\\ 1461",
+          "hint": "Start with the ones column.",
+          "steps": [
+            {
+              "explain": "Ones: \\(\\square+7+8\\) ends in 1, so the digits are 6, 4, 9 and 1 in the answer.",
+              "work": ""
+            },
+            {
+              "explain": "\\(156+347+958=1461\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average short answer",
+            "number": 2
+          },
+          "accepted": [
+            "156, 347, 958, 1461"
+          ]
+        },
+        {
+          "id": "sch-sel-tp2-s3",
+          "type": "short",
+          "stem": "Write the missing digits.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 93.78 198.5\" width=\"31%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><text x=\"83.8\" y=\"29.1\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">    273</text><text x=\"83.8\" y=\"54.6\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">  × □□</text><line x1=\"10.0\" y1=\"73.8\" x2=\"83.8\" y2=\"73.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"83.8\" y=\"105.6\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">  1□□5</text><text x=\"83.8\" y=\"131.1\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">1□3□</text><line x1=\"10.0\" y1=\"150.2\" x2=\"83.8\" y2=\"150.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"83.8\" y=\"182.1\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">□77□5</text></svg>"
+          },
+          "answer": "273\\times65=17745",
+          "hint": "The partial products show the multiplier.",
+          "steps": [
+            {
+              "explain": "The first partial product \\(1365=273\\times5\\) and the second \\(1638=273\\times6\\) (in the tens place), so the multiplier is 65.",
+              "work": ""
+            },
+            {
+              "explain": "\\(273\\times65=17\\,745\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average short answer",
+            "number": 3
+          },
+          "accepted": [
+            "65",
+            "273x65=17745"
+          ]
+        },
+        {
+          "id": "sch-sel-tp2-s4",
+          "type": "short",
+          "stem": "What is the numerator of \\(\\dfrac{4}{7}<\\dfrac{\\square}{28}<\\dfrac{9}{14}\\)?",
+          "answer": "17",
+          "hint": "Write all three fractions with denominator 28.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{4}{7}=\\dfrac{16}{28}\\) and \\(\\dfrac{9}{14}=\\dfrac{18}{28}\\).",
+              "work": ""
+            },
+            {
+              "explain": "The numerator between 16 and 18 is 17.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average short answer",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-tp2-s5",
+          "type": "short",
+          "stem": "Find the missing number: \\(\\dfrac{7+49}{13+\\square}=\\dfrac{7}{13}\\)",
+          "answer": "91",
+          "hint": "Add the top first.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{56}{13+\\square}=\\dfrac{7\\times8}{13\\times8}=\\dfrac{56}{104}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(13+\\square=104\\), so \\(\\square=91\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average short answer",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-tp2-s6",
+          "type": "short",
+          "stem": "Fill in an operation sign \\((+,-,\\times,\\div)\\) in the box: \\(18-12\\,\\square\\,3=14\\)",
+          "answer": "\\div",
+          "hint": "Try each sign.",
+          "steps": [
+            {
+              "explain": "\\(12\\div3=4\\) and \\(18-4=14\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average short answer",
+            "number": 6
+          },
+          "accepted": [
+            "÷",
+            "/",
+            "divide"
+          ]
+        },
+        {
+          "id": "sch-sel-tp2-s7",
+          "type": "short",
+          "stem": "Fill in an operation sign \\((+,-,\\times,\\div)\\) in each box: \\(144\\,\\square\\,12=12\\,\\square\\,11\\)",
+          "answer": "-,\\ \\times",
+          "hint": "Work out the left side first.",
+          "steps": [
+            {
+              "explain": "\\(144-12=132\\) and \\(12\\times11=132\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average short answer",
+            "number": 7
+          },
+          "accepted": [
+            "-, x",
+            "−, ×",
+            "minus, times"
+          ]
+        },
+        {
+          "id": "sch-sel-tp2-s8",
+          "type": "short",
+          "stem": "Fill in an operation sign \\((+,-,\\times,\\div)\\) in each box: \\(3\\,\\square\\,7+4=125\\,\\square\\,5\\)",
+          "answer": "\\times,\\ \\div",
+          "hint": "Work out the right side as a division.",
+          "steps": [
+            {
+              "explain": "\\(3\\times7+4=25\\) and \\(125\\div5=25\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average short answer",
+            "number": 8
+          },
+          "accepted": [
+            "x, ÷",
+            "×, ÷",
+            "times, divide"
+          ]
+        },
+        {
+          "id": "sch-sel-tp2-s9",
+          "type": "short",
+          "stem": "Fill in an operation sign \\((+,-,\\times,\\div)\\) in each box: \\(8\\,\\square\\,(8\\,\\square\\,8)\\,\\square\\,8=10\\)",
+          "answer": "+,\\ +,\\ \\div",
+          "hint": "The bracket is worked out first.",
+          "steps": [
+            {
+              "explain": "\\(8+(8+8)\\div8=8+16\\div8=8+2=10\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average short answer",
+            "number": 9
+          },
+          "accepted": [
+            "+, +, ÷",
+            "+, +, /"
+          ]
+        },
+        {
+          "id": "sch-sel-tp2-s10",
+          "type": "short",
+          "stem": "Complete the squares so that the sum of each row, column and diagonal is 1.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 160\" width=\"61%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"8.0\" y=\"8.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"32.0\" y=\"28.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><line x1=\"26.4\" y1=\"31.0\" x2=\"37.6\" y2=\"31.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"43.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><rect x=\"56.0\" y=\"8.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"104.0\" y=\"8.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"8.0\" y=\"56.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"56.0\" y=\"56.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"80.0\" y=\"76.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><line x1=\"74.4\" y1=\"79.0\" x2=\"85.6\" y2=\"79.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"80.0\" y=\"91.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><rect x=\"104.0\" y=\"56.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"8.0\" y=\"104.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"56.0\" y=\"104.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"80.0\" y=\"124.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><line x1=\"74.4\" y1=\"127.0\" x2=\"85.6\" y2=\"127.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"80.0\" y=\"139.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><rect x=\"104.0\" y=\"104.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/></svg>"
+          },
+          "answer": "\\dfrac{2}{5},\\dfrac{1}{15},\\dfrac{8}{15};\\ \\dfrac{7}{15},\\dfrac{1}{3},\\dfrac{1}{5};\\ \\dfrac{2}{15},\\dfrac{3}{5},\\dfrac{4}{15}",
+          "hint": "Write every fraction with denominator 15; the numerators must make a magic square with sum 15.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{2}{5}=\\dfrac{6}{15}\\), \\(\\dfrac{1}{3}=\\dfrac{5}{15}\\) and \\(\\dfrac{3}{5}=\\dfrac{9}{15}\\), so the numerators form a magic square with centre 5, and the numbers 1 to 9.",
+              "work": ""
+            },
+            {
+              "explain": "The completed square (in fifteenths) has the rows \\(6,1,8\\), then \\(7,5,3\\), then \\(2,9,4\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 160\" width=\"61%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"8.0\" y=\"8.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"32.0\" y=\"28.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><line x1=\"26.4\" y1=\"31.0\" x2=\"37.6\" y2=\"31.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"43.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><rect x=\"56.0\" y=\"8.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"80.0\" y=\"28.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><line x1=\"70.8\" y1=\"31.0\" x2=\"89.2\" y2=\"31.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"80.0\" y=\"43.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">15</text><rect x=\"104.0\" y=\"8.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"128.0\" y=\"28.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><line x1=\"118.8\" y1=\"31.0\" x2=\"137.2\" y2=\"31.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"128.0\" y=\"43.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">15</text><rect x=\"8.0\" y=\"56.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"32.0\" y=\"76.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><line x1=\"22.8\" y1=\"79.0\" x2=\"41.2\" y2=\"79.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"91.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">15</text><rect x=\"56.0\" y=\"56.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"80.0\" y=\"76.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><line x1=\"74.4\" y1=\"79.0\" x2=\"85.6\" y2=\"79.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"80.0\" y=\"91.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><rect x=\"104.0\" y=\"56.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"128.0\" y=\"76.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><line x1=\"118.8\" y1=\"79.0\" x2=\"137.2\" y2=\"79.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"128.0\" y=\"91.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">15</text><rect x=\"8.0\" y=\"104.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"32.0\" y=\"124.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><line x1=\"22.8\" y1=\"127.0\" x2=\"41.2\" y2=\"127.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"139.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">15</text><rect x=\"56.0\" y=\"104.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"80.0\" y=\"124.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><line x1=\"74.4\" y1=\"127.0\" x2=\"85.6\" y2=\"127.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"80.0\" y=\"139.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><rect x=\"104.0\" y=\"104.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"128.0\" y=\"124.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><line x1=\"118.8\" y1=\"127.0\" x2=\"137.2\" y2=\"127.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"128.0\" y=\"139.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">15</text></svg>"
+              }
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average short answer",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-tp2-s11",
+          "type": "short",
+          "stem": "Complete the squares so that the sum of each row, column and diagonal is \\(3\\dfrac{1}{3}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 160\" width=\"61%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"8.0\" y=\"8.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"20.0\" y=\"36.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"40.0\" y=\"28.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><line x1=\"34.4\" y1=\"31.0\" x2=\"45.6\" y2=\"31.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"43.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">9</text><rect x=\"56.0\" y=\"8.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"104.0\" y=\"8.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"128.0\" y=\"38.0\" font-size=\"17\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><rect x=\"8.0\" y=\"56.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"56.0\" y=\"56.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"104.0\" y=\"56.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"8.0\" y=\"104.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"56.0\" y=\"104.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"68.0\" y=\"132.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"88.0\" y=\"124.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><line x1=\"82.4\" y1=\"127.0\" x2=\"93.6\" y2=\"127.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"88.0\" y=\"139.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><rect x=\"104.0\" y=\"104.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/></svg>"
+          },
+          "answer": "1\\dfrac{4}{9},\\dfrac{8}{9},1;\\ \\dfrac{2}{3},1\\dfrac{1}{9},1\\dfrac{5}{9};\\ 1\\dfrac{2}{9},1\\dfrac{1}{3},\\dfrac{7}{9}",
+          "hint": "Write every number in ninths; the numerators add to 30 in every line.",
+          "steps": [
+            {
+              "explain": "The given numbers are \\(1\\dfrac{4}{9}=\\dfrac{13}{9}\\), \\(1=\\dfrac{9}{9}\\) and \\(1\\dfrac{1}{3}=\\dfrac{12}{9}\\). The centre is one third of 30, which is 10.",
+              "work": ""
+            },
+            {
+              "explain": "In ninths the rows are \\(13,8,9\\), then \\(6,10,14\\), then \\(11,12,7\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 160\" width=\"61%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"8.0\" y=\"8.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"20.0\" y=\"36.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"40.0\" y=\"28.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><line x1=\"34.4\" y1=\"31.0\" x2=\"45.6\" y2=\"31.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"43.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">9</text><rect x=\"56.0\" y=\"8.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"80.0\" y=\"28.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><line x1=\"74.4\" y1=\"31.0\" x2=\"85.6\" y2=\"31.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"80.0\" y=\"43.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">9</text><rect x=\"104.0\" y=\"8.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"128.0\" y=\"38.0\" font-size=\"17\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><rect x=\"8.0\" y=\"56.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"32.0\" y=\"76.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><line x1=\"26.4\" y1=\"79.0\" x2=\"37.6\" y2=\"79.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"91.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><rect x=\"56.0\" y=\"56.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"68.0\" y=\"84.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"88.0\" y=\"76.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><line x1=\"82.4\" y1=\"79.0\" x2=\"93.6\" y2=\"79.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"88.0\" y=\"91.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">9</text><rect x=\"104.0\" y=\"56.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"116.0\" y=\"84.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"136.0\" y=\"76.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><line x1=\"130.4\" y1=\"79.0\" x2=\"141.6\" y2=\"79.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"136.0\" y=\"91.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">9</text><rect x=\"8.0\" y=\"104.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"20.0\" y=\"132.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"40.0\" y=\"124.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><line x1=\"34.4\" y1=\"127.0\" x2=\"45.6\" y2=\"127.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"139.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">9</text><rect x=\"56.0\" y=\"104.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"68.0\" y=\"132.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"88.0\" y=\"124.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><line x1=\"82.4\" y1=\"127.0\" x2=\"93.6\" y2=\"127.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"88.0\" y=\"139.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><rect x=\"104.0\" y=\"104.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"128.0\" y=\"124.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><line x1=\"122.4\" y1=\"127.0\" x2=\"133.6\" y2=\"127.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"128.0\" y=\"139.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">9</text></svg>"
+              }
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average short answer",
+            "number": 11
+          }
+        },
+        {
+          "id": "sch-sel-tp2-s12",
+          "type": "short",
+          "stem": "Complete the squares so that the product of each row, column and diagonal is 1.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 160\" width=\"61%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"8.0\" y=\"8.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"32.0\" y=\"38.0\" font-size=\"17\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><rect x=\"56.0\" y=\"8.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"104.0\" y=\"8.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"8.0\" y=\"56.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"56.0\" y=\"56.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"104.0\" y=\"56.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"128.0\" y=\"86.0\" font-size=\"17\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">10</text><rect x=\"8.0\" y=\"104.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"32.0\" y=\"134.0\" font-size=\"17\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><rect x=\"56.0\" y=\"104.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"104.0\" y=\"104.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/></svg>"
+          },
+          "answer": "2,\\ 2\\dfrac{1}{2},\\ \\dfrac{1}{5};\\ \\dfrac{1}{10},\\ 1,\\ 10;\\ 5,\\ \\dfrac{2}{5},\\ \\dfrac{1}{2}",
+          "hint": "The centre must be 1. Use reciprocals along each line.",
+          "steps": [
+            {
+              "explain": "The centre is 1. Opposite corners multiply to 1, so \\(2\\times\\dfrac{1}{2}=1\\) and \\(5\\times\\dfrac{1}{5}=1\\).",
+              "work": ""
+            },
+            {
+              "explain": "Then the remaining cells follow from the rows and columns.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 160\" width=\"61%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"8.0\" y=\"8.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"32.0\" y=\"38.0\" font-size=\"17\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><rect x=\"56.0\" y=\"8.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"68.0\" y=\"36.0\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"88.0\" y=\"28.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><line x1=\"82.4\" y1=\"31.0\" x2=\"93.6\" y2=\"31.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"88.0\" y=\"43.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><rect x=\"104.0\" y=\"8.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"128.0\" y=\"28.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><line x1=\"122.4\" y1=\"31.0\" x2=\"133.6\" y2=\"31.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"128.0\" y=\"43.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><rect x=\"8.0\" y=\"56.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"32.0\" y=\"76.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><line x1=\"22.8\" y1=\"79.0\" x2=\"41.2\" y2=\"79.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"91.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">10</text><rect x=\"56.0\" y=\"56.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"80.0\" y=\"86.0\" font-size=\"17\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><rect x=\"104.0\" y=\"56.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"128.0\" y=\"86.0\" font-size=\"17\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">10</text><rect x=\"8.0\" y=\"104.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"32.0\" y=\"134.0\" font-size=\"17\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><rect x=\"56.0\" y=\"104.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"80.0\" y=\"124.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><line x1=\"74.4\" y1=\"127.0\" x2=\"85.6\" y2=\"127.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"80.0\" y=\"139.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><rect x=\"104.0\" y=\"104.0\" width=\"48.0\" height=\"48.0\" rx=\"0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"128.0\" y=\"124.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><line x1=\"122.4\" y1=\"127.0\" x2=\"133.6\" y2=\"127.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"128.0\" y=\"139.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text></svg>"
+              }
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average short answer",
+            "number": 12
+          }
+        },
+        {
+          "id": "sch-sel-tp2-s13",
+          "type": "short",
+          "stem": "When 3 apples are divided between 5 people, the apples are cut in halves and the remaining \\(\\dfrac{1}{2}\\) is divided into \\(\\dfrac{1}{10}\\) between 5 people. This is shown as \\(\\dfrac{3}{5}=\\dfrac{1}{2}+\\dfrac{1}{10}\\). Therefore \\(\\dfrac{2}{7}=\\dfrac{1}{\\square}+\\dfrac{1}{\\triangle}\\). Find the numbers in \\(\\square\\) and \\(\\triangle\\).",
+          "answer": "4, 28",
+          "hint": "Find a unit fraction just smaller than \\(\\dfrac{2}{7}\\).",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{1}{4}<\\dfrac{2}{7}\\) (since \\(\\dfrac{2}{7}=0.2857\\)), so try \\(\\dfrac{1}{4}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{2}{7}-\\dfrac{1}{4}=\\dfrac{8}{28}-\\dfrac{7}{28}=\\dfrac{1}{28}\\). So \\(\\square=4\\) and \\(\\triangle=28\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average short answer",
+            "number": 13
+          },
+          "accepted": [
+            "4 and 28",
+            "4, 28",
+            "28 and 4"
+          ]
+        },
+        {
+          "id": "sch-sel-tp2-s14",
+          "type": "short",
+          "stem": "Write the whole number in each \\(\\square\\) and \\(\\triangle\\): \\(\\dfrac{1}{12}=\\dfrac{1}{\\square}-\\dfrac{1}{\\triangle}\\)",
+          "answer": "3, 4",
+          "hint": "Use \\(\\dfrac{1}{3\\times4}=\\dfrac{1}{3}-\\dfrac{1}{4}\\).",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{1}{3}-\\dfrac{1}{4}=\\dfrac{4}{12}-\\dfrac{3}{12}=\\dfrac{1}{12}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average short answer",
+            "number": 14
+          },
+          "accepted": [
+            "3 and 4",
+            "3, 4"
+          ]
+        },
+        {
+          "id": "sch-sel-tp2-s15",
+          "type": "short",
+          "stem": "Write the whole number in each \\(\\square\\) and \\(\\triangle\\): \\(\\dfrac{1}{7\\times9}=\\dfrac{1}{2}\\times\\left(\\dfrac{1}{\\square}-\\dfrac{1}{\\triangle}\\right)\\)",
+          "answer": "7, 9",
+          "hint": "Check which pair of fractions gives \\(\\dfrac{2}{63}\\).",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{1}{7\\times9}=\\dfrac{1}{63}\\), so \\(\\dfrac{1}{\\square}-\\dfrac{1}{\\triangle}=\\dfrac{2}{63}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{1}{7}-\\dfrac{1}{9}=\\dfrac{9}{63}-\\dfrac{7}{63}=\\dfrac{2}{63}\\). So \\(\\square=7\\) and \\(\\triangle=9\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average short answer",
+            "number": 15
+          },
+          "accepted": [
+            "7 and 9",
+            "7, 9"
+          ]
+        },
+        {
+          "id": "sch-sel-tp2-s16",
+          "type": "short",
+          "stem": "A certain number is multiplied by 5 and then 6 is added, but this calculation was mistaken by adding the 6 before multiplying by 5 which gives the answer 45. What is the correct answer?",
+          "answer": "21",
+          "hint": "Work backwards from the wrong answer 45.",
+          "steps": [
+            {
+              "explain": "The wrong calculation was \\((\\text{number}+6)\\times5=45\\), so \\(\\text{number}+6=9\\) and the number is 3.",
+              "work": ""
+            },
+            {
+              "explain": "The correct calculation is \\(3\\times5+6=21\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Average short answer",
+            "number": 16
+          }
+        },
+        {
+          "id": "sch-sel-tp2-x1",
+          "type": "short",
+          "stem": "Complete the multiplication.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 93.78 198.5\" width=\"31%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><text x=\"83.8\" y=\"29.1\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">   □□</text><text x=\"83.8\" y=\"54.6\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">× □7□</text><line x1=\"10.0\" y1=\"73.8\" x2=\"83.8\" y2=\"73.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"83.8\" y=\"105.6\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">    4 2</text><text x=\"83.8\" y=\"131.1\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">  □□□</text><text x=\"83.8\" y=\"156.6\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">2 8</text><text x=\"83.8\" y=\"182.1\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">□□□2</text></svg>"
+          },
+          "answer": "14\\times273=3822",
+          "hint": "The ones digit of the answer is 2, and the bottom partial products are 42 and 28.",
+          "steps": [
+            {
+              "explain": "\\(\\square\\square\\times3=42\\) gives 14. Then \\(14\\times273=42+98\\times10+28\\times100\\).",
+              "work": ""
+            },
+            {
+              "explain": "The answer is \\(3822\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Extension short answer",
+            "number": 1
+          },
+          "accepted": [
+            "14x273=3822",
+            "3822"
+          ]
+        },
+        {
+          "id": "sch-sel-tp2-x2",
+          "type": "short",
+          "stem": "Complete the division.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 157.02 224.0\" width=\"52%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><text x=\"147.0\" y=\"29.1\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">        □□</text><text x=\"147.0\" y=\"54.6\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">□7 ) 5 8 2 9</text><text x=\"147.0\" y=\"80.1\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">     □□ 6</text><text x=\"147.0\" y=\"105.6\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">     --------</text><text x=\"147.0\" y=\"131.1\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">      □□□□</text><text x=\"147.0\" y=\"156.6\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">       4 6 □</text><text x=\"147.0\" y=\"182.1\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">       ------</text><text x=\"147.0\" y=\"207.6\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" xml:space=\"preserve\" font-family=\"ui-monospace,Menlo,Consolas,monospace\">          0</text></svg>"
+          },
+          "answer": "5829\\div67=87",
+          "hint": "The first partial product is 536.",
+          "steps": [
+            {
+              "explain": "\\(536\\div8=67\\), so the divisor is 67 and the first digit of the quotient is 8.",
+              "work": ""
+            },
+            {
+              "explain": "\\(5829-5360=469=67\\times7\\), so the quotient is 87.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Extension short answer",
+            "number": 2
+          },
+          "accepted": [
+            "87",
+            "5829/67=87"
+          ]
+        },
+        {
+          "id": "sch-sel-tp2-x3",
+          "type": "short",
+          "stem": "\\(A\\times\\dfrac{5}{6}=B\\times1\\dfrac{1}{4}=C\\div1\\dfrac{1}{4}=D\\div\\dfrac{2}{3}\\). List A, B, C and D in ascending order.",
+          "answer": "D, B, A, C",
+          "hint": "Let each expression equal 1 and find A, B, C and D.",
+          "steps": [
+            {
+              "explain": "If each expression equals 1: \\(A=\\dfrac{6}{5}=1\\dfrac{1}{5}\\), \\(B=\\dfrac{4}{5}\\), \\(C=\\dfrac{5}{4}=1\\dfrac{1}{4}\\), \\(D=\\dfrac{2}{3}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Order: \\(\\dfrac{2}{3}<\\dfrac{4}{5}<1\\dfrac{1}{5}<1\\dfrac{1}{4}\\), which is D, B, A, C.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Extension short answer",
+            "number": 3
+          },
+          "accepted": [
+            "D,B,A,C",
+            "DBAC"
+          ]
+        },
+        {
+          "id": "sch-sel-tp2-x6",
+          "type": "short",
+          "stem": "An ancient civilisation had a way of expressing fractions where the numerators were always one. For instance, \\(\\dfrac{2}{3}\\) will equal \\(\\dfrac{1}{2}+\\dfrac{1}{6}\\). Therefore \\(\\dfrac{4}{5}=\\dfrac{1}{\\bigcirc}+\\dfrac{1}{\\square}+\\dfrac{1}{\\triangle}\\). However, the denominator is less than or equal to 15. Find the numbers in \\(\\bigcirc\\), \\(\\square\\) and \\(\\triangle\\).",
+          "answer": "2, 5, 10",
+          "hint": "Write \\(\\dfrac{4}{5}\\) as eighths of ten: \\(\\dfrac{8}{10}\\).",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{4}{5}=\\dfrac{8}{10}=\\dfrac{5+2+1}{10}=\\dfrac{5}{10}+\\dfrac{2}{10}+\\dfrac{1}{10}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(=\\dfrac{1}{2}+\\dfrac{1}{5}+\\dfrac{1}{10}\\). So the numbers are 2, 5 and 10.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Extension short answer",
+            "number": 6
+          },
+          "accepted": [
+            "2, 5, 10",
+            "2 5 10"
+          ]
+        },
+        {
+          "id": "sch-sel-tp2-x7",
+          "type": "short",
+          "stem": "Find the numbers in \\(\\bigcirc\\), \\(\\square\\) and \\(\\triangle\\): \\(\\dfrac{11}{12}=\\dfrac{1}{\\bigcirc}+\\dfrac{1}{\\square}+\\dfrac{1}{\\triangle}\\)",
+          "answer": "2, 4, 6",
+          "hint": "Split the 11 in twelfths into 6, 3 and 2.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{11}{12}=\\dfrac{6+3+2}{12}=\\dfrac{1}{2}+\\dfrac{1}{4}+\\dfrac{1}{6}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Extension short answer",
+            "number": 7
+          },
+          "accepted": [
+            "2, 4, 6"
+          ]
+        },
+        {
+          "id": "sch-sel-tp2-x8",
+          "type": "short",
+          "stem": "Find the numbers in \\(\\bigcirc\\), \\(\\square\\) and \\(\\triangle\\): \\(\\dfrac{59}{70}=\\dfrac{1}{\\bigcirc}+\\dfrac{1}{\\square}+\\dfrac{1}{\\triangle}\\)",
+          "answer": "2, 5, 7",
+          "hint": "Split the 59 in seventieths into 35, 14 and 10.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{59}{70}=\\dfrac{35+14+10}{70}=\\dfrac{1}{2}+\\dfrac{1}{5}+\\dfrac{1}{7}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Extension short answer",
+            "number": 8
+          },
+          "accepted": [
+            "2, 5, 7"
+          ]
+        },
+        {
+          "id": "sch-sel-tp2-x9",
+          "type": "short",
+          "stem": "\\(\\dfrac{1}{A}+\\dfrac{1}{B}+\\dfrac{1}{C}=1\\). A, B and C can be the same or different numbers. Find the whole numbers A, B and C.",
+          "answer": "(2, 3, 6), (2, 4, 4), (3, 3, 3)",
+          "hint": "Try the smallest value for A first.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{1}{2}+\\dfrac{1}{3}+\\dfrac{1}{6}=1\\), \\(\\dfrac{1}{2}+\\dfrac{1}{4}+\\dfrac{1}{4}=1\\) and \\(\\dfrac{1}{3}+\\dfrac{1}{3}+\\dfrac{1}{3}=1\\).",
+              "work": ""
+            },
+            {
+              "explain": "These are all the ways (any order).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Extension short answer",
+            "number": 9
+          },
+          "accepted": [
+            "2,3,6; 2,4,4; 3,3,3"
+          ]
+        },
+        {
+          "id": "sch-sel-tp2-x10",
+          "type": "short",
+          "stem": "\\(F=\\dfrac{9}{5}\\times C+32\\) changes Celsius degrees (C) into Fahrenheit degrees (F). What is \\(68^\\circ\\) Fahrenheit in Celsius?",
+          "answer": "20^\\circ\\text{C}",
+          "hint": "Put \\(F=68\\) into the rule and work backwards.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{9}{5}\\times C+32=68\\), so \\(\\dfrac{9}{5}\\times C=36\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(C=36\\div\\dfrac{9}{5}=20\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Extension short answer",
+            "number": 10
+          },
+          "accepted": [
+            "20",
+            "20°C",
+            "20 degrees"
+          ]
+        },
+        {
+          "id": "sch-sel-tp2-x11",
+          "type": "short",
+          "stem": "\\(\\dfrac{2}{3}\\) was subtracted from a certain number, multiplied by \\(1\\dfrac{1}{2}\\), and \\(\\dfrac{1}{4}\\) subtracted. The result was then multiplied by \\(3\\dfrac{1}{5}\\), giving the answer 20. What is the number?",
+          "answer": "5",
+          "hint": "Work backwards through each step.",
+          "steps": [
+            {
+              "explain": "\\(20\\div3\\dfrac{1}{5}=6\\dfrac{1}{4}\\); \\(6\\dfrac{1}{4}+\\dfrac{1}{4}=6\\dfrac{1}{2}\\); \\(6\\dfrac{1}{2}\\div1\\dfrac{1}{2}=4\\dfrac{1}{3}\\); \\(4\\dfrac{1}{3}+\\dfrac{2}{3}=5\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Extension short answer",
+            "number": 11
+          }
+        },
+        {
+          "id": "sch-sel-tp2-x12",
+          "type": "short",
+          "stem": "If \\(\\{A,B\\}=A\\times3+\\dfrac{B}{2}\\), then \\(\\{\\square,3\\}=3\\dfrac{3}{4}\\). Find the missing number.",
+          "answer": "\\dfrac{3}{4}",
+          "hint": "Put \\(B=3\\) into the rule.",
+          "steps": [
+            {
+              "explain": "\\(\\square\\times3+\\dfrac{3}{2}=3\\dfrac{3}{4}\\), so \\(\\square\\times3=2\\dfrac{1}{4}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\square=2\\dfrac{1}{4}\\div3=\\dfrac{3}{4}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Extension short answer",
+            "number": 12
+          },
+          "accepted": [
+            "3/4",
+            "0.75"
+          ]
+        },
+        {
+          "id": "sch-sel-tp2-x13",
+          "type": "short",
+          "stem": "If \\(M\\,\\Diamond\\,N=(M\\times2+N)\\times\\dfrac{1}{2}\\), then \\(\\square\\,\\Diamond\\,\\dfrac{1}{3}=\\dfrac{2}{3}\\). Find the missing number.",
+          "answer": "\\dfrac{1}{2}",
+          "hint": "Undo the multiplication by one half first.",
+          "steps": [
+            {
+              "explain": "\\((\\square\\times2+\\dfrac{1}{3})\\times\\dfrac{1}{2}=\\dfrac{2}{3}\\), so \\(\\square\\times2+\\dfrac{1}{3}=\\dfrac{4}{3}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\square\\times2=1\\), so \\(\\square=\\dfrac{1}{2}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 2 Missing Numbers",
+            "test": "Topic 2 · Extension short answer",
+            "number": 13
+          },
+          "accepted": [
+            "1/2",
+            "0.5"
+          ]
         }
       ]
     },
