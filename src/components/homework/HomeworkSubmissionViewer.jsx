@@ -187,8 +187,9 @@ const HomeworkSubmissionViewer = ({ sessionId, mode, uid, info, onClose, onCheck
             </div>
           )}
         </div>
+        <span style={{ fontSize: '0.75rem', fontWeight: 800, opacity: 0.8, minWidth: 38, textAlign: 'right' }}>{Math.round(zoom * 100)}%</span>
         <button type="button" aria-label="Zoom out" onClick={() => setZoom((z) => Math.max(1, z - 0.5))} style={ICON_BTN}><ZoomOut size={20} /></button>
-        <button type="button" aria-label="Zoom in" onClick={() => setZoom((z) => Math.min(3, z + 0.5))} style={ICON_BTN}><ZoomIn size={20} /></button>
+        <button type="button" aria-label="Zoom in" onClick={() => setZoom((z) => Math.min(5, z + 0.5))} style={ICON_BTN}><ZoomIn size={20} /></button>
         {mode === 'teacher' && submission?.status === 'submitted' && !(submission?.topics || []).length && (
           <button type="button" disabled={checking} onClick={() => handleCheck()} style={{ display: 'flex', alignItems: 'center', gap: 6, padding: '8px 14px', borderRadius: 12, border: 0, background: '#10b981', color: '#fff', fontWeight: 800, cursor: checking ? 'default' : 'pointer' }}>
             {checking ? <Loader2 size={16} style={SPIN} /> : <CheckCircle2 size={16} />} Mark as checked
@@ -259,6 +260,7 @@ const HomeworkSubmissionViewer = ({ sessionId, mode, uid, info, onClose, onCheck
               <img
                 src={visiblePages[activePage].image}
                 alt={`${selectedGroup?.label || 'Homework'} page ${activePage + 1}`}
+                onDoubleClick={() => setZoom((z) => (z >= 2.5 ? 1 : z + 1.5))}
                 style={{ margin: 'auto', flexShrink: 0, background: '#fff', borderRadius: 12, width: `${zoom * 100}%`, maxWidth: zoom === 1 ? 900 : 'none', height: 'auto' }}
               />
             )}
