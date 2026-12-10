@@ -10,6 +10,7 @@ import {
   clearIndexedDbPersistence,
 } from "firebase/firestore";
 import { getMessaging, getToken, isSupported, onMessage } from "firebase/messaging";
+import { startStorageBudgetGuard } from "../utils/storageBudget";
 
 const firebaseConfig = {
   apiKey: "AIzaSyA0wipuWHllQjqiGdCttJ0U6N4mHZysZPk",
@@ -58,6 +59,10 @@ const isTeacherIOSApp = (() => {
   } catch { return false; }
 })();
 const forceLongPolling = wantsForcedLongPolling() || isTeacherIOSApp;
+
+// Keep localStorage under a budget BEFORE Firestore opens (and every few minutes after). Its multi-tab cache writes
+// query targets there and crashes the whole app with "quota has been exceeded" once the app's own keys fill it.
+startStorageBudgetGuard();
 
 let firestoreDb;
 try {
