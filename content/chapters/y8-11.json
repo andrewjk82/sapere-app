@@ -4631,6 +4631,162 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q6-i",
+          "type": "mc",
+          "stem": "Expand \\(4(x - 3)\\).",
+          "options": [
+            "\\(4x - 7\\)",
+            "\\(4x - 3\\)",
+            "\\(4x + 12\\)",
+            "\\(4x - 12\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply \\(4\\) by BOTH terms inside the brackets: \\(4 \\times x\\) and \\(4 \\times (-3)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(4(x - 3)\\)",
+              "note": "Distribute \\(4\\) across both \\(x\\) and \\(-3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the outside coefficient \\(4\\) by the first term \\(x\\) inside the bracket.",
+              "work": "4 \\times x = 4x"
+            },
+            {
+              "explain": "Multiply the outside coefficient \\(4\\) by the second term \\(-3\\) inside the bracket.",
+              "work": "4 \\times (-3) = -12"
+            },
+            {
+              "explain": "Combine the two expanded terms.",
+              "work": "4x - 12"
+            },
+            {
+              "explain": "Check with \\(x = 5\\): \\(4(5 - 3) = 4(2) = 8\\) and \\(4(5) - 12 = 20 - 12 = 8\\).",
+              "work": "4(x - 3) = 4x - 12"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q6-ii",
+          "type": "mc",
+          "stem": "Expand \\(-5(3k + 2)\\).",
+          "options": [
+            "\\(-15k - 10\\)",
+            "\\(-15k + 10\\)",
+            "\\(-15k + 2\\)",
+            "\\(-8k - 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Distribute the negative multiplier \\(-5\\) to BOTH terms inside: a negative times a positive is negative for BOTH terms.",
+          "keyPoints": [
+            {
+              "text": "\\(-5(3k + 2)\\)",
+              "note": "Multiply \\(-5\\) by \\(3k\\) AND \\(-5\\) by \\(+2\\), flipping both signs to negative."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply \\(-5\\) by the first term \\(3k\\): \\((-5) \\times 3 = -15\\), keeping \\(k\\).",
+              "work": "(-5) \\times 3k = -15k"
+            },
+            {
+              "explain": "Multiply \\(-5\\) by the second term \\(+2\\): negative times positive is negative.",
+              "work": "(-5) \\times 2 = -10"
+            },
+            {
+              "explain": "Write both terms together.",
+              "work": "-15k - 10"
+            },
+            {
+              "explain": "Check with \\(k = 1\\): \\(-5(3 + 2) = -5(5) = -25\\) and \\(-15(1) - 10 = -25\\).",
+              "work": "-5(3k + 2) = -15k - 10"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q6-iii",
+          "type": "mc",
+          "stem": "Expand and simplify \\(13m - 4(m - 7)\\).",
+          "options": [
+            "\\(9m - 28\\)",
+            "\\(9m + 28\\)",
+            "\\(9m - 7\\)",
+            "\\(17m + 28\\)"
+          ],
+          "answer": 1,
+          "hint": "Watch the minus sign before the brackets! Distribute \\(-4\\) (not \\(+4\\)): \\((-4) \\times (-7) = +28\\), then collect \\(13m - 4m\\).",
+          "keyPoints": [
+            {
+              "text": "\\(13m - 4(m - 7)\\)",
+              "note": "Multiply \\(-4\\) by \\(-7\\) to get \\(+28\\), then simplify \\(13m - 4m\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Keep \\(13m\\) unchanged first and distribute \\(-4\\) across \\((m - 7)\\).",
+              "work": "13m + (-4) \\times m + (-4) \\times (-7)"
+            },
+            {
+              "explain": "Compute the bracket products carefully: \\(-4 \\times m = -4m\\) and \\((-4) \\times (-7) = +28\\).",
+              "work": "13m - 4m + 28"
+            },
+            {
+              "explain": "Collect the \\(m\\) like terms: \\(13m - 4m = 9m\\).",
+              "work": "(13 - 4)m + 28"
+            },
+            {
+              "explain": "Write the simplified expression.",
+              "work": "9m + 28"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q6-iv",
+          "type": "mc",
+          "stem": "Expand and simplify \\(4x(x - 1) + 4(x + 3)\\).",
+          "options": [
+            "\\(4x^2 - 8x + 12\\)",
+            "\\(4x^2 + 8x + 12\\)",
+            "\\(4x^2 + 12\\)",
+            "\\(4x^2 + 3\\)"
+          ],
+          "answer": 2,
+          "hint": "Expand each bracket separately: note \\(4x \\times x = 4x^2\\) and \\(-4x + 4x = 0\\), so the \\(x\\)-terms cancel out completely!",
+          "keyPoints": [
+            {
+              "text": "\\(4x(x - 1) + 4(x + 3)\\)",
+              "note": "Expand \\(4x(x - 1) = 4x^2 - 4x\\) and \\(4(x + 3) = 4x + 12\\), then collect like terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the first bracket by multiplying \\(4x\\) by \\(x\\) and by \\(-1\\).",
+              "work": "4x^2 - 4x + 4(x + 3)"
+            },
+            {
+              "explain": "Expand the second bracket by multiplying \\(4\\) by \\(x\\) and by \\(+3\\).",
+              "work": "4x^2 - 4x + 4x + 12"
+            },
+            {
+              "explain": "Notice the \\(x\\)-terms \\(-4x\\) and \\(+4x\\) are opposites, so their sum is \\(0\\).",
+              "work": "4x^2 + (-4 + 4)x + 12"
+            },
+            {
+              "explain": "Write the simplified final expression with the cancelled \\(x\\)-term omitted.",
+              "work": "4x^2 + 12"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

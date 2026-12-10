@@ -2609,6 +2609,194 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q5-i",
+          "type": "mc",
+          "stem": "Given that \\(a = 7\\), \\(b = 1\\), \\(c = -5\\) and \\(d = -2\\), evaluate \\(a + b\\).",
+          "options": [
+            "\\(2\\)",
+            "\\(6\\)",
+            "\\(7\\)",
+            "\\(8\\)"
+          ],
+          "answer": 3,
+          "hint": "Replace \\(a\\) with \\(7\\) and \\(b\\) with \\(1\\), then add.",
+          "keyPoints": [
+            {
+              "text": "\\(a = 7\\)",
+              "note": "Substitute \\(7\\) for \\(a\\)."
+            },
+            {
+              "text": "\\(b = 1\\)",
+              "note": "Substitute \\(1\\) for \\(b\\)."
+            },
+            {
+              "text": "\\(a + b\\)",
+              "note": "Add the two substituted values."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the expression to be evaluated.",
+              "work": "a + b"
+            },
+            {
+              "explain": "Substitute \\(a = 7\\) and \\(b = 1\\) into the expression.",
+              "work": "7 + 1"
+            },
+            {
+              "explain": "Add the two numbers together.",
+              "work": "7 + 1 = 8"
+            },
+            {
+              "explain": "Confirm the result is \\(8\\).",
+              "work": "a + b = 8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q5-ii",
+          "type": "mc",
+          "stem": "Given that \\(a = 7\\), \\(b = 1\\), \\(c = -5\\) and \\(d = -2\\), evaluate \\(c^2 d\\).",
+          "options": [
+            "\\(-50\\)",
+            "\\(50\\)",
+            "\\(-20\\)",
+            "\\(20\\)"
+          ],
+          "answer": 0,
+          "hint": "Put brackets around negative values when squaring: \\((-5)^2 = (-5) \\times (-5) = +25\\). Then multiply \\(25\\) by \\(d = -2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(c = -5\\)",
+              "note": "Square \\(-5\\) inside brackets: \\((-5)^2 = 25\\)."
+            },
+            {
+              "text": "\\(d = -2\\)",
+              "note": "Multiply the positive \\(25\\) by negative \\(-2\\) for a negative result."
+            },
+            {
+              "text": "\\(c^2 d\\)",
+              "note": "Evaluate the exponent \\(c^2\\) before multiplying by \\(d\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(c = -5\\) and \\(d = -2\\) into \\(c^2 d\\) using brackets around negative numbers.",
+              "work": "(-5)^2 \\times (-2)"
+            },
+            {
+              "explain": "Evaluate the square first: \\((-5)^2 = (-5) \\times (-5) = +25\\).",
+              "work": "25 \\times (-2)"
+            },
+            {
+              "explain": "Multiply \\(25\\) by \\(-2\\): positive times negative gives a negative product.",
+              "work": "-(25 \\times 2)"
+            },
+            {
+              "explain": "Write the final integer value.",
+              "work": "-50"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q5-iii",
+          "type": "mc",
+          "stem": "Given that \\(a = 7\\), \\(b = 1\\), \\(c = -5\\) and \\(d = -2\\), evaluate \\(b - c\\).",
+          "options": [
+            "\\(-4\\)",
+            "\\(6\\)",
+            "\\(-6\\)",
+            "\\(4\\)"
+          ],
+          "answer": 1,
+          "hint": "Be very careful with double negatives! Substituting \\(c = -5\\) into \\(b - c\\) gives \\(1 - (-5)\\), and subtracting a negative becomes adding a positive.",
+          "keyPoints": [
+            {
+              "text": "\\(b = 1\\)",
+              "note": "Start with \\(b = 1\\)."
+            },
+            {
+              "text": "\\(c = -5\\)",
+              "note": "Keep both the subtraction sign and the negative sign of \\(c\\): \\(1 - (-5)\\)."
+            },
+            {
+              "text": "\\(b - c\\)",
+              "note": "Double negative \\(-(-5)\\) equals \\(+5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(b = 1\\) and \\(c = -5\\) into \\(b - c\\), bracketing the negative value.",
+              "work": "1 - (-5)"
+            },
+            {
+              "explain": "Apply the integer rule that subtracting a negative is equivalent to adding its opposite.",
+              "work": "1 + 5"
+            },
+            {
+              "explain": "Add the two positive integers.",
+              "work": "1 + 5 = 6"
+            },
+            {
+              "explain": "Verify on a number line: the distance from \\(-5\\) up to \\(1\\) is \\(6\\) units.",
+              "work": "b - c = 6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q5-iv",
+          "type": "mc",
+          "stem": "Given that \\(a = 7\\), \\(b = 1\\), \\(c = -5\\) and \\(d = -2\\), evaluate \\(ab + c\\).",
+          "options": [
+            "\\(-2\\)",
+            "\\(12\\)",
+            "\\(2\\)",
+            "\\(13\\)"
+          ],
+          "answer": 2,
+          "hint": "First multiply \\(a \\times b = 7 \\times 1\\), then add \\(c = -5\\).",
+          "keyPoints": [
+            {
+              "text": "\\(a = 7\\), \\(b = 1\\)",
+              "note": "Compute \\(ab = 7 \\times 1 = 7\\) first."
+            },
+            {
+              "text": "\\(c = -5\\)",
+              "note": "Adding \\(-5\\) is the same as subtracting \\(5\\)."
+            },
+            {
+              "text": "\\(ab + c\\)",
+              "note": "Multiply before adding."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(a = 7\\), \\(b = 1\\), and \\(c = -5\\) into \\(ab + c\\).",
+              "work": "(7 \\times 1) + (-5)"
+            },
+            {
+              "explain": "Multiply first according to order of operations: \\(7 \\times 1 = 7\\).",
+              "work": "7 + (-5)"
+            },
+            {
+              "explain": "Rewrite adding a negative as subtraction: \\(7 - 5\\).",
+              "work": "7 - 5"
+            },
+            {
+              "explain": "Complete the subtraction to find the value.",
+              "work": "2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7859,6 +8047,396 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q1-i",
+          "type": "mc",
+          "stem": "Simplify \\(2b + 3b\\).",
+          "options": [
+            "\\(5b\\)",
+            "\\(5b^2\\)",
+            "\\(6b\\)",
+            "\\(6b^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Both terms share the identical pronumeral \\(b\\), so add their coefficients and keep \\(b\\) unchanged.",
+          "keyPoints": [
+            {
+              "text": "\\(2b + 3b\\)",
+              "note": "Combine like terms by adding the coefficients \\(2\\) and \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Confirm that \\(2b\\) and \\(3b\\) are like terms (both contain only \\(b\\) to the power of \\(1\\)).",
+              "work": "2b + 3b"
+            },
+            {
+              "explain": "Factor out \\(b\\) and group the numerical coefficients together.",
+              "work": "(2 + 3)b"
+            },
+            {
+              "explain": "Add the coefficients: \\(2 + 3 = 5\\).",
+              "work": "5b"
+            },
+            {
+              "explain": "Verify that adding like terms does not change the power of \\(b\\) (it stays \\(b\\), not \\(b^2\\)).",
+              "work": "2b + 3b = 5b"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q1-ii",
+          "type": "mc",
+          "stem": "Simplify \\(x^2 + 4x^2\\).",
+          "options": [
+            "\\(5x^4\\)",
+            "\\(5x^2\\)",
+            "\\(4x^2\\)",
+            "\\(4x^4\\)"
+          ],
+          "answer": 1,
+          "hint": "Remember that \\(x^2\\) on its own has a hidden coefficient of \\(1\\), so \\(x^2 = 1x^2\\). Add the coefficients while keeping \\(x^2\\) the same.",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 + 4x^2\\)",
+              "note": "Treat \\(x^2\\) as \\(1x^2\\) and keep the exponent \\(2\\) unchanged when adding."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the invisible coefficient \\(1\\) in front of the first term \\(x^2\\).",
+              "work": "1x^2 + 4x^2"
+            },
+            {
+              "explain": "Confirm both terms have the exact same pronumeral part \\(x^2\\), then group their coefficients.",
+              "work": "(1 + 4)x^2"
+            },
+            {
+              "explain": "Add the coefficients: \\(1 + 4 = 5\\).",
+              "work": "5x^2"
+            },
+            {
+              "explain": "Check with \\(x = 2\\): \\(2^2 + 4(2^2) = 4 + 16 = 20\\) and \\(5(2^2) = 5 \\times 4 = 20\\), confirming \\(5x^2\\).",
+              "work": "x^2 + 4x^2 = 5x^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q1-iii",
+          "type": "mc",
+          "stem": "Simplify \\(5h - h\\).",
+          "options": [
+            "\\(4\\)",
+            "\\(5\\)",
+            "\\(4h\\)",
+            "\\(6h\\)"
+          ],
+          "answer": 2,
+          "hint": "Subtracting \\(h\\) means subtracting \\(1h\\): subtract the coefficients (\\(5 - 1\\)) and keep the pronumeral \\(h\\).",
+          "keyPoints": [
+            {
+              "text": "\\(5h - h\\)",
+              "note": "Rewrite \\(-h\\) as \\(-1h\\) so you subtract \\(1\\) from \\(5\\), leaving \\(4h\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Show the invisible coefficient \\(1\\) in front of \\(h\\).",
+              "work": "5h - 1h"
+            },
+            {
+              "explain": "Group the coefficients of the like \\(h\\)-terms.",
+              "work": "(5 - 1)h"
+            },
+            {
+              "explain": "Subtract the coefficients: \\(5 - 1 = 4\\).",
+              "work": "4h"
+            },
+            {
+              "explain": "Remember that \\(h\\) does not disappear (\\(5h - h \\neq 5\\)); check with \\(h = 3\\): \\(15 - 3 = 12 = 4(3)\\).",
+              "work": "5h - h = 4h"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q1-iv",
+          "type": "mc",
+          "stem": "Simplify \\(6 \\times a \\times 7 \\times b\\).",
+          "options": [
+            "\\(67ab\\)",
+            "\\(13ab\\)",
+            "\\(42 + ab\\)",
+            "\\(42ab\\)"
+          ],
+          "answer": 3,
+          "hint": "Group the numbers together and multiply them first, then write the pronumerals alphabetically without multiplication signs.",
+          "keyPoints": [
+            {
+              "text": "\\(6 \\times a \\times 7 \\times b\\)",
+              "note": "Multiply the coefficients \\(6 \\times 7 = 42\\) and omit the multiplication signs."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the commutative property to group the numerical factors in front and the pronumerals after.",
+              "work": "(6 \\times 7) \\times a \\times b"
+            },
+            {
+              "explain": "Multiply the numbers: \\(6 \\times 7 = 42\\).",
+              "work": "42 \\times a \\times b"
+            },
+            {
+              "explain": "Write the pronumerals alphabetically and drop the multiplication signs.",
+              "work": "42ab"
+            },
+            {
+              "explain": "Confirm with \\(a = 2, b = 3\\): \\(6 \\times 2 \\times 7 \\times 3 = 252\\) and \\(42 \\times 2 \\times 3 = 252\\).",
+              "work": "6 \\times a \\times 7 \\times b = 42ab"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q2-i",
+          "type": "mc",
+          "stem": "Simplify fully: \\(3 \\times 8x\\).",
+          "options": [
+            "\\(24x\\)",
+            "\\(11x\\)",
+            "\\(24 + x\\)",
+            "\\(38x\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the number \\(3\\) by the coefficient \\(8\\), then attach \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "\\(3 \\times 8x\\)",
+              "note": "\\(8x\\) means \\(8 \\times x\\), so multiply \\(3 \\times 8\\) first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the hidden multiplication sign in \\(8x\\).",
+              "work": "3 \\times 8 \\times x"
+            },
+            {
+              "explain": "Multiply the numerical factors: \\(3 \\times 8 = 24\\).",
+              "work": "24 \\times x"
+            },
+            {
+              "explain": "Omit the multiplication sign between \\(24\\) and \\(x\\).",
+              "work": "24x"
+            },
+            {
+              "explain": "Check with \\(x = 2\\): \\(3 \\times (8 \\times 2) = 3 \\times 16 = 48\\) and \\(24 \\times 2 = 48\\).",
+              "work": "3 \\times 8x = 24x"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q2-ii",
+          "type": "mc",
+          "stem": "Simplify fully: \\(4m \\times 6n\\).",
+          "options": [
+            "\\(10mn\\)",
+            "\\(24mn\\)",
+            "\\(24m + n\\)",
+            "\\(24mn^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Even though \\(m\\) and \\(n\\) are unlike terms, you can multiply them: multiply \\(4 \\times 6\\) and place \\(mn\\) after.",
+          "keyPoints": [
+            {
+              "text": "\\(4m \\times 6n\\)",
+              "note": "Multiply the coefficients (\\(4 \\times 6\\)) and join \\(m\\) and \\(n\\) alphabetically."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write all hidden multiplication signs explicitly.",
+              "work": "4 \\times m \\times 6 \\times n"
+            },
+            {
+              "explain": "Group the numbers together and the letters together.",
+              "work": "(4 \\times 6) \\times (m \\times n)"
+            },
+            {
+              "explain": "Multiply the numerical coefficients: \\(4 \\times 6 = 24\\).",
+              "work": "24 \\times mn"
+            },
+            {
+              "explain": "Remove the multiplication sign for the simplified algebraic expression.",
+              "work": "24mn"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q2-iii",
+          "type": "mc",
+          "stem": "Simplify fully: \\(9g \\div 3\\).",
+          "options": [
+            "\\(3\\)",
+            "\\(6g\\)",
+            "\\(3g\\)",
+            "\\(27g\\)"
+          ],
+          "answer": 2,
+          "hint": "Divide the numerical coefficient \\(9\\) by \\(3\\), keeping the pronumeral \\(g\\).",
+          "keyPoints": [
+            {
+              "text": "\\(9g \\div 3\\)",
+              "note": "Write as \\(\\frac{9g}{3}\\) and divide \\(9\\) by \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the division as an algebraic fraction.",
+              "work": "\\frac{9g}{3}"
+            },
+            {
+              "explain": "Separate the numerical coefficient division from \\(g\\).",
+              "work": "\\left(\\frac{9}{3}\\right) \\times g"
+            },
+            {
+              "explain": "Divide \\(9\\) by \\(3\\): \\(9 \\div 3 = 3\\).",
+              "work": "3 \\times g"
+            },
+            {
+              "explain": "Write the final simplified term.",
+              "work": "3g"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q4-i",
+          "type": "mc",
+          "stem": "Simplify fully by collecting like terms: \\(5m + 5 - 2m\\).",
+          "options": [
+            "\\(3m + 5\\)",
+            "\\(7m + 5\\)",
+            "\\(8m\\)",
+            "\\(10 - 2m\\)"
+          ],
+          "answer": 0,
+          "hint": "Only \\(5m\\) and \\(-2m\\) are like terms. The constant \\(+5\\) has no \\(m\\), so it stays separate.",
+          "keyPoints": [
+            {
+              "text": "\\(5m + 5 - 2m\\)",
+              "note": "Group \\(5m - 2m\\) together and keep the constant \\(+5\\) unchanged."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the like terms: \\(5m\\) and \\(-2m\\) both contain \\(m\\), while \\(+5\\) is a constant.",
+              "work": "(5m - 2m) + 5"
+            },
+            {
+              "explain": "Subtract the coefficients of the \\(m\\)-terms: \\(5 - 2 = 3\\).",
+              "work": "3m + 5"
+            },
+            {
+              "explain": "Check whether \\(3m\\) and \\(5\\) can be combined: no, they are unlike terms.",
+              "work": "3m + 5"
+            },
+            {
+              "explain": "Test with \\(m = 4\\): \\(5(4) + 5 - 2(4) = 20 + 5 - 8 = 17\\), and \\(3(4) + 5 = 17\\).",
+              "work": "5m + 5 - 2m = 3m + 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q4-ii",
+          "type": "mc",
+          "stem": "Simplify fully by collecting like terms: \\(a^2b + 3a^2b + 7ab^2\\).",
+          "options": [
+            "\\(11a^2b^2\\)",
+            "\\(4a^2b + 7ab^2\\)",
+            "\\(11a^2b\\)",
+            "\\(4a^2b + 7a^2b^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Compare exponents carefully: \\(a^2b\\) has \\(a\\) squared, whereas \\(ab^2\\) has \\(b\\) squared, so they are NOT like terms! Only combine the first two terms.",
+          "keyPoints": [
+            {
+              "text": "\\(a^2b + 3a^2b + 7ab^2\\)",
+              "note": "Combine \\(1a^2b + 3a^2b\\) and keep \\(7ab^2\\) separate because the powers on \\(a\\) and \\(b\\) differ."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check the pronumeral powers in each term: the first two terms both have \\(a^2b\\), while the third has \\(ab^2\\).",
+              "work": "(1a^2b + 3a^2b) + 7ab^2"
+            },
+            {
+              "explain": "Add the coefficients of the \\(a^2b\\) like terms (remembering \\(a^2b = 1a^2b\\)).",
+              "work": "(1 + 3)a^2b + 7ab^2"
+            },
+            {
+              "explain": "Compute \\(1 + 3 = 4\\) for the \\(a^2b\\) coefficient.",
+              "work": "4a^2b + 7ab^2"
+            },
+            {
+              "explain": "Verify that \\(4a^2b\\) and \\(7ab^2\\) remain separate since \\(a^2b \\neq ab^2\\) in general.",
+              "work": "4a^2b + 7ab^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q4-iii",
+          "type": "mc",
+          "stem": "Simplify fully by collecting like terms: \\(10 - 4a + 8 - 1 + 2b + 2a - b\\).",
+          "options": [
+            "\\(17 - 6a + b\\)",
+            "\\(19 - 2a + b\\)",
+            "\\(17 - 2a + b\\)",
+            "\\(17 + 2a + 3b\\)"
+          ],
+          "answer": 2,
+          "hint": "Sort the terms into three separate groups — constants, \\(a\\)-terms, and \\(b\\)-terms — always carrying the sign in front of each term with it.",
+          "keyPoints": [
+            {
+              "text": "\\(10 - 4a + 8 - 1 + 2b + 2a - b\\)",
+              "note": "Collect constants (\\(10 + 8 - 1\\)), \\(a\\)-terms (\\(-4a + 2a\\)), and \\(b\\)-terms (\\(2b - b\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group like terms side by side, keeping each term’s preceding \\(+\\) or \\(-\\) sign.",
+              "work": "(10 + 8 - 1) + (-4a + 2a) + (2b - b)"
+            },
+            {
+              "explain": "Simplify the constant numbers: \\(10 + 8 = 18\\), then \\(18 - 1 = 17\\).",
+              "work": "17 + (-4a + 2a) + (2b - b)"
+            },
+            {
+              "explain": "Combine the \\(a\\)-terms: \\(-4 + 2 = -2\\), giving \\(-2a\\).",
+              "work": "17 - 2a + (2b - b)"
+            },
+            {
+              "explain": "Combine the \\(b\\)-terms: \\(2b - 1b = 1b = b\\), giving the final expression.",
+              "work": "17 - 2a + b"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9464,6 +10042,162 @@
             {
               "explain": "Test with \\(t = 2\\): triple of \\(2\\) is \\(6\\), and \\(6\\) subtracted from \\(8\\) is \\(8 - 6 = 2\\), matching \\(8 - 3t\\) (whereas \\(3t - 8 = -2\\)).",
               "work": "8 - 3t"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q3-i",
+          "type": "mc",
+          "stem": "Write a simplified algebraic expression for: The sum of \\(x\\) and \\(y\\).",
+          "options": [
+            "\\(x + y\\)",
+            "\\(xy\\)",
+            "\\(x - y\\)",
+            "\\(\\frac{x}{y}\\)"
+          ],
+          "answer": 0,
+          "hint": "\"Sum\" means addition, so add \\(x\\) and \\(y\\) together.",
+          "keyPoints": [
+            {
+              "text": "The sum of \\(x\\) and \\(y\\)",
+              "note": "The word \"sum\" translates to the addition operation (\\(+\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two pronumerals mentioned: \\(x\\) and \\(y\\).",
+              "work": "x, \\quad y"
+            },
+            {
+              "explain": "Interpret the mathematical keyword \"sum\" as addition (\\(+\\)).",
+              "work": "+"
+            },
+            {
+              "explain": "Write the addition expression joining \\(x\\) and \\(y\\).",
+              "work": "x + y"
+            },
+            {
+              "explain": "Check that \\(x\\) and \\(y\\) are unlike terms, so \\(x + y\\) is already in simplest form.",
+              "work": "x + y"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q3-ii",
+          "type": "mc",
+          "stem": "Write a simplified algebraic expression for: A third of \\(k\\).",
+          "options": [
+            "\\(3k\\)",
+            "\\(\\frac{k}{3}\\)",
+            "\\(k - 3\\)",
+            "\\(\\frac{3}{k}\\)"
+          ],
+          "answer": 1,
+          "hint": "\"A third of \\(k\\)\" means \\(\\frac{1}{3} \\times k\\), which simplifies in algebraic fraction form to \\(k\\) divided by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "A third of \\(k\\)",
+              "note": "One third is \\(\\frac{1}{3}\\), and \"of\" means multiply, giving \\(\\frac{k}{3}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \"a third\" as the fraction \\(\\frac{1}{3}\\).",
+              "work": "\\frac{1}{3}"
+            },
+            {
+              "explain": "Interpret \"of\" as multiplication by \\(k\\).",
+              "work": "\\frac{1}{3} \\times k"
+            },
+            {
+              "explain": "Multiply \\(1 \\times k = k\\) in the numerator to write it as a single algebraic fraction.",
+              "work": "\\frac{k}{3}"
+            },
+            {
+              "explain": "Verify with \\(k = 12\\): a third of \\(12\\) is \\(4\\), and \\(\\frac{12}{3} = 4\\).",
+              "work": "\\frac{k}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q3-iii",
+          "type": "mc",
+          "stem": "Write a simplified algebraic expression for: The next consecutive number after \\(n\\).",
+          "options": [
+            "\\(2n\\)",
+            "\\(n - 1\\)",
+            "\\(n + 1\\)",
+            "\\(n + 2\\)"
+          ],
+          "answer": 2,
+          "hint": "Consecutive integers increase by \\(1\\) each step (like \\(5, 6, 7\\)), so the next number after \\(n\\) is \\(1\\) more than \\(n\\).",
+          "keyPoints": [
+            {
+              "text": "next consecutive number after \\(n\\)",
+              "note": "Consecutive whole numbers differ by \\(1\\); add \\(1\\) to \\(n\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall what consecutive numbers are using a numerical example: after \\(7\\) comes \\(7 + 1 = 8\\).",
+              "work": "7 + 1 = 8"
+            },
+            {
+              "explain": "Generalise this pattern to any integer \\(n\\): the next number is \\(1\\) larger.",
+              "work": "n + 1"
+            },
+            {
+              "explain": "Check with another test value \\(n = 10\\): \\(10 + 1 = 11\\), which immediately follows \\(10\\).",
+              "work": "n + 1"
+            },
+            {
+              "explain": "Note that \\(n + 1\\) cannot be simplified further since \\(n\\) and \\(1\\) are unlike terms.",
+              "work": "n + 1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q3-iv",
+          "type": "mc",
+          "stem": "Write a simplified algebraic expression for: The product of \\(m\\), \\(6\\) and \\(n\\).",
+          "options": [
+            "\\(\\frac{6m}{n}\\)",
+            "\\(m + 6 + n\\)",
+            "\\(6m + n\\)",
+            "\\(6mn\\)"
+          ],
+          "answer": 3,
+          "hint": "\"Product\" means multiplication! Write the numerical coefficient \\(6\\) first, then the letters in alphabetical order without multiplication signs.",
+          "keyPoints": [
+            {
+              "text": "product of \\(m\\), \\(6\\) and \\(n\\)",
+              "note": "Multiply all three together, putting \\(6\\) first and letters alphabetically (\\(mn\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Interpret \"product\" as multiplying all three factors together.",
+              "work": "m \\times 6 \\times n"
+            },
+            {
+              "explain": "Move the number \\(6\\) to the front and keep \\(m\\) and \\(n\\) in alphabetical order.",
+              "work": "6 \\times m \\times n"
+            },
+            {
+              "explain": "Remove the multiplication signs in simplified algebraic notation.",
+              "work": "6mn"
+            },
+            {
+              "explain": "Verify that addition (\\(m + 6 + n\\)) would be the sum, not the product, so \\(6mn\\) is correct.",
+              "work": "6mn"
             }
           ],
           "timeLimit": 60,
@@ -13217,6 +13951,45 @@
             {
               "explain": "Write the simplified algebraic fraction cleanly.",
               "work": "\\frac{8x}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q2-iv",
+          "type": "mc",
+          "stem": "Simplify fully: \\(\\frac{8a^2b^5}{64ab^7}\\).",
+          "options": [
+            "\\(\\frac{8a}{b^2}\\)",
+            "\\(\\frac{a}{6b^2}\\)",
+            "\\(\\frac{a^2}{8b^2}\\)",
+            "\\(\\frac{a}{8b^2}\\)"
+          ],
+          "answer": 3,
+          "hint": "Divide \\(8\\) and \\(64\\) by \\(8\\) (be careful: \\(64 \\div 8 = 8\\)!), cancel common factors of \\(a\\) leaving \\(a\\) on top, and cancel \\(b^5\\) leaving \\(b^2\\) on the bottom.",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{8a^2b^5}{64ab^7}\\)",
+              "note": "Simplify coefficients (\\(8 \\div 64 = \\frac{1}{8}\\)), then subtract exponents where the higher power stays."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify the numerical fraction \\(\\frac{8}{64}\\) by dividing both numerator and denominator by their HCF of \\(8\\): \\(64 \\div 8 = 8\\).",
+              "work": "\\frac{8}{64} = \\frac{1}{8}"
+            },
+            {
+              "explain": "Cancel the \\(a\\)-factors using \\(\\frac{a^2}{a^1} = a^{2-1} = a\\) in the numerator.",
+              "work": "\\frac{1 \\times a \\times b^5}{8 \\times b^7}"
+            },
+            {
+              "explain": "Cancel the \\(b\\)-factors: since the denominator has the larger power (\\(7 > 5\\)), keep \\(b^{7-5} = b^2\\) in the denominator.",
+              "work": "\\frac{b^5}{b^7} = \\frac{1}{b^{7-5}} = \\frac{1}{b^2}"
+            },
+            {
+              "explain": "Combine the simplified coefficients and pronumeral parts into one single fraction.",
+              "work": "\\frac{a}{8b^2}"
             }
           ],
           "timeLimit": 60,

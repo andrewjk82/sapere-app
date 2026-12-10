@@ -7503,6 +7503,209 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q7",
+          "type": "mc",
+          "stem": "What is the highest common factor of \\(12x\\) and \\(18\\)?",
+          "options": [
+            "\\(36x\\)",
+            "\\(6x\\)",
+            "\\(3\\)",
+            "\\(6\\)"
+          ],
+          "answer": 3,
+          "hint": "Look at both numbers (\\(12\\) and \\(18\\)) and check whether \\(x\\) appears in BOTH terms. Since \\(18\\) has no \\(x\\), the HCF has no pronumeral!",
+          "keyPoints": [
+            {
+              "text": "highest common factor",
+              "note": "Find the largest factor that divides into BOTH \\(12x\\) and \\(18\\)."
+            },
+            {
+              "text": "\\(12x\\) and \\(18\\)",
+              "note": "The HCF of \\(12\\) and \\(18\\) is \\(6\\); \\(x\\) is not common to \\(18\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List the positive numerical factors of \\(12\\) and \\(18\\).",
+              "work": "12: 1, 2, 3, 4, 6, 12; \\quad 18: 1, 2, 3, 6, 9, 18"
+            },
+            {
+              "explain": "Identify the largest common numerical factor, which is \\(6\\).",
+              "work": "\\text{HCF}(12, 18) = 6"
+            },
+            {
+              "explain": "Check pronumerals: \\(12x\\) has \\(x\\), but \\(18\\) is a constant with no \\(x\\), so \\(x\\) is NOT a common factor.",
+              "work": "12x = 6 \\times 2x, \\quad 18 = 6 \\times 3"
+            },
+            {
+              "explain": "Conclude that the highest common factor is \\(6\\).",
+              "work": "\\text{HCF} = 6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q8-i",
+          "type": "mc",
+          "stem": "Fully factorise \\(2a + 4\\).",
+          "options": [
+            "\\(2(a + 2)\\)",
+            "\\(2(a + 4)\\)",
+            "\\(2(2a + 4)\\)",
+            "\\(4(a + 1)\\)"
+          ],
+          "answer": 0,
+          "hint": "Take out the HCF \\(2\\) in front of the brackets, and divide BOTH \\(2a\\) and \\(4\\) by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(2a + 4\\)",
+              "note": "The HCF of \\(2\\) and \\(4\\) is \\(2\\); write \\(2a = 2 \\times a\\) and \\(4 = 2 \\times 2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(2a\\) and \\(4\\), which is \\(2\\).",
+              "work": "\\text{HCF}(2a, 4) = 2"
+            },
+            {
+              "explain": "Express each term with \\(2\\) factored out.",
+              "work": "2 \\times a + 2 \\times 2"
+            },
+            {
+              "explain": "Place \\(2\\) in front of the brackets and put the remaining quotients inside.",
+              "work": "2(a + 2)"
+            },
+            {
+              "explain": "Check by expanding back: \\(2 \\times a + 2 \\times 2 = 2a + 4\\).",
+              "work": "2(a + 2) = 2a + 4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q8-ii",
+          "type": "mc",
+          "stem": "Fully factorise \\(14xy + 28x\\).",
+          "options": [
+            "\\(14(xy + 2x)\\)",
+            "\\(14x(y + 2)\\)",
+            "\\(7x(2y + 4)\\)",
+            "\\(14x(y + 2x)\\)"
+          ],
+          "answer": 1,
+          "hint": "Find BOTH the numerical HCF (of \\(14\\) and \\(28\\), which is \\(14\\)) AND the common pronumeral (\\(x\\)). Make sure no common factor remains inside the brackets!",
+          "keyPoints": [
+            {
+              "text": "\\(14xy + 28x\\)",
+              "note": "Take out the full HCF \\(14x\\) (not just \\(14\\) or \\(7x\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the numerical HCF of \\(14\\) and \\(28\\): since \\(28 = 14 \\times 2\\), the HCF is \\(14\\).",
+              "work": "\\text{HCF}(14, 28) = 14"
+            },
+            {
+              "explain": "Check common pronumerals: \\(xy\\) and \\(x\\) share the pronumeral \\(x\\), so the full HCF is \\(14x\\).",
+              "work": "\\text{HCF} = 14x"
+            },
+            {
+              "explain": "Divide each term by \\(14x\\): \\(\\frac{14xy}{14x} = y\\) and \\(\\frac{28x}{14x} = 2\\).",
+              "work": "14x(y + 2)"
+            },
+            {
+              "explain": "Check by expanding: \\(14x \\times y + 14x \\times 2 = 14xy + 28x\\), and confirm \\(y\\) and \\(2\\) share no common factor.",
+              "work": "14x(y + 2)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q8-iv",
+          "type": "mc",
+          "stem": "Fully factorise \\(y^2 - 2y\\).",
+          "options": [
+            "\\(2y(y - 1)\\)",
+            "\\(y(y - 2y)\\)",
+            "\\(y(y - 2)\\)",
+            "\\(y(2 - y)\\)"
+          ],
+          "answer": 2,
+          "hint": "Both terms contain the pronumeral \\(y\\), so take out \\(y\\) in front of the brackets and subtract exponents: \\(y^2 \\div y = y\\).",
+          "keyPoints": [
+            {
+              "text": "\\(y^2 - 2y\\)",
+              "note": "Factor out the common pronumeral \\(y\\), leaving \\(y - 2\\) inside."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand \\(y^2\\) as \\(y \\times y\\) to reveal the common factor.",
+              "work": "y \\times y - 2 \\times y"
+            },
+            {
+              "explain": "Identify the highest common factor of both terms, which is \\(y\\).",
+              "work": "\\text{HCF} = y"
+            },
+            {
+              "explain": "Factor out \\(y\\) in front of the brackets: \\(y^2 \\div y = y\\) and \\(-2y \\div y = -2\\).",
+              "work": "y(y - 2)"
+            },
+            {
+              "explain": "Verify by expanding: \\(y \\times y - y \\times 2 = y^2 - 2y\\).",
+              "work": "y(y - 2) = y^2 - 2y"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-alg-q9",
+          "type": "mc",
+          "stem": "Factorise \\(-6n - 18\\) by taking out a negative factor.",
+          "options": [
+            "\\(-6(n + 18)\\)",
+            "\\(-6(n - 3)\\)",
+            "\\(6(-n - 3)\\)",
+            "\\(-6(n + 3)\\)"
+          ],
+          "answer": 3,
+          "hint": "The HCF of \\(6\\) and \\(18\\) is \\(6\\), so factor out \\(-6\\). Dividing negative terms by a negative number (\\(-6\\)) turns BOTH terms inside POSITIVE!",
+          "keyPoints": [
+            {
+              "text": "\\(-6n - 18\\)",
+              "note": "Take out \\(-6\\) as the common factor."
+            },
+            {
+              "text": "taking out a negative factor",
+              "note": "Dividing \\(-6n\\) and \\(-18\\) by \\(-6\\) makes both terms inside positive."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of \\(6\\) and \\(18\\), which is \\(6\\). Taking out a negative factor gives \\(-6\\).",
+              "work": "\\text{Factor} = -6"
+            },
+            {
+              "explain": "Divide the first term by \\(-6\\): \\(\\frac{-6n}{-6} = +n\\).",
+              "work": "-6n \\div (-6) = n"
+            },
+            {
+              "explain": "Divide the second term by \\(-6\\): \\(\\frac{-18}{-6} = +3\\).",
+              "work": "-18 \\div (-6) = 3"
+            },
+            {
+              "explain": "Place the positive quotients inside the brackets and verify by expanding: \\(-6(n) + (-6)(3) = -6n - 18\\).",
+              "work": "-6(n + 3)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

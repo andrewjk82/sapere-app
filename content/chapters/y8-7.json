@@ -4773,6 +4773,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-fp-q10-1",
+          "type": "mc",
+          "stem": "Find \\(15\\%\\) of \\(\\$380\\).",
+          "options": [
+            "\\(\\$57\\)",
+            "\\(\\$38\\)",
+            "\\(\\$54\\)",
+            "\\(\\$76\\)"
+          ],
+          "answer": 0,
+          "hint": "Break \\(15\\%\\) into \\(10\\% + 5\\%\\): find \\(10\\%\\) of \\(\\$380\\) (\\(\\$38\\)), take half of that for \\(5\\%\\) (\\(\\$19\\)), and add them together!",
+          "keyPoints": [
+            {
+              "text": "\\(15\\%\\)",
+              "note": "\\(15\\% = 10\\% + 5\\%\\), or \\(0.15\\)."
+            },
+            {
+              "text": "\\(\\$380\\)",
+              "note": "Remember to attach the dollar unit in the final answer."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(10\\%\\) of \\(\\$380\\) by dividing by \\(10\\).",
+              "work": "380 \\div 10 = 38"
+            },
+            {
+              "explain": "Find \\(5\\%\\) by taking half of \\(10\\%\\) (half of \\(38\\)).",
+              "work": "38 \\div 2 = 19"
+            },
+            {
+              "explain": "Add \\(10\\%\\) and \\(5\\%\\) together to get \\(15\\%\\).",
+              "work": "38 + 19 = 57"
+            },
+            {
+              "explain": "Check using decimals: \\(0.15 \\times 380 = 57\\), so the answer is \\(\\$57\\).",
+              "work": "0.15 \\times 380 = 57"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-fp-q10-3",
+          "type": "mc",
+          "stem": "Find \\(120\\%\\) of \\(35\\text{ g}\\).",
+          "options": [
+            "\\(7\\text{ g}\\)",
+            "\\(40\\text{ g}\\)",
+            "\\(42\\text{ g}\\)",
+            "\\(28\\text{ g}\\)"
+          ],
+          "answer": 2,
+          "hint": "Since \\(120\\% = 100\\% + 20\\%\\), start with \\(35\\text{ g}\\) and add \\(20\\%\\) of \\(35\\text{ g}\\) (which is \\(7\\text{ g}\\)), or multiply \\(1.2 \\times 35\\).",
+          "keyPoints": [
+            {
+              "text": "\\(120\\%\\)",
+              "note": "\\(120\\% = 1.2\\) (or \\(100\\% + 20\\%\\)), so the result is greater than \\(35\\text{ g}\\)."
+            },
+            {
+              "text": "\\(35\\text{ g}\\)",
+              "note": "Include grams (\\(\\text{g}\\)) in the final result."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(10\\%\\) of \\(35\\text{ g}\\) by dividing by \\(10\\).",
+              "work": "35 \\div 10 = 3.5"
+            },
+            {
+              "explain": "Double \\(10\\%\\) to find \\(20\\%\\) of \\(35\\text{ g}\\).",
+              "work": "3.5 \\times 2 = 7"
+            },
+            {
+              "explain": "Add the \\(20\\%\\) amount to the \\(100\\%\\) amount (\\(35\\)).",
+              "work": "35 + 7 = 42"
+            },
+            {
+              "explain": "Confirm via decimals: \\(1.2 \\times 35 = 42\\), giving \\(42\\text{ g}\\).",
+              "work": "1.2 \\times 35 = 42"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6174,6 +6260,482 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-fp-q7-i",
+          "type": "mc",
+          "stem": "Convert \\(20\\%\\) into a simplified fraction.",
+          "options": [
+            "\\(\\frac{2}{10}\\)",
+            "\\(\\frac{1}{5}\\)",
+            "\\(\\frac{1}{20}\\)",
+            "\\(\\frac{1}{4}\\)"
+          ],
+          "answer": 1,
+          "hint": "Percent means \"out of 100\", so start with \\(\\frac{20}{100}\\) and divide numerator and denominator by \\(20\\).",
+          "keyPoints": [
+            {
+              "text": "\\(20\\%\\)",
+              "note": "Write \\(20\\%\\) as \\(\\frac{20}{100}\\), then divide top and bottom by \\(20\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the percentage into a fraction with denominator \\(100\\).",
+              "work": "20\\% = \\frac{20}{100}"
+            },
+            {
+              "explain": "Find the HCF of \\(20\\) and \\(100\\), which is \\(20\\).",
+              "work": "\\text{HCF}(20, 100) = 20"
+            },
+            {
+              "explain": "Divide numerator and denominator by \\(20\\).",
+              "work": "\\frac{20 \\div 20}{100 \\div 20}"
+            },
+            {
+              "explain": "Write the fully simplified fraction.",
+              "work": "\\frac{1}{5}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-fp-q7-ii",
+          "type": "mc",
+          "stem": "Convert \\(65\\%\\) into a simplified fraction.",
+          "options": [
+            "\\(\\frac{13}{25}\\)",
+            "\\(\\frac{65}{100}\\)",
+            "\\(\\frac{13}{20}\\)",
+            "\\(\\frac{3}{5}\\)"
+          ],
+          "answer": 2,
+          "hint": "Write \\(65\\%\\) as \\(\\frac{65}{100}\\), then divide both \\(65\\) and \\(100\\) by their HCF \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "\\(65\\%\\)",
+              "note": "Put \\(65\\) over \\(100\\), then simplify by dividing top and bottom by \\(5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(65\\%\\) as a fraction out of \\(100\\).",
+              "work": "65\\% = \\frac{65}{100}"
+            },
+            {
+              "explain": "Both numbers end in \\(5\\) or \\(0\\), so their HCF is \\(5\\). Divide numerator by \\(5\\): \\(65 \\div 5 = 13\\).",
+              "work": "65 \\div 5 = 13"
+            },
+            {
+              "explain": "Divide denominator by \\(5\\): \\(100 \\div 5 = 20\\).",
+              "work": "100 \\div 5 = 20"
+            },
+            {
+              "explain": "Since \\(13\\) is prime and does not divide \\(20\\), the simplified fraction is \\(\\frac{13}{20}\\).",
+              "work": "\\frac{13}{20}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-fp-q7-iii",
+          "type": "mc",
+          "stem": "Convert \\(7\\frac{1}{5}\\%\\) into a simplified fraction.",
+          "options": [
+            "\\(\\frac{7}{125}\\)",
+            "\\(\\frac{36}{500}\\)",
+            "\\(\\frac{18}{250}\\)",
+            "\\(\\frac{9}{125}\\)"
+          ],
+          "answer": 3,
+          "hint": "First convert \\(7\\frac{1}{5}\\) to the improper fraction \\(\\frac{36}{5}\\), then divide by \\(100\\) (which gives \\(\\frac{36}{500}\\)) and simplify completely by dividing by \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "\\(7\\frac{1}{5}\\%\\)",
+              "note": "Change \\(7\\frac{1}{5}\\) to \\(\\frac{36}{5}\\), divide by \\(100\\) to get \\(\\frac{36}{500}\\), then divide top and bottom by \\(4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the mixed numeral \\(7\\frac{1}{5}\\) into an improper fraction.",
+              "work": "7\\frac{1}{5} = \\frac{7 \\times 5 + 1}{5} = \\frac{36}{5}"
+            },
+            {
+              "explain": "Remember \"%\" means divide by \\(100\\): multiply \\(\\frac{36}{5}\\) by \\(\\frac{1}{100}\\).",
+              "work": "\\frac{36}{5} \\div 100 = \\frac{36}{5} \\times \\frac{1}{100} = \\frac{36}{500}"
+            },
+            {
+              "explain": "Find the HCF of \\(36\\) and \\(500\\), which is \\(4\\), and divide both numerator and denominator by \\(4\\).",
+              "work": "\\frac{36 \\div 4}{500 \\div 4}"
+            },
+            {
+              "explain": "Check that \\(9\\) and \\(125\\) have no common factor greater than \\(1\\).",
+              "work": "\\frac{9}{125}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-fp-q7-iv",
+          "type": "mc",
+          "stem": "Convert \\(105\\%\\) into a simplified improper fraction.",
+          "options": [
+            "\\(\\frac{21}{20}\\)",
+            "\\(\\frac{105}{100}\\)",
+            "\\(\\frac{21}{25}\\)",
+            "\\(\\frac{11}{10}\\)"
+          ],
+          "answer": 0,
+          "hint": "Percentages over \\(100\\%\\) stay greater than \\(1\\): write \\(\\frac{105}{100}\\) and divide top and bottom by \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "\\(105\\%\\)",
+              "note": "Write \\(\\frac{105}{100}\\) and divide both \\(105\\) and \\(100\\) by \\(5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express \\(105\\%\\) as a fraction out of \\(100\\).",
+              "work": "105\\% = \\frac{105}{100}"
+            },
+            {
+              "explain": "Find the HCF of \\(105\\) and \\(100\\), which is \\(5\\).",
+              "work": "\\text{HCF}(105, 100) = 5"
+            },
+            {
+              "explain": "Divide numerator and denominator by \\(5\\): \\(105 \\div 5 = 21\\) and \\(100 \\div 5 = 20\\).",
+              "work": "\\frac{105 \\div 5}{100 \\div 5} = \\frac{21}{20}"
+            },
+            {
+              "explain": "Verify that \\(21\\) and \\(20\\) are consecutive integers and share no common factors.",
+              "work": "\\frac{21}{20}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-fp-q8-i",
+          "type": "mc",
+          "stem": "Convert \\(11\\%\\) into a decimal.",
+          "options": [
+            "\\(1.1\\)",
+            "\\(0.11\\)",
+            "\\(0.011\\)",
+            "\\(11.0\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide by \\(100\\) by moving the decimal point \\(2\\) places to the left.",
+          "keyPoints": [
+            {
+              "text": "\\(11\\%\\)",
+              "note": "Write as \\(\\frac{11}{100}\\), which equals \\(0.11\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(11\\%\\) as division by \\(100\\).",
+              "work": "11\\% = 11 \\div 100"
+            },
+            {
+              "explain": "Place the implied decimal point after \\(11\\): \\(11.0\\).",
+              "work": "11.0 \\div 100"
+            },
+            {
+              "explain": "Shift the decimal point \\(2\\) places to the left.",
+              "work": "0.11"
+            },
+            {
+              "explain": "Check place value: \\(11\\) hundredths is written \\(0.11\\).",
+              "work": "11\\% = 0.11"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-fp-q8-ii",
+          "type": "mc",
+          "stem": "Convert \\(7\\%\\) into a decimal.",
+          "options": [
+            "\\(0.007\\)",
+            "\\(0.7\\)",
+            "\\(0.07\\)",
+            "\\(7.0\\)"
+          ],
+          "answer": 2,
+          "hint": "Watch out: \\(0.7\\) is \\(70\\%\\), NOT \\(7\\%\\)! Moving the decimal point \\(2\\) places left from \\(7.0\\) requires a placeholder zero: \\(0.07\\).",
+          "keyPoints": [
+            {
+              "text": "\\(7\\%\\)",
+              "note": "\\(7\\% = \\frac{7}{100}\\), which puts \\(7\\) in the hundredths place (\\(0.07\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(7\\%\\) as a fraction out of \\(100\\): \\(7\\) hundredths.",
+              "work": "7\\% = \\frac{7}{100}"
+            },
+            {
+              "explain": "Write \\(7\\) with a decimal point and leading zero placeholder: \\(07.0\\).",
+              "work": "07.0 \\div 100"
+            },
+            {
+              "explain": "Move the decimal point \\(2\\) places to the left.",
+              "work": "0.07"
+            },
+            {
+              "explain": "Confirm that \\(0.7 = 70\\%\\), whereas \\(0.07 = 7\\%\\).",
+              "work": "7\\% = 0.07"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-fp-q8-iii",
+          "type": "mc",
+          "stem": "Convert \\(37.5\\%\\) into a decimal.",
+          "options": [
+            "\\(37.5\\)",
+            "\\(3.75\\)",
+            "\\(0.0375\\)",
+            "\\(0.375\\)"
+          ],
+          "answer": 3,
+          "hint": "Divide by \\(100\\) by shifting the existing decimal point in \\(37.5\\) two places to the left.",
+          "keyPoints": [
+            {
+              "text": "\\(37.5\\%\\)",
+              "note": "Move the decimal point \\(2\\) places left from between \\(7\\) and \\(5\\) to before \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express \\(37.5\\%\\) as \\(37.5 \\div 100\\).",
+              "work": "37.5\\% = \\frac{37.5}{100}"
+            },
+            {
+              "explain": "Start at the decimal point between \\(7\\) and \\(5\\). Move \\(1\\) place left to get \\(3.75\\) (\\(\\div 10\\)).",
+              "work": "37.5 \\div 10 = 3.75"
+            },
+            {
+              "explain": "Move a \\(2\\)nd place left to complete dividing by \\(100\\).",
+              "work": "3.75 \\div 10 = 0.375"
+            },
+            {
+              "explain": "Verify by multiplying back: \\(0.375 \\times 100 = 37.5\\%\\).",
+              "work": "37.5\\% = 0.375"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-fp-q9-i",
+          "type": "mc",
+          "stem": "Convert \\(\\frac{1}{4}\\) into a percentage.",
+          "options": [
+            "\\(25\\%\\)",
+            "\\(20\\%\\)",
+            "\\(40\\%\\)",
+            "\\(4\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the fraction by \\(100\\%\\) (or scale the denominator up to \\(100\\) by multiplying top and bottom by \\(25\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{1}{4}\\)",
+              "note": "\\(\\frac{1}{4} = \\frac{25}{100} = 25\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply \\(\\frac{1}{4}\\) by \\(100\\) to convert to a percentage.",
+              "work": "\\frac{1}{4} \\times 100"
+            },
+            {
+              "explain": "Write as a division: \\(100 \\div 4\\).",
+              "work": "\\frac{100}{4}"
+            },
+            {
+              "explain": "Divide \\(100\\) by \\(4\\) to get \\(25\\).",
+              "work": "100 \\div 4 = 25"
+            },
+            {
+              "explain": "Attach the percentage sign: \\(25\\%\\).",
+              "work": "25\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-fp-q9-ii",
+          "type": "mc",
+          "stem": "Convert \\(0.62\\) into a percentage.",
+          "options": [
+            "\\(6.2\\%\\)",
+            "\\(62\\%\\)",
+            "\\(0.62\\%\\)",
+            "\\(620\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply a decimal by \\(100\\) (move the decimal point \\(2\\) places to the right) to convert to a percentage.",
+          "keyPoints": [
+            {
+              "text": "\\(0.62\\)",
+              "note": "\\(0.62 = \\frac{62}{100} = 62\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "To convert a decimal to a percentage, multiply by \\(100\\).",
+              "work": "0.62 \\times 100"
+            },
+            {
+              "explain": "Shift the decimal point \\(2\\) places to the right past \\(6\\) and \\(2\\).",
+              "work": "62.0"
+            },
+            {
+              "explain": "Read as a percentage out of \\(100\\).",
+              "work": "62\\%"
+            },
+            {
+              "explain": "Double check: \\(62\\% = \\frac{62}{100} = 0.62\\).",
+              "work": "0.62 = 62\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-fp-q9-iii",
+          "type": "mc",
+          "stem": "Convert \\(\\frac{13}{25}\\) into a percentage.",
+          "options": [
+            "\\(13\\%\\)",
+            "\\(26\\%\\)",
+            "\\(52\\%\\)",
+            "\\(65\\%\\)"
+          ],
+          "answer": 2,
+          "hint": "Since \\(25 \\times 4 = 100\\), multiply both numerator and denominator by \\(4\\) to write it directly over \\(100\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{13}{25}\\)",
+              "note": "Multiply top and bottom by \\(4\\) to make the denominator \\(100\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the multiplier that turns the denominator \\(25\\) into \\(100\\): \\(100 \\div 25 = 4\\).",
+              "work": "25 \\times 4 = 100"
+            },
+            {
+              "explain": "Multiply both numerator and denominator by \\(4\\) to keep an equivalent fraction.",
+              "work": "\\frac{13 \\times 4}{25 \\times 4}"
+            },
+            {
+              "explain": "Compute the numerator: \\(13 \\times 4 = 52\\).",
+              "work": "\\frac{52}{100}"
+            },
+            {
+              "explain": "Read \\(\\frac{52}{100}\\) directly as a percentage: \\(52\\%\\).",
+              "work": "52\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-fp-q9-iv",
+          "type": "mc",
+          "stem": "Convert \\(0.0175\\) into a percentage.",
+          "options": [
+            "\\(175\\%\\)",
+            "\\(17.5\\%\\)",
+            "\\(0.175\\%\\)",
+            "\\(1.75\\%\\)"
+          ],
+          "answer": 3,
+          "hint": "Move the decimal point ONLY \\(2\\) places to the right (multiplying by \\(100\\)), so \\(0.0175\\) becomes \\(1.75\\%\\), not \\(17.5\\%\\).",
+          "keyPoints": [
+            {
+              "text": "\\(0.0175\\)",
+              "note": "Multiply by \\(100\\) by shifting the decimal point \\(2\\) places right past \\(0\\) and \\(1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the decimal by \\(100\\) to express it as a percentage.",
+              "work": "0.0175 \\times 100"
+            },
+            {
+              "explain": "Shift \\(1\\) place right (\\(\\times 10\\)) to get \\(0.175\\).",
+              "work": "0.0175 \\times 10 = 0.175"
+            },
+            {
+              "explain": "Shift a \\(2\\)nd place right (\\(\\times 10\\) again) to get \\(1.75\\).",
+              "work": "0.175 \\times 10 = 1.75"
+            },
+            {
+              "explain": "Attach the percentage symbol: \\(1.75\\%\\).",
+              "work": "1.75\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-fp-q14",
+          "type": "mc",
+          "stem": "Bluey received her exam results and achieved: \\(85\\%\\) in Science, \\(\\frac{22}{25}\\) in English, and \\(64\\) out of \\(72\\) in Maths. In which exam did she achieve the highest result?",
+          "options": [
+            "Maths",
+            "English",
+            "Science",
+            "English and Maths tied"
+          ],
+          "answer": 0,
+          "hint": "Convert all three scores into percentages (or decimals) so you can compare them fairly! Be careful: \\(\\frac{22}{25} = 0.88\\), whereas \\(\\frac{64}{72} = \\frac{8}{9} = 0.888...\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(85\\%\\) in Science",
+              "note": "Science is \\(0.85\\) (\\(85\\%\\))."
+            },
+            {
+              "text": "\\(\\frac{22}{25}\\) in English",
+              "note": "Multiply top and bottom by \\(4\\) to get \\(\\frac{88}{100} = 88\\% = 0.88\\)."
+            },
+            {
+              "text": "\\(64\\) out of \\(72\\) in Maths",
+              "note": "Simplify \\(\\frac{64}{72} = \\frac{8}{9} \\approx 0.889\\) (or \\(88.9\\%\\)), slightly above \\(88\\%\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write Science as a decimal for direct comparison.",
+              "work": "85\\% = 0.85"
+            },
+            {
+              "explain": "Convert English (\\(\\frac{22}{25}\\)) into a percentage/decimal by multiplying top and bottom by \\(4\\).",
+              "work": "\\frac{22 \\times 4}{25 \\times 4} = \\frac{88}{100} = 0.88"
+            },
+            {
+              "explain": "Simplify Maths (\\(\\frac{64}{72}\\)) by dividing numerator and denominator by \\(8\\).",
+              "work": "\\frac{64 \\div 8}{72 \\div 8} = \\frac{8}{9}"
+            },
+            {
+              "explain": "Convert \\(\\frac{8}{9}\\) into a decimal: \\(8 \\div 9 = 0.8888...\\), which is greater than \\(0.88\\) and \\(0.85\\), so Maths is highest.",
+              "work": "\\frac{8}{9} \\approx 0.889 > 0.88 > 0.85"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7571,6 +8133,96 @@
             {
               "explain": "Convert \\(\\frac{1}{5}\\) to a percentage by multiplying by \\(100\\%\\).",
               "work": "\\frac{1}{5} \\times 100 = 20"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-fp-q12-1",
+          "type": "mc",
+          "stem": "The cost price of an item is \\(\\$265\\) and the selling price is \\(\\$225.25\\). Find the loss.",
+          "options": [
+            "\\(\\$40.25\\)",
+            "\\(\\$39.75\\)",
+            "\\(\\$39.25\\)",
+            "\\(\\$40.75\\)"
+          ],
+          "answer": 1,
+          "hint": "Loss occurs when selling price is below cost price: subtract the selling price (\\(\\$225.25\\)) from the cost price (\\(\\$265.00\\)). Watch the cents borrowing!",
+          "keyPoints": [
+            {
+              "text": "cost price of an item is \\(\\$265\\)",
+              "note": "Cost price is the higher starting value (\\(\\$265.00\\))."
+            },
+            {
+              "text": "selling price is \\(\\$225.25\\)",
+              "note": "Loss \\(=\\) Cost Price \\(-\\) Selling Price."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the formula for financial loss: Cost Price minus Selling Price.",
+              "work": "265.00 - 225.25"
+            },
+            {
+              "explain": "Subtract the whole dollars first: \\(265.00 - 225.00 = 40.00\\).",
+              "work": "265.00 - 225.00 = 40.00"
+            },
+            {
+              "explain": "Subtract the remaining \\(0.25\\) (\\(25\\) cents) from \\(40.00\\).",
+              "work": "40.00 - 0.25 = 39.75"
+            },
+            {
+              "explain": "Check by adding back: \\(225.25 + 39.75 = 265.00\\), confirming the loss is \\(\\$39.75\\).",
+              "work": "225.25 + 39.75 = 265.00"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-fp-q12-2",
+          "type": "mc",
+          "stem": "The cost price of an item is \\(\\$265\\) and the selling price is \\(\\$225.25\\). Calculate the loss as a percentage of the cost price.",
+          "options": [
+            "\\(12\\%\\)",
+            "\\(17.6\\%\\)",
+            "\\(15\\%\\)",
+            "\\(20\\%\\)"
+          ],
+          "answer": 2,
+          "hint": "First find the dollar loss (\\(\\$265 - \\$225.25 = \\$39.75\\)), then divide by the COST PRICE (\\(\\$265\\), NOT \\(\\$225.25\\)) and multiply by \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "cost price of an item is \\(\\$265\\)",
+              "note": "Always divide by the cost price (\\(265\\)) in the denominator."
+            },
+            {
+              "text": "selling price is \\(\\$225.25\\)",
+              "note": "Subtract from \\(265\\) to find the loss \\(\\$39.75\\)."
+            },
+            {
+              "text": "percentage of the cost price",
+              "note": "Calculate \\(\\frac{39.75}{265} \\times 100\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the dollar loss by subtracting the selling price from the cost price.",
+              "work": "265 - 225.25 = 39.75"
+            },
+            {
+              "explain": "Express the loss as a fraction of the cost price (\\(265\\)) and multiply by \\(100\\).",
+              "work": "\\frac{39.75}{265} \\times 100"
+            },
+            {
+              "explain": "Multiply the numerator by \\(100\\) first to eliminate the decimal: \\(39.75 \\times 100 = 3975\\).",
+              "work": "\\frac{3975}{265}"
+            },
+            {
+              "explain": "Divide \\(3975\\) by \\(265\\) (note \\(265 \\times 10 = 2650\\), remaining \\(1325 = 265 \\times 5\\)), giving \\(15\\%\\).",
+              "work": "3975 \\div 265 = 15"
             }
           ],
           "timeLimit": 60,
@@ -9108,6 +9760,135 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-fp-q11-i",
+          "type": "mc",
+          "stem": "Increase \\(220\\text{ L}\\) by \\(30\\%\\).",
+          "options": [
+            "\\(154\\text{ L}\\)",
+            "\\(66\\text{ L}\\)",
+            "\\(250\\text{ L}\\)",
+            "\\(286\\text{ L}\\)"
+          ],
+          "answer": 3,
+          "hint": "Either calculate \\(30\\%\\) of \\(220\\text{ L}\\) (\\(66\\text{ L}\\)) and ADD it to \\(220\\text{ L}\\), or multiply \\(220\\) directly by \\(130\\% = 1.3\\).",
+          "keyPoints": [
+            {
+              "text": "Increase \\(220\\text{ L}\\)",
+              "note": "Starting amount is \\(220\\text{ L}\\); increasing makes the final volume larger."
+            },
+            {
+              "text": "by \\(30\\%\\)",
+              "note": "Add \\(0.30 \\times 220 = 66\\text{ L}\\) to \\(220\\text{ L}\\) (giving \\(130\\%\\) total)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(30\\%\\) of \\(220\\text{ L}\\) by converting \\(30\\%\\) to \\(0.3\\) and multiplying.",
+              "work": "0.3 \\times 220 = 66"
+            },
+            {
+              "explain": "Since the question asks to increase, add this \\(66\\text{ L}\\) increase to the original \\(220\\text{ L}\\).",
+              "work": "220 + 66"
+            },
+            {
+              "explain": "Compute the sum: \\(220 + 66 = 286\\).",
+              "work": "220 + 66 = 286"
+            },
+            {
+              "explain": "Confirm using the single multiplier \\(100\\% + 30\\% = 130\\% = 1.3\\): \\(1.3 \\times 220 = 286\\text{ L}\\).",
+              "work": "1.3 \\times 220 = 286"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-fp-q11-ii",
+          "type": "mc",
+          "stem": "Decrease \\(\\$2500\\) by \\(17\\%\\).",
+          "options": [
+            "\\(\\$2075\\)",
+            "\\(\\$425\\)",
+            "\\(\\$2925\\)",
+            "\\(\\$2085\\)"
+          ],
+          "answer": 0,
+          "hint": "Find \\(17\\%\\) of \\(\\$2500\\) (\\(0.17 \\times 2500 = \\$425\\)) and SUBTRACT it from \\(\\$2500\\), or compute \\(83\\%\\) of \\(\\$2500\\).",
+          "keyPoints": [
+            {
+              "text": "Decrease \\(\\$2500\\)",
+              "note": "Decreasing means subtracting the reduction from \\(\\$2500\\)."
+            },
+            {
+              "text": "by \\(17\\%\\)",
+              "note": "Calculate \\(0.17 \\times 2500 = 425\\), then subtract from \\(2500\\) (or multiply by \\(0.83\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the \\(17\\%\\) reduction amount: \\(0.17 \\times 2500\\) (same as \\(17 \\times 25\\)).",
+              "work": "0.17 \\times 2500 = 425"
+            },
+            {
+              "explain": "Subtract the \\(\\$425\\) decrease from the original \\(\\$2500\\).",
+              "work": "2500 - 425"
+            },
+            {
+              "explain": "Carry out the subtraction carefully: \\(2500 - 400 = 2100\\), then \\(2100 - 25 = 2075\\).",
+              "work": "2500 - 425 = 2075"
+            },
+            {
+              "explain": "Check using remaining percentage (\\(100\\% - 17\\% = 83\\%\\)): \\(0.83 \\times 2500 = 2075\\), so the result is \\(\\$2075\\).",
+              "work": "0.83 \\times 2500 = 2075"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-fp-q13",
+          "type": "mc",
+          "stem": "What is the final retail price after \\(10\\%\\) GST is added to \\(\\$350\\)?",
+          "options": [
+            "\\(\\$315\\)",
+            "\\(\\$35\\)",
+            "\\(\\$360\\)",
+            "\\(\\$385\\)"
+          ],
+          "answer": 3,
+          "hint": "Find \\(10\\%\\) of \\(\\$350\\) by dividing by \\(10\\) (giving \\(\\$35\\) GST), then ADD it to \\(\\$350\\) to get the final retail price.",
+          "keyPoints": [
+            {
+              "text": "\\(10\\%\\) GST is added",
+              "note": "Calculate \\(10\\%\\) of \\(\\$350\\) and add it to \\(\\$350\\)."
+            },
+            {
+              "text": "\\(\\$350\\)",
+              "note": "Pre-GST price before adding \\(10\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the \\(10\\%\\) GST amount by taking \\(10\\%\\) of \\(\\$350\\).",
+              "work": "0.1 \\times 350 = 35"
+            },
+            {
+              "explain": "Add the \\(\\$35\\) GST to the pre-GST price of \\(\\$350\\).",
+              "work": "350 + 35"
+            },
+            {
+              "explain": "Compute the final retail total: \\(350 + 35 = 385\\).",
+              "work": "350 + 35 = 385"
+            },
+            {
+              "explain": "Verify with the \\(110\\%\\) multiplier: \\(1.1 \\times 350 = 385\\), so the final retail price is \\(\\$385\\).",
+              "work": "1.1 \\times 350 = 385"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -10040,6 +10821,139 @@
             {
               "explain": "Verify: adding \\(10\\%\\) of \\(\\$700\\) (\\(\\$70\\)) gives \\(\\$700 + \\$70 = \\$770\\).",
               "work": "770 - 70 = 700"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-fp-q15-i",
+          "type": "mc",
+          "stem": "The price of a mobile phone is \\(\\$396\\) including GST. Calculate the amount of GST included in this price.",
+          "options": [
+            "\\(\\$39.60\\)",
+            "\\(\\$36\\)",
+            "\\(\\$360\\)",
+            "\\(\\$40\\)"
+          ],
+          "answer": 1,
+          "hint": "Remember GST is \\(10\\%\\) of the pre-GST price, so the GST-inclusive price equals \\(110\\%\\) (11 parts of \\(10\\%\\)). Do NOT take \\(10\\%\\) of \\(\\$396\\)! Divide \\(\\$396\\) by \\(11\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$396\\) including GST",
+              "note": "\\(\\$396\\) represents \\(100\\% + 10\\% = 110\\%\\) of the pre-GST price."
+            },
+            {
+              "text": "amount of GST included",
+              "note": "Since GST is \\(10\\%\\) and the total is \\(110\\%\\), GST is \\(\\frac{10}{110} = \\frac{1}{11}\\) of \\(\\$396\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In Australia, GST is \\(10\\%\\), so the GST-inclusive price is \\(100\\% + 10\\% = 110\\%\\) of the pre-GST price.",
+              "work": "100 + 10 = 110"
+            },
+            {
+              "explain": "Using the unitary method, divide \\(110\\%\\) by \\(11\\) to find \\(10\\%\\) (the GST amount).",
+              "work": "110 \\div 11 = 10"
+            },
+            {
+              "explain": "Divide the GST-inclusive price \\(396\\) by \\(11\\): \\(396 \\div 11 = 36\\).",
+              "work": "396 \\div 11 = 36"
+            },
+            {
+              "explain": "Check: pre-GST \\(\\$360 + 10\\%\\) GST (\\(\\$36\\)) \\(= \\$396\\), confirming the GST is \\(\\$36\\).",
+              "work": "360 + 36 = 396"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-fp-q15-ii",
+          "type": "mc",
+          "stem": "The price of a mobile phone is \\(\\$396\\) including GST. Calculate the price of the phone before GST was added.",
+          "options": [
+            "\\(\\$386\\)",
+            "\\(\\$356.40\\)",
+            "\\(\\$360\\)",
+            "\\(\\$36\\)"
+          ],
+          "answer": 2,
+          "hint": "Since \\(\\$396\\) is \\(110\\%\\), divide by \\(11\\) to get \\(10\\% = \\$36\\) (GST), then either multiply by \\(10\\) to find \\(100\\%\\) or subtract \\(\\$36\\) from \\(\\$396\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$396\\) including GST",
+              "note": "This total price corresponds to \\(110\\%\\)."
+            },
+            {
+              "text": "before GST was added",
+              "note": "The pre-GST price corresponds to \\(100\\%\\), or \\(\\$396 \\div 1.1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise that with \\(10\\%\\) GST included, \\(\\$396\\) represents \\(100\\% + 10\\% = 110\\%\\).",
+              "work": "100 + 10 = 110"
+            },
+            {
+              "explain": "Find \\(10\\%\\) (the GST component) by dividing \\(396\\) by \\(11\\).",
+              "work": "396 \\div 11 = 36"
+            },
+            {
+              "explain": "Subtract the \\(\\$36\\) GST from \\(\\$396\\) (or multiply \\(36 \\times 10\\) to get \\(100\\%\\)).",
+              "work": "396 - 36 = 360"
+            },
+            {
+              "explain": "Verify: adding \\(10\\%\\) of \\(\\$360\\) (\\(\\$36\\)) gives \\(\\$360 + \\$36 = \\$396\\), so the pre-GST price is \\(\\$360\\).",
+              "work": "36 \\times 10 = 360"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y8-t2-fp-q16",
+          "type": "mc",
+          "stem": "A shop is selling a pair of shoes for \\(24\\%\\) off. If the pair now costs \\(\\$65\\), what was the original price (to the nearest cent)?",
+          "options": [
+            "\\(\\$89.00\\)",
+            "\\(\\$80.60\\)",
+            "\\(\\$49.40\\)",
+            "\\(\\$85.53\\)"
+          ],
+          "answer": 3,
+          "hint": "After taking \\(24\\%\\) off, the sale price \\(\\$65\\) represents \\(100\\% - 24\\% = 76\\%\\) of the original price! Do NOT add \\(24\\%\\) of \\(\\$65\\); divide \\(65\\) by \\(0.76\\) instead.",
+          "keyPoints": [
+            {
+              "text": "\\(24\\%\\) off",
+              "note": "The customer pays the remaining \\(100\\% - 24\\% = 76\\%\\) of the original price."
+            },
+            {
+              "text": "now costs \\(\\$65\\)",
+              "note": "So \\(76\\%\\) of the original price equals \\(\\$65\\)."
+            },
+            {
+              "text": "original price",
+              "note": "Use the unitary method: divide \\(65\\) by \\(76\\) to find \\(1\\%\\), then multiply by \\(100\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the percentage of the original price that \\(\\$65\\) represents after a \\(24\\%\\) discount.",
+              "work": "100 - 24 = 76"
+            },
+            {
+              "explain": "Set up the unitary method relationship: \\(76\\%\\) corresponds to \\(\\$65\\). Find \\(1\\%\\) by dividing by \\(76\\).",
+              "work": "65 \\div 76 \\approx 0.855263"
+            },
+            {
+              "explain": "Multiply by \\(100\\) (equivalently compute \\(65 \\div 0.76\\)) to find \\(100\\%\\), the original price.",
+              "work": "\\frac{65}{76} \\times 100 \\approx 85.5263"
+            },
+            {
+              "explain": "Round to two decimal places (nearest cent): since the third decimal digit is \\(6 \\ge 5\\), round up to \\(\\$85.53\\).",
+              "work": "65 \\div 0.76 \\approx 85.53"
             }
           ],
           "timeLimit": 60,
