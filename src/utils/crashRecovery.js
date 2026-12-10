@@ -30,9 +30,19 @@ export const isStorageQuotaError = (msg) =>
 // 캐시일 뿐이므로 지워도 안전 (Firestore가 진짜 소스).
 export const clearOwnLocalCache = () => {
   try {
-    Object.keys(window.localStorage)
-      .filter((k) => k.startsWith('sapere-cache:'))
-      .forEach((k) => window.localStorage.removeItem(k));
+    const ls = window.localStorage;
+    const keys = Object.keys(ls);
+    keys.filter((k) => k.startsWith('sapere-cache:')).forEach((k) => ls.removeItem(k));
+    // Other app keys (progress lists, histories, activity, question ids...) can fill the ~5 MB quota too
+    // (2026-12: two students' iPads threw "The quota has been exceeded" from Firestore's own setItem).
+    // They are all re-derivable from Firestore, so drop the large ones; never touch Firebase's keys,
+    // the saved email, or the device id.
+    const keep = /^(firebase:|firestore_|sapere_remembered_email|sapere:device|sapere:teacherDevice)/;
+    for (const k of keys) {
+      if (keep.test(k)) continue;
+      const v = ls.getItem(k);
+      if (v && v.length > 20_000) ls.removeItem(k);
+    }
   } catch { /* ignore */ }
 };
 
