@@ -14,7 +14,8 @@
 // 8: Extension 2 Year 12 (2026) labels made part-level from the question pages (2026-11-04).
 // 9: Year 12 Extension 1 and Advanced (2026) labels made part-level from the question pages (2026-11-04).
 // 11: Y10 5E labels gained the missing 5b, 5c (2026-12-10).
-export const ANSWER_KEY_CACHE_VERSION = 11;
+// 12: skipped part letters filled in for Y7-Y10 keys (2026-12-10).
+export const ANSWER_KEY_CACHE_VERSION = 12;
 export const ANSWER_KEY_TTL_MS = 30 * 24 * 60 * 60 * 1000;
 
 // adapter: { get(id) → Promise<record|undefined>, set(id, record) → Promise }
