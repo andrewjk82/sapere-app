@@ -26,11 +26,25 @@ def fix(s):
     return ''.join(segs)
 
 
+def _small(svg):
+    svg = svg.replace(' height="auto"', '')
+    return re.sub(r'max-width:\s*(?:4\d\d|5\d\d)px', 'max-width:320px', svg)
+
+
 def stem(q):
-    return re.sub(r'^\([a-z]\)\s*', '', fix(q['stem']))
+    """Stem text; any <svg> embedded in the stem (ICE-EM style items) is moved below the text as a figure."""
+    t = fix(q['stem'])
+    m = re.search(r'<svg.*?</svg>', t, flags=re.S)
+    if m:
+        t = (t[:m.start()] + t[m.end():]).strip()
+        t = re.sub(r'^\([a-z]\)\s*', '', t)
+        return t + f"<div class='fig'>{_small(m.group(0))}</div>"
+    return re.sub(r'^\([a-z]\)\s*', '', t)
 
 
 def correct(q):
+    if q.get('type') == 'review' or 'options' not in q:
+        return fix(str(q.get('answer') or '')).replace('\n', '<br>')
     o = q['options'][q['answer']]
     return fix(o if isinstance(o, str) else o.get('text', ''))
 
@@ -47,7 +61,12 @@ def steps(q, written=False):
     for st in q.get('steps', []):
         ex, w = fix(st['explain']), fix(st.get('work', '')).replace('\n', '<br>')
         w = re.sub(r'(<br>\s*)*<svg.*?</svg>', '', w, flags=re.S)
-        w = re.sub(r'\\n(?=\\|\s)', r'\\)<br>\\(', w)              # literal "\n" line breaks written inside maths
+        if '\\(' in w or '\\[' in w:                                    # prose + maths: a literal "\n" outside the maths is a line break
+            segs = re.split(r'(\\\(.*?\\\)|\\\[.*?\\\])', w, flags=re.S)
+            w = ''.join((re.sub(r'\\n(?=\\|\s)', r'\\)<br>\\(', x) if x.startswith('\\(') else x) if k % 2
+                        else re.sub(r'\\n(?![a-z]{2})', '<br>', x) for k, x in enumerate(segs))
+        else:
+            w = re.sub(r'\\n(?=\\|\s)', r'\\)<br>\\(', w)
         w = re.sub(r'\s*(→|->)\s*<span[^>]*>[A-D]</span>\s*$', '', w)
         if w.strip() and '\\(' not in w and '\\[' not in w:          # bank 'work' is LaTeX even without delimiters
             w = '<br>'.join(f'\\({ln}\\)' if ln.strip() else '' for ln in w.split('<br>'))
@@ -65,7 +84,7 @@ def figure(q):
         return None
     if f.startswith('fig:'):
         f = open(os.path.join(ROOT, 'content', 'figures', f[4:] + '.svg')).read()
-    return f.replace(' height="auto"', '')
+    return _small(f)
 
 
 def marks(q, default=1):

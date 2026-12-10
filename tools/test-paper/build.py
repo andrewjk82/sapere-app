@@ -124,7 +124,7 @@ def head(title):
 <link rel='stylesheet' href='{KX}katex.min.css'><script src='{KX}katex.min.js'></script>
 <script src='{KX}contrib/auto-render.min.js'></script><style>{CSS}</style></head><body>"""
 
-TAIL = """<script>document.fonts.ready.then(()=>{renderMathInElement(document.body,{delimiters:[{left:'\\\\(',right:'\\\\)',display:false}],throwOnError:true});
+TAIL = """<script>document.fonts.ready.then(()=>{renderMathInElement(document.body,{delimiters:[{left:'\\\\[',right:'\\\\]',display:true},{left:'\\\\(',right:'\\\\)',display:false}],throwOnError:true});
 document.body.setAttribute('data-done','1');});</script></body></html>"""
 
 
