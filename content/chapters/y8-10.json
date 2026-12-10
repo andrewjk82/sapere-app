@@ -1947,6 +1947,318 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-b-3",
+          "type": "mc",
+          "stem": "\\(2.5\\text{ kg}\\) of Cereal A costs \\(\\$4.80\\) and \\(1.5\\text{ kg}\\) of Cereal B costs \\(\\$2.95\\). Which offer is better value?",
+          "options": [
+            "Cereal A (\\(\\$1.92/\\text{kg}\\) vs \\(\\$1.97/\\text{kg}\\))",
+            "Cereal B (\\(\\$1.92/\\text{kg}\\) vs \\(\\$1.97/\\text{kg}\\))",
+            "Cereal A (\\(\\$1.95/\\text{kg}\\) vs \\(\\$2.05/\\text{kg}\\))",
+            "Both offer the exact same value per kilogram"
+          ],
+          "answer": 0,
+          "hint": "Use the unitary method to find the cost per \\(1\\text{ kg}\\) for each cereal: divide price by mass (\\(\\text{kg}\\)). Lower cost per \\(\\text{kg}\\) is better value!",
+          "keyPoints": [
+            {
+              "text": "\\(2.5\\text{ kg}\\) of Cereal A costs \\(\\$4.80\\)",
+              "note": "Unit price of Cereal A \\(= 4.80 \\div 2.5 = \\$1.92/\\text{kg}\\)."
+            },
+            {
+              "text": "\\(1.5\\text{ kg}\\) of Cereal B costs \\(\\$2.95\\)",
+              "note": "Unit price of Cereal B \\(= 2.95 \\div 1.5 \\approx \\$1.97/\\text{kg}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the cost of \\(1\\text{ kg}\\) of Cereal A by dividing \\(4.80\\) by \\(2.5\\).",
+              "work": "4.80 \\div 2.5 = 1.92"
+            },
+            {
+              "explain": "Find the cost of \\(1\\text{ kg}\\) of Cereal B by dividing \\(2.95\\) by \\(1.5\\).",
+              "work": "2.95 \\div 1.5 = 1.9666... \\approx 1.97"
+            },
+            {
+              "explain": "Compare the two unit prices per kilogram: \\(\\$1.92 < \\$1.97\\).",
+              "work": "1.92 < 1.97"
+            },
+            {
+              "explain": "Conclude that Cereal A is better value.",
+              "work": "1.92 < 1.97"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-c-2a",
+          "type": "mc",
+          "stem": "Sarah drives for \\(330\\text{ km}\\) from Sydney to Canberra. The petrol consumption of her car is \\(10.1\\text{ L}/100\\text{ km}\\). How much petrol would Sarah use in this trip?",
+          "options": [
+            "\\(3.33\\text{ L}\\)",
+            "\\(33.00\\text{ L}\\)",
+            "\\(30.30\\text{ L}\\)",
+            "\\(33.33\\text{ L}\\)"
+          ],
+          "answer": 3,
+          "hint": "Find how many \\(100\\text{ km}\\) blocks are in \\(330\\text{ km}\\) (\\(330 \\div 100 = 3.3\\)), then multiply by \\(10.1\\text{ L}\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(330\\text{ km}\\)",
+              "note": "Distance equals \\(3.3\\) lots of \\(100\\text{ km}\\)."
+            },
+            {
+              "text": "\\(10.1\\text{ L}/100\\text{ km}\\)",
+              "note": "Multiply \\(3.3 \\times 10.1\\text{ L}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide \\(330\\text{ km}\\) by \\(100\\text{ km}\\) to find how many \\(100\\text{ km}\\) units are driven.",
+              "work": "330 \\div 100 = 3.3"
+            },
+            {
+              "explain": "Multiply \\(3.3\\) by the petrol rate of \\(10.1\\text{ L}\\) per \\(100\\text{ km}\\).",
+              "work": "3.3 \\times 10.1"
+            },
+            {
+              "explain": "Compute \\(3.3 \\times 10 + 3.3 \\times 0.1 = 33 + 0.33 = 33.33\\).",
+              "work": "33 + 0.33 = 33.33"
+            },
+            {
+              "explain": "Attach the unit of litres: \\(33.33\\text{ L}\\).",
+              "work": "33.33"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t2-a-6",
+          "type": "mc",
+          "stem": "A team of \\(8\\) people can clean all windows of a building in \\(5\\) days. This year the client wants the job completed in \\(4\\) days. How many cleaners are required?",
+          "options": [
+            "\\(10\\)",
+            "\\(6\\)",
+            "\\(9\\)",
+            "\\(12\\)"
+          ],
+          "answer": 0,
+          "hint": "More cleaners take FEWER days (inverse proportion)! Multiply \\(8 \\times 5 = 40\\) person-days of total work, then divide by \\(4\\) days.",
+          "keyPoints": [
+            {
+              "text": "\\(8\\) people can clean all windows of a building in \\(5\\) days",
+              "note": "Total work \\(= 8 \\times 5 = 40\\) person-days."
+            },
+            {
+              "text": "completed in \\(4\\) days",
+              "note": "Divide total work (\\(40\\)) by \\(4\\) days."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise this is inverse proportion: total work in person-days stays constant.",
+              "work": "8 \\times 5 = 40"
+            },
+            {
+              "explain": "Divide the \\(40\\) person-days of work by the new target of \\(4\\) days.",
+              "work": "40 \\div 4"
+            },
+            {
+              "explain": "Compute \\(40 \\div 4 = 10\\).",
+              "work": "40 \\div 4 = 10"
+            },
+            {
+              "explain": "Verify: \\(10\\text{ cleaners} \\times 4\\text{ days} = 40\\) person-days, matching \\(8 \\times 5\\).",
+              "work": "10 \\times 4 = 40"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t2-b-1",
+          "type": "mc",
+          "stem": "The petrol pump displays show the number of litres bought and the total price paid on four different days. Which pump shows the best value?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 215\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"215\" fill=\"#ffffff\"/><text x=\"10\" y=\"94\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\">(A)</text><rect x=\"34\" y=\"12\" width=\"118\" height=\"90\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"42\" y=\"16\" width=\"102\" height=\"18\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"29\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">VAROOM</text><rect x=\"46\" y=\"39\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"54\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">17.3 litre</text><rect x=\"46\" y=\"66\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"81\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">$11.92</text><text x=\"180\" y=\"94\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\">(B)</text><rect x=\"204\" y=\"12\" width=\"118\" height=\"90\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"212\" y=\"16\" width=\"102\" height=\"18\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"29\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">VAROOM</text><rect x=\"216\" y=\"39\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"54\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">26.4 litre</text><rect x=\"216\" y=\"66\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"81\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">$18.66</text><text x=\"10\" y=\"196\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\">(C)</text><rect x=\"34\" y=\"114\" width=\"118\" height=\"90\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"42\" y=\"118\" width=\"102\" height=\"18\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"131\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">VAROOM</text><rect x=\"46\" y=\"141\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"156\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">24.2 litre</text><rect x=\"46\" y=\"168\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"183\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">$15.68</text><text x=\"180\" y=\"196\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\">(D)</text><rect x=\"204\" y=\"114\" width=\"118\" height=\"90\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"212\" y=\"118\" width=\"102\" height=\"18\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"131\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">VAROOM</text><rect x=\"216\" y=\"141\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"156\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">20.1 litre</text><rect x=\"216\" y=\"168\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"183\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">$13.45</text></svg>"
+          },
+          "options": [
+            "Pump (A)",
+            "Pump (C)",
+            "Pump (B)",
+            "Pump (D)"
+          ],
+          "answer": 1,
+          "hint": "Use the unitary method to find the price per litre (\\(\\text{price} \\div \\text{litres}\\)) for each pump. The LOWEST price per litre is the best value!",
+          "keyPoints": [
+            {
+              "text": "best value",
+              "note": "Divide total price by number of litres for each pump to compare cost per litre."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compute the unit price per litre for Pumps (A) and (B): (A) \\(11.92 \\div 17.3 \\approx \\$0.689/\\text{L}\\), (B) \\(18.66 \\div 26.4 \\approx \\$0.707/\\text{L}\\).",
+              "work": "11.92 \\div 17.3 \\approx 0.689, \\quad 18.66 \\div 26.4 \\approx 0.707",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 215\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"215\" fill=\"#ffffff\"/><text x=\"10\" y=\"94\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\">(A)</text><rect x=\"34\" y=\"12\" width=\"118\" height=\"90\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"42\" y=\"16\" width=\"102\" height=\"18\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"29\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">VAROOM</text><rect x=\"46\" y=\"39\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"54\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">17.3 litre</text><rect x=\"46\" y=\"66\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"81\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">$11.92</text><rect x=\"141.4\" y=\"48.8\" width=\"49.2\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"166.0\" y=\"60.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">68.9c/L</text><text x=\"180\" y=\"94\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\">(B)</text><rect x=\"204\" y=\"12\" width=\"118\" height=\"90\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"212\" y=\"16\" width=\"102\" height=\"18\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"29\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">VAROOM</text><rect x=\"216\" y=\"39\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"54\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">26.4 litre</text><rect x=\"216\" y=\"66\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"81\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">$18.66</text><rect x=\"311.4\" y=\"48.8\" width=\"49.2\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"336.0\" y=\"60.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">70.7c/L</text><text x=\"10\" y=\"196\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\">(C)</text><rect x=\"34\" y=\"114\" width=\"118\" height=\"90\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"42\" y=\"118\" width=\"102\" height=\"18\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"131\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">VAROOM</text><rect x=\"46\" y=\"141\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"156\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">24.2 litre</text><rect x=\"46\" y=\"168\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"183\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">$15.68</text><rect x=\"141.4\" y=\"150.8\" width=\"49.2\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"166.0\" y=\"162.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">64.8c/L</text><text x=\"180\" y=\"196\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\">(D)</text><rect x=\"204\" y=\"114\" width=\"118\" height=\"90\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"212\" y=\"118\" width=\"102\" height=\"18\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"131\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">VAROOM</text><rect x=\"216\" y=\"141\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"156\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">20.1 litre</text><rect x=\"216\" y=\"168\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"183\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">$13.45</text><rect x=\"311.4\" y=\"150.8\" width=\"49.2\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"336.0\" y=\"162.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">66.9c/L</text></svg>"
+              }
+            },
+            {
+              "explain": "Compute the unit price per litre for Pumps (C) and (D): (C) \\(15.68 \\div 24.2 \\approx \\$0.648/\\text{L}\\), (D) \\(13.45 \\div 20.1 \\approx \\$0.669/\\text{L}\\).",
+              "work": "15.68 \\div 24.2 \\approx 0.648, \\quad 13.45 \\div 20.1 \\approx 0.669",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 215\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"215\" fill=\"#ffffff\"/><text x=\"10\" y=\"94\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\">(A)</text><rect x=\"34\" y=\"12\" width=\"118\" height=\"90\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"42\" y=\"16\" width=\"102\" height=\"18\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"29\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">VAROOM</text><rect x=\"46\" y=\"39\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"54\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">17.3 litre</text><rect x=\"46\" y=\"66\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"81\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">$11.92</text><rect x=\"141.4\" y=\"48.8\" width=\"49.2\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"166.0\" y=\"60.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">68.9c/L</text><text x=\"180\" y=\"94\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\">(B)</text><rect x=\"204\" y=\"12\" width=\"118\" height=\"90\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"212\" y=\"16\" width=\"102\" height=\"18\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"29\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">VAROOM</text><rect x=\"216\" y=\"39\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"54\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">26.4 litre</text><rect x=\"216\" y=\"66\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"81\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">$18.66</text><rect x=\"311.4\" y=\"48.8\" width=\"49.2\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"336.0\" y=\"60.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">70.7c/L</text><text x=\"10\" y=\"196\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\">(C)</text><rect x=\"34\" y=\"114\" width=\"118\" height=\"90\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"42\" y=\"118\" width=\"102\" height=\"18\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"131\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">VAROOM</text><rect x=\"46\" y=\"141\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"156\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">24.2 litre</text><rect x=\"46\" y=\"168\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"183\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">$15.68</text><rect x=\"141.4\" y=\"150.8\" width=\"49.2\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"166.0\" y=\"162.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">64.8c/L</text><text x=\"180\" y=\"196\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\">(D)</text><rect x=\"204\" y=\"114\" width=\"118\" height=\"90\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"212\" y=\"118\" width=\"102\" height=\"18\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"131\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">VAROOM</text><rect x=\"216\" y=\"141\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"156\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">20.1 litre</text><rect x=\"216\" y=\"168\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"183\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">$13.45</text><rect x=\"311.4\" y=\"150.8\" width=\"49.2\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"336.0\" y=\"162.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">66.9c/L</text></svg>"
+              }
+            },
+            {
+              "explain": "Compare all four rates in cents per litre: \\(64.8\\text{c} < 66.9\\text{c} < 68.9\\text{c} < 70.7\\text{c}\\).",
+              "work": "0.648 < 0.669 < 0.689 < 0.707",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 215\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"215\" fill=\"#ffffff\"/><text x=\"10\" y=\"94\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\">(A)</text><rect x=\"34\" y=\"12\" width=\"118\" height=\"90\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"42\" y=\"16\" width=\"102\" height=\"18\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"29\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">VAROOM</text><rect x=\"46\" y=\"39\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"54\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">17.3 litre</text><rect x=\"46\" y=\"66\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"81\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">$11.92</text><text x=\"180\" y=\"94\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\">(B)</text><rect x=\"204\" y=\"12\" width=\"118\" height=\"90\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"212\" y=\"16\" width=\"102\" height=\"18\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"29\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">VAROOM</text><rect x=\"216\" y=\"39\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"54\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">26.4 litre</text><rect x=\"216\" y=\"66\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"81\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">$18.66</text><text x=\"10\" y=\"196\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#15803d\">(C)</text><rect x=\"34\" y=\"114\" width=\"118\" height=\"90\" rx=\"4\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><rect x=\"42\" y=\"118\" width=\"102\" height=\"18\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"131\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">VAROOM</text><rect x=\"46\" y=\"141\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"156\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">24.2 litre</text><rect x=\"46\" y=\"168\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"183\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">$15.68</text><rect x=\"141.4\" y=\"150.8\" width=\"49.2\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#16a34a\" stroke-width=\"1\"/><text x=\"166.0\" y=\"162.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">64.8c/L</text><text x=\"180\" y=\"196\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\">(D)</text><rect x=\"204\" y=\"114\" width=\"118\" height=\"90\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"212\" y=\"118\" width=\"102\" height=\"18\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"131\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">VAROOM</text><rect x=\"216\" y=\"141\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"156\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">20.1 litre</text><rect x=\"216\" y=\"168\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"183\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">$13.45</text></svg>"
+              }
+            },
+            {
+              "explain": "Conclude Pump (C) (highlighted in green) offers the lowest cost per litre and therefore the best value.",
+              "work": "15.68 \\div 24.2 \\approx 0.648",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 215\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"215\" fill=\"#ffffff\"/><text x=\"10\" y=\"94\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\">(A)</text><rect x=\"34\" y=\"12\" width=\"118\" height=\"90\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"42\" y=\"16\" width=\"102\" height=\"18\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"29\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">VAROOM</text><rect x=\"46\" y=\"39\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"54\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">17.3 litre</text><rect x=\"46\" y=\"66\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"81\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">$11.92</text><text x=\"180\" y=\"94\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\">(B)</text><rect x=\"204\" y=\"12\" width=\"118\" height=\"90\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"212\" y=\"16\" width=\"102\" height=\"18\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"29\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">VAROOM</text><rect x=\"216\" y=\"39\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"54\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">26.4 litre</text><rect x=\"216\" y=\"66\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"81\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">$18.66</text><text x=\"10\" y=\"196\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#15803d\">(C)</text><rect x=\"34\" y=\"114\" width=\"118\" height=\"90\" rx=\"4\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><rect x=\"42\" y=\"118\" width=\"102\" height=\"18\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"131\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">VAROOM</text><rect x=\"46\" y=\"141\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"156\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">24.2 litre</text><rect x=\"46\" y=\"168\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"93\" y=\"183\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">$15.68</text><rect x=\"141.4\" y=\"150.8\" width=\"49.2\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#16a34a\" stroke-width=\"1\"/><text x=\"166.0\" y=\"162.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">64.8c/L</text><text x=\"180\" y=\"196\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\">(D)</text><rect x=\"204\" y=\"114\" width=\"118\" height=\"90\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"212\" y=\"118\" width=\"102\" height=\"18\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"131\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">VAROOM</text><rect x=\"216\" y=\"141\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"156\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">20.1 litre</text><rect x=\"216\" y=\"168\" width=\"94\" height=\"22\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"263\" y=\"183\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">$13.45</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t2-d-1a",
+          "type": "mc",
+          "stem": "Peter noticed that his \\(15\\) pet birds took \\(6\\) days to empty their seed container. He added \\(3\\) more birds to the cage. How long would it take the birds to consume the same quantity of seed as they did before the \\(3\\) were added?",
+          "options": [
+            "\\(5\\text{ days}\\)",
+            "\\(7.2\\text{ days}\\)",
+            "\\(4.5\\text{ days}\\)",
+            "\\(3\\text{ days}\\)"
+          ],
+          "answer": 0,
+          "hint": "More birds eat the same seed FASTER (inverse proportion)! Total bird-days \\(= 15 \\times 6 = 90\\). Now there are \\(15 + 3 = 18\\) birds, so divide \\(90\\) by \\(18\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(15\\) pet birds took \\(6\\) days",
+              "note": "Total seed supply \\(= 15 \\times 6 = 90\\) bird-days."
+            },
+            {
+              "text": "added \\(3\\) more birds",
+              "note": "New bird count \\(= 15 + 3 = 18\\) birds; divide \\(90 \\div 18\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the total amount of seed in \"bird-days\".",
+              "work": "15 \\times 6 = 90"
+            },
+            {
+              "explain": "Find the new number of birds after adding \\(3\\) more.",
+              "work": "15 + 3 = 18"
+            },
+            {
+              "explain": "Divide the total bird-days by \\(18\\) birds.",
+              "work": "90 \\div 18 = 5"
+            },
+            {
+              "explain": "Confirm: \\(18\\text{ birds} \\times 5\\text{ days} = 90\\) bird-days, so it takes \\(5\\text{ days}\\).",
+              "work": "18 \\times 5 = 90"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-4",
+          "type": "mc",
+          "stem": "A swimming pool can be drained in \\(24\\) hours using \\(2\\) hoses. How long would it take to drain the same pool using \\(3\\) similar hoses?",
+          "options": [
+            "\\(36\\text{ hours}\\)",
+            "\\(16\\text{ hours}\\)",
+            "\\(12\\text{ hours}\\)",
+            "\\(18\\text{ hours}\\)"
+          ],
+          "answer": 1,
+          "hint": "More hoses drain the pool FASTER (inverse proportion)! Total hose-hours \\(= 2 \\times 24 = 48\\). Divide \\(48\\) by \\(3\\) hoses!",
+          "keyPoints": [
+            {
+              "text": "24\\) hours using \\(2\\) hoses",
+              "note": "Total work \\(= 2 \\times 24 = 48\\) hose-hours (time for \\(1\\) hose)."
+            },
+            {
+              "text": "3\\) similar hoses",
+              "note": "Divide \\(48\\) hose-hours by \\(3\\) hoses."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find how long \\(1\\) hose alone would take by doubling \\(24\\) hours (inverse proportion).",
+              "work": "2 \\times 24 = 48\\text{ hours}"
+            },
+            {
+              "explain": "With \\(3\\) hoses working together, divide the \\(48\\) hose-hours by \\(3\\).",
+              "work": "48 \\div 3"
+            },
+            {
+              "explain": "Compute \\(48 \\div 3 = 16\\).",
+              "work": "48 \\div 3 = 16"
+            },
+            {
+              "explain": "Confirm: \\(3\\text{ hoses} \\times 16\\text{ hours} = 48\\) hose-hours, matching \\(2 \\times 24\\).",
+              "work": "3 \\times 16 = 48"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-6",
+          "type": "mc",
+          "stem": "Woolworths has Pepsi \\(1.25\\text{ L}\\) bottles on sale for \\(\\$1.30\\). Pepsi \\(2\\text{ L}\\) bottles are priced at \\(\\$2.04\\). Which is the best buy and why?",
+          "options": [
+            "Both are the same price per litre",
+            "The \\(1.25\\text{ L}\\) bottle (\\(\\$1.02/\\text{L}\\) vs \\(\\$1.04/\\text{L}\\))",
+            "The \\(1.25\\text{ L}\\) bottle because \\(\\$1.30 < \\$2.04\\)",
+            "The \\(2\\text{ L}\\) bottle (\\(\\$1.02/\\text{L}\\) vs \\(\\$1.04/\\text{L}\\))"
+          ],
+          "answer": 3,
+          "hint": "Find the unit price per litre (\\(\\text{price} \\div \\text{litres}\\)) for each bottle: the lower price per litre is the best buy!",
+          "keyPoints": [
+            {
+              "text": "\\(1.25\\text{ L}\\) bottles on sale for \\(\\$1.30\\)",
+              "note": "Unit price \\(= 1.30 \\div 1.25 = \\$1.04/\\text{L}\\)."
+            },
+            {
+              "text": "\\(2\\text{ L}\\) bottles are priced at \\(\\$2.04\\)",
+              "note": "Unit price \\(= 2.04 \\div 2 = \\$1.02/\\text{L}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the cost per litre for the \\(1.25\\text{ L}\\) bottle: \\(1.30 \\div 1.25\\).",
+              "work": "1.30 \\div 1.25 = 1.04"
+            },
+            {
+              "explain": "Calculate the cost per litre for the \\(2\\text{ L}\\) bottle: \\(2.04 \\div 2\\).",
+              "work": "2.04 \\div 2 = 1.02"
+            },
+            {
+              "explain": "Compare the two unit prices: \\(\\$1.02/\\text{L} < \\$1.04/\\text{L}\\).",
+              "work": "1.02 < 1.04"
+            },
+            {
+              "explain": "Conclude the \\(2\\text{ L}\\) bottle is the best buy.",
+              "work": "1.02 < 1.04"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5527,6 +5839,135 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-a-10",
+          "type": "mc",
+          "stem": "A car travels a distance of \\(420\\text{ km}\\) at an average speed of \\(93\\text{ km/h}\\). Find the time taken in hours and minutes (to the nearest minute).",
+          "options": [
+            "\\(4\\text{ hours } 52\\text{ minutes}\\)",
+            "\\(4\\text{ hours } 31\\text{ minutes}\\)",
+            "\\(4\\text{ hours } 30\\text{ minutes}\\)",
+            "\\(4\\text{ hours } 16\\text{ minutes}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use \\(\\text{Time} = \\frac{\\text{Distance}}{\\text{Speed}} = \\frac{420}{93}\\text{ hours}\\). Separate the whole hours (\\(4\\)), then multiply the remaining fraction of an hour by \\(60\\) to get minutes (NOT \\(4.52\\) meaning \\(52\\) minutes)!",
+          "keyPoints": [
+            {
+              "text": "distance of \\(420\\text{ km}\\)",
+              "note": "Numerator in \\(T = \\frac{D}{S}\\)."
+            },
+            {
+              "text": "average speed of \\(93\\text{ km/h}\\)",
+              "note": "Divide \\(420 \\div 93 = 4\\frac{16}{31}\\) hours; multiply \\(\\frac{16}{31} \\times 60\\) for minutes."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the speed-distance-time formula \\(T = \\frac{D}{S}\\).",
+              "work": "T = \\frac{420}{93}"
+            },
+            {
+              "explain": "Divide \\(420\\) by \\(93\\) to find whole hours and remainder: \\(93 \\times 4 = 372\\), remainder \\(420 - 372 = 48\\).",
+              "work": "\\frac{420}{93} = 4\\frac{48}{93} = 4\\frac{16}{31}"
+            },
+            {
+              "explain": "Convert the fractional part \\(\\frac{16}{31}\\) of an hour into minutes by multiplying by \\(60\\).",
+              "work": "\\frac{16}{31} \\times 60 = \\frac{960}{31} \\approx 30.97"
+            },
+            {
+              "explain": "Round \\(30.97\\) to the nearest minute (\\(31\\) minutes), giving \\(4\\text{ hours } 31\\text{ minutes}\\).",
+              "work": "4\\text{ h } 31\\text{ min}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-a-6",
+          "type": "mc",
+          "stem": "Find the distance covered by a car travelling \\(60\\text{ km/h}\\) in \\(10\\) minutes.",
+          "options": [
+            "\\(600\\text{ km}\\)",
+            "\\(10\\text{ km}\\)",
+            "\\(6\\text{ km}\\)",
+            "\\(12\\text{ km}\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert \\(10\\) minutes into hours first (\\(\\frac{10}{60} = \\frac{1}{6}\\text{ hour}\\)) so the time unit matches \\(\\text{km/h}\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(60\\text{ km/h}\\)",
+              "note": "Speed is in kilometres per HOUR."
+            },
+            {
+              "text": "\\(10\\) minutes",
+              "note": "Convert \\(10\\) minutes to \\(\\frac{10}{60} = \\frac{1}{6}\\) hour before multiplying by \\(60\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(10\\) minutes into hours by dividing by \\(60\\).",
+              "work": "\\frac{10}{60} = \\frac{1}{6}"
+            },
+            {
+              "explain": "Use the distance formula \\(\\text{Distance} = \\text{Speed} \\times \\text{Time}\\).",
+              "work": "D = 60 \\times \\frac{1}{6}"
+            },
+            {
+              "explain": "Multiply \\(60\\) by \\(\\frac{1}{6}\\) (divide \\(60\\) by \\(6\\)).",
+              "work": "60 \\div 6 = 10"
+            },
+            {
+              "explain": "Attach the unit of kilometres: \\(10\\text{ km}\\).",
+              "work": "10"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t2-a-5",
+          "type": "mc",
+          "stem": "On an afternoon walk, a girl averages \\(20\\text{ m}\\) every half minute. How many hours would she take in order to walk \\(3\\text{ km}\\)?",
+          "options": [
+            "\\(2.5\\text{ hours}\\)",
+            "\\(1.5\\text{ hours}\\)",
+            "\\(0.75\\text{ hours}\\)",
+            "\\(1.25\\text{ hours}\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert \\(20\\text{ m}\\) per half-minute into metres per minute (\\(40\\text{ m/min}\\)) and convert \\(3\\text{ km}\\) to \\(3000\\text{ m}\\). Divide \\(3000 \\div 40 = 75\\text{ minutes}\\), then divide by \\(60\\) to get hours!",
+          "keyPoints": [
+            {
+              "text": "\\(20\\text{ m}\\) every half minute",
+              "note": "Speed is \\(40\\text{ m/min}\\) (or \\(2.4\\text{ km/h}\\))."
+            },
+            {
+              "text": "\\(3\\text{ km}\\)",
+              "note": "\\(3\\text{ km} = 3000\\text{ m}\\); divide distance by speed, then convert minutes to hours."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Double the distance per half-minute to find her speed per full minute.",
+              "work": "20 \\times 2 = 40\\text{ m/min}"
+            },
+            {
+              "explain": "Convert \\(3\\text{ km}\\) into metres: \\(3 \\times 1000 = 3000\\text{ m}\\).",
+              "work": "3 \\times 1000 = 3000"
+            },
+            {
+              "explain": "Divide total distance by speed in \\(\\text{m/min}\\) to find the time in minutes.",
+              "work": "3000 \\div 40 = 75\\text{ min}"
+            },
+            {
+              "explain": "Convert \\(75\\text{ minutes}\\) into hours by dividing by \\(60\\) (\\(1\\text{ hour } 15\\text{ minutes}\\)).",
+              "work": "75 \\div 60 = 1.25"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8382,6 +8823,283 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-a-11",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(2.6 : 3\\).",
+          "options": [
+            "\\(13 : 3\\)",
+            "\\(26 : 30\\)",
+            "\\(13 : 15\\)",
+            "\\(2.6 : 3\\)"
+          ],
+          "answer": 2,
+          "hint": "First multiply both sides by \\(10\\) to clear the decimal (\\(26 : 30\\)), then divide both numbers by their HCF of \\(2\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(2.6 : 3\\)",
+              "note": "Multiply both parts by \\(10\\) to get whole numbers, then divide by \\(2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both parts of the ratio by \\(10\\) to eliminate the decimal.",
+              "work": "(2.6 \\times 10) : (3 \\times 10) = 26 : 30"
+            },
+            {
+              "explain": "Find the HCF of \\(26\\) and \\(30\\), which is \\(2\\).",
+              "work": "\\text{HCF}(26, 30) = 2"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\): \\(26 \\div 2 = 13\\) and \\(30 \\div 2 = 15\\).",
+              "work": "13 : 15"
+            },
+            {
+              "explain": "Confirm \\(13\\) and \\(15\\) share no common factor greater than \\(1\\).",
+              "work": "13 : 15"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-c-3",
+          "type": "mc",
+          "stem": "In a sweets jar there are jellybeans, caramels and honeycombs. The ratio of jellybeans to caramels is \\(3 : 10\\) and the ratio of caramels to honeycombs is \\(9 : 2\\). What is the ratio of jellybeans to honeycombs?",
+          "options": [
+            "\\(3 : 2\\)",
+            "\\(27 : 20\\)",
+            "\\(15 : 10\\)",
+            "\\(9 : 20\\)"
+          ],
+          "answer": 1,
+          "hint": "Caramels are the linking item! Scale both ratios so the caramel number is the LCM of \\(10\\) and \\(9\\) (which is \\(90\\)), then read jellybeans : honeycombs.",
+          "keyPoints": [
+            {
+              "text": "jellybeans to caramels is \\(3 : 10\\)",
+              "note": "Multiply by \\(9\\) so caramels become \\(90\\): \\(27 : 90\\)."
+            },
+            {
+              "text": "caramels to honeycombs is \\(9 : 2\\)",
+              "note": "Multiply by \\(10\\) so caramels become \\(90\\): \\(90 : 20\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the LCM of the two caramel parts (\\(10\\) and \\(9\\)), which is \\(90\\).",
+              "work": "\\text{LCM}(10, 9) = 90"
+            },
+            {
+              "explain": "Scale the first ratio \\(3 : 10\\) by \\(9\\) so caramels equal \\(90\\).",
+              "work": "(3 \\times 9) : (10 \\times 9) = 27 : 90"
+            },
+            {
+              "explain": "Scale the second ratio \\(9 : 2\\) by \\(10\\) so caramels equal \\(90\\).",
+              "work": "(9 \\times 10) : (2 \\times 10) = 90 : 20"
+            },
+            {
+              "explain": "Combine into \\(27 : 90 : 20\\) and read jellybeans : honeycombs (already in simplest form).",
+              "work": "27 : 20"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t2-a-2a",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(16 : 30\\).",
+          "options": [
+            "\\(8 : 30\\)",
+            "\\(4 : 15\\)",
+            "\\(8 : 15\\)",
+            "\\(16 : 15\\)"
+          ],
+          "answer": 2,
+          "hint": "Divide both numbers by their highest common factor (\\(2\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(16 : 30\\)",
+              "note": "Both \\(16\\) and \\(30\\) are even, so divide both by \\(2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of \\(16\\) and \\(30\\), which is \\(2\\).",
+              "work": "\\text{HCF}(16, 30) = 2"
+            },
+            {
+              "explain": "Divide the first term by \\(2\\): \\(16 \\div 2 = 8\\).",
+              "work": "16 \\div 2 = 8"
+            },
+            {
+              "explain": "Divide the second term by \\(2\\): \\(30 \\div 2 = 15\\).",
+              "work": "30 \\div 2 = 15"
+            },
+            {
+              "explain": "Confirm \\(8\\) and \\(15\\) share no common factor greater than \\(1\\).",
+              "work": "8 : 15"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t2-a-2b",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(1\\frac{1}{4}\\text{ min} : 15\\text{ s}\\).",
+          "options": [
+            "\\(4 : 1\\)",
+            "\\(1 : 12\\)",
+            "\\(15 : 3\\)",
+            "\\(5 : 1\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert both quantities to the SAME unit (seconds) first! Since \\(1\\text{ min} = 60\\text{ s}\\), \\(1\\frac{1}{4}\\text{ min} = 75\\text{ s}\\). Then simplify \\(75 : 15\\)!",
+          "keyPoints": [
+            {
+              "text": "1\\frac{1}{4}\\text{ min} : 15\\text{ s}",
+              "note": "Convert \\(1\\frac{1}{4}\\text{ min}\\) to seconds (\\(75\\text{ s}\\)) before simplifying."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(1\\frac{1}{4}\\) minutes into seconds by multiplying by \\(60\\): \\(\\frac{5}{4} \\times 60 = 75\\text{ s}\\).",
+              "work": "\\frac{5}{4} \\times 60 = 75"
+            },
+            {
+              "explain": "Write the ratio in matching units (seconds) and drop the units.",
+              "work": "75 : 15"
+            },
+            {
+              "explain": "Divide both sides by their HCF of \\(15\\) (\\(75 \\div 15 = 5\\), \\(15 \\div 15 = 1\\)).",
+              "work": "5 : 1"
+            },
+            {
+              "explain": "Check: \\(75\\text{ s}\\) is \\(5\\) times as long as \\(15\\text{ s}\\), confirming \\(5 : 1\\).",
+              "work": "5 : 1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t2-a-2c",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(3b : 9b\\).",
+          "options": [
+            "\\(1 : 3\\)",
+            "\\(3 : 9\\)",
+            "\\(b : 3b\\)",
+            "\\(1 : 6\\)"
+          ],
+          "answer": 0,
+          "hint": "Cancel the common factor \\(3b\\) from both sides of the ratio!",
+          "keyPoints": [
+            {
+              "text": "\\(3b : 9b\\)",
+              "note": "Divide both sides by \\(3b\\) (for \\(b \\neq 0\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Cancel the common pronumeral factor \\(b\\) from both sides of the ratio.",
+              "work": "3 : 9"
+            },
+            {
+              "explain": "Find the HCF of \\(3\\) and \\(9\\), which is \\(3\\).",
+              "work": "\\text{HCF}(3, 9) = 3"
+            },
+            {
+              "explain": "Divide both numbers by \\(3\\): \\(3 \\div 3 = 1\\) and \\(9 \\div 3 = 3\\).",
+              "work": "1 : 3"
+            },
+            {
+              "explain": "Confirm \\(1 : 3\\) is in simplest form.",
+              "work": "1 : 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-1a",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(0.3 : 1.23\\).",
+          "options": [
+            "\\(10 : 41\\)",
+            "\\(3 : 123\\)",
+            "\\(1 : 41\\)",
+            "\\(30 : 123\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply both sides by \\(100\\) (to clear the two decimal places in \\(1.23\\)) to get \\(30 : 123\\), then divide both numbers by their HCF of \\(3\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(0.3 : 1.23\\)",
+              "note": "Multiply by \\(100\\) to clear decimals (\\(30 : 123\\)), then divide by \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both numbers by \\(100\\) so both become whole numbers (note \\(0.3 \\times 100 = 30\\), not \\(3\\)!).",
+              "work": "(0.3 \\times 100) : (1.23 \\times 100) = 30 : 123"
+            },
+            {
+              "explain": "Find the HCF of \\(30\\) and \\(123\\): since \\(1 + 2 + 3 = 6\\) is divisible by \\(3\\), divide both by \\(3\\).",
+              "work": "\\text{HCF}(30, 123) = 3"
+            },
+            {
+              "explain": "Divide each side by \\(3\\): \\(30 \\div 3 = 10\\) and \\(123 \\div 3 = 41\\).",
+              "work": "10 : 41"
+            },
+            {
+              "explain": "Confirm \\(41\\) is prime and does not divide \\(10\\), so \\(10 : 41\\) is in simplest form.",
+              "work": "10 : 41"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-1b",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(\\frac{3}{4} : \\frac{1}{2}\\).",
+          "options": [
+            "\\(3 : 4\\)",
+            "\\(3 : 2\\)",
+            "\\(6 : 2\\)",
+            "\\(1 : 2\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply both fractions by their lowest common denominator (\\(4\\)) to turn the ratio into whole numbers!",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{3}{4} : \\frac{1}{2}\\)",
+              "note": "Multiply both fractions by \\(4\\) to clear denominators."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator of \\(4\\) and \\(2\\), which is \\(4\\).",
+              "work": "\\text{LCD}(4, 2) = 4"
+            },
+            {
+              "explain": "Multiply both sides of the ratio by \\(4\\).",
+              "work": "\\left(\\frac{3}{4} \\times 4\\right) : \\left(\\frac{1}{2} \\times 4\\right)"
+            },
+            {
+              "explain": "Simplify each product: \\(\\frac{3}{4} \\times 4 = 3\\) and \\(\\frac{1}{2} \\times 4 = 2\\).",
+              "work": "3 : 2"
+            },
+            {
+              "explain": "Confirm \\(3\\) and \\(2\\) share no common factor greater than \\(1\\).",
+              "work": "3 : 2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -10434,6 +11152,354 @@
             {
               "explain": "Check that both shares add back to \\(375\\text{ L}\\): \\(150 + 225 = 375\\text{ L}\\).",
               "work": "150 + 225 = 375"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-a-4",
+          "type": "mc",
+          "stem": "The ratio of males to females in a class is \\(2 : 5\\). If there are \\(28\\) students in the class, how many are male students?",
+          "options": [
+            "\\(10\\)",
+            "\\(20\\)",
+            "\\(14\\)",
+            "\\(8\\)"
+          ],
+          "answer": 3,
+          "hint": "Add the ratio parts (\\(2 + 5 = 7\\)) to find total shares, divide \\(28\\) by \\(7\\) to find \\(1\\) share, then multiply by \\(2\\) for males.",
+          "keyPoints": [
+            {
+              "text": "ratio of males to females in a class is \\(2 : 5\\)",
+              "note": "Total parts \\(= 2 + 5 = 7\\), with males taking \\(2\\) parts."
+            },
+            {
+              "text": "\\(28\\) students",
+              "note": "Each part equals \\(28 \\div 7 = 4\\) students."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of equal parts in the ratio \\(2 : 5\\).",
+              "work": "2 + 5 = 7"
+            },
+            {
+              "explain": "Divide the total class size (\\(28\\)) by \\(7\\) to find the size of \\(1\\) part.",
+              "work": "28 \\div 7 = 4"
+            },
+            {
+              "explain": "Multiply \\(1\\) part by \\(2\\) (the male share) to find the number of male students.",
+              "work": "2 \\times 4 = 8"
+            },
+            {
+              "explain": "Check: females \\(= 5 \\times 4 = 20\\), and \\(8 + 20 = 28\\) students total.",
+              "work": "8 + 20 = 28"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-c-1a",
+          "type": "mc",
+          "stem": "The sides of a triangle are in the ratio \\(2 : 6 : 7\\). If the longest side of the triangle is \\(245\\text{ mm}\\), find the shortest side of the triangle.",
+          "options": [
+            "\\(35\\text{ mm}\\)",
+            "\\(70\\text{ mm}\\)",
+            "\\(210\\text{ mm}\\)",
+            "\\(81\\text{ mm}\\)"
+          ],
+          "answer": 1,
+          "hint": "The longest side (\\(245\\text{ mm}\\)) corresponds to the largest ratio number (\\(7\\) parts). Divide \\(245\\) by \\(7\\) to find \\(1\\) part, then multiply by \\(2\\) for the shortest side!",
+          "keyPoints": [
+            {
+              "text": "ratio \\(2 : 6 : 7\\)",
+              "note": "Shortest side is \\(2\\) parts and longest side is \\(7\\) parts."
+            },
+            {
+              "text": "longest side of the triangle is \\(245\\text{ mm}\\)",
+              "note": "\\(7\\) parts \\(= 245\\text{ mm}\\), so \\(1\\) part \\(= 35\\text{ mm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match the longest side (\\(245\\text{ mm}\\)) to the largest number in the ratio (\\(7\\) parts).",
+              "work": "7\\text{ parts} = 245"
+            },
+            {
+              "explain": "Divide \\(245\\) by \\(7\\) to find the length of \\(1\\) part.",
+              "work": "245 \\div 7 = 35"
+            },
+            {
+              "explain": "Multiply \\(1\\) part (\\(35\\text{ mm}\\)) by \\(2\\) (the smallest ratio number) to find the shortest side.",
+              "work": "2 \\times 35 = 70"
+            },
+            {
+              "explain": "Attach the unit of millimetres: \\(70\\text{ mm}\\).",
+              "work": "70"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-c-1b",
+          "type": "mc",
+          "stem": "The sides of a triangle are in the ratio \\(2 : 6 : 7\\), and the longest side is \\(245\\text{ mm}\\). Find the perimeter of the triangle.",
+          "options": [
+            "\\(560\\text{ mm}\\)",
+            "\\(490\\text{ mm}\\)",
+            "\\(525\\text{ mm}\\)",
+            "\\(455\\text{ mm}\\)"
+          ],
+          "answer": 2,
+          "hint": "First find \\(1\\) part (\\(245 \\div 7 = 35\\text{ mm}\\)), then multiply by the total number of parts (\\(2 + 6 + 7 = 15\\))!",
+          "keyPoints": [
+            {
+              "text": "ratio \\(2 : 6 : 7\\)",
+              "note": "Total perimeter parts \\(= 2 + 6 + 7 = 15\\) parts."
+            },
+            {
+              "text": "longest side is \\(245\\text{ mm}\\)",
+              "note": "Each part equals \\(245 \\div 7 = 35\\text{ mm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the value of \\(1\\) ratio part from the longest side (\\(7\\) parts \\(= 245\\text{ mm}\\)).",
+              "work": "245 \\div 7 = 35"
+            },
+            {
+              "explain": "Find the three side lengths: \\(2 \\times 35 = 70\\), \\(6 \\times 35 = 210\\), and \\(7 \\times 35 = 245\\).",
+              "work": "70, \\quad 210, \\quad 245"
+            },
+            {
+              "explain": "Add all three sides (or multiply \\(15\\) total parts by \\(35\\)).",
+              "work": "70 + 210 + 245 = 525"
+            },
+            {
+              "explain": "Confirm: \\(15 \\times 35 = 525\\text{ mm}\\).",
+              "work": "15 \\times 35 = 525"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t2-a-3",
+          "type": "mc",
+          "stem": "The ratio of seniors to juniors at a high school is \\(1 : 4\\). If there are \\(600\\) pupils altogether, how many more juniors are there than seniors?",
+          "options": [
+            "\\(480\\)",
+            "\\(360\\)",
+            "\\(120\\)",
+            "\\(240\\)"
+          ],
+          "answer": 1,
+          "hint": "Add the ratio parts (\\(1 + 4 = 5\\)) and divide \\(600 \\div 5 = 120\\) for \\(1\\) part. Careful: the question asks for how many MORE juniors than seniors (\\(4 - 1 = 3\\) parts)!",
+          "keyPoints": [
+            {
+              "text": "ratio of seniors to juniors at a high school is \\(1 : 4\\)",
+              "note": "Total parts \\(= 1 + 4 = 5\\); difference is \\(4 - 1 = 3\\) parts."
+            },
+            {
+              "text": "\\(600\\) pupils altogether",
+              "note": "Each part equals \\(600 \\div 5 = 120\\) pupils."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of equal parts in the ratio \\(1 : 4\\).",
+              "work": "1 + 4 = 5"
+            },
+            {
+              "explain": "Divide \\(600\\) pupils by \\(5\\) to find the value of \\(1\\) part (the number of seniors).",
+              "work": "600 \\div 5 = 120"
+            },
+            {
+              "explain": "Find the number of juniors (\\(4\\) parts): \\(4 \\times 120 = 480\\).",
+              "work": "4 \\times 120 = 480"
+            },
+            {
+              "explain": "Subtract seniors from juniors to find how many more juniors there are.",
+              "work": "480 - 120 = 360"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t2-a-4",
+          "type": "mc",
+          "stem": "The ratio of girls to boys in a class is \\(4 : 3\\). There are \\(12\\) boys in the class. If \\(2\\) girls and \\(2\\) boys leave, find the new ratio of girls to boys.",
+          "options": [
+            "\\(2 : 1\\)",
+            "\\(4 : 3\\)",
+            "\\(7 : 5\\)",
+            "\\(5 : 7\\)"
+          ],
+          "answer": 2,
+          "hint": "First use \\(3\\text{ parts} = 12\\text{ boys}\\) to find the initial number of girls (\\(16\\)). Then subtract \\(2\\) from EACH count (\\(16 - 2 = 14\\) and \\(12 - 2 = 10\\)) and simplify \\(14 : 10\\)!",
+          "keyPoints": [
+            {
+              "text": "girls to boys in a class is \\(4 : 3\\)",
+              "note": "Boys represent \\(3\\) parts and girls represent \\(4\\) parts."
+            },
+            {
+              "text": "\\(12\\) boys",
+              "note": "\\(3\\) parts \\(= 12 \\implies 1\\) part \\(= 4\\), so initially \\(16\\) girls."
+            },
+            {
+              "text": "\\(2\\) girls and \\(2\\) boys leave",
+              "note": "New counts are \\(14\\) girls and \\(10\\) boys; simplify \\(14 : 10\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match \\(12\\) boys to \\(3\\) parts in the ratio \\(4 : 3\\) to find \\(1\\) part.",
+              "work": "12 \\div 3 = 4"
+            },
+            {
+              "explain": "Find the initial number of girls (\\(4\\) parts): \\(4 \\times 4 = 16\\).",
+              "work": "4 \\times 4 = 16"
+            },
+            {
+              "explain": "Subtract \\(2\\) girls and \\(2\\) boys who leave the class.",
+              "work": "16 - 2 = 14, \\quad 12 - 2 = 10"
+            },
+            {
+              "explain": "Simplify the new ratio \\(14 : 10\\) by dividing both numbers by \\(2\\).",
+              "work": "14 : 10 = 7 : 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-2a",
+          "type": "mc",
+          "stem": "A farmer’s paddock contains sheep, goats and cattle in the ratio \\(5 : 3 : 2\\) respectively. If the farmer has \\(6\\) cattle, how many sheep does he have?",
+          "options": [
+            "\\(10\\)",
+            "\\(9\\)",
+            "\\(15\\)",
+            "\\(30\\)"
+          ],
+          "answer": 2,
+          "hint": "Cattle correspond to \\(2\\) parts in \\(5 : 3 : 2\\). Since \\(2\\) parts \\(= 6\\) cattle, \\(1\\) part \\(= 3\\), so multiply \\(5\\) (sheep parts) by \\(3\\)!",
+          "keyPoints": [
+            {
+              "text": "ratio \\(5 : 3 : 2\\) respectively",
+              "note": "Sheep \\(= 5\\) parts, Goats \\(= 3\\) parts, Cattle \\(= 2\\) parts."
+            },
+            {
+              "text": "\\(6\\) cattle",
+              "note": "\\(2\\) parts \\(= 6\\), so multiply every ratio part by \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match the \\(6\\) cattle to the cattle share in the ratio (\\(2\\) parts).",
+              "work": "2\\text{ parts} = 6"
+            },
+            {
+              "explain": "Divide \\(6\\) by \\(2\\) to find the value of \\(1\\) part.",
+              "work": "6 \\div 2 = 3"
+            },
+            {
+              "explain": "Multiply \\(1\\) part (\\(3\\)) by \\(5\\) (the sheep share).",
+              "work": "5 \\times 3 = 15"
+            },
+            {
+              "explain": "Confirm the full scaled ratio: \\(15 : 9 : 6\\) (\\(15\\) sheep).",
+              "work": "15 : 9 : 6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-2b",
+          "type": "mc",
+          "stem": "A farmer’s paddock contains sheep, goats and cattle in the ratio \\(5 : 3 : 2\\) respectively. If the farmer has a total of \\(70\\) livestock, how many of these are goats?",
+          "options": [
+            "\\(10\\)",
+            "\\(35\\)",
+            "\\(14\\)",
+            "\\(21\\)"
+          ],
+          "answer": 3,
+          "hint": "Add all ratio parts (\\(5 + 3 + 2 = 10\\)) to find total parts, divide \\(70 \\div 10 = 7\\) for \\(1\\) part, then multiply by \\(3\\) for goats!",
+          "keyPoints": [
+            {
+              "text": "ratio \\(5 : 3 : 2\\)",
+              "note": "Total parts \\(= 5 + 3 + 2 = 10\\); goats take \\(3\\) parts."
+            },
+            {
+              "text": "total of \\(70\\) livestock",
+              "note": "\\(1\\) part \\(= 70 \\div 10 = 7\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Sum the parts in the ratio \\(5 : 3 : 2\\) to find the total number of parts.",
+              "work": "5 + 3 + 2 = 10"
+            },
+            {
+              "explain": "Divide the \\(70\\) livestock by \\(10\\) to find the value of \\(1\\) part.",
+              "work": "70 \\div 10 = 7"
+            },
+            {
+              "explain": "Multiply \\(1\\) part (\\(7\\)) by \\(3\\) (the goats share).",
+              "work": "3 \\times 7 = 21"
+            },
+            {
+              "explain": "Check: sheep \\(= 35\\), goats \\(= 21\\), cattle \\(= 14\\), and \\(35 + 21 + 14 = 70\\).",
+              "work": "35 + 21 + 14 = 70"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-3",
+          "type": "mc",
+          "stem": "\\(\\$100\\) Australian dollars can be exchanged for \\(\\$70\\) American dollars. What is \\(\\$260\\) American dollars worth in Australian currency (rounded to the nearest cent)?",
+          "options": [
+            "\\(\\$371.43\\)",
+            "\\(\\$182.00\\)",
+            "\\(\\$371.42\\)",
+            "\\(\\$370.00\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the unitary method: \\(\\$70\\text{ USD} = \\$100\\text{ AUD}\\), so \\(\\$1\\text{ USD} = \\frac{100}{70}\\text{ AUD}\\). Multiply by \\(260\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(\\$100\\) Australian dollars can be exchanged for \\(\\$70\\) American dollars",
+              "note": "\\(\\$1\\text{ USD} = \\frac{100}{70}\\text{ AUD}\\)."
+            },
+            {
+              "text": "\\(\\$260\\) American dollars",
+              "note": "Compute \\(\\frac{100}{70} \\times 260\\) and round to the nearest cent."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the exchange rate equivalence: \\(\\$70\\text{ USD} = \\$100\\text{ AUD}\\).",
+              "work": "70\\text{ USD} = 100\\text{ AUD}"
+            },
+            {
+              "explain": "Find the value of \\(\\$1\\text{ USD}\\) in AUD by dividing by \\(70\\).",
+              "work": "1\\text{ USD} = \\frac{100}{70}\\text{ AUD}"
+            },
+            {
+              "explain": "Multiply by \\(260\\) to convert \\(\\$260\\text{ USD}\\) to AUD.",
+              "work": "\\frac{100}{70} \\times 260 = \\frac{2600}{7} \\approx 371.42857"
+            },
+            {
+              "explain": "Round \\(371.42857\\) to the nearest cent: since the third decimal digit is \\(8 \\ge 5\\), round up to \\(\\$371.43\\).",
+              "work": "371.42857 \\approx 371.43"
             }
           ],
           "timeLimit": 60,

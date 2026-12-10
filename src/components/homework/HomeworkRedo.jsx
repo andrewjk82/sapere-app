@@ -272,10 +272,14 @@ const HomeworkRedo = ({ item, user, profile, onClose, teacher = null }) => {
   const topicOrder = [...(item?.topics || []).map((t) => t.id), ...Object.keys(marksByTopic)]
     .filter((id, i, all) => marksByTopic[id] && all.indexOf(id) === i);
   const marksStrip = topicOrder.length > 0 && (
-    <div style={{ background: '#fff', borderBottom: '1px solid #e2e8f0', padding: '6px 12px 8px', maxHeight: '24vh', overflowY: 'auto', flexShrink: 0 }}>
+    <div style={isWide
+      ? { background: '#fff', borderRight: '1px solid #e2e8f0', padding: '6px 8px 10px', width: 112, overflowY: 'auto', flexShrink: 0 }
+      : { background: '#fff', borderBottom: '1px solid #e2e8f0', padding: '6px 12px 8px', maxHeight: '24vh', overflowY: 'auto', flexShrink: 0 }}>
       {topicOrder.map((topicId) => marksByTopic[topicId].map(({ section, items }) => (
-        <div key={`${topicId}|${section}`} style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 4, marginTop: 4 }}>
-          <span style={{ fontSize: '0.68rem', fontWeight: 900, letterSpacing: '0.06em', textTransform: 'uppercase', color: '#94a3b8', marginRight: 4 }}>
+        <div key={`${topicId}|${section}`} style={isWide
+          ? { display: 'flex', flexDirection: 'column', alignItems: 'stretch', gap: 4, marginTop: 8 }
+          : { display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 4, marginTop: 4 }}>
+          <span style={{ fontSize: '0.68rem', fontWeight: 900, letterSpacing: '0.06em', textTransform: 'uppercase', color: '#94a3b8', marginRight: 4, lineHeight: 1.2 }}>
             {[shortTopicLabel(topicById.get(topicId)) || topicId, section].filter((v, i, all) => v && all.indexOf(v) === i).join(' · ')}
           </span>
           {items.map(({ label, mark }) => {
@@ -291,7 +295,7 @@ const HomeworkRedo = ({ item, user, profile, onClose, teacher = null }) => {
                 onClick={() => selectQuestion({ key, topicId, section, label })}
                 aria-pressed={wrong ? selected : undefined}
                 aria-label={`Question ${label}: ${mark === 'c' ? 'correct' : mark === 'x' ? 'incorrect' : 'half marks'}`}
-                style={{ padding: '3px 8px', borderRadius: 8, border: 0, background: MARK_BG[mark], color: '#fff', fontWeight: 800, fontSize: '0.74rem', whiteSpace: 'nowrap', cursor: wrong ? 'pointer' : 'default', opacity: wrong || !activeKey ? 1 : 0.75, boxShadow: selected ? '0 0 0 2px #fff, 0 0 0 4px #4f46e5' : 'none' }}
+                style={{ padding: isWide ? '6px 8px' : '3px 8px', textAlign: isWide ? 'left' : 'center', borderRadius: 8, border: 0, background: MARK_BG[mark], color: '#fff', fontWeight: 800, fontSize: '0.74rem', whiteSpace: 'nowrap', cursor: wrong ? 'pointer' : 'default', opacity: wrong || !activeKey ? 1 : 0.75, boxShadow: selected ? '0 0 0 2px #fff, 0 0 0 4px #4f46e5' : 'none' }}
               >
                 {label} {GLYPH[mark]}{state === 'got' ? ' · got it' : state === 'again' ? ' · again' : state === 'writing' ? ' ·…' : ''}
               </button>
@@ -395,7 +399,7 @@ const HomeworkRedo = ({ item, user, profile, onClose, teacher = null }) => {
         )}
       </div>
 
-      {marksStrip}
+      {!isWide && marksStrip}
 
       {!isWide && (
         <div style={{ display: 'flex', gap: 6, padding: 8, background: '#fff', borderBottom: '1px solid #e2e8f0' }}>
@@ -415,7 +419,12 @@ const HomeworkRedo = ({ item, user, profile, onClose, teacher = null }) => {
       {questions.length === 0 ? (
         <div style={{ flex: 1, display: 'grid', placeItems: 'center', color: '#64748b', fontWeight: 700 }}>Nothing to redo — every marked question was correct.</div>
       ) : (
-        <SplitPanes layout={layout} split={split} onSplitChange={setSplit} first={pdfPane} second={notesPane} activePane={pane === 'pdf' ? 'first' : 'second'} />
+        <div style={{ flex: 1, minHeight: 0, display: 'flex' }}>
+          {isWide && marksStrip}
+          <div style={{ flex: 1, minWidth: 0, minHeight: 0, display: 'flex', flexDirection: 'column' }}>
+            <SplitPanes layout={layout} split={split} onSplitChange={setSplit} first={pdfPane} second={notesPane} activePane={pane === 'pdf' ? 'first' : 'second'} />
+          </div>
+        </div>
       )}
       {linkedQuestion && (
         <ChallengeReviewView

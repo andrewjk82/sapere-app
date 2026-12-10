@@ -4943,6 +4943,400 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-b-1a",
+          "type": "mc",
+          "stem": "Expand and simplify \\(3pq - 2pq(p - 5)\\).",
+          "options": [
+            "\\(13pq - 2p^2q\\)",
+            "\\(-7pq - 2p^2q\\)",
+            "\\(13pq + 2p^2q\\)",
+            "\\(pq(p - 5)\\)"
+          ],
+          "answer": 0,
+          "hint": "Do NOT subtract \\(3pq - 2pq\\) first! Multiplication comes before subtraction: expand \\(-2pq(p - 5)\\) first, remembering \\((-2pq) \\times (-5) = +10pq\\), then collect like terms.",
+          "keyPoints": [
+            {
+              "text": "\\(3pq - 2pq(p - 5)\\)",
+              "note": "Expand \\(-2pq(p - 5) = -2p^2q + 10pq\\) first, then add \\(3pq + 10pq\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Keep \\(3pq\\) separate and distribute \\(-2pq\\) across both terms inside \\((p - 5)\\).",
+              "work": "3pq + (-2pq)(p) + (-2pq)(-5)"
+            },
+            {
+              "explain": "Multiply the terms carefully: \\(-2pq \\cdot p = -2p^2q\\) and \\((-2pq)(-5) = +10pq\\).",
+              "work": "3pq - 2p^2q + 10pq"
+            },
+            {
+              "explain": "Group the like \\(pq\\)-terms together.",
+              "work": "(3pq + 10pq) - 2p^2q"
+            },
+            {
+              "explain": "Combine \\(3pq + 10pq = 13pq\\), keeping \\(-2p^2q\\) separate.",
+              "work": "13pq - 2p^2q"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-b-1b",
+          "type": "mc",
+          "stem": "Expand and simplify \\((2p - 3)^2\\).",
+          "options": [
+            "\\(4p^2 - 9\\)",
+            "\\(4p^2 - 12p + 9\\)",
+            "\\(4p^2 + 9\\)",
+            "\\(4p^2 - 6p + 9\\)"
+          ],
+          "answer": 1,
+          "hint": "Write \\((2p - 3)^2\\) as \\((2p - 3)(2p - 3)\\) and expand all four products — don’t drop the middle \\(-12p\\) term!",
+          "keyPoints": [
+            {
+              "text": "\\((2p - 3)^2\\)",
+              "note": "Square of a difference: \\((a - b)^2 = a^2 - 2ab + b^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the square as two identical brackets multiplied together.",
+              "work": "(2p - 3)(2p - 3)"
+            },
+            {
+              "explain": "Distribute \\(2p\\) and \\(-3\\) across the second bracket.",
+              "work": "2p(2p - 3) - 3(2p - 3)"
+            },
+            {
+              "explain": "Expand each product: \\(4p^2 - 6p - 6p + 9\\).",
+              "work": "4p^2 - 6p - 6p + 9"
+            },
+            {
+              "explain": "Combine the two \\(p\\)-terms: \\(-6p - 6p = -12p\\).",
+              "work": "4p^2 - 12p + 9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-a-8",
+          "type": "mc",
+          "stem": "Expand \\((x + 1)^2\\).",
+          "options": [
+            "\\(x^2 + 2x + 2\\)",
+            "\\(x^2 + 1\\)",
+            "\\(x^2 + x + 1\\)",
+            "\\(x^2 + 2x + 1\\)"
+          ],
+          "answer": 3,
+          "hint": "Write \\((x + 1)^2\\) as \\((x + 1)(x + 1)\\) and expand every pair — don’t forget the middle \\(2x\\) term!",
+          "keyPoints": [
+            {
+              "text": "\\((x + 1)^2\\)",
+              "note": "Expand \\((x + 1)(x + 1) = x^2 + x + x + 1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the square as the product of two identical brackets.",
+              "work": "(x + 1)(x + 1)"
+            },
+            {
+              "explain": "Distribute \\(x\\) and \\(1\\) across the second bracket.",
+              "work": "x(x + 1) + 1(x + 1)"
+            },
+            {
+              "explain": "Expand both products: \\(x^2 + x + x + 1\\).",
+              "work": "x^2 + x + x + 1"
+            },
+            {
+              "explain": "Collect the middle like terms \\(x + x = 2x\\).",
+              "work": "x^2 + 2x + 1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-e-4",
+          "type": "mc",
+          "stem": "The values of \\(a\\), \\(b\\) and \\(c\\) are such that \\(a - b = b - c = 3\\). Determine the value of \\(a^2 - 2b^2 + c^2\\).",
+          "options": [
+            "\\(9\\)",
+            "\\(18\\)",
+            "\\(0\\)",
+            "\\(36\\)"
+          ],
+          "answer": 1,
+          "hint": "Express \\(a\\) and \\(c\\) in terms of \\(b\\): \\(a = b + 3\\) and \\(c = b - 3\\)! Substitute both into \\(a^2 - 2b^2 + c^2\\) and watch all \\(b\\)-terms cancel out!",
+          "keyPoints": [
+            {
+              "text": "\\(a - b = b - c = 3\\)",
+              "note": "Rewrite as \\(a = b + 3\\) and \\(c = b - 3\\)."
+            },
+            {
+              "text": "\\(a^2 - 2b^2 + c^2\\)",
+              "note": "Substitute \\(a = b + 3\\) and \\(c = b - 3\\) and expand."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the given equations in terms of \\(b\\): \\(a - b = 3 \\implies a = b + 3\\), and \\(b - c = 3 \\implies c = b - 3\\).",
+              "work": "a = b + 3, \\quad c = b - 3"
+            },
+            {
+              "explain": "Substitute \\(a = b + 3\\) and \\(c = b - 3\\) into \\(a^2 - 2b^2 + c^2\\).",
+              "work": "(b + 3)^2 - 2b^2 + (b - 3)^2"
+            },
+            {
+              "explain": "Expand both squared brackets: \\((b^2 + 6b + 9)\\) and \\((b^2 - 6b + 9)\\).",
+              "work": "b^2 + 6b + 9 - 2b^2 + b^2 - 6b + 9"
+            },
+            {
+              "explain": "Cancel \\(b^2 + b^2 - 2b^2 = 0\\) and \\(6b - 6b = 0\\), leaving \\(9 + 9 = 18\\).",
+              "work": "9 + 9 = 18"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-9a",
+          "type": "mc",
+          "stem": "Expand and simplify \\(3(4y - 5) - y(7 - 3y)\\).",
+          "options": [
+            "\\(3y^2 + 19y - 15\\)",
+            "\\(-3y^2 + 5y - 15\\)",
+            "\\(3y^2 + 5y - 15\\)",
+            "\\(3y^2 - 5y - 15\\)"
+          ],
+          "answer": 2,
+          "hint": "Expand both brackets carefully: watch \\((-y) \\times (-3y) = +3y^2\\)! Then collect the \\(y\\)-terms (\\(12y - 7y\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(3(4y - 5) - y(7 - 3y)\\)",
+              "note": "Distribute \\(3\\) and \\(-y\\), watching the double negative \\((-y)(-3y) = +3y^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the first bracket: \\(3 \\times 4y = 12y\\) and \\(3 \\times (-5) = -15\\).",
+              "work": "12y - 15 - y(7 - 3y)"
+            },
+            {
+              "explain": "Expand the second bracket: \\(-y \\times 7 = -7y\\) and \\((-y) \\times (-3y) = +3y^2\\).",
+              "work": "12y - 15 - 7y + 3y^2"
+            },
+            {
+              "explain": "Collect the like \\(y\\)-terms: \\(12y - 7y = 5y\\).",
+              "work": "3y^2 + (12 - 7)y - 15"
+            },
+            {
+              "explain": "Write the simplified expression in standard descending order.",
+              "work": "3y^2 + 5y - 15"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-9b",
+          "type": "mc",
+          "stem": "Expand and simplify \\((2a + 5)(a - 3)\\).",
+          "options": [
+            "\\(2a^2 - 15\\)",
+            "\\(2a^2 + a - 15\\)",
+            "\\(2a^2 - 11a - 15\\)",
+            "\\(2a^2 - a - 15\\)"
+          ],
+          "answer": 3,
+          "hint": "Use FOIL: \\(2a(a - 3) + 5(a - 3)\\), then combine \\(-6a + 5a = -a\\).",
+          "keyPoints": [
+            {
+              "text": "\\((2a + 5)(a - 3)\\)",
+              "note": "Multiply every term in the first bracket by every term in the second."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(2a\\) and \\(+5\\) across \\((a - 3)\\).",
+              "work": "2a(a - 3) + 5(a - 3)"
+            },
+            {
+              "explain": "Expand both products: \\(2a^2 - 6a + 5a - 15\\).",
+              "work": "2a^2 - 6a + 5a - 15"
+            },
+            {
+              "explain": "Combine the middle like terms: \\(-6a + 5a = -1a = -a\\).",
+              "work": "2a^2 + (-6 + 5)a - 15"
+            },
+            {
+              "explain": "Write the final simplified quadratic.",
+              "work": "2a^2 - a - 15"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-9c",
+          "type": "mc",
+          "stem": "Expand and simplify \\((3x - 2)^2\\).",
+          "options": [
+            "\\(9x^2 - 12x + 4\\)",
+            "\\(9x^2 - 4\\)",
+            "\\(9x^2 + 4\\)",
+            "\\(3x^2 - 12x + 4\\)"
+          ],
+          "answer": 0,
+          "hint": "Square the whole \\(3x\\) (giving \\(9x^2\\), not \\(3x^2\\)!) and include the middle term \\(2(3x)(-2) = -12x\\).",
+          "keyPoints": [
+            {
+              "text": "\\((3x - 2)^2\\)",
+              "note": "Write as \\((3x - 2)(3x - 2)\\) and expand all four products."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the square as two identical brackets multiplied together.",
+              "work": "(3x - 2)(3x - 2)"
+            },
+            {
+              "explain": "Distribute \\(3x\\) and \\(-2\\) across \\((3x - 2)\\).",
+              "work": "3x(3x - 2) - 2(3x - 2)"
+            },
+            {
+              "explain": "Expand each product: \\(9x^2 - 6x - 6x + 4\\).",
+              "work": "9x^2 - 6x - 6x + 4"
+            },
+            {
+              "explain": "Combine the middle terms: \\(-6x - 6x = -12x\\).",
+              "work": "9x^2 - 12x + 4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-9d",
+          "type": "mc",
+          "stem": "Expand and simplify \\((2g + 3h)(2g - 3h)\\).",
+          "options": [
+            "\\(4g^2 + 9h^2\\)",
+            "\\(4g^2 - 9h^2\\)",
+            "\\(4g^2 - 12gh - 9h^2\\)",
+            "\\(2g^2 - 3h^2\\)"
+          ],
+          "answer": 1,
+          "hint": "This is a difference of two squares: \\((a + b)(a - b) = a^2 - b^2\\). Square \\(2g\\) (\\(4g^2\\)) and subtract the square of \\(3h\\) (\\(9h^2\\))!",
+          "keyPoints": [
+            {
+              "text": "\\((2g + 3h)(2g - 3h)\\)",
+              "note": "Use \\((a + b)(a - b) = a^2 - b^2\\) with \\(a = 2g\\) and \\(b = 3h\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand using FOIL: \\(2g(2g - 3h) + 3h(2g - 3h)\\).",
+              "work": "4g^2 - 6gh + 6gh - 9h^2"
+            },
+            {
+              "explain": "Notice the middle terms \\(-6gh\\) and \\(+6gh\\) are opposites and cancel to \\(0\\).",
+              "work": "4g^2 + (-6 + 6)gh - 9h^2"
+            },
+            {
+              "explain": "Write the remaining difference of two squares.",
+              "work": "4g^2 - 9h^2"
+            },
+            {
+              "explain": "Confirm with the shortcut \\((2g)^2 - (3h)^2 = 4g^2 - 9h^2\\).",
+              "work": "(2g)^2 - (3h)^2 = 4g^2 - 9h^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-9e",
+          "type": "mc",
+          "stem": "Expand and simplify \\(2(2x + 3)(x^2 + 5x)\\).",
+          "options": [
+            "\\(2x^3 + 13x^2 + 15x\\)",
+            "\\(4x^3 + 20x^2 + 30x\\)",
+            "\\(4x^3 + 26x^2 + 30x\\)",
+            "\\(4x^3 + 13x^2 + 30x\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply \\(2\\) into the FIRST bracket only (\\(4x + 6\\)), then multiply \\((4x + 6)(x^2 + 5x)\\) and collect like \\(x^2\\)-terms!",
+          "keyPoints": [
+            {
+              "text": "\\(2(2x + 3)(x^2 + 5x)\\)",
+              "note": "First compute \\(2(2x + 3) = 4x + 6\\), then expand \\((4x + 6)(x^2 + 5x)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply \\(2\\) into the first bracket only: \\(2(2x + 3) = 4x + 6\\).",
+              "work": "(4x + 6)(x^2 + 5x)"
+            },
+            {
+              "explain": "Distribute \\(4x\\) and \\(+6\\) across \\((x^2 + 5x)\\).",
+              "work": "4x(x^2 + 5x) + 6(x^2 + 5x)"
+            },
+            {
+              "explain": "Expand each term: \\(4x^3 + 20x^2 + 6x^2 + 30x\\).",
+              "work": "4x^3 + 20x^2 + 6x^2 + 30x"
+            },
+            {
+              "explain": "Collect the \\(x^2\\) like terms: \\(20x^2 + 6x^2 = 26x^2\\).",
+              "work": "4x^3 + 26x^2 + 30x"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-12",
+          "type": "mc",
+          "stem": "Expand and simplify \\((x^2 + 5)(x^2 - 5) - (x^2 - 5)^2\\).",
+          "options": [
+            "\\(10x^2\\)",
+            "\\(10x^2 - 50\\)",
+            "\\(-10x^2 - 50\\)",
+            "\\(2x^4 - 10x^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Expand both parts separately, keeping brackets around \\((x^2 - 5)^2\\) because of the minus sign in front! Watch \\(-(-10x^2 + 25) = +10x^2 - 25\\).",
+          "keyPoints": [
+            {
+              "text": "\\((x^2 + 5)(x^2 - 5) - (x^2 - 5)^2\\)",
+              "note": "First part is \\(x^4 - 25\\); second part is \\(x^4 - 10x^2 + 25\\) inside brackets."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the difference of two squares: \\((x^2 + 5)(x^2 - 5) = (x^2)^2 - 5^2 = x^4 - 25\\).",
+              "work": "x^4 - 25 - (x^2 - 5)^2"
+            },
+            {
+              "explain": "Expand \\((x^2 - 5)^2\\) inside brackets: \\(x^4 - 10x^2 + 25\\).",
+              "work": "x^4 - 25 - (x^4 - 10x^2 + 25)"
+            },
+            {
+              "explain": "Distribute the minus sign across all three terms inside the brackets.",
+              "work": "x^4 - 25 - x^4 + 10x^2 - 25"
+            },
+            {
+              "explain": "Cancel \\(x^4 - x^4 = 0\\) and combine \\(-25 - 25 = -50\\).",
+              "work": "10x^2 - 50"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

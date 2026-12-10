@@ -5440,7 +5440,7 @@
           "type": "mc",
           "stem": "In rectangle \\(RSTU\\) (\\(RS = 8\\text{ m}\\), \\(RU = 6\\text{ m}\\)), \\(RP\\) is perpendicular to diagonal \\(SU\\). Find the length of \\(RP\\) in metres.",
           "figure": {
-            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 185\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"185\" fill=\"#ffffff\"/><rect x=\"46\" y=\"30\" width=\"200\" height=\"130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"46\" y1=\"160\" x2=\"246\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"46\" y1=\"30\" x2=\"105.4\" y2=\"121.4\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"246\" y1=\"160\" x2=\"186.6\" y2=\"68.6\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 112.9 116.5 L 117.9 124.0 L 110.3 128.9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 179.1 73.5 L 174.1 66.0 L 181.7 61.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"34\" y=\"26\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">R</text><text x=\"250\" y=\"26\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">S</text><text x=\"34\" y=\"173\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">U</text><text x=\"250\" y=\"173\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">T</text><text x=\"107.4\" y=\"137.4\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">P</text><text x=\"174.6\" y=\"62.599999999999994\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">Q</text><rect x=\"135.0\" y=\"8.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"146.0\" y=\"22.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8</text><rect x=\"21.0\" y=\"85.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"32.0\" y=\"99.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6</text></svg>"
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 205\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto;\"><polygon points=\"50,25 250,25 250,175 50,175\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"250\" y1=\"25\" x2=\"50\" y2=\"175\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"25\" x2=\"122\" y2=\"121\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M 116.6 113.8 L 123.8 108.4 L 129.2 115.6\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.4\"/><circle cx=\"122\" cy=\"121\" r=\"3\" fill=\"#1e293b\"/><text x=\"150\" y=\"16\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\">8 m</text><text x=\"30\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\">6 m</text><text x=\"38\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" font-style=\"italic\" fill=\"#1e293b\">R</text><text x=\"262\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" font-style=\"italic\" fill=\"#1e293b\">S</text><text x=\"262\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" font-style=\"italic\" fill=\"#1e293b\">T</text><text x=\"38\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" font-style=\"italic\" fill=\"#1e293b\">U</text><text x=\"128\" y=\"143\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" font-style=\"italic\" fill=\"#1e293b\">P</text></svg>"
           },
           "options": [
             "\\(2.4\\text{ m}\\)",
@@ -5449,7 +5449,7 @@
             "\\(4.8\\text{ m}\\)"
           ],
           "answer": 3,
-          "hint": "First find diagonal \\(SU\\) using Pythagoras’ theorem (\\(6-8-10\\) triangle: \\(SU = 10\\text{ m}\\)). Then express the area of \\(\\triangle RSU\\) (\\(24\\text{ m}^2\\)) using base \\(SU\\) and height \\(RP\\): \\(\\frac{1}{2} \\times 10 \\times RP = 24\\)!",
+          "hint": "First find diagonal \\(SU\\) using Pythagoras’ theorem (\\(6-8-10\\) triangle: \\(SU = 10\\text{ m}\\)). Then express the area of \\(\\triangle RSU\\) (\\(24\\text{ m}^2\\)) using base \\(SU\\) and height \\(RP\\): \\(\\dfrac{1}{2} \\times 10 \\times RP = 24\\)!",
           "keyPoints": [
             {
               "text": "\\(RP\\) is perpendicular to diagonal \\(SU\\)",
@@ -5457,36 +5457,36 @@
             },
             {
               "text": "length of \\(RP\\)",
-              "note": "Equate two area formulas for \\(\\triangle RSU\\): \\(\\frac{1}{2}(SU)(RP) = 24\\)."
+              "note": "Equate two area formulas for \\(\\triangle RSU\\): \\(\\dfrac{1}{2}(SU)(RP) = 24\\)."
             }
           ],
           "steps": [
             {
-              "explain": "Use Pythagoras’ theorem on right-angled \\(\\triangle RSU\\) to find the diagonal \\(SU\\) (highlighted in green).",
-              "work": "SU^2 = 8^2 + 6^2 = 64 + 36 = 100 \\implies SU = 10",
+              "explain": "Use Pythagoras’ theorem on right-angled \\(\\triangle RSU\\) (right angle at \\(R\\)) to find the diagonal \\(SU\\) (highlighted in green).",
+              "work": "\\(SU^2 = 8^2 + 6^2 = 64 + 36 = 100 \\implies SU = 10\\)",
               "figure": {
-                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 185\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"185\" fill=\"#ffffff\"/><rect x=\"46\" y=\"30\" width=\"200\" height=\"130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"46\" y1=\"160\" x2=\"246\" y2=\"30\" stroke=\"#16a34a\" stroke-width=\"2.8\"/><line x1=\"46\" y1=\"30\" x2=\"105.4\" y2=\"121.4\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"246\" y1=\"160\" x2=\"186.6\" y2=\"68.6\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 112.9 116.5 L 117.9 124.0 L 110.3 128.9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 179.1 73.5 L 174.1 66.0 L 181.7 61.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 56.0 30.0 L 56.0 40.0 L 46.0 40.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><text x=\"34\" y=\"26\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">R</text><text x=\"250\" y=\"26\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">S</text><text x=\"34\" y=\"173\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">U</text><text x=\"250\" y=\"173\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">T</text><text x=\"107.4\" y=\"137.4\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">P</text><text x=\"174.6\" y=\"62.599999999999994\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">Q</text><rect x=\"135.0\" y=\"8.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"146.0\" y=\"22.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">8</text><rect x=\"21.0\" y=\"85.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"32.0\" y=\"99.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">6</text></svg>"
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 205\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto;\"><polygon points=\"50,25 250,25 250,175 50,175\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"250\" y1=\"25\" x2=\"50\" y2=\"175\" stroke=\"#16a34a\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"25\" x2=\"122\" y2=\"121\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M 116.6 113.8 L 123.8 108.4 L 129.2 115.6\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.4\"/><circle cx=\"122\" cy=\"121\" r=\"3\" fill=\"#1e293b\"/><text x=\"150\" y=\"16\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1d4ed8\">8 m</text><text x=\"30\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1d4ed8\">6 m</text><text x=\"38\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" font-style=\"italic\" fill=\"#1e293b\">R</text><text x=\"262\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" font-style=\"italic\" fill=\"#1e293b\">S</text><text x=\"262\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" font-style=\"italic\" fill=\"#1e293b\">T</text><text x=\"38\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" font-style=\"italic\" fill=\"#1e293b\">U</text><text x=\"128\" y=\"143\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" font-style=\"italic\" fill=\"#1e293b\">P</text></svg>"
               }
             },
             {
-              "explain": "Recall the area of \\(\\triangle RSU\\) from the perpendicular legs: \\(A = \\frac{1}{2} \\times 8 \\times 6 = 24\\text{ m}^2\\).",
-              "work": "A = 24",
+              "explain": "Recall the area of \\(\\triangle RSU\\) from the perpendicular legs: \\(A = \\dfrac{1}{2} \\times 8 \\times 6 = 24\\text{ m}^2\\).",
+              "work": "\\(A = 24\\)",
               "figure": {
-                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 185\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"185\" fill=\"#ffffff\"/><polygon points=\"46,30 246,30 46,160\" fill=\"rgba(37,99,235,0.14)\"/><rect x=\"46\" y=\"30\" width=\"200\" height=\"130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"46\" y1=\"160\" x2=\"246\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"46\" y1=\"30\" x2=\"105.4\" y2=\"121.4\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"246\" y1=\"160\" x2=\"186.6\" y2=\"68.6\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 112.9 116.5 L 117.9 124.0 L 110.3 128.9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 179.1 73.5 L 174.1 66.0 L 181.7 61.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 56.0 30.0 L 56.0 40.0 L 46.0 40.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><text x=\"34\" y=\"26\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">R</text><text x=\"250\" y=\"26\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">S</text><text x=\"34\" y=\"173\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">U</text><text x=\"250\" y=\"173\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">T</text><text x=\"107.4\" y=\"137.4\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">P</text><text x=\"174.6\" y=\"62.599999999999994\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">Q</text><rect x=\"135.0\" y=\"8.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"146.0\" y=\"22.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">8</text><rect x=\"21.0\" y=\"85.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"32.0\" y=\"99.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">6</text></svg>"
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 205\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto;\"><polygon points=\"50,25 250,25 50,175\" fill=\"#bfdbfe\" fill-opacity=\"0.5\"/><polygon points=\"50,25 250,25 250,175 50,175\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"250\" y1=\"25\" x2=\"50\" y2=\"175\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"25\" x2=\"122\" y2=\"121\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M 116.6 113.8 L 123.8 108.4 L 129.2 115.6\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.4\"/><circle cx=\"122\" cy=\"121\" r=\"3\" fill=\"#1e293b\"/><text x=\"150\" y=\"16\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1d4ed8\">8 m</text><text x=\"30\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1d4ed8\">6 m</text><text x=\"38\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" font-style=\"italic\" fill=\"#1e293b\">R</text><text x=\"262\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" font-style=\"italic\" fill=\"#1e293b\">S</text><text x=\"262\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" font-style=\"italic\" fill=\"#1e293b\">T</text><text x=\"38\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" font-style=\"italic\" fill=\"#1e293b\">U</text><text x=\"128\" y=\"143\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" font-style=\"italic\" fill=\"#1e293b\">P</text></svg>"
               }
             },
             {
               "explain": "Also express the area of \\(\\triangle RSU\\) using base \\(SU = 10\\text{ m}\\) (green) and perpendicular height \\(RP\\) (red).",
-              "work": "\\frac{1}{2} \\times 10 \\times RP = 24",
+              "work": "\\(\\dfrac{1}{2} \\times 10 \\times RP = 24\\)",
               "figure": {
-                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 185\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"185\" fill=\"#ffffff\"/><polygon points=\"46,30 246,30 46,160\" fill=\"rgba(37,99,235,0.14)\"/><rect x=\"46\" y=\"30\" width=\"200\" height=\"130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"46\" y1=\"160\" x2=\"246\" y2=\"30\" stroke=\"#16a34a\" stroke-width=\"2.8\"/><line x1=\"46\" y1=\"30\" x2=\"105.4\" y2=\"121.4\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><line x1=\"246\" y1=\"160\" x2=\"186.6\" y2=\"68.6\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 112.9 116.5 L 117.9 124.0 L 110.3 128.9\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><path d=\"M 179.1 73.5 L 174.1 66.0 L 181.7 61.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"34\" y=\"26\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">R</text><text x=\"250\" y=\"26\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">S</text><text x=\"34\" y=\"173\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">U</text><text x=\"250\" y=\"173\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">T</text><text x=\"107.4\" y=\"137.4\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#dc2626\">P</text><text x=\"174.6\" y=\"62.599999999999994\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">Q</text><rect x=\"135.0\" y=\"8.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"146.0\" y=\"22.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8</text><rect x=\"21.0\" y=\"85.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"32.0\" y=\"99.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6</text></svg>"
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 205\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto;\"><polygon points=\"50,25 250,25 50,175\" fill=\"#bfdbfe\" fill-opacity=\"0.5\"/><polygon points=\"50,25 250,25 250,175 50,175\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"250\" y1=\"25\" x2=\"50\" y2=\"175\" stroke=\"#16a34a\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"25\" x2=\"122\" y2=\"121\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M 116.6 113.8 L 123.8 108.4 L 129.2 115.6\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.4\"/><circle cx=\"122\" cy=\"121\" r=\"3\" fill=\"#1e293b\"/><text x=\"150\" y=\"16\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\">8 m</text><text x=\"30\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\">6 m</text><text x=\"38\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" font-style=\"italic\" fill=\"#1e293b\">R</text><text x=\"262\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" font-style=\"italic\" fill=\"#1e293b\">S</text><text x=\"262\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" font-style=\"italic\" fill=\"#1e293b\">T</text><text x=\"38\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" font-style=\"italic\" fill=\"#1e293b\">U</text><text x=\"128\" y=\"143\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" font-style=\"italic\" fill=\"#b91c1c\">P</text></svg>"
               }
             },
             {
               "explain": "Simplify \\(5 \\times RP = 24\\) and divide by \\(5\\) to find \\(RP = 4.8\\text{ m}\\).",
-              "work": "RP = \\frac{24}{5} = 4.8",
+              "work": "\\(RP = \\dfrac{24}{5} = 4.8\\)",
               "figure": {
-                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 185\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"185\" fill=\"#ffffff\"/><polygon points=\"46,30 246,30 46,160\" fill=\"rgba(37,99,235,0.14)\"/><rect x=\"46\" y=\"30\" width=\"200\" height=\"130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"46\" y1=\"160\" x2=\"246\" y2=\"30\" stroke=\"#16a34a\" stroke-width=\"2.8\"/><line x1=\"46\" y1=\"30\" x2=\"105.4\" y2=\"121.4\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><line x1=\"246\" y1=\"160\" x2=\"186.6\" y2=\"68.6\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 112.9 116.5 L 117.9 124.0 L 110.3 128.9\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><path d=\"M 179.1 73.5 L 174.1 66.0 L 181.7 61.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"34\" y=\"26\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">R</text><text x=\"250\" y=\"26\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">S</text><text x=\"34\" y=\"173\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">U</text><text x=\"250\" y=\"173\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">T</text><text x=\"107.4\" y=\"137.4\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#dc2626\">P</text><text x=\"174.6\" y=\"62.599999999999994\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">Q</text><rect x=\"135.0\" y=\"8.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"146.0\" y=\"22.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8</text><rect x=\"21.0\" y=\"85.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"32.0\" y=\"99.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6</text></svg>"
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 205\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto;\"><polygon points=\"50,25 250,25 50,175\" fill=\"#bfdbfe\" fill-opacity=\"0.5\"/><polygon points=\"50,25 250,25 250,175 50,175\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"250\" y1=\"25\" x2=\"50\" y2=\"175\" stroke=\"#16a34a\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"25\" x2=\"122\" y2=\"121\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M 116.6 113.8 L 123.8 108.4 L 129.2 115.6\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.4\"/><circle cx=\"122\" cy=\"121\" r=\"3\" fill=\"#1e293b\"/><text x=\"150\" y=\"16\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\">8 m</text><text x=\"30\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\">6 m</text><text x=\"38\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" font-style=\"italic\" fill=\"#1e293b\">R</text><text x=\"262\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" font-style=\"italic\" fill=\"#1e293b\">S</text><text x=\"262\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" font-style=\"italic\" fill=\"#1e293b\">T</text><text x=\"38\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" font-style=\"italic\" fill=\"#1e293b\">U</text><text x=\"128\" y=\"143\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" font-style=\"italic\" fill=\"#b91c1c\">P</text></svg>"
               }
             }
           ],
@@ -5546,6 +5546,92 @@
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 195\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"195\" fill=\"#ffffff\"/><polygon points=\"48,162 48,42 168,42 168,66 120,66\" fill=\"rgba(22,163,74,0.28)\"/><line x1=\"48\" y1=\"162\" x2=\"48\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"48\" y1=\"42\" x2=\"168\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"168\" y1=\"42\" x2=\"168\" y2=\"66\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"48,162 120,66 240,66 168,162\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"120\" y1=\"66\" x2=\"120\" y2=\"162\" stroke=\"#16a34a\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><rect x=\"52.3\" y=\"45.5\" width=\"63.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#16a34a\" stroke-width=\"1\"/><text x=\"84.0\" y=\"57.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">5 × 1 = 5</text><rect x=\"65.0\" y=\"109.0\" width=\"22.0\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#16a34a\" stroke-width=\"1\"/><text x=\"76.0\" y=\"122.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">6</text><text x=\"38\" y=\"174\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">A</text><text x=\"36\" y=\"38\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">B</text><text x=\"172\" y=\"38\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">C</text><text x=\"166\" y=\"177\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">D</text><text x=\"114\" y=\"82\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">E</text><text x=\"244\" y=\"70\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">F</text></svg>"
               }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-a-6",
+          "type": "mc",
+          "stem": "Find the area of a kite whose diagonals measure \\(7\\text{ cm}\\) and \\(10\\text{ cm}\\).",
+          "options": [
+            "\\(70\\text{ cm}^2\\)",
+            "\\(35\\text{ cm}^2\\)",
+            "\\(17\\text{ cm}^2\\)",
+            "\\(17.5\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the kite area formula \\(A = \\frac{1}{2} d_1 d_2\\), where \\(d_1\\) and \\(d_2\\) are the two perpendicular diagonals.",
+          "keyPoints": [
+            {
+              "text": "area of a kite",
+              "note": "Formula: \\(A = \\frac{1}{2} \\times d_1 \\times d_2\\)."
+            },
+            {
+              "text": "diagonals measure \\(7\\text{ cm}\\) and \\(10\\text{ cm}\\)",
+              "note": "Substitute \\(d_1 = 7\\) and \\(d_2 = 10\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the formula for the area of a kite (or rhombus) using its diagonals \\(x\\) and \\(y\\).",
+              "work": "A = \\frac{1}{2}xy"
+            },
+            {
+              "explain": "Substitute the diagonal lengths \\(7\\text{ cm}\\) and \\(10\\text{ cm}\\).",
+              "work": "A = \\frac{1}{2} \\times 7 \\times 10"
+            },
+            {
+              "explain": "Compute \\(\\frac{1}{2} \\times 10 = 5\\), then multiply by \\(7\\).",
+              "work": "A = 7 \\times 5 = 35"
+            },
+            {
+              "explain": "Include the square area units: \\(35\\text{ cm}^2\\).",
+              "work": "35"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-a-2",
+          "type": "mc",
+          "stem": "What is the area of a rhombus with diagonals of \\(7\\text{ cm}\\) and \\(10\\text{ cm}\\)?",
+          "options": [
+            "\\(70\\text{ cm}^2\\)",
+            "\\(35\\text{ cm}^2\\)",
+            "\\(17.5\\text{ cm}^2\\)",
+            "\\(17\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the rhombus area formula \\(A = \\frac{1}{2} d_1 d_2\\), where \\(d_1\\) and \\(d_2\\) are the lengths of the two diagonals.",
+          "keyPoints": [
+            {
+              "text": "area of a rhombus",
+              "note": "Formula: \\(A = \\frac{1}{2} \\times d_1 \\times d_2\\)."
+            },
+            {
+              "text": "diagonals of \\(7\\text{ cm}\\) and \\(10\\text{ cm}\\)",
+              "note": "Substitute \\(d_1 = 7\\) and \\(d_2 = 10\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the area formula for a rhombus in terms of its diagonals \\(x\\) and \\(y\\).",
+              "work": "A = \\frac{1}{2}xy"
+            },
+            {
+              "explain": "Substitute the given diagonal lengths \\(7\\text{ cm}\\) and \\(10\\text{ cm}\\).",
+              "work": "A = \\frac{1}{2} \\times 7 \\times 10"
+            },
+            {
+              "explain": "Compute \\(\\frac{1}{2} \\times 10 = 5\\), then multiply by \\(7\\).",
+              "work": "A = 7 \\times 5 = 35"
+            },
+            {
+              "explain": "Attach the square area units: \\(35\\text{ cm}^2\\).",
+              "work": "35"
             }
           ],
           "timeLimit": 60,
@@ -7839,6 +7925,64 @@
             {
               "explain": "Evaluate to obtain the volume in cubic metres.",
               "work": "V = 600 \\text{ m}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-d-1a",
+          "type": "mc",
+          "stem": "The lap pool shown is a trapezoidal prism \\(12\\text{ m}\\) long and \\(2.5\\text{ m}\\) wide, with maximum depth \\(180\\text{ cm}\\) and minimum depth \\(50\\text{ cm}\\). Find the volume of the pool in cubic metres.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"155\" fill=\"#ffffff\"/><polygon points=\"34,46 206,46 206,126 34,68\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"34,46 70,30 242,30 242,110 206,126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"206\" y1=\"46\" x2=\"242\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"70,30 70,52 242,110\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\"/><line x1=\"34\" y1=\"68\" x2=\"70\" y2=\"52\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\"/><rect x=\"128.6\" y=\"11.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"146.0\" y=\"24.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">12 m</text><rect x=\"221.2\" y=\"21.0\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"242.0\" y=\"34.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">2.5 m</text><rect x=\"-2.1\" y=\"49.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"18.0\" y=\"61.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">50 cm</text><rect x=\"244.7\" y=\"77.3\" width=\"46.6\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"268.0\" y=\"89.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">180 cm</text></svg>"
+          },
+          "options": [
+            "\\(27.6\\text{ m}^3\\)",
+            "\\(54\\text{ m}^3\\)",
+            "\\(69\\text{ m}^3\\)",
+            "\\(34.5\\text{ m}^3\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert BOTH depths to metres FIRST (\\(50\\text{ cm} = 0.5\\text{ m}\\), \\(180\\text{ cm} = 1.8\\text{ m}\\)). Find the trapezium side-face area, then multiply by the prism width \\(2.5\\text{ m}\\)!",
+          "keyPoints": [
+            {
+              "text": "12\\text{ m}\\) long and \\(2.5\\text{ m}\\) wide",
+              "note": "Trapezium height (length) is \\(12\\text{ m}\\), and prism depth (width) is \\(2.5\\text{ m}\\)."
+            },
+            {
+              "text": "maximum depth \\(180\\text{ cm}\\) and minimum depth \\(50\\text{ cm}\\)",
+              "note": "Convert to metres: \\(1.8\\text{ m}\\) and \\(0.5\\text{ m}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert both depths from centimetres to metres so all dimensions match in metres.",
+              "work": "50\\text{ cm} = 0.5\\text{ m}, \\quad 180\\text{ cm} = 1.8\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"155\" fill=\"#ffffff\"/><polygon points=\"34,46 206,46 206,126 34,68\" fill=\"rgba(37,99,235,0.16)\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><polygon points=\"34,46 206,46 206,126 34,68\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"34,46 70,30 242,30 242,110 206,126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"206\" y1=\"46\" x2=\"242\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"70,30 70,52 242,110\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\"/><line x1=\"34\" y1=\"68\" x2=\"70\" y2=\"52\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\"/><rect x=\"128.6\" y=\"11.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"146.0\" y=\"24.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">12 m</text><rect x=\"221.2\" y=\"21.0\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"242.0\" y=\"34.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">2.5 m</text><rect x=\"-2.1\" y=\"49.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"18.0\" y=\"61.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">50 cm</text><rect x=\"244.7\" y=\"77.3\" width=\"46.6\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"268.0\" y=\"89.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">180 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the area of the blue trapezoidal cross-section with parallel sides \\(0.5\\text{ m}\\) and \\(1.8\\text{ m}\\) and perpendicular distance \\(12\\text{ m}\\).",
+              "work": "A = \\frac{1}{2}(0.5 + 1.8) \\times 12 = 1.15 \\times 12 = 13.8",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"155\" fill=\"#ffffff\"/><polygon points=\"34,46 206,46 206,126 34,68\" fill=\"rgba(37,99,235,0.16)\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><polygon points=\"34,46 206,46 206,126 34,68\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"34,46 70,30 242,30 242,110 206,126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"206\" y1=\"46\" x2=\"242\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"70,30 70,52 242,110\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\"/><line x1=\"34\" y1=\"68\" x2=\"70\" y2=\"52\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\"/><rect x=\"128.6\" y=\"11.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"146.0\" y=\"24.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">12 m</text><rect x=\"221.2\" y=\"21.0\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"242.0\" y=\"34.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">2.5 m</text><rect x=\"-2.1\" y=\"49.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"18.0\" y=\"61.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">50 cm</text><rect x=\"244.7\" y=\"77.3\" width=\"46.6\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"268.0\" y=\"89.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">180 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply the cross-section area by the pool width (\\(2.5\\text{ m}\\)) to find the prism volume.",
+              "work": "V = 13.8 \\times 2.5 = 34.5",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"155\" fill=\"#ffffff\"/><polygon points=\"34,46 206,46 206,126 34,68\" fill=\"rgba(37,99,235,0.16)\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><polygon points=\"34,46 206,46 206,126 34,68\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"34,46 70,30 242,30 242,110 206,126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"206\" y1=\"46\" x2=\"242\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"70,30 70,52 242,110\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\"/><line x1=\"34\" y1=\"68\" x2=\"70\" y2=\"52\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\"/><rect x=\"128.6\" y=\"11.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"146.0\" y=\"24.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">12 m</text><rect x=\"221.2\" y=\"21.0\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"242.0\" y=\"34.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">2.5 m</text><rect x=\"-2.1\" y=\"49.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"18.0\" y=\"61.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">50 cm</text><rect x=\"244.7\" y=\"77.3\" width=\"46.6\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"268.0\" y=\"89.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">180 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Include cubic metres: \\(34.5\\text{ m}^3\\).",
+              "work": "34.5",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"155\" fill=\"#ffffff\"/><polygon points=\"34,46 206,46 206,126 34,68\" fill=\"rgba(37,99,235,0.16)\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><polygon points=\"34,46 206,46 206,126 34,68\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"34,46 70,30 242,30 242,110 206,126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"206\" y1=\"46\" x2=\"242\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"70,30 70,52 242,110\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\"/><line x1=\"34\" y1=\"68\" x2=\"70\" y2=\"52\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\"/><rect x=\"128.6\" y=\"11.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"146.0\" y=\"24.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">12 m</text><rect x=\"221.2\" y=\"21.0\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"242.0\" y=\"34.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">2.5 m</text><rect x=\"-2.1\" y=\"49.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"18.0\" y=\"61.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">50 cm</text><rect x=\"244.7\" y=\"77.3\" width=\"46.6\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"268.0\" y=\"89.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">180 cm</text></svg>"
+              }
             }
           ],
           "timeLimit": 60,
@@ -11189,6 +11333,107 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-d-1-iii",
+          "type": "mc",
+          "stem": "For the uniform solid shown (depth \\(3\\text{ m}\\), cross-section area \\((48 - \\pi)\\text{ m}^2\\) and perimeter \\((20 + 2\\pi)\\text{ m}\\)), calculate the total surface area (correct to \\(2\\) decimal places).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 195\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"195\" fill=\"#ffffff\"/><path d=\"M 64 74 L 160 74 A 16 16 0 0 0 176 90 L 176 154 A 16 16 0 0 0 160 170 L 64 170 A 16 16 0 0 0 48 154 L 48 90 A 16 16 0 0 0 64 74 Z\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 48 90 L 84 56 A 16 16 0 0 0 100 40 L 196 40 A 16 16 0 0 0 212 56 L 212 120 A 16 16 0 0 0 196 136 L 160 170\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"64\" y1=\"74\" x2=\"100\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"160\" y1=\"74\" x2=\"196\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"90\" x2=\"212\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"154\" x2=\"212\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polyline points=\"48,154 48,170 64,170\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-dasharray=\"2,2\"/><line x1=\"84\" y1=\"26\" x2=\"212\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-dasharray=\"3,2\"/><rect x=\"133.9\" y=\"17.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"148.0\" y=\"30.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 m</text><rect x=\"215.9\" y=\"51.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">3 m</text><rect x=\"193.9\" y=\"121.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"208.0\" y=\"134.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6 m</text><text x=\"32\" y=\"166\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text><text x=\"50\" y=\"182\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text></svg>"
+          },
+          "options": [
+            "\\(134.57\\text{ m}^2\\)",
+            "\\(156.00\\text{ m}^2\\)",
+            "\\(162.28\\text{ m}^2\\)",
+            "\\(168.57\\text{ m}^2\\)"
+          ],
+          "answer": 3,
+          "hint": "A uniform prism-like solid has Total Surface Area \\(= 2 \\times (\\text{cross-section area}) + (\\text{cross-section perimeter}) \\times \\text{depth}\\)!",
+          "keyPoints": [
+            {
+              "text": "depth \\(3\\text{ m}\\)",
+              "note": "Multiply cross-section perimeter by \\(3\\text{ m}\\) for the lateral surface area."
+            },
+            {
+              "text": "total surface area",
+              "note": "\\(SA = 2(48 - \\pi) + (20 + 2\\pi) \\times 3 = 156 + 4\\pi\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Double the front/back cross-section area to account for both uniform ends.",
+              "work": "2(48 - \\pi) = 96 - 2\\pi",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 195\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"195\" fill=\"#ffffff\"/><path d=\"M 64 74 L 160 74 A 16 16 0 0 0 176 90 L 176 154 A 16 16 0 0 0 160 170 L 64 170 A 16 16 0 0 0 48 154 L 48 90 A 16 16 0 0 0 64 74 Z\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 48 90 L 84 56 A 16 16 0 0 0 100 40 L 196 40 A 16 16 0 0 0 212 56 L 212 120 A 16 16 0 0 0 196 136 L 160 170\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><line x1=\"64\" y1=\"74\" x2=\"100\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"160\" y1=\"74\" x2=\"196\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"90\" x2=\"212\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"154\" x2=\"212\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polyline points=\"48,154 48,170 64,170\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-dasharray=\"2,2\"/><line x1=\"84\" y1=\"26\" x2=\"212\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-dasharray=\"3,2\"/><rect x=\"133.9\" y=\"17.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"148.0\" y=\"30.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 m</text><rect x=\"215.9\" y=\"51.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">3 m</text><rect x=\"193.9\" y=\"121.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"208.0\" y=\"134.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6 m</text><text x=\"32\" y=\"166\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text><text x=\"50\" y=\"182\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply the cross-section perimeter by the \\(3\\text{ m}\\) depth to find the lateral surface area.",
+              "work": "3(20 + 2\\pi) = 60 + 6\\pi",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 195\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"195\" fill=\"#ffffff\"/><path d=\"M 64 74 L 160 74 A 16 16 0 0 0 176 90 L 176 154 A 16 16 0 0 0 160 170 L 64 170 A 16 16 0 0 0 48 154 L 48 90 A 16 16 0 0 0 64 74 Z\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 48 90 L 84 56 A 16 16 0 0 0 100 40 L 196 40 A 16 16 0 0 0 212 56 L 212 120 A 16 16 0 0 0 196 136 L 160 170\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><line x1=\"64\" y1=\"74\" x2=\"100\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"160\" y1=\"74\" x2=\"196\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"90\" x2=\"212\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"154\" x2=\"212\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polyline points=\"48,154 48,170 64,170\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-dasharray=\"2,2\"/><line x1=\"84\" y1=\"26\" x2=\"212\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-dasharray=\"3,2\"/><rect x=\"133.9\" y=\"17.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"148.0\" y=\"30.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 m</text><rect x=\"215.9\" y=\"51.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">3 m</text><rect x=\"193.9\" y=\"121.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"208.0\" y=\"134.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6 m</text><text x=\"32\" y=\"166\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text><text x=\"50\" y=\"182\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text></svg>"
+              }
+            },
+            {
+              "explain": "Add the end areas and lateral area together, combining constants and \\(\\pi\\)-terms.",
+              "work": "(96 - 2\\pi) + (60 + 6\\pi) = 156 + 4\\pi",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 195\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"195\" fill=\"#ffffff\"/><path d=\"M 64 74 L 160 74 A 16 16 0 0 0 176 90 L 176 154 A 16 16 0 0 0 160 170 L 64 170 A 16 16 0 0 0 48 154 L 48 90 A 16 16 0 0 0 64 74 Z\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 48 90 L 84 56 A 16 16 0 0 0 100 40 L 196 40 A 16 16 0 0 0 212 56 L 212 120 A 16 16 0 0 0 196 136 L 160 170\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><line x1=\"64\" y1=\"74\" x2=\"100\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"160\" y1=\"74\" x2=\"196\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"90\" x2=\"212\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"154\" x2=\"212\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polyline points=\"48,154 48,170 64,170\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-dasharray=\"2,2\"/><line x1=\"84\" y1=\"26\" x2=\"212\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-dasharray=\"3,2\"/><rect x=\"133.9\" y=\"17.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"148.0\" y=\"30.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 m</text><rect x=\"215.9\" y=\"51.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">3 m</text><rect x=\"193.9\" y=\"121.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"208.0\" y=\"134.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6 m</text><text x=\"32\" y=\"166\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text><text x=\"50\" y=\"182\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text></svg>"
+              }
+            },
+            {
+              "explain": "Evaluate \\(156 + 4\\pi \\approx 156 + 12.5664 = 168.5664\\) and round to \\(2\\) decimal places.",
+              "work": "156 + 4\\pi \\approx 168.57",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 195\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"195\" fill=\"#ffffff\"/><path d=\"M 64 74 L 160 74 A 16 16 0 0 0 176 90 L 176 154 A 16 16 0 0 0 160 170 L 64 170 A 16 16 0 0 0 48 154 L 48 90 A 16 16 0 0 0 64 74 Z\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 48 90 L 84 56 A 16 16 0 0 0 100 40 L 196 40 A 16 16 0 0 0 212 56 L 212 120 A 16 16 0 0 0 196 136 L 160 170\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><line x1=\"64\" y1=\"74\" x2=\"100\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"160\" y1=\"74\" x2=\"196\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"90\" x2=\"212\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"176\" y1=\"154\" x2=\"212\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polyline points=\"48,154 48,170 64,170\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-dasharray=\"2,2\"/><line x1=\"84\" y1=\"26\" x2=\"212\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-dasharray=\"3,2\"/><rect x=\"133.9\" y=\"17.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"148.0\" y=\"30.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 m</text><rect x=\"215.9\" y=\"51.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"230.0\" y=\"64.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">3 m</text><rect x=\"193.9\" y=\"121.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"208.0\" y=\"134.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6 m</text><text x=\"32\" y=\"166\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text><text x=\"50\" y=\"182\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">1m</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-b-2",
+          "type": "mc",
+          "stem": "A closed box in the shape of a rectangular prism is \\(30\\text{ cm}\\) long, \\(25\\text{ cm}\\) wide and \\(13\\text{ cm}\\) high. Find the total surface area of the box in square metres.",
+          "options": [
+            "\\(0.0293\\text{ m}^2\\)",
+            "\\(2.93\\text{ m}^2\\)",
+            "\\(29.3\\text{ m}^2\\)",
+            "\\(0.293\\text{ m}^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Find the surface area in \\(\\text{cm}^2\\) using \\(SA = 2(lw + lh + wh)\\), then divide by \\(10\\,000\\) (since \\(1\\text{ m}^2 = 100^2 = 10\\,000\\text{ cm}^2\\)) to convert to \\(\\text{m}^2\\)!",
+          "keyPoints": [
+            {
+              "text": "30\\text{ cm}\\) long, \\(25\\text{ cm}\\) wide and \\(13\\text{ cm}\\) high",
+              "note": "Compute \\(2(30\\times 25 + 30\\times 13 + 25\\times 13) = 2930\\text{ cm}^2\\)."
+            },
+            {
+              "text": "square metres",
+              "note": "Divide \\(\\text{cm}^2\\) by \\(10\\,000\\) to get \\(\\text{m}^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the areas of the three distinct pairs of rectangular faces in \\(\\text{cm}^2\\).",
+              "work": "30 \\times 25 = 750, \\; 30 \\times 13 = 390, \\; 25 \\times 13 = 325"
+            },
+            {
+              "explain": "Sum the three face areas and double to include all \\(6\\) faces of the closed box.",
+              "work": "2(750 + 390 + 325) = 2(1465) = 2930"
+            },
+            {
+              "explain": "Convert \\(2930\\text{ cm}^2\\) to \\(\\text{m}^2\\) by dividing by \\(100^2 = 10\\,000\\).",
+              "work": "2930 \\div 10000 = 0.293"
+            },
+            {
+              "explain": "Verify by converting dimensions to metres first (\\(0.3\\, 0.25\\, 0.13\\)): \\(2(0.075 + 0.039 + 0.0325) = 0.293\\text{ m}^2\\).",
+              "work": "0.293"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -13263,6 +13508,123 @@
             {
               "explain": "Therefore \\(250\\text{ cm}^{3} = 0.25\\text{ L}\\).",
               "work": "0.25 \\text{ L}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-a-7",
+          "type": "mc",
+          "stem": "Complete the unit conversion: \\(5.2\\text{ m}^2 = \\underline{\\quad\\quad}\\text{ cm}^2\\).",
+          "options": [
+            "\\(5\\,200\\)",
+            "\\(520\\)",
+            "\\(52\\,000\\)",
+            "\\(520\\,000\\)"
+          ],
+          "answer": 2,
+          "hint": "Because this is AREA (\\(\\text{m}^2\\) to \\(\\text{cm}^2\\)), multiply by \\(100^2 = 10\\,000\\) (NOT just \\(100\\))!",
+          "keyPoints": [
+            {
+              "text": "5.2\\text{ m}^2",
+              "note": "Since \\(1\\text{ m} = 100\\text{ cm}\\), \\(1\\text{ m}^2 = 100 \\times 100 = 10\\,000\\text{ cm}^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the linear conversion between metres and centimetres: \\(1\\text{ m} = 100\\text{ cm}\\).",
+              "work": "1\\text{ m} = 100\\text{ cm}"
+            },
+            {
+              "explain": "Square the conversion factor for area: \\(1\\text{ m}^2 = 100^2\\text{ cm}^2 = 10\\,000\\text{ cm}^2\\).",
+              "work": "1\\text{ m}^2 = 10000\\text{ cm}^2"
+            },
+            {
+              "explain": "Multiply \\(5.2\\) by \\(10\\,000\\) (shift the decimal point \\(4\\) places to the right).",
+              "work": "5.2 \\times 10000"
+            },
+            {
+              "explain": "Obtain the area in square centimetres.",
+              "work": "52000"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-c-2",
+          "type": "mc",
+          "stem": "Convert \\(55\\text{ mL/s}\\) to \\(\\text{L/h}\\).",
+          "options": [
+            "\\(198\\text{ L/h}\\)",
+            "\\(3.3\\text{ L/h}\\)",
+            "\\(198\\,000\\text{ L/h}\\)",
+            "\\(19.8\\text{ L/h}\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert in two steps: multiply by \\(3600\\) to change seconds to hours (since \\(1\\text{ hour} = 60 \\times 60 = 3600\\text{ s}\\)), and divide by \\(1000\\) to change \\(\\text{mL}\\) to \\(\\text{L}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(55\\text{ mL/s}\\)",
+              "note": "Multiply by \\(3600\\) (for \\(\\text{s} \\to \\text{h}\\)) and divide by \\(1000\\) (for \\(\\text{mL} \\to \\text{L}\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(55\\text{ mL}\\) per second into \\(\\text{mL}\\) per hour by multiplying by \\(3600\\) (\\(60 \\times 60\\) seconds in an hour).",
+              "work": "55 \\times 3600 = 198000"
+            },
+            {
+              "explain": "Recall that \\(1\\text{ L} = 1000\\text{ mL}\\), so divide \\(198\\,000\\text{ mL/h}\\) by \\(1000\\).",
+              "work": "198000 \\div 1000"
+            },
+            {
+              "explain": "Cancel three zeros to convert to litres per hour.",
+              "work": "198"
+            },
+            {
+              "explain": "Confirm the shortcut: \\(55 \\times 3.6 = 198\\text{ L/h}\\).",
+              "work": "55 \\times 3.6 = 198"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-a-3",
+          "type": "mc",
+          "stem": "Convert \\(10\\text{ km}^2\\) to \\(\\text{m}^2\\).",
+          "options": [
+            "\\(1\\,000\\,000\\text{ m}^2\\)",
+            "\\(10\\,000\\text{ m}^2\\)",
+            "\\(10\\,000\\,000\\text{ m}^2\\)",
+            "\\(100\\,000\\text{ m}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Because this is AREA, square the linear conversion! Since \\(1\\text{ km} = 1000\\text{ m}\\), \\(1\\text{ km}^2 = 1000^2\\text{ m}^2 = 1\\,000\\,000\\text{ m}^2\\).",
+          "keyPoints": [
+            {
+              "text": "10\\text{ km}^2",
+              "note": "Multiply by \\(1000^2 = 1\\,000\\,000\\) to convert \\(\\text{km}^2\\) to \\(\\text{m}^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the linear conversion between kilometres and metres: \\(1\\text{ km} = 1000\\text{ m}\\).",
+              "work": "1\\text{ km} = 1000\\text{ m}"
+            },
+            {
+              "explain": "Square both sides to convert square units: \\(1\\text{ km}^2 = 1000 \\times 1000\\text{ m}^2\\).",
+              "work": "1\\text{ km}^2 = 1000000\\text{ m}^2"
+            },
+            {
+              "explain": "Multiply \\(10\\) by \\(1\\,000\\,000\\).",
+              "work": "10 \\times 1000000"
+            },
+            {
+              "explain": "Write the area in square metres: \\(10\\,000\\,000\\text{ m}^2\\).",
+              "work": "10000000"
             }
           ],
           "timeLimit": 60,

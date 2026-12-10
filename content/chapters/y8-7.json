@@ -4859,6 +4859,161 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-a-8",
+          "type": "mc",
+          "stem": "Find \\(42.3\\%\\) of \\(248\\text{ g}\\), writing your answer correct to the nearest gram.",
+          "options": [
+            "\\(100\\text{ g}\\)",
+            "\\(104\\text{ g}\\)",
+            "\\(106\\text{ g}\\)",
+            "\\(105\\text{ g}\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert \\(42.3\\%\\) to \\(0.423\\), multiply by \\(248\\), and round to the nearest whole gram.",
+          "keyPoints": [
+            {
+              "text": "\\(42.3\\%\\) of \\(248\\text{ g}\\)",
+              "note": "Compute \\(0.423 \\times 248 = 104.904\\text{ g}\\)."
+            },
+            {
+              "text": "nearest gram",
+              "note": "Since \\(.904 \\ge 0.5\\), round \\(104.904\\) up to \\(105\\text{ g}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(42.3\\%\\) into a decimal by dividing by \\(100\\).",
+              "work": "42.3\\% = 0.423"
+            },
+            {
+              "explain": "Multiply \\(0.423\\) by \\(248\\).",
+              "work": "0.423 \\times 248 = 104.904"
+            },
+            {
+              "explain": "Check the first decimal digit (\\(9\\)): since \\(9 \\ge 5\\), round up.",
+              "work": "104.904 \\approx 105"
+            },
+            {
+              "explain": "Attach the unit of grams: \\(105\\text{ g}\\).",
+              "work": "105"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-d-3f",
+          "type": "mc",
+          "stem": "Using the canteen breakfast table (\\(45\\) students), what percentage of those having breakfast were aged \\(16\\) or \\(17\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 195\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"195\" fill=\"#ffffff\"/><rect x=\"18\" y=\"8\" width=\"254\" height=\"25\" fill=\"#f1f5f9\"/><rect x=\"18\" y=\"8\" width=\"254\" height=\"175\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"108\" y1=\"8\" x2=\"108\" y2=\"183\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"18\" y1=\"33\" x2=\"272\" y2=\"33\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"58\" x2=\"272\" y2=\"58\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"83\" x2=\"272\" y2=\"83\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"108\" x2=\"272\" y2=\"108\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"133\" x2=\"272\" y2=\"133\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"158\" x2=\"272\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"63\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Age</text><text x=\"190\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Number of students served</text><text x=\"63\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">12</text><text x=\"190\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">11</text><text x=\"63\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">13</text><text x=\"190\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">5</text><text x=\"63\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">14</text><text x=\"190\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">7</text><text x=\"63\" y=\"125\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">15</text><text x=\"190\" y=\"125\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">9</text><text x=\"63\" y=\"150\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">16</text><text x=\"190\" y=\"150\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">6</text><text x=\"63\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">17</text><text x=\"190\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">7</text></svg>"
+          },
+          "options": [
+            "\\(26\\frac{2}{3}\\%\\)",
+            "\\(28\\frac{8}{9}\\%\\)",
+            "\\(13\\%\\)",
+            "\\(30\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "Add the students aged \\(16\\) (\\(6\\)) and aged \\(17\\) (\\(7\\)) to get \\(13\\), divide by \\(45\\), and multiply by \\(100\\%\\)!",
+          "keyPoints": [
+            {
+              "text": "aged \\(16\\) or \\(17\\)",
+              "note": "Count \\(= 6 + 7 = 13\\) students out of \\(45\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the frequencies for the highlighted Age \\(16\\) and Age \\(17\\) rows.",
+              "work": "6 + 7 = 13",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 195\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"195\" fill=\"#ffffff\"/><rect x=\"18\" y=\"8\" width=\"254\" height=\"25\" fill=\"#f1f5f9\"/><rect x=\"18\" y=\"133\" width=\"254\" height=\"50\" fill=\"#dbeafe\"/><rect x=\"18\" y=\"8\" width=\"254\" height=\"175\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"108\" y1=\"8\" x2=\"108\" y2=\"183\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"18\" y1=\"33\" x2=\"272\" y2=\"33\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"58\" x2=\"272\" y2=\"58\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"83\" x2=\"272\" y2=\"83\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"108\" x2=\"272\" y2=\"108\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"133\" x2=\"272\" y2=\"133\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"158\" x2=\"272\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"63\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Age</text><text x=\"190\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Number of students served</text><text x=\"63\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">12</text><text x=\"190\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">11</text><text x=\"63\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">13</text><text x=\"190\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">5</text><text x=\"63\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">14</text><text x=\"190\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">7</text><text x=\"63\" y=\"125\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">15</text><text x=\"190\" y=\"125\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">9</text><text x=\"63\" y=\"150\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">16</text><text x=\"190\" y=\"150\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">6</text><text x=\"63\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">17</text><text x=\"190\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">7</text></svg>"
+              }
+            },
+            {
+              "explain": "Write as a fraction of the \\(45\\) total students and multiply by \\(100\\).",
+              "work": "\\frac{13}{45} \\times 100",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 195\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"195\" fill=\"#ffffff\"/><rect x=\"18\" y=\"8\" width=\"254\" height=\"25\" fill=\"#f1f5f9\"/><rect x=\"18\" y=\"133\" width=\"254\" height=\"50\" fill=\"#dbeafe\"/><rect x=\"18\" y=\"8\" width=\"254\" height=\"175\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"108\" y1=\"8\" x2=\"108\" y2=\"183\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"18\" y1=\"33\" x2=\"272\" y2=\"33\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"58\" x2=\"272\" y2=\"58\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"83\" x2=\"272\" y2=\"83\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"108\" x2=\"272\" y2=\"108\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"133\" x2=\"272\" y2=\"133\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"158\" x2=\"272\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"63\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Age</text><text x=\"190\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Number of students served</text><text x=\"63\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">12</text><text x=\"190\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">11</text><text x=\"63\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">13</text><text x=\"190\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">5</text><text x=\"63\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">14</text><text x=\"190\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">7</text><text x=\"63\" y=\"125\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">15</text><text x=\"190\" y=\"125\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">9</text><text x=\"63\" y=\"150\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">16</text><text x=\"190\" y=\"150\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">6</text><text x=\"63\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">17</text><text x=\"190\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">7</text></svg>"
+              }
+            },
+            {
+              "explain": "Simplify by dividing \\(100\\) and \\(45\\) by \\(5\\): \\(\\frac{13 \\times 20}{9} = \\frac{260}{9}\\).",
+              "work": "\\frac{260}{9}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 195\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"195\" fill=\"#ffffff\"/><rect x=\"18\" y=\"8\" width=\"254\" height=\"25\" fill=\"#f1f5f9\"/><rect x=\"18\" y=\"133\" width=\"254\" height=\"50\" fill=\"#dbeafe\"/><rect x=\"18\" y=\"8\" width=\"254\" height=\"175\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"108\" y1=\"8\" x2=\"108\" y2=\"183\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"18\" y1=\"33\" x2=\"272\" y2=\"33\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"58\" x2=\"272\" y2=\"58\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"83\" x2=\"272\" y2=\"83\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"108\" x2=\"272\" y2=\"108\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"133\" x2=\"272\" y2=\"133\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"158\" x2=\"272\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"63\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Age</text><text x=\"190\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Number of students served</text><text x=\"63\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">12</text><text x=\"190\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">11</text><text x=\"63\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">13</text><text x=\"190\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">5</text><text x=\"63\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">14</text><text x=\"190\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">7</text><text x=\"63\" y=\"125\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">15</text><text x=\"190\" y=\"125\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">9</text><text x=\"63\" y=\"150\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">16</text><text x=\"190\" y=\"150\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">6</text><text x=\"63\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">17</text><text x=\"190\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">7</text></svg>"
+              }
+            },
+            {
+              "explain": "Convert to a mixed percentage: \\(260 \\div 9 = 28\\) remainder \\(8\\), giving \\(28\\frac{8}{9}\\%\\) (\\(\\approx 28.9\\%\\)).",
+              "work": "28\\frac{8}{9}\\%",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 195\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"195\" fill=\"#ffffff\"/><rect x=\"18\" y=\"8\" width=\"254\" height=\"25\" fill=\"#f1f5f9\"/><rect x=\"18\" y=\"133\" width=\"254\" height=\"50\" fill=\"#dbeafe\"/><rect x=\"18\" y=\"8\" width=\"254\" height=\"175\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"108\" y1=\"8\" x2=\"108\" y2=\"183\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"18\" y1=\"33\" x2=\"272\" y2=\"33\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"58\" x2=\"272\" y2=\"58\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"83\" x2=\"272\" y2=\"83\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"108\" x2=\"272\" y2=\"108\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"133\" x2=\"272\" y2=\"133\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"158\" x2=\"272\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"63\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Age</text><text x=\"190\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Number of students served</text><text x=\"63\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">12</text><text x=\"190\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">11</text><text x=\"63\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">13</text><text x=\"190\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">5</text><text x=\"63\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">14</text><text x=\"190\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">7</text><text x=\"63\" y=\"125\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">15</text><text x=\"190\" y=\"125\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">9</text><text x=\"63\" y=\"150\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">16</text><text x=\"190\" y=\"150\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">6</text><text x=\"63\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">17</text><text x=\"190\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">7</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t2-b-3",
+          "type": "mc",
+          "stem": "A TV set is advertised with the cash price and terms shown. How much extra is paid for the TV set if it is purchased on terms?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 94\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"94\" fill=\"#ffffff\"/><rect x=\"14\" y=\"10\" width=\"312\" height=\"74\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"170\" y=\"30\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"normal\" fill=\"#1e293b\">Cash Price: $760</text><text x=\"170\" y=\"49\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">OR</text><text x=\"170\" y=\"71\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"normal\" fill=\"#1e293b\">Terms: 15% deposit and $37.50 per month for two years</text></svg>"
+          },
+          "options": [
+            "\\(\\$294\\)",
+            "\\(\\$1014\\)",
+            "\\(\\$140\\)",
+            "\\(\\$254\\)"
+          ],
+          "answer": 3,
+          "hint": "Calculate the total Terms price first: \\(15\\%\\) deposit of \\(\\$760\\) PLUS \\(24\\) monthly payments (2 years!) of \\(\\$37.50\\). Then subtract the Cash Price \\(\\$760\\)!",
+          "keyPoints": [
+            {
+              "text": "purchased on terms",
+              "note": "Terms total \\(= (0.15 \\times 760) + (37.50 \\times 24)\\)."
+            },
+            {
+              "text": "How much extra",
+              "note": "Subtract the Cash Price \\(\\$760\\) from the Terms total."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the \\(15\\%\\) deposit on the \\(\\$760\\) price (highlighted in terms box).",
+              "work": "0.15 \\times 760 = 114",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 94\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"94\" fill=\"#ffffff\"/><rect x=\"14\" y=\"10\" width=\"312\" height=\"74\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"24\" y=\"56\" width=\"292\" height=\"22\" fill=\"#dcfce7\" rx=\"3\"/><text x=\"170\" y=\"30\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"normal\" fill=\"#1e293b\">Cash Price: $760</text><text x=\"170\" y=\"49\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">OR</text><text x=\"170\" y=\"71\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#15803d\">Terms: 15% deposit and $37.50 per month for two years</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the total of \\(2\\) years (\\(24\\) months) of \\(\\$37.50\\) monthly instalments.",
+              "work": "37.50 \\times 24 = 900",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 94\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"94\" fill=\"#ffffff\"/><rect x=\"14\" y=\"10\" width=\"312\" height=\"74\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"24\" y=\"56\" width=\"292\" height=\"22\" fill=\"#dcfce7\" rx=\"3\"/><text x=\"170\" y=\"30\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"normal\" fill=\"#1e293b\">Cash Price: $760</text><text x=\"170\" y=\"49\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">OR</text><text x=\"170\" y=\"71\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#15803d\">Terms: 15% deposit and $37.50 per month for two years</text></svg>"
+              }
+            },
+            {
+              "explain": "Add the deposit and instalments to get the total Terms price.",
+              "work": "114 + 900 = 1014",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 94\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"94\" fill=\"#ffffff\"/><rect x=\"14\" y=\"10\" width=\"312\" height=\"74\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"24\" y=\"56\" width=\"292\" height=\"22\" fill=\"#dcfce7\" rx=\"3\"/><text x=\"170\" y=\"30\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"normal\" fill=\"#1e293b\">Cash Price: $760</text><text x=\"170\" y=\"49\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">OR</text><text x=\"170\" y=\"71\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#15803d\">Terms: 15% deposit and $37.50 per month for two years</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract the Cash Price (\\(\\$760\\), blue) from the Terms total (\\(\\$1014\\)) to find the extra amount paid: \\(\\$254\\).",
+              "work": "1014 - 760 = 254",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 94\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"94\" fill=\"#ffffff\"/><rect x=\"14\" y=\"10\" width=\"312\" height=\"74\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"86\" y=\"14\" width=\"168\" height=\"22\" fill=\"#dbeafe\" rx=\"3\"/><text x=\"170\" y=\"30\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#1d4ed8\">Cash Price: $760</text><text x=\"170\" y=\"49\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">OR</text><text x=\"170\" y=\"71\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"normal\" fill=\"#1e293b\">Terms: 15% deposit and $37.50 per month for two years</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7402,6 +7557,139 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t2-b-5a",
+          "type": "mc",
+          "stem": "Sarah borrows \\(\\$9600\\) to buy a car. The simple interest rate is \\(9.75\\%\\text{ p.a.}\\) and she takes the loan over \\(5\\) years. Find the interest on the loan.",
+          "options": [
+            "\\(\\$936\\)",
+            "\\(\\$4680\\)",
+            "\\(\\$14\\,280\\)",
+            "\\(\\$4920\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the simple interest formula \\(I = P \\times r \\times n\\) with \\(P = 9600\\), \\(r = 0.0975\\), and \\(n = 5\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$9600\\)",
+              "note": "Principal \\(P = 9600\\)."
+            },
+            {
+              "text": "\\(9.75\\%\\text{ p.a.}\\)",
+              "note": "Annual rate \\(r = 0.0975\\)."
+            },
+            {
+              "text": "\\(5\\) years",
+              "note": "Time \\(n = 5\\) years; compute \\(I = Prn\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the simple interest formula \\(I = P \\times r \\times n\\).",
+              "work": "I = Prn"
+            },
+            {
+              "explain": "Convert \\(9.75\\%\\) to a decimal by dividing by \\(100\\): \\(0.0975\\).",
+              "work": "r = 0.0975"
+            },
+            {
+              "explain": "Substitute \\(P = 9600\\), \\(r = 0.0975\\), and \\(n = 5\\).",
+              "work": "I = 9600 \\times 0.0975 \\times 5"
+            },
+            {
+              "explain": "Multiply: \\(9600 \\times 0.0975 = 936\\), then \\(936 \\times 5 = 4680\\), giving \\(\\$4680\\).",
+              "work": "936 \\times 5 = 4680"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t2-b-5b",
+          "type": "mc",
+          "stem": "Sarah borrows \\(\\$9600\\) to buy a car at a simple interest rate of \\(9.75\\%\\text{ p.a.}\\) over \\(5\\) years (interest \\(= \\$4680\\)). Find the total to be repaid.",
+          "options": [
+            "\\(\\$10\\,536\\)",
+            "\\(\\$4680\\)",
+            "\\(\\$14\\,280\\)",
+            "\\(\\$13\\,280\\)"
+          ],
+          "answer": 2,
+          "hint": "The total amount to be repaid is Principal PLUS Interest: \\(A = P + I\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$9600\\)",
+              "note": "Principal \\(P = 9600\\)."
+            },
+            {
+              "text": "total to be repaid",
+              "note": "Add the interest (\\(\\$4680\\)) to the principal (\\(\\$9600\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the total repayment formula: Total \\(= \\text{Principal} + \\text{Interest}\\).",
+              "work": "A = P + I"
+            },
+            {
+              "explain": "Substitute \\(P = 9600\\) and \\(I = 4680\\).",
+              "work": "A = 9600 + 4680"
+            },
+            {
+              "explain": "Add the two amounts together.",
+              "work": "9600 + 4680 = 14280"
+            },
+            {
+              "explain": "Confirm the total to be repaid is \\(\\$14\\,280\\).",
+              "work": "14280"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-7",
+          "type": "mc",
+          "stem": "Kim invests \\(\\$3000\\) at \\(6\\%\\text{ p.a.}\\) simple interest. After a period of time she has earned \\(\\$900\\) interest. How long did she invest her money?",
+          "options": [
+            "\\(5\\text{ years}\\)",
+            "\\(3\\text{ years}\\)",
+            "\\(6\\text{ years}\\)",
+            "\\(15\\text{ years}\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(I = 900\\), \\(P = 3000\\), and \\(r = 0.06\\) into \\(I = P \\times r \\times n\\), and solve for \\(n\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(\\$3000\\) at \\(6\\%\\text{ p.a.}\\) simple interest",
+              "note": "Annual interest \\(= 3000 \\times 0.06 = \\$180\\) per year."
+            },
+            {
+              "text": "earned \\(\\$900\\) interest",
+              "note": "Divide \\(900\\) by \\(180\\) to find the number of years \\(n\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the simple interest formula \\(I = P \\times r \\times n\\).",
+              "work": "I = Prn"
+            },
+            {
+              "explain": "Substitute \\(I = 900\\), \\(P = 3000\\), and \\(r = 0.06\\).",
+              "work": "900 = 3000 \\times 0.06 \\times n"
+            },
+            {
+              "explain": "Multiply \\(3000 \\times 0.06 = 180\\) (the interest earned each year).",
+              "work": "900 = 180n"
+            },
+            {
+              "explain": "Divide \\(900\\) by \\(180\\) to find \\(n = 5\\text{ years}\\).",
+              "work": "n = \\frac{900}{180} = 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8223,6 +8511,49 @@
             {
               "explain": "Divide \\(3975\\) by \\(265\\) (note \\(265 \\times 10 = 2650\\), remaining \\(1325 = 265 \\times 5\\)), giving \\(15\\%\\).",
               "work": "3975 \\div 265 = 15"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-a-5",
+          "type": "mc",
+          "stem": "The price of an item is marked as \\(\\$34\\). If the item is then discounted by \\(10\\%\\), find the discounted price.",
+          "options": [
+            "\\(\\$30.60\\)",
+            "\\(\\$3.40\\)",
+            "\\(\\$31.60\\)",
+            "\\(\\$37.40\\)"
+          ],
+          "answer": 0,
+          "hint": "Find \\(10\\%\\) of \\(\\$34\\) by dividing by \\(10\\) (\\(\\$3.40\\)), then SUBTRACT that discount from \\(\\$34\\).",
+          "keyPoints": [
+            {
+              "text": "marked as \\(\\$34\\)",
+              "note": "Original marked price before discount."
+            },
+            {
+              "text": "discounted by \\(10\\%\\)",
+              "note": "Subtract \\(0.10 \\times 34 = 3.40\\) from \\(34\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the \\(10\\%\\) discount by dividing \\(\\$34\\) by \\(10\\).",
+              "work": "34 \\div 10 = 3.40"
+            },
+            {
+              "explain": "Subtract the \\(\\$3.40\\) discount from the marked price \\(\\$34.00\\).",
+              "work": "34.00 - 3.40"
+            },
+            {
+              "explain": "Compute \\(34 - 3 = 31\\), then \\(31.00 - 0.40 = 30.60\\).",
+              "work": "30.60"
+            },
+            {
+              "explain": "Confirm via \\(90\\%\\) multiplier: \\(0.9 \\times 34 = 30.60\\), giving \\(\\$30.60\\).",
+              "work": "0.9 \\times 34 = 30.60"
             }
           ],
           "timeLimit": 60,
@@ -9889,6 +10220,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-c-2b",
+          "type": "mc",
+          "stem": "Sarah uses \\(33.33\\text{ L}\\) of petrol for her trip, and the original price of petrol is \\(120\\text{ cents}\\) per litre. Find the cost of petrol for this trip if the petrol price increases by \\(15\\%\\) (to the nearest cent).",
+          "options": [
+            "\\(\\$46.00\\)",
+            "\\(\\$40.00\\)",
+            "\\(\\$45.33\\)",
+            "\\(\\$48.00\\)"
+          ],
+          "answer": 0,
+          "hint": "First convert \\(120\\text{ cents/L}\\) to \\(\\$1.20/\\text{L}\\) and increase it by \\(15\\%\\) (\\(\\$1.20 \\times 1.15 = \\$1.38/\\text{L}\\)), then multiply by \\(33.33\\text{ L}\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(120\\text{ cents}\\) per litre",
+              "note": "Original price is \\(\\$1.20/\\text{L}\\)."
+            },
+            {
+              "text": "increases by \\(15\\%\\)",
+              "note": "New price \\(= \\$1.20 \\times 1.15 = \\$1.38/\\text{L}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(120\\text{ cents}\\) to dollars (\\(\\$1.20\\)) and calculate the \\(15\\%\\) price increase.",
+              "work": "1.20 \\times 0.15 = 0.18"
+            },
+            {
+              "explain": "Add the increase to get the new price per litre (or multiply \\(1.20 \\times 1.15\\)).",
+              "work": "1.20 + 0.18 = 1.38"
+            },
+            {
+              "explain": "Multiply the new price per litre (\\(\\$1.38\\)) by the \\(33.33\\text{ L}\\) used.",
+              "work": "33.33 \\times 1.38 = 45.9954"
+            },
+            {
+              "explain": "Round \\(45.9954\\) to the nearest cent (two decimal places): \\(\\$46.00\\).",
+              "work": "45.9954 \\approx 46.00"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -11001,6 +11375,268 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-a-13",
+          "type": "mc",
+          "stem": "A pair of jeans is on sale \\(15\\%\\) off the original price. The sale price is \\(\\$59.80\\). Find to the nearest cent the original price of the jeans.",
+          "options": [
+            "\\(\\$70.35\\)",
+            "\\(\\$68.77\\)",
+            "\\(\\$50.83\\)",
+            "\\(\\$74.80\\)"
+          ],
+          "answer": 0,
+          "hint": "After \\(15\\%\\) off, the sale price \\(\\$59.80\\) equals \\(100\\% - 15\\% = 85\\%\\) of the original price! Divide \\(59.80\\) by \\(0.85\\) (do NOT add \\(15\\%\\) of \\(\\$59.80\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(15\\%\\) off",
+              "note": "Sale price equals \\(100\\% - 15\\% = 85\\%\\) of the original price."
+            },
+            {
+              "text": "sale price is \\(\\$59.80\\)",
+              "note": "Use the unitary method: divide \\(59.80\\) by \\(0.85\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the percentage of the original price that \\(\\$59.80\\) represents after a \\(15\\%\\) discount.",
+              "work": "100 - 15 = 85"
+            },
+            {
+              "explain": "Using the unitary method, \\(85\\%\\) corresponds to \\(\\$59.80\\). Divide by \\(85\\) to find \\(1\\%\\).",
+              "work": "59.80 \\div 85 \\approx 0.703529"
+            },
+            {
+              "explain": "Multiply by \\(100\\) (equivalently compute \\(59.80 \\div 0.85\\)) to find \\(100\\%\\), the original price.",
+              "work": "\\frac{59.80}{0.85} \\approx 70.3529"
+            },
+            {
+              "explain": "Round to the nearest cent (two decimal places): \\(\\$70.35\\).",
+              "work": "59.80 \\div 0.85 \\approx 70.35"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-e-2",
+          "type": "mc",
+          "stem": "Ms Sach bought \\(2\\) pens at different prices then sold them each at \\(\\$1.20\\). The profit on one was \\(20\\%\\) and the loss on the other was \\(20\\%\\). What was the overall gain or loss she made by selling the two pens?",
+          "options": [
+            "A loss of \\(\\$0.20\\)",
+            "No gain or loss (\\(\\$0\\))",
+            "A gain of \\(\\$0.10\\)",
+            "A loss of \\(\\$0.10\\)"
+          ],
+          "answer": 3,
+          "hint": "Be careful: \\(20\\%\\) profit and \\(20\\%\\) loss do NOT cancel out because they are percentages of DIFFERENT cost prices! Find each pen’s original cost price using \\(120\\% = \\$1.20\\) and \\(80\\% = \\$1.20\\).",
+          "keyPoints": [
+            {
+              "text": "sold them each at \\(\\$1.20\\)",
+              "note": "Total selling price \\(= \\$1.20 + \\$1.20 = \\$2.40\\)."
+            },
+            {
+              "text": "profit on one was \\(20\\%\\) and the loss on the other was \\(20\\%\\)",
+              "note": "Cost 1 \\(= 1.20 \\div 1.2 = \\$1.00\\); Cost 2 \\(= 1.20 \\div 0.8 = \\$1.50\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "For the pen sold at a \\(20\\%\\) profit, \\(\\$1.20\\) equals \\(120\\%\\) of its cost price. Divide by \\(1.2\\).",
+              "work": "1.20 \\div 1.2 = 1.00"
+            },
+            {
+              "explain": "For the pen sold at a \\(20\\%\\) loss, \\(\\$1.20\\) equals \\(80\\%\\) of its cost price. Divide by \\(0.8\\).",
+              "work": "1.20 \\div 0.8 = 1.50"
+            },
+            {
+              "explain": "Add the two cost prices to find total cost, and compare with total selling price (\\(1.20 + 1.20 = 2.40\\)).",
+              "work": "1.00 + 1.50 = 2.50"
+            },
+            {
+              "explain": "Since total cost (\\(\\$2.50\\)) exceeds total sales (\\(\\$2.40\\)), she made an overall loss of \\(\\$0.10\\) (\\(10\\text{ cents}\\)).",
+              "work": "2.50 - 2.40 = 0.10"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t2-b-2",
+          "type": "mc",
+          "stem": "John buys a lounge suite for \\(\\$720\\) including GST. Find the original cost of the lounge suite before the GST was added (to the nearest cent).",
+          "options": [
+            "\\(\\$660.00\\)",
+            "\\(\\$648.00\\)",
+            "\\(\\$654.55\\)",
+            "\\(\\$792.00\\)"
+          ],
+          "answer": 2,
+          "hint": "Remember GST is \\(10\\%\\), so the GST-inclusive price \\(\\$720\\) represents \\(110\\%\\)! Do NOT subtract \\(10\\%\\) of \\(\\$720\\); divide \\(720\\) by \\(1.1\\) instead.",
+          "keyPoints": [
+            {
+              "text": "\\(\\$720\\) including GST",
+              "note": "\\(\\$720\\) equals \\(110\\%\\) of the pre-GST price."
+            },
+            {
+              "text": "before the GST was added",
+              "note": "Divide \\(720\\) by \\(1.1\\) (or divide by \\(11\\) and multiply by \\(10\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise that with \\(10\\%\\) GST included, \\(\\$720\\) represents \\(100\\% + 10\\% = 110\\%\\).",
+              "work": "100 + 10 = 110"
+            },
+            {
+              "explain": "Divide \\(720\\) by \\(1.1\\) (equivalently \\(\\frac{720}{110} \\times 100\\)) to find \\(100\\%\\).",
+              "work": "720 \\div 1.1 = 654.5454..."
+            },
+            {
+              "explain": "Check the third decimal digit (\\(5 \\ge 5\\)) and round up to the nearest cent.",
+              "work": "654.5454... \\approx 654.55"
+            },
+            {
+              "explain": "Confirm: \\(654.55 \\times 1.1 = 720.005 \\approx \\$720\\).",
+              "work": "654.55"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t2-b-4",
+          "type": "mc",
+          "stem": "Morgan and Kim put the same amount of money into different investments for one year. Morgan’s investments increased by \\(8\\%\\). Kim’s investments decreased by \\(7\\%\\). The difference in value of their investments was \\(\\$750\\) after the one year. Find the original amount of money that each invested.",
+          "options": [
+            "\\(\\$5000\\)",
+            "\\(\\$7500\\)",
+            "\\(\\$500\\)",
+            "\\(\\$10\\,000\\)"
+          ],
+          "answer": 0,
+          "hint": "Morgan ends with \\(108\\%\\) and Kim ends with \\(93\\%\\). The difference between them is \\(108\\% - 93\\% = 15\\%\\) (notice \\(8\\% + 7\\% = 15\\%\\)!). So \\(15\\% = \\$750\\)!",
+          "keyPoints": [
+            {
+              "text": "increased by \\(8\\%\\)",
+              "note": "Morgan’s final value is \\(108\\%\\) of the original investment."
+            },
+            {
+              "text": "decreased by \\(7\\%\\)",
+              "note": "Kim’s final value is \\(93\\%\\) of the original investment."
+            },
+            {
+              "text": "difference in value of their investments was \\(\\$750\\)",
+              "note": "\\(108\\% - 93\\% = 15\\%\\) equals \\(\\$750\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express both final values as percentages of the original amount: Morgan \\(= 100\\% + 8\\% = 108\\%\\), Kim \\(= 100\\% - 7\\% = 93\\%\\).",
+              "work": "108 - 93 = 15"
+            },
+            {
+              "explain": "Match this \\(15\\%\\) difference to \\(\\$750\\). Divide by \\(15\\) to find \\(1\\%\\).",
+              "work": "750 \\div 15 = 50"
+            },
+            {
+              "explain": "Multiply \\(1\\%\\) (\\(\\$50\\)) by \\(100\\) to find the \\(100\\%\\) original investment.",
+              "work": "50 \\times 100 = 5000"
+            },
+            {
+              "explain": "Check: Morgan \\(= \\$5400\\), Kim \\(= \\$4650\\), difference \\(= 5400 - 4650 = \\$750\\).",
+              "work": "5400 - 4650 = 750"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-5",
+          "type": "mc",
+          "stem": "A computer costs \\(\\$1650\\), including \\(10\\%\\) GST. How much GST is included when purchasing the computer?",
+          "options": [
+            "\\(\\$1500\\)",
+            "\\(\\$165\\)",
+            "\\(\\$150\\)",
+            "\\(\\$165.50\\)"
+          ],
+          "answer": 2,
+          "hint": "The \\(\\$1650\\) price includes \\(10\\%\\) GST, so it represents \\(110\\%\\)! Do NOT take \\(10\\%\\) of \\(\\$1650\\); divide \\(1650\\) by \\(11\\) to find \\(10\\%\\) (the GST)!",
+          "keyPoints": [
+            {
+              "text": "\\(\\$1650\\), including \\(10\\%\\) GST",
+              "note": "\\(\\$1650\\) equals \\(110\\%\\) of the pre-GST price."
+            },
+            {
+              "text": "How much GST",
+              "note": "Divide \\(1650\\) by \\(11\\) to find \\(10\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise that the GST-inclusive price represents \\(100\\% + 10\\% = 110\\%\\).",
+              "work": "100 + 10 = 110"
+            },
+            {
+              "explain": "Use the unitary method: divide \\(110\\%\\) by \\(11\\) to find \\(10\\%\\) (the GST).",
+              "work": "110 \\div 11 = 10"
+            },
+            {
+              "explain": "Divide \\(1650\\) by \\(11\\) to find the GST amount.",
+              "work": "1650 \\div 11 = 150"
+            },
+            {
+              "explain": "Check: pre-GST \\(\\$1500 + 10\\%\\) GST (\\(\\$150\\)) \\(= \\$1650\\).",
+              "work": "1500 + 150 = 1650"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-11",
+          "type": "mc",
+          "stem": "A store reduces their prices by \\(25\\%\\), then further discounts their prices by \\(20\\%\\). By what percentage would they have to increase their prices to return to the initial value?",
+          "options": [
+            "\\(66\\frac{2}{3}\\%\\)",
+            "\\(45\\%\\)",
+            "\\(40\\%\\)",
+            "\\(60\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Test with \\(\\$100\\): after \\(25\\%\\) off it becomes \\(\\$75\\), then after \\(20\\%\\) off \\(\\$75\\) it becomes \\(\\$60\\)! To return from \\(\\$60\\) to \\(\\$100\\), you must increase by \\(\\$40\\) out of \\(\\$60\\)!",
+          "keyPoints": [
+            {
+              "text": "reduces their prices by \\(25\\%\\), then further discounts their prices by \\(20\\%\\)",
+              "note": "Combined multiplier \\(= 0.75 \\times 0.80 = 0.60\\) (\\(60\\%\\) of initial value)."
+            },
+            {
+              "text": "increase their prices to return to the initial value",
+              "note": "Increase needed is \\(40\\%\\) of original divided by \\(60\\%\\): \\(\\frac{40}{60} \\times 100\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the initial price be \\(100\\). After a \\(25\\%\\) reduction, multiply by \\(0.75\\).",
+              "work": "100 \\times 0.75 = 75"
+            },
+            {
+              "explain": "After a further \\(20\\%\\) discount, multiply by \\(0.80\\).",
+              "work": "75 \\times 0.80 = 60"
+            },
+            {
+              "explain": "To return from \\(60\\) back to \\(100\\), the required increase is \\(100 - 60 = 40\\) on a base of \\(60\\).",
+              "work": "\\frac{40}{60} = \\frac{2}{3}"
+            },
+            {
+              "explain": "Convert \\(\\frac{2}{3}\\) to a percentage: \\(\\frac{2}{3} \\times 100\\% = 66\\frac{2}{3}\\%\\) (\\(66.\\overline{6}\\%\\)).",
+              "work": "\\frac{2}{3} \\times 100 = 66\\frac{2}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -11447,6 +12083,139 @@
             {
               "explain": "Divide by \\(0.16\\) to find \\(x = 625\\), and add \\(10\\,000\\) for the second investment (\\(10\\,625\\)).",
               "work": "x = \\frac{100}{0.16} = 625, \\quad x + 10000 = 10625"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t2-b-6",
+          "type": "mc",
+          "stem": "\\(\\$2450\\) is borrowed over \\(7\\) months. If \\(\\$2789\\) is repaid, find the simple interest rate per annum, correct to one decimal place.",
+          "options": [
+            "\\(21.5\\%\\)",
+            "\\(13.8\\%\\)",
+            "\\(1.98\\%\\)",
+            "\\(23.7\\%\\)"
+          ],
+          "answer": 3,
+          "hint": "First find the interest paid (\\(2789 - 2450 = \\$339\\)). Convert \\(7\\) months into YEARS (\\(\\frac{7}{12}\\)) so your rate is per annum! Then solve \\(339 = 2450 \\times r \\times \\frac{7}{12}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(7\\) months",
+              "note": "Convert time to years: \\(n = \\frac{7}{12}\\)."
+            },
+            {
+              "text": "\\(\\$2789\\) is repaid",
+              "note": "Interest \\(I = 2789 - 2450 = \\$339\\)."
+            },
+            {
+              "text": "rate per annum",
+              "note": "Solve \\(r = \\frac{I}{P \\times n} \\times 100\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract the principal from the total repaid to find the interest earned.",
+              "work": "I = 2789 - 2450 = 339"
+            },
+            {
+              "explain": "Convert \\(7\\) months into years since the rate is per annum: \\(n = \\frac{7}{12}\\).",
+              "work": "n = \\frac{7}{12}"
+            },
+            {
+              "explain": "Rearrange \\(I = Prn\\) to solve for annual rate \\(r\\) as a percentage.",
+              "work": "r = \\frac{339}{2450 \\times \\frac{7}{12}} \\times 100 = \\frac{339 \\times 12}{2450 \\times 7} \\times 100"
+            },
+            {
+              "explain": "Evaluate \\(\\frac{406800}{17150} \\approx 23.7201\\) and round to one decimal place: \\(23.7\\%\\).",
+              "work": "23.7201 \\approx 23.7\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t2-b-7",
+          "type": "mc",
+          "stem": "\\(\\$250\\,000\\) is invested for \\(3\\) years at \\(12\\%\\text{ p.a.}\\) compounding yearly. How much is the investment worth at the end of \\(3\\) years?",
+          "options": [
+            "\\(\\$351\\,232\\)",
+            "\\(\\$340\\,000\\)",
+            "\\(\\$313\\,600\\)",
+            "\\(\\$350\\,000\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the compound interest formula \\(A = P(1 + r)^n\\) with \\(P = 250\\,000\\), \\(r = 0.12\\), and \\(n = 3\\)!",
+          "keyPoints": [
+            {
+              "text": "compounding yearly",
+              "note": "Use \\(A = P(1 + r)^n\\) instead of simple interest."
+            },
+            {
+              "text": "\\(3\\) years at \\(12\\%\\text{ p.a.}\\)",
+              "note": "Compute \\(250\\,000 \\times (1.12)^3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the compound interest formula \\(A = P(1 + r)^n\\).",
+              "work": "A = P(1 + r)^n"
+            },
+            {
+              "explain": "Substitute \\(P = 250\\,000\\), \\(r = 0.12\\), and \\(n = 3\\).",
+              "work": "A = 250000(1 + 0.12)^3 = 250000(1.12)^3"
+            },
+            {
+              "explain": "Compute \\((1.12)^3 = 1.12 \\times 1.12 \\times 1.12 = 1.404928\\).",
+              "work": "1.12^3 = 1.404928"
+            },
+            {
+              "explain": "Multiply by \\(250\\,000\\) to find the final value: \\(\\$351\\,232\\).",
+              "work": "250000 \\times 1.404928 = 351232"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t2-8",
+          "type": "mc",
+          "stem": "Ben invests \\(\\$5000\\) into an account earning \\(4\\%\\text{ p.a.}\\) compound interest. How much interest is earned after \\(6\\) years (to the nearest cent)?",
+          "options": [
+            "\\(\\$6326.60\\)",
+            "\\(\\$1326.60\\)",
+            "\\(\\$1200.00\\)",
+            "\\(\\$1265.32\\)"
+          ],
+          "answer": 1,
+          "hint": "First find the final amount using \\(A = P(1 + r)^n = 5000(1.04)^6\\), then SUBTRACT the original \\(\\$5000\\) principal to find the INTEREST earned!",
+          "keyPoints": [
+            {
+              "text": "\\(\\$5000\\) into an account earning \\(4\\%\\text{ p.a.}\\) compound interest",
+              "note": "Final amount \\(A = 5000(1.04)^6 \\approx \\$6326.60\\)."
+            },
+            {
+              "text": "How much interest is earned after \\(6\\) years",
+              "note": "Interest \\(I = A - P\\) (subtract \\(\\$5000\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the compound interest amount formula \\(A = P(1 + r)^n\\).",
+              "work": "A = 5000(1 + 0.04)^6"
+            },
+            {
+              "explain": "Evaluate \\((1.04)^6 \\approx 1.265319\\) and multiply by \\(5000\\).",
+              "work": "A = 5000 \\times 1.265319 = 6326.595..."
+            },
+            {
+              "explain": "Round the final amount to the nearest cent: \\(\\$6326.60\\).",
+              "work": "A \\approx 6326.60"
+            },
+            {
+              "explain": "Subtract the original \\(\\$5000\\) principal to find the compound interest earned: \\(\\$1326.60\\).",
+              "work": "I = 6326.60 - 5000 = 1326.60"
             }
           ],
           "timeLimit": 60,
