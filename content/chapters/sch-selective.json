@@ -94608,6 +94608,1191 @@
           "accepted": [
             "78"
           ]
+        },
+        {
+          "id": "sch-sel-tp13-a1",
+          "type": "mc",
+          "stem": "Jean has \\(\\$20\\) and spends \\(25\\%\\) of it on a movie and \\(60\\%\\) on a T-shirt. How much money does she have left?",
+          "options": [
+            "\\(\\$17\\)",
+            "\\(\\$6\\)",
+            "\\(\\$5\\)",
+            "\\(\\$3\\)"
+          ],
+          "answer": 3,
+          "hint": "Find the percentage left.",
+          "steps": [
+            {
+              "explain": "\\(100\\%-25\\%-60\\%=15\\%\\) is left.",
+              "work": ""
+            },
+            {
+              "explain": "\\(0.15\\times20=\\$3\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Average multiple choice",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-tp13-a2",
+          "type": "mc",
+          "stem": "One third of a bottle can hold 400 mL of water. How much water will the bottle hold when it is \\(75\\%\\) full?",
+          "options": [
+            "900 mL",
+            "600 mL",
+            "1200 mL",
+            "1000 mL"
+          ],
+          "answer": 0,
+          "hint": "Find the capacity of the whole bottle.",
+          "steps": [
+            {
+              "explain": "Capacity \\(=3\\times400=1200\\text{ mL}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(0.75\\times1200=900\\text{ mL}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Average multiple choice",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-tp13-a3",
+          "type": "mc",
+          "stem": "Peter's father offers to pay \\(\\dfrac{3}{5}\\) of the cost of a new bicycle. If the bike costs \\(\\$180\\), how much does Peter have to pay?",
+          "options": [
+            "\\(\\$54\\)",
+            "\\(\\$72\\)",
+            "\\(\\$30\\)",
+            "\\(\\$108\\)"
+          ],
+          "answer": 1,
+          "hint": "Peter pays the rest.",
+          "steps": [
+            {
+              "explain": "Peter pays \\(1-\\dfrac{3}{5}=\\dfrac{2}{5}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{2}{5}\\times180=\\$72\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Average multiple choice",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-tp13-a4",
+          "type": "mc",
+          "stem": "Jenny saves \\(\\dfrac{2}{3}\\) of her weekly pocket money. Of the remainder she spends \\(\\dfrac{1}{4}\\) on ice-cream. What fraction of the total pocket money does she spend on ice-cream?",
+          "options": [
+            "\\(\\dfrac{1}{12}\\)",
+            "\\(\\dfrac{1}{3}\\)",
+            "\\(\\dfrac{1}{8}\\)",
+            "\\(\\dfrac{1}{6}\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the remainder first.",
+          "steps": [
+            {
+              "explain": "Remainder \\(=1-\\dfrac{2}{3}=\\dfrac{1}{3}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{1}{4}\\times\\dfrac{1}{3}=\\dfrac{1}{12}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Average multiple choice",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-tp13-a5",
+          "type": "mc",
+          "stem": "\\(\\$36\\) is divided between Jane and Peter so that Jane gets twice as much as Peter. How much does Jane get?",
+          "options": [
+            "\\(\\$27\\)",
+            "\\(\\$18\\)",
+            "\\(\\$24\\)",
+            "\\(\\$12\\)"
+          ],
+          "answer": 2,
+          "hint": "Peter has 1 part and Jane has 2 parts.",
+          "steps": [
+            {
+              "explain": "\\(3\\) parts \\(=36\\), so \\(1\\) part \\(=\\$12\\).",
+              "work": ""
+            },
+            {
+              "explain": "Jane \\(=2\\times12=\\$24\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Average multiple choice",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-tp13-a6",
+          "type": "mc",
+          "stem": "\\(\\$240\\) is shared between Paul, Fiona and Gayle. Paul receives twice as much as Fiona, and Fiona receives three times as much as Gayle. How much money does Fiona receive?",
+          "options": [
+            "\\(\\$90\\)",
+            "\\(\\$48\\)",
+            "\\(\\$60\\)",
+            "\\(\\$72\\)"
+          ],
+          "answer": 3,
+          "hint": "Gayle has 1 part.",
+          "steps": [
+            {
+              "explain": "Gayle \\(=1\\) part, Fiona \\(=3\\) parts, Paul \\(=6\\) parts: \\(10\\) parts \\(=240\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(1\\) part \\(=24\\), so Fiona \\(=3\\times24=\\$72\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Average multiple choice",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-tp13-a7",
+          "type": "mc",
+          "stem": "\\(\\$78\\) was saved and then divided so that the brother receives \\(\\$46\\) less than 3 times the amount his sister receives. How much does the brother receive?",
+          "options": [
+            "\\(\\$31\\)",
+            "\\(\\$43\\)",
+            "\\(\\$35\\)",
+            "\\(\\$47\\)"
+          ],
+          "answer": 3,
+          "hint": "Add the 46 back to the total.",
+          "steps": [
+            {
+              "explain": "Brother \\(+\\) sister \\(=78\\), and brother \\(=3\\times\\text{sister}-46\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(4\\times\\text{sister}=78+46=124\\), so sister \\(=\\$31\\) and brother \\(=78-31=\\$47\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Average multiple choice",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-tp13-a8",
+          "type": "mc",
+          "stem": "It takes 3 people 4 hours to paint a room. How long will it take 2 people to paint the same room?",
+          "options": [
+            "4 h 30 min",
+            "6 h",
+            "2 h 40 min",
+            "5 h"
+          ],
+          "answer": 1,
+          "hint": "Find the total person-hours.",
+          "steps": [
+            {
+              "explain": "\\(3\\times4=12\\) person-hours.",
+              "work": ""
+            },
+            {
+              "explain": "\\(12\\div2=6\\text{ hours}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Average multiple choice",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-tp13-a9",
+          "type": "mc",
+          "stem": "26 workers are needed for 15 days to complete a job. If the job must be completed in 13 days, how many workers must be added?",
+          "options": [
+            "30",
+            "10",
+            "4",
+            "23"
+          ],
+          "answer": 2,
+          "hint": "Find the total worker-days.",
+          "steps": [
+            {
+              "explain": "\\(26\\times15=390\\) worker-days.",
+              "work": ""
+            },
+            {
+              "explain": "\\(390\\div13=30\\) workers, so \\(30-26=4\\) more.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Average multiple choice",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-tp13-a10",
+          "type": "mc",
+          "stem": "A 2 km stretch of road can be paved by 6 men in 5 hours. How long will it take 5 men to pave a 1 km stretch of the same road?",
+          "options": [
+            "3 h",
+            "2.1 h",
+            "6 h",
+            "2.5 h"
+          ],
+          "answer": 0,
+          "hint": "Find the man-hours for 1 km.",
+          "steps": [
+            {
+              "explain": "\\(2\\text{ km}\\) takes \\(6\\times5=30\\) man-hours, so \\(1\\text{ km}\\) takes \\(15\\) man-hours.",
+              "work": ""
+            },
+            {
+              "explain": "\\(15\\div5=3\\text{ hours}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Average multiple choice",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-tp13-e1",
+          "type": "mc",
+          "stem": "Steve is taxed one third of his weekly wages. He saves one eighth of what is left after tax. If he saves \\(\\$40\\) per week, how much does he earn each week before he is taxed?",
+          "options": [
+            "\\(\\$480\\)",
+            "\\(\\$280\\)",
+            "\\(\\$320\\)",
+            "\\(\\$576\\)"
+          ],
+          "answer": 0,
+          "hint": "Find what fraction of his wages he saves.",
+          "steps": [
+            {
+              "explain": "After tax he has \\(\\dfrac{2}{3}\\) left.",
+              "work": ""
+            },
+            {
+              "explain": "He saves \\(\\dfrac{1}{8}\\times\\dfrac{2}{3}=\\dfrac{1}{12}\\) of his wages, so \\(40\\times12=\\$480\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Extension multiple choice",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-tp13-e2",
+          "type": "mc",
+          "stem": "Side AC is three fifths the length of side AB, and is \\(23.1\\text{ m}\\). Side AB is seven ninths of side BC. Find the length of BC.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"170,30 70,150 290,150\" fill=\"#e0f2fe\" fill-opacity=\".6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><text x=\"170.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >A</text><text x=\"60.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >B</text><text x=\"300.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >C</text><text x=\"245.0\" y=\"82.0\" text-anchor=\"start\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >23.1 m</text></svg>"
+          },
+          "options": [
+            "\\(51.5\\text{ m}\\)",
+            "\\(38.5\\text{ m}\\)",
+            "\\(43.5\\text{ m}\\)",
+            "\\(49.5\\text{ m}\\)"
+          ],
+          "answer": 3,
+          "hint": "Work from AC to AB to BC.",
+          "steps": [
+            {
+              "explain": "\\(AB=23.1\\div\\dfrac{3}{5}=38.5\\text{ m}\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"170,30 70,150 290,150\" fill=\"#e0f2fe\" fill-opacity=\".6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><text x=\"170.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >A</text><text x=\"60.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >B</text><text x=\"300.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >C</text><line x1=\"170.0\" y1=\"30.0\" x2=\"290.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"4\"/><text x=\"245.0\" y=\"82.0\" text-anchor=\"start\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >23.1 m</text><text x=\"104.0\" y=\"86.0\" text-anchor=\"end\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >AB = 38.5 m</text></svg>"
+              }
+            },
+            {
+              "explain": "\\(BC=38.5\\div\\dfrac{7}{9}=49.5\\text{ m}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Extension multiple choice",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-tp13-e3",
+          "type": "mc",
+          "stem": "A ball bounces \\(70\\%\\) of the height from which it was dropped. If it bounced 98 cm on the second bounce, what was the height from which it was dropped?",
+          "options": [
+            "200 cm",
+            "238 cm",
+            "140 cm",
+            "480.2 cm"
+          ],
+          "answer": 0,
+          "hint": "Each bounce is 70% of the previous height.",
+          "steps": [
+            {
+              "explain": "After two bounces the height is \\(0.7\\times0.7=0.49\\) of the original.",
+              "work": ""
+            },
+            {
+              "explain": "\\(98\\div0.49=200\\text{ cm}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Extension multiple choice",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-tp13-e4",
+          "type": "mc",
+          "stem": "A triangle ABC has an angle B which is 1.5 times larger than angle C, and angle A is twice the size of angle C. How many degrees is angle A?",
+          "options": [
+            "\\(40^\\circ\\)",
+            "\\(90^\\circ\\)",
+            "\\(80^\\circ\\)",
+            "\\(60^\\circ\\)"
+          ],
+          "answer": 2,
+          "hint": "Write every angle in terms of C.",
+          "steps": [
+            {
+              "explain": "\\(A=2C\\), \\(B=1.5C\\), so \\(A+B+C=4.5C=180^\\circ\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(C=40^\\circ\\), so \\(A=2\\times40^\\circ=80^\\circ\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Extension multiple choice",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-tp13-e5",
+          "type": "mc",
+          "stem": "Jenny is 4 years younger than Bert. 5 times Jenny's age plus 3 times Bert's age is 84. What is the age of Bert?",
+          "options": [
+            "9",
+            "13",
+            "18",
+            "8"
+          ],
+          "answer": 1,
+          "hint": "Write Jenny's age using Bert's.",
+          "steps": [
+            {
+              "explain": "Jenny \\(=B-4\\), so \\(5(B-4)+3B=84\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(8B-20=84\\), so \\(B=13\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Extension multiple choice",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-tp13-e6",
+          "type": "mc",
+          "stem": "Melinda had \\(\\$2600\\) and April had \\(\\$1500\\) when they went to Bali. Between them they spent \\(\\$2900\\). If Melinda finished up with twice as much as April, how much did April spend?",
+          "options": [
+            "\\(\\$1800\\)",
+            "\\(\\$1200\\)",
+            "\\(\\$900\\)",
+            "\\(\\$1100\\)"
+          ],
+          "answer": 3,
+          "hint": "Find what they had left.",
+          "steps": [
+            {
+              "explain": "Total left \\(=2600+1500-2900=\\$1200\\).",
+              "work": ""
+            },
+            {
+              "explain": "Melinda has twice April's amount: April \\(=\\$400\\), so April spent \\(1500-400=\\$1100\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Extension multiple choice",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-tp13-e7",
+          "type": "mc",
+          "stem": "If a certain number is added to the denominator of \\(\\dfrac{153}{215}\\), the answer is \\(\\dfrac{3}{5}\\). Find the number.",
+          "options": [
+            "50",
+            "40",
+            "51",
+            "45"
+          ],
+          "answer": 1,
+          "hint": "Find the new denominator.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{153}{\\text{new denominator}}=\\dfrac{3}{5}\\), so the new denominator is \\(153\\div3\\times5=255\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(255-215=40\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Extension multiple choice",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-tp13-e8",
+          "type": "mc",
+          "stem": "6 builders worked 8 hours a day for 10 days to complete a job. If 8 builders worked 6 hours a day for 3 days, the remaining work has to be completed by 6 builders in 8 days. How many hours does each builder need to work each day?",
+          "options": [
+            "7 hours",
+            "5 hours",
+            "6 hours",
+            "8 hours"
+          ],
+          "answer": 0,
+          "hint": "Use builder-hours.",
+          "steps": [
+            {
+              "explain": "Whole job \\(=6\\times8\\times10=480\\) builder-hours; done \\(=8\\times6\\times3=144\\).",
+              "work": ""
+            },
+            {
+              "explain": "Remaining \\(=336\\) builder-hours; \\(336\\div(6\\times8)=7\\text{ hours}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Extension multiple choice",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-tp13-e9",
+          "type": "mc",
+          "stem": "One garden hose can fill a pond in 4 hours, another hose can fill the same pond in 3 hours. What fraction of the pond can be filled in 1 hour by the two hoses together?",
+          "options": [
+            "\\(\\dfrac{1}{12}\\)",
+            "\\(\\dfrac{1}{7}\\)",
+            "\\(\\dfrac{7}{12}\\)",
+            "\\(\\dfrac{2}{7}\\)"
+          ],
+          "answer": 2,
+          "hint": "Find what each hose fills in 1 hour.",
+          "steps": [
+            {
+              "explain": "Hose 1 fills \\(\\dfrac{1}{4}\\) and hose 2 fills \\(\\dfrac{1}{3}\\) in one hour.",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{1}{4}+\\dfrac{1}{3}=\\dfrac{3}{12}+\\dfrac{4}{12}=\\dfrac{7}{12}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Extension multiple choice",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-tp13-s1",
+          "type": "short",
+          "stem": "32 L of water is poured into a water tank. If \\(\\dfrac{2}{3}\\) is filled with water, how much water does the tank hold?",
+          "answer": "\\(48\\text{ L}\\)",
+          "hint": "Two thirds of the tank is 32 L.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{1}{3}\\) of the tank \\(=32\\div2=16\\text{ L}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Whole tank \\(=3\\times16=48\\text{ L}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Average short answer",
+            "number": 1
+          },
+          "accepted": [
+            "48",
+            "48 L"
+          ]
+        },
+        {
+          "id": "sch-sel-tp13-s2",
+          "type": "short",
+          "stem": "\\(\\dfrac{1}{4}\\) of a book was read on the first day, \\(\\dfrac{2}{5}\\) was read on the following day, and 84 pages remained unread. How many pages in the book?",
+          "answer": "240",
+          "hint": "Find the fraction left unread.",
+          "steps": [
+            {
+              "explain": "Read \\(=\\dfrac{1}{4}+\\dfrac{2}{5}=\\dfrac{13}{20}\\), so \\(\\dfrac{7}{20}\\) is unread.",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{7}{20}=84\\), so \\(\\dfrac{1}{20}=12\\) and the book has \\(240\\) pages.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Average short answer",
+            "number": 2
+          },
+          "accepted": [
+            "240"
+          ]
+        },
+        {
+          "id": "sch-sel-tp13-s3",
+          "type": "short",
+          "stem": "Mrs Jackson owns a confectionary store. Peter and Nick helped her to unload a delivery of 20 boxes of chocolate. As payment for their help, Mrs Jackson gave them two thirds of one box. If the value of the share that the boys received was \\(\\$14.20\\), what is the value of Mrs Jackson's remaining chocolate?",
+          "answer": "\\(\\$411.80\\)",
+          "hint": "Find the value of one box first.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{2}{3}\\) of a box \\(=\\$14.20\\), so a box \\(=\\$21.30\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(20\\times21.30-14.20=426-14.20=\\$411.80\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Average short answer",
+            "number": 3
+          },
+          "accepted": [
+            "$411.80",
+            "411.80"
+          ]
+        },
+        {
+          "id": "sch-sel-tp13-s4",
+          "type": "short",
+          "stem": "Charlotte has a pile of paper sheets. She used 2 sheets plus \\(40\\%\\) of the pile, and 16 sheets remain. How many sheets did Charlotte begin with?",
+          "answer": "30",
+          "hint": "Work backwards.",
+          "steps": [
+            {
+              "explain": "Before using the \\(2\\) sheets there were \\(16+2=18\\) sheets, and these are \\(60\\%\\) of the pile.",
+              "work": ""
+            },
+            {
+              "explain": "\\(1\\%=0.3\\), so the pile \\(=30\\) sheets.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Average short answer",
+            "number": 4
+          },
+          "accepted": [
+            "30"
+          ]
+        },
+        {
+          "id": "sch-sel-tp13-s5",
+          "type": "short",
+          "stem": "\\(\\$990\\) is shared between Peter, Paul and Mary. Mary receives three times as much as Peter, and Peter receives twice as much as Paul. How much money does each person get?",
+          "answer": "Paul \\(\\$110\\), Peter \\(\\$220\\), Mary \\(\\$660\\)",
+          "hint": "Paul has 1 part.",
+          "steps": [
+            {
+              "explain": "Paul \\(=1\\) part, Peter \\(=2\\) parts, Mary \\(=6\\) parts: \\(9\\) parts \\(=990\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(1\\) part \\(=\\$110\\): Paul \\(\\$110\\), Peter \\(\\$220\\), Mary \\(\\$660\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Average short answer",
+            "number": 5
+          },
+          "accepted": [
+            "Paul $110, Peter $220, Mary $660",
+            "110, 220, 660"
+          ]
+        },
+        {
+          "id": "sch-sel-tp13-s6",
+          "type": "short",
+          "stem": "\\(\\$17\\) is shared between Kelly, Anita and Jodie. Kelly receives \\(\\$2.50\\) more than Anita and Anita received 40c less than Jodie. How much money did Kelly receive?",
+          "answer": "\\(\\$7.20\\)",
+          "hint": "Write everyone's share in terms of Anita's.",
+          "steps": [
+            {
+              "explain": "Kelly \\(=A+2.50\\), Jodie \\(=A+0.40\\), so \\(3A+2.90=17\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(A=\\$4.70\\), so Kelly \\(=4.70+2.50=\\$7.20\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Average short answer",
+            "number": 6
+          },
+          "accepted": [
+            "$7.20",
+            "7.20"
+          ]
+        },
+        {
+          "id": "sch-sel-tp13-s7",
+          "type": "short",
+          "stem": "The sum of a numerator and denominator is 143. When simplified the fraction equals \\(\\dfrac{4}{7}\\). Find the fraction.",
+          "answer": "\\(\\dfrac{52}{91}\\)",
+          "hint": "The numerator is 4 parts and the denominator is 7 parts.",
+          "steps": [
+            {
+              "explain": "\\(4+7=11\\) parts \\(=143\\), so \\(1\\) part \\(=13\\).",
+              "work": ""
+            },
+            {
+              "explain": "The fraction is \\(\\dfrac{4\\times13}{7\\times13}=\\dfrac{52}{91}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Average short answer",
+            "number": 7
+          },
+          "accepted": [
+            "52/91"
+          ]
+        },
+        {
+          "id": "sch-sel-tp13-s8",
+          "type": "short",
+          "stem": "Kirsten receives 4 times the amount of pocket money Bailey receives. If Kirsten gave \\(\\$3\\) of her pocket money to Bailey, they would have equal amounts of money. How much does Kirsten receive to begin with?",
+          "answer": "\\(\\$8\\)",
+          "hint": "Work backwards from the equal amounts.",
+          "steps": [
+            {
+              "explain": "After the gift they are equal, so before it Kirsten had \\(\\$6\\) more than Bailey: \\(4B-B=6\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(B=\\$2\\), so Kirsten \\(=4\\times2=\\$8\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Average short answer",
+            "number": 8
+          },
+          "accepted": [
+            "$8",
+            "8"
+          ]
+        },
+        {
+          "id": "sch-sel-tp13-s9",
+          "type": "short",
+          "stem": "Seven men can build a garage in 54 hours. How quickly can the same garage be built by nine men?",
+          "answer": "\\(42\\text{ hours}\\)",
+          "hint": "Find the total man-hours.",
+          "steps": [
+            {
+              "explain": "\\(7\\times54=378\\) man-hours.",
+              "work": ""
+            },
+            {
+              "explain": "\\(378\\div9=42\\text{ hours}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Average short answer",
+            "number": 9
+          },
+          "accepted": [
+            "42",
+            "42 hours"
+          ]
+        },
+        {
+          "id": "sch-sel-tp13-s10",
+          "type": "short",
+          "stem": "Three men paint half a house in 1 day. How long will it take 5 men to paint the whole house?",
+          "answer": "\\(1\\dfrac{1}{5}\\) days (\\(1.2\\) days)",
+          "hint": "Find how long 3 men need for the whole house.",
+          "steps": [
+            {
+              "explain": "\\(3\\) men paint the whole house in \\(2\\) days: \\(6\\) man-days.",
+              "work": ""
+            },
+            {
+              "explain": "\\(6\\div5=1\\dfrac{1}{5}\\) days.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Average short answer",
+            "number": 10
+          },
+          "accepted": [
+            "1.2",
+            "1 1/5",
+            "1.2 days"
+          ]
+        },
+        {
+          "id": "sch-sel-tp13-s11",
+          "type": "short",
+          "stem": "A large cogwheel contains 117 cogs and a small one contains 52 cogs. If the large wheel revolves 20 times, find the amount of revolutions of the small wheel.",
+          "answer": "45",
+          "hint": "The same number of cogs pass each wheel.",
+          "steps": [
+            {
+              "explain": "Cogs passed \\(=117\\times20=2340\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(2340\\div52=45\\) revolutions.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Average short answer",
+            "number": 11
+          },
+          "accepted": [
+            "45"
+          ]
+        },
+        {
+          "id": "sch-sel-tp13-s12",
+          "type": "short",
+          "stem": "A pool is filled with water in 6 hours at \\(100\\text{ m}^3\\) every hour. If \\(125\\text{ m}^3\\) could be filled every hour, the pool would be full at 11:00 am. What was the latest possible time that the water could have started filling the pool?",
+          "answer": "\\(6{:}12\\text{ am}\\)",
+          "hint": "Find the capacity of the pool.",
+          "steps": [
+            {
+              "explain": "Capacity \\(=100\\times6=600\\text{ m}^3\\).",
+              "work": ""
+            },
+            {
+              "explain": "Time \\(=600\\div125=4.8\\text{ h}=4\\text{ h }48\\text{ min}\\), so \\(11{:}00-4{:}48=6{:}12\\text{ am}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Average short answer",
+            "number": 12
+          },
+          "accepted": [
+            "6:12 am",
+            "6:12",
+            "6.12 am"
+          ]
+        },
+        {
+          "id": "sch-sel-tp13-x1",
+          "type": "short",
+          "stem": "A jug is three fifths full of juice. If 100 mL of juice is added to the jug, it is two thirds full. How many litres does the jug hold when full?",
+          "answer": "\\(1.5\\text{ L}\\)",
+          "hint": "Find what fraction 100 mL is.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{2}{3}-\\dfrac{3}{5}=\\dfrac{1}{15}\\) of the jug is \\(100\\text{ mL}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Full jug \\(=15\\times100=1500\\text{ mL}=1.5\\text{ L}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Extension short answer",
+            "number": 1
+          },
+          "accepted": [
+            "1.5",
+            "1.5 L"
+          ]
+        },
+        {
+          "id": "sch-sel-tp13-x2",
+          "type": "short",
+          "stem": "Two poles are placed vertically in a pool. One third of the longer pole and two fifths of the shorter pole is under water. If the difference in length between the poles is 42 cm, how deep is the pool?",
+          "answer": "\\(84\\text{ cm}\\)",
+          "hint": "The depth is the same for both poles.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{1}{3}\\) of the long pole \\(=\\dfrac{2}{5}\\) of the short pole: with the long pole as \\(6\\) parts the water covers \\(2\\) parts, and the short pole is \\(5\\) parts.",
+              "work": ""
+            },
+            {
+              "explain": "The poles differ by \\(1\\) part \\(=42\\text{ cm}\\), so the long pole \\(=6\\times42=252\\text{ cm}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Depth \\(=\\dfrac{1}{3}\\times252=84\\text{ cm}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Extension short answer",
+            "number": 2
+          },
+          "accepted": [
+            "84",
+            "84 cm"
+          ]
+        },
+        {
+          "id": "sch-sel-tp13-x3",
+          "type": "short",
+          "stem": "At a certain school boys represent 21 pupils less than 58% of the total school, and girls represent 3 pupils more than 46%. How many pupils attend the school?",
+          "answer": "450",
+          "hint": "Boys plus girls make 100% of the school.",
+          "steps": [
+            {
+              "explain": "Boys \\(+\\) girls \\(=58\\%+46\\%-21+3=104\\%-18\\), and this is \\(100\\%\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(4\\%\\) of the school \\(=18\\), so the school has \\(18\\times25=450\\) pupils.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Extension short answer",
+            "number": 3
+          },
+          "accepted": [
+            "450"
+          ]
+        },
+        {
+          "id": "sch-sel-tp13-x4",
+          "type": "short",
+          "stem": "Two whole numbers have a sum of 600. If the smaller number is divided into the larger number, the quotient is 3 and the remainder is 24. What is the larger number?",
+          "answer": "456",
+          "hint": "Write the larger number using the smaller.",
+          "steps": [
+            {
+              "explain": "Larger \\(=3\\times\\text{smaller}+24\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(4\\times\\text{smaller}+24=600\\), so smaller \\(=144\\) and larger \\(=600-144=456\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Extension short answer",
+            "number": 4
+          },
+          "accepted": [
+            "456"
+          ]
+        },
+        {
+          "id": "sch-sel-tp13-x5",
+          "type": "short",
+          "stem": "Ben, Tim, Craig and Damian each receive a piece from a 2 m length of licorice. Ben receives 3 cm more than Tim, Craig receives 3 cm less than Damian, and Craig receives 1 cm more than Tim. How much does Damian receive?",
+          "answer": "\\(52\\text{ cm}\\)",
+          "hint": "Write every piece in terms of Tim's.",
+          "steps": [
+            {
+              "explain": "Tim \\(=t\\), Ben \\(=t+3\\), Craig \\(=t+1\\), Damian \\(=t+4\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(4t+8=200\\), so \\(t=48\\) and Damian \\(=48+4=52\\text{ cm}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Extension short answer",
+            "number": 5
+          },
+          "accepted": [
+            "52",
+            "52 cm"
+          ]
+        },
+        {
+          "id": "sch-sel-tp13-x6",
+          "type": "short",
+          "stem": "Dana owns three sevenths the amount of pens that Amy owns. If Dana receives 10 pens from Amy, they both have the same amount. How many pens did Dana own at the start?",
+          "answer": "15",
+          "hint": "Amy has 7 parts and Dana has 3 parts.",
+          "steps": [
+            {
+              "explain": "After the gift they are equal: \\(7p-10=3p+10\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(4p=20\\), \\(p=5\\), so Dana had \\(3\\times5=15\\) pens.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Extension short answer",
+            "number": 6
+          },
+          "accepted": [
+            "15"
+          ]
+        },
+        {
+          "id": "sch-sel-tp13-x7",
+          "type": "short",
+          "stem": "Fill the square with the same whole number: \\(\\dfrac{\\square+3}{\\square-3}=1\\dfrac{2}{13}\\)",
+          "answer": "42",
+          "hint": "Write the right side as a fraction.",
+          "steps": [
+            {
+              "explain": "\\(1\\dfrac{2}{13}=\\dfrac{15}{13}\\), and \\(\\dfrac{15}{13}=\\dfrac{30}{26}=\\dfrac{45}{39}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\square+3=45\\) and \\(\\square-3=39\\), so \\(\\square=42\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Extension short answer",
+            "number": 7
+          },
+          "accepted": [
+            "42"
+          ]
+        },
+        {
+          "id": "sch-sel-tp13-x8",
+          "type": "short",
+          "stem": "5 people entered a train carriage with only 2 seats not occupied. The 5 people took turns to sit in the two seats so that each person had equal time to sit. If the total journey took 1 hour 10 minutes, how long did each person have the seat for?",
+          "answer": "\\(28\\text{ minutes}\\)",
+          "hint": "Find the total seat time.",
+          "steps": [
+            {
+              "explain": "Total seat time \\(=2\\times70=140\\text{ min}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Each person \\(=140\\div5=28\\text{ min}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Extension short answer",
+            "number": 8
+          },
+          "accepted": [
+            "28",
+            "28 minutes",
+            "28 min"
+          ]
+        },
+        {
+          "id": "sch-sel-tp13-x9",
+          "type": "short",
+          "stem": "6 people worked for 9 days to complete two fifths of a project. If 3 people joined the original 6 people, how many more days were needed to complete the project?",
+          "answer": "\\(9\\text{ days}\\)",
+          "hint": "Find the remaining work in person-days.",
+          "steps": [
+            {
+              "explain": "\\(2\\) fifths took \\(6\\times9=54\\) person-days, so \\(3\\) fifths need \\(81\\) person-days.",
+              "work": ""
+            },
+            {
+              "explain": "\\(81\\div9=9\\text{ days}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Extension short answer",
+            "number": 9
+          },
+          "accepted": [
+            "9",
+            "9 days"
+          ]
+        },
+        {
+          "id": "sch-sel-tp13-x10",
+          "type": "short",
+          "stem": "A water tank is to be filled using two pipes, M and N. Pipe M takes 12 minutes to fill the tank and pipe N takes 20 minutes. If the first 9 minutes is filled using pipe M and the rest using pipe N, how much longer will it take for pipe N to fill the tank?",
+          "answer": "\\(5\\text{ minutes}\\)",
+          "hint": "Find the fraction filled by pipe M.",
+          "steps": [
+            {
+              "explain": "M fills \\(\\dfrac{1}{12}\\) per minute, so in \\(9\\) minutes \\(\\dfrac{9}{12}=\\dfrac{3}{4}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{1}{4}\\) is left, and pipe N needs \\(\\dfrac{1}{4}\\times20=5\\text{ minutes}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 13 Problem Solving Part 3",
+            "test": "Topic 13 · Extension short answer",
+            "number": 10
+          },
+          "accepted": [
+            "5",
+            "5 minutes"
+          ]
         }
       ]
     },
