@@ -2259,6 +2259,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-t2-4",
+          "type": "mc",
+          "stem": "Toby completed \\(11\\) questions for homework in \\(20\\) minutes. At this rate, how long will it take him to complete \\(30\\) questions (rounded to the nearest minute)?",
+          "options": [
+            "\\(54\\text{ minutes}\\)",
+            "\\(55\\text{ minutes}\\)",
+            "\\(60\\text{ minutes}\\)",
+            "\\(50\\text{ minutes}\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the time for \\(1\\) question (\\(\\frac{20}{11}\\text{ minutes}\\)), then multiply by \\(30\\) questions!",
+          "keyPoints": [
+            {
+              "text": "11\\) questions for homework in \\(20\\) minutes",
+              "note": "Time per question \\(= \\frac{20}{11}\\) minutes."
+            },
+            {
+              "text": "30\\) questions",
+              "note": "Multiply \\(\\frac{20}{11} \\times 30 = \\frac{600}{11} \\approx 54.55\\) minutes."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the unitary method to find the time taken per question.",
+              "work": "20 \\div 11 = \\frac{20}{11}"
+            },
+            {
+              "explain": "Multiply the time per question by \\(30\\) questions.",
+              "work": "\\frac{20}{11} \\times 30 = \\frac{600}{11}"
+            },
+            {
+              "explain": "Divide \\(600\\) by \\(11\\): \\(11 \\times 54 = 594\\), remainder \\(6\\).",
+              "work": "600 \\div 11 = 54.5454..."
+            },
+            {
+              "explain": "Round \\(54.5454...\\) to the nearest minute: \\(55\\text{ minutes}\\).",
+              "work": "54.5454... \\approx 55"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-t2-9",
+          "type": "mc",
+          "stem": "Speedy Supermarket has Crispix \\(460\\text{ g}\\) on sale for \\(\\$3.30\\) and Crunchy Nut Corn Flakes \\(670\\text{ g}\\) on sale for \\(\\$3.75\\). Which cereal is the best buy and why?",
+          "options": [
+            "Both cost the same per \\(100\\text{ g}\\)",
+            "Crispix (\\(\\$0.56/100\\text{ g}\\) vs \\(\\$0.72/100\\text{ g}\\))",
+            "Crispix because \\(\\$3.30 < \\$3.75\\)",
+            "Crunchy Nut Corn Flakes (\\(\\$0.56/100\\text{ g}\\) vs \\(\\$0.72/100\\text{ g}\\))"
+          ],
+          "answer": 3,
+          "hint": "Find the cost per \\(100\\text{ g}\\) for each cereal: divide price by mass in grams and multiply by \\(100\\)!",
+          "keyPoints": [
+            {
+              "text": "Crispix \\(460\\text{ g}\\) on sale for \\(\\$3.30\\)",
+              "note": "Cost per \\(100\\text{ g} = \\frac{3.30}{460} \\times 100 \\approx \\$0.72\\)."
+            },
+            {
+              "text": "Crunchy Nut Corn Flakes \\(670\\text{ g}\\) on sale for \\(\\$3.75\\)",
+              "note": "Cost per \\(100\\text{ g} = \\frac{3.75}{670} \\times 100 \\approx \\$0.56\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the cost per \\(100\\text{ g}\\) of Crispix.",
+              "work": "\\frac{3.30}{460} \\times 100 \\approx 0.717 \\approx 0.72"
+            },
+            {
+              "explain": "Calculate the cost per \\(100\\text{ g}\\) of Crunchy Nut Corn Flakes.",
+              "work": "\\frac{3.75}{670} \\times 100 \\approx 0.5597 \\approx 0.56"
+            },
+            {
+              "explain": "Compare the two unit prices per \\(100\\text{ g}\\): \\(\\$0.56 < \\$0.72\\).",
+              "work": "0.56 < 0.72"
+            },
+            {
+              "explain": "Conclude Crunchy Nut Corn Flakes is the best buy because it is cheaper per \\(100\\text{ g}\\).",
+              "work": "0.56 < 0.72"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5968,6 +6054,88 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-t2-3",
+          "type": "mc",
+          "stem": "What is the run rate (runs per ball) of a cricketer who scored \\(75\\) runs off \\(50\\) balls?",
+          "options": [
+            "\\(1.5\\text{ runs per ball}\\)",
+            "\\(0.67\\text{ runs per ball}\\)",
+            "\\(2.5\\text{ runs per ball}\\)",
+            "\\(1.25\\text{ runs per ball}\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide total runs (\\(75\\)) by total balls faced (\\(50\\)).",
+          "keyPoints": [
+            {
+              "text": "75\\) runs off \\(50\\) balls",
+              "note": "Run rate \\(= \\frac{75}{50} = 1.5\\) runs per ball."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the run rate as runs divided by balls.",
+              "work": "\\frac{75}{50}"
+            },
+            {
+              "explain": "Divide numerator and denominator by \\(25\\) to simplify.",
+              "work": "\\frac{75 \\div 25}{50 \\div 25} = \\frac{3}{2}"
+            },
+            {
+              "explain": "Convert \\(\\frac{3}{2}\\) to a decimal.",
+              "work": "3 \\div 2 = 1.5"
+            },
+            {
+              "explain": "Conclude the run rate is \\(1.5\\) runs per ball.",
+              "work": "1.5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-t2-5",
+          "type": "mc",
+          "stem": "A teacher ran in a half marathon over a distance of \\(21.1\\text{ km}\\) and completed it in \\(2\\text{ hours}\\) and \\(20\\text{ minutes}\\). What is the teacher’s speed in \\(\\text{m/s}\\) (rounded to the nearest \\(\\text{m/s}\\))?",
+          "options": [
+            "\\(9\\text{ m/s}\\)",
+            "\\(2\\text{ m/s}\\)",
+            "\\(3\\text{ m/s}\\)",
+            "\\(4\\text{ m/s}\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert distance to metres (\\(21.1\\text{ km} = 21\\,100\\text{ m}\\)) and time to seconds (\\(2\\text{ h } 20\\text{ min} = 140\\text{ min} = 8400\\text{ s}\\)), then divide!",
+          "keyPoints": [
+            {
+              "text": "21.1\\text{ km}",
+              "note": "\\(21.1\\text{ km} = 21\\,100\\text{ m}\\)."
+            },
+            {
+              "text": "2\\text{ hours}\\) and \\(20\\text{ minutes}",
+              "note": "\\(140\\text{ minutes} = 140 \\times 60 = 8400\\text{ seconds}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the distance from kilometres to metres: \\(21.1 \\times 1000 = 21\\,100\\text{ m}\\).",
+              "work": "21.1 \\times 1000 = 21100"
+            },
+            {
+              "explain": "Convert \\(2\\text{ hours } 20\\text{ minutes}\\) into minutes, then into seconds.",
+              "work": "(2 \\times 60 + 20) \\times 60 = 140 \\times 60 = 8400"
+            },
+            {
+              "explain": "Divide metres by seconds to find the speed in \\(\\text{m/s}\\).",
+              "work": "21100 \\div 8400 \\approx 2.5119"
+            },
+            {
+              "explain": "Round \\(2.5119\\) to the nearest whole \\(\\text{m/s}\\): \\(3\\text{ m/s}\\).",
+              "work": "2.5119 \\approx 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9100,6 +9268,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-t2-1a",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(32 : 56\\).",
+          "options": [
+            "\\(4 : 7\\)",
+            "\\(8 : 14\\)",
+            "\\(16 : 28\\)",
+            "\\(3 : 5\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide both \\(32\\) and \\(56\\) by their highest common factor (\\(8\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(32 : 56\\)",
+              "note": "Since \\(32 = 8 \\times 4\\) and \\(56 = 8 \\times 7\\), divide both by \\(8\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(32\\) and \\(56\\), which is \\(8\\).",
+              "work": "\\text{HCF}(32, 56) = 8"
+            },
+            {
+              "explain": "Divide the first number by \\(8\\): \\(32 \\div 8 = 4\\).",
+              "work": "32 \\div 8 = 4"
+            },
+            {
+              "explain": "Divide the second number by \\(8\\): \\(56 \\div 8 = 7\\).",
+              "work": "56 \\div 8 = 7"
+            },
+            {
+              "explain": "Confirm \\(4\\) and \\(7\\) share no common factor greater than \\(1\\).",
+              "work": "4 : 7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-t2-1b",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(1.64 : 0.8\\).",
+          "options": [
+            "\\(41 : 2\\)",
+            "\\(41 : 20\\)",
+            "\\(164 : 8\\)",
+            "\\(20 : 41\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply BOTH sides by \\(100\\) to clear the two decimal places (\\(164 : 80\\)), then divide both by their HCF of \\(4\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(1.64 : 0.8\\)",
+              "note": "Multiply by \\(100\\) to get \\(164 : 80\\), then divide by \\(4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both numbers by \\(100\\) to clear decimals (note \\(0.8 \\times 100 = 80\\)).",
+              "work": "(1.64 \\times 100) : (0.8 \\times 100) = 164 : 80"
+            },
+            {
+              "explain": "Find the HCF of \\(164\\) and \\(80\\), which is \\(4\\).",
+              "work": "\\text{HCF}(164, 80) = 4"
+            },
+            {
+              "explain": "Divide both sides by \\(4\\): \\(164 \\div 4 = 41\\) and \\(80 \\div 4 = 20\\).",
+              "work": "41 : 20"
+            },
+            {
+              "explain": "Confirm \\(41\\) is prime and does not divide \\(20\\).",
+              "work": "41 : 20"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-t2-1c",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(2\\frac{1}{3} : 4\\frac{2}{5}\\).",
+          "options": [
+            "\\(35 : 22\\)",
+            "\\(7 : 22\\)",
+            "\\(35 : 66\\)",
+            "\\(21 : 44\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert both mixed numerals to improper fractions first (\\(\\frac{7}{3} : \\frac{22}{5}\\)), then multiply both sides by the LCD \\(15\\)!",
+          "keyPoints": [
+            {
+              "text": "2\\frac{1}{3} : 4\\frac{2}{5}",
+              "note": "Convert to \\(\\frac{7}{3} : \\frac{22}{5}\\) and multiply both by \\(15\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert both mixed numerals to improper fractions.",
+              "work": "2\\frac{1}{3} = \\frac{7}{3}, \\quad 4\\frac{2}{5} = \\frac{22}{5}"
+            },
+            {
+              "explain": "Find the LCD of \\(3\\) and \\(5\\), which is \\(15\\), and multiply both sides by \\(15\\).",
+              "work": "\\left(\\frac{7}{3} \\times 15\\right) : \\left(\\frac{22}{5} \\times 15\\right)"
+            },
+            {
+              "explain": "Simplify each product: \\(7 \\times 5 = 35\\) and \\(22 \\times 3 = 66\\).",
+              "work": "35 : 66"
+            },
+            {
+              "explain": "Confirm \\(35\\) and \\(66\\) share no common factor greater than \\(1\\).",
+              "work": "35 : 66"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -11500,6 +11785,49 @@
             {
               "explain": "Round \\(371.42857\\) to the nearest cent: since the third decimal digit is \\(8 \\ge 5\\), round up to \\(\\$371.43\\).",
               "work": "371.42857 \\approx 371.43"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-t2-2",
+          "type": "mc",
+          "stem": "In bronze metal, the ratio of copper to tin is \\(3.5 : 1\\). A bell maker wishes to cast a \\(3\\text{ tonne}\\) bronze bell. How much copper and how much tin are required (to the nearest \\(\\text{kg}\\))?",
+          "options": [
+            "\\(2100\\text{ kg}\\) copper and \\(900\\text{ kg}\\) tin",
+            "\\(2250\\text{ kg}\\) copper and \\(750\\text{ kg}\\) tin",
+            "\\(2400\\text{ kg}\\) copper and \\(600\\text{ kg}\\) tin",
+            "\\(2333\\text{ kg}\\) copper and \\(667\\text{ kg}\\) tin"
+          ],
+          "answer": 3,
+          "hint": "Convert \\(3\\text{ tonnes}\\) to \\(3000\\text{ kg}\\). Total parts \\(= 3.5 + 1 = 4.5\\). Divide \\(3000\\) by \\(4.5\\) to find \\(1\\) part (tin), then multiply by \\(3.5\\) for copper!",
+          "keyPoints": [
+            {
+              "text": "ratio of copper to tin is \\(3.5 : 1\\)",
+              "note": "Total parts \\(= 3.5 + 1 = 4.5\\)."
+            },
+            {
+              "text": "3\\text{ tonne}\\) bronze bell",
+              "note": "\\(3\\text{ tonnes} = 3000\\text{ kg}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(3\\text{ tonnes}\\) into kilograms and sum the ratio parts.",
+              "work": "3000\\text{ kg}, \\quad 3.5 + 1 = 4.5"
+            },
+            {
+              "explain": "Divide \\(3000\\text{ kg}\\) by \\(4.5\\) to find \\(1\\) part (the mass of tin).",
+              "work": "3000 \\div 4.5 = 666.\\overline{6} \\approx 667"
+            },
+            {
+              "explain": "Multiply \\(666.\\overline{6}\\) by \\(3.5\\) (or subtract \\(667\\) from \\(3000\\)) to find the mass of copper.",
+              "work": "3000 - 667 = 2333"
+            },
+            {
+              "explain": "Conclude \\(2333\\text{ kg}\\) of copper and \\(667\\text{ kg}\\) of tin are required.",
+              "work": "2333 + 667 = 3000"
             }
           ],
           "timeLimit": 60,

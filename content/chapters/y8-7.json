@@ -5014,6 +5014,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-t2-6",
+          "type": "mc",
+          "stem": "Calculate \\(10\\%\\) GST payable (to the nearest dollar) on a PC that is \\(\\$1250\\) excluding GST.",
+          "options": [
+            "\\(\\$12.50\\)",
+            "\\(\\$114\\)",
+            "\\(\\$1375\\)",
+            "\\(\\$125\\)"
+          ],
+          "answer": 3,
+          "hint": "Since \\(\\$1250\\) EXCLUDES GST, simply take \\(10\\%\\) of \\(\\$1250\\) by dividing by \\(10\\)!",
+          "keyPoints": [
+            {
+              "text": "10\\%\\) GST payable",
+              "note": "Multiply the pre-GST price by \\(0.10\\)."
+            },
+            {
+              "text": "\\(\\$1250\\) excluding GST",
+              "note": "Divide \\(1250\\) by \\(10\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Notice the price \\(\\$1250\\) excludes GST, so it is \\(100\\%\\) (pre-GST).",
+              "work": "10\\% = 0.1"
+            },
+            {
+              "explain": "Multiply \\(1250\\) by \\(0.1\\) (or divide by \\(10\\)).",
+              "work": "1250 \\div 10"
+            },
+            {
+              "explain": "Compute \\(1250 \\div 10 = 125\\).",
+              "work": "125"
+            },
+            {
+              "explain": "Confirm the GST payable is \\(\\$125\\).",
+              "work": "125"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7690,6 +7733,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-t2-10",
+          "type": "mc",
+          "stem": "Zac invests \\(\\$3500\\) at \\(8\\%\\) per annum simple interest for a period of time which produces \\(\\$210\\) interest. How long did he invest his money?",
+          "options": [
+            "\\(\\frac{3}{4}\\text{ year}\\) (\\(9\\text{ months}\\))",
+            "\\(1\\text{ year}\\)",
+            "\\(\\frac{1}{2}\\text{ year}\\) (\\(6\\text{ months}\\))",
+            "\\(\\frac{4}{3}\\text{ years}\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(I = 210\\), \\(P = 3500\\), and \\(r = 0.08\\) into \\(I = P \\times r \\times n\\) and solve for \\(n\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(\\$3500\\) at \\(8\\%\\) per annum",
+              "note": "One year’s interest \\(= 3500 \\times 0.08 = \\$280\\)."
+            },
+            {
+              "text": "\\(\\$210\\) interest",
+              "note": "Divide \\(210\\) by \\(280\\) to find the fraction of a year."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the simple interest formula \\(I = P \\times r \\times n\\).",
+              "work": "I = Prn"
+            },
+            {
+              "explain": "Substitute \\(I = 210\\), \\(P = 3500\\), and \\(r = 0.08\\).",
+              "work": "210 = 3500 \\times 0.08 \\times n"
+            },
+            {
+              "explain": "Multiply \\(3500 \\times 0.08 = 280\\), then divide \\(210\\) by \\(280\\).",
+              "work": "n = \\frac{210}{280}"
+            },
+            {
+              "explain": "Simplify \\(\\frac{210}{280} = \\frac{3}{4}\\text{ year}\\) (which is \\(9\\text{ months}\\)).",
+              "work": "n = \\frac{3}{4}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-t2-13",
+          "type": "mc",
+          "stem": "An investor invests \\(\\$P\\) and wants to double this amount of money. What simple interest rate is required to double the initial amount in \\(8\\) years?",
+          "options": [
+            "\\(12.5\\%\\text{ p.a.}\\)",
+            "\\(25\\%\\text{ p.a.}\\)",
+            "\\(8\\%\\text{ p.a.}\\)",
+            "\\(10\\%\\text{ p.a.}\\)"
+          ],
+          "answer": 0,
+          "hint": "To double \\(\\$P\\) to \\(\\$2P\\), the INTEREST earned must equal \\(\\$P\\) itself! Set \\(I = P\\) in \\(I = P \\times R \\times 8\\) and cancel \\(P\\) from both sides!",
+          "keyPoints": [
+            {
+              "text": "double this amount of money",
+              "note": "Final amount \\(= 2P\\), so interest earned \\(I = 2P - P = P\\)."
+            },
+            {
+              "text": "in \\(8\\) years",
+              "note": "Solve \\(P = P \\times R \\times 8\\) for \\(R\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "To double \\(P\\) to \\(2P\\), the simple interest earned must equal \\(P\\).",
+              "work": "I = 2P - P = P"
+            },
+            {
+              "explain": "Substitute \\(I = P\\) and \\(n = 8\\) into \\(I = P \\times R \\times n\\).",
+              "work": "P = P \\times R \\times 8"
+            },
+            {
+              "explain": "Divide both sides by \\(P\\) (assuming \\(P > 0\\)): \\(1 = 8R\\).",
+              "work": "R = \\frac{1}{8} = 0.125"
+            },
+            {
+              "explain": "Convert \\(0.125\\) to a percentage: \\(12.5\\%\\text{ p.a.}\\).",
+              "work": "0.125 \\times 100 = 12.5\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8554,6 +8683,49 @@
             {
               "explain": "Confirm via \\(90\\%\\) multiplier: \\(0.9 \\times 34 = 30.60\\), giving \\(\\$30.60\\).",
               "work": "0.9 \\times 34 = 30.60"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-t2-8",
+          "type": "mc",
+          "stem": "Joe’s hardware store reduced the retail price of some building materials (\\(\\$200\\)) in the first week by \\(10\\%\\) and then by a further \\(5\\%\\) the following week. Kelly’s hardware store in the next suburb just had a straight \\(15\\%\\) discount. Which is the best buy?",
+          "options": [
+            "Both cost the exact same (\\(\\$170\\))",
+            "Joe’s (\\(\\$170\\) vs Kelly’s \\(\\$171\\))",
+            "Kelly’s (\\(\\$170\\) vs Joe’s \\(\\$171\\))",
+            "Joe’s (\\(\\$168\\) vs Kelly’s \\(\\$170\\))"
+          ],
+          "answer": 2,
+          "hint": "Successive discounts of \\(10\\%\\) then \\(5\\%\\) are NOT the same as \\(15\\%\\)! Compute Joe’s price step-by-step (\\(200 \\times 0.9 \\times 0.95\\)) and compare with Kelly’s (\\(200 \\times 0.85\\)).",
+          "keyPoints": [
+            {
+              "text": "10\\%\\) and then by a further \\(5\\%\\)",
+              "note": "Joe’s price: \\(200 \\times 0.9 = 180\\), then \\(180 \\times 0.95 = \\$171\\)."
+            },
+            {
+              "text": "straight \\(15\\%\\) discount",
+              "note": "Kelly’s price: \\(200 \\times 0.85 = \\$170\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate Joe’s price after the first \\(10\\%\\) discount: \\(\\$200 \\times 0.9 = \\$180\\).",
+              "work": "200 \\times 0.9 = 180"
+            },
+            {
+              "explain": "Calculate Joe’s price after the further \\(5\\%\\) discount on \\(\\$180\\): \\(\\$180 \\times 0.95 = \\$171\\).",
+              "work": "180 \\times 0.95 = 171"
+            },
+            {
+              "explain": "Calculate Kelly’s price with a straight \\(15\\%\\) discount: \\(\\$200 \\times 0.85 = \\$170\\).",
+              "work": "200 \\times 0.85 = 170"
+            },
+            {
+              "explain": "Compare both final prices: \\(\\$170 < \\$171\\), so Kelly’s is the best buy.",
+              "work": "170 < 171"
             }
           ],
           "timeLimit": 60,
@@ -11633,6 +11805,135 @@
             {
               "explain": "Convert \\(\\frac{2}{3}\\) to a percentage: \\(\\frac{2}{3} \\times 100\\% = 66\\frac{2}{3}\\%\\) (\\(66.\\overline{6}\\%\\)).",
               "work": "\\frac{2}{3} \\times 100 = 66\\frac{2}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-t2-7a",
+          "type": "mc",
+          "stem": "If the selling price for an android tablet is \\(\\$179\\) (including \\(10\\%\\) GST), calculate the GST (to the nearest dollar).",
+          "options": [
+            "\\(\\$16\\)",
+            "\\(\\$18\\)",
+            "\\(\\$163\\)",
+            "\\(\\$17\\)"
+          ],
+          "answer": 0,
+          "hint": "Because \\(\\$179\\) INCLUDES \\(10\\%\\) GST, it equals \\(110\\%\\)! Divide \\(179\\) by \\(11\\) to find \\(10\\%\\) (the GST).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$179\\)",
+              "note": "GST-inclusive selling price represents \\(110\\%\\)."
+            },
+            {
+              "text": "GST",
+              "note": "Divide \\(179\\) by \\(11\\) and round to the nearest dollar."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise that the GST-inclusive price is \\(100\\% + 10\\% = 110\\%\\).",
+              "work": "100 + 10 = 110"
+            },
+            {
+              "explain": "Divide \\(179\\) by \\(11\\) to find the \\(10\\%\\) GST component.",
+              "work": "179 \\div 11 = 16.2727..."
+            },
+            {
+              "explain": "Round \\(16.2727...\\) to the nearest dollar.",
+              "work": "16.2727... \\approx 16"
+            },
+            {
+              "explain": "Conclude the GST is \\(\\$16\\) to the nearest dollar.",
+              "work": "16"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-t2-7b",
+          "type": "mc",
+          "stem": "If the selling price for an android tablet is \\(\\$179\\) (including \\(10\\%\\) GST), calculate the ex-GST price of the tablet (to the nearest dollar).",
+          "options": [
+            "\\(\\$161\\)",
+            "\\(\\$163\\)",
+            "\\(\\$16\\)",
+            "\\(\\$197\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide the GST-inclusive price (\\(\\$179\\)) by \\(1.1\\) to find the \\(100\\%\\) ex-GST price!",
+          "keyPoints": [
+            {
+              "text": "\\(\\$179\\)",
+              "note": "\\(\\$179\\) equals \\(110\\%\\) of the ex-GST price."
+            },
+            {
+              "text": "ex-GST price",
+              "note": "Compute \\(179 \\div 1.1\\) and round to the nearest dollar."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since \\(\\$179\\) includes \\(10\\%\\) GST, it represents \\(110\\% = 1.1\\) times the ex-GST price.",
+              "work": "179 \\div 1.1"
+            },
+            {
+              "explain": "Divide \\(179\\) by \\(1.1\\).",
+              "work": "179 \\div 1.1 = 162.7272..."
+            },
+            {
+              "explain": "Round \\(162.7272...\\) to the nearest dollar: since \\(.727 \\ge 0.5\\), round up to \\(163\\).",
+              "work": "162.7272... \\approx 163"
+            },
+            {
+              "explain": "Check: \\(179 - 16 = 163\\), confirming \\(\\$163\\).",
+              "work": "163"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-t2-14",
+          "type": "mc",
+          "stem": "An android tablet costs \\(\\$179\\) including a GST of \\(10\\%\\). Calculate the price, including GST to the nearest cent, if the GST increases to \\(12.5\\%\\).",
+          "options": [
+            "\\(\\$181.50\\)",
+            "\\(\\$183.07\\)",
+            "\\(\\$183.50\\)",
+            "\\(\\$182.75\\)"
+          ],
+          "answer": 1,
+          "hint": "First find the ex-GST price by dividing \\(\\$179\\) by \\(1.1\\), then add the new \\(12.5\\%\\) GST by multiplying by \\(1.125\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(\\$179\\) including a GST of \\(10\\%\\)",
+              "note": "Ex-GST price \\(= 179 \\div 1.1 \\approx \\$162.7273\\)."
+            },
+            {
+              "text": "GST increases to \\(12.5\\%\\)",
+              "note": "Multiply the ex-GST price by \\(1.125\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide \\(179\\) by \\(1.1\\) to remove the \\(10\\%\\) GST and find the pre-GST price.",
+              "work": "179 \\div 1.1 = 162.72727..."
+            },
+            {
+              "explain": "Apply the new \\(12.5\\%\\) GST by multiplying by \\(1 + 0.125 = 1.125\\).",
+              "work": "162.72727... \\times 1.125"
+            },
+            {
+              "explain": "Compute the exact product: \\(183.06818...\\).",
+              "work": "162.72727... \\times 1.125 = 183.06818..."
+            },
+            {
+              "explain": "Round to the nearest cent (two decimal places): \\(\\$183.07\\).",
+              "work": "183.06818... \\approx 183.07"
             }
           ],
           "timeLimit": 60,
