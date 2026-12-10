@@ -36,6 +36,28 @@ export const clearOwnLocalCache = () => {
   } catch { /* ignore */ }
 };
 
+// A corrupted / over-full Firestore offline cache (IndexedDB "firestore/...") keeps throwing the same
+// INTERNAL ASSERTION FAILED on every load, so reloading alone never helps (2026-12 Noah report). It is only
+// a cache of server data — deleting it is safe; the app re-reads from Firestore. Best effort, time-boxed.
+export const clearFirestoreIndexedDb = async (timeoutMs = 3000) => {
+  try {
+    const idb = globalThis.indexedDB;
+    if (!idb) return;
+    let names = [];
+    if (typeof idb.databases === 'function') {
+      names = (await idb.databases()).map((d) => d.name).filter((n) => /^firestore\//.test(String(n || '')));
+    }
+    if (names.length === 0) return;
+    await Promise.race([
+      Promise.all(names.map((name) => new Promise((resolve) => {
+        const req = idb.deleteDatabase(name);
+        req.onsuccess = req.onerror = req.onblocked = () => resolve();
+      }))),
+      new Promise((resolve) => { setTimeout(resolve, timeoutMs); }),
+    ]);
+  } catch { /* ignore */ }
+};
+
 // Asset URLs named in a chunk-load error message (Chrome / Edge include the URL; Safari does not).
 export const chunkUrlsIn = (message, origin = globalThis.location?.origin) => {
   const urls = String(message || '').match(/https?:\/\/[^\s'"()]+?\.(?:js|css|mjs)(?=[\s'")?#]|$)/g) || [];
@@ -90,10 +112,15 @@ export const chunkUrlsInImporter = (importer, base) => {
 
 // Navigate to this page again with a cache-busting parameter (fresh index.html), after repairing the cache.
 export const reloadWithRepair = (message, extraUrls = []) => {
+  const quota = isStorageQuotaError(message);
   const go = () => {
     const sep = window.location.search ? '&' : '?';
     window.location.replace(window.location.href + sep + `_cb=${Date.now()}`);
   };
+  if (quota) {
+    clearOwnLocalCache();
+    return clearFirestoreIndexedDb().then(go, go);
+  }
   return repairChunkCache(message, { extraUrls }).then(go, go);
 };
 
