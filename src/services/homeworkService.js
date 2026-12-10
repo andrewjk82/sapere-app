@@ -35,18 +35,16 @@ export const studentDisplayName = (profile, user) => {
   return full || profile?.displayName || user?.displayName || user?.email || 'A student';
 };
 
-const notifyTeacherHomeworkSubmitted = async ({ uid, studentName, topics, pageCount }) => {
+const notifyTeacherHomeworkSubmitted = async ({ uid, studentName, pageCount }) => {
   if (!ADMIN_UID || uid === ADMIN_UID) return;
-  const pages = `${pageCount} page${pageCount === 1 ? '' : 's'}`;
-  const topicLine = topics.map((t) => t.label).join(', ');
   const response = await fetch('/api/send-notif', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
       studentId: ADMIN_UID,
       email: ADMIN_EMAIL,
-      subject: `Homework: ${studentName} submitted`,
-      text: `${studentName} submitted homework (${pages}).\n${topicLine}`,
+      subject: 'Homework submitted',
+      text: `${studentName} submitted homework.`,
       metadata: { type: 'homework_submitted', studentId: uid, studentName, pageCount },
     }),
   });
@@ -166,7 +164,7 @@ export async function submitHomework({ uid, studentName, session, pageRecords, p
   }
   onProgress?.({ done: plan.length, total: plan.length });
 
-  notifyTeacherHomeworkSubmitted({ uid, studentName, topics, pageCount: originals.length })
+  notifyTeacherHomeworkSubmitted({ uid, studentName, pageCount: originals.length })
     .catch((err) => console.warn('[homework] notify failed (non-fatal):', err?.message || err));
 
   return {
