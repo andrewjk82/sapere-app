@@ -1947,6 +1947,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-b-3",
+          "type": "mc",
+          "stem": "\\(2.5\\text{ kg}\\) of Cereal A costs \\(\\$4.80\\) and \\(1.5\\text{ kg}\\) of Cereal B costs \\(\\$2.95\\). Which offer is better value?",
+          "options": [
+            "Cereal A (\\(\\$1.92/\\text{kg}\\) vs \\(\\$1.97/\\text{kg}\\))",
+            "Cereal B (\\(\\$1.92/\\text{kg}\\) vs \\(\\$1.97/\\text{kg}\\))",
+            "Cereal A (\\(\\$1.95/\\text{kg}\\) vs \\(\\$2.05/\\text{kg}\\))",
+            "Both offer the exact same value per kilogram"
+          ],
+          "answer": 0,
+          "hint": "Use the unitary method to find the cost per \\(1\\text{ kg}\\) for each cereal: divide price by mass (\\(\\text{kg}\\)). Lower cost per \\(\\text{kg}\\) is better value!",
+          "keyPoints": [
+            {
+              "text": "\\(2.5\\text{ kg}\\) of Cereal A costs \\(\\$4.80\\)",
+              "note": "Unit price of Cereal A \\(= 4.80 \\div 2.5 = \\$1.92/\\text{kg}\\)."
+            },
+            {
+              "text": "\\(1.5\\text{ kg}\\) of Cereal B costs \\(\\$2.95\\)",
+              "note": "Unit price of Cereal B \\(= 2.95 \\div 1.5 \\approx \\$1.97/\\text{kg}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the cost of \\(1\\text{ kg}\\) of Cereal A by dividing \\(4.80\\) by \\(2.5\\).",
+              "work": "4.80 \\div 2.5 = 1.92"
+            },
+            {
+              "explain": "Find the cost of \\(1\\text{ kg}\\) of Cereal B by dividing \\(2.95\\) by \\(1.5\\).",
+              "work": "2.95 \\div 1.5 = 1.9666... \\approx 1.97"
+            },
+            {
+              "explain": "Compare the two unit prices per kilogram: \\(\\$1.92 < \\$1.97\\).",
+              "work": "1.92 < 1.97"
+            },
+            {
+              "explain": "Conclude that Cereal A is better value.",
+              "work": "1.92 < 1.97"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-c-2a",
+          "type": "mc",
+          "stem": "Sarah drives for \\(330\\text{ km}\\) from Sydney to Canberra. The petrol consumption of her car is \\(10.1\\text{ L}/100\\text{ km}\\). How much petrol would Sarah use in this trip?",
+          "options": [
+            "\\(3.33\\text{ L}\\)",
+            "\\(33.00\\text{ L}\\)",
+            "\\(30.30\\text{ L}\\)",
+            "\\(33.33\\text{ L}\\)"
+          ],
+          "answer": 3,
+          "hint": "Find how many \\(100\\text{ km}\\) blocks are in \\(330\\text{ km}\\) (\\(330 \\div 100 = 3.3\\)), then multiply by \\(10.1\\text{ L}\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(330\\text{ km}\\)",
+              "note": "Distance equals \\(3.3\\) lots of \\(100\\text{ km}\\)."
+            },
+            {
+              "text": "\\(10.1\\text{ L}/100\\text{ km}\\)",
+              "note": "Multiply \\(3.3 \\times 10.1\\text{ L}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide \\(330\\text{ km}\\) by \\(100\\text{ km}\\) to find how many \\(100\\text{ km}\\) units are driven.",
+              "work": "330 \\div 100 = 3.3"
+            },
+            {
+              "explain": "Multiply \\(3.3\\) by the petrol rate of \\(10.1\\text{ L}\\) per \\(100\\text{ km}\\).",
+              "work": "3.3 \\times 10.1"
+            },
+            {
+              "explain": "Compute \\(3.3 \\times 10 + 3.3 \\times 0.1 = 33 + 0.33 = 33.33\\).",
+              "work": "33 + 0.33 = 33.33"
+            },
+            {
+              "explain": "Attach the unit of litres: \\(33.33\\text{ L}\\).",
+              "work": "33.33"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5566,6 +5652,49 @@
             {
               "explain": "Round \\(30.97\\) to the nearest minute (\\(31\\) minutes), giving \\(4\\text{ hours } 31\\text{ minutes}\\).",
               "work": "4\\text{ h } 31\\text{ min}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-a-6",
+          "type": "mc",
+          "stem": "Find the distance covered by a car travelling \\(60\\text{ km/h}\\) in \\(10\\) minutes.",
+          "options": [
+            "\\(600\\text{ km}\\)",
+            "\\(10\\text{ km}\\)",
+            "\\(6\\text{ km}\\)",
+            "\\(12\\text{ km}\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert \\(10\\) minutes into hours first (\\(\\frac{10}{60} = \\frac{1}{6}\\text{ hour}\\)) so the time unit matches \\(\\text{km/h}\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(60\\text{ km/h}\\)",
+              "note": "Speed is in kilometres per HOUR."
+            },
+            {
+              "text": "\\(10\\) minutes",
+              "note": "Convert \\(10\\) minutes to \\(\\frac{10}{60} = \\frac{1}{6}\\) hour before multiplying by \\(60\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(10\\) minutes into hours by dividing by \\(60\\).",
+              "work": "\\frac{10}{60} = \\frac{1}{6}"
+            },
+            {
+              "explain": "Use the distance formula \\(\\text{Distance} = \\text{Speed} \\times \\text{Time}\\).",
+              "work": "D = 60 \\times \\frac{1}{6}"
+            },
+            {
+              "explain": "Multiply \\(60\\) by \\(\\frac{1}{6}\\) (divide \\(60\\) by \\(6\\)).",
+              "work": "60 \\div 6 = 10"
+            },
+            {
+              "explain": "Attach the unit of kilometres: \\(10\\text{ km}\\).",
+              "work": "10"
             }
           ],
           "timeLimit": 60,
@@ -10559,6 +10688,135 @@
             {
               "explain": "Check that both shares add back to \\(375\\text{ L}\\): \\(150 + 225 = 375\\text{ L}\\).",
               "work": "150 + 225 = 375"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-a-4",
+          "type": "mc",
+          "stem": "The ratio of males to females in a class is \\(2 : 5\\). If there are \\(28\\) students in the class, how many are male students?",
+          "options": [
+            "\\(10\\)",
+            "\\(20\\)",
+            "\\(14\\)",
+            "\\(8\\)"
+          ],
+          "answer": 3,
+          "hint": "Add the ratio parts (\\(2 + 5 = 7\\)) to find total shares, divide \\(28\\) by \\(7\\) to find \\(1\\) share, then multiply by \\(2\\) for males.",
+          "keyPoints": [
+            {
+              "text": "ratio of males to females in a class is \\(2 : 5\\)",
+              "note": "Total parts \\(= 2 + 5 = 7\\), with males taking \\(2\\) parts."
+            },
+            {
+              "text": "\\(28\\) students",
+              "note": "Each part equals \\(28 \\div 7 = 4\\) students."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of equal parts in the ratio \\(2 : 5\\).",
+              "work": "2 + 5 = 7"
+            },
+            {
+              "explain": "Divide the total class size (\\(28\\)) by \\(7\\) to find the size of \\(1\\) part.",
+              "work": "28 \\div 7 = 4"
+            },
+            {
+              "explain": "Multiply \\(1\\) part by \\(2\\) (the male share) to find the number of male students.",
+              "work": "2 \\times 4 = 8"
+            },
+            {
+              "explain": "Check: females \\(= 5 \\times 4 = 20\\), and \\(8 + 20 = 28\\) students total.",
+              "work": "8 + 20 = 28"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-c-1a",
+          "type": "mc",
+          "stem": "The sides of a triangle are in the ratio \\(2 : 6 : 7\\). If the longest side of the triangle is \\(245\\text{ mm}\\), find the shortest side of the triangle.",
+          "options": [
+            "\\(35\\text{ mm}\\)",
+            "\\(70\\text{ mm}\\)",
+            "\\(210\\text{ mm}\\)",
+            "\\(81\\text{ mm}\\)"
+          ],
+          "answer": 1,
+          "hint": "The longest side (\\(245\\text{ mm}\\)) corresponds to the largest ratio number (\\(7\\) parts). Divide \\(245\\) by \\(7\\) to find \\(1\\) part, then multiply by \\(2\\) for the shortest side!",
+          "keyPoints": [
+            {
+              "text": "ratio \\(2 : 6 : 7\\)",
+              "note": "Shortest side is \\(2\\) parts and longest side is \\(7\\) parts."
+            },
+            {
+              "text": "longest side of the triangle is \\(245\\text{ mm}\\)",
+              "note": "\\(7\\) parts \\(= 245\\text{ mm}\\), so \\(1\\) part \\(= 35\\text{ mm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match the longest side (\\(245\\text{ mm}\\)) to the largest number in the ratio (\\(7\\) parts).",
+              "work": "7\\text{ parts} = 245"
+            },
+            {
+              "explain": "Divide \\(245\\) by \\(7\\) to find the length of \\(1\\) part.",
+              "work": "245 \\div 7 = 35"
+            },
+            {
+              "explain": "Multiply \\(1\\) part (\\(35\\text{ mm}\\)) by \\(2\\) (the smallest ratio number) to find the shortest side.",
+              "work": "2 \\times 35 = 70"
+            },
+            {
+              "explain": "Attach the unit of millimetres: \\(70\\text{ mm}\\).",
+              "work": "70"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-c-1b",
+          "type": "mc",
+          "stem": "The sides of a triangle are in the ratio \\(2 : 6 : 7\\), and the longest side is \\(245\\text{ mm}\\). Find the perimeter of the triangle.",
+          "options": [
+            "\\(560\\text{ mm}\\)",
+            "\\(490\\text{ mm}\\)",
+            "\\(525\\text{ mm}\\)",
+            "\\(455\\text{ mm}\\)"
+          ],
+          "answer": 2,
+          "hint": "First find \\(1\\) part (\\(245 \\div 7 = 35\\text{ mm}\\)), then multiply by the total number of parts (\\(2 + 6 + 7 = 15\\))!",
+          "keyPoints": [
+            {
+              "text": "ratio \\(2 : 6 : 7\\)",
+              "note": "Total perimeter parts \\(= 2 + 6 + 7 = 15\\) parts."
+            },
+            {
+              "text": "longest side is \\(245\\text{ mm}\\)",
+              "note": "Each part equals \\(245 \\div 7 = 35\\text{ mm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the value of \\(1\\) ratio part from the longest side (\\(7\\) parts \\(= 245\\text{ mm}\\)).",
+              "work": "245 \\div 7 = 35"
+            },
+            {
+              "explain": "Find the three side lengths: \\(2 \\times 35 = 70\\), \\(6 \\times 35 = 210\\), and \\(7 \\times 35 = 245\\).",
+              "work": "70, \\quad 210, \\quad 245"
+            },
+            {
+              "explain": "Add all three sides (or multiply \\(15\\) total parts by \\(35\\)).",
+              "work": "70 + 210 + 245 = 525"
+            },
+            {
+              "explain": "Confirm: \\(15 \\times 35 = 525\\text{ mm}\\).",
+              "work": "15 \\times 35 = 525"
             }
           ],
           "timeLimit": 60,

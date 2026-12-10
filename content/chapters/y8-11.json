@@ -5021,6 +5021,88 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-a-8",
+          "type": "mc",
+          "stem": "Expand \\((x + 1)^2\\).",
+          "options": [
+            "\\(x^2 + 2x + 2\\)",
+            "\\(x^2 + 1\\)",
+            "\\(x^2 + x + 1\\)",
+            "\\(x^2 + 2x + 1\\)"
+          ],
+          "answer": 3,
+          "hint": "Write \\((x + 1)^2\\) as \\((x + 1)(x + 1)\\) and expand every pair — don’t forget the middle \\(2x\\) term!",
+          "keyPoints": [
+            {
+              "text": "\\((x + 1)^2\\)",
+              "note": "Expand \\((x + 1)(x + 1) = x^2 + x + x + 1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the square as the product of two identical brackets.",
+              "work": "(x + 1)(x + 1)"
+            },
+            {
+              "explain": "Distribute \\(x\\) and \\(1\\) across the second bracket.",
+              "work": "x(x + 1) + 1(x + 1)"
+            },
+            {
+              "explain": "Expand both products: \\(x^2 + x + x + 1\\).",
+              "work": "x^2 + x + x + 1"
+            },
+            {
+              "explain": "Collect the middle like terms \\(x + x = 2x\\).",
+              "work": "x^2 + 2x + 1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-e-4",
+          "type": "mc",
+          "stem": "The values of \\(a\\), \\(b\\) and \\(c\\) are such that \\(a - b = b - c = 3\\). Determine the value of \\(a^2 - 2b^2 + c^2\\).",
+          "options": [
+            "\\(9\\)",
+            "\\(18\\)",
+            "\\(0\\)",
+            "\\(36\\)"
+          ],
+          "answer": 1,
+          "hint": "Express \\(a\\) and \\(c\\) in terms of \\(b\\): \\(a = b + 3\\) and \\(c = b - 3\\)! Substitute both into \\(a^2 - 2b^2 + c^2\\) and watch all \\(b\\)-terms cancel out!",
+          "keyPoints": [
+            {
+              "text": "\\(a - b = b - c = 3\\)",
+              "note": "Rewrite as \\(a = b + 3\\) and \\(c = b - 3\\)."
+            },
+            {
+              "text": "\\(a^2 - 2b^2 + c^2\\)",
+              "note": "Substitute \\(a = b + 3\\) and \\(c = b - 3\\) and expand."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the given equations in terms of \\(b\\): \\(a - b = 3 \\implies a = b + 3\\), and \\(b - c = 3 \\implies c = b - 3\\).",
+              "work": "a = b + 3, \\quad c = b - 3"
+            },
+            {
+              "explain": "Substitute \\(a = b + 3\\) and \\(c = b - 3\\) into \\(a^2 - 2b^2 + c^2\\).",
+              "work": "(b + 3)^2 - 2b^2 + (b - 3)^2"
+            },
+            {
+              "explain": "Expand both squared brackets: \\((b^2 + 6b + 9)\\) and \\((b^2 - 6b + 9)\\).",
+              "work": "b^2 + 6b + 9 - 2b^2 + b^2 - 6b + 9"
+            },
+            {
+              "explain": "Cancel \\(b^2 + b^2 - 2b^2 = 0\\) and \\(6b - 6b = 0\\), leaving \\(9 + 9 = 18\\).",
+              "work": "9 + 9 = 18"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

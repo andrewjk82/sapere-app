@@ -4902,6 +4902,60 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-d-3f",
+          "type": "mc",
+          "stem": "Using the canteen breakfast table (\\(45\\) students), what percentage of those having breakfast were aged \\(16\\) or \\(17\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 195\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"195\" fill=\"#ffffff\"/><rect x=\"18\" y=\"8\" width=\"254\" height=\"25\" fill=\"#f1f5f9\"/><rect x=\"18\" y=\"8\" width=\"254\" height=\"175\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"108\" y1=\"8\" x2=\"108\" y2=\"183\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"18\" y1=\"33\" x2=\"272\" y2=\"33\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"58\" x2=\"272\" y2=\"58\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"83\" x2=\"272\" y2=\"83\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"108\" x2=\"272\" y2=\"108\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"133\" x2=\"272\" y2=\"133\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"158\" x2=\"272\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"63\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Age</text><text x=\"190\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Number of students served</text><text x=\"63\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">12</text><text x=\"190\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">11</text><text x=\"63\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">13</text><text x=\"190\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">5</text><text x=\"63\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">14</text><text x=\"190\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">7</text><text x=\"63\" y=\"125\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">15</text><text x=\"190\" y=\"125\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">9</text><text x=\"63\" y=\"150\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">16</text><text x=\"190\" y=\"150\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">6</text><text x=\"63\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">17</text><text x=\"190\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">7</text></svg>"
+          },
+          "options": [
+            "\\(26\\frac{2}{3}\\%\\)",
+            "\\(28\\frac{8}{9}\\%\\)",
+            "\\(13\\%\\)",
+            "\\(30\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "Add the students aged \\(16\\) (\\(6\\)) and aged \\(17\\) (\\(7\\)) to get \\(13\\), divide by \\(45\\), and multiply by \\(100\\%\\)!",
+          "keyPoints": [
+            {
+              "text": "aged \\(16\\) or \\(17\\)",
+              "note": "Count \\(= 6 + 7 = 13\\) students out of \\(45\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the frequencies for the highlighted Age \\(16\\) and Age \\(17\\) rows.",
+              "work": "6 + 7 = 13",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 195\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"195\" fill=\"#ffffff\"/><rect x=\"18\" y=\"8\" width=\"254\" height=\"25\" fill=\"#f1f5f9\"/><rect x=\"18\" y=\"133\" width=\"254\" height=\"50\" fill=\"#dbeafe\"/><rect x=\"18\" y=\"8\" width=\"254\" height=\"175\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"108\" y1=\"8\" x2=\"108\" y2=\"183\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"18\" y1=\"33\" x2=\"272\" y2=\"33\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"58\" x2=\"272\" y2=\"58\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"83\" x2=\"272\" y2=\"83\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"108\" x2=\"272\" y2=\"108\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"133\" x2=\"272\" y2=\"133\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"158\" x2=\"272\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"63\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Age</text><text x=\"190\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Number of students served</text><text x=\"63\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">12</text><text x=\"190\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">11</text><text x=\"63\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">13</text><text x=\"190\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">5</text><text x=\"63\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">14</text><text x=\"190\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">7</text><text x=\"63\" y=\"125\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">15</text><text x=\"190\" y=\"125\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">9</text><text x=\"63\" y=\"150\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">16</text><text x=\"190\" y=\"150\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">6</text><text x=\"63\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">17</text><text x=\"190\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">7</text></svg>"
+              }
+            },
+            {
+              "explain": "Write as a fraction of the \\(45\\) total students and multiply by \\(100\\).",
+              "work": "\\frac{13}{45} \\times 100",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 195\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"195\" fill=\"#ffffff\"/><rect x=\"18\" y=\"8\" width=\"254\" height=\"25\" fill=\"#f1f5f9\"/><rect x=\"18\" y=\"133\" width=\"254\" height=\"50\" fill=\"#dbeafe\"/><rect x=\"18\" y=\"8\" width=\"254\" height=\"175\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"108\" y1=\"8\" x2=\"108\" y2=\"183\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"18\" y1=\"33\" x2=\"272\" y2=\"33\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"58\" x2=\"272\" y2=\"58\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"83\" x2=\"272\" y2=\"83\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"108\" x2=\"272\" y2=\"108\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"133\" x2=\"272\" y2=\"133\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"158\" x2=\"272\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"63\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Age</text><text x=\"190\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Number of students served</text><text x=\"63\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">12</text><text x=\"190\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">11</text><text x=\"63\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">13</text><text x=\"190\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">5</text><text x=\"63\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">14</text><text x=\"190\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">7</text><text x=\"63\" y=\"125\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">15</text><text x=\"190\" y=\"125\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">9</text><text x=\"63\" y=\"150\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">16</text><text x=\"190\" y=\"150\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">6</text><text x=\"63\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">17</text><text x=\"190\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">7</text></svg>"
+              }
+            },
+            {
+              "explain": "Simplify by dividing \\(100\\) and \\(45\\) by \\(5\\): \\(\\frac{13 \\times 20}{9} = \\frac{260}{9}\\).",
+              "work": "\\frac{260}{9}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 195\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"195\" fill=\"#ffffff\"/><rect x=\"18\" y=\"8\" width=\"254\" height=\"25\" fill=\"#f1f5f9\"/><rect x=\"18\" y=\"133\" width=\"254\" height=\"50\" fill=\"#dbeafe\"/><rect x=\"18\" y=\"8\" width=\"254\" height=\"175\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"108\" y1=\"8\" x2=\"108\" y2=\"183\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"18\" y1=\"33\" x2=\"272\" y2=\"33\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"58\" x2=\"272\" y2=\"58\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"83\" x2=\"272\" y2=\"83\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"108\" x2=\"272\" y2=\"108\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"133\" x2=\"272\" y2=\"133\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"158\" x2=\"272\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"63\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Age</text><text x=\"190\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Number of students served</text><text x=\"63\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">12</text><text x=\"190\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">11</text><text x=\"63\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">13</text><text x=\"190\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">5</text><text x=\"63\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">14</text><text x=\"190\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">7</text><text x=\"63\" y=\"125\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">15</text><text x=\"190\" y=\"125\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">9</text><text x=\"63\" y=\"150\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">16</text><text x=\"190\" y=\"150\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">6</text><text x=\"63\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">17</text><text x=\"190\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">7</text></svg>"
+              }
+            },
+            {
+              "explain": "Convert to a mixed percentage: \\(260 \\div 9 = 28\\) remainder \\(8\\), giving \\(28\\frac{8}{9}\\%\\) (\\(\\approx 28.9\\%\\)).",
+              "work": "28\\frac{8}{9}\\%",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 195\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"195\" fill=\"#ffffff\"/><rect x=\"18\" y=\"8\" width=\"254\" height=\"25\" fill=\"#f1f5f9\"/><rect x=\"18\" y=\"133\" width=\"254\" height=\"50\" fill=\"#dbeafe\"/><rect x=\"18\" y=\"8\" width=\"254\" height=\"175\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"108\" y1=\"8\" x2=\"108\" y2=\"183\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"18\" y1=\"33\" x2=\"272\" y2=\"33\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"58\" x2=\"272\" y2=\"58\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"83\" x2=\"272\" y2=\"83\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"108\" x2=\"272\" y2=\"108\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"133\" x2=\"272\" y2=\"133\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"18\" y1=\"158\" x2=\"272\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"63\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Age</text><text x=\"190\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Number of students served</text><text x=\"63\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">12</text><text x=\"190\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">11</text><text x=\"63\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">13</text><text x=\"190\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">5</text><text x=\"63\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">14</text><text x=\"190\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">7</text><text x=\"63\" y=\"125\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">15</text><text x=\"190\" y=\"125\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">9</text><text x=\"63\" y=\"150\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">16</text><text x=\"190\" y=\"150\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">6</text><text x=\"63\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">17</text><text x=\"190\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#0f172a\">7</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8270,6 +8324,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-a-5",
+          "type": "mc",
+          "stem": "The price of an item is marked as \\(\\$34\\). If the item is then discounted by \\(10\\%\\), find the discounted price.",
+          "options": [
+            "\\(\\$30.60\\)",
+            "\\(\\$3.40\\)",
+            "\\(\\$31.60\\)",
+            "\\(\\$37.40\\)"
+          ],
+          "answer": 0,
+          "hint": "Find \\(10\\%\\) of \\(\\$34\\) by dividing by \\(10\\) (\\(\\$3.40\\)), then SUBTRACT that discount from \\(\\$34\\).",
+          "keyPoints": [
+            {
+              "text": "marked as \\(\\$34\\)",
+              "note": "Original marked price before discount."
+            },
+            {
+              "text": "discounted by \\(10\\%\\)",
+              "note": "Subtract \\(0.10 \\times 34 = 3.40\\) from \\(34\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the \\(10\\%\\) discount by dividing \\(\\$34\\) by \\(10\\).",
+              "work": "34 \\div 10 = 3.40"
+            },
+            {
+              "explain": "Subtract the \\(\\$3.40\\) discount from the marked price \\(\\$34.00\\).",
+              "work": "34.00 - 3.40"
+            },
+            {
+              "explain": "Compute \\(34 - 3 = 31\\), then \\(31.00 - 0.40 = 30.60\\).",
+              "work": "30.60"
+            },
+            {
+              "explain": "Confirm via \\(90\\%\\) multiplier: \\(0.9 \\times 34 = 30.60\\), giving \\(\\$30.60\\).",
+              "work": "0.9 \\times 34 = 30.60"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9932,6 +10029,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-c-2b",
+          "type": "mc",
+          "stem": "Sarah uses \\(33.33\\text{ L}\\) of petrol for her trip, and the original price of petrol is \\(120\\text{ cents}\\) per litre. Find the cost of petrol for this trip if the petrol price increases by \\(15\\%\\) (to the nearest cent).",
+          "options": [
+            "\\(\\$46.00\\)",
+            "\\(\\$40.00\\)",
+            "\\(\\$45.33\\)",
+            "\\(\\$48.00\\)"
+          ],
+          "answer": 0,
+          "hint": "First convert \\(120\\text{ cents/L}\\) to \\(\\$1.20/\\text{L}\\) and increase it by \\(15\\%\\) (\\(\\$1.20 \\times 1.15 = \\$1.38/\\text{L}\\)), then multiply by \\(33.33\\text{ L}\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(120\\text{ cents}\\) per litre",
+              "note": "Original price is \\(\\$1.20/\\text{L}\\)."
+            },
+            {
+              "text": "increases by \\(15\\%\\)",
+              "note": "New price \\(= \\$1.20 \\times 1.15 = \\$1.38/\\text{L}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(120\\text{ cents}\\) to dollars (\\(\\$1.20\\)) and calculate the \\(15\\%\\) price increase.",
+              "work": "1.20 \\times 0.15 = 0.18"
+            },
+            {
+              "explain": "Add the increase to get the new price per litre (or multiply \\(1.20 \\times 1.15\\)).",
+              "work": "1.20 + 0.18 = 1.38"
+            },
+            {
+              "explain": "Multiply the new price per litre (\\(\\$1.38\\)) by the \\(33.33\\text{ L}\\) used.",
+              "work": "33.33 \\times 1.38 = 45.9954"
+            },
+            {
+              "explain": "Round \\(45.9954\\) to the nearest cent (two decimal places): \\(\\$46.00\\).",
+              "work": "45.9954 \\approx 46.00"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -11083,6 +11223,49 @@
             {
               "explain": "Round to the nearest cent (two decimal places): \\(\\$70.35\\).",
               "work": "59.80 \\div 0.85 \\approx 70.35"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-e-2",
+          "type": "mc",
+          "stem": "Ms Sach bought \\(2\\) pens at different prices then sold them each at \\(\\$1.20\\). The profit on one was \\(20\\%\\) and the loss on the other was \\(20\\%\\). What was the overall gain or loss she made by selling the two pens?",
+          "options": [
+            "A loss of \\(\\$0.20\\)",
+            "No gain or loss (\\(\\$0\\))",
+            "A gain of \\(\\$0.10\\)",
+            "A loss of \\(\\$0.10\\)"
+          ],
+          "answer": 3,
+          "hint": "Be careful: \\(20\\%\\) profit and \\(20\\%\\) loss do NOT cancel out because they are percentages of DIFFERENT cost prices! Find each pen’s original cost price using \\(120\\% = \\$1.20\\) and \\(80\\% = \\$1.20\\).",
+          "keyPoints": [
+            {
+              "text": "sold them each at \\(\\$1.20\\)",
+              "note": "Total selling price \\(= \\$1.20 + \\$1.20 = \\$2.40\\)."
+            },
+            {
+              "text": "profit on one was \\(20\\%\\) and the loss on the other was \\(20\\%\\)",
+              "note": "Cost 1 \\(= 1.20 \\div 1.2 = \\$1.00\\); Cost 2 \\(= 1.20 \\div 0.8 = \\$1.50\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "For the pen sold at a \\(20\\%\\) profit, \\(\\$1.20\\) equals \\(120\\%\\) of its cost price. Divide by \\(1.2\\).",
+              "work": "1.20 \\div 1.2 = 1.00"
+            },
+            {
+              "explain": "For the pen sold at a \\(20\\%\\) loss, \\(\\$1.20\\) equals \\(80\\%\\) of its cost price. Divide by \\(0.8\\).",
+              "work": "1.20 \\div 0.8 = 1.50"
+            },
+            {
+              "explain": "Add the two cost prices to find total cost, and compare with total selling price (\\(1.20 + 1.20 = 2.40\\)).",
+              "work": "1.00 + 1.50 = 2.50"
+            },
+            {
+              "explain": "Since total cost (\\(\\$2.50\\)) exceeds total sales (\\(\\$2.40\\)), she made an overall loss of \\(\\$0.10\\) (\\(10\\text{ cents}\\)).",
+              "work": "2.50 - 2.40 = 0.10"
             }
           ],
           "timeLimit": 60,

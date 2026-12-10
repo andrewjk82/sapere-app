@@ -5593,6 +5593,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-a-2",
+          "type": "mc",
+          "stem": "What is the area of a rhombus with diagonals of \\(7\\text{ cm}\\) and \\(10\\text{ cm}\\)?",
+          "options": [
+            "\\(70\\text{ cm}^2\\)",
+            "\\(35\\text{ cm}^2\\)",
+            "\\(17.5\\text{ cm}^2\\)",
+            "\\(17\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the rhombus area formula \\(A = \\frac{1}{2} d_1 d_2\\), where \\(d_1\\) and \\(d_2\\) are the lengths of the two diagonals.",
+          "keyPoints": [
+            {
+              "text": "area of a rhombus",
+              "note": "Formula: \\(A = \\frac{1}{2} \\times d_1 \\times d_2\\)."
+            },
+            {
+              "text": "diagonals of \\(7\\text{ cm}\\) and \\(10\\text{ cm}\\)",
+              "note": "Substitute \\(d_1 = 7\\) and \\(d_2 = 10\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the area formula for a rhombus in terms of its diagonals \\(x\\) and \\(y\\).",
+              "work": "A = \\frac{1}{2}xy"
+            },
+            {
+              "explain": "Substitute the given diagonal lengths \\(7\\text{ cm}\\) and \\(10\\text{ cm}\\).",
+              "work": "A = \\frac{1}{2} \\times 7 \\times 10"
+            },
+            {
+              "explain": "Compute \\(\\frac{1}{2} \\times 10 = 5\\), then multiply by \\(7\\).",
+              "work": "A = 7 \\times 5 = 35"
+            },
+            {
+              "explain": "Attach the square area units: \\(35\\text{ cm}^2\\).",
+              "work": "35"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7882,6 +7925,64 @@
             {
               "explain": "Evaluate to obtain the volume in cubic metres.",
               "work": "V = 600 \\text{ m}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-d-1a",
+          "type": "mc",
+          "stem": "The lap pool shown is a trapezoidal prism \\(12\\text{ m}\\) long and \\(2.5\\text{ m}\\) wide, with maximum depth \\(180\\text{ cm}\\) and minimum depth \\(50\\text{ cm}\\). Find the volume of the pool in cubic metres.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"155\" fill=\"#ffffff\"/><polygon points=\"34,46 206,46 206,126 34,68\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"34,46 70,30 242,30 242,110 206,126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"206\" y1=\"46\" x2=\"242\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"70,30 70,52 242,110\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\"/><line x1=\"34\" y1=\"68\" x2=\"70\" y2=\"52\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\"/><rect x=\"128.6\" y=\"11.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"146.0\" y=\"24.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">12 m</text><rect x=\"221.2\" y=\"21.0\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"242.0\" y=\"34.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">2.5 m</text><rect x=\"-2.1\" y=\"49.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"18.0\" y=\"61.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">50 cm</text><rect x=\"244.7\" y=\"77.3\" width=\"46.6\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"268.0\" y=\"89.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">180 cm</text></svg>"
+          },
+          "options": [
+            "\\(27.6\\text{ m}^3\\)",
+            "\\(54\\text{ m}^3\\)",
+            "\\(69\\text{ m}^3\\)",
+            "\\(34.5\\text{ m}^3\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert BOTH depths to metres FIRST (\\(50\\text{ cm} = 0.5\\text{ m}\\), \\(180\\text{ cm} = 1.8\\text{ m}\\)). Find the trapezium side-face area, then multiply by the prism width \\(2.5\\text{ m}\\)!",
+          "keyPoints": [
+            {
+              "text": "12\\text{ m}\\) long and \\(2.5\\text{ m}\\) wide",
+              "note": "Trapezium height (length) is \\(12\\text{ m}\\), and prism depth (width) is \\(2.5\\text{ m}\\)."
+            },
+            {
+              "text": "maximum depth \\(180\\text{ cm}\\) and minimum depth \\(50\\text{ cm}\\)",
+              "note": "Convert to metres: \\(1.8\\text{ m}\\) and \\(0.5\\text{ m}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert both depths from centimetres to metres so all dimensions match in metres.",
+              "work": "50\\text{ cm} = 0.5\\text{ m}, \\quad 180\\text{ cm} = 1.8\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"155\" fill=\"#ffffff\"/><polygon points=\"34,46 206,46 206,126 34,68\" fill=\"rgba(37,99,235,0.16)\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><polygon points=\"34,46 206,46 206,126 34,68\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"34,46 70,30 242,30 242,110 206,126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"206\" y1=\"46\" x2=\"242\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"70,30 70,52 242,110\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\"/><line x1=\"34\" y1=\"68\" x2=\"70\" y2=\"52\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\"/><rect x=\"128.6\" y=\"11.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"146.0\" y=\"24.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">12 m</text><rect x=\"221.2\" y=\"21.0\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"242.0\" y=\"34.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">2.5 m</text><rect x=\"-2.1\" y=\"49.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"18.0\" y=\"61.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">50 cm</text><rect x=\"244.7\" y=\"77.3\" width=\"46.6\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"268.0\" y=\"89.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">180 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the area of the blue trapezoidal cross-section with parallel sides \\(0.5\\text{ m}\\) and \\(1.8\\text{ m}\\) and perpendicular distance \\(12\\text{ m}\\).",
+              "work": "A = \\frac{1}{2}(0.5 + 1.8) \\times 12 = 1.15 \\times 12 = 13.8",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"155\" fill=\"#ffffff\"/><polygon points=\"34,46 206,46 206,126 34,68\" fill=\"rgba(37,99,235,0.16)\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><polygon points=\"34,46 206,46 206,126 34,68\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"34,46 70,30 242,30 242,110 206,126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"206\" y1=\"46\" x2=\"242\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"70,30 70,52 242,110\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\"/><line x1=\"34\" y1=\"68\" x2=\"70\" y2=\"52\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\"/><rect x=\"128.6\" y=\"11.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"146.0\" y=\"24.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">12 m</text><rect x=\"221.2\" y=\"21.0\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"242.0\" y=\"34.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">2.5 m</text><rect x=\"-2.1\" y=\"49.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"18.0\" y=\"61.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">50 cm</text><rect x=\"244.7\" y=\"77.3\" width=\"46.6\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"268.0\" y=\"89.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">180 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply the cross-section area by the pool width (\\(2.5\\text{ m}\\)) to find the prism volume.",
+              "work": "V = 13.8 \\times 2.5 = 34.5",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"155\" fill=\"#ffffff\"/><polygon points=\"34,46 206,46 206,126 34,68\" fill=\"rgba(37,99,235,0.16)\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><polygon points=\"34,46 206,46 206,126 34,68\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"34,46 70,30 242,30 242,110 206,126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"206\" y1=\"46\" x2=\"242\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"70,30 70,52 242,110\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\"/><line x1=\"34\" y1=\"68\" x2=\"70\" y2=\"52\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\"/><rect x=\"128.6\" y=\"11.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"146.0\" y=\"24.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">12 m</text><rect x=\"221.2\" y=\"21.0\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"242.0\" y=\"34.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">2.5 m</text><rect x=\"-2.1\" y=\"49.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"18.0\" y=\"61.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">50 cm</text><rect x=\"244.7\" y=\"77.3\" width=\"46.6\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"268.0\" y=\"89.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">180 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Include cubic metres: \\(34.5\\text{ m}^3\\).",
+              "work": "34.5",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"155\" fill=\"#ffffff\"/><polygon points=\"34,46 206,46 206,126 34,68\" fill=\"rgba(37,99,235,0.16)\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><polygon points=\"34,46 206,46 206,126 34,68\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"34,46 70,30 242,30 242,110 206,126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"206\" y1=\"46\" x2=\"242\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"70,30 70,52 242,110\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\"/><line x1=\"34\" y1=\"68\" x2=\"70\" y2=\"52\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\"/><rect x=\"128.6\" y=\"11.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"146.0\" y=\"24.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">12 m</text><rect x=\"221.2\" y=\"21.0\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"242.0\" y=\"34.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">2.5 m</text><rect x=\"-2.1\" y=\"49.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"18.0\" y=\"61.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">50 cm</text><rect x=\"244.7\" y=\"77.3\" width=\"46.6\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"268.0\" y=\"89.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">180 cm</text></svg>"
+              }
             }
           ],
           "timeLimit": 60,
@@ -11290,6 +11391,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-b-2",
+          "type": "mc",
+          "stem": "A closed box in the shape of a rectangular prism is \\(30\\text{ cm}\\) long, \\(25\\text{ cm}\\) wide and \\(13\\text{ cm}\\) high. Find the total surface area of the box in square metres.",
+          "options": [
+            "\\(0.0293\\text{ m}^2\\)",
+            "\\(2.93\\text{ m}^2\\)",
+            "\\(29.3\\text{ m}^2\\)",
+            "\\(0.293\\text{ m}^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Find the surface area in \\(\\text{cm}^2\\) using \\(SA = 2(lw + lh + wh)\\), then divide by \\(10\\,000\\) (since \\(1\\text{ m}^2 = 100^2 = 10\\,000\\text{ cm}^2\\)) to convert to \\(\\text{m}^2\\)!",
+          "keyPoints": [
+            {
+              "text": "30\\text{ cm}\\) long, \\(25\\text{ cm}\\) wide and \\(13\\text{ cm}\\) high",
+              "note": "Compute \\(2(30\\times 25 + 30\\times 13 + 25\\times 13) = 2930\\text{ cm}^2\\)."
+            },
+            {
+              "text": "square metres",
+              "note": "Divide \\(\\text{cm}^2\\) by \\(10\\,000\\) to get \\(\\text{m}^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the areas of the three distinct pairs of rectangular faces in \\(\\text{cm}^2\\).",
+              "work": "30 \\times 25 = 750, \\; 30 \\times 13 = 390, \\; 25 \\times 13 = 325"
+            },
+            {
+              "explain": "Sum the three face areas and double to include all \\(6\\) faces of the closed box.",
+              "work": "2(750 + 390 + 325) = 2(1465) = 2930"
+            },
+            {
+              "explain": "Convert \\(2930\\text{ cm}^2\\) to \\(\\text{m}^2\\) by dividing by \\(100^2 = 10\\,000\\).",
+              "work": "2930 \\div 10000 = 0.293"
+            },
+            {
+              "explain": "Verify by converting dimensions to metres first (\\(0.3\\, 0.25\\, 0.13\\)): \\(2(0.075 + 0.039 + 0.0325) = 0.293\\text{ m}^2\\).",
+              "work": "0.293"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -13442,6 +13586,45 @@
             {
               "explain": "Confirm the shortcut: \\(55 \\times 3.6 = 198\\text{ L/h}\\).",
               "work": "55 \\times 3.6 = 198"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-a-3",
+          "type": "mc",
+          "stem": "Convert \\(10\\text{ km}^2\\) to \\(\\text{m}^2\\).",
+          "options": [
+            "\\(1\\,000\\,000\\text{ m}^2\\)",
+            "\\(10\\,000\\text{ m}^2\\)",
+            "\\(10\\,000\\,000\\text{ m}^2\\)",
+            "\\(100\\,000\\text{ m}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Because this is AREA, square the linear conversion! Since \\(1\\text{ km} = 1000\\text{ m}\\), \\(1\\text{ km}^2 = 1000^2\\text{ m}^2 = 1\\,000\\,000\\text{ m}^2\\).",
+          "keyPoints": [
+            {
+              "text": "10\\text{ km}^2",
+              "note": "Multiply by \\(1000^2 = 1\\,000\\,000\\) to convert \\(\\text{km}^2\\) to \\(\\text{m}^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the linear conversion between kilometres and metres: \\(1\\text{ km} = 1000\\text{ m}\\).",
+              "work": "1\\text{ km} = 1000\\text{ m}"
+            },
+            {
+              "explain": "Square both sides to convert square units: \\(1\\text{ km}^2 = 1000 \\times 1000\\text{ m}^2\\).",
+              "work": "1\\text{ km}^2 = 1000000\\text{ m}^2"
+            },
+            {
+              "explain": "Multiply \\(10\\) by \\(1\\,000\\,000\\).",
+              "work": "10 \\times 1000000"
+            },
+            {
+              "explain": "Write the area in square metres: \\(10\\,000\\,000\\text{ m}^2\\).",
+              "work": "10000000"
             }
           ],
           "timeLimit": 60,

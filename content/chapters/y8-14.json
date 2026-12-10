@@ -4087,6 +4087,122 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-b-1",
+          "type": "mc",
+          "stem": "Calculate the area of the sector shown (angle \\(40^\\circ\\), radius \\(5\\text{ m}\\)), giving your answer correct to \\(1\\) decimal place.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 175 155\" width=\"65%\" height=\"auto\" style=\"max-width:228px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"175\" height=\"155\" fill=\"#ffffff\"/><path d=\"M 48 138 L 66.1 35.6 A 104 104 0 0 1 127.7 71.2 Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"55.5\" y=\"94.8\" width=\"29.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"70.0\" y=\"108.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">40°</text><rect x=\"93.5\" y=\"98.8\" width=\"29.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"108.0\" y=\"112.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">5 m</text></svg>"
+          },
+          "options": [
+            "\\(3.5\\text{ m}^2\\)",
+            "\\(17.5\\text{ m}^2\\)",
+            "\\(8.7\\text{ m}^2\\)",
+            "\\(78.5\\text{ m}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the sector area formula \\(A = \\frac{\\theta}{360} \\times \\pi r^2\\) with \\(\\theta = 40^\\circ\\) and \\(r = 5\\text{ m}\\).",
+          "keyPoints": [
+            {
+              "text": "angle \\(40^\\circ\\)",
+              "note": "Fraction of full circle is \\(\\frac{40}{360} = \\frac{1}{9}\\)."
+            },
+            {
+              "text": "radius \\(5\\text{ m}\\)",
+              "note": "Substitute \\(r = 5\\) into \\(\\pi r^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the sector’s central angle \\(\\theta = 40^\\circ\\) (highlighted in red) as a fraction of a full \\(360^\\circ\\) circle.",
+              "work": "\\frac{40}{360} = \\frac{1}{9}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 175 155\" width=\"65%\" height=\"auto\" style=\"max-width:228px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"175\" height=\"155\" fill=\"#ffffff\"/><path d=\"M 48 138 L 66.1 35.6 A 104 104 0 0 1 127.7 71.2 Z\" fill=\"rgba(37,99,235,0.14)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 48 138 L 53.2 108.5 A 30 30 0 0 1 71.0 118.7 Z\" fill=\"rgba(220,38,38,0.2)\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><rect x=\"55.5\" y=\"94.8\" width=\"29.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"70.0\" y=\"108.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">40°</text><rect x=\"93.5\" y=\"98.8\" width=\"29.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"108.0\" y=\"112.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">5 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Identify the radius \\(r = 5\\text{ m}\\) (highlighted in blue) and write the sector area formula.",
+              "work": "A = \\frac{40}{360} \\times \\pi \\times 5^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 175 155\" width=\"65%\" height=\"auto\" style=\"max-width:228px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"175\" height=\"155\" fill=\"#ffffff\"/><path d=\"M 48 138 L 66.1 35.6 A 104 104 0 0 1 127.7 71.2 Z\" fill=\"rgba(37,99,235,0.14)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"48\" y1=\"138\" x2=\"127.7\" y2=\"71.2\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><rect x=\"55.5\" y=\"94.8\" width=\"29.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"70.0\" y=\"108.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">40°</text><rect x=\"93.5\" y=\"98.8\" width=\"29.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"108.0\" y=\"112.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">5 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Simplify \\(\\frac{1}{9} \\times \\pi \\times 25 = \\frac{25\\pi}{9}\\).",
+              "work": "A = \\frac{25\\pi}{9} \\approx 8.7266",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 175 155\" width=\"65%\" height=\"auto\" style=\"max-width:228px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"175\" height=\"155\" fill=\"#ffffff\"/><path d=\"M 48 138 L 66.1 35.6 A 104 104 0 0 1 127.7 71.2 Z\" fill=\"rgba(37,99,235,0.14)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"48\" y1=\"138\" x2=\"127.7\" y2=\"71.2\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><rect x=\"55.5\" y=\"94.8\" width=\"29.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"70.0\" y=\"108.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">40°</text><rect x=\"93.5\" y=\"98.8\" width=\"29.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"108.0\" y=\"112.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">5 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Round \\(8.7266\\) to \\(1\\) decimal place: \\(8.7\\text{ m}^2\\).",
+              "work": "8.7",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 175 155\" width=\"65%\" height=\"auto\" style=\"max-width:228px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"175\" height=\"155\" fill=\"#ffffff\"/><path d=\"M 48 138 L 66.1 35.6 A 104 104 0 0 1 127.7 71.2 Z\" fill=\"rgba(37,99,235,0.14)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"48\" y1=\"138\" x2=\"127.7\" y2=\"71.2\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><rect x=\"55.5\" y=\"94.8\" width=\"29.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"70.0\" y=\"108.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">40°</text><rect x=\"93.5\" y=\"98.8\" width=\"29.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"108.0\" y=\"112.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">5 m</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p1-e-5",
+          "type": "mc",
+          "stem": "In the diagram, \\(ABCD\\) is a square with side length \\(6\\text{ cm}\\) and a circle of diameter \\(6\\text{ cm}\\) touches the midpoint of \\(AB\\). If \\(95\\%\\) of the entire figure is shaded, find the angle \\(\\theta\\) of the unshaded sector, correct to \\(1\\) decimal place.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 210\" width=\"65%\" height=\"auto\" style=\"max-width:234px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"180\" height=\"210\" fill=\"#ffffff\"/><defs>\n    <pattern id=\"hatch\" width=\"7\" height=\"7\" patternTransform=\"rotate(45 0 0)\" patternUnits=\"userSpaceOnUse\">\n      <line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"7\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n    </pattern>\n  </defs><rect x=\"52\" y=\"92\" width=\"76\" height=\"76\" fill=\"url(#hatch)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><circle cx=\"90\" cy=\"54\" r=\"38\" fill=\"url(#hatch)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 90 54 L 65.6 24.9 A 38 38 0 0 1 90.7 16.0 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"80\" y=\"40\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">θ</text><text x=\"38\" y=\"94\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">A</text><text x=\"132\" y=\"94\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">B</text><text x=\"132\" y=\"180\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">C</text><text x=\"38\" y=\"180\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">D</text><text x=\"90\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">6cm</text></svg>"
+          },
+          "options": [
+            "\\(22.9^\\circ\\)",
+            "\\(18.0^\\circ\\)",
+            "\\(40.9^\\circ\\)",
+            "\\(36.0^\\circ\\)"
+          ],
+          "answer": 2,
+          "hint": "Find the total area of the square (\\(36\\)) plus the circle (\\(9\\pi\\)). Since \\(95\\%\\) is shaded, the unshaded sector’s area is \\(5\\%\\) of that TOTAL area — equate \\(\\frac{\\theta}{360} \\times 9\\pi = 0.05(36 + 9\\pi)\\) and solve for \\(\\theta\\)!",
+          "keyPoints": [
+            {
+              "text": "square with side length \\(6\\text{ cm}\\) and a circle of diameter \\(6\\text{ cm}\\)",
+              "note": "Total area \\(= 6^2 + \\pi(3^2) = 36 + 9\\pi\\)."
+            },
+            {
+              "text": "\\(95\\%\\) of the entire figure is shaded",
+              "note": "Unshaded sector area \\(= 5\\%\\) of \\((36 + 9\\pi)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total area of the entire figure: square \\(ABCD\\) (blue, \\(6^2 = 36\\text{ cm}^2\\)) plus circle of radius \\(r = 3\\text{ cm}\\) (green, \\(\\pi \\cdot 3^2 = 9\\pi\\text{ cm}^2\\)).",
+              "work": "A_t = 36 + 9\\pi",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 210\" width=\"65%\" height=\"auto\" style=\"max-width:234px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"180\" height=\"210\" fill=\"#ffffff\"/><defs>\n    <pattern id=\"hatch\" width=\"7\" height=\"7\" patternTransform=\"rotate(45 0 0)\" patternUnits=\"userSpaceOnUse\">\n      <line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"7\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n    </pattern>\n  </defs><rect x=\"52\" y=\"92\" width=\"76\" height=\"76\" fill=\"rgba(37,99,235,0.16)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><circle cx=\"90\" cy=\"54\" r=\"38\" fill=\"rgba(22,163,74,0.18)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 90 54 L 65.6 24.9 A 38 38 0 0 1 90.7 16.0 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"80\" y=\"40\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">θ</text><text x=\"38\" y=\"94\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">A</text><text x=\"132\" y=\"94\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">B</text><text x=\"132\" y=\"180\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">C</text><text x=\"38\" y=\"180\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">D</text><text x=\"90\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">6cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Since \\(95\\%\\) of the entire figure is shaded, the unshaded red sector accounts for \\(100\\% - 95\\% = 5\\%\\) of the total area.",
+              "work": "A_u = 0.05(36 + 9\\pi) = 1.8 + 0.45\\pi",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 210\" width=\"65%\" height=\"auto\" style=\"max-width:234px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"180\" height=\"210\" fill=\"#ffffff\"/><defs>\n    <pattern id=\"hatch\" width=\"7\" height=\"7\" patternTransform=\"rotate(45 0 0)\" patternUnits=\"userSpaceOnUse\">\n      <line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"7\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n    </pattern>\n  </defs><rect x=\"52\" y=\"92\" width=\"76\" height=\"76\" fill=\"url(#hatch)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><circle cx=\"90\" cy=\"54\" r=\"38\" fill=\"url(#hatch)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 90 54 L 65.6 24.9 A 38 38 0 0 1 90.7 16.0 Z\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><text x=\"80\" y=\"40\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#dc2626\">θ</text><text x=\"38\" y=\"94\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">A</text><text x=\"132\" y=\"94\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">B</text><text x=\"132\" y=\"180\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">C</text><text x=\"38\" y=\"180\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">D</text><text x=\"90\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">6cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Set the sector area formula \\(\\frac{\\theta}{360} \\times 9\\pi\\) equal to the unshaded area \\(0.05(36 + 9\\pi)\\).",
+              "work": "\\frac{\\theta}{360} \\times 9\\pi = 0.05(36 + 9\\pi)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 210\" width=\"65%\" height=\"auto\" style=\"max-width:234px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"180\" height=\"210\" fill=\"#ffffff\"/><defs>\n    <pattern id=\"hatch\" width=\"7\" height=\"7\" patternTransform=\"rotate(45 0 0)\" patternUnits=\"userSpaceOnUse\">\n      <line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"7\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n    </pattern>\n  </defs><rect x=\"52\" y=\"92\" width=\"76\" height=\"76\" fill=\"url(#hatch)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><circle cx=\"90\" cy=\"54\" r=\"38\" fill=\"url(#hatch)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 90 54 L 65.6 24.9 A 38 38 0 0 1 90.7 16.0 Z\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><text x=\"80\" y=\"40\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#dc2626\">θ</text><text x=\"38\" y=\"94\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">A</text><text x=\"132\" y=\"94\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">B</text><text x=\"132\" y=\"180\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">C</text><text x=\"38\" y=\"180\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">D</text><text x=\"90\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">6cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Solve for \\(\\theta\\): \\(\\theta = \\frac{360 \\times 0.05(36 + 9\\pi)}{9\\pi} = \\frac{72}{\\pi} + 18 \\approx 22.9183 + 18 = 40.9^\\circ\\).",
+              "work": "\\theta = \\frac{72}{\\pi} + 18 \\approx 40.9",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 210\" width=\"65%\" height=\"auto\" style=\"max-width:234px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"180\" height=\"210\" fill=\"#ffffff\"/><defs>\n    <pattern id=\"hatch\" width=\"7\" height=\"7\" patternTransform=\"rotate(45 0 0)\" patternUnits=\"userSpaceOnUse\">\n      <line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"7\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n    </pattern>\n  </defs><rect x=\"52\" y=\"92\" width=\"76\" height=\"76\" fill=\"url(#hatch)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><circle cx=\"90\" cy=\"54\" r=\"38\" fill=\"url(#hatch)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 90 54 L 65.6 24.9 A 38 38 0 0 1 90.7 16.0 Z\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><text x=\"80\" y=\"40\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#dc2626\">θ</text><text x=\"38\" y=\"94\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">A</text><text x=\"132\" y=\"94\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">B</text><text x=\"132\" y=\"180\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">C</text><text x=\"38\" y=\"180\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">D</text><text x=\"90\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#1e293b\">6cm</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
