@@ -1,5 +1,6 @@
 import KEY_CONCEPTS from '../data/keyConceptsData';
 import GLOSSARY_EXTRA from '../data/glossaryExtra';
+import { formulaFor } from '../data/glossaryFormulas';
 
 // Glossary built from KEY_CONCEPTS ("Term — definition — example"). Client-only, zero Firebase.
 let INDEX = null;
@@ -16,7 +17,7 @@ function build() {
       const key = `${level}|${term.toLowerCase().replace(/['’]/g, '')}`;
       if (seen.has(key)) continue;
       seen.add(key);
-      INDEX.push({ term, def, example: ex.join(' — '), level, t: term.toLowerCase(), d: def.toLowerCase() });
+      INDEX.push({ term, def, example: ex.join(' — '), formula: formulaFor(term), level, t: term.toLowerCase(), d: def.toLowerCase() });
       const yn = parseInt(String(level).replace(/\D+/g, ''), 10);
       const tk = term.toLowerCase().replace(/[-\s]+/g, ' ');
       if (yn && (!MIN_YEAR.has(tk) || yn < MIN_YEAR.get(tk))) MIN_YEAR.set(tk, yn);

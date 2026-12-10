@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { createPortal } from 'react-dom';
+import GlossaryFormula from './GlossaryFormula';
 
 // Small card under a tapped word in a question. Definition + example only — never a hint for the answer.
 export default function GlossaryPopup({ entry, rect, onClose }) {
@@ -14,7 +15,7 @@ export default function GlossaryPopup({ entry, rect, onClose }) {
   const W = Math.min(300, window.innerWidth - 24);
   const left = Math.max(12, Math.min(rect.left, window.innerWidth - W - 12));
   const below = rect.bottom + 8;
-  const top = below + 170 > window.innerHeight ? Math.max(12, rect.top - 8 - 150) : below;
+  const top = below + (entry.formula ? 250 : 170) > window.innerHeight ? Math.max(12, rect.top - 8 - (entry.formula ? 230 : 150)) : below;
   return createPortal(
     <>
       <div onClick={onClose} style={{ position: 'fixed', inset: 0, zIndex: 10040 }} />
@@ -22,6 +23,7 @@ export default function GlossaryPopup({ entry, rect, onClose }) {
         <div style={{ fontWeight: 800, color: '#0f172a', fontSize: '0.95rem' }}>{entry.term}</div>
         <div style={{ color: '#334155', fontSize: '0.85rem', marginTop: 2 }}>{entry.def}</div>
         {entry.example && <div style={{ color: '#475569', fontSize: '0.8rem', marginTop: 4 }}>e.g. {entry.example}</div>}
+        <GlossaryFormula tex={entry.formula} size="0.85em" />
       </div>
     </>,
     document.body,
