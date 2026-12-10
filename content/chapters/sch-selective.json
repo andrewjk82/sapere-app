@@ -81520,6 +81520,2077 @@
             "test": "Topic 3 · Extension short answer",
             "number": 15
           }
+        },
+        {
+          "id": "sch-sel-tp4-a1",
+          "type": "mc",
+          "stem": "What is the most likely missing number in the following pattern? \\(210,\\ 182,\\ 154,\\ 126,\\ \\square\\)",
+          "options": [
+            "96",
+            "98",
+            "88",
+            "100"
+          ],
+          "answer": 1,
+          "hint": "Find the difference between neighbouring numbers.",
+          "steps": [
+            {
+              "explain": "Each number is \\(28\\) less than the one before.",
+              "work": ""
+            },
+            {
+              "explain": "\\(126-28=98\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average multiple choice",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-tp4-a2",
+          "type": "mc",
+          "stem": "What is the most likely missing number in the following pattern? \\(2,\\ 5,\\ 10,\\ 17,\\ 26,\\ \\square\\)",
+          "options": [
+            "36",
+            "33",
+            "38",
+            "37"
+          ],
+          "answer": 3,
+          "hint": "Look at how the differences change.",
+          "steps": [
+            {
+              "explain": "The differences are \\(3,5,7,9\\), so the next difference is \\(11\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(26+11=37\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average multiple choice",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-tp4-a3",
+          "type": "mc",
+          "stem": "What is the most likely missing number in the following pattern? \\(4,\\ 6,\\ 9,\\ \\square,\\ 18\\)",
+          "options": [
+            "12",
+            "13",
+            "11",
+            "14"
+          ],
+          "answer": 1,
+          "hint": "Look at how the differences change.",
+          "steps": [
+            {
+              "explain": "The differences are \\(2,3,4,5\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(9+4=13\\) and \\(13+5=18\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average multiple choice",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-tp4-a4",
+          "type": "mc",
+          "stem": "What is the most likely missing number in the following pattern? \\(3,\\ 5,\\ 9,\\ 17,\\ \\square\\)",
+          "options": [
+            "21",
+            "25",
+            "33",
+            "27"
+          ],
+          "answer": 2,
+          "hint": "Look at how the differences change.",
+          "steps": [
+            {
+              "explain": "The differences are \\(2,4,8,16\\) (doubling each time).",
+              "work": ""
+            },
+            {
+              "explain": "\\(17+16=33\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average multiple choice",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-tp4-a5",
+          "type": "mc",
+          "stem": "What is the most likely missing number in the following pattern? \\(40,\\ 29,\\ 20,\\ \\square,\\ 8,\\ 5,\\ 4\\)",
+          "options": [
+            "11",
+            "14",
+            "12",
+            "13"
+          ],
+          "answer": 3,
+          "hint": "Look at the differences.",
+          "steps": [
+            {
+              "explain": "The differences are \\(-11,-9,-7,-5,-3,-1\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(20-7=13\\) and \\(13-5=8\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average multiple choice",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-tp4-a6",
+          "type": "mc",
+          "stem": "What is the most likely missing number in the following pattern? \\(7,\\ 12,\\ 22,\\ 42,\\ 82,\\ \\square\\)",
+          "options": [
+            "162",
+            "142",
+            "102",
+            "182"
+          ],
+          "answer": 0,
+          "hint": "Try doubling and then adjusting.",
+          "steps": [
+            {
+              "explain": "Each number is double the previous one, minus 2: \\(2\\times7-2=12\\), \\(2\\times12-2=22\\), and so on.",
+              "work": ""
+            },
+            {
+              "explain": "\\(2\\times82-2=162\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average multiple choice",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-tp4-a7",
+          "type": "mc",
+          "stem": "What is the most likely missing number in the following pattern? \\(3,\\ 10,\\ 31,\\ 94,\\ \\square\\)",
+          "options": [
+            "283",
+            "157",
+            "115",
+            "220"
+          ],
+          "answer": 0,
+          "hint": "Try multiplying and then adding.",
+          "steps": [
+            {
+              "explain": "Each number is three times the previous one, plus 1: \\(3\\times3+1=10\\), \\(3\\times10+1=31\\), \\(3\\times31+1=94\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(3\\times94+1=283\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average multiple choice",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-tp4-a8",
+          "type": "mc",
+          "stem": "What is the most likely missing number in the following pattern? \\(1,\\ 3,\\ 9,\\ 27,\\ \\square\\)",
+          "options": [
+            "63",
+            "135",
+            "54",
+            "81"
+          ],
+          "answer": 3,
+          "hint": "Each number is the previous number times what?",
+          "steps": [
+            {
+              "explain": "Each number is multiplied by 3.",
+              "work": ""
+            },
+            {
+              "explain": "\\(27\\times3=81\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average multiple choice",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-tp4-a9",
+          "type": "mc",
+          "stem": "What is the most likely missing number in the following pattern? \\(1024,\\ 256,\\ \\square,\\ 16,\\ 4\\)",
+          "options": [
+            "80",
+            "48",
+            "64",
+            "128"
+          ],
+          "answer": 2,
+          "hint": "Divide to find the rule.",
+          "steps": [
+            {
+              "explain": "\\(1024\\div4=256\\), so each number is divided by 4.",
+              "work": ""
+            },
+            {
+              "explain": "\\(256\\div4=64\\) and \\(64\\div4=16\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average multiple choice",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-tp4-a10",
+          "type": "mc",
+          "stem": "What is the most likely missing number in the following pattern? \\(\\dfrac{1}{2},\\ \\dfrac{3}{4},\\ \\dfrac{5}{6},\\ \\dfrac{7}{8},\\ \\square\\)",
+          "options": [
+            "\\(\\dfrac{9}{10}\\)",
+            "\\(\\dfrac{10}{11}\\)",
+            "\\(\\dfrac{11}{10}\\)",
+            "\\(\\dfrac{10}{9}\\)"
+          ],
+          "answer": 0,
+          "hint": "Look at the numerators and denominators separately.",
+          "steps": [
+            {
+              "explain": "The numerators go \\(1,3,5,7\\), and the denominators go \\(2,4,6,8\\): both add 2 each time.",
+              "work": ""
+            },
+            {
+              "explain": "The next fraction is \\(\\dfrac{9}{10}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average multiple choice",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-tp4-a11",
+          "type": "mc",
+          "stem": "What is the most likely missing number in the following pattern? \\(\\dfrac{1}{2},\\ \\dfrac{3}{4},\\ \\dfrac{5}{7},\\ \\dfrac{7}{11},\\ \\square\\)",
+          "options": [
+            "\\(\\dfrac{9}{16}\\)",
+            "\\(\\dfrac{11}{16}\\)",
+            "\\(\\dfrac{9}{15}\\)",
+            "\\(\\dfrac{11}{14}\\)"
+          ],
+          "answer": 0,
+          "hint": "Look at the numerators and denominators separately.",
+          "steps": [
+            {
+              "explain": "Numerators: \\(1,3,5,7\\) (add 2), so the next is 9.",
+              "work": ""
+            },
+            {
+              "explain": "Denominators: \\(2,4,7,11\\) have differences \\(2,3,4\\), so add 5 to get 16. The fraction is \\(\\dfrac{9}{16}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average multiple choice",
+            "number": 11
+          }
+        },
+        {
+          "id": "sch-sel-tp4-a12",
+          "type": "mc",
+          "stem": "What is the most likely missing number in the following pattern? \\(\\dfrac{27}{13},\\ \\dfrac{30}{17},\\ \\dfrac{33}{21},\\ \\dfrac{36}{25},\\ \\square\\)",
+          "options": [
+            "\\(\\dfrac{39}{31}\\)",
+            "\\(\\dfrac{38}{28}\\)",
+            "\\(\\dfrac{40}{29}\\)",
+            "\\(\\dfrac{39}{29}\\)"
+          ],
+          "answer": 3,
+          "hint": "Look at the numerators and denominators separately.",
+          "steps": [
+            {
+              "explain": "Numerators: add 3 each time, so \\(36+3=39\\). Denominators: add 4 each time, so \\(25+4=29\\).",
+              "work": ""
+            },
+            {
+              "explain": "The fraction is \\(\\dfrac{39}{29}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average multiple choice",
+            "number": 12
+          }
+        },
+        {
+          "id": "sch-sel-tp4-a13",
+          "type": "mc",
+          "stem": "What is the most likely missing number in the following pattern? \\(1,\\ 2,\\ 3,\\ 3,\\ 4,\\ 5,\\ 5,\\ 6,\\ 7,\\ 7,\\ \\square\\)",
+          "options": [
+            "9",
+            "8",
+            "7",
+            "6"
+          ],
+          "answer": 1,
+          "hint": "Split the pattern into groups of three.",
+          "steps": [
+            {
+              "explain": "The groups are \\((1,2,3),(3,4,5),(5,6,7),(7,\\ldots)\\): each group starts where the last one ended.",
+              "work": ""
+            },
+            {
+              "explain": "The next group is \\((7,8,9)\\), so the missing number is 8.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average multiple choice",
+            "number": 13
+          }
+        },
+        {
+          "id": "sch-sel-tp4-a14",
+          "type": "mc",
+          "stem": "What is the most likely missing number in the following pattern? \\(1,\\ 2,\\ 3,\\ 4,\\ 4,\\ 3,\\ 2,\\ 1,\\ 1,\\ 2,\\ 3,\\ 4,\\ 4,\\ 3,\\ 2,\\ 1,\\ \\square\\)",
+          "options": [
+            "1",
+            "4",
+            "3",
+            "2"
+          ],
+          "answer": 0,
+          "hint": "Look for a block that repeats.",
+          "steps": [
+            {
+              "explain": "The block \\(1,2,3,4,4,3,2,1\\) repeats every 8 numbers.",
+              "work": ""
+            },
+            {
+              "explain": "The pattern has finished two blocks, so the next number is the start of the next block: \\(1\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average multiple choice",
+            "number": 14
+          }
+        },
+        {
+          "id": "sch-sel-tp4-a15",
+          "type": "mc",
+          "stem": "Find the sum of: \\(1+2+3+\\dots+19+20\\)",
+          "options": [
+            "209",
+            "190",
+            "210",
+            "231"
+          ],
+          "answer": 2,
+          "hint": "Pair the first and last numbers.",
+          "steps": [
+            {
+              "explain": "There are 10 pairs, each adding to 21 (\\(1+20,\\ 2+19,\\ \\ldots\\)).",
+              "work": ""
+            },
+            {
+              "explain": "\\(10\\times21=210\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average multiple choice",
+            "number": 15
+          }
+        },
+        {
+          "id": "sch-sel-tp4-a16",
+          "type": "mc",
+          "stem": "Find the sum of: \\(51+52+53+\\dots+99+100\\)",
+          "options": [
+            "3775",
+            "3926",
+            "3624",
+            "3750"
+          ],
+          "answer": 0,
+          "hint": "Pair the first and last numbers.",
+          "steps": [
+            {
+              "explain": "There are 50 numbers, giving 25 pairs, each adding to \\(151\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(25\\times151=3775\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average multiple choice",
+            "number": 16
+          }
+        },
+        {
+          "id": "sch-sel-tp4-e1",
+          "type": "mc",
+          "stem": "What is the most likely number in the following pattern? \\(9,\\ 36,\\ 108,\\ 216,\\ \\square\\)",
+          "options": [
+            "540",
+            "324",
+            "216",
+            "432"
+          ],
+          "answer": 2,
+          "hint": "Look at what each number is multiplied by.",
+          "steps": [
+            {
+              "explain": "\\(\\times4,\\ \\times3,\\ \\times2\\), so the next multiplier is \\(\\times1\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(216\\times1=216\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension multiple choice",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-tp4-e2",
+          "type": "mc",
+          "stem": "What is the most likely number in the following pattern? \\(17,\\ 21,\\ 18,\\ 28,\\ 19,\\ 35,\\ 20,\\ \\square\\)",
+          "options": [
+            "40",
+            "41",
+            "42",
+            "45"
+          ],
+          "answer": 2,
+          "hint": "Split the pattern into two interleaved patterns.",
+          "steps": [
+            {
+              "explain": "Numbers in odd places: \\(17,18,19,20\\). Numbers in even places: \\(21,28,35\\), which add 7 each time.",
+              "work": ""
+            },
+            {
+              "explain": "The next even-place number is \\(35+7=42\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension multiple choice",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-tp4-e3",
+          "type": "mc",
+          "stem": "What is the most likely number in the following pattern? \\(\\dfrac{1}{8},\\ \\dfrac{1}{4},\\ \\square,\\ 1,\\ 2\\)",
+          "options": [
+            "\\(\\dfrac{1}{3}\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(0\\)",
+            "\\(\\dfrac{2}{3}\\)"
+          ],
+          "answer": 1,
+          "hint": "Look at what each term is multiplied by.",
+          "steps": [
+            {
+              "explain": "\\(1\\to2\\) is \\(\\times2\\), so each term is double the one before.",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{1}{4}\\times2=\\dfrac{1}{2}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension multiple choice",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-tp4-e4",
+          "type": "mc",
+          "stem": "What is the most likely number in the following pattern? \\(2,\\ 1,\\ \\dfrac{1}{3},\\ \\dfrac{1}{12},\\ \\square,\\ \\dfrac{1}{360}\\)",
+          "options": [
+            "\\(\\dfrac{1}{60}\\)",
+            "\\(\\dfrac{1}{180}\\)",
+            "\\(\\dfrac{1}{48}\\)",
+            "\\(\\dfrac{1}{72}\\)"
+          ],
+          "answer": 0,
+          "hint": "Look at what each term is multiplied by.",
+          "steps": [
+            {
+              "explain": "\\(\\times\\dfrac{1}{2},\\ \\times\\dfrac{1}{3},\\ \\times\\dfrac{1}{4},\\ \\times\\dfrac{1}{5},\\ \\times\\dfrac{1}{6}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{1}{12}\\times\\dfrac{1}{5}=\\dfrac{1}{60}\\), and \\(\\dfrac{1}{60}\\times\\dfrac{1}{6}=\\dfrac{1}{360}\\), which checks.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension multiple choice",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-tp4-e5",
+          "type": "mc",
+          "stem": "What is the most likely number in the following pattern? \\(\\dfrac{3}{2},\\ \\dfrac{5}{4},\\ \\dfrac{9}{8},\\ \\square,\\ \\dfrac{33}{32}\\)",
+          "options": [
+            "\\(\\dfrac{13}{16}\\)",
+            "\\(\\dfrac{21}{20}\\)",
+            "\\(\\dfrac{17}{12}\\)",
+            "\\(\\dfrac{17}{16}\\)"
+          ],
+          "answer": 3,
+          "hint": "Look at the numerators and denominators separately.",
+          "steps": [
+            {
+              "explain": "Denominators double: \\(2,4,8,16,32\\).",
+              "work": ""
+            },
+            {
+              "explain": "Numerators: \\(3,5,9,\\square,33\\) with differences \\(2,4,8,16\\), so \\(\\square=17\\). The fraction is \\(\\dfrac{17}{16}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension multiple choice",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-tp4-e6",
+          "type": "mc",
+          "stem": "What is the most likely number in the following pattern? \\(\\dfrac{1}{8},\\ \\dfrac{4}{27},\\ \\dfrac{12}{64},\\ \\square\\)",
+          "options": [
+            "\\(\\dfrac{36}{101}\\)",
+            "\\(\\dfrac{24}{125}\\)",
+            "\\(\\dfrac{16}{125}\\)",
+            "\\(\\dfrac{36}{81}\\)"
+          ],
+          "answer": 1,
+          "hint": "The denominators are cubes. Look at the numerators.",
+          "steps": [
+            {
+              "explain": "Denominators: \\(2^3,3^3,4^3,5^3=8,27,64,125\\).",
+              "work": ""
+            },
+            {
+              "explain": "Numerators: \\(1\\to4\\) is \\(\\times4\\), \\(4\\to12\\) is \\(\\times3\\), so the next is \\(\\times2\\): \\(12\\times2=24\\). The fraction is \\(\\dfrac{24}{125}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension multiple choice",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-tp4-e7",
+          "type": "mc",
+          "stem": "What is the most likely number in the following pattern? \\(\\dfrac{1}{2},\\ \\square,\\ \\dfrac{5}{6},\\ 1,\\ 1\\dfrac{1}{6}\\)",
+          "options": [
+            "1",
+            "\\(\\dfrac{2}{3}\\)",
+            "2",
+            "\\(\\dfrac{3}{4}\\)"
+          ],
+          "answer": 1,
+          "hint": "Write all the numbers with denominator 6.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{3}{6},\\ \\square,\\ \\dfrac{5}{6},\\ \\dfrac{6}{6},\\ \\dfrac{7}{6}\\): each term adds \\(\\dfrac{1}{6}\\).",
+              "work": ""
+            },
+            {
+              "explain": "The missing term is \\(\\dfrac{4}{6}=\\dfrac{2}{3}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension multiple choice",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-tp4-e8",
+          "type": "mc",
+          "stem": "What is the most likely number in the following pattern? \\(1,2,2,3,3,3,1,1,2,2,2,3,3,3,3,1,1,\\square\\)",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "1"
+          ],
+          "answer": 3,
+          "hint": "Look at how many times each digit is repeated in each round.",
+          "steps": [
+            {
+              "explain": "Round 1 has one 1, two 2s, three 3s. Round 2 has two 1s, three 2s, four 3s. Round 3 starts with three 1s.",
+              "work": ""
+            },
+            {
+              "explain": "So after the two 1s already shown, the next number is a third \\(1\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension multiple choice",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-tp4-e9",
+          "type": "mc",
+          "stem": "What is the most likely number in the following pattern? \\(1,2,2,3,3,3,2,2,1,2,2,3,3,3,2,2,1,2,2,\\square\\)",
+          "options": [
+            "2",
+            "4",
+            "1",
+            "3"
+          ],
+          "answer": 3,
+          "hint": "Look for a block that repeats.",
+          "steps": [
+            {
+              "explain": "After the first 1, the block \\(2,2,3,3,3,2,2,1\\) repeats.",
+              "work": ""
+            },
+            {
+              "explain": "The sequence ends with \\(2,2\\), which are the first two terms of the block, so the next is the third term of the block: \\(3\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension multiple choice",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-tp4-e10",
+          "type": "mc",
+          "stem": "What is the most likely number in the following pattern? \\(1,5,1,4,1,3,1,2,1,1,1,0,\\square\\)",
+          "options": [
+            "6",
+            "9",
+            "2",
+            "0"
+          ],
+          "answer": 1,
+          "hint": "Try reading the digits as two-digit numbers.",
+          "steps": [
+            {
+              "explain": "Read as \\(15,14,13,12,11,10,\\ldots\\) counting down.",
+              "work": ""
+            },
+            {
+              "explain": "The next number is \\(9\\), so the missing digit is 9.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension multiple choice",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-tp4-e11",
+          "type": "mc",
+          "stem": "Find the sum of: \\(0+3+6+9+\\dots+24+27+30\\)",
+          "options": [
+            "165",
+            "135",
+            "162",
+            "166"
+          ],
+          "answer": 0,
+          "hint": "Take out the common factor 3.",
+          "steps": [
+            {
+              "explain": "\\(3\\times(0+1+2+\\dots+10)=3\\times55\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(=165\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension multiple choice",
+            "number": 11
+          }
+        },
+        {
+          "id": "sch-sel-tp4-e12",
+          "type": "mc",
+          "stem": "Find the sum of: \\(5+5+5+5+5+4+4+4+4+3+3+3+2+2+1\\)",
+          "options": [
+            "52",
+            "47",
+            "55",
+            "53"
+          ],
+          "answer": 2,
+          "hint": "Each number n is added n times.",
+          "steps": [
+            {
+              "explain": "\\(5\\times5+4\\times4+3\\times3+2\\times2+1\\times1\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(=25+16+9+4+1=55\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension multiple choice",
+            "number": 12
+          }
+        },
+        {
+          "id": "sch-sel-tp4-e13",
+          "type": "mc",
+          "stem": "We know that \\(1+2+3+4+5+6=21\\). Use this to find \\(21+22+23+34+35+36+41+42+43+54+55+56\\).",
+          "options": [
+            "462",
+            "441",
+            "421",
+            "460"
+          ],
+          "answer": 0,
+          "hint": "Split each number into tens and units.",
+          "steps": [
+            {
+              "explain": "The units add to \\((1+2+3)+(4+5+6)+(1+2+3)+(4+5+6)=2\\times21=42\\).",
+              "work": ""
+            },
+            {
+              "explain": "The tens add to \\(20\\times3+30\\times3+40\\times3+50\\times3=420\\). Total \\(=420+42=462\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension multiple choice",
+            "number": 13
+          }
+        },
+        {
+          "id": "sch-sel-tp4-s1",
+          "type": "short",
+          "stem": "What is the most likely missing number in the following pattern? \\(986,\\ 964,\\ 942,\\ \\square\\)",
+          "answer": "920",
+          "hint": "Find the difference.",
+          "steps": [
+            {
+              "explain": "Each number is \\(22\\) less than the one before.",
+              "work": ""
+            },
+            {
+              "explain": "\\(942-22=920\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-tp4-s2",
+          "type": "short",
+          "stem": "What is the most likely missing number in the following pattern? \\(2187,\\ 729,\\ 243,\\ \\square\\)",
+          "answer": "81",
+          "hint": "Divide to find the rule.",
+          "steps": [
+            {
+              "explain": "\\(2187\\div3=729\\), so each number is divided by 3.",
+              "work": ""
+            },
+            {
+              "explain": "\\(243\\div3=81\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-tp4-s3",
+          "type": "short",
+          "stem": "What is the most likely missing number in the following pattern? \\(50,\\ 20,\\ 8,\\ \\square\\)",
+          "answer": "3.2",
+          "hint": "Multiply to find the rule.",
+          "steps": [
+            {
+              "explain": "\\(50\\times0.4=20\\) and \\(20\\times0.4=8\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(8\\times0.4=3.2\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-tp4-s4",
+          "type": "short",
+          "stem": "What is the most likely missing number in the following pattern? \\(144,\\ 169,\\ 196,\\ \\square\\)",
+          "answer": "225",
+          "hint": "Are these square numbers?",
+          "steps": [
+            {
+              "explain": "\\(144=12^2,\\ 169=13^2,\\ 196=14^2\\).",
+              "work": ""
+            },
+            {
+              "explain": "The next is \\(15^2=225\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-tp4-s5",
+          "type": "short",
+          "stem": "What is the most likely missing number in the following pattern? \\(3,\\ 15,\\ 60,\\ 180,\\ \\square\\)",
+          "answer": "360",
+          "hint": "Find what each number is multiplied by.",
+          "steps": [
+            {
+              "explain": "\\(\\times5,\\ \\times4,\\ \\times3\\), so the next multiplier is \\(\\times2\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(180\\times2=360\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-tp4-s6",
+          "type": "short",
+          "stem": "What is the most likely missing number in the following pattern? \\(9,\\ 10,\\ 8,\\ 11,\\ 7,\\ 12,\\ 6,\\ \\square\\)",
+          "answer": "13",
+          "hint": "Split into two interleaved patterns.",
+          "steps": [
+            {
+              "explain": "Odd places: \\(9,8,7,6\\) (down 1). Even places: \\(10,11,12\\) (up 1).",
+              "work": ""
+            },
+            {
+              "explain": "The next even-place number is \\(13\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-tp4-s7",
+          "type": "short",
+          "stem": "What is the most likely missing number in the following pattern? \\(16.8,\\ 15.57,\\ 14.34,\\ \\square\\)",
+          "answer": "13.11",
+          "hint": "Find the difference.",
+          "steps": [
+            {
+              "explain": "\\(16.8-15.57=1.23\\), so subtract 1.23 each time.",
+              "work": ""
+            },
+            {
+              "explain": "\\(14.34-1.23=13.11\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-tp4-s8",
+          "type": "short",
+          "stem": "What is the most likely missing number in the following pattern? \\(2.3,\\ 6.9,\\ 20.7,\\ \\square\\)",
+          "answer": "62.1",
+          "hint": "Multiply to find the rule.",
+          "steps": [
+            {
+              "explain": "\\(2.3\\times3=6.9\\) and \\(6.9\\times3=20.7\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(20.7\\times3=62.1\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-tp4-s9",
+          "type": "short",
+          "stem": "What is the most likely missing number in the following pattern? \\(\\dfrac{8}{12},\\ \\dfrac{7}{24},\\ \\dfrac{6}{36},\\ \\square\\)",
+          "answer": "\\(\\dfrac{5}{48}\\)",
+          "hint": "Look at the numerators and denominators separately.",
+          "steps": [
+            {
+              "explain": "Numerators go down by 1 each time and denominators go up by 12.",
+              "work": ""
+            },
+            {
+              "explain": "The next fraction is \\(\\dfrac{5}{48}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 9
+          },
+          "accepted": [
+            "5/48"
+          ]
+        },
+        {
+          "id": "sch-sel-tp4-s10",
+          "type": "short",
+          "stem": "What is the most likely missing number in the following pattern? \\(\\dfrac{1}{3},\\ \\dfrac{2}{6},\\ \\dfrac{4}{9},\\ \\dfrac{8}{12},\\ \\square\\)",
+          "answer": "\\(\\dfrac{16}{15}\\)",
+          "hint": "Look at the numerators and denominators separately.",
+          "steps": [
+            {
+              "explain": "Numerators double each time, and denominators add 3 each time.",
+              "work": ""
+            },
+            {
+              "explain": "The next fraction is \\(\\dfrac{16}{15}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 10
+          },
+          "accepted": [
+            "16/15"
+          ]
+        },
+        {
+          "id": "sch-sel-tp4-s11",
+          "type": "short",
+          "stem": "What is the most likely missing number in the following pattern? \\(\\dfrac{1}{200},\\ \\dfrac{3}{198},\\ \\dfrac{6}{196},\\ \\dfrac{10}{194},\\ \\square\\)",
+          "answer": "\\(\\dfrac{15}{192}\\)",
+          "hint": "The numerators are triangular numbers.",
+          "steps": [
+            {
+              "explain": "Numerators: \\(1,3,6,10\\) add \\(2,3,4\\), so the next adds 5 to give \\(15\\). Denominators go down by 2: \\(194-2=192\\).",
+              "work": ""
+            },
+            {
+              "explain": "The next fraction is \\(\\dfrac{15}{192}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 11
+          },
+          "accepted": [
+            "15/192"
+          ]
+        },
+        {
+          "id": "sch-sel-tp4-s12",
+          "type": "short",
+          "stem": "What is the most likely missing number in the following pattern? \\(1,\\ \\dfrac{4}{2},\\ \\dfrac{9}{3},\\ \\dfrac{16}{4},\\ \\square\\)",
+          "answer": "\\(\\dfrac{25}{5}\\)",
+          "hint": "Look at the numerators and denominators separately.",
+          "steps": [
+            {
+              "explain": "Numerators are square numbers \\(1,4,9,16\\), and denominators go \\(1,2,3,4\\) (the first term is \\(\\dfrac{1}{1}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "The next fraction is \\(\\dfrac{25}{5}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 12
+          },
+          "accepted": [
+            "25/5",
+            "5"
+          ]
+        },
+        {
+          "id": "sch-sel-tp4-s13",
+          "type": "short",
+          "stem": "What is the most likely missing number in the following pattern? \\(1,\\ \\dfrac{2}{3},\\ \\dfrac{4}{9},\\ \\square\\)",
+          "answer": "\\(\\dfrac{8}{27}\\)",
+          "hint": "Look at the numerators and denominators separately.",
+          "steps": [
+            {
+              "explain": "Numerators double each time (\\(1,2,4\\)), and denominators are multiplied by 3 (\\(1,3,9\\)).",
+              "work": ""
+            },
+            {
+              "explain": "The next fraction is \\(\\dfrac{8}{27}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 13
+          },
+          "accepted": [
+            "8/27"
+          ]
+        },
+        {
+          "id": "sch-sel-tp4-s14",
+          "type": "short",
+          "stem": "What is the most likely missing number in the following pattern? \\(1,\\ \\dfrac{1}{2},\\ \\dfrac{1}{6},\\ \\dfrac{1}{24},\\ \\square\\)",
+          "answer": "\\(\\dfrac{1}{120}\\)",
+          "hint": "Look at what each term is multiplied by.",
+          "steps": [
+            {
+              "explain": "\\(\\times\\dfrac{1}{2},\\ \\times\\dfrac{1}{3},\\ \\times\\dfrac{1}{4}\\), so the next is \\(\\times\\dfrac{1}{5}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{1}{24}\\times\\dfrac{1}{5}=\\dfrac{1}{120}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 14
+          },
+          "accepted": [
+            "1/120"
+          ]
+        },
+        {
+          "id": "sch-sel-tp4-s15",
+          "type": "short",
+          "stem": "What is the most likely missing number in the following pattern? \\(\\dfrac{1}{18},\\ \\dfrac{1}{9},\\ \\dfrac{1}{6},\\ \\dfrac{2}{9},\\ \\square,\\ \\dfrac{1}{3}\\)",
+          "answer": "\\(\\dfrac{5}{18}\\)",
+          "hint": "Write every fraction with denominator 18.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{1}{18},\\ \\dfrac{2}{18},\\ \\dfrac{3}{18},\\ \\dfrac{4}{18},\\ \\square,\\ \\dfrac{6}{18}\\).",
+              "work": ""
+            },
+            {
+              "explain": "The missing fraction is \\(\\dfrac{5}{18}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 15
+          },
+          "accepted": [
+            "5/18"
+          ]
+        },
+        {
+          "id": "sch-sel-tp4-s16",
+          "type": "short",
+          "stem": "What is the most likely missing number in the following pattern? \\(\\dfrac{1}{2},\\ 2\\dfrac{1}{4},\\ 4,\\ 5\\dfrac{3}{4},\\ \\square\\)",
+          "answer": "\\(7\\dfrac{1}{2}\\)",
+          "hint": "Write every term as quarters.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{2}{4},\\ \\dfrac{9}{4},\\ \\dfrac{16}{4},\\ \\dfrac{23}{4}\\): each adds \\(\\dfrac{7}{4}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{23}{4}+\\dfrac{7}{4}=\\dfrac{30}{4}=7\\dfrac{1}{2}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 16
+          },
+          "accepted": [
+            "7 1/2",
+            "15/2"
+          ]
+        },
+        {
+          "id": "sch-sel-tp4-s17",
+          "type": "short",
+          "stem": "What is the most likely missing number in the following pattern? \\(\\dfrac{1}{2},\\ \\dfrac{3}{4},\\ 1,\\ \\square\\)",
+          "answer": "\\(1\\dfrac{1}{4}\\)",
+          "hint": "Find the difference.",
+          "steps": [
+            {
+              "explain": "Each term adds \\(\\dfrac{1}{4}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(1+\\dfrac{1}{4}=1\\dfrac{1}{4}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 17
+          },
+          "accepted": [
+            "1 1/4",
+            "5/4"
+          ]
+        },
+        {
+          "id": "sch-sel-tp4-s18",
+          "type": "short",
+          "stem": "What is the most likely missing number in the following pattern? \\(1\\dfrac{1}{3},\\ 1,\\ \\dfrac{6}{7},\\ \\dfrac{7}{9},\\ \\dfrac{8}{11},\\ \\square\\)",
+          "answer": "\\(\\dfrac{9}{13}\\)",
+          "hint": "Write the first two terms as fractions with the same pattern.",
+          "steps": [
+            {
+              "explain": "\\(1\\dfrac{1}{3}=\\dfrac{4}{3}\\) and \\(1=\\dfrac{5}{5}\\), so the sequence is \\(\\dfrac{4}{3},\\dfrac{5}{5},\\dfrac{6}{7},\\dfrac{7}{9},\\dfrac{8}{11}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Numerators add 1 and denominators add 2, so the next is \\(\\dfrac{9}{13}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 18
+          },
+          "accepted": [
+            "9/13"
+          ]
+        },
+        {
+          "id": "sch-sel-tp4-s19",
+          "type": "short",
+          "stem": "What is the most likely missing number in the following pattern? \\(1,\\ 1,\\ 2,\\ \\dfrac{1}{4},\\ 3,\\ \\dfrac{1}{9},\\ 4,\\ \\square,\\ 5\\)",
+          "answer": "\\(\\dfrac{1}{16}\\)",
+          "hint": "Split into two interleaved patterns.",
+          "steps": [
+            {
+              "explain": "Odd places: \\(1,2,3,4,5\\). Even places: \\(1,\\dfrac{1}{4},\\dfrac{1}{9},\\ldots\\), which are \\(\\dfrac{1}{1^2},\\dfrac{1}{2^2},\\dfrac{1}{3^2}\\).",
+              "work": ""
+            },
+            {
+              "explain": "The next is \\(\\dfrac{1}{4^2}=\\dfrac{1}{16}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 19
+          },
+          "accepted": [
+            "1/16"
+          ]
+        },
+        {
+          "id": "sch-sel-tp4-s20",
+          "type": "short",
+          "stem": "What is the most likely missing number in the following pattern? \\(3,2,7,3,2,3,3,3,2,7,3,2,3,3,3,\\square\\)",
+          "answer": "2",
+          "hint": "Look for a block that repeats.",
+          "steps": [
+            {
+              "explain": "The block \\(3,2,7,3,2,3,3\\) repeats every 7 numbers.",
+              "work": ""
+            },
+            {
+              "explain": "After the second block comes \\(3\\) (first number of the block), then the next number is the second number of the block: \\(2\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 20
+          }
+        },
+        {
+          "id": "sch-sel-tp4-s21",
+          "type": "short",
+          "stem": "What is the most likely missing number in the following pattern? \\(1,2,3,2,3,1,2,3,2,3,1,2,3,\\square\\)",
+          "answer": "2",
+          "hint": "Look for a block that repeats.",
+          "steps": [
+            {
+              "explain": "The block \\(1,2,3,2,3\\) repeats every 5 numbers.",
+              "work": ""
+            },
+            {
+              "explain": "The pattern ends after \\(1,2,3\\), so the next is the fourth number of the block: \\(2\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 21
+          }
+        },
+        {
+          "id": "sch-sel-tp4-s22",
+          "type": "short",
+          "stem": "What is the most likely missing number in the following pattern? \\(50,49,48,47,49,48,47,46,48,47,46,45,\\square\\)",
+          "answer": "47",
+          "hint": "Group the numbers in fours.",
+          "steps": [
+            {
+              "explain": "The groups are \\((50,49,48,47),(49,48,47,46),(48,47,46,45),\\ldots\\): each group starts 1 lower than the last.",
+              "work": ""
+            },
+            {
+              "explain": "The next group starts at \\(47\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 22
+          }
+        },
+        {
+          "id": "sch-sel-tp4-s23",
+          "type": "short",
+          "stem": "What is the most likely missing number in the following pattern? \\(1,3,3,3,5,5,5,5,5,\\square\\)",
+          "answer": "7",
+          "hint": "Count how many times each number is repeated.",
+          "steps": [
+            {
+              "explain": "\\(1\\) once, \\(3\\) three times, \\(5\\) five times.",
+              "work": ""
+            },
+            {
+              "explain": "The next number is \\(7\\) (to be written seven times).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 23
+          }
+        },
+        {
+          "id": "sch-sel-tp4-s24",
+          "type": "short",
+          "stem": "What is the most likely missing number in the following pattern? \\(1,2,2,3,3,3,4,5,5,6,6,\\square\\)",
+          "answer": "6",
+          "hint": "Group the numbers.",
+          "steps": [
+            {
+              "explain": "The groups are \\((1),(2,2),(3,3,3),(4),(5,5),(6,6,6)\\): group sizes go \\(1,2,3\\) repeatedly.",
+              "work": ""
+            },
+            {
+              "explain": "The sixth group \\((6,6,6)\\) needs one more \\(6\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 24
+          }
+        },
+        {
+          "id": "sch-sel-tp4-s25",
+          "type": "short",
+          "stem": "Find the number to complete the pattern in the box.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 72\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\"><rect x=\"10\" y=\"8\" width=\"64\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"42.0\" y=\"27.0\">2</text><rect x=\"74\" y=\"8\" width=\"64\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"106.0\" y=\"27.0\">8</text><rect x=\"138\" y=\"8\" width=\"64\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"170.0\" y=\"27.0\">5</text><rect x=\"202\" y=\"8\" width=\"64\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"234.0\" y=\"27.0\">4</text><rect x=\"266\" y=\"8\" width=\"64\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"298.0\" y=\"27.0\">10</text><rect x=\"10\" y=\"36\" width=\"64\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"42.0\" y=\"55.0\">7</text><rect x=\"74\" y=\"36\" width=\"64\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"106.0\" y=\"55.0\">19</text><rect x=\"138\" y=\"36\" width=\"64\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"170.0\" y=\"55.0\">13</text><rect x=\"202\" y=\"36\" width=\"64\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"234.0\" y=\"55.0\">11</text><rect x=\"266\" y=\"36\" width=\"64\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/></svg>"
+          },
+          "answer": "23",
+          "hint": "Compare each top number with the number below it.",
+          "steps": [
+            {
+              "explain": "\\(2\\to7\\), \\(8\\to19\\), \\(5\\to13\\), \\(4\\to11\\): multiply by 2, then add 3.",
+              "work": ""
+            },
+            {
+              "explain": "\\(10\\times2+3=23\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 25
+          }
+        },
+        {
+          "id": "sch-sel-tp4-s26",
+          "type": "short",
+          "stem": "Find the number to complete the pattern in the box.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 72\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\"><rect x=\"10\" y=\"8\" width=\"64\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"42.0\" y=\"27.0\">3</text><rect x=\"74\" y=\"8\" width=\"64\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"106.0\" y=\"27.0\">1</text><rect x=\"138\" y=\"8\" width=\"64\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"170.0\" y=\"27.0\">5</text><rect x=\"202\" y=\"8\" width=\"64\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"234.0\" y=\"27.0\">2</text><rect x=\"266\" y=\"8\" width=\"64\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"298.0\" y=\"27.0\">4</text><rect x=\"10\" y=\"36\" width=\"64\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"42.0\" y=\"55.0\">15</text><rect x=\"74\" y=\"36\" width=\"64\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"106.0\" y=\"55.0\">3</text><rect x=\"138\" y=\"36\" width=\"64\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><rect x=\"202\" y=\"36\" width=\"64\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"234.0\" y=\"55.0\">7</text><rect x=\"266\" y=\"36\" width=\"64\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"298.0\" y=\"55.0\">31</text></svg>"
+          },
+          "answer": "63",
+          "hint": "Put the top row in order first.",
+          "steps": [
+            {
+              "explain": "In order, the top numbers \\(1,2,3,4,5\\) have bottom numbers \\(3,7,15,31,\\square\\): the differences are \\(4,8,16\\), doubling each time.",
+              "work": ""
+            },
+            {
+              "explain": "The bottom of \\(5\\) is \\(31+32=63\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 26
+          }
+        },
+        {
+          "id": "sch-sel-tp4-s27",
+          "type": "short",
+          "stem": "Find the sum of: \\(101+102+103+\\dots+299+300\\)",
+          "answer": "40100",
+          "hint": "Pair the first and last numbers.",
+          "steps": [
+            {
+              "explain": "There are 200 numbers, so 100 pairs, each adding to \\(401\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(100\\times401=40\\,100\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 27
+          },
+          "accepted": [
+            "40,100",
+            "40 100"
+          ]
+        },
+        {
+          "id": "sch-sel-tp4-s28",
+          "type": "short",
+          "stem": "Find the sum of: \\(23+24+25+\\dots+76+77\\)",
+          "answer": "2750",
+          "hint": "Pair the first and last numbers.",
+          "steps": [
+            {
+              "explain": "There are \\(77-23+1=55\\) numbers. Each pair adds to \\(23+77=100\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(100\\times55\\div2=2750\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 28
+          }
+        },
+        {
+          "id": "sch-sel-tp4-s29",
+          "type": "short",
+          "stem": "Find the sum of: \\(1+3+5+\\dots+19+21\\)",
+          "answer": "121",
+          "hint": "There are 11 odd numbers.",
+          "steps": [
+            {
+              "explain": "The pairs add to \\(1+21=22\\), and there are 11 numbers.",
+              "work": ""
+            },
+            {
+              "explain": "\\(22\\times11\\div2=121\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 29
+          }
+        },
+        {
+          "id": "sch-sel-tp4-s30",
+          "type": "short",
+          "stem": "Find the sum of the first 50 even numbers.",
+          "answer": "2550",
+          "hint": "The 50th even number is 100.",
+          "steps": [
+            {
+              "explain": "The numbers are \\(2,4,6,\\dots,100\\). The first and last add to \\(102\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(102\\times50\\div2=2550\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Average short answer",
+            "number": 30
+          },
+          "accepted": [
+            "2,550"
+          ]
+        },
+        {
+          "id": "sch-sel-tp4-x1",
+          "type": "short",
+          "stem": "What number is most likely to complete the pattern? \\(1,\\ 2,\\ 3,\\ 5,\\ 8,\\ 13,\\ \\square,\\ 34,\\ 55\\)",
+          "answer": "21",
+          "hint": "Look at how each number is made from the ones before it.",
+          "steps": [
+            {
+              "explain": "Each number is the sum of the two before it: \\(5+8=13\\), \\(8+13=21\\).",
+              "work": ""
+            },
+            {
+              "explain": "Check: \\(13+21=34\\) and \\(21+34=55\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension short answer",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-tp4-x2",
+          "type": "short",
+          "stem": "What number is most likely to complete the pattern? \\(\\dfrac{1}{2},\\ 1,\\ \\dfrac{11}{18},\\ \\dfrac{16}{54},\\ \\square,\\ \\dfrac{26}{486}\\)",
+          "answer": "\\(\\dfrac{21}{162}\\)",
+          "hint": "Write the 1 as a fraction that fits.",
+          "steps": [
+            {
+              "explain": "Write \\(1=\\dfrac{6}{6}\\). Numerators: \\(1,6,11,16,\\square,26\\) add 5 each time, so \\(\\square=21\\).",
+              "work": ""
+            },
+            {
+              "explain": "Denominators: \\(2,6,18,54,\\square,486\\) are multiplied by 3, so \\(\\square=162\\). The fraction is \\(\\dfrac{21}{162}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension short answer",
+            "number": 2
+          },
+          "accepted": [
+            "21/162"
+          ]
+        },
+        {
+          "id": "sch-sel-tp4-x3",
+          "type": "short",
+          "stem": "What number is most likely to complete the pattern? \\(1,\\ \\dfrac{1}{2},\\ \\dfrac{2}{3},\\ \\dfrac{3}{5},\\ \\dfrac{5}{8},\\ \\dfrac{8}{13},\\ \\square\\)",
+          "answer": "\\(\\dfrac{13}{21}\\)",
+          "hint": "These are Fibonacci numbers.",
+          "steps": [
+            {
+              "explain": "The numerators \\(1,1,2,3,5,8\\) and denominators \\(1,2,3,5,8,13\\) are both Fibonacci numbers: each is the sum of the two before it.",
+              "work": ""
+            },
+            {
+              "explain": "The next numerator is \\(5+8=13\\) and the next denominator is \\(8+13=21\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension short answer",
+            "number": 3
+          },
+          "accepted": [
+            "13/21"
+          ]
+        },
+        {
+          "id": "sch-sel-tp4-x4",
+          "type": "short",
+          "stem": "What number is most likely to complete the pattern? \\(7\\bullet2\\bullet8,\\ 5\\bullet4\\bullet5,\\ 3\\bullet6\\bullet3,\\ \\square\\)",
+          "answer": "\\(1\\bullet8\\bullet2\\)",
+          "hint": "Look at each position of the three-number group separately.",
+          "steps": [
+            {
+              "explain": "First numbers: \\(7,5,3\\) go down by 2, so the next is \\(1\\). Second numbers: \\(2,4,6\\) go up by 2, so the next is \\(8\\).",
+              "work": ""
+            },
+            {
+              "explain": "Third numbers: \\(8,5,3\\) go down by \\(3,2\\), so the next goes down by 1: \\(3-1=2\\). The next group is \\(1\\bullet8\\bullet2\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension short answer",
+            "number": 4
+          },
+          "accepted": [
+            "1.8.2",
+            "1,8,2",
+            "1•8•2",
+            "1 8 2"
+          ]
+        },
+        {
+          "id": "sch-sel-tp4-x5",
+          "type": "short",
+          "stem": "What number is most likely to complete the pattern? \\(19+1,\\ 17+3,\\ 15+2,\\ 13+1,\\ 11+3,\\ 9+2,\\ \\square\\)",
+          "answer": "\\(7+1\\)",
+          "hint": "Look at the two numbers in each term separately.",
+          "steps": [
+            {
+              "explain": "The left numbers go down by 2: \\(19,17,15,13,11,9,7\\).",
+              "work": ""
+            },
+            {
+              "explain": "The right numbers repeat \\(1,3,2\\): \\(1,3,2,1,3,2,1\\). So the next term is \\(7+1\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension short answer",
+            "number": 5
+          },
+          "accepted": [
+            "7+1",
+            "8"
+          ]
+        },
+        {
+          "id": "sch-sel-tp4-x6",
+          "type": "short",
+          "stem": "What number is most likely to complete the pattern? \\((1,1),\\ (1,2),\\ (2,1),\\ (1,3),\\ (2,2),\\ (3,1),\\ (1,4),\\ \\square\\)",
+          "answer": "\\((2,3)\\)",
+          "hint": "Look at the sum of each pair.",
+          "steps": [
+            {
+              "explain": "The sums of the pairs are \\(2,3,3,4,4,4,5\\): each sum \\(n\\) is used for \\(n-1\\) pairs.",
+              "work": ""
+            },
+            {
+              "explain": "The pairs with sum 5 are \\((1,4),(2,3),(3,2),(4,1)\\), in that order. The next is \\((2,3)\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension short answer",
+            "number": 6
+          },
+          "accepted": [
+            "2,3",
+            "(2,3)",
+            "(2, 3)"
+          ]
+        },
+        {
+          "id": "sch-sel-tp4-x7",
+          "type": "short",
+          "stem": "What number is most likely to complete the pattern? \\(\\dfrac{1}{1},\\ \\dfrac{1}{2},\\ \\dfrac{2}{2},\\ \\dfrac{1}{3},\\ \\dfrac{2}{3},\\ \\dfrac{3}{3},\\ \\dfrac{1}{4},\\ \\dfrac{2}{4},\\ \\square\\)",
+          "answer": "\\(\\dfrac{3}{4}\\)",
+          "hint": "Look at groups with the same denominator.",
+          "steps": [
+            {
+              "explain": "Denominator \\(n\\) is used \\(n\\) times, with numerators \\(1,2,\\ldots,n\\).",
+              "work": ""
+            },
+            {
+              "explain": "After \\(\\dfrac{1}{4},\\dfrac{2}{4}\\) comes \\(\\dfrac{3}{4}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension short answer",
+            "number": 7
+          },
+          "accepted": [
+            "3/4"
+          ]
+        },
+        {
+          "id": "sch-sel-tp4-x8",
+          "type": "short",
+          "stem": "What group of numbers is most likely to complete the pattern? The numbers in the box are all one group.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 110\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,monospace\" font-size=\"18\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"14\" y=\"34\">1</text><text x=\"36\" y=\"34\">2</text><line x1=\"52\" y1=\"16\" x2=\"52\" y2=\"40\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"68\" y=\"34\">3</text><text x=\"90\" y=\"34\">4</text><text x=\"112\" y=\"34\">5</text><line x1=\"128\" y1=\"16\" x2=\"128\" y2=\"40\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"144\" y=\"34\">6</text><text x=\"166\" y=\"34\">7</text><text x=\"188\" y=\"34\">8</text><text x=\"210\" y=\"34\">9</text><line x1=\"226\" y1=\"16\" x2=\"226\" y2=\"40\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"14\" y=\"80\">1</text><text x=\"36\" y=\"80\">0</text><text x=\"58\" y=\"80\">1</text><text x=\"80\" y=\"80\">1</text><text x=\"102\" y=\"80\">1</text><line x1=\"118\" y1=\"62\" x2=\"118\" y2=\"86\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"134\" y=\"62\" width=\"28\" height=\"26\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"86\" stroke=\"#475569\" stroke-width=\"2\"/></svg>"
+          },
+          "answer": "2 1 3 1 4 1",
+          "hint": "Write the counting numbers 10, 11, 12, ... as digits in the bottom row.",
+          "steps": [
+            {
+              "explain": "The top row has groups of \\(2,3,4\\) digits holding \\(1\\) to \\(9\\). The bottom row continues with the digits of \\(10,11,12,\\ldots\\), i.e. \\(1\\,0\\,1\\,1\\,1\\,2\\,1\\,3\\,1\\,4\\,1\\,5\\ldots\\).",
+              "work": ""
+            },
+            {
+              "explain": "The first bottom group has 5 digits \\((1\\,0\\,1\\,1\\,1)\\), so the next group has 6 digits: \\(2\\,1\\,3\\,1\\,4\\,1\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension short answer",
+            "number": 8
+          },
+          "accepted": [
+            "213141"
+          ]
+        },
+        {
+          "id": "sch-sel-tp4-x9",
+          "type": "short",
+          "stem": "Find the sum of: \\(\\dfrac{1}{2}+\\left(\\dfrac{1}{3}+\\dfrac{2}{3}\\right)+\\left(\\dfrac{1}{4}+\\dfrac{2}{4}+\\dfrac{3}{4}\\right)+\\dots+\\dfrac{5}{6}\\)",
+          "answer": "\\(7\\dfrac{1}{2}\\)",
+          "hint": "Add each bracket separately.",
+          "steps": [
+            {
+              "explain": "The groups with the same denominator add to: \\(\\dfrac{1}{2}\\), \\(1\\), \\(1\\dfrac{1}{2}\\), \\(2\\), \\(2\\dfrac{1}{2}\\) (denominators \\(2\\) to \\(6\\)).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{1}{2}+1+1\\dfrac{1}{2}+2+2\\dfrac{1}{2}=7\\dfrac{1}{2}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension short answer",
+            "number": 9
+          },
+          "accepted": [
+            "7 1/2",
+            "15/2",
+            "7.5"
+          ]
+        },
+        {
+          "id": "sch-sel-tp4-x10",
+          "type": "short",
+          "stem": "Using \\(1+3=2\\times2,\\ 1+3+5=3\\times3,\\ 1+3+\\dots+9=5\\times5,\\ \\ldots\\), find the sum of \\(1+3+5+\\dots+197+199\\).",
+          "answer": "10000",
+          "hint": "The sum of the first n odd numbers is n times n.",
+          "steps": [
+            {
+              "explain": "The odd numbers from 1 to 199 are \\(100\\) numbers (the middle number is \\(100\\)).",
+              "work": ""
+            },
+            {
+              "explain": "The sum is \\(100\\times100=10\\,000\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension short answer",
+            "number": 10
+          },
+          "accepted": [
+            "10,000",
+            "10 000"
+          ]
+        },
+        {
+          "id": "sch-sel-tp4-x11",
+          "type": "short",
+          "stem": "The table lists the patterns of A, B and C. What number is B when A is 12?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 100\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\"><rect x=\"10\" y=\"8\" width=\"40\" height=\"28\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"30.0\" y=\"27.0\">A</text><rect x=\"50\" y=\"8\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"27.0\">1</text><rect x=\"90\" y=\"8\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"110.0\" y=\"27.0\">2</text><rect x=\"130\" y=\"8\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"150.0\" y=\"27.0\">3</text><rect x=\"170\" y=\"8\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"27.0\">4</text><rect x=\"210\" y=\"8\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"230.0\" y=\"27.0\">5</text><rect x=\"250\" y=\"8\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"270.0\" y=\"27.0\">…</text><rect x=\"10\" y=\"36\" width=\"40\" height=\"28\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"30.0\" y=\"55.0\">B</text><rect x=\"50\" y=\"36\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"55.0\">1</text><rect x=\"90\" y=\"36\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"110.0\" y=\"55.0\">4</text><rect x=\"130\" y=\"36\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"150.0\" y=\"55.0\">7</text><rect x=\"170\" y=\"36\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"55.0\">10</text><rect x=\"210\" y=\"36\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"230.0\" y=\"55.0\">13</text><rect x=\"250\" y=\"36\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"270.0\" y=\"55.0\">…</text><rect x=\"10\" y=\"64\" width=\"40\" height=\"28\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"30.0\" y=\"83.0\">C</text><rect x=\"50\" y=\"64\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"83.0\">1</text><rect x=\"90\" y=\"64\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"110.0\" y=\"83.0\">4</text><rect x=\"130\" y=\"64\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"150.0\" y=\"83.0\">9</text><rect x=\"170\" y=\"64\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"83.0\">16</text><rect x=\"210\" y=\"64\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"230.0\" y=\"83.0\">25</text><rect x=\"250\" y=\"64\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"270.0\" y=\"83.0\">…</text></svg>"
+          },
+          "answer": "34",
+          "hint": "Find the rule for row B.",
+          "steps": [
+            {
+              "explain": "B adds 3 each time: \\(1,4,7,10,13,\\ldots\\). So \\(B=3\\times A-2\\).",
+              "work": ""
+            },
+            {
+              "explain": "When \\(A=12\\): \\(B=3\\times12-2=34\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension short answer",
+            "number": 11
+          }
+        },
+        {
+          "id": "sch-sel-tp4-x12",
+          "type": "short",
+          "stem": "The table lists the patterns of A, B and C. What number is C when B is 25?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 100\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\"><rect x=\"10\" y=\"8\" width=\"40\" height=\"28\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"30.0\" y=\"27.0\">A</text><rect x=\"50\" y=\"8\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"27.0\">1</text><rect x=\"90\" y=\"8\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"110.0\" y=\"27.0\">2</text><rect x=\"130\" y=\"8\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"150.0\" y=\"27.0\">3</text><rect x=\"170\" y=\"8\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"27.0\">4</text><rect x=\"210\" y=\"8\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"230.0\" y=\"27.0\">5</text><rect x=\"250\" y=\"8\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"270.0\" y=\"27.0\">…</text><rect x=\"10\" y=\"36\" width=\"40\" height=\"28\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"30.0\" y=\"55.0\">B</text><rect x=\"50\" y=\"36\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"55.0\">1</text><rect x=\"90\" y=\"36\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"110.0\" y=\"55.0\">4</text><rect x=\"130\" y=\"36\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"150.0\" y=\"55.0\">7</text><rect x=\"170\" y=\"36\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"55.0\">10</text><rect x=\"210\" y=\"36\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"230.0\" y=\"55.0\">13</text><rect x=\"250\" y=\"36\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"270.0\" y=\"55.0\">…</text><rect x=\"10\" y=\"64\" width=\"40\" height=\"28\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"30.0\" y=\"83.0\">C</text><rect x=\"50\" y=\"64\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"83.0\">1</text><rect x=\"90\" y=\"64\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"110.0\" y=\"83.0\">4</text><rect x=\"130\" y=\"64\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"150.0\" y=\"83.0\">9</text><rect x=\"170\" y=\"64\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"83.0\">16</text><rect x=\"210\" y=\"64\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"230.0\" y=\"83.0\">25</text><rect x=\"250\" y=\"64\" width=\"40\" height=\"28\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"270.0\" y=\"83.0\">…</text></svg>"
+          },
+          "answer": "81",
+          "hint": "Find the rules for rows B and C.",
+          "steps": [
+            {
+              "explain": "\\(B=3A-2\\), so \\(B=25\\) gives \\(3A=27\\) and \\(A=9\\).",
+              "work": ""
+            },
+            {
+              "explain": "C is the square of A: \\(C=9\\times9=81\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension short answer",
+            "number": 12
+          }
+        },
+        {
+          "id": "sch-sel-tp4-x13",
+          "type": "short",
+          "stem": "The pattern \\(2,9,16,23,\\ldots\\) follows a certain pattern: \\(2=2+0\\times7,\\ 9=2+1\\times7,\\ 16=2+2\\times7,\\ 23=2+3\\times7,\\ \\ldots\\) What is the 50th number?",
+          "answer": "345",
+          "hint": "The 1st number uses \\(0\\times7\\).",
+          "steps": [
+            {
+              "explain": "The nth number is \\(2+(n-1)\\times7\\).",
+              "work": ""
+            },
+            {
+              "explain": "The 50th number is \\(2+49\\times7=345\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension short answer",
+            "number": 13
+          }
+        },
+        {
+          "id": "sch-sel-tp4-x14",
+          "type": "short",
+          "stem": "The pattern \\(2,9,16,23,\\ldots\\) follows a certain pattern: \\(2=2+0\\times7,\\ 9=2+1\\times7,\\ 16=2+2\\times7,\\ 23=2+3\\times7,\\ \\ldots\\) What order does 2004 appear as an answer?",
+          "answer": "287th",
+          "hint": "Solve \\(2+(n-1)\\times7=2004\\).",
+          "steps": [
+            {
+              "explain": "\\(2004-2=2002\\) and \\(2002\\div7=286\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(n-1=286\\), so \\(2004\\) is the \\(287\\)th number.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension short answer",
+            "number": 14
+          },
+          "accepted": [
+            "287",
+            "287th number"
+          ]
+        },
+        {
+          "id": "sch-sel-tp4-x15",
+          "type": "short",
+          "stem": "Consider the pattern \\(1,\\ \\dfrac{1}{3},\\ \\dfrac{1}{4},\\ \\dfrac{2}{9},\\ \\dfrac{5}{24},\\ \\dfrac{1}{5},\\ \\dfrac{7}{36},\\ \\dfrac{4}{21},\\ \\ldots\\) Find the 11th number in the pattern.",
+          "answer": "\\(\\dfrac{11}{60}\\)",
+          "hint": "Write each term with numerator equal to its position.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{1}{1},\\ \\dfrac{2}{6},\\ \\dfrac{3}{12},\\ \\dfrac{4}{18},\\ \\dfrac{5}{24},\\ \\dfrac{6}{30},\\ \\dfrac{7}{36},\\ \\dfrac{8}{42}\\): the numerator is the position and the denominators go \\(1,6,12,18,\\ldots\\) (add 6).",
+              "work": ""
+            },
+            {
+              "explain": "The 11th term is \\(\\dfrac{11}{60}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension short answer",
+            "number": 15
+          },
+          "accepted": [
+            "11/60"
+          ]
+        },
+        {
+          "id": "sch-sel-tp4-x16",
+          "type": "short",
+          "stem": "Consider the pattern \\(1,\\ \\dfrac{1}{3},\\ \\dfrac{1}{4},\\ \\dfrac{2}{9},\\ \\dfrac{5}{24},\\ \\dfrac{1}{5},\\ \\dfrac{7}{36},\\ \\dfrac{4}{21},\\ \\ldots\\) Find the order of \\(\\dfrac{8}{45}\\).",
+          "answer": "16th",
+          "hint": "Make the numerator the position of the term.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{8}{45}=\\dfrac{16}{90}\\), and \\(\\dfrac{16}{90}\\) has numerator 16 (position) and denominator \\(6\\times15=90\\).",
+              "work": ""
+            },
+            {
+              "explain": "So \\(\\dfrac{8}{45}\\) is the 16th term.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension short answer",
+            "number": 16
+          },
+          "accepted": [
+            "16",
+            "16th term"
+          ]
+        },
+        {
+          "id": "sch-sel-tp4-x17",
+          "type": "short",
+          "stem": "The numbers from 1 to 100 are grouped in threes: \\((1,3,5),(2,4,6),(3,5,7),(4,6,8),\\ldots,(96,98,100)\\). What order does the group with the sum of 234 appear?",
+          "answer": "76th",
+          "hint": "The sum of the three numbers is 3 times the middle number.",
+          "steps": [
+            {
+              "explain": "\\(234\\div3=78\\) is the middle number, so the group is \\((76,78,80)\\).",
+              "work": ""
+            },
+            {
+              "explain": "Group \\(k\\) starts at \\(k\\), so this is the 76th group.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 4 Patterns",
+            "test": "Topic 4 · Extension short answer",
+            "number": 17
+          },
+          "accepted": [
+            "76",
+            "76th group"
+          ]
         }
       ]
     },
