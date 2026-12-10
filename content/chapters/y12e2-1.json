@@ -4231,37 +4231,129 @@
           }
         },
         {
-          "id": "ch13ext2-q15b-i",
-          "type": "mc",
-          "difficulty": "easy",
-          "stem": "Explain why the quadrilateral \\(OACB\\) forms a rhombus. Which reason is correct?",
+          "id": "ch13ext2-q15b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "On an Argand diagram, the points \\(A\\) and \\(B\\) represent the complex numbers \\(z=\\dfrac{1}{\\sqrt2}(1+i)\\) and \\(w=i\\) respectively, and \\(C\\) represents \\(z+w\\).",
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 290\" width=\"100%\" style=\"max-width:300px;display:block;margin:0 auto\"><line x1=\"68\" y1=\"220\" x2=\"238.5\" y2=\"220\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><polyline points=\"232.3,216.7 238.5,220 232.3,223.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"90\" y1=\"242\" x2=\"90\" y2=\"71.5\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><polyline points=\"86.7,77.7 90,71.5 93.3,77.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"90\" cy=\"220\" r=\"110\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><polygon points=\"90,220 167.8,142.2 167.8,32.2 90,110\" fill=\"#dbeafe\" fill-opacity=\"0.5\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"167.8\" cy=\"142.2\" r=\"3\" fill=\"#1e293b\"/><text x=\"175.8\" y=\"140.4\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">A</text><circle cx=\"90\" cy=\"110\" r=\"3\" fill=\"#1e293b\"/><text x=\"76\" y=\"110.2\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">B</text><circle cx=\"167.8\" cy=\"32.2\" r=\"3\" fill=\"#1e293b\"/><text x=\"175.8\" y=\"30.4\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">C = z + w</text><text x=\"84\" y=\"238.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">O</text><text x=\"202\" y=\"238.2\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">1</text></svg>"
           },
-          "options": [
-            "\\(OA\\perp OB\\), so the angles are all right angles.",
-            "\\(OC=2\\) because \\(OC\\) is a diagonal of length 2.",
-            "\\(OA=OB\\) (radii of the unit circle), and \\(BC=OA\\) and \\(AC=OB\\), so all four sides are equal.",
-            "\\(OACB\\) has two pairs of equal angles at O and C."
-          ],
-          "answer": 2,
-          "hint": "A rhombus has four equal sides. Use the equal radii and the parallelogram sides from \\(\\vec{OC}=\\vec{OA}+\\vec{OB}\\).",
-          "steps": [
+          "parts": [
             {
-              "explain": "Points A and B lie on the unit circle, so \\(OA = OB = 1\\) (both are radii).",
-              "work": "\\(OA=OB=1\\)"
+              "id": "ch13ext2-q15b-i",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Explain why the quadrilateral \\(OACB\\) is a rhombus. Which reason is correct?",
+              "options": [
+                "\\(OA\\perp OB\\), so the angles are all right angles.",
+                "\\(OC=2\\) because \\(OC\\) is a diagonal of length 2.",
+                "\\(OA=OB\\) (radii of the unit circle), and \\(BC=OA\\) and \\(AC=OB\\), so all four sides are equal.",
+                "\\(OACB\\) has two pairs of equal angles at O and C."
+              ],
+              "answer": 2,
+              "hint": "A rhombus has four equal sides. Use the equal radii and the parallelogram sides from \\(\\vec{OC}=\\vec{OA}+\\vec{OB}\\).",
+              "steps": [
+                {
+                  "explain": "Points A and B lie on the unit circle, so \\(OA = OB = 1\\) (both are radii).",
+                  "work": "\\(OA=OB=1\\)"
+                },
+                {
+                  "explain": "Since \\(\\vec{OC}=\\vec{OA}+\\vec{OB}\\), the figure is a parallelogram: \\(BC=OA\\) and \\(AC=OB\\).",
+                  "work": "\\(BC=OA=1,\\quad AC=OB=1\\)"
+                },
+                {
+                  "explain": "Four sides, all equal in length, make a rhombus.",
+                  "work": "Answer: all four sides equal (radii of the unit circle)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cheltenham Girls High School 2023 HSC Trial Assessment Task 4 (Mathematics Extension 2)",
+                "school": "Cheltenham Girls High School",
+                "examType": "HSC Trial 2023",
+                "grade": "12",
+                "origin": "teacher",
+                "sourceQuestion": "Section II Q15(b)(i)",
+                "sourceMarks": 1,
+                "page": 12
+              }
             },
             {
-              "explain": "Since \\(\\vec{OC}=\\vec{OA}+\\vec{OB}\\), the figure is a parallelogram: \\(BC=OA\\) and \\(AC=OB\\).",
-              "work": "\\(BC=OA=1,\\quad AC=OB=1\\)"
+              "id": "ch13ext2-q15b-ii",
+              "type": "review",
+              "stem": "Show that \\(\\arg(z+w)=\\dfrac{3\\pi}{8}\\), where \\(z=\\dfrac{1}{\\sqrt2}(1+i)\\) and \\(w=i\\).",
+              "answer": "Use the rhombus property: the diagonal OC bisects the angle AOB. \\(\\arg z=\\dfrac\\pi4\\) and \\(\\angle BOA=\\dfrac\\pi4\\), so \\(\\arg(z+w)=\\dfrac\\pi4+\\dfrac12\\cdot\\dfrac\\pi4=\\dfrac{3\\pi}{8}\\).",
+              "manual": true,
+              "hint": "Find the argument of z and the angle between OA and OB, then use the fact that the diagonal bisects the angle.",
+              "steps": [
+                {
+                  "explain": "\\(\\arg z=\\dfrac\\pi4\\) (since \\(z=\\dfrac{1}{\\sqrt2}+\\dfrac{1}{\\sqrt2}i\\)) and \\(\\arg w=\\dfrac\\pi2\\). So \\(\\angle AOB=\\dfrac\\pi2-\\dfrac\\pi4=\\dfrac\\pi4\\).",
+                  "work": "\\(\\angle AOB=\\dfrac{\\pi}{4}\\)"
+                },
+                {
+                  "explain": "In a rhombus the diagonal bisects the angle. So \\(\\arg(z+w)=\\arg z+\\dfrac12\\angle AOB=\\dfrac\\pi4+\\dfrac\\pi8\\).",
+                  "work": "\\(\\arg(z+w)=\\dfrac\\pi4+\\dfrac\\pi8\\)"
+                },
+                {
+                  "explain": "Add: \\(\\dfrac{\\pi}{4}+\\dfrac{\\pi}{8}=\\dfrac{3\\pi}{8}\\). Shown.",
+                  "work": "<b>Shown.</b>"
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cheltenham Girls High School 2023 HSC Trial Assessment Task 4 (Mathematics Extension 2)",
+                "school": "Cheltenham Girls High School",
+                "examType": "HSC Trial 2023",
+                "grade": "12",
+                "origin": "teacher",
+                "sourceQuestion": "Section II Q15(b)(ii)",
+                "sourceMarks": 2,
+                "page": 12
+              }
             },
             {
-              "explain": "Four sides, all equal in length, make a rhombus.",
-              "work": "Answer: all four sides equal (radii of the unit circle)."
+              "id": "ch13ext2-q15b-iii",
+              "type": "review",
+              "stem": "Hence, show that \\(\\tan\\dfrac{3\\pi}{8}=\\sqrt2+1\\).",
+              "answer": "From (ii), \\(\\arg(z+w)=\\dfrac{3\\pi}{8}\\). Since \\(z+w=\\dfrac{1}{\\sqrt2}+\\left(1+\\dfrac{1}{\\sqrt2}\\right)i\\), \\(\\tan\\dfrac{3\\pi}{8}=\\dfrac{\\text{Im}(z+w)}{\\text{Re}(z+w)}=\\dfrac{1+\\dfrac{1}{\\sqrt2}}{\\dfrac{1}{\\sqrt2}}=\\sqrt2\\left(1+\\dfrac{1}{\\sqrt2}\\right)=\\sqrt2+1\\).",
+              "manual": true,
+              "hint": "Write \\(z+w\\) in the form \\(x+iy\\), then use \\(\\tan(\\arg(z+w))=\\dfrac{y}{x}\\).",
+              "steps": [
+                {
+                  "explain": "Write \\(z+w\\) in the form \\(x+iy\\).",
+                  "work": "\\(z+w=\\dfrac{1}{\\sqrt2}+\\dfrac{1}{\\sqrt2}i+i=\\dfrac{1}{\\sqrt2}+\\left(1+\\dfrac{1}{\\sqrt2}\\right)i\\)"
+                },
+                {
+                  "explain": "For \\(x>0\\), \\(\\tan(\\arg(x+iy))=\\dfrac{y}{x}\\).",
+                  "work": "\\(\\tan\\left(\\arg(z+w)\\right)=\\dfrac{1+\\dfrac{1}{\\sqrt2}}{\\dfrac{1}{\\sqrt2}}\\)"
+                },
+                {
+                  "explain": "Multiply the top and bottom by \\(\\sqrt2\\) to clear the fractions.",
+                  "work": "\\(\\dfrac{\\sqrt2+1}{1}=\\sqrt2+1\\)"
+                },
+                {
+                  "explain": "By part (ii), \\(\\arg(z+w)=\\dfrac{3\\pi}{8}\\), so \\(\\tan\\dfrac{3\\pi}{8}=\\sqrt2+1\\). Shown.",
+                  "work": ""
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cheltenham Girls High School 2023 HSC Trial Assessment Task 4 (Mathematics Extension 2)",
+                "school": "Cheltenham Girls High School",
+                "examType": "HSC Trial 2023",
+                "grade": "12",
+                "origin": "teacher",
+                "sourceQuestion": "Section II Q15(b)(iii)",
+                "sourceMarks": 2,
+                "page": 12
+              }
             }
           ],
-          "timeLimit": 60,
-          "xp": 1,
+          "timeLimit": 180,
+          "xp": 3,
           "meta": {
             "source": "Cheltenham Girls High School 2023 HSC Trial Assessment Task 4 (Mathematics Extension 2)",
             "school": "Cheltenham Girls High School",
@@ -4270,74 +4362,6 @@
             "origin": "teacher",
             "sourceQuestion": "Section II Q15(b)(i)",
             "sourceMarks": 1,
-            "page": 12
-          }
-        },
-        {
-          "id": "ch13ext2-q15b-ii",
-          "type": "review",
-          "stem": "Show that \\(\\arg(z+w)=\\dfrac{3\\pi}{8}\\), where \\(z=\\dfrac{1}{\\sqrt2}(1+i)\\) and \\(w=i\\).",
-          "answer": "Use the rhombus property: the diagonal OC bisects the angle AOB. \\(\\arg z=\\dfrac\\pi4\\) and \\(\\angle BOA=\\dfrac\\pi4\\), so \\(\\arg(z+w)=\\dfrac\\pi4+\\dfrac12\\cdot\\dfrac\\pi4=\\dfrac{3\\pi}{8}\\).",
-          "manual": true,
-          "hint": "Find the argument of z and the angle between OA and OB, then use the fact that the diagonal bisects the angle.",
-          "steps": [
-            {
-              "explain": "\\(\\arg z=\\dfrac\\pi4\\) (since \\(z=\\dfrac{1}{\\sqrt2}+\\dfrac{1}{\\sqrt2}i\\)) and \\(\\arg w=\\dfrac\\pi2\\). So \\(\\angle AOB=\\dfrac\\pi2-\\dfrac\\pi4=\\dfrac\\pi4\\).",
-              "work": "\\(\\angle AOB=\\dfrac{\\pi}{4}\\)"
-            },
-            {
-              "explain": "In a rhombus the diagonal bisects the angle. So \\(\\arg(z+w)=\\arg z+\\dfrac12\\angle AOB=\\dfrac\\pi4+\\dfrac\\pi8\\).",
-              "work": "\\(\\arg(z+w)=\\dfrac\\pi4+\\dfrac\\pi8\\)"
-            },
-            {
-              "explain": "Add: \\(\\dfrac{\\pi}{4}+\\dfrac{\\pi}{8}=\\dfrac{3\\pi}{8}\\). Shown.",
-              "work": "<b>Shown.</b>"
-            }
-          ],
-          "timeLimit": 60,
-          "xp": 1,
-          "meta": {
-            "source": "Cheltenham Girls High School 2023 HSC Trial Assessment Task 4 (Mathematics Extension 2)",
-            "school": "Cheltenham Girls High School",
-            "examType": "HSC Trial 2023",
-            "grade": "12",
-            "origin": "teacher",
-            "sourceQuestion": "Section II Q15(b)(ii)",
-            "sourceMarks": 2,
-            "page": 12
-          }
-        },
-        {
-          "id": "ch13ext2-q15b-iii",
-          "type": "review",
-          "stem": "Hence, show that \\(\\tan\\dfrac{3\\pi}{8}=\\sqrt2+1\\).",
-          "answer": "Use \\(\\tan(\\arg(x+iy))=\\dfrac yx\\) with \\(z+w=\\dfrac{1}{\\sqrt2}+\\left(1+\\dfrac{1}{\\sqrt2}\\right)i\\).",
-          "manual": true,
-          "hint": "Write \\(z+w\\) in the form \\(x+iy\\), then use \\(\\tan(\\arg(z+w))=\\dfrac{y}{x}\\).",
-          "steps": [
-            {
-              "explain": "Write \\(z+w=\\dfrac{1}{\\sqrt2}+\\left(\\dfrac{1}{\\sqrt2}+1\\right)i\\).",
-              "work": "\\(z+w=\\dfrac{1}{\\sqrt2}+\\left(1+\\dfrac{1}{\\sqrt2}\\right)i\\)"
-            },
-            {
-              "explain": "Then \\(\\tan(\\arg(z+w))=\\dfrac{1+\\dfrac{1}{\\sqrt2}}{\\dfrac{1}{\\sqrt2}}=\\sqrt2+1\\).",
-              "work": "\\(\\tan(\\arg(z+w))=\\dfrac{1+\\dfrac{1}{\\sqrt2}}{\\dfrac{1}{\\sqrt2}}=\\sqrt2+1\\)"
-            },
-            {
-              "explain": "From part (ii), \\(\\arg(z+w)=\\dfrac{3\\pi}{8}\\), so \\(\\tan\\dfrac{3\\pi}{8}=\\sqrt2+1\\). Shown.",
-              "work": "<b>Shown.</b>"
-            }
-          ],
-          "timeLimit": 60,
-          "xp": 1,
-          "meta": {
-            "source": "Cheltenham Girls High School 2023 HSC Trial Assessment Task 4 (Mathematics Extension 2)",
-            "school": "Cheltenham Girls High School",
-            "examType": "HSC Trial 2023",
-            "grade": "12",
-            "origin": "teacher",
-            "sourceQuestion": "Section II Q15(b)(iii)",
-            "sourceMarks": 2,
             "page": 12
           }
         },
