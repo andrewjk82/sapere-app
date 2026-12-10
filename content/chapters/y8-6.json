@@ -6147,6 +6147,205 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-b-2a",
+          "type": "mc",
+          "stem": "Solve the inequality \\(1 - 4y \\ge 5\\).",
+          "options": [
+            "\\(y \\ge -\\frac{3}{2}\\)",
+            "\\(y \\ge -1\\)",
+            "\\(y \\le 1\\)",
+            "\\(y \\le -1\\)"
+          ],
+          "answer": 3,
+          "hint": "Subtract \\(1\\) from both sides to get \\(-4y \\ge 4\\). Remember: when you divide an inequality by a NEGATIVE number (\\(-4\\)), you MUST flip the inequality sign!",
+          "keyPoints": [
+            {
+              "text": "\\(1 - 4y \\ge 5\\)",
+              "note": "Isolate \\(-4y\\), then divide by \\(-4\\) and reverse \\(\\ge\\) to \\(\\le\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(1\\) from both sides to isolate the \\(y\\)-term.",
+              "work": "-4y \\ge 5 - 1"
+            },
+            {
+              "explain": "Simplify the right-hand side: \\(5 - 1 = 4\\).",
+              "work": "-4y \\ge 4"
+            },
+            {
+              "explain": "Divide both sides by \\(-4\\) and FLIP the inequality direction from \\(\\ge\\) to \\(\\le\\).",
+              "work": "y \\le \\frac{4}{-4}"
+            },
+            {
+              "explain": "Simplify \\(\\frac{4}{-4} = -1\\) and test \\(y = -2\\): \\(1 - 4(-2) = 9 \\ge 5\\) holds.",
+              "work": "y \\le -1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-b-2b",
+          "type": "mc",
+          "stem": "Solve the equation \\(8 = 3 - 2(x - 1)\\).",
+          "options": [
+            "\\(x = -\\frac{3}{2}\\)",
+            "\\(x = \\frac{3}{2}\\)",
+            "\\(x = -\\frac{7}{2}\\)",
+            "\\(x = -3\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand \\(-2(x - 1)\\) carefully: \\((-2) \\times (-1) = +2\\)! Simplify \\(3 + 2 = 5\\) on the right side before solving for \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "\\(8 = 3 - 2(x - 1)\\)",
+              "note": "Distribute \\(-2\\) across both \\(x\\) and \\(-1\\) so \\(-2(x - 1) = -2x + 2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the bracket on the right-hand side by multiplying \\(-2\\) by \\(x\\) and \\(-1\\).",
+              "work": "8 = 3 - 2x + 2"
+            },
+            {
+              "explain": "Combine the constant terms on the right: \\(3 + 2 = 5\\).",
+              "work": "8 = 5 - 2x"
+            },
+            {
+              "explain": "Subtract \\(5\\) from both sides to isolate \\(-2x\\).",
+              "work": "8 - 5 = -2x \\implies 3 = -2x"
+            },
+            {
+              "explain": "Divide both sides by \\(-2\\) to solve for \\(x\\).",
+              "work": "x = -\\frac{3}{2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-c-1a",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\frac{2x + 2}{3} - \\frac{x - 1}{2} = 4\\).",
+          "options": [
+            "\\(x = 5\\)",
+            "\\(x = 19\\)",
+            "\\(x = 23\\)",
+            "\\(x = 17\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply EVERY term by the common denominator \\(6\\) first! Put brackets around \\((x - 1)\\) so the minus sign applies to BOTH \\(x\\) and \\(-1\\) (giving \\(-3x + 3\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{2x + 2}{3} - \\frac{x - 1}{2} = 4\\)",
+              "note": "Multiply both sides by \\(6\\) and watch \\(-3(x - 1) = -3x + 3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term on both sides by the LCD of \\(3\\) and \\(2\\), which is \\(6\\).",
+              "work": "6 \\cdot \\frac{2x + 2}{3} - 6 \\cdot \\frac{x - 1}{2} = 6 \\cdot 4"
+            },
+            {
+              "explain": "Cancel the denominators (\\(6 \\div 3 = 2\\) and \\(6 \\div 2 = 3\\)) and keep brackets around the numerators.",
+              "work": "2(2x + 2) - 3(x - 1) = 24"
+            },
+            {
+              "explain": "Expand both brackets carefully: \\(-3 \\times (-1) = +3\\).",
+              "work": "4x + 4 - 3x + 3 = 24"
+            },
+            {
+              "explain": "Collect like terms (\\(x + 7 = 24\\)) and subtract \\(7\\) from both sides.",
+              "work": "x = 24 - 7 = 17"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-c-1b",
+          "type": "mc",
+          "stem": "Solve the equation \\(5(5 + x^2) = 3(2x^2 + 7)\\).",
+          "options": [
+            "\\(x = 2\\) or \\(x = -2\\)",
+            "\\(x = 2\\) only",
+            "\\(x = 4\\) or \\(x = -4\\)",
+            "\\(x = 1\\) or \\(x = -1\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand both sides, move \\(x^2\\) terms to one side and numbers to the other to get \\(x^2 = 4\\). Remember \\(x^2 = 4\\) has TWO solutions (positive and negative)!",
+          "keyPoints": [
+            {
+              "text": "\\(5(5 + x^2) = 3(2x^2 + 7)\\)",
+              "note": "Expand both brackets to get \\(x^2 = 4\\), then take both \\(+\\) and \\(-\\) square roots."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the brackets on both sides of the equation.",
+              "work": "25 + 5x^2 = 6x^2 + 21"
+            },
+            {
+              "explain": "Subtract \\(5x^2\\) from both sides so the \\(x^2\\)-term stays positive on the right.",
+              "work": "25 = x^2 + 21"
+            },
+            {
+              "explain": "Subtract \\(21\\) from both sides to isolate \\(x^2\\).",
+              "work": "4 = x^2"
+            },
+            {
+              "explain": "Take the square root of both sides, remembering both positive and negative roots satisfy \\(x^2 = 4\\).",
+              "work": "x = \\pm\\sqrt{4} = \\pm 2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-e-2",
+          "type": "mc",
+          "stem": "If \\(\\frac{a + b}{a - b} = \\frac{7}{4}\\), find \\(\\frac{a^2}{b^2}\\).",
+          "options": [
+            "\\(\\frac{121}{9}\\)",
+            "\\(\\frac{49}{16}\\)",
+            "\\(\\frac{9}{121}\\)",
+            "\\(\\frac{11}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Cross-multiply first: \\(4(a + b) = 7(a - b)\\). Group \\(a\\)-terms on one side and \\(b\\)-terms on the other to find the ratio \\(\\frac{a}{b}\\), then square it!",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{a + b}{a - b} = \\frac{7}{4}\\)",
+              "note": "Cross-multiply to get \\(4(a + b) = 7(a - b)\\), then solve for \\(\\frac{a}{b}\\)."
+            },
+            {
+              "text": "\\(\\frac{a^2}{b^2}\\)",
+              "note": "Note \\(\\frac{a^2}{b^2} = \\left(\\frac{a}{b}\\right)^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Cross-multiply to clear both fractions.",
+              "work": "4(a + b) = 7(a - b)"
+            },
+            {
+              "explain": "Expand both sides of the equation.",
+              "work": "4a + 4b = 7a - 7b"
+            },
+            {
+              "explain": "Collect \\(b\\)-terms on the left and \\(a\\)-terms on the right: add \\(7b\\) and subtract \\(4a\\).",
+              "work": "11b = 3a \\implies \\frac{a}{b} = \\frac{11}{3}"
+            },
+            {
+              "explain": "Square both sides to find \\(\\frac{a^2}{b^2}\\): \\(\\frac{11^2}{3^2} = \\frac{121}{9}\\).",
+              "work": "\\frac{a^2}{b^2} = \\left(\\frac{11}{3}\\right)^2 = \\frac{121}{9}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -10198,6 +10397,150 @@
             {
               "explain": "Verify that addition (\\(m + 6 + n\\)) would be the sum, not the product, so \\(6mn\\) is correct.",
               "work": "6mn"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-a-q",
+          "type": "mc",
+          "stem": "A train left Sydney at \\(x\\) am and arrived at its destination at \\(y\\) pm on the same day. How many hours did the trip take?",
+          "options": [
+            "\\(y - x\\)",
+            "\\(12 - x + y\\)",
+            "\\(12 + x - y\\)",
+            "\\(x + y\\)"
+          ],
+          "answer": 1,
+          "hint": "Split the trip at \\(12\\) noon: from \\(x\\) am to \\(12\\) noon is \\(12 - x\\) hours, and from \\(12\\) noon to \\(y\\) pm is \\(y\\) hours.",
+          "keyPoints": [
+            {
+              "text": "\\(x\\) am",
+              "note": "Time from \\(x\\) am until \\(12\\) noon is \\(12 - x\\) hours."
+            },
+            {
+              "text": "\\(y\\) pm on the same day",
+              "note": "In 24-hour time, \\(y\\) pm is \\(12 + y\\), so elapsed time is \\((12 + y) - x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the hours elapsed from departure at \\(x\\) am until \\(12\\) noon.",
+              "work": "12 - x"
+            },
+            {
+              "explain": "Find the hours elapsed from \\(12\\) noon until arrival at \\(y\\) pm.",
+              "work": "y"
+            },
+            {
+              "explain": "Add the morning hours and afternoon hours together.",
+              "work": "(12 - x) + y = 12 - x + y"
+            },
+            {
+              "explain": "Check with a test example (9 am to 2 pm = 5 hours): \\(12 - 9 + 2 = 5\\), confirming \\(12 - x + y\\).",
+              "work": "12 - x + y"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-d-1",
+          "type": "mc",
+          "stem": "Daniela wants to drive to her holiday destination over a period of five days using the driving plan shown. If her destination is \\(927\\text{ km}\\) away, how far does she travel on the first day?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 152\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"152\" fill=\"#ffffff\"/><rect x=\"15\" y=\"8\" width=\"330\" height=\"22\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"8\" width=\"330\" height=\"132\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"75\" y1=\"8\" x2=\"75\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"15\" y1=\"30\" x2=\"345\" y2=\"30\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"15\" y1=\"52\" x2=\"345\" y2=\"52\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"15\" y1=\"74\" x2=\"345\" y2=\"74\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"15\" y1=\"96\" x2=\"345\" y2=\"96\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"15\" y1=\"118\" x2=\"345\" y2=\"118\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"45\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">Day</text><text x=\"210\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">Plan</text><text x=\"45\" y=\"45\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">1</text><text x=\"85\" y=\"45\" text-anchor=\"start\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\">Drive x km.</text><text x=\"45\" y=\"67\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">2</text><text x=\"85\" y=\"67\" text-anchor=\"start\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\">Drive half the distance travelled on day 1.</text><text x=\"45\" y=\"89\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">3</text><text x=\"85\" y=\"89\" text-anchor=\"start\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\">Drive half the distance travelled on day 2.</text><text x=\"45\" y=\"111\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">4</text><text x=\"85\" y=\"111\" text-anchor=\"start\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\">Drive half the distance travelled on day 3.</text><text x=\"45\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">5</text><text x=\"85\" y=\"133\" text-anchor=\"start\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\">Drive half the distance travelled on day 4.</text></svg>"
+          },
+          "options": [
+            "\\(463\\frac{1}{2}\\text{ km}\\)",
+            "\\(478\\frac{14}{31}\\text{ km}\\)",
+            "\\(496\\text{ km}\\)",
+            "\\(512\\text{ km}\\)"
+          ],
+          "answer": 1,
+          "hint": "Write each day’s distance in terms of \\(x\\): \\(x, \\frac{x}{2}, \\frac{x}{4}, \\frac{x}{8}, \\frac{x}{16}\\). Sum them with common denominator \\(16\\) to get \\(\\frac{31}{16}x = 927\\), then solve for \\(x\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(927\\text{ km}\\) away",
+              "note": "The sum of all 5 daily distances equals \\(927\\)."
+            },
+            {
+              "text": "travel on the first day",
+              "note": "Solve \\(x + \\frac{x}{2} + \\frac{x}{4} + \\frac{x}{8} + \\frac{x}{16} = 927\\) for \\(x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the distance for each of the five days from the table: each day is half the previous day.",
+              "work": "x + \\frac{x}{2} + \\frac{x}{4} + \\frac{x}{8} + \\frac{x}{16} = 927",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 152\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"152\" fill=\"#ffffff\"/><rect x=\"15\" y=\"8\" width=\"330\" height=\"22\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"30\" width=\"330\" height=\"110\" fill=\"#eff6ff\"/><rect x=\"15\" y=\"8\" width=\"330\" height=\"132\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"75\" y1=\"8\" x2=\"75\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"15\" y1=\"30\" x2=\"345\" y2=\"30\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"15\" y1=\"52\" x2=\"345\" y2=\"52\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"15\" y1=\"74\" x2=\"345\" y2=\"74\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"15\" y1=\"96\" x2=\"345\" y2=\"96\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"15\" y1=\"118\" x2=\"345\" y2=\"118\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"45\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">Day</text><text x=\"210\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">Plan</text><text x=\"45\" y=\"45\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">1</text><text x=\"85\" y=\"45\" text-anchor=\"start\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d4ed8\">Drive x km.</text><text x=\"45\" y=\"67\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">2</text><text x=\"85\" y=\"67\" text-anchor=\"start\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d4ed8\">Drive half the distance travelled on day 1.</text><text x=\"45\" y=\"89\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">3</text><text x=\"85\" y=\"89\" text-anchor=\"start\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d4ed8\">Drive half the distance travelled on day 2.</text><text x=\"45\" y=\"111\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">4</text><text x=\"85\" y=\"111\" text-anchor=\"start\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d4ed8\">Drive half the distance travelled on day 3.</text><text x=\"45\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">5</text><text x=\"85\" y=\"133\" text-anchor=\"start\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d4ed8\">Drive half the distance travelled on day 4.</text></svg>"
+              }
+            },
+            {
+              "explain": "Convert all fractions to the common denominator \\(16\\) and add the numerators.",
+              "work": "\\frac{16 + 8 + 4 + 2 + 1}{16}x = \\frac{31}{16}x = 927",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 152\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"152\" fill=\"#ffffff\"/><rect x=\"15\" y=\"8\" width=\"330\" height=\"22\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"30\" width=\"330\" height=\"110\" fill=\"#eff6ff\"/><rect x=\"15\" y=\"8\" width=\"330\" height=\"132\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"75\" y1=\"8\" x2=\"75\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"15\" y1=\"30\" x2=\"345\" y2=\"30\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"15\" y1=\"52\" x2=\"345\" y2=\"52\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"15\" y1=\"74\" x2=\"345\" y2=\"74\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"15\" y1=\"96\" x2=\"345\" y2=\"96\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"15\" y1=\"118\" x2=\"345\" y2=\"118\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"45\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">Day</text><text x=\"210\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">Plan</text><text x=\"45\" y=\"45\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">1</text><text x=\"85\" y=\"45\" text-anchor=\"start\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d4ed8\">Drive x km.</text><text x=\"45\" y=\"67\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">2</text><text x=\"85\" y=\"67\" text-anchor=\"start\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d4ed8\">Drive half the distance travelled on day 1.</text><text x=\"45\" y=\"89\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">3</text><text x=\"85\" y=\"89\" text-anchor=\"start\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d4ed8\">Drive half the distance travelled on day 2.</text><text x=\"45\" y=\"111\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">4</text><text x=\"85\" y=\"111\" text-anchor=\"start\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d4ed8\">Drive half the distance travelled on day 3.</text><text x=\"45\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">5</text><text x=\"85\" y=\"133\" text-anchor=\"start\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d4ed8\">Drive half the distance travelled on day 4.</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply both sides by \\(16\\) and divide by \\(31\\) to isolate \\(x\\).",
+              "work": "x = \\frac{927 \\times 16}{31} = \\frac{14832}{31}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 152\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"152\" fill=\"#ffffff\"/><rect x=\"15\" y=\"8\" width=\"330\" height=\"22\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"30\" width=\"330\" height=\"110\" fill=\"#eff6ff\"/><rect x=\"15\" y=\"8\" width=\"330\" height=\"132\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"75\" y1=\"8\" x2=\"75\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"15\" y1=\"30\" x2=\"345\" y2=\"30\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"15\" y1=\"52\" x2=\"345\" y2=\"52\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"15\" y1=\"74\" x2=\"345\" y2=\"74\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"15\" y1=\"96\" x2=\"345\" y2=\"96\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"15\" y1=\"118\" x2=\"345\" y2=\"118\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"45\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">Day</text><text x=\"210\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">Plan</text><text x=\"45\" y=\"45\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">1</text><text x=\"85\" y=\"45\" text-anchor=\"start\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d4ed8\">Drive x km.</text><text x=\"45\" y=\"67\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">2</text><text x=\"85\" y=\"67\" text-anchor=\"start\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d4ed8\">Drive half the distance travelled on day 1.</text><text x=\"45\" y=\"89\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">3</text><text x=\"85\" y=\"89\" text-anchor=\"start\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d4ed8\">Drive half the distance travelled on day 2.</text><text x=\"45\" y=\"111\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">4</text><text x=\"85\" y=\"111\" text-anchor=\"start\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d4ed8\">Drive half the distance travelled on day 3.</text><text x=\"45\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">5</text><text x=\"85\" y=\"133\" text-anchor=\"start\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d4ed8\">Drive half the distance travelled on day 4.</text></svg>"
+              }
+            },
+            {
+              "explain": "Divide \\(14832\\) by \\(31\\) (\\(31 \\times 478 = 14818\\), remainder \\(14\\)) to write the exact mixed numeral (\\(\\approx 478.45\\text{ km}\\)).",
+              "work": "478\\frac{14}{31}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 152\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"152\" fill=\"#ffffff\"/><rect x=\"15\" y=\"8\" width=\"330\" height=\"22\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"30\" width=\"330\" height=\"110\" fill=\"#eff6ff\"/><rect x=\"15\" y=\"8\" width=\"330\" height=\"132\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"75\" y1=\"8\" x2=\"75\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"15\" y1=\"30\" x2=\"345\" y2=\"30\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"15\" y1=\"52\" x2=\"345\" y2=\"52\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"15\" y1=\"74\" x2=\"345\" y2=\"74\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"15\" y1=\"96\" x2=\"345\" y2=\"96\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"15\" y1=\"118\" x2=\"345\" y2=\"118\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"45\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">Day</text><text x=\"210\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">Plan</text><text x=\"45\" y=\"45\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">1</text><text x=\"85\" y=\"45\" text-anchor=\"start\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d4ed8\">Drive x km.</text><text x=\"45\" y=\"67\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">2</text><text x=\"85\" y=\"67\" text-anchor=\"start\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d4ed8\">Drive half the distance travelled on day 1.</text><text x=\"45\" y=\"89\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">3</text><text x=\"85\" y=\"89\" text-anchor=\"start\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d4ed8\">Drive half the distance travelled on day 2.</text><text x=\"45\" y=\"111\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">4</text><text x=\"85\" y=\"111\" text-anchor=\"start\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d4ed8\">Drive half the distance travelled on day 3.</text><text x=\"45\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">5</text><text x=\"85\" y=\"133\" text-anchor=\"start\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1d4ed8\">Drive half the distance travelled on day 4.</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-d-4",
+          "type": "mc",
+          "stem": "The sides of a rectangle are reduced by a scale factor of \\(x\\). The sides of the original rectangle are \\(5x\\) and \\(2x^4\\) respectively. Find an expression for the area of the smaller rectangle.",
+          "options": [
+            "\\(10x^4\\)",
+            "\\(10x^5\\)",
+            "\\(10x^3\\)",
+            "\\(7x^3\\)"
+          ],
+          "answer": 2,
+          "hint": "Reducing by a scale factor of \\(x\\) means dividing each side length by \\(x\\) first: \\(\\frac{5x}{x} = 5\\) and \\(\\frac{2x^4}{x} = 2x^3\\). Then multiply those new sides for the area!",
+          "keyPoints": [
+            {
+              "text": "reduced by a scale factor of \\(x\\)",
+              "note": "Divide each original side length by \\(x\\) to get the smaller rectangle’s dimensions."
+            },
+            {
+              "text": "\\(5x\\) and \\(2x^4\\)",
+              "note": "New sides are \\(5\\) and \\(2x^3\\); multiply them for the area."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide the first original side \\(5x\\) by the scale factor \\(x\\) to find the new width.",
+              "work": "\\frac{5x}{x} = 5"
+            },
+            {
+              "explain": "Divide the second original side \\(2x^4\\) by \\(x\\) using index laws to find the new length.",
+              "work": "\\frac{2x^4}{x} = 2x^{4 - 1} = 2x^3"
+            },
+            {
+              "explain": "Multiply the new width and new length to find the area of the smaller rectangle.",
+              "work": "5 \\times 2x^3"
+            },
+            {
+              "explain": "Multiply the coefficients: \\(5 \\times 2 = 10\\), giving \\(10x^3\\).",
+              "work": "10x^3"
             }
           ],
           "timeLimit": 60,

@@ -2686,6 +2686,146 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-a-h-i",
+          "type": "mc",
+          "stem": "A bag contains \\(6\\) red balls, \\(4\\) black balls and \\(5\\) white balls. One ball is chosen randomly from the bag. What is the probability that the ball chosen is white?",
+          "options": [
+            "\\(\\frac{1}{5}\\)",
+            "\\(\\frac{5}{11}\\)",
+            "\\(\\frac{2}{3}\\)",
+            "\\(\\frac{1}{3}\\)"
+          ],
+          "answer": 3,
+          "hint": "First add all balls together to find the total outcomes (\\(6 + 4 + 5 = 15\\)), then put white balls over the total and simplify!",
+          "keyPoints": [
+            {
+              "text": "\\(6\\) red balls, \\(4\\) black balls and \\(5\\) white balls",
+              "note": "Total number of balls \\(= 6 + 4 + 5 = 15\\)."
+            },
+            {
+              "text": "white",
+              "note": "There are \\(5\\) white balls out of \\(15\\) total balls."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of balls in the bag.",
+              "work": "6 + 4 + 5 = 15"
+            },
+            {
+              "explain": "Write the probability of choosing a white ball as favourable outcomes over total outcomes.",
+              "work": "\\frac{5}{15}"
+            },
+            {
+              "explain": "Simplify the fraction by dividing numerator and denominator by their HCF of \\(5\\).",
+              "work": "\\frac{5 \\div 5}{15 \\div 5}"
+            },
+            {
+              "explain": "Write the probability in simplest form.",
+              "work": "\\frac{1}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-a-h-ii",
+          "type": "mc",
+          "stem": "A bag contains \\(6\\) red balls, \\(4\\) black balls and \\(5\\) white balls. One ball is chosen randomly from the bag. What is the probability that the ball chosen is red or black?",
+          "options": [
+            "\\(\\frac{2}{3}\\)",
+            "\\(\\frac{1}{3}\\)",
+            "\\(\\frac{10}{11}\\)",
+            "\\(\\frac{2}{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Add the red and black balls together (\\(6 + 4 = 10\\)), divide by the total \\(15\\), and simplify (or use \\(1 - P(\\text{white})\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(6\\) red balls, \\(4\\) black balls and \\(5\\) white balls",
+              "note": "Total outcomes \\(= 15\\); red or black outcomes \\(= 6 + 4 = 10\\)."
+            },
+            {
+              "text": "red or black",
+              "note": "Compute \\(\\frac{10}{15}\\) and simplify by dividing by \\(5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of balls in the bag.",
+              "work": "6 + 4 + 5 = 15"
+            },
+            {
+              "explain": "Count the favourable outcomes (red or black): \\(6 + 4 = 10\\).",
+              "work": "6 + 4 = 10"
+            },
+            {
+              "explain": "Form the probability fraction and divide numerator and denominator by \\(5\\).",
+              "work": "\\frac{10}{15} = \\frac{10 \\div 5}{15 \\div 5}"
+            },
+            {
+              "explain": "Write the simplified probability.",
+              "work": "\\frac{2}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-a-i",
+          "type": "mc",
+          "stem": "Using the Venn diagram shown, which description correctly describes the shaded region defined by \\(A \\cup \\overline{B}\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"150\" fill=\"#ffffff\"/><defs>\n    <clipPath id=\"vennBox\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\"/></clipPath>\n    <clipPath id=\"circA\"><circle cx=\"104\" cy=\"78\" r=\"46\"/></clipPath>\n    <clipPath id=\"circB\"><circle cx=\"156\" cy=\"78\" r=\"46\"/></clipPath>\n    <mask id=\"outsideB\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"white\"/><circle cx=\"156\" cy=\"78\" r=\"46\" fill=\"black\"/></mask>\n    <mask id=\"Bonly\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"white\"/><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"black\"/></mask>\n  </defs><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"156\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"72\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">A</text><text x=\"180\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">B</text></svg>"
+          },
+          "options": [
+            "Only the region inside \\(A\\) and outside \\(B\\)",
+            "Everything except the region inside \\(B\\) only",
+            "Only the overlapping intersection of \\(A\\) and \\(B\\)",
+            "Everything inside \\(A\\) and \\(B\\), excluding the outside region"
+          ],
+          "answer": 1,
+          "hint": "Break \\(A \\cup \\overline{B}\\) into two parts: shade ALL of circle \\(A\\), AND shade ALL of \\(\\overline{B}\\) (everything outside circle \\(B\\)). Notice the union (\\(\\cup\\)) includes anything shaded at least once!",
+          "keyPoints": [
+            {
+              "text": "\\(A \\cup \\overline{B}\\)",
+              "note": "\\(\\cup\\) means union (either in \\(A\\), or NOT in \\(B\\), or both)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "First shade all elements belonging to set \\(A\\) (both the \\(A\\)-only part and the overlap \\(A \\cap B\\)).",
+              "work": "A",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"150\" fill=\"#ffffff\"/><defs>\n    <clipPath id=\"vennBox\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\"/></clipPath>\n    <clipPath id=\"circA\"><circle cx=\"104\" cy=\"78\" r=\"46\"/></clipPath>\n    <clipPath id=\"circB\"><circle cx=\"156\" cy=\"78\" r=\"46\"/></clipPath>\n    <mask id=\"outsideB\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"white\"/><circle cx=\"156\" cy=\"78\" r=\"46\" fill=\"black\"/></mask>\n    <mask id=\"Bonly\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"white\"/><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"black\"/></mask>\n  </defs><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"rgba(37,99,235,0.28)\"/><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"156\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"72\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">A</text><text x=\"180\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">B</text></svg>"
+              }
+            },
+            {
+              "explain": "Next identify \\(\\overline{B}\\) (the complement of \\(B\\)): everything outside circle \\(B\\), which covers \\(A\\)-only and the outer box region.",
+              "work": "\\overline{B}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"150\" fill=\"#ffffff\"/><defs>\n    <clipPath id=\"vennBox\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\"/></clipPath>\n    <clipPath id=\"circA\"><circle cx=\"104\" cy=\"78\" r=\"46\"/></clipPath>\n    <clipPath id=\"circB\"><circle cx=\"156\" cy=\"78\" r=\"46\"/></clipPath>\n    <mask id=\"outsideB\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"white\"/><circle cx=\"156\" cy=\"78\" r=\"46\" fill=\"black\"/></mask>\n    <mask id=\"Bonly\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"white\"/><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"black\"/></mask>\n  </defs><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"rgba(22,163,74,0.22)\" mask=\"url(#outsideB)\"/><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"156\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><text x=\"72\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">A</text><text x=\"180\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">B</text></svg>"
+              }
+            },
+            {
+              "explain": "Take the union \\(A \\cup \\overline{B}\\): combine both shaded regions. Every part of the Venn diagram is shaded EXCEPT the crescent inside \\(B\\) outside \\(A\\).",
+              "work": "A \\cup \\overline{B}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"150\" fill=\"#ffffff\"/><defs>\n    <clipPath id=\"vennBox\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\"/></clipPath>\n    <clipPath id=\"circA\"><circle cx=\"104\" cy=\"78\" r=\"46\"/></clipPath>\n    <clipPath id=\"circB\"><circle cx=\"156\" cy=\"78\" r=\"46\"/></clipPath>\n    <mask id=\"outsideB\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"white\"/><circle cx=\"156\" cy=\"78\" r=\"46\" fill=\"black\"/></mask>\n    <mask id=\"Bonly\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"white\"/><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"black\"/></mask>\n  </defs><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"rgba(37,99,235,0.24)\" mask=\"url(#outsideB)\"/><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"rgba(37,99,235,0.24)\"/><circle cx=\"156\" cy=\"78\" r=\"46\" fill=\"rgba(220,38,38,0.12)\" clip-path=\"url(#circB)\" mask=\"url(#Bonly)\"/><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"156\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"72\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">A</text><text x=\"180\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">B</text></svg>"
+              }
+            },
+            {
+              "explain": "Verify: an element is unshaded only if it is NOT in \\(A\\) AND IS in \\(B\\) (\\(\\overline{A} \\cap B\\)), confirming \"everything except the region inside \\(B\\) only\".",
+              "work": "\\overline{A \\cup \\overline{B}} = \\overline{A} \\cap B",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"150\" fill=\"#ffffff\"/><defs>\n    <clipPath id=\"vennBox\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\"/></clipPath>\n    <clipPath id=\"circA\"><circle cx=\"104\" cy=\"78\" r=\"46\"/></clipPath>\n    <clipPath id=\"circB\"><circle cx=\"156\" cy=\"78\" r=\"46\"/></clipPath>\n    <mask id=\"outsideB\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"white\"/><circle cx=\"156\" cy=\"78\" r=\"46\" fill=\"black\"/></mask>\n    <mask id=\"Bonly\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"white\"/><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"black\"/></mask>\n  </defs><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"rgba(37,99,235,0.24)\" mask=\"url(#outsideB)\"/><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"rgba(37,99,235,0.24)\"/><circle cx=\"156\" cy=\"78\" r=\"46\" fill=\"rgba(220,38,38,0.12)\" clip-path=\"url(#circB)\" mask=\"url(#Bonly)\"/><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"156\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"72\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">A</text><text x=\"180\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">B</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

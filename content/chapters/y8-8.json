@@ -2588,6 +2588,146 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-a-l",
+          "type": "mc",
+          "stem": "Complete the following sentence: \"In any right-angled triangle, the hypotenuse is the .................. side.\"",
+          "options": [
+            "longest",
+            "shortest",
+            "vertical",
+            "horizontal"
+          ],
+          "answer": 0,
+          "hint": "The hypotenuse is always opposite the largest angle (\\(90^\\circ\\)), so it must be longer than both perpendicular legs.",
+          "keyPoints": [
+            {
+              "text": "right-angled triangle",
+              "note": "The two acute angles are smaller than \\(90^\\circ\\), so the side opposite \\(90^\\circ\\) is largest."
+            },
+            {
+              "text": "hypotenuse",
+              "note": "By Pythagoras’ theorem \\(c^2 = a^2 + b^2\\), \\(c\\) is strictly longer than \\(a\\) and \\(b\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the side opposite the \\(90^\\circ\\) right angle is called the hypotenuse.",
+              "work": "c^2 = a^2 + b^2"
+            },
+            {
+              "explain": "Since \\(a > 0\\) and \\(b > 0\\), \\(c^2\\) is strictly greater than both \\(a^2\\) and \\(b^2\\).",
+              "work": "c > a, \\quad c > b"
+            },
+            {
+              "explain": "Also, in any triangle the longest side lies opposite the largest interior angle (\\(90^\\circ\\)).",
+              "work": "90^\\circ > \\alpha, \\beta"
+            },
+            {
+              "explain": "Therefore, the hypotenuse is always the longest side.",
+              "work": "\\text{longest}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-a-m",
+          "type": "mc",
+          "stem": "Find the value of \\(y\\) in the right-angled triangle shown.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 180\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"180\" fill=\"#ffffff\"/><polygon points=\"48,148 138,148 138,24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 127.0 148.0 L 127.0 137.0 L 138.0 137.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"69.0\" y=\"72.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"80.0\" y=\"86.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">y</text><rect x=\"145.4\" y=\"76.5\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"164.0\" y=\"90.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 cm</text><rect x=\"74.4\" y=\"156.5\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"93.0\" y=\"170.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6 cm</text></svg>"
+          },
+          "options": [
+            "\\(14\\)",
+            "\\(10\\)",
+            "\\(48\\)",
+            "\\(2\\sqrt{7}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use Pythagoras’ theorem \\(y^2 = a^2 + b^2\\) with the two shorter legs \\(6\\) and \\(8\\) adjacent to the right angle.",
+          "keyPoints": [
+            {
+              "text": "value of \\(y\\)",
+              "note": "\\(y\\) is the hypotenuse opposite the right angle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two shorter legs adjacent to the right-angle box: \\(6\\text{ cm}\\) and \\(8\\text{ cm}\\) (highlighted in blue).",
+              "work": "a = 6, \\quad b = 8",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 180\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"180\" fill=\"#ffffff\"/><polygon points=\"48,148 138,148 138,24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"48\" y1=\"148\" x2=\"138\" y2=\"148\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><line x1=\"138\" y1=\"148\" x2=\"138\" y2=\"24\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><path d=\"M 127.0 148.0 L 127.0 137.0 L 138.0 137.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><rect x=\"69.0\" y=\"72.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"80.0\" y=\"86.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">y</text><rect x=\"145.4\" y=\"76.5\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"164.0\" y=\"90.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">8 cm</text><rect x=\"74.4\" y=\"156.5\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"93.0\" y=\"170.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">6 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply Pythagoras’ theorem to the hypotenuse \\(y\\): \\(y^2 = 6^2 + 8^2\\).",
+              "work": "y^2 = 6^2 + 8^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 180\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"180\" fill=\"#ffffff\"/><polygon points=\"48,148 138,148 138,24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"48\" y1=\"148\" x2=\"138\" y2=\"148\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><line x1=\"138\" y1=\"148\" x2=\"138\" y2=\"24\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><path d=\"M 127.0 148.0 L 127.0 137.0 L 138.0 137.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><rect x=\"69.0\" y=\"72.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"80.0\" y=\"86.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">y</text><rect x=\"145.4\" y=\"76.5\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"164.0\" y=\"90.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">8 cm</text><rect x=\"74.4\" y=\"156.5\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"93.0\" y=\"170.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">6 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Square both legs and add the squares: \\(36 + 64 = 100\\).",
+              "work": "y^2 = 36 + 64 = 100",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 180\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"180\" fill=\"#ffffff\"/><polygon points=\"48,148 138,148 138,24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"48\" y1=\"148\" x2=\"138\" y2=\"24\" stroke=\"#dc2626\" stroke-width=\"3.2\"/><path d=\"M 127.0 148.0 L 127.0 137.0 L 138.0 137.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"69.0\" y=\"72.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"80.0\" y=\"86.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#dc2626\" style=\"font-style:italic;\">y</text><rect x=\"145.4\" y=\"76.5\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"164.0\" y=\"90.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 cm</text><rect x=\"74.4\" y=\"156.5\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"93.0\" y=\"170.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Take the positive square root of \\(100\\) to find the hypotenuse length \\(y = 10\\).",
+              "work": "y = \\sqrt{100} = 10",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 180\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"180\" fill=\"#ffffff\"/><polygon points=\"48,148 138,148 138,24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"48\" y1=\"148\" x2=\"138\" y2=\"24\" stroke=\"#dc2626\" stroke-width=\"3.2\"/><path d=\"M 127.0 148.0 L 127.0 137.0 L 138.0 137.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"54.2\" y=\"72.5\" width=\"51.7\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"80.0\" y=\"86.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">y = 10</text><rect x=\"145.4\" y=\"76.5\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"164.0\" y=\"90.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 cm</text><rect x=\"74.4\" y=\"156.5\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"93.0\" y=\"170.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6 cm</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-e-4",
+          "type": "mc",
+          "stem": "Sophia wants to create a perfectly rectangular garden bed with dimensions \\(3\\text{ m} \\times 4\\text{ m}\\) using a spade, a \\(30\\text{ m}\\) ball of string (with no scissors), a \\(1\\text{ m}\\) ruler, a permanent marker, and \\(4\\) pegs. Which construction method guarantees an exact \\(90^\\circ\\) corner without cutting the string?",
+          "options": [
+            "Mark \\(3\\text{ m}, 4\\text{ m},\\) and \\(6\\text{ m}\\) on the string and peg a \\(3\\text{ m}-4\\text{ m}-6\\text{ m}\\) triangle at a corner",
+            "Fold the \\(30\\text{ m}\\) string in half to make two \\(15\\text{ m}\\) sides and estimate the right angle by eye",
+            "Mark \\(0\\text{ m}, 3\\text{ m}, 7\\text{ m},\\) and \\(12\\text{ m}\\) on the string and peg a \\(3\\text{ m}-4\\text{ m}-5\\text{ m}\\) triangle at a corner",
+            "Wrap the string around \\(4\\) pegs in any four-sided loop of perimeter \\(14\\text{ m}\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the converse of Pythagoras’ theorem! Since \\(3^2 + 4^2 = 5^2\\) (\\(9 + 16 = 25\\)), marking consecutive lengths of \\(3\\text{ m}\\), \\(4\\text{ m}\\), and \\(5\\text{ m}\\) (at \\(0, 3, 7, 12\\text{ m}\\)) creates a guaranteed \\(90^\\circ\\) angle!",
+          "keyPoints": [
+            {
+              "text": "dimensions \\(3\\text{ m} \\times 4\\text{ m}\\)",
+              "note": "A \\(3\\text{ m} \\times 4\\text{ m}\\) rectangle has a diagonal of \\(\\sqrt{3^2 + 4^2} = 5\\text{ m}\\)."
+            },
+            {
+              "text": "no scissors",
+              "note": "Measure cumulative marks (\\(0, 3, 7, 12\\text{ m}\\)) along the uncut string with the \\(1\\text{ m}\\) ruler and marker."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the \\(1\\text{ m}\\) ruler and permanent marker to mark points at \\(0\\text{ m}\\), \\(3\\text{ m}\\), \\(7\\text{ m}\\) (\\(3 + 4\\)), and \\(12\\text{ m}\\) (\\(7 + 5\\)) along the uncut string.",
+              "work": "0, \\; 3, \\; 3+4=7, \\; 7+5=12"
+            },
+            {
+              "explain": "Loop the \\(0\\text{ m}\\) and \\(12\\text{ m}\\) marks onto the same corner peg, then pull the \\(3\\text{ m}\\) and \\(7\\text{ m}\\) marks taut with two more pegs.",
+              "work": "a = 3, \\quad b = 4, \\quad c = 5"
+            },
+            {
+              "explain": "Verify by the converse of Pythagoras’ theorem that the angle between the \\(3\\text{ m}\\) and \\(4\\text{ m}\\) sides is exactly \\(90^\\circ\\).",
+              "work": "3^2 + 4^2 = 9 + 16 = 25 = 5^2"
+            },
+            {
+              "explain": "Mark \\(12 + 3 = 15\\text{ m}\\) and \\(15 + 4 = 19\\text{ m}\\) (or mirror the \\(3\\text{ m}\\) and \\(4\\text{ m}\\) sides) to place the 4th peg and complete the rectangle.",
+              "work": "3 + 4 + 3 + 4 = 14"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
