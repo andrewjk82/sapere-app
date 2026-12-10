@@ -4956,6 +4956,64 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t2-b-3",
+          "type": "mc",
+          "stem": "A TV set is advertised with the cash price and terms shown. How much extra is paid for the TV set if it is purchased on terms?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 94\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"94\" fill=\"#ffffff\"/><rect x=\"14\" y=\"10\" width=\"312\" height=\"74\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"170\" y=\"30\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"normal\" fill=\"#1e293b\">Cash Price: $760</text><text x=\"170\" y=\"49\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">OR</text><text x=\"170\" y=\"71\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"normal\" fill=\"#1e293b\">Terms: 15% deposit and $37.50 per month for two years</text></svg>"
+          },
+          "options": [
+            "\\(\\$294\\)",
+            "\\(\\$1014\\)",
+            "\\(\\$140\\)",
+            "\\(\\$254\\)"
+          ],
+          "answer": 3,
+          "hint": "Calculate the total Terms price first: \\(15\\%\\) deposit of \\(\\$760\\) PLUS \\(24\\) monthly payments (2 years!) of \\(\\$37.50\\). Then subtract the Cash Price \\(\\$760\\)!",
+          "keyPoints": [
+            {
+              "text": "purchased on terms",
+              "note": "Terms total \\(= (0.15 \\times 760) + (37.50 \\times 24)\\)."
+            },
+            {
+              "text": "How much extra",
+              "note": "Subtract the Cash Price \\(\\$760\\) from the Terms total."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the \\(15\\%\\) deposit on the \\(\\$760\\) price (highlighted in terms box).",
+              "work": "0.15 \\times 760 = 114",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 94\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"94\" fill=\"#ffffff\"/><rect x=\"14\" y=\"10\" width=\"312\" height=\"74\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"24\" y=\"56\" width=\"292\" height=\"22\" fill=\"#dcfce7\" rx=\"3\"/><text x=\"170\" y=\"30\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"normal\" fill=\"#1e293b\">Cash Price: $760</text><text x=\"170\" y=\"49\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">OR</text><text x=\"170\" y=\"71\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#15803d\">Terms: 15% deposit and $37.50 per month for two years</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the total of \\(2\\) years (\\(24\\) months) of \\(\\$37.50\\) monthly instalments.",
+              "work": "37.50 \\times 24 = 900",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 94\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"94\" fill=\"#ffffff\"/><rect x=\"14\" y=\"10\" width=\"312\" height=\"74\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"24\" y=\"56\" width=\"292\" height=\"22\" fill=\"#dcfce7\" rx=\"3\"/><text x=\"170\" y=\"30\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"normal\" fill=\"#1e293b\">Cash Price: $760</text><text x=\"170\" y=\"49\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">OR</text><text x=\"170\" y=\"71\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#15803d\">Terms: 15% deposit and $37.50 per month for two years</text></svg>"
+              }
+            },
+            {
+              "explain": "Add the deposit and instalments to get the total Terms price.",
+              "work": "114 + 900 = 1014",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 94\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"94\" fill=\"#ffffff\"/><rect x=\"14\" y=\"10\" width=\"312\" height=\"74\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"24\" y=\"56\" width=\"292\" height=\"22\" fill=\"#dcfce7\" rx=\"3\"/><text x=\"170\" y=\"30\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"normal\" fill=\"#1e293b\">Cash Price: $760</text><text x=\"170\" y=\"49\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">OR</text><text x=\"170\" y=\"71\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#15803d\">Terms: 15% deposit and $37.50 per month for two years</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract the Cash Price (\\(\\$760\\), blue) from the Terms total (\\(\\$1014\\)) to find the extra amount paid: \\(\\$254\\).",
+              "work": "1014 - 760 = 254",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 94\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"94\" fill=\"#ffffff\"/><rect x=\"14\" y=\"10\" width=\"312\" height=\"74\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"86\" y=\"14\" width=\"168\" height=\"22\" fill=\"#dbeafe\" rx=\"3\"/><text x=\"170\" y=\"30\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#1d4ed8\">Cash Price: $760</text><text x=\"170\" y=\"49\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">OR</text><text x=\"170\" y=\"71\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"normal\" fill=\"#1e293b\">Terms: 15% deposit and $37.50 per month for two years</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7495,6 +7553,96 @@
             {
               "explain": "Check: cash price plus interest is \\(1\\,800 + 432 = 2\\,232\\). The total cost is \\(\\$2\\,232\\).",
               "work": "2232"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t2-b-5a",
+          "type": "mc",
+          "stem": "Sarah borrows \\(\\$9600\\) to buy a car. The simple interest rate is \\(9.75\\%\\text{ p.a.}\\) and she takes the loan over \\(5\\) years. Find the interest on the loan.",
+          "options": [
+            "\\(\\$936\\)",
+            "\\(\\$4680\\)",
+            "\\(\\$14\\,280\\)",
+            "\\(\\$4920\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the simple interest formula \\(I = P \\times r \\times n\\) with \\(P = 9600\\), \\(r = 0.0975\\), and \\(n = 5\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$9600\\)",
+              "note": "Principal \\(P = 9600\\)."
+            },
+            {
+              "text": "\\(9.75\\%\\text{ p.a.}\\)",
+              "note": "Annual rate \\(r = 0.0975\\)."
+            },
+            {
+              "text": "\\(5\\) years",
+              "note": "Time \\(n = 5\\) years; compute \\(I = Prn\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the simple interest formula \\(I = P \\times r \\times n\\).",
+              "work": "I = Prn"
+            },
+            {
+              "explain": "Convert \\(9.75\\%\\) to a decimal by dividing by \\(100\\): \\(0.0975\\).",
+              "work": "r = 0.0975"
+            },
+            {
+              "explain": "Substitute \\(P = 9600\\), \\(r = 0.0975\\), and \\(n = 5\\).",
+              "work": "I = 9600 \\times 0.0975 \\times 5"
+            },
+            {
+              "explain": "Multiply: \\(9600 \\times 0.0975 = 936\\), then \\(936 \\times 5 = 4680\\), giving \\(\\$4680\\).",
+              "work": "936 \\times 5 = 4680"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t2-b-5b",
+          "type": "mc",
+          "stem": "Sarah borrows \\(\\$9600\\) to buy a car at a simple interest rate of \\(9.75\\%\\text{ p.a.}\\) over \\(5\\) years (interest \\(= \\$4680\\)). Find the total to be repaid.",
+          "options": [
+            "\\(\\$10\\,536\\)",
+            "\\(\\$4680\\)",
+            "\\(\\$14\\,280\\)",
+            "\\(\\$13\\,280\\)"
+          ],
+          "answer": 2,
+          "hint": "The total amount to be repaid is Principal PLUS Interest: \\(A = P + I\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$9600\\)",
+              "note": "Principal \\(P = 9600\\)."
+            },
+            {
+              "text": "total to be repaid",
+              "note": "Add the interest (\\(\\$4680\\)) to the principal (\\(\\$9600\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the total repayment formula: Total \\(= \\text{Principal} + \\text{Interest}\\).",
+              "work": "A = P + I"
+            },
+            {
+              "explain": "Substitute \\(P = 9600\\) and \\(I = 4680\\).",
+              "work": "A = 9600 + 4680"
+            },
+            {
+              "explain": "Add the two amounts together.",
+              "work": "9600 + 4680 = 14280"
+            },
+            {
+              "explain": "Confirm the total to be repaid is \\(\\$14\\,280\\).",
+              "work": "14280"
             }
           ],
           "timeLimit": 60,
@@ -11270,6 +11418,96 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t2-b-2",
+          "type": "mc",
+          "stem": "John buys a lounge suite for \\(\\$720\\) including GST. Find the original cost of the lounge suite before the GST was added (to the nearest cent).",
+          "options": [
+            "\\(\\$660.00\\)",
+            "\\(\\$648.00\\)",
+            "\\(\\$654.55\\)",
+            "\\(\\$792.00\\)"
+          ],
+          "answer": 2,
+          "hint": "Remember GST is \\(10\\%\\), so the GST-inclusive price \\(\\$720\\) represents \\(110\\%\\)! Do NOT subtract \\(10\\%\\) of \\(\\$720\\); divide \\(720\\) by \\(1.1\\) instead.",
+          "keyPoints": [
+            {
+              "text": "\\(\\$720\\) including GST",
+              "note": "\\(\\$720\\) equals \\(110\\%\\) of the pre-GST price."
+            },
+            {
+              "text": "before the GST was added",
+              "note": "Divide \\(720\\) by \\(1.1\\) (or divide by \\(11\\) and multiply by \\(10\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise that with \\(10\\%\\) GST included, \\(\\$720\\) represents \\(100\\% + 10\\% = 110\\%\\).",
+              "work": "100 + 10 = 110"
+            },
+            {
+              "explain": "Divide \\(720\\) by \\(1.1\\) (equivalently \\(\\frac{720}{110} \\times 100\\)) to find \\(100\\%\\).",
+              "work": "720 \\div 1.1 = 654.5454..."
+            },
+            {
+              "explain": "Check the third decimal digit (\\(5 \\ge 5\\)) and round up to the nearest cent.",
+              "work": "654.5454... \\approx 654.55"
+            },
+            {
+              "explain": "Confirm: \\(654.55 \\times 1.1 = 720.005 \\approx \\$720\\).",
+              "work": "654.55"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t2-b-4",
+          "type": "mc",
+          "stem": "Morgan and Kim put the same amount of money into different investments for one year. Morgan’s investments increased by \\(8\\%\\). Kim’s investments decreased by \\(7\\%\\). The difference in value of their investments was \\(\\$750\\) after the one year. Find the original amount of money that each invested.",
+          "options": [
+            "\\(\\$5000\\)",
+            "\\(\\$7500\\)",
+            "\\(\\$500\\)",
+            "\\(\\$10\\,000\\)"
+          ],
+          "answer": 0,
+          "hint": "Morgan ends with \\(108\\%\\) and Kim ends with \\(93\\%\\). The difference between them is \\(108\\% - 93\\% = 15\\%\\) (notice \\(8\\% + 7\\% = 15\\%\\)!). So \\(15\\% = \\$750\\)!",
+          "keyPoints": [
+            {
+              "text": "increased by \\(8\\%\\)",
+              "note": "Morgan’s final value is \\(108\\%\\) of the original investment."
+            },
+            {
+              "text": "decreased by \\(7\\%\\)",
+              "note": "Kim’s final value is \\(93\\%\\) of the original investment."
+            },
+            {
+              "text": "difference in value of their investments was \\(\\$750\\)",
+              "note": "\\(108\\% - 93\\% = 15\\%\\) equals \\(\\$750\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express both final values as percentages of the original amount: Morgan \\(= 100\\% + 8\\% = 108\\%\\), Kim \\(= 100\\% - 7\\% = 93\\%\\).",
+              "work": "108 - 93 = 15"
+            },
+            {
+              "explain": "Match this \\(15\\%\\) difference to \\(\\$750\\). Divide by \\(15\\) to find \\(1\\%\\).",
+              "work": "750 \\div 15 = 50"
+            },
+            {
+              "explain": "Multiply \\(1\\%\\) (\\(\\$50\\)) by \\(100\\) to find the \\(100\\%\\) original investment.",
+              "work": "50 \\times 100 = 5000"
+            },
+            {
+              "explain": "Check: Morgan \\(= \\$5400\\), Kim \\(= \\$4650\\), difference \\(= 5400 - 4650 = \\$750\\).",
+              "work": "5400 - 4650 = 750"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -11716,6 +11954,96 @@
             {
               "explain": "Divide by \\(0.16\\) to find \\(x = 625\\), and add \\(10\\,000\\) for the second investment (\\(10\\,625\\)).",
               "work": "x = \\frac{100}{0.16} = 625, \\quad x + 10000 = 10625"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t2-b-6",
+          "type": "mc",
+          "stem": "\\(\\$2450\\) is borrowed over \\(7\\) months. If \\(\\$2789\\) is repaid, find the simple interest rate per annum, correct to one decimal place.",
+          "options": [
+            "\\(21.5\\%\\)",
+            "\\(13.8\\%\\)",
+            "\\(1.98\\%\\)",
+            "\\(23.7\\%\\)"
+          ],
+          "answer": 3,
+          "hint": "First find the interest paid (\\(2789 - 2450 = \\$339\\)). Convert \\(7\\) months into YEARS (\\(\\frac{7}{12}\\)) so your rate is per annum! Then solve \\(339 = 2450 \\times r \\times \\frac{7}{12}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(7\\) months",
+              "note": "Convert time to years: \\(n = \\frac{7}{12}\\)."
+            },
+            {
+              "text": "\\(\\$2789\\) is repaid",
+              "note": "Interest \\(I = 2789 - 2450 = \\$339\\)."
+            },
+            {
+              "text": "rate per annum",
+              "note": "Solve \\(r = \\frac{I}{P \\times n} \\times 100\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract the principal from the total repaid to find the interest earned.",
+              "work": "I = 2789 - 2450 = 339"
+            },
+            {
+              "explain": "Convert \\(7\\) months into years since the rate is per annum: \\(n = \\frac{7}{12}\\).",
+              "work": "n = \\frac{7}{12}"
+            },
+            {
+              "explain": "Rearrange \\(I = Prn\\) to solve for annual rate \\(r\\) as a percentage.",
+              "work": "r = \\frac{339}{2450 \\times \\frac{7}{12}} \\times 100 = \\frac{339 \\times 12}{2450 \\times 7} \\times 100"
+            },
+            {
+              "explain": "Evaluate \\(\\frac{406800}{17150} \\approx 23.7201\\) and round to one decimal place: \\(23.7\\%\\).",
+              "work": "23.7201 \\approx 23.7\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t2-b-7",
+          "type": "mc",
+          "stem": "\\(\\$250\\,000\\) is invested for \\(3\\) years at \\(12\\%\\text{ p.a.}\\) compounding yearly. How much is the investment worth at the end of \\(3\\) years?",
+          "options": [
+            "\\(\\$351\\,232\\)",
+            "\\(\\$340\\,000\\)",
+            "\\(\\$313\\,600\\)",
+            "\\(\\$350\\,000\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the compound interest formula \\(A = P(1 + r)^n\\) with \\(P = 250\\,000\\), \\(r = 0.12\\), and \\(n = 3\\)!",
+          "keyPoints": [
+            {
+              "text": "compounding yearly",
+              "note": "Use \\(A = P(1 + r)^n\\) instead of simple interest."
+            },
+            {
+              "text": "\\(3\\) years at \\(12\\%\\text{ p.a.}\\)",
+              "note": "Compute \\(250\\,000 \\times (1.12)^3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the compound interest formula \\(A = P(1 + r)^n\\).",
+              "work": "A = P(1 + r)^n"
+            },
+            {
+              "explain": "Substitute \\(P = 250\\,000\\), \\(r = 0.12\\), and \\(n = 3\\).",
+              "work": "A = 250000(1 + 0.12)^3 = 250000(1.12)^3"
+            },
+            {
+              "explain": "Compute \\((1.12)^3 = 1.12 \\times 1.12 \\times 1.12 = 1.404928\\).",
+              "work": "1.12^3 = 1.404928"
+            },
+            {
+              "explain": "Multiply by \\(250\\,000\\) to find the final value: \\(\\$351\\,232\\).",
+              "work": "250000 \\times 1.404928 = 351232"
             }
           ],
           "timeLimit": 60,

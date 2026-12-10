@@ -7823,6 +7823,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t2-a-1a",
+          "type": "mc",
+          "stem": "Fully factorise \\(4x^2 - 16\\).",
+          "options": [
+            "\\(4(x + 2)(x - 2)\\)",
+            "\\(4(x^2 - 4)\\)",
+            "\\((2x + 4)(2x - 4)\\)",
+            "\\(4(x - 2)^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Always factor out the highest common factor FIRST (\\(4\\)), then factorise \\(x^2 - 4\\) using the difference of two squares: \\(a^2 - b^2 = (a + b)(a - b)\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(4x^2 - 16\\)",
+              "note": "Take out the HCF \\(4\\), then factorise \\(x^2 - 2^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out the highest common factor \\(4\\) from both terms.",
+              "work": "4(x^2 - 4)"
+            },
+            {
+              "explain": "Recognise that \\(x^2 - 4 = x^2 - 2^2\\) is a difference of two squares.",
+              "work": "4(x^2 - 2^2)"
+            },
+            {
+              "explain": "Apply \\(a^2 - b^2 = (a + b)(a - b)\\) with \\(a = x\\) and \\(b = 2\\).",
+              "work": "4(x + 2)(x - 2)"
+            },
+            {
+              "explain": "Check by expanding: \\(4(x^2 - 4) = 4x^2 - 16\\).",
+              "work": "4(x + 2)(x - 2)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t2-a-1b",
+          "type": "mc",
+          "stem": "Factorise \\(x^2 - 8x - 33\\).",
+          "options": [
+            "\\((x + 11)(x - 3)\\)",
+            "\\((x - 11)(x + 3)\\)",
+            "\\((x - 11)(x - 3)\\)",
+            "\\((x - 33)(x + 1)\\)"
+          ],
+          "answer": 1,
+          "hint": "Find two numbers that MULTIPLY to \\(-33\\) and ADD to \\(-8\\): since the product is negative, one is negative and one is positive, with the larger magnitude negative (\\(-11\\) and \\(+3\\))!",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 - 8x - 33\\)",
+              "note": "Look for two integers whose product is \\(-33\\) and sum is \\(-8\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List factor pairs of \\(-33\\) (such as \\(\\pm 1, \\mp 33\\) and \\(\\pm 3, \\mp 11\\)).",
+              "work": "(-11) \\times 3 = -33"
+            },
+            {
+              "explain": "Check which pair adds to the middle coefficient \\(-8\\): \\(-11 + 3 = -8\\).",
+              "work": "-11 + 3 = -8"
+            },
+            {
+              "explain": "Write the factorised expression using \\(-11\\) and \\(+3\\).",
+              "work": "(x - 11)(x + 3)"
+            },
+            {
+              "explain": "Verify by expanding: \\(x^2 + 3x - 11x - 33 = x^2 - 8x - 33\\).",
+              "work": "(x - 11)(x + 3)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
