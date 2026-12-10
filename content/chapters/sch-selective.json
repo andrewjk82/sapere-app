@@ -95793,6 +95793,1082 @@
             "5",
             "5 minutes"
           ]
+        },
+        {
+          "id": "sch-sel-tp14-a1",
+          "type": "mc",
+          "stem": "Along a straight road 65 telegraph poles are placed with 8 m between each pole. What is the distance from the first telegraph pole to the last one?",
+          "options": [
+            "520 m",
+            "504 m",
+            "528 m",
+            "512 m"
+          ],
+          "answer": 3,
+          "hint": "Count the gaps, not the poles.",
+          "steps": [
+            {
+              "explain": "\\(65\\) poles make \\(65-1=64\\) gaps.",
+              "work": ""
+            },
+            {
+              "explain": "\\(64\\times8=512\\text{ m}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Average multiple choice",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-tp14-a2",
+          "type": "mc",
+          "stem": "A running track has a length of 400 m. If flags stand every 20 m, how many flags are necessary?",
+          "options": [
+            "18",
+            "19",
+            "21",
+            "20"
+          ],
+          "answer": 3,
+          "hint": "The track is a closed loop.",
+          "steps": [
+            {
+              "explain": "\\(400\\div20=20\\) gaps.",
+              "work": ""
+            },
+            {
+              "explain": "On a closed track the number of flags equals the number of gaps, so \\(20\\) flags.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Average multiple choice",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-tp14-a3",
+          "type": "mc",
+          "stem": "A stretch of highway is 207 m long and 46 trees are planted along one side. If the trees are evenly spaced, how far apart are they?",
+          "options": [
+            "4.6 m",
+            "4.55 m",
+            "4.65 m",
+            "4.5 m"
+          ],
+          "answer": 0,
+          "hint": "Trees at both ends: gaps = trees − 1.",
+          "steps": [
+            {
+              "explain": "\\(46\\) trees make \\(45\\) gaps.",
+              "work": ""
+            },
+            {
+              "explain": "\\(207\\div45=4.6\\text{ m}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Average multiple choice",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-tp14-a4",
+          "type": "mc",
+          "stem": "Four numbers 7, 3, 1 and 5 are arranged in a repeating pattern: 1, 3, 5, 7, 1, 3, 5, 7, 1, 3, … What is the 1998th number?",
+          "options": [
+            "3",
+            "7",
+            "1",
+            "5"
+          ],
+          "answer": 0,
+          "hint": "The pattern repeats every 4 numbers.",
+          "steps": [
+            {
+              "explain": "\\(1998\\div4=499\\) remainder \\(2\\).",
+              "work": ""
+            },
+            {
+              "explain": "The 2nd number in a block is \\(3\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Average multiple choice",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-tp14-a6",
+          "type": "mc",
+          "stem": "Five light bulbs sit in a row, all connected to a battery. If some lights are turned on and off, how many possible ways are there for the lights to be on or off?",
+          "options": [
+            "10",
+            "32",
+            "16",
+            "64"
+          ],
+          "answer": 1,
+          "hint": "Each bulb has two states.",
+          "steps": [
+            {
+              "explain": "Each of the \\(5\\) bulbs is on or off: \\(2\\times2\\times2\\times2\\times2=32\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Average multiple choice",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-tp14-a7",
+          "type": "mc",
+          "stem": "My family of 5 is posing alongside each other for a photo. If I were to stand in the centre, how many possible ways could the 5 of us stand in a line?",
+          "options": [
+            "20",
+            "120",
+            "16",
+            "24"
+          ],
+          "answer": 3,
+          "hint": "The centre is fixed.",
+          "steps": [
+            {
+              "explain": "The other \\(4\\) people fill the remaining \\(4\\) places.",
+              "work": ""
+            },
+            {
+              "explain": "\\(4\\times3\\times2\\times1=24\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Average multiple choice",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-tp14-a8",
+          "type": "mc",
+          "stem": "How many 3 digit numbers can be formed using the digits 5, 6, 7 and 8 provided each digit is only used once?",
+          "options": [
+            "64",
+            "48",
+            "24",
+            "12"
+          ],
+          "answer": 2,
+          "hint": "Choose the hundreds, tens and units digits in turn.",
+          "steps": [
+            {
+              "explain": "\\(4\\times3\\times2=24\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Average multiple choice",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-tp14-a9",
+          "type": "mc",
+          "stem": "A school captain and vice-captain are to be elected from 6 candidates. How many different results can occur?",
+          "options": [
+            "12",
+            "30",
+            "36",
+            "18"
+          ],
+          "answer": 1,
+          "hint": "Captain and vice-captain are different jobs.",
+          "steps": [
+            {
+              "explain": "\\(6\\) choices for captain, then \\(5\\) for vice-captain: \\(6\\times5=30\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Average multiple choice",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-tp14-a10",
+          "type": "mc",
+          "stem": "There are 3 ways of travelling from A to B and 4 ways of travelling from B to C. How many ways are there of travelling from A to C?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 150\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M40,75 Q105.0,3.0 170,75\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.2\"/><path d=\"M40,75 Q105.0,75.0 170,75\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.2\"/><path d=\"M40,75 Q105.0,147.0 170,75\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.2\"/><path d=\"M170,75 Q245.0,-11.400000000000006 320,75\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.2\"/><path d=\"M170,75 Q245.0,46.2 320,75\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.2\"/><path d=\"M170,75 Q245.0,103.8 320,75\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.2\"/><path d=\"M170,75 Q245.0,161.4 320,75\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.2\"/><circle cx=\"40\" cy=\"75\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"40.0\" y=\"97.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >A</text><circle cx=\"170\" cy=\"75\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"170.0\" y=\"97.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >B</text><circle cx=\"320\" cy=\"75\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"320.0\" y=\"97.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >C</text></svg>"
+          },
+          "options": [
+            "12",
+            "7",
+            "6",
+            "14"
+          ],
+          "answer": 0,
+          "hint": "Multiply the choices.",
+          "steps": [
+            {
+              "explain": "Each of the \\(3\\) routes to B can be followed by any of the \\(4\\) routes to C: \\(3\\times4=12\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Average multiple choice",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-tp14-e1",
+          "type": "mc",
+          "stem": "A grandfather clock rings every hour equivalent to the time. At 6:00 am it takes 30 seconds for 6 rings. How long, in seconds, will it take for the clock to ring at noon?",
+          "options": [
+            "55 sec",
+            "72 sec",
+            "60 sec",
+            "66 sec"
+          ],
+          "answer": 3,
+          "hint": "Count the gaps between rings.",
+          "steps": [
+            {
+              "explain": "\\(6\\) rings have \\(5\\) gaps taking \\(30\\) s, so each gap is \\(6\\) s.",
+              "work": ""
+            },
+            {
+              "explain": "At noon there are \\(12\\) rings, so \\(11\\) gaps: \\(11\\times6=66\\) s.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Extension multiple choice",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-tp14-e2",
+          "type": "mc",
+          "stem": "30 nails are hammered in a row onto a piece of wood. The distance between each nail is 12 cm. The nails are numbered in order from left to right. What is the distance between the 1st and 30th nail?",
+          "options": [
+            "3360 mm",
+            "360 cm",
+            "3.48 m",
+            "3 m 72 cm"
+          ],
+          "answer": 2,
+          "hint": "From the 1st to the 30th there are 29 gaps.",
+          "steps": [
+            {
+              "explain": "\\(29\\times12=348\\text{ cm}=3.48\\text{ m}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Extension multiple choice",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-tp14-e3",
+          "type": "mc",
+          "stem": "The 30 nails in the row are 12 cm apart and numbered in order from left to right. What is the distance between the 3rd and the 15th nail?",
+          "options": [
+            "1.56 m",
+            "1 m 32 cm",
+            "144 cm",
+            "1680 mm"
+          ],
+          "answer": 2,
+          "hint": "From the 3rd to the 15th there are 12 gaps.",
+          "steps": [
+            {
+              "explain": "\\(15-3=12\\) gaps.",
+              "work": ""
+            },
+            {
+              "explain": "\\(12\\times12=144\\text{ cm}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Extension multiple choice",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-tp14-e6",
+          "type": "mc",
+          "stem": "If \\(\\dfrac{5}{13}\\) is changed to a decimal, find the number in the 200th place.",
+          "options": [
+            "5",
+            "8",
+            "4",
+            "6"
+          ],
+          "answer": 1,
+          "hint": "The decimal repeats.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{5}{13}=0.\\overline{384615}\\), which repeats every \\(6\\) digits.",
+              "work": ""
+            },
+            {
+              "explain": "\\(200\\div6=33\\) remainder \\(2\\), so the 200th digit is the 2nd digit of the block: \\(8\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Extension multiple choice",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-tp14-e7",
+          "type": "mc",
+          "stem": "In a certain year, the 6th of April is a Wednesday. Find the date of the first Friday in May.",
+          "options": [
+            "6th",
+            "5th",
+            "7th",
+            "4th"
+          ],
+          "answer": 0,
+          "hint": "April has 30 days.",
+          "steps": [
+            {
+              "explain": "\\(6\\) April to \\(6\\) May is \\(30\\) days; \\(30=4\\times7+2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So \\(6\\) May is \\(2\\) days after Wednesday, a Friday, and it is the first Friday in May.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Extension multiple choice",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-tp14-e8",
+          "type": "mc",
+          "stem": "In a certain year, the 6th of April is a Wednesday. What day of the week is the 15th of September?",
+          "options": [
+            "Friday",
+            "Saturday",
+            "Thursday",
+            "Wednesday"
+          ],
+          "answer": 2,
+          "hint": "Count the days from 6 April.",
+          "steps": [
+            {
+              "explain": "\\(24\\) (rest of April) \\(+31+30+31+31+15=162\\) days.",
+              "work": ""
+            },
+            {
+              "explain": "\\(162=23\\times7+1\\), so it is \\(1\\) day after Wednesday: Thursday.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Extension multiple choice",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-tp14-e9",
+          "type": "mc",
+          "stem": "Between the five numbers 0, 1, 2, 3 and 4, how many 3 digit multiples of 3 could be formed from 3 numbers?",
+          "options": [
+            "24",
+            "15",
+            "20",
+            "48"
+          ],
+          "answer": 2,
+          "hint": "A number is a multiple of 3 when its digits add to a multiple of 3.",
+          "steps": [
+            {
+              "explain": "Digit sets with sum divisible by 3: \\(\\{0,1,2\\}\\), \\(\\{0,2,4\\}\\), \\(\\{1,2,3\\}\\), \\(\\{2,3,4\\}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Sets with a 0 give \\(4\\) numbers each (0 cannot be first); sets without give \\(6\\) each: \\(4+4+6+6=20\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Extension multiple choice",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-tp14-e10",
+          "type": "mc",
+          "stem": "3 girls and a boy sit together on a park bench. If no girls wish to be separated, how many possible seating arrangements are there?",
+          "options": [
+            "2",
+            "6",
+            "24",
+            "12"
+          ],
+          "answer": 3,
+          "hint": "Treat the 3 girls as one block.",
+          "steps": [
+            {
+              "explain": "The girls' block can be on the left or the right of the boy: \\(2\\) ways.",
+              "work": ""
+            },
+            {
+              "explain": "Inside the block the girls can sit in \\(3\\times2\\times1=6\\) ways, so \\(2\\times6=12\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Extension multiple choice",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-tp14-e11",
+          "type": "mc",
+          "stem": "Michelle decides to model some of her new designs. She has 3 different T-shirts (yellow, red and blue), 2 different pairs of shoes (white, gold) and 2 different pairs of jeans (black, green). How many different outfits can she model?",
+          "options": [
+            "12",
+            "7",
+            "14",
+            "6"
+          ],
+          "answer": 0,
+          "hint": "Multiply the choices.",
+          "steps": [
+            {
+              "explain": "\\(3\\times2\\times2=12\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Extension multiple choice",
+            "number": 11
+          }
+        },
+        {
+          "id": "sch-sel-tp14-e12",
+          "type": "mc",
+          "stem": "At the Doubles Tennis Tournament 2 girls had to be chosen from the 4 who were present, and 2 boys from the 3 that were present. How many different groups of 4 could be chosen?",
+          "options": [
+            "6",
+            "18",
+            "9",
+            "15"
+          ],
+          "answer": 1,
+          "hint": "Choose the girls and the boys separately.",
+          "steps": [
+            {
+              "explain": "Girls: choose \\(2\\) of \\(4\\): \\(6\\) ways.",
+              "work": ""
+            },
+            {
+              "explain": "Boys: choose \\(2\\) of \\(3\\): \\(3\\) ways. Total \\(6\\times3=18\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Extension multiple choice",
+            "number": 12
+          }
+        },
+        {
+          "id": "sch-sel-tp14-s1",
+          "type": "short",
+          "stem": "The perimeter of a lake is 0.276 km. How many trees are needed if a tree is planted every 300 cm?",
+          "answer": "92",
+          "hint": "The lake is a closed loop; convert to the same units.",
+          "steps": [
+            {
+              "explain": "\\(0.276\\text{ km}=276\\text{ m}\\) and \\(300\\text{ cm}=3\\text{ m}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Trees \\(=276\\div3=92\\) (closed loop: trees = gaps).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Average short answer",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-tp14-s2",
+          "type": "short",
+          "stem": "One side of a path 200 m long is covered in trees and flowers. Trees are planted every 20 m and between the trees are flowers planted every 4 m. How many trees are planted?",
+          "answer": "11",
+          "hint": "Trees at both ends.",
+          "steps": [
+            {
+              "explain": "Intervals \\(=200\\div20=10\\).",
+              "work": ""
+            },
+            {
+              "explain": "Trees \\(=10+1=11\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Average short answer",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-tp14-s3",
+          "type": "short",
+          "stem": "One side of a path 200 m long is covered in trees and flowers. Trees are planted every 20 m and between the trees are flowers planted every 4 m. How many flowers are planted?",
+          "answer": "40",
+          "hint": "Look at one gap between two trees.",
+          "steps": [
+            {
+              "explain": "Between two trees: \\(20\\div4=5\\) intervals, so \\(4\\) flowers.",
+              "work": ""
+            },
+            {
+              "explain": "There are \\(10\\) gaps: \\(10\\times4=40\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Average short answer",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-tp14-s4",
+          "type": "short",
+          "stem": "A rectangular movie theatre has the same number of seats in a row. My seat is 9th from the back and 11th from the front. There are 10 seats to my left and 16 seats to my right. How many seats are in the theatre?",
+          "answer": "513",
+          "hint": "Find the rows and the seats in a row.",
+          "steps": [
+            {
+              "explain": "Rows \\(=9+11-1=19\\).",
+              "work": ""
+            },
+            {
+              "explain": "Seats in a row \\(=10+16+1=27\\).",
+              "work": ""
+            },
+            {
+              "explain": "Total \\(=19\\times27=513\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Average short answer",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-tp14-s5",
+          "type": "short",
+          "stem": "Black and white circles are arranged in a pattern as shown. What colour is the 39th circle?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 60\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"26\" cy=\"30\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"48\" cy=\"30\" r=\"8\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"70\" cy=\"30\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"92\" cy=\"30\" r=\"8\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"114\" cy=\"30\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"136\" cy=\"30\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"158\" cy=\"30\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"180\" cy=\"30\" r=\"8\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"202\" cy=\"30\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"224\" cy=\"30\" r=\"8\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"246\" cy=\"30\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"268\" cy=\"30\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"290\" cy=\"30\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"312\" cy=\"30\" r=\"8\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"334\" cy=\"30\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"356\" cy=\"30\" r=\"8\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"378\" cy=\"30\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"400\" cy=\"30\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"422.0\" y=\"34.0\" text-anchor=\"start\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >…</text></svg>"
+          },
+          "answer": "Black",
+          "hint": "Find the repeating block.",
+          "steps": [
+            {
+              "explain": "The pattern repeats in blocks of \\(6\\) circles: black, white, black, white, black, black.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 96\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"26\" cy=\"34\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"48\" cy=\"34\" r=\"8\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"70\" cy=\"34\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"92\" cy=\"34\" r=\"8\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"114\" cy=\"34\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"136\" cy=\"34\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"158\" cy=\"34\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"180\" cy=\"34\" r=\"8\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"202\" cy=\"34\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"224\" cy=\"34\" r=\"8\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"246\" cy=\"34\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"268\" cy=\"34\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"290\" cy=\"34\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"312\" cy=\"34\" r=\"8\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"334\" cy=\"34\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"356\" cy=\"34\" r=\"8\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"378\" cy=\"34\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"400\" cy=\"34\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M14,50 L14,58 L148,58 L148,50\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"81.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >block 1</text><path d=\"M146,50 L146,58 L280,58 L280,50\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"213.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >block 2</text><path d=\"M278,50 L278,58 L412,58 L412,50\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"345.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >block 3</text><text x=\"422.0\" y=\"38.0\" text-anchor=\"start\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >…</text></svg>"
+              }
+            },
+            {
+              "explain": "\\(39\\div6=6\\) remainder \\(3\\), so it is the 3rd circle of a block: black.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Average short answer",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-tp14-s6",
+          "type": "short",
+          "stem": "Black and white circles are arranged in a pattern as shown. How many white circles are there from the 1st to the 50th circle?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 60\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"26\" cy=\"30\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"48\" cy=\"30\" r=\"8\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"70\" cy=\"30\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"92\" cy=\"30\" r=\"8\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"114\" cy=\"30\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"136\" cy=\"30\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"158\" cy=\"30\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"180\" cy=\"30\" r=\"8\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"202\" cy=\"30\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"224\" cy=\"30\" r=\"8\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"246\" cy=\"30\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"268\" cy=\"30\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"290\" cy=\"30\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"312\" cy=\"30\" r=\"8\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"334\" cy=\"30\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"356\" cy=\"30\" r=\"8\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"378\" cy=\"30\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"400\" cy=\"30\" r=\"8\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"422.0\" y=\"34.0\" text-anchor=\"start\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >…</text></svg>"
+          },
+          "answer": "17",
+          "hint": "Each block has 2 white circles.",
+          "steps": [
+            {
+              "explain": "\\(50\\div6=8\\) remainder \\(2\\): \\(8\\) full blocks.",
+              "work": ""
+            },
+            {
+              "explain": "Each block has \\(2\\) white circles; the remaining \\(2\\) circles (black, white) have \\(1\\) white.",
+              "work": ""
+            },
+            {
+              "explain": "\\(8\\times2+1=17\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Average short answer",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-tp14-s7",
+          "type": "short",
+          "stem": "When 2 is multiplied by itself 30 times, what is the units digit of that product?",
+          "answer": "4",
+          "hint": "Look for a pattern in the units digits.",
+          "steps": [
+            {
+              "explain": "Units digits of \\(2,4,8,16,32,\\dots\\) are \\(2,4,8,6,2,4,8,6,\\dots\\) (repeat every \\(4\\)).",
+              "work": ""
+            },
+            {
+              "explain": "\\(30\\div4=7\\) remainder \\(2\\), so it is the 2nd in a block: \\(4\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Average short answer",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-tp14-s8",
+          "type": "short",
+          "stem": "Numbers are placed in rows: row 1 is 1; row 2 is 1 2 1; row 3 is 1 2 3 2 1; row 4 is 1 2 3 4 3 2 1; and so on. Find the sum of the 12th row.",
+          "answer": "144",
+          "hint": "Find the sum of the first few rows.",
+          "steps": [
+            {
+              "explain": "Row sums: \\(1,4,9,16,\\dots\\) are square numbers.",
+              "work": ""
+            },
+            {
+              "explain": "The 12th row sum is \\(12^2=144\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Average short answer",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-tp14-s9",
+          "type": "short",
+          "stem": "64 tennis players enter a knockout competition. How many matches must be played in order to find the winner?",
+          "answer": "63",
+          "hint": "Each match knocks out one player.",
+          "steps": [
+            {
+              "explain": "To find one winner, \\(63\\) players must be knocked out, one per match, so \\(63\\) matches.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Average short answer",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-tp14-s10",
+          "type": "short",
+          "stem": "How many 3 digit numbers can be formed from the digits 5, 3 and 7 if each digit is only used once?",
+          "answer": "6",
+          "hint": "Choose the digits in turn.",
+          "steps": [
+            {
+              "explain": "\\(3\\times2\\times1=6\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Average short answer",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-tp14-s11",
+          "type": "short",
+          "stem": "How many 3 digit numbers can be formed from the digits 5, 3 and 7 if each digit can be repeated?",
+          "answer": "27",
+          "hint": "Each place has 3 choices.",
+          "steps": [
+            {
+              "explain": "\\(3\\times3\\times3=27\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Average short answer",
+            "number": 11
+          }
+        },
+        {
+          "id": "sch-sel-tp14-s12",
+          "type": "short",
+          "stem": "The 100 m final included 5 finalists. How many different 1st, 2nd and 3rd place finishes could possibly result?",
+          "answer": "60",
+          "hint": "Choose the places in order.",
+          "steps": [
+            {
+              "explain": "\\(5\\times4\\times3=60\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Average short answer",
+            "number": 12
+          }
+        },
+        {
+          "id": "sch-sel-tp14-s13",
+          "type": "short",
+          "stem": "The flag shows sections A, B and C in 3 colours of black, white, red or blue. If section A is coloured in black, how many possible ways are there to colour the flag?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 140\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"40\" y=\"14\" width=\"5\" height=\"114\" fill=\"#94a3b8\" stroke=\"#475569\" stroke-width=\"1.2\"/><circle cx=\"42.5\" cy=\"10\" r=\"6\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"1.8\"/><polygon points=\"45,24 105,70 45,116\" fill=\"#fef3c7\" fill-opacity=\".7\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><rect x=\"105\" y=\"24\" width=\"105\" height=\"46\" fill=\"#dbeafe\" fill-opacity=\".6\" stroke=\"#475569\" stroke-width=\"2.2\"/><rect x=\"105\" y=\"70\" width=\"105\" height=\"46\" fill=\"#e0e7ff\" fill-opacity=\".6\" stroke=\"#475569\" stroke-width=\"2.2\"/><polygon points=\"45,24 105,24 105,70\" fill=\"none\"/><text x=\"72.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >A</text><text x=\"158.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >B</text><text x=\"158.0\" y=\"98.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >C</text></svg>"
+          },
+          "answer": "6",
+          "hint": "B and C use the other 3 colours.",
+          "steps": [
+            {
+              "explain": "B can be any of the \\(3\\) other colours, then C any of the \\(2\\) remaining colours.",
+              "work": ""
+            },
+            {
+              "explain": "\\(3\\times2=6\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Average short answer",
+            "number": 13
+          }
+        },
+        {
+          "id": "sch-sel-tp14-s14",
+          "type": "short",
+          "stem": "The flag shows sections A, B and C, each in a different colour chosen from black, white, red or blue. How many possible ways are there to colour the flag in total?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 140\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"40\" y=\"14\" width=\"5\" height=\"114\" fill=\"#94a3b8\" stroke=\"#475569\" stroke-width=\"1.2\"/><circle cx=\"42.5\" cy=\"10\" r=\"6\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"1.8\"/><polygon points=\"45,24 105,70 45,116\" fill=\"#fef3c7\" fill-opacity=\".7\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><rect x=\"105\" y=\"24\" width=\"105\" height=\"46\" fill=\"#dbeafe\" fill-opacity=\".6\" stroke=\"#475569\" stroke-width=\"2.2\"/><rect x=\"105\" y=\"70\" width=\"105\" height=\"46\" fill=\"#e0e7ff\" fill-opacity=\".6\" stroke=\"#475569\" stroke-width=\"2.2\"/><polygon points=\"45,24 105,24 105,70\" fill=\"none\"/><text x=\"72.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >A</text><text x=\"158.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >B</text><text x=\"158.0\" y=\"98.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >C</text></svg>"
+          },
+          "answer": "24",
+          "hint": "Choose colours for A, B and C in turn.",
+          "steps": [
+            {
+              "explain": "\\(4\\times3\\times2=24\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Average short answer",
+            "number": 14
+          }
+        },
+        {
+          "id": "sch-sel-tp14-s15",
+          "type": "short",
+          "stem": "5 people A, B, C, D and E all stand in a row. (i) B stands in front of A. (ii) D stands directly in front of C. (iii) E stands 2 people in front of A. List all the people standing in order from the front.",
+          "answer": "B, E, D, C, A",
+          "hint": "Use D, C as a pair, then place E two people in front of A.",
+          "steps": [
+            {
+              "explain": "D is directly in front of C, so D, C are together.",
+              "work": ""
+            },
+            {
+              "explain": "E has \\(2\\) people between it and A, which are D and C: E, D, C, A.",
+              "work": ""
+            },
+            {
+              "explain": "B is in front of A, so B goes at the front: B, E, D, C, A.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Average short answer",
+            "number": 15
+          }
+        },
+        {
+          "id": "sch-sel-tp14-x1",
+          "type": "short",
+          "stem": "At an Art Gallery they wish to hang 7 paintings each of width 52 cm on a 8 m wide wall. How far apart are the paintings if there is an 80 cm space at both ends of the wall?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 150\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20\" y=\"30\" width=\"380\" height=\"80\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"2.2\"/><rect x=\"60\" y=\"52\" width=\"26\" height=\"36\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"100\" y=\"52\" width=\"26\" height=\"36\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"294\" y=\"52\" width=\"26\" height=\"36\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"334\" y=\"52\" width=\"26\" height=\"36\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"213.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >…</text><text x=\"24.0\" y=\"24.0\" text-anchor=\"start\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >8 m wall</text><text x=\"40.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >80 cm</text><text x=\"380.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >80 cm</text></svg>"
+          },
+          "answer": "46 cm",
+          "hint": "Subtract the paintings and end spaces from the wall.",
+          "steps": [
+            {
+              "explain": "End spaces \\(=2\\times80=160\\text{ cm}\\); paintings \\(=7\\times52=364\\text{ cm}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Space left \\(=800-(160+364)=276\\text{ cm}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(7\\) paintings leave \\(6\\) gaps: \\(276\\div6=46\\text{ cm}\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 150\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20\" y=\"30\" width=\"380\" height=\"80\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"2.2\"/><rect x=\"60\" y=\"52\" width=\"26\" height=\"36\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"100\" y=\"52\" width=\"26\" height=\"36\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"294\" y=\"52\" width=\"26\" height=\"36\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"334\" y=\"52\" width=\"26\" height=\"36\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"213.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >…</text><text x=\"24.0\" y=\"24.0\" text-anchor=\"start\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >8 m wall</text><text x=\"40.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >80 cm</text><text x=\"380.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >80 cm</text><line x1=\"21.0\" y1=\"100.0\" x2=\"59.0\" y2=\"100.0\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><polygon points=\"59.0,100.0 52.0,103.0 52.0,97.0\" fill=\"#dc2626\"/><polygon points=\"21.0,100.0 28.0,103.0 28.0,97.0\" fill=\"#dc2626\"/><line x1=\"361.0\" y1=\"100.0\" x2=\"399.0\" y2=\"100.0\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><polygon points=\"399.0,100.0 392.0,103.0 392.0,97.0\" fill=\"#dc2626\"/><polygon points=\"361.0,100.0 368.0,103.0 368.0,97.0\" fill=\"#dc2626\"/></svg>"
+              }
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Extension short answer",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-tp14-x2",
+          "type": "short",
+          "stem": "Pieces of 35 cm sticky tape are used to form one long tape. When two pieces are joined together they overlap by 2 cm. If a tape of 5.3 m is needed, how many pieces would be used?",
+          "answer": "16",
+          "hint": "Each extra piece adds 33 cm.",
+          "steps": [
+            {
+              "explain": "Each piece after the first adds \\(35-2=33\\text{ cm}\\), so \\(n\\) pieces give \\(n\\times33+2\\text{ cm}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(5.3\\text{ m}=530\\text{ cm}\\): \\(n\\times33+2=530\\), so \\(n=16\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Extension short answer",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-tp14-x4",
+          "type": "short",
+          "stem": "The diagram shows circles placed in rows: row 1 has 1 circle, row 2 has 2 circles, row 3 has 3 circles, and so on, numbered 1, 2, 3, … How many circles are there from the top to the 7th row?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 152\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"160.0\" cy=\"24\" r=\"10\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"160.0\" y=\"28\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1e293b\">1</text><circle cx=\"145.0\" cy=\"52\" r=\"10\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"145.0\" y=\"56\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1e293b\">2</text><circle cx=\"175.0\" cy=\"52\" r=\"10\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"175.0\" y=\"56\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1e293b\">3</text><circle cx=\"130.0\" cy=\"80\" r=\"10\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"130.0\" y=\"84\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1e293b\">4</text><circle cx=\"160.0\" cy=\"80\" r=\"10\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"160.0\" y=\"84\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1e293b\">5</text><circle cx=\"190.0\" cy=\"80\" r=\"10\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"190.0\" y=\"84\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1e293b\">6</text><circle cx=\"115.0\" cy=\"108\" r=\"10\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"115.0\" y=\"112\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1e293b\">7</text><circle cx=\"145.0\" cy=\"108\" r=\"10\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"145.0\" y=\"112\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1e293b\">8</text><circle cx=\"175.0\" cy=\"108\" r=\"10\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"175.0\" y=\"112\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1e293b\">9</text><circle cx=\"205.0\" cy=\"108\" r=\"10\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"205.0\" y=\"112\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1e293b\">10</text></svg>"
+          },
+          "answer": "28",
+          "hint": "Add the row sizes.",
+          "steps": [
+            {
+              "explain": "\\(1+2+3+4+5+6+7=28\\), a triangular number.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Extension short answer",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-tp14-x5",
+          "type": "short",
+          "stem": "The diagram shows circles placed in rows: row 1 has 1 circle, row 2 has 2 circles, row 3 has 3 circles, and so on, numbered 1, 2, 3, … How many places from the left, and in which row, will the 40th circle be found?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 152\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"160.0\" cy=\"24\" r=\"10\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"160.0\" y=\"28\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1e293b\">1</text><circle cx=\"145.0\" cy=\"52\" r=\"10\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"145.0\" y=\"56\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1e293b\">2</text><circle cx=\"175.0\" cy=\"52\" r=\"10\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"175.0\" y=\"56\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1e293b\">3</text><circle cx=\"130.0\" cy=\"80\" r=\"10\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"130.0\" y=\"84\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1e293b\">4</text><circle cx=\"160.0\" cy=\"80\" r=\"10\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"160.0\" y=\"84\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1e293b\">5</text><circle cx=\"190.0\" cy=\"80\" r=\"10\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"190.0\" y=\"84\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1e293b\">6</text><circle cx=\"115.0\" cy=\"108\" r=\"10\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"115.0\" y=\"112\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1e293b\">7</text><circle cx=\"145.0\" cy=\"108\" r=\"10\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"145.0\" y=\"112\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1e293b\">8</text><circle cx=\"175.0\" cy=\"108\" r=\"10\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"175.0\" y=\"112\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1e293b\">9</text><circle cx=\"205.0\" cy=\"108\" r=\"10\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"205.0\" y=\"112\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1e293b\">10</text></svg>"
+          },
+          "answer": "4th from the left in the 9th row",
+          "hint": "Find the row totals.",
+          "steps": [
+            {
+              "explain": "The 8th row ends at circle \\(36\\) and the 9th row ends at circle \\(45\\).",
+              "work": ""
+            },
+            {
+              "explain": "The 9th row holds circles \\(37,38,\\dots,45\\), so circle \\(40\\) is the 4th from the left.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Extension short answer",
+            "number": 5
+          },
+          "accepted": [
+            "4, 9th",
+            "4th, 9th row"
+          ]
+        },
+        {
+          "id": "sch-sel-tp14-x9",
+          "type": "short",
+          "stem": "A bakery makes loaves, rolls, cakes, tarts and ice-cream. If the customer could only afford 3 items, how many different combinations are possible?",
+          "answer": "10",
+          "hint": "Choose 3 of the 5 items; order does not matter.",
+          "steps": [
+            {
+              "explain": "Choosing \\(3\\) items to take is the same as choosing the \\(2\\) to leave out.",
+              "work": ""
+            },
+            {
+              "explain": "Pairs from \\(5\\) items: \\(\\dfrac{5\\times4}{2}=10\\), so there are \\(10\\) combinations.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Extension short answer",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-tp14-x10",
+          "type": "short",
+          "stem": "Donna's three penfriends, Susan, Natalie and Naomi, live in 3 different countries: Japan, Norway and Canada. They have different ages: 10, 13 and 15. Naomi does not live in Canada. Natalie does not live in Japan. The penfriend in Canada is not 10 years old. The penfriend in Japan is 13. Natalie is not 15. Where does each of the penfriends live and how old are they?",
+          "answer": "Susan: Canada, 15; Natalie: Norway, 10; Naomi: Japan, 13",
+          "hint": "Make a table of Yes/No.",
+          "steps": [
+            {
+              "explain": "The penfriend in Japan is \\(13\\), so the one in Canada (not \\(10\\)) is \\(15\\) and the one in Norway is \\(10\\).",
+              "work": ""
+            },
+            {
+              "explain": "Natalie is not in Japan and not \\(15\\) (Canada), so she is in Norway, aged \\(10\\).",
+              "work": ""
+            },
+            {
+              "explain": "Naomi is not in Canada, so she is in Japan, aged \\(13\\). Susan is in Canada, aged \\(15\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 14 Problem Solving Part 4",
+            "test": "Topic 14 · Extension short answer",
+            "number": 10
+          }
         }
       ]
     },
