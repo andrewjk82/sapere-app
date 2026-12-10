@@ -4,6 +4,933 @@
   "year": "2022",
   "topics": [
     {
+      "topicId": "y9-9a",
+      "code": "9A",
+      "title": "Enlargements",
+      "questions": [
+        {
+          "id": "y9-9a-1a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "The following diagram shows an isosceles triangle \\(ABC\\) and a point \\(O\\). Copy or trace the diagram into your exercise book, leaving plenty of room to the right and below your diagram.<br>(a) Use ruler and compasses to apply an enlargement transformation with centre \\(O\\) and enlargement factor 3. Label your image \\(A′B′C′\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 170\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"211.7,33.4 172.5,140.7 255.2,140.7\" fill=\"none\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"33.4\" cy=\"43.5\" r=\"3\" fill=\"#dc2626\"/><text x=\"19.4\" y=\"37.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"211.7\" y=\"25.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"160.5\" y=\"152.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"267.2\" y=\"152.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text></svg>"
+          },
+          "answer": "Rays \\(OA\\), \\(OB\\), \\(OC\\) are drawn and extended. Using compasses, \\(A′\\), \\(B′\\), \\(C′\\) are marked so that \\(OA′=3\\,OA\\), \\(OB′=3\\,OB\\), \\(OC′=3\\,OC\\). Triangle \\(A′B′C′\\) is the image: a triangle three times as big with sides parallel to \\(ABC\\).",
+          "hint": "Join O to each corner and extend each line. Then put the compass point on the corner, set it to the length from O to that corner, and mark the same length again twice more along the line.",
+          "steps": [
+            {
+              "explain": "Understand the job. An enlargement needs a <span style=\"color:#dc2626;font-weight:700\">centre</span> (the point \\(O\\)) and a <span style=\"color:#2563eb;font-weight:700\">factor</span> (3). Every point moves to a new position that is <span style=\"color:#2563eb;font-weight:700\">3 times as far from \\(O\\)</span>.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"22.3\" y1=\"40.3\" x2=\"98.6\" y2=\"36.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"22.3\" y1=\"40.3\" x2=\"81.8\" y2=\"81.8\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"22.3\" y1=\"40.3\" x2=\"117.2\" y2=\"81.8\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polygon points=\"98.6,36.0 81.8,81.8 117.2,81.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"22.3\" cy=\"40.3\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"8.3\" y=\"34.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"98.6\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"69.8\" y=\"93.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"129.2\" y=\"93.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"60.5\" y=\"22.1\" text-anchor=\"middle\" fill=\"#d97706\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 unit</text></svg>"
+              }
+            },
+            {
+              "explain": "Draw the <span style=\"color:#d97706;font-weight:700\">three rays</span> from \\(O\\) through \\(A\\), \\(B\\) and \\(C\\). Use a ruler and make each ray long enough to reach well past the triangle.",
+              "work": "\\(\\text{rays } OA,\\ OB,\\ OC\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"22.3\" y1=\"40.3\" x2=\"98.6\" y2=\"36.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"22.3\" y1=\"40.3\" x2=\"81.8\" y2=\"81.8\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"22.3\" y1=\"40.3\" x2=\"117.2\" y2=\"81.8\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polygon points=\"98.6,36.0 81.8,81.8 117.2,81.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"22.3\" cy=\"40.3\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"8.3\" y=\"34.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"98.6\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"69.8\" y=\"93.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"129.2\" y=\"93.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"60.5\" y=\"22.1\" text-anchor=\"middle\" fill=\"#d97706\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 unit</text></svg>"
+              }
+            },
+            {
+              "explain": "Find \\(A′\\). Set the compasses to the length \\(OA\\). Put the point on \\(A\\) and mark the ray; then move to that mark and mark again. Now \\(OA′=OA+OA+OA\\).",
+              "work": "\\(OA′=3\\times OA\\)"
+            },
+            {
+              "explain": "Repeat the same compass work for \\(B′\\) on ray \\(OB\\) and \\(C′\\) on ray \\(OC\\).",
+              "work": "\\(OB′=3\\times OB,\\quad OC′=3\\times OC\\)"
+            },
+            {
+              "explain": "Join \\(A′\\), \\(B′\\), \\(C′\\) with a ruler. The big <span style=\"color:#16a34a;font-weight:700\">green triangle</span> is the image, and its sides are parallel to the sides of \\(ABC\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"22.3\" y1=\"40.3\" x2=\"251.1\" y2=\"27.3\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"22.3\" y1=\"40.3\" x2=\"200.9\" y2=\"164.9\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"22.3\" y1=\"40.3\" x2=\"306.9\" y2=\"164.9\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polygon points=\"98.6,36.0 81.8,81.8 117.2,81.8\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"251.1,27.3 200.9,164.9 306.9,164.9\" fill=\"#16a34a\" fill-opacity=\"0.18\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><circle cx=\"22.3\" cy=\"40.3\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"8.3\" y=\"34.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"98.6\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"67.8\" y=\"87.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"129.2\" y=\"95.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"251.1\" y=\"19.3\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A′</text><text x=\"184.9\" y=\"170.9\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B′</text><text x=\"320.9\" y=\"178.9\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C′</text><text x=\"165.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#d97706\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">OA′ = 3 × OA,  OB′ = 3 × OB,  OC′ = 3 × OC</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 150,
+          "xp": 2,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9A",
+            "question": "1a",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "enlargement factor 3",
+              "note": "Every point moves to 3 times its distance from the centre O."
+            }
+          ]
+        },
+        {
+          "id": "y9-9a-1b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "The following diagram shows an isosceles triangle \\(ABC\\) and a point \\(O\\). Copy or trace the diagram into your exercise book, leaving plenty of room to the right and below your diagram.<br>(b) Verify that each side length of \\(△A′B′C′\\) is three times the matching side length of \\(△ABC\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 170\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"211.7,33.4 172.5,140.7 255.2,140.7\" fill=\"none\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"33.4\" cy=\"43.5\" r=\"3\" fill=\"#dc2626\"/><text x=\"19.4\" y=\"37.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"211.7\" y=\"25.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"160.5\" y=\"152.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"267.2\" y=\"152.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text></svg>"
+          },
+          "answer": "Measuring: \\(BC\\approx1.8\\) cm and \\(B′C′\\approx5.4\\) cm; \\(AB=AC\\approx2.5\\) cm and \\(A′B′=A′C′\\approx7.5\\) cm. Each ratio \\(\\dfrac{\\text{image side}}{\\text{original side}}=3\\), so each side is three times the matching side.",
+          "hint": "Measure each side of ABC and the matching side of A′B′C′ with a ruler, then divide big by small for each pair. All three answers should be about 3.",
+          "steps": [
+            {
+              "explain": "First measure the original triangle \\(ABC\\) with a ruler. The base \\(BC\\) is about <span style=\"color:#2563eb;font-weight:700\">1.8 cm</span> and the two equal sides \\(AB\\) and \\(AC\\) are about <span style=\"color:#2563eb;font-weight:700\">2.5 cm</span> each.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"22.3\" y1=\"40.3\" x2=\"251.1\" y2=\"27.3\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"22.3\" y1=\"40.3\" x2=\"200.9\" y2=\"164.9\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"22.3\" y1=\"40.3\" x2=\"306.9\" y2=\"164.9\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polygon points=\"98.6,36.0 81.8,81.8 117.2,81.8\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"251.1,27.3 200.9,164.9 306.9,164.9\" fill=\"#16a34a\" fill-opacity=\"0.18\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><circle cx=\"22.3\" cy=\"40.3\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"8.3\" y=\"34.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"98.6\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"67.8\" y=\"87.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"129.2\" y=\"95.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"251.1\" y=\"19.3\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A′</text><text x=\"184.9\" y=\"170.9\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B′</text><text x=\"320.9\" y=\"178.9\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C′</text><text x=\"99.5\" y=\"98.8\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.8 cm</text><text x=\"64.2\" y=\"58.9\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2.5</text><text x=\"129.9\" y=\"60.9\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2.5</text><text x=\"253.9\" y=\"181.9\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5.4 cm</text><text x=\"196.0\" y=\"96.1\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7.5</text><text x=\"305.0\" y=\"96.1\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7.5</text></svg>"
+              }
+            },
+            {
+              "explain": "Now measure the image \\(A′B′C′\\): \\(B′C′\\) is about <span style=\"color:#16a34a;font-weight:700\">5.4 cm</span> and \\(A′B′\\), \\(A′C′\\) are about <span style=\"color:#16a34a;font-weight:700\">7.5 cm</span> each.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"22.3\" y1=\"40.3\" x2=\"251.1\" y2=\"27.3\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"22.3\" y1=\"40.3\" x2=\"200.9\" y2=\"164.9\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"22.3\" y1=\"40.3\" x2=\"306.9\" y2=\"164.9\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polygon points=\"98.6,36.0 81.8,81.8 117.2,81.8\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"251.1,27.3 200.9,164.9 306.9,164.9\" fill=\"#16a34a\" fill-opacity=\"0.18\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><circle cx=\"22.3\" cy=\"40.3\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"8.3\" y=\"34.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"98.6\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"67.8\" y=\"87.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"129.2\" y=\"95.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"251.1\" y=\"19.3\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A′</text><text x=\"184.9\" y=\"170.9\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B′</text><text x=\"320.9\" y=\"178.9\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C′</text><text x=\"99.5\" y=\"98.8\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.8 cm</text><text x=\"64.2\" y=\"58.9\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2.5</text><text x=\"129.9\" y=\"60.9\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2.5</text><text x=\"253.9\" y=\"181.9\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5.4 cm</text><text x=\"196.0\" y=\"96.1\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7.5</text><text x=\"305.0\" y=\"96.1\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7.5</text></svg>"
+              }
+            },
+            {
+              "explain": "Divide each image side by its matching original side.",
+              "work": "\\(\\dfrac{B′C′}{BC}=\\dfrac{5.4}{1.8}=3\\)"
+            },
+            {
+              "explain": "Do the same for the other two pairs.",
+              "work": "\\(\\dfrac{A′B′}{AB}=\\dfrac{7.5}{2.5}=3,\\qquad \\dfrac{A′C′}{AC}=\\dfrac{7.5}{2.5}=3\\)"
+            },
+            {
+              "explain": "All three ratios equal 3, so every side of \\(△A′B′C′\\) is three times the matching side of \\(△ABC\\). This is what an enlargement with factor 3 does.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 150,
+          "xp": 2,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9A",
+            "question": "1b",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "three times the matching side length",
+              "note": "Divide each image side by its matching original side; every ratio should be 3."
+            }
+          ]
+        },
+        {
+          "id": "y9-9a-1c",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "The following diagram shows an isosceles triangle \\(ABC\\) and a point \\(O\\). Copy or trace the diagram into your exercise book, leaving plenty of room to the right and below your diagram.<br>(c) Use a protractor to verify that each angle of \\(△A′B′C′\\) is equal to the matching angle of \\(△ABC\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 170\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"211.7,33.4 172.5,140.7 255.2,140.7\" fill=\"none\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"33.4\" cy=\"43.5\" r=\"3\" fill=\"#dc2626\"/><text x=\"19.4\" y=\"37.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"211.7\" y=\"25.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"160.5\" y=\"152.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"267.2\" y=\"152.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text></svg>"
+          },
+          "answer": "Measuring with a protractor: \\(\\angle A=\\angle A′\\approx42^\\circ\\), \\(\\angle B=\\angle B′\\approx69^\\circ\\), \\(\\angle C=\\angle C′\\approx69^\\circ\\). Each angle of \\(△A′B′C′\\) equals the matching angle of \\(△ABC\\).",
+          "hint": "Measure the three angles of the small triangle, then the three angles of the big triangle. Match them: A with A′, B with B′, C with C′.",
+          "steps": [
+            {
+              "explain": "Measure the angles of \\(△ABC\\) with the protractor. Put the centre of the protractor on the corner and line up one side with 0°. The two base angles are about <span style=\"color:#dc2626;font-weight:700\">69°</span> (at \\(B\\)) and <span style=\"color:#7c3aed;font-weight:700\">69°</span> (at \\(C\\)); the top angle at \\(A\\) is about <span style=\"color:#d97706;font-weight:700\">42°</span>.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"22.3\" y1=\"40.3\" x2=\"251.1\" y2=\"27.3\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"22.3\" y1=\"40.3\" x2=\"200.9\" y2=\"164.9\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"22.3\" y1=\"40.3\" x2=\"306.9\" y2=\"164.9\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polygon points=\"98.6,36.0 81.8,81.8 117.2,81.8\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"251.1,27.3 200.9,164.9 306.9,164.9\" fill=\"#16a34a\" fill-opacity=\"0.18\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><circle cx=\"22.3\" cy=\"40.3\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"8.3\" y=\"34.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"98.6\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"67.8\" y=\"87.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"129.2\" y=\"95.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"251.1\" y=\"19.3\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A′</text><text x=\"184.9\" y=\"170.9\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B′</text><text x=\"320.9\" y=\"178.9\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C′</text><path d=\"M81.8,81.8 L94.8,81.8 A13,13 0 0 0 86.3,69.6 Z\" fill=\"#dc2626\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M94.8,81.8 A13,13 0 0 0 86.3,69.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><path d=\"M200.9,164.9 L218.9,164.9 A18,18 0 0 0 207.0,148.0 Z\" fill=\"#dc2626\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M218.9,164.9 A18,18 0 0 0 207.0,148.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><path d=\"M117.2,81.8 L112.3,69.8 A13,13 0 0 0 104.2,81.8 Z\" fill=\"#7c3aed\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M112.3,69.8 A13,13 0 0 0 104.2,81.8\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><path d=\"M306.9,164.9 L300.1,148.2 A18,18 0 0 0 288.9,164.9 Z\" fill=\"#7c3aed\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M300.1,148.2 A18,18 0 0 0 288.9,164.9\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><path d=\"M98.6,36.0 L94.1,48.2 A13,13 0 0 0 103.5,48.0 Z\" fill=\"#d97706\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M94.1,48.2 A13,13 0 0 0 103.5,48.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><path d=\"M251.1,27.3 L244.9,44.2 A18,18 0 0 0 257.9,44.0 Z\" fill=\"#d97706\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M244.9,44.2 A18,18 0 0 0 257.9,44.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/></svg>"
+              }
+            },
+            {
+              "explain": "Measure the matching angles of \\(△A′B′C′\\). Remember: \\(A′\\) matches \\(A\\), \\(B′\\) matches \\(B\\), \\(C′\\) matches \\(C\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"22.3\" y1=\"40.3\" x2=\"251.1\" y2=\"27.3\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"22.3\" y1=\"40.3\" x2=\"200.9\" y2=\"164.9\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"22.3\" y1=\"40.3\" x2=\"306.9\" y2=\"164.9\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polygon points=\"98.6,36.0 81.8,81.8 117.2,81.8\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"251.1,27.3 200.9,164.9 306.9,164.9\" fill=\"#16a34a\" fill-opacity=\"0.18\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><circle cx=\"22.3\" cy=\"40.3\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"8.3\" y=\"34.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"98.6\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"67.8\" y=\"87.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"129.2\" y=\"95.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"251.1\" y=\"19.3\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A′</text><text x=\"184.9\" y=\"170.9\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B′</text><text x=\"320.9\" y=\"178.9\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C′</text><path d=\"M81.8,81.8 L94.8,81.8 A13,13 0 0 0 86.3,69.6 Z\" fill=\"#dc2626\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M94.8,81.8 A13,13 0 0 0 86.3,69.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><path d=\"M200.9,164.9 L218.9,164.9 A18,18 0 0 0 207.0,148.0 Z\" fill=\"#dc2626\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M218.9,164.9 A18,18 0 0 0 207.0,148.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><path d=\"M117.2,81.8 L112.3,69.8 A13,13 0 0 0 104.2,81.8 Z\" fill=\"#7c3aed\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M112.3,69.8 A13,13 0 0 0 104.2,81.8\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><path d=\"M306.9,164.9 L300.1,148.2 A18,18 0 0 0 288.9,164.9 Z\" fill=\"#7c3aed\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M300.1,148.2 A18,18 0 0 0 288.9,164.9\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><path d=\"M98.6,36.0 L94.1,48.2 A13,13 0 0 0 103.5,48.0 Z\" fill=\"#d97706\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M94.1,48.2 A13,13 0 0 0 103.5,48.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><path d=\"M251.1,27.3 L244.9,44.2 A18,18 0 0 0 257.9,44.0 Z\" fill=\"#d97706\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M244.9,44.2 A18,18 0 0 0 257.9,44.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/></svg>"
+              }
+            },
+            {
+              "explain": "Compare each pair.",
+              "work": "\\(\\angle B′=\\angle B\\approx69^\\circ,\\quad \\angle C′=\\angle C\\approx69^\\circ,\\quad \\angle A′=\\angle A\\approx42^\\circ\\)"
+            },
+            {
+              "explain": "Check: \\(69^\\circ+69^\\circ+42^\\circ=180^\\circ\\), as the angles of a triangle must. Matching angles are equal, so an enlargement keeps the shape (only the size changes).",
+              "work": ""
+            }
+          ],
+          "timeLimit": 150,
+          "xp": 2,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9A",
+            "question": "1c",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "protractor",
+              "note": "Place the centre of the protractor on the vertex and read from the 0° line."
+            }
+          ]
+        },
+        {
+          "id": "y9-9a-2a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "The diagram below shows a rectangle \\(ABCD\\) and a point \\(O\\). Copy or trace the diagram into your exercise book.<br>(a) Now apply an enlargement with centre \\(O\\) and factor \\(\\dfrac{1}{2}\\) using these steps:<br>i Join \\(OA\\) and mark the midpoint \\(A′\\) of \\(OA\\).<br>ii Join \\(OB\\) and mark the midpoint \\(B′\\) of \\(OB\\).<br>iii Join \\(OC\\) and mark the midpoint \\(C′\\) of \\(OC\\).<br>iv Join \\(OD\\) and mark the midpoint \\(D′\\) of \\(OD\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 232\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"307.5,39.0 402.0,39.0 402.0,180.0 307.5,180.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"28.5\" cy=\"115.5\" r=\"3\" fill=\"#dc2626\"/><text x=\"14.5\" y=\"109.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"299.5\" y=\"31.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"412.0\" y=\"31.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"414.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"295.5\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+          },
+          "answer": "Join \\(O\\) to each of \\(A,B,C,D\\) and mark the midpoints \\(A′,B′,C′,D′\\). Joining them gives rectangle \\(A′B′C′D′\\), half the size of \\(ABCD\\), with sides parallel to the sides of \\(ABCD\\).",
+          "hint": "A factor of one half means every point is half as far from O. The midpoint of OA is exactly halfway along OA.",
+          "steps": [
+            {
+              "explain": "Factor \\(\\dfrac{1}{2}\\) is less than 1, so the image will be <span style=\"color:#2563eb;font-weight:700\">smaller</span> than \\(ABCD\\). Each corner moves to <span style=\"color:#2563eb;font-weight:700\">half</span> of its distance from \\(O\\), which is the midpoint of the line joining \\(O\\) to the corner.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 232\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"28.5\" y1=\"115.5\" x2=\"307.5\" y2=\"39.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"28.5\" y1=\"115.5\" x2=\"402.0\" y2=\"39.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"28.5\" y1=\"115.5\" x2=\"402.0\" y2=\"180.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"28.5\" y1=\"115.5\" x2=\"307.5\" y2=\"180.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polygon points=\"307.5,39.0 402.0,39.0 402.0,180.0 307.5,180.0\" fill=\"#2563eb\" fill-opacity=\"0.18\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"168.0,77.2 215.2,77.2 215.2,147.8 168.0,147.8\" fill=\"#16a34a\" fill-opacity=\"0.3\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><circle cx=\"28.5\" cy=\"115.5\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"14.5\" y=\"109.5\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"299.5\" y=\"31.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"412.0\" y=\"31.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"414.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"295.5\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"154.0\" y=\"71.2\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A′</text><text x=\"229.2\" y=\"71.2\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B′</text><text x=\"229.2\" y=\"163.8\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C′</text><text x=\"154.0\" y=\"163.8\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D′</text></svg>"
+              }
+            },
+            {
+              "explain": "Step i: join \\(OA\\) with a ruler. Measure its length, halve it and mark <span style=\"color:#16a34a;font-weight:700\">A′</span>.",
+              "work": "\\(OA′=\\dfrac{1}{2}\\times OA\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 232\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"28.5\" y1=\"115.5\" x2=\"307.5\" y2=\"39.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"28.5\" y1=\"115.5\" x2=\"402.0\" y2=\"39.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"28.5\" y1=\"115.5\" x2=\"402.0\" y2=\"180.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"28.5\" y1=\"115.5\" x2=\"307.5\" y2=\"180.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polygon points=\"307.5,39.0 402.0,39.0 402.0,180.0 307.5,180.0\" fill=\"#2563eb\" fill-opacity=\"0.18\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"168.0,77.2 215.2,77.2 215.2,147.8 168.0,147.8\" fill=\"#16a34a\" fill-opacity=\"0.3\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><circle cx=\"28.5\" cy=\"115.5\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"14.5\" y=\"109.5\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"299.5\" y=\"31.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"412.0\" y=\"31.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"414.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"295.5\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"154.0\" y=\"71.2\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A′</text><text x=\"229.2\" y=\"71.2\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B′</text><text x=\"229.2\" y=\"163.8\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C′</text><text x=\"154.0\" y=\"163.8\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D′</text></svg>"
+              }
+            },
+            {
+              "explain": "Steps ii, iii and iv: do the same for \\(OB\\), \\(OC\\) and \\(OD\\) to mark <span style=\"color:#16a34a;font-weight:700\">B′</span>, <span style=\"color:#16a34a;font-weight:700\">C′</span> and <span style=\"color:#16a34a;font-weight:700\">D′</span>.",
+              "work": "\\(OB′=\\dfrac{1}{2}OB,\\ OC′=\\dfrac{1}{2}OC,\\ OD′=\\dfrac{1}{2}OD\\)"
+            },
+            {
+              "explain": "Join \\(A′B′\\), \\(B′C′\\), \\(C′D′\\), \\(D′A′\\). The small <span style=\"color:#16a34a;font-weight:700\">green rectangle</span> is the image of \\(ABCD\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 232\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"28.5\" y1=\"115.5\" x2=\"307.5\" y2=\"39.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"28.5\" y1=\"115.5\" x2=\"402.0\" y2=\"39.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"28.5\" y1=\"115.5\" x2=\"402.0\" y2=\"180.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"28.5\" y1=\"115.5\" x2=\"307.5\" y2=\"180.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polygon points=\"307.5,39.0 402.0,39.0 402.0,180.0 307.5,180.0\" fill=\"#2563eb\" fill-opacity=\"0.18\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"168.0,77.2 215.2,77.2 215.2,147.8 168.0,147.8\" fill=\"#16a34a\" fill-opacity=\"0.3\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><circle cx=\"28.5\" cy=\"115.5\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"14.5\" y=\"109.5\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"299.5\" y=\"31.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"412.0\" y=\"31.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"414.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"295.5\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"154.0\" y=\"71.2\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A′</text><text x=\"229.2\" y=\"71.2\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B′</text><text x=\"229.2\" y=\"163.8\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C′</text><text x=\"154.0\" y=\"163.8\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D′</text><text x=\"235.0\" y=\"208.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">DC = 2 cm  →  D′C′ = 1 cm</text><text x=\"235.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">BC = 3 cm  →  B′C′ = 1.5 cm</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 150,
+          "xp": 2,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9A",
+            "question": "2a",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "midpoint",
+              "note": "The midpoint is exactly halfway along the line from O to the corner."
+            }
+          ]
+        },
+        {
+          "id": "y9-9a-2b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "The diagram below shows a rectangle \\(ABCD\\) and a point \\(O\\). Copy or trace the diagram into your exercise book.<br>(b) Use compasses to verify that each side length of \\(A′B′C′D′\\) is half the matching side length of \\(ABCD\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 232\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"307.5,39.0 402.0,39.0 402.0,180.0 307.5,180.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"28.5\" cy=\"115.5\" r=\"3\" fill=\"#dc2626\"/><text x=\"14.5\" y=\"109.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"299.5\" y=\"31.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"412.0\" y=\"31.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"414.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"295.5\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+          },
+          "answer": "With compasses, two lengths of \\(A′B′\\) fit exactly along \\(AB\\); similarly \\(B′C′\\) is half of \\(BC\\), \\(C′D′\\) half of \\(CD\\) and \\(D′A′\\) half of \\(DA\\) (\\(AB=CD\\approx2\\) cm and \\(BC=DA\\approx3\\) cm, so \\(A′B′=C′D′\\approx1\\) cm and \\(B′C′=D′A′\\approx1.5\\) cm).",
+          "hint": "Measure AB and A′B′ by setting the compasses on one and comparing with the other (twice the small one should fit the big one exactly).",
+          "steps": [
+            {
+              "explain": "Set the compasses to the length of the small side \\(A′B′\\) (about <span style=\"color:#16a34a;font-weight:700\">1 cm</span>). Step it along the big side \\(AB\\) (about <span style=\"color:#2563eb;font-weight:700\">2 cm</span>).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 232\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"28.5\" y1=\"115.5\" x2=\"307.5\" y2=\"39.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"28.5\" y1=\"115.5\" x2=\"402.0\" y2=\"39.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"28.5\" y1=\"115.5\" x2=\"402.0\" y2=\"180.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"28.5\" y1=\"115.5\" x2=\"307.5\" y2=\"180.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polygon points=\"307.5,39.0 402.0,39.0 402.0,180.0 307.5,180.0\" fill=\"#2563eb\" fill-opacity=\"0.18\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"168.0,77.2 215.2,77.2 215.2,147.8 168.0,147.8\" fill=\"#16a34a\" fill-opacity=\"0.3\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><circle cx=\"28.5\" cy=\"115.5\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"14.5\" y=\"109.5\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"299.5\" y=\"31.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"412.0\" y=\"31.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"414.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"295.5\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"154.0\" y=\"71.2\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A′</text><text x=\"229.2\" y=\"71.2\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B′</text><text x=\"229.2\" y=\"163.8\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C′</text><text x=\"154.0\" y=\"163.8\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D′</text><text x=\"235.0\" y=\"208.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">DC = 2 cm  →  D′C′ = 1 cm</text><text x=\"235.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">BC = 3 cm  →  B′C′ = 1.5 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Exactly <span style=\"color:#2563eb;font-weight:700\">two</span> steps fit along \\(AB\\). That means \\(AB=2\\times A′B′\\), so \\(A′B′=\\dfrac{1}{2}AB\\).",
+              "work": "\\(A′B′=1\\text{ cm}=\\dfrac{1}{2}\\times2\\text{ cm}\\)"
+            },
+            {
+              "explain": "Repeat for the other sides: \\(B′C′\\) (about 1.5 cm) against \\(BC\\) (about 3 cm), and likewise \\(C′D′\\) and \\(D′A′\\).",
+              "work": "\\(B′C′=1.5\\text{ cm}=\\dfrac{1}{2}\\times3\\text{ cm}\\)"
+            },
+            {
+              "explain": "All four sides of \\(A′B′C′D′\\) are half the matching sides of \\(ABCD\\), which verifies the enlargement factor \\(\\dfrac{1}{2}\\).",
+              "work": ""
+            }
+          ],
+          "timeLimit": 150,
+          "xp": 2,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9A",
+            "question": "2b",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "verify that each side length",
+              "note": "Compare each small side with its matching big side; the big one should be exactly twice as long."
+            }
+          ]
+        },
+        {
+          "id": "y9-9a-2c",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "The diagram below shows a rectangle \\(ABCD\\) and a point \\(O\\). Copy or trace the diagram into your exercise book.<br>(c) Use a protractor to verify that each angle of \\(A′B′C′D′\\) is equal to the matching angle of \\(ABCD\\), that is, they are all right angles.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 232\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"307.5,39.0 402.0,39.0 402.0,180.0 307.5,180.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"28.5\" cy=\"115.5\" r=\"3\" fill=\"#dc2626\"/><text x=\"14.5\" y=\"109.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"299.5\" y=\"31.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"412.0\" y=\"31.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"414.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"295.5\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+          },
+          "answer": "A protractor shows \\(\\angle A′=\\angle B′=\\angle C′=\\angle D′=90^\\circ\\), the same as \\(\\angle A=\\angle B=\\angle C=\\angle D=90^\\circ\\). Angles are not changed by an enlargement.",
+          "hint": "Put the protractor centre on each corner of the small rectangle and read the angle. It should read 90° every time, the same as the big rectangle.",
+          "steps": [
+            {
+              "explain": "In the big rectangle \\(ABCD\\) every corner is a <span style=\"color:#7c3aed;font-weight:700\">right angle (90°)</span> (shown by the small squares).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 232\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"28.5\" y1=\"115.5\" x2=\"307.5\" y2=\"39.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"28.5\" y1=\"115.5\" x2=\"402.0\" y2=\"39.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"28.5\" y1=\"115.5\" x2=\"402.0\" y2=\"180.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"28.5\" y1=\"115.5\" x2=\"307.5\" y2=\"180.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polygon points=\"307.5,39.0 402.0,39.0 402.0,180.0 307.5,180.0\" fill=\"#2563eb\" fill-opacity=\"0.18\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"168.0,77.2 215.2,77.2 215.2,147.8 168.0,147.8\" fill=\"#16a34a\" fill-opacity=\"0.3\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><circle cx=\"28.5\" cy=\"115.5\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"14.5\" y=\"109.5\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"299.5\" y=\"31.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"412.0\" y=\"31.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"414.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"295.5\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"154.0\" y=\"71.2\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A′</text><text x=\"229.2\" y=\"71.2\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B′</text><text x=\"229.2\" y=\"163.8\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C′</text><text x=\"154.0\" y=\"163.8\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D′</text><polygon points=\"307.5,39.0 317.5,39.0 317.5,49.0 307.5,49.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"168.0,77.2 175.0,77.2 175.0,84.2 168.0,84.2\" fill=\"none\" fill-opacity=\"1\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"402.0,39.0 402.0,49.0 392.0,49.0 392.0,39.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"215.2,77.2 215.2,84.2 208.2,84.2 208.2,77.2\" fill=\"none\" fill-opacity=\"1\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"402.0,180.0 392.0,180.0 392.0,170.0 402.0,170.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"215.2,147.8 208.2,147.8 208.2,140.8 215.2,140.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"307.5,180.0 307.5,170.0 317.5,170.0 317.5,180.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"168.0,147.8 168.0,140.8 175.0,140.8 175.0,147.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Measure each corner of \\(A′B′C′D′\\) with the protractor: \\(A′\\), \\(B′\\), \\(C′\\) and \\(D′\\).",
+              "work": "\\(\\angle A′=\\angle B′=\\angle C′=\\angle D′=90^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 232\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"28.5\" y1=\"115.5\" x2=\"307.5\" y2=\"39.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"28.5\" y1=\"115.5\" x2=\"402.0\" y2=\"39.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"28.5\" y1=\"115.5\" x2=\"402.0\" y2=\"180.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"28.5\" y1=\"115.5\" x2=\"307.5\" y2=\"180.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polygon points=\"307.5,39.0 402.0,39.0 402.0,180.0 307.5,180.0\" fill=\"#2563eb\" fill-opacity=\"0.18\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"168.0,77.2 215.2,77.2 215.2,147.8 168.0,147.8\" fill=\"#16a34a\" fill-opacity=\"0.3\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><circle cx=\"28.5\" cy=\"115.5\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"14.5\" y=\"109.5\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"299.5\" y=\"31.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"412.0\" y=\"31.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"414.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"295.5\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"154.0\" y=\"71.2\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A′</text><text x=\"229.2\" y=\"71.2\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B′</text><text x=\"229.2\" y=\"163.8\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C′</text><text x=\"154.0\" y=\"163.8\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D′</text><polygon points=\"307.5,39.0 317.5,39.0 317.5,49.0 307.5,49.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"168.0,77.2 175.0,77.2 175.0,84.2 168.0,84.2\" fill=\"none\" fill-opacity=\"1\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"402.0,39.0 402.0,49.0 392.0,49.0 392.0,39.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"215.2,77.2 215.2,84.2 208.2,84.2 208.2,77.2\" fill=\"none\" fill-opacity=\"1\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"402.0,180.0 392.0,180.0 392.0,170.0 402.0,170.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"215.2,147.8 208.2,147.8 208.2,140.8 215.2,140.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"307.5,180.0 307.5,170.0 317.5,170.0 317.5,180.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"168.0,147.8 168.0,140.8 175.0,140.8 175.0,147.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Each angle of \\(A′B′C′D′\\) equals the matching angle of \\(ABCD\\). An enlargement (or reduction) changes lengths but <span style=\"color:#7c3aed;font-weight:700\">never changes angles</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 150,
+          "xp": 2,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9A",
+            "question": "2c",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "right angles",
+              "note": "A right angle is exactly 90°."
+            }
+          ]
+        },
+        {
+          "id": "y9-9a-3a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "A ginger cat is sitting on a thin railing 2 metres horizontally from a desk lamp, producing a shadow of the cat on a wall 3 metres behind the cat.<br>(a) Draw a diagram showing how the cat’s shadow can be characterised as an enlargement of the cat.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"380.0\" y1=\"20.0\" x2=\"380.0\" y2=\"210.0\" stroke=\"#475569\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"388.0\" y=\"30.0\" text-anchor=\"start\" fill=\"#475569\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">wall</text><line x1=\"176.0\" y1=\"89.0\" x2=\"176.0\" y2=\"141.0\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"115.0\" r=\"6\" fill=\"#dc2626\"/><text x=\"40.0\" y=\"101.0\" text-anchor=\"middle\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">lamp</text><text x=\"176.0\" y=\"79.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">cat</text><line x1=\"40.0\" y1=\"224.0\" x2=\"40.0\" y2=\"221.0\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"176.0\" y1=\"224.0\" x2=\"176.0\" y2=\"221.0\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"224.0\" x2=\"176.0\" y2=\"224.0\" stroke=\"#2563eb\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"176.0,224.0 170.0,226.5 170.0,221.5\" fill=\"#2563eb\"/><polygon points=\"40.0,224.0 46.0,226.5 46.0,221.5\" fill=\"#2563eb\"/><text x=\"108.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 m</text><line x1=\"176.0\" y1=\"224.0\" x2=\"176.0\" y2=\"221.0\" stroke=\"#16a34a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"380.0\" y1=\"224.0\" x2=\"380.0\" y2=\"221.0\" stroke=\"#16a34a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"176.0\" y1=\"224.0\" x2=\"380.0\" y2=\"224.0\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"380.0,224.0 374.0,226.5 374.0,221.5\" fill=\"#16a34a\"/><polygon points=\"176.0,224.0 182.0,226.5 182.0,221.5\" fill=\"#16a34a\"/><text x=\"278.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 m</text></svg>"
+          },
+          "answer": "Draw the lamp as a point \\(O\\). The cat is 2 m from \\(O\\) and the wall 5 m from \\(O\\). Draw rays from \\(O\\) through the top and bottom of the cat to the wall; the shadow on the wall is the enlarged image of the cat, with centre of enlargement \\(O\\) (the lamp).",
+          "hint": "Think of the lamp as a single point. Draw a line from the lamp through the top of the cat to the wall, and another through the bottom of the cat.",
+          "steps": [
+            {
+              "explain": "Draw the <span style=\"color:#dc2626;font-weight:700\">lamp</span> as a point on the left. The cat is <span style=\"color:#2563eb;font-weight:700\">2 m</span> from the lamp and the wall is <span style=\"color:#16a34a;font-weight:700\">3 m</span> further on, so the wall is \\(2+3=5\\) m from the lamp.",
+              "work": "\\(\\text{lamp to wall}=2+3=5\\text{ m}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"380.0\" y1=\"20.0\" x2=\"380.0\" y2=\"210.0\" stroke=\"#475569\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"388.0\" y=\"30.0\" text-anchor=\"start\" fill=\"#475569\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">wall</text><line x1=\"176.0\" y1=\"89.0\" x2=\"176.0\" y2=\"141.0\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"115.0\" r=\"6\" fill=\"#dc2626\"/><text x=\"40.0\" y=\"101.0\" text-anchor=\"middle\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">lamp</text><line x1=\"40.0\" y1=\"115.0\" x2=\"380.0\" y2=\"50.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"40.0\" y1=\"115.0\" x2=\"380.0\" y2=\"180.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"380.0\" y1=\"50.0\" x2=\"380.0\" y2=\"180.0\" stroke=\"#16a34a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"176.0\" y=\"79.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">cat</text><text x=\"362.0\" y=\"42.0\" text-anchor=\"end\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">image</text><line x1=\"40.0\" y1=\"224.0\" x2=\"40.0\" y2=\"221.0\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"176.0\" y1=\"224.0\" x2=\"176.0\" y2=\"221.0\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"224.0\" x2=\"176.0\" y2=\"224.0\" stroke=\"#2563eb\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"176.0,224.0 170.0,226.5 170.0,221.5\" fill=\"#2563eb\"/><polygon points=\"40.0,224.0 46.0,226.5 46.0,221.5\" fill=\"#2563eb\"/><text x=\"108.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 m</text><line x1=\"176.0\" y1=\"224.0\" x2=\"176.0\" y2=\"221.0\" stroke=\"#16a34a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"380.0\" y1=\"224.0\" x2=\"380.0\" y2=\"221.0\" stroke=\"#16a34a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"176.0\" y1=\"224.0\" x2=\"380.0\" y2=\"224.0\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"380.0,224.0 374.0,226.5 374.0,221.5\" fill=\"#16a34a\"/><polygon points=\"176.0,224.0 182.0,226.5 182.0,221.5\" fill=\"#16a34a\"/><text x=\"278.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Draw the cat as a short vertical line <span style=\"color:#2563eb;font-weight:700\">2 m</span> from the lamp.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"380.0\" y1=\"20.0\" x2=\"380.0\" y2=\"210.0\" stroke=\"#475569\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"388.0\" y=\"30.0\" text-anchor=\"start\" fill=\"#475569\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">wall</text><line x1=\"176.0\" y1=\"89.0\" x2=\"176.0\" y2=\"141.0\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"115.0\" r=\"6\" fill=\"#dc2626\"/><text x=\"40.0\" y=\"101.0\" text-anchor=\"middle\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">lamp</text><line x1=\"40.0\" y1=\"115.0\" x2=\"380.0\" y2=\"50.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"40.0\" y1=\"115.0\" x2=\"380.0\" y2=\"180.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"380.0\" y1=\"50.0\" x2=\"380.0\" y2=\"180.0\" stroke=\"#16a34a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"176.0\" y=\"79.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">cat</text><text x=\"362.0\" y=\"42.0\" text-anchor=\"end\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">image</text><line x1=\"40.0\" y1=\"224.0\" x2=\"40.0\" y2=\"221.0\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"176.0\" y1=\"224.0\" x2=\"176.0\" y2=\"221.0\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"224.0\" x2=\"176.0\" y2=\"224.0\" stroke=\"#2563eb\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"176.0,224.0 170.0,226.5 170.0,221.5\" fill=\"#2563eb\"/><polygon points=\"40.0,224.0 46.0,226.5 46.0,221.5\" fill=\"#2563eb\"/><text x=\"108.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 m</text><line x1=\"176.0\" y1=\"224.0\" x2=\"176.0\" y2=\"221.0\" stroke=\"#16a34a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"380.0\" y1=\"224.0\" x2=\"380.0\" y2=\"221.0\" stroke=\"#16a34a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"176.0\" y1=\"224.0\" x2=\"380.0\" y2=\"224.0\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"380.0,224.0 374.0,226.5 374.0,221.5\" fill=\"#16a34a\"/><polygon points=\"176.0,224.0 182.0,226.5 182.0,221.5\" fill=\"#16a34a\"/><text x=\"278.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Draw a <span style=\"color:#d97706;font-weight:700\">light ray</span> from the lamp through the top of the cat and carry it on to the wall; do the same through the bottom of the cat. The two ends on the wall mark the <span style=\"color:#16a34a;font-weight:700\">shadow</span>.",
+              "work": "\\(\\text{shadow}=\\text{image of the cat}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"380.0\" y1=\"20.0\" x2=\"380.0\" y2=\"210.0\" stroke=\"#475569\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"388.0\" y=\"30.0\" text-anchor=\"start\" fill=\"#475569\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">wall</text><line x1=\"176.0\" y1=\"89.0\" x2=\"176.0\" y2=\"141.0\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"115.0\" r=\"6\" fill=\"#dc2626\"/><text x=\"40.0\" y=\"101.0\" text-anchor=\"middle\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">lamp</text><line x1=\"40.0\" y1=\"115.0\" x2=\"380.0\" y2=\"50.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"40.0\" y1=\"115.0\" x2=\"380.0\" y2=\"180.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"380.0\" y1=\"50.0\" x2=\"380.0\" y2=\"180.0\" stroke=\"#16a34a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"176.0\" y=\"79.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">cat</text><text x=\"362.0\" y=\"42.0\" text-anchor=\"end\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">image</text><line x1=\"40.0\" y1=\"224.0\" x2=\"40.0\" y2=\"221.0\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"176.0\" y1=\"224.0\" x2=\"176.0\" y2=\"221.0\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"224.0\" x2=\"176.0\" y2=\"224.0\" stroke=\"#2563eb\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"176.0,224.0 170.0,226.5 170.0,221.5\" fill=\"#2563eb\"/><polygon points=\"40.0,224.0 46.0,226.5 46.0,221.5\" fill=\"#2563eb\"/><text x=\"108.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 m</text><line x1=\"176.0\" y1=\"224.0\" x2=\"176.0\" y2=\"221.0\" stroke=\"#16a34a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"380.0\" y1=\"224.0\" x2=\"380.0\" y2=\"221.0\" stroke=\"#16a34a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"176.0\" y1=\"224.0\" x2=\"380.0\" y2=\"224.0\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"380.0,224.0 374.0,226.5 374.0,221.5\" fill=\"#16a34a\"/><polygon points=\"176.0,224.0 182.0,226.5 182.0,221.5\" fill=\"#16a34a\"/><text x=\"278.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Because the rays all start at the lamp, the shadow is an enlargement of the cat with the lamp as the centre.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 150,
+          "xp": 2,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9A",
+            "question": "3a",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "shadow of the cat",
+              "note": "The shadow is the cat enlarged from the lamp."
+            }
+          ]
+        },
+        {
+          "id": "y9-9a-3b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A ginger cat is sitting on a thin railing 2 metres horizontally from a desk lamp, producing a shadow of the cat on a wall 3 metres behind the cat.<br>(b) What are the centre of enlargement and the enlargement factor of the transformation?",
+          "options": [
+            "Centre: the lamp; factor 2.5",
+            "Centre: the cat; factor 2.5",
+            "Centre: the lamp; factor 1.5",
+            "Centre: the wall; factor 5"
+          ],
+          "answer": 0,
+          "hint": "The centre is the point all light rays start from. The factor is (distance from the centre to the shadow) ÷ (distance from the centre to the cat).",
+          "steps": [
+            {
+              "explain": "The <span style=\"color:#dc2626;font-weight:700\">centre of enlargement</span> is the point every ray comes from, which is the <span style=\"color:#dc2626;font-weight:700\">lamp</span>.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"380.0\" y1=\"20.0\" x2=\"380.0\" y2=\"210.0\" stroke=\"#475569\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"388.0\" y=\"30.0\" text-anchor=\"start\" fill=\"#475569\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">wall</text><line x1=\"176.0\" y1=\"89.0\" x2=\"176.0\" y2=\"141.0\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"115.0\" r=\"6\" fill=\"#dc2626\"/><text x=\"40.0\" y=\"101.0\" text-anchor=\"middle\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">lamp</text><line x1=\"40.0\" y1=\"115.0\" x2=\"380.0\" y2=\"50.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"40.0\" y1=\"115.0\" x2=\"380.0\" y2=\"180.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"380.0\" y1=\"50.0\" x2=\"380.0\" y2=\"180.0\" stroke=\"#16a34a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"176.0\" y=\"79.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">cat</text><text x=\"362.0\" y=\"42.0\" text-anchor=\"end\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">image</text><line x1=\"40.0\" y1=\"224.0\" x2=\"40.0\" y2=\"221.0\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"176.0\" y1=\"224.0\" x2=\"176.0\" y2=\"221.0\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"224.0\" x2=\"176.0\" y2=\"224.0\" stroke=\"#2563eb\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"176.0,224.0 170.0,226.5 170.0,221.5\" fill=\"#2563eb\"/><polygon points=\"40.0,224.0 46.0,226.5 46.0,221.5\" fill=\"#2563eb\"/><text x=\"108.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 m</text><line x1=\"176.0\" y1=\"224.0\" x2=\"176.0\" y2=\"221.0\" stroke=\"#16a34a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"380.0\" y1=\"224.0\" x2=\"380.0\" y2=\"221.0\" stroke=\"#16a34a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"176.0\" y1=\"224.0\" x2=\"380.0\" y2=\"224.0\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"380.0,224.0 374.0,226.5 374.0,221.5\" fill=\"#16a34a\"/><polygon points=\"176.0,224.0 182.0,226.5 182.0,221.5\" fill=\"#16a34a\"/><text x=\"278.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Distance from the lamp to the cat: <span style=\"color:#2563eb;font-weight:700\">2 m</span>. Distance from the lamp to the wall (the shadow): \\(2+3=\\)<span style=\"color:#16a34a;font-weight:700\">5 m</span>.",
+              "work": "\\(OP=2,\\quad OP′=5\\)"
+            },
+            {
+              "explain": "The enlargement factor is the image distance divided by the original distance.",
+              "work": "\\(k=\\dfrac{OP′}{OP}=\\dfrac{5}{2}\\)"
+            },
+            {
+              "explain": "Convert to a decimal.",
+              "work": "\\(k=2.5\\)"
+            },
+            {
+              "explain": "Why not the others? The cat and the wall are not where the light comes from. Factor \\(1.5=\\dfrac{3}{2}\\) uses the 3 m gap instead of the 5 m distance from the lamp. Factor 5 forgets to divide by the 2 m.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 150,
+          "xp": 2,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9A",
+            "question": "3b",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "enlargement factor",
+              "note": "Factor = distance to the image ÷ distance to the original, both measured from the centre."
+            }
+          ]
+        },
+        {
+          "id": "y9-9a-4a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "I have built a primitive slide projector by shining light from a point source through a transparent slide held up 10 cm away. The light then falls onto a wall that is parallel to the slide and distant 1 metre from it.<br>(a) Draw a diagram showing how the slide’s image can be described as an enlargement of the slide.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"380.0\" y1=\"20.0\" x2=\"380.0\" y2=\"210.0\" stroke=\"#475569\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"388.0\" y=\"30.0\" text-anchor=\"start\" fill=\"#475569\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">wall</text><line x1=\"70.9\" y1=\"107.0\" x2=\"70.9\" y2=\"123.0\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"115.0\" r=\"6\" fill=\"#dc2626\"/><text x=\"38.0\" y=\"141.0\" text-anchor=\"start\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">source</text><text x=\"70.9\" y=\"97.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">slide</text><line x1=\"40.0\" y1=\"224.0\" x2=\"40.0\" y2=\"221.0\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"70.9\" y1=\"224.0\" x2=\"70.9\" y2=\"221.0\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"224.0\" x2=\"70.9\" y2=\"224.0\" stroke=\"#2563eb\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"70.9,224.0 64.9,226.5 64.9,221.5\" fill=\"#2563eb\"/><polygon points=\"40.0,224.0 46.0,226.5 46.0,221.5\" fill=\"#2563eb\"/><text x=\"55.5\" y=\"238.0\" text-anchor=\"middle\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10 cm</text><line x1=\"70.9\" y1=\"224.0\" x2=\"70.9\" y2=\"221.0\" stroke=\"#16a34a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"380.0\" y1=\"224.0\" x2=\"380.0\" y2=\"221.0\" stroke=\"#16a34a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"70.9\" y1=\"224.0\" x2=\"380.0\" y2=\"224.0\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"380.0,224.0 374.0,226.5 374.0,221.5\" fill=\"#16a34a\"/><polygon points=\"70.9,224.0 76.9,226.5 76.9,221.5\" fill=\"#16a34a\"/><text x=\"225.5\" y=\"238.0\" text-anchor=\"middle\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 m</text></svg>"
+          },
+          "answer": "Draw the point source \\(O\\), the slide 10 cm from \\(O\\) and the wall 110 cm from \\(O\\). Rays from \\(O\\) through the top and bottom of the slide reach the wall; the picture on the wall is the slide enlarged with centre \\(O\\).",
+          "hint": "The point source is the centre. Draw rays from it through the edges of the slide and on to the wall.",
+          "steps": [
+            {
+              "explain": "Draw the <span style=\"color:#dc2626;font-weight:700\">point source</span> on the left. The slide is <span style=\"color:#2563eb;font-weight:700\">10 cm</span> from it, and the wall is <span style=\"color:#16a34a;font-weight:700\">1 m</span> beyond the slide.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"380.0\" y1=\"20.0\" x2=\"380.0\" y2=\"210.0\" stroke=\"#475569\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"388.0\" y=\"30.0\" text-anchor=\"start\" fill=\"#475569\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">wall</text><line x1=\"70.9\" y1=\"107.0\" x2=\"70.9\" y2=\"123.0\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"115.0\" r=\"6\" fill=\"#dc2626\"/><text x=\"38.0\" y=\"141.0\" text-anchor=\"start\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">source</text><line x1=\"40.0\" y1=\"115.0\" x2=\"380.0\" y2=\"27.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"40.0\" y1=\"115.0\" x2=\"380.0\" y2=\"203.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"380.0\" y1=\"27.0\" x2=\"380.0\" y2=\"203.0\" stroke=\"#16a34a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"70.9\" y=\"97.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">slide</text><text x=\"362.0\" y=\"19.0\" text-anchor=\"end\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">image</text><line x1=\"40.0\" y1=\"224.0\" x2=\"40.0\" y2=\"221.0\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"70.9\" y1=\"224.0\" x2=\"70.9\" y2=\"221.0\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"224.0\" x2=\"70.9\" y2=\"224.0\" stroke=\"#2563eb\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"70.9,224.0 64.9,226.5 64.9,221.5\" fill=\"#2563eb\"/><polygon points=\"40.0,224.0 46.0,226.5 46.0,221.5\" fill=\"#2563eb\"/><text x=\"55.5\" y=\"238.0\" text-anchor=\"middle\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10 cm</text><line x1=\"70.9\" y1=\"224.0\" x2=\"70.9\" y2=\"221.0\" stroke=\"#16a34a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"380.0\" y1=\"224.0\" x2=\"380.0\" y2=\"221.0\" stroke=\"#16a34a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"70.9\" y1=\"224.0\" x2=\"380.0\" y2=\"224.0\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"380.0,224.0 374.0,226.5 374.0,221.5\" fill=\"#16a34a\"/><polygon points=\"70.9,224.0 76.9,226.5 76.9,221.5\" fill=\"#16a34a\"/><text x=\"225.5\" y=\"238.0\" text-anchor=\"middle\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Convert so the units match: \\(1\\text{ m}=100\\text{ cm}\\), so the wall is \\(10+100=110\\) cm from the source.",
+              "work": "\\(\\text{source to wall}=10+100=110\\text{ cm}\\)"
+            },
+            {
+              "explain": "Draw <span style=\"color:#d97706;font-weight:700\">rays</span> from the source through the top and bottom of the slide and on to the wall. The picture on the wall is the <span style=\"color:#16a34a;font-weight:700\">image</span>.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"380.0\" y1=\"20.0\" x2=\"380.0\" y2=\"210.0\" stroke=\"#475569\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"388.0\" y=\"30.0\" text-anchor=\"start\" fill=\"#475569\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">wall</text><line x1=\"70.9\" y1=\"107.0\" x2=\"70.9\" y2=\"123.0\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"115.0\" r=\"6\" fill=\"#dc2626\"/><text x=\"38.0\" y=\"141.0\" text-anchor=\"start\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">source</text><line x1=\"40.0\" y1=\"115.0\" x2=\"380.0\" y2=\"27.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"40.0\" y1=\"115.0\" x2=\"380.0\" y2=\"203.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"380.0\" y1=\"27.0\" x2=\"380.0\" y2=\"203.0\" stroke=\"#16a34a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"70.9\" y=\"97.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">slide</text><text x=\"362.0\" y=\"19.0\" text-anchor=\"end\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">image</text><line x1=\"40.0\" y1=\"224.0\" x2=\"40.0\" y2=\"221.0\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"70.9\" y1=\"224.0\" x2=\"70.9\" y2=\"221.0\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"224.0\" x2=\"70.9\" y2=\"224.0\" stroke=\"#2563eb\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"70.9,224.0 64.9,226.5 64.9,221.5\" fill=\"#2563eb\"/><polygon points=\"40.0,224.0 46.0,226.5 46.0,221.5\" fill=\"#2563eb\"/><text x=\"55.5\" y=\"238.0\" text-anchor=\"middle\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10 cm</text><line x1=\"70.9\" y1=\"224.0\" x2=\"70.9\" y2=\"221.0\" stroke=\"#16a34a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"380.0\" y1=\"224.0\" x2=\"380.0\" y2=\"221.0\" stroke=\"#16a34a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"70.9\" y1=\"224.0\" x2=\"380.0\" y2=\"224.0\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"380.0,224.0 374.0,226.5 374.0,221.5\" fill=\"#16a34a\"/><polygon points=\"70.9,224.0 76.9,226.5 76.9,221.5\" fill=\"#16a34a\"/><text x=\"225.5\" y=\"238.0\" text-anchor=\"middle\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Since every ray starts at the source, the image on the wall is an enlargement of the slide with the source as the centre.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 150,
+          "xp": 2,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9A",
+            "question": "4a",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "point source",
+              "note": "All the light rays start from the point source."
+            }
+          ]
+        },
+        {
+          "id": "y9-9a-4b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "I have built a primitive slide projector by shining light from a point source through a transparent slide held up 10 cm away. The light then falls onto a wall that is parallel to the slide and distant 1 metre from it.<br>(b) What are the centre of enlargement and the enlargement factor of the transformation?",
+          "options": [
+            "Centre: the point source; factor 11",
+            "Centre: the point source; factor 10",
+            "Centre: the slide; factor 11",
+            "Centre: the wall; factor 100"
+          ],
+          "answer": 0,
+          "hint": "Use centimetres for both distances. Distance from the source to the wall divided by distance from the source to the slide.",
+          "steps": [
+            {
+              "explain": "The <span style=\"color:#dc2626;font-weight:700\">centre</span> is where the light starts: the <span style=\"color:#dc2626;font-weight:700\">point source</span>.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"380.0\" y1=\"20.0\" x2=\"380.0\" y2=\"210.0\" stroke=\"#475569\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"388.0\" y=\"30.0\" text-anchor=\"start\" fill=\"#475569\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">wall</text><line x1=\"70.9\" y1=\"107.0\" x2=\"70.9\" y2=\"123.0\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"115.0\" r=\"6\" fill=\"#dc2626\"/><text x=\"38.0\" y=\"141.0\" text-anchor=\"start\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">source</text><line x1=\"40.0\" y1=\"115.0\" x2=\"380.0\" y2=\"27.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"40.0\" y1=\"115.0\" x2=\"380.0\" y2=\"203.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"380.0\" y1=\"27.0\" x2=\"380.0\" y2=\"203.0\" stroke=\"#16a34a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"70.9\" y=\"97.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">slide</text><text x=\"362.0\" y=\"19.0\" text-anchor=\"end\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">image</text><line x1=\"40.0\" y1=\"224.0\" x2=\"40.0\" y2=\"221.0\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"70.9\" y1=\"224.0\" x2=\"70.9\" y2=\"221.0\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"224.0\" x2=\"70.9\" y2=\"224.0\" stroke=\"#2563eb\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"70.9,224.0 64.9,226.5 64.9,221.5\" fill=\"#2563eb\"/><polygon points=\"40.0,224.0 46.0,226.5 46.0,221.5\" fill=\"#2563eb\"/><text x=\"55.5\" y=\"238.0\" text-anchor=\"middle\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10 cm</text><line x1=\"70.9\" y1=\"224.0\" x2=\"70.9\" y2=\"221.0\" stroke=\"#16a34a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"380.0\" y1=\"224.0\" x2=\"380.0\" y2=\"221.0\" stroke=\"#16a34a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"70.9\" y1=\"224.0\" x2=\"380.0\" y2=\"224.0\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"380.0,224.0 374.0,226.5 374.0,221.5\" fill=\"#16a34a\"/><polygon points=\"70.9,224.0 76.9,226.5 76.9,221.5\" fill=\"#16a34a\"/><text x=\"225.5\" y=\"238.0\" text-anchor=\"middle\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Distance from the source to the slide: <span style=\"color:#2563eb;font-weight:700\">10 cm</span>. Distance from the source to the wall: <span style=\"color:#16a34a;font-weight:700\">110 cm</span> (the 10 cm plus the 1 m).",
+              "work": "\\(OP=10,\\quad OP′=110\\)"
+            },
+            {
+              "explain": "Factor = image distance ÷ original distance.",
+              "work": "\\(k=\\dfrac{110}{10}=11\\)"
+            },
+            {
+              "explain": "Why not the others? Factor 10 forgets the first 10 cm (it uses \\(100\\div10\\)). The slide is not the centre because the light does not start there. Factor 100 mixes up metres and centimetres.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 150,
+          "xp": 2,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9A",
+            "question": "4b",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "enlargement factor",
+              "note": "Factor = distance to the image ÷ distance to the original, from the centre."
+            }
+          ]
+        },
+        {
+          "id": "y9-9a-5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A sprinkler is situated 1 metre from a gum tree whose trunk has a diameter of 80 cm, and is spraying water out in all directions. Two people standing 4 metres behind the tree remain dry. Draw a diagram, and use the enlargement factor to find the width of the ‘safe dry zone’ where they will not get wet.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"380.0\" y1=\"20.0\" x2=\"380.0\" y2=\"210.0\" stroke=\"#475569\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"380.0\" cy=\"101.0\" r=\"6\" fill=\"#7c3aed\"/><circle cx=\"380.0\" cy=\"129.0\" r=\"6\" fill=\"#7c3aed\"/><text x=\"388.0\" y=\"30.0\" text-anchor=\"start\" fill=\"#475569\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">dry zone</text><line x1=\"108.0\" y1=\"99.0\" x2=\"108.0\" y2=\"131.0\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"115.0\" r=\"6\" fill=\"#dc2626\"/><text x=\"40.0\" y=\"101.0\" text-anchor=\"middle\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sprinkler</text><text x=\"108.0\" y=\"89.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">trunk 80 cm</text><line x1=\"40.0\" y1=\"224.0\" x2=\"40.0\" y2=\"221.0\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"108.0\" y1=\"224.0\" x2=\"108.0\" y2=\"221.0\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"224.0\" x2=\"108.0\" y2=\"224.0\" stroke=\"#2563eb\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"108.0,224.0 102.0,226.5 102.0,221.5\" fill=\"#2563eb\"/><polygon points=\"40.0,224.0 46.0,226.5 46.0,221.5\" fill=\"#2563eb\"/><text x=\"74.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 m</text><line x1=\"108.0\" y1=\"224.0\" x2=\"108.0\" y2=\"221.0\" stroke=\"#16a34a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"380.0\" y1=\"224.0\" x2=\"380.0\" y2=\"221.0\" stroke=\"#16a34a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"108.0\" y1=\"224.0\" x2=\"380.0\" y2=\"224.0\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"380.0,224.0 374.0,226.5 374.0,221.5\" fill=\"#16a34a\"/><polygon points=\"108.0,224.0 114.0,226.5 114.0,221.5\" fill=\"#16a34a\"/><text x=\"244.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 m</text></svg>"
+          },
+          "options": [
+            "2 m",
+            "3.2 m",
+            "4 m",
+            "5 m"
+          ],
+          "answer": 2,
+          "hint": "The sprinkler is the centre. The trunk blocks the water, so the dry zone is the trunk enlarged. Find the distances from the sprinkler first.",
+          "steps": [
+            {
+              "explain": "Draw the <span style=\"color:#dc2626;font-weight:700\">sprinkler</span> as a point, the trunk <span style=\"color:#2563eb;font-weight:700\">1 m</span> away (width 80 cm) and the dry zone <span style=\"color:#16a34a;font-weight:700\">4 m</span> behind the trunk.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"380.0\" y1=\"20.0\" x2=\"380.0\" y2=\"210.0\" stroke=\"#475569\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"388.0\" y=\"30.0\" text-anchor=\"start\" fill=\"#475569\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">dry zone</text><line x1=\"108.0\" y1=\"99.0\" x2=\"108.0\" y2=\"131.0\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"115.0\" r=\"6\" fill=\"#dc2626\"/><text x=\"40.0\" y=\"101.0\" text-anchor=\"middle\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sprinkler</text><line x1=\"40.0\" y1=\"115.0\" x2=\"380.0\" y2=\"35.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"40.0\" y1=\"115.0\" x2=\"380.0\" y2=\"195.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"380.0\" y1=\"35.0\" x2=\"380.0\" y2=\"195.0\" stroke=\"#16a34a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"108.0\" y=\"89.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">trunk 80 cm</text><text x=\"362.0\" y=\"27.0\" text-anchor=\"end\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">image</text><line x1=\"40.0\" y1=\"224.0\" x2=\"40.0\" y2=\"221.0\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"108.0\" y1=\"224.0\" x2=\"108.0\" y2=\"221.0\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"224.0\" x2=\"108.0\" y2=\"224.0\" stroke=\"#2563eb\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"108.0,224.0 102.0,226.5 102.0,221.5\" fill=\"#2563eb\"/><polygon points=\"40.0,224.0 46.0,226.5 46.0,221.5\" fill=\"#2563eb\"/><text x=\"74.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 m</text><line x1=\"108.0\" y1=\"224.0\" x2=\"108.0\" y2=\"221.0\" stroke=\"#16a34a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"380.0\" y1=\"224.0\" x2=\"380.0\" y2=\"221.0\" stroke=\"#16a34a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"108.0\" y1=\"224.0\" x2=\"380.0\" y2=\"224.0\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"380.0,224.0 374.0,226.5 374.0,221.5\" fill=\"#16a34a\"/><polygon points=\"108.0,224.0 114.0,226.5 114.0,221.5\" fill=\"#16a34a\"/><text x=\"244.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Distance from the sprinkler to the dry zone: \\(1+4=5\\) m.",
+              "work": "\\(OP=1\\text{ m},\\quad OP′=5\\text{ m}\\)"
+            },
+            {
+              "explain": "Enlargement factor.",
+              "work": "\\(k=\\dfrac{5}{1}=5\\)"
+            },
+            {
+              "explain": "The dry zone is the trunk <span style=\"color:#2563eb;font-weight:700\">enlarged 5 times</span>. The trunk is \\(80\\) cm wide, so the dry zone is \\(5\\times80\\) cm.",
+              "work": "\\(5\\times80=400\\text{ cm}\\)"
+            },
+            {
+              "explain": "Convert to metres.",
+              "work": "\\(400\\text{ cm}=4\\text{ m}\\)"
+            },
+            {
+              "explain": "Why not the others? 3.2 m is \\(4\\times80\\) cm, using the 4 m distance as the factor instead of 5. 2 m and 5 m do not come from the factor 5 and the 80 cm trunk.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 150,
+          "xp": 2,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9A",
+            "question": "5",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "safe dry zone",
+              "note": "The dry zone is the shadow of the trunk, an enlargement of it."
+            }
+          ]
+        },
+        {
+          "id": "y9-9a-6",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Isaac is making a model of the solar system, in which the model of planet Mercury is 1 metre from the model of the Sun. Here are the mean distances of the eight planets from the Sun, given in Astronomical Units (1 AU is the mean distance from the Earth to the Sun, and is about 149.60 million kilometres). Mercury: 0.3871 AU Venus: 0.7233 AU Earth: 1 AU Mars: 1.524 AU Jupiter: 5.203 AU Saturn: 9.539 AU Uranus: 19.19 AU Neptune: 30.06 AU Use your calculator to find the distances in metres of the other seven model planets from Isaac’s model Sun, giving answers correct to two decimal places.",
+          "options": [
+            "Venus 1.87, Earth 2.58, Mars 3.94, Jupiter 13.44, Saturn 24.64, Uranus 49.57, Neptune 77.65",
+            "Venus 0.28, Earth 0.39, Mars 0.59, Jupiter 2.01, Saturn 3.69, Uranus 7.43, Neptune 11.64",
+            "Venus 0.72, Earth 1.00, Mars 1.52, Jupiter 5.20, Saturn 9.54, Uranus 19.19, Neptune 30.06",
+            "Venus 0.54, Earth 0.39, Mars 0.25, Jupiter 0.07, Saturn 0.04, Uranus 0.02, Neptune 0.01"
+          ],
+          "answer": 0,
+          "hint": "Mercury is 0.3871 AU and its model is 1 m. So 1 m stands for 0.3871 AU. Divide every planet’s distance by 0.3871.",
+          "steps": [
+            {
+              "explain": "The model uses a scale: <span style=\"color:#2563eb;font-weight:700\">0.3871 AU</span> (Mercury) is shown as <span style=\"color:#2563eb;font-weight:700\">1 m</span>. So the enlargement factor from AU to metres is \\(\\dfrac{1}{0.3871}\\) metres per AU.",
+              "work": "\\(\\text{distance in metres}=\\dfrac{\\text{distance in AU}}{0.3871}\\)"
+            },
+            {
+              "explain": "Venus: \\(0.7233\\div0.3871\\).",
+              "work": "\\(\\dfrac{0.7233}{0.3871}=1.8685\\ldots\\approx1.87\\text{ m}\\)"
+            },
+            {
+              "explain": "Earth: \\(1\\div0.3871\\).",
+              "work": "\\(\\dfrac{1}{0.3871}=2.5833\\ldots\\approx2.58\\text{ m}\\)"
+            },
+            {
+              "explain": "Mars: \\(1.524\\div0.3871\\).",
+              "work": "\\(\\dfrac{1.524}{0.3871}=3.9369\\ldots\\approx3.94\\text{ m}\\)"
+            },
+            {
+              "explain": "Jupiter: \\(5.203\\div0.3871\\).",
+              "work": "\\(\\dfrac{5.203}{0.3871}=13.4410\\ldots\\approx13.44\\text{ m}\\)"
+            },
+            {
+              "explain": "Saturn: \\(9.539\\div0.3871\\).",
+              "work": "\\(\\dfrac{9.539}{0.3871}=24.6423\\ldots\\approx24.64\\text{ m}\\)"
+            },
+            {
+              "explain": "Uranus: \\(19.19\\div0.3871\\).",
+              "work": "\\(\\dfrac{19.19}{0.3871}=49.5737\\ldots\\approx49.57\\text{ m}\\)"
+            },
+            {
+              "explain": "Neptune: \\(30.06\\div0.3871\\).",
+              "work": "\\(\\dfrac{30.06}{0.3871}=77.6543\\ldots\\approx77.65\\text{ m}\\)"
+            },
+            {
+              "explain": "Why not the others? The second list multiplies by 0.3871 instead of dividing. The third list uses the AU values as metres without scaling Mercury to 1 m. The fourth list divides 0.3871 by each distance (the wrong way round).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 3,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9A",
+            "question": "6",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "two decimal places",
+              "note": "Round only at the end: look at the third decimal digit."
+            }
+          ]
+        },
+        {
+          "id": "y9-9a-7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Ernest is making scale drawings of atoms, in which his drawing of a hydrogen atom is a circle of radius 1 cm. Here are the actual approximate radii of some of the atoms in his drawings, given in picometres (\\(1\\text{ pm}=10^{-12}\\) metres). Hydrogen: 25 pm Carbon: 70 pm Gold: 135 pm Radium: 215 pm Calculate the radii of Ernest’s drawings of carbon, gold and radium atoms.",
+          "options": [
+            "Carbon 2.8 cm, gold 5.4 cm, radium 8.6 cm",
+            "Carbon 1.75 cm, gold 3.375 cm, radium 5.375 cm",
+            "Carbon 3.6 cm, gold 6.4 cm, radium 9.6 cm",
+            "Carbon 0.36 cm, gold 0.19 cm, radium 0.12 cm"
+          ],
+          "answer": 0,
+          "hint": "25 pm is drawn as 1 cm, so one picometre is drawn as one twenty-fifth of a centimetre. Divide each real radius by 25.",
+          "steps": [
+            {
+              "explain": "The drawing scale: <span style=\"color:#2563eb;font-weight:700\">25 pm</span> is drawn as <span style=\"color:#2563eb;font-weight:700\">1 cm</span>. So each pm is drawn as \\(\\dfrac{1}{25}\\) cm, and the factor from pm to cm is \\(\\dfrac{1}{25}\\).",
+              "work": "\\(\\text{radius in cm}=\\dfrac{\\text{radius in pm}}{25}\\)"
+            },
+            {
+              "explain": "Carbon: \\(70\\div25\\).",
+              "work": "\\(\\dfrac{70}{25}=2.8\\text{ cm}\\)"
+            },
+            {
+              "explain": "Gold: \\(135\\div25\\).",
+              "work": "\\(\\dfrac{135}{25}=5.4\\text{ cm}\\)"
+            },
+            {
+              "explain": "Radium: \\(215\\div25\\).",
+              "work": "\\(\\dfrac{215}{25}=8.6\\text{ cm}\\)"
+            },
+            {
+              "explain": "Sense check: radium is the biggest atom, so it gets the biggest circle; carbon, gold and radium are all bigger than hydrogen, so all three radii are more than 1 cm.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others? \\(1.75=\\dfrac{70}{40}\\), \\(3.6\\), \\(0.36\\) and similar values come from dividing or multiplying by the wrong number. The scale must be exactly 25 pm per 1 cm.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 150,
+          "xp": 2,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9A",
+            "question": "7",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "scale drawings",
+              "note": "25 pm is drawn as 1 cm, so divide every real radius by 25."
+            }
+          ]
+        },
+        {
+          "id": "y9-9a-8a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A map of a country is drawn to a scale of 1:12 500 000. Find the actual distance between two points whose separation on the map is:<br>(a) 1 cm",
+          "options": [
+            "125 km",
+            "12.5 km",
+            "1250 km",
+            "12 500 km"
+          ],
+          "answer": 0,
+          "hint": "Scale 1:12 500 000 means 1 cm on the map is 12 500 000 cm in real life. Multiply, then change centimetres into kilometres (divide by 100 000).",
+          "steps": [
+            {
+              "explain": "The scale <span style=\"color:#2563eb;font-weight:700\">1 : 12 500 000</span> means every <span style=\"color:#2563eb;font-weight:700\">1 cm</span> on the map stands for <span style=\"color:#16a34a;font-weight:700\">12 500 000 cm</span> on the ground.",
+              "work": "\\(1\\text{ cm}\\rightarrow12\\,500\\,000\\text{ cm}\\)"
+            },
+            {
+              "explain": "Multiply the map distance by 12 500 000 to get the real distance in centimetres.",
+              "work": "\\(1\\times12\\,500\\,000=12\\,500\\,000\\text{ cm}\\)"
+            },
+            {
+              "explain": "Change centimetres to kilometres. There are 100 cm in 1 m and 1000 m in 1 km, so divide by \\(100\\times1000=100\\,000\\).",
+              "work": "\\(12\\,500\\,000\\div100\\,000=125\\text{ km}\\)"
+            },
+            {
+              "explain": "So 1 cm on the map is 125 km on the ground.",
+              "work": "\\(\\text{actual distance}=125\\text{ km}\\)"
+            },
+            {
+              "explain": "Why not the others? The other options have the decimal point in the wrong place; each tenfold error comes from dividing by 10 000 or 1 000 000 instead of 100 000 when changing cm to km.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 150,
+          "xp": 2,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9A",
+            "question": "8a",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "scale of 1:12 500 000",
+              "note": "Real distance = map distance × 12 500 000, then convert cm to km."
+            }
+          ]
+        },
+        {
+          "id": "y9-9a-8b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A map of a country is drawn to a scale of 1:12 500 000. Find the actual distance between two points whose separation on the map is:<br>(b) 4 cm",
+          "options": [
+            "50 km",
+            "500 km",
+            "5000 km",
+            "125 km"
+          ],
+          "answer": 1,
+          "hint": "Scale 1:12 500 000 means 1 cm on the map is 12 500 000 cm in real life. Multiply, then change centimetres into kilometres (divide by 100 000).",
+          "steps": [
+            {
+              "explain": "The scale <span style=\"color:#2563eb;font-weight:700\">1 : 12 500 000</span> means every <span style=\"color:#2563eb;font-weight:700\">1 cm</span> on the map stands for <span style=\"color:#16a34a;font-weight:700\">12 500 000 cm</span> on the ground.",
+              "work": "\\(1\\text{ cm}\\rightarrow12\\,500\\,000\\text{ cm}\\)"
+            },
+            {
+              "explain": "Multiply the map distance by 12 500 000 to get the real distance in centimetres.",
+              "work": "\\(4\\times12\\,500\\,000=50\\,000\\,000\\text{ cm}\\)"
+            },
+            {
+              "explain": "Change centimetres to kilometres. There are 100 cm in 1 m and 1000 m in 1 km, so divide by \\(100\\times1000=100\\,000\\).",
+              "work": "\\(50\\,000\\,000\\div100\\,000=500\\text{ km}\\)"
+            },
+            {
+              "explain": "So 4 cm on the map is 500 km on the ground (4 × 125 km).",
+              "work": "\\(\\text{actual distance}=500\\text{ km}\\)"
+            },
+            {
+              "explain": "Why not the others? The other options have the decimal point in the wrong place; each tenfold error comes from dividing by 10 000 or 1 000 000 instead of 100 000 when changing cm to km.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 150,
+          "xp": 2,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9A",
+            "question": "8b",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "scale of 1:12 500 000",
+              "note": "Real distance = map distance × 12 500 000, then convert cm to km."
+            }
+          ]
+        },
+        {
+          "id": "y9-9a-8c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A map of a country is drawn to a scale of 1:12 500 000. Find the actual distance between two points whose separation on the map is:<br>(c) 0.6 cm",
+          "options": [
+            "7.5 km",
+            "750 km",
+            "75 km",
+            "0.75 km"
+          ],
+          "answer": 2,
+          "hint": "Scale 1:12 500 000 means 1 cm on the map is 12 500 000 cm in real life. Multiply, then change centimetres into kilometres (divide by 100 000).",
+          "steps": [
+            {
+              "explain": "The scale <span style=\"color:#2563eb;font-weight:700\">1 : 12 500 000</span> means every <span style=\"color:#2563eb;font-weight:700\">1 cm</span> on the map stands for <span style=\"color:#16a34a;font-weight:700\">12 500 000 cm</span> on the ground.",
+              "work": "\\(1\\text{ cm}\\rightarrow12\\,500\\,000\\text{ cm}\\)"
+            },
+            {
+              "explain": "Multiply the map distance by 12 500 000 to get the real distance in centimetres.",
+              "work": "\\(0.6\\times12\\,500\\,000=7\\,500\\,000\\text{ cm}\\)"
+            },
+            {
+              "explain": "Change centimetres to kilometres. There are 100 cm in 1 m and 1000 m in 1 km, so divide by \\(100\\times1000=100\\,000\\).",
+              "work": "\\(7\\,500\\,000\\div100\\,000=75\\text{ km}\\)"
+            },
+            {
+              "explain": "So 0.6 cm on the map is 75 km on the ground (0.6 × 125 km).",
+              "work": "\\(\\text{actual distance}=75\\text{ km}\\)"
+            },
+            {
+              "explain": "Why not the others? The other options have the decimal point in the wrong place; each tenfold error comes from dividing by 10 000 or 1 000 000 instead of 100 000 when changing cm to km.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 150,
+          "xp": 2,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9A",
+            "question": "8c",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "scale of 1:12 500 000",
+              "note": "Real distance = map distance × 12 500 000, then convert cm to km."
+            }
+          ]
+        },
+        {
+          "id": "y9-9a-8d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A map of a country is drawn to a scale of 1:12 500 000. Find the actual distance between two points whose separation on the map is:<br>(d) 1 mm",
+          "options": [
+            "1.25 km",
+            "125 km",
+            "12.5 km",
+            "125 m"
+          ],
+          "answer": 2,
+          "hint": "Scale 1:12 500 000 means 1 cm on the map is 12 500 000 cm in real life. Multiply, then change centimetres into kilometres (divide by 100 000).",
+          "steps": [
+            {
+              "explain": "The scale <span style=\"color:#2563eb;font-weight:700\">1 : 12 500 000</span> means every <span style=\"color:#2563eb;font-weight:700\">1 cm</span> on the map stands for <span style=\"color:#16a34a;font-weight:700\">12 500 000 cm</span> on the ground.",
+              "work": "\\(1\\text{ cm}\\rightarrow12\\,500\\,000\\text{ cm}\\)"
+            },
+            {
+              "explain": "Multiply the map distance by 12 500 000 to get the real distance in centimetres.",
+              "work": "\\(1\\text{ mm}=0.1\\text{ cm},\\quad 0.1\\times12\\,500\\,000=1\\,250\\,000\\text{ cm}\\)"
+            },
+            {
+              "explain": "Change centimetres to kilometres. There are 100 cm in 1 m and 1000 m in 1 km, so divide by \\(100\\times1000=100\\,000\\).",
+              "work": "\\(1\\,250\\,000\\div100\\,000=12.5\\text{ km}\\)"
+            },
+            {
+              "explain": "So 1 mm on the map is 12.5 km on the ground. Remember \\(1\\text{ mm}=0.1\\text{ cm}\\) first.",
+              "work": "\\(\\text{actual distance}=12.5\\text{ km}\\)"
+            },
+            {
+              "explain": "Why not the others? The other options have the decimal point in the wrong place; each tenfold error comes from dividing by 10 000 or 1 000 000 instead of 100 000 when changing cm to km.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 150,
+          "xp": 2,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9A",
+            "question": "8d",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "scale of 1:12 500 000",
+              "note": "Real distance = map distance × 12 500 000, then convert cm to km."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "topicId": "y9-9c",
       "code": "9C",
       "title": "The AAA similarity test for triangles",
