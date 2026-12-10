@@ -92200,6 +92200,1312 @@
           "accepted": [
             "36"
           ]
+        },
+        {
+          "id": "sch-sel-tp11-a1",
+          "type": "mc",
+          "stem": "The sum of two numbers is 30 and their difference is 8. Find the smaller number.",
+          "options": [
+            "8",
+            "11",
+            "12",
+            "9"
+          ],
+          "answer": 1,
+          "hint": "Use the sum and difference to find the larger number first.",
+          "steps": [
+            {
+              "explain": "Larger \\(=(30+8)\\div2=19\\).",
+              "work": ""
+            },
+            {
+              "explain": "Smaller \\(=30-19=11\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Average multiple choice",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-tp11-a2",
+          "type": "mc",
+          "stem": "In the past 3 weeks a fine day occurred on 3 more days than the days on which it rained. How many days had good weather?",
+          "options": [
+            "13",
+            "12",
+            "9",
+            "10"
+          ],
+          "answer": 1,
+          "hint": "\\(3\\) weeks \\(=21\\) days.",
+          "steps": [
+            {
+              "explain": "Rainy days \\(=(21-3)\\div2=9\\).",
+              "work": ""
+            },
+            {
+              "explain": "Fine days \\(=9+3=12\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Average multiple choice",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-tp11-a3",
+          "type": "mc",
+          "stem": "Two numbers have a difference of 20 and their average is 22. What is the larger number?",
+          "options": [
+            "21",
+            "30",
+            "32",
+            "28"
+          ],
+          "answer": 2,
+          "hint": "Find the sum from the average.",
+          "steps": [
+            {
+              "explain": "Sum \\(=2\\times22=44\\).",
+              "work": ""
+            },
+            {
+              "explain": "Larger \\(=(44+20)\\div2=32\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Average multiple choice",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-tp11-a4",
+          "type": "mc",
+          "stem": "Three consecutive whole numbers have a sum of 198. What is the largest number?",
+          "options": [
+            "67",
+            "68",
+            "65",
+            "66"
+          ],
+          "answer": 0,
+          "hint": "The middle number is the average.",
+          "steps": [
+            {
+              "explain": "Middle \\(=198\\div3=66\\).",
+              "work": ""
+            },
+            {
+              "explain": "The numbers are \\(65,\\ 66,\\ 67\\), so the largest is \\(67\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Average multiple choice",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-tp11-a5",
+          "type": "mc",
+          "stem": "There is a total of 12 cows and birds. If there are 40 legs altogether, how many cows are there?",
+          "options": [
+            "4",
+            "7",
+            "5",
+            "8"
+          ],
+          "answer": 3,
+          "hint": "Guess and check, or assume they are all birds first.",
+          "steps": [
+            {
+              "explain": "If all \\(12\\) were birds there would be \\(24\\) legs, so there are \\(16\\) extra legs.",
+              "work": ""
+            },
+            {
+              "explain": "Each cow adds \\(2\\) extra legs, so \\(16\\div2=8\\) cows.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Average multiple choice",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-tp11-a6",
+          "type": "mc",
+          "stem": "It costs 40c for a postcard stamp and 45c to mail a letter. Susan wrote to 8 friends and the stamps cost \\(\\$3.45\\). How many letters did she send?",
+          "options": [
+            "3",
+            "5",
+            "4",
+            "6"
+          ],
+          "answer": 1,
+          "hint": "Assume all 8 were postcards.",
+          "steps": [
+            {
+              "explain": "\\(8\\) postcards would cost \\(8\\times40=320\\) cents, but the stamps cost \\(345\\) cents.",
+              "work": ""
+            },
+            {
+              "explain": "The extra \\(25\\) cents, at \\(5\\) cents more per letter, means \\(25\\div5=5\\) letters.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Average multiple choice",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-tp11-a7",
+          "type": "mc",
+          "stem": "There is a total of 15 large and small plates. 6 apples are placed on the large plates, while 4 apples are placed on the small plates. If there are 80 apples in total, find the number of small plates.",
+          "options": [
+            "7",
+            "4",
+            "5",
+            "10"
+          ],
+          "answer": 2,
+          "hint": "Guess and check.",
+          "steps": [
+            {
+              "explain": "If all \\(15\\) plates were small there would be \\(60\\) apples, so \\(20\\) more are needed.",
+              "work": ""
+            },
+            {
+              "explain": "Each large plate adds \\(2\\) apples: \\(10\\) large plates, so \\(15-10=5\\) small plates.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Average multiple choice",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-tp11-a8",
+          "type": "mc",
+          "stem": "Eddie is 3 times older than Fred. There are 32 years difference between their ages. How old is Eddie?",
+          "options": [
+            "48",
+            "40",
+            "38",
+            "16"
+          ],
+          "answer": 0,
+          "hint": "Fred's age is one part and Eddie's is three parts.",
+          "steps": [
+            {
+              "explain": "The difference is \\(2\\) parts \\(=32\\), so \\(1\\) part \\(=16\\).",
+              "work": ""
+            },
+            {
+              "explain": "Eddie \\(=3\\times16=48\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Average multiple choice",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-tp11-a9",
+          "type": "mc",
+          "stem": "Mr Johnson's age is 33 and Mark is 6. In how many years will Mr Johnson's age be 4 times more than Mark's?",
+          "options": [
+            "3",
+            "6",
+            "4",
+            "5"
+          ],
+          "answer": 0,
+          "hint": "Guess and check.",
+          "steps": [
+            {
+              "explain": "After \\(3\\) years: \\(36\\) and \\(9\\), and \\(4\\times9=36\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Average multiple choice",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-tp11-a10",
+          "type": "mc",
+          "stem": "Jerry is 16 and her aunt is 40. How long ago was her aunt's age 3 times more than Jerry's?",
+          "options": [
+            "6",
+            "3",
+            "5",
+            "4"
+          ],
+          "answer": 3,
+          "hint": "Guess and check.",
+          "steps": [
+            {
+              "explain": "\\(4\\) years ago: aunt \\(36\\), Jerry \\(12\\), and \\(3\\times12=36\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Average multiple choice",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-tp11-a11",
+          "type": "mc",
+          "stem": "So far Claire has saved \\(\\$500\\) and Debbie has saved \\(\\$100\\). Next year they both plan to save \\(\\$20\\) each month. How long till Claire's savings are 3 times more than Debbie's?",
+          "options": [
+            "9 months",
+            "6 months",
+            "5 months",
+            "8 months"
+          ],
+          "answer": 2,
+          "hint": "Guess and check.",
+          "steps": [
+            {
+              "explain": "After \\(5\\) months: Claire \\(=500+100=\\$600\\), Debbie \\(=100+100=\\$200\\), and \\(3\\times200=600\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Average multiple choice",
+            "number": 11
+          }
+        },
+        {
+          "id": "sch-sel-tp11-e1",
+          "type": "mc",
+          "stem": "Find two numbers such that their sum is \\(\\dfrac{1}{15}\\) and their difference is \\(\\dfrac{1}{150}\\).",
+          "options": [
+            "\\(\\dfrac{3}{100}\\) and \\(\\dfrac{11}{300}\\)",
+            "\\(\\dfrac{2}{75}\\) and \\(\\dfrac{1}{25}\\)",
+            "\\(\\dfrac{1}{50}\\) and \\(\\dfrac{7}{150}\\)",
+            "\\(\\dfrac{1}{100}\\) and \\(\\dfrac{17}{300}\\)"
+          ],
+          "answer": 0,
+          "hint": "Write both fractions with the same denominator, 150.",
+          "steps": [
+            {
+              "explain": "Sum \\(=\\dfrac{10}{150}\\), difference \\(=\\dfrac{1}{150}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Larger \\(=\\dfrac{11}{150}\\div2=\\dfrac{11}{300}\\); smaller \\(=\\dfrac{9}{150}\\div2=\\dfrac{9}{300}=\\dfrac{3}{100}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Extension multiple choice",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-tp11-e2",
+          "type": "mc",
+          "stem": "The day is 1 hour 18 minutes longer than the night. How long is the day?",
+          "options": [
+            "12 h 59 min",
+            "12 h 39 min",
+            "12 h 34 min",
+            "11 h 21 min"
+          ],
+          "answer": 1,
+          "hint": "Day and night together make 24 hours.",
+          "steps": [
+            {
+              "explain": "Day \\(=(24\\text{ h}+1\\text{ h }18\\text{ min})\\div2\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(25\\text{ h }18\\text{ min}\\div2=12\\text{ h }39\\text{ min}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Extension multiple choice",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-tp11-e3",
+          "type": "mc",
+          "stem": "The sum of a denominator and a numerator is 98 and their difference is 14. What is the proper fraction in its simplest form?",
+          "options": [
+            "\\(\\dfrac{3}{4}\\)",
+            "\\(\\dfrac{22}{27}\\)",
+            "\\(\\dfrac{5}{7}\\)",
+            "\\(\\dfrac{20}{29}\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the numerator and denominator first.",
+          "steps": [
+            {
+              "explain": "Denominator \\(=(98+14)\\div2=56\\); numerator \\(=98-56=42\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{42}{56}=\\dfrac{3}{4}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Extension multiple choice",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-tp11-e4",
+          "type": "mc",
+          "stem": "Anne is 5 years older than her sister Peta, but 7 years younger than her brother Mike. If the sum of their ages is 86, how old is Mike?",
+          "options": [
+            "28",
+            "37",
+            "35",
+            "30"
+          ],
+          "answer": 2,
+          "hint": "Write each age in terms of Peta's.",
+          "steps": [
+            {
+              "explain": "Peta \\(=P\\), Anne \\(=P+5\\), Mike \\(=P+12\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(3P+17=86\\), so \\(P=23\\) and Mike \\(=23+12=35\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Extension multiple choice",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-tp11-e5",
+          "type": "mc",
+          "stem": "Ken counted the heads and legs of ants and spiders. He found there were 38 heads and 250 legs. How many ants were there?",
+          "options": [
+            "21",
+            "27",
+            "11",
+            "17"
+          ],
+          "answer": 1,
+          "hint": "An ant has 6 legs and a spider has 8 legs.",
+          "steps": [
+            {
+              "explain": "If all \\(38\\) were ants there would be \\(228\\) legs, so \\(22\\) legs are missing.",
+              "work": ""
+            },
+            {
+              "explain": "Each spider adds \\(2\\) legs: \\(11\\) spiders, so \\(38-11=27\\) ants.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Extension multiple choice",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-tp11-e6",
+          "type": "mc",
+          "stem": "The entrance fee to the zoo is \\(\\$3.00\\) for a child and \\(\\$6.00\\) for an adult. If 80 people went to visit the zoo one day, how many children were there if the amount collected was \\(\\$336\\)?",
+          "options": [
+            "32",
+            "44",
+            "39",
+            "48"
+          ],
+          "answer": 3,
+          "hint": "Assume all 80 were adults.",
+          "steps": [
+            {
+              "explain": "\\(80\\) adults would pay \\(\\$480\\), which is \\(\\$144\\) too much.",
+              "work": ""
+            },
+            {
+              "explain": "Each child pays \\(\\$3\\) less: \\(144\\div3=48\\) children.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Extension multiple choice",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-tp11-e7",
+          "type": "mc",
+          "stem": "The breadths of two rectangles, P and Q, have measurements of 14 cm and 8 cm. The sum of the lengths of P and Q is 22 cm, and the sum of their areas is \\(236\\text{ cm}^2\\). What is the area of P?",
+          "options": [
+            "\\(168\\text{ cm}^2\\)",
+            "\\(126\\text{ cm}^2\\)",
+            "\\(154\\text{ cm}^2\\)",
+            "\\(140\\text{ cm}^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Guess and check the lengths.",
+          "steps": [
+            {
+              "explain": "If the lengths of P and Q are \\(10\\) and \\(12\\): areas \\(14\\times10=140\\) and \\(8\\times12=96\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(140+96=236\\), so P is \\(140\\text{ cm}^2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Extension multiple choice",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-tp11-e8",
+          "type": "mc",
+          "stem": "Kevin answered all 25 questions in his exam. He scored 5 marks for every correct answer, but lost 1 mark for every incorrect answer. If his score was 83, how many correct answers did he get?",
+          "options": [
+            "20",
+            "21",
+            "18",
+            "19"
+          ],
+          "answer": 2,
+          "hint": "Assume all 25 were correct.",
+          "steps": [
+            {
+              "explain": "All \\(25\\) correct would score \\(125\\) marks, which is \\(125-83=42\\) too many.",
+              "work": ""
+            },
+            {
+              "explain": "Each incorrect answer changes the score by \\(5+1=6\\) marks, so \\(42\\div6=7\\) were incorrect.",
+              "work": ""
+            },
+            {
+              "explain": "Correct \\(=25-7=18\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Extension multiple choice",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-tp11-e9",
+          "type": "mc",
+          "stem": "The father is 36 years old, while the son's age is a quarter of the father's age. In how many years will the father's age be twice and 7 years more than the son's age?",
+          "options": [
+            "11",
+            "13",
+            "10",
+            "14"
+          ],
+          "answer": 0,
+          "hint": "Guess and check.",
+          "steps": [
+            {
+              "explain": "The son is \\(9\\). After \\(11\\) years: father \\(47\\), son \\(20\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(2\\times20+7=47\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Extension multiple choice",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-tp11-e10",
+          "type": "mc",
+          "stem": "If the same number is subtracted from 500 and 380, the number left from 500 is 1.5 times the amount of the other. What was the number subtracted?",
+          "options": [
+            "120",
+            "160",
+            "180",
+            "140"
+          ],
+          "answer": 3,
+          "hint": "Guess and check.",
+          "steps": [
+            {
+              "explain": "Subtract \\(140\\): \\(500-140=360\\) and \\(380-140=240\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(1.5\\times240=360\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Extension multiple choice",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-tp11-s1",
+          "type": "short",
+          "stem": "A piece of string 4.12 m is shared between two people, A and B. If A's piece is 240 mm longer than B's, find the length of each.",
+          "answer": "A \\(=2.18\\text{ m}\\), B \\(=1.94\\text{ m}\\)",
+          "hint": "Change 240 mm to metres.",
+          "steps": [
+            {
+              "explain": "\\(240\\text{ mm}=0.24\\text{ m}\\). B \\(=(4.12-0.24)\\div2=1.94\\text{ m}\\).",
+              "work": ""
+            },
+            {
+              "explain": "A \\(=1.94+0.24=2.18\\text{ m}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Average short answer",
+            "number": 1
+          },
+          "accepted": [
+            "A = 2.18 m, B = 1.94 m",
+            "2.18 m and 1.94 m",
+            "2.18, 1.94"
+          ]
+        },
+        {
+          "id": "sch-sel-tp11-s2",
+          "type": "short",
+          "stem": "If \\(A+B+C=100\\), \\(A-B=10\\) and \\(B-C=6\\), find A, B and C.",
+          "answer": "\\(A=42\\), \\(B=32\\), \\(C=26\\)",
+          "hint": "Write A and C in terms of B.",
+          "steps": [
+            {
+              "explain": "\\(A=B+10\\) and \\(C=B-6\\), so \\(3B+10-6=100\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(B=32\\), \\(A=42\\), \\(C=26\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Average short answer",
+            "number": 2
+          },
+          "accepted": [
+            "A=42, B=32, C=26",
+            "42, 32, 26"
+          ]
+        },
+        {
+          "id": "sch-sel-tp11-s3",
+          "type": "short",
+          "stem": "Three people P, Q and R have \\(\\$180\\) in total. If R has \\(\\$30\\) more than Q, and P has \\(\\$12\\) less than Q, how much does each one have?",
+          "answer": "P \\(=\\$42\\), Q \\(=\\$54\\), R \\(=\\$84\\)",
+          "hint": "Write P and R in terms of Q.",
+          "steps": [
+            {
+              "explain": "\\(P=Q-12\\) and \\(R=Q+30\\), so \\(3Q+30-12=180\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(Q=54\\), \\(P=42\\), \\(R=84\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Average short answer",
+            "number": 3
+          },
+          "accepted": [
+            "P=42, Q=54, R=84",
+            "42, 54, 84",
+            "$42, $54, $84"
+          ]
+        },
+        {
+          "id": "sch-sel-tp11-s4",
+          "type": "short",
+          "stem": "Find three consecutive odd numbers whose sum is equal to 29 559.",
+          "answer": "\\(9851,\\ 9853,\\ 9855\\)",
+          "hint": "The middle number is the average of the three.",
+          "steps": [
+            {
+              "explain": "Middle \\(=29\\,559\\div3=9853\\).",
+              "work": ""
+            },
+            {
+              "explain": "The numbers are \\(9851,\\ 9853,\\ 9855\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Average short answer",
+            "number": 4
+          },
+          "accepted": [
+            "9851, 9853, 9855",
+            "9851 9853 9855"
+          ]
+        },
+        {
+          "id": "sch-sel-tp11-s5",
+          "type": "short",
+          "stem": "A monkey ate 182 bananas in one week, eating 6 more bananas than on the previous day. How many bananas did the monkey eat on the first day?",
+          "answer": "8",
+          "hint": "Write each day in terms of the first day.",
+          "steps": [
+            {
+              "explain": "The days are \\(d,\\ d+6,\\ d+12,\\dots,d+36\\); the extras add up to \\(6+12+\\dots+36=126\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(7d+126=182\\), so \\(d=8\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Average short answer",
+            "number": 5
+          },
+          "accepted": [
+            "8"
+          ]
+        },
+        {
+          "id": "sch-sel-tp11-s6",
+          "type": "short",
+          "stem": "121 balls are placed in groups of 7 and 5 in baskets. How many baskets of 7 were there?",
+          "answer": "\\(3,\\ 8\\) or \\(13\\)",
+          "hint": "Guess and check: 7a + 5b = 121.",
+          "steps": [
+            {
+              "explain": "With \\(3\\) baskets of \\(7\\): \\(21\\), leaving \\(100=20\\times5\\).",
+              "work": ""
+            },
+            {
+              "explain": "With \\(8\\) baskets: \\(56\\), leaving \\(65=13\\times5\\). With \\(13\\) baskets: \\(91\\), leaving \\(30=6\\times5\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Average short answer",
+            "number": 6
+          },
+          "accepted": [
+            "3, 8, 13",
+            "3 or 8 or 13",
+            "3, 8 or 13"
+          ]
+        },
+        {
+          "id": "sch-sel-tp11-s7",
+          "type": "short",
+          "stem": "Darren sold apples for 25c and oranges for 15c. He collected $3.40 in total. Find the number of apples sold.",
+          "answer": "\\(4,\\ 7,\\ 10\\) or \\(13\\)",
+          "hint": "Divide everything by 5 and guess and check.",
+          "steps": [
+            {
+              "explain": "\\(25a+15o=340\\) gives \\(5a+3o=68\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(a=4\\): \\(o=16\\). \\(a=7\\): \\(o=11\\). \\(a=10\\): \\(o=6\\). \\(a=13\\): \\(o=1\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Average short answer",
+            "number": 7
+          },
+          "accepted": [
+            "4, 7, 10, 13",
+            "4, 7, 10 or 13"
+          ]
+        },
+        {
+          "id": "sch-sel-tp11-s8",
+          "type": "short",
+          "stem": "Stephen has spiders and canaries as pets. If there are 16 heads and 92 legs altogether, how many spiders and birds does he have?",
+          "answer": "10 spiders and 6 birds",
+          "hint": "A spider has 8 legs and a canary has 2.",
+          "steps": [
+            {
+              "explain": "If all \\(16\\) were birds there would be \\(32\\) legs, so \\(60\\) legs are missing.",
+              "work": ""
+            },
+            {
+              "explain": "Each spider adds \\(6\\) legs: \\(10\\) spiders and \\(16-10=6\\) birds.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Average short answer",
+            "number": 8
+          },
+          "accepted": [
+            "10 spiders, 6 birds",
+            "10 spiders and 6 birds"
+          ]
+        },
+        {
+          "id": "sch-sel-tp11-s9",
+          "type": "short",
+          "stem": "10 pens were bought, each costing either 60c or 85c. A $10 note was given to the shopkeeper and $3 in change received. How many 60c pens were bought?",
+          "answer": "6",
+          "hint": "The pens cost $7 in total.",
+          "steps": [
+            {
+              "explain": "If all \\(10\\) were \\(60\\)c the cost would be \\(600\\)c, which is \\(100\\)c short of \\(700\\)c.",
+              "work": ""
+            },
+            {
+              "explain": "Each \\(85\\)c pen adds \\(25\\)c: \\(4\\) pens at \\(85\\)c, so \\(6\\) pens at \\(60\\)c. Check: \\(6\\times60+4\\times85=700\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Average short answer",
+            "number": 9
+          },
+          "accepted": [
+            "6"
+          ]
+        },
+        {
+          "id": "sch-sel-tp11-s10",
+          "type": "short",
+          "stem": "A mother's age is 8 times more than her daughter's and 4 times more than her son's. If the daughter is 5, how old is the son?",
+          "answer": "\\(10\\text{ years old}\\)",
+          "hint": "Find the mother's age first.",
+          "steps": [
+            {
+              "explain": "Mother \\(=8\\times5=40\\).",
+              "work": ""
+            },
+            {
+              "explain": "Son \\(=40\\div4=10\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Average short answer",
+            "number": 10
+          },
+          "accepted": [
+            "10",
+            "10 years",
+            "10 years old"
+          ]
+        },
+        {
+          "id": "sch-sel-tp11-s11",
+          "type": "short",
+          "stem": "This year, a mother is 43 years old and her daughter is 7 years old. In how many years will the daughter's age be one fifth of the mother's age?",
+          "answer": "\\(2\\text{ years}\\)",
+          "hint": "Guess and check.",
+          "steps": [
+            {
+              "explain": "After \\(2\\) years: mother \\(45\\), daughter \\(9\\), and \\(45\\div5=9\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Average short answer",
+            "number": 11
+          },
+          "accepted": [
+            "2",
+            "2 years"
+          ]
+        },
+        {
+          "id": "sch-sel-tp11-s12",
+          "type": "short",
+          "stem": "At present, a father is 47 years old and his son is 14 years old. How many years ago was the father's age 4 times the son's age?",
+          "answer": "\\(3\\text{ years}\\)",
+          "hint": "Guess and check.",
+          "steps": [
+            {
+              "explain": "\\(3\\) years ago: father \\(44\\), son \\(11\\), and \\(4\\times11=44\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Average short answer",
+            "number": 12
+          },
+          "accepted": [
+            "3",
+            "3 years"
+          ]
+        },
+        {
+          "id": "sch-sel-tp11-s13",
+          "type": "short",
+          "stem": "A jar full of marmalade weighs 490 g. One third of the marmalade and the jar weighs 240 g. What is the weight of the jar?",
+          "answer": "\\(115\\text{ g}\\)",
+          "hint": "Compare the two weighings.",
+          "steps": [
+            {
+              "explain": "Two thirds of the marmalade weigh \\(490-240=250\\text{ g}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Marmalade \\(=250\\div\\dfrac{2}{3}=375\\text{ g}\\), so the jar \\(=490-375=115\\text{ g}\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Average short answer",
+            "number": 13
+          },
+          "accepted": [
+            "115",
+            "115 g"
+          ]
+        },
+        {
+          "id": "sch-sel-tp11-s14",
+          "type": "short",
+          "stem": "Matt has $80 and Dylan has $10. They decided to save $5 each every month. How many months later will Matt's savings be three times more than Dylan's?",
+          "answer": "\\(5\\text{ months}\\)",
+          "hint": "Guess and check.",
+          "steps": [
+            {
+              "explain": "After \\(5\\) months: Matt \\(=80+25=\\$105\\), Dylan \\(=10+25=\\$35\\), and \\(3\\times35=105\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Average short answer",
+            "number": 14
+          },
+          "accepted": [
+            "5",
+            "5 months"
+          ]
+        },
+        {
+          "id": "sch-sel-tp11-x1",
+          "type": "short",
+          "stem": "If \\(X+Y+5=17\\) and \\(\\overline{X5Y}-\\overline{Y5X}=396\\), find X and Y.",
+          "answer": "\\(X=8\\), \\(Y=4\\)",
+          "hint": "Use the sum first, then the hundreds column.",
+          "steps": [
+            {
+              "explain": "\\(X+Y=12\\).",
+              "work": ""
+            },
+            {
+              "explain": "Hundreds: \\(X-1-Y=3\\), so \\(X-Y=4\\). Then \\(X=8\\), \\(Y=4\\). Check: \\(854-458=396\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Extension short answer",
+            "number": 1
+          },
+          "accepted": [
+            "X=8, Y=4",
+            "8 and 4",
+            "8, 4"
+          ]
+        },
+        {
+          "id": "sch-sel-tp11-x2",
+          "type": "short",
+          "stem": "When the sum of A and B is 87, the sum of B and C is 69, and the sum of C and A is 72, find A, B and C.",
+          "answer": "\\(A=45\\), \\(B=42\\), \\(C=27\\)",
+          "hint": "Add the three sums together.",
+          "steps": [
+            {
+              "explain": "\\(2(A+B+C)=87+69+72=228\\), so \\(A+B+C=114\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(C=114-87=27\\), \\(A=114-69=45\\), \\(B=114-72=42\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Extension short answer",
+            "number": 2
+          },
+          "accepted": [
+            "A=45, B=42, C=27",
+            "45, 42, 27"
+          ]
+        },
+        {
+          "id": "sch-sel-tp11-x3",
+          "type": "short",
+          "stem": "Consecutive odd numbers starting at 1 are added together. Their sum is 400. How many numbers were added?",
+          "answer": "20",
+          "hint": "The sum of the first n odd numbers is n × n.",
+          "steps": [
+            {
+              "explain": "\\(1+3+5+\\dots+39=(1+39)\\times20\\div2=400\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Extension short answer",
+            "number": 3
+          },
+          "accepted": [
+            "20"
+          ]
+        },
+        {
+          "id": "sch-sel-tp11-x4",
+          "type": "short",
+          "stem": "Ten coins add up to \\(\\$4.80\\). The coins consist of 10c, 50c and \\(\\$1\\) coins. How many are there of each type of coin?",
+          "answer": "\\(3\\times10\\text{c}\\), \\(5\\times50\\text{c}\\), \\(2\\times\\$1\\)",
+          "hint": "Guess and check; the 10 coins must total 480c.",
+          "steps": [
+            {
+              "explain": "Try \\(2\\) dollar coins: \\(200\\)c, leaving \\(280\\)c in \\(8\\) coins of \\(10\\)c or \\(50\\)c.",
+              "work": ""
+            },
+            {
+              "explain": "\\(3\\times10+5\\times50=280\\) with \\(8\\) coins. Total \\(=30+250+200=480\\)c.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Extension short answer",
+            "number": 4
+          },
+          "accepted": [
+            "3 10c, 5 50c, 2 $1",
+            "3 x 10c, 5 x 50c, 2 x $1"
+          ]
+        },
+        {
+          "id": "sch-sel-tp11-x5",
+          "type": "short",
+          "stem": "Paul walked at \\(50\\text{ m per minute}\\) and then rode his bike at \\(200\\text{ m per minute}\\) for the rest of the way. If he took a total of 33 minutes to complete the whole journey of 3 km, for how long did he walk?",
+          "answer": "\\(24\\text{ minutes}\\)",
+          "hint": "Assume he rode the whole way.",
+          "steps": [
+            {
+              "explain": "All riding: \\(33\\times200=6600\\text{ m}\\), which is \\(3600\\text{ m}\\) too far.",
+              "work": ""
+            },
+            {
+              "explain": "Each minute of walking cuts \\(150\\text{ m}\\): \\(3600\\div150=24\\) minutes.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Extension short answer",
+            "number": 5
+          },
+          "accepted": [
+            "24",
+            "24 minutes",
+            "24 min"
+          ]
+        },
+        {
+          "id": "sch-sel-tp11-x6",
+          "type": "short",
+          "stem": "The area of the figure is \\(52\\text{ cm}^2\\). Find the length of \\(x\\) and \\(y\\) if all the angles are right angles.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 210\" width=\"100%\" height=\"auto\" style=\"max-width:290px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"38,170 170,170 170,115 88,115 88,137 38,137\" fill=\"#dbeafe\" fill-opacity=\".6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><text x=\"32.0\" y=\"157.5\" text-anchor=\"end\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >3 cm</text><text x=\"178.0\" y=\"146.5\" text-anchor=\"start\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >5 cm</text><text x=\"104.0\" y=\"190.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >12 cm</text><text x=\"63.0\" y=\"129.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >x</text><text x=\"129.0\" y=\"107.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >y</text></svg>"
+          },
+          "answer": "\\(x=4\\text{ cm}\\), \\(y=8\\text{ cm}\\)",
+          "hint": "Split the figure into two rectangles.",
+          "steps": [
+            {
+              "explain": "\\(x+y=12\\), and the area is \\(3x+5y=52\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(3(x+y)+2y=52\\), so \\(36+2y=52\\), \\(y=8\\) and \\(x=4\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Extension short answer",
+            "number": 6
+          },
+          "accepted": [
+            "x=4, y=8",
+            "4 and 8",
+            "4 cm, 8 cm"
+          ]
+        },
+        {
+          "id": "sch-sel-tp11-x7",
+          "type": "short",
+          "stem": "40 students sat for a maths exam and the results are recorded in the table. If the average mark is 75%, how many students received 70% and 80%?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 80\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"8\" y=\"10\" width=\"84\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"50.0\" y=\"29.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >Mark %</text><rect x=\"8\" y=\"38\" width=\"84\" height=\"30\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"50.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" font-size=\"11\">No. of</text><text x=\"50.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" font-size=\"11\">students</text><rect x=\"92\" y=\"10\" width=\"56\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"120.0\" y=\"29.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >100</text><rect x=\"92\" y=\"38\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"120.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >4</text><rect x=\"148\" y=\"10\" width=\"56\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"176.0\" y=\"29.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >90</text><rect x=\"148\" y=\"38\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"176.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >6</text><rect x=\"204\" y=\"10\" width=\"56\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"232.0\" y=\"29.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >80</text><rect x=\"204\" y=\"38\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"232.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >?</text><rect x=\"260\" y=\"10\" width=\"56\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"288.0\" y=\"29.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >70</text><rect x=\"260\" y=\"38\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"288.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >?</text><rect x=\"316\" y=\"10\" width=\"56\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"344.0\" y=\"29.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >60</text><rect x=\"316\" y=\"38\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"344.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >8</text><rect x=\"372\" y=\"10\" width=\"56\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"400.0\" y=\"29.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >50</text><rect x=\"372\" y=\"38\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"400.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" >2</text></svg>"
+          },
+          "answer": "\\(70\\%\\): 12 students, \\(80\\%\\): 8 students",
+          "hint": "Find the missing number of students and their total marks.",
+          "steps": [
+            {
+              "explain": "Total marks \\(=40\\times75=3000\\). Known marks: \\(400+540+480+100=1520\\).",
+              "work": ""
+            },
+            {
+              "explain": "The \\(70\\%\\) and \\(80\\%\\) students (\\(40-20=20\\) of them) scored \\(1480\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(12\\times70+8\\times80=840+640=1480\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Extension short answer",
+            "number": 7
+          },
+          "accepted": [
+            "12 and 8",
+            "70%: 12, 80%: 8"
+          ]
+        },
+        {
+          "id": "sch-sel-tp11-x8",
+          "type": "short",
+          "stem": "A correct answer scored 10 marks and for every incorrect answer 5 marks were subtracted. 50 questions were attempted scoring a mark of 305. How many answers were correct?",
+          "answer": "37",
+          "hint": "Assume all 50 were correct.",
+          "steps": [
+            {
+              "explain": "All correct would be \\(500\\) marks, which is \\(195\\) too many.",
+              "work": ""
+            },
+            {
+              "explain": "Each incorrect answer costs \\(15\\) marks: \\(195\\div15=13\\) incorrect, so \\(50-13=37\\) correct.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Extension short answer",
+            "number": 8
+          },
+          "accepted": [
+            "37"
+          ]
+        },
+        {
+          "id": "sch-sel-tp11-x9",
+          "type": "short",
+          "stem": "A father's age is 46, his son's 21 and his daughter's 19. In how many years will the sum of the children's ages be equal to the father's age?",
+          "answer": "\\(6\\text{ years}\\)",
+          "hint": "Guess and check.",
+          "steps": [
+            {
+              "explain": "After \\(6\\) years: father \\(52\\), son \\(27\\), daughter \\(25\\), and \\(27+25=52\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Extension short answer",
+            "number": 9
+          },
+          "accepted": [
+            "6",
+            "6 years"
+          ]
+        },
+        {
+          "id": "sch-sel-tp11-x10",
+          "type": "short",
+          "stem": "At present the sum of Grant's and his father's ages is 56. Three years ago, Grant's age was one quarter of his father's. In how many years will Grant's age be one third of his father's?",
+          "answer": "\\(2\\text{ years}\\)",
+          "hint": "Find their present ages first.",
+          "steps": [
+            {
+              "explain": "Three years ago the sum was \\(50\\), with Grant \\(1\\) part and father \\(4\\) parts: Grant \\(10\\), father \\(40\\).",
+              "work": ""
+            },
+            {
+              "explain": "Now Grant \\(=13\\), father \\(=43\\). After \\(2\\) years: \\(15\\) and \\(45\\), and \\(45\\div3=15\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Extension short answer",
+            "number": 10
+          },
+          "accepted": [
+            "2",
+            "2 years"
+          ]
+        },
+        {
+          "id": "sch-sel-tp11-x11",
+          "type": "short",
+          "stem": "If a certain whole number is subtracted from the numerator and the denominator of \\(\\dfrac{23}{44}\\), the answer is \\(\\dfrac{2}{5}\\). Find the number.",
+          "answer": "9",
+          "hint": "The difference between numerator and denominator stays the same.",
+          "steps": [
+            {
+              "explain": "The difference is always \\(44-23=21\\), and \\(\\dfrac{2}{5}\\) has difference \\(3\\), so the new fraction is \\(\\dfrac{14}{35}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(23-14=9\\).",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Scholarship Tests Year 5 & 6 Maths · Topic 11 Problem Solving Part 1",
+            "test": "Topic 11 · Extension short answer",
+            "number": 11
+          },
+          "accepted": [
+            "9"
+          ]
         }
       ]
     },
