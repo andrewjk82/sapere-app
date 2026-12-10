@@ -5761,6 +5761,357 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "hghs-y7-a3-t4-2026-tg-q1a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the pronumerals in the following diagram giving reasons.<br>(a) Find the value of \\(m\\) and give the reason.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 172\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"122.5\" y1=\"21.5\" x2=\"26.7\" y2=\"134.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"431.3\" y1=\"23.6\" x2=\"348.3\" y2=\"121.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"26.7\" y1=\"134.6\" x2=\"431.3\" y2=\"23.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"122.5\" y1=\"21.5\" x2=\"348.3\" y2=\"121.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polyline points=\"80.1,80.8 79.4,72.4 70.9,73.1\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"390.5,81.1 389.8,72.6 381.3,73.3\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M111.6,34.5 A17,17 0 0 0 138.1,28.4\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.6\"/><text x=\"129.9\" y=\"57.7\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">m</tspan>°</text><path d=\"M42.2,116.3 A24,24 0 0 1 49.8,128.3\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.6\"/><text x=\"60.4\" y=\"117.1\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">n</tspan>°</text><path d=\"M216.4,63.1 A30,30 0 0 0 214.9,83.2\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.6\"/><text x=\"197.9\" y=\"75.8\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">36°</text><path d=\"M272.7,67.3 A30,30 0 0 1 271.2,87.4\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.6\"/><text x=\"289.7\" y=\"82.7\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">36°</text><path d=\"M360.6,107.1 A19,19 0 0 0 330.9,113.9\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.6\"/><text x=\"340.2\" y=\"90.5\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">52°</text><text x=\"118.5\" y=\"13.5\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"14.7\" y=\"142.6\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"435.3\" y=\"15.6\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"350.3\" y=\"141.6\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"243.8\" y=\"99.2\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"462.0\" y=\"162.0\" text-anchor=\"end\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to Scale</text></svg>"
+          },
+          "options": [
+            "\\(m=52^\\circ\\) (corresponding angles, \\(AB\\parallel CD\\))",
+            "\\(m=36^\\circ\\) (vertically opposite angles)",
+            "\\(m=52^\\circ\\) (alternate angles, \\(AB\\parallel CD\\))",
+            "\\(m=128^\\circ\\) (co-interior angles, \\(AB\\parallel CD\\))"
+          ],
+          "answer": 2,
+          "hint": "The arrows show AB ∥ CD, and AD cuts across both lines. Look for a Z-shape: the angle m at A and the 52° angle at D are on opposite sides of the cutting line AD, between the parallel lines.",
+          "steps": [
+            {
+              "explain": "Read the diagram. The arrow marks on <span style=\"color:#2563eb;font-weight:700\">AB</span> and <span style=\"color:#2563eb;font-weight:700\">CD</span> mean these two lines are <span style=\"color:#2563eb;font-weight:700\">parallel</span>. The straight line <span style=\"color:#d97706;font-weight:700\">AD</span> crosses both of them, so it is a <span style=\"color:#d97706;font-weight:700\">transversal</span>.",
+              "work": "\\(AB\\parallel CD\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 172\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"122.5\" y1=\"21.5\" x2=\"26.7\" y2=\"134.6\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"431.3\" y1=\"23.6\" x2=\"348.3\" y2=\"121.6\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"26.7\" y1=\"134.6\" x2=\"431.3\" y2=\"23.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"122.5\" y1=\"21.5\" x2=\"348.3\" y2=\"121.6\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polyline points=\"80.1,80.8 79.4,72.4 70.9,73.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"390.5,81.1 389.8,72.6 381.3,73.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"118.5\" y=\"13.5\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"14.7\" y=\"142.6\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"435.3\" y=\"15.6\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"350.3\" y=\"141.6\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"243.8\" y=\"99.2\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"462.0\" y=\"162.0\" text-anchor=\"end\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to Scale</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the two angles that matter. The pronumeral \\(m\\) is at <span style=\"color:#dc2626;font-weight:700\">A</span>, between \\(AB\\) and \\(AD\\). The given \\(52^\\circ\\) is at <span style=\"color:#dc2626;font-weight:700\">D</span>, between \\(DC\\) and \\(DA\\). They lie on <span style=\"color:#dc2626;font-weight:700\">opposite sides</span> of the transversal \\(AD\\), between the parallel lines, which makes a Z-shape.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 172\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"122.5\" y1=\"21.5\" x2=\"26.7\" y2=\"134.6\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"431.3\" y1=\"23.6\" x2=\"348.3\" y2=\"121.6\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"26.7\" y1=\"134.6\" x2=\"431.3\" y2=\"23.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"122.5\" y1=\"21.5\" x2=\"348.3\" y2=\"121.6\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polyline points=\"80.1,80.8 79.4,72.4 70.9,73.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"390.5,81.1 389.8,72.6 381.3,73.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M122.5,21.5 L110.3,36.0 A19,19 0 0 0 139.9,29.2 Z\" fill=\"#dc2626\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M110.3,36.0 A19,19 0 0 0 139.9,29.2\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"130.1\" y=\"58.6\" text-anchor=\"middle\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">m</tspan>°</text><path d=\"M348.3,121.6 L361.9,105.5 A21,21 0 0 0 329.1,113.0 Z\" fill=\"#dc2626\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M361.9,105.5 A21,21 0 0 0 329.1,113.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"339.8\" y=\"88.5\" text-anchor=\"middle\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">52°</text><text x=\"118.5\" y=\"13.5\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"14.7\" y=\"142.6\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"435.3\" y=\"15.6\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"350.3\" y=\"141.6\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"243.8\" y=\"99.2\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"462.0\" y=\"162.0\" text-anchor=\"end\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to Scale</text></svg>"
+              }
+            },
+            {
+              "explain": "Use the rule: when two lines are parallel, <span style=\"color:#dc2626;font-weight:700\">alternate angles are equal</span> (Z-shape).",
+              "work": "\\(\\angle BAD=\\angle ADC\\)"
+            },
+            {
+              "explain": "Substitute the given angle.",
+              "work": "\\(m=52^\\circ\\) (alternate angles, \\(AB\\parallel CD\\))"
+            },
+            {
+              "explain": "Why not the others? \"Corresponding\" angles sit in the same position (F-shape) at the two parallel lines, but \\(m\\) and \\(52^\\circ\\) form a Z-shape. \\(36^\\circ\\) is the angle at \\(X\\), not \\(m\\). \\(128^\\circ=180^\\circ-52^\\circ\\) is only used for co-interior (C-shape) angles.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hornsby Girls High School Year 7 Mathematics Assessment 3 Term 4 2026",
+            "school": "Hornsby Girls High School",
+            "year": 2026,
+            "page": 2,
+            "question": 1,
+            "section": "Part A: Triangle Geometry",
+            "marks": 2,
+            "origin": "teacher",
+            "part": "a"
+          },
+          "keyPoints": [
+            {
+              "text": "giving reasons",
+              "note": "Every answer needs a geometry reason, such as alternate angles, vertically opposite angles or the angle sum of a triangle."
+            }
+          ]
+        },
+        {
+          "id": "hghs-y7-a3-t4-2026-tg-q1b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the pronumerals in the following diagram giving reasons.<br>(b) Find the value of \\(n\\) and give the reason.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 172\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"122.5\" y1=\"21.5\" x2=\"26.7\" y2=\"134.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"431.3\" y1=\"23.6\" x2=\"348.3\" y2=\"121.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"26.7\" y1=\"134.6\" x2=\"431.3\" y2=\"23.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"122.5\" y1=\"21.5\" x2=\"348.3\" y2=\"121.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polyline points=\"80.1,80.8 79.4,72.4 70.9,73.1\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"390.5,81.1 389.8,72.6 381.3,73.3\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M111.6,34.5 A17,17 0 0 0 138.1,28.4\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.6\"/><text x=\"129.9\" y=\"57.7\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">m</tspan>°</text><path d=\"M42.2,116.3 A24,24 0 0 1 49.8,128.3\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.6\"/><text x=\"60.4\" y=\"117.1\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">n</tspan>°</text><path d=\"M216.4,63.1 A30,30 0 0 0 214.9,83.2\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.6\"/><text x=\"197.9\" y=\"75.8\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">36°</text><path d=\"M272.7,67.3 A30,30 0 0 1 271.2,87.4\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.6\"/><text x=\"289.7\" y=\"82.7\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">36°</text><path d=\"M360.6,107.1 A19,19 0 0 0 330.9,113.9\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.6\"/><text x=\"340.2\" y=\"90.5\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">52°</text><text x=\"118.5\" y=\"13.5\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"14.7\" y=\"142.6\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"435.3\" y=\"15.6\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"350.3\" y=\"141.6\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"243.8\" y=\"99.2\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"462.0\" y=\"162.0\" text-anchor=\"end\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to Scale</text></svg>"
+          },
+          "options": [
+            "\\(n=52^\\circ\\) (alternate angles, \\(AB\\parallel CD\\))",
+            "\\(n=128^\\circ\\) (angles on a straight line)",
+            "\\(n=36^\\circ\\) (vertically opposite angles)",
+            "\\(n=92^\\circ\\) (angle sum of \\(\\triangle ABX\\), with \\(\\angle AXB=36^\\circ\\) vertically opposite)"
+          ],
+          "answer": 3,
+          "hint": "n is an angle of triangle ABX. First find the angle at X inside this triangle (look at the 36° on the other side of X), then use part (a) for the angle at A.",
+          "steps": [
+            {
+              "explain": "Find the angle at \\(X\\) inside \\(\\triangle ABX\\). The lines \\(AD\\) and \\(BC\\) cross at \\(X\\), and the two <span style=\"color:#16a34a;font-weight:700\">36°</span> angles are <span style=\"color:#16a34a;font-weight:700\">vertically opposite</span>, so they are equal. Hence \\(\\angle AXB=36^\\circ\\).",
+              "work": "\\(\\angle AXB=\\angle CXD=36^\\circ\\) (vertically opposite angles)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 172\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"122.5\" y1=\"21.5\" x2=\"26.7\" y2=\"134.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"431.3\" y1=\"23.6\" x2=\"348.3\" y2=\"121.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"26.7\" y1=\"134.6\" x2=\"431.3\" y2=\"23.6\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"122.5\" y1=\"21.5\" x2=\"348.3\" y2=\"121.6\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polyline points=\"80.1,80.8 79.4,72.4 70.9,73.1\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"390.5,81.1 389.8,72.6 381.3,73.3\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M243.8,75.2 L216.4,63.1 A30,30 0 0 0 214.9,83.2 Z\" fill=\"#16a34a\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M216.4,63.1 A30,30 0 0 0 214.9,83.2\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><text x=\"196.9\" y=\"75.7\" text-anchor=\"middle\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">36°</text><path d=\"M243.8,75.2 L272.7,67.3 A30,30 0 0 1 271.2,87.4 Z\" fill=\"#16a34a\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M272.7,67.3 A30,30 0 0 1 271.2,87.4\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><text x=\"290.7\" y=\"82.7\" text-anchor=\"middle\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">36°</text><text x=\"118.5\" y=\"13.5\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"14.7\" y=\"142.6\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"435.3\" y=\"15.6\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"350.3\" y=\"141.6\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"243.8\" y=\"99.2\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"462.0\" y=\"162.0\" text-anchor=\"end\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to Scale</text></svg>"
+              }
+            },
+            {
+              "explain": "Collect the three angles of the triangle <span style=\"color:#16a34a;font-weight:700\">ABX</span>. From part (a), \\(\\angle BAX=m=52^\\circ\\) <span style=\"color:#dc2626;font-weight:700\">(red)</span>. The angle at \\(X\\) is <span style=\"color:#16a34a;font-weight:700\">36°</span> and the angle at \\(B\\) is <span style=\"color:#7c3aed;font-weight:700\">n</span>.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 172\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"122.5,21.5 26.7,134.6 243.8,75.2\" fill=\"#16a34a\" fill-opacity=\"0.12\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"122.5\" y1=\"21.5\" x2=\"26.7\" y2=\"134.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"431.3\" y1=\"23.6\" x2=\"348.3\" y2=\"121.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"26.7\" y1=\"134.6\" x2=\"431.3\" y2=\"23.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"122.5\" y1=\"21.5\" x2=\"348.3\" y2=\"121.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polyline points=\"80.1,80.8 79.4,72.4 70.9,73.1\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"390.5,81.1 389.8,72.6 381.3,73.3\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M122.5,21.5 L110.3,36.0 A19,19 0 0 0 139.9,29.2 Z\" fill=\"#dc2626\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M110.3,36.0 A19,19 0 0 0 139.9,29.2\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"130.6\" y=\"60.6\" text-anchor=\"middle\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">52°</text><path d=\"M243.8,75.2 L216.4,63.1 A30,30 0 0 0 214.9,83.2 Z\" fill=\"#16a34a\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M216.4,63.1 A30,30 0 0 0 214.9,83.2\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><text x=\"196.9\" y=\"75.7\" text-anchor=\"middle\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">36°</text><path d=\"M26.7,134.6 L43.5,114.8 A26,26 0 0 1 51.7,127.7 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M43.5,114.8 A26,26 0 0 1 51.7,127.7\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.4\"/><text x=\"62.1\" y=\"116.0\" text-anchor=\"middle\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">n</tspan>°</text><text x=\"118.5\" y=\"13.5\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"14.7\" y=\"142.6\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"435.3\" y=\"15.6\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"350.3\" y=\"141.6\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"243.8\" y=\"99.2\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"462.0\" y=\"162.0\" text-anchor=\"end\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to Scale</text></svg>"
+              }
+            },
+            {
+              "explain": "The angles of a triangle add up to \\(180^\\circ\\).",
+              "work": "\\(n+52^\\circ+36^\\circ=180^\\circ\\)"
+            },
+            {
+              "explain": "Add the two known angles.",
+              "work": "\\(52^\\circ+36^\\circ=88^\\circ\\)"
+            },
+            {
+              "explain": "Subtract from \\(180^\\circ\\).",
+              "work": "\\(n=180^\\circ-88^\\circ=92^\\circ\\) (angle sum of a triangle)"
+            },
+            {
+              "explain": "Why not the others? \\(52^\\circ\\) is the angle \\(m\\) at \\(A\\), not \\(n\\). \\(128^\\circ=180^\\circ-52^\\circ\\) forgets the \\(36^\\circ\\) angle at \\(X\\). \\(36^\\circ\\) is the angle at \\(X\\), not at \\(B\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hornsby Girls High School Year 7 Mathematics Assessment 3 Term 4 2026",
+            "school": "Hornsby Girls High School",
+            "year": 2026,
+            "page": 2,
+            "question": 1,
+            "section": "Part A: Triangle Geometry",
+            "marks": 2,
+            "origin": "teacher",
+            "part": "b"
+          },
+          "keyPoints": [
+            {
+              "text": "giving reasons",
+              "note": "Name the rule you use for each step: vertically opposite angles, then the angle sum of a triangle."
+            }
+          ]
+        },
+        {
+          "id": "hghs-y7-a3-t4-2026-tg-q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the value of the pronumeral in the following diagram giving reason(s).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 172\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"14.0\" y1=\"122.0\" x2=\"300.0\" y2=\"30.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"78.3\" x2=\"250.0\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"30.0\" x2=\"250.0\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M129.1,85.0 A22,22 0 0 0 167.9,91.1\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.6\"/><text x=\"143.8\" y=\"121.8\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">x</tspan>°</text><path d=\"M275.2,38.0 A26,26 0 0 0 290.0,54.0\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.6\"/><text x=\"266.9\" y=\"64.5\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><path d=\"M228.9,134.8 A26,26 0 0 1 260.0,126.0\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.6\"/><text x=\"238.0\" y=\"111.7\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">80°</text><text x=\"8.0\" y=\"126.0\" text-anchor=\"end\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"148.0\" y=\"69.3\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"306.0\" y=\"26.0\" text-anchor=\"start\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"252.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"8.0\" y=\"16.0\" text-anchor=\"start\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to Scale</text></svg>"
+          },
+          "options": [
+            "\\(x=40^\\circ\\) (angle sum of a triangle)",
+            "\\(x=100^\\circ\\) (angles on a straight line)",
+            "\\(x=20^\\circ\\) (difference of \\(80^\\circ\\) and \\(60^\\circ\\))",
+            "\\(x=140^\\circ\\) (exterior angle of \\(\\triangle CBD\\))"
+          ],
+          "answer": 3,
+          "hint": "A, B and C are on one straight line, so x is outside the triangle CBD. Which two angles of the triangle are NOT next to x? The exterior angle equals their sum.",
+          "steps": [
+            {
+              "explain": "Read the diagram. \\(A\\), \\(B\\) and \\(C\\) lie on one <span style=\"color:#2563eb;font-weight:700\">straight line</span>. The triangle is <span style=\"color:#d97706;font-weight:700\">CBD</span>, with \\(\\angle BCD=60^\\circ\\) and \\(\\angle BDC=80^\\circ\\). The angle \\(x\\) is outside the triangle at \\(B\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 172\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"150.0,78.3 300.0,30.0 250.0,150.0\" fill=\"#d97706\" fill-opacity=\"0.15\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"14.0\" y1=\"122.0\" x2=\"300.0\" y2=\"30.0\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"78.3\" x2=\"250.0\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"30.0\" x2=\"250.0\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M300.0,30.0 L275.2,38.0 A26,26 0 0 0 290.0,54.0 Z\" fill=\"#dc2626\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M275.2,38.0 A26,26 0 0 0 290.0,54.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"266.9\" y=\"64.5\" text-anchor=\"middle\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><path d=\"M250.0,150.0 L228.9,134.8 A26,26 0 0 1 260.0,126.0 Z\" fill=\"#dc2626\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M228.9,134.8 A26,26 0 0 1 260.0,126.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"238.0\" y=\"111.7\" text-anchor=\"middle\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">80°</text><path d=\"M150.0,78.3 L129.1,85.0 A22,22 0 0 0 167.9,91.1 Z\" fill=\"#16a34a\" fill-opacity=\"0.45\" stroke=\"none\"/><path d=\"M129.1,85.0 A22,22 0 0 0 167.9,91.1\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><text x=\"143.8\" y=\"121.8\" text-anchor=\"middle\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">x</tspan>°</text><text x=\"8.0\" y=\"126.0\" text-anchor=\"end\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"148.0\" y=\"69.3\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"306.0\" y=\"26.0\" text-anchor=\"start\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"252.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"8.0\" y=\"16.0\" text-anchor=\"start\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to Scale</text></svg>"
+              }
+            },
+            {
+              "explain": "Method 1: first find the angle inside the triangle at \\(B\\), using the <span style=\"color:#7c3aed;font-weight:700\">angle sum</span> of \\(\\triangle CBD\\).",
+              "work": "\\(\\angle CBD=180^\\circ-60^\\circ-80^\\circ=40^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 172\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"150.0,78.3 300.0,30.0 250.0,150.0\" fill=\"#d97706\" fill-opacity=\"0.15\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"14.0\" y1=\"122.0\" x2=\"300.0\" y2=\"30.0\" stroke=\"#475569\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"78.3\" x2=\"250.0\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"30.0\" x2=\"250.0\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M150.0,78.3 L170.9,71.5 A22,22 0 0 1 167.9,91.1 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M170.9,71.5 A22,22 0 0 1 167.9,91.1\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.4\"/><text x=\"185.6\" y=\"87.8\" text-anchor=\"middle\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40°</text><path d=\"M150.0,78.3 L125.2,86.2 A26,26 0 0 0 171.1,93.4 Z\" fill=\"#16a34a\" fill-opacity=\"0.45\" stroke=\"none\"/><path d=\"M125.2,86.2 A26,26 0 0 0 171.1,93.4\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><text x=\"143.2\" y=\"125.7\" text-anchor=\"middle\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">x</tspan>°</text><text x=\"8.0\" y=\"126.0\" text-anchor=\"end\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"148.0\" y=\"69.3\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"306.0\" y=\"26.0\" text-anchor=\"start\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"252.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"8.0\" y=\"16.0\" text-anchor=\"start\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to Scale</text></svg>"
+              }
+            },
+            {
+              "explain": "The angles \\(x\\) and \\(\\angle CBD\\) are next to each other on the straight line \\(ABC\\), so they add up to \\(180^\\circ\\) (angles on a straight line).",
+              "work": "\\(x=180^\\circ-40^\\circ=140^\\circ\\)"
+            },
+            {
+              "explain": "Method 2 (shortcut): the <span style=\"color:#16a34a;font-weight:700\">exterior angle</span> of a triangle equals the sum of the two <span style=\"color:#dc2626;font-weight:700\">opposite interior angles</span>. Here those are \\(60^\\circ\\) and \\(80^\\circ\\).",
+              "work": "\\(x=60^\\circ+80^\\circ=140^\\circ\\) (exterior angle of \\(\\triangle CBD\\))",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 172\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"150.0,78.3 300.0,30.0 250.0,150.0\" fill=\"#d97706\" fill-opacity=\"0.15\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"14.0\" y1=\"122.0\" x2=\"300.0\" y2=\"30.0\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"78.3\" x2=\"250.0\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"30.0\" x2=\"250.0\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M300.0,30.0 L275.2,38.0 A26,26 0 0 0 290.0,54.0 Z\" fill=\"#dc2626\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M275.2,38.0 A26,26 0 0 0 290.0,54.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"266.9\" y=\"64.5\" text-anchor=\"middle\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><path d=\"M250.0,150.0 L228.9,134.8 A26,26 0 0 1 260.0,126.0 Z\" fill=\"#dc2626\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M228.9,134.8 A26,26 0 0 1 260.0,126.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"238.0\" y=\"111.7\" text-anchor=\"middle\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">80°</text><path d=\"M150.0,78.3 L129.1,85.0 A22,22 0 0 0 167.9,91.1 Z\" fill=\"#16a34a\" fill-opacity=\"0.45\" stroke=\"none\"/><path d=\"M129.1,85.0 A22,22 0 0 0 167.9,91.1\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><text x=\"143.8\" y=\"121.8\" text-anchor=\"middle\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">x</tspan>°</text><text x=\"8.0\" y=\"126.0\" text-anchor=\"end\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"148.0\" y=\"69.3\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"306.0\" y=\"26.0\" text-anchor=\"start\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"252.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"8.0\" y=\"16.0\" text-anchor=\"start\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to Scale</text></svg>"
+              }
+            },
+            {
+              "explain": "Both methods agree, so we can be confident.",
+              "work": "\\(x=140^\\circ\\)"
+            },
+            {
+              "explain": "Why not the others? \\(40^\\circ\\) is the angle inside the triangle at \\(B\\), not the outside angle \\(x\\). \\(100^\\circ=180^\\circ-80^\\circ\\) wrongly uses the angle at \\(D\\) with a straight line. \\(20^\\circ=80^\\circ-60^\\circ\\) subtracts the two angles instead of adding them.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hornsby Girls High School Year 7 Mathematics Assessment 3 Term 4 2026",
+            "school": "Hornsby Girls High School",
+            "year": 2026,
+            "page": 2,
+            "question": 2,
+            "section": "Part A: Triangle Geometry",
+            "marks": 2,
+            "origin": "teacher"
+          },
+          "keyPoints": [
+            {
+              "text": "giving reason(s)",
+              "note": "The reason here is the exterior angle of a triangle, or the angle sum plus angles on a straight line."
+            }
+          ]
+        },
+        {
+          "id": "hghs-y7-a3-t4-2026-tg-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "List all possible types of the triangle below",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 172\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"24.0,28.0 210.0,26.0 24.0,138.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"24.0,28.0 34.0,27.9 34.0,37.9 24.0,38.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"115.1\" y1=\"34.0\" x2=\"114.9\" y2=\"20.0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"119.1\" y1=\"34.0\" x2=\"118.9\" y2=\"20.0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"17.0\" y1=\"83.0\" x2=\"31.0\" y2=\"83.0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"116.8\" y1=\"73.9\" x2=\"124.0\" y2=\"85.9\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"113.4\" y1=\"76.0\" x2=\"120.6\" y2=\"88.0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"78.1\" x2=\"117.2\" y2=\"90.1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"200.0\" y=\"165.0\" text-anchor=\"end\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to Scale</text></svg>"
+          },
+          "options": [
+            "Isosceles and right-angled",
+            "Right-angled only",
+            "Scalene and right-angled",
+            "Scalene and obtuse-angled"
+          ],
+          "answer": 2,
+          "hint": "Count the tick marks on each side: sides with the same number of ticks are equal. Then look for a square corner (right angle).",
+          "steps": [
+            {
+              "explain": "Look at the <span style=\"color:#d97706;font-weight:700\">square corner</span> in the top-left. It marks a <span style=\"color:#d97706;font-weight:700\">right angle (90°)</span>, so the triangle is <span style=\"color:#d97706;font-weight:700\">right-angled</span>.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 175\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"24.0,28.0 210.0,26.0 24.0,138.0\" fill=\"#e2e8f0\" fill-opacity=\"0.35\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"24.0\" y1=\"28.0\" x2=\"210.0\" y2=\"26.0\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"24.0\" y1=\"28.0\" x2=\"24.0\" y2=\"138.0\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"26.0\" x2=\"24.0\" y2=\"138.0\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"24.0,28.0 35.0,27.9 35.0,38.9 24.0,39.0\" fill=\"#d97706\" fill-opacity=\"0.35\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"115.1\" y1=\"34.0\" x2=\"114.9\" y2=\"20.0\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"119.1\" y1=\"34.0\" x2=\"118.9\" y2=\"20.0\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"17.0\" y1=\"83.0\" x2=\"31.0\" y2=\"83.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"116.8\" y1=\"73.9\" x2=\"124.0\" y2=\"85.9\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"113.4\" y1=\"76.0\" x2=\"120.6\" y2=\"88.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"78.1\" x2=\"117.2\" y2=\"90.1\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"117.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 ticks</text><text x=\"42.0\" y=\"90.0\" text-anchor=\"start\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 tick</text><text x=\"150.0\" y=\"98.0\" text-anchor=\"start\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 ticks</text><text x=\"40.0\" y=\"50.0\" text-anchor=\"start\" fill=\"#d97706\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">90°</text></svg>"
+              }
+            },
+            {
+              "explain": "Compare the sides using the tick marks. The top side has <span style=\"color:#16a34a;font-weight:700\">2 ticks</span>, the left side has <span style=\"color:#2563eb;font-weight:700\">1 tick</span> and the sloping side has <span style=\"color:#dc2626;font-weight:700\">3 ticks</span>.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 175\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"24.0,28.0 210.0,26.0 24.0,138.0\" fill=\"#e2e8f0\" fill-opacity=\"0.35\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"24.0\" y1=\"28.0\" x2=\"210.0\" y2=\"26.0\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"24.0\" y1=\"28.0\" x2=\"24.0\" y2=\"138.0\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"26.0\" x2=\"24.0\" y2=\"138.0\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"24.0,28.0 35.0,27.9 35.0,38.9 24.0,39.0\" fill=\"#d97706\" fill-opacity=\"0.35\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"115.1\" y1=\"34.0\" x2=\"114.9\" y2=\"20.0\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"119.1\" y1=\"34.0\" x2=\"118.9\" y2=\"20.0\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"17.0\" y1=\"83.0\" x2=\"31.0\" y2=\"83.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"116.8\" y1=\"73.9\" x2=\"124.0\" y2=\"85.9\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"113.4\" y1=\"76.0\" x2=\"120.6\" y2=\"88.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"78.1\" x2=\"117.2\" y2=\"90.1\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"117.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 ticks</text><text x=\"42.0\" y=\"90.0\" text-anchor=\"start\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 tick</text><text x=\"150.0\" y=\"98.0\" text-anchor=\"start\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 ticks</text><text x=\"40.0\" y=\"50.0\" text-anchor=\"start\" fill=\"#d97706\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">90°</text></svg>"
+              }
+            },
+            {
+              "explain": "Sides with the same number of ticks are equal in length. All three sides have a different number of ticks, so <span style=\"color:#dc2626;font-weight:700\">no two sides are equal</span>. A triangle with no equal sides is <span style=\"color:#dc2626;font-weight:700\">scalene</span>.",
+              "work": ""
+            },
+            {
+              "explain": "A triangle with a right angle cannot also be obtuse, so the only types that fit are scalene and right-angled.",
+              "work": "\\(\\text{scalene},\\;\\text{right-angled}\\)"
+            },
+            {
+              "explain": "Why not the others? \"Isosceles\" needs two equal sides, but the tick marks are all different. \"Right-angled only\" misses that the triangle is also scalene, and the question says to list ALL types. A right-angled triangle can never be obtuse.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Hornsby Girls High School Year 7 Mathematics Assessment 3 Term 4 2026",
+            "school": "Hornsby Girls High School",
+            "year": 2026,
+            "page": 2,
+            "question": 3,
+            "section": "Part A: Triangle Geometry",
+            "marks": 2,
+            "origin": "teacher"
+          },
+          "keyPoints": [
+            {
+              "text": "all possible types",
+              "note": "List every description that is true: one for the sides and one for the angles."
+            }
+          ]
+        },
+        {
+          "id": "hghs-y7-a3-t4-2026-tg-b",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Consider the following diagram.<br>Using the diagram above, <b>prove</b> the angle sum of a triangle is \\(180^\\circ\\). (That is: \\(a^\\circ+b^\\circ+c^\\circ=180^\\circ\\))",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 290\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"50.0,172.0 148.0,29.0 202.0,205.0\" fill=\"none\" fill-opacity=\"0.0\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"50.0\" y1=\"172.0\" x2=\"148.0\" y2=\"29.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"148.0\" y1=\"29.0\" x2=\"202.0\" y2=\"205.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"172.0\" x2=\"202.0\" y2=\"205.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"202.0\" y1=\"205.0\" x2=\"280.4\" y2=\"90.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polyline points=\"90.8,123.1 89.2,114.8 80.9,116.4\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"242.8,156.1 241.2,147.8 232.9,149.4\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M63.6,152.2 A24,24 0 0 1 73.5,177.1\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.6\"/><text x=\"87.2\" y=\"161.2\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">a</tspan>°</text><path d=\"M134.4,48.8 A24,24 0 0 0 155.0,51.9\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.6\"/><text x=\"142.0\" y=\"72.5\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">b</tspan>°</text><path d=\"M180.5,200.3 A22,22 0 0 1 195.5,184.0\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.6\"/><text x=\"174.0\" y=\"183.3\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">c</tspan>°</text><text x=\"42.0\" y=\"178.0\" text-anchor=\"end\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"148.0\" y=\"19.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"218.0\" y=\"219.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"290.4\" y=\"86.6\" text-anchor=\"start\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+          },
+          "answer": "Extend DC to E. \\(\\angle BCD=b^\\circ\\) (alternate angles, \\(AB\\parallel CD\\)). \\(\\angle ACE=a^\\circ\\) (alternate angles, \\(AB\\parallel ED\\)). E, C, D are on a straight line, so \\(\\angle ACE+\\angle ACB+\\angle BCD=180^\\circ\\) (angles on a straight line). Hence \\(a^\\circ+c^\\circ+b^\\circ=180^\\circ\\), that is \\(a^\\circ+b^\\circ+c^\\circ=180^\\circ\\).",
+          "hint": "Use the parallel lines (arrows). Extend one of the parallel lines through C. Then look for two pairs of alternate angles that \"carry\" a and b to the point C, where three angles sit on a straight line.",
+          "steps": [
+            {
+              "explain": "State what we know and what we want. From the arrows, <span style=\"color:#2563eb;font-weight:700\">\\(AB\\parallel CD\\)</span>. We want to show \\(a+b+c=180^\\circ\\), where \\(a\\), \\(b\\), \\(c\\) are the three angles of \\(\\triangle ABC\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 290\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"50.0,172.0 148.0,29.0 202.0,205.0\" fill=\"none\" fill-opacity=\"0.0\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"50.0\" y1=\"172.0\" x2=\"148.0\" y2=\"29.0\" stroke=\"#475569\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><line x1=\"148.0\" y1=\"29.0\" x2=\"202.0\" y2=\"205.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"172.0\" x2=\"202.0\" y2=\"205.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"202.0\" y1=\"205.0\" x2=\"280.4\" y2=\"90.6\" stroke=\"#2563eb\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polyline points=\"90.8,123.1 89.2,114.8 80.9,116.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"242.8,156.1 241.2,147.8 232.9,149.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M63.6,152.2 A24,24 0 0 1 73.5,177.1\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.6\"/><text x=\"87.2\" y=\"161.2\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">a</tspan>°</text><path d=\"M134.4,48.8 A24,24 0 0 0 155.0,51.9\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.6\"/><text x=\"142.0\" y=\"72.5\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">b</tspan>°</text><path d=\"M180.5,200.3 A22,22 0 0 1 195.5,184.0\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.6\"/><text x=\"174.0\" y=\"183.3\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">c</tspan>°</text><text x=\"42.0\" y=\"178.0\" text-anchor=\"end\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"148.0\" y=\"19.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"218.0\" y=\"219.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"290.4\" y=\"86.6\" text-anchor=\"start\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "Move angle <span style=\"color:#dc2626;font-weight:700\">b</span> to point \\(C\\). The line \\(BC\\) crosses the parallel lines \\(AB\\) and \\(CD\\), so \\(\\angle ABC\\) and \\(\\angle BCD\\) are <span style=\"color:#dc2626;font-weight:700\">alternate angles</span>.",
+              "work": "\\(\\angle BCD=b^\\circ\\) (alternate angles, \\(AB\\parallel CD\\))",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 290\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"50.0,172.0 148.0,29.0 202.0,205.0\" fill=\"none\" fill-opacity=\"0.0\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"50.0\" y1=\"172.0\" x2=\"148.0\" y2=\"29.0\" stroke=\"#2563eb\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><line x1=\"148.0\" y1=\"29.0\" x2=\"202.0\" y2=\"205.0\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"172.0\" x2=\"202.0\" y2=\"205.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"202.0\" y1=\"205.0\" x2=\"280.4\" y2=\"90.6\" stroke=\"#2563eb\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polyline points=\"90.8,123.1 89.2,114.8 80.9,116.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"242.8,156.1 241.2,147.8 232.9,149.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M148.0,29.0 L133.3,50.4 A26,26 0 0 0 155.6,53.9 Z\" fill=\"#dc2626\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M133.3,50.4 A26,26 0 0 0 155.6,53.9\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"141.4\" y=\"76.5\" text-anchor=\"middle\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">b</tspan>°</text><path d=\"M202.0,205.0 L193.8,178.2 A28,28 0 0 1 217.8,181.9 Z\" fill=\"#dc2626\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M193.8,178.2 A28,28 0 0 1 217.8,181.9\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"208.9\" y=\"163.5\" text-anchor=\"middle\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">b</tspan>°</text><text x=\"42.0\" y=\"178.0\" text-anchor=\"end\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"148.0\" y=\"19.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"218.0\" y=\"219.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"290.4\" y=\"86.6\" text-anchor=\"start\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "Construction: extend the line \\(DC\\) past \\(C\\) to a new point \\(E\\). Now \\(E\\), \\(C\\), \\(D\\) are on one straight line, and \\(ED\\) is still parallel to \\(AB\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 290\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"202.0\" y1=\"205.0\" x2=\"157.9\" y2=\"269.4\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polygon points=\"50.0,172.0 148.0,29.0 202.0,205.0\" fill=\"none\" fill-opacity=\"0.0\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"50.0\" y1=\"172.0\" x2=\"148.0\" y2=\"29.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"148.0\" y1=\"29.0\" x2=\"202.0\" y2=\"205.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"172.0\" x2=\"202.0\" y2=\"205.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"202.0\" y1=\"205.0\" x2=\"280.4\" y2=\"90.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polyline points=\"90.8,123.1 89.2,114.8 80.9,116.4\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"242.8,156.1 241.2,147.8 232.9,149.4\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M63.6,152.2 A24,24 0 0 1 73.5,177.1\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.6\"/><text x=\"87.2\" y=\"161.2\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">a</tspan>°</text><path d=\"M134.4,48.8 A24,24 0 0 0 155.0,51.9\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.6\"/><text x=\"142.0\" y=\"72.5\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">b</tspan>°</text><path d=\"M180.5,200.3 A22,22 0 0 1 195.5,184.0\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.6\"/><text x=\"174.0\" y=\"183.3\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">c</tspan>°</text><text x=\"151.9\" y=\"283.4\" text-anchor=\"end\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"42.0\" y=\"178.0\" text-anchor=\"end\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"148.0\" y=\"19.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"218.0\" y=\"219.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"290.4\" y=\"86.6\" text-anchor=\"start\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "Move angle <span style=\"color:#7c3aed;font-weight:700\">a</span> to point \\(C\\). The line \\(AC\\) crosses the parallel lines \\(AB\\) and \\(ED\\), so \\(\\angle BAC\\) and \\(\\angle ACE\\) are <span style=\"color:#7c3aed;font-weight:700\">alternate angles</span>.",
+              "work": "\\(\\angle ACE=a^\\circ\\) (alternate angles, \\(AB\\parallel ED\\))",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 290\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"202.0\" y1=\"205.0\" x2=\"157.9\" y2=\"269.4\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polygon points=\"50.0,172.0 148.0,29.0 202.0,205.0\" fill=\"none\" fill-opacity=\"0.0\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"50.0\" y1=\"172.0\" x2=\"148.0\" y2=\"29.0\" stroke=\"#2563eb\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><line x1=\"148.0\" y1=\"29.0\" x2=\"202.0\" y2=\"205.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"172.0\" x2=\"202.0\" y2=\"205.0\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"202.0\" y1=\"205.0\" x2=\"280.4\" y2=\"90.6\" stroke=\"#2563eb\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polyline points=\"90.8,123.1 89.2,114.8 80.9,116.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"242.8,156.1 241.2,147.8 232.9,149.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M50.0,172.0 L64.7,150.6 A26,26 0 0 1 75.4,177.5 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M64.7,150.6 A26,26 0 0 1 75.4,177.5\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.4\"/><text x=\"90.9\" y=\"159.8\" text-anchor=\"middle\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">a</tspan>°</text><path d=\"M202.0,205.0 L178.5,199.9 A24,24 0 0 0 188.4,224.8 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M178.5,199.9 A24,24 0 0 0 188.4,224.8\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.4\"/><text x=\"163.0\" y=\"224.5\" text-anchor=\"middle\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">a</tspan>°</text><text x=\"151.9\" y=\"283.4\" text-anchor=\"end\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"42.0\" y=\"178.0\" text-anchor=\"end\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"148.0\" y=\"19.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"218.0\" y=\"219.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"290.4\" y=\"86.6\" text-anchor=\"start\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "At \\(C\\), the three angles <span style=\"color:#7c3aed;font-weight:700\">a</span>, <span style=\"color:#16a34a;font-weight:700\">c</span> and <span style=\"color:#dc2626;font-weight:700\">b</span> sit side by side along the straight line \\(EC D\\), so they add up to \\(180^\\circ\\) (angles on a straight line).",
+              "work": "\\(a^\\circ+c^\\circ+b^\\circ=180^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 290\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"202.0\" y1=\"205.0\" x2=\"157.9\" y2=\"269.4\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polygon points=\"50.0,172.0 148.0,29.0 202.0,205.0\" fill=\"#16a34a\" fill-opacity=\"0.0\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"50.0\" y1=\"172.0\" x2=\"148.0\" y2=\"29.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"148.0\" y1=\"29.0\" x2=\"202.0\" y2=\"205.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"172.0\" x2=\"202.0\" y2=\"205.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"202.0\" y1=\"205.0\" x2=\"280.4\" y2=\"90.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polyline points=\"90.8,123.1 89.2,114.8 80.9,116.4\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"242.8,156.1 241.2,147.8 232.9,149.4\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M202.0,205.0 L188.4,224.8 A24,24 0 0 1 178.5,199.9 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M188.4,224.8 A24,24 0 0 1 178.5,199.9\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.4\"/><text x=\"163.0\" y=\"224.5\" text-anchor=\"middle\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">a</tspan>°</text><path d=\"M202.0,205.0 L178.5,199.9 A24,24 0 0 1 195.0,182.1 Z\" fill=\"#16a34a\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M178.5,199.9 A24,24 0 0 1 195.0,182.1\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><text x=\"160.8\" y=\"171.1\" text-anchor=\"middle\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">c</tspan>°</text><path d=\"M202.0,205.0 L193.8,178.2 A28,28 0 0 1 217.8,181.9 Z\" fill=\"#dc2626\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M193.8,178.2 A28,28 0 0 1 217.8,181.9\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"208.9\" y=\"163.5\" text-anchor=\"middle\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"><tspan font-style=\"italic\">b</tspan>°</text><text x=\"151.9\" y=\"283.4\" text-anchor=\"end\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"42.0\" y=\"178.0\" text-anchor=\"end\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"148.0\" y=\"19.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"218.0\" y=\"219.0\" text-anchor=\"middle\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"290.4\" y=\"86.6\" text-anchor=\"start\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "Rearrange to finish the proof.",
+              "work": "\\(a^\\circ+b^\\circ+c^\\circ=180^\\circ\\) (angles on a straight line), so the angle sum of a triangle is \\(180^\\circ\\). \\(\\blacksquare\\)"
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 3,
+          "meta": {
+            "source": "Hornsby Girls High School Year 7 Mathematics Assessment 3 Term 4 2026",
+            "school": "Hornsby Girls High School",
+            "year": 2026,
+            "page": 9,
+            "question": 1,
+            "section": "Part B: Triangle Geometry",
+            "marks": 3,
+            "origin": "teacher"
+          },
+          "keyPoints": [
+            {
+              "text": "prove",
+              "note": "Give a reason for every step: alternate angles (parallel lines) and angles on a straight line."
+            }
+          ]
         }
       ]
     },

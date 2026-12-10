@@ -6427,6 +6427,491 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "hghs-y7-a3-t4-2026-pc-q1a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "(a) Find \\(37.5\\%\\) of \\(\\$425\\), to the nearest cent.",
+          "options": [
+            "\\(\\$15.94\\)",
+            "\\(\\$159.38\\)",
+            "\\(\\$265.63\\)",
+            "\\(\\$1133.33\\)"
+          ],
+          "answer": 1,
+          "hint": "\"Of\" means multiply. Change 37.5% into a decimal by dividing by 100, then multiply by 425. Round the money to 2 decimal places (cents).",
+          "steps": [
+            {
+              "explain": "\"Find a percentage <span style=\"color:#2563eb;font-weight:700\">of</span> an amount\" means <span style=\"color:#2563eb;font-weight:700\">multiply</span> the amount by the percentage written as a decimal.",
+              "work": "\\(37.5\\%\\text{ of }\\$425\\)"
+            },
+            {
+              "explain": "Change the percentage to a decimal by dividing by \\(100\\) (move the decimal point 2 places left).",
+              "work": "\\(37.5\\%=37.5\\div100=0.375\\)"
+            },
+            {
+              "explain": "Multiply by the amount.",
+              "work": "\\(0.375\\times425=159.375\\)"
+            },
+            {
+              "explain": "Round to the nearest cent (2 decimal places). The third decimal digit is \\(5\\), so we round the second digit up.",
+              "work": "\\(\\$159.375\\approx\\$159.38\\)"
+            },
+            {
+              "explain": "Why not the others? \\(\\$15.94\\) uses \\(3.75\\%\\) (decimal point slipped). \\(\\$265.63\\) is \\(62.5\\%\\), the part that is NOT \\(37.5\\%\\). \\(\\$1133.33\\) divides \\(425\\) by \\(0.375\\) instead of multiplying.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 100,
+          "xp": 2,
+          "meta": {
+            "source": "Hornsby Girls High School Year 7 Mathematics Assessment 3 Term 4 2026",
+            "school": "Hornsby Girls High School",
+            "year": 2026,
+            "page": 7,
+            "question": 1,
+            "section": "Part A: Percentage Applications",
+            "marks": 2,
+            "origin": "teacher",
+            "part": "a"
+          },
+          "keyPoints": [
+            {
+              "text": "nearest cent",
+              "note": "Money is rounded to 2 decimal places. A 5 in the third decimal place rounds up."
+            }
+          ]
+        },
+        {
+          "id": "hghs-y7-a3-t4-2026-pc-q1b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "(b) Liam worked with his brother Alex and received \\(\\$250\\) which amounted to \\(30\\%\\) of the total payment received for the work that they did together. How much was the total payment, to the nearest cent, for the total work completed?",
+          "options": [
+            "\\(\\$75.00\\)",
+            "\\(\\$833.33\\)",
+            "\\(\\$750.00\\)",
+            "\\(\\$8.33\\)"
+          ],
+          "answer": 1,
+          "hint": "You know the PART (250) and its percentage (30%). Find 1% by dividing, then multiply by 100 to get the whole payment (100%).",
+          "steps": [
+            {
+              "explain": "We are told that <span style=\"color:#2563eb;font-weight:700\">\\(30\\%\\)</span> of the total payment is <span style=\"color:#2563eb;font-weight:700\">\\(\\$250\\)</span>. We want the whole payment, which is \\(100\\%\\).",
+              "work": "\\(30\\%\\to\\$250\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 114\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20.0\" y=\"34\" width=\"114.0\" height=\"34\" fill=\"#93c5fd\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"77.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30%</text><text x=\"77.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">= $250</text><rect x=\"134.0\" y=\"34\" width=\"266.0\" height=\"34\" fill=\"#e2e8f0\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"267.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">70%</text><text x=\"267.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">= ?</text><text x=\"210.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Total payment = 100% = ?</text></svg>"
+              }
+            },
+            {
+              "explain": "Find <span style=\"color:#16a34a;font-weight:700\">\\(1\\%\\)</span> by dividing both sides by \\(30\\).",
+              "work": "\\(1\\%=\\$250\\div30=\\$8.3333\\ldots\\)"
+            },
+            {
+              "explain": "Multiply by \\(100\\) to find \\(100\\%\\).",
+              "work": "\\(100\\%=8.3333\\ldots\\times100=\\$833.333\\ldots\\)"
+            },
+            {
+              "explain": "Round to the nearest cent.",
+              "work": "\\(\\text{total}\\approx\\$833.33\\)"
+            },
+            {
+              "explain": "Check: \\(30\\%\\) of \\(\\$833.33\\) is \\(0.3\\times833.33=249.999\\approx\\$250\\). \\(\\checkmark\\)",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others? \\(\\$75=0.3\\times250\\) takes \\(30\\%\\) of the wrong number. \\(\\$750=3\\times250\\) just multiplies by \\(3\\). \\(\\$8.33\\) is only \\(1\\%\\) of the payment.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hornsby Girls High School Year 7 Mathematics Assessment 3 Term 4 2026",
+            "school": "Hornsby Girls High School",
+            "year": 2026,
+            "page": 7,
+            "question": 1,
+            "section": "Part A: Percentage Applications",
+            "marks": 2,
+            "origin": "teacher",
+            "part": "b"
+          },
+          "keyPoints": [
+            {
+              "text": "total payment",
+              "note": "The $250 is the 30% PART. The question asks for the whole, which is 100%."
+            }
+          ]
+        },
+        {
+          "id": "hghs-y7-a3-t4-2026-pc-q2",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "BJ Stereo and Electronics was having an end of financial year sale. Everything in the store was being marked down by \\(30\\%\\) off the ticketed price. Fiona purchased a new television set marked at \\(\\$995\\). For being a loyal customer, she also received a further \\(5\\%\\) discount. How much did Fiona save on this purchase altogether?",
+          "options": [
+            "\\(\\$298.50\\)",
+            "\\(\\$333.33\\)",
+            "\\(\\$348.25\\)",
+            "\\(\\$661.68\\)"
+          ],
+          "answer": 1,
+          "hint": "Do the two discounts one after the other: the second 5% is taken off the SALE price, not the ticket price. Savings = original price − final price.",
+          "steps": [
+            {
+              "explain": "Discount 1: the ticket price is \\(\\$995\\). A \\(30\\%\\) discount means Fiona pays <span style=\"color:#2563eb;font-weight:700\">\\(70\\%\\)</span>.",
+              "work": "\\(100\\%-30\\%=70\\%\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 114\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20.0\" y=\"34\" width=\"114.0\" height=\"34\" fill=\"#fda4af\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"77.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30% off</text><text x=\"77.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">= $298.50</text><rect x=\"134.0\" y=\"34\" width=\"266.0\" height=\"34\" fill=\"#93c5fd\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"267.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">pay 70%</text><text x=\"267.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">= $696.50</text><text x=\"210.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Ticket price $995 = 100%</text></svg>"
+              }
+            },
+            {
+              "explain": "Sale price after the first discount.",
+              "work": "\\(0.7\\times995=\\$696.50\\)"
+            },
+            {
+              "explain": "Discount 2: a further \\(5\\%\\) is taken off the <span style=\"color:#dc2626;font-weight:700\">sale price</span> (\\(\\$696.50\\)), so she pays <span style=\"color:#2563eb;font-weight:700\">\\(95\\%\\)</span> of it.",
+              "work": "\\(100\\%-5\\%=95\\%\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 114\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20.0\" y=\"34\" width=\"19.0\" height=\"34\" fill=\"#fda4af\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"29.5\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5%</text><rect x=\"39.0\" y=\"34\" width=\"361.0\" height=\"34\" fill=\"#93c5fd\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"219.5\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">pay 95% of $696.50</text><text x=\"219.5\" y=\"86.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">= $661.675</text><text x=\"210.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Sale price $696.50 = 100%</text></svg>"
+              }
+            },
+            {
+              "explain": "Final price paid.",
+              "work": "\\(0.95\\times696.50=\\$661.675\\)"
+            },
+            {
+              "explain": "Savings = original price \\(-\\) final price.",
+              "work": "\\(995-661.675=\\$333.325\\)"
+            },
+            {
+              "explain": "Round to the nearest cent.",
+              "work": "\\(\\text{saving}\\approx\\$333.33\\)"
+            },
+            {
+              "explain": "Why not the others? \\(\\$298.50\\) is only the first discount. \\(\\$348.25\\) adds the percentages (\\(35\\%\\) of \\(\\$995\\)). \\(\\$661.68\\) is the price Fiona pays, not the amount she saves.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 200,
+          "xp": 3,
+          "meta": {
+            "source": "Hornsby Girls High School Year 7 Mathematics Assessment 3 Term 4 2026",
+            "school": "Hornsby Girls High School",
+            "year": 2026,
+            "page": 7,
+            "question": 2,
+            "section": "Part A: Percentage Applications",
+            "marks": 3,
+            "origin": "teacher"
+          },
+          "keyPoints": [
+            {
+              "text": "a further",
+              "note": "The second 5% is taken off the already reduced sale price, so you cannot just add 30% + 5%."
+            },
+            {
+              "text": "save",
+              "note": "Saving = original price minus the price actually paid."
+            }
+          ]
+        },
+        {
+          "id": "hghs-y7-a3-t4-2026-pc-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The land area of Texas is approximately \\(700\\,000\\text{ km}^2\\). It equates to \\(7.4\\%\\) of the USA’s total land area. Calculate the land area of the USA, correct to the nearest square kilometre.",
+          "options": [
+            "\\(51\\,800\\text{ km}^2\\)",
+            "\\(94\\,594\\text{ km}^2\\)",
+            "\\(9\\,459\\,459\\text{ km}^2\\)",
+            "\\(9\\,459\\,460\\text{ km}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Texas is a PART (7.4%) of the USA. Find 1% by dividing 700 000 by 7.4, then multiply by 100 to get the whole USA.",
+          "steps": [
+            {
+              "explain": "Texas is only <span style=\"color:#2563eb;font-weight:700\">\\(7.4\\%\\)</span> of the USA. So \\(7.4\\%\\to700\\,000\\text{ km}^2\\), and we need \\(100\\%\\).",
+              "work": "\\(7.4\\%\\to700\\,000\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 114\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20.0\" y=\"34\" width=\"28.1\" height=\"34\" fill=\"#93c5fd\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"34.1\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7.4%</text><text x=\"52.8\" y=\"86.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">= 700 000 km²</text><rect x=\"48.1\" y=\"34\" width=\"351.9\" height=\"34\" fill=\"#e2e8f0\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"224.1\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">rest of the USA</text><text x=\"210.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">USA total land area = 100% = ?</text></svg>"
+              }
+            },
+            {
+              "explain": "Find \\(1\\%\\) by dividing by \\(7.4\\).",
+              "work": "\\(1\\%=700\\,000\\div7.4=94\\,594.5945\\ldots\\)"
+            },
+            {
+              "explain": "Multiply by \\(100\\) to find \\(100\\%\\).",
+              "work": "\\(100\\%=94\\,594.5945\\ldots\\times100=9\\,459\\,459.459\\ldots\\)"
+            },
+            {
+              "explain": "Round to the nearest square kilometre: the digit after the decimal point is \\(4\\), so round down.",
+              "work": "\\(\\text{USA land area}\\approx9\\,459\\,459\\text{ km}^2\\)"
+            },
+            {
+              "explain": "Why not the others? \\(51\\,800\\) is \\(7.4\\%\\) of \\(700\\,000\\) (the wrong way round). \\(94\\,594\\) is only \\(1\\%\\) of the USA. \\(9\\,459\\,460\\) rounds the wrong way, because \\(0.459\\) is less than \\(0.5\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 150,
+          "xp": 2,
+          "meta": {
+            "source": "Hornsby Girls High School Year 7 Mathematics Assessment 3 Term 4 2026",
+            "school": "Hornsby Girls High School",
+            "year": 2026,
+            "page": 7,
+            "question": 3,
+            "section": "Part A: Percentage Applications",
+            "marks": 2,
+            "origin": "teacher"
+          },
+          "keyPoints": [
+            {
+              "text": "equates to",
+              "note": "7.4% is the part (Texas). The whole USA is 100%."
+            }
+          ]
+        },
+        {
+          "id": "hghs-y7-a3-t4-2026-pc-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Five people share a \\(\\$1000\\) prize in the following way.<br>Penny \\(25\\%\\)<br>Philip \\(\\dfrac{1}{5}\\)<br>Jay \\(12.5\\%\\)<br>Sabrina \\(0.15\\)<br>Macie ?<br>How much money did Macie receive?",
+          "options": [
+            "\\(\\$225.00\\)",
+            "\\(\\$27.50\\)",
+            "\\(\\$725.00\\)",
+            "\\(\\$275.00\\)"
+          ],
+          "answer": 3,
+          "hint": "Write every share as a percentage first. Macie gets whatever is left of 100%. Then take that percentage of $1000.",
+          "steps": [
+            {
+              "explain": "Change each share to a percentage so they can be added.",
+              "work": "\\(\\dfrac{1}{5}=\\dfrac{20}{100}=20\\%\\quad 0.15=0.15\\times100\\%=15\\%\\)"
+            },
+            {
+              "explain": "Add the four known shares.",
+              "work": "\\(25\\%+20\\%+12.5\\%+15\\%=72.5\\%\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 114\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20.0\" y=\"34\" width=\"95.0\" height=\"34\" fill=\"#93c5fd\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"67.5\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">25%</text><text x=\"67.5\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Penny</text><rect x=\"115.0\" y=\"34\" width=\"76.0\" height=\"34\" fill=\"#fcd34d\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"153.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20%</text><text x=\"153.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Philip</text><rect x=\"191.0\" y=\"34\" width=\"47.5\" height=\"34\" fill=\"#86efac\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"214.8\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12.5%</text><text x=\"214.8\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Jay</text><rect x=\"238.5\" y=\"34\" width=\"57.0\" height=\"34\" fill=\"#c4b5fd\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"267.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15%</text><text x=\"267.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Sabrina</text><rect x=\"295.5\" y=\"34\" width=\"104.5\" height=\"34\" fill=\"#fda4af\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"347.8\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">?</text><text x=\"347.8\" y=\"86.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Macie</text><text x=\"210.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Whole prize = 100%</text></svg>"
+              }
+            },
+            {
+              "explain": "Macie gets the rest of the \\(100\\%\\).",
+              "work": "\\(100\\%-72.5\\%=27.5\\%\\)"
+            },
+            {
+              "explain": "Find \\(27.5\\%\\) of \\(\\$1000\\).",
+              "work": "\\(27.5\\%=0.275\\)"
+            },
+            {
+              "explain": "Multiply.",
+              "work": "\\(0.275\\times1000=\\$275\\)"
+            },
+            {
+              "explain": "Write the money with cents.",
+              "work": "\\(\\text{Macie received }\\$275.00\\)"
+            },
+            {
+              "explain": "Why not the others? \\(\\$225\\) uses \\(22.5\\%\\) (arithmetic slip). \\(\\$27.50\\) is \\(2.75\\%\\), with the decimal point in the wrong place. \\(\\$725.00\\) is the total of the other four shares, not Macie’s.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 150,
+          "xp": 2,
+          "meta": {
+            "source": "Hornsby Girls High School Year 7 Mathematics Assessment 3 Term 4 2026",
+            "school": "Hornsby Girls High School",
+            "year": 2026,
+            "page": 7,
+            "question": 4,
+            "section": "Part A: Percentage Applications",
+            "marks": 2,
+            "origin": "teacher"
+          },
+          "keyPoints": [
+            {
+              "text": "Five people share",
+              "note": "All five shares must add up to 100% of the prize."
+            }
+          ]
+        },
+        {
+          "id": "hghs-y7-a3-t4-2026-pc-q5",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "A real estate agent earns a monthly salary based on their sales. She has a tiered commission structure:<br>• She earns \\(1.5\\%\\) commission on the first \\(\\$500\\,000\\) of sales<br>• She earns \\(2\\%\\) commission on the total of sales above \\(\\$500\\,000\\)<br>In a particular month, the agent earns \\(\\$33\\,500\\).<br>What was the total value of the agent’s sales in that month?",
+          "options": [
+            "\\(\\$1\\,300\\,000\\)",
+            "\\(\\$1\\,307\\,500\\)",
+            "\\(\\$1\\,675\\,000\\)",
+            "\\(\\$1\\,800\\,000\\)"
+          ],
+          "answer": 3,
+          "hint": "Split the earnings into two tiers. First find the commission on the first $500 000. What is left of the $33 500 came from the 2% tier, so work backwards to the sales above $500 000.",
+          "steps": [
+            {
+              "explain": "Tier 1: commission on the first \\(\\$500\\,000\\) at \\(1.5\\%\\).",
+              "work": "\\(0.015\\times500\\,000=\\$7500\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 114\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20.0\" y=\"34\" width=\"105.6\" height=\"34\" fill=\"#93c5fd\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"72.8\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">first $500 000</text><text x=\"72.8\" y=\"86.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.5% = $7 500</text><rect x=\"125.6\" y=\"34\" width=\"274.4\" height=\"34\" fill=\"#fcd34d\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"262.8\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sales above $500 000</text><text x=\"262.8\" y=\"86.0\" text-anchor=\"middle\" fill=\"#d97706\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2% = ?</text><text x=\"210.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Total sales = ?</text></svg>"
+              }
+            },
+            {
+              "explain": "The rest of the earnings came from tier 2 (\\(2\\%\\) of the sales above \\(\\$500\\,000\\)).",
+              "work": "\\(33\\,500-7500=\\$26\\,000\\)"
+            },
+            {
+              "explain": "Let \\(x\\) be the sales above \\(\\$500\\,000\\). Then \\(2\\%\\) of \\(x\\) is \\(\\$26\\,000\\).",
+              "work": "\\(0.02\\times x=26\\,000\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(0.02\\).",
+              "work": "\\(x=26\\,000\\div0.02=\\$1\\,300\\,000\\)"
+            },
+            {
+              "explain": "The total sales are the first \\(\\$500\\,000\\) plus the sales above it. Do <span style=\"color:#dc2626;font-weight:700\">not</span> add the commission \\(\\$7500\\)!",
+              "work": "\\(\\text{total}=500\\,000+1\\,300\\,000=\\$1\\,800\\,000\\)"
+            },
+            {
+              "explain": "Check: \\(0.015\\times500\\,000+0.02\\times1\\,300\\,000=7500+26\\,000=\\$33\\,500\\). \\(\\checkmark\\)",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others? \\(\\$1\\,300\\,000\\) is only the sales above \\(\\$500\\,000\\). \\(\\$1\\,307\\,500\\) adds the commission \\(\\$7500\\) instead of the first \\(\\$500\\,000\\) of sales. \\(\\$1\\,675\\,000=33\\,500\\div0.02\\) wrongly assumes all sales earned \\(2\\%\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 3,
+          "meta": {
+            "source": "Hornsby Girls High School Year 7 Mathematics Assessment 3 Term 4 2026",
+            "school": "Hornsby Girls High School",
+            "year": 2026,
+            "page": 8,
+            "question": 5,
+            "section": "Part A: Percentage Applications",
+            "marks": 3,
+            "origin": "teacher"
+          },
+          "keyPoints": [
+            {
+              "text": "tiered commission",
+              "note": "Each rate applies only to its own slice of the sales."
+            }
+          ]
+        },
+        {
+          "id": "hghs-y7-a3-t4-2026-pc-b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "When Sam returned home from work, he had 2 hours of ’free time’ before dinner. Sam spent \\(25\\%\\) of that time on the computer, \\(20\\%\\) playing the guitar, \\(40\\%\\) outside playing with his dog and \\(10\\%\\) reading a book. Sam needs to spend 10 minutes helping prepare dinner and setting the dinner table.<br>Show with calculations whether or not Sam has left enough time for this chore.",
+          "options": [
+            "Yes: \\(12\\) minutes are left, which is more than the \\(10\\) minutes needed",
+            "Yes: exactly \\(10\\) minutes are left",
+            "No: only \\(6\\) minutes are left, which is less than the \\(10\\) minutes needed",
+            "No: only \\(5\\) minutes are left, which is less than the \\(10\\) minutes needed"
+          ],
+          "answer": 2,
+          "hint": "Change 2 hours into minutes first. Find each activity as a percentage of 120 minutes, add them up, and subtract from 120. Then compare what is left with the 10 minutes needed.",
+          "steps": [
+            {
+              "explain": "Change the free time into minutes so all the times use the same unit.",
+              "work": "\\(2\\text{ hours}=2\\times60=120\\text{ minutes}\\)"
+            },
+            {
+              "explain": "Computer: \\(25\\%\\) of \\(120\\) minutes.",
+              "work": "\\(0.25\\times120=30\\text{ minutes}\\)"
+            },
+            {
+              "explain": "Guitar: \\(20\\%\\) of \\(120\\) minutes.",
+              "work": "\\(0.2\\times120=24\\text{ minutes}\\)"
+            },
+            {
+              "explain": "Outside with the dog: \\(40\\%\\) of \\(120\\) minutes.",
+              "work": "\\(0.4\\times120=48\\text{ minutes}\\)"
+            },
+            {
+              "explain": "Reading: \\(10\\%\\) of \\(120\\) minutes.",
+              "work": "\\(0.1\\times120=12\\text{ minutes}\\)"
+            },
+            {
+              "explain": "Add all the time used.",
+              "work": "\\(30+24+48+12=114\\text{ minutes}\\)"
+            },
+            {
+              "explain": "Time left over = total \\(-\\) time used.",
+              "work": "\\(120-114=6\\text{ minutes}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 128\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20.0\" y=\"34\" width=\"95.0\" height=\"34\" fill=\"#93c5fd\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"67.5\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30</text><text x=\"67.5\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">computer</text><rect x=\"115.0\" y=\"34\" width=\"76.0\" height=\"34\" fill=\"#fcd34d\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"153.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">24</text><text x=\"153.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">guitar</text><rect x=\"191.0\" y=\"34\" width=\"152.0\" height=\"34\" fill=\"#86efac\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"267.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">48</text><text x=\"267.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">dog</text><rect x=\"343.0\" y=\"34\" width=\"38.0\" height=\"34\" fill=\"#c4b5fd\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"362.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"362.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">book</text><rect x=\"381.0\" y=\"34\" width=\"19.0\" height=\"34\" fill=\"#fda4af\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"390.5\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"390.5\" y=\"100.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">left</text><text x=\"210.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">120 minutes of free time</text></svg>"
+              }
+            },
+            {
+              "explain": "Compare with the \\(10\\) minutes needed for the chore: \\(6<10\\).",
+              "work": "\\(6\\text{ minutes}<10\\text{ minutes}\\)"
+            },
+            {
+              "explain": "Quick check: \\(25+20+40+10=95\\%\\) is used, so \\(5\\%\\) is left, and \\(0.05\\times120=6\\text{ minutes}\\). \\(\\checkmark\\)",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others? \"\\(12\\) minutes\" is only the reading time. \"\\(10\\) minutes exactly\" does not match the \\(6\\) minutes calculated. \"\\(5\\) minutes\" is the leftover \\(5\\%\\), not \\(5\\) minutes: \\(5\\%\\) of \\(120\\) is \\(6\\) minutes.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 2,
+          "meta": {
+            "source": "Hornsby Girls High School Year 7 Mathematics Assessment 3 Term 4 2026",
+            "school": "Hornsby Girls High School",
+            "year": 2026,
+            "page": 11,
+            "question": 1,
+            "section": "B: Percentage Applications",
+            "marks": 3,
+            "origin": "teacher"
+          },
+          "keyPoints": [
+            {
+              "text": "2 hours",
+              "note": "Convert 2 hours into 120 minutes before taking percentages."
+            },
+            {
+              "text": "Show with calculations",
+              "note": "Write the minutes for each activity, then the total, then the comparison."
+            }
+          ]
         }
       ]
     }
