@@ -7484,6 +7484,525 @@
               "note": "Use the small and the big right-angled triangle that share an angle, and compare matching sides."
             }
           ]
+        },
+        {
+          "id": "y9-9e-5ai",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "In the diagram, \\(\\angle ABC=90^\\circ\\), \\(BD\\perp AC\\), \\(AB=6\\) cm, \\(AD=3\\) cm and \\(\\angle BAD=60^\\circ\\).<br>(a) Find the size of \\(\\angle ABD\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 362 212\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"52.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"296.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"296.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"116.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"116.0\" y=\"47.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"306.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"120.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"52.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 cm</text><text x=\"86.0\" y=\"176.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 cm</text><polygon points=\"116.0,52.1 111.5,59.9 119.3,64.4 123.8,56.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"116.0,156.0 107.0,156.0 107.0,147.0 116.0,147.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M56.0,156.0 L65.0,140.4 A18,18 0 0 1 74.0,156.0 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M65.0,140.4 A18,18 0 0 1 74.0,156.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"85.4\" y=\"143.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text></svg>"
+          },
+          "options": [
+            "\\(30^\\circ\\)",
+            "\\(60^\\circ\\)",
+            "\\(45^\\circ\\)",
+            "\\(90^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Look at the triangle \\(ABD\\). It has a right angle at \\(D\\) and the angle \\(60^\\circ\\) at \\(A\\). The three angles add up to \\(180^\\circ\\).",
+          "steps": [
+            {
+              "explain": "The triangle \\(ABD\\) is right-angled at \\(D\\) (because \\(BD\\perp AC\\)) and \\(\\angle BAD=60^\\circ\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 362 212\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"52.1\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"296.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"296.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"116.0\" y2=\"156.0\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"116.0\" y=\"47.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"306.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"120.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"52.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 cm</text><text x=\"86.0\" y=\"176.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 cm</text><polygon points=\"116.0,52.1 111.5,59.9 119.3,64.4 123.8,56.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"116.0,156.0 107.0,156.0 107.0,147.0 116.0,147.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M56.0,156.0 L65.0,140.4 A18,18 0 0 1 74.0,156.0 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M65.0,140.4 A18,18 0 0 1 74.0,156.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"85.4\" y=\"143.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text></svg>"
+              }
+            },
+            {
+              "explain": "The angles of a triangle add up to \\(180^\\circ\\).",
+              "work": "\\(\\angle ABD+60^\\circ+90^\\circ=180^\\circ\\)"
+            },
+            {
+              "explain": "Subtract \\(150^\\circ\\) from \\(180^\\circ\\).",
+              "work": "\\(\\angle ABD=180^\\circ-60^\\circ-90^\\circ=30^\\circ\\)"
+            },
+            {
+              "explain": "Why not the others? \\(60^\\circ\\) is the angle at \\(A\\), not at \\(B\\). \\(45^\\circ\\) would need two equal angles. \\(90^\\circ\\) is the angle at \\(D\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 2,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "5ai",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "Find the size of",
+              "note": "Use the angle sum of a triangle (180 degrees) in a right-angled triangle."
+            }
+          ]
+        },
+        {
+          "id": "y9-9e-5aii",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "In the diagram, \\(\\angle ABC=90^\\circ\\), \\(BD\\perp AC\\), \\(AB=6\\) cm, \\(AD=3\\) cm and \\(\\angle BAD=60^\\circ\\).<br>(a) Find the size of \\(\\angle ACB\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 362 212\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"52.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"296.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"296.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"116.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"116.0\" y=\"47.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"306.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"120.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"52.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 cm</text><text x=\"86.0\" y=\"176.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 cm</text><polygon points=\"116.0,52.1 111.5,59.9 119.3,64.4 123.8,56.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"116.0,156.0 107.0,156.0 107.0,147.0 116.0,147.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M56.0,156.0 L65.0,140.4 A18,18 0 0 1 74.0,156.0 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M65.0,140.4 A18,18 0 0 1 74.0,156.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"85.4\" y=\"143.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text></svg>"
+          },
+          "options": [
+            "\\(30^\\circ\\)",
+            "\\(60^\\circ\\)",
+            "\\(45^\\circ\\)",
+            "\\(90^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Look at the big triangle \\(ABC\\). It has a right angle at \\(B\\) and the angle \\(60^\\circ\\) at \\(A\\). The three angles add up to \\(180^\\circ\\).",
+          "steps": [
+            {
+              "explain": "The triangle \\(ABC\\) is right-angled at \\(B\\) and the angle at \\(A\\) is \\(\\angle BAC=60^\\circ\\) (the same angle as \\(\\angle BAD\\)).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 362 212\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"52.1\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"296.0\" y2=\"156.0\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"296.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"116.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"116.0\" y=\"47.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"306.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"120.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"52.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 cm</text><text x=\"86.0\" y=\"176.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 cm</text><polygon points=\"116.0,52.1 111.5,59.9 119.3,64.4 123.8,56.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"116.0,156.0 107.0,156.0 107.0,147.0 116.0,147.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M56.0,156.0 L65.0,140.4 A18,18 0 0 1 74.0,156.0 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M65.0,140.4 A18,18 0 0 1 74.0,156.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"85.4\" y=\"143.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text></svg>"
+              }
+            },
+            {
+              "explain": "The angles of a triangle add up to \\(180^\\circ\\).",
+              "work": "\\(\\angle ACB+60^\\circ+90^\\circ=180^\\circ\\)"
+            },
+            {
+              "explain": "Subtract \\(150^\\circ\\) from \\(180^\\circ\\).",
+              "work": "\\(\\angle ACB=180^\\circ-60^\\circ-90^\\circ=30^\\circ\\)"
+            },
+            {
+              "explain": "Why not the others? \\(60^\\circ\\) is the angle at \\(A\\). \\(45^\\circ\\) would need two equal angles. \\(90^\\circ\\) is the angle at \\(B\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 2,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "5aii",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "Find the size of",
+              "note": "Use the angle sum of a triangle (180 degrees) in a right-angled triangle."
+            }
+          ]
+        },
+        {
+          "id": "y9-9e-5b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "In the diagram, \\(\\angle ABC=90^\\circ\\), \\(BD\\perp AC\\), \\(AB=6\\) cm, \\(AD=3\\) cm and \\(\\angle BAD=60^\\circ\\).<br>(b) Justify the statement that \\(\\triangle ABC\\) is similar to \\(\\triangle ADB\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 362 212\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"52.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"296.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"296.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"116.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"116.0\" y=\"47.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"306.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"120.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"52.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 cm</text><text x=\"86.0\" y=\"176.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 cm</text><polygon points=\"116.0,52.1 111.5,59.9 119.3,64.4 123.8,56.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"116.0,156.0 107.0,156.0 107.0,147.0 116.0,147.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M56.0,156.0 L65.0,140.4 A18,18 0 0 1 74.0,156.0 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M65.0,140.4 A18,18 0 0 1 74.0,156.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"85.4\" y=\"143.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text></svg>"
+          },
+          "answer": "In \\(\\triangle ABC\\) and \\(\\triangle ADB\\): \\(\\angle BAC=\\angle DAB=60^\\circ\\) (common angle), \\(\\angle ABC=\\angle ADB=90^\\circ\\), so the third angles are equal too (\\(30^\\circ\\)). The triangles are similar by the AAA test, \\(\\triangle ABC\\sim\\triangle ADB\\).",
+          "hint": "Compare the angles of the two triangles. They share the angle at \\(A\\), and each has a right angle. Then use the AAA similarity test.",
+          "steps": [
+            {
+              "explain": "List the angles of \\(\\triangle ABC\\): \\(\\angle A=60^\\circ\\), \\(\\angle B=90^\\circ\\), \\(\\angle C=30^\\circ\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 362 212\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"52.1\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"296.0\" y2=\"156.0\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"296.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"116.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"116.0\" y=\"47.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"306.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"120.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"52.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 cm</text><text x=\"86.0\" y=\"176.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 cm</text><polygon points=\"116.0,52.1 111.5,59.9 119.3,64.4 123.8,56.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"116.0,156.0 107.0,156.0 107.0,147.0 116.0,147.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M56.0,156.0 L65.0,140.4 A18,18 0 0 1 74.0,156.0 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M65.0,140.4 A18,18 0 0 1 74.0,156.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"85.4\" y=\"143.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text></svg>"
+              }
+            },
+            {
+              "explain": "List the angles of \\(\\triangle ADB\\): \\(\\angle A=60^\\circ\\), \\(\\angle D=90^\\circ\\), \\(\\angle ABD=30^\\circ\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 362 212\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"52.1\" stroke=\"#2563eb\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"296.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#2563eb\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"296.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"116.0\" y2=\"156.0\" stroke=\"#2563eb\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"116.0\" y=\"47.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"306.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"120.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"52.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 cm</text><text x=\"86.0\" y=\"176.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 cm</text><polygon points=\"116.0,52.1 111.5,59.9 119.3,64.4 123.8,56.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"116.0,156.0 107.0,156.0 107.0,147.0 116.0,147.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M56.0,156.0 L65.0,140.4 A18,18 0 0 1 74.0,156.0 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M65.0,140.4 A18,18 0 0 1 74.0,156.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"85.4\" y=\"143.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text></svg>"
+              }
+            },
+            {
+              "explain": "Match the equal angles: \\(\\angle BAC=\\angle DAB=60^\\circ\\) (common angle), \\(\\angle ABC=\\angle ADB=90^\\circ\\), \\(\\angle ACB=\\angle ABD=30^\\circ\\).",
+              "work": "\\(A\\leftrightarrow A,\\quad B\\leftrightarrow D,\\quad C\\leftrightarrow B\\)"
+            },
+            {
+              "explain": "All three angles are equal, so the triangles are similar by the AAA test.",
+              "work": "\\(\\triangle ABC\\sim\\triangle ADB\\ (\\text{AAA})\\)"
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 2,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "5b",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "Justify the statement that",
+              "note": "Show that the triangles have the same three angles and use the AAA test."
+            }
+          ]
+        },
+        {
+          "id": "y9-9e-5c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "In the diagram, \\(\\angle ABC=90^\\circ\\), \\(BD\\perp AC\\), \\(AB=6\\) cm, \\(AD=3\\) cm and \\(\\angle BAD=60^\\circ\\).<br>(c) Find \\(AC\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 362 212\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"52.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"296.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"296.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"116.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"116.0\" y=\"47.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"306.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"120.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"52.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 cm</text><text x=\"86.0\" y=\"176.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 cm</text><polygon points=\"116.0,52.1 111.5,59.9 119.3,64.4 123.8,56.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"116.0,156.0 107.0,156.0 107.0,147.0 116.0,147.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M56.0,156.0 L65.0,140.4 A18,18 0 0 1 74.0,156.0 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M65.0,140.4 A18,18 0 0 1 74.0,156.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"85.4\" y=\"143.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text></svg>"
+          },
+          "options": [
+            "\\(12\\text{ cm}\\)",
+            "\\(9\\text{ cm}\\)",
+            "\\(3\\sqrt{3}\\text{ cm}\\)",
+            "\\(8\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the similar triangles \\(ABC\\) and \\(ADB\\). Write the ratio of the hypotenuses and the ratio of the sides next to the angle \\(60^\\circ\\).",
+          "steps": [
+            {
+              "explain": "From part (b), \\(\\triangle ABC\\sim\\triangle ADB\\), with \\(A\\leftrightarrow A\\), \\(B\\leftrightarrow D\\), \\(C\\leftrightarrow B\\). So \\(AC\\leftrightarrow AB\\) and \\(AB\\leftrightarrow AD\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 362 212\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"52.1\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"296.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#2563eb\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"296.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#2563eb\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"116.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"116.0\" y=\"47.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"306.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"120.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"52.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 cm</text><text x=\"86.0\" y=\"176.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 cm</text><polygon points=\"116.0,52.1 111.5,59.9 119.3,64.4 123.8,56.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"116.0,156.0 107.0,156.0 107.0,147.0 116.0,147.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M56.0,156.0 L65.0,140.4 A18,18 0 0 1 74.0,156.0 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M65.0,140.4 A18,18 0 0 1 74.0,156.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"85.4\" y=\"143.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the ratio of matching sides.",
+              "work": "\\(\\dfrac{AC}{AB}=\\dfrac{AB}{AD}\\)"
+            },
+            {
+              "explain": "Substitute \\(AB=6\\) and \\(AD=3\\).",
+              "work": "\\(\\dfrac{AC}{6}=\\dfrac{6}{3}=2\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(6\\).",
+              "work": "\\(AC=2\\times6=12\\text{ cm}\\)"
+            },
+            {
+              "explain": "Why not the others? \\(9\\) is \\(AD+AB\\). \\(3\\sqrt{3}\\) is the length of \\(BD\\). \\(8\\) is a guess that does not satisfy the ratio.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 2,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "5c",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "Find \\(AC\\).",
+              "note": "Use the ratio of matching sides in the similar triangles ABC and ADB."
+            }
+          ]
+        },
+        {
+          "id": "y9-9e-5d",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "In the diagram, \\(\\angle ABC=90^\\circ\\), \\(BD\\perp AC\\), \\(AB=6\\) cm, \\(AD=3\\) cm and \\(\\angle BAD=60^\\circ\\).<br>(d) Show that \\(BD=3\\sqrt{3}\\) cm.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 362 212\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"52.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"296.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"296.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"116.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"116.0\" y=\"47.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"306.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"120.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"52.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 cm</text><text x=\"86.0\" y=\"176.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 cm</text><polygon points=\"116.0,52.1 111.5,59.9 119.3,64.4 123.8,56.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"116.0,156.0 107.0,156.0 107.0,147.0 116.0,147.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M56.0,156.0 L65.0,140.4 A18,18 0 0 1 74.0,156.0 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M65.0,140.4 A18,18 0 0 1 74.0,156.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"85.4\" y=\"143.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text></svg>"
+          },
+          "answer": "In the right-angled triangle \\(ABD\\): \\(BD^2=AB^2-AD^2=36-9=27\\), so \\(BD=\\sqrt{27}=\\sqrt{9\\times3}=3\\sqrt{3}\\) cm.",
+          "hint": "The triangle \\(ABD\\) is right-angled at \\(D\\). Use Pythagoras\\' theorem with the hypotenuse \\(AB=6\\) and the side \\(AD=3\\).",
+          "steps": [
+            {
+              "explain": "The triangle \\(ABD\\) is right-angled at \\(D\\). The hypotenuse is \\(AB=6\\) and \\(AD=3\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 362 212\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"52.1\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"296.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"296.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"116.0\" y2=\"156.0\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"116.0\" y=\"47.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"306.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"120.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"52.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 cm</text><text x=\"86.0\" y=\"176.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 cm</text><polygon points=\"116.0,52.1 111.5,59.9 119.3,64.4 123.8,56.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"116.0,156.0 107.0,156.0 107.0,147.0 116.0,147.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M56.0,156.0 L65.0,140.4 A18,18 0 0 1 74.0,156.0 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M65.0,140.4 A18,18 0 0 1 74.0,156.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"85.4\" y=\"143.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text></svg>"
+              }
+            },
+            {
+              "explain": "Write Pythagoras\\' theorem.",
+              "work": "\\(BD^2+AD^2=AB^2\\)"
+            },
+            {
+              "explain": "Substitute the lengths and solve for \\(BD^2\\).",
+              "work": "\\(BD^2+9=36\\ \\Rightarrow\\ BD^2=27\\)"
+            },
+            {
+              "explain": "Take the square root and write \\(\\sqrt{27}\\) as \\(\\sqrt{9\\times3}\\).",
+              "work": "\\(BD=\\sqrt{27}=\\sqrt{9}\\times\\sqrt{3}=3\\sqrt{3}\\text{ cm}\\)"
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 2,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "5d",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that \\(BD=3\\sqrt{3}\\) cm.",
+              "note": "Use Pythagoras in the right-angled triangle ABD, then simplify the surd."
+            }
+          ]
+        },
+        {
+          "id": "y9-9e-5e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "In the diagram, \\(\\angle ABC=90^\\circ\\), \\(BD\\perp AC\\), \\(AB=6\\) cm, \\(AD=3\\) cm and \\(\\angle BAD=60^\\circ\\).<br>(e) Find \\(BC\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 362 212\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"52.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"296.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"296.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"116.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"116.0\" y=\"47.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"306.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"120.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"52.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 cm</text><text x=\"86.0\" y=\"176.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 cm</text><polygon points=\"116.0,52.1 111.5,59.9 119.3,64.4 123.8,56.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"116.0,156.0 107.0,156.0 107.0,147.0 116.0,147.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M56.0,156.0 L65.0,140.4 A18,18 0 0 1 74.0,156.0 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M65.0,140.4 A18,18 0 0 1 74.0,156.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"85.4\" y=\"143.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text></svg>"
+          },
+          "options": [
+            "\\(6\\sqrt{3}\\text{ cm}\\)",
+            "\\(6\\text{ cm}\\)",
+            "\\(3\\sqrt{3}\\text{ cm}\\)",
+            "\\(9\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use Pythagoras\\' theorem in the triangle \\(ABC\\) with the hypotenuse \\(AC=12\\) and \\(AB=6\\), or use the ratio of matching sides in the similar triangles.",
+          "steps": [
+            {
+              "explain": "The triangle \\(ABC\\) is right-angled at \\(B\\). The hypotenuse is \\(AC=12\\) (part c) and \\(AB=6\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 362 212\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"52.1\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"296.0\" y2=\"156.0\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"296.0\" y1=\"156.0\" x2=\"116.0\" y2=\"156.0\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"52.1\" x2=\"116.0\" y2=\"156.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"116.0\" y=\"47.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"306.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"120.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"52.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 cm</text><text x=\"86.0\" y=\"176.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 cm</text><polygon points=\"116.0,52.1 111.5,59.9 119.3,64.4 123.8,56.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"116.0,156.0 107.0,156.0 107.0,147.0 116.0,147.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M56.0,156.0 L65.0,140.4 A18,18 0 0 1 74.0,156.0 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M65.0,140.4 A18,18 0 0 1 74.0,156.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"85.4\" y=\"143.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text></svg>"
+              }
+            },
+            {
+              "explain": "Write Pythagoras\\' theorem.",
+              "work": "\\(BC^2+AB^2=AC^2\\)"
+            },
+            {
+              "explain": "Substitute the lengths and solve for \\(BC^2\\).",
+              "work": "\\(BC^2+36=144\\ \\Rightarrow\\ BC^2=108\\)"
+            },
+            {
+              "explain": "Take the square root and write \\(\\sqrt{108}\\) as \\(\\sqrt{36\\times3}\\).",
+              "work": "\\(BC=\\sqrt{108}=6\\sqrt{3}\\text{ cm}\\)"
+            },
+            {
+              "explain": "Check with similar triangles: \\(\\dfrac{BC}{DB}=\\dfrac{AC}{AB}=\\dfrac{12}{6}=2\\), so \\(BC=2\\times3\\sqrt{3}=6\\sqrt{3}\\).",
+              "work": "\\(BC=6\\sqrt{3}\\text{ cm}\\)"
+            },
+            {
+              "explain": "Why not the others? \\(6\\) is the length of \\(AB\\). \\(3\\sqrt{3}\\) is the length of \\(BD\\). \\(9\\) is \\(AC-AD\\), which is the length of \\(DC\\), not \\(BC\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 2,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "5e",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "Find \\(BC\\).",
+              "note": "Use Pythagoras in the right-angled triangle ABC, or the ratio of matching sides in similar triangles."
+            }
+          ]
+        },
+        {
+          "id": "y9-9e-6a",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "In the diagram, \\(\\angle PLM=90^\\circ\\), \\(LN\\perp PM\\), \\(PL=2\\) and \\(PM=\\dfrac{10}{3}\\).<br>(a) Find \\(LM\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 349 228\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"138.2\" y1=\"169.0\" x2=\"59.0\" y2=\"169.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"279.0\" y1=\"169.0\" x2=\"138.2\" y2=\"169.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"169.0\" x2=\"138.2\" y2=\"63.4\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138.2\" y1=\"63.4\" x2=\"279.0\" y2=\"169.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138.2\" y1=\"63.4\" x2=\"138.2\" y2=\"169.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"186.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"290.0\" y=\"186.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><text x=\"138.2\" y=\"57.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L</text><text x=\"142.6\" y=\"188.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"85.4\" y=\"113.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"202.0\" y=\"192.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10/3</text><polygon points=\"138.2,63.4 132.8,70.6 140.0,76.0 145.4,68.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"138.2,169.0 129.2,169.0 129.2,160.0 138.2,160.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{8}{3}\\)",
+            "\\(\\dfrac{4}{3}\\)",
+            "\\(\\dfrac{16}{9}\\)",
+            "\\(\\dfrac{14}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "The triangle \\(PLM\\) is right-angled at \\(L\\). The hypotenuse is \\(PM\\). Use Pythagoras\\' theorem.",
+          "steps": [
+            {
+              "explain": "The triangle \\(PLM\\) is right-angled at \\(L\\), so the hypotenuse is \\(PM=\\dfrac{10}{3}\\) and one side is \\(PL=2\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 349 228\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"138.2\" y1=\"169.0\" x2=\"59.0\" y2=\"169.0\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"279.0\" y1=\"169.0\" x2=\"138.2\" y2=\"169.0\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"169.0\" x2=\"138.2\" y2=\"63.4\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"138.2\" y1=\"63.4\" x2=\"279.0\" y2=\"169.0\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"138.2\" y1=\"63.4\" x2=\"138.2\" y2=\"169.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"186.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"290.0\" y=\"186.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><text x=\"138.2\" y=\"57.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L</text><text x=\"142.6\" y=\"188.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"85.4\" y=\"113.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"202.0\" y=\"192.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10/3</text><polygon points=\"138.2,63.4 132.8,70.6 140.0,76.0 145.4,68.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"138.2,169.0 129.2,169.0 129.2,160.0 138.2,160.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Write Pythagoras\\' theorem.",
+              "work": "\\(LM^2+PL^2=PM^2\\)"
+            },
+            {
+              "explain": "Substitute the lengths.",
+              "work": "\\(LM^2+4=\\left(\\dfrac{10}{3}\\right)^2=\\dfrac{100}{9}\\)"
+            },
+            {
+              "explain": "Subtract \\(4=\\dfrac{36}{9}\\) from both sides.",
+              "work": "\\(LM^2=\\dfrac{100}{9}-\\dfrac{36}{9}=\\dfrac{64}{9}\\)"
+            },
+            {
+              "explain": "Take the square root.",
+              "work": "\\(LM=\\sqrt{\\dfrac{64}{9}}=\\dfrac{8}{3}\\)"
+            },
+            {
+              "explain": "Why not the others? \\(\\dfrac{4}{3}\\) halves the answer. \\(\\dfrac{16}{9}\\) is a number from squaring wrongly. \\(\\dfrac{14}{3}\\) adds \\(2\\) and \\(\\dfrac{8}{3}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 300,
+          "xp": 3,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "6a",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "Find \\(LM\\).",
+              "note": "Use Pythagoras in the right-angled triangle PLM."
+            }
+          ]
+        },
+        {
+          "id": "y9-9e-6b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "In the diagram, \\(\\angle PLM=90^\\circ\\), \\(LN\\perp PM\\), \\(PL=2\\) and \\(PM=\\dfrac{10}{3}\\).<br>(b) Find \\(LN\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 349 228\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"138.2\" y1=\"169.0\" x2=\"59.0\" y2=\"169.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"279.0\" y1=\"169.0\" x2=\"138.2\" y2=\"169.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"169.0\" x2=\"138.2\" y2=\"63.4\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138.2\" y1=\"63.4\" x2=\"279.0\" y2=\"169.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138.2\" y1=\"63.4\" x2=\"138.2\" y2=\"169.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"186.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"290.0\" y=\"186.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><text x=\"138.2\" y=\"57.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L</text><text x=\"142.6\" y=\"188.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"85.4\" y=\"113.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"202.0\" y=\"192.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10/3</text><polygon points=\"138.2,63.4 132.8,70.6 140.0,76.0 145.4,68.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"138.2,169.0 129.2,169.0 129.2,160.0 138.2,160.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{8}{5}\\)",
+            "\\(\\dfrac{5}{8}\\)",
+            "\\(\\dfrac{4}{3}\\)",
+            "\\(\\dfrac{6}{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the similar triangles \\(PNL\\) and \\(PLM\\). They share the angle at \\(P\\) and both have a right angle. Use the answer to part (a).",
+          "steps": [
+            {
+              "explain": "The triangles \\(PNL\\) and \\(PLM\\) share the angle at \\(P\\), and \\(\\angle PNL=\\angle PLM=90^\\circ\\). So they are similar (AAA), with \\(P\\leftrightarrow P\\), \\(N\\leftrightarrow L\\), \\(L\\leftrightarrow M\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 349 228\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"138.2\" y1=\"169.0\" x2=\"59.0\" y2=\"169.0\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"279.0\" y1=\"169.0\" x2=\"138.2\" y2=\"169.0\" stroke=\"#2563eb\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"169.0\" x2=\"138.2\" y2=\"63.4\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"138.2\" y1=\"63.4\" x2=\"279.0\" y2=\"169.0\" stroke=\"#2563eb\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"138.2\" y1=\"63.4\" x2=\"138.2\" y2=\"169.0\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"186.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"290.0\" y=\"186.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><text x=\"138.2\" y=\"57.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L</text><text x=\"142.6\" y=\"188.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"85.4\" y=\"113.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"202.0\" y=\"192.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10/3</text><polygon points=\"138.2,63.4 132.8,70.6 140.0,76.0 145.4,68.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"138.2,169.0 129.2,169.0 129.2,160.0 138.2,160.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Write the ratio of matching sides: \\(LN\\leftrightarrow LM\\) and \\(PL\\leftrightarrow PM\\).",
+              "work": "\\(\\dfrac{LN}{LM}=\\dfrac{PL}{PM}\\)"
+            },
+            {
+              "explain": "Substitute \\(LM=\\dfrac{8}{3}\\), \\(PL=2\\), \\(PM=\\dfrac{10}{3}\\).",
+              "work": "\\(\\dfrac{LN}{\\dfrac{8}{3}}=\\dfrac{2}{\\dfrac{10}{3}}=\\dfrac{2\\times3}{10}=\\dfrac{3}{5}\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(\\dfrac{8}{3}\\).",
+              "work": "\\(LN=\\dfrac{3}{5}\\times\\dfrac{8}{3}=\\dfrac{8}{5}\\)"
+            },
+            {
+              "explain": "Why not the others? \\(\\dfrac{5}{8}\\) is the reciprocal of the answer. \\(\\dfrac{4}{3}\\) is half of \\(LM\\). \\(\\dfrac{6}{5}\\) is the length of \\(PN\\), not \\(LN\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 300,
+          "xp": 3,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "6b",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "Find \\(LN\\).",
+              "note": "Use the similar triangles PNL and PLM and the answer to part (a)."
+            }
+          ]
+        },
+        {
+          "id": "y9-9e-6c",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "In the diagram, \\(\\angle PLM=90^\\circ\\), \\(LN\\perp PM\\), \\(PL=2\\) and \\(PM=\\dfrac{10}{3}\\).<br>(c) Find \\(MN\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 349 228\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"138.2\" y1=\"169.0\" x2=\"59.0\" y2=\"169.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"279.0\" y1=\"169.0\" x2=\"138.2\" y2=\"169.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"169.0\" x2=\"138.2\" y2=\"63.4\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138.2\" y1=\"63.4\" x2=\"279.0\" y2=\"169.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138.2\" y1=\"63.4\" x2=\"138.2\" y2=\"169.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"186.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"290.0\" y=\"186.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><text x=\"138.2\" y=\"57.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L</text><text x=\"142.6\" y=\"188.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"85.4\" y=\"113.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"202.0\" y=\"192.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10/3</text><polygon points=\"138.2,63.4 132.8,70.6 140.0,76.0 145.4,68.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"138.2,169.0 129.2,169.0 129.2,160.0 138.2,160.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{32}{15}\\)",
+            "\\(\\dfrac{6}{5}\\)",
+            "\\(\\dfrac{8}{15}\\)",
+            "\\(\\dfrac{16}{15}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the similar triangles \\(LNM\\) and \\(PLM\\). They share the angle at \\(M\\). Or use \\(MN=PM-PN\\).",
+          "steps": [
+            {
+              "explain": "The triangles \\(MNL\\) and \\(MLP\\) share the angle at \\(M\\), and \\(\\angle MNL=\\angle MLP=90^\\circ\\). So they are similar (AAA), with \\(M\\leftrightarrow M\\), \\(N\\leftrightarrow L\\), \\(L\\leftrightarrow P\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 349 228\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"138.2\" y1=\"169.0\" x2=\"59.0\" y2=\"169.0\" stroke=\"#2563eb\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"279.0\" y1=\"169.0\" x2=\"138.2\" y2=\"169.0\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"169.0\" x2=\"138.2\" y2=\"63.4\" stroke=\"#2563eb\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"138.2\" y1=\"63.4\" x2=\"279.0\" y2=\"169.0\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"138.2\" y1=\"63.4\" x2=\"138.2\" y2=\"169.0\" stroke=\"#dc2626\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"186.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"290.0\" y=\"186.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><text x=\"138.2\" y=\"57.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L</text><text x=\"142.6\" y=\"188.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"85.4\" y=\"113.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"202.0\" y=\"192.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10/3</text><polygon points=\"138.2,63.4 132.8,70.6 140.0,76.0 145.4,68.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"138.2,169.0 129.2,169.0 129.2,160.0 138.2,160.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Write the ratio of matching sides: \\(MN\\leftrightarrow ML\\) and \\(ML\\leftrightarrow MP\\).",
+              "work": "\\(\\dfrac{MN}{ML}=\\dfrac{ML}{MP}\\)"
+            },
+            {
+              "explain": "Substitute \\(ML=\\dfrac{8}{3}\\) and \\(MP=\\dfrac{10}{3}\\).",
+              "work": "\\(\\dfrac{MN}{\\dfrac{8}{3}}=\\dfrac{\\dfrac{8}{3}}{\\dfrac{10}{3}}=\\dfrac{8}{10}=\\dfrac{4}{5}\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(\\dfrac{8}{3}\\).",
+              "work": "\\(MN=\\dfrac{4}{5}\\times\\dfrac{8}{3}=\\dfrac{32}{15}\\)"
+            },
+            {
+              "explain": "Check: \\(PN=PM-MN=\\dfrac{10}{3}-\\dfrac{32}{15}=\\dfrac{50}{15}-\\dfrac{32}{15}=\\dfrac{18}{15}=\\dfrac{6}{5}\\), and \\(PN=\\dfrac{PL^2}{PM}=\\dfrac{4}{\\dfrac{10}{3}}=\\dfrac{6}{5}\\) agrees.",
+              "work": "\\(MN=\\dfrac{32}{15}\\)"
+            },
+            {
+              "explain": "Why not the others? \\(\\dfrac{6}{5}\\) is the length of \\(PN\\). \\(\\dfrac{8}{15}\\) uses \\(\\dfrac{4}{5}\\) with the wrong factor. \\(\\dfrac{16}{15}\\) is half of the answer.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 300,
+          "xp": 3,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "6c",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "Find \\(MN\\).",
+              "note": "Use the similar triangles MNL and MLP, or subtract PN from PM."
+            }
+          ]
         }
       ]
     }
