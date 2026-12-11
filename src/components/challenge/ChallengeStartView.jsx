@@ -19,6 +19,7 @@ import LessonPlayer from '../lessons/LessonPlayer';
 import { nextReviewPhrase } from '../../utils/secretNote';
 import HomeworkCard from '../homework/HomeworkCard';
 import SpecialDailyCards from '../SpecialDailyCards';
+import WeakChapterCard from '../WeakChapterCard';
 import { KIND } from './sessionKinds';
 import HubItem from './HubItem';
 import { StudyHubContext } from './studyHubContext';
@@ -824,6 +825,7 @@ const ChallengeStartView = ({
                 actions={[{ label: 'Open feedback', onClick: onOpenFeedback || onViewFeedback }]}
               />
               <SpecialDailyCards profile={studentProfile} />
+              <WeakChapterCard profile={studentProfile} history={sourceHistory} />
             </div>
             {wide && <div className="hub-pane" ref={setHost} />}
             {side && <div className="hub-side">{statsPanels}</div>}
