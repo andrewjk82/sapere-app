@@ -2,9 +2,10 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { scanTopicProgress } from '../utils/topicProgressScan';
 import { createPortal } from 'react-dom';
-import { CheckCircle2, Lock, Play, BookMarked, RotateCcw, Trophy, BookOpen, GraduationCap, Network, FileText, ExternalLink, X, ChevronLeft, ChevronRight } from 'lucide-react';
+import { PenLine, CheckCircle2, Lock, Play, BookMarked, RotateCcw, Trophy, BookOpen, GraduationCap, Network, FileText, ExternalLink, X, ChevronLeft, ChevronRight } from 'lucide-react';
 import { StudyTimerStartButton } from './studyTimer/StudyTimerPill';
 import CurriculumGraph3D from './CurriculumGraph3D';
+import MyNotePad from './MyNotePad';
 import { db } from '../firebase/config';
 import { doc, getDoc, setDoc, serverTimestamp } from 'firebase/firestore';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -79,6 +80,7 @@ const LearningPath = ({ profile }) => {
   const [selectedChapter, setSelectedChapter] = useState(null); // { chapter, state }
   const [selectedTopic, setSelectedTopic] = useState(null);    // { topic, chapter }
   const [showGraph3D, setShowGraph3D] = useState(false);
+  const [showMyNote, setShowMyNote] = useState(false);
   // Where the student last studied (this browser only) — drives the "Continue studying" button.
   const [lastStudy, setLastStudy] = useState(null);
   const pendingResumeRef = useRef(null); // { chapterId } waiting for its track's chapters to load
@@ -604,7 +606,22 @@ const LearningPath = ({ profile }) => {
           <Network size={15} />
           Journey Map
         </button>
+        <button
+          onClick={() => setShowMyNote(true)}
+          style={{
+            display: 'inline-flex', alignItems: 'center', gap: '7px',
+            padding: '8px 16px', borderRadius: '12px', border: 'none', cursor: 'pointer',
+            background: '#fef3c7',
+            color: '#92400e', fontSize: '0.82rem', fontWeight: 800,
+            boxShadow: 'none',
+          }}
+        >
+          <PenLine size={15} />
+          Note
+        </button>
       </div>
+
+      {showMyNote && <MyNotePad uid={user?.uid} onClose={() => setShowMyNote(false)} />}
 
       {/* 3D Graph overlay — portal to escape Framer Motion stacking context */}
       {showGraph3D && createPortal(
