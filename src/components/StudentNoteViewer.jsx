@@ -3,6 +3,9 @@ import { createPortal } from 'react-dom';
 import { Eye, RefreshCw, X } from 'lucide-react';
 import { clearStudentNote, requestStudentNote, watchStudentNote } from '../services/liveNoteService';
 
+// Only an inline JPEG is ever shown: a student's device writes this doc, so a URL there must not make the teacher's browser fetch it.
+const isJpegDataUrl = (v) => typeof v === 'string' && /^data:image\/jpeg;base64,/.test(v);
+
 // Teacher: "See student's note" — asks the student's device for one picture of the notepad it has open.
 // The picture is deleted from Firebase as soon as this window closes.
 export default function StudentNoteViewer({ students, onViewed }) {
@@ -59,7 +62,7 @@ export default function StudentNoteViewer({ students, onViewed }) {
             <div style={{ flex: 1, minHeight: 0, overflow: 'auto', padding: 12, background: '#f8fafc', textAlign: 'center' }}>
               {error && <p style={{ color: '#b91c1c', fontWeight: 700 }}>{error}</p>}
               {note?.empty && <p style={{ color: '#64748b', fontWeight: 700 }}>The student has no notepad open right now.</p>}
-              {note?.image && <img src={note.image} alt="Student's note" style={{ maxWidth: '100%', borderRadius: 8, background: '#fff' }} />}
+              {isJpegDataUrl(note?.image) && <img src={note.image} alt="Student's note" style={{ maxWidth: '100%', borderRadius: 8, background: '#fff' }} />}
               {!note && !error && <p style={{ color: '#64748b', fontWeight: 700 }}>Waiting for the student's screen…</p>}
               {note?.takenAt && <p style={{ color: '#94a3b8', fontSize: '0.75rem' }}>Taken {new Date(note.takenAt).toLocaleTimeString('en-AU', { hour: '2-digit', minute: '2-digit', second: '2-digit' })}. Deleted when you close this window.</p>}
             </div>

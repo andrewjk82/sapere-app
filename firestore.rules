@@ -196,7 +196,13 @@ service cloud.firestore {
     }
     match /live_notes/{uid} {
       allow read, delete: if isAdmin();
-      allow create, update: if isSignedIn() && request.auth.uid == uid;
+      allow create, update: if isSignedIn() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['image', 'empty', 'takenAt', 'createdAt'])
+        && request.resource.data.createdAt == request.time
+        && (request.resource.data.image == null
+            || (request.resource.data.image is string
+                && request.resource.data.image.size() < 600000
+                && request.resource.data.image.matches('data:image/jpeg;base64,.*')));
     }
 
     match /system_logs/{logId} {
