@@ -556,7 +556,7 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
         {!isAdmin && (
           <div className="student-hero-container dash-split has-todo" style={{ display: 'grid', gap: isMobile ? '16px' : '24px', padding: isMobile ? '0 0 16px 0' : '0 0 24px 0', alignItems: 'start' }}>
             {/* Must-do checklist on the left, Bingo in the centre, everything else on the right (one screen). */}
-            <TodayChecklist planItems={todayPlan} />
+            <TodayChecklist uid={user?.uid} planItems={todayPlan} />
             <div className="dash-split__main">
               <DailyBingoCard uid={user?.uid} profile={profile} planItems={todayPlan} studyRoomOn={studyRoomOn} setActiveTab={setActiveTab} showToast={showToast} compact={isMobile} />
             </div>

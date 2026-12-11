@@ -113,7 +113,23 @@
 .todo-item.is-done .todo-box { background: #16a34a; border-color: #16a34a; }
 .todo-item.is-done .todo-text b { color: #166534; text-decoration: line-through; text-decoration-thickness: 2px; }
 .todo-item.is-done .todo-icon { color: #16a34a; }
+.todo-li { position: relative; }
+.todo-x { position: absolute; top: 6px; right: 6px; width: 22px; height: 22px; border-radius: 99px; border: 0; background: #fff; color: #94a3b8; display: grid; place-items: center; cursor: pointer; box-shadow: 0 1px 4px rgba(0,0,0,.12); }
+.todo-x:hover { color: #dc2626; }
+.todo-addbtn, .todo-close { margin-top: 10px; width: 100%; display: flex; align-items: center; justify-content: center; gap: 6px; border: 1.5px dashed #b9a6f0; background: transparent; color: #6d4fc9; border-radius: 16px; padding: 10px; font: 800 .85rem 'Nunito', var(--font-sans); cursor: pointer; }
+.todo-addbtn:hover, .todo-close:hover { background: #f5f1ff; }
+.todo-add { margin-top: 10px; display: grid; gap: 8px; }
+.todo-pick { display: flex; align-items: center; gap: 6px; border: 1.5px solid #e4dbfd; background: #faf8ff; color: #4c3a9a; border-radius: 14px; padding: 9px 12px; font: 800 .85rem 'Nunito', var(--font-sans); cursor: pointer; text-align: left; }
+.todo-pick:hover { background: #efe9ff; }
+.todo-form { display: flex; gap: 6px; }
+.todo-form input { flex: 1; min-width: 0; border: 1.5px solid #e4dbfd; border-radius: 12px; padding: 9px 11px; font: 600 .85rem 'Nunito', var(--font-sans); }
+.todo-form button { border: 0; border-radius: 12px; padding: 0 14px; background: #7a5fd0; color: #fff; font: 800 .85rem 'Nunito', var(--font-sans); cursor: pointer; }
+.todo-form button:disabled { opacity: .45; cursor: default; }
 @media (min-width: 1100px) {
-  .dash-split.has-todo { grid-template-columns: minmax(200px, 270px) minmax(0, 660px) minmax(0, 360px); column-gap: 28px !important; }
-  .dash-split.has-todo .todo { margin-top: 70px; align-self: start; }
+  /* Left and right columns: same width, both span exactly the board's three rows. */
+  .dash-split.has-todo { grid-template-columns: minmax(0, 340px) minmax(0, 660px) minmax(0, 340px); column-gap: 28px !important; }
+  .dash-split.has-todo .todo { margin-top: 70px; align-self: stretch; contain: size; display: flex; flex-direction: column; }
+  .dash-split.has-todo .todo-list { flex: 1 1 0; min-height: 0; overflow-y: auto; grid-auto-rows: minmax(56px, 1fr); padding: 2px; margin: -2px; }
+  .dash-split.has-todo .todo-addbtn { margin-top: 10px; flex: none; }
+  .dash-split.has-todo .todo-add { flex: none; max-height: 45%; overflow-y: auto; }
 }
