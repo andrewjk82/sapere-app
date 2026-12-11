@@ -12,6 +12,8 @@ import { useCurriculumNote } from '../utils/useCurriculumNote';
 import { useWorksheetPdf } from '../utils/useWorksheetPdf';
 import { curriculumDocIdsForProfile, toDriveOpenUrl } from '../utils/homework';
 import { listTopicPdfs, groupTopicPdfsByBook } from '../utils/lessonTopicPdfs';
+import StudentNoteViewer from './StudentNoteViewer';
+import { clearStudentNote } from '../services/liveNoteService';
 import { withTimeout } from '../utils/withTimeout';
 import { localCache } from '../services/localCacheService';
 
@@ -301,7 +303,9 @@ const LessonWorkspace = ({ session, students: profiles = [], sessions = [], onCl
   // Saving the notes must never be able to block the screen: IndexedDB on iPad Safari can stop answering, and a
   // Close / tab tap that waits on it forever looked like a frozen lesson that only a page refresh fixed.
   const saveQuietly = () => withTimeout(Promise.resolve().then(saveNow), 2500).catch(() => false);
-  const close = async () => { await saveQuietly(); clearLessonResume(); onClose(); };
+  const viewedRef = useRef(new Set());
+  // End of the lesson: every note picture the teacher looked at is deleted from Firebase.
+  const close = async () => { viewedRef.current.forEach((id) => { clearStudentNote(id); }); await saveQuietly(); clearLessonResume(); onClose(); };
 
   if (!active) return null;
   const tabs = layout === 'tabs';
@@ -386,6 +390,7 @@ const LessonWorkspace = ({ session, students: profiles = [], sessions = [], onCl
         {status === 'ready' && (
           <button type="button" onClick={() => setPicking(true)} style={headBtn}><FileUp size={15} /> Change PDF</button>
         )}
+        <StudentNoteViewer students={students} onViewed={(id) => viewedRef.current.add(id)} />
         {notesOpen && !tabs && <SplitLayoutToggle layout={layout} onChange={setLayoutChoice} />}
         <button type="button" aria-pressed={notesOpen} aria-label={notesOpen ? 'Hide notes' : 'Show notes'} onClick={() => setNotesOpen((v) => !v)} style={{ ...headBtn, ...(notesOpen ? { background: '#e0e7ff', borderColor: '#a5b4fc', color: '#4338ca' } : null) }}><NotebookPen size={15} /> Notes</button>
         <button type="button" aria-label="Close lesson" onClick={close} style={{ border: 0, background: 'transparent', cursor: 'pointer', padding: 4, display: 'flex', color: '#64748b' }}><X size={22} /></button>

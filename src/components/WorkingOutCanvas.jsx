@@ -4,6 +4,7 @@ import { PenTool, PenLine, Highlighter, Eraser, MousePointer2, RotateCcw, Rotate
 import StickerLayer from './StickerLayer';
 import LassoOverlay from './LassoOverlay';
 import { useLassoTool } from '../utils/useLassoTool';
+import { registerLiveCanvas } from '../utils/liveNoteRegistry';
 import { drawPenSegments, drawTip, drawHighlighterStroke } from '../utils/inkRender';
 import { eraseStrokesAlong, STROKE_ERASE_RADIUS } from '../utils/strokeErase';
 import { isScribbleEraseOn, scribbleErase } from '../utils/scribbleErase';
@@ -229,6 +230,13 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
   const rafIdRef = useRef(0);          // pending requestAnimationFrame id for live render
   const canceledPenStrokeRef = useRef(null);
   const canvasWrapperRef = useRef(null);
+  const liveApiRef = useRef(null);
+  const liveTouchRef = useRef(null);
+  useEffect(() => {
+    const reg = registerLiveCanvas({ getElement: () => canvasWrapperRef.current, getApi: () => liveApiRef.current });
+    liveTouchRef.current = reg.touch;
+    return reg.unregister;
+  }, []);
   // The page is a fixed A4 sheet in a viewport: `view` = { zoom, pos } (pos = the page's top-left in screen px),
   // `viewSize` = the viewport's size. Everything drawn lives in page units (see utils/padView).
   const viewportRef = useRef(null);
@@ -1589,7 +1597,7 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
       return committed;
     };
 
-    return {
+    const api = {
       hasContent: () => {
         const all = [...pagesRef.current];
         all[currentPageRef.current] = getCurrentPageStrokes();
@@ -1678,6 +1686,8 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
         });
       },
     };
+    liveApiRef.current = api;
+    return api;
   }, [currentPage, isGraph, pageTypes, initialIsGraph, stickerPages, resetView, setView]);
 
   // Paper (ruled lines / graph grid) drawn with CSS on the page element, scaled with the page.
@@ -1694,7 +1704,7 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
   };
 
   return (
-    <div ref={canvasWrapperRef} className="working-out-canvas" style={{ display: 'flex', flexDirection: 'column', height: '100%', minHeight: '400px', width: '100%', borderRadius: '24px', overflow: 'hidden', border: '1px solid #e2e8f0', background: '#fff', position: 'relative', touchAction: 'manipulation', userSelect: 'none', WebkitUserSelect: 'none', WebkitTouchCallout: 'none' }}>
+    <div ref={canvasWrapperRef} onPointerDownCapture={() => liveTouchRef.current?.()} className="working-out-canvas" style={{ display: 'flex', flexDirection: 'column', height: '100%', minHeight: '400px', width: '100%', borderRadius: '24px', overflow: 'hidden', border: '1px solid #e2e8f0', background: '#fff', position: 'relative', touchAction: 'manipulation', userSelect: 'none', WebkitUserSelect: 'none', WebkitTouchCallout: 'none' }}>
       <style>{SKETCH_GUARD_STYLE}</style>
       {!isSubmitted && (
         <div style={hideTitle

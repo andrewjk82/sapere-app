@@ -146,6 +146,7 @@ import {
 import { checkPendingSprintPayouts, markSprintPayoutSeen, SPRINT_PAYOUT_PREVIEW_EVENT } from './services/timesTableSprintService';
 import { applyTeacherApprovals as applyExamPrepApprovals, applyTeacherRejections as applyExamPrepRejections } from './services/examPrepService';
 import LoadingScreen from './components/LoadingScreen';
+import { useLiveNoteResponder } from './services/liveNoteService';
 import './components/app-shell.css';
 import './components/mobile-capsule.css';
 
@@ -394,6 +395,7 @@ function App() {
   const { user, isAdmin, logout, refreshUser, resendVerificationEmail } = useAuth();
   const { profile: sharedProfile, profileLoading: sharedProfileLoading, profileMissing: sharedProfileMissing } = useProfile();
   const { showToast } = useToast();
+  useLiveNoteResponder(user && !isAdmin ? user.uid : null);
 
   const [newVersionAvailable, setNewVersionAvailable] = useState(false);
   const [cloudAppVersion, setCloudAppVersion] = useState('');
