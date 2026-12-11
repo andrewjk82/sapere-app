@@ -35,6 +35,7 @@ import { requestContinueStudy, requestOpenTopic, loadLastStudy, continueCaption,
 import { OPEN_DAILY_SET_KEY, dailySetDoneToday, dailySetFor, dailySetExamsFor } from '../utils/examHub';
 import { requestPlanStart } from '../utils/planStart';
 import DailyBingoCard from './DailyBingoCard';
+import TodayChecklist from './TodayChecklist';
 
 // 카드에 마우스를 올리면 살짝 떠오르는 hover 효과 (Journey Map 카드와 동일한 느낌).
 const liftHover = {
@@ -553,8 +554,9 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
           </header>
         )}
         {!isAdmin && (
-          <div className="student-hero-container dash-split" style={{ display: 'grid', gap: isMobile ? '16px' : '24px', padding: isMobile ? '0 0 16px 0' : '0 0 24px 0', alignItems: 'start' }}>
-            {/* Bingo on the left, everything else beside it, so the whole dashboard fits on one screen. */}
+          <div className="student-hero-container dash-split has-todo" style={{ display: 'grid', gap: isMobile ? '16px' : '24px', padding: isMobile ? '0 0 16px 0' : '0 0 24px 0', alignItems: 'start' }}>
+            {/* Must-do checklist on the left, Bingo in the centre, everything else on the right (one screen). */}
+            <TodayChecklist planItems={todayPlan} />
             <div className="dash-split__main">
               <DailyBingoCard uid={user?.uid} profile={profile} planItems={todayPlan} studyRoomOn={studyRoomOn} setActiveTab={setActiveTab} showToast={showToast} compact={isMobile} />
             </div>

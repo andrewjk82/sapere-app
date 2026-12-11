@@ -93,3 +93,27 @@
 }
 
 .bingo-hero { width: 56%; max-width: 96px; }
+
+/* Must-do checklist: left column on wide screens, above the Bingo on narrow ones. */
+.todo { box-sizing: border-box; background: #fff; border: 1px solid #e9e4fb; border-radius: 28px; padding: 18px; box-shadow: 0 15px 35px rgba(122,95,208,.12); }
+.todo-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
+.todo-head h2 { margin: 0; font: 900 1.15rem 'Nunito', var(--font-sans); color: #0f172a; }
+.todo-count { font: 800 .75rem 'Nunito', var(--font-sans); color: #6d4fc9; background: #efe9ff; border-radius: 999px; padding: 4px 10px; white-space: nowrap; }
+.todo-count.is-all { color: #15803d; background: #dcfce7; }
+.todo-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.todo-item { width: 100%; display: flex; align-items: center; gap: 12px; text-align: left; cursor: pointer; background: #faf8ff; border: 1.5px solid #e4dbfd; border-radius: 18px; padding: 12px 14px; font-family: inherit; transition: transform .15s, box-shadow .15s; }
+.todo-item:hover { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(122,95,208,.16); }
+.todo-item:focus-visible { outline: 3px solid #f2b632; outline-offset: 2px; }
+.todo-box { flex: none; width: 28px; height: 28px; border-radius: 9px; border: 2.5px solid #b9a6f0; background: #fff; display: grid; place-items: center; color: #fff; }
+.todo-text { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.todo-text b { font-size: .98rem; font-weight: 800; color: #1e1b4b; }
+.todo-text small { font-size: .8rem; font-weight: 600; color: #64748b; }
+.todo-icon { flex: none; color: #8b73d6; }
+.todo-item.is-done { background: #ecfdf3; border-color: #bbf7d0; }
+.todo-item.is-done .todo-box { background: #16a34a; border-color: #16a34a; }
+.todo-item.is-done .todo-text b { color: #166534; text-decoration: line-through; text-decoration-thickness: 2px; }
+.todo-item.is-done .todo-icon { color: #16a34a; }
+@media (min-width: 1100px) {
+  .dash-split.has-todo { grid-template-columns: minmax(200px, 270px) minmax(0, 660px) minmax(0, 360px); column-gap: 28px !important; }
+  .dash-split.has-todo .todo { margin-top: 70px; align-self: start; }
+}
