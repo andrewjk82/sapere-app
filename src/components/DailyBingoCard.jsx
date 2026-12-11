@@ -106,7 +106,7 @@ export default function DailyBingoCard({ uid, profile, planItems, studyRoomOn, s
                 aria-label={`${c.title}${c.kind === 'must' ? ', must do' : ''}${c.done ? ', done' : ''}`}>
                 {c.done ? <span className="bingo-check"><Check size={20} strokeWidth={3} /></span> : <Icon size={26} />}
                 <b>{c.title}</b>
-                <small>{c.done ? 'Done' : (c.progress && !/^0\//.test(c.progress) ? c.progress : c.sub)}</small>
+                {!c.done && c.progress && !/^0\//.test(c.progress) && <small>{c.progress}</small>}
               </button>
             );
           })}
