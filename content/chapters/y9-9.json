@@ -9284,7 +9284,7 @@
           "difficulty": "hard",
           "stem": "If you think the statement is true, justify your answer using a similarity test. If you think it is false, draw two triangles that provide a counter-example.<br>(a) Any two equilateral triangles are similar.",
           "options": [
-            "\\(\\text{True. Every angle is \\(60^\\circ\\), so the triangles are similar (AAA).}\\)",
+            "\\(\\text{True. Every angle is $60^\\circ$, so the triangles are similar (AAA).}\\)",
             "\\(\\text{False. The side lengths can be different, so they are not similar.}\\)",
             "\\(\\text{True. The sides are equal, so they are congruent.}\\)",
             "\\(\\text{False. The angles can be different.}\\)"
@@ -9396,7 +9396,7 @@
           "difficulty": "hard",
           "stem": "If you think the statement is true, justify your answer using a similarity test. If you think it is false, draw two triangles that provide a counter-example.<br>(c) Any two isosceles triangles with equal apex angles are similar.",
           "options": [
-            "\\(\\text{True. The base angles are \\(\\dfrac{180^\\circ-\\text{apex}}{2}\\), the same in both, so the triangles are similar (AAA).}\\)",
+            "\\(\\text{True. The base angles are $\\dfrac{180^\\circ-\\text{apex}}{2}$, the same in both, so the triangles are similar (AAA).}\\)",
             "\\(\\text{False. The base angles can be different.}\\)",
             "\\(\\text{True. The bases are equal, so the triangles are congruent.}\\)",
             "\\(\\text{False. Isosceles triangles with equal apex angles can have different equal sides, so they are not similar.}\\)"
@@ -9452,7 +9452,7 @@
           "difficulty": "hard",
           "stem": "If you think the statement is true, justify your answer using a similarity test. If you think it is false, draw two triangles that provide a counter-example.<br>(d) Any two isosceles triangles with equal length bases are similar.",
           "options": [
-            "\\(\\text{False. For example, a triangle with sides \\(3,3,4\\) and one with sides \\(5,5,4\\) have the same base but different shapes.}\\)",
+            "\\(\\text{False. For example, a triangle with sides $3,3,4$ and one with sides $5,5,4$ have the same base but different shapes.}\\)",
             "\\(\\text{True. The bases are equal, so the triangles are similar (SSS).}\\)",
             "\\(\\text{True. Both are isosceles, so the angles are equal (AAA).}\\)",
             "\\(\\text{False. Isosceles triangles with equal bases are always congruent.}\\)"
@@ -9508,7 +9508,7 @@
           "difficulty": "hard",
           "stem": "If you think the statement is true, justify your answer using a similarity test. If you think it is false, draw two triangles that provide a counter-example.<br>(e) Any two right-angled triangles are similar.",
           "options": [
-            "\\(\\text{False. For example, a triangle with legs \\(3\\) and \\(4\\) and a triangle with legs \\(3\\) and \\(3\\) have different angles.}\\)",
+            "\\(\\text{False. For example, a triangle with legs $3$ and $4$ and a triangle with legs $3$ and $3$ have different angles.}\\)",
             "\\(\\text{True. Both have a right angle, so they are similar (AAA).}\\)",
             "\\(\\text{True. Both have a hypotenuse, so they are similar (RHS).}\\)",
             "\\(\\text{False. Right-angled triangles never have equal angles.}\\)"
@@ -9564,7 +9564,7 @@
           "difficulty": "hard",
           "stem": "If you think the statement is true, justify your answer using a similarity test. If you think it is false, draw two triangles that provide a counter-example.<br>(f) Any two right-angled triangles with equal length hypotenuses are similar.",
           "options": [
-            "\\(\\text{False. A \\(3,4,5\\) triangle and an isosceles right-angled triangle with hypotenuse \\(5\\) are not similar.}\\)",
+            "\\(\\text{False. A $3,4,5$ triangle and an isosceles right-angled triangle with hypotenuse $5$ are not similar.}\\)",
             "\\(\\text{True. The hypotenuses are equal, so the triangles are similar (RHS).}\\)",
             "\\(\\text{True. The hypotenuses are equal, so the triangles are congruent.}\\)",
             "\\(\\text{False. Triangles with equal hypotenuses cannot be right-angled.}\\)"
@@ -9620,7 +9620,7 @@
           "difficulty": "hard",
           "stem": "If you think the statement is true, justify your answer using a similarity test. If you think it is false, draw two triangles that provide a counter-example.<br>(g) Any two isosceles right-angled triangles are similar.",
           "options": [
-            "\\(\\text{True. Every such triangle has angles \\(45^\\circ\\), \\(45^\\circ\\), \\(90^\\circ\\), so they are similar (AAA).}\\)",
+            "\\(\\text{True. Every such triangle has angles $45^\\circ$, $45^\\circ$, $90^\\circ$, so they are similar (AAA).}\\)",
             "\\(\\text{False. The legs can have different lengths.}\\)",
             "\\(\\text{True. They are congruent.}\\)",
             "\\(\\text{False. The angles can be different.}\\)"
@@ -9676,8 +9676,8 @@
           "difficulty": "hard",
           "stem": "If you think the statement is true, justify your answer using a similarity test. If you think it is false, draw two triangles that provide a counter-example.<br>(h) Any two right-angled triangles in which one other angle is \\(40^\\circ\\) are similar.",
           "options": [
-            "\\(\\text{True. The third angle is \\(50^\\circ\\) in both, so the triangles are similar (AAA).}\\)",
-            "\\(\\text{False. The \\(40^\\circ\\) angle can be in different places.}\\)",
+            "\\(\\text{True. The third angle is $50^\\circ$ in both, so the triangles are similar (AAA).}\\)",
+            "\\(\\text{False. The $40^\\circ$ angle can be in different places.}\\)",
             "\\(\\text{False. The hypotenuses can differ.}\\)",
             "\\(\\text{True. They are congruent.}\\)"
           ],
@@ -9732,9 +9732,9 @@
           "difficulty": "hard",
           "stem": "If you think the statement is true, justify your answer using a similarity test. If you think it is false, draw two triangles that provide a counter-example.<br>(i) Any two triangles in which one side is twice another side are similar.",
           "options": [
-            "\\(\\text{False. For example, triangles with sides \\(2,4,5\\) and \\(3,6,7\\) are not similar.}\\)",
-            "\\(\\text{True. The ratio \\(2:1\\) is the same in both, so they are similar.}\\)",
-            "\\(\\text{True. Both triangles have two sides in the ratio \\(2:1\\), so they are similar (SAS).}\\)",
+            "\\(\\text{False. For example, triangles with sides $2,4,5$ and $3,6,7$ are not similar.}\\)",
+            "\\(\\text{True. The ratio $2:1$ is the same in both, so they are similar.}\\)",
+            "\\(\\text{True. Both triangles have two sides in the ratio $2:1$, so they are similar (SAS).}\\)",
             "\\(\\text{False. A side cannot be twice another side.}\\)"
           ],
           "answer": 0,
@@ -9788,8 +9788,8 @@
           "difficulty": "hard",
           "stem": "If you think the statement is true, justify your answer using a similarity test. If you think it is false, draw two triangles that provide a counter-example.<br>(j) Any two right-angled triangles in which one side is twice another side are similar.",
           "options": [
-            "\\(\\text{False. A triangle with legs \\(1,2\\) and a triangle with sides \\(1,\\sqrt3,2\\) are not similar.}\\)",
-            "\\(\\text{True. Both have a right angle and the ratio \\(2:1\\), so they are similar.}\\)",
+            "\\(\\text{False. A triangle with legs $1,2$ and a triangle with sides $1,\\sqrt3,2$ are not similar.}\\)",
+            "\\(\\text{True. Both have a right angle and the ratio $2:1$, so they are similar.}\\)",
             "\\(\\text{True. Both triangles are similar by RHS.}\\)",
             "\\(\\text{False. A right-angled triangle cannot have a side twice another side.}\\)"
           ],
@@ -9844,7 +9844,7 @@
           "difficulty": "hard",
           "stem": "If you think the statement is true, justify your answer. If you think it is false, draw two figures that provide a counterexample.<br>(a) Any two squares are similar.",
           "options": [
-            "\\(\\text{True. All angles are \\(90^\\circ\\) and the sides are in the same ratio.}\\)",
+            "\\(\\text{True. All angles are $90^\\circ$ and the sides are in the same ratio.}\\)",
             "\\(\\text{False. Squares can have different side lengths.}\\)",
             "\\(\\text{True. All squares are congruent.}\\)",
             "\\(\\text{False. Squares can have different angles.}\\)"
@@ -9900,8 +9900,8 @@
           "difficulty": "hard",
           "stem": "If you think the statement is true, justify your answer. If you think it is false, draw two figures that provide a counterexample.<br>(b) Any two rectangles are similar.",
           "options": [
-            "\\(\\text{False. A \\(2\\) by \\(3\\) rectangle and a \\(3\\) by \\(3\\) rectangle are not similar.}\\)",
-            "\\(\\text{True. All angles are \\(90^\\circ\\), so they are similar.}\\)",
+            "\\(\\text{False. A $2$ by $3$ rectangle and a $3$ by $3$ rectangle are not similar.}\\)",
+            "\\(\\text{True. All angles are $90^\\circ$, so they are similar.}\\)",
             "\\(\\text{True. The sides are always in the same ratio.}\\)",
             "\\(\\text{False. Rectangles never have equal angles.}\\)"
           ],
@@ -9956,7 +9956,7 @@
           "difficulty": "hard",
           "stem": "If you think the statement is true, justify your answer. If you think it is false, draw two figures that provide a counterexample.<br>(c) Any two rectangles in which one side is three times another are similar.",
           "options": [
-            "\\(\\text{True. The ratio of the sides is \\(1:3\\) in both, and all angles are \\(90^\\circ\\).}\\)",
+            "\\(\\text{True. The ratio of the sides is $1:3$ in both, and all angles are $90^\\circ$.}\\)",
             "\\(\\text{False. The rectangles can have different angles.}\\)",
             "\\(\\text{False. The sides can be in a different ratio.}\\)",
             "\\(\\text{True. The rectangles are congruent.}\\)"
@@ -10015,7 +10015,7 @@
             "\\(\\text{True. The angle between the diagonals fixes the ratio of the sides, so the rectangles have the same shape.}\\)",
             "\\(\\text{False. The rectangles can have different side ratios.}\\)",
             "\\(\\text{True. The rectangles are congruent.}\\)",
-            "\\(\\text{False. The diagonals of a rectangle never meet at \\(30^\\circ\\).}\\)"
+            "\\(\\text{False. The diagonals of a rectangle never meet at $30^\\circ$.}\\)"
           ],
           "answer": 0,
           "hint": "Decide whether the statement is true or false. Similar figures have equal angles and sides in the same ratio. To show it false, find two figures that fit the description but are not similar.",
@@ -10068,10 +10068,10 @@
           "difficulty": "hard",
           "stem": "If you think the statement is true, justify your answer. If you think it is false, draw two figures that provide a counterexample.<br>(e) Any two rectangles whose diagonals have length \\(6\\) cm are similar.",
           "options": [
-            "\\(\\text{False. A \\(3\\sqrt2\\) by \\(3\\sqrt2\\) square and a \\(3\\) by \\(3\\sqrt3\\) rectangle both have diagonal \\(6\\) cm but different shapes.}\\)",
+            "\\(\\text{False. A $3\\sqrt2$ by $3\\sqrt2$ square and a $3$ by $3\\sqrt3$ rectangle both have diagonal $6$ cm but different shapes.}\\)",
             "\\(\\text{True. Equal diagonals mean the rectangles are similar.}\\)",
             "\\(\\text{True. Both rectangles are congruent.}\\)",
-            "\\(\\text{False. Rectangles cannot have diagonals of \\(6\\) cm.}\\)"
+            "\\(\\text{False. Rectangles cannot have diagonals of $6$ cm.}\\)"
           ],
           "answer": 0,
           "hint": "Decide whether the statement is true or false. Similar figures have equal angles and sides in the same ratio. To show it false, find two figures that fit the description but are not similar.",
@@ -10124,7 +10124,7 @@
           "difficulty": "hard",
           "stem": "If you think the statement is true, justify your answer. If you think it is false, draw two figures that provide a counterexample.<br>(f) Any two rhombuses are similar.",
           "options": [
-            "\\(\\text{False. A square (all angles \\(90^\\circ\\)) and a rhombus with angles \\(60^\\circ\\) and \\(120^\\circ\\) are not similar.}\\)",
+            "\\(\\text{False. A square (all angles $90^\\circ$) and a rhombus with angles $60^\\circ$ and $120^\\circ$ are not similar.}\\)",
             "\\(\\text{True. All sides of a rhombus are equal, so they are similar.}\\)",
             "\\(\\text{True. All rhombuses are congruent.}\\)",
             "\\(\\text{False. Rhombuses have unequal sides.}\\)"
@@ -10182,7 +10182,7 @@
           "options": [
             "\\(\\text{True. The angles are equal and all sides are equal, so the sides are in the same ratio.}\\)",
             "\\(\\text{False. The sides can have different lengths.}\\)",
-            "\\(\\text{False. The angles \\(50^\\circ\\) and \\(130^\\circ\\) cannot be in a rhombus.}\\)",
+            "\\(\\text{False. The angles $50^\\circ$ and $130^\\circ$ cannot be in a rhombus.}\\)",
             "\\(\\text{True. They are congruent.}\\)"
           ],
           "answer": 0,
