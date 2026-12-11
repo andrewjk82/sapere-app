@@ -9277,6 +9277,958 @@
               "note": "Find BD by Pythagoras, then use the similar right-angled triangles that share the angle at B."
             }
           ]
+        },
+        {
+          "id": "y9-9e-11a",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "If you think the statement is true, justify your answer using a similarity test. If you think it is false, draw two triangles that provide a counter-example.<br>(a) Any two equilateral triangles are similar.",
+          "options": [
+            "\\(\\text{True. Every angle is \\(60^\\circ\\), so the triangles are similar (AAA).}\\)",
+            "\\(\\text{False. The side lengths can be different, so they are not similar.}\\)",
+            "\\(\\text{True. The sides are equal, so they are congruent.}\\)",
+            "\\(\\text{False. The angles can be different.}\\)"
+          ],
+          "answer": 0,
+          "hint": "Decide whether the statement is true or false. To prove it true, show the two triangles always have equal angles (AAA) or sides in the same ratio. To show it false, find two triangles that fit the description but are not similar.",
+          "steps": [
+            {
+              "explain": "Draw two equilateral triangles of different sizes.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 437 256\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"197.5\" x2=\"169.0\" y2=\"197.5\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"169.0\" y1=\"197.5\" x2=\"114.0\" y2=\"102.2\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"197.5\" x2=\"114.0\" y2=\"102.2\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"213.0\" y1=\"197.5\" x2=\"378.0\" y2=\"197.5\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"378.0\" y1=\"197.5\" x2=\"295.5\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"213.0\" y1=\"197.5\" x2=\"295.5\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"214.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"180.0\" y=\"214.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"114.0\" y=\"96.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"202.0\" y=\"214.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"389.0\" y=\"214.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"295.5\" y=\"48.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><path d=\"M59.0,197.5 L71.0,197.5 A12,12 0 0 0 65.0,187.1 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M71.0,197.5 A12,12 0 0 0 65.0,187.1\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"83.2\" y=\"187.5\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><path d=\"M169.0,197.5 L163.0,187.1 A12,12 0 0 0 157.0,197.5 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M163.0,187.1 A12,12 0 0 0 157.0,197.5\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"144.8\" y=\"187.5\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><path d=\"M114.0,102.2 L108.0,112.6 A12,12 0 0 0 120.0,112.6 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M108.0,112.6 A12,12 0 0 0 120.0,112.6\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"114.0\" y=\"134.2\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><path d=\"M213.0,197.5 L227.0,197.5 A14,14 0 0 0 220.0,185.4 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M227.0,197.5 A14,14 0 0 0 220.0,185.4\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"240.7\" y=\"185.5\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><path d=\"M378.0,197.5 L371.0,185.4 A14,14 0 0 0 364.0,197.5 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M371.0,185.4 A14,14 0 0 0 364.0,197.5\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"350.3\" y=\"185.5\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><path d=\"M295.5,54.6 L288.5,66.7 A14,14 0 0 0 302.5,66.7 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M288.5,66.7 A14,14 0 0 0 302.5,66.7\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"295.5\" y=\"90.6\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text></svg>"
+              }
+            },
+            {
+              "explain": "In an equilateral triangle all three sides are equal, so all three angles are equal. The angles add up to \\(180^\\circ\\).",
+              "work": "\\(180^\\circ\\div3=60^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 437 256\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"197.5\" x2=\"169.0\" y2=\"197.5\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"169.0\" y1=\"197.5\" x2=\"114.0\" y2=\"102.2\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"197.5\" x2=\"114.0\" y2=\"102.2\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"213.0\" y1=\"197.5\" x2=\"378.0\" y2=\"197.5\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"378.0\" y1=\"197.5\" x2=\"295.5\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"213.0\" y1=\"197.5\" x2=\"295.5\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"214.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"180.0\" y=\"214.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"114.0\" y=\"96.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"202.0\" y=\"214.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"389.0\" y=\"214.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"295.5\" y=\"48.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><path d=\"M59.0,197.5 L71.0,197.5 A12,12 0 0 0 65.0,187.1 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M71.0,197.5 A12,12 0 0 0 65.0,187.1\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"83.2\" y=\"187.5\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><path d=\"M169.0,197.5 L163.0,187.1 A12,12 0 0 0 157.0,197.5 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M163.0,187.1 A12,12 0 0 0 157.0,197.5\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"144.8\" y=\"187.5\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><path d=\"M114.0,102.2 L108.0,112.6 A12,12 0 0 0 120.0,112.6 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M108.0,112.6 A12,12 0 0 0 120.0,112.6\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"114.0\" y=\"134.2\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><path d=\"M213.0,197.5 L227.0,197.5 A14,14 0 0 0 220.0,185.4 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M227.0,197.5 A14,14 0 0 0 220.0,185.4\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"240.7\" y=\"185.5\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><path d=\"M378.0,197.5 L371.0,185.4 A14,14 0 0 0 364.0,197.5 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M371.0,185.4 A14,14 0 0 0 364.0,197.5\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"350.3\" y=\"185.5\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><path d=\"M295.5,54.6 L288.5,66.7 A14,14 0 0 0 302.5,66.7 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M288.5,66.7 A14,14 0 0 0 302.5,66.7\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"295.5\" y=\"90.6\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text></svg>"
+              }
+            },
+            {
+              "explain": "Both triangles have the angles \\(60^\\circ\\), \\(60^\\circ\\), \\(60^\\circ\\): they are similar by the AAA test, whatever their size.",
+              "work": "\\(\\triangle ABC\\sim\\triangle DEF\\ (\\text{AAA})\\)"
+            },
+            {
+              "explain": "Why not the others? The statement is true. Equal sides do not make the triangles congruent, because the two triangles can have different side lengths.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 3,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "11a",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "justify your answer using a similarity test",
+              "note": "A true statement needs a similarity test (AAA, SSS, SAS or RHS); a false statement needs a counter-example."
+            }
+          ]
+        },
+        {
+          "id": "y9-9e-11b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "If you think the statement is true, justify your answer using a similarity test. If you think it is false, draw two triangles that provide a counter-example.<br>(b) Any two isosceles triangles are similar.",
+          "options": [
+            "\\(\\text{False. Two isosceles triangles can have different apex angles, so the angles are not equal.}\\)",
+            "\\(\\text{True. Both triangles have two equal sides, so the angles are equal (AAA).}\\)",
+            "\\(\\text{True. The sides are in the same ratio (SSS).}\\)",
+            "\\(\\text{False. Isosceles triangles never have equal angles.}\\)"
+          ],
+          "answer": 0,
+          "hint": "Decide whether the statement is true or false. To prove it true, show the two triangles always have equal angles (AAA) or sides in the same ratio. To show it false, find two triangles that fit the description but are not similar.",
+          "steps": [
+            {
+              "explain": "To show a statement is false we need a counter-example. Draw two isosceles triangles with different apex angles: one with apex angle \\(40^\\circ\\), one with apex angle \\(100^\\circ\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 204\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"145.3\" x2=\"125.0\" y2=\"145.3\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"145.3\" x2=\"92.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"145.3\" x2=\"92.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"191.0\" y1=\"145.3\" x2=\"301.0\" y2=\"145.3\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"301.0\" y1=\"145.3\" x2=\"246.0\" y2=\"99.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"191.0\" y1=\"145.3\" x2=\"246.0\" y2=\"99.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"162.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"136.0\" y=\"162.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"92.0\" y=\"48.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"180.0\" y=\"162.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"312.0\" y=\"162.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"246.0\" y=\"93.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><path d=\"M59.0,145.3 L71.0,145.3 A12,12 0 0 0 63.1,134.0 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M71.0,145.3 A12,12 0 0 0 63.1,134.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"80.3\" y=\"134.4\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">70°</text><path d=\"M125.0,145.3 L120.9,134.0 A12,12 0 0 0 113.0,145.3 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M120.9,134.0 A12,12 0 0 0 113.0,145.3\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"103.7\" y=\"134.4\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">70°</text><path d=\"M92.0,54.6 L87.9,65.9 A12,12 0 0 0 96.1,65.9 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M87.9,65.9 A12,12 0 0 0 96.1,65.9\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"92.0\" y=\"82.6\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40°</text><path d=\"M191.0,145.3 L205.0,145.3 A14,14 0 0 0 201.7,136.3 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M205.0,145.3 A14,14 0 0 0 201.7,136.3\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"217.3\" y=\"139.7\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40°</text><path d=\"M301.0,145.3 L290.3,136.3 A14,14 0 0 0 287.0,145.3 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M290.3,136.3 A14,14 0 0 0 287.0,145.3\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"274.7\" y=\"139.7\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40°</text><path d=\"M246.0,99.1 L235.3,108.1 A14,14 0 0 0 256.7,108.1 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M235.3,108.1 A14,14 0 0 0 256.7,108.1\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"246.0\" y=\"131.1\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100°</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the base angles of each triangle. The base angles are equal and the angles add to \\(180^\\circ\\). Triangle 1: \\((180^\\circ-40^\\circ)\\div2=70^\\circ\\). Triangle 2: \\((180^\\circ-100^\\circ)\\div2=40^\\circ\\).",
+              "work": "\\(\\text{Triangle 1: }40^\\circ,\\,70^\\circ,\\,70^\\circ\\qquad\\text{Triangle 2: }100^\\circ,\\,40^\\circ,\\,40^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 204\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"145.3\" x2=\"125.0\" y2=\"145.3\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"145.3\" x2=\"92.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"145.3\" x2=\"92.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"191.0\" y1=\"145.3\" x2=\"301.0\" y2=\"145.3\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"301.0\" y1=\"145.3\" x2=\"246.0\" y2=\"99.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"191.0\" y1=\"145.3\" x2=\"246.0\" y2=\"99.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"162.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"136.0\" y=\"162.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"92.0\" y=\"48.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"180.0\" y=\"162.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"312.0\" y=\"162.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"246.0\" y=\"93.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><path d=\"M59.0,145.3 L71.0,145.3 A12,12 0 0 0 63.1,134.0 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M71.0,145.3 A12,12 0 0 0 63.1,134.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"80.3\" y=\"134.4\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">70°</text><path d=\"M125.0,145.3 L120.9,134.0 A12,12 0 0 0 113.0,145.3 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M120.9,134.0 A12,12 0 0 0 113.0,145.3\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"103.7\" y=\"134.4\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">70°</text><path d=\"M92.0,54.6 L87.9,65.9 A12,12 0 0 0 96.1,65.9 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M87.9,65.9 A12,12 0 0 0 96.1,65.9\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"92.0\" y=\"82.6\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40°</text><path d=\"M191.0,145.3 L205.0,145.3 A14,14 0 0 0 201.7,136.3 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M205.0,145.3 A14,14 0 0 0 201.7,136.3\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"217.3\" y=\"139.7\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40°</text><path d=\"M301.0,145.3 L290.3,136.3 A14,14 0 0 0 287.0,145.3 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M290.3,136.3 A14,14 0 0 0 287.0,145.3\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"274.7\" y=\"139.7\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40°</text><path d=\"M246.0,99.1 L235.3,108.1 A14,14 0 0 0 256.7,108.1 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M235.3,108.1 A14,14 0 0 0 256.7,108.1\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"246.0\" y=\"131.1\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100°</text></svg>"
+              }
+            },
+            {
+              "explain": "The angles are different, so the triangles are not similar. The statement is false.",
+              "work": "\\(\\text{False}\\)"
+            },
+            {
+              "explain": "Why not the others? Both triangles being isosceles only says each triangle has two equal angles; the size of those angles can differ. SSS cannot be used because no side lengths are given.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 3,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "11b",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "justify your answer using a similarity test",
+              "note": "A true statement needs a similarity test (AAA, SSS, SAS or RHS); a false statement needs a counter-example."
+            }
+          ]
+        },
+        {
+          "id": "y9-9e-11c",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "If you think the statement is true, justify your answer using a similarity test. If you think it is false, draw two triangles that provide a counter-example.<br>(c) Any two isosceles triangles with equal apex angles are similar.",
+          "options": [
+            "\\(\\text{True. The base angles are \\(\\dfrac{180^\\circ-\\text{apex}}{2}\\), the same in both, so the triangles are similar (AAA).}\\)",
+            "\\(\\text{False. The base angles can be different.}\\)",
+            "\\(\\text{True. The bases are equal, so the triangles are congruent.}\\)",
+            "\\(\\text{False. Isosceles triangles with equal apex angles can have different equal sides, so they are not similar.}\\)"
+          ],
+          "answer": 0,
+          "hint": "Decide whether the statement is true or false. To prove it true, show the two triangles always have equal angles (AAA) or sides in the same ratio. To show it false, find two triangles that fit the description but are not similar.",
+          "steps": [
+            {
+              "explain": "Draw two isosceles triangles with the same apex angle, say \\(50^\\circ\\), but different sizes.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 426 291\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"231.5\" x2=\"158.0\" y2=\"231.5\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"158.0\" y1=\"231.5\" x2=\"108.5\" y2=\"125.4\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"231.5\" x2=\"108.5\" y2=\"125.4\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"202.0\" y1=\"231.5\" x2=\"367.0\" y2=\"231.5\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"367.0\" y1=\"231.5\" x2=\"284.5\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"202.0\" y1=\"231.5\" x2=\"284.5\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"248.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"169.0\" y=\"248.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"108.5\" y=\"119.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"191.0\" y=\"248.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"378.0\" y=\"248.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"284.5\" y=\"48.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><path d=\"M108.5,125.4 L103.4,136.2 A12,12 0 0 0 113.6,136.2 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M103.4,136.2 A12,12 0 0 0 113.6,136.2\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"108.5\" y=\"155.4\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50°</text><path d=\"M59.0,231.5 L71.0,231.5 A12,12 0 0 0 64.1,220.6 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M71.0,231.5 A12,12 0 0 0 64.1,220.6\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"80.9\" y=\"221.6\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">65°</text><path d=\"M158.0,231.5 L152.9,220.6 A12,12 0 0 0 146.0,231.5 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M152.9,220.6 A12,12 0 0 0 146.0,231.5\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"136.1\" y=\"221.6\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">65°</text><path d=\"M284.5,54.6 L278.6,67.3 A14,14 0 0 0 290.4,67.3 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M278.6,67.3 A14,14 0 0 0 290.4,67.3\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"284.5\" y=\"88.6\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50°</text><path d=\"M202.0,231.5 L216.0,231.5 A14,14 0 0 0 207.9,218.8 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M216.0,231.5 A14,14 0 0 0 207.9,218.8\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"225.6\" y=\"220.5\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">65°</text><path d=\"M367.0,231.5 L361.1,218.8 A14,14 0 0 0 353.0,231.5 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M361.1,218.8 A14,14 0 0 0 353.0,231.5\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"343.4\" y=\"220.5\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">65°</text></svg>"
+              }
+            },
+            {
+              "explain": "The base angles are equal and the angles add to \\(180^\\circ\\), so each base angle is \\((180^\\circ-50^\\circ)\\div2=65^\\circ\\). The same calculation works for any apex angle.",
+              "work": "\\(\\text{base angle}=\\dfrac{180^\\circ-\\text{apex angle}}{2}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 426 291\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"231.5\" x2=\"158.0\" y2=\"231.5\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"158.0\" y1=\"231.5\" x2=\"108.5\" y2=\"125.4\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"231.5\" x2=\"108.5\" y2=\"125.4\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"202.0\" y1=\"231.5\" x2=\"367.0\" y2=\"231.5\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"367.0\" y1=\"231.5\" x2=\"284.5\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"202.0\" y1=\"231.5\" x2=\"284.5\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"248.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"169.0\" y=\"248.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"108.5\" y=\"119.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"191.0\" y=\"248.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"378.0\" y=\"248.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"284.5\" y=\"48.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><path d=\"M108.5,125.4 L103.4,136.2 A12,12 0 0 0 113.6,136.2 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M103.4,136.2 A12,12 0 0 0 113.6,136.2\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"108.5\" y=\"155.4\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50°</text><path d=\"M59.0,231.5 L71.0,231.5 A12,12 0 0 0 64.1,220.6 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M71.0,231.5 A12,12 0 0 0 64.1,220.6\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"80.9\" y=\"221.6\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">65°</text><path d=\"M158.0,231.5 L152.9,220.6 A12,12 0 0 0 146.0,231.5 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M152.9,220.6 A12,12 0 0 0 146.0,231.5\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"136.1\" y=\"221.6\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">65°</text><path d=\"M284.5,54.6 L278.6,67.3 A14,14 0 0 0 290.4,67.3 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M278.6,67.3 A14,14 0 0 0 290.4,67.3\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"284.5\" y=\"88.6\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50°</text><path d=\"M202.0,231.5 L216.0,231.5 A14,14 0 0 0 207.9,218.8 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M216.0,231.5 A14,14 0 0 0 207.9,218.8\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"225.6\" y=\"220.5\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">65°</text><path d=\"M367.0,231.5 L361.1,218.8 A14,14 0 0 0 353.0,231.5 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M361.1,218.8 A14,14 0 0 0 353.0,231.5\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"343.4\" y=\"220.5\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">65°</text></svg>"
+              }
+            },
+            {
+              "explain": "Both triangles have the angles \\(50^\\circ\\), \\(65^\\circ\\), \\(65^\\circ\\): they are similar by the AAA test.",
+              "work": "\\(\\text{True}\\)"
+            },
+            {
+              "explain": "Why not the others? The base angles depend only on the apex angle, so they are equal. The sizes can still be different, which is allowed for similar triangles.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 3,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "11c",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "justify your answer using a similarity test",
+              "note": "A true statement needs a similarity test (AAA, SSS, SAS or RHS); a false statement needs a counter-example."
+            }
+          ]
+        },
+        {
+          "id": "y9-9e-11d",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "If you think the statement is true, justify your answer using a similarity test. If you think it is false, draw two triangles that provide a counter-example.<br>(d) Any two isosceles triangles with equal length bases are similar.",
+          "options": [
+            "\\(\\text{False. For example, a triangle with sides \\(3,3,4\\) and one with sides \\(5,5,4\\) have the same base but different shapes.}\\)",
+            "\\(\\text{True. The bases are equal, so the triangles are similar (SSS).}\\)",
+            "\\(\\text{True. Both are isosceles, so the angles are equal (AAA).}\\)",
+            "\\(\\text{False. Isosceles triangles with equal bases are always congruent.}\\)"
+          ],
+          "answer": 0,
+          "hint": "Decide whether the statement is true or false. To prove it true, show the two triangles always have equal angles (AAA) or sides in the same ratio. To show it false, find two triangles that fit the description but are not similar.",
+          "steps": [
+            {
+              "explain": "Draw two isosceles triangles with the same base \\(4\\) but different equal sides: one with sides \\(3,3,4\\) and one with sides \\(5,5,4\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 393 240\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"180.6\" x2=\"169.0\" y2=\"180.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"169.0\" y1=\"180.6\" x2=\"114.0\" y2=\"119.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"180.6\" x2=\"114.0\" y2=\"119.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"224.0\" y1=\"180.6\" x2=\"334.0\" y2=\"180.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"334.0\" y1=\"180.6\" x2=\"279.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"224.0\" y1=\"180.6\" x2=\"279.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"197.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"180.0\" y=\"197.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"114.0\" y=\"113.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"213.0\" y=\"197.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"345.0\" y=\"197.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"279.0\" y=\"48.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"114.0\" y=\"202.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"76.6\" y=\"140.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"151.4\" y=\"140.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"279.0\" y=\"202.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"241.6\" y=\"118.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"316.4\" y=\"118.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text></svg>"
+              }
+            },
+            {
+              "explain": "Compare the sides. The bases have ratio \\(\\dfrac{4}{4}=1\\), but the equal sides have ratio \\(\\dfrac{5}{3}\\).",
+              "work": "\\(\\dfrac{4}{4}=1\\ne\\dfrac{5}{3}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 393 240\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"180.6\" x2=\"169.0\" y2=\"180.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"169.0\" y1=\"180.6\" x2=\"114.0\" y2=\"119.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"180.6\" x2=\"114.0\" y2=\"119.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"224.0\" y1=\"180.6\" x2=\"334.0\" y2=\"180.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"334.0\" y1=\"180.6\" x2=\"279.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"224.0\" y1=\"180.6\" x2=\"279.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"197.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"180.0\" y=\"197.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"114.0\" y=\"113.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"213.0\" y=\"197.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"345.0\" y=\"197.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"279.0\" y=\"48.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"114.0\" y=\"202.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"76.6\" y=\"140.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"151.4\" y=\"140.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"279.0\" y=\"202.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"241.6\" y=\"118.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"316.4\" y=\"118.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text></svg>"
+              }
+            },
+            {
+              "explain": "The ratios of matching sides are not equal, so the triangles are not similar. The statement is false.",
+              "work": "\\(\\text{False}\\)"
+            },
+            {
+              "explain": "Why not the others? SSS needs all three ratios equal. Isosceles only says two sides are equal, so the angles can differ.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 3,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "11d",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "justify your answer using a similarity test",
+              "note": "A true statement needs a similarity test (AAA, SSS, SAS or RHS); a false statement needs a counter-example."
+            }
+          ]
+        },
+        {
+          "id": "y9-9e-11e",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "If you think the statement is true, justify your answer using a similarity test. If you think it is false, draw two triangles that provide a counter-example.<br>(e) Any two right-angled triangles are similar.",
+          "options": [
+            "\\(\\text{False. For example, a triangle with legs \\(3\\) and \\(4\\) and a triangle with legs \\(3\\) and \\(3\\) have different angles.}\\)",
+            "\\(\\text{True. Both have a right angle, so they are similar (AAA).}\\)",
+            "\\(\\text{True. Both have a hypotenuse, so they are similar (RHS).}\\)",
+            "\\(\\text{False. Right-angled triangles never have equal angles.}\\)"
+          ],
+          "answer": 0,
+          "hint": "Decide whether the statement is true or false. To prove it true, show the two triangles always have equal angles (AAA) or sides in the same ratio. To show it false, find two triangles that fit the description but are not similar.",
+          "steps": [
+            {
+              "explain": "Draw two right-angled triangles: one with legs \\(3\\) and \\(4\\), and one with equal legs \\(3\\) and \\(3\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 338 180\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"120.6\" x2=\"147.0\" y2=\"120.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"147.0\" y1=\"120.6\" x2=\"59.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"120.6\" x2=\"59.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"213.0\" y1=\"120.6\" x2=\"279.0\" y2=\"120.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"279.0\" y1=\"120.6\" x2=\"213.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"213.0\" y1=\"120.6\" x2=\"213.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"137.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"158.0\" y=\"137.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"59.0\" y=\"48.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"202.0\" y=\"137.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"290.0\" y=\"137.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"213.0\" y=\"48.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"103.0\" y=\"142.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"45.8\" y=\"91.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"111.8\" y=\"82.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"246.0\" y=\"142.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"199.8\" y=\"91.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"257.0\" y=\"82.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3√2</text><polygon points=\"59.0,120.6 68.0,120.6 68.0,111.6 59.0,111.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"213.0,120.6 222.0,120.6 222.0,111.6 213.0,111.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Compare the ratios of the two legs. In the first triangle \\(\\dfrac{3}{4}=0.75\\). In the second \\(\\dfrac{3}{3}=1\\). The ratios are different, so the angles are different (the second triangle has two angles of \\(45^\\circ\\)).",
+              "work": "\\(\\dfrac{3}{4}\\ne\\dfrac{3}{3}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 338 180\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"120.6\" x2=\"147.0\" y2=\"120.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"147.0\" y1=\"120.6\" x2=\"59.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"120.6\" x2=\"59.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"213.0\" y1=\"120.6\" x2=\"279.0\" y2=\"120.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"279.0\" y1=\"120.6\" x2=\"213.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"213.0\" y1=\"120.6\" x2=\"213.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"137.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"158.0\" y=\"137.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"59.0\" y=\"48.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"202.0\" y=\"137.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"290.0\" y=\"137.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"213.0\" y=\"48.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"103.0\" y=\"142.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"45.8\" y=\"91.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"111.8\" y=\"82.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"246.0\" y=\"142.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"199.8\" y=\"91.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"257.0\" y=\"82.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3√2</text><polygon points=\"59.0,120.6 68.0,120.6 68.0,111.6 59.0,111.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"213.0,120.6 222.0,120.6 222.0,111.6 213.0,111.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "The triangles are not similar. The statement is false.",
+              "work": "\\(\\text{False}\\)"
+            },
+            {
+              "explain": "Why not the others? Only one angle (\\(90^\\circ\\)) is guaranteed to be equal. RHS needs the hypotenuse and a leg in the same ratio, which is not given.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 3,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "11e",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "justify your answer using a similarity test",
+              "note": "A true statement needs a similarity test (AAA, SSS, SAS or RHS); a false statement needs a counter-example."
+            }
+          ]
+        },
+        {
+          "id": "y9-9e-11f",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "If you think the statement is true, justify your answer using a similarity test. If you think it is false, draw two triangles that provide a counter-example.<br>(f) Any two right-angled triangles with equal length hypotenuses are similar.",
+          "options": [
+            "\\(\\text{False. A \\(3,4,5\\) triangle and an isosceles right-angled triangle with hypotenuse \\(5\\) are not similar.}\\)",
+            "\\(\\text{True. The hypotenuses are equal, so the triangles are similar (RHS).}\\)",
+            "\\(\\text{True. The hypotenuses are equal, so the triangles are congruent.}\\)",
+            "\\(\\text{False. Triangles with equal hypotenuses cannot be right-angled.}\\)"
+          ],
+          "answer": 0,
+          "hint": "Decide whether the statement is true or false. To prove it true, show the two triangles always have equal angles (AAA) or sides in the same ratio. To show it false, find two triangles that fit the description but are not similar.",
+          "steps": [
+            {
+              "explain": "Draw two right-angled triangles with hypotenuse \\(5\\): a \\(3,4,5\\) triangle, and an isosceles right-angled triangle with legs \\(\\dfrac{5}{\\sqrt2}\\approx3.5\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 349 191\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"131.6\" x2=\"147.0\" y2=\"131.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"147.0\" y1=\"131.6\" x2=\"59.0\" y2=\"65.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"131.6\" x2=\"59.0\" y2=\"65.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"213.0\" y1=\"131.6\" x2=\"290.0\" y2=\"131.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"290.0\" y1=\"131.6\" x2=\"213.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"213.0\" y1=\"131.6\" x2=\"213.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"148.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"158.0\" y=\"148.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"59.0\" y=\"59.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"202.0\" y=\"148.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"301.0\" y=\"148.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"213.0\" y=\"48.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"103.0\" y=\"153.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"45.8\" y=\"102.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"114.0\" y=\"93.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"251.5\" y=\"153.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.5</text><text x=\"197.6\" y=\"98.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.5</text><text x=\"261.4\" y=\"87.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><polygon points=\"59.0,131.6 68.0,131.6 68.0,122.6 59.0,122.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"213.0,131.6 222.0,131.6 222.0,122.6 213.0,122.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Compare the legs. The first triangle has legs in the ratio \\(3:4\\), the second \\(1:1\\). The angles are different.",
+              "work": "\\(\\dfrac{3}{4}\\ne1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 349 191\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"131.6\" x2=\"147.0\" y2=\"131.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"147.0\" y1=\"131.6\" x2=\"59.0\" y2=\"65.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"131.6\" x2=\"59.0\" y2=\"65.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"213.0\" y1=\"131.6\" x2=\"290.0\" y2=\"131.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"290.0\" y1=\"131.6\" x2=\"213.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"213.0\" y1=\"131.6\" x2=\"213.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"148.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"158.0\" y=\"148.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"59.0\" y=\"59.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"202.0\" y=\"148.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"301.0\" y=\"148.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"213.0\" y=\"48.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"103.0\" y=\"153.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"45.8\" y=\"102.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"114.0\" y=\"93.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"251.5\" y=\"153.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.5</text><text x=\"197.6\" y=\"98.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.5</text><text x=\"261.4\" y=\"87.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><polygon points=\"59.0,131.6 68.0,131.6 68.0,122.6 59.0,122.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"213.0,131.6 222.0,131.6 222.0,122.6 213.0,122.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "The triangles are not similar. The statement is false.",
+              "work": "\\(\\text{False}\\)"
+            },
+            {
+              "explain": "Why not the others? RHS needs the ratio of the hypotenuses to equal the ratio of another pair of sides. Equal hypotenuses give ratio \\(1\\), but the other sides are not equal.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 3,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "11f",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "justify your answer using a similarity test",
+              "note": "A true statement needs a similarity test (AAA, SSS, SAS or RHS); a false statement needs a counter-example."
+            }
+          ]
+        },
+        {
+          "id": "y9-9e-11g",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "If you think the statement is true, justify your answer using a similarity test. If you think it is false, draw two triangles that provide a counter-example.<br>(g) Any two isosceles right-angled triangles are similar.",
+          "options": [
+            "\\(\\text{True. Every such triangle has angles \\(45^\\circ\\), \\(45^\\circ\\), \\(90^\\circ\\), so they are similar (AAA).}\\)",
+            "\\(\\text{False. The legs can have different lengths.}\\)",
+            "\\(\\text{True. They are congruent.}\\)",
+            "\\(\\text{False. The angles can be different.}\\)"
+          ],
+          "answer": 0,
+          "hint": "Decide whether the statement is true or false. To prove it true, show the two triangles always have equal angles (AAA) or sides in the same ratio. To show it false, find two triangles that fit the description but are not similar.",
+          "steps": [
+            {
+              "explain": "Draw two isosceles right-angled triangles of different sizes.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 382 246\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"186.6\" x2=\"125.0\" y2=\"186.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"186.6\" x2=\"59.0\" y2=\"120.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"186.6\" x2=\"59.0\" y2=\"120.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"191.0\" y1=\"186.6\" x2=\"323.0\" y2=\"186.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"323.0\" y1=\"186.6\" x2=\"191.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"191.0\" y1=\"186.6\" x2=\"191.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"203.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"136.0\" y=\"203.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"59.0\" y=\"114.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"180.0\" y=\"203.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"334.0\" y=\"203.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"191.0\" y=\"48.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><polygon points=\"59.0,186.6 68.0,186.6 68.0,177.6 59.0,177.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"191.0,186.6 200.0,186.6 200.0,177.6 191.0,177.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M125.0,186.6 L116.5,178.1 A12,12 0 0 0 113.0,186.6 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M116.5,178.1 A12,12 0 0 0 113.0,186.6\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"101.0\" y=\"180.7\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text><path d=\"M59.0,120.6 L59.0,132.6 A12,12 0 0 0 67.5,129.1 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M59.0,132.6 A12,12 0 0 0 67.5,129.1\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"68.9\" y=\"148.6\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text><path d=\"M323.0,186.6 L313.1,176.7 A14,14 0 0 0 309.0,186.6 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M313.1,176.7 A14,14 0 0 0 309.0,186.6\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"295.3\" y=\"179.1\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text><path d=\"M191.0,54.6 L191.0,68.6 A14,14 0 0 0 200.9,64.5 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M191.0,68.6 A14,14 0 0 0 200.9,64.5\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"202.5\" y=\"86.3\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text></svg>"
+              }
+            },
+            {
+              "explain": "The two base angles are equal and the right angle is \\(90^\\circ\\). The angles add to \\(180^\\circ\\), so each base angle is \\((180^\\circ-90^\\circ)\\div2=45^\\circ\\).",
+              "work": "\\(\\text{angles: }90^\\circ,\\,45^\\circ,\\,45^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 382 246\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"186.6\" x2=\"125.0\" y2=\"186.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"186.6\" x2=\"59.0\" y2=\"120.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"186.6\" x2=\"59.0\" y2=\"120.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"191.0\" y1=\"186.6\" x2=\"323.0\" y2=\"186.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"323.0\" y1=\"186.6\" x2=\"191.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"191.0\" y1=\"186.6\" x2=\"191.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"203.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"136.0\" y=\"203.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"59.0\" y=\"114.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"180.0\" y=\"203.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"334.0\" y=\"203.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"191.0\" y=\"48.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><polygon points=\"59.0,186.6 68.0,186.6 68.0,177.6 59.0,177.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"191.0,186.6 200.0,186.6 200.0,177.6 191.0,177.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M125.0,186.6 L116.5,178.1 A12,12 0 0 0 113.0,186.6 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M116.5,178.1 A12,12 0 0 0 113.0,186.6\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"101.0\" y=\"180.7\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text><path d=\"M59.0,120.6 L59.0,132.6 A12,12 0 0 0 67.5,129.1 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M59.0,132.6 A12,12 0 0 0 67.5,129.1\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"68.9\" y=\"148.6\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text><path d=\"M323.0,186.6 L313.1,176.7 A14,14 0 0 0 309.0,186.6 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M313.1,176.7 A14,14 0 0 0 309.0,186.6\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"295.3\" y=\"179.1\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text><path d=\"M191.0,54.6 L191.0,68.6 A14,14 0 0 0 200.9,64.5 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M191.0,68.6 A14,14 0 0 0 200.9,64.5\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"202.5\" y=\"86.3\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text></svg>"
+              }
+            },
+            {
+              "explain": "Both triangles have the angles \\(90^\\circ\\), \\(45^\\circ\\), \\(45^\\circ\\): they are similar by the AAA test.",
+              "work": "\\(\\text{True}\\)"
+            },
+            {
+              "explain": "Why not the others? Different legs only mean a different size, not a different shape. They are not necessarily congruent.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 3,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "11g",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "justify your answer using a similarity test",
+              "note": "A true statement needs a similarity test (AAA, SSS, SAS or RHS); a false statement needs a counter-example."
+            }
+          ]
+        },
+        {
+          "id": "y9-9e-11h",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "If you think the statement is true, justify your answer using a similarity test. If you think it is false, draw two triangles that provide a counter-example.<br>(h) Any two right-angled triangles in which one other angle is \\(40^\\circ\\) are similar.",
+          "options": [
+            "\\(\\text{True. The third angle is \\(50^\\circ\\) in both, so the triangles are similar (AAA).}\\)",
+            "\\(\\text{False. The \\(40^\\circ\\) angle can be in different places.}\\)",
+            "\\(\\text{False. The hypotenuses can differ.}\\)",
+            "\\(\\text{True. They are congruent.}\\)"
+          ],
+          "answer": 0,
+          "hint": "Decide whether the statement is true or false. To prove it true, show the two triangles always have equal angles (AAA) or sides in the same ratio. To show it false, find two triangles that fit the description but are not similar.",
+          "steps": [
+            {
+              "explain": "Draw two right-angled triangles, each with a \\(40^\\circ\\) angle, of different sizes.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 426 243\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"183.8\" x2=\"158.0\" y2=\"183.8\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"158.0\" y1=\"183.8\" x2=\"59.0\" y2=\"100.8\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"183.8\" x2=\"59.0\" y2=\"100.8\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"213.0\" y1=\"183.8\" x2=\"367.0\" y2=\"183.8\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"367.0\" y1=\"183.8\" x2=\"213.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"213.0\" y1=\"183.8\" x2=\"213.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"201.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"169.0\" y=\"201.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"59.0\" y=\"94.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"202.0\" y=\"201.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"378.0\" y=\"201.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"213.0\" y=\"48.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><polygon points=\"59.0,183.8 68.0,183.8 68.0,174.8 59.0,174.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"213.0,183.8 222.0,183.8 222.0,174.8 213.0,174.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M158.0,183.8 L147.3,174.8 A14,14 0 0 0 144.0,183.8 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M147.3,174.8 A14,14 0 0 0 144.0,183.8\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"126.1\" y=\"176.2\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40°</text><path d=\"M367.0,183.8 L356.3,174.8 A14,14 0 0 0 353.0,183.8 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M356.3,174.8 A14,14 0 0 0 353.0,183.8\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"335.1\" y=\"176.2\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40°</text><path d=\"M59.0,100.8 L59.0,112.8 A12,12 0 0 0 68.2,108.5 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M59.0,112.8 A12,12 0 0 0 68.2,108.5\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"69.1\" y=\"126.5\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50°</text><path d=\"M213.0,54.6 L213.0,68.6 A14,14 0 0 0 223.7,63.6 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M213.0,68.6 A14,14 0 0 0 223.7,63.6\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"224.8\" y=\"84.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50°</text></svg>"
+              }
+            },
+            {
+              "explain": "The angles add to \\(180^\\circ\\), so the third angle is \\(180^\\circ-90^\\circ-40^\\circ=50^\\circ\\) in both triangles.",
+              "work": "\\(\\text{angles: }90^\\circ,\\,40^\\circ,\\,50^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 426 243\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"183.8\" x2=\"158.0\" y2=\"183.8\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"158.0\" y1=\"183.8\" x2=\"59.0\" y2=\"100.8\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"183.8\" x2=\"59.0\" y2=\"100.8\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"213.0\" y1=\"183.8\" x2=\"367.0\" y2=\"183.8\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"367.0\" y1=\"183.8\" x2=\"213.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"213.0\" y1=\"183.8\" x2=\"213.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"201.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"169.0\" y=\"201.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"59.0\" y=\"94.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"202.0\" y=\"201.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"378.0\" y=\"201.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"213.0\" y=\"48.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><polygon points=\"59.0,183.8 68.0,183.8 68.0,174.8 59.0,174.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"213.0,183.8 222.0,183.8 222.0,174.8 213.0,174.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M158.0,183.8 L147.3,174.8 A14,14 0 0 0 144.0,183.8 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M147.3,174.8 A14,14 0 0 0 144.0,183.8\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"126.1\" y=\"176.2\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40°</text><path d=\"M367.0,183.8 L356.3,174.8 A14,14 0 0 0 353.0,183.8 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M356.3,174.8 A14,14 0 0 0 353.0,183.8\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"335.1\" y=\"176.2\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40°</text><path d=\"M59.0,100.8 L59.0,112.8 A12,12 0 0 0 68.2,108.5 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M59.0,112.8 A12,12 0 0 0 68.2,108.5\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"69.1\" y=\"126.5\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50°</text><path d=\"M213.0,54.6 L213.0,68.6 A14,14 0 0 0 223.7,63.6 Z\" fill=\"#7c3aed\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M213.0,68.6 A14,14 0 0 0 223.7,63.6\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"224.8\" y=\"84.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50°</text></svg>"
+              }
+            },
+            {
+              "explain": "Both triangles have the angles \\(90^\\circ\\), \\(40^\\circ\\), \\(50^\\circ\\): they are similar by the AAA test.",
+              "work": "\\(\\text{True}\\)"
+            },
+            {
+              "explain": "Why not the others? The three angles are fixed, so where the \\(40^\\circ\\) angle is drawn does not matter. Different hypotenuses only mean a different size.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 3,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "11h",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "justify your answer using a similarity test",
+              "note": "A true statement needs a similarity test (AAA, SSS, SAS or RHS); a false statement needs a counter-example."
+            }
+          ]
+        },
+        {
+          "id": "y9-9e-11i",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "If you think the statement is true, justify your answer using a similarity test. If you think it is false, draw two triangles that provide a counter-example.<br>(i) Any two triangles in which one side is twice another side are similar.",
+          "options": [
+            "\\(\\text{False. For example, triangles with sides \\(2,4,5\\) and \\(3,6,7\\) are not similar.}\\)",
+            "\\(\\text{True. The ratio \\(2:1\\) is the same in both, so they are similar.}\\)",
+            "\\(\\text{True. Both triangles have two sides in the ratio \\(2:1\\), so they are similar (SAS).}\\)",
+            "\\(\\text{False. A side cannot be twice another side.}\\)"
+          ],
+          "answer": 0,
+          "hint": "Decide whether the statement is true or false. To prove it true, show the two triangles always have equal angles (AAA) or sides in the same ratio. To show it false, find two triangles that fit the description but are not similar.",
+          "steps": [
+            {
+              "explain": "Draw two triangles, each with one side twice another: one with sides \\(2,4,5\\) and one with sides \\(3,6,7\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 352 160\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"68.6\" y1=\"100.5\" x2=\"130.2\" y2=\"100.5\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"130.2\" y1=\"100.5\" x2=\"59.0\" y2=\"71.3\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"68.6\" y1=\"100.5\" x2=\"59.0\" y2=\"71.3\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200.6\" y1=\"100.5\" x2=\"293.0\" y2=\"100.5\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"293.0\" y1=\"100.5\" x2=\"195.5\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200.6\" y1=\"100.5\" x2=\"195.5\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"57.6\" y=\"117.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"141.2\" y=\"117.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"59.0\" y=\"65.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"189.6\" y=\"117.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"304.0\" y=\"117.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"195.5\" y=\"48.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"99.4\" y=\"122.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"70.8\" y=\"71.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"123.6\" y=\"71.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"246.8\" y=\"122.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"207.2\" y=\"60.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"277.6\" y=\"60.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text></svg>"
+              }
+            },
+            {
+              "explain": "Compare the sides in order, shortest to longest.",
+              "work": "\\(\\dfrac{3}{2}=1.5,\\quad\\dfrac{6}{4}=1.5,\\quad\\dfrac{7}{5}=1.4\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 352 160\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"68.6\" y1=\"100.5\" x2=\"130.2\" y2=\"100.5\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"130.2\" y1=\"100.5\" x2=\"59.0\" y2=\"71.3\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"68.6\" y1=\"100.5\" x2=\"59.0\" y2=\"71.3\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200.6\" y1=\"100.5\" x2=\"293.0\" y2=\"100.5\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"293.0\" y1=\"100.5\" x2=\"195.5\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200.6\" y1=\"100.5\" x2=\"195.5\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"57.6\" y=\"117.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"141.2\" y=\"117.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"59.0\" y=\"65.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"189.6\" y=\"117.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"304.0\" y=\"117.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"195.5\" y=\"48.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"99.4\" y=\"122.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"70.8\" y=\"71.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"123.6\" y=\"71.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"246.8\" y=\"122.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"207.2\" y=\"60.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"277.6\" y=\"60.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text></svg>"
+              }
+            },
+            {
+              "explain": "The three ratios are not all equal, so the triangles are not similar. The statement is false.",
+              "work": "\\(\\text{False}\\)"
+            },
+            {
+              "explain": "Why not the others? One pair of sides in the ratio \\(2:1\\) is not enough. SAS also needs an equal angle between those sides.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 3,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "11i",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "justify your answer using a similarity test",
+              "note": "A true statement needs a similarity test (AAA, SSS, SAS or RHS); a false statement needs a counter-example."
+            }
+          ]
+        },
+        {
+          "id": "y9-9e-11j",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "If you think the statement is true, justify your answer using a similarity test. If you think it is false, draw two triangles that provide a counter-example.<br>(j) Any two right-angled triangles in which one side is twice another side are similar.",
+          "options": [
+            "\\(\\text{False. A triangle with legs \\(1,2\\) and a triangle with sides \\(1,\\sqrt3,2\\) are not similar.}\\)",
+            "\\(\\text{True. Both have a right angle and the ratio \\(2:1\\), so they are similar.}\\)",
+            "\\(\\text{True. Both triangles are similar by RHS.}\\)",
+            "\\(\\text{False. A right-angled triangle cannot have a side twice another side.}\\)"
+          ],
+          "answer": 0,
+          "hint": "Decide whether the statement is true or false. To prove it true, show the two triangles always have equal angles (AAA) or sides in the same ratio. To show it false, find two triangles that fit the description but are not similar.",
+          "steps": [
+            {
+              "explain": "Draw two right-angled triangles. In the first, the legs are \\(1\\) and \\(2\\) (one leg is twice the other). In the second, the hypotenuse is \\(2\\) and a leg is \\(1\\) (the hypotenuse is twice the leg), so the other leg is \\(\\sqrt{2^2-1^2}=\\sqrt3\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 359 191\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"131.6\" x2=\"147.0\" y2=\"131.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"147.0\" y1=\"131.6\" x2=\"59.0\" y2=\"87.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"131.6\" x2=\"59.0\" y2=\"87.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"224.0\" y1=\"131.6\" x2=\"300.2\" y2=\"131.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"300.2\" y1=\"131.6\" x2=\"224.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"224.0\" y1=\"131.6\" x2=\"224.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"148.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"158.0\" y=\"148.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"59.0\" y=\"81.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"213.0\" y=\"148.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"311.2\" y=\"148.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"224.0\" y=\"48.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"103.0\" y=\"153.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"45.8\" y=\"113.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"118.4\" y=\"102.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√5</text><text x=\"261.4\" y=\"153.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√3</text><text x=\"210.8\" y=\"98.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"272.4\" y=\"91.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><polygon points=\"59.0,131.6 68.0,131.6 68.0,122.6 59.0,122.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"224.0,131.6 233.0,131.6 233.0,122.6 224.0,122.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Compare the shorter and the longer leg. First triangle \\(\\dfrac{1}{2}=0.5\\). Second triangle \\(\\dfrac{1}{\\sqrt3}\\approx0.58\\).",
+              "work": "\\(\\dfrac{1}{2}\\ne\\dfrac{1}{\\sqrt3}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 359 191\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"131.6\" x2=\"147.0\" y2=\"131.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"147.0\" y1=\"131.6\" x2=\"59.0\" y2=\"87.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"131.6\" x2=\"59.0\" y2=\"87.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"224.0\" y1=\"131.6\" x2=\"300.2\" y2=\"131.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"300.2\" y1=\"131.6\" x2=\"224.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"224.0\" y1=\"131.6\" x2=\"224.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"148.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"158.0\" y=\"148.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"59.0\" y=\"81.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"213.0\" y=\"148.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"311.2\" y=\"148.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"224.0\" y=\"48.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"103.0\" y=\"153.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"45.8\" y=\"113.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"118.4\" y=\"102.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√5</text><text x=\"261.4\" y=\"153.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√3</text><text x=\"210.8\" y=\"98.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"272.4\" y=\"91.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><polygon points=\"59.0,131.6 68.0,131.6 68.0,122.6 59.0,122.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"224.0,131.6 233.0,131.6 233.0,122.6 224.0,122.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "The angles are different (the second triangle has angles \\(30^\\circ\\), \\(60^\\circ\\), \\(90^\\circ\\)), so the triangles are not similar. The statement is false.",
+              "work": "\\(\\text{False}\\)"
+            },
+            {
+              "explain": "Why not the others? In one triangle the side that is twice another is a leg, and in the other it is the hypotenuse, so the shapes are different.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 3,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "11j",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "justify your answer using a similarity test",
+              "note": "A true statement needs a similarity test (AAA, SSS, SAS or RHS); a false statement needs a counter-example."
+            }
+          ]
+        },
+        {
+          "id": "y9-9e-12a",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "If you think the statement is true, justify your answer. If you think it is false, draw two figures that provide a counterexample.<br>(a) Any two squares are similar.",
+          "options": [
+            "\\(\\text{True. All angles are \\(90^\\circ\\) and the sides are in the same ratio.}\\)",
+            "\\(\\text{False. Squares can have different side lengths.}\\)",
+            "\\(\\text{True. All squares are congruent.}\\)",
+            "\\(\\text{False. Squares can have different angles.}\\)"
+          ],
+          "answer": 0,
+          "hint": "Decide whether the statement is true or false. Similar figures have equal angles and sides in the same ratio. To show it false, find two figures that fit the description but are not similar.",
+          "steps": [
+            {
+              "explain": "Draw two squares of different sizes, with sides \\(2\\) and \\(3\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 338 224\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"98.6\" x2=\"125.0\" y2=\"98.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"98.6\" x2=\"125.0\" y2=\"164.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"164.6\" x2=\"59.0\" y2=\"164.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"98.6\" x2=\"59.0\" y2=\"164.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"169.0\" y1=\"54.6\" x2=\"279.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"279.0\" y1=\"54.6\" x2=\"279.0\" y2=\"164.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"279.0\" y1=\"164.6\" x2=\"169.0\" y2=\"164.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"169.0\" y1=\"54.6\" x2=\"169.0\" y2=\"164.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"136.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"136.0\" y=\"181.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"48.0\" y=\"181.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"158.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"290.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"290.0\" y=\"181.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"158.0\" y=\"181.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"92.0\" y=\"186.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"45.8\" y=\"135.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"224.0\" y=\"186.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"155.8\" y=\"113.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><polygon points=\"59.0,98.6 68.0,98.6 68.0,107.6 59.0,107.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"169.0,54.6 178.0,54.6 178.0,63.6 169.0,63.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "All angles in a square are \\(90^\\circ\\). The ratio of matching sides is the same for all four sides.",
+              "work": "\\(\\dfrac{3}{2}=\\dfrac{3}{2}=\\dfrac{3}{2}=\\dfrac{3}{2}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 338 224\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"98.6\" x2=\"125.0\" y2=\"98.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"98.6\" x2=\"125.0\" y2=\"164.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"164.6\" x2=\"59.0\" y2=\"164.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"98.6\" x2=\"59.0\" y2=\"164.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"169.0\" y1=\"54.6\" x2=\"279.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"279.0\" y1=\"54.6\" x2=\"279.0\" y2=\"164.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"279.0\" y1=\"164.6\" x2=\"169.0\" y2=\"164.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"169.0\" y1=\"54.6\" x2=\"169.0\" y2=\"164.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"136.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"136.0\" y=\"181.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"48.0\" y=\"181.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"158.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"290.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"290.0\" y=\"181.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"158.0\" y=\"181.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"92.0\" y=\"186.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"45.8\" y=\"135.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"224.0\" y=\"186.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"155.8\" y=\"113.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><polygon points=\"59.0,98.6 68.0,98.6 68.0,107.6 59.0,107.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"169.0,54.6 178.0,54.6 178.0,63.6 169.0,63.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Equal angles and sides in the same ratio: the squares are similar. The statement is true.",
+              "work": "\\(\\text{True}\\)"
+            },
+            {
+              "explain": "Why not the others? Different side lengths do not stop shapes being similar. Squares are only congruent when their sides are equal.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 3,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "12a",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "justify your answer",
+              "note": "A true statement needs equal angles and sides in the same ratio; a false statement needs a counterexample."
+            }
+          ]
+        },
+        {
+          "id": "y9-9e-12b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "If you think the statement is true, justify your answer. If you think it is false, draw two figures that provide a counterexample.<br>(b) Any two rectangles are similar.",
+          "options": [
+            "\\(\\text{False. A \\(2\\) by \\(3\\) rectangle and a \\(3\\) by \\(3\\) rectangle are not similar.}\\)",
+            "\\(\\text{True. All angles are \\(90^\\circ\\), so they are similar.}\\)",
+            "\\(\\text{True. The sides are always in the same ratio.}\\)",
+            "\\(\\text{False. Rectangles never have equal angles.}\\)"
+          ],
+          "answer": 0,
+          "hint": "Decide whether the statement is true or false. Similar figures have equal angles and sides in the same ratio. To show it false, find two figures that fit the description but are not similar.",
+          "steps": [
+            {
+              "explain": "Draw two rectangles: one \\(3\\) by \\(2\\) and one \\(3\\) by \\(3\\) (a square).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 294 180\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"76.6\" x2=\"125.0\" y2=\"76.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"76.6\" x2=\"125.0\" y2=\"120.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"120.6\" x2=\"59.0\" y2=\"120.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"76.6\" x2=\"59.0\" y2=\"120.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"169.0\" y1=\"54.6\" x2=\"235.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"54.6\" x2=\"235.0\" y2=\"120.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"120.6\" x2=\"169.0\" y2=\"120.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"169.0\" y1=\"54.6\" x2=\"169.0\" y2=\"120.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"136.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"136.0\" y=\"137.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"48.0\" y=\"137.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"158.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"246.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"246.0\" y=\"137.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"158.0\" y=\"137.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"92.0\" y=\"142.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"45.8\" y=\"104.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"202.0\" y=\"142.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"155.8\" y=\"91.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><polygon points=\"59.0,76.6 68.0,76.6 68.0,85.6 59.0,85.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"169.0,54.6 178.0,54.6 178.0,63.6 169.0,63.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "The angles are all \\(90^\\circ\\), but the sides must also be in the same ratio. Compare the ratio of length to width.",
+              "work": "\\(\\dfrac{3}{2}=1.5,\\qquad\\dfrac{3}{3}=1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 294 180\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"76.6\" x2=\"125.0\" y2=\"76.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"76.6\" x2=\"125.0\" y2=\"120.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"120.6\" x2=\"59.0\" y2=\"120.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"76.6\" x2=\"59.0\" y2=\"120.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"169.0\" y1=\"54.6\" x2=\"235.0\" y2=\"54.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"54.6\" x2=\"235.0\" y2=\"120.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"120.6\" x2=\"169.0\" y2=\"120.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"169.0\" y1=\"54.6\" x2=\"169.0\" y2=\"120.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"136.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"136.0\" y=\"137.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"48.0\" y=\"137.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"158.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"246.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"246.0\" y=\"137.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"158.0\" y=\"137.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"92.0\" y=\"142.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"45.8\" y=\"104.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"202.0\" y=\"142.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"155.8\" y=\"91.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><polygon points=\"59.0,76.6 68.0,76.6 68.0,85.6 59.0,85.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"169.0,54.6 178.0,54.6 178.0,63.6 169.0,63.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "The ratios are different, so the rectangles are not similar. The statement is false.",
+              "work": "\\(\\text{False}\\)"
+            },
+            {
+              "explain": "Why not the others? Equal angles are not enough for shapes with more than three sides; the sides also need to be in the same ratio.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 3,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "12b",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "justify your answer",
+              "note": "A true statement needs equal angles and sides in the same ratio; a false statement needs a counterexample."
+            }
+          ]
+        },
+        {
+          "id": "y9-9e-12c",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "If you think the statement is true, justify your answer. If you think it is false, draw two figures that provide a counterexample.<br>(c) Any two rectangles in which one side is three times another are similar.",
+          "options": [
+            "\\(\\text{True. The ratio of the sides is \\(1:3\\) in both, and all angles are \\(90^\\circ\\).}\\)",
+            "\\(\\text{False. The rectangles can have different angles.}\\)",
+            "\\(\\text{False. The sides can be in a different ratio.}\\)",
+            "\\(\\text{True. The rectangles are congruent.}\\)"
+          ],
+          "answer": 0,
+          "hint": "Decide whether the statement is true or false. Similar figures have equal angles and sides in the same ratio. To show it false, find two figures that fit the description but are not similar.",
+          "steps": [
+            {
+              "explain": "Draw two rectangles in which the longer side is three times the shorter side: \\(1\\) by \\(3\\), and \\(2\\) by \\(6\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 283 294\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"59.0\" x2=\"92.0\" y2=\"59.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"92.0\" y1=\"59.0\" x2=\"92.0\" y2=\"158.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"92.0\" y1=\"158.0\" x2=\"59.0\" y2=\"158.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"59.0\" x2=\"59.0\" y2=\"158.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"147.0\" y1=\"37.0\" x2=\"213.0\" y2=\"37.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"213.0\" y1=\"37.0\" x2=\"213.0\" y2=\"235.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"213.0\" y1=\"235.0\" x2=\"147.0\" y2=\"235.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"147.0\" y1=\"37.0\" x2=\"147.0\" y2=\"235.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"56.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"103.0\" y=\"56.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"103.0\" y=\"175.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"48.0\" y=\"175.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"136.0\" y=\"34.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"224.0\" y=\"34.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"224.0\" y=\"252.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"136.0\" y=\"252.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"75.5\" y=\"179.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"45.8\" y=\"113.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"180.0\" y=\"256.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"133.8\" y=\"140.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><polygon points=\"59.0,59.0 68.0,59.0 68.0,68.0 59.0,68.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"147.0,37.0 156.0,37.0 156.0,46.0 147.0,46.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Compare matching sides. The shorter sides have ratio \\(\\dfrac{2}{1}=2\\), and the longer sides have ratio \\(\\dfrac{6}{3}=2\\).",
+              "work": "\\(\\dfrac{2}{1}=\\dfrac{6}{3}=2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 283 294\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"59.0\" x2=\"92.0\" y2=\"59.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"92.0\" y1=\"59.0\" x2=\"92.0\" y2=\"158.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"92.0\" y1=\"158.0\" x2=\"59.0\" y2=\"158.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"59.0\" x2=\"59.0\" y2=\"158.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"147.0\" y1=\"37.0\" x2=\"213.0\" y2=\"37.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"213.0\" y1=\"37.0\" x2=\"213.0\" y2=\"235.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"213.0\" y1=\"235.0\" x2=\"147.0\" y2=\"235.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"147.0\" y1=\"37.0\" x2=\"147.0\" y2=\"235.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"56.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"103.0\" y=\"56.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"103.0\" y=\"175.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"48.0\" y=\"175.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"136.0\" y=\"34.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"224.0\" y=\"34.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"224.0\" y=\"252.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"136.0\" y=\"252.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"75.5\" y=\"179.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"45.8\" y=\"113.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"180.0\" y=\"256.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"133.8\" y=\"140.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><polygon points=\"59.0,59.0 68.0,59.0 68.0,68.0 59.0,68.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"147.0,37.0 156.0,37.0 156.0,46.0 147.0,46.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "All angles are \\(90^\\circ\\) and the sides are in the same ratio: the rectangles are similar. This works for any rectangle with sides \\(w\\) and \\(3w\\).",
+              "work": "\\(\\text{True}\\)"
+            },
+            {
+              "explain": "Why not the others? In both rectangles the length is three times the width, so the sides are always in the same ratio. They are not congruent unless they have the same size.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 3,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "12c",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "justify your answer",
+              "note": "A true statement needs equal angles and sides in the same ratio; a false statement needs a counterexample."
+            }
+          ]
+        },
+        {
+          "id": "y9-9e-12d",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "If you think the statement is true, justify your answer. If you think it is false, draw two figures that provide a counterexample.<br>(d) Any two rectangles whose diagonals meet at \\(30^\\circ\\) are similar.",
+          "options": [
+            "\\(\\text{True. The angle between the diagonals fixes the ratio of the sides, so the rectangles have the same shape.}\\)",
+            "\\(\\text{False. The rectangles can have different side ratios.}\\)",
+            "\\(\\text{True. The rectangles are congruent.}\\)",
+            "\\(\\text{False. The diagonals of a rectangle never meet at \\(30^\\circ\\).}\\)"
+          ],
+          "answer": 0,
+          "hint": "Decide whether the statement is true or false. Similar figures have equal angles and sides in the same ratio. To show it false, find two figures that fit the description but are not similar.",
+          "steps": [
+            {
+              "explain": "The diagonals of a rectangle are equal and bisect each other. They meet at the centre and form isosceles triangles. Draw two such rectangles with a \\(30^\\circ\\) angle between the diagonals.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 607 202\" width=\"100%\" height=\"auto\" style=\"max-width:640px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"71.0\" y1=\"72.9\" x2=\"281.0\" y2=\"72.9\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"281.0\" y1=\"72.9\" x2=\"281.0\" y2=\"129.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"281.0\" y1=\"129.1\" x2=\"71.0\" y2=\"129.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"71.0\" y1=\"72.9\" x2=\"71.0\" y2=\"129.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"378.5\" y1=\"82.9\" x2=\"513.5\" y2=\"82.9\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"513.5\" y1=\"82.9\" x2=\"513.5\" y2=\"119.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"513.5\" y1=\"119.1\" x2=\"378.5\" y2=\"119.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"378.5\" y1=\"82.9\" x2=\"378.5\" y2=\"119.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"71.0\" y1=\"72.9\" x2=\"281.0\" y2=\"129.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"281.0\" y1=\"72.9\" x2=\"71.0\" y2=\"129.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"378.5\" y1=\"82.9\" x2=\"513.5\" y2=\"119.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"513.5\" y1=\"82.9\" x2=\"378.5\" y2=\"119.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"67.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"296.0\" y=\"67.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"296.0\" y=\"151.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"56.0\" y=\"151.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"363.5\" y=\"77.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"528.5\" y=\"77.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"528.5\" y=\"141.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"363.5\" y=\"141.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"206.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><text x=\"467.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text></svg>"
+              }
+            },
+            {
+              "explain": "The triangle at the centre next to the shorter side has apex angle \\(30^\\circ\\), so its base angles are \\(75^\\circ\\). Halve the apex angle: the shorter side divided by the longer side is \\(\\tan15^\\circ\\).",
+              "work": "\\(\\dfrac{\\text{shorter side}}{\\text{longer side}}=\\tan15^\\circ\\approx0.268\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 607 202\" width=\"100%\" height=\"auto\" style=\"max-width:640px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"71.0\" y1=\"72.9\" x2=\"281.0\" y2=\"72.9\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"281.0\" y1=\"72.9\" x2=\"281.0\" y2=\"129.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"281.0\" y1=\"129.1\" x2=\"71.0\" y2=\"129.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"71.0\" y1=\"72.9\" x2=\"71.0\" y2=\"129.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"378.5\" y1=\"82.9\" x2=\"513.5\" y2=\"82.9\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"513.5\" y1=\"82.9\" x2=\"513.5\" y2=\"119.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"513.5\" y1=\"119.1\" x2=\"378.5\" y2=\"119.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"378.5\" y1=\"82.9\" x2=\"378.5\" y2=\"119.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"71.0\" y1=\"72.9\" x2=\"281.0\" y2=\"129.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"281.0\" y1=\"72.9\" x2=\"71.0\" y2=\"129.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"378.5\" y1=\"82.9\" x2=\"513.5\" y2=\"119.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"513.5\" y1=\"82.9\" x2=\"378.5\" y2=\"119.1\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"67.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"296.0\" y=\"67.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"296.0\" y=\"151.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"56.0\" y=\"151.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"363.5\" y=\"77.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"528.5\" y=\"77.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"528.5\" y=\"141.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"363.5\" y=\"141.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"206.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><text x=\"467.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text></svg>"
+              }
+            },
+            {
+              "explain": "This ratio is the same for both rectangles, and all angles are \\(90^\\circ\\): the rectangles are similar. The statement is true.",
+              "work": "\\(\\text{True}\\)"
+            },
+            {
+              "explain": "Why not the others? The angle between the diagonals fixes the shape of the rectangle. The sizes can still differ.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 3,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "12d",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "justify your answer",
+              "note": "A true statement needs equal angles and sides in the same ratio; a false statement needs a counterexample."
+            }
+          ]
+        },
+        {
+          "id": "y9-9e-12e",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "If you think the statement is true, justify your answer. If you think it is false, draw two figures that provide a counterexample.<br>(e) Any two rectangles whose diagonals have length \\(6\\) cm are similar.",
+          "options": [
+            "\\(\\text{False. A \\(3\\sqrt2\\) by \\(3\\sqrt2\\) square and a \\(3\\) by \\(3\\sqrt3\\) rectangle both have diagonal \\(6\\) cm but different shapes.}\\)",
+            "\\(\\text{True. Equal diagonals mean the rectangles are similar.}\\)",
+            "\\(\\text{True. Both rectangles are congruent.}\\)",
+            "\\(\\text{False. Rectangles cannot have diagonals of \\(6\\) cm.}\\)"
+          ],
+          "answer": 0,
+          "hint": "Decide whether the statement is true or false. Similar figures have equal angles and sides in the same ratio. To show it false, find two figures that fit the description but are not similar.",
+          "steps": [
+            {
+              "explain": "Draw two rectangles with diagonal \\(6\\) cm: a square with side \\(3\\sqrt2\\) (since \\((3\\sqrt2)^2+(3\\sqrt2)^2=36\\)) and a rectangle \\(3\\) by \\(3\\sqrt3\\) (since \\(3^2+(3\\sqrt3)^2=36\\)).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 316 184\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"48.0\" x2=\"125.0\" y2=\"48.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"48.0\" x2=\"125.0\" y2=\"114.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"114.0\" x2=\"59.0\" y2=\"114.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"48.0\" x2=\"59.0\" y2=\"114.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"191.0\" y1=\"37.0\" x2=\"248.2\" y2=\"37.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"248.2\" y1=\"37.0\" x2=\"248.2\" y2=\"136.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"248.2\" y1=\"136.0\" x2=\"191.0\" y2=\"136.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"191.0\" y1=\"37.0\" x2=\"191.0\" y2=\"136.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"48.0\" x2=\"125.0\" y2=\"114.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"191.0\" y1=\"37.0\" x2=\"248.2\" y2=\"136.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"45.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"136.0\" y=\"45.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"136.0\" y=\"131.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"48.0\" y=\"131.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"180.0\" y=\"34.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"259.2\" y=\"34.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"259.2\" y=\"153.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"180.0\" y=\"153.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"103.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 cm</text><text x=\"246.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Compare the ratio of the sides. The square has ratio \\(1\\). The other rectangle has ratio \\(\\dfrac{3\\sqrt3}{3}=\\sqrt3\\approx1.73\\).",
+              "work": "\\(1\\ne\\sqrt3\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 316 184\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"59.0\" y1=\"48.0\" x2=\"125.0\" y2=\"48.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"48.0\" x2=\"125.0\" y2=\"114.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"114.0\" x2=\"59.0\" y2=\"114.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"48.0\" x2=\"59.0\" y2=\"114.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"191.0\" y1=\"37.0\" x2=\"248.2\" y2=\"37.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"248.2\" y1=\"37.0\" x2=\"248.2\" y2=\"136.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"248.2\" y1=\"136.0\" x2=\"191.0\" y2=\"136.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"191.0\" y1=\"37.0\" x2=\"191.0\" y2=\"136.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"48.0\" x2=\"125.0\" y2=\"114.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"191.0\" y1=\"37.0\" x2=\"248.2\" y2=\"136.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"45.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"136.0\" y=\"45.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"136.0\" y=\"131.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"48.0\" y=\"131.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"180.0\" y=\"34.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"259.2\" y=\"34.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"259.2\" y=\"153.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"180.0\" y=\"153.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"103.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 cm</text><text x=\"246.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "The side ratios are different, so the rectangles are not similar. The statement is false.",
+              "work": "\\(\\text{False}\\)"
+            },
+            {
+              "explain": "Why not the others? The diagonal only gives one length, but the shape also depends on the ratio of the sides.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 3,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "12e",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "justify your answer",
+              "note": "A true statement needs equal angles and sides in the same ratio; a false statement needs a counterexample."
+            }
+          ]
+        },
+        {
+          "id": "y9-9e-12f",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "If you think the statement is true, justify your answer. If you think it is false, draw two figures that provide a counterexample.<br>(f) Any two rhombuses are similar.",
+          "options": [
+            "\\(\\text{False. A square (all angles \\(90^\\circ\\)) and a rhombus with angles \\(60^\\circ\\) and \\(120^\\circ\\) are not similar.}\\)",
+            "\\(\\text{True. All sides of a rhombus are equal, so they are similar.}\\)",
+            "\\(\\text{True. All rhombuses are congruent.}\\)",
+            "\\(\\text{False. Rhombuses have unequal sides.}\\)"
+          ],
+          "answer": 0,
+          "hint": "Decide whether the statement is true or false. Similar figures have equal angles and sides in the same ratio. To show it false, find two figures that fit the description but are not similar.",
+          "steps": [
+            {
+              "explain": "Draw two rhombuses with sides of equal length, one with angles \\(90^\\circ\\) (a square) and one with angles \\(60^\\circ\\) and \\(120^\\circ\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 426 239\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"70.6\" y1=\"114.0\" x2=\"125.0\" y2=\"59.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"59.6\" x2=\"179.4\" y2=\"114.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"179.4\" y1=\"114.0\" x2=\"125.0\" y2=\"168.4\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"70.6\" y1=\"114.0\" x2=\"125.0\" y2=\"168.4\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"234.3\" y1=\"114.0\" x2=\"301.0\" y2=\"75.5\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"301.0\" y1=\"75.5\" x2=\"367.7\" y2=\"114.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"367.7\" y1=\"114.0\" x2=\"301.0\" y2=\"152.5\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"234.3\" y1=\"114.0\" x2=\"301.0\" y2=\"152.5\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"59.6\" y=\"111.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"136.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"190.4\" y=\"131.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"114.0\" y=\"185.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"223.3\" y=\"111.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"312.0\" y=\"72.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"378.7\" y=\"131.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"290.0\" y=\"169.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"103.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">90°</text><text x=\"276.8\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text></svg>"
+              }
+            },
+            {
+              "explain": "Both have four equal sides, so the sides are in the same ratio. But the angles are different.",
+              "work": "\\(90^\\circ\\ne60^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 426 239\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"70.6\" y1=\"114.0\" x2=\"125.0\" y2=\"59.6\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"59.6\" x2=\"179.4\" y2=\"114.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"179.4\" y1=\"114.0\" x2=\"125.0\" y2=\"168.4\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"70.6\" y1=\"114.0\" x2=\"125.0\" y2=\"168.4\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"234.3\" y1=\"114.0\" x2=\"301.0\" y2=\"75.5\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"301.0\" y1=\"75.5\" x2=\"367.7\" y2=\"114.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"367.7\" y1=\"114.0\" x2=\"301.0\" y2=\"152.5\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"234.3\" y1=\"114.0\" x2=\"301.0\" y2=\"152.5\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"59.6\" y=\"111.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"136.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"190.4\" y=\"131.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"114.0\" y=\"185.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"223.3\" y=\"111.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"312.0\" y=\"72.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"378.7\" y=\"131.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"290.0\" y=\"169.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"103.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">90°</text><text x=\"276.8\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text></svg>"
+              }
+            },
+            {
+              "explain": "The angles are not equal, so the rhombuses are not similar. The statement is false.",
+              "work": "\\(\\text{False}\\)"
+            },
+            {
+              "explain": "Why not the others? Equal sides are not enough: similar figures need equal angles as well.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 3,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "12f",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "justify your answer",
+              "note": "A true statement needs equal angles and sides in the same ratio; a false statement needs a counterexample."
+            }
+          ]
+        },
+        {
+          "id": "y9-9e-12g",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "If you think the statement is true, justify your answer. If you think it is false, draw two figures that provide a counterexample.<br>(g) Any two rhombuses with vertex angles \\(50^\\circ\\) and \\(130^\\circ\\) are similar.",
+          "options": [
+            "\\(\\text{True. The angles are equal and all sides are equal, so the sides are in the same ratio.}\\)",
+            "\\(\\text{False. The sides can have different lengths.}\\)",
+            "\\(\\text{False. The angles \\(50^\\circ\\) and \\(130^\\circ\\) cannot be in a rhombus.}\\)",
+            "\\(\\text{True. They are congruent.}\\)"
+          ],
+          "answer": 0,
+          "hint": "Decide whether the statement is true or false. Similar figures have equal angles and sides in the same ratio. To show it false, find two figures that fit the description but are not similar.",
+          "steps": [
+            {
+              "explain": "Draw two rhombuses with angles \\(50^\\circ\\) and \\(130^\\circ\\), with different side lengths.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 426 239\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"64.2\" y1=\"114.0\" x2=\"114.0\" y2=\"90.8\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"90.8\" x2=\"163.8\" y2=\"114.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"163.8\" y1=\"114.0\" x2=\"114.0\" y2=\"137.2\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"64.2\" y1=\"114.0\" x2=\"114.0\" y2=\"137.2\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200.3\" y1=\"114.0\" x2=\"290.0\" y2=\"72.2\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"290.0\" y1=\"72.2\" x2=\"379.7\" y2=\"114.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"379.7\" y1=\"114.0\" x2=\"290.0\" y2=\"155.8\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200.3\" y1=\"114.0\" x2=\"290.0\" y2=\"155.8\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"53.2\" y=\"111.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"125.0\" y=\"88.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"174.8\" y=\"131.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"103.0\" y=\"154.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"189.3\" y=\"111.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"301.0\" y=\"69.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"390.7\" y=\"131.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"279.0\" y=\"173.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"114.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50°</text><text x=\"290.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50°</text></svg>"
+              }
+            },
+            {
+              "explain": "The angles are equal: \\(50^\\circ,\\,130^\\circ,\\,50^\\circ,\\,130^\\circ\\). All four sides of a rhombus are equal, so the ratio of matching sides is the same for all four sides.",
+              "work": "\\(\\dfrac{s_2}{s_1}=\\dfrac{s_2}{s_1}=\\dfrac{s_2}{s_1}=\\dfrac{s_2}{s_1}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 426 239\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"64.2\" y1=\"114.0\" x2=\"114.0\" y2=\"90.8\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"90.8\" x2=\"163.8\" y2=\"114.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"163.8\" y1=\"114.0\" x2=\"114.0\" y2=\"137.2\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"64.2\" y1=\"114.0\" x2=\"114.0\" y2=\"137.2\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200.3\" y1=\"114.0\" x2=\"290.0\" y2=\"72.2\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"290.0\" y1=\"72.2\" x2=\"379.7\" y2=\"114.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"379.7\" y1=\"114.0\" x2=\"290.0\" y2=\"155.8\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200.3\" y1=\"114.0\" x2=\"290.0\" y2=\"155.8\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"53.2\" y=\"111.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"125.0\" y=\"88.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"174.8\" y=\"131.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"103.0\" y=\"154.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"189.3\" y=\"111.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"301.0\" y=\"69.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"390.7\" y=\"131.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"279.0\" y=\"173.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"114.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50°</text><text x=\"290.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50°</text></svg>"
+              }
+            },
+            {
+              "explain": "Equal angles and sides in the same ratio: the rhombuses are similar. The statement is true.",
+              "work": "\\(\\text{True}\\)"
+            },
+            {
+              "explain": "Why not the others? Rhombuses with different side lengths are still similar. They are only congruent when the sides are equal as well.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 3,
+          "meta": {
+            "source": "ICE-EM Mathematics Year 9 Book 1 · Chapter 9 Enlargements and similarity",
+            "exercise": "9E",
+            "question": "12g",
+            "origin": "textbook"
+          },
+          "keyPoints": [
+            {
+              "text": "justify your answer",
+              "note": "A true statement needs equal angles and sides in the same ratio; a false statement needs a counterexample."
+            }
+          ]
         }
       ]
     }
