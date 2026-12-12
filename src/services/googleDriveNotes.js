@@ -46,21 +46,31 @@ const clearToken = () => { token = ''; tokenExp = 0; tokenUid = ''; };
 export const hasToken = (uid) => Boolean(token) && Boolean(uid) && uid === tokenUid && Date.now() < tokenExp - 60_000;
 
 // interactive: may show Google's popup — call it straight from a click (popups opened later are blocked).
-export const getToken = (uid, { interactive = false, firstTime = false } = {}) => {
+// silent: ask Google for a fresh token with no UI (works while the student is still signed in to Google and has already
+// allowed the app; a browser may refuse it without a tap, then this resolves null and the caller falls back to a tap).
+let silentFailedAt = 0;
+const SILENT_RETRY_MS = 10 * 60 * 1000;
+export const getToken = (uid, { interactive = false, firstTime = false, silent = false } = {}) => {
   if (!uid) return Promise.resolve(null);
   if (hasToken(uid)) return Promise.resolve(token);
   if (token && tokenUid !== uid) clearToken();
-  if (!interactive || !window.google?.accounts?.oauth2) return Promise.resolve(null);
+  if (!window.google?.accounts?.oauth2) return Promise.resolve(null);
+  if (!interactive) {
+    if (!silent || Date.now() - silentFailedAt < SILENT_RETRY_MS) return Promise.resolve(null);
+  }
   return new Promise((resolve) => {
+    let settled = false;
+    const done = (v) => { if (settled) return; settled = true; window.clearTimeout(timer); if (!v && !interactive) silentFailedAt = Date.now(); if (v) silentFailedAt = 0; resolve(v); };
+    const timer = window.setTimeout(() => done(null), interactive ? 120000 : 15000);
     const client = window.google.accounts.oauth2.initTokenClient({
       client_id: CLIENT_ID,
       scope: SCOPE,
       callback: (r) => {
-        if (r?.access_token) { token = r.access_token; tokenExp = Date.now() + (Number(r.expires_in) || 3600) * 1000; tokenUid = uid; resolve(token); } else resolve(null);
+        if (r?.access_token) { token = r.access_token; tokenExp = Date.now() + (Number(r.expires_in) || 3600) * 1000; tokenUid = uid; done(token); } else done(null);
       },
-      error_callback: () => resolve(null),
+      error_callback: () => done(null),
     });
-    client.requestAccessToken({ prompt: firstTime ? 'consent' : '' });
+    client.requestAccessToken({ prompt: interactive ? (firstTime ? 'consent' : '') : 'none' });
   });
 };
 

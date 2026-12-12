@@ -3,7 +3,7 @@ import { createPortal } from 'react-dom';
 import { PenLine, X, Cloud, CloudOff, RefreshCw, Download } from 'lucide-react';
 import WorkingOutCanvas from './WorkingOutCanvas';
 import { useCurriculumNote } from '../utils/useCurriculumNote';
-import { driveAvailable, loadGis, getToken, hasToken, readDriveSettings, writeDriveSettings, disconnectDrive, backupNote, restoreNote } from '../services/googleDriveNotes';
+import { driveAvailable, loadGis, getToken, readDriveSettings, writeDriveSettings, disconnectDrive, backupNote, restoreNote } from '../services/googleDriveNotes';
 
 const AUTO_SYNC_DELAY_MS = 60 * 1000;   // auto-sync: one upload a minute after the last stroke, and on close
 const chip = (bg, fg) => ({ display: 'inline-flex', alignItems: 'center', gap: 5, border: 0, borderRadius: 10, padding: '7px 11px', background: bg, color: fg, fontWeight: 800, fontSize: '0.78rem', cursor: 'pointer', whiteSpace: 'nowrap' });
@@ -30,7 +30,7 @@ export default function MyNotePad({ uid, onClose, noteKey, title = 'My Notes' })
   const upload = async ({ interactive }) => {
     const data = canvasRef.current?.getPagesData();
     if (!data) return false;
-    const t = await getToken(uid, { interactive });
+    const t = await getToken(uid, { interactive, silent: !interactive });
     if (!t) { if (interactive) setMsg('Google sign-in was cancelled.'); return false; }
     setBusy('sync');
     try {
@@ -50,7 +50,13 @@ export default function MyNotePad({ uid, onClose, noteKey, title = 'My Notes' })
     dirtyRef.current = true;
     if (showDrive && drive?.connected && drive.autoSync) {
       window.clearTimeout(timerRef.current);
-      timerRef.current = window.setTimeout(() => { if (hasToken(uid) && dirtyRef.current) upload({ interactive: false }); }, AUTO_SYNC_DELAY_MS);
+      timerRef.current = window.setTimeout(async () => {
+        if (!dirtyRef.current) return;
+        // Token expired (they last 1 h)? Renew it quietly first; if the browser refuses, say so and wait for a tap.
+        const ok = await getToken(uid, { silent: true });
+        if (ok) upload({ interactive: false });
+        else setMsg('Auto-sync paused: Google needs a quick tap. Press Back up now, or just close the notebook.');
+      }, AUTO_SYNC_DELAY_MS);
     }
   };
 
