@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Play, Pause, Square, Plus, X, Minimize2 } from 'lucide-react';
+import { Play, Pause, Square, Plus, X, Minimize2, NotebookPen } from 'lucide-react';
+import MyNotePad from '../MyNotePad';
 import { normalizeSubjectLabel } from '../../utils/subjectLabels';
 import StudyingNowStrip from './StudyingNowStrip';
 import { nowMs } from '../../utils/timeUtils';
@@ -38,6 +39,7 @@ const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSub
   const [sessionStage, setSessionStage] = useState('plan'); // 'plan' | 'focus' (black clock) | 'review'
   const [notesItems, setNotesItems] = useState(() => emptyItems());
   const [finishing, setFinishing] = useState(false);
+  const [notebookFor, setNotebookFor] = useState(null); // subject whose notebook is open
 
   // In-progress checklist lives in localStorage only (survives reloads);
   // Firestore gets one write at Finish — see studyNotesService.js.
@@ -126,6 +128,14 @@ const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSub
 
   return (
     <>
+    {notebookFor && (
+      <MyNotePad
+        uid={uid}
+        noteKey={`subject-note:${uid || 'guest'}:${notebookFor}`}
+        title={`${normalizeSubjectLabel(notebookFor)} notebook`}
+        onClose={() => setNotebookFor(null)}
+      />
+    )}
     <div style={{
       borderRadius: 32, padding: '32px 28px', background: '#fff',
       border: '1px solid #eceaf6', boxShadow: '0 12px 30px rgba(99,102,241,0.08)', position: 'relative', overflow: 'visible',
@@ -179,6 +189,9 @@ const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSub
             style={{ ...btnStyle('#ef4444'), opacity: displayElapsedSec <= 0 ? 0.4 : 1 }}
           >
             <Square size={16} fill="#fff" /> Stop
+          </button>
+          <button type="button" onClick={() => setNotebookFor(subject)} disabled={!subject} style={btnStyle('#7c3aed')} title={`Open the ${normalizeSubjectLabel(subject)} notebook`}>
+            <NotebookPen size={17} /> Notebook
           </button>
         </div>
       </div>
