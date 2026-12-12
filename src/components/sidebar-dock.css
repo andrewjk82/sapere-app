@@ -1,7 +1,13 @@
 /* ───────── Student menu = floating pill dock at the bottom (wide screens only) ─────────
    Same Sidebar component and same items; below 920px the existing phone layout is untouched. The teacher keeps the
    left sidebar. Only the open page shows its name, the rest are icons (hover/long-press shows the name). */
+.app-sidebar__dock-avatar { display: none; }
 @media (min-width: 921px) {
+  .app-sidebar--dock .app-sidebar__dock-avatar {
+    display: block; flex: 0 0 auto; width: 44px; height: 44px; padding: 0; margin-right: 4px; border: 2px solid #fff; border-radius: 50%;
+    overflow: hidden; background: #e9ddff; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15); cursor: pointer;
+  }
+  .app-sidebar--dock .app-sidebar__dock-avatar > * { width: 100% !important; height: 100% !important; object-fit: cover; }
   html[data-clay="1"] .app-sidebar.app-sidebar--dock,
   .app-sidebar.app-sidebar--dock {
     position: fixed; left: 50%; transform: translateX(-50%); bottom: 16px; top: auto;

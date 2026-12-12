@@ -187,6 +187,14 @@ const Sidebar = ({ activeTab, setActiveTab, isLocked, onShowLeaderboard, onShowN
         </div>
       </motion.div>
 
+      {/* Students' bottom dock: their avatar at the left end (opens the hero page). CSS shows it only in the dock. */}
+      {!isAdmin && (
+        <button type="button" className="app-sidebar__dock-avatar" aria-label="My avatar" title="My avatar"
+          disabled={isLocked} onClick={() => window.dispatchEvent(new Event('sapere:open-hero'))}>
+          <Face photo={profile?.dreamImageUrl} hero={profile?.avatar} />
+        </button>
+      )}
+
       <nav className="app-sidebar__nav">
         {isAdmin && (
           <SidebarItem icon={Presentation} label="Class" active={activeTab === 'Class'} onClick={() => setActiveTab('Class')} disabled={isLocked} />
