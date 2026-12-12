@@ -133,7 +133,7 @@ export default function MyNotePad({ uid, onClose, noteKey, title = 'My Notes' })
         </div>
       )}
       <div style={{ flex: 1, minHeight: 0, display: 'flex', position: 'relative', background: '#f8fafc', pointerEvents: ready ? 'auto' : 'none' }}>
-        <WorkingOutCanvas ref={canvasRef} isSubmitted={false} hideTitle onInkChange={ink} />
+        <WorkingOutCanvas ref={canvasRef} isSubmitted={false} hideTitle allowImages onInkChange={ink} />
         {!ready && <span style={{ position: 'absolute', right: 14, bottom: 12, fontSize: '0.72rem', fontWeight: 700, color: '#64748b' }}>Loading notes…</span>}
         {ready && unsaved && (
           <span role="alert" style={{ position: 'absolute', right: 14, bottom: 12, display: 'inline-flex', alignItems: 'center', gap: 8, fontSize: '0.72rem', fontWeight: 700, color: '#b45309', background: 'rgba(255,251,235,0.97)', border: '1px solid #fdba74', borderRadius: 10, padding: '4px 4px 4px 10px' }}>

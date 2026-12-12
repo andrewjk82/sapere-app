@@ -186,9 +186,6 @@ const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSub
           >
             <Square size={16} fill="#fff" /> Stop
           </button>
-          <button type="button" onClick={() => setNotebookFor(subject)} disabled={!subject} style={btnStyle('#7c3aed')} title={`Open the ${normalizeSubjectLabel(subject)} notebook`}>
-            <NotebookPen size={17} /> Notebook
-          </button>
         </div>
       </div>
     </div>

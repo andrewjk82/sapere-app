@@ -1,6 +1,6 @@
 import React, { useRef, useState, useImperativeHandle, forwardRef, useEffect, useCallback } from 'react';
 import { flushSync } from 'react-dom';
-import { PenTool, PenLine, Highlighter, Eraser, MousePointer2, RotateCcw, RotateCw, Trash2, ChevronLeft, ChevronRight, Grid3x3, Minus, Square, Circle, LassoSelect, ClipboardPaste } from 'lucide-react';
+import { PenTool, PenLine, Highlighter, Eraser, MousePointer2, RotateCcw, RotateCw, Trash2, ChevronLeft, ChevronRight, Grid3x3, Minus, Square, Circle, LassoSelect, ClipboardPaste, ImagePlus, ScanLine } from 'lucide-react';
 import StickerLayer from './StickerLayer';
 import LassoOverlay from './LassoOverlay';
 import { useLassoTool } from '../utils/useLassoTool';
@@ -11,7 +11,9 @@ import { isScribbleEraseOn, scribbleErase } from '../utils/scribbleErase';
 import { recognizeShape, isHoldToShapeOn, HOLD_MS, HOLD_MOVE } from '../utils/shapeSnap';
 import { snapAngle } from '../utils/lassoSelect';
 import { loadPadSettings, savePadSettings, loadPenDevice, savePenDevice } from '../utils/padSettings';
-import { newGridSticker, cleanStickerPages, drawGridSticker, stickerBox, STICKER_MAX_PER_PAGE } from '../utils/canvasStickers';
+import { newGridSticker, newImageSticker, cleanStickerPages, drawGridSticker, drawImageSticker, stickerBox, STICKER_MAX_PER_PAGE } from '../utils/canvasStickers';
+import { prepareImage } from '../utils/imageSticker';
+const ScanCropper = React.lazy(() => import('./ScanCropper'));
 import {
   PAGE_W, PAGE_H, EXPORT_SCALE, SNAP_ZOOM, fitScale, clampPos, zoomAt, pageCentre, viewForCentre, viewAtTop, backingScale, classifyTwoFinger, classifyMultiTap,
 } from '../utils/padView';
@@ -207,7 +209,7 @@ export const analyzeInkPages = (pagesStrokes = []) => {
   };
 };
 
-const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isGraph: isGraphProp, onPageChange, onInkChange, hideTitle = false, maxPages = 0 }, ref) => {
+const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isGraph: isGraphProp, onPageChange, onInkChange, hideTitle = false, maxPages = 0, allowImages = false }, ref) => {
   const bgCanvasRef = useRef(null);
   const liveCanvasRef = useRef(null);
   const displayCanvasRef = useRef(null); // top layer: tip + pointer events
@@ -367,6 +369,44 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
     });
     setEditingStickerId(null);
   };
+  // Photos / screenshots / scans (notebooks only): shrunk to a JPEG and placed like a sticker, under the ink.
+  const imageInputRef = useRef(null);
+  const scanInputRef = useRef(null);
+  const [scanFile, setScanFile] = useState(null);
+  const [imageNote, setImageNote] = useState('');
+  const stickerCountRef = useRef(0);
+  stickerCountRef.current = pageStickers.length;
+  const placeImage = useCallback(({ src, ar }) => {
+    if (stickerCountRef.current >= STICKER_MAX_PER_PAGE) { setImageNote(`This page is full (${STICKER_MAX_PER_PAGE} images or grids). Add a page first.`); return; }
+    const sticker = newImageSticker(`i${Date.now().toString(36)}${Math.random().toString(36).slice(2, 5)}`, src, ar, PAGE_W, PAGE_H);
+    setStickerPages((prev) => {
+      const all = prev.slice();
+      const page = currentPageRef.current;
+      all[page] = [...(all[page] || []), sticker];
+      return all;
+    });
+    setEditingStickerId(sticker.id);
+    setImageNote('');
+  }, []);
+  const insertImageFile = useCallback(async (file) => {
+    if (!file || !/^image\//.test(file.type)) return;
+    try { placeImage(await prepareImage(file)); } catch { setImageNote('That image could not be opened.'); }
+  }, [placeImage]);
+  useEffect(() => {
+    if (!allowImages || isSubmitted) return undefined;
+    const onPaste = (e) => {
+      const t = e.target;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+      const file = [...(e.clipboardData?.files || [])].find((f) => /^image\//.test(f.type));
+      if (!file) return;
+      e.preventDefault();
+      insertImageFile(file);
+    };
+    window.addEventListener('paste', onPaste);
+    return () => window.removeEventListener('paste', onPaste);
+  }, [allowImages, isSubmitted, insertImageFile]);
+  useEffect(() => { if (!imageNote) return undefined; const t = setTimeout(() => setImageNote(''), 4000); return () => clearTimeout(t); }, [imageNote]);
+
   const addGridSticker = () => {
     const canvas = displayCanvasRef.current;
     if (!canvas || isSubmitted || pageStickers.length >= STICKER_MAX_PER_PAGE) return;
@@ -1579,8 +1619,9 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
       const cssW = tempCanvas.width / dpr;
       const cssH = tempCanvas.height / dpr;
       stickers.forEach((st) => {
-        const { left, top, side } = stickerBox(st, cssW, cssH);
-        drawGridSticker(ctx, left * dpr, top * dpr, side * dpr);
+        const { left, top, side, height } = stickerBox(st, cssW, cssH);
+        if (st.type === 'image') drawImageSticker(ctx, st, left * dpr, top * dpr, side * dpr, height * dpr);
+        else drawGridSticker(ctx, left * dpr, top * dpr, side * dpr);
       });
       (pageStrokes || []).forEach(s => replayStroke(ctx, s, dpr));
       return tempCanvas.toDataURL('image/png');
@@ -1825,6 +1866,32 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
             >
               <Grid3x3 size={15} /> {!hideTitle && 'Grid'}
             </button>
+            {allowImages && (
+              <>
+                <button
+                  type="button"
+                  onClick={() => imageInputRef.current?.click()}
+                  disabled={pageStickers.length >= STICKER_MAX_PER_PAGE}
+                  title="Add a photo or screenshot (you can also paste one)"
+                  aria-label="Add image"
+                  style={{ height: '30px', padding: '0 10px', borderRadius: '8px', border: 'none', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '5px', background: '#f1f5f9', color: '#64748b', fontWeight: 800, fontSize: '0.72rem' }}
+                >
+                  <ImagePlus size={15} /> Image
+                </button>
+                <button
+                  type="button"
+                  onClick={() => scanInputRef.current?.click()}
+                  disabled={pageStickers.length >= STICKER_MAX_PER_PAGE}
+                  title="Photograph a page and straighten it"
+                  aria-label="Scan a page"
+                  style={{ height: '30px', padding: '0 10px', borderRadius: '8px', border: 'none', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '5px', background: '#f1f5f9', color: '#64748b', fontWeight: 800, fontSize: '0.72rem' }}
+                >
+                  <ScanLine size={15} /> Scan
+                </button>
+                <input ref={imageInputRef} type="file" accept="image/*" hidden onChange={(e) => { insertImageFile(e.target.files?.[0]); e.target.value = ''; }} />
+                <input ref={scanInputRef} type="file" accept="image/*" capture="environment" hidden onChange={(e) => { const f = e.target.files?.[0]; if (f) setScanFile(f); e.target.value = ''; }} />
+              </>
+            )}
             <div style={{ flex: 1, minWidth: 0 }} />
             {confirmClear ? (
               <>
@@ -1900,6 +1967,14 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
             />
           )}
         </div>
+        {imageNote && (
+          <div role="status" style={{ position: 'absolute', left: '50%', top: 12, transform: 'translateX(-50%)', zIndex: 30, padding: '8px 14px', borderRadius: 12, background: 'rgba(30,27,75,0.9)', color: '#fff', fontSize: '0.78rem', fontWeight: 800 }}>{imageNote}</div>
+        )}
+        {scanFile && (
+          <React.Suspense fallback={null}>
+            <ScanCropper file={scanFile} onCancel={() => setScanFile(null)} onDone={(img) => { setScanFile(null); placeImage(img); }} />
+          </React.Suspense>
+        )}
         {view.zoom > SNAP_ZOOM && (
           <button
             type="button"
