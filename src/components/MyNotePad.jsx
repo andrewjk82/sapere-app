@@ -5,6 +5,8 @@ import WorkingOutCanvas from './WorkingOutCanvas';
 import { useFullscreenOverlay } from '../utils/useFullscreenOverlay';
 import './studyTimer/subject-binder.css';
 import { useCurriculumNote } from '../utils/useCurriculumNote';
+import { doc, setDoc } from 'firebase/firestore';
+import { db } from '../firebase/config';
 import { driveAvailable, loadGis, getToken, takeWrongAccount, readDriveSettings, writeDriveSettings, disconnectDrive, backupNote, restoreNote } from '../services/googleDriveNotes';
 
 const AUTO_SYNC_DELAY_MS = 60 * 1000;   // auto-sync: one upload a minute after the last stroke, and on close
@@ -13,7 +15,7 @@ const chip = (bg, fg) => ({ display: 'inline-flex', alignItems: 'center', gap: 5
 // A free notepad for the student: Curriculum → "Note" (one per student) and the Study Planner's per-subject notebooks.
 // Same pad and local, per-device storage as the worksheet notes (IndexedDB via useCurriculumNote): nothing goes to
 // Firebase. Optional: back up to / restore from the student's own Google Drive, with auto-sync (services/googleDriveNotes).
-export default function MyNotePad({ uid, onClose, noteKey, title = 'My Notes' }) {
+export default function MyNotePad({ uid, onClose, noteKey, title = 'My Notes', afterBackup }) {
   const key = noteKey || `free-note:${uid || 'guest'}`;
   const canvasRef = useRef(null);
   useFullscreenOverlay();
@@ -38,6 +40,7 @@ export default function MyNotePad({ uid, onClose, noteKey, title = 'My Notes' })
     setBusy('sync');
     try {
       await backupNote(uid, key, title, data);
+      try { await afterBackup?.(); } catch { /* the note itself is safe; the list is retried on the next backup */ }
       dirtyRef.current = false;
       setDrive(readDriveSettings(uid));
       setMsg(`Backed up to Google Drive · ${new Date().toLocaleTimeString('en-AU', { hour: 'numeric', minute: '2-digit' })}`);
@@ -67,6 +70,8 @@ export default function MyNotePad({ uid, onClose, noteKey, title = 'My Notes' })
     const t = await getToken(uid, { interactive: true, firstTime: !drive?.connected });
     if (!t) { setMsg(takeWrongAccount() ? `That Google account isn't the one connected${drive?.googleEmail ? ` (${drive.googleEmail})` : ''}. Switch accounts, or disconnect and connect again.` : 'Google sign-in was cancelled.'); return; }
     update({ ...readDriveSettings(uid), connected: true });
+    // Remember on the account (one tiny write) that this student has Drive backups, so a new device can offer to restore them.
+    setDoc(doc(db, 'users', uid), { driveNotesBackup: true }, { merge: true }).catch(() => {});
     upload({ interactive: false });
   };
 

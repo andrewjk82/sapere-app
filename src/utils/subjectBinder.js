@@ -53,3 +53,18 @@ export const searchNotes = (b, query) => {
     .filter((n) => { const hay = `${n.title} ${sec[n.sectionId]?.name || ''}`.toLowerCase(); return words.every((w) => hay.includes(w)); })
     .sort((x, y) => y.updatedAt - x.updatedAt);
 };
+
+// Restore from Google Drive: a stored binder is kept as it is and only gains what the backup has and it lacks
+// (by id for sections, by noteKey for notes); a device with no stored binder takes the backup whole.
+export const mergeRestoredBinder = (uid, subject, remote) => {
+  let local = null;
+  try { local = JSON.parse(localStorage.getItem(key(uid, subject)) || 'null'); } catch { /* treat as none */ }
+  if (!local || !Array.isArray(local.sections) || !Array.isArray(local.notes)) { saveBinder(uid, subject, remote); return remote; }
+  const secIds = new Set(local.sections.map((s) => s.id));
+  const noteKeys = new Set(local.notes.map((n) => n.noteKey));
+  const merged = {
+    sections: [...local.sections, ...remote.sections.filter((s) => !secIds.has(s.id))],
+    notes: [...local.notes, ...remote.notes.filter((n) => !noteKeys.has(n.noteKey))],
+  };
+  return saveBinder(uid, subject, merged);
+};

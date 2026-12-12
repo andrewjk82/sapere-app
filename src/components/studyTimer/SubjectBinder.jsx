@@ -1,10 +1,11 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { ArrowLeft, Search, Plus, Pencil, Trash2, X, Check } from 'lucide-react';
 import MyNotePad from '../MyNotePad';
 import SubjectExamPanel from './SubjectExamPanel';
 import { useFullscreenOverlay } from '../../utils/useFullscreenOverlay';
 import { normalizeSubjectLabel } from '../../utils/subjectLabels';
+import { driveAvailable, readDriveSettings, getToken, hasToken, backupBinder } from '../../services/googleDriveNotes';
 import { loadBinder, saveBinder, addSection, addNote, patchNote, removeNote, patchSection, removeSection, searchNotes } from '../../utils/subjectBinder';
 import './subject-binder.css';
 
@@ -43,6 +44,26 @@ export default function SubjectBinder({ uid, subject, color = '#6366f1', subject
   const [confirmDel, setConfirmDel] = useState(null); // note id waiting for a second tap
   const [openNote, setOpenNote] = useState(null);
   const commit = (next) => setBinder(saveBinder(uid, subject, next));
+
+  // Keep the list of sections / notes in the student's Drive too (so a new device gets the structure back, not just the ink).
+  // With auto-sync on, list changes upload a few seconds later; after any note backup the list goes up with it.
+  const binderRef = useRef(binder);
+  binderRef.current = binder;
+  const pushBinder = async () => {
+    if (hasToken(uid)) await backupBinder(uid, subject, binderRef.current);
+  };
+  const firstRun = useRef(true);
+  useEffect(() => {
+    if (firstRun.current) { firstRun.current = false; return undefined; }
+    if (!driveAvailable() || !uid) return undefined;
+    const st = readDriveSettings(uid);
+    if (!st.connected || !st.autoSync) return undefined;
+    const t = window.setTimeout(async () => {
+      if (await getToken(uid, { silent: true })) pushBinder().catch(() => {});
+    }, 4000);
+    return () => window.clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [binder]);
 
   const section = binder.sections.find((s) => s.id === sectionId) || binder.sections[0];
   const secById = useMemo(() => Object.fromEntries(binder.sections.map((s) => [s.id, s])), [binder.sections]);
@@ -163,6 +184,7 @@ export default function SubjectBinder({ uid, subject, color = '#6366f1', subject
           uid={uid}
           noteKey={openNote.noteKey}
           title={`${label} · ${openNote.title}`}
+          afterBackup={pushBinder}
           onClose={() => { commit(patchNote(loadBinder(uid, subject), openNote.id, { updatedAt: Date.now() })); setOpenNote(null); }}
         />
       )}

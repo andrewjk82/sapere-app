@@ -7,6 +7,7 @@ import { useProfile } from '../../context/ProfileContext';
 import { useToast } from '../../context/ToastContext';
 import { randomSubjectColor } from '../../utils/subjectColors';
 import SubjectStopwatch from './SubjectStopwatch';
+import DriveRestoreBanner from './DriveRestoreBanner';
 import StudyNotesPage from './StudyNotesPage';
 import StudyStatsCharts from './StudyStatsCharts';
 import StudyTimeLeaderboard from './StudyTimeLeaderboard';
@@ -110,6 +111,8 @@ const StudyTimerPage = () => {
           <p>Start the clock, pick a subject, and watch your progress add up.</p>
         </div>
       </div>
+
+      {view === 'timer' && <DriveRestoreBanner uid={user?.uid} hasBackup={Boolean(profile?.driveNotesBackup)} />}
 
       {view === 'notes' && (
         <StudyNotesPage

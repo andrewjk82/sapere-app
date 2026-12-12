@@ -2,6 +2,9 @@
 // the app only ever sees the files it created itself — a "Sapere Notes" folder in the student's own Drive).
 // Nothing is stored on our servers; the access token lives in memory only, the per-device settings in localStorage.
 // Hidden unless VITE_GOOGLE_CLIENT_ID is set (a Web OAuth client of the Firebase project with Drive API enabled).
+import { loadCurriculumNoteChecked, saveCurriculumNote } from '../utils/curriculumLocalNotes';
+import { mergeRestoredBinder } from '../utils/subjectBinder';
+
 const CLIENT_ID = import.meta.env.VITE_GOOGLE_CLIENT_ID || '';
 const SCOPE = 'https://www.googleapis.com/auth/drive.file';
 const FOLDER_NAME = 'Sapere Notes';
@@ -127,6 +130,10 @@ const ensureFolder = async (uid) => {
 
 const fileName = (title) => `${String(title).replace(/[\\/:*?"<>|]/g, '_')}.sapere-note.json`;
 
+const lit = (v) => String(v).replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+
+// A backup file is tagged with the note it belongs to (appProperties.noteKey) — titles repeat across subjects ("My notes"),
+// so the name alone cannot identify it. Older untagged files are matched by name only when exactly one exists.
 const findFile = async (uid, noteKey, title) => {
   const st = readDriveSettings(uid);
   if (st.files[noteKey]) {
@@ -134,8 +141,13 @@ const findFile = async (uid, noteKey, title) => {
     if (ok) return st.files[noteKey];
   }
   const folderId = await ensureFolder(uid);
-  const found = await call(`${API}/files?q=${q(`name='${fileName(title).replace(/'/g, "\\'")}' and '${folderId}' in parents and trashed=false`)}&fields=files(id,modifiedTime)&orderBy=modifiedTime desc`).then((r) => r.json());
-  const id = found.files?.[0]?.id || '';
+  const tagged = await call(`${API}/files?q=${q(`appProperties has { key='noteKey' and value='${lit(noteKey)}' } and '${folderId}' in parents and trashed=false`)}&fields=files(id)&orderBy=modifiedTime desc`).then((r) => r.json());
+  let id = tagged.files?.[0]?.id || '';
+  if (!id) {
+    const byName = await call(`${API}/files?q=${q(`name='${lit(fileName(title))}' and '${folderId}' in parents and trashed=false`)}&fields=files(id,appProperties)&orderBy=modifiedTime desc`).then((r) => r.json());
+    const untagged = (byName.files || []).filter((f) => !f.appProperties?.noteKey);
+    if (untagged.length === 1) id = untagged[0].id;
+  }
   if (id) writeDriveSettings(uid, { ...readDriveSettings(uid), files: { ...readDriveSettings(uid).files, [noteKey]: id } });
   return id;
 };
@@ -143,9 +155,10 @@ const findFile = async (uid, noteKey, title) => {
 /** Upload (create or replace) one notebook as JSON. Needs a token (getToken first). */
 export const backupNote = async (uid, noteKey, title, pagesData) => {
   if (!hasToken(uid)) throw new Error('auth');
-  const body = JSON.stringify({ app: 'sapere', kind: 'notebook', title, savedAt: new Date().toISOString(), data: pagesData });
+  const body = JSON.stringify({ app: 'sapere', kind: 'notebook', noteKey, title, savedAt: new Date().toISOString(), data: pagesData });
   const existing = await findFile(uid, noteKey, title);
-  const meta = existing ? {} : { name: fileName(title), parents: [await ensureFolder(uid)], mimeType: 'application/json' };
+  const tag = { noteKey };
+  const meta = existing ? { appProperties: tag } : { name: fileName(title), parents: [await ensureFolder(uid)], mimeType: 'application/json', appProperties: tag };
   const boundary = `sapere${Date.now()}`;
   const multipart = `--${boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n${JSON.stringify(meta)}\r\n--${boundary}\r\nContent-Type: application/json\r\n\r\n${body}\r\n--${boundary}--`;
   const res = await call(existing ? `${UPLOAD}/files/${existing}?uploadType=multipart&fields=id` : `${UPLOAD}/files?uploadType=multipart&fields=id`, {
@@ -169,3 +182,89 @@ export const restoreNote = async (uid, noteKey, title) => {
 
 /** Drop the in-memory token (sign-out / another user signed in). */
 export const forgetDriveToken = () => clearToken();
+
+
+// ---- binder list (which sections / notes exist) + whole-Drive restore -------------------------------------------
+const binderFileName = (subject) => `${String(subject).replace(/[\\/:*?"<>|]/g, '_')}.sapere-binder.json`;
+
+/** Back up one subject's binder list (sections + note titles). The note contents are separate files (backupNote). */
+export const backupBinder = async (uid, subject, binder) => {
+  if (!hasToken(uid)) throw new Error('auth');
+  const folderId = await ensureFolder(uid);
+  const found = await call(`${API}/files?q=${q(`appProperties has { key='binderSubject' and value='${lit(subject)}' } and '${folderId}' in parents and trashed=false`)}&fields=files(id)&orderBy=modifiedTime desc`).then((r) => r.json());
+  const existing = found.files?.[0]?.id || '';
+  const tag = { binderSubject: subject };
+  const meta = existing ? { appProperties: tag } : { name: binderFileName(subject), parents: [folderId], mimeType: 'application/json', appProperties: tag };
+  const body = JSON.stringify({ app: 'sapere', kind: 'binder', subject, savedAt: new Date().toISOString(), binder });
+  const boundary = `sapere${Date.now()}`;
+  const multipart = `--${boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n${JSON.stringify(meta)}\r\n--${boundary}\r\nContent-Type: application/json\r\n\r\n${body}\r\n--${boundary}--`;
+  await call(existing ? `${UPLOAD}/files/${existing}?uploadType=multipart&fields=id` : `${UPLOAD}/files?uploadType=multipart&fields=id`, {
+    method: existing ? 'PATCH' : 'POST',
+    headers: { 'Content-Type': `multipart/related; boundary=${boundary}` },
+    body: multipart,
+  });
+};
+
+/**
+ * Bring everything in the student's "Sapere Notes" folder onto this device (a fresh install): binder lists first, then
+ * each note's pages. Never overwrites: a note that already has writing here is kept, a binder is merged.
+ * Returns { subjects, notes }, or null when the Drive has no Sapere backup. Needs a token (getToken first).
+ */
+export const restoreEverything = async (uid, onProgress = () => {}) => {
+  if (!hasToken(uid)) throw new Error('auth');
+  const folders = await call(`${API}/files?q=${q(`name='${FOLDER_NAME}' and mimeType='application/vnd.google-apps.folder' and trashed=false`)}&fields=files(id)`).then((r) => r.json());
+  const folderId = folders.files?.[0]?.id;
+  if (!folderId) return null;
+  writeDriveSettings(uid, { ...readDriveSettings(uid), folderId });
+
+  const files = [];
+  let pageToken = '';
+  do {
+    const page = await call(`${API}/files?q=${q(`'${folderId}' in parents and trashed=false`)}&fields=nextPageToken,files(id,name,appProperties)&pageSize=200${pageToken ? `&pageToken=${pageToken}` : ''}`).then((r) => r.json());
+    files.push(...(page.files || []));
+    pageToken = page.nextPageToken || '';
+  } while (pageToken);
+  const fetchJson = (id) => call(`${API}/files/${id}?alt=media`).then((r) => r.json());
+
+  let subjects = 0;
+  const binderNotes = [];   // { noteKey, title } from every restored binder
+  for (const f of files.filter((x) => x.appProperties?.binderSubject)) {
+    onProgress(`Restoring ${f.appProperties.binderSubject}…`);
+    try {
+      const j = await fetchJson(f.id);
+      if (j?.binder?.sections && j?.binder?.notes) {
+        mergeRestoredBinder(uid, f.appProperties.binderSubject, j.binder);
+        j.binder.notes.forEach((n) => binderNotes.push({ noteKey: n.noteKey, title: n.title }));
+        subjects += 1;
+      }
+    } catch (e) { if (e?.message === 'auth') throw e; }
+  }
+
+  // Note files: tagged ones by noteKey; an older untagged file only when a binder note's title matches it exactly once.
+  const byKey = new Map(files.filter((x) => x.appProperties?.noteKey).map((x) => [x.appProperties.noteKey, x.id]));
+  const untagged = files.filter((x) => !x.appProperties?.noteKey && !x.appProperties?.binderSubject && x.name.endsWith('.sapere-note.json'));
+  binderNotes.forEach(({ noteKey, title }) => {
+    if (byKey.has(noteKey)) return;
+    const same = untagged.filter((x) => x.name === fileName(title));
+    if (same.length === 1) byKey.set(noteKey, same[0].id);
+  });
+
+  let notes = 0;
+  const entries = [...byKey.entries()];
+  for (let i = 0; i < entries.length; i += 1) {
+    const [noteKey, id] = entries[i];
+    onProgress(`Restoring notes ${i + 1} of ${entries.length}…`);
+    try {
+      const local = await loadCurriculumNoteChecked(noteKey);
+      if (local.ok && local.data) continue;           // already has writing on this device: keep it
+      const j = await fetchJson(id);
+      if (j?.data && Array.isArray(j.data.pages)) {
+        await saveCurriculumNote(noteKey, j.data);
+        const st = readDriveSettings(uid);
+        writeDriveSettings(uid, { ...st, files: { ...st.files, [noteKey]: id } });
+        notes += 1;
+      }
+    } catch (e) { if (e?.message === 'auth') throw e; }
+  }
+  return { subjects, notes };
+};
