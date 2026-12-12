@@ -1,4 +1,5 @@
 import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
+import { forgetDriveToken } from '../services/googleDriveNotes';
 import {
   onAuthStateChanged,
   signInWithEmailAndPassword,
@@ -117,6 +118,7 @@ export const AuthProvider = ({ children }) => {
   };
 
   const logout = () => {
+    forgetDriveToken();   // a Google Drive token must not outlive the account that connected it
     return signOut(auth);
   };
 

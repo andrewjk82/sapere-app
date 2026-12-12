@@ -38,20 +38,25 @@ export const writeDriveSettings = (uid, next) => {
 };
 
 // ---- token --------------------------------------------------------------------------------------
+// The token belongs to the app user who connected it: on a shared device another student signing in must never reuse it.
 let token = '';
 let tokenExp = 0;
-export const hasToken = () => Boolean(token) && Date.now() < tokenExp - 60_000;
+let tokenUid = '';
+const clearToken = () => { token = ''; tokenExp = 0; tokenUid = ''; };
+export const hasToken = (uid) => Boolean(token) && Boolean(uid) && uid === tokenUid && Date.now() < tokenExp - 60_000;
 
 // interactive: may show Google's popup — call it straight from a click (popups opened later are blocked).
-export const getToken = ({ interactive = false, firstTime = false } = {}) => {
-  if (hasToken()) return Promise.resolve(token);
+export const getToken = (uid, { interactive = false, firstTime = false } = {}) => {
+  if (!uid) return Promise.resolve(null);
+  if (hasToken(uid)) return Promise.resolve(token);
+  if (token && tokenUid !== uid) clearToken();
   if (!interactive || !window.google?.accounts?.oauth2) return Promise.resolve(null);
   return new Promise((resolve) => {
     const client = window.google.accounts.oauth2.initTokenClient({
       client_id: CLIENT_ID,
       scope: SCOPE,
       callback: (r) => {
-        if (r?.access_token) { token = r.access_token; tokenExp = Date.now() + (Number(r.expires_in) || 3600) * 1000; resolve(token); } else resolve(null);
+        if (r?.access_token) { token = r.access_token; tokenExp = Date.now() + (Number(r.expires_in) || 3600) * 1000; tokenUid = uid; resolve(token); } else resolve(null);
       },
       error_callback: () => resolve(null),
     });
@@ -61,14 +66,14 @@ export const getToken = ({ interactive = false, firstTime = false } = {}) => {
 
 export const disconnectDrive = (uid) => {
   if (token && window.google?.accounts?.oauth2) { try { window.google.accounts.oauth2.revoke(token, () => {}); } catch { /* ignore */ } }
-  token = ''; tokenExp = 0;
+  clearToken();
   return writeDriveSettings(uid, { connected: false, autoSync: false, folderId: '', files: {}, synced: {} });
 };
 
 // ---- Drive calls --------------------------------------------------------------------------------
 const call = async (url, init = {}) => {
   const res = await fetch(url, { ...init, headers: { Authorization: `Bearer ${token}`, ...(init.headers || {}) } });
-  if (res.status === 401) { token = ''; tokenExp = 0; throw new Error('auth'); }
+  if (res.status === 401) { clearToken(); throw new Error('auth'); }
   if (!res.ok) throw new Error(`drive-${res.status}`);
   return res;
 };
@@ -106,6 +111,7 @@ const findFile = async (uid, noteKey, title) => {
 
 /** Upload (create or replace) one notebook as JSON. Needs a token (getToken first). */
 export const backupNote = async (uid, noteKey, title, pagesData) => {
+  if (!hasToken(uid)) throw new Error('auth');
   const body = JSON.stringify({ app: 'sapere', kind: 'notebook', title, savedAt: new Date().toISOString(), data: pagesData });
   const existing = await findFile(uid, noteKey, title);
   const meta = existing ? {} : { name: fileName(title), parents: [await ensureFolder(uid)], mimeType: 'application/json' };
@@ -123,8 +129,12 @@ export const backupNote = async (uid, noteKey, title, pagesData) => {
 
 /** The notebook's backup from Drive (pages data), or null when there is none. Needs a token. */
 export const restoreNote = async (uid, noteKey, title) => {
+  if (!hasToken(uid)) throw new Error('auth');
   const id = await findFile(uid, noteKey, title);
   if (!id) return null;
   const json = await call(`${API}/files/${id}?alt=media`).then((r) => r.json());
   return json?.data && Array.isArray(json.data.pages) ? json.data : null;
 };
+
+/** Drop the in-memory token (sign-out / another user signed in). */
+export const forgetDriveToken = () => clearToken();

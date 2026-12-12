@@ -30,7 +30,7 @@ export default function MyNotePad({ uid, onClose, noteKey, title = 'My Notes' })
   const upload = async ({ interactive }) => {
     const data = canvasRef.current?.getPagesData();
     if (!data) return false;
-    const t = await getToken({ interactive });
+    const t = await getToken(uid, { interactive });
     if (!t) { if (interactive) setMsg('Google sign-in was cancelled.'); return false; }
     setBusy('sync');
     try {
@@ -50,12 +50,12 @@ export default function MyNotePad({ uid, onClose, noteKey, title = 'My Notes' })
     dirtyRef.current = true;
     if (showDrive && drive?.connected && drive.autoSync) {
       window.clearTimeout(timerRef.current);
-      timerRef.current = window.setTimeout(() => { if (hasToken() && dirtyRef.current) upload({ interactive: false }); }, AUTO_SYNC_DELAY_MS);
+      timerRef.current = window.setTimeout(() => { if (hasToken(uid) && dirtyRef.current) upload({ interactive: false }); }, AUTO_SYNC_DELAY_MS);
     }
   };
 
   const connect = async () => {
-    const t = await getToken({ interactive: true, firstTime: !drive?.connected });
+    const t = await getToken(uid, { interactive: true, firstTime: !drive?.connected });
     if (!t) { setMsg('Google sign-in was cancelled.'); return; }
     update({ ...readDriveSettings(uid), connected: true });
     upload({ interactive: false });
@@ -63,7 +63,7 @@ export default function MyNotePad({ uid, onClose, noteKey, title = 'My Notes' })
 
   const restore = async () => {
     setConfirmRestore(false);
-    const t = await getToken({ interactive: true });
+    const t = await getToken(uid, { interactive: true });
     if (!t) { setMsg('Google sign-in was cancelled.'); return; }
     setBusy('restore');
     try {
