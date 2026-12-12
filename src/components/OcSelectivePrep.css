@@ -133,3 +133,11 @@
   .xh-btn { transition: none; }
   .xh-btn:hover:not(:disabled) { transform: none; }
 }
+
+/* Question-type map: one card per paper, side by side when there is room */
+.xh-types { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 14px; align-items: start; }
+.xh-types__title { font-size: 0.95rem; font-weight: 800; margin-bottom: 12px; }
+.xh-type { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 12px; align-items: center; margin-bottom: 14px; }
+.xh-type:last-child { margin-bottom: 0; }
+.xh-type .xh-weak__top, .xh-type .xh-meter { grid-column: 1; }
+.xh-type .xh-type__btn { grid-column: 2; grid-row: 1 / span 2; width: auto; min-height: 44px; padding-inline: 16px; }

@@ -4,7 +4,7 @@ import { BookOpen, Calculator, Lightbulb, Lock, PenLine, Play, TrendingDown } fr
 import { CURRICULUM_DATA } from '../constants/curriculumData';
 import { getTopicQuestions } from '../services/contentLoader';
 import { useAuth } from '../context/AuthContext';
-import { loadTestState } from '../utils/scholarshipTest';
+import { pickTestQuestions, loadTestState } from '../utils/scholarshipTest';
 import {
   MOCK_FORMATS, MOCK_BLUEPRINT, hubExamsFor, hubSectionsFor, pickMockPaper, mockStorageId, mockSummary, summariseAttempts, rankGroups, pickNextStep,
 } from '../utils/examHub';
@@ -138,6 +138,34 @@ const Hero = ({ sitting, yearNum, isScholarship }) => {
  * next, the test sections (mock + practice on the same row), and where the student loses marks. Shown only to
  * students whose teacher switched on Scholarship with that exam ticked (utils/examHub.hubExamsFor).
  */
+// Every question type of one paper (the nine of a Selective section), weakest first, each with its own practice.
+const TypeMap = ({ name, shares, groups, onPractise }) => {
+  const size = Object.values(shares).reduce((n, v) => n + v, 0);
+  const judged = new Map(rankGroups(groups).map((g) => [g.name, g]));
+  const rows = Object.entries(shares).map(([type, share]) => ({ type, share, g: judged.get(type) }))
+    .sort((a, b) => (!!b.g?.judged - !!a.g?.judged) || (a.g?.judged ? a.g.pct - b.g.pct : b.share - a.share));
+  return (
+    <div className="xh-card">
+      <div className="xh-types__title">{name}</div>
+      {rows.map(({ type, share, g }) => {
+        const color = !g?.judged ? '#a8a3bd' : g.weak ? '#e11d48' : g.pct >= 0.8 ? '#059669' : '#d97706';
+        return (
+          <div key={type} className="xh-type">
+            <div className="xh-weak__top">
+              <span className="xh-weak__name">{type}</span>
+              <span className="xh-weak__sec">{share} of {size}</span>
+              {g?.weak && <span className="xh-tag">NEEDS WORK</span>}
+              <span className="xh-weak__pct">{g ? `${g.judged ? `${pct(g.pct)} · ` : ''}${g.marks}/${g.total}` : 'Not tried'}</span>
+            </div>
+            <div className="xh-meter"><i style={{ width: `${g ? Math.round(g.pct * 100) : 0}%`, background: color }} /></div>
+            <button type="button" className="xh-btn xh-type__btn" onClick={() => onPractise(type)} aria-label={`Practise ${type}`}>Practise</button>
+          </div>
+        );
+      })}
+    </div>
+  );
+};
+
 const OcSelectivePrep = ({ examId, profile }) => {
   const { user } = useAuth();
   const uid = user?.uid || 'anon';
@@ -173,7 +201,7 @@ const OcSelectivePrep = ({ examId, profile }) => {
     return (
       <AnimatePresence mode="wait">
         <ScholarshipTest
-          key={`${running.exam.id}:${running.topic.id}:${running.mock ? 'mock' : 'topic'}`}
+          key={`${running.exam.id}:${running.topic.id}:${running.mock ? 'mock' : running.type || 'topic'}`}
           topic={running.topic}
           chapter={{ id: running.exam.id, title: running.exam.title }}
           profile={profile}
@@ -187,8 +215,12 @@ const OcSelectivePrep = ({ examId, profile }) => {
               round: paper.reused ? state.round + 1 : state.round,
               carried: paper.reused ? paper.questionIds.filter((id) => !doneSet.has(id)) : undefined,
             };
+          } : running.type ? ({ questions, state }) => {
+            const ids = questions.filter((q) => q.category === running.type).map((q) => q.id);
+            // The round stays put: running out of one type must not reset what is done in the others.
+            return { ...pickTestQuestions({ allIds: ids, done: state.done, round: state.round }), round: state.round, carried: undefined };
           } : undefined}
-          homeNote={running.mock ? `Built like the real paper: about ${running.marks} marks in ${running.minutes} minutes, with the real mix of question types and questions that get harder as you go. Answers and solutions after you submit.` : undefined}
+          homeNote={running.type ? `${running.type}: a short test of this question type only.` : running.mock ? `Built like the real paper: about ${running.marks} marks in ${running.minutes} minutes, with the real mix of question types and questions that get harder as you go. Answers and solutions after you submit.` : undefined}
           startLabel={running.mock ? 'Start mock exam' : 'Start test'}
           onBack={() => setRunning(null)}
         />
@@ -204,12 +236,13 @@ const OcSelectivePrep = ({ examId, profile }) => {
   const sitting = isScholarship ? scholarshipSitting(profile) : nextSitting(active.id, profile);
   const yearNum = sitting?.year ?? null;
 
-  const open = (topic, mock) => {
+  const open = (topic, mock, type) => {
     const fmt = MOCK_FORMATS[topic.id];
         setRunning({
       exam: active,
       topic: { id: topic.id, title: topic.title, code: topic.code || '' },
       mock,
+      type,
       ...(mock ? { seconds: fmt.minutes * 60, marks: fmt.marks, minutes: fmt.minutes } : {}),
     });
   };
@@ -237,6 +270,8 @@ const OcSelectivePrep = ({ examId, profile }) => {
     done: a.done + s.done, total: a.total + s.total, marks: a.marks + s.insight.marks, answered: a.answered + s.insight.total, mocks: a.mocks + s.sum.count,
   }), { done: 0, total: 0, marks: 0, answered: 0, mocks: 0 });
 
+  // Sections whose paper has a fixed list of question types get the full list; the others keep the weak-spot list.
+  const typed = sections.filter((s) => !s.empty && MOCK_BLUEPRINT[s.topic.id]?.shares);
   // Weak spots across all sections, weakest first.
   const weakRows = sections.flatMap((s) => {
     const groups = s.insight.byCategory && Object.keys(s.insight.byCategory).length ? s.insight.byCategory : s.insight.byDifficulty;
@@ -321,7 +356,19 @@ const OcSelectivePrep = ({ examId, profile }) => {
         </div>
       )}
 
-      {ready && (
+      {ready && typed.length > 0 && (
+        <>
+          <h3 className="xh-h"><TrendingDown size={17} color="#7c3aed" /> Question types</h3>
+          <div className="xh-types">
+            {typed.map((s) => (
+              <TypeMap key={s.topic.id} name={s.name} shares={MOCK_BLUEPRINT[s.topic.id].shares}
+                groups={s.insight.byCategory || {}} onPractise={(type) => open(s.topic, false, type)} />
+            ))}
+          </div>
+        </>
+      )}
+
+      {ready && typed.length === 0 && (
         <>
           <h3 className="xh-h"><TrendingDown size={17} color="#7c3aed" /> Where to improve</h3>
           <div className="xh-card">
