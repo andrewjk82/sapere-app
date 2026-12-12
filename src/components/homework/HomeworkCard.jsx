@@ -11,6 +11,8 @@ import { wrongQuestions } from '../../utils/homeworkRedo';
 import HubItem from '../challenge/HubItem';
 
 export const OPEN_HOMEWORK_FLAG = 'sapere:openHomework:v1';
+// Dashboard "Redo wrong homework": holds the session id whose redo screen should open straight away.
+export const OPEN_REDO_FLAG = 'sapere:openHomeworkRedo:v1';
 
 const BADGE = {
   todo: { label: 'To do', color: '#7c3aed', bg: '#f5f3ff', Icon: PenLine },
@@ -111,6 +113,16 @@ const HomeworkCard = ({ sessions: liveSessions, profile, user }) => {
     try { sessionStorage.removeItem(OPEN_HOMEWORK_FLAG); } catch { /* storage blocked */ }
     setAutoOpen(false);
     setOpenItem(latestToOpen);
+  }
+
+  const [redoWanted, setRedoWanted] = useState(() => {
+    try { return sessionStorage.getItem(OPEN_REDO_FLAG) || ''; } catch { return ''; }
+  });
+  if (redoWanted) {
+    try { sessionStorage.removeItem(OPEN_REDO_FLAG); } catch { /* storage blocked */ }
+    setRedoWanted('');
+    const target = getHomeworkHistory(sessions).find((i) => i.sessionId === redoWanted && i.status === 'checked' && wrongQuestions(i.marks, i.topics).length > 0);
+    if (target) setRedoItem(target);
   }
 
   if (items.length === 0) return null;

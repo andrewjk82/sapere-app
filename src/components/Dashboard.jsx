@@ -27,7 +27,10 @@ import { seedLeaderboardFromExistingData } from '../services/leaderboardService'
 import JourneyMapSnapshot from './JourneyMapSnapshot';
 import MedalShelf from './MedalShelf';
 import OnlineStudySessionCard from './OnlineStudySessionCard';
-import { getHomeworkItems, curriculumDocIdsForProfile } from '../utils/homework';
+import { getHomeworkItems, getHomeworkHistory, curriculumDocIdsForProfile } from '../utils/homework';
+import { loadHomeworkLocal } from '../utils/homeworkLocalStore';
+import { wrongQuestions, redoStoreUid, redoRemaining } from '../utils/homeworkRedo';
+import { OPEN_REDO_FLAG } from './homework/HomeworkCard';
 import { findTopicAfter } from '../utils/lessonTopics';
 import { loadTopicWriting, mergeNoteDates, pickLastLessonTopics } from '../utils/lessonWriting';
 import { listTopicNoteDates } from '../utils/curriculumLocalNotes';
@@ -368,6 +371,28 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
     return () => window.removeEventListener('sapere:progress-updated', refresh);
   }, []);
 
+  // Checked homework with wrong questions the student has not redone yet ("Got it" answers are kept on this device).
+  const [redoLeft, setRedoLeft] = useState({ count: 0, sessionId: '' });
+  useEffect(() => {
+    if (isAdmin || !user?.uid) return undefined;
+    let cancelled = false;
+    const run = async () => {
+      const withWrong = getHomeworkHistory(studentSessions).filter((i) => i.status === 'checked' && i.wrongCount > 0);
+      let count = 0; let sessionId = '';
+      for (const i of withWrong) {
+        try {
+          const record = await loadHomeworkLocal(redoStoreUid(user.uid), i.sessionId);
+          const n = redoRemaining(wrongQuestions(i.marks, i.topics), record?.redoStatus || {});
+          if (n > 0) { count += n; if (!sessionId) sessionId = i.sessionId; }
+        } catch { /* unreadable local record: skip this homework */ }
+      }
+      if (!cancelled) setRedoLeft({ count, sessionId });
+    };
+    run();
+    window.addEventListener('focus', run);
+    return () => { cancelled = true; window.removeEventListener('focus', run); };
+  }, [isAdmin, user?.uid, studentSessions]);
+
   // Today's plan rows: Daily Challenge, Daily Calculation, one daily set per OC / Selective / Scholarship the teacher
   // switched on, Homework, Exam Prep.
   // `done: null` = not a once-a-day task (Exam Prep) → not counted in progress.
@@ -432,6 +457,19 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
         setActiveTab?.('Challenge');
       },
     });
+    if (redoLeft.count > 0) rows.push({
+      key: 'homework-redo',
+      kind: 'must',
+      icon: PenLine,
+      title: 'Redo wrong homework',
+      sub: `${redoLeft.count} question${redoLeft.count === 1 ? '' : 's'} to redo`,
+      cta: 'Redo',
+      done: false,
+      onClick: () => {
+        try { sessionStorage.setItem(OPEN_REDO_FLAG, redoLeft.sessionId); } catch { /* storage blocked */ }
+        setActiveTab?.('Challenge');
+      },
+    });
     if (profile?.examPrepEnabled === true) {
       rows.push({
         key: 'exam-prep',
@@ -448,7 +486,7 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
     }
     return rows;
     // eslint-disable-next-line react-hooks/exhaustive-deps -- specialTick only re-reads the daily sets' local history
-  }, [isAdmin, weekPractice, calcEnabled, calcToday, studentSessions, profile, user?.uid, specialTick, nextTermExam, setActiveTab]);
+  }, [isAdmin, weekPractice, calcEnabled, calcToday, studentSessions, profile, user?.uid, specialTick, nextTermExam, setActiveTab, redoLeft]);
 
   // Next Lesson card buttons, from what the student wrote on this device: "Last lesson" = the topics
   // they wrote notes on during their most recent lesson day (e.g. 3A + 3B); the earliest one's worksheet
