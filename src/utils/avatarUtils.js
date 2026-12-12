@@ -46,6 +46,16 @@ export const buildAvatarUrl = (data, fallbackSeed) => {
 };
 
 /**
+ * The name a report / grading item is filed under: the student's own profile name first, then the sign-in
+ * account's name, and an email only as the last resort. (Email sign-ups have no account displayName, so reports
+ * used to be filed under the email address even though the profile had a name.)
+ */
+export const reporterName = (user, profile) => {
+  const full = profile?.firstName ? `${profile.firstName} ${profile.lastName || ''}`.trim() : '';
+  return profile?.name || profile?.displayName || full || user?.displayName || user?.email || 'Student';
+};
+
+/**
  * Resolves the best available display name for a user/student data object.
  * Priority: name → displayName → firstName+lastName → email → 'Student'.
  * @param {object} data

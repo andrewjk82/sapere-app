@@ -48,6 +48,7 @@ import { getLesson } from '../lessons/registry';
 import { GraduationCap, Volume2 } from 'lucide-react';
 import { parseSolutionSteps } from '../utils/solutionSteps';
 import { playAnswerResult } from '../utils/answerSound';
+import { reporterName } from '../utils/avatarUtils';
 
 // Fisher–Yates shuffle (returns a new array).
 const shuffleArray = (arr) => {
@@ -481,7 +482,7 @@ const TopicPracticeSession = ({ topic, chapter, profile, onBack }) => {
     try {
       await writeWithMedia('reports', doc(collection(db, 'reports')), await packReport({
         studentId: user.uid,
-        studentName: user.displayName || user.email || profile?.name || 'Student',
+        studentName: reporterName(user, profile),
         questionId: target.id || '',
         source: 'topic_practice',
         questionData: {

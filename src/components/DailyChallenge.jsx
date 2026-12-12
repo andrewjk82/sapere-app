@@ -81,6 +81,7 @@ import { takePlanStart } from '../utils/planStart';
 import { buildRecentPracticePatch } from '../utils/recentPractice';
 import { queueWriteGroups } from '../utils/queueWriteGroups';
 import LoadingScreen from './LoadingScreen';
+import { reporterName } from '../utils/avatarUtils';
 import { slimResultsForDraft, storeDraftImages, hydrateDraftResults, clearDraftImages } from '../utils/quizDraftImages';
 
 // FlameBuddy's hint bubble wants one plain string. `hint` is not always a
@@ -1109,7 +1110,7 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
 
       await writeWithMedia('reports', doc(collection(db, 'reports')), await packReport({
         studentId: user.uid,
-        studentName: user.displayName || user.email || 'Student',
+        studentName: reporterName(user, studentProfile),
         questionId: currentQ?.id || '',
         questionIndex: answerIndex,
         studentAnswer,

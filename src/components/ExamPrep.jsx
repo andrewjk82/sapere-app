@@ -1,4 +1,5 @@
 import { packReport } from '../utils/packReport';
+import { reporterName } from '../utils/avatarUtils';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { playAnswerResult } from '../utils/answerSound';
 import { createPortal } from 'react-dom';
@@ -158,6 +159,7 @@ const QuizView = ({
   onQuit,
   onReport,
   user,
+  profile,
 }) => {
   const [draft, setDraft] = useState(null);
   const [showHint, setShowHint] = useState(false);
@@ -299,7 +301,7 @@ const QuizView = ({
       }).catch(err => console.warn('grading_queue write failed:', err));
       notifyTeacherPendingReview({
         studentId: user.uid,
-        studentName: user.displayName || user.email || 'Student',
+        studentName: reporterName(user, profile),
         studentEmail: user.email || '',
         questionText: q.question || q.text || '',
         challengeType: 'exam_prep',
@@ -1860,7 +1862,7 @@ const ExamPrep = ({ profile, onExamActiveChange }) => {
     try {
       await writeWithMedia('reports', doc(collection(db, 'reports')), await packReport({
         studentId: user.uid,
-        studentName: user.displayName || user.email || 'Student',
+        studentName: reporterName(user, profile),
         questionId: target.id || '',
         source: 'exam_prep',
         questionData: {
@@ -2061,6 +2063,7 @@ const ExamPrep = ({ profile, onExamActiveChange }) => {
             onRequestNext={handleRequestNext}
             onQuit={handleQuit}
             user={user}
+            profile={profile}
             onReport={(q, studentAnswer, sketchDataUrl) => {
               reportTargetRef.current = { ...q, _studentAnswer: studentAnswer, _sketchDataUrl: sketchDataUrl };
               setReportTarget(q);
