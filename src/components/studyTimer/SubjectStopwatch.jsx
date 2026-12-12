@@ -226,7 +226,7 @@ const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSub
               {normalizeSubjectLabel(s)}
             </button>
 
-            {(hoveredSubject === s || selected) && (
+            {hoveredSubject === s && (
               <button
                 type="button"
                 className="sw-nb-pill"
@@ -236,7 +236,7 @@ const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSub
                 style={{ '--c': c }}
               >
                 <NotebookPen size={12} strokeWidth={2.6} />
-                <span>{hoveredSubject === s ? 'Click to go to notebook' : 'Notebook'}</span>
+                <span>Click to go to notebook</span>
               </button>
             )}
 
