@@ -27,6 +27,13 @@ const RING_C = 2 * Math.PI * RING_R;
  * does homework or curriculum work (shown there by StudyTimerPill). This component owns only the page UI:
  * the ring, subject chips, and the plan → focus clock → review checklist screens.
  */
+const chipColumns = (count) => {
+  const w = typeof window !== 'undefined' ? window.innerWidth : 1200;
+  const max = w < 640 ? 3 : w < 1024 ? 6 : 8;
+  const rows = Math.ceil(count / max);
+  return Math.ceil(count / rows);
+};
+
 const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSubject, onRemoveSubject, onNotesSaved, examDates, onSetExamDate, onOpenStudyLog }) => {
   const timer = useStudyTimer();
   const displayElapsedSec = useStudyTimerClock();
@@ -199,7 +206,9 @@ const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSub
       </div>
     </div>
 
-    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(150px, 1fr))', gap: '22px 12px', paddingBottom: 8 }}>
+    {/* One even row across the timer card's width: every chip (and the + tile) gets the same share, so adding or
+        removing a subject re-spreads them. Past a per-row cap (3 phone / 6 tablet / 8 desktop) they wrap into evenly filled rows. */}
+    <div style={{ display: 'grid', gridTemplateColumns: `repeat(${chipColumns(subjectOptions.length + 1)}, minmax(0, 1fr))`, gap: '22px 12px', paddingBottom: 8 }}>
       {subjectOptions.map((s) => {
         const c = colorFor(s);
         const selected = s === subject;
