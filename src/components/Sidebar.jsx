@@ -124,23 +124,38 @@ const PhoneDock = ({ activeTab, setActiveTab, isLocked, profile, onShowLeaderboa
   );
 };
 
+const useMediaQuery = (query) => {
+  const [matches, setMatches] = useState(() => window.matchMedia(query).matches);
+  useEffect(() => {
+    const mq = window.matchMedia(query);
+    const update = () => setMatches(mq.matches);
+    update();
+    if (mq.addEventListener) mq.addEventListener('change', update); else mq.addListener(update);
+    window.addEventListener('resize', update);
+    window.addEventListener('orientationchange', update);
+    return () => {
+      if (mq.removeEventListener) mq.removeEventListener('change', update); else mq.removeListener(update);
+      window.removeEventListener('resize', update);
+      window.removeEventListener('orientationchange', update);
+    };
+  }, [query]);
+  return matches;
+};
+
 const Sidebar = ({ activeTab, setActiveTab, isLocked, onShowLeaderboard, onShowNotifs, unreadCount = 0 }) => {
   const { user, isAdmin, logout } = useAuth();
   const { gradingCount, reportCount } = useAdminFeed();
   const { profile } = useProfile();
-  const [isMobile, setIsMobile] = useState(window.innerWidth <= 1024);
-  const [isPhone, setIsPhone] = useState(window.innerWidth <= 720);
+  // Same source of truth as the CSS media queries (window.innerWidth can disagree with them on iPad Safari, which drew
+  // the phone dock without its max-width:720px styles).
+  const isMobile = useMediaQuery('(max-width: 1024px)');
+  const isPhone = useMediaQuery('(max-width: 720px)');
   // The student dock: tell the page CSS (no :has(), which some iPad/Safari versions ignore).
   useEffect(() => {
     document.documentElement.classList.toggle('has-dock', !isAdmin);
     return () => document.documentElement.classList.remove('has-dock');
   }, [isAdmin]);
 
-  useEffect(() => {
-    const handleResize = () => { setIsMobile(window.innerWidth <= 1024); setIsPhone(window.innerWidth <= 720); };
-    window.addEventListener('resize', handleResize);
-    return () => window.removeEventListener('resize', handleResize);
-  }, []);
   // Profile + admin badge counts both come from shared context providers
   // (ProfileContext / AdminFeedContext) — no per-component listeners.
 
