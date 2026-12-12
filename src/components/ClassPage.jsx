@@ -298,6 +298,14 @@ function HomeworkCard({ title, sessions, openList, mistakes, onAssign, onCheck, 
             {mistakes.length > 0 && <li className="is-flag">{mistakes.length} to check together</li>}
           </ul>
         )}
+        <button
+          type="button"
+          className="cls-act cls-hw-assign"
+          onClick={(e) => { e.stopPropagation(); onAssign(); }}
+          onKeyDown={(e) => e.stopPropagation()}
+        >
+          Assign homework
+        </button>
       </article>
       {open && createPortal(
         <div className="cls-modal-back" onMouseDown={(e) => { if (e.target === e.currentTarget) setOpen(false); }}>
