@@ -11,8 +11,7 @@ import { wrongQuestions } from '../../utils/homeworkRedo';
 import HubItem from '../challenge/HubItem';
 
 export const OPEN_HOMEWORK_FLAG = 'sapere:openHomework:v1';
-// Dashboard "Redo wrong homework": holds the session id whose redo screen should open straight away.
-export const OPEN_REDO_FLAG = 'sapere:openHomeworkRedo:v1';
+import { OPEN_REDO_FLAG } from '../../utils/homeworkRedo';
 
 const BADGE = {
   todo: { label: 'To do', color: '#7c3aed', bg: '#f5f3ff', Icon: PenLine },

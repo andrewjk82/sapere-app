@@ -30,7 +30,7 @@ export const loadGis = () => {
 // ---- per-device settings ------------------------------------------------------------------------
 const settingsKey = (uid) => `sapere:drive:v1:${uid}`;
 export const readDriveSettings = (uid) => {
-  try { return { connected: false, autoSync: false, folderId: '', files: {}, synced: {}, ...JSON.parse(localStorage.getItem(settingsKey(uid)) || '{}') }; } catch { return { connected: false, autoSync: false, folderId: '', files: {}, synced: {} }; }
+  try { return { connected: false, autoSync: false, folderId: '', files: {}, synced: {}, googleId: '', googleEmail: '', ...JSON.parse(localStorage.getItem(settingsKey(uid)) || '{}') }; } catch { return { connected: false, autoSync: false, folderId: '', files: {}, synced: {} }; }
 };
 export const writeDriveSettings = (uid, next) => {
   try { localStorage.setItem(settingsKey(uid), JSON.stringify(next)); } catch { /* storage blocked */ }
@@ -49,6 +49,9 @@ export const hasToken = (uid) => Boolean(token) && Boolean(uid) && uid === token
 // silent: ask Google for a fresh token with no UI (works while the student is still signed in to Google and has already
 // allowed the app; a browser may refuse it without a tap, then this resolves null and the caller falls back to a tap).
 let silentFailedAt = 0;
+let wrongAccount = false;
+/** True once after a sign-in came back for a different Google account than the one connected (then reset). */
+export const takeWrongAccount = () => { const w = wrongAccount; wrongAccount = false; return w; };
 const SILENT_RETRY_MS = 10 * 60 * 1000;
 export const getToken = (uid, { interactive = false, firstTime = false, silent = false } = {}) => {
   if (!uid) return Promise.resolve(null);
@@ -62,11 +65,29 @@ export const getToken = (uid, { interactive = false, firstTime = false, silent =
     let settled = false;
     const done = (v) => { if (settled) return; settled = true; window.clearTimeout(timer); if (!v && !interactive) silentFailedAt = Date.now(); if (v) silentFailedAt = 0; resolve(v); };
     const timer = window.setTimeout(() => done(null), interactive ? 120000 : 15000);
+    const saved = readDriveSettings(uid);
     const client = window.google.accounts.oauth2.initTokenClient({
       client_id: CLIENT_ID,
       scope: SCOPE,
-      callback: (r) => {
-        if (r?.access_token) { token = r.access_token; tokenExp = Date.now() + (Number(r.expires_in) || 3600) * 1000; tokenUid = uid; done(token); } else done(null);
+      ...(saved.googleEmail ? { login_hint: saved.googleEmail } : {}),
+      callback: async (r) => {
+        if (!r?.access_token) { done(null); return; }
+        // Whose Drive is this token for? It must be the Google account that connected Drive on this app account
+        // (on a shared device another Google account may be the one signed in). First connection saves the account.
+        try {
+          const me = await fetch(`${API}/about?fields=user(permissionId,emailAddress)`, { headers: { Authorization: `Bearer ${r.access_token}` } }).then((x) => (x.ok ? x.json() : null));
+          const id = me?.user?.permissionId;
+          if (!id) { done(null); return; }
+          const cur = readDriveSettings(uid);
+          if (cur.googleId && cur.googleId !== id) {
+            try { window.google.accounts.oauth2.revoke(r.access_token, () => {}); } catch { /* ignore */ }
+            wrongAccount = true;
+            done(null);
+            return;
+          }
+          if (!cur.googleId) writeDriveSettings(uid, { ...cur, googleId: id, googleEmail: me.user.emailAddress || '' });
+        } catch { done(null); return; }
+        token = r.access_token; tokenExp = Date.now() + (Number(r.expires_in) || 3600) * 1000; tokenUid = uid; done(token);
       },
       error_callback: () => done(null),
     });
@@ -77,7 +98,7 @@ export const getToken = (uid, { interactive = false, firstTime = false, silent =
 export const disconnectDrive = (uid) => {
   if (token && window.google?.accounts?.oauth2) { try { window.google.accounts.oauth2.revoke(token, () => {}); } catch { /* ignore */ } }
   clearToken();
-  return writeDriveSettings(uid, { connected: false, autoSync: false, folderId: '', files: {}, synced: {} });
+  return writeDriveSettings(uid, { connected: false, autoSync: false, folderId: '', files: {}, synced: {}, googleId: '', googleEmail: '' });
 };
 
 // ---- Drive calls --------------------------------------------------------------------------------
