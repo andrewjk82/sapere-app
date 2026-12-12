@@ -5,6 +5,7 @@
  * (`mock:<examId>` in the test storage key) so it never mixes with the 10-question topic tests. The weak-spot
  * summary reads BOTH histories: every answer the student has given in these exams counts.
  */
+import { SELECTIVE_MATHS_SHARES, SELECTIVE_THINKING_SHARES } from './selectiveTypes.js';
 import { CURRICULUM_DATA } from '../constants/curriculumData.js';
 import { enabledScholarshipExams, enabledExamSubjects, subjectsChosen } from './scholarshipExams.js';
 import { loadTestState, gradeQuestionMarks } from './scholarshipTest.js';
@@ -162,9 +163,11 @@ export const MOCK_BLUEPRINT = {
   // The official practice papers use 15–21 different question types out of 30 and never more than 6 of one.
   'sch-oc-thinking': { by: 'category', weight: 'paper', cap: 6, order: 'position' },
   // Selective Maths papers get harder with the question number: equal marks from each quarter of the paper.
-  'sch-selective-maths': { by: 'band', bands: 4, weight: 'equal', order: 'position' },
+  'sch-selective-maths': { by: 'category', weight: 'fixed', shares: SELECTIVE_MATHS_SHARES, order: 'position' },
   'sch-selective-reading': { by: 'category', weight: 'marks', order: 'position' },
-  'sch-selective-thinking': { by: 'category', weight: 'paper', cap: 6, order: 'position' },
+  // The nine question types of the NSW Selective Thinking Skills paper, in the proportions of the three official
+  // sample tests (docs/selective-thinking-skills-analysis.md).
+  'sch-selective-thinking': { by: 'category', weight: 'fixed', shares: SELECTIVE_THINKING_SHARES, order: 'position' },
 };
 
 const marksOf = (q) => (q?.subQuestions?.length || 1);
@@ -233,7 +236,8 @@ export const pickMockPaper = ({ questions, done = [], targetMarks, blueprint = {
 
   // Weights per stratum.
   let weights;
-  if (blueprint.weight === 'equal') weights = Object.fromEntries(keys.map((k) => [k, 1]));
+  if (blueprint.weight === 'fixed') weights = Object.fromEntries(keys.map((k) => [k, blueprint.shares?.[k] || 0]));
+  else if (blueprint.weight === 'equal') weights = Object.fromEntries(keys.map((k) => [k, 1]));
   else if (blueprint.weight === 'paper') {
     // Average marks per stratum over the bank's FULL papers (those that are at least 80% of a real paper).
     const papers = new Map();
@@ -246,7 +250,7 @@ export const pickMockPaper = ({ questions, done = [], targetMarks, blueprint = {
   } else weights = Object.fromEntries(keys.map((k) => [k, capacity[k]]));
   // A stray type that is under 3% of the section (one 'codes' question among Maths) is not part of the real paper's mix.
   const wTotal = keys.reduce((n, k) => n + weights[k], 0);
-  if (by === 'category' && blueprint.weight !== 'paper') keys.forEach((k) => { if (weights[k] < wTotal * 0.03) weights[k] = 0; });
+  if (by === 'category' && blueprint.weight !== 'paper' && blueprint.weight !== 'fixed') keys.forEach((k) => { if (weights[k] < wTotal * 0.03) weights[k] = 0; });
 
   // Marks per stratum; a stratum cannot take more than its cap or than the bank holds — the excess goes to the others.
   const cap = blueprint.cap || Infinity;
@@ -365,7 +369,7 @@ export const dailySetShares = (available, wants) => {
 };
 
 /** Thinking Skills in a daily set: one question of each kind, never two of a kind. */
-const DAILY_BLUEPRINT_OVERRIDE = { 'sch-oc-thinking': { by: 'category', weight: 'paper', cap: 1, order: 'position' }, 'sch-selective-thinking': { by: 'category', weight: 'paper', cap: 1, order: 'position' } };
+const DAILY_BLUEPRINT_OVERRIDE = { 'sch-oc-thinking': { by: 'category', weight: 'paper', cap: 1, order: 'position' }, 'sch-selective-thinking': { by: 'category', weight: 'fixed', shares: SELECTIVE_THINKING_SHARES, cap: 1, order: 'position' } };
 
 /**
  * Pick today's set. `questions`: every question of the set's sections, each tagged `_topicId`; `sections`: from dailySetFor.

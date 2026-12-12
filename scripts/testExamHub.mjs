@@ -150,20 +150,14 @@ test('Thinking Skills mock leans on the types the real papers lean on', () => {
   assert.ok(tail / 25 >= 6, `rare types ${tail / 25}`);                                         // the long tail is in every paper
 });
 
-test('Selective Maths mock takes equal marks from each quarter of the paper, in paper order', () => {
+test('Selective Maths mock follows the question-type mix of the real paper, in paper order', () => {
   for (let seed = 1; seed <= 15; seed += 1) {
     const p = paper('selective', seed);
     assert.ok(Math.abs(p.marks - p.target) <= 2, `seed ${seed}: ${p.marks}`);
-    const bands = Object.values(p.strata);
-    assert.equal(bands.length, 4);
-    // a two-part question can put a quarter one mark over, so allow a spread of 2
-    assert.ok(Math.max(...bands) - Math.min(...bands) <= 2, JSON.stringify(p.strata));
+    const shares = MOCK_BLUEPRINT['sch-selective-maths'].shares;
+    assert.equal(Object.keys(p.strata).length, Object.keys(shares).length);
+    Object.entries(shares).forEach(([k, n]) => assert.ok(Math.abs(p.strata[k] - n) <= 1, `${k}: ${p.strata[k]}`));
   }
-  const p = paper('selective', 3);
-  const rank = { easy: 0, medium: 1, hard: 2 };
-  const first = p.items.slice(0, 9).map((q) => rank[q.difficulty]).filter((x) => x !== undefined);
-  const last = p.items.slice(-9).map((q) => rank[q.difficulty]).filter((x) => x !== undefined);
-  assert.ok(first.reduce((a, b) => a + b, 0) / first.length < last.reduce((a, b) => a + b, 0) / last.length, 'harder at the end');
 });
 
 test('OC Mathematics mock covers every real question type in even shares and drops the stray one', () => {

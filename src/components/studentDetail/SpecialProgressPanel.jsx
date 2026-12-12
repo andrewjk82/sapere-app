@@ -1,5 +1,6 @@
 import { weeksForTeacher } from '../../utils/specialWeekly';
 import { HUB_PAGES } from '../../utils/examHub';
+import { SELECTIVE_MATHS_SHARES, SELECTIVE_THINKING_SHARES } from '../../utils/selectiveTypes';
 import { pct, trendSeries, typeBreakdown, recentVolume, buildAlerts } from '../../utils/specialProgress';
 import SpecialWeeklyPanel from './SpecialWeeklyPanel';
 
@@ -60,6 +61,40 @@ const TrendChart = ({ series, examIds }) => {
   );
 };
 
+const MIN_TO_JUDGE = 6;   // same thresholds as the student's "weak spots" list
+const WEAK_BELOW = 60;
+
+// Every question type of one Selective paper, weakest first, so a type never practised is visible too.
+const WeakSpots = ({ title, shares, types }) => {
+  const size = Object.values(shares).reduce((n, v) => n + v, 0);
+  const byName = new Map(types.map((t) => [t.name, t]));
+  const rows = Object.entries(shares).map(([name, share]) => {
+    const t = byName.get(name);
+    const judged = !!t && t.total >= MIN_TO_JUDGE;
+    const shown = judged && t.recentTotal >= MIN_TO_JUDGE ? t.recentPct : t?.pct;
+    return { name, share, t, judged, shown };
+  }).sort((a, b) => (b.judged - a.judged) || (a.judged ? a.shown - b.shown : b.share - a.share));
+  return (
+    <div style={CARD}>
+      <h3 style={HEADING}>{title}</h3>
+      <p style={NOTE}>The question types of the real paper, weakest first. “Weak” means under {WEAK_BELOW}% once {MIN_TO_JUDGE} or more marks have been answered.</p>
+      <div style={{ display: 'grid', gap: 6 }}>
+        {rows.map(({ name, share, t, judged, shown }) => {
+          const colour = !judged ? C.faint : shown < WEAK_BELOW ? C.red : tone(shown);
+          return (
+            <div key={name} style={{ display: 'grid', gridTemplateColumns: 'minmax(110px, 1.4fr) minmax(70px, 2fr) 48px minmax(92px, auto)', gap: 10, alignItems: 'center' }}>
+              <span style={{ color: C.ink, fontWeight: 600, fontSize: '0.82rem', minWidth: 0 }}>{name}<small style={{ display: 'block', color: C.faint, fontWeight: 600 }}>{share} of {size} questions</small></span>
+              <span style={{ height: 8, borderRadius: 8, background: '#eceef2', overflow: 'hidden' }}><i style={{ display: 'block', height: '100%', width: `${t ? shown : 0}%`, background: colour }} /></span>
+              <span style={{ fontWeight: 800, color: colour, fontSize: '0.84rem', textAlign: 'right' }}>{t ? `${shown}%` : '—'}</span>
+              <span style={{ color: colour, fontWeight: 700, fontSize: '0.74rem' }}>{!t ? 'Not tried' : !judged ? `Too few (${t.total})` : `${shown < WEAK_BELOW ? 'Weak' : 'OK'} · ${t.marks}/${t.total}`}</span>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+};
+
 /**
  * "Special tests" tab of the teacher's student page: is the student improving in OC / Selective / Scholarship, and
  * what should be taught next. Everything comes from `student.specialWeekly`, which this page already holds.
@@ -81,6 +116,13 @@ export default function SpecialProgressPanel({ student }) {
   const series = trendSeries(weeks);
   const examIds = [...new Set(weeks.flatMap((w) => Object.keys(w.exams || {})))];
   const types = typeBreakdown(weeks);
+  const selective = [
+    { title: 'Selective · Mathematical Reasoning weak spots', shares: SELECTIVE_MATHS_SHARES },
+    { title: 'Selective · Thinking Skills weak spots', shares: SELECTIVE_THINKING_SHARES },
+  ].map((s) => ({ ...s, types: (types['sch-selective'] || []).filter((t) => t.name in s.shares) })).filter((s) => s.types.length);
+  // These have their own cards; the list below keeps everything else.
+  const shown = new Set(selective.flatMap((s) => s.types.map((t) => t.name)));
+  if (shown.size) types['sch-selective'] = types['sch-selective'].filter((t) => !shown.has(t.name));
   const volume = recentVolume(weeks);
   const alerts = buildAlerts(weeks, { examLabel });
   const latest = weeks[0]; const previous = weeks[1];
@@ -125,6 +167,8 @@ export default function SpecialProgressPanel({ student }) {
         <TrendChart series={series} examIds={examIds} />
         {series.length === 1 && <p style={{ ...NOTE, margin: '6px 0 0' }}>One week so far — the line appears from the second week.</p>}
       </div>
+
+      {selective.map((s) => <WeakSpots key={s.title} {...s} />)}
 
       <div style={CARD}>
         <h3 style={HEADING}>Question types</h3>

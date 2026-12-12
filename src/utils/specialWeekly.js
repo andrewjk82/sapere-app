@@ -12,6 +12,7 @@
  * A week with several devices is the sum of its devices (mergeWeek).
  */
 import { getSprintWeekId } from './sprintWeek.js';
+import { canonicalType } from './selectiveTypes.js';
 
 export const SCHTEST_PREFIX = 'sapere:schtest:';
 export const KEEP_WEEKS = 12;
@@ -41,7 +42,8 @@ export const collectAttempts = (uid, storage = globalThis.localStorage) => {
   return out;
 };
 
-const addTypes = (into, from) => Object.entries(from || {}).forEach(([k, v]) => {
+const addTypes = (into, from, examId) => Object.entries(from || {}).forEach(([name, v]) => {
+  const k = canonicalType(examId, name);
   const e = into[k] || (into[k] = [0, 0]);
   e[0] += Number(v?.[0]) || 0; e[1] += Number(v?.[1]) || 0;
 });
@@ -58,7 +60,7 @@ export const buildWeeks = (items) => {
     const k = attempt.kind || kind;
     w.tests += 1; w.marks += attempt.marks; w.total += attempt.total; w.secs += Number(attempt.durationSec) || 0;
     e.tests += 1; e.marks += attempt.marks; e.total += attempt.total; e.kinds[k] = (e.kinds[k] || 0) + 1;
-    addTypes(e.types, attempt.types); addWrong(e.wrong, attempt.wrong);
+    addTypes(e.types, attempt.types, examId); addWrong(e.wrong, attempt.wrong);
   });
   return weeks;
 };
@@ -106,7 +108,7 @@ export const mergeWeek = (weekObj) => {
       const x = out.exams[examId] || (out.exams[examId] = emptyExam());
       x.tests += e.tests || 0; x.marks += e.marks || 0; x.total += e.total || 0;
       Object.entries(e.kinds || {}).forEach(([k, n]) => { x.kinds[k] = (x.kinds[k] || 0) + n; });
-      addTypes(x.types, e.types); addWrong(x.wrong, e.wrong);
+      addTypes(x.types, e.types, examId); addWrong(x.wrong, e.wrong);
     });
   });
   return out;
