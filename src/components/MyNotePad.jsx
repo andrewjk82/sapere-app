@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { PenLine, X, Cloud, CloudOff, RefreshCw, Download } from 'lucide-react';
 import WorkingOutCanvas from './WorkingOutCanvas';
+import { useFullscreenOverlay } from '../utils/useFullscreenOverlay';
+import './studyTimer/subject-binder.css';
 import { useCurriculumNote } from '../utils/useCurriculumNote';
 import { driveAvailable, loadGis, getToken, takeWrongAccount, readDriveSettings, writeDriveSettings, disconnectDrive, backupNote, restoreNote } from '../services/googleDriveNotes';
 
@@ -14,6 +16,7 @@ const chip = (bg, fg) => ({ display: 'inline-flex', alignItems: 'center', gap: 5
 export default function MyNotePad({ uid, onClose, noteKey, title = 'My Notes' }) {
   const key = noteKey || `free-note:${uid || 'guest'}`;
   const canvasRef = useRef(null);
+  useFullscreenOverlay();
   const { ready, unsaved, saveNow, onInkChange, retry } = useCurriculumNote(canvasRef, key, true);
   const showDrive = driveAvailable() && Boolean(uid);
   const [drive, setDrive] = useState(() => (uid ? readDriveSettings(uid) : null));

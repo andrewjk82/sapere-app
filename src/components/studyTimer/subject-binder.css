@@ -1,0 +1,75 @@
+/* Subject binder (Study Planner): a ring binder page with coloured divider tabs on the right. */
+.sb { position: fixed; inset: 0; z-index: 9995; /* above the buddy (9990), below the notepad (10000) */ background: #eef3ff; display: flex; flex-direction: column; font-family: 'Nunito', var(--font-sans); color: #1e1b4b; }
+.sb-head { display: flex; align-items: center; gap: 14px; padding: 14px clamp(14px, 3vw, 40px); background: #fff; border-bottom: 1px solid #e6e9f5; flex-wrap: wrap; }
+.sb-back { width: 40px; height: 40px; border-radius: 13px; border: 1px solid #e0e7ff; background: #fff; color: #4338ca; display: grid; place-items: center; cursor: pointer; }
+.sb-title { display: grid; min-width: 0; }
+.sb-title h2 { margin: 0; font-size: 1.2rem; font-weight: 900; letter-spacing: -0.01em; }
+.sb-title span { font-size: .78rem; font-weight: 700; color: #64748b; }
+.sb-search { margin-left: auto; display: flex; align-items: center; gap: 8px; background: #f5f7ff; border: 1.5px solid #e0e7ff; border-radius: 14px; padding: 0 10px; min-width: min(320px, 100%); color: #64748b; }
+.sb-search:focus-within { border-color: var(--accent); background: #fff; }
+.sb-search input { flex: 1; min-width: 0; border: 0; background: transparent; padding: 10px 0; font: 700 .9rem 'Nunito', var(--font-sans); color: #1e1b4b; outline: none; }
+.sb-search button { border: 0; background: transparent; color: #94a3b8; cursor: pointer; display: grid; place-items: center; }
+
+.sb-body { flex: 1; min-height: 0; display: flex; gap: 0; padding: 20px clamp(14px, 3vw, 40px) 24px; }
+.sb-page { flex: 1; min-width: 0; position: relative; background: #fff; border: 1px solid #e0e7ff; border-radius: 22px 6px 6px 22px; box-shadow: 0 18px 40px rgba(67,56,202,.10); overflow: hidden; display: flex; }
+.sb-rings { flex: none; width: 44px; display: flex; flex-direction: column; justify-content: space-around; align-items: center; background: linear-gradient(90deg, #f5f7ff, #fff); border-right: 1px dashed #e0e7ff; }
+.sb-rings i { width: 16px; height: 16px; border-radius: 50%; background: #eef2ff; box-shadow: inset 0 2px 3px rgba(67,56,202,.25); }
+.sb-page__inner { flex: 1; min-width: 0; overflow-y: auto; padding: 22px 24px; }
+.sb-page__head { display: flex; align-items: center; gap: 10px; margin-bottom: 18px; min-height: 40px; }
+.sb-page__head h3 { margin: 0; font-size: 1.15rem; font-weight: 900; display: flex; align-items: center; gap: 8px; }
+.sb-count { margin-left: auto; font-size: .78rem; font-weight: 800; color: #64748b; }
+.sb-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 4px; vertical-align: middle; }
+
+.sb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 16px; }
+.sb-new { height: 190px; border: 2px dashed #c7d2fe; border-radius: 16px; background: #fafbff; color: var(--accent); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; font: 800 .9rem 'Nunito', var(--font-sans); cursor: pointer; }
+.sb-new:hover { background: #f1f4ff; }
+.sb-card { position: relative; height: 190px; }
+.sb-card__open { width: 100%; height: 100%; display: flex; flex-direction: column; gap: 4px; text-align: left; border: 1px solid #e6e9f5; border-radius: 16px; background: #fff; padding: 10px; cursor: pointer; box-shadow: 0 6px 14px rgba(30,27,75,.05); transition: transform .15s, box-shadow .15s; font-family: inherit; color: inherit; border-top: 5px solid var(--sec); }
+.sb-card__open:hover { transform: translateY(-2px); box-shadow: 0 12px 24px rgba(67,56,202,.14); }
+.sb-card__open:focus-visible, .sb-new:focus-visible, .sb-tab:focus-visible { outline: 3px solid #f2b632; outline-offset: 2px; }
+.sb-card__paper { flex: 1; border-radius: 8px; background: repeating-linear-gradient(#fff 0 15px, #e6eaf8 15px 16px); }
+.sb-card b { font-size: .92rem; font-weight: 800; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sb-card small { font-size: .75rem; font-weight: 700; color: #64748b; }
+.sb-card__tools { position: absolute; top: 12px; right: 10px; display: flex; gap: 4px; opacity: 0; transition: opacity .15s; }
+.sb-card:hover .sb-card__tools, .sb-card:focus-within .sb-card__tools { opacity: 1; }
+@media (hover: none) { .sb-card__tools { opacity: 1; } }
+.sb-card.is-editing { display: grid; place-items: center; border: 1.5px solid var(--accent); border-radius: 16px; background: #fff; padding: 10px; }
+
+.sb-ghost { border: 0; background: #ffffffd9; color: #64748b; width: 28px; height: 28px; border-radius: 9px; display: grid; place-items: center; cursor: pointer; }
+.sb-ghost:hover { color: #1e1b4b; background: #eef2ff; }
+.sb-danger { border: 0; background: #ef4444; color: #fff; border-radius: 9px; padding: 0 10px; height: 28px; font: 800 .75rem 'Nunito', var(--font-sans); cursor: pointer; }
+.sb-inline { display: flex; gap: 6px; width: 100%; }
+.sb-inline input { flex: 1; min-width: 0; border: 1.5px solid #c7d2fe; border-radius: 10px; padding: 8px 10px; font: 700 .9rem 'Nunito', var(--font-sans); }
+.sb-inline button[type=submit] { border: 0; border-radius: 10px; background: var(--accent); color: #fff; width: 34px; display: grid; place-items: center; cursor: pointer; }
+.sb-inline button[type=submit]:disabled { opacity: .4; }
+.sb-remove-sec { margin-top: 20px; border: 0; background: transparent; color: #ef4444; font: 800 .8rem 'Nunito', var(--font-sans); display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+.sb-empty { color: #64748b; font-weight: 700; font-size: .9rem; }
+
+.sb-tabs { flex: none; width: 150px; display: flex; flex-direction: column; gap: 6px; padding-top: 24px; overflow-y: auto; }
+.sb-tab { text-align: left; border: 0; border-radius: 0 12px 12px 0; padding: 11px 12px; background: color-mix(in srgb, var(--tab) 22%, #fff); color: #1e1b4b; font: 800 .82rem 'Nunito', var(--font-sans); cursor: pointer; transition: transform .15s, background .15s; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; box-shadow: 2px 3px 8px rgba(30,27,75,.06); }
+.sb-tab:hover { transform: translateX(3px); }
+.sb-tab.is-on { background: var(--tab); color: #fff; transform: translateX(-2px); }
+.sb-tab--add { background: transparent; border: 1.5px dashed #c7d2fe; color: var(--accent); display: flex; align-items: center; gap: 4px; box-shadow: none; }
+.sb-tab-new { background: #fff; border-radius: 0 12px 12px 0; padding: 6px; }
+
+@media (max-width: 720px) {
+  .sb-body { flex-direction: column-reverse; padding: 12px; gap: 10px; }
+  .sb-tabs { width: auto; flex-direction: row; padding-top: 0; overflow-x: auto; }
+  .sb-tab { border-radius: 12px 12px 0 0; flex: none; }
+  .sb-rings { display: none; }
+  .sb-page { border-radius: 18px; }
+  .sb-page__inner { padding: 16px; }
+  .sb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .sb-search { min-width: 100%; }
+}
+
+/* Subject chip (Study Planner): the "go to notebook" pill sitting on the chip's bottom edge. */
+.sw-nb-pill { position: absolute; left: 50%; bottom: -11px; transform: translateX(-50%); z-index: 5; display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; border: 2px solid #fff; border-radius: 999px; padding: 3px 10px; background: var(--c); color: #fff; font: 800 .68rem 'Nunito', var(--font-sans); cursor: pointer; box-shadow: 0 4px 10px rgba(30,27,75,.18); animation: sw-pill-in .15s ease-out; }
+.sw-nb-pill:hover { filter: brightness(1.08); }
+.sw-nb-pill:focus-visible { outline: 3px solid #f2b632; outline-offset: 2px; }
+@keyframes sw-pill-in { from { opacity: 0; transform: translate(-50%, 4px); } to { opacity: 1; transform: translate(-50%, 0); } }
+@media (prefers-reduced-motion: reduce) { .sw-nb-pill { animation: none; } }
+
+/* While a full-screen binder / notepad is open, the phone layout's floating profile button (max z-index) would sit on
+   top of their header buttons (the notepad's Close). Hide it until they close. */
+body.sb-fullscreen-open .mobile-user-capsule { display: none !important; }

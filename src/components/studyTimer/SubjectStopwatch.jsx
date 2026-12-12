@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Play, Pause, Square, Plus, X, Minimize2, NotebookPen } from 'lucide-react';
-import MyNotePad from '../MyNotePad';
+import SubjectBinder from './SubjectBinder';
+import './subject-binder.css';
 import { normalizeSubjectLabel } from '../../utils/subjectLabels';
 import StudyingNowStrip from './StudyingNowStrip';
 import { nowMs } from '../../utils/timeUtils';
@@ -129,12 +130,7 @@ const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSub
   return (
     <>
     {notebookFor && (
-      <MyNotePad
-        uid={uid}
-        noteKey={`subject-note:${uid || 'guest'}:${notebookFor}`}
-        title={`${normalizeSubjectLabel(notebookFor)} notebook`}
-        onClose={() => setNotebookFor(null)}
-      />
+      <SubjectBinder uid={uid || 'guest'} subject={notebookFor} color={colorFor(notebookFor)} onClose={() => setNotebookFor(null)} />
     )}
     <div style={{
       borderRadius: 32, padding: '32px 28px', background: '#fff',
@@ -197,7 +193,7 @@ const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSub
       </div>
     </div>
 
-    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(150px, 1fr))', gap: 12 }}>
+    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(150px, 1fr))', gap: '22px 12px', paddingBottom: 8 }}>
       {subjectOptions.map((s) => {
         const c = colorFor(s);
         const selected = s === subject;
@@ -223,6 +219,20 @@ const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSub
             >
               {normalizeSubjectLabel(s)}
             </button>
+
+            {(hoveredSubject === s || selected) && (
+              <button
+                type="button"
+                className="sw-nb-pill"
+                onClick={(e) => { e.stopPropagation(); setNotebookFor(s); }}
+                title="Click to go to notebook"
+                aria-label={`Open the ${normalizeSubjectLabel(s)} notebook`}
+                style={{ '--c': c }}
+              >
+                <NotebookPen size={12} strokeWidth={2.6} />
+                <span>{hoveredSubject === s ? 'Click to go to notebook' : 'Notebook'}</span>
+              </button>
+            )}
 
             {hoveredSubject === s && (
               <span
