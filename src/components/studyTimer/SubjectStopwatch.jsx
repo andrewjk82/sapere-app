@@ -27,7 +27,7 @@ const RING_C = 2 * Math.PI * RING_R;
  * does homework or curriculum work (shown there by StudyTimerPill). This component owns only the page UI:
  * the ring, subject chips, and the plan → focus clock → review checklist screens.
  */
-const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSubject, onRemoveSubject, onNotesSaved }) => {
+const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSubject, onRemoveSubject, onNotesSaved, examDates, onSetExamDate, onOpenStudyLog }) => {
   const timer = useStudyTimer();
   const displayElapsedSec = useStudyTimerClock();
   const { subject, phase, subjects: subjectOptions } = timer;
@@ -130,7 +130,16 @@ const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSub
   return (
     <>
     {notebookFor && (
-      <SubjectBinder uid={uid || 'guest'} subject={notebookFor} color={colorFor(notebookFor)} onClose={() => setNotebookFor(null)} />
+      <SubjectBinder
+        uid={uid || 'guest'}
+        subject={notebookFor}
+        color={colorFor(notebookFor)}
+        subjectColors={subjectColors}
+        examDates={examDates}
+        onSetExamDate={onSetExamDate}
+        onOpenStudyLog={onOpenStudyLog ? () => { const s = notebookFor; setNotebookFor(null); onOpenStudyLog(s); } : undefined}
+        onClose={() => setNotebookFor(null)}
+      />
     )}
     <div style={{
       borderRadius: 32, padding: '32px 28px', background: '#fff',

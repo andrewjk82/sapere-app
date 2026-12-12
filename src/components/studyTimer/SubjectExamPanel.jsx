@@ -14,7 +14,7 @@ import { normalizeExamEntry, ddayFor, formatExamDate } from '../../utils/examCou
  * Editing is a local draft — nothing is written to Firestore until Save is
  * pressed; Cancel discards the draft and reverts to the last saved value.
  */
-const SubjectExamPanel = ({ subject, subjectColors = {}, examDates = {}, onSetExamDate, onOpenNotes }) => {
+const SubjectExamPanel = ({ subject, subjectColors = {}, examDates = {}, onSetExamDate, onOpenNotes, bare = false }) => {
   const [draft, setDraft] = useState(null); // date string while editing, else null
 
   if (!subject) return null;
@@ -34,7 +34,7 @@ const SubjectExamPanel = ({ subject, subjectColors = {}, examDates = {}, onSetEx
   const ddayColor = entry ? (dday <= 0 ? '#ef4444' : dday <= 7 ? '#f59e0b' : c) : '#cbd5e1';
 
   return (
-    <div style={{
+    <div style={bare ? undefined : {
       borderRadius: 32, padding: '24px 28px', background: '#fff',
       border: '1px solid #eceaf6', boxShadow: '0 12px 30px rgba(99,102,241,0.08)',
     }}>

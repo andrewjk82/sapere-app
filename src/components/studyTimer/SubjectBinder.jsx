@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { ArrowLeft, Search, Plus, Pencil, Trash2, X, Check } from 'lucide-react';
 import MyNotePad from '../MyNotePad';
+import SubjectExamPanel from './SubjectExamPanel';
 import { useFullscreenOverlay } from '../../utils/useFullscreenOverlay';
 import { normalizeSubjectLabel } from '../../utils/subjectLabels';
 import { loadBinder, saveBinder, addSection, addNote, patchNote, removeNote, patchSection, removeSection, searchNotes } from '../../utils/subjectBinder';
@@ -32,7 +33,7 @@ const InlineInput = ({ initial = '', placeholder, onSave, onCancel, max = 60 }) 
  * A subject's binder: divider tabs (sections) on the right, the open section's notes on the page, search across all of
  * them. Each note opens on the shared notepad (MyNotePad: local storage + optional Google Drive backup).
  */
-export default function SubjectBinder({ uid, subject, color = '#6366f1', onClose }) {
+export default function SubjectBinder({ uid, subject, color = '#6366f1', subjectColors = {}, examDates, onSetExamDate, onOpenStudyLog, onClose }) {
   const label = normalizeSubjectLabel(subject);
   useFullscreenOverlay();
   const [binder, setBinder] = useState(() => loadBinder(uid, subject));
@@ -97,6 +98,12 @@ export default function SubjectBinder({ uid, subject, color = '#6366f1', onClose
           {query && <button type="button" onClick={() => setQuery('')} aria-label="Clear search"><X size={14} /></button>}
         </label>
       </header>
+
+      {(onSetExamDate || onOpenStudyLog) && (
+        <div className="sb-info">
+          <SubjectExamPanel bare subject={subject} subjectColors={subjectColors} examDates={examDates || {}} onSetExamDate={onSetExamDate} onOpenNotes={onOpenStudyLog} />
+        </div>
+      )}
 
       <div className="sb-body">
         <section className="sb-page" aria-label={searching ? 'Search results' : section.name}>

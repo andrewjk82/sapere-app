@@ -7,7 +7,6 @@ import { useProfile } from '../../context/ProfileContext';
 import { useToast } from '../../context/ToastContext';
 import { randomSubjectColor } from '../../utils/subjectColors';
 import SubjectStopwatch from './SubjectStopwatch';
-import SubjectExamPanel from './SubjectExamPanel';
 import StudyNotesPage from './StudyNotesPage';
 import StudyStatsCharts from './StudyStatsCharts';
 import StudyTimeLeaderboard from './StudyTimeLeaderboard';
@@ -28,6 +27,7 @@ const StudyTimerPage = () => {
   const { subject: activeSubject, lastFlush, myTotalSec } = useStudyTimer();
   const [notesRefreshKey, setNotesRefreshKey] = useState(0);
   const [view, setView] = useState('timer'); // 'timer' | 'notes'
+  const [logSubject, setLogSubject] = useState(null); // subject the Study log opens on (set from a subject's notebook)
 
   const subjects = useMemo(() => studySubjectsFor(profile), [profile]);
 
@@ -116,9 +116,9 @@ const StudyTimerPage = () => {
           uid={user?.uid}
           subjects={subjects}
           subjectColors={subjectColors}
-          initialSubject={activeSubject || 'all'}
+          initialSubject={logSubject || activeSubject || 'all'}
           refreshKey={notesRefreshKey}
-          onBack={() => setView('timer')}
+          onBack={() => { setView('timer'); setLogSubject(null); }}
         />
       )}
 
@@ -131,13 +131,9 @@ const StudyTimerPage = () => {
             onAddSubject={handleAddSubject}
             onRemoveSubject={handleRemoveSubject}
             onNotesSaved={() => setNotesRefreshKey((k) => k + 1)}
-          />
-          <SubjectExamPanel
-            subject={activeSubject || subjects[0]}
-            subjectColors={subjectColors}
             examDates={examDates}
             onSetExamDate={handleSetExamDate}
-            onOpenNotes={() => { setView('notes'); window.scrollTo({ top: 0 }); }}
+            onOpenStudyLog={(s) => { setLogSubject(s); setView('notes'); window.scrollTo({ top: 0 }); }}
           />
           <StudyStatsCharts uid={user?.uid} lastFlush={lastFlush} subjectColors={subjectColors} />
         </div>

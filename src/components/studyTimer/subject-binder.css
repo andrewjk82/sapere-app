@@ -73,3 +73,6 @@
 /* While a full-screen binder / notepad is open, the phone layout's floating profile button (max z-index) would sit on
    top of their header buttons (the notepad's Close). Hide it until they close. */
 body.sb-fullscreen-open .mobile-user-capsule { display: none !important; }
+
+/* Exam date + Study log tiles, above the binder page. */
+.sb-info { padding: 14px clamp(14px, 3vw, 40px) 0; }
