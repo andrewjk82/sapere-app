@@ -1661,12 +1661,14 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
           (force || pageHasInk(pageStrokes)) ? getCompositeDataURL(pageStrokes, stickerPages[currentPage] || []) : null
         );
       },
-      exportPageImages: async ({ force = false } = {}) => {
+      exportPageImages: async ({ force = false, includeStickerPages = false } = {}) => {
         const all = [...pagesRef.current];
         all[currentPageRef.current] = getCurrentPageStrokes();
         return all
           .map((ps, index) => ({ ps, index }))
-          .filter(({ ps, index }) => (force ? index === currentPageRef.current || pageHasInk(ps) : pageHasInk(ps)))
+          .filter(({ ps, index }) => (includeStickerPages && (stickerPages[index] || []).length
+            ? true
+            : (force ? index === currentPageRef.current || pageHasInk(ps) : pageHasInk(ps))))
           .map(({ ps, index }) => getCompositeDataURL(ps || [], stickerPages[index] || []));
       },
       getPagesData: () => {

@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { PenLine, X, Cloud, CloudOff, RefreshCw, Download } from 'lucide-react';
+import { PenLine, X, Cloud, CloudOff, RefreshCw, Download, Printer } from 'lucide-react';
+import { printNotePages } from '../utils/printNote';
 import WorkingOutCanvas from './WorkingOutCanvas';
 import { useFullscreenOverlay } from '../utils/useFullscreenOverlay';
 import './studyTimer/subject-binder.css';
@@ -90,6 +91,15 @@ export default function MyNotePad({ uid, onClose, noteKey, title = 'My Notes', a
     } catch { setMsg('Restore failed. Check the connection and try again.'); } finally { setBusy(''); }
   };
 
+  const print = async () => {
+    setMsg('');
+    try {
+      const pages = await canvasRef.current?.exportPageImages({ includeStickerPages: true });
+      if (!pages?.length) { setMsg('Nothing to print yet — this notebook is empty.'); return; }
+      await printNotePages(pages, title);
+    } catch { setMsg('Could not open the print window. Try again.'); }
+  };
+
   const close = async () => {
     window.clearTimeout(timerRef.current);
     saveNow();
@@ -104,6 +114,7 @@ export default function MyNotePad({ uid, onClose, noteKey, title = 'My Notes', a
       <div style={{ display: 'flex', alignItems: 'center', gap: 10, padding: '12px 16px', borderBottom: '1px solid #e2e8f0', flexWrap: 'wrap' }}>
         <PenLine size={18} color="#7c3aed" />
         <div style={{ flex: 1, minWidth: 120, fontWeight: 800, color: '#1e1b4b' }}>{title}</div>
+        <button type="button" onClick={print} title="Print, or save as PDF" aria-label="Print or save as PDF" style={chip('#f5f3ff', '#5b21b6')}><Printer size={15} /> Print</button>
         {showDrive && !drive?.connected && (
           <button type="button" onClick={connect} style={chip('#eef2ff', '#3730a3')}><Cloud size={15} /> Connect Google Drive</button>
         )}
@@ -132,7 +143,7 @@ export default function MyNotePad({ uid, onClose, noteKey, title = 'My Notes', a
           <X size={20} />
         </button>
       </div>
-      {showDrive && (msg || (drive?.connected && synced)) && (
+      {(msg || (showDrive && drive?.connected && synced)) && (
         <div role="status" style={{ padding: '6px 16px', fontSize: '0.75rem', fontWeight: 700, color: '#475569', background: '#f8fafc', borderBottom: '1px solid #eef2f7' }}>
           {msg || `Last backup: ${new Date(synced).toLocaleString('en-AU', { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' })}`}
         </div>
