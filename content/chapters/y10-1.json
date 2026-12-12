@@ -9433,20 +9433,20 @@
           "difficulty": "easy",
           "stem": "A quantity is given as \\(1.5\\). Find the corresponding fraction.",
           "options": [
-            "1",
-            "2",
-            "4",
-            "3"
+            "\\(\\dfrac{3}{2}\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{3}{20}\\)",
+            "\\(\\dfrac{2}{3}\\)"
           ],
-          "answer": null,
+          "answer": 0,
           "steps": [
             {
-              "explain": "Express the decimal as a fraction based on its place value.",
-              "work": "\\(1.5 = \\frac{15}{10}\\)"
+              "explain": "\\(1.5\\) is fifteen tenths.",
+              "work": "\\(1.5 = \\dfrac{15}{10}\\)"
             },
             {
-              "explain": "Simplify the fraction by dividing both the numerator and the denominator by their greatest common divisor.",
-              "work": "\\(\\text{Answer} = 1\\frac{1}{2}\\)"
+              "explain": "Divide the numerator and denominator by \\(5\\).",
+              "work": "\\(\\dfrac{15}{10} = \\dfrac{3}{2}\\)"
             }
           ],
           "timeLimit": 60,
@@ -9454,13 +9454,14 @@
           "keyPoints": [
             {
               "text": "corresponding fraction",
-              "note": "Write the percentage over 100, then simplify the fraction."
+              "note": "Write the decimal over a power of 10, then simplify the fraction."
             },
             {
               "text": "1.5",
               "note": "Use this given amount as the relevant base or value in the method identified by the other hint."
             }
-          ]
+          ],
+          "hint": "Write the decimal over \\(10\\), then simplify."
         }
       ]
     },

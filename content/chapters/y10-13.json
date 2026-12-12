@@ -4825,165 +4825,27 @@
           "id": "y10-13a-q9",
           "type": "review",
           "difficulty": "hard",
-          "stem": "*(An application of the angle at the centre and circumference theorem)*\n\nA horse is travelling around a circular track at a constant speed. A punter standing at the very edge of the track is following him with binoculars. Explain why the punter's binoculars are rotating at a constant rate.",
+          "stem": "A horse is travelling around a circular track at a constant speed. A punter standing at the very edge of the track is following the horse with binoculars. Explain why the punter's binoculars are rotating at a constant rate.",
           "figure": {
-            "svg": "fig:72abdc6ec3",
-            "jsxGraph": {
-              "width": 300,
-              "height": 300,
-              "boundingbox": [
-                -6,
-                6,
-                6,
-                -6
-              ],
-              "boardOptions": {
-                "axis": false,
-                "keepaspectratio": true,
-                "showNavigation": false
-              },
-              "elements": [
-                {
-                  "type": "point",
-                  "id": "O",
-                  "coords": [
-                    0,
-                    0
-                  ],
-                  "name": "O (Centre)",
-                  "color": "red",
-                  "label": {
-                    "offset": [
-                      -25,
-                      -20
-                    ]
-                  }
-                },
-                {
-                  "type": "circle",
-                  "id": "c1",
-                  "center": "O",
-                  "radius": 5
-                },
-                {
-                  "type": "point",
-                  "id": "P",
-                  "on": "c1",
-                  "angle": 270,
-                  "name": "P (Punter)",
-                  "color": "#64748b",
-                  "label": {
-                    "offset": [
-                      0,
-                      -15
-                    ]
-                  }
-                },
-                {
-                  "type": "point",
-                  "id": "A",
-                  "on": "c1",
-                  "angle": 0,
-                  "name": "A (Start)",
-                  "color": "#64748b",
-                  "label": {
-                    "offset": [
-                      -15,
-                      -15
-                    ]
-                  }
-                },
-                {
-                  "type": "point",
-                  "id": "H",
-                  "on": "c1",
-                  "angle": 60,
-                  "name": "H (Horse)",
-                  "color": "#10b981",
-                  "label": {
-                    "offset": [
-                      0,
-                      15
-                    ]
-                  }
-                },
-                {
-                  "type": "segment",
-                  "from": "O",
-                  "to": "A",
-                  "dash": 2,
-                  "color": "#9ca3af"
-                },
-                {
-                  "type": "segment",
-                  "from": "O",
-                  "to": "H",
-                  "dash": 2,
-                  "color": "#9ca3af"
-                },
-                {
-                  "type": "segment",
-                  "from": "P",
-                  "to": "A",
-                  "dash": 2,
-                  "color": "#9ca3af"
-                },
-                {
-                  "type": "segment",
-                  "from": "P",
-                  "to": "H",
-                  "lastArrow": true
-                },
-                {
-                  "type": "angle",
-                  "points": [
-                    "A",
-                    "O",
-                    "H"
-                  ],
-                  "name": "2θ",
-                  "radius": 1,
-                  "label": {
-                    "offset": [
-                      0,
-                      0
-                    ]
-                  }
-                },
-                {
-                  "type": "angle",
-                  "points": [
-                    "A",
-                    "P",
-                    "H"
-                  ],
-                  "name": "θ",
-                  "radius": 1.5,
-                  "label": {
-                    "offset": [
-                      0,
-                      0
-                    ]
-                  }
-                }
-              ]
-            },
-            "html": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300' width='100%' height='100%'>\n  <rect width='300' height='300' fill='#ffffff' />\n  <defs><marker id='arrow' viewBox='0 0 10 10' refX='5' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M 0 0 L 10 5 L 0 10 z' fill='#64748b' /></marker></defs>\n  <circle cx='150' cy='150' r='110' fill='none' stroke='#cbd5e1' stroke-width='1.5' />\n  <line x1='150' y1='150' x2='260' y2='150' stroke='#64748b' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='5 5' />\n  <line x1='150' y1='150' x2='205' y2='54.737205583711756' stroke='#64748b' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='5 5' />\n  <line x1='149.99999999999997' y1='260' x2='260' y2='150' stroke='#64748b' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='5 5' />\n  <line x1='149.99999999999997' y1='260' x2='205' y2='54.737205583711756' stroke='#64748b' stroke-width='1.5' stroke-linecap='round'  marker-end='url(#arrow)'/>\n  <path d='M 172 150 A 22 22 0 0 0 161 130.94744111674234' fill='none' stroke='#f59e0b' stroke-width='1.5' stroke-linecap='round' />\n  <text x='177.71281292110203' y='138' text-anchor='middle' font-family='sans-serif' font-size='14' font-weight='500' font-style='italic' fill='#d97706'>2θ</text>\n  <path d='M 173.33452377915603 236.66547622084394 A 33 33 0 0 0 158.54102848838318 228.12444773246074' fill='none' stroke='#f59e0b' stroke-width='1.5' stroke-linecap='round' />\n  <text x='171.49999999999997' y='226.76090763726916' text-anchor='middle' font-family='sans-serif' font-size='14' font-weight='500' font-style='italic' fill='#d97706'>θ</text>\n  <circle cx='150' cy='150' r='3' fill='#94a3b8' stroke='#ffffff' stroke-width='1.5' />\n  <text x='125' y='170' text-anchor='end' font-family='sans-serif' font-size='13' font-weight='600' fill='#475569'>O (Centre)</text>\n  <circle cx='149.99999999999997' cy='260' r='4' fill='#3b82f6' stroke='#ffffff' stroke-width='1.5' />\n  <text x='149.99999999999997' y='275' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='600' fill='#475569'>P (Punter)</text>\n  <circle cx='260' cy='150' r='4' fill='#3b82f6' stroke='#ffffff' stroke-width='1.5' />\n  <text x='245' y='165' text-anchor='end' font-family='sans-serif' font-size='13' font-weight='600' fill='#475569'>A (Start)</text>\n  <circle cx='205' cy='54.737205583711756' r='4' fill='#3b82f6' stroke='#ffffff' stroke-width='1.5' />\n  <text x='205' y='39.737205583711756' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='600' fill='#475569'>H (Horse)</text>\n</svg>"
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:340px;display:block;margin:0 auto;\"><circle cx=\"170\" cy=\"150\" r=\"110\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"132.4\" y1=\"253.4\" x2=\"225.0\" y2=\"54.7\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"170.0\" cy=\"150.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"160.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\">O</text><circle cx=\"225.0\" cy=\"54.7\" r=\"3.6\" fill=\"#2563eb\"/><text x=\"229.0\" y=\"42.7\" text-anchor=\"start\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\">H (horse)</text><circle cx=\"132.4\" cy=\"253.4\" r=\"3.6\" fill=\"#2563eb\"/><text x=\"132.4\" y=\"275.4\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\">P (punter)</text></svg>"
           },
-          "answer": "",
+          "answer": "Let \\(O\\) be the centre, \\(P\\) the punter on the track, and let the horse move from \\(A\\) to \\(H\\). Because the horse has constant speed, the arc \\(AH\\) grows at a constant rate, so \\(\\angle AOH\\) (the angle at the centre) grows at a constant rate. The angle at the circumference is half the angle at the centre on the same arc, so \\(\\angle APH = \\dfrac{1}{2}\\angle AOH\\). Hence \\(\\angle APH\\) also grows at a constant rate (half as fast), so the binoculars rotate at a constant rate.",
           "hint": "Relate the horse's movement to the angle at the centre, and then use the theorem to relate it to the angle at the circumference.",
           "steps": [
             {
-              "explain": "Relate the horse's speed to the central angle.",
-              "work": "The horse travels along the circular track at a constant speed, meaning the arc length it covers increases at a constant rate.\n\nTherefore, the angle subtended by this arc at the **centre** of the track increases at a constant rate."
+              "explain": "The horse has constant speed, so the arc \\(AH\\) it covers grows at a constant rate. Arc length is proportional to the angle at the centre.",
+              "work": "\\(\\angle AOH = 2\\theta \\text{ increases at a constant rate}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:340px;display:block;margin:0 auto;\"><circle cx=\"170\" cy=\"150\" r=\"110\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"132.4\" y1=\"253.4\" x2=\"225.0\" y2=\"54.7\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"150.0\" x2=\"225.0\" y2=\"54.7\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"170.0\" y1=\"150.0\" x2=\"280.0\" y2=\"150.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"132.4\" y1=\"253.4\" x2=\"280.0\" y2=\"150.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><path d=\"M 194.0 150.0 A 24 24 0 0 0 182.0 129.2\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"206.4\" y=\"135.0\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#b91c1c\">2θ</text><path d=\"M 157.0 236.2 A 30 30 0 0 0 145.1 226.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"163.2\" y=\"221.6\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1d4ed8\">θ</text><circle cx=\"280.0\" cy=\"150.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"290.0\" y=\"155.0\" text-anchor=\"start\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\">A</text><circle cx=\"170.0\" cy=\"150.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"160.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\">O</text><circle cx=\"225.0\" cy=\"54.7\" r=\"3.6\" fill=\"#2563eb\"/><text x=\"229.0\" y=\"42.7\" text-anchor=\"start\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\">H (horse)</text><circle cx=\"132.4\" cy=\"253.4\" r=\"3.6\" fill=\"#2563eb\"/><text x=\"132.4\" y=\"275.4\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\">P (punter)</text></svg>"
+              }
             },
             {
-              "explain": "Relate the central angle to the angle at the circumference.",
-              "work": "The punter is standing at the edge of the track (on the circumference). The angle at the circumference is always exactly **half** of the angle at the centre subtended by the same arc."
+              "explain": "The punter is on the circle, so \\(\\angle APH\\) is the angle at the circumference on the same arc \\(AH\\).",
+              "work": "\\(\\angle APH = \\dfrac{1}{2}\\angle AOH = \\theta\\)"
             },
             {
-              "explain": "Conclude the rate of rotation.",
-              "work": "Since the angle at the centre increases at a constant rate, the angle at the circumference must also increase at a constant rate (exactly half the central rate).\n\nTherefore, the punter's binoculars rotate at a constant rate."
+              "explain": "Half of a constant rate is still constant, so the line of sight \\(PH\\) turns at a constant rate.",
+              "work": ""
             }
           ],
           "manual": true,
