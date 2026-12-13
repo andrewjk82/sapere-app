@@ -4011,35 +4011,36 @@
           "id": "y9-11b-q4f",
           "type": "mc",
           "difficulty": "medium",
-          "stem": "Consider the three points \\(A(1, 2)\\), \\(B(5, 4)\\) and \\(C(7, 0)\\). Let \\(M\\) and \\(N\\) be the midpoints of \\(AB\\) and \\(AC\\) respectively. Answer the following questions.\nWhat is the relation between \\(\\Delta ABC\\) and \\(\\Delta AMN\\)?",
+          "stem": "Consider the three points \\(A(1, 2)\\), \\(B(5, 4)\\) and \\(C(7, 0)\\). Let \\(M\\) and \\(N\\) be the midpoints of \\(AB\\) and \\(AC\\) respectively. Answer the following questions.\nWhich statement correctly describes the relationship between \\(\\triangle ABC\\) and \\(\\triangle AMN\\)?",
           "options": [
-            "Both have a gradient of \\(-2\\)",
-            "Both have a gradient of \\(2\\)",
-            "Both have a gradient of \\(\\frac{1}{2}\\)",
-            "Both have a gradient of \\(-\\frac{1}{2}\\)"
+            "\\(\\triangle ABC\\) is similar to \\(\\triangle AMN\\), with side lengths in the ratio \\(2 : 1\\)",
+            "\\(\\triangle ABC\\) is congruent to \\(\\triangle AMN\\)",
+            "\\(\\triangle ABC\\) is similar to \\(\\triangle AMN\\), with side lengths in the ratio \\(4 : 1\\)",
+            "\\(\\triangle ABC\\) and \\(\\triangle AMN\\) are not similar"
           ],
           "answer": 0,
-          "solution": "The correct answer is Similar triangles.",
+          "solution": "\\(\\triangle ABC\\) is similar to \\(\\triangle AMN\\) with side lengths in the ratio \\(2 : 1\\).",
           "steps": [
             {
-              "explain": "Step 1: Recall the condition for two lines to be parallel.",
-              "work": "Two lines are parallel if and only if they have the same gradient (slope), $m_1 = m_2$. The gradient formula is $m = \\frac{y_2 - y_1}{x_2 - x_1}$."
+              "explain": "Use the midpoints to compare two pairs of sides.",
+              "work": "\\(M\\) is the midpoint of \\(AB\\), so \\(AB = 2AM\\). \\(N\\) is the midpoint of \\(AC\\), so \\(AC = 2AN\\)."
             },
             {
-              "explain": "Step 2: Calculate the gradient of \\(BC\\).",
-              "work": "Using $B(5, 4)$ and $C(7, 0)$:<br>\\( m_{BC} = \\frac{0 - 4}{7 - 5} = \\frac{-4}{2} = -2 \\)"
+              "explain": "Look at the angle between those sides.",
+              "work": "\\(\\angle A\\) is common to \\(\\triangle ABC\\) and \\(\\triangle AMN\\)."
             },
             {
-              "explain": "Step 3: Calculate the gradient of \\(MN\\).",
-              "work": "Using $M(3, 3)$ and $N(4, 1)$ (found previously):<br>\\( m_{MN} = \\frac{1 - 3}{4 - 3} = \\frac{-2}{1} = -2 \\)"
+              "explain": "Apply the similarity test.",
+              "work": "\\(\\triangle ABC\\) is similar to \\(\\triangle AMN\\) (two pairs of sides in the same ratio and the included angle equal)."
             },
             {
-              "explain": "Step 4: Conclude.",
-              "work": "Since both $BC$ and $MN$ have the same gradient of $-2$, the intervals are parallel."
+              "explain": "State the scale factor and check the third side.",
+              "work": "The side ratio is \\(2 : 1\\). Indeed \\(BC = 2\\sqrt{5}\\) and \\(MN = \\sqrt{5}\\). (The ratio of the areas is \\(4 : 1\\), not the ratio of the sides.)"
             }
           ],
           "timeLimit": 90,
-          "xp": 2
+          "xp": 2,
+          "hint": "Compare \\(AB\\) with \\(AM\\), \\(AC\\) with \\(AN\\), and look at the angle between them."
         },
         {
           "id": "y9-11b-q5a",
