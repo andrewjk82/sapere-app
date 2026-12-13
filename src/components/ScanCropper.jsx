@@ -15,6 +15,8 @@ export default function ScanCropper({ file, onDone, onCancel }) {
   const [error, setError] = useState('');
   const boxRef = useRef(null);
   const dragRef = useRef(null);
+  const [stage, setStage] = useState(null);    // the space left between the header and the buttons
+  const [room, setRoom] = useState(null);
 
   useEffect(() => {
     let alive = true;
@@ -31,6 +33,18 @@ export default function ScanCropper({ file, onDone, onCancel }) {
     })();
     return () => { alive = false; };
   }, [file]);
+
+  // Size the photo in pixels to fit that space: CSS percentage heights overflowed on iPad and hid the buttons.
+  useEffect(() => {
+    if (!stage) return undefined;
+    const ro = new ResizeObserver(([entry]) => {
+      const { width, height } = entry.contentRect;
+      setRoom({ width, height });
+    });
+    ro.observe(stage);
+    return () => ro.disconnect();
+  }, [stage]);
+  const fit = img && room ? Math.min(room.width / img.naturalWidth, room.height / img.naturalHeight) : 0;
 
   const move = (e) => {
     const i = dragRef.current;
@@ -72,12 +86,13 @@ export default function ScanCropper({ file, onDone, onCancel }) {
         </div>
       </div>
 
-      <div style={{ flex: 1, minHeight: 0, display: 'grid', placeItems: 'center', padding: '8px 24px' }}>
+      <div style={{ flex: 1, minHeight: 0, position: 'relative', margin: '18px 24px' }}>
+        <div ref={setStage} style={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
         {error && <p style={{ color: '#fecaca', fontWeight: 800 }}>{error}</p>}
         {!error && !img && <p style={{ color: '#e2e8f0', fontWeight: 800 }}>Opening photo…</p>}
         {img && quad && (
           <div ref={boxRef} onPointerMove={move} onPointerUp={() => { dragRef.current = null; }} onPointerCancel={() => { dragRef.current = null; }}
-            style={{ position: 'relative', aspectRatio: `${img.naturalWidth} / ${img.naturalHeight}`, maxWidth: '100%', maxHeight: '100%', height: img.naturalHeight >= img.naturalWidth ? '100%' : 'auto', width: img.naturalHeight >= img.naturalWidth ? 'auto' : '100%', touchAction: 'none' }}>
+            style={{ position: 'relative', flex: 'none', width: img.naturalWidth * fit, height: img.naturalHeight * fit, touchAction: 'none' }}>
             <img src={img.src} alt="Photo to scan" draggable={false} style={{ display: 'block', width: '100%', height: '100%', userSelect: 'none' }} />
             <svg viewBox="0 0 100 100" preserveAspectRatio="none" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', pointerEvents: 'none' }} aria-hidden="true">
               <defs><mask id="scanmask"><rect width="100" height="100" fill="#fff" /><polygon points={pts} fill="#000" /></mask></defs>
@@ -98,6 +113,7 @@ export default function ScanCropper({ file, onDone, onCancel }) {
             ))}
           </div>
         )}
+        </div>
       </div>
 
       <div style={{ display: 'flex', justifyContent: 'flex-end', gap: 10, padding: '12px 16px max(12px, env(safe-area-inset-bottom, 0px))' }}>
