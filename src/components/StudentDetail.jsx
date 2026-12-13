@@ -2034,6 +2034,7 @@ const StudentDetail = ({ studentId, onBack }) => {
                 mode="teacher"
                 onClose={() => setViewHomeworkId(null)}
                 onChecked={(id) => setHomeworkSessions((prev) => prev.map((s) => s.id === id ? { ...s, homeworkStatus: 'checked', isHomeworkCompleted: true } : s))}
+                onReopened={(id) => setHomeworkSessions((prev) => prev.map((s) => s.id === id ? { ...s, homeworkStatus: '', isHomeworkCompleted: false } : s))}
               />
             )}
           </div>

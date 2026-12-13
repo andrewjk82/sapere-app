@@ -1048,6 +1048,7 @@ function MemberCard({ member, unit, sessions, patchSessions, week, mistakes, onC
           mode="teacher"
           onClose={() => setViewId(null)}
           onChecked={(sid) => patchOne(sid, { homeworkStatus: 'checked', isHomeworkCompleted: true })}
+          onReopened={(sid) => patchOne(sid, { homeworkStatus: '', isHomeworkCompleted: false })}
         />,
         document.body,
       )}
