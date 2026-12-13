@@ -72,6 +72,7 @@ const SpecialDailyCards = ({ profile }) => {
             profile={profile}
             storageId={dailySetStorageId(openId)}
             startLabel="Start today's set"
+            timed={false}
             homeNote={`${plan.sections.reduce((n, s) => n + s.want, 0) || DAILY_SET_QUESTIONS} questions a day: ${plan.sections.map((s) => s.name).join(', ').replace(/, ([^,]*)$/, ' and $1')}. Answers and solutions after you submit, then review each question step by step.`}
             lockedNote={todayAttempt ? "Today's set is done. A new one is ready tomorrow." : ''}
             initialResultId={todayAttempt ? todayAttempt.id : null}

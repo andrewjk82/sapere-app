@@ -24,6 +24,7 @@ const btn = (primary) => ({
   border: primary ? 0 : `1px solid ${C.line}`, background: primary ? 'linear-gradient(135deg, #a78bfa, #7c3aed)' : '#fff',
   color: primary ? '#fff' : C.ink, fontWeight: 800, fontSize: '0.92rem', cursor: 'pointer',
 });
+const UNTIMED_MAX_SECONDS = 2 * 60 * 60;
 const mmss = (sec) => `${Math.floor(sec / 60)}:${String(Math.max(0, sec) % 60).padStart(2, '0')}`;
 const optText = (o) => (typeof o === 'string' ? o : o?.text ?? '');
 
@@ -175,11 +176,11 @@ export const QuestionBody = ({ q, answer, onAnswer, review }) => {
 };
 
 /**
- * Scholarship test mode: 10 unseen questions, 12-minute timer, answers after
+ * Scholarship test mode: 10 unseen questions, 12-minute timer (`timed={false}`: no limit), answers after
  * submitting, every test kept for review on this device (utils/scholarshipTest).
  * Topics that aren't all auto-gradable MC (Writing) fall back to practice mode.
  */
-const ScholarshipTest = ({ topic, chapter, profile, onBack, size: sizeProp = TEST_SIZE, seconds: limit = TEST_SECONDS, storageId, startLabel = 'Start test', pickQuestions, homeNote, loadQuestions, autoStart = false, lockedNote = '', initialResultId = null }) => {
+const ScholarshipTest = ({ topic, chapter, profile, onBack, size: sizeProp = TEST_SIZE, seconds: limit = TEST_SECONDS, storageId, startLabel = 'Start test', pickQuestions, homeNote, loadQuestions, autoStart = false, lockedNote = '', initialResultId = null, timed = true }) => {
   const { user } = useAuth();
   const uid = user?.uid || 'anon';
   // Mock exams keep their own history under `storageId`, apart from the topic tests of the same chapter.
@@ -226,7 +227,8 @@ const ScholarshipTest = ({ topic, chapter, profile, onBack, size: sizeProp = TES
       ...s.current,
       questionIds: qs.map((q) => String(q.id)),
       submittedAt,
-      durationSec: Math.min(limit, Math.round((submittedAt - s.current.startedAt) / 1000)),
+      // Untimed tests record the real time taken, capped so one left open overnight does not swamp the weekly total.
+      durationSec: Math.min(timed ? limit : UNTIMED_MAX_SECONDS, Math.round((submittedAt - s.current.startedAt) / 1000)),
       marks,
       total,
       // Kept for the weekly summary sent to the teacher (utils/specialWeekly): what kind of test, and what was missed.
@@ -240,19 +242,20 @@ const ScholarshipTest = ({ topic, chapter, profile, onBack, size: sizeProp = TES
     setReviewId(attempt.id);
     setReviewIdx(null);
     setView('result');
-  }, [st, byId, save, limit, uid]);
+  }, [st, byId, save, limit, timed, uid]);
 
   // Clock tick; time up → submit (also catches a test whose time ran out while away).
   useEffect(() => {
     if (view !== 'test' || !all || !cur) return undefined;
     const t = setInterval(() => {
       const ts = Date.now();
-      if (secondsLeft(cur, ts, limit) <= 0) submit();
+      if (timed && secondsLeft(cur, ts, limit) <= 0) submit();
       else setNow(ts);
     }, 1000);
     return () => clearInterval(t);
-  }, [view, all, cur, submit, limit]);
+  }, [view, all, cur, submit, limit, timed]);
   const left = cur ? secondsLeft(cur, now, limit) : limit;
+  const elapsed = cur ? Math.max(0, Math.floor((now - cur.startedAt) / 1000)) : 0;
 
   const start = () => {
     if (lockedNote) return;
@@ -297,8 +300,8 @@ const ScholarshipTest = ({ topic, chapter, profile, onBack, size: sizeProp = TES
       <>
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 12 }}>
           <div style={{ fontWeight: 900, color: C.ink }}>{topic.title} · Test</div>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 6, fontWeight: 900, color: left <= 60 ? C.red : C.violet, fontVariantNumeric: 'tabular-nums' }}>
-            <Clock size={16} /> {mmss(left)}
+          <div style={{ display: 'flex', alignItems: 'center', gap: 6, fontWeight: 900, color: !timed ? C.muted : left <= 60 ? C.red : C.violet, fontVariantNumeric: 'tabular-nums' }}>
+            <Clock size={16} /> {mmss(timed ? left : Math.min(elapsed, UNTIMED_MAX_SECONDS))}
           </div>
         </div>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginBottom: 14 }}>
@@ -423,7 +426,7 @@ const ScholarshipTest = ({ topic, chapter, profile, onBack, size: sizeProp = TES
                 : total - doneCount > 0
                   ? `The last ${total - doneCount} new question${total - doneCount === 1 ? '' : 's'} + ${size - (total - doneCount)} from Round ${st.round + 1}`
                   : `All done — Round ${st.round + 1} starts again from the beginning`}
-              {` · ${limit / 60} minutes · answers and solutions after you submit.`}
+              {` · ${timed ? `${limit / 60} minutes` : 'no time limit'} · answers and solutions after you submit.`}
             </>
           )}
         </div>
