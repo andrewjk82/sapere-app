@@ -19,6 +19,7 @@ import {
   ClipboardList,
   LayoutGrid,
   Settings as SettingsIcon,
+  Route,
 } from "lucide-react";
 import { db, auth } from "../firebase/config";
 import {
@@ -93,6 +94,7 @@ import { adjustXp } from "../services/xpService";
 import { subscribeSessionHistory, resetSessionHistory } from "../services/teacherSessions";
 import { courseTopics, deriveTopicStates, topicStatuses, summarize, byChapter } from "../utils/topicProgress";
 import { curriculumDocIdsForProfile } from "../utils/homework";
+import LearningPathRoadmap from "./LearningPathRoadmap";
 import "./student-detail.css";
 
 const ROLE_OPTIONS = [
@@ -165,6 +167,7 @@ const curriculumSyncFields = [
   "term2ExamDate",
   "term3ExamDate",
   "term4ExamDate",
+  "pathDeadlines",
 ];
 
 const pickDefinedCurriculumFields = (data = {}) =>
@@ -1848,6 +1851,18 @@ const StudentDetail = ({ studentId, onBack }) => {
             onToggleChapter={handleToggleChapter}
           />
         );
+      case "path":
+        return (
+          <LearningPathRoadmap
+            profile={student}
+            sessions={progressSessions || []}
+            editable
+            onSaveDeadlines={async (deadlines) => {
+              await handleUpdateCurriculumSetting("pathDeadlines", deadlines);
+              setStudent((prev) => (prev ? { ...prev, pathDeadlines: deadlines } : prev));
+            }}
+          />
+        );
       case "challenge":
         return (
           <div style={{ display: "grid", gap: "24px" }}>
@@ -2101,6 +2116,7 @@ const StudentDetail = ({ studentId, onBack }) => {
         {[
           ["overview", LayoutGrid, "Overview"],
           ["curriculum", BookOpen, "Progress"],
+          ["path", Route, "Learning path"],
           ["challenge", Trophy, "Practice"],
           ["homework", ClipboardList, "Homework"],
           ["hsc", FileText, "Results"],
