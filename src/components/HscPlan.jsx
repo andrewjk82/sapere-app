@@ -14,7 +14,7 @@ const Row = ({ label, height, grid, children }) => (
 );
 
 /** One future calendar year drawn like the current-year timeline: each term's chapters share that term's width. */
-const YearTimeline = ({ y }) => {
+const YearTimeline = ({ y, coverageOf }) => {
   const t0 = Date.UTC(y.calendarYear, 0, 1);
   const span = Date.UTC(y.calendarYear + 1, 0, 1) - t0;
   const pos = (ts) => ((ts - t0) / span) * 100;
@@ -59,13 +59,18 @@ const YearTimeline = ({ y }) => {
               {track.terms.flatMap((chapters, ti) => {
                 const term = terms[ti];
                 const each = (pos(term.end) - pos(term.start)) / Math.max(chapters.length, 1);
-                return chapters.map((c, i) => (
-                  <div key={c.id} title={`Ch ${track.chapters.indexOf(c) + 1} · ${short(c.title)}`} style={{
+                return chapters.map((c, i) => {
+                  const cov = coverageOf?.(c);
+                  const tone = !cov?.covered ? ['linear-gradient(90deg, #c4b5fd, #ddd6fe)', '#4c1d95']
+                    : cov.covered === cov.total ? ['linear-gradient(90deg, #0d9488, #14b8a6)', '#fff'] : ['linear-gradient(90deg, #6d28d9, #8b5cf6)', '#fff'];
+                  return (
+                  <div key={c.id} title={`Ch ${track.chapters.indexOf(c) + 1} · ${short(c.title)}${cov?.covered ? `\nCovered ${cov.covered}/${cov.total} topics` : ''}`} style={{
                     position: 'absolute', top: '7px', height: '26px', left: `${pos(term.start) + each * i}%`, width: `${each}%`, boxSizing: 'border-box',
-                    background: 'linear-gradient(90deg, #c4b5fd, #ddd6fe)', color: '#4c1d95', borderRadius: '6px', borderRight: '1.5px solid #fff',
+                    background: tone[0], color: tone[1], borderRadius: '6px', borderRight: '1.5px solid #fff',
                     display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.68rem', fontWeight: 900,
                   }}>{track.chapters.indexOf(c) + 1}</div>
-                ));
+                  );
+                });
               })}
               {isHscYear && (
                 <div style={{ ...box(terms[3]), top: '7px', height: '26px', borderRadius: '6px', background: '#fef3c7', color: '#92400e', display: 'grid', placeItems: 'center', fontSize: '0.68rem', fontWeight: 900 }}>HSC exams</div>
@@ -98,6 +103,6 @@ const YearTimeline = ({ y }) => {
 };
 
 /** Timelines for every year after this one, up to the HSC (this year is the live timeline above). */
-const HscPlan = ({ plan }) => plan.years.slice(1).map((y) => <YearTimeline key={y.calendarYear} y={y} />);
+const HscPlan = ({ plan, coverageOf }) => plan.years.slice(1).map((y) => <YearTimeline key={y.calendarYear} y={y} coverageOf={coverageOf} />);
 
 export default HscPlan;
