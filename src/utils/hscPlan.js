@@ -29,9 +29,19 @@ const tracksFor = (schoolYear, profile) => {
   return courses.map((course) => ({ course, chapters: data[course] }));
 };
 
-/** null when the profile has no school year. */
+/** The profile's school year, or the highest year the teacher assigned when the profile has none. */
+const schoolYearOf = (profile) => {
+  const own = yearNumberOf(profile);
+  if (own != null) return own;
+  const assigned = [].concat(profile?.assignedYear || [])
+    .map((v) => parseInt(String(v).replace(/\D/g, ''), 10))
+    .filter((n) => n >= 1 && n <= 12);
+  return assigned.length ? Math.max(...assigned) : null;
+};
+
+/** null when there is no school year to start from. */
 export const buildHscPlan = (profile, calendarYear) => {
-  const now = yearNumberOf(profile);
+  const now = schoolYearOf(profile);
   if (now == null) return null;
   const years = [];
   for (let s = now; s <= 12; s++) {
