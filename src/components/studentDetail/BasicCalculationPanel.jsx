@@ -5,6 +5,29 @@ import { CURRICULUM_DATA } from "../../constants/curriculumData";
 import { setCalcAutoMode } from "../../services/calcProgressService";
 import CalcAutoModePanel from "./CalcAutoModePanel";
 
+// Saves on blur/Enter, so the box can be cleared and retyped (5–50).
+const CountInput = ({ value, onCommit, style }) => {
+  const [draft, setDraft] = useState(null);
+  const commit = () => {
+    const n = parseInt(draft, 10);
+    setDraft(null);
+    if (Number.isNaN(n)) return;
+    const next = Math.max(5, Math.min(50, n));
+    if (next !== value) onCommit(next);
+  };
+  return (
+    <input
+      type="number" min="5" max="50" inputMode="numeric" aria-label="Calculation question count"
+      value={draft ?? value}
+      onFocus={(e) => e.target.select()}
+      onChange={(e) => setDraft(e.target.value)}
+      onBlur={commit}
+      onKeyDown={(e) => { if (e.key === "Enter") e.currentTarget.blur(); }}
+      style={style}
+    />
+  );
+};
+
 export default function BasicCalculationPanel({
   styles,
   student,
@@ -279,17 +302,9 @@ export default function BasicCalculationPanel({
               >
                 Count
               </span>
-              <input
-                type="number"
-                min="5"
-                max="50"
+              <CountInput
                 value={student.calcQuestionCount || 10}
-                onChange={(e) =>
-                  onUpdateSetting(
-                    "calcQuestionCount",
-                    parseInt(e.target.value) || 10,
-                  )
-                }
+                onCommit={(n) => onUpdateSetting("calcQuestionCount", n)}
                 style={{
                   width: "50px",
                   background: "white",
@@ -303,12 +318,6 @@ export default function BasicCalculationPanel({
                   padding: "4px 0",
                   transition: "all 0.2s",
                 }}
-                onFocus={(e) =>
-                  (e.target.style.borderColor = "#d97706")
-                }
-                onBlur={(e) =>
-                  (e.target.style.borderColor = "#fcd34d")
-                }
               />
             </div>
           </div>

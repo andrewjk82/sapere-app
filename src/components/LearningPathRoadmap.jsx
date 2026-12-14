@@ -4,6 +4,8 @@ import { useAuth } from '../context/AuthContext';
 import { scanTopicProgress } from '../utils/topicProgressScan';
 import { buildStudentTracks } from '../utils/studentTracks';
 import { forecastTrack } from '../utils/pathForecast';
+import { buildHscPlan } from '../utils/hscPlan';
+import HscPlan from './HscPlan';
 import { termPieces, todayUtc, yearStatus } from '../utils/schoolCalendar';
 
 /**
@@ -81,6 +83,7 @@ const LearningPathRoadmap = ({ profile }) => {
     });
   }, [tracks, profile, progress, today, year]);
 
+  const hscPlan = useMemo(() => buildHscPlan(profile, year), [profile, year]);
   const primary = lanes[0] || null;
   const nextBreak = status.next;
   const inTerm = status.current?.type === 'term';
@@ -294,6 +297,8 @@ const LearningPathRoadmap = ({ profile }) => {
           </div>
         </div>
       </div>
+
+      {hscPlan && <HscPlan plan={hscPlan} />}
     </div>
   );
 };
