@@ -168,6 +168,8 @@ const curriculumSyncFields = [
   "term3ExamDate",
   "term4ExamDate",
   "pathDeadlines",
+  "pathStarts",
+  "pathStages",
 ];
 
 const pickDefinedCurriculumFields = (data = {}) =>
@@ -1857,9 +1859,11 @@ const StudentDetail = ({ studentId, onBack }) => {
             profile={student}
             sessions={progressSessions || []}
             editable
-            onSaveDeadlines={async (deadlines) => {
+            onSaveDeadlines={async ({ deadlines, starts, stages }) => {
               await handleUpdateCurriculumSetting("pathDeadlines", deadlines);
-              setStudent((prev) => (prev ? { ...prev, pathDeadlines: deadlines } : prev));
+              await handleUpdateCurriculumSetting("pathStarts", starts);
+              await handleUpdateCurriculumSetting("pathStages", stages);
+              setStudent((prev) => (prev ? { ...prev, pathDeadlines: deadlines, pathStarts: starts, pathStages: stages } : prev));
             }}
           />
         );

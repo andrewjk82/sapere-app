@@ -25,9 +25,18 @@ const tracksFor = (schoolYear, profile) => {
   const data = CURRICULUM_DATA[`Year ${schoolYear}`];
   if (Array.isArray(data)) return data.length ? [{ course: null, chapters: data }] : [];
   if (!data) return [];
+  // Year 11/12 stages the teacher chose on the Road to HSC win over the assigned course.
+  const staged = [].concat(profile?.pathStages?.[schoolYear] || []).filter((c) => data[c]);
+  if (staged.length) return staged.map((course) => ({ course, chapters: data[course] }));
   const picked = coursesOf(profile).filter((c) => data[c]);
   const courses = picked.length ? picked : ['Advanced'].filter((c) => data[c]);
   return courses.map((course) => ({ course, chapters: data[course] }));
+};
+
+/** Courses a Year 11/12 stage can be (in curriculum order). */
+export const stageOptions = (schoolYear) => {
+  const data = CURRICULUM_DATA[`Year ${schoolYear}`];
+  return data && !Array.isArray(data) ? Object.keys(data).filter((k) => Array.isArray(data[k])) : [];
 };
 
 /** The profile's school year, or the highest year the teacher assigned when the profile has none. */
@@ -69,19 +78,40 @@ export const defaultDeadline = (calendarYear, schoolYear) => {
 };
 
 /**
- * One row per school year: { schoolYear, calendarYear, chapters (all tracks), start, deadline, custom }.
- * Each year starts the day after the previous deadline (the first one at Term 1 of this year).
+ * One row per stage: a school year, or one course of Year 11/12 (several courses run side by side).
+ * { key, schoolYear, calendarYear, course, tracks, chapters, start, deadline, custom }
+ * Dates are keyed by `key` ("9", "11|Extension 1"); a year-level date ("11") is the fallback.
+ * A stage starts on the teacher's start date, otherwise the day after the previous year's last finish.
  */
-export const yearRows = (plan, deadlines = {}) => {
+export const yearRows = (plan, deadlines = {}, starts = {}) => {
+  const rows = [];
   let prevEnd = null;
-  return plan.years.map((y, i) => {
+  plan.years.forEach((y, i) => {
     const firstTerm = buildSegments(y.calendarYear).find((s) => s.type === 'term');
-    const start = i === 0 ? firstTerm.start : prevEnd + DAY;
-    const own = deadlines?.[y.schoolYear];
-    const deadline = Math.max(start + 28 * DAY, own ? isoUtc(own) : defaultDeadline(y.calendarYear, y.schoolYear));
-    prevEnd = deadline;
-    return { ...y, chapters: y.tracks.flatMap((t) => t.chapters), start, deadline, custom: Boolean(own) };
+    const tracks = y.tracks.length ? y.tracks : [{ course: null, chapters: [] }];
+    let yearEnd = prevEnd;
+    tracks.forEach((t) => {
+      const key = t.course ? `${y.schoolYear}|${t.course}` : String(y.schoolYear);
+      const ownStart = starts?.[key] || starts?.[y.schoolYear];
+      const start = ownStart ? isoUtc(ownStart) : (i === 0 ? firstTerm.start : prevEnd + DAY);
+      const own = deadlines?.[key] || deadlines?.[y.schoolYear];
+      const deadline = Math.max(start + 28 * DAY, own ? isoUtc(own) : defaultDeadline(y.calendarYear, y.schoolYear));
+      yearEnd = Math.max(yearEnd ?? deadline, deadline);
+      rows.push({ ...y, key, course: t.course, tracks: [t], chapters: t.chapters, start, deadline, custom: Boolean(own || ownStart) });
+    });
+    prevEnd = yearEnd;
   });
+  return rows;
+};
+
+/** HSC written exams start (mid-October) and the past-paper block before them. */
+export const hscExamStart = (hscYear) => Date.UTC(hscYear, 9, 12);
+export const pastPaperBlock = (rows, hscYear) => {
+  const last = rows.filter((r) => r.schoolYear === 12).reduce((m, r) => Math.max(m, r.deadline), 0);
+  if (!last) return null;
+  const start = last + DAY;
+  const end = hscExamStart(hscYear) - DAY;
+  return { start, end, weeks: Math.max(0, Math.round((end - start) / DAY / 7)) };
 };
 
 /** How many chapters the plan expects done by `today` (teaching days, linear). */
