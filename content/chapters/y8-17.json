@@ -2825,6 +2825,135 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t2-q6-a",
+          "type": "mc",
+          "stem": "The surface area of a cylinder (\\(S\\)) is given by \\(S = 2\\pi r(r + h)\\), where \\(r\\) is the radius of the circular end and \\(h\\) is the height of the cylinder. Find the exact value of \\(S\\) when \\(r = 14\\) and \\(h = 5\\).",
+          "options": [
+            "\\(266\\pi\\)",
+            "\\(196\\pi\\)",
+            "\\(532\\pi\\)",
+            "\\(560\\pi\\)"
+          ],
+          "answer": 2,
+          "hint": "Substitute \\(r = 14\\) and \\(h = 5\\) into \\(S = 2\\pi r(r + h)\\), add \\(14 + 5 = 19\\) inside the bracket first, then multiply \\(2 \\times 14 \\times 19\\).",
+          "keyPoints": [
+            {
+              "text": "\\(S = 2\\pi r(r + h)\\)",
+              "note": "Evaluate inside the brackets (r + h) before multiplying."
+            },
+            {
+              "text": "\\(r = 14\\) and \\(h = 5\\)",
+              "note": "Keep pi exact so the answer is a clean multiple of pi."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(r = 14\\) and \\(h = 5\\) into the surface area formula.",
+              "work": "S = 2\\pi(14)(14 + 5)"
+            },
+            {
+              "explain": "Evaluate the sum inside the brackets first: \\(14 + 5 = 19\\).",
+              "work": "S = 2\\pi(14)(19)"
+            },
+            {
+              "explain": "Multiply the numerical factors: \\(2 \\times 14 = 28\\), then \\(28 \\times 19 = 532\\).",
+              "work": "28 \\times 19 = 532"
+            },
+            {
+              "explain": "Write the exact surface area in terms of \\(\\pi\\) (approximately \\(1671.33\\)).",
+              "work": "S = 532\\pi"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t2-q6-b",
+          "type": "mc",
+          "stem": "The surface area of a cylinder (\\(S\\)) is given by \\(S = 2\\pi r(r + h)\\). Find \\(S\\) when \\(r = \\dfrac{2}{3}\\) and \\(h = \\sqrt[3]{2}\\), correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(8.70\\)",
+            "\\(4.04\\)",
+            "\\(8.72\\)",
+            "\\(8.07\\)"
+          ],
+          "answer": 3,
+          "hint": "Substitute \\(r = \\dfrac{2}{3}\\) and \\(h = \\sqrt[3]{2} \\approx 1.2599\\) into \\(S = 2\\pi r(r + h)\\) and evaluate carefully on your calculator.",
+          "keyPoints": [
+            {
+              "text": "\\(S = 2\\pi r(r + h)\\)",
+              "note": "Use brackets when entering r + h into a calculator."
+            },
+            {
+              "text": "\\(r = \\dfrac{2}{3}\\) and \\(h = \\sqrt[3]{2}\\)",
+              "note": "Cube root of 2 is approximately 1.25992, not sqrt(2) = 1.4142."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(r = \\dfrac{2}{3}\\) and \\(h = \\sqrt[3]{2}\\) into the formula.",
+              "work": "S = 2\\pi\\left(\\dfrac{2}{3}\\right)\\left(\\dfrac{2}{3} + \\sqrt[3]{2}\\right)"
+            },
+            {
+              "explain": "Simplify the front factor \\(2\\pi \\times \\dfrac{2}{3} = \\dfrac{4\\pi}{3} \\approx 4.18879\\).",
+              "work": "\\dfrac{4\\pi}{3} \\approx 4.18879"
+            },
+            {
+              "explain": "Evaluate the sum inside the brackets: \\(\\dfrac{2}{3} + \\sqrt[3]{2} \\approx 0.66667 + 1.25992 = 1.92659\\).",
+              "work": "\\dfrac{2}{3} + \\sqrt[3]{2} \\approx 1.92659"
+            },
+            {
+              "explain": "Multiply the two values together and round to \\(2\\) decimal places.",
+              "work": "S \\approx 4.18879 \\times 1.92659 = 8.07007\\dots \\approx 8.07"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t2-q6-c",
+          "type": "mc",
+          "stem": "The surface area of a cylinder (\\(S\\)) is given by \\(S = 2\\pi r(r + h)\\). Find \\(h\\) when \\(S = 75\\) and \\(r = 3\\), correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(0.98\\)",
+            "\\(3.98\\)",
+            "\\(0.97\\)",
+            "\\(1.98\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(S = 75\\) and \\(r = 3\\) to get \\(75 = 6\\pi(3 + h)\\), divide both sides by \\(6\\pi\\) (remember brackets around \\(6\\pi\\) on a calculator!), then subtract \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "\\(S = 2\\pi r(r + h)\\)",
+              "note": "Divide both sides by 2*pi*r = 6*pi before subtracting 3."
+            },
+            {
+              "text": "\\(S = 75\\) and \\(r = 3\\)",
+              "note": "On a calculator enter 75 / (6 * pi) - 3, NOT 75 / 6 * pi - 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(S = 75\\) and \\(r = 3\\) into the surface area formula.",
+              "work": "75 = 2\\pi(3)(3 + h) = 6\\pi(3 + h)"
+            },
+            {
+              "explain": "Divide both sides by \\(6\\pi\\) to isolate \\(3 + h\\).",
+              "work": "3 + h = \\dfrac{75}{6\\pi}"
+            },
+            {
+              "explain": "Subtract \\(3\\) from both sides to make \\(h\\) the subject.",
+              "work": "h = \\dfrac{75}{6\\pi} - 3"
+            },
+            {
+              "explain": "Evaluate \\(\\dfrac{75}{6\\pi} \\approx 3.97887\\), subtract \\(3\\), and round to \\(2\\) decimal places.",
+              "work": "h = 3.97887\\dots - 3 = 0.97887\\dots \\approx 0.98"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

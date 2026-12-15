@@ -2976,6 +2976,135 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t2-q3-a",
+          "type": "mc",
+          "stem": "If \\(a = 2\\), \\(b = -1\\), and \\(c = \\dfrac{3}{2}\\), evaluate \\(\\dfrac{a + b}{c}\\).",
+          "options": [
+            "\\(\\dfrac{2}{3}\\)",
+            "\\(\\dfrac{3}{2}\\)",
+            "\\(2\\)",
+            "\\(-\\dfrac{2}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Compute the numerator \\(a + b = 2 + (-1) = 1\\) first, then divide \\(1\\) by \\(\\dfrac{3}{2}\\) by multiplying by its reciprocal \\(\\dfrac{2}{3}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(a = 2\\), \\(b = -1\\), and \\(c = \\dfrac{3}{2}\\)",
+              "note": "Substitute each value carefully with signs."
+            },
+            {
+              "text": "\\(\\dfrac{a + b}{c}\\)",
+              "note": "Dividing by a fraction 3/2 is the same as multiplying by 2/3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(a = 2\\), \\(b = -1\\), and \\(c = \\dfrac{3}{2}\\) into the expression.",
+              "work": "\\dfrac{2 + (-1)}{\\frac{3}{2}}"
+            },
+            {
+              "explain": "Simplify the numerator: \\(2 + (-1) = 1\\).",
+              "work": "\\dfrac{1}{\\frac{3}{2}} = 1 \\div \\dfrac{3}{2}"
+            },
+            {
+              "explain": "Change division by \\(\\dfrac{3}{2}\\) into multiplication by its reciprocal \\(\\dfrac{2}{3}\\).",
+              "work": "1 \\times \\dfrac{2}{3}"
+            },
+            {
+              "explain": "Compute the final fraction.",
+              "work": "\\dfrac{2}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t2-q3-b",
+          "type": "mc",
+          "stem": "If \\(a = 2\\), \\(b = -1\\), and \\(c = \\dfrac{3}{2}\\), evaluate \\(a - \\dfrac{b}{c}\\).",
+          "options": [
+            "\\(\\dfrac{4}{3}\\)",
+            "\\(\\dfrac{8}{3}\\)",
+            "\\(\\dfrac{7}{2}\\)",
+            "\\(\\dfrac{5}{3}\\)"
+          ],
+          "answer": 1,
+          "hint": "Compute \\(\\dfrac{b}{c} = -1 \\div \\dfrac{3}{2} = -\\dfrac{2}{3}\\) first, and remember subtracting a negative becomes addition: \\(2 - \\left(-\\dfrac{2}{3}\\right) = 2 + \\dfrac{2}{3}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(a = 2\\), \\(b = -1\\), and \\(c = \\dfrac{3}{2}\\)",
+              "note": "Watch the double negative when subtracting b/c."
+            },
+            {
+              "text": "\\(a - \\dfrac{b}{c}\\)",
+              "note": "Evaluate the division b/c before subtracting from a."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(a = 2\\), \\(b = -1\\), and \\(c = \\dfrac{3}{2}\\) into the expression.",
+              "work": "2 - \\dfrac{-1}{\\frac{3}{2}}"
+            },
+            {
+              "explain": "Evaluate the fraction \\(\\dfrac{-1}{\\frac{3}{2}} = -1 \\times \\dfrac{2}{3} = -\\dfrac{2}{3}\\).",
+              "work": "2 - \\left(-\\dfrac{2}{3}\\right)"
+            },
+            {
+              "explain": "Turn subtracting a negative into addition.",
+              "work": "2 + \\dfrac{2}{3}"
+            },
+            {
+              "explain": "Write \\(2\\) as \\(\\dfrac{6}{3}\\) and add the fractions (also equal to \\(2\\dfrac{2}{3}\\)).",
+              "work": "\\dfrac{6}{3} + \\dfrac{2}{3} = \\dfrac{8}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t2-q3-c",
+          "type": "mc",
+          "stem": "If \\(a = 2\\), \\(b = -1\\), and \\(c = \\dfrac{3}{2}\\), evaluate \\((b + c)^a\\).",
+          "options": [
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{25}{4}\\)",
+            "\\(\\dfrac{1}{4}\\)",
+            "\\(-\\dfrac{1}{4}\\)"
+          ],
+          "answer": 2,
+          "hint": "Work inside the brackets first: \\(-1 + \\dfrac{3}{2} = \\dfrac{1}{2}\\), then raise \\(\\dfrac{1}{2}\\) to the power of \\(a = 2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(a = 2\\), \\(b = -1\\), and \\(c = \\dfrac{3}{2}\\)",
+              "note": "Replace b with -1, c with 3/2, and the exponent a with 2."
+            },
+            {
+              "text": "\\((b + c)^a\\)",
+              "note": "Always evaluate inside the brackets before applying the exponent."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(a = 2\\), \\(b = -1\\), and \\(c = \\dfrac{3}{2}\\) into \\((b + c)^a\\).",
+              "work": "\\left(-1 + \\dfrac{3}{2}\\right)^2"
+            },
+            {
+              "explain": "Add the numbers inside the brackets by writing \\(-1 = -\\dfrac{2}{2}\\).",
+              "work": "\\left(-\\dfrac{2}{2} + \\dfrac{3}{2}\\right)^2 = \\left(\\dfrac{1}{2}\\right)^2"
+            },
+            {
+              "explain": "Square both the numerator and the denominator.",
+              "work": "\\dfrac{1^2}{2^2}"
+            },
+            {
+              "explain": "Evaluate the final fraction.",
+              "work": "\\dfrac{1}{4}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7200,6 +7329,221 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t2-q5-a",
+          "type": "mc",
+          "stem": "Find the value of the pronumeral \\(x\\) in the equation \\(2x - 3 = 5\\).",
+          "options": [
+            "\\(x = 1\\)",
+            "\\(x = 4\\)",
+            "\\(x = 8\\)",
+            "\\(x = -4\\)"
+          ],
+          "answer": 1,
+          "hint": "Add \\(3\\) to both sides first, then divide both sides by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(2x - 3 = 5\\)",
+              "note": "Undo subtraction before undoing multiplication."
+            },
+            {
+              "text": "value of the pronumeral \\(x\\)",
+              "note": "Check your answer in 2x - 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the linear equation.",
+              "work": "2x - 3 = 5"
+            },
+            {
+              "explain": "Add \\(3\\) to both sides to isolate \\(2x\\).",
+              "work": "2x = 5 + 3 = 8"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\) to solve for \\(x\\).",
+              "work": "x = \\dfrac{8}{2} = 4"
+            },
+            {
+              "explain": "Check by substituting \\(x = 4\\): \\(2(4) - 3 = 8 - 3 = 5\\).",
+              "work": "x = 4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t2-q5-b",
+          "type": "mc",
+          "stem": "Find the value of the pronumeral \\(x\\) in the equation \\(3(9 - x) = 27\\).",
+          "options": [
+            "\\(x = 18\\)",
+            "\\(x = 9\\)",
+            "\\(x = 0\\)",
+            "\\(x = -9\\)"
+          ],
+          "answer": 2,
+          "hint": "Divide both sides by \\(3\\) first (\\(27 \\div 3 = 9\\)) to get \\(9 - x = 9\\), then solve for \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "\\(3(9 - x) = 27\\)",
+              "note": "Since 27 is a multiple of 3, dividing by 3 first is the cleanest step."
+            },
+            {
+              "text": "value of the pronumeral \\(x\\)",
+              "note": "Don't be surprised when x = 0 — zero is a completely valid solution!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the equation.",
+              "work": "3(9 - x) = 27"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\) to remove the factor outside the bracket.",
+              "work": "9 - x = \\dfrac{27}{3} = 9"
+            },
+            {
+              "explain": "Subtract \\(9\\) from both sides.",
+              "work": "-x = 9 - 9 = 0"
+            },
+            {
+              "explain": "Multiply both sides by \\(-1\\) to get \\(x = 0\\). Check: \\(3(9 - 0) = 27\\).",
+              "work": "x = 0"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t2-q5-c",
+          "type": "mc",
+          "stem": "Find the value of the pronumeral \\(x\\) in the equation \\(8x + 2 = 3x - 8\\).",
+          "options": [
+            "\\(x = 2\\)",
+            "\\(x = -\\dfrac{6}{5}\\)",
+            "\\(x = -\\dfrac{10}{11}\\)",
+            "\\(x = -2\\)"
+          ],
+          "answer": 3,
+          "hint": "Subtract \\(3x\\) from both sides so all \\(x\\)-terms are on the left, then subtract \\(2\\) from both sides and divide by \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "\\(8x + 2 = 3x - 8\\)",
+              "note": "Move variables to one side and constants to the other."
+            },
+            {
+              "text": "value of the pronumeral \\(x\\)",
+              "note": "Watch the sign: -8 - 2 = -10, NOT -6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the equation with \\(x\\) on both sides.",
+              "work": "8x + 2 = 3x - 8"
+            },
+            {
+              "explain": "Subtract \\(3x\\) from both sides to collect all \\(x\\)-terms on the left.",
+              "work": "8x - 3x + 2 = -8 \\implies 5x + 2 = -8"
+            },
+            {
+              "explain": "Subtract \\(2\\) from both sides to isolate \\(5x\\).",
+              "work": "5x = -8 - 2 = -10"
+            },
+            {
+              "explain": "Divide both sides by \\(5\\) to find \\(x\\). Check: \\(8(-2) + 2 = -14\\) and \\(3(-2) - 8 = -14\\).",
+              "work": "x = \\dfrac{-10}{5} = -2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t2-q5-d",
+          "type": "mc",
+          "stem": "Find the value of the pronumeral \\(x\\) in the equation \\(2(x + 1) = 7(2 - 3x)\\).",
+          "options": [
+            "\\(x = \\dfrac{12}{23}\\)",
+            "\\(x = \\dfrac{16}{23}\\)",
+            "\\(x = \\dfrac{12}{19}\\)",
+            "\\(x = \\dfrac{23}{12}\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand both brackets first (\\(2x + 2 = 14 - 21x\\)), add \\(21x\\) to both sides, subtract \\(2\\) from both sides, and divide by \\(23\\).",
+          "keyPoints": [
+            {
+              "text": "\\(2(x + 1) = 7(2 - 3x)\\)",
+              "note": "Expand both sides before collecting x terms."
+            },
+            {
+              "text": "value of the pronumeral \\(x\\)",
+              "note": "Leave the final answer as an exact fraction."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the brackets on both sides of the equation.",
+              "work": "2x + 2 = 14 - 21x"
+            },
+            {
+              "explain": "Add \\(21x\\) to both sides so all \\(x\\)-terms are on the left-hand side.",
+              "work": "2x + 21x + 2 = 14 \\implies 23x + 2 = 14"
+            },
+            {
+              "explain": "Subtract \\(2\\) from both sides to isolate \\(23x\\).",
+              "work": "23x = 14 - 2 = 12"
+            },
+            {
+              "explain": "Divide both sides by \\(23\\) to find the exact value of \\(x\\).",
+              "work": "x = \\dfrac{12}{23}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t2-q5-e",
+          "type": "mc",
+          "stem": "Find the value of the pronumeral \\(x\\) in the equation \\(3x(2 - x) = 5 - 2(1 + x^2) - x^2 + 1\\).",
+          "options": [
+            "\\(x = \\dfrac{3}{2}\\)",
+            "\\(x = \\dfrac{2}{3}\\)",
+            "\\(x = \\dfrac{4}{3}\\)",
+            "\\(x = \\dfrac{1}{3}\\)"
+          ],
+          "answer": 1,
+          "hint": "Expand both sides carefully and simplify: the \\(-3x^2\\) terms on both sides cancel out completely, leaving a simple linear equation in \\(x\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(3x(2 - x) = 5 - 2(1 + x^2) - x^2 + 1\\)",
+              "note": "Expand both brackets and watch the -2 distributed across (1 + x^2)."
+            },
+            {
+              "text": "value of the pronumeral \\(x\\)",
+              "note": "Adding 3x^2 to both sides cancels the quadratic terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the brackets on both sides: \\(3x(2 - x) = 6x - 3x^2\\) and \\(-2(1 + x^2) = -2 - 2x^2\\).",
+              "work": "6x - 3x^2 = 5 - 2 - 2x^2 - x^2 + 1"
+            },
+            {
+              "explain": "Collect like terms on the right-hand side: \\(5 - 2 + 1 = 4\\) and \\(-2x^2 - x^2 = -3x^2\\).",
+              "work": "6x - 3x^2 = 4 - 3x^2"
+            },
+            {
+              "explain": "Add \\(3x^2\\) to both sides to cancel the \\(-3x^2\\) terms completely.",
+              "work": "6x = 4"
+            },
+            {
+              "explain": "Divide both sides by \\(6\\) and simplify the fraction by dividing numerator and denominator by \\(2\\).",
+              "work": "x = \\dfrac{4}{6} = \\dfrac{2}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9576,6 +9920,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t2-q1-a",
+          "type": "mc",
+          "stem": "Fully simplify the algebraic expression \\(7m + 3n - 2m + n\\).",
+          "options": [
+            "\\(5m + 4n\\)",
+            "\\(5m + 3n\\)",
+            "\\(9m + 4n\\)",
+            "\\(9mn\\)"
+          ],
+          "answer": 0,
+          "hint": "Collect the \\(m\\)-terms (\\(7m - 2m\\)) and the \\(n\\)-terms (\\(3n + 1n\\)) separately.",
+          "keyPoints": [
+            {
+              "text": "\\(7m + 3n - 2m + n\\)",
+              "note": "Remember that +n has a coefficient of 1, so 3n + n = 4n."
+            },
+            {
+              "text": "Fully simplify",
+              "note": "Only like terms with the same pronumeral can be combined."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the like terms together, keeping the sign in front of each term.",
+              "work": "(7m - 2m) + (3n + n)"
+            },
+            {
+              "explain": "Subtract the coefficients of the \\(m\\)-terms: \\(7 - 2 = 5\\).",
+              "work": "7m - 2m = 5m"
+            },
+            {
+              "explain": "Add the coefficients of the \\(n\\)-terms: \\(3 + 1 = 4\\).",
+              "work": "3n + 1n = 4n"
+            },
+            {
+              "explain": "Combine the two simplified groups into the final answer.",
+              "work": "5m + 4n"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t2-q1-b",
+          "type": "mc",
+          "stem": "Fully simplify the algebraic expression \\(2a^2 - 4a + a - 2a - a^2\\).",
+          "options": [
+            "\\(a^2 - 7a\\)",
+            "\\(a^2 - 5a\\)",
+            "\\(3a^2 - 5a\\)",
+            "\\(a^2 - 6a\\)"
+          ],
+          "answer": 1,
+          "hint": "Combine the \\(a^2\\)-terms (\\(2a^2 - a^2\\)) separately from the \\(a\\)-terms (\\(-4a + 1a - 2a\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(2a^2 - 4a + a - 2a - a^2\\)",
+              "note": "a^2 and a are unlike terms because their exponents differ."
+            },
+            {
+              "text": "Fully simplify",
+              "note": "Remember that +a = +1a and -a^2 = -1a^2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the \\(a^2\\)-terms together and the \\(a\\)-terms together.",
+              "work": "(2a^2 - a^2) + (-4a + a - 2a)"
+            },
+            {
+              "explain": "Simplify the \\(a^2\\)-terms: \\(2 - 1 = 1\\).",
+              "work": "2a^2 - 1a^2 = a^2"
+            },
+            {
+              "explain": "Simplify the \\(a\\)-terms step by step: \\(-4 + 1 = -3\\), then \\(-3 - 2 = -5\\).",
+              "work": "-4a + 1a - 2a = -5a"
+            },
+            {
+              "explain": "Write the final simplified expression.",
+              "work": "a^2 - 5a"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -11676,6 +12106,92 @@
             {
               "explain": "Multiply every term by \\(9\\) to clear denominators and solve for \\(x\\).",
               "work": "9x = 10x - 150 \\implies x = 150"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t2-q9-a",
+          "type": "mc",
+          "stem": "Bobby earns \\(x\\) dollars per hour. Write an algebraic expression for how much he earns if he works for \\(10\\) hours.",
+          "options": [
+            "\\((10 + x)\\) dollars",
+            "\\(\\dfrac{x}{10}\\) dollars",
+            "\\((x - 10)\\) dollars",
+            "\\(10x\\) dollars"
+          ],
+          "answer": 3,
+          "hint": "Multiply his hourly rate (\\(x\\) dollars per hour) by the number of hours worked (\\(10\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(x\\) dollars per hour",
+              "note": "Total earnings = hourly rate * number of hours."
+            },
+            {
+              "text": "\\(10\\) hours",
+              "note": "In algebra, 10 * x is written concisely as 10x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the hourly pay rate: Bobby earns \\(x\\) dollars for every \\(1\\) hour worked.",
+              "work": "\\text{Rate} = x"
+            },
+            {
+              "explain": "Identify the total time worked: \\(10\\) hours.",
+              "work": "\\text{Time} = 10"
+            },
+            {
+              "explain": "Multiply the hourly rate by the number of hours worked.",
+              "work": "\\text{Earnings} = 10 \\times x"
+            },
+            {
+              "explain": "Write the algebraic product without the multiplication sign.",
+              "work": "10x"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t2-q9-b",
+          "type": "mc",
+          "stem": "Bobby earns \\(10x\\) dollars from working \\(10\\) hours. He buys \\(8\\) pies for \\(\\dfrac{x}{4}\\) dollars each and \\(3\\) drinks for \\(y\\) dollars each. Write a simplified algebraic expression for how much he has left.",
+          "options": [
+            "\\((8x - 3y)\\) dollars",
+            "\\((8x + 3y)\\) dollars",
+            "\\((2x - 3y)\\) dollars",
+            "\\((10x - 2x + 3y)\\) dollars"
+          ],
+          "answer": 0,
+          "hint": "Find the total spent on pies (\\(8 \\times \\dfrac{x}{4} = 2x\\)) and drinks (\\(3y\\)), then subtract the ENTIRE amount spent from \\(10x\\).",
+          "keyPoints": [
+            {
+              "text": "\\(8\\) pies for \\(\\dfrac{x}{4}\\) dollars each",
+              "note": "8 * (x/4) simplifies cleanly to 2x."
+            },
+            {
+              "text": "how much he has left",
+              "note": "Subtract BOTH the pies cost and the drinks cost from 10x: 10x - (2x + 3y)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the cost of \\(8\\) pies at \\(\\dfrac{x}{4}\\) dollars each.",
+              "work": "8 \\times \\dfrac{x}{4} = \\dfrac{8x}{4} = 2x"
+            },
+            {
+              "explain": "Calculate the cost of \\(3\\) drinks at \\(y\\) dollars each.",
+              "work": "3 \\times y = 3y"
+            },
+            {
+              "explain": "Subtract the total amount spent (in brackets) from Bobby's earnings of \\(10x\\) dollars.",
+              "work": "10x - (2x + 3y) = 10x - 2x - 3y"
+            },
+            {
+              "explain": "Collect the like \\(x\\)-terms (\\(10x - 2x = 8x\\)) to get the final simplified expression.",
+              "work": "8x - 3y"
             }
           ],
           "timeLimit": 60,

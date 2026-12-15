@@ -6597,6 +6597,264 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t2-q1-c",
+          "type": "mc",
+          "stem": "Fully simplify the algebraic expression \\(7y^5 \\times 8y^3\\).",
+          "options": [
+            "\\(56y^{15}\\)",
+            "\\(15y^8\\)",
+            "\\(56y^8\\)",
+            "\\(56y^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply the numerical coefficients (\\(7 \\times 8\\)) and ADD the indices of \\(y\\) (\\(5 + 3\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(7y^5 \\times 8y^3\\)",
+              "note": "Multiply the coefficients and add the exponents of the same base y."
+            },
+            {
+              "text": "Fully simplify",
+              "note": "Use y^a * y^b = y^{a+b}, NOT y^{a*b}."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Separate the numerical coefficients from the powers of \\(y\\).",
+              "work": "(7 \\times 8) \\times (y^5 \\times y^3)"
+            },
+            {
+              "explain": "Multiply the numerical coefficients: \\(7 \\times 8 = 56\\).",
+              "work": "7 \\times 8 = 56"
+            },
+            {
+              "explain": "Apply the index multiplication law \\(y^a \\times y^b = y^{a+b}\\) to add the powers of \\(y\\).",
+              "work": "y^5 \\times y^3 = y^{5+3} = y^8"
+            },
+            {
+              "explain": "Combine the coefficient and power for the final answer.",
+              "work": "56y^8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t2-q1-d",
+          "type": "mc",
+          "stem": "Fully simplify the algebraic expression \\((2x^3)^4\\).",
+          "options": [
+            "\\(8x^{12}\\)",
+            "\\(16x^7\\)",
+            "\\(2x^{12}\\)",
+            "\\(16x^{12}\\)"
+          ],
+          "answer": 3,
+          "hint": "Raise BOTH \\(2\\) and \\(x^3\\) to the power of \\(4\\): \\(2^4 = 16\\) and \\((x^3)^4 = x^{3 \\times 4}\\).",
+          "keyPoints": [
+            {
+              "text": "\\((2x^3)^4\\)",
+              "note": "Apply the outer exponent 4 to both 2 and x^3."
+            },
+            {
+              "text": "Fully simplify",
+              "note": "2^4 = 2 * 2 * 2 * 2 = 16 (not 2 * 4 = 8)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the power-of-a-product law \\((ab)^n = a^n b^n\\) to raise each factor inside the bracket to the \\(4\\)th power.",
+              "work": "(2x^3)^4 = 2^4 \\times (x^3)^4"
+            },
+            {
+              "explain": "Evaluate \\(2^4 = 2 \\times 2 \\times 2 \\times 2\\).",
+              "work": "2^4 = 16"
+            },
+            {
+              "explain": "Apply the power-of-a-power law \\((x^m)^n = x^{mn}\\) to multiply the indices \\(3\\) and \\(4\\).",
+              "work": "(x^3)^4 = x^{3 \\times 4} = x^{12}"
+            },
+            {
+              "explain": "Combine both parts into the simplified expression.",
+              "work": "16x^{12}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t2-q1-e",
+          "type": "mc",
+          "stem": "Fully simplify the algebraic expression \\(3p^5 q \\times 9pq^2\\).",
+          "options": [
+            "\\(27p^6 q^3\\)",
+            "\\(27p^5 q^2\\)",
+            "\\(12p^6 q^3\\)",
+            "\\(27p^6 q^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply \\(3 \\times 9\\), add the powers of \\(p\\) (\\(5 + 1\\)), and add the powers of \\(q\\) (\\(1 + 2\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(3p^5 q \\times 9pq^2\\)",
+              "note": "Remember that bare q = q^1 and bare p = p^1."
+            },
+            {
+              "text": "Fully simplify",
+              "note": "Combine like bases separately: p with p, and q with q."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write explicit exponents of \\(1\\) on bare pronumerals and group like factors.",
+              "work": "(3 \\times 9) \\times (p^5 \\times p^1) \\times (q^1 \\times q^2)"
+            },
+            {
+              "explain": "Multiply the numerical coefficients: \\(3 \\times 9 = 27\\).",
+              "work": "3 \\times 9 = 27"
+            },
+            {
+              "explain": "Add the exponents for each base: \\(p^{5+1} = p^6\\) and \\(q^{1+2} = q^3\\).",
+              "work": "p^6 q^3"
+            },
+            {
+              "explain": "Combine all parts to get the final simplified expression.",
+              "work": "27p^6 q^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t2-q1-f",
+          "type": "mc",
+          "stem": "Fully simplify the algebraic expression \\(5k^2 + (5k)^2\\).",
+          "options": [
+            "\\(10k^2\\)",
+            "\\(30k^2\\)",
+            "\\(50k^2\\)",
+            "\\(15k^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Expand \\((5k)^2 = 5^2 k^2 = 25k^2\\) first, then add the like terms \\(5k^2 + 25k^2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(5k^2 + (5k)^2\\)",
+              "note": "In 5k^2 only k is squared, whereas in (5k)^2 both 5 and k are squared."
+            },
+            {
+              "text": "Fully simplify",
+              "note": "After expanding (5k)^2 = 25k^2, both terms are like terms in k^2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the bracketed square \\((5k)^2\\) by squaring both \\(5\\) and \\(k\\).",
+              "work": "(5k)^2 = 5^2 k^2 = 25k^2"
+            },
+            {
+              "explain": "Substitute \\(25k^2\\) back into the original sum.",
+              "work": "5k^2 + 25k^2"
+            },
+            {
+              "explain": "Since both terms are like terms in \\(k^2\\), add their coefficients: \\(5 + 25 = 30\\).",
+              "work": "(5 + 25)k^2 = 30k^2"
+            },
+            {
+              "explain": "Confirm the final simplified answer.",
+              "work": "30k^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t2-q1-g",
+          "type": "mc",
+          "stem": "Fully simplify the algebraic expression \\(6x^2 \\times (2x)^3\\).",
+          "options": [
+            "\\(36x^5\\)",
+            "\\(48x^6\\)",
+            "\\(48x^5\\)",
+            "\\(12x^5\\)"
+          ],
+          "answer": 2,
+          "hint": "Evaluate the power \\((2x)^3 = 8x^3\\) first, then multiply \\(6x^2 \\times 8x^3\\) by multiplying coefficients and adding indices.",
+          "keyPoints": [
+            {
+              "text": "\\(6x^2 \\times (2x)^3\\)",
+              "note": "Apply order of operations: evaluate the power (2x)^3 before multiplying."
+            },
+            {
+              "text": "Fully simplify",
+              "note": "2^3 = 8, so 6 * 8 = 48, and x^2 * x^3 = x^{2+3} = x^5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand \\((2x)^3\\) by raising both \\(2\\) and \\(x\\) to the power of \\(3\\).",
+              "work": "(2x)^3 = 2^3 x^3 = 8x^3"
+            },
+            {
+              "explain": "Rewrite the full product using \\(8x^3\\).",
+              "work": "6x^2 \\times 8x^3"
+            },
+            {
+              "explain": "Multiply the coefficients (\\(6 \\times 8 = 48\\)) and add the exponents of \\(x\\) (\\(2 + 3 = 5\\)).",
+              "work": "(6 \\times 8) x^{2+3} = 48x^5"
+            },
+            {
+              "explain": "State the final simplified expression.",
+              "work": "48x^5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t2-q1-h",
+          "type": "mc",
+          "stem": "Fully simplify the algebraic expression \\((2mn)^5 \\div 8m^2 n\\).",
+          "options": [
+            "\\(4m^3 n^5\\)",
+            "\\(2m^3 n^4\\)",
+            "\\(4m^7 n^6\\)",
+            "\\(4m^3 n^4\\)"
+          ],
+          "answer": 3,
+          "hint": "First expand \\((2mn)^5 = 2^5 m^5 n^5 = 32m^5 n^5\\), then divide by \\(8m^2 n^1\\) by dividing \\(32 \\div 8\\) and subtracting indices.",
+          "keyPoints": [
+            {
+              "text": "\\((2mn)^5 \\div 8m^2 n\\)",
+              "note": "Evaluate the 5th power first: 2^5 = 32."
+            },
+            {
+              "text": "Fully simplify",
+              "note": "Subtract exponents of matching bases when dividing: m^{5-2} and n^{5-1}."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand \\((2mn)^5\\) by raising \\(2\\), \\(m\\), and \\(n\\) each to the \\(5\\)th power.",
+              "work": "(2mn)^5 = 2^5 m^5 n^5 = 32m^5 n^5"
+            },
+            {
+              "explain": "Write the division as a fraction with an explicit power \\(n^1\\) in the denominator.",
+              "work": "\\dfrac{32m^5 n^5}{8m^2 n^1}"
+            },
+            {
+              "explain": "Divide the coefficients (\\(32 \\div 8 = 4\\)) and subtract the exponents of \\(m\\) and \\(n\\).",
+              "work": "4 m^{5-2} n^{5-1}"
+            },
+            {
+              "explain": "Simplify the exponents to obtain the final answer.",
+              "work": "4m^3 n^4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
