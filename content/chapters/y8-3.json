@@ -6253,6 +6253,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t2-s1-3b",
+          "type": "mc",
+          "stem": "Simplify \\((-2x)^3(2x^2)\\).",
+          "options": [
+            "\\(16x^5\\)",
+            "\\(-16x^5\\)",
+            "\\(-16x^6\\)",
+            "\\(-12x^5\\)"
+          ],
+          "answer": 1,
+          "hint": "Cube both \\(-2\\) and \\(x\\) in \\((-2x)^3\\) first, then multiply the numbers and add the powers of \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "\\((-2x)^3(2x^2)\\)",
+              "note": "Raise the entire bracket -2x to the power of 3 before multiplying by 2x^2."
+            },
+            {
+              "text": "Simplify",
+              "note": "A negative base raised to an odd power stays negative: (-2)^3 = -8."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the power of a product \\((-2x)^3\\) by raising both \\(-2\\) and \\(x\\) to the power of \\(3\\).",
+              "work": "(-2x)^3 = (-2)^3 x^3 = -8x^3"
+            },
+            {
+              "explain": "Rewrite the full product with the expanded first factor.",
+              "work": "(-8x^3)(2x^2)"
+            },
+            {
+              "explain": "Multiply the numerical coefficients \\(-8\\) and \\(2\\).",
+              "work": "(-8) \\times 2 = -16"
+            },
+            {
+              "explain": "Use the index multiplication law \\(x^m \\times x^n = x^{m+n}\\) to combine the powers of \\(x\\).",
+              "work": "-16x^{3+2} = -16x^5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

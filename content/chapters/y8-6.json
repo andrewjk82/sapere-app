@@ -2933,6 +2933,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t2-s1-2a",
+          "type": "mc",
+          "stem": "The cost, \\(C\\) dollars, of hiring a handyman is given by the formula \\(C = 32h + 45\\), where \\(h\\) is the number of hours worked. How much does the handyman charge for a \\(3\\)-hour job?",
+          "options": [
+            "\\(\\$96\\)",
+            "\\(\\$135\\)",
+            "\\(\\$141\\)",
+            "\\(\\$167\\)"
+          ],
+          "answer": 2,
+          "hint": "Substitute \\(h = 3\\) directly into the formula \\(C = 32h + 45\\) and follow order of operations.",
+          "keyPoints": [
+            {
+              "text": "\\(C = 32h + 45\\)",
+              "note": "The hourly rate is 32 dollars per hour plus a fixed call-out fee of 45 dollars."
+            },
+            {
+              "text": "\\(3\\)-hour job",
+              "note": "Replace h with 3 in the formula."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the given cost formula and identify the known value \\(h = 3\\).",
+              "work": "C = 32h + 45, \\quad h = 3"
+            },
+            {
+              "explain": "Substitute \\(h = 3\\) into the formula in place of \\(h\\).",
+              "work": "C = 32(3) + 45"
+            },
+            {
+              "explain": "Multiply \\(32 \\times 3\\) first according to order of operations.",
+              "work": "C = 96 + 45"
+            },
+            {
+              "explain": "Add \\(96\\) and \\(45\\) to find the total charge of \\(\\$141\\).",
+              "work": "C = 141"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6809,6 +6852,178 @@
             {
               "explain": "Verify: \\(17^2 = 289\\) and \\((-17)^2 = 289\\).",
               "work": "(-17)^2 = 289"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t2-s1-1a",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\dfrac{3x - 2}{5} = -1\\) for \\(x\\).",
+          "options": [
+            "\\(x = -1\\)",
+            "\\(x = 1\\)",
+            "\\(x = -\\dfrac{7}{3}\\)",
+            "\\(x = \\dfrac{1}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Clear the denominator first by multiplying both sides by \\(5\\), then add \\(2\\) to both sides and divide by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{3x - 2}{5} = -1\\)",
+              "note": "The entire numerator 3x - 2 is divided by 5, so multiply both sides by 5 first."
+            },
+            {
+              "text": "Solve the equation",
+              "note": "Undo operations in reverse order: divide by 5, subtract 2, multiply by 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the original equation and identify that the whole left-hand side is divided by \\(5\\).",
+              "work": "\\dfrac{3x - 2}{5} = -1"
+            },
+            {
+              "explain": "Multiply both sides of the equation by \\(5\\) to eliminate the fraction.",
+              "work": "3x - 2 = -1 \\times 5 = -5"
+            },
+            {
+              "explain": "Add \\(2\\) to both sides to isolate the term \\(3x\\).",
+              "work": "3x = -5 + 2 = -3"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\) to find \\(x\\), then check by substituting \\(x = -1\\) back in: \\(\\dfrac{3(-1) - 2}{5} = \\dfrac{-5}{5} = -1\\).",
+              "work": "x = \\dfrac{-3}{3} = -1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t2-s1-1b",
+          "type": "mc",
+          "stem": "Solve the equation \\(9(k + 3) = 3(k - 2)\\) for \\(k\\).",
+          "options": [
+            "\\(k = -\\dfrac{5}{2}\\)",
+            "\\(k = -\\dfrac{11}{2}\\)",
+            "\\(k = \\dfrac{11}{2}\\)",
+            "\\(k = -\\dfrac{7}{2}\\)"
+          ],
+          "answer": 1,
+          "hint": "Expand both brackets (or divide both sides by \\(3\\) first), collect the \\(k\\) terms on one side and constants on the other.",
+          "keyPoints": [
+            {
+              "text": "\\(9(k + 3) = 3(k - 2)\\)",
+              "note": "Both 9 and 3 are divisible by 3, or you can expand both sides directly."
+            },
+            {
+              "text": "for \\(k\\)",
+              "note": "Keep careful track of signs when moving terms across the equals sign."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the brackets on both sides of the equation by multiplying each term inside by the number outside.",
+              "work": "9k + 27 = 3k - 6"
+            },
+            {
+              "explain": "Subtract \\(3k\\) from both sides so all \\(k\\) terms are on the left-hand side.",
+              "work": "9k - 3k + 27 = -6 \\implies 6k + 27 = -6"
+            },
+            {
+              "explain": "Subtract \\(27\\) from both sides to isolate the \\(6k\\) term.",
+              "work": "6k = -6 - 27 = -33"
+            },
+            {
+              "explain": "Divide both sides by \\(6\\) and simplify the fraction by dividing numerator and denominator by \\(3\\).",
+              "work": "k = -\\dfrac{33}{6} = -\\dfrac{11}{2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t2-s1-2b",
+          "type": "mc",
+          "stem": "The cost, \\(C\\) dollars, of hiring a handyman is given by the formula \\(C = 32h + 45\\), where \\(h\\) is the number of hours worked. If the handyman charges \\(\\$205\\), how many hours did he work?",
+          "options": [
+            "\\(4\\text{ hours}\\)",
+            "\\(6\\text{ hours}\\)",
+            "\\(7\\text{ hours}\\)",
+            "\\(5\\text{ hours}\\)"
+          ],
+          "answer": 3,
+          "hint": "Substitute \\(C = 205\\) into \\(C = 32h + 45\\), subtract \\(45\\) from both sides, then divide by \\(32\\).",
+          "keyPoints": [
+            {
+              "text": "\\(C = 32h + 45\\)",
+              "note": "Substitute the known total cost C and solve the resulting linear equation for h."
+            },
+            {
+              "text": "\\(\\$205\\)",
+              "note": "Set C = 205, not h = 205."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the formula and substitute the given charge \\(C = 205\\).",
+              "work": "205 = 32h + 45"
+            },
+            {
+              "explain": "Subtract \\(45\\) from both sides to isolate the term containing \\(h\\).",
+              "work": "205 - 45 = 32h \\implies 160 = 32h"
+            },
+            {
+              "explain": "Divide both sides by \\(32\\) to solve for \\(h\\).",
+              "work": "h = \\dfrac{160}{32} = 5"
+            },
+            {
+              "explain": "Check the answer: \\(32(5) + 45 = 160 + 45 = 205\\). Therefore the handyman worked \\(5\\) hours.",
+              "work": "h = 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t2-s1-4a",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\dfrac{3}{m}(m^2 + 4m) = 4\\) for \\(m\\).",
+          "options": [
+            "\\(m = \\dfrac{8}{3}\\)",
+            "\\(m = -\\dfrac{16}{3}\\)",
+            "\\(m = -\\dfrac{8}{3}\\)",
+            "\\(m = -\\dfrac{4}{3}\\)"
+          ],
+          "answer": 2,
+          "hint": "Expand \\(\\dfrac{3}{m}(m^2 + 4m)\\) by multiplying each term inside the bracket by \\(\\dfrac{3}{m}\\) and cancelling \\(m\\) (noting \\(m \\neq 0\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{3}{m}(m^2 + 4m) = 4\\)",
+              "note": "Multiplying by 3/m cancels one factor of m from both m^2 and 4m."
+            },
+            {
+              "text": "for \\(m\\)",
+              "note": "After simplifying, the equation becomes a straightforward linear equation in m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(\\dfrac{3}{m}\\) across both terms inside the brackets (with \\(m \\neq 0\\)).",
+              "work": "\\dfrac{3m^2}{m} + \\dfrac{12m}{m} = 4"
+            },
+            {
+              "explain": "Cancel a factor of \\(m\\) from the numerator and denominator of each fraction.",
+              "work": "3m + 12 = 4"
+            },
+            {
+              "explain": "Subtract \\(12\\) from both sides to isolate the \\(3m\\) term.",
+              "work": "3m = 4 - 12 = -8"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\) to find \\(m\\). Since \\(m = -\\dfrac{8}{3} \\neq 0\\), the solution is valid.",
+              "work": "m = -\\dfrac{8}{3}"
             }
           ],
           "timeLimit": 60,
@@ -11117,6 +11332,96 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t2-s1-5",
+          "type": "mc",
+          "stem": "Together, a computer and a printer cost \\(\\$2203.50\\). If the computer costs \\(5\\) times as much as the printer, find the cost of the computer and the printer.",
+          "options": [
+            "Printer \\(\\$440.70\\), computer \\(\\$1762.80\\)",
+            "Printer \\(\\$367.25\\), computer \\(\\$1835.25\\)",
+            "Printer \\(\\$357.25\\), computer \\(\\$1846.25\\)",
+            "Printer \\(\\$367.25\\), computer \\(\\$1836.25\\)"
+          ],
+          "answer": 3,
+          "hint": "Let the printer cost \\(x\\) dollars. Then the computer costs \\(5x\\) dollars, so together they cost \\(x + 5x = 6x\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$2203.50\\)",
+              "note": "This is the combined cost of the printer plus the computer."
+            },
+            {
+              "text": "\\(5\\) times as much as the printer",
+              "note": "If printer = x, then computer = 5x, giving a total of 6x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Define a variable: let the cost of the printer be \\(x\\) dollars. Since the computer costs \\(5\\) times as much, the computer costs \\(5x\\) dollars.",
+              "work": "x + 5x = 2203.50"
+            },
+            {
+              "explain": "Combine like terms on the left-hand side.",
+              "work": "6x = 2203.50"
+            },
+            {
+              "explain": "Divide both sides by \\(6\\) to find the cost of the printer: \\(\\$367.25\\).",
+              "work": "x = \\dfrac{2203.50}{6} = 367.25"
+            },
+            {
+              "explain": "Multiply the printer cost by \\(5\\) to find the cost of the computer: \\(\\$1836.25\\). Check: \\(367.25 + 1836.25 = 2203.50\\).",
+              "work": "5x = 5 \\times 367.25 = 1836.25"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t2-s4-1",
+          "type": "mc",
+          "stem": "Steve and Julie drive from Woolloomooloo to Kurri Kurri, leaving at the same time. Steve completes the journey in \\(3\\) hours. Julie drives \\(5\\text{ km/h}\\) slower than Steve and arrives \\(20\\) minutes after him. What is the distance between Woolloomooloo and Kurri Kurri?",
+          "options": [
+            "\\(120\\text{ km}\\)",
+            "\\(135\\text{ km}\\)",
+            "\\(150\\text{ km}\\)",
+            "\\(180\\text{ km}\\)"
+          ],
+          "answer": 2,
+          "hint": "Let the distance be \\(x\\text{ km}\\). Steve's speed is \\(\\dfrac{x}{3}\\text{ km/h}\\) and Julie's speed is \\(\\dfrac{x}{3} - 5\\text{ km/h}\\) over \\(3\\dfrac{1}{3} = \\dfrac{10}{3}\\) hours. Use \\(\\text{distance} = \\text{speed} \\times \\text{time}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(3\\) hours",
+              "note": "If distance is x km, Steve's speed is x/3 km/h."
+            },
+            {
+              "text": "\\(5\\text{ km/h}\\) slower",
+              "note": "Julie's speed is (x/3 - 5) km/h."
+            },
+            {
+              "text": "\\(20\\) minutes after him",
+              "note": "20 minutes = 1/3 hour, so Julie takes 3 + 1/3 = 10/3 hours."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the distance between Woolloomooloo and Kurri Kurri be \\(x\\text{ km}\\). Express Steve's speed and Julie's speed in terms of \\(x\\).",
+              "work": "v_S = \\dfrac{x}{3}, \\quad v_J = \\dfrac{x}{3} - 5"
+            },
+            {
+              "explain": "Convert Julie's total travel time into hours: \\(3\\text{ hours } 20\\text{ minutes} = 3 + \\dfrac{20}{60} = 3\\dfrac{1}{3} = \\dfrac{10}{3}\\text{ hours}\\).",
+              "work": "t_J = 3 + \\dfrac{1}{3} = \\dfrac{10}{3}"
+            },
+            {
+              "explain": "Use \\(\\text{distance} = \\text{speed} \\times \\text{time}\\) for Julie's journey to form an equation in \\(x\\), then expand.",
+              "work": "x = \\dfrac{10}{3}\\left(\\dfrac{x}{3} - 5\\right) = \\dfrac{10x}{9} - \\dfrac{50}{3}"
+            },
+            {
+              "explain": "Multiply every term by \\(9\\) to clear denominators and solve for \\(x\\).",
+              "work": "9x = 10x - 150 \\implies x = 150"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -15217,6 +15522,49 @@
             {
               "explain": "Cancel \\((k - 2)\\), \\((k + 2)\\), and both \\((k - 3)\\) factors top and bottom, leaving \\(\\frac{1}{k}\\).",
               "work": "\\frac{1}{k}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t2-s1-3a",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{100a^2b^2}{5ba}\\).",
+          "options": [
+            "\\(20ab\\)",
+            "\\(20a^2b^2\\)",
+            "\\(95ab\\)",
+            "\\(20a^3b^3\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide the numerical coefficients \\(100 \\div 5\\), and subtract the indices of matching bases \\(a\\) and \\(b\\) (remember \\(ba = ab\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{100a^2b^2}{5ba}\\)",
+              "note": "Multiplication is commutative, so 5ba is the same as 5ab."
+            },
+            {
+              "text": "Simplify",
+              "note": "Cancel common factors in both the numbers and the algebraic pronumerals."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the denominator in alphabetical order using \\(ba = a^1 b^1\\).",
+              "work": "\\dfrac{100a^2b^2}{5a^1b^1}"
+            },
+            {
+              "explain": "Divide the numerical coefficients: \\(100 \\div 5 = 20\\).",
+              "work": "\\dfrac{100}{5} = 20"
+            },
+            {
+              "explain": "Apply the index division law \\(\\dfrac{x^m}{x^n} = x^{m-n}\\) to both \\(a\\) and \\(b\\).",
+              "work": "\\dfrac{a^2}{a^1} = a^{2-1} = a, \\quad \\dfrac{b^2}{b^1} = b^{2-1} = b"
+            },
+            {
+              "explain": "Combine the simplified coefficient and pronumerals.",
+              "work": "20ab"
             }
           ],
           "timeLimit": 60,
