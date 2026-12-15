@@ -2996,6 +2996,45 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 265 185\" width=\"65%\" height=\"auto\" style=\"max-width:345px;display:block;margin:0 auto;\"><text x=\"140\" y=\"14\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Cost of Parrot Bird Seed</text><line x1=\"56\" y1=\"142\" x2=\"216\" y2=\"142\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"56\" y1=\"142\" x2=\"56\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"78\" y1=\"142\" x2=\"78\" y2=\"146\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"78\" y=\"156\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">2</text><line x1=\"100\" y1=\"142\" x2=\"100\" y2=\"146\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"100\" y=\"156\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><line x1=\"122\" y1=\"142\" x2=\"122\" y2=\"146\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"122\" y=\"156\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6</text><line x1=\"144\" y1=\"142\" x2=\"144\" y2=\"146\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"144\" y=\"156\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><line x1=\"52\" y1=\"118\" x2=\"56\" y2=\"118\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"118\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">9</text><line x1=\"52\" y1=\"94\" x2=\"56\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"94\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">18</text><line x1=\"52\" y1=\"70\" x2=\"56\" y2=\"70\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"70\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">27</text><line x1=\"52\" y1=\"46\" x2=\"56\" y2=\"46\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"46\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">36</text><text x=\"138\" y=\"172\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Number of kilograms</text><text x=\"22\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Cost ($)</text><line x1=\"56\" y1=\"142\" x2=\"155\" y2=\"34\" stroke=\"#0284c7\" stroke-width=\"2.2\"/><circle cx=\"78\" cy=\"118\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"100\" cy=\"94\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"122\" cy=\"70\" r=\"3.5\" fill=\"#1e293b\"/></svg>"
           }
+        },
+        {
+          "id": "khs14-y8-t4b-q2-c",
+          "type": "mc",
+          "stem": "Bacon comes in three different sealed packs: (i) \\(250\\text{ g}\\) for \\(\\$3.40\\), (ii) \\(350\\text{ g}\\) for \\(\\$5.20\\), and (iii) \\(800\\text{ g}\\) for \\(\\$9.00\\). Which pack of bacon is the best buy?",
+          "options": [
+            "(i) \\(250\\text{ g}\\) for \\(\\$3.40\\) (\\(\\$1.36\\) per \\(100\\text{ g}\\))",
+            "(ii) \\(350\\text{ g}\\) for \\(\\$5.20\\) (\\(\\$1.49\\) per \\(100\\text{ g}\\))",
+            "All three packs have the same unit price",
+            "(iii) \\(800\\text{ g}\\) for \\(\\$9.00\\) (\\(\\$1.13\\) per \\(100\\text{ g}\\))"
+          ],
+          "answer": 3,
+          "hint": "Find the unit price per \\(100\\text{ g}\\) for each pack by dividing the price by the number of \\(100\\text{ g}\\) units (\\(2.5\\), \\(3.5\\), and \\(8\\)). The *lowest* unit price is the best buy.",
+          "keyPoints": [
+            {
+              "text": "best buy",
+              "note": "Compare cost per 100 g for each pack; choose the lowest cost per 100 g."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the price per \\(100\\text{ g}\\) for Pack (i) (\\(2.5\\) lots of \\(100\\text{ g}\\)).",
+              "work": "\\frac{3.40}{2.5} = 1.36"
+            },
+            {
+              "explain": "Find the price per \\(100\\text{ g}\\) for Pack (ii) (\\(3.5\\) lots of \\(100\\text{ g}\\)).",
+              "work": "\\frac{5.20}{3.5} \\approx 1.49"
+            },
+            {
+              "explain": "Find the price per \\(100\\text{ g}\\) for Pack (iii) (\\(8\\) lots of \\(100\\text{ g}\\)).",
+              "work": "\\frac{9.00}{8} = 1.125 \\approx 1.13"
+            },
+            {
+              "explain": "Compare: \\(\\$1.125 < \\$1.36 < \\$1.49\\) per \\(100\\text{ g}\\), so Pack (iii) (\\(800\\text{ g}\\) for \\(\\$9.00\\)) is the best buy.",
+              "work": "1.125 < 1.36 < 1.49"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7240,6 +7279,139 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q3-c",
+          "type": "mc",
+          "stem": "Luke is a pilot for Qantas. He flies from Sydney to Tokyo, a total of \\(7{,}790\\text{ km}\\), in \\(8\\) hours \\(30\\) minutes. What is the average speed of the flight to the nearest \\(\\text{km/h}\\)?",
+          "options": [
+            "\\(917\\text{ km/h}\\)",
+            "\\(916\\text{ km/h}\\)",
+            "\\(939\\text{ km/h}\\)",
+            "\\(974\\text{ km/h}\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert \\(8\\) hours \\(30\\) minutes to \\(8.5\\) hours (NOT \\(8.3\\)!), then divide \\(7{,}790\\) by \\(8.5\\).",
+          "keyPoints": [
+            {
+              "text": "7{,}790\\text{ km}",
+              "note": "Total distance = 7790 km."
+            },
+            {
+              "text": "8\\) hours \\(30\\) minutes",
+              "note": "30 minutes = 0.5 hours, so time = 8.5 hours."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(8\\) hours \\(30\\) minutes into decimal hours: \\(30\\text{ min} = \\frac{30}{60} = 0.5\\text{ h}\\).",
+              "work": "T = 8.5\\text{ hours}"
+            },
+            {
+              "explain": "Use the average speed formula \\(\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}\\).",
+              "work": "S = \\frac{7790}{8.5}"
+            },
+            {
+              "explain": "Evaluate the division.",
+              "work": "7790 \\div 8.5 \\approx 916.47\\text{ km/h}"
+            },
+            {
+              "explain": "Round to the nearest \\(\\text{km/h}\\): since \\(0.47 < 0.5\\), round down to \\(916\\text{ km/h}\\).",
+              "work": "916\\text{ km/h}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q3-d-i",
+          "type": "mc",
+          "stem": "The travel graph shows the distance from home travelled by Rowan and his family last Sunday. What do the horizontal line segments on the graph represent?",
+          "options": [
+            "The family is travelling at a constant speed along a flat road.",
+            "The family is driving back towards home.",
+            "The family has stopped (they are stationary and their distance from home is not changing).",
+            "The family is accelerating rapidly."
+          ],
+          "answer": 2,
+          "hint": "On a *distance-time* graph, if time passes while distance from home stays completely constant, the object is not moving.",
+          "keyPoints": [
+            {
+              "text": "horizontal line segments",
+              "note": "Time increases while distance stays unchanged -> stationary / stopped."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate the two horizontal segments on the graph (highlighted in red): \\(10\\text{am–}11\\text{am}\\) at \\(120\\text{ km}\\) and \\(1{:}30\\text{pm–}3{:}45\\text{pm}\\) at \\(180\\text{ km}\\).",
+              "work": "\\text{Horizontal segments}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 215\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><text x=\"170\" y=\"14\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Family Drive</text><line x1=\"56\" y1=\"174\" x2=\"293.6\" y2=\"174\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"56\" y1=\"174\" x2=\"56\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"159\" x2=\"56\" y2=\"159\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"159\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">20</text><line x1=\"52\" y1=\"129\" x2=\"56\" y2=\"129\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"129\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">60</text><line x1=\"52\" y1=\"99\" x2=\"56\" y2=\"99\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"99\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">100</text><line x1=\"52\" y1=\"69\" x2=\"56\" y2=\"69\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"69\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">140</text><line x1=\"52\" y1=\"39\" x2=\"56\" y2=\"39\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"39\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">180</text><text x=\"16\" y=\"106\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" transform=\"rotate(-90 16 106)\">Distance from home (km)</text><line x1=\"56\" y1=\"174\" x2=\"56\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"56\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8am</text><line x1=\"100\" y1=\"174\" x2=\"100\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"100\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">10am</text><line x1=\"144\" y1=\"174\" x2=\"144\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"144\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">12noon</text><line x1=\"188\" y1=\"174\" x2=\"188\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"188\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">2pm</text><line x1=\"232\" y1=\"174\" x2=\"232\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"232\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4pm</text><line x1=\"276\" y1=\"174\" x2=\"276\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"276\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6pm</text><text x=\"170\" y=\"204\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Time</text><polyline points=\"56.0,174.0 100.0,84.0 122.0,84.0 177.0,39.0 227.6,39.0 276.0,174.0\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2.1\"/><line x1=\"100\" y1=\"84\" x2=\"122\" y2=\"84\" stroke=\"#dc2626\" stroke-width=\"3.8\"/><line x1=\"177\" y1=\"39\" x2=\"227.6\" y2=\"39\" stroke=\"#dc2626\" stroke-width=\"3.8\"/><text x=\"201.2\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">Stationary (stopped)</text></svg>"
+              }
+            },
+            {
+              "explain": "Along each horizontal segment, time increases on the horizontal axis while distance from home stays fixed on the vertical axis.",
+              "work": "\\text{Change in distance} = 0"
+            },
+            {
+              "explain": "Zero change in distance over time means a speed of \\(0\\text{ km/h}\\).",
+              "work": "\\text{Speed} = 0\\text{ km/h}"
+            },
+            {
+              "explain": "Therefore, the horizontal lines represent periods when the family stopped / rested.",
+              "work": "\\text{Stationary (stopped)}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 215\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><text x=\"170\" y=\"14\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Family Drive</text><line x1=\"56\" y1=\"174\" x2=\"293.6\" y2=\"174\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"56\" y1=\"174\" x2=\"56\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"159\" x2=\"56\" y2=\"159\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"159\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">20</text><line x1=\"52\" y1=\"129\" x2=\"56\" y2=\"129\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"129\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">60</text><line x1=\"52\" y1=\"99\" x2=\"56\" y2=\"99\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"99\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">100</text><line x1=\"52\" y1=\"69\" x2=\"56\" y2=\"69\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"69\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">140</text><line x1=\"52\" y1=\"39\" x2=\"56\" y2=\"39\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"39\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">180</text><text x=\"16\" y=\"106\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" transform=\"rotate(-90 16 106)\">Distance from home (km)</text><line x1=\"56\" y1=\"174\" x2=\"56\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"56\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8am</text><line x1=\"100\" y1=\"174\" x2=\"100\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"100\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">10am</text><line x1=\"144\" y1=\"174\" x2=\"144\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"144\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">12noon</text><line x1=\"188\" y1=\"174\" x2=\"188\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"188\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">2pm</text><line x1=\"232\" y1=\"174\" x2=\"232\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"232\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4pm</text><line x1=\"276\" y1=\"174\" x2=\"276\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"276\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6pm</text><text x=\"170\" y=\"204\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Time</text><polyline points=\"56.0,174.0 100.0,84.0 122.0,84.0 177.0,39.0 227.6,39.0 276.0,174.0\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2.1\"/></svg>"
+          }
+        },
+        {
+          "id": "khs14-y8-t4b-q3-d-ii",
+          "type": "mc",
+          "stem": "Using the \"Family Drive\" travel graph shown, what is the total distance travelled by Rowan and his family?",
+          "options": [
+            "\\(180\\text{ km}\\)",
+            "\\(300\\text{ km}\\)",
+            "\\(0\\text{ km}\\)",
+            "\\(360\\text{ km}\\)"
+          ],
+          "answer": 3,
+          "hint": "Remember to include BOTH the outward journey (from \\(0\\text{ km}\\) to \\(180\\text{ km}\\)) AND the return journey home (from \\(180\\text{ km}\\) back to \\(0\\text{ km}\\))!",
+          "keyPoints": [
+            {
+              "text": "total distance travelled",
+              "note": "Outward 180 km + return 180 km = 360 km."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the furthest distance from home reached on the outward trip (highlighted in green): \\(180\\text{ km}\\).",
+              "work": "\\text{Outward} = 180\\text{ km}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 215\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><text x=\"170\" y=\"14\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Family Drive</text><line x1=\"56\" y1=\"174\" x2=\"293.6\" y2=\"174\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"56\" y1=\"174\" x2=\"56\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"159\" x2=\"56\" y2=\"159\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"159\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">20</text><line x1=\"52\" y1=\"129\" x2=\"56\" y2=\"129\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"129\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">60</text><line x1=\"52\" y1=\"99\" x2=\"56\" y2=\"99\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"99\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">100</text><line x1=\"52\" y1=\"69\" x2=\"56\" y2=\"69\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"69\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">140</text><line x1=\"52\" y1=\"39\" x2=\"56\" y2=\"39\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"39\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">180</text><text x=\"16\" y=\"106\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" transform=\"rotate(-90 16 106)\">Distance from home (km)</text><line x1=\"56\" y1=\"174\" x2=\"56\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"56\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8am</text><line x1=\"100\" y1=\"174\" x2=\"100\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"100\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">10am</text><line x1=\"144\" y1=\"174\" x2=\"144\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"144\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">12noon</text><line x1=\"188\" y1=\"174\" x2=\"188\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"188\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">2pm</text><line x1=\"232\" y1=\"174\" x2=\"232\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"232\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4pm</text><line x1=\"276\" y1=\"174\" x2=\"276\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"276\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6pm</text><text x=\"170\" y=\"204\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Time</text><polyline points=\"56.0,174.0 100.0,84.0 122.0,84.0 177.0,39.0 227.6,39.0 276.0,174.0\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2.1\"/><polyline points=\"56,174 100,84 122,84 177,39\" fill=\"none\" stroke=\"#15803d\" stroke-width=\"3\"/><line x1=\"227.6\" y1=\"39\" x2=\"276\" y2=\"174\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"126.4\" y=\"65.25\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">Out: 180 km</text><text x=\"243\" y=\"102.75\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"end\" dominant-baseline=\"middle\">Back: 180 km</text></svg>"
+              }
+            },
+            {
+              "explain": "Read the return journey from \\(180\\text{ km}\\) back to \\(0\\text{ km}\\) at \\(6\\text{pm}\\) (highlighted in red): another \\(180\\text{ km}\\).",
+              "work": "\\text{Return} = 180\\text{ km}"
+            },
+            {
+              "explain": "Add the outward and return distances together.",
+              "work": "180 + 180 = 360\\text{ km}"
+            },
+            {
+              "explain": "The total distance travelled by the family is \\(360\\text{ km}\\).",
+              "work": "360\\text{ km}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 215\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><text x=\"170\" y=\"14\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Family Drive</text><line x1=\"56\" y1=\"174\" x2=\"293.6\" y2=\"174\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"56\" y1=\"174\" x2=\"56\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"159\" x2=\"56\" y2=\"159\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"159\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">20</text><line x1=\"52\" y1=\"129\" x2=\"56\" y2=\"129\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"129\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">60</text><line x1=\"52\" y1=\"99\" x2=\"56\" y2=\"99\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"99\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">100</text><line x1=\"52\" y1=\"69\" x2=\"56\" y2=\"69\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"69\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">140</text><line x1=\"52\" y1=\"39\" x2=\"56\" y2=\"39\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"39\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">180</text><text x=\"16\" y=\"106\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" transform=\"rotate(-90 16 106)\">Distance from home (km)</text><line x1=\"56\" y1=\"174\" x2=\"56\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"56\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8am</text><line x1=\"100\" y1=\"174\" x2=\"100\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"100\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">10am</text><line x1=\"144\" y1=\"174\" x2=\"144\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"144\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">12noon</text><line x1=\"188\" y1=\"174\" x2=\"188\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"188\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">2pm</text><line x1=\"232\" y1=\"174\" x2=\"232\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"232\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4pm</text><line x1=\"276\" y1=\"174\" x2=\"276\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"276\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6pm</text><text x=\"170\" y=\"204\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Time</text><polyline points=\"56.0,174.0 100.0,84.0 122.0,84.0 177.0,39.0 227.6,39.0 276.0,174.0\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2.1\"/></svg>"
+          }
         }
       ]
     },
@@ -11915,6 +12087,88 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q3-a-i",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(30 : 130\\).",
+          "options": [
+            "\\(1 : 4\\)",
+            "\\(6 : 26\\)",
+            "\\(3 : 13\\)",
+            "\\(13 : 3\\)"
+          ],
+          "answer": 2,
+          "hint": "Divide both terms by \\(10\\) to remove the trailing zeros.",
+          "keyPoints": [
+            {
+              "text": "30 : 130",
+              "note": "HCF(30, 130) = 10."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(30\\) and \\(130\\), which is \\(10\\).",
+              "work": "\\text{HCF}(30, 130) = 10"
+            },
+            {
+              "explain": "Divide both terms by \\(10\\).",
+              "work": "(30 \\div 10) : (130 \\div 10) = 3 : 13"
+            },
+            {
+              "explain": "Check that \\(3\\) and \\(13\\) are both prime, so they share no common factor greater than \\(1\\).",
+              "work": "3 : 13"
+            },
+            {
+              "explain": "The simplest form is \\(3 : 13\\).",
+              "work": "3 : 13"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q3-a-ii",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(3\\text{ kg} : 750\\text{ g}\\).",
+          "options": [
+            "\\(1 : 250\\)",
+            "\\(3 : 75\\)",
+            "\\(1 : 4\\)",
+            "\\(4 : 1\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert \\(3\\text{ kg}\\) to \\(3{,}000\\text{ g}\\), then divide both terms by \\(750\\).",
+          "keyPoints": [
+            {
+              "text": "3\\text{ kg}",
+              "note": "Convert kg to g: 3 x 1000 = 3000 g."
+            },
+            {
+              "text": "750\\text{ g}",
+              "note": "3000 / 750 = 4, giving 4 : 1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(3\\text{ kg}\\) into grams using \\(1\\text{ kg} = 1{,}000\\text{ g}\\).",
+              "work": "3\\text{ kg} = 3000\\text{ g}"
+            },
+            {
+              "explain": "Write both quantities in grams and drop the identical units.",
+              "work": "3000 : 750"
+            },
+            {
+              "explain": "Divide both terms by \\(750\\) (noting \\(750 \\times 4 = 3{,}000\\)).",
+              "work": "(3000 \\div 750) : (750 \\div 750) = 4 : 1"
+            },
+            {
+              "explain": "The simplest ratio is \\(4 : 1\\).",
+              "work": "4 : 1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -16258,6 +16512,49 @@
             {
               "explain": "Convert \\(\\frac{175}{3}\\) to a mixed numeral: \\(175 = 3 \\times 58 + 1\\), giving \\(58\\frac{1}{3}\\% \\approx 58.3\\%\\).",
               "work": "58\\frac{1}{3}\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q3-b",
+          "type": "mc",
+          "stem": "Nina, Sean and Anna share a lottery prize of \\(\\$15{,}600\\) in the ratio \\(3 : 4 : 5\\). How much will each person receive?",
+          "options": [
+            "Nina \\(\\$3{,}900\\), Sean \\(\\$5{,}200\\), Anna \\(\\$6{,}500\\)",
+            "Nina \\(\\$3{,}600\\), Sean \\(\\$5{,}200\\), Anna \\(\\$6{,}800\\)",
+            "Nina \\(\\$4{,}000\\), Sean \\(\\$5{,}200\\), Anna \\(\\$6{,}400\\)",
+            "Nina \\(\\$3{,}900\\), Sean \\(\\$4{,}800\\), Anna \\(\\$6{,}900\\)"
+          ],
+          "answer": 0,
+          "hint": "Add the parts (\\(3 + 4 + 5 = 12\\)), divide \\(\\$15{,}600\\) by \\(12\\) to find \\(1\\) part (\\(\\$1{,}300\\)), then multiply by \\(3, 4,\\) and \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$15{,}600\\)",
+              "note": "Total prize money shared across 12 parts."
+            },
+            {
+              "text": "3 : 4 : 5",
+              "note": "Total parts = 3 + 4 + 5 = 12; 1 part = 1300."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the ratio terms to find the total number of equal parts.",
+              "work": "3 + 4 + 5 = 12"
+            },
+            {
+              "explain": "Divide \\(\\$15{,}600\\) by \\(12\\) to find the value of \\(1\\) part.",
+              "work": "15600 \\div 12 = 1300"
+            },
+            {
+              "explain": "Multiply \\(\\$1{,}300\\) by each person's share (\\(3, 4,\\) and \\(5\\)).",
+              "work": "3 \\times 1300 = 3900, \\quad 4 \\times 1300 = 5200, \\quad 5 \\times 1300 = 6500"
+            },
+            {
+              "explain": "Check: \\(3{,}900 + 5{,}200 + 6{,}500 = 15{,}600\\).",
+              "work": "3900 + 5200 + 6500 = 15600"
             }
           ],
           "timeLimit": 60,

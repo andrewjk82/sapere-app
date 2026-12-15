@@ -3277,6 +3277,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q4-b-iv",
+          "type": "mc",
+          "stem": "Simplify \\(5g \\times 6h\\).",
+          "options": [
+            "\\(30gh\\)",
+            "\\(11gh\\)",
+            "\\(30g + h\\)",
+            "\\(30g^2h^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the numerical coefficients (\\(5 \\times 6\\)) and write the variables together in alphabetical order.",
+          "keyPoints": [
+            {
+              "text": "5g \\times 6h",
+              "note": "Multiply numbers (5 x 6 = 30) and join variables (gh)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Separate the numerical coefficients and the pronumerals.",
+              "work": "(5 \\times 6) \\times (g \\times h)"
+            },
+            {
+              "explain": "Multiply the numbers: \\(5 \\times 6 = 30\\).",
+              "work": "30 \\times gh"
+            },
+            {
+              "explain": "Omit the multiplication sign between coefficient and variables.",
+              "work": "30gh"
+            },
+            {
+              "explain": "The simplified product is \\(30gh\\).",
+              "work": "30gh"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -10254,6 +10293,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q7-i",
+          "type": "mc",
+          "stem": "Solve the equation \\(p - 14 = 21\\).",
+          "options": [
+            "\\(p = 35\\)",
+            "\\(p = 7\\)",
+            "\\(p = -7\\)",
+            "\\(p = -35\\)"
+          ],
+          "answer": 0,
+          "hint": "Add \\(14\\) to both sides to isolate \\(p\\).",
+          "keyPoints": [
+            {
+              "text": "p - 14 = 21",
+              "note": "Add 14 to both sides."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the equation.",
+              "work": "p - 14 = 21"
+            },
+            {
+              "explain": "Add \\(14\\) to both sides to undo subtracting \\(14\\).",
+              "work": "p = 21 + 14"
+            },
+            {
+              "explain": "Evaluate the sum.",
+              "work": "p = 35"
+            },
+            {
+              "explain": "Check: \\(35 - 14 = 21\\).",
+              "work": "p = 35"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q7-ii",
+          "type": "mc",
+          "stem": "Solve the equation \\(2x + 7 = 29\\).",
+          "options": [
+            "\\(x = 18\\)",
+            "\\(x = 11\\)",
+            "\\(x = 22\\)",
+            "\\(x = 12\\)"
+          ],
+          "answer": 1,
+          "hint": "Subtract \\(7\\) from both sides first, then divide both sides by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "2x + 7 = 29",
+              "note": "Undo +7 (giving 2x = 22), then divide by 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(7\\) from both sides.",
+              "work": "2x = 29 - 7 = 22"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\).",
+              "work": "x = \\frac{22}{2}"
+            },
+            {
+              "explain": "Evaluate the quotient.",
+              "work": "x = 11"
+            },
+            {
+              "explain": "Check: \\(2(11) + 7 = 22 + 7 = 29\\).",
+              "work": "x = 11"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q7-iv",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\frac{7c - 3}{6} = 3\\).",
+          "options": [
+            "\\(c = 2\\)",
+            "\\(c = \\frac{15}{7}\\)",
+            "\\(c = 6\\)",
+            "\\(c = 3\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply both sides by \\(6\\) first to clear the denominator (\\(7c - 3 = 18\\)), then add \\(3\\) and divide by \\(7\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{7c - 3}{6} = 3",
+              "note": "Multiply by 6 first: 7c - 3 = 18 -> 7c = 21 -> c = 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides by \\(6\\) to eliminate the denominator.",
+              "work": "7c - 3 = 3 \\times 6 = 18"
+            },
+            {
+              "explain": "Add \\(3\\) to both sides.",
+              "work": "7c = 18 + 3 = 21"
+            },
+            {
+              "explain": "Divide both sides by \\(7\\).",
+              "work": "c = \\frac{21}{7} = 3"
+            },
+            {
+              "explain": "Check: \\(\\frac{7(3) - 3}{6} = \\frac{18}{6} = 3\\).",
+              "work": "c = 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -12966,6 +13122,84 @@
             {
               "explain": "Divide both sides by \\(3\\) to find \\(h\\). Check: \\(3(4-6) = -6\\) and \\(6(5-6) = -6\\).",
               "work": "h = \\frac{18}{3} = 6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q7-iii",
+          "type": "mc",
+          "stem": "Solve the equation \\(5y - 9 = 2y + 54\\).",
+          "options": [
+            "\\(y = 15\\)",
+            "\\(y = 9\\)",
+            "\\(y = 21\\)",
+            "\\(y = 63\\)"
+          ],
+          "answer": 2,
+          "hint": "Subtract \\(2y\\) from both sides to get \\(3y - 9 = 54\\), then add \\(9\\) and divide by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "5y - 9 = 2y + 54",
+              "note": "Collect y terms on the left (3y) and constants on the right (63)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(2y\\) from both sides to collect the \\(y\\) terms on the left.",
+              "work": "5y - 2y - 9 = 54 \\implies 3y - 9 = 54"
+            },
+            {
+              "explain": "Add \\(9\\) to both sides.",
+              "work": "3y = 54 + 9 = 63"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\).",
+              "work": "y = \\frac{63}{3} = 21"
+            },
+            {
+              "explain": "Check: \\(5(21) - 9 = 96\\) and \\(2(21) + 54 = 96\\).",
+              "work": "y = 21"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q7-v",
+          "type": "mc",
+          "stem": "Solve the equation \\(6(2 - 4w) = 96\\).",
+          "options": [
+            "\\(w = -3.5\\)",
+            "\\(w = 3.5\\)",
+            "\\(w = -4.5\\)",
+            "\\(w = 4\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide both sides by \\(6\\) first to simplify to \\(2 - 4w = 16\\), then subtract \\(2\\) and divide by \\(-4\\).",
+          "keyPoints": [
+            {
+              "text": "6(2 - 4w) = 96",
+              "note": "Divide by 6 first: 2 - 4w = 16 -> -4w = 14 -> w = -3.5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide both sides by \\(6\\) to remove the factor outside the brackets.",
+              "work": "2 - 4w = \\frac{96}{6} = 16"
+            },
+            {
+              "explain": "Subtract \\(2\\) from both sides.",
+              "work": "-4w = 16 - 2 = 14"
+            },
+            {
+              "explain": "Divide both sides by \\(-4\\).",
+              "work": "w = \\frac{14}{-4} = -\\frac{7}{2} = -3.5"
+            },
+            {
+              "explain": "Check: \\(6(2 - 4(-3.5)) = 6(2 + 14) = 6(16) = 96\\).",
+              "work": "w = -3.5"
             }
           ],
           "timeLimit": 60,

@@ -8116,6 +8116,283 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q4-a",
+          "type": "mc",
+          "stem": "Write \\(p \\times p \\times p \\times p\\) in index form.",
+          "options": [
+            "\\(p^4\\)",
+            "\\(4p\\)",
+            "\\(p + 4\\)",
+            "\\(4^p\\)"
+          ],
+          "answer": 0,
+          "hint": "The base \\(p\\) is multiplied by itself \\(4\\) times, so the index is \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "p \\times p \\times p \\times p",
+              "note": "Repeated multiplication 4 times = p^4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the repeated base: \\(p\\).",
+              "work": "\\text{Base} = p"
+            },
+            {
+              "explain": "Count the number of factors of \\(p\\): \\(4\\).",
+              "work": "\\text{Index} = 4"
+            },
+            {
+              "explain": "Write in index form.",
+              "work": "p \\times p \\times p \\times p = p^4"
+            },
+            {
+              "explain": "Therefore, the index form is \\(p^4\\).",
+              "work": "p^4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q4-b-v",
+          "type": "mc",
+          "stem": "Simplify \\(c^5 \\times c^3\\).",
+          "options": [
+            "\\(c^{15}\\)",
+            "\\(c^8\\)",
+            "\\(2c^8\\)",
+            "\\(c^2\\)"
+          ],
+          "answer": 1,
+          "hint": "When multiplying powers with the same base, add the indices: \\(5 + 3 = 8\\).",
+          "keyPoints": [
+            {
+              "text": "c^5 \\times c^3",
+              "note": "Same base c: add indices 5 + 3 = 8."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the multiplication index law \\(a^m \\times a^n = a^{m + n}\\).",
+              "work": "c^{5 + 3}"
+            },
+            {
+              "explain": "Add the exponents: \\(5 + 3 = 8\\).",
+              "work": "c^8"
+            },
+            {
+              "explain": "Confirm you added rather than multiplied the indices.",
+              "work": "c^8"
+            },
+            {
+              "explain": "Therefore, \\(c^5 \\times c^3 = c^8\\).",
+              "work": "c^8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q4-b-vi",
+          "type": "mc",
+          "stem": "Simplify \\(y^{24} \\div y^{12}\\).",
+          "options": [
+            "\\(y^2\\)",
+            "\\(y^{36}\\)",
+            "\\(y^{12}\\)",
+            "\\(12y\\)"
+          ],
+          "answer": 2,
+          "hint": "When dividing powers with the same base, *subtract* the indices (\\(24 - 12 = 12\\)) — do NOT divide \\(24\\) by \\(12\\)!",
+          "keyPoints": [
+            {
+              "text": "y^{24} \\div y^{12}",
+              "note": "Subtract indices: 24 - 12 = 12 (not 24 / 12 = 2)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the division index law \\(a^m \\div a^n = a^{m - n}\\).",
+              "work": "y^{24 - 12}"
+            },
+            {
+              "explain": "Subtract the indices: \\(24 - 12 = 12\\).",
+              "work": "y^{12}"
+            },
+            {
+              "explain": "Check by multiplying back: \\(y^{12} \\times y^{12} = y^{12 + 12} = y^{24}\\).",
+              "work": "y^{12}"
+            },
+            {
+              "explain": "Therefore, \\(y^{24} \\div y^{12} = y^{12}\\).",
+              "work": "y^{12}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q4-b-vii",
+          "type": "mc",
+          "stem": "Simplify \\(24h^8 \\div 6h^6 \\times 4h^2\\).",
+          "options": [
+            "\\(h^4\\)",
+            "\\(16h^0\\)",
+            "\\(16h^{16}\\)",
+            "\\(16h^4\\)"
+          ],
+          "answer": 3,
+          "hint": "Work from left to right: first compute \\(24h^8 \\div 6h^6 = 4h^2\\), then multiply by \\(4h^2\\).",
+          "keyPoints": [
+            {
+              "text": "24h^8 \\div 6h^6 \\times 4h^2",
+              "note": "Order of operations: divide left to right first, then multiply."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Perform division and multiplication from left to right. First divide \\(24h^8\\) by \\(6h^6\\).",
+              "work": "(24 \\div 6)h^{8 - 6} = 4h^2"
+            },
+            {
+              "explain": "Now multiply \\(4h^2\\) by \\(4h^2\\).",
+              "work": "4h^2 \\times 4h^2"
+            },
+            {
+              "explain": "Multiply the coefficients (\\(4 \\times 4 = 16\\)) and add the indices (\\(2 + 2 = 4\\)).",
+              "work": "16h^{2 + 2} = 16h^4"
+            },
+            {
+              "explain": "The simplified result is \\(16h^4\\).",
+              "work": "16h^4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q4-b-viii",
+          "type": "mc",
+          "stem": "Simplify \\((-2m)^2 \\times (-5m)\\).",
+          "options": [
+            "\\(-20m^3\\)",
+            "\\(20m^3\\)",
+            "\\(10m^3\\)",
+            "\\(-20m^2\\)"
+          ],
+          "answer": 0,
+          "hint": "First square the bracket: \\((-2m)^2 = (-2)^2 m^2 = +4m^2\\). Then multiply \\(4m^2 \\times (-5m)\\).",
+          "keyPoints": [
+            {
+              "text": "(-2m)^2",
+              "note": "Squaring a negative gives a positive: (-2)^2 m^2 = 4m^2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the squared bracket first: \\((-2)^2 = +4\\) and \\(m^2 = m^2\\).",
+              "work": "(-2m)^2 = 4m^2"
+            },
+            {
+              "explain": "Substitute \\(4m^2\\) back into the product.",
+              "work": "4m^2 \\times (-5m)"
+            },
+            {
+              "explain": "Multiply the coefficients (\\(4 \\times (-5) = -20\\)) and add the indices (\\(m^2 \\times m^1 = m^3\\)).",
+              "work": "-20m^{2 + 1} = -20m^3"
+            },
+            {
+              "explain": "The simplified expression is \\(-20m^3\\).",
+              "work": "-20m^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q8-i",
+          "type": "mc",
+          "stem": "A horse has \\(4\\) shoes with \\(6\\) nails in each shoe. Andy gets the horse for free if he pays for the nails: \\(1\\) cent for the first nail, \\(2\\) cents for the second, \\(4\\) cents for the third, doubling for each nail until the last nail. How much will the last nail cost?",
+          "options": [
+            "\\(\\$167{,}772.16\\)",
+            "\\(\\$83{,}886.08\\)",
+            "\\(\\$41{,}943.04\\)",
+            "\\(\\$24.00\\)"
+          ],
+          "answer": 1,
+          "hint": "There are \\(4 \\times 6 = 24\\) nails in total. The \\(n\\)th nail costs \\(2^{n - 1}\\) cents, so the \\(24\\)th nail costs \\(2^{23}\\) cents. Divide by \\(100\\) to convert cents to dollars.",
+          "keyPoints": [
+            {
+              "text": "4\\) shoes with \\(6\\) nails in each shoe",
+              "note": "Total nails = 4 x 6 = 24."
+            },
+            {
+              "text": "1\\) cent for the first nail, \\(2\\) cents for the second, \\(4\\) cents for the third",
+              "note": "Pattern is 2^(n-1) cents for the nth nail."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of nails in the \\(4\\) shoes.",
+              "work": "4 \\times 6 = 24\\text{ nails}"
+            },
+            {
+              "explain": "Spot the power-of-\\(2\\) pattern: nail \\(1\\) is \\(2^0 = 1\\) cent, nail \\(2\\) is \\(2^1 = 2\\) cents, nail \\(3\\) is \\(2^2 = 4\\) cents, so nail \\(24\\) is \\(2^{23}\\) cents.",
+              "work": "\\text{Nail } 24 = 2^{23}\\text{ cents}"
+            },
+            {
+              "explain": "Evaluate \\(2^{23}\\) cents.",
+              "work": "2^{23} = 8388608\\text{ cents}"
+            },
+            {
+              "explain": "Divide by \\(100\\) to convert cents to dollars: \\(\\$83{,}886.08\\).",
+              "work": "83886.08"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q8-ii",
+          "type": "mc",
+          "stem": "In the same horseshoe-nail deal (\\(24\\) nails costing \\(1\\text{c}, 2\\text{c}, 4\\text{c}, \\dots, 2^{23}\\text{c}\\)), how much in total will Andy pay for all \\(24\\) nails?",
+          "options": [
+            "\\(\\$83{,}886.08\\)",
+            "\\(\\$167{,}772.16\\)",
+            "\\(\\$167{,}772.15\\)",
+            "\\(\\$335{,}544.31\\)"
+          ],
+          "answer": 2,
+          "hint": "Notice the pattern of sums of powers of \\(2\\): \\(1 + 2 = 4 - 1\\), \\(1 + 2 + 4 = 8 - 1\\), so \\(1 + 2 + 4 + \\dots + 2^{23} = 2^{24} - 1\\) cents!",
+          "keyPoints": [
+            {
+              "text": "total will Andy pay for all \\(24\\) nails",
+              "note": "Sum 2^0 + 2^1 + ... + 2^23 = 2^24 - 1 cents."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Observe the pattern for sums of powers of \\(2\\): \\(1 = 2^1 - 1\\), \\(1 + 2 = 2^2 - 1\\), \\(1 + 2 + 4 = 2^3 - 1\\).",
+              "work": "1 + 2 + 4 + \\dots + 2^{n - 1} = 2^n - 1"
+            },
+            {
+              "explain": "Substitute \\(n = 24\\) nails to find the total cost in cents.",
+              "work": "\\text{Total} = 2^{24} - 1\\text{ cents}"
+            },
+            {
+              "explain": "Evaluate \\(2^{24} = 16{,}777{,}216\\), then subtract \\(1\\).",
+              "work": "16777216 - 1 = 16777215\\text{ cents}"
+            },
+            {
+              "explain": "Divide by \\(100\\) to convert cents to dollars: \\(\\$167{,}772.15\\).",
+              "work": "167772.15"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

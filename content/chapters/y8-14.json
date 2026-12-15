@@ -1182,6 +1182,63 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 195\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\"><path d=\"M 42 110 A 56 56 0 0 0 142 128 Z\" fill=\"#16a34a\" fill-opacity=\"0.78\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"96\" cy=\"96\" r=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 43 78 A 56 56 0 0 1 62 52\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"5\"/><line x1=\"40\" y1=\"96\" x2=\"152\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"96\" y1=\"96\" x2=\"124\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"96\" cy=\"96\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"30\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">A</text><line x1=\"42\" y1=\"48\" x2=\"51\" y2=\"64\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"126\" y=\"26\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">B</text><line x1=\"126\" y1=\"34\" x2=\"114\" y2=\"66\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"166\" y=\"78\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">C</text><line x1=\"158\" y1=\"84\" x2=\"132\" y2=\"96\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"52\" y=\"174\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">D</text><line x1=\"66\" y1=\"166\" x2=\"82\" y2=\"132\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"146\" y=\"174\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">E</text><line x1=\"138\" y1=\"166\" x2=\"120\" y2=\"124\" stroke=\"#64748b\" stroke-width=\"1\"/><path d=\"M 258 96 L 258 40 A 56 56 0 0 1 314 96 Z\" fill=\"#16a34a\" fill-opacity=\"0.78\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"258\" cy=\"96\" r=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"3.2\"/><circle cx=\"258\" cy=\"96\" r=\"4\" fill=\"#1e293b\"/><line x1=\"284\" y1=\"158\" x2=\"332\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><text x=\"212\" y=\"24\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">F</text><line x1=\"220\" y1=\"32\" x2=\"256\" y2=\"93\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"332\" y=\"42\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">G</text><line x1=\"316\" y1=\"48\" x2=\"286\" y2=\"72\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"218\" y=\"178\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">H</text><line x1=\"232\" y1=\"170\" x2=\"244\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"328\" y=\"174\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">I</text><line x1=\"318\" y1=\"166\" x2=\"304\" y2=\"136\" stroke=\"#64748b\" stroke-width=\"1\"/></svg>"
           }
+        },
+        {
+          "id": "khs14-y8-t4b-q5-a",
+          "type": "mc",
+          "stem": "In the circle diagram shown (centre \\(O\\)), which option correctly names: (i) the interval \\(GI\\), (ii) the bold curved line \\(DEF\\), (iii) the interval \\(OB\\), and (iv) the interval \\(BC\\)?",
+          "options": [
+            "(i) Chord, (ii) Arc, (iii) Radius, (iv) Tangent",
+            "(i) Tangent, (ii) Arc, (iii) Radius, (iv) Chord",
+            "(i) Tangent, (ii) Sector, (iii) Diameter, (iv) Chord",
+            "(i) Tangent, (ii) Circumference, (iii) Radius, (iv) Diameter"
+          ],
+          "answer": 1,
+          "hint": "\\(GI\\) touches the circle externally at one point \\(H\\) (tangent); \\(DEF\\) is part of the edge (arc); \\(OB\\) goes from centre to edge (radius); \\(BC\\) joins two points on the edge without passing through \\(O\\) (chord).",
+          "keyPoints": [
+            {
+              "text": "interval \\(GI\\)",
+              "note": "Touches the circle at one point H -> Tangent."
+            },
+            {
+              "text": "curved line \\(DEF\\)",
+              "note": "Part of the circumference -> Arc."
+            },
+            {
+              "text": "interval \\(OB\\)",
+              "note": "Centre O to edge B -> Radius."
+            },
+            {
+              "text": "interval \\(BC\\)",
+              "note": "Joins two points on the circle -> Chord."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify (i) \\(GI\\) (highlighted in gold): it touches the outside of the circle at exactly one point \\(H\\), so it is a tangent.",
+              "work": "GI = \\text{Tangent}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><circle cx=\"132\" cy=\"96\" r=\"68\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.6\"/><path d=\"M 64.0 96.0 A 68 68 0 0 1 132.0 28.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"4.5\"/><line x1=\"132\" y1=\"96\" x2=\"196.7\" y2=\"117.0\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"196.7\" y1=\"117.0\" x2=\"175.7\" y2=\"43.9\" stroke=\"#15803d\" stroke-width=\"2.4\"/><line x1=\"54.3\" y1=\"175.6\" x2=\"228.6\" y2=\"151.1\" stroke=\"#d97706\" stroke-width=\"2.4\"/><circle cx=\"132.0\" cy=\"96.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"120\" y=\"96\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">O</text><circle cx=\"132.0\" cy=\"28.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"120\" y=\"18\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">D</text><circle cx=\"83.9\" cy=\"47.9\" r=\"3\" fill=\"#1e293b\"/><text x=\"71.91673887931475\" y=\"39.91673887931477\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">E</text><circle cx=\"64.0\" cy=\"96.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"50\" y=\"96.00000000000001\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">F</text><circle cx=\"175.7\" cy=\"43.9\" r=\"3\" fill=\"#1e293b\"/><text x=\"185.70955745868469\" y=\"35.90897786790949\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">C</text><circle cx=\"196.7\" cy=\"117.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"208.67184310807045\" y=\"121.01315561749642\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">B</text><circle cx=\"141.5\" cy=\"163.3\" r=\"3\" fill=\"#1e293b\"/><text x=\"145.46377086528446\" y=\"177.33822867442677\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">H</text><circle cx=\"54.3\" cy=\"175.6\" r=\"3\" fill=\"#1e293b\"/><text x=\"54.320180816026266\" y=\"187.58546155891253\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">G</text><circle cx=\"228.6\" cy=\"151.1\" r=\"3\" fill=\"#1e293b\"/><text x=\"238.60736091454265\" y=\"151.09099578994102\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">I</text><text x=\"56\" y=\"36\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">Arc</text><text x=\"162\" y=\"118\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"middle\">Radius</text><text x=\"218\" y=\"72\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">Chord</text><text x=\"212\" y=\"174\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#d97706\" text-anchor=\"middle\" dominant-baseline=\"middle\">Tangent</text></svg>"
+              }
+            },
+            {
+              "explain": "Identify (ii) \\(DEF\\) (highlighted in red): it is a curved portion of the circle's boundary, so it is an arc.",
+              "work": "DEF = \\text{Arc}"
+            },
+            {
+              "explain": "Identify (iii) \\(OB\\) (highlighted in blue): it connects the centre \\(O\\) to point \\(B\\) on the circumference, so it is a radius.",
+              "work": "OB = \\text{Radius}"
+            },
+            {
+              "explain": "Identify (iv) \\(BC\\) (highlighted in green): it joins two points on the circumference without passing through \\(O\\), so it is a chord.",
+              "work": "BC = \\text{Chord}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><circle cx=\"132\" cy=\"96\" r=\"68\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.6\"/><path d=\"M 64.0 96.0 A 68 68 0 0 1 132.0 28.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"4.5\"/><line x1=\"132\" y1=\"96\" x2=\"196.7\" y2=\"117.0\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"196.7\" y1=\"117.0\" x2=\"175.7\" y2=\"43.9\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"54.3\" y1=\"175.6\" x2=\"228.6\" y2=\"151.1\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><circle cx=\"132.0\" cy=\"96.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"120\" y=\"96\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">O</text><circle cx=\"132.0\" cy=\"28.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"120\" y=\"18\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">D</text><circle cx=\"83.9\" cy=\"47.9\" r=\"3\" fill=\"#1e293b\"/><text x=\"71.91673887931475\" y=\"39.91673887931477\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">E</text><circle cx=\"64.0\" cy=\"96.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"50\" y=\"96.00000000000001\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">F</text><circle cx=\"175.7\" cy=\"43.9\" r=\"3\" fill=\"#1e293b\"/><text x=\"185.70955745868469\" y=\"35.90897786790949\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">C</text><circle cx=\"196.7\" cy=\"117.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"208.67184310807045\" y=\"121.01315561749642\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">B</text><circle cx=\"141.5\" cy=\"163.3\" r=\"3\" fill=\"#1e293b\"/><text x=\"145.46377086528446\" y=\"177.33822867442677\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">H</text><circle cx=\"54.3\" cy=\"175.6\" r=\"3\" fill=\"#1e293b\"/><text x=\"54.320180816026266\" y=\"187.58546155891253\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">G</text><circle cx=\"228.6\" cy=\"151.1\" r=\"3\" fill=\"#1e293b\"/><text x=\"238.60736091454265\" y=\"151.09099578994102\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">I</text></svg>"
+          }
         }
       ]
     },
@@ -2768,6 +2825,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q5-b",
+          "type": "mc",
+          "stem": "Calculate the circumference of the circle shown (radius \\(7.5\\text{ cm}\\)), correct to \\(1\\) decimal place.",
+          "options": [
+            "\\(23.6\\text{ cm}\\)",
+            "\\(176.7\\text{ cm}\\)",
+            "\\(47.1\\text{ cm}\\)",
+            "\\(47.2\\text{ cm}\\)"
+          ],
+          "answer": 2,
+          "hint": "Use \\(C = 2\\pi r\\) with \\(r = 7.5\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "radius \\(7.5\\text{ cm}\\)",
+              "note": "C = 2 x pi x 7.5 = 15 pi."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the radius (highlighted in blue): \\(r = 7.5\\text{ cm}\\).",
+              "work": "r = 7.5\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 150\" width=\"65%\" height=\"auto\" style=\"max-width:247px;display:block;margin:0 auto;\"><circle cx=\"95\" cy=\"75\" r=\"54\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><circle cx=\"95\" cy=\"75\" r=\"3\" fill=\"#1e293b\"/><line x1=\"95\" y1=\"75\" x2=\"149\" y2=\"75\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"122\" y=\"63\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"middle\">7.5 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the circumference formula \\(C = 2\\pi r\\).",
+              "work": "C = 2 \\times \\pi \\times 7.5 = 15\\pi"
+            },
+            {
+              "explain": "Evaluate \\(15\\pi \\approx 47.1239\\text{ cm}\\).",
+              "work": "C \\approx 47.1239\\text{ cm}"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place: \\(47.1\\text{ cm}\\).",
+              "work": "47.1\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 150\" width=\"65%\" height=\"auto\" style=\"max-width:247px;display:block;margin:0 auto;\"><circle cx=\"95\" cy=\"75\" r=\"54\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"95\" cy=\"75\" r=\"3\" fill=\"#1e293b\"/><line x1=\"95\" y1=\"75\" x2=\"149\" y2=\"75\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"122\" y=\"63\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7.5 cm</text></svg>"
+          }
         }
       ]
     },
@@ -6430,6 +6532,141 @@
           "xp": 1,
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 180\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><circle cx=\"110\" cy=\"90\" r=\"72\" fill=\"#3b82f6\" stroke=\"#1e40af\" stroke-width=\"2\"/><circle cx=\"70.7\" cy=\"90\" r=\"32.7\" fill=\"#ffffff\" stroke=\"#1e40af\" stroke-width=\"1.6\"/><circle cx=\"142.7\" cy=\"90\" r=\"39.3\" fill=\"#ffffff\" stroke=\"#1e40af\" stroke-width=\"1.6\"/><line x1=\"38\" y1=\"90\" x2=\"182\" y2=\"90\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"70.72727272727272\" y=\"80\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">10 cm</text><text x=\"142.72727272727275\" y=\"80\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">12 cm</text></svg>"
+          }
+        },
+        {
+          "id": "khs14-y8-t4b-q5-c-i",
+          "type": "mc",
+          "stem": "A field consists of a \\(24\\text{ m} \\times 18\\text{ m}\\) rectangle with a larger semicircle on its \\(24\\text{ m}\\) side and a smaller semicircle on its \\(18\\text{ m}\\) side. Calculate the area of the larger semicircle, correct to \\(1\\) decimal place.",
+          "options": [
+            "\\(452.4\\text{ m}^2\\)",
+            "\\(127.2\\text{ m}^2\\)",
+            "\\(904.8\\text{ m}^2\\)",
+            "\\(226.2\\text{ m}^2\\)"
+          ],
+          "answer": 3,
+          "hint": "The larger semicircle has diameter \\(24\\text{ m}\\), so its radius is \\(r = 12\\text{ m}\\). Use \\(A = \\frac{1}{2}\\pi r^2\\).",
+          "keyPoints": [
+            {
+              "text": "larger semicircle on its \\(24\\text{ m}\\) side",
+              "note": "Diameter = 24 m, so radius r = 12 m; area = (1/2) pi (12^2)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the radius of the larger semicircle (highlighted in gold): its diameter is \\(24\\text{ m}\\), so \\(r = 12\\text{ m}\\).",
+              "work": "r = \\frac{24}{2} = 12\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 195\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"50\" y=\"82\" width=\"120\" height=\"90\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 50 82 A 60 60 0 0 1 170 82 Z\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"2.4\"/><path d=\"M 170 82 A 45 45 0 0 1 170 172 Z\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"82\" x2=\"170\" y2=\"82\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"170\" y1=\"82\" x2=\"170\" y2=\"172\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><text x=\"110\" y=\"186\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">24 m</text><text x=\"32\" y=\"127\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">18 m</text><text x=\"110\" y=\"56\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">r = 12 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the area formula for a semicircle: \\(A = \\frac{1}{2}\\pi r^2\\).",
+              "work": "A = \\frac{1}{2} \\times \\pi \\times 12^2"
+            },
+            {
+              "explain": "Evaluate \\(\\frac{1}{2} \\times 144\\pi = 72\\pi \\approx 226.1947\\text{ m}^2\\).",
+              "work": "A = 72\\pi \\approx 226.1947\\text{ m}^2"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place: \\(226.2\\text{ m}^2\\).",
+              "work": "226.2\\text{ m}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 195\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"50\" y=\"82\" width=\"120\" height=\"90\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 50 82 A 60 60 0 0 1 170 82 Z\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 170 82 A 45 45 0 0 1 170 172 Z\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"82\" x2=\"170\" y2=\"82\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"170\" y1=\"82\" x2=\"170\" y2=\"172\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><text x=\"110\" y=\"186\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">24 m</text><text x=\"32\" y=\"127\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">18 m</text></svg>"
+          }
+        },
+        {
+          "id": "khs14-y8-t4b-q5-c-ii",
+          "type": "mc",
+          "stem": "For the same field (\\(24\\text{ m} \\times 18\\text{ m}\\) rectangle with two attached semicircles), calculate the area of the smaller semicircle on the \\(18\\text{ m}\\) side, correct to \\(1\\) decimal place.",
+          "options": [
+            "\\(127.2\\text{ m}^2\\)",
+            "\\(254.5\\text{ m}^2\\)",
+            "\\(508.9\\text{ m}^2\\)",
+            "\\(226.2\\text{ m}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "The smaller semicircle has diameter \\(18\\text{ m}\\), so its radius is \\(r = 9\\text{ m}\\). Use \\(A = \\frac{1}{2}\\pi r^2\\).",
+          "keyPoints": [
+            {
+              "text": "smaller semicircle on the \\(18\\text{ m}\\) side",
+              "note": "Diameter = 18 m, so radius r = 9 m; area = (1/2) pi (9^2)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the radius of the smaller semicircle (highlighted in green): its diameter is \\(18\\text{ m}\\), so \\(r = 9\\text{ m}\\).",
+              "work": "r = \\frac{18}{2} = 9\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 195\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"50\" y=\"82\" width=\"120\" height=\"90\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 50 82 A 60 60 0 0 1 170 82 Z\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 170 82 A 45 45 0 0 1 170 172 Z\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"2.4\"/><line x1=\"50\" y1=\"82\" x2=\"170\" y2=\"82\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"170\" y1=\"82\" x2=\"170\" y2=\"172\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><text x=\"110\" y=\"186\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">24 m</text><text x=\"32\" y=\"127\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">18 m</text><text x=\"192\" y=\"127\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">r = 9</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(r = 9\\) into the semicircle area formula \\(A = \\frac{1}{2}\\pi r^2\\).",
+              "work": "A = \\frac{1}{2} \\times \\pi \\times 9^2"
+            },
+            {
+              "explain": "Evaluate \\(\\frac{81}{2}\\pi = 40.5\\pi \\approx 127.2345\\text{ m}^2\\).",
+              "work": "A = 40.5\\pi \\approx 127.2345\\text{ m}^2"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place: \\(127.2\\text{ m}^2\\).",
+              "work": "127.2\\text{ m}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 195\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"50\" y=\"82\" width=\"120\" height=\"90\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 50 82 A 60 60 0 0 1 170 82 Z\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 170 82 A 45 45 0 0 1 170 172 Z\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"82\" x2=\"170\" y2=\"82\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"170\" y1=\"82\" x2=\"170\" y2=\"172\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><text x=\"110\" y=\"186\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">24 m</text><text x=\"32\" y=\"127\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">18 m</text></svg>"
+          }
+        },
+        {
+          "id": "khs14-y8-t4b-q5-c-iii",
+          "type": "mc",
+          "stem": "Determine the total area of the field shown (\\(24\\text{ m} \\times 18\\text{ m}\\) rectangle plus the two semicircles), correct to \\(1\\) decimal place.",
+          "options": [
+            "\\(432.0\\text{ m}^2\\)",
+            "\\(785.4\\text{ m}^2\\)",
+            "\\(658.2\\text{ m}^2\\)",
+            "\\(1{,}138.9\\text{ m}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Add the rectangle area (\\(24 \\times 18 = 432\\text{ m}^2\\)), the larger semicircle (\\(226.19\\text{ m}^2\\)), and the smaller semicircle (\\(127.23\\text{ m}^2\\)).",
+          "keyPoints": [
+            {
+              "text": "total area of the field",
+              "note": "Sum of rectangle (432) + larger semicircle (226.19) + smaller semicircle (127.23)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the area of the middle rectangle (highlighted in blue): \\(24\\text{ m} \\times 18\\text{ m}\\).",
+              "work": "A_1 = 24 \\times 18 = 432\\text{ m}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 195\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"50\" y=\"82\" width=\"120\" height=\"90\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 50 82 A 60 60 0 0 1 170 82 Z\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 170 82 A 45 45 0 0 1 170 172 Z\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"82\" x2=\"170\" y2=\"82\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"170\" y1=\"82\" x2=\"170\" y2=\"172\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><text x=\"110\" y=\"186\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">24 m</text><text x=\"32\" y=\"127\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">18 m</text><text x=\"110\" y=\"127\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" text-anchor=\"middle\" dominant-baseline=\"middle\">432 m²</text></svg>"
+              }
+            },
+            {
+              "explain": "Recall the unrounded areas of the larger semicircle (gold) and smaller semicircle (green).",
+              "work": "A_2 = 72\\pi \\approx 226.1947, \\quad A_3 = 40.5\\pi \\approx 127.2345"
+            },
+            {
+              "explain": "Add all three regions together.",
+              "work": "A = 432 + 226.1947 + 127.2345 = 785.4292\\text{ m}^2"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place: \\(785.4\\text{ m}^2\\).",
+              "work": "785.4\\text{ m}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 195\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"50\" y=\"82\" width=\"120\" height=\"90\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 50 82 A 60 60 0 0 1 170 82 Z\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 170 82 A 45 45 0 0 1 170 172 Z\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"82\" x2=\"170\" y2=\"82\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"170\" y1=\"82\" x2=\"170\" y2=\"172\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><text x=\"110\" y=\"186\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">24 m</text><text x=\"32\" y=\"127\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">18 m</text></svg>"
           }
         }
       ]

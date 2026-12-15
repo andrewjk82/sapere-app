@@ -5972,6 +5972,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q1-d",
+          "type": "mc",
+          "stem": "What is \\(\\frac{35}{200}\\) of \\(\\$1{,}500\\)?",
+          "options": [
+            "\\(\\$525.00\\)",
+            "\\(\\$250.00\\)",
+            "\\(\\$275.00\\)",
+            "\\(\\$262.50\\)"
+          ],
+          "answer": 3,
+          "hint": "Replace \"of\" with multiplication: \\(\\frac{35}{200} \\times 1{,}500\\). Cancel \\(100\\) first to get \\(\\frac{35 \\times 15}{2}\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{35}{200}",
+              "note": "Multiply 35/200 by 1500."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the multiplication expression.",
+              "work": "\\frac{35}{200} \\times 1500"
+            },
+            {
+              "explain": "Divide \\(1{,}500\\) and \\(200\\) both by \\(100\\) to simplify.",
+              "work": "\\frac{35 \\times 15}{2}"
+            },
+            {
+              "explain": "Multiply \\(35 \\times 15 = 525\\), then divide by \\(2\\).",
+              "work": "\\frac{525}{2} = 262.50"
+            },
+            {
+              "explain": "State the answer with the dollar sign: \\(\\$262.50\\).",
+              "work": "262.50"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6894,6 +6933,123 @@
             {
               "explain": "Round \\(3.9243\\dots\\) to \\(2\\) decimal places: the third decimal digit is \\(4 < 5\\), giving \\(3.92\\).",
               "work": "3.92"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q1-b",
+          "type": "mc",
+          "stem": "Change \\(0.375\\) to a fraction in simplest form.",
+          "options": [
+            "\\(\\frac{3}{4}\\)",
+            "\\(\\frac{3}{8}\\)",
+            "\\(\\frac{7}{20}\\)",
+            "\\(\\frac{37}{100}\\)"
+          ],
+          "answer": 1,
+          "hint": "Write \\(0.375\\) as \\(\\frac{375}{1000}\\), then divide numerator and denominator by their HCF (\\(125\\)).",
+          "keyPoints": [
+            {
+              "text": "0.375",
+              "note": "Three decimal places means 375/1000; divide top and bottom by 125."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(0.375\\) as a fraction with denominator \\(1{,}000\\).",
+              "work": "0.375 = \\frac{375}{1000}"
+            },
+            {
+              "explain": "Divide numerator and denominator by \\(25\\).",
+              "work": "\\frac{375 \\div 25}{1000 \\div 25} = \\frac{15}{40}"
+            },
+            {
+              "explain": "Divide numerator and denominator by \\(5\\).",
+              "work": "\\frac{15 \\div 5}{40 \\div 5} = \\frac{3}{8}"
+            },
+            {
+              "explain": "Since \\(3\\) and \\(8\\) share no common factor greater than \\(1\\), \\(\\frac{3}{8}\\) is in simplest form.",
+              "work": "\\frac{3}{8}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q1-g",
+          "type": "mc",
+          "stem": "Write the recurring decimal \\(0.301301301\\dots\\) using dot notation.",
+          "options": [
+            "\\(0.30\\dot{1}\\)",
+            "\\(0.\\dot{3}\\dot{0}1\\)",
+            "\\(0.\\dot{3}0\\dot{1}\\)",
+            "\\(0.\\dot{3}01\\)"
+          ],
+          "answer": 2,
+          "hint": "The repeating block is \"301\" (3 digits). In dot notation, place a dot above ONLY the *first* and *last* digits of the repeating block.",
+          "keyPoints": [
+            {
+              "text": "0.301301301",
+              "note": "Repeating block is 301: put dots over 3 and 1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the shortest repeating cycle of digits after the decimal point: \"301\" repeats indefinitely.",
+              "work": "0.(301)(301)(301)\\dots"
+            },
+            {
+              "explain": "Recall the rule for dot notation: place a dot over the FIRST digit (\\(3\\)) and LAST digit (\\(1\\)) of the repeating cycle.",
+              "work": "0.\\dot{3}0\\dot{1}"
+            },
+            {
+              "explain": "Check that \\(0.30\\dot{1}\\) would mean \\(0.301111\\dots\\), which is different.",
+              "work": "0.\\dot{3}0\\dot{1} \\neq 0.30\\dot{1}"
+            },
+            {
+              "explain": "Therefore, the correct dot notation is \\(0.\\dot{3}0\\dot{1}\\).",
+              "work": "0.\\dot{3}0\\dot{1}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q1-h",
+          "type": "mc",
+          "stem": "Write the following numbers in ascending order (smallest to largest): \\(0.33,\\; 0.3001,\\; \\frac{1}{3},\\; 30\\%,\\; 0.03\\dot{9}\\).",
+          "options": [
+            "\\(30\\%,\\; 0.03\\dot{9},\\; 0.3001,\\; 0.33,\\; \\frac{1}{3}\\)",
+            "\\(0.03\\dot{9},\\; 30\\%,\\; 0.3001,\\; \\frac{1}{3},\\; 0.33\\)",
+            "\\(0.03\\dot{9},\\; 0.3001,\\; 30\\%,\\; 0.33,\\; \\frac{1}{3}\\)",
+            "\\(0.03\\dot{9},\\; 30\\%,\\; 0.3001,\\; 0.33,\\; \\frac{1}{3}\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert every number to a 4-decimal-place decimal first: \\(0.3300\\), \\(0.3001\\), \\(0.3333\\dots\\), \\(0.3000\\), and \\(0.0399\\dots\\), then order from smallest to largest.",
+          "keyPoints": [
+            {
+              "text": "ascending order",
+              "note": "Convert all 5 numbers to decimals to compare place by place from smallest to largest."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert every value to a decimal with at least \\(4\\) decimal places so they are easy to compare.",
+              "work": "0.3300, \\quad 0.3001, \\quad 0.3333\\dots, \\quad 0.3000, \\quad 0.0399\\dots"
+            },
+            {
+              "explain": "Order the decimals from smallest to largest by comparing tenths, hundredths, thousandths, and ten-thousandths.",
+              "work": "0.0399\\dots < 0.3000 < 0.3001 < 0.3300 < 0.3333\\dots"
+            },
+            {
+              "explain": "Rewrite each value back in its original form.",
+              "work": "0.03\\dot{9}, \\; 30\\%, \\; 0.3001, \\; 0.33, \\; \\frac{1}{3}"
+            },
+            {
+              "explain": "Double-check: \\(\\frac{1}{3} = 0.3333\\dots > 0.33\\), and \\(0.03\\dot{9} = 0.04 < 0.30\\).",
+              "work": "0.03\\dot{9}, \\; 30\\%, \\; 0.3001, \\; 0.33, \\; \\frac{1}{3}"
             }
           ],
           "timeLimit": 60,

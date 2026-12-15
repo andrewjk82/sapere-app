@@ -5878,6 +5878,88 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q1-c",
+          "type": "mc",
+          "stem": "Find \\(20\\%\\) of \\(1{,}400\\text{ L}\\).",
+          "options": [
+            "\\(140\\text{ L}\\)",
+            "\\(240\\text{ L}\\)",
+            "\\(280\\text{ L}\\)",
+            "\\(70\\text{ L}\\)"
+          ],
+          "answer": 2,
+          "hint": "Find \\(10\\%\\) of \\(1{,}400\\text{ L}\\) (\\(140\\text{ L}\\)), then double it to get \\(20\\%\\).",
+          "keyPoints": [
+            {
+              "text": "20\\%",
+              "note": "20% = 2 x 10% = 1/5."
+            },
+            {
+              "text": "1{,}400\\text{ L}",
+              "note": "10% is 140 L, so 20% is 280 L."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(20\\%\\) as \\(\\frac{20}{100}\\) and multiply by \\(1{,}400\\).",
+              "work": "\\frac{20}{100} \\times 1400"
+            },
+            {
+              "explain": "Cancel \\(100\\) from \\(1{,}400\\) and \\(100\\).",
+              "work": "20 \\times 14"
+            },
+            {
+              "explain": "Evaluate the product.",
+              "work": "20 \\times 14 = 280"
+            },
+            {
+              "explain": "Attach the units: \\(280\\text{ L}\\).",
+              "work": "280\\text{ L}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q2-a-i",
+          "type": "mc",
+          "stem": "Smruti wishes to purchase a computer that has a selling price of \\(\\$1{,}305 + 10\\%\\) GST. Calculate the amount of GST that Smruti will pay.",
+          "options": [
+            "\\(\\$130.50\\)",
+            "\\(\\$118.64\\)",
+            "\\(\\$1{,}435.50\\)",
+            "\\(\\$13.05\\)"
+          ],
+          "answer": 0,
+          "hint": "Here GST is *added on top* of \\(\\$1{,}305\\), so simply find \\(10\\%\\) of \\(\\$1{,}305\\) (divide by \\(10\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$1{,}305 + 10\\%\\) GST",
+              "note": "10% of 1305 = 1305 / 10 = 130.50 dollars."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify that \\(\\$1{,}305\\) is the pre-GST price, so GST is \\(10\\%\\) of \\(\\$1{,}305\\).",
+              "work": "\\text{GST} = 10\\% \\text{ of } 1305"
+            },
+            {
+              "explain": "Divide \\(1{,}305\\) by \\(10\\).",
+              "work": "\\frac{1305}{10} = 130.50"
+            },
+            {
+              "explain": "Verify using \\(0.10 \\times 1{,}305 = 130.50\\).",
+              "work": "130.50"
+            },
+            {
+              "explain": "Smruti will pay \\(\\$130.50\\) in GST.",
+              "work": "130.50"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8377,6 +8459,45 @@
             {
               "explain": "Verify using \\(5 \\div 16 = 0.3125\\), and \\(0.3125 \\times 100\\% = 31.25\\%\\).",
               "work": "31.25\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q1-a",
+          "type": "mc",
+          "stem": "Write \\(\\frac{3}{4}\\) as a percentage.",
+          "options": [
+            "\\(75\\%\\)",
+            "\\(34\\%\\)",
+            "\\(70\\%\\)",
+            "\\(80\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply \\(\\frac{3}{4}\\) by \\(100\\%\\), or multiply numerator and denominator by \\(25\\) to get a denominator of \\(100\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{3}{4}",
+              "note": "4 x 25 = 100, so 3 x 25 = 75 -> 75%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the fraction \\(\\frac{3}{4}\\) by \\(100\\%\\).",
+              "work": "\\frac{3}{4} \\times 100\\%"
+            },
+            {
+              "explain": "Divide \\(100\\) by \\(4\\) first to get \\(25\\).",
+              "work": "3 \\times 25\\%"
+            },
+            {
+              "explain": "Multiply \\(3 \\times 25 = 75\\).",
+              "work": "75\\%"
+            },
+            {
+              "explain": "Therefore, \\(\\frac{3}{4} = 75\\%\\).",
+              "work": "75\\%"
             }
           ],
           "timeLimit": 60,
@@ -11139,6 +11260,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q1-f",
+          "type": "mc",
+          "stem": "A jacket is on sale. If the original price of \\(\\$350\\) is reduced by \\(23\\%\\), find the sale price.",
+          "options": [
+            "\\(\\$80.50\\)",
+            "\\(\\$269.50\\)",
+            "\\(\\$430.50\\)",
+            "\\(\\$327.00\\)"
+          ],
+          "answer": 1,
+          "hint": "Reducing by \\(23\\%\\) leaves \\(100\\% - 23\\% = 77\\%\\) of the original price, so calculate \\(0.77 \\times 350\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$350\\)",
+              "note": "Original price = 350 dollars."
+            },
+            {
+              "text": "reduced by \\(23\\%\\)",
+              "note": "Sale price is 77% of 350 (multiplier 0.77)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the remaining percentage after a \\(23\\%\\) reduction.",
+              "work": "100\\% - 23\\% = 77\\% = 0.77"
+            },
+            {
+              "explain": "Multiply \\(\\$350\\) by \\(0.77\\).",
+              "work": "350 \\times 0.77 = 269.50"
+            },
+            {
+              "explain": "Check by subtracting \\(23\\%\\) directly: \\(0.23 \\times 350 = 80.50\\), and \\(350 - 80.50 = 269.50\\).",
+              "work": "350 - 80.50 = 269.50"
+            },
+            {
+              "explain": "The sale price of the jacket is \\(\\$269.50\\).",
+              "work": "269.50"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -13732,6 +13896,170 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q1-e",
+          "type": "mc",
+          "stem": "Increase \\(550\\text{ kg}\\) by \\(18\\%\\).",
+          "options": [
+            "\\(649\\text{ kg}\\)",
+            "\\(99\\text{ kg}\\)",
+            "\\(451\\text{ kg}\\)",
+            "\\(568\\text{ kg}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply \\(550\\) by \\(1.18\\) (or find \\(18\\%\\) of \\(550 = 99\\text{ kg}\\) and add it to \\(550\\text{ kg}\\)).",
+          "keyPoints": [
+            {
+              "text": "Increase \\(550\\text{ kg}\\)",
+              "note": "Add 18% of 550 to 550 (multiplier 1.18)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(18\\%\\) of \\(550\\text{ kg}\\).",
+              "work": "0.18 \\times 550 = 99\\text{ kg}"
+            },
+            {
+              "explain": "Add the increase of \\(99\\text{ kg}\\) to \\(550\\text{ kg}\\).",
+              "work": "550 + 99 = 649\\text{ kg}"
+            },
+            {
+              "explain": "Verify using the multiplier \\(1.18\\): \\(550 \\times 1.18 = 649\\text{ kg}\\).",
+              "work": "550 \\times 1.18 = 649"
+            },
+            {
+              "explain": "The increased mass is \\(649\\text{ kg}\\).",
+              "work": "649\\text{ kg}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q2-a-ii",
+          "type": "mc",
+          "stem": "If Smruti's computer costs \\(\\$1{,}305\\) plus \\(\\$130.50\\) GST, how much in total will Smruti have to pay?",
+          "options": [
+            "\\(\\$1{,}174.50\\)",
+            "\\(\\$1{,}435.50\\)",
+            "\\(\\$1{,}430.50\\)",
+            "\\(\\$1{,}315.00\\)"
+          ],
+          "answer": 1,
+          "hint": "Add the GST amount (\\(\\$130.50\\)) to the pre-GST price (\\(\\$1{,}305\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$1{,}305\\) plus \\(\\$130.50\\) GST",
+              "note": "Total = 1305 + 130.50 = 1435.50."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the total price as pre-GST price plus GST.",
+              "work": "\\text{Total} = 1305 + 130.50"
+            },
+            {
+              "explain": "Add the dollar amounts: \\(1{,}305 + 130 = 1{,}435\\), plus \\(0.50\\).",
+              "work": "1305 + 130.50 = 1435.50"
+            },
+            {
+              "explain": "Verify using the multiplier \\(1.10\\): \\(1{,}305 \\times 1.10 = 1{,}435.50\\).",
+              "work": "1305 \\times 1.10 = 1435.50"
+            },
+            {
+              "explain": "Smruti will pay \\(\\$1{,}435.50\\) in total.",
+              "work": "1435.50"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q2-d-i",
+          "type": "mc",
+          "stem": "It costs a shoe manufacturer \\(\\$17\\) to produce a pair of shoes. The manufacturer sells the shoes to a retailer for \\(\\$28\\). How much profit does the manufacturer make on each pair of shoes?",
+          "options": [
+            "\\(\\$11\\)",
+            "\\(\\$45\\)",
+            "\\(\\$47\\)",
+            "\\(\\$9\\)"
+          ],
+          "answer": 0,
+          "hint": "Profit \\(= \\text{selling price} - \\text{cost price}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$17\\)",
+              "note": "Manufacturer cost = 17 dollars."
+            },
+            {
+              "text": "for \\(\\$28\\)",
+              "note": "Manufacturer selling price = 28 dollars."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the manufacturer's cost price (\\(\\$17\\)) and selling price (\\(\\$28\\)).",
+              "work": "\\text{Profit} = \\text{Selling Price} - \\text{Cost Price}"
+            },
+            {
+              "explain": "Substitute the two values.",
+              "work": "\\text{Profit} = 28 - 17"
+            },
+            {
+              "explain": "Compute the difference.",
+              "work": "28 - 17 = 11"
+            },
+            {
+              "explain": "The manufacturer makes \\(\\$11\\) profit on each pair of shoes.",
+              "work": "11"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q2-d-ii",
+          "type": "mc",
+          "stem": "A retailer buys a pair of shoes from the manufacturer for \\(\\$28\\) and sells them to the public for \\(\\$75\\). What percentage profit (on cost price) does the retailer make, correct to \\(1\\) decimal place?",
+          "options": [
+            "\\(62.7\\%\\)",
+            "\\(167.9\\%\\)",
+            "\\(267.9\\%\\)",
+            "\\(167.8\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "First find the retailer's dollar profit (\\(75 - 28 = 47\\)), then divide by the retailer's cost price (\\(28\\)) and multiply by \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "for \\(\\$28\\)",
+              "note": "Retailer cost price = 28 dollars (denominator)."
+            },
+            {
+              "text": "for \\(\\$75\\)",
+              "note": "Retailer profit = 75 - 28 = 47 dollars."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the retailer's dollar profit on each pair of shoes.",
+              "work": "75 - 28 = 47"
+            },
+            {
+              "explain": "Divide the profit (\\(47\\)) by the retailer's cost price (\\(28\\)) and multiply by \\(100\\%\\).",
+              "work": "\\frac{47}{28} \\times 100\\%"
+            },
+            {
+              "explain": "Evaluate \\(4{,}700 \\div 28 \\approx 167.857\\%\\).",
+              "work": "167.857\\%"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place: the second decimal digit is \\(5\\), so round up to \\(167.9\\%\\).",
+              "work": "167.9\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -15880,6 +16208,45 @@
             {
               "explain": "Therefore, Chris should take Shop B's offer (\\(\\$675.00\\)).",
               "work": "\\text{Shop B}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q2-b",
+          "type": "mc",
+          "stem": "The selling price of a dining table is \\(\\$3{,}470.00\\), \\(10\\%\\) GST included. How much GST are you paying if you purchase this dining table (to the nearest cent)?",
+          "options": [
+            "\\(\\$347.00\\)",
+            "\\(\\$3{,}154.55\\)",
+            "\\(\\$315.45\\)",
+            "\\(\\$315.50\\)"
+          ],
+          "answer": 2,
+          "hint": "When \\(10\\%\\) GST is ALREADY included, the total price is \\(110\\%\\) (\\(11\\) parts: \\(10\\) parts price + \\(1\\) part GST), so the GST is \\(\\frac{1}{11}\\) of \\(\\$3{,}470\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(\\$3{,}470.00\\), \\(10\\%\\) GST included",
+              "note": "GST-inclusive price = 110%, so GST = 3470 / 11 (NOT 10% of 3470)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Because \\(10\\%\\) GST is already included, \\(\\$3{,}470\\) represents \\(100\\% + 10\\% = 110\\%\\) of the pre-GST price.",
+              "work": "110\\% = 3470"
+            },
+            {
+              "explain": "Since GST is \\(10\\%\\) out of \\(110\\%\\) (which is \\(\\frac{1}{11}\\) of the total price), divide \\(3{,}470\\) by \\(11\\).",
+              "work": "\\text{GST} = \\frac{3470}{11}"
+            },
+            {
+              "explain": "Evaluate \\(3{,}470 \\div 11 = 315.4545\\dots\\).",
+              "work": "315.4545\\dots"
+            },
+            {
+              "explain": "Round to the nearest cent: \\(\\$315.45\\).",
+              "work": "315.45"
             }
           ],
           "timeLimit": 60,

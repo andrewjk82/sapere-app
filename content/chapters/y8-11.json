@@ -6454,6 +6454,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q4-b-i",
+          "type": "mc",
+          "stem": "Simplify \\(12x + 5x - 8x\\).",
+          "options": [
+            "\\(25x\\)",
+            "\\(9x\\)",
+            "\\(15x\\)",
+            "\\(9\\)"
+          ],
+          "answer": 1,
+          "hint": "All three terms are like terms in \\(x\\). Combine their coefficients: \\(12 + 5 - 8\\).",
+          "keyPoints": [
+            {
+              "text": "12x + 5x - 8x",
+              "note": "Combine coefficients: 12 + 5 - 8 = 9."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Confirm all three terms share the exact same variable \\(x\\).",
+              "work": "(12 + 5 - 8)x"
+            },
+            {
+              "explain": "Add the first two coefficients: \\(12 + 5 = 17\\).",
+              "work": "(17 - 8)x"
+            },
+            {
+              "explain": "Subtract \\(8\\): \\(17 - 8 = 9\\).",
+              "work": "9x"
+            },
+            {
+              "explain": "The simplified expression is \\(9x\\).",
+              "work": "9x"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q4-b-ii",
+          "type": "mc",
+          "stem": "Simplify \\(6y + 5x + 18y + 10x\\).",
+          "options": [
+            "\\(39xy\\)",
+            "\\(11x + 28y\\)",
+            "\\(15x + 24y\\)",
+            "\\(24x + 15y\\)"
+          ],
+          "answer": 2,
+          "hint": "Collect the \\(x\\) terms together (\\(5x + 10x\\)) and the \\(y\\) terms together (\\(6y + 18y\\)).",
+          "keyPoints": [
+            {
+              "text": "6y + 5x + 18y + 10x",
+              "note": "5x + 10x = 15x and 6y + 18y = 24y."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group like terms: place \\(x\\) terms together and \\(y\\) terms together.",
+              "work": "(5x + 10x) + (6y + 18y)"
+            },
+            {
+              "explain": "Combine the \\(x\\) terms: \\(5x + 10x = 15x\\).",
+              "work": "15x"
+            },
+            {
+              "explain": "Combine the \\(y\\) terms: \\(6y + 18y = 24y\\).",
+              "work": "24y"
+            },
+            {
+              "explain": "Write the simplified sum (do not combine \\(x\\) and \\(y\\)).",
+              "work": "15x + 24y"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q4-b-iii",
+          "type": "mc",
+          "stem": "Simplify \\(7ab - 6ba + 3\\).",
+          "options": [
+            "\\(7ab - 6ba + 3\\)",
+            "\\(13ab + 3\\)",
+            "\\(4ab\\)",
+            "\\(ab + 3\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiplication is commutative, so \\(ba = ab\\)! That makes \\(7ab\\) and \\(-6ba\\) like terms.",
+          "keyPoints": [
+            {
+              "text": "7ab - 6ba + 3",
+              "note": "Since ba = ab, 7ab - 6ab = 1ab = ab."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(6ba\\) in alphabetical order as \\(6ab\\) (since \\(b \\times a = a \\times b\\)).",
+              "work": "7ab - 6ab + 3"
+            },
+            {
+              "explain": "Combine the like terms \\(7ab - 6ab = 1ab\\).",
+              "work": "1ab + 3"
+            },
+            {
+              "explain": "Drop the coefficient \\(1\\) in front of \\(ab\\).",
+              "work": "ab + 3"
+            },
+            {
+              "explain": "Since \\(ab\\) and \\(3\\) are unlike terms, \\(ab + 3\\) is fully simplified.",
+              "work": "ab + 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
