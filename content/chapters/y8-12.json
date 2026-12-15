@@ -6846,6 +6846,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs11-y8-t4a-q18",
+          "type": "mc",
+          "stem": "How many axes of symmetry does the symmetrical cross shape shown below have?",
+          "options": [
+            "\\(2\\)",
+            "\\(4\\)",
+            "\\(1\\)",
+            "\\(8\\)"
+          ],
+          "answer": 1,
+          "hint": "Count every fold line where the shape folds onto itself exactly: check vertical, horizontal, AND diagonal fold lines.",
+          "keyPoints": [
+            {
+              "text": "axes of symmetry",
+              "note": "An axis of symmetry divides a shape into two exact mirror-image halves."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Test straight fold lines through the centre (shown in red): one vertical axis and one horizontal axis both fold the cross exactly onto itself.",
+              "work": "1 + 1 = 2",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 260 165\" width=\"260\" height=\"165\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"110,28 150,28 150,60 182,60 182,100 150,100 150,132 110,132 110,100 78,100 78,60 110,60\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    \n      <line x1=\"130\" y1=\"12\" x2=\"130\" y2=\"148\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/>\n      <line x1=\"62\" y1=\"80\" x2=\"198\" y2=\"80\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/>\n      <line x1=\"74\" y1=\"24\" x2=\"186\" y2=\"136\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/>\n      <line x1=\"186\" y1=\"24\" x2=\"74\" y2=\"136\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/>\n      <text x=\"130\" y=\"160\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">4 axes: 2 straight (red) + 2 diagonal (blue)</text>\n    \n  </svg>"
+              }
+            },
+            {
+              "explain": "Test diagonal fold lines through the centre (shown in blue): because all four arms have equal length and width, both \\(45^\\circ\\) diagonals are also axes of symmetry.",
+              "work": "1 + 1 = 2"
+            },
+            {
+              "explain": "Add the straight axes and diagonal axes together.",
+              "work": "2 + 2 = 4"
+            },
+            {
+              "explain": "Therefore, the shape has \\(4\\) axes of symmetry in total.",
+              "work": "4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 260 165\" width=\"260\" height=\"165\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"110,28 150,28 150,60 182,60 182,100 150,100 150,132 110,132 110,100 78,100 78,60 110,60\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    \n  </svg>"
+          }
         }
       ]
     },

@@ -3355,6 +3355,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs11-y8-t4a-q3",
+          "type": "mc",
+          "stem": "Evaluate \\(5b^2\\), when \\(b = -2\\).",
+          "options": [
+            "\\(-20\\)",
+            "\\(100\\)",
+            "\\(20\\)",
+            "\\(-10\\)"
+          ],
+          "answer": 2,
+          "hint": "Square \\(b = -2\\) FIRST (using brackets: \\((-2)^2 = +4\\)), and THEN multiply by \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "5b^2",
+              "note": "Only b is squared (not 5b), so evaluate b² before multiplying by 5."
+            },
+            {
+              "text": "b = -2",
+              "note": "A negative number squared is positive: (−2)² = (−2) × (−2) = 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(b = -2\\) inside brackets into \\(5b^2\\).",
+              "work": "5(-2)^2"
+            },
+            {
+              "explain": "Follow BIDMAS and evaluate the index (power) first: \\((-2)^2 = (-2) \\times (-2) = 4\\).",
+              "work": "(-2)^2 = 4"
+            },
+            {
+              "explain": "Multiply the result by \\(5\\).",
+              "work": "5 \\times 4 = 20"
+            },
+            {
+              "explain": "Therefore, \\(5b^2 = 20\\) when \\(b = -2\\).",
+              "work": "20"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -10647,6 +10690,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs11-y8-t4a-q8",
+          "type": "mc",
+          "stem": "Solve \\(\\dfrac{y}{7} = 4\\).",
+          "options": [
+            "\\(y = \\dfrac{4}{7}\\)",
+            "\\(y = 11\\)",
+            "\\(y = 3\\)",
+            "\\(y = 28\\)"
+          ],
+          "answer": 3,
+          "hint": "The inverse operation of dividing by \\(7\\) is multiplying both sides by \\(7\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{y}{7} = 4",
+              "note": "Multiply both sides by 7 to isolate y."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the operation applied to \\(y\\): \\(y\\) is divided by \\(7\\).",
+              "work": "\\frac{y}{7} = 4"
+            },
+            {
+              "explain": "Multiply both sides of the equation by \\(7\\) to undo the division.",
+              "work": "\\frac{y}{7} \\times 7 = 4 \\times 7"
+            },
+            {
+              "explain": "Evaluate the right-hand side.",
+              "work": "y = 28"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{28}{7} = 4\\), which is true.",
+              "work": "y = 28"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -13476,6 +13558,45 @@
             {
               "explain": "Double-check that no further like terms can be combined.",
               "work": "-a + 2b + 3c - 7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs11-y8-t4a-q5",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{11x}{12} - \\dfrac{4x}{12}\\).",
+          "options": [
+            "\\(\\dfrac{7x}{12}\\)",
+            "\\(\\dfrac{7}{12}\\)",
+            "\\(\\dfrac{15x}{12}\\)",
+            "\\(\\dfrac{7x}{24}\\)"
+          ],
+          "answer": 0,
+          "hint": "Because both fractions already have the same denominator (\\(12\\)), subtract the numerators and keep the denominator \\(12\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{11x}{12} - \\dfrac{4x}{12}",
+              "note": "Same denominator: subtract the numerators and keep 12 on the bottom."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check the denominators: both fractions share the common denominator \\(12\\).",
+              "work": "\\frac{11x - 4x}{12}"
+            },
+            {
+              "explain": "Subtract the like terms in the numerator: \\(11x - 4x = 7x\\).",
+              "work": "11x - 4x = 7x"
+            },
+            {
+              "explain": "Write the resulting algebraic fraction over \\(12\\).",
+              "work": "\\frac{7x}{12}"
+            },
+            {
+              "explain": "Check for simplification: \\(7\\) and \\(12\\) have no common factor other than \\(1\\).",
+              "work": "\\frac{7x}{12}"
             }
           ],
           "timeLimit": 60,
@@ -20708,6 +20829,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs11-y8-t4a-q13",
+          "type": "mc",
+          "stem": "Simplify \\(5yw \\div 15y\\).",
+          "options": [
+            "\\(\\dfrac{w}{3}\\)",
+            "\\(3w\\)",
+            "\\(\\dfrac{yw}{3}\\)",
+            "\\(\\dfrac{w}{10}\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite the division as a fraction \\(\\dfrac{5yw}{15y}\\), cancel the common \\(y\\), and simplify \\(\\dfrac{5}{15}\\).",
+          "keyPoints": [
+            {
+              "text": "5yw \\div 15y",
+              "note": "Write as a fraction and cancel both the common number 5 and the common pronumeral y."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the division as an algebraic fraction.",
+              "work": "\\frac{5yw}{15y}"
+            },
+            {
+              "explain": "Cancel the common pronumeral \\(y\\) from the numerator and denominator.",
+              "work": "\\frac{5w}{15}"
+            },
+            {
+              "explain": "Divide numerator and denominator by their HCF of \\(5\\).",
+              "work": "\\frac{5w \\div 5}{15 \\div 5} = \\frac{w}{3}"
+            },
+            {
+              "explain": "Write the final simplified fraction.",
+              "work": "\\frac{w}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -24600,6 +24760,45 @@
             {
               "explain": "Confirm the simplified product has no multiplication signs left.",
               "work": "12ax^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs11-y8-t4a-q7",
+          "type": "mc",
+          "stem": "Simplify \\(-5a \\times 3b\\).",
+          "options": [
+            "\\(15ab\\)",
+            "\\(-2ab\\)",
+            "\\(-15ab\\)",
+            "\\(-8ab\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply the coefficients \\(-5 \\times 3 = -15\\), then write the pronumerals \\(a\\) and \\(b\\) next to each other.",
+          "keyPoints": [
+            {
+              "text": "-5a \\times 3b",
+              "note": "Negative × positive = negative, and multiply numbers separately from pronumerals."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the numerical coefficients and the pronumerals separately.",
+              "work": "(-5 \\times 3) \\times (a \\times b)"
+            },
+            {
+              "explain": "Multiply the numbers: a negative times a positive is negative.",
+              "work": "-5 \\times 3 = -15"
+            },
+            {
+              "explain": "Write the pronumerals together in alphabetical order without multiplication signs.",
+              "work": "a \\times b = ab"
+            },
+            {
+              "explain": "Combine the number and pronumerals for the simplified product.",
+              "work": "-15ab"
             }
           ],
           "timeLimit": 60,

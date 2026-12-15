@@ -6649,6 +6649,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs11-y8-t4a-q1",
+          "type": "mc",
+          "stem": "Expand \\(x(x - 4)\\).",
+          "options": [
+            "\\(x^2 - 4x\\)",
+            "\\(x^2 - 4\\)",
+            "\\(2x - 4\\)",
+            "\\(x^2 + 4x\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply \\(x\\) outside the bracket by BOTH terms inside: \\(x \\times x\\) and \\(x \\times (-4)\\).",
+          "keyPoints": [
+            {
+              "text": "x(x - 4)",
+              "note": "Use the distributive law: a(b − c) = ab − ac, remembering x × x = x²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the distributive law by multiplying \\(x\\) by the first term \\(x\\).",
+              "work": "x \\times x = x^2"
+            },
+            {
+              "explain": "Multiply \\(x\\) by the second term \\(-4\\).",
+              "work": "x \\times (-4) = -4x"
+            },
+            {
+              "explain": "Combine the two expanded terms.",
+              "work": "x^2 - 4x"
+            },
+            {
+              "explain": "Since \\(x^2\\) and \\(-4x\\) are unlike terms, the expansion is complete.",
+              "work": "x^2 - 4x"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

@@ -1239,6 +1239,51 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><circle cx=\"132\" cy=\"96\" r=\"68\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.6\"/><path d=\"M 64.0 96.0 A 68 68 0 0 1 132.0 28.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"4.5\"/><line x1=\"132\" y1=\"96\" x2=\"196.7\" y2=\"117.0\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"196.7\" y1=\"117.0\" x2=\"175.7\" y2=\"43.9\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"54.3\" y1=\"175.6\" x2=\"228.6\" y2=\"151.1\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><circle cx=\"132.0\" cy=\"96.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"120\" y=\"96\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">O</text><circle cx=\"132.0\" cy=\"28.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"120\" y=\"18\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">D</text><circle cx=\"83.9\" cy=\"47.9\" r=\"3\" fill=\"#1e293b\"/><text x=\"71.91673887931475\" y=\"39.91673887931477\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">E</text><circle cx=\"64.0\" cy=\"96.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"50\" y=\"96.00000000000001\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">F</text><circle cx=\"175.7\" cy=\"43.9\" r=\"3\" fill=\"#1e293b\"/><text x=\"185.70955745868469\" y=\"35.90897786790949\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">C</text><circle cx=\"196.7\" cy=\"117.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"208.67184310807045\" y=\"121.01315561749642\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">B</text><circle cx=\"141.5\" cy=\"163.3\" r=\"3\" fill=\"#1e293b\"/><text x=\"145.46377086528446\" y=\"177.33822867442677\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">H</text><circle cx=\"54.3\" cy=\"175.6\" r=\"3\" fill=\"#1e293b\"/><text x=\"54.320180816026266\" y=\"187.58546155891253\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">G</text><circle cx=\"228.6\" cy=\"151.1\" r=\"3\" fill=\"#1e293b\"/><text x=\"238.60736091454265\" y=\"151.09099578994102\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">I</text></svg>"
           }
+        },
+        {
+          "id": "khs11-y8-t4a-q6",
+          "type": "mc",
+          "stem": "Name the part of the circle which has been shaded in the diagram below.",
+          "options": [
+            "Minor sector",
+            "Minor segment",
+            "Chord",
+            "Arc"
+          ],
+          "answer": 1,
+          "hint": "Notice the shaded region is cut off by a straight chord and an arc (it does NOT reach the centre of the circle like a pizza-slice sector).",
+          "keyPoints": [
+            {
+              "text": "part of the circle",
+              "note": "A region bounded by a chord and an arc is a segment; a region bounded by two radii and an arc is a sector."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two boundaries of the shaded region (highlighted below): a straight chord (red) and a curved minor arc (blue).",
+              "work": "\\text{Chord} + \\text{Minor arc}",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 260 165\" width=\"260\" height=\"165\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <circle cx=\"115\" cy=\"80\" r=\"54\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <path d=\"M 61.2 84.7 A 54 54 0 0 1 124.4 26.8 Z\" fill=\"rgba(37,99,235,0.28)\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n    <circle cx=\"115\" cy=\"80\" r=\"2.6\" fill=\"#0f172a\"/>\n    \n      <line x1=\"61.2\" y1=\"84.7\" x2=\"124.4\" y2=\"26.8\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n      <text x=\"178\" y=\"54\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">Chord</text>\n      <text x=\"178\" y=\"72\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">Minor arc</text>\n      <text x=\"178\" y=\"96\" font-size=\"11\" fill=\"#334155\">(does not use</text>\n      <text x=\"178\" y=\"110\" font-size=\"11\" fill=\"#334155\">the centre)</text>\n    \n  </svg>"
+              }
+            },
+            {
+              "explain": "Notice that the straight boundary does NOT pass through the centre dot, so it is a chord (not two radii forming a sector).",
+              "work": "\\text{Not a sector}"
+            },
+            {
+              "explain": "By definition, the region between a chord and its arc is called a segment.",
+              "work": "\\text{Segment}"
+            },
+            {
+              "explain": "Because it is smaller than half the circle, it is specifically called a minor segment.",
+              "work": "\\text{Minor segment}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 260 165\" width=\"260\" height=\"165\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <circle cx=\"115\" cy=\"80\" r=\"54\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <path d=\"M 61.2 84.7 A 54 54 0 0 1 124.4 26.8 Z\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <circle cx=\"115\" cy=\"80\" r=\"2.6\" fill=\"#0f172a\"/>\n    \n  </svg>"
+          }
         }
       ]
     },

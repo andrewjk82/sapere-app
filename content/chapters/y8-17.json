@@ -10885,6 +10885,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs11-y8-t4a-q12",
+          "type": "mc",
+          "stem": "Factorise fully \\(24x^2 + 36xy\\).",
+          "options": [
+            "\\(6x(4x + 6y)\\)",
+            "\\(12(2x^2 + 3xy)\\)",
+            "\\(12xy(2x + 3)\\)",
+            "\\(12x(2x + 3y)\\)"
+          ],
+          "answer": 3,
+          "hint": "Find the HIGHEST common factor of both the numbers (\\(24\\) and \\(36\\) have HCF \\(12\\)) AND the pronumerals (\\(x^2\\) and \\(xy\\) share \\(x\\)).",
+          "keyPoints": [
+            {
+              "text": "Factorise fully",
+              "note": "Take out the complete HCF (12x), not a partial factor like 6x or 12."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of the numerical coefficients \\(24\\) and \\(36\\).",
+              "work": "\\text{HCF}(24, 36) = 12"
+            },
+            {
+              "explain": "Find the highest common pronumeral factor of \\(x^2\\) and \\(xy\\): both share \\(x\\). So the full HCF is \\(12x\\).",
+              "work": "\\text{HCF} = 12x"
+            },
+            {
+              "explain": "Divide each term by \\(12x\\) to find the terms inside the bracket.",
+              "work": "\\frac{24x^2}{12x} = 2x, \\quad \\frac{36xy}{12x} = 3y"
+            },
+            {
+              "explain": "Write the fully factorised expression and verify by expanding.",
+              "work": "12x(2x + 3y)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

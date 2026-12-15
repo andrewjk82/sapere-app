@@ -10864,6 +10864,84 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 360 194\" width=\"360\" height=\"194\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <text x=\"96\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Boys</text>\n    <text x=\"266\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Girls</text>\n    <line x1=\"20\" y1=\"30\" x2=\"340\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"164\" y1=\"10\" x2=\"164\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"196\" y1=\"10\" x2=\"196\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    \n      <text x=\"156\" y=\"52\" text-anchor=\"end\" font-size=\"13\" font-family=\"ui-monospace, monospace\" fill=\"#1e293b\">5</text>\n      <text x=\"180\" y=\"52\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">2</text>\n      <text x=\"204\" y=\"52\" text-anchor=\"start\" font-size=\"13\" font-family=\"ui-monospace, monospace\" fill=\"#1e293b\">0  1  5  6  8  8</text>\n    \n      <text x=\"156\" y=\"76\" text-anchor=\"end\" font-size=\"13\" font-family=\"ui-monospace, monospace\" fill=\"#1e293b\">5  2  0</text>\n      <text x=\"180\" y=\"76\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">3</text>\n      <text x=\"204\" y=\"76\" text-anchor=\"start\" font-size=\"13\" font-family=\"ui-monospace, monospace\" fill=\"#1e293b\">0  5  6  7  9  9</text>\n    \n      <text x=\"156\" y=\"100\" text-anchor=\"end\" font-size=\"13\" font-family=\"ui-monospace, monospace\" fill=\"#1e293b\">9  7  5  3  1  1</text>\n      <text x=\"180\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">4</text>\n      <text x=\"204\" y=\"100\" text-anchor=\"start\" font-size=\"13\" font-family=\"ui-monospace, monospace\" fill=\"#1e293b\">2  2  3  5  6</text>\n    \n      <text x=\"156\" y=\"124\" text-anchor=\"end\" font-size=\"13\" font-family=\"ui-monospace, monospace\" fill=\"#1e293b\">9  5  5  5  3</text>\n      <text x=\"180\" y=\"124\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">5</text>\n      <text x=\"204\" y=\"124\" text-anchor=\"start\" font-size=\"13\" font-family=\"ui-monospace, monospace\" fill=\"#1e293b\">5  8  9</text>\n    \n      <text x=\"156\" y=\"148\" text-anchor=\"end\" font-size=\"13\" font-family=\"ui-monospace, monospace\" fill=\"#1e293b\">8  4  3  2  0  0</text>\n      <text x=\"180\" y=\"148\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">6</text>\n      <text x=\"204\" y=\"148\" text-anchor=\"start\" font-size=\"13\" font-family=\"ui-monospace, monospace\" fill=\"#1e293b\">3  4</text>\n    \n      <text x=\"156\" y=\"172\" text-anchor=\"end\" font-size=\"13\" font-family=\"ui-monospace, monospace\" fill=\"#1e293b\">8  5  3</text>\n      <text x=\"180\" y=\"172\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">7</text>\n      <text x=\"204\" y=\"172\" text-anchor=\"start\" font-size=\"13\" font-family=\"ui-monospace, monospace\" fill=\"#1e293b\">5</text>\n    \n    \n  </svg>"
           }
+        },
+        {
+          "id": "khs11-y8-t4a-q14",
+          "type": "mc",
+          "stem": "Find the mode of the scores \\(71, 72, 74, 74, 75, 77, 77, 77\\).",
+          "options": [
+            "\\(74\\)",
+            "\\(77\\)",
+            "\\(74.5\\)",
+            "\\(75\\)"
+          ],
+          "answer": 1,
+          "hint": "The mode is the score that appears most often in the list.",
+          "keyPoints": [
+            {
+              "text": "mode",
+              "note": "Count how many times each score appears and pick the most frequent one."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List the scores (they are already in ascending order).",
+              "work": "71, 72, 74, 74, 75, 77, 77, 77"
+            },
+            {
+              "explain": "Count the frequency of each repeated score: \\(74\\) appears \\(2\\) times, and \\(77\\) appears \\(3\\) times.",
+              "work": "74: 2, \\quad 77: 3"
+            },
+            {
+              "explain": "Identify the score with the highest frequency.",
+              "work": "77"
+            },
+            {
+              "explain": "Therefore, the mode is \\(77\\).",
+              "work": "77"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs11-y8-t4a-q15",
+          "type": "mc",
+          "stem": "Find the mean of the scores \\(10, 13, 14, 13, 30\\).",
+          "options": [
+            "\\(13\\)",
+            "\\(14\\)",
+            "\\(16\\)",
+            "\\(20\\)"
+          ],
+          "answer": 2,
+          "hint": "Add all \\(5\\) scores together and divide the sum by \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "mean",
+              "note": "Mean = (sum of all 5 scores) ÷ 5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count the number of scores: there are \\(5\\) scores.",
+              "work": "n = 5"
+            },
+            {
+              "explain": "Add all five scores together.",
+              "work": "10 + 13 + 14 + 13 + 30 = 80"
+            },
+            {
+              "explain": "Divide the total sum by the number of scores (\\(5\\)).",
+              "work": "\\frac{80}{5} = 16"
+            },
+            {
+              "explain": "Therefore, the mean of the scores is \\(16\\).",
+              "work": "16"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

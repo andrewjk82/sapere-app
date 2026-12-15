@@ -13011,6 +13011,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs11-y8-t4a-q17",
+          "type": "mc",
+          "stem": "Find the surface area of a cube with side length \\(5\\text{ cm}\\).",
+          "options": [
+            "\\(150\\text{ cm}^2\\)",
+            "\\(125\\text{ cm}^2\\)",
+            "\\(25\\text{ cm}^2\\)",
+            "\\(30\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "A cube has \\(6\\) identical square faces. Find the area of one square face (\\(5 \\times 5\\)) and multiply by \\(6\\). (Don't confuse surface area with volume \\(5^3 = 125\\)!)",
+          "keyPoints": [
+            {
+              "text": "surface area of a cube",
+              "note": "A cube has 6 equal square faces, so SA = 6s²."
+            },
+            {
+              "text": "5\\text{ cm}",
+              "note": "Area of one face = 5 × 5 = 25 cm²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the surface area formula for a cube with side length \\(s\\): \\(6\\) identical square faces.",
+              "work": "\\text{SA} = 6s^2"
+            },
+            {
+              "explain": "Calculate the area of one square face with side length \\(5\\text{ cm}\\).",
+              "work": "5^2 = 25"
+            },
+            {
+              "explain": "Multiply the area of one face by \\(6\\) faces.",
+              "work": "6 \\times 25 = 150"
+            },
+            {
+              "explain": "Write the final surface area with square centimetre units.",
+              "work": "150\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -15573,6 +15616,45 @@
             {
               "explain": "Write the final converted area.",
               "work": "75\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs11-y8-t4a-q2",
+          "type": "mc",
+          "stem": "How many millimetres are in \\(1.43\\) metres?",
+          "options": [
+            "\\(143\\text{ mm}\\)",
+            "\\(1430\\text{ mm}\\)",
+            "\\(14.3\\text{ mm}\\)",
+            "\\(14300\\text{ mm}\\)"
+          ],
+          "answer": 1,
+          "hint": "There are \\(1000\\) millimetres in \\(1\\) metre (\\(1\\text{ m} = 100\\text{ cm} = 1000\\text{ mm}\\)), so multiply by \\(1000\\).",
+          "keyPoints": [
+            {
+              "text": "1.43\\) metres",
+              "note": "1 m = 1000 mm, so move the decimal point 3 places to the right."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the metric conversion between metres and millimetres.",
+              "work": "1\\text{ m} = 1000\\text{ mm}"
+            },
+            {
+              "explain": "Multiply \\(1.43\\) by \\(1000\\) to convert metres into millimetres.",
+              "work": "1.43 \\times 1000"
+            },
+            {
+              "explain": "Shift the decimal point three places to the right (adding one trailing zero).",
+              "work": "1430"
+            },
+            {
+              "explain": "Write the final answer with units.",
+              "work": "1430\\text{ mm}"
             }
           ],
           "timeLimit": 60,
