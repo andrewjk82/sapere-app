@@ -3316,6 +3316,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-b-q2a",
+          "type": "mc",
+          "stem": "Which working correctly shows that \\(y = 2\\) is a solution to \\(\\dfrac{3(y + 6)}{2} = 12\\)?",
+          "options": [
+            "\\(\\text{LHS} = \\dfrac{3(2) + 6}{2} = \\dfrac{12}{2} = 6 \\neq 12\\)",
+            "\\(\\text{LHS} = \\dfrac{3(2 + 6)}{2} = \\dfrac{3 \\times 8}{2} = \\dfrac{24}{2} = 12 = \\text{RHS}\\)",
+            "\\(\\text{LHS} = \\dfrac{3(2 + 6)}{2} = \\dfrac{3 + 8}{2} = 5.5 \\neq 12\\)",
+            "\\(\\text{LHS} = \\dfrac{3(12 + 6)}{2} = \\dfrac{54}{2} = 27 \\neq 2\\)"
+          ],
+          "answer": 1,
+          "hint": "Substitute \\(y = 2\\) into the left-hand side (LHS), evaluate inside the brackets first (\\(2 + 6 = 8\\)), multiply by \\(3\\), and divide by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "y = 2",
+              "note": "Replace y with 2 in the left-hand side and check that it simplifies to 12."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the left-hand side (LHS) of the equation and substitute \\(y = 2\\).",
+              "work": "\\frac{3(2 + 6)}{2}"
+            },
+            {
+              "explain": "Evaluate inside the brackets first.",
+              "work": "2 + 6 = 8"
+            },
+            {
+              "explain": "Multiply by \\(3\\) in the numerator.",
+              "work": "3 \\times 8 = 24"
+            },
+            {
+              "explain": "Divide by \\(2\\): since the result equals \\(12\\) (the RHS), \\(y = 2\\) is a solution.",
+              "work": "\\frac{24}{2} = 12"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -10410,6 +10449,204 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-b-q2b-i",
+          "type": "mc",
+          "stem": "Solve the equation \\(5c + 6 = 26\\).",
+          "options": [
+            "\\(c = 6.4\\)",
+            "\\(c = 5\\)",
+            "\\(c = 4\\)",
+            "\\(c = 20\\)"
+          ],
+          "answer": 2,
+          "hint": "Undo the \\(+ 6\\) by subtracting \\(6\\) from both sides, then divide both sides by \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "5c + 6 = 26",
+              "note": "Perform inverse operations in reverse BIDMAS order: subtract 6, then divide by 5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the given linear equation.",
+              "work": "5c + 6 = 26"
+            },
+            {
+              "explain": "Subtract \\(6\\) from both sides to isolate the \\(5c\\) term.",
+              "work": "5c = 26 - 6 = 20"
+            },
+            {
+              "explain": "Divide both sides by \\(5\\) to solve for \\(c\\).",
+              "work": "c = \\frac{20}{5} = 4"
+            },
+            {
+              "explain": "Check by substituting \\(c = 4\\): \\(5(4) + 6 = 20 + 6 = 26\\).",
+              "work": "c = 4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-b-q2b-ii",
+          "type": "mc",
+          "stem": "Solve the equation \\(8a + 5 = 3a - 20\\).",
+          "options": [
+            "\\(a = 5\\)",
+            "\\(a = -3\\)",
+            "\\(a = -\\dfrac{15}{11}\\)",
+            "\\(a = -5\\)"
+          ],
+          "answer": 3,
+          "hint": "Collect the \\(a\\) terms on the left by subtracting \\(3a\\) from both sides, then subtract \\(5\\) from both sides.",
+          "keyPoints": [
+            {
+              "text": "8a + 5 = 3a - 20",
+              "note": "Move variables to one side and constants to the other."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(3a\\) from both sides to gather the \\(a\\) terms on the left.",
+              "work": "8a - 3a + 5 = -20 \\implies 5a + 5 = -20"
+            },
+            {
+              "explain": "Subtract \\(5\\) from both sides to isolate \\(5a\\).",
+              "work": "5a = -20 - 5 = -25"
+            },
+            {
+              "explain": "Divide both sides by \\(5\\).",
+              "work": "a = \\frac{-25}{5} = -5"
+            },
+            {
+              "explain": "Check: LHS \\(= 8(-5) + 5 = -35\\) and RHS \\(= 3(-5) - 20 = -35\\).",
+              "work": "a = -5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-b-q2b-iii",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\dfrac{2w}{3} - \\dfrac{w}{5} = w + 4\\).",
+          "options": [
+            "\\(w = -7.5\\)",
+            "\\(w = 7.5\\)",
+            "\\(w = -\\dfrac{15}{4}\\)",
+            "\\(w = -5\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply every term on both sides by the lowest common denominator \\(15\\) to eliminate all fractions first.",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{2w}{3} - \\dfrac{w}{5} = w + 4",
+              "note": "LCM of 3 and 5 is 15; multiply every term on both sides by 15."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term on both sides by \\(15\\) (the LCM of \\(3\\) and \\(5\\)) to clear the fractions.",
+              "work": "15 \\cdot \\frac{2w}{3} - 15 \\cdot \\frac{w}{5} = 15(w + 4)"
+            },
+            {
+              "explain": "Simplify each term on both sides.",
+              "work": "10w - 3w = 15w + 60 \\implies 7w = 15w + 60"
+            },
+            {
+              "explain": "Subtract \\(15w\\) from both sides to collect the \\(w\\) terms.",
+              "work": "7w - 15w = 60 \\implies -8w = 60"
+            },
+            {
+              "explain": "Divide both sides by \\(-8\\) and simplify.",
+              "work": "w = -\\frac{60}{8} = -\\frac{15}{2} = -7.5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-b-q2b-iv",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\dfrac{x - 1}{4} - \\dfrac{x - 3}{2} = 5\\).",
+          "options": [
+            "\\(x = -27\\)",
+            "\\(x = -15\\)",
+            "\\(x = 15\\)",
+            "\\(x = -13\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply every term by \\(4\\) to clear the denominators, and keep \\((x - 3)\\) in brackets so that \\(-2(x - 3) = -2x + 6\\).",
+          "keyPoints": [
+            {
+              "text": "- \\dfrac{x - 3}{2}",
+              "note": "Watch the double negative when expanding −2(x − 3): it becomes −2x + 6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term on both sides by \\(4\\) (the LCM of \\(4\\) and \\(2\\)).",
+              "work": "(x - 1) - 2(x - 3) = 20"
+            },
+            {
+              "explain": "Expand the brackets carefully, noting that \\(-2 \\times (-3) = +6\\).",
+              "work": "x - 1 - 2x + 6 = 20"
+            },
+            {
+              "explain": "Collect like terms on the left-hand side.",
+              "work": "-x + 5 = 20"
+            },
+            {
+              "explain": "Subtract \\(5\\) from both sides and multiply by \\(-1\\) to solve for \\(x\\).",
+              "work": "-x = 15 \\implies x = -15"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-b-q2c",
+          "type": "mc",
+          "stem": "Solve the inequality \\(1 - 4x \\le 9\\).",
+          "options": [
+            "\\(x \\le -2\\)",
+            "\\(x \\ge 2\\)",
+            "\\(x \\ge -2\\)",
+            "\\(x \\le -2.5\\)"
+          ],
+          "answer": 2,
+          "hint": "Subtract \\(1\\) from both sides to get \\(-4x \\le 8\\), then remember to REVERSE the inequality sign when dividing by the negative number \\(-4\\).",
+          "keyPoints": [
+            {
+              "text": "1 - 4x \\le 9",
+              "note": "Dividing or multiplying an inequality by a negative number reverses the inequality sign."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the given inequality.",
+              "work": "1 - 4x \\le 9"
+            },
+            {
+              "explain": "Subtract \\(1\\) from both sides.",
+              "work": "-4x \\le 9 - 1 \\implies -4x \\le 8"
+            },
+            {
+              "explain": "Divide both sides by \\(-4\\) and REVERSE the inequality sign from \\(\\le\\) to \\(\\ge\\).",
+              "work": "x \\ge \\frac{8}{-4} \\implies x \\ge -2"
+            },
+            {
+              "explain": "On a number line, this is represented by a closed (filled) circle at \\(-2\\) with an arrow pointing right.",
+              "work": "x \\ge -2",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 330 82\" width=\"330\" height=\"82\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"16\" y1=\"42\" x2=\"314\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"318,42 309,38 309,46\" fill=\"#1e293b\"/>\n    <polygon points=\"12,42 21,38 21,46\" fill=\"#1e293b\"/>\n    <line x1=\"5\" y1=\"36\" x2=\"5\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n              <text x=\"5\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">-5</text><line x1=\"37\" y1=\"36\" x2=\"37\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n              <text x=\"37\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">-4</text><line x1=\"69\" y1=\"36\" x2=\"69\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n              <text x=\"69\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">-3</text><line x1=\"101\" y1=\"36\" x2=\"101\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n              <text x=\"101\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">-2</text><line x1=\"133\" y1=\"36\" x2=\"133\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n              <text x=\"133\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">-1</text><line x1=\"165\" y1=\"36\" x2=\"165\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n              <text x=\"165\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">0</text><line x1=\"197\" y1=\"36\" x2=\"197\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n              <text x=\"197\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">1</text><line x1=\"229\" y1=\"36\" x2=\"229\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n              <text x=\"229\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">2</text><line x1=\"261\" y1=\"36\" x2=\"261\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n              <text x=\"261\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">3</text>\n    <line x1=\"101\" y1=\"22\" x2=\"306\" y2=\"22\" stroke=\"#dc2626\" stroke-width=\"3\"/>\n    <polygon points=\"312,22 302,17 302,27\" fill=\"#dc2626\"/>\n    <circle cx=\"101\" cy=\"22\" r=\"5\" fill=\"#dc2626\" stroke=\"#dc2626\" stroke-width=\"1.5\"/>\n    <text x=\"101\" y=\"12\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">x ≥ −2</text>\n  </svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -13204,6 +13441,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q4b-i",
+          "type": "mc",
+          "stem": "Simplify \\(3a + 2b - 4a + 3c - 7\\).",
+          "options": [
+            "\\(7a + 2b + 3c - 7\\)",
+            "\\(a + 2b + 3c - 7\\)",
+            "\\(-a + 2b + 3c - 7\\)",
+            "\\(-a + 5bc - 7\\)"
+          ],
+          "answer": 2,
+          "hint": "Group only like terms — terms with the exact same pronumeral. Here only \\(3a\\) and \\(-4a\\) are like terms.",
+          "keyPoints": [
+            {
+              "text": "3a + 2b - 4a + 3c - 7",
+              "note": "Only 3a and −4a share the same pronumeral."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify all like terms in the expression: \\(3a\\) and \\(-4a\\) are like terms; \\(2b\\), \\(3c\\), and \\(-7\\) are unlike terms.",
+              "work": "(3a - 4a) + 2b + 3c - 7"
+            },
+            {
+              "explain": "Combine the coefficients of the \\(a\\) terms: \\(3 - 4 = -1\\).",
+              "work": "3a - 4a = -1a = -a"
+            },
+            {
+              "explain": "Leave the remaining unlike terms unchanged.",
+              "work": "-a + 2b + 3c - 7"
+            },
+            {
+              "explain": "Double-check that no further like terms can be combined.",
+              "work": "-a + 2b + 3c - 7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -15824,6 +16100,131 @@
             {
               "explain": "List all three consecutive odd numbers: \\(19\\), \\(19 + 2 = 21\\), and \\(19 + 4 = 23\\) (check: \\(19 + 21 + 23 = 63\\)).",
               "work": "19, 21, 23"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-b-q2f",
+          "type": "mc",
+          "stem": "A man is twice as old as his daughter. \\(10\\) years ago, he was three times as old as her. How old is the daughter now?",
+          "options": [
+            "\\(15\\text{ years old}\\)",
+            "\\(30\\text{ years old}\\)",
+            "\\(20\\text{ years old}\\)",
+            "\\(40\\text{ years old}\\)"
+          ],
+          "answer": 2,
+          "hint": "Let the daughter's age now be \\(d\\), so the man's age now is \\(2d\\). Ten years ago their ages were \\(d - 10\\) and \\(2d - 10\\), giving \\(2d - 10 = 3(d - 10)\\).",
+          "keyPoints": [
+            {
+              "text": "twice as old",
+              "note": "If daughter = d now, father = 2d now."
+            },
+            {
+              "text": "10\\) years ago",
+              "note": "Subtract 10 from both ages: father was 2d − 10 and daughter was d − 10."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(d\\) be the daughter's current age. Then the man's current age is \\(2d\\).",
+              "work": "\\text{Daughter} = d, \\quad \\text{Man} = 2d"
+            },
+            {
+              "explain": "Write their ages \\(10\\) years ago: daughter was \\(d - 10\\) and man was \\(2d - 10\\). Form the equation.",
+              "work": "2d - 10 = 3(d - 10)"
+            },
+            {
+              "explain": "Expand the right-hand side.",
+              "work": "2d - 10 = 3d - 30"
+            },
+            {
+              "explain": "Subtract \\(2d\\) and add \\(30\\) to both sides to find \\(d\\). (Check: now \\(40\\) and \\(20\\); \\(10\\) years ago \\(30\\) and \\(10\\), which is \\(3\\) times.)",
+              "work": "30 - 10 = 3d - 2d \\implies d = 20"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-b-q5b-i",
+          "type": "mc",
+          "stem": "Jamie drives from Sydney to Melbourne at \\(90\\text{ km/h}\\). A little later (\\(t\\) hours after Jamie), Sam follows the same route to Melbourne at \\(110\\text{ km/h}\\). Sam catches up to Jamie \\(4\\) hours after Sam starts. Which algebraic equation represents this information?",
+          "options": [
+            "\\(90(t + 4) = 110 \\times 4\\)",
+            "\\(90 \\times 4 = 110(t + 4)\\)",
+            "\\(90t = 110 \\times 4\\)",
+            "\\(90(t - 4) = 110 \\times 4\\)"
+          ],
+          "answer": 0,
+          "hint": "When Sam catches up, both have travelled the exact same distance (\\(\\text{distance} = \\text{speed} \\times \\text{time}\\)). Sam drove for \\(4\\) hours, while Jamie drove for \\(t + 4\\) hours.",
+          "keyPoints": [
+            {
+              "text": "90\\text{ km/h}",
+              "note": "Jamie travels for (t + 4) hours, so Jamie's distance is 90(t + 4)."
+            },
+            {
+              "text": "110\\text{ km/h}",
+              "note": "Sam travels for 4 hours, so Sam's distance is 110 × 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(t\\) be the time in hours that Jamie drove before Sam started. Since Sam catches up \\(4\\) hours after starting, Sam drives for \\(4\\) hours.",
+              "work": "t_S = 4"
+            },
+            {
+              "explain": "Jamie started \\(t\\) hours earlier, so Jamie drives for a total of \\(t + 4\\) hours.",
+              "work": "t_J = t + 4"
+            },
+            {
+              "explain": "Use \\(\\text{Distance} = \\text{Speed} \\times \\text{Time}\\) to write each person's distance.",
+              "work": "d_J = 90(t + 4), \\quad d_S = 110 \\times 4"
+            },
+            {
+              "explain": "When they meet, both have covered the same distance from Sydney, so equate the two expressions.",
+              "work": "90(t + 4) = 110 \\times 4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-b-q5b-ii",
+          "type": "mc",
+          "stem": "Jamie drives from Sydney to Melbourne at \\(90\\text{ km/h}\\). A little later, Sam follows the same route at \\(110\\text{ km/h}\\) and catches up \\(4\\) hours after Sam starts. How long after Jamie did Sam start from Sydney? Give your answer to the nearest minute.",
+          "options": [
+            "\\(48\\text{ minutes}\\)",
+            "\\(53\\text{ minutes}\\)",
+            "\\(55\\text{ minutes}\\)",
+            "\\(44\\text{ minutes}\\)"
+          ],
+          "answer": 1,
+          "hint": "Solve \\(90(t + 4) = 440\\) to find \\(t\\) in hours, then multiply by \\(60\\) to convert hours to minutes.",
+          "keyPoints": [
+            {
+              "text": "nearest minute",
+              "note": "Multiply your fractional hour answer by 60 minutes/hour before rounding."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start from the distance equation \\(90(t + 4) = 110 \\times 4\\) and expand both sides.",
+              "work": "90t + 360 = 440"
+            },
+            {
+              "explain": "Subtract \\(360\\) from both sides to isolate \\(90t\\).",
+              "work": "90t = 440 - 360 = 80"
+            },
+            {
+              "explain": "Divide both sides by \\(90\\) to find \\(t\\) in hours.",
+              "work": "t = \\frac{80}{90} = \\frac{8}{9}"
+            },
+            {
+              "explain": "Convert \\(\\dfrac{8}{9}\\) hours to minutes by multiplying by \\(60\\) and rounding to the nearest minute.",
+              "work": "\\frac{8}{9} \\times 60 = \\frac{480}{9} = 53.33... \\approx 53"
             }
           ],
           "timeLimit": 60,
@@ -20229,6 +20630,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q4b-iii",
+          "type": "mc",
+          "stem": "Simplify \\(6tsr \\div (-9st)\\).",
+          "options": [
+            "\\(-\\dfrac{2r}{3}\\)",
+            "\\(\\dfrac{2r}{3}\\)",
+            "\\(-\\dfrac{3r}{2}\\)",
+            "\\(-\\dfrac{2rs}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite the division as a fraction, cancel common pronumerals \\(s\\) and \\(t\\), and simplify \\(\\dfrac{6}{-9}\\).",
+          "keyPoints": [
+            {
+              "text": "6tsr \\div (-9st)",
+              "note": "A positive divided by a negative gives a negative result."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the division as an algebraic fraction.",
+              "work": "\\frac{6tsr}{-9st}"
+            },
+            {
+              "explain": "Cancel the common pronumeral factors \\(s\\) and \\(t\\) from numerator and denominator.",
+              "work": "\\frac{6r}{-9}"
+            },
+            {
+              "explain": "Divide both \\(6\\) and \\(9\\) by their HCF of \\(3\\), and place the negative sign in front.",
+              "work": "-\\frac{6 \\div 3}{9 \\div 3}r = -\\frac{2r}{3}"
+            },
+            {
+              "explain": "Write the final simplified fraction.",
+              "work": "-\\frac{2r}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q4b-iv",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{7x}{3} \\times \\dfrac{9m}{14x^2}\\).",
+          "options": [
+            "\\(\\dfrac{3mx}{2}\\)",
+            "\\(\\dfrac{3m}{2x}\\)",
+            "\\(\\dfrac{2m}{3x}\\)",
+            "\\(\\dfrac{3m}{2x^2}\\)"
+          ],
+          "answer": 1,
+          "hint": "Cross-cancel \\(7\\) with \\(14\\), \\(3\\) with \\(9\\), and \\(x\\) with \\(x^2\\) before multiplying across.",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{7x}{3} \\times \\dfrac{9m}{14x^2}",
+              "note": "Cancel common factors in numerator and denominator before multiplying."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the numerators and denominators into a single fraction.",
+              "work": "\\frac{7x \\times 9m}{3 \\times 14x^2} = \\frac{63mx}{42x^2}"
+            },
+            {
+              "explain": "Simplify the numerical part \\(\\dfrac{63}{42}\\) by dividing top and bottom by \\(21\\) (or cross-cancel \\(7/14 = 1/2\\) and \\(9/3 = 3\\)).",
+              "work": "\\frac{63 \\div 21}{42 \\div 21} = \\frac{3}{2}"
+            },
+            {
+              "explain": "Cancel one factor of \\(x\\) from \\(x\\) in the numerator and \\(x^2 = x \\times x\\) in the denominator.",
+              "work": "\\frac{x}{x^2} = \\frac{1}{x}"
+            },
+            {
+              "explain": "Combine the simplified numerical and pronumeral parts.",
+              "work": "\\frac{3m}{2x}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -24082,6 +24561,45 @@
             {
               "explain": "The simplest form is \\(4(x + 1)^{2}\\).",
               "work": "4(x + 1)^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q4b-ii",
+          "type": "mc",
+          "stem": "Simplify \\(4x^2 \\times 3a\\).",
+          "options": [
+            "\\(7ax^2\\)",
+            "\\(12a^2x^2\\)",
+            "\\(12ax^3\\)",
+            "\\(12ax^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply the numerical coefficients (\\(4 \\times 3\\)) and write the pronumerals in alphabetical order.",
+          "keyPoints": [
+            {
+              "text": "4x^2 \\times 3a",
+              "note": "Multiply numbers with numbers and combine pronumerals without adding unlike powers."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Separate the numerical coefficients from the pronumeral factors.",
+              "work": "(4 \\times 3) \\times a \\times x^2"
+            },
+            {
+              "explain": "Multiply the numbers: \\(4 \\times 3 = 12\\).",
+              "work": "12 \\times a \\times x^2"
+            },
+            {
+              "explain": "Write the pronumerals in alphabetical order, keeping the index \\(2\\) only on \\(x\\).",
+              "work": "12ax^2"
+            },
+            {
+              "explain": "Confirm the simplified product has no multiplication signs left.",
+              "work": "12ax^2"
             }
           ],
           "timeLimit": 60,

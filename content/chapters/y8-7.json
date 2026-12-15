@@ -5960,6 +5960,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q1d",
+          "type": "mc",
+          "stem": "Find \\(15\\%\\) of \\(\\$415\\).",
+          "options": [
+            "\\(\\$41.50\\)",
+            "\\(\\$58.75\\)",
+            "\\(\\$65.25\\)",
+            "\\(\\$62.25\\)"
+          ],
+          "answer": 3,
+          "hint": "Write \\(15\\%\\) as \\(0.15\\) (or split it into \\(10\\% + 5\\%\\)) and multiply by \\(415\\).",
+          "keyPoints": [
+            {
+              "text": "15\\%",
+              "note": "15% equals 0.15 or 10% + 5%."
+            },
+            {
+              "text": "\\$415",
+              "note": "Include cents to two decimal places in your final dollar amount."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(15\\%\\) into a decimal by dividing by \\(100\\).",
+              "work": "15\\% = \\frac{15}{100} = 0.15"
+            },
+            {
+              "explain": "Multiply \\(0.15\\) by \\(415\\).",
+              "work": "0.15 \\times 415"
+            },
+            {
+              "explain": "We can verify using \\(10\\% + 5\\%\\): \\(10\\%\\) of \\(415\\) is \\(41.50\\), and half of that (\\(5\\%\\)) is \\(20.75\\).",
+              "work": "41.50 + 20.75 = 62.25"
+            },
+            {
+              "explain": "Write the final answer in dollars and cents: \\(\\$62.25\\).",
+              "work": "62.25"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q1e",
+          "type": "mc",
+          "stem": "The number of people who enter Luna Park on a particular Sunday is \\(3570\\). Of these, \\(1230\\) purchase a ride on the rollercoaster. What percentage of the \\(3570\\) people had a ride on the rollercoaster? (Give your answer to 2 decimal places.)",
+          "options": [
+            "\\(34.45\\%\\)",
+            "\\(29.02\\%\\)",
+            "\\(35.70\\%\\)",
+            "\\(65.55\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Express the number of rollercoaster riders (\\(1230\\)) as a fraction of the total visitors (\\(3570\\)), then multiply by \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "3570",
+              "note": "Total number of people goes in the denominator."
+            },
+            {
+              "text": "1230",
+              "note": "Part (people who rode the rollercoaster) goes in the numerator."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Form the fraction of people who rode the rollercoaster out of the total number of visitors.",
+              "work": "\\frac{1230}{3570}"
+            },
+            {
+              "explain": "Multiply the fraction by \\(100\\%\\) to convert to a percentage.",
+              "work": "\\frac{1230}{3570} \\times 100\\%"
+            },
+            {
+              "explain": "Evaluate the division and multiplication on a calculator.",
+              "work": "0.3445378 \\times 100\\% = 34.45378\\%"
+            },
+            {
+              "explain": "Round to 2 decimal places: the third decimal digit is \\(3\\), so round down.",
+              "work": "34.45\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8498,6 +8584,92 @@
             {
               "explain": "Therefore, \\(\\frac{3}{4} = 75\\%\\).",
               "work": "75\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q1b",
+          "type": "mc",
+          "stem": "Write \\(\\dfrac{3}{20}\\) as a percentage.",
+          "options": [
+            "\\(3\\%\\)",
+            "\\(15\\%\\)",
+            "\\(12\\%\\)",
+            "\\(30\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "To convert a fraction to a percentage, multiply by \\(100\\%\\) (or scale the denominator \\(20\\) up to \\(100\\)).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{3}{20}",
+              "note": "Since 20 × 5 = 100, multiply both numerator and denominator by 5."
+            },
+            {
+              "text": "as a percentage",
+              "note": "Percent means out of 100."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that converting a fraction to a percentage means multiplying by \\(100\\%\\).",
+              "work": "\\frac{3}{20} \\times 100\\%"
+            },
+            {
+              "explain": "Simplify by dividing \\(100\\) by \\(20\\).",
+              "work": "\\frac{100}{20} = 5"
+            },
+            {
+              "explain": "Multiply the numerator \\(3\\) by \\(5\\).",
+              "work": "3 \\times 5 = 15"
+            },
+            {
+              "explain": "Attach the percentage symbol to write the final answer.",
+              "work": "15\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q1c",
+          "type": "mc",
+          "stem": "Convert \\(7\\dfrac{1}{4}\\%\\) to a fraction in simplest form.",
+          "options": [
+            "\\(\\dfrac{29}{40}\\)",
+            "\\(\\dfrac{7}{400}\\)",
+            "\\(\\dfrac{29}{400}\\)",
+            "\\(\\dfrac{29}{100}\\)"
+          ],
+          "answer": 2,
+          "hint": "Rewrite \\(7\\dfrac{1}{4}\\) as an improper fraction first, then divide by \\(100\\) (which multiplies the denominator by \\(100\\)).",
+          "keyPoints": [
+            {
+              "text": "7\\dfrac{1}{4}\\%",
+              "note": "Convert the mixed number to an improper fraction before dividing by 100."
+            },
+            {
+              "text": "simplest form",
+              "note": "Check if numerator and denominator share any common factor greater than 1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the mixed number \\(7\\dfrac{1}{4}\\) into an improper fraction.",
+              "work": "7\\frac{1}{4} = \\frac{7 \\times 4 + 1}{4} = \\frac{29}{4}"
+            },
+            {
+              "explain": "A percentage means dividing by \\(100\\), so divide \\(\\dfrac{29}{4}\\) by \\(100\\).",
+              "work": "\\frac{29}{4} \\div 100 = \\frac{29}{4} \\times \\frac{1}{100}"
+            },
+            {
+              "explain": "Multiply the numerators together and the denominators together.",
+              "work": "\\frac{29 \\times 1}{4 \\times 100} = \\frac{29}{400}"
+            },
+            {
+              "explain": "Check for simplification: \\(29\\) is a prime number and does not divide \\(400\\), so the fraction is in simplest form.",
+              "work": "\\frac{29}{400}"
             }
           ],
           "timeLimit": 60,
@@ -11299,6 +11471,49 @@
             {
               "explain": "The sale price of the jacket is \\(\\$269.50\\).",
               "work": "269.50"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q1f",
+          "type": "mc",
+          "stem": "A discount of \\(15\\%\\) is offered on the price of a book. The discounted price is \\(\\$136\\). What was the original price?",
+          "options": [
+            "\\(\\$156.40\\)",
+            "\\(\\$160\\)",
+            "\\(\\$151\\)",
+            "\\(\\$180\\)"
+          ],
+          "answer": 1,
+          "hint": "After a \\(15\\%\\) discount, you pay \\(100\\% - 15\\% = 85\\%\\) of the original price. Divide \\(136\\) by \\(0.85\\) rather than adding \\(15\\%\\) of \\(136\\).",
+          "keyPoints": [
+            {
+              "text": "discount of \\(15\\%\\)",
+              "note": "A 15% reduction leaves 85% of the original price."
+            },
+            {
+              "text": "discounted price is \\(\\$136\\)",
+              "note": "85% of the original price equals 136."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the percentage of the original price that remains after a \\(15\\%\\) discount.",
+              "work": "100\\% - 15\\% = 85\\%"
+            },
+            {
+              "explain": "Set up an equation where \\(P\\) is the original price in dollars.",
+              "work": "0.85P = 136"
+            },
+            {
+              "explain": "Divide both sides by \\(0.85\\) to solve for \\(P\\).",
+              "work": "P = \\frac{136}{0.85} = 160"
+            },
+            {
+              "explain": "Check: \\(15\\%\\) of \\(\\$160\\) is \\(\\$24\\), and \\(\\$160 - \\$24 = \\$136\\). The original price was \\(\\$160\\).",
+              "work": "160"
             }
           ],
           "timeLimit": 60,
@@ -16247,6 +16462,49 @@
             {
               "explain": "Round to the nearest cent: \\(\\$315.45\\).",
               "work": "315.45"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q6e",
+          "type": "mc",
+          "stem": "Tanya makes up a cordial drink so that \\(10\\%\\) of the drink is cordial concentrate and the rest is water. Tanya has \\(350\\text{ mL}\\) of the drink in a jug. She now decides that she wants the cordial concentrate content to be only \\(8\\%\\). How much extra water does she need to pour into the jug?",
+          "options": [
+            "\\(70\\text{ mL}\\)",
+            "\\(87.5\\text{ mL}\\)",
+            "\\(437.5\\text{ mL}\\)",
+            "\\(7\\text{ mL}\\)"
+          ],
+          "answer": 1,
+          "hint": "The amount of cordial concentrate stays constant at \\(10\\%\\) of \\(350\\text{ mL} = 35\\text{ mL}\\). Find the new total volume for which \\(35\\text{ mL}\\) is \\(8\\%\\), then subtract \\(350\\text{ mL}\\).",
+          "keyPoints": [
+            {
+              "text": "10\\%\\) of the drink",
+              "note": "Concentrate volume = 10% of 350 mL = 35 mL, which does not change when water is added."
+            },
+            {
+              "text": "only \\(8\\%\\)",
+              "note": "35 mL must equal 8% of the new total volume."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the volume of pure cordial concentrate currently in the jug (\\(10\\%\\) of \\(350\\text{ mL}\\)).",
+              "work": "0.10 \\times 350 = 35"
+            },
+            {
+              "explain": "When Tanya adds only water, the concentrate remains \\(35\\text{ mL}\\), and this must be \\(8\\%\\) of the new total volume \\(V\\).",
+              "work": "0.08V = 35"
+            },
+            {
+              "explain": "Divide both sides by \\(0.08\\) to find the new total volume of the drink.",
+              "work": "V = \\frac{35}{0.08} = 437.5"
+            },
+            {
+              "explain": "Subtract the original \\(350\\text{ mL}\\) from \\(437.5\\text{ mL}\\) to find the extra water needed.",
+              "work": "437.5 - 350 = 87.5"
             }
           ],
           "timeLimit": 60,

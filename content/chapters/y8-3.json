@@ -8393,6 +8393,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q4b-v",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{(2a^2b)^3 \\times (-3a)}{36ab}\\).",
+          "options": [
+            "\\(-\\dfrac{a^6b^2}{2}\\)",
+            "\\(-\\dfrac{2a^5b^2}{3}\\)",
+            "\\(-\\dfrac{2a^6b^2}{3}\\)",
+            "\\(\\dfrac{2a^6b^2}{3}\\)"
+          ],
+          "answer": 2,
+          "hint": "First apply the power of a product rule to \\((2a^2b)^3 = 2^3 a^6 b^3 = 8a^6b^3\\), then multiply by \\(-3a\\) before cancelling with \\(36ab\\).",
+          "keyPoints": [
+            {
+              "text": "(2a^2b)^3",
+              "note": "Raise every factor inside the bracket to the power of 3, including the coefficient 2."
+            },
+            {
+              "text": "36ab",
+              "note": "Subtract indices when dividing powers with the same base."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand \\((2a^2b)^3\\) by cubing the coefficient \\(2\\) and multiplying each index by \\(3\\).",
+              "work": "(2a^2b)^3 = 2^3 a^{2 \\times 3} b^3 = 8a^6b^3"
+            },
+            {
+              "explain": "Multiply the numerator: \\(8a^6b^3 \\times (-3a)\\), adding indices on \\(a\\).",
+              "work": "8a^6b^3 \\times (-3a) = -24a^7b^3"
+            },
+            {
+              "explain": "Form the fraction over \\(36ab\\) and simplify \\(\\dfrac{-24}{36} = -\\dfrac{2}{3}\\).",
+              "work": "\\frac{-24a^7b^3}{36ab} = -\\frac{2}{3} \\cdot a^{7-1} b^{3-1}"
+            },
+            {
+              "explain": "Write the final simplified expression.",
+              "work": "-\\frac{2a^6b^2}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

@@ -3035,6 +3035,104 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q6c-i",
+          "type": "mc",
+          "stem": "The recipe card shows the ingredients needed to make \\(16\\) Healthy ANZAC biscuits (including \\(40\\text{ g}\\) of brown sugar). How much brown sugar is needed to make \\(12\\) biscuits?",
+          "options": [
+            "\\(24\\text{ g}\\)",
+            "\\(32\\text{ g}\\)",
+            "\\(30\\text{ g}\\)",
+            "\\(36\\text{ g}\\)"
+          ],
+          "answer": 2,
+          "hint": "Find the sugar needed for \\(1\\) biscuit (\\(40 \\div 16 = 2.5\\text{ g}\\)) or notice that \\(12\\) is \\(\\dfrac{3}{4}\\) of \\(16\\), then scale \\(40\\text{ g}\\) by \\(\\dfrac{3}{4}\\).",
+          "keyPoints": [
+            {
+              "text": "16\\) Healthy ANZAC biscuits",
+              "note": "The recipe makes 16 biscuits using 40 g of brown sugar."
+            },
+            {
+              "text": "12\\) biscuits",
+              "note": "12 out of 16 is 3/4 of the recipe."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the highlighted ingredient from the recipe card: \\(16\\) biscuits require \\(40\\text{ g}\\) of brown sugar.",
+              "work": "16\\text{ biscuits} \\to 40\\text{ g}",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 310 178\" width=\"310\" height=\"178\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <rect x=\"14\" y=\"10\" width=\"282\" height=\"158\" fill=\"#fefce8\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"28\" y=\"34\" font-size=\"13.5\" font-weight=\"800\" fill=\"#0f172a\">HEALTHY ANZAC BISCUITS</text>\n    <text x=\"28\" y=\"50\" font-size=\"11.5\" font-style=\"italic\" font-weight=\"600\" fill=\"#2563eb\">Makes 16 biscuits</text>\n    <text x=\"28\" y=\"70\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Ingredients</text>\n    <text x=\"28\" y=\"88\" font-size=\"11.5\" fill=\"#1e293b\">1½ cups rolled oats</text>\n    <text x=\"28\" y=\"105\" font-size=\"11.5\" font-weight=\"400\" fill=\"#1e293b\">3 cups wholemeal flour</text>\n    <text x=\"28\" y=\"122\" font-size=\"11.5\" fill=\"#1e293b\">1 cup coconut</text>\n    <text x=\"28\" y=\"139\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">40 g brown sugar</text>\n    <text x=\"28\" y=\"156\" font-size=\"11.5\" fill=\"#1e293b\">1 pinch of salt  •  250 mL water</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Find the brown sugar needed for \\(1\\) biscuit using the unitary method.",
+              "work": "\\frac{40}{16} = 2.5\\text{ g}"
+            },
+            {
+              "explain": "Multiply the amount per biscuit by \\(12\\) biscuits.",
+              "work": "2.5 \\times 12 = 30"
+            },
+            {
+              "explain": "Verify using the fraction \\(\\dfrac{12}{16} = \\dfrac{3}{4}\\): \\(\\dfrac{3}{4} \\times 40 = 30\\text{ g}\\).",
+              "work": "30\\text{ g}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 310 178\" width=\"310\" height=\"178\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <rect x=\"14\" y=\"10\" width=\"282\" height=\"158\" fill=\"#fefce8\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"28\" y=\"34\" font-size=\"13.5\" font-weight=\"800\" fill=\"#0f172a\">HEALTHY ANZAC BISCUITS</text>\n    <text x=\"28\" y=\"50\" font-size=\"11.5\" font-style=\"italic\" font-weight=\"600\" fill=\"#334155\">Makes 16 biscuits</text>\n    <text x=\"28\" y=\"70\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Ingredients</text>\n    <text x=\"28\" y=\"88\" font-size=\"11.5\" fill=\"#1e293b\">1½ cups rolled oats</text>\n    <text x=\"28\" y=\"105\" font-size=\"11.5\" font-weight=\"400\" fill=\"#1e293b\">3 cups wholemeal flour</text>\n    <text x=\"28\" y=\"122\" font-size=\"11.5\" fill=\"#1e293b\">1 cup coconut</text>\n    <text x=\"28\" y=\"139\" font-size=\"11.5\" font-weight=\"400\" fill=\"#1e293b\">40 g brown sugar</text>\n    <text x=\"28\" y=\"156\" font-size=\"11.5\" fill=\"#1e293b\">1 pinch of salt  •  250 mL water</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs13-y8-y-a-q6c-ii",
+          "type": "mc",
+          "stem": "Using the Healthy ANZAC biscuits recipe (\\(3\\) cups of wholemeal flour makes \\(16\\) biscuits), how many biscuits can be made using \\(4\\dfrac{1}{2}\\) cups of wholemeal flour?",
+          "options": [
+            "\\(20\\)",
+            "\\(22\\)",
+            "\\(32\\)",
+            "\\(24\\)"
+          ],
+          "answer": 3,
+          "hint": "Compare \\(4\\dfrac{1}{2}\\) cups to \\(3\\) cups: \\(4.5 \\div 3 = 1.5\\), so multiply \\(16\\) biscuits by \\(1.5\\).",
+          "keyPoints": [
+            {
+              "text": "3\\) cups of wholemeal flour",
+              "note": "3 cups makes 16 biscuits."
+            },
+            {
+              "text": "4\\dfrac{1}{2}\\) cups",
+              "note": "4.5 cups is 1.5 times 3 cups."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the highlighted line on the recipe card: \\(3\\) cups of wholemeal flour makes \\(16\\) biscuits.",
+              "work": "3\\text{ cups} \\to 16\\text{ biscuits}",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 310 178\" width=\"310\" height=\"178\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <rect x=\"14\" y=\"10\" width=\"282\" height=\"158\" fill=\"#fefce8\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"28\" y=\"34\" font-size=\"13.5\" font-weight=\"800\" fill=\"#0f172a\">HEALTHY ANZAC BISCUITS</text>\n    <text x=\"28\" y=\"50\" font-size=\"11.5\" font-style=\"italic\" font-weight=\"600\" fill=\"#2563eb\">Makes 16 biscuits</text>\n    <text x=\"28\" y=\"70\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Ingredients</text>\n    <text x=\"28\" y=\"88\" font-size=\"11.5\" fill=\"#1e293b\">1½ cups rolled oats</text>\n    <text x=\"28\" y=\"105\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">3 cups wholemeal flour</text>\n    <text x=\"28\" y=\"122\" font-size=\"11.5\" fill=\"#1e293b\">1 cup coconut</text>\n    <text x=\"28\" y=\"139\" font-size=\"11.5\" font-weight=\"400\" fill=\"#1e293b\">40 g brown sugar</text>\n    <text x=\"28\" y=\"156\" font-size=\"11.5\" fill=\"#1e293b\">1 pinch of salt  •  250 mL water</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Find the scale factor by dividing \\(4.5\\) cups by \\(3\\) cups.",
+              "work": "\\frac{4.5}{3} = 1.5"
+            },
+            {
+              "explain": "Multiply the number of biscuits (\\(16\\)) by this scale factor (\\(1.5\\)).",
+              "work": "16 \\times 1.5 = 24"
+            },
+            {
+              "explain": "Therefore, \\(24\\) biscuits can be made with \\(4\\dfrac{1}{2}\\) cups of flour.",
+              "work": "24"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 310 178\" width=\"310\" height=\"178\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <rect x=\"14\" y=\"10\" width=\"282\" height=\"158\" fill=\"#fefce8\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"28\" y=\"34\" font-size=\"13.5\" font-weight=\"800\" fill=\"#0f172a\">HEALTHY ANZAC BISCUITS</text>\n    <text x=\"28\" y=\"50\" font-size=\"11.5\" font-style=\"italic\" font-weight=\"600\" fill=\"#334155\">Makes 16 biscuits</text>\n    <text x=\"28\" y=\"70\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Ingredients</text>\n    <text x=\"28\" y=\"88\" font-size=\"11.5\" fill=\"#1e293b\">1½ cups rolled oats</text>\n    <text x=\"28\" y=\"105\" font-size=\"11.5\" font-weight=\"400\" fill=\"#1e293b\">3 cups wholemeal flour</text>\n    <text x=\"28\" y=\"122\" font-size=\"11.5\" fill=\"#1e293b\">1 cup coconut</text>\n    <text x=\"28\" y=\"139\" font-size=\"11.5\" font-weight=\"400\" fill=\"#1e293b\">40 g brown sugar</text>\n    <text x=\"28\" y=\"156\" font-size=\"11.5\" fill=\"#1e293b\">1 pinch of salt  •  250 mL water</text>\n  </svg>"
+          }
         }
       ]
     },
@@ -7411,6 +7509,90 @@
           "xp": 1,
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 215\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><text x=\"170\" y=\"14\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Family Drive</text><line x1=\"56\" y1=\"174\" x2=\"293.6\" y2=\"174\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"56\" y1=\"174\" x2=\"56\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"159\" x2=\"56\" y2=\"159\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"159\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">20</text><line x1=\"52\" y1=\"129\" x2=\"56\" y2=\"129\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"129\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">60</text><line x1=\"52\" y1=\"99\" x2=\"56\" y2=\"99\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"99\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">100</text><line x1=\"52\" y1=\"69\" x2=\"56\" y2=\"69\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"69\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">140</text><line x1=\"52\" y1=\"39\" x2=\"56\" y2=\"39\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46\" y=\"39\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">180</text><text x=\"16\" y=\"106\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" transform=\"rotate(-90 16 106)\">Distance from home (km)</text><line x1=\"56\" y1=\"174\" x2=\"56\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"56\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8am</text><line x1=\"100\" y1=\"174\" x2=\"100\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"100\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">10am</text><line x1=\"144\" y1=\"174\" x2=\"144\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"144\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">12noon</text><line x1=\"188\" y1=\"174\" x2=\"188\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"188\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">2pm</text><line x1=\"232\" y1=\"174\" x2=\"232\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"232\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4pm</text><line x1=\"276\" y1=\"174\" x2=\"276\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"276\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6pm</text><text x=\"170\" y=\"204\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Time</text><polyline points=\"56.0,174.0 100.0,84.0 122.0,84.0 177.0,39.0 227.6,39.0 276.0,174.0\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2.1\"/></svg>"
+          }
+        },
+        {
+          "id": "khs13-y8-y-a-q6d",
+          "type": "mc",
+          "stem": "The top speed of a wombat is \\(660\\) metres per minute. What is the top speed of the wombat in \\(\\text{km/h}\\)?",
+          "options": [
+            "\\(39.6\\text{ km/h}\\)",
+            "\\(11\\text{ km/h}\\)",
+            "\\(3.96\\text{ km/h}\\)",
+            "\\(66\\text{ km/h}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply by \\(60\\) to convert metres per minute into metres per hour, then divide by \\(1000\\) to convert metres into kilometres.",
+          "keyPoints": [
+            {
+              "text": "660\\) metres per minute",
+              "note": "There are 60 minutes in 1 hour and 1000 metres in 1 kilometre."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the speed from metres per minute to metres per hour by multiplying by \\(60\\).",
+              "work": "660 \\times 60 = 39600"
+            },
+            {
+              "explain": "The wombat travels \\(39\\,600\\) metres in \\(1\\) hour.",
+              "work": "39600\\text{ m/h}"
+            },
+            {
+              "explain": "Convert metres to kilometres by dividing by \\(1000\\).",
+              "work": "\\frac{39600}{1000} = 39.6"
+            },
+            {
+              "explain": "Write the final speed in kilometres per hour.",
+              "work": "39.6\\text{ km/h}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-b-q4d-iii",
+          "type": "mc",
+          "stem": "Using the taxi petrol graph, write the petrol consumption rate of this car in \\(\\text{km/L}\\).",
+          "options": [
+            "\\(5\\text{ km/L}\\)",
+            "\\(0.2\\text{ km/L}\\)",
+            "\\(10\\text{ km/L}\\)",
+            "\\(20\\text{ km/L}\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide the total distance travelled (\\(300\\text{ km}\\)) by the total petrol used (\\(60\\text{ L}\\)).",
+          "keyPoints": [
+            {
+              "text": "\\text{km/L}",
+              "note": "Divide kilometres by litres (not litres by kilometres)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the total distance travelled on a full tank from the graph: \\(300\\text{ km}\\) uses \\(60\\text{ L}\\) of petrol.",
+              "work": "k = 300, \\quad p = 60",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 350 230\" width=\"350\" height=\"230\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <text x=\"186\" y=\"22\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">Petrol in tank against kilometres travelled</text>\n    <line x1=\"66\" y1=\"44\" x2=\"66\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><line x1=\"106\" y1=\"44\" x2=\"106\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"106\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">50</text><line x1=\"146\" y1=\"44\" x2=\"146\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"146\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">100</text><line x1=\"186\" y1=\"44\" x2=\"186\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"186\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">150</text><line x1=\"226\" y1=\"44\" x2=\"226\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"226\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">200</text><line x1=\"266\" y1=\"44\" x2=\"266\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"266\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">250</text><line x1=\"306\" y1=\"44\" x2=\"306\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"306\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">300</text><line x1=\"66\" y1=\"188\" x2=\"306\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><line x1=\"66\" y1=\"164\" x2=\"306\" y2=\"164\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"58\" y=\"168\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">10</text><line x1=\"66\" y1=\"140\" x2=\"306\" y2=\"140\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"58\" y=\"144\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">20</text><line x1=\"66\" y1=\"116\" x2=\"306\" y2=\"116\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"58\" y=\"120\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">30</text><line x1=\"66\" y1=\"92\" x2=\"306\" y2=\"92\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"58\" y=\"96\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">40</text><line x1=\"66\" y1=\"68\" x2=\"306\" y2=\"68\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"58\" y=\"72\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">50</text><line x1=\"66\" y1=\"44\" x2=\"306\" y2=\"44\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"58\" y=\"48\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">60</text>\n    <line x1=\"66\" y1=\"44\" x2=\"66\" y2=\"188\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"66\" y1=\"188\" x2=\"306\" y2=\"188\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"66\" y1=\"44\" x2=\"306\" y2=\"188\" stroke=\"#0f172a\" stroke-width=\"2.4\"/>\n    <circle cx=\"306\" cy=\"188\" r=\"6\" fill=\"#dc2626\"/><text x=\"242\" y=\"176\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">(300, 0): 0 L left</text>\n    <text x=\"186\" y=\"222\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\">Kilometres travelled (k)</text>\n    <text x=\"20\" y=\"116\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\" transform=\"rotate(-90 20 116)\">Petrol in tank in litres (p)</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Divide kilometres by litres to find the rate in \\(\\text{km/L}\\).",
+              "work": "\\frac{300}{60}"
+            },
+            {
+              "explain": "Evaluate the division.",
+              "work": "\\frac{300}{60} = 5"
+            },
+            {
+              "explain": "State the petrol consumption rate with units.",
+              "work": "5\\text{ km/L}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 350 230\" width=\"350\" height=\"230\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <text x=\"186\" y=\"22\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">Petrol in tank against kilometres travelled</text>\n    <line x1=\"66\" y1=\"44\" x2=\"66\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><line x1=\"106\" y1=\"44\" x2=\"106\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"106\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">50</text><line x1=\"146\" y1=\"44\" x2=\"146\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"146\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">100</text><line x1=\"186\" y1=\"44\" x2=\"186\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"186\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">150</text><line x1=\"226\" y1=\"44\" x2=\"226\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"226\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">200</text><line x1=\"266\" y1=\"44\" x2=\"266\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"266\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">250</text><line x1=\"306\" y1=\"44\" x2=\"306\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"306\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">300</text><line x1=\"66\" y1=\"188\" x2=\"306\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><line x1=\"66\" y1=\"164\" x2=\"306\" y2=\"164\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"58\" y=\"168\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">10</text><line x1=\"66\" y1=\"140\" x2=\"306\" y2=\"140\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"58\" y=\"144\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">20</text><line x1=\"66\" y1=\"116\" x2=\"306\" y2=\"116\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"58\" y=\"120\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">30</text><line x1=\"66\" y1=\"92\" x2=\"306\" y2=\"92\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"58\" y=\"96\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">40</text><line x1=\"66\" y1=\"68\" x2=\"306\" y2=\"68\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"58\" y=\"72\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">50</text><line x1=\"66\" y1=\"44\" x2=\"306\" y2=\"44\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"58\" y=\"48\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">60</text>\n    <line x1=\"66\" y1=\"44\" x2=\"66\" y2=\"188\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"66\" y1=\"188\" x2=\"306\" y2=\"188\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"66\" y1=\"44\" x2=\"306\" y2=\"188\" stroke=\"#0f172a\" stroke-width=\"2.4\"/>\n    \n    <text x=\"186\" y=\"222\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\">Kilometres travelled (k)</text>\n    <text x=\"20\" y=\"116\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\" transform=\"rotate(-90 20 116)\">Petrol in tank in litres (p)</text>\n  </svg>"
           }
         }
       ]
@@ -12169,6 +12351,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q6b-i",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(15 : 20\\).",
+          "options": [
+            "\\(3 : 4\\)",
+            "\\(4 : 3\\)",
+            "\\(5 : 4\\)",
+            "\\(3 : 5\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide both numbers in the ratio by their highest common factor (HCF), which is \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "15 : 20",
+              "note": "Both 15 and 20 are divisible by 5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor (HCF) of \\(15\\) and \\(20\\).",
+              "work": "\\text{HCF}(15, 20) = 5"
+            },
+            {
+              "explain": "Divide both sides of the ratio by \\(5\\).",
+              "work": "(15 \\div 5) : (20 \\div 5)"
+            },
+            {
+              "explain": "Evaluate each division.",
+              "work": "3 : 4"
+            },
+            {
+              "explain": "Check that \\(3\\) and \\(4\\) share no common factor other than \\(1\\).",
+              "work": "3 : 4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q6b-ii",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(\\dfrac{3}{4} : 2\\dfrac{1}{2}\\).",
+          "options": [
+            "\\(3 : 5\\)",
+            "\\(3 : 10\\)",
+            "\\(6 : 5\\)",
+            "\\(1 : 4\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert \\(2\\dfrac{1}{2}\\) to the improper fraction \\(\\dfrac{5}{2}\\), then multiply both sides of the ratio by the common denominator \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{3}{4} : 2\\dfrac{1}{2}",
+              "note": "Convert mixed numbers to improper fractions before clearing denominators."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the mixed number \\(2\\dfrac{1}{2}\\) into an improper fraction.",
+              "work": "2\\frac{1}{2} = \\frac{5}{2}"
+            },
+            {
+              "explain": "Rewrite the ratio using improper fractions.",
+              "work": "\\frac{3}{4} : \\frac{5}{2}"
+            },
+            {
+              "explain": "Multiply both sides by the lowest common denominator, \\(4\\), to clear the fractions.",
+              "work": "\\left(\\frac{3}{4} \\times 4\\right) : \\left(\\frac{5}{2} \\times 4\\right) = 3 : 10"
+            },
+            {
+              "explain": "Check that \\(3\\) and \\(10\\) have no common factor greater than \\(1\\).",
+              "work": "3 : 10"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -16559,6 +16819,100 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q6a-i",
+          "type": "mc",
+          "stem": "Look at the map of Melville Island with scale \\(1 : 1\\,200\\,000\\). The measured straight-line distance on the map between Pularumpi and Pickertaramoor is \\(4.5\\text{ cm}\\). What is the actual distance between Pularumpi and Pickertaramoor in kilometres?",
+          "options": [
+            "\\(5.4\\text{ km}\\)",
+            "\\(540\\text{ km}\\)",
+            "\\(54\\text{ km}\\)",
+            "\\(45\\text{ km}\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert the scale \\(1 : 1\\,200\\,000\\) into kilometres per centimetre by dividing by \\(100\\,000\\) (since \\(1\\text{ km} = 100\\,000\\text{ cm}\\)), then multiply by \\(4.5\\).",
+          "keyPoints": [
+            {
+              "text": "1 : 1\\,200\\,000",
+              "note": "1 cm on the map represents 1 200 000 cm = 12 km in real life."
+            },
+            {
+              "text": "4.5\\text{ cm}",
+              "note": "Multiply the map distance in cm by 12 km/cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Interpret the map scale \\(1 : 1\\,200\\,000\\): \\(1\\text{ cm}\\) on the map represents \\(1\\,200\\,000\\text{ cm}\\) on the ground.",
+              "work": "1\\text{ cm} \\leftrightarrow 1200000\\text{ cm}",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 420 210\" width=\"420\" height=\"210\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <!-- Stylized Melville & Bathurst Islands outline matching original -->\n    <path d=\"M 118 46 L 146 60 L 166 74 L 204 72 L 236 56 L 274 52 L 326 60 L 348 84 L 336 108 L 314 128 L 284 152 L 234 166 L 178 156 L 154 134 L 142 104 L 122 86 L 114 66 Z\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <path d=\"M 60 156 L 80 124 L 74 96 L 106 72 L 120 96 L 132 132 L 154 156 L 130 166 L 94 156 Z\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <!-- Island label -->\n    <text x=\"256\" y=\"102\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\">MELVILLE ISLAND</text>\n    <!-- Towns -->\n    <circle cx=\"128\" cy=\"74\" r=\"4\" fill=\"#0f172a\"/>\n    <text x=\"122\" y=\"64\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Pularumpi</text>\n    <circle cx=\"176\" cy=\"84\" r=\"3\" fill=\"#475569\"/>\n    <text x=\"176\" y=\"98\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">Milikapiti</text>\n    <circle cx=\"172\" cy=\"144\" r=\"3\" fill=\"#475569\"/>\n    <text x=\"172\" y=\"136\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">Paru</text>\n    <circle cx=\"162\" cy=\"152\" r=\"3\" fill=\"#475569\"/>\n    <text x=\"155\" y=\"156\" text-anchor=\"end\" font-size=\"10\" fill=\"#475569\">Nguiu</text>\n    <circle cx=\"232\" cy=\"148\" r=\"4\" fill=\"#0f172a\"/>\n    <text x=\"240\" y=\"152\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Pickertaramoor</text>\n    <line x1=\"128\" y1=\"74\" x2=\"232\" y2=\"148\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-dasharray=\"5,4\"/>\n       <text x=\"190\" y=\"106\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">4.5 cm</text>\n    \n    <!-- North Arrow -->\n    <line x1=\"382\" y1=\"96\" x2=\"382\" y2=\"36\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <polygon points=\"382,30 377,42 387,42\" fill=\"#1e293b\"/>\n    <text x=\"382\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">N</text>\n    <!-- Scale box -->\n    <rect x=\"268\" y=\"176\" width=\"128\" height=\"24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"332\" y=\"192\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Scale  1 : 1 200 000</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Convert \\(1\\,200\\,000\\text{ cm}\\) to kilometres by dividing by \\(100\\) (to metres) and then by \\(1000\\) (to kilometres).",
+              "work": "\\frac{1200000}{100000} = 12\\text{ km}"
+            },
+            {
+              "explain": "Multiply the measured map distance \\(4.5\\text{ cm}\\) by \\(12\\text{ km/cm}\\).",
+              "work": "4.5 \\times 12 = 54"
+            },
+            {
+              "explain": "State the actual straight-line distance between Pularumpi and Pickertaramoor.",
+              "work": "54\\text{ km}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 420 210\" width=\"420\" height=\"210\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <!-- Stylized Melville & Bathurst Islands outline matching original -->\n    <path d=\"M 118 46 L 146 60 L 166 74 L 204 72 L 236 56 L 274 52 L 326 60 L 348 84 L 336 108 L 314 128 L 284 152 L 234 166 L 178 156 L 154 134 L 142 104 L 122 86 L 114 66 Z\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <path d=\"M 60 156 L 80 124 L 74 96 L 106 72 L 120 96 L 132 132 L 154 156 L 130 166 L 94 156 Z\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <!-- Island label -->\n    <text x=\"256\" y=\"102\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\">MELVILLE ISLAND</text>\n    <!-- Towns -->\n    <circle cx=\"128\" cy=\"74\" r=\"4\" fill=\"#0f172a\"/>\n    <text x=\"122\" y=\"64\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Pularumpi</text>\n    <circle cx=\"176\" cy=\"84\" r=\"3\" fill=\"#475569\"/>\n    <text x=\"176\" y=\"98\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">Milikapiti</text>\n    <circle cx=\"172\" cy=\"144\" r=\"3\" fill=\"#475569\"/>\n    <text x=\"172\" y=\"136\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">Paru</text>\n    <circle cx=\"162\" cy=\"152\" r=\"3\" fill=\"#475569\"/>\n    <text x=\"155\" y=\"156\" text-anchor=\"end\" font-size=\"10\" fill=\"#475569\">Nguiu</text>\n    <circle cx=\"232\" cy=\"148\" r=\"4\" fill=\"#0f172a\"/>\n    <text x=\"240\" y=\"152\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Pickertaramoor</text>\n    <line x1=\"128\" y1=\"74\" x2=\"232\" y2=\"148\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"5,4\"/>\n       <text x=\"190\" y=\"106\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\">4.5 cm</text>\n    \n    <!-- North Arrow -->\n    <line x1=\"382\" y1=\"96\" x2=\"382\" y2=\"36\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <polygon points=\"382,30 377,42 387,42\" fill=\"#1e293b\"/>\n    <text x=\"382\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">N</text>\n    <!-- Scale box -->\n    <rect x=\"268\" y=\"176\" width=\"128\" height=\"24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"332\" y=\"192\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Scale  1 : 1 200 000</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs13-y8-y-a-q6a-ii",
+          "type": "mc",
+          "stem": "Look at the map of Melville Island. What compass direction is Pickertaramoor from Pularumpi?",
+          "options": [
+            "North-West (NW)",
+            "South-West (SW)",
+            "North-East (NE)",
+            "South-East (SE)"
+          ],
+          "answer": 3,
+          "hint": "Place a compass rose at the \"from\" town (Pularumpi) with North pointing straight up, then look toward Pickertaramoor.",
+          "keyPoints": [
+            {
+              "text": "from Pularumpi",
+              "note": "Always place your compass starting point at the location after the word \"from\"."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate the North arrow on the right of the map: North is straight up, East is to the right, and South is straight down.",
+              "work": "N = 000^\\circ, \\quad E = 090^\\circ, \\quad S = 180^\\circ"
+            },
+            {
+              "explain": "Place a compass rose centred at Pularumpi (the starting point after \"from\"), shown in blue.",
+              "work": "\\text{Origin} = \\text{Pularumpi}",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 420 210\" width=\"420\" height=\"210\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <!-- Stylized Melville & Bathurst Islands outline matching original -->\n    <path d=\"M 118 46 L 146 60 L 166 74 L 204 72 L 236 56 L 274 52 L 326 60 L 348 84 L 336 108 L 314 128 L 284 152 L 234 166 L 178 156 L 154 134 L 142 104 L 122 86 L 114 66 Z\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <path d=\"M 60 156 L 80 124 L 74 96 L 106 72 L 120 96 L 132 132 L 154 156 L 130 166 L 94 156 Z\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <!-- Island label -->\n    <text x=\"256\" y=\"102\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\">MELVILLE ISLAND</text>\n    <!-- Towns -->\n    <circle cx=\"128\" cy=\"74\" r=\"4\" fill=\"#0f172a\"/>\n    <text x=\"122\" y=\"64\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Pularumpi</text>\n    <circle cx=\"176\" cy=\"84\" r=\"3\" fill=\"#475569\"/>\n    <text x=\"176\" y=\"98\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">Milikapiti</text>\n    <circle cx=\"172\" cy=\"144\" r=\"3\" fill=\"#475569\"/>\n    <text x=\"172\" y=\"136\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">Paru</text>\n    <circle cx=\"162\" cy=\"152\" r=\"3\" fill=\"#475569\"/>\n    <text x=\"155\" y=\"156\" text-anchor=\"end\" font-size=\"10\" fill=\"#475569\">Nguiu</text>\n    <circle cx=\"232\" cy=\"148\" r=\"4\" fill=\"#0f172a\"/>\n    <text x=\"240\" y=\"152\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Pickertaramoor</text>\n    \n    <line x1=\"128\" y1=\"42\" x2=\"128\" y2=\"112\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-dasharray=\"3,3\"/>\n       <line x1=\"94\" y1=\"74\" x2=\"178\" y2=\"74\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-dasharray=\"3,3\"/>\n       <text x=\"128\" y=\"38\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">N</text>\n       <text x=\"184\" y=\"78\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">E</text>\n       <text x=\"128\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">S</text>\n       <line x1=\"128\" y1=\"74\" x2=\"232\" y2=\"148\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n       <text x=\"194\" y=\"112\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">SE</text>\n    <!-- North Arrow -->\n    <line x1=\"382\" y1=\"96\" x2=\"382\" y2=\"36\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <polygon points=\"382,30 377,42 387,42\" fill=\"#1e293b\"/>\n    <text x=\"382\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">N</text>\n    <!-- Scale box -->\n    <rect x=\"268\" y=\"176\" width=\"128\" height=\"24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"332\" y=\"192\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Scale  1 : 1 200 000</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Follow the red arrow from Pularumpi to Pickertaramoor: it goes both downward (South) and to the right (East).",
+              "work": "\\text{South} + \\text{East} = \\text{SE}"
+            },
+            {
+              "explain": "Therefore, Pickertaramoor is South-East (SE) of Pularumpi.",
+              "work": "135^\\circ \\text{ (SE)}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 420 210\" width=\"420\" height=\"210\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <!-- Stylized Melville & Bathurst Islands outline matching original -->\n    <path d=\"M 118 46 L 146 60 L 166 74 L 204 72 L 236 56 L 274 52 L 326 60 L 348 84 L 336 108 L 314 128 L 284 152 L 234 166 L 178 156 L 154 134 L 142 104 L 122 86 L 114 66 Z\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <path d=\"M 60 156 L 80 124 L 74 96 L 106 72 L 120 96 L 132 132 L 154 156 L 130 166 L 94 156 Z\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <!-- Island label -->\n    <text x=\"256\" y=\"102\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\">MELVILLE ISLAND</text>\n    <!-- Towns -->\n    <circle cx=\"128\" cy=\"74\" r=\"4\" fill=\"#0f172a\"/>\n    <text x=\"122\" y=\"64\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Pularumpi</text>\n    <circle cx=\"176\" cy=\"84\" r=\"3\" fill=\"#475569\"/>\n    <text x=\"176\" y=\"98\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">Milikapiti</text>\n    <circle cx=\"172\" cy=\"144\" r=\"3\" fill=\"#475569\"/>\n    <text x=\"172\" y=\"136\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">Paru</text>\n    <circle cx=\"162\" cy=\"152\" r=\"3\" fill=\"#475569\"/>\n    <text x=\"155\" y=\"156\" text-anchor=\"end\" font-size=\"10\" fill=\"#475569\">Nguiu</text>\n    <circle cx=\"232\" cy=\"148\" r=\"4\" fill=\"#0f172a\"/>\n    <text x=\"240\" y=\"152\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Pickertaramoor</text>\n    <line x1=\"128\" y1=\"74\" x2=\"232\" y2=\"148\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"5,4\"/>\n       <text x=\"190\" y=\"106\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\">4.5 cm</text>\n    \n    <!-- North Arrow -->\n    <line x1=\"382\" y1=\"96\" x2=\"382\" y2=\"36\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <polygon points=\"382,30 377,42 387,42\" fill=\"#1e293b\"/>\n    <text x=\"382\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">N</text>\n    <!-- Scale box -->\n    <rect x=\"268\" y=\"176\" width=\"128\" height=\"24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"332\" y=\"192\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Scale  1 : 1 200 000</text>\n  </svg>"
+          }
         }
       ]
     },

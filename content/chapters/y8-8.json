@@ -5544,6 +5544,58 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 195\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><polygon points=\"66,94 66,162 118,162\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"134,42 66,94 118,162\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polyline points=\"66,150 78,150 78,162\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polyline points=\"75,87 82,96 73,103\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"94\" y1=\"62\" x2=\"104\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"86\" y1=\"132\" x2=\"98\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"144\" y=\"34\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">A</text><text x=\"52\" y=\"92\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">B</text><text x=\"54\" y=\"172\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">C</text><text x=\"130\" y=\"172\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">D</text><text x=\"42\" y=\"128\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4 cm</text><text x=\"92\" y=\"178\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3 cm</text></svg>"
           }
+        },
+        {
+          "id": "khs13-y8-y-a-q3a",
+          "type": "mc",
+          "stem": "Use Pythagoras' Theorem to find the length of the pronumeral \\(x\\).",
+          "options": [
+            "\\(21\\text{ m}\\)",
+            "\\(14.5\\text{ m}\\)",
+            "\\(15\\text{ m}\\)",
+            "\\(7.9\\text{ m}\\)"
+          ],
+          "answer": 2,
+          "hint": "Identify the hypotenuse first: \\(x\\) is opposite the right angle, so \\(x^2 = 9^2 + 12^2\\).",
+          "keyPoints": [
+            {
+              "text": "Pythagoras' Theorem",
+              "note": "For a right-angled triangle, c² = a² + b² where c is the hypotenuse."
+            },
+            {
+              "text": "pronumeral \\(x\\)",
+              "note": "Side x is opposite the 90° angle, so it is the longest side (hypotenuse)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two shorter sides (legs) adjacent to the right angle: \\(a = 9\\text{ m}\\) and \\(b = 12\\text{ m}\\), highlighted in blue.",
+              "work": "a = 9, \\quad b = 12",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 310 165\" width=\"310\" height=\"165\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"130\" y1=\"32\" x2=\"58\" y2=\"128\" stroke=\"#2563eb\" stroke-width=\"3\"/>\n    <line x1=\"130\" y1=\"32\" x2=\"258\" y2=\"128\" stroke=\"#2563eb\" stroke-width=\"3\"/>\n    <line x1=\"58\" y1=\"128\" x2=\"258\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Right angle square at (130,32): unit vectors (-0.6,0.8) and (0.8,0.6), size 14 -->\n    <polyline points=\"121.6,43.2 132.8,51.6 141.2,40.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"76\" y=\"76\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\">9 m</text>\n    <text x=\"200\" y=\"74\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\">12 m</text>\n    <text x=\"158\" y=\"149\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Write Pythagoras' Theorem with hypotenuse \\(x\\) opposite the right angle.",
+              "work": "x^2 = 9^2 + 12^2"
+            },
+            {
+              "explain": "Square both legs and add them together.",
+              "work": "x^2 = 81 + 144 = 225"
+            },
+            {
+              "explain": "Take the positive square root of \\(225\\) to find the hypotenuse \\(x\\), highlighted in red.",
+              "work": "x = \\sqrt{225} = 15",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 310 165\" width=\"310\" height=\"165\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"130\" y1=\"32\" x2=\"58\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"130\" y1=\"32\" x2=\"258\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"58\" y1=\"128\" x2=\"258\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"3\"/>\n    <!-- Right angle square at (130,32): unit vectors (-0.6,0.8) and (0.8,0.6), size 14 -->\n    <polyline points=\"121.6,43.2 132.8,51.6 141.2,40.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"76\" y=\"76\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\">9 m</text>\n    <text x=\"200\" y=\"74\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\">12 m</text>\n    <text x=\"158\" y=\"149\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x = 15 m</text>\n  </svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 310 165\" width=\"310\" height=\"165\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"130\" y1=\"32\" x2=\"58\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"130\" y1=\"32\" x2=\"258\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"58\" y1=\"128\" x2=\"258\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Right angle square at (130,32): unit vectors (-0.6,0.8) and (0.8,0.6), size 14 -->\n    <polyline points=\"121.6,43.2 132.8,51.6 141.2,40.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"76\" y=\"76\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\">9 m</text>\n    <text x=\"200\" y=\"74\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\">12 m</text>\n    <text x=\"158\" y=\"149\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x</text>\n  </svg>"
+          }
         }
       ]
     },
@@ -10411,6 +10463,107 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q3b",
+          "type": "mc",
+          "stem": "State whether the triangle \\(ABC\\) given below (with sides \\(14\\text{ cm}\\), \\(27\\text{ cm}\\), and \\(32\\text{ cm}\\)) is right-angled.",
+          "options": [
+            "Yes, because \\(14^2 + 27^2 = 32^2\\).",
+            "Yes, because \\(14 + 27 > 32\\).",
+            "No, because \\(32 - 27 = 5 \\neq 14\\).",
+            "No, because \\(14^2 + 27^2 = 925 \\neq 1024 = 32^2\\)."
+          ],
+          "answer": 3,
+          "hint": "Test the converse of Pythagoras' Theorem: square the two shorter sides (\\(14\\) and \\(27\\)), add them, and check if the sum equals the square of the longest side (\\(32\\)).",
+          "keyPoints": [
+            {
+              "text": "right-angled",
+              "note": "A triangle is right-angled if and only if a² + b² = c² for its longest side c."
+            },
+            {
+              "text": "32\\text{ cm}",
+              "note": "The longest side (32 cm) must be tested as the hypotenuse."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two shorter sides (\\(14\\text{ cm}\\) and \\(27\\text{ cm}\\), in blue) and the longest side (\\(32\\text{ cm}\\), in red).",
+              "work": "a = 14, \\quad b = 27, \\quad c = 32",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 280 185\" width=\"280\" height=\"185\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"78\" y1=\"36\" x2=\"196\" y2=\"44\" stroke=\"#2563eb\" stroke-width=\"2.8\"/>\n    <line x1=\"196\" y1=\"44\" x2=\"150\" y2=\"156\" stroke=\"#2563eb\" stroke-width=\"2.8\"/>\n    <line x1=\"78\" y1=\"36\" x2=\"150\" y2=\"156\" stroke=\"#dc2626\" stroke-width=\"2.8\"/>\n    <text x=\"64\" y=\"38\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"202\" y=\"46\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"148\" y=\"173\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"138\" y=\"28\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"600\" fill=\"#2563eb\">14 cm</text>\n    <text x=\"184\" y=\"108\" font-size=\"12.5\" font-weight=\"600\" fill=\"#2563eb\">27 cm</text>\n    <text x=\"64\" y=\"108\" font-size=\"12.5\" font-weight=\"600\" fill=\"#dc2626\">32 cm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Calculate the sum of the squares of the two shorter sides.",
+              "work": "14^2 + 27^2 = 196 + 729 = 925"
+            },
+            {
+              "explain": "Calculate the square of the longest side.",
+              "work": "32^2 = 1024"
+            },
+            {
+              "explain": "Compare the two values: since \\(925 \\neq 1024\\), Pythagoras' Theorem does not hold, so triangle \\(ABC\\) is NOT right-angled.",
+              "work": "925 \\neq 1024"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 280 185\" width=\"280\" height=\"185\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"78\" y1=\"36\" x2=\"196\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"196\" y1=\"44\" x2=\"150\" y2=\"156\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"78\" y1=\"36\" x2=\"150\" y2=\"156\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"64\" y=\"38\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"202\" y=\"46\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"148\" y=\"173\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"138\" y=\"28\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\">14 cm</text>\n    <text x=\"184\" y=\"108\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\">27 cm</text>\n    <text x=\"64\" y=\"108\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\">32 cm</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs13-y8-y-a-q3c",
+          "type": "mc",
+          "stem": "\\(ABCD\\) is a figure consisting of a right-angled triangle \\(ABD\\) (with \\(AB = 10\\) and \\(AD = 24\\)) and a semicircle \\(BCD\\) on its hypotenuse \\(BD\\). Find the perimeter of \\(ABCD\\) correct to one decimal place.",
+          "options": [
+            "\\(74.8\\)",
+            "\\(100.8\\)",
+            "\\(115.7\\)",
+            "\\(60.0\\)"
+          ],
+          "answer": 0,
+          "hint": "First use Pythagoras' Theorem to find the diameter \\(BD\\). Then add the two straight outer sides (\\(10\\) and \\(24\\)) to the semicircular arc length \\(\\frac{1}{2}\\pi d\\) — do NOT include the internal line \\(BD\\).",
+          "keyPoints": [
+            {
+              "text": "semicircle \\(BCD\\)",
+              "note": "The curved arc length is half a circle: (1/2) × π × diameter."
+            },
+            {
+              "text": "perimeter of \\(ABCD\\)",
+              "note": "Include only the outer boundary: AB + AD + curved arc BCD (not the interior segment BD)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use Pythagoras' Theorem on right triangle \\(ABD\\) to find the hypotenuse \\(BD\\), which is the diameter of the semicircle.",
+              "work": "BD^2 = 10^2 + 24^2 = 100 + 576 = 676",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 310 215\" width=\"310\" height=\"215\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <path d=\"M 70 105 A 91 91 0 0 1 238 175\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"70\" y1=\"105\" x2=\"70\" y2=\"175\" stroke=\"#2563eb\" stroke-width=\"2.8\"/>\n    <line x1=\"70\" y1=\"175\" x2=\"238\" y2=\"175\" stroke=\"#2563eb\" stroke-width=\"2.8\"/>\n    <line x1=\"70\" y1=\"105\" x2=\"238\" y2=\"175\" stroke=\"#dc2626\" stroke-width=\"3\" />\n    <rect x=\"70\" y=\"163\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <circle cx=\"218\" cy=\"76\" r=\"2.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"54\" y=\"106\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"54\" y=\"186\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"246\" y=\"186\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"226\" y=\"72\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"46\" y=\"144\" font-size=\"12.5\" font-weight=\"600\" fill=\"#2563eb\">10</text>\n    <text x=\"154\" y=\"196\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"600\" fill=\"#2563eb\">24</text>\n    <text x=\"148\" y=\"132\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">BD = 26</text>\n    \n  </svg>"
+              }
+            },
+            {
+              "explain": "Take the square root to get the diameter \\(BD\\).",
+              "work": "BD = \\sqrt{676} = 26"
+            },
+            {
+              "explain": "Calculate the curved arc length of semicircle \\(BCD\\) using \\(L = \\dfrac{1}{2}\\pi d\\) with \\(d = 26\\).",
+              "work": "L = \\frac{1}{2} \\times \\pi \\times 26 = 13\\pi \\approx 40.8407",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 310 215\" width=\"310\" height=\"215\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <path d=\"M 70 105 A 91 91 0 0 1 238 175\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/>\n    <line x1=\"70\" y1=\"105\" x2=\"70\" y2=\"175\" stroke=\"#16a34a\" stroke-width=\"2.8\"/>\n    <line x1=\"70\" y1=\"175\" x2=\"238\" y2=\"175\" stroke=\"#16a34a\" stroke-width=\"2.8\"/>\n    <line x1=\"70\" y1=\"105\" x2=\"238\" y2=\"175\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5,4\"/>\n    <rect x=\"70\" y=\"163\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <circle cx=\"218\" cy=\"76\" r=\"2.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"54\" y=\"106\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"54\" y=\"186\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"246\" y=\"186\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"226\" y=\"72\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"46\" y=\"144\" font-size=\"12.5\" font-weight=\"600\" fill=\"#16a34a\">10</text>\n    <text x=\"154\" y=\"196\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"600\" fill=\"#16a34a\">24</text>\n    \n    <text x=\"172\" y=\"42\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">arc BCD ≈ 40.8</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Add the two straight outer sides (\\(10\\) and \\(24\\)) and the curved arc length to find the total perimeter.",
+              "work": "P = 10 + 24 + 40.8407 = 74.8407 \\approx 74.8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 310 215\" width=\"310\" height=\"215\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <path d=\"M 70 105 A 91 91 0 0 1 238 175\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"70\" y1=\"105\" x2=\"70\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"70\" y1=\"175\" x2=\"238\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"70\" y1=\"105\" x2=\"238\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"1.6\" />\n    <rect x=\"70\" y=\"163\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <circle cx=\"218\" cy=\"76\" r=\"2.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"54\" y=\"106\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"54\" y=\"186\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"246\" y=\"186\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"226\" y=\"72\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"46\" y=\"144\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\">10</text>\n    <text x=\"154\" y=\"196\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\">24</text>\n    \n    \n  </svg>"
+          }
         }
       ]
     }

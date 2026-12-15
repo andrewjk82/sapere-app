@@ -6571,6 +6571,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q4c-i",
+          "type": "mc",
+          "stem": "Expand and simplify \\(3(4a - b)\\).",
+          "options": [
+            "\\(12a - b\\)",
+            "\\(7a - 3b\\)",
+            "\\(12a + 3b\\)",
+            "\\(12a - 3b\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply \\(3\\) by EVERY term inside the brackets: both \\(4a\\) and \\(-b\\).",
+          "keyPoints": [
+            {
+              "text": "3(4a - b)",
+              "note": "Use the distributive law: a(b − c) = ab − ac."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the distributive law by multiplying \\(3\\) by the first term \\(4a\\).",
+              "work": "3 \\times 4a = 12a"
+            },
+            {
+              "explain": "Multiply \\(3\\) by the second term \\(-b\\).",
+              "work": "3 \\times (-b) = -3b"
+            },
+            {
+              "explain": "Combine the two expanded terms.",
+              "work": "12a - 3b"
+            },
+            {
+              "explain": "Since \\(12a\\) and \\(-3b\\) are unlike terms, the expression is fully simplified.",
+              "work": "12a - 3b"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q4c-ii",
+          "type": "mc",
+          "stem": "Expand and simplify \\(6(y + 1) - (y - 5)\\).",
+          "options": [
+            "\\(5y + 11\\)",
+            "\\(5y + 1\\)",
+            "\\(5y - 4\\)",
+            "\\(7y + 11\\)"
+          ],
+          "answer": 0,
+          "hint": "Be careful with the minus sign in front of \\((y - 5)\\): subtracting \\(-5\\) becomes \\(+5\\).",
+          "keyPoints": [
+            {
+              "text": "- (y - 5)",
+              "note": "Distribute −1 across both terms: −1 × y = −y and −1 × (−5) = +5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the first bracket \\(6(y + 1)\\) by multiplying both terms by \\(6\\).",
+              "work": "6(y + 1) = 6y + 6"
+            },
+            {
+              "explain": "Expand \\(-(y - 5)\\) by multiplying both terms by \\(-1\\).",
+              "work": "-(y - 5) = -y + 5"
+            },
+            {
+              "explain": "Write all expanded terms together and group like terms.",
+              "work": "6y + 6 - y + 5 = (6y - y) + (6 + 5)"
+            },
+            {
+              "explain": "Combine the \\(y\\) terms and the constant terms.",
+              "work": "5y + 11"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

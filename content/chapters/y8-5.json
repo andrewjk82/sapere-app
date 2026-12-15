@@ -7454,6 +7454,199 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 114\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"114\" fill=\"#ffffff\"/><polygon points=\"34,96 186,96 162,22 58,22\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"52.0\" y=\"89.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">3x</text><text x=\"168.0\" y=\"89.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">3x</text><text x=\"72.0\" y=\"39.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">5x</text><text x=\"148.0\" y=\"39.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">5x</text></svg>"
           }
+        },
+        {
+          "id": "khs13-y8-y-b-q1a",
+          "type": "mc",
+          "stem": "Which of the following best defines a trapezium?",
+          "options": [
+            "A quadrilateral with all four sides equal in length.",
+            "A quadrilateral with two pairs of adjacent sides equal.",
+            "A quadrilateral with at least one pair of opposite sides parallel.",
+            "A quadrilateral with four right angles."
+          ],
+          "answer": 2,
+          "hint": "Think about the defining parallel-side property of a trapezium compared to a parallelogram, rhombus, kite, and rectangle.",
+          "keyPoints": [
+            {
+              "text": "trapezium",
+              "note": "A trapezium is a 4-sided shape (quadrilateral) with one pair (or at least one pair) of parallel sides."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that a trapezium belongs to the family of quadrilaterals (four-sided polygons).",
+              "work": "n = 4"
+            },
+            {
+              "explain": "Its defining property is having one pair (or at least one pair) of opposite sides parallel.",
+              "work": "AB \\parallel DC"
+            },
+            {
+              "explain": "Rule out the distractors: four equal sides defines a rhombus, two pairs of equal adjacent sides defines a kite, and four right angles defines a rectangle.",
+              "work": "AB \\parallel DC"
+            },
+            {
+              "explain": "Therefore, a trapezium is a quadrilateral with at least one pair of opposite sides parallel.",
+              "work": "AB \\parallel DC"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-b-q1c",
+          "type": "mc",
+          "stem": "Which diagram correctly represents all of the following information: \\(ABCD\\) is a quadrilateral with \\(AB \\parallel DC\\), \\(AB = BC\\), and diagonals \\(AC\\) and \\(BD\\) intersect at \\(P\\)?",
+          "options": [
+            "Diagram A",
+            "Diagram B",
+            "Diagram C",
+            "Diagram D"
+          ],
+          "answer": 0,
+          "hint": "Check all three requirements in each diagram: (1) vertices labelled \\(A, B, C, D\\) in order around the shape, (2) parallel arrows on \\(AB\\) and \\(DC\\), and (3) equal tick marks on \\(AB\\) and \\(BC\\).",
+          "keyPoints": [
+            {
+              "text": "AB \\parallel DC",
+              "note": "Parallel arrows must be on sides AB and DC."
+            },
+            {
+              "text": "AB = BC",
+              "note": "Equal length tick marks must be on adjacent sides AB and BC."
+            },
+            {
+              "text": "diagonals \\(AC\\) and \\(BD\\)",
+              "note": "Vertices must be ordered A-B-C-D around the perimeter so AC and BD are the diagonals."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check the vertex order: in Diagram D, vertices are ordered \\(A, B, D, C\\), making \\(AD\\) and \\(BC\\) the diagonals instead of \\(AC\\) and \\(BD\\). Eliminate Diagram D.",
+              "work": "AC \\cap BD = P"
+            },
+            {
+              "explain": "Check the parallel arrows (\\(AB \\parallel DC\\)): Diagram B has parallel arrows on \\(AD\\) and \\(BC\\) instead of \\(AB\\) and \\(DC\\). Eliminate Diagram B.",
+              "work": "AB \\parallel DC"
+            },
+            {
+              "explain": "Check the equal-length tick marks (\\(AB = BC\\)): Diagram C marks \\(AB = AD\\) instead of \\(AB = BC\\). Eliminate Diagram C.",
+              "work": "AB = BC"
+            },
+            {
+              "explain": "Verify Diagram A (highlighted in green): vertices \\(A, B, C, D\\) are in order, \\(AB \\parallel DC\\), \\(AB = BC\\), and diagonals \\(AC\\) and \\(BD\\) meet at \\(P\\).",
+              "work": "\\text{Diagram A}",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 396 252\" width=\"396\" height=\"252\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    \n    <rect x=\"4\" y=\"4\" width=\"188\" height=\"118\" rx=\"6\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.5\"/>\n    <text x=\"14\" y=\"22\" font-size=\"12\" font-weight=\"700\" fill=\"#16a34a\">Diagram A</text>\n    \n    <polygon points=\"56,28 136,28 164,98 32,98\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"56\" y1=\"28\" x2=\"164\" y2=\"98\" stroke=\"#475569\" stroke-width=\"1.2\"/>\n    <line x1=\"136\" y1=\"28\" x2=\"32\" y2=\"98\" stroke=\"#475569\" stroke-width=\"1.2\"/>\n    <!-- Parallel arrows on AB & DC -->\n    <polyline points=\"92,24 98,28 92,32\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n    <polyline points=\"92,94 98,98 92,102\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n    <!-- Equal ticks on AB & BC -->\n    <line x1=\"78\" y1=\"22\" x2=\"78\" y2=\"34\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n    <line x1=\"144\" y1=\"66\" x2=\"156\" y2=\"60\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n    <circle cx=\"96\" cy=\"54\" r=\"2.5\" fill=\"#0f172a\"/>\n    <text x=\"46\" y=\"26\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"140\" y=\"26\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"168\" y=\"102\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"20\" y=\"102\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"96\" y=\"47\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\">P</text>\n  \n  \n    \n    <rect x=\"204\" y=\"4\" width=\"188\" height=\"118\" rx=\"6\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n    <text x=\"214\" y=\"22\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Diagram B</text>\n    \n    <g transform=\"translate(202,0)\">\n    <polygon points=\"56,28 136,28 164,98 32,98\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"56\" y1=\"28\" x2=\"164\" y2=\"98\" stroke=\"#475569\" stroke-width=\"1.2\"/>\n    <line x1=\"136\" y1=\"28\" x2=\"32\" y2=\"98\" stroke=\"#475569\" stroke-width=\"1.2\"/>\n    <polyline points=\"40,66 44,59 48,66\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n    <polyline points=\"146,66 150,59 154,66\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n    <line x1=\"78\" y1=\"22\" x2=\"78\" y2=\"34\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n    <line x1=\"144\" y1=\"66\" x2=\"156\" y2=\"60\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n    <text x=\"46\" y=\"26\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"140\" y=\"26\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"168\" y=\"102\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"20\" y=\"102\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"96\" y=\"47\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\">P</text>\n    </g>\n  \n  \n    \n    <rect x=\"4\" y=\"130\" width=\"188\" height=\"118\" rx=\"6\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n    <text x=\"14\" y=\"148\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Diagram C</text>\n    \n    <g transform=\"translate(0,128)\">\n    <polygon points=\"56,28 136,28 164,98 32,98\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"56\" y1=\"28\" x2=\"164\" y2=\"98\" stroke=\"#475569\" stroke-width=\"1.2\"/>\n    <line x1=\"136\" y1=\"28\" x2=\"32\" y2=\"98\" stroke=\"#475569\" stroke-width=\"1.2\"/>\n    <polyline points=\"92,24 98,28 92,32\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n    <polyline points=\"92,94 98,98 92,102\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n    <line x1=\"78\" y1=\"22\" x2=\"78\" y2=\"34\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n    <line x1=\"38\" y1=\"60\" x2=\"50\" y2=\"66\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n    <text x=\"46\" y=\"26\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"140\" y=\"26\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"168\" y=\"102\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"20\" y=\"102\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"96\" y=\"47\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\">P</text>\n    </g>\n  \n  \n    \n    <rect x=\"204\" y=\"130\" width=\"188\" height=\"118\" rx=\"6\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n    <text x=\"214\" y=\"148\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Diagram D</text>\n    \n    <g transform=\"translate(202,128)\">\n    <polygon points=\"56,28 136,28 164,98 32,98\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"56\" y1=\"28\" x2=\"164\" y2=\"98\" stroke=\"#475569\" stroke-width=\"1.2\"/>\n    <line x1=\"136\" y1=\"28\" x2=\"32\" y2=\"98\" stroke=\"#475569\" stroke-width=\"1.2\"/>\n    <polyline points=\"92,24 98,28 92,32\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n    <polyline points=\"92,94 98,98 92,102\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n    <line x1=\"78\" y1=\"22\" x2=\"78\" y2=\"34\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n    <line x1=\"144\" y1=\"66\" x2=\"156\" y2=\"60\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n    <text x=\"46\" y=\"26\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"140\" y=\"26\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"168\" y=\"102\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"20\" y=\"102\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"96\" y=\"47\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\">P</text>\n    </g>\n  \n  \n  </svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 396 252\" width=\"396\" height=\"252\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    \n    <rect x=\"4\" y=\"4\" width=\"188\" height=\"118\" rx=\"6\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n    <text x=\"14\" y=\"22\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Diagram A</text>\n    \n    <polygon points=\"56,28 136,28 164,98 32,98\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"56\" y1=\"28\" x2=\"164\" y2=\"98\" stroke=\"#475569\" stroke-width=\"1.2\"/>\n    <line x1=\"136\" y1=\"28\" x2=\"32\" y2=\"98\" stroke=\"#475569\" stroke-width=\"1.2\"/>\n    <!-- Parallel arrows on AB & DC -->\n    <polyline points=\"92,24 98,28 92,32\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n    <polyline points=\"92,94 98,98 92,102\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n    <!-- Equal ticks on AB & BC -->\n    <line x1=\"78\" y1=\"22\" x2=\"78\" y2=\"34\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n    <line x1=\"144\" y1=\"66\" x2=\"156\" y2=\"60\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n    <circle cx=\"96\" cy=\"54\" r=\"2.5\" fill=\"#0f172a\"/>\n    <text x=\"46\" y=\"26\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"140\" y=\"26\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"168\" y=\"102\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"20\" y=\"102\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"96\" y=\"47\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\">P</text>\n  \n  \n    \n    <rect x=\"204\" y=\"4\" width=\"188\" height=\"118\" rx=\"6\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n    <text x=\"214\" y=\"22\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Diagram B</text>\n    \n    <g transform=\"translate(202,0)\">\n    <polygon points=\"56,28 136,28 164,98 32,98\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"56\" y1=\"28\" x2=\"164\" y2=\"98\" stroke=\"#475569\" stroke-width=\"1.2\"/>\n    <line x1=\"136\" y1=\"28\" x2=\"32\" y2=\"98\" stroke=\"#475569\" stroke-width=\"1.2\"/>\n    <polyline points=\"40,66 44,59 48,66\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n    <polyline points=\"146,66 150,59 154,66\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n    <line x1=\"78\" y1=\"22\" x2=\"78\" y2=\"34\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n    <line x1=\"144\" y1=\"66\" x2=\"156\" y2=\"60\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n    <text x=\"46\" y=\"26\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"140\" y=\"26\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"168\" y=\"102\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"20\" y=\"102\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"96\" y=\"47\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\">P</text>\n    </g>\n  \n  \n    \n    <rect x=\"4\" y=\"130\" width=\"188\" height=\"118\" rx=\"6\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n    <text x=\"14\" y=\"148\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Diagram C</text>\n    \n    <g transform=\"translate(0,128)\">\n    <polygon points=\"56,28 136,28 164,98 32,98\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"56\" y1=\"28\" x2=\"164\" y2=\"98\" stroke=\"#475569\" stroke-width=\"1.2\"/>\n    <line x1=\"136\" y1=\"28\" x2=\"32\" y2=\"98\" stroke=\"#475569\" stroke-width=\"1.2\"/>\n    <polyline points=\"92,24 98,28 92,32\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n    <polyline points=\"92,94 98,98 92,102\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n    <line x1=\"78\" y1=\"22\" x2=\"78\" y2=\"34\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n    <line x1=\"38\" y1=\"60\" x2=\"50\" y2=\"66\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n    <text x=\"46\" y=\"26\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"140\" y=\"26\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"168\" y=\"102\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"20\" y=\"102\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"96\" y=\"47\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\">P</text>\n    </g>\n  \n  \n    \n    <rect x=\"204\" y=\"130\" width=\"188\" height=\"118\" rx=\"6\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n    <text x=\"214\" y=\"148\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Diagram D</text>\n    \n    <g transform=\"translate(202,128)\">\n    <polygon points=\"56,28 136,28 164,98 32,98\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"56\" y1=\"28\" x2=\"164\" y2=\"98\" stroke=\"#475569\" stroke-width=\"1.2\"/>\n    <line x1=\"136\" y1=\"28\" x2=\"32\" y2=\"98\" stroke=\"#475569\" stroke-width=\"1.2\"/>\n    <polyline points=\"92,24 98,28 92,32\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n    <polyline points=\"92,94 98,98 92,102\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n    <line x1=\"78\" y1=\"22\" x2=\"78\" y2=\"34\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n    <line x1=\"144\" y1=\"66\" x2=\"156\" y2=\"60\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n    <text x=\"46\" y=\"26\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"140\" y=\"26\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"168\" y=\"102\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"20\" y=\"102\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"96\" y=\"47\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\">P</text>\n    </g>\n  \n  \n  </svg>"
+          }
+        },
+        {
+          "id": "khs13-y8-y-b-q1d-i",
+          "type": "mc",
+          "stem": "Find the value of the pronumeral \\(x\\) in the quadrilateral shown below.",
+          "options": [
+            "\\(55\\)",
+            "\\(65\\)",
+            "\\(195\\)",
+            "\\(97.5\\)"
+          ],
+          "answer": 1,
+          "hint": "The four interior angles of any quadrilateral add up to \\(360^\\circ\\). Set up \\(70 + 95 + 2x + x = 360\\) and solve for \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "quadrilateral",
+              "note": "Angle sum of a quadrilateral is always 360°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the angle sum of a quadrilateral: all four interior angles add to \\(360^\\circ\\).",
+              "work": "70 + 95 + 2x + x = 360",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 260 175\" width=\"260\" height=\"175\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"88,46 218,22 192,146 52,134\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"96\" y=\"64\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">2x°</text>\n    <text x=\"190\" y=\"42\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x°</text>\n    <text x=\"68\" y=\"126\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\">70°</text>\n    <text x=\"164\" y=\"136\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\">95°</text>\n    <text x=\"130\" y=\"168\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">Sum of interior angles = 360°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Combine the constant angles (\\(70 + 95 = 165\\)) and the \\(x\\) terms (\\(2x + x = 3x\\)).",
+              "work": "165 + 3x = 360"
+            },
+            {
+              "explain": "Subtract \\(165\\) from both sides of the equation.",
+              "work": "3x = 360 - 165 = 195"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\) to find \\(x\\).",
+              "work": "x = \\frac{195}{3} = 65"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 260 175\" width=\"260\" height=\"175\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"88,46 218,22 192,146 52,134\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"96\" y=\"64\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">2x°</text>\n    <text x=\"190\" y=\"42\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x°</text>\n    <text x=\"68\" y=\"126\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\">70°</text>\n    <text x=\"164\" y=\"136\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\">95°</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs13-y8-y-b-q1d-ii",
+          "type": "mc",
+          "stem": "Find the values of the pronumerals \\(n\\) and \\(m\\) in the diagram shown below (where \\(AB = AC\\), \\(BD = CD\\), \\(\\angle BAC = 58^\\circ\\), and \\(\\angle ACD = 90^\\circ\\)).",
+          "options": [
+            "\\(n = 61, \\; m = 58\\)",
+            "\\(n = 58, \\; m = 122\\)",
+            "\\(n = 61, \\; m = 122\\)",
+            "\\(n = 61, \\; m = 116\\)"
+          ],
+          "answer": 2,
+          "hint": "First use the upper isosceles triangle \\(ABC\\) to find \\(n\\) and \\(\\angle ACB\\). Then use \\(\\angle ACD = 90^\\circ\\) to find \\(\\angle BCD\\), and finish with the lower isosceles triangle \\(BDC\\).",
+          "keyPoints": [
+            {
+              "text": "AB = AC",
+              "note": "Triangle ABC is isosceles, so its base angles ∠ABC and ∠ACB are both n°."
+            },
+            {
+              "text": "\\angle ACD = 90^\\circ",
+              "note": "Subtract ∠ACB from 90° to get ∠BCD."
+            },
+            {
+              "text": "BD = CD",
+              "note": "Triangle BDC is isosceles, so ∠CBD = ∠BCD."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In the upper isosceles triangle \\(ABC\\) (highlighted in blue), \\(AB = AC\\), so base angles \\(\\angle ABC = \\angle ACB = n^\\circ\\).",
+              "work": "58 + n + n = 180",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 280 215\" width=\"280\" height=\"215\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"140,26 60,126 220,126\" fill=\"rgba(59,130,246,0.14)\" stroke=\"none\"/>\n    \n    <!-- Kite sides -->\n    <line x1=\"140\" y1=\"26\" x2=\"60\" y2=\"126\" stroke=\"#2563eb\" stroke-width=\"2.6\"/>\n    <line x1=\"140\" y1=\"26\" x2=\"220\" y2=\"126\" stroke=\"#2563eb\" stroke-width=\"2.6\"/>\n    <line x1=\"60\" y1=\"126\" x2=\"140\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"220\" y1=\"126\" x2=\"140\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"60\" y1=\"126\" x2=\"220\" y2=\"126\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Single tick marks on AB and AC -->\n    <line x1=\"95\" y1=\"72\" x2=\"105\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"185\" y1=\"72\" x2=\"175\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Double tick marks on BD and CD -->\n    <line x1=\"94\" y1=\"158\" x2=\"102\" y2=\"149\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"99\" y1=\"162\" x2=\"107\" y2=\"153\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"186\" y1=\"158\" x2=\"178\" y2=\"149\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"181\" y1=\"162\" x2=\"173\" y2=\"153\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <!-- Right angle mark on whole angle ACD at C(220,126) -->\n    <polyline points=\"212,116 203,124 210,133\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Vertex labels -->\n    <text x=\"140\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"44\" y=\"131\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"230\" y=\"131\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"140\" y=\"202\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <!-- Angle labels -->\n    <text x=\"140\" y=\"54\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\">58°</text>\n    <text x=\"76\" y=\"119\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#2563eb\">n = 61°</text>\n    <text x=\"140\" y=\"172\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">m°</text>\n    \n  </svg>"
+              }
+            },
+            {
+              "explain": "Solve for \\(n\\): subtract \\(58\\) from \\(180\\) and divide by \\(2\\).",
+              "work": "2n = 122 \\implies n = 61"
+            },
+            {
+              "explain": "Use the right-angle mark at \\(\\angle ACD = 90^\\circ\\) to find \\(\\angle BCD\\) in the lower triangle (highlighted in red).",
+              "work": "\\angle BCD = 90^\\circ - 61^\\circ = 29^\\circ",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 280 215\" width=\"280\" height=\"215\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    \n    <polygon points=\"60,126 220,126 140,184\" fill=\"rgba(220,38,38,0.14)\" stroke=\"none\"/>\n    <!-- Kite sides -->\n    <line x1=\"140\" y1=\"26\" x2=\"60\" y2=\"126\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"140\" y1=\"26\" x2=\"220\" y2=\"126\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"60\" y1=\"126\" x2=\"140\" y2=\"184\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n    <line x1=\"220\" y1=\"126\" x2=\"140\" y2=\"184\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n    <line x1=\"60\" y1=\"126\" x2=\"220\" y2=\"126\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Single tick marks on AB and AC -->\n    <line x1=\"95\" y1=\"72\" x2=\"105\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"185\" y1=\"72\" x2=\"175\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Double tick marks on BD and CD -->\n    <line x1=\"94\" y1=\"158\" x2=\"102\" y2=\"149\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"99\" y1=\"162\" x2=\"107\" y2=\"153\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"186\" y1=\"158\" x2=\"178\" y2=\"149\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"181\" y1=\"162\" x2=\"173\" y2=\"153\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <!-- Right angle mark on whole angle ACD at C(220,126) -->\n    <polyline points=\"212,116 203,124 210,133\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n    <!-- Vertex labels -->\n    <text x=\"140\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"44\" y=\"131\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"230\" y=\"131\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"140\" y=\"202\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <!-- Angle labels -->\n    <text x=\"140\" y=\"54\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\">58°</text>\n    <text x=\"76\" y=\"119\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">n°</text>\n    <text x=\"140\" y=\"172\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">m = 122°</text>\n    <text x=\"176\" y=\"142\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">29°</text><text x=\"86\" y=\"142\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">29°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "In isosceles triangle \\(BDC\\) (\\(BD = CD\\)), both base angles equal \\(29^\\circ\\), so solve for \\(m\\).",
+              "work": "m = 180 - 29 - 29 = 122"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 280 215\" width=\"280\" height=\"215\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    \n    \n    <!-- Kite sides -->\n    <line x1=\"140\" y1=\"26\" x2=\"60\" y2=\"126\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"140\" y1=\"26\" x2=\"220\" y2=\"126\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"60\" y1=\"126\" x2=\"140\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"220\" y1=\"126\" x2=\"140\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"60\" y1=\"126\" x2=\"220\" y2=\"126\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Single tick marks on AB and AC -->\n    <line x1=\"95\" y1=\"72\" x2=\"105\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"185\" y1=\"72\" x2=\"175\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Double tick marks on BD and CD -->\n    <line x1=\"94\" y1=\"158\" x2=\"102\" y2=\"149\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"99\" y1=\"162\" x2=\"107\" y2=\"153\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"186\" y1=\"158\" x2=\"178\" y2=\"149\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"181\" y1=\"162\" x2=\"173\" y2=\"153\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <!-- Right angle mark on whole angle ACD at C(220,126) -->\n    <polyline points=\"212,116 203,124 210,133\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Vertex labels -->\n    <text x=\"140\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"44\" y=\"131\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"230\" y=\"131\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"140\" y=\"202\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <!-- Angle labels -->\n    <text x=\"140\" y=\"54\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\">58°</text>\n    <text x=\"76\" y=\"119\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">n°</text>\n    <text x=\"140\" y=\"172\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">m°</text>\n    \n  </svg>"
+          }
         }
       ]
     },

@@ -3298,6 +3298,127 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-b-q2d",
+          "type": "mc",
+          "stem": "Make \\(L\\) the subject of the equation \\(T = 2\\pi L^2\\) (where \\(L > 0\\)).",
+          "options": [
+            "\\(L = \\dfrac{\\sqrt{T}}{2\\pi}\\)",
+            "\\(L = \\sqrt{\\dfrac{2\\pi}{T}}\\)",
+            "\\(L = \\dfrac{T}{4\\pi^2}\\)",
+            "\\(L = \\sqrt{\\dfrac{T}{2\\pi}}\\)"
+          ],
+          "answer": 3,
+          "hint": "First isolate \\(L^2\\) by dividing both sides by \\(2\\pi\\), then take the square root of the entire fraction.",
+          "keyPoints": [
+            {
+              "text": "Make \\(L\\) the subject",
+              "note": "Undo multiplication by 2π before undoing the square."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the equation with the term containing \\(L\\) on the left.",
+              "work": "2\\pi L^2 = T"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\pi\\) to isolate \\(L^2\\).",
+              "work": "L^2 = \\frac{T}{2\\pi}"
+            },
+            {
+              "explain": "Take the positive square root of both sides (since \\(L > 0\\)).",
+              "work": "L = \\sqrt{\\frac{T}{2\\pi}}"
+            },
+            {
+              "explain": "Confirm the square root covers both \\(T\\) and \\(2\\pi\\).",
+              "work": "L = \\sqrt{\\frac{T}{2\\pi}}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-b-q2e-i",
+          "type": "mc",
+          "stem": "The formula \\(D = \\dfrac{2A}{15}\\) is used to calculate the dosage \\(D\\) (in \\(\\text{mL}\\)) of cough medicine for a child aged \\(A\\) months. George is nine months old. What dosage of cough medicine should be given to him?",
+          "options": [
+            "\\(1.2\\text{ mL}\\)",
+            "\\(0.6\\text{ mL}\\)",
+            "\\(1.8\\text{ mL}\\)",
+            "\\(13.5\\text{ mL}\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(A = 9\\) into \\(D = \\dfrac{2A}{15}\\) and simplify the fraction to a decimal.",
+          "keyPoints": [
+            {
+              "text": "D = \\dfrac{2A}{15}",
+              "note": "Replace A with the child's age in months."
+            },
+            {
+              "text": "nine months old",
+              "note": "Set A = 9."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the given value: George's age is \\(A = 9\\) months.",
+              "work": "A = 9"
+            },
+            {
+              "explain": "Substitute \\(A = 9\\) into the dosage formula.",
+              "work": "D = \\frac{2 \\times 9}{15}"
+            },
+            {
+              "explain": "Multiply the numerator and simplify the fraction by dividing top and bottom by \\(3\\).",
+              "work": "D = \\frac{18}{15} = \\frac{6}{5}"
+            },
+            {
+              "explain": "Convert \\(\\dfrac{6}{5}\\) to a decimal in millilitres.",
+              "work": "D = 1.2\\text{ mL}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-b-q2e-ii",
+          "type": "mc",
+          "stem": "Using the cough medicine formula \\(D = \\dfrac{2A}{15}\\) (where \\(D\\) is dosage in \\(\\text{mL}\\) and \\(A\\) is age in months), the correct dosage for Sam is \\(4\\text{ mL}\\). What is the age of Sam in months?",
+          "options": [
+            "\\(15\\text{ months}\\)",
+            "\\(30\\text{ months}\\)",
+            "\\(60\\text{ months}\\)",
+            "\\(12\\text{ months}\\)"
+          ],
+          "answer": 1,
+          "hint": "Substitute \\(D = 4\\) into \\(D = \\dfrac{2A}{15}\\), multiply both sides by \\(15\\), then divide by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "4\\text{ mL}",
+              "note": "Substitute D = 4 and solve the resulting equation for A."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(D = 4\\) into the formula \\(D = \\dfrac{2A}{15}\\).",
+              "work": "4 = \\frac{2A}{15}"
+            },
+            {
+              "explain": "Multiply both sides by \\(15\\) to eliminate the denominator.",
+              "work": "4 \\times 15 = 2A \\implies 60 = 2A"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\) to find \\(A\\).",
+              "work": "A = \\frac{60}{2} = 30"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{2 \\times 30}{15} = \\dfrac{60}{15} = 4\\text{ mL}\\). Sam is \\(30\\) months old.",
+              "work": "30"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -10721,6 +10842,45 @@
             {
               "explain": "Check by expanding: \\(4(x^2 - 4) = 4x^2 - 16\\).",
               "work": "4(x - 2)(x + 2)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q4d",
+          "type": "mc",
+          "stem": "Factorise \\(6mn - 20m^2 - 8m\\).",
+          "options": [
+            "\\(2m(3n - 10m - 8)\\)",
+            "\\(2m(3n - 10m - 4)\\)",
+            "\\(m(6n - 20m - 8)\\)",
+            "\\(2(3mn - 10m^2 - 4m)\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the highest common factor (HCF) of the numbers (\\(6, 20, 8\\)) AND the pronumerals (\\(mn, m^2, m\\)), then divide each term by that HCF.",
+          "keyPoints": [
+            {
+              "text": "6mn - 20m^2 - 8m",
+              "note": "The HCF of 6, 20, and 8 is 2, and every term contains at least one factor of m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of the numerical coefficients \\(6\\), \\(20\\), and \\(8\\): it is \\(2\\).",
+              "work": "\\text{HCF}(6, 20, 8) = 2"
+            },
+            {
+              "explain": "Find the highest common pronumeral factor shared by \\(mn\\), \\(m^2\\), and \\(m\\): it is \\(m\\). So the overall HCF is \\(2m\\).",
+              "work": "\\text{HCF} = 2m"
+            },
+            {
+              "explain": "Divide each term by \\(2m\\) to find what remains inside the brackets.",
+              "work": "\\frac{6mn}{2m} = 3n, \\quad \\frac{-20m^2}{2m} = -10m, \\quad \\frac{-8m}{2m} = -4"
+            },
+            {
+              "explain": "Write the factorised form and check by expanding: \\(2m(3n - 10m - 4) = 6mn - 20m^2 - 8m\\).",
+              "work": "2m(3n - 10m - 4)"
             }
           ],
           "timeLimit": 60,

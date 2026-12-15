@@ -7054,6 +7054,53 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q1a",
+          "type": "mc",
+          "stem": "Use your calculator to evaluate \\(\\sqrt{\\dfrac{275.4}{5.2 \\times 3.9^3}}\\) to 2 decimal places.",
+          "options": [
+            "\\(0.94\\)",
+            "\\(0.89\\)",
+            "\\(0.95\\)",
+            "\\(1.06\\)"
+          ],
+          "answer": 0,
+          "hint": "Evaluate the cube \\(3.9^3\\) first, multiply by \\(5.2\\) to get the entire denominator, divide \\(275.4\\) by that result, and take the square root last before rounding to 2 decimal places.",
+          "keyPoints": [
+            {
+              "text": "5.2 \\times 3.9^3",
+              "note": "Keep the entire denominator grouped in brackets on your calculator."
+            },
+            {
+              "text": "2 decimal places",
+              "note": "Inspect the third decimal digit to decide whether to round up or down."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "First calculate the power \\(3.9^3\\) in the denominator.",
+              "work": "3.9^3 = 59.319"
+            },
+            {
+              "explain": "Multiply this result by \\(5.2\\) to find the complete denominator.",
+              "work": "5.2 \\times 59.319 = 308.4588"
+            },
+            {
+              "explain": "Divide the numerator \\(275.4\\) by the denominator \\(308.4588\\).",
+              "work": "\\frac{275.4}{308.4588} \\approx 0.89282588"
+            },
+            {
+              "explain": "Take the square root of the quotient.",
+              "work": "\\sqrt{0.89282588} \\approx 0.9448946"
+            },
+            {
+              "explain": "Round to 2 decimal places: the third decimal digit is \\(4\\) (less than \\(5\\)), so round down.",
+              "work": "0.94"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
