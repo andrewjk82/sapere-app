@@ -5805,6 +5805,259 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 225 188\" width=\"65%\" height=\"auto\" style=\"max-width:293px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"225\" height=\"188\" fill=\"#ffffff\"/><line x1=\"22\" y1=\"158\" x2=\"206\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"106\" y1=\"12\" x2=\"106\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"214.0\" y=\"162.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">x</text><text x=\"106.0\" y=\"11.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">y</text><circle cx=\"122\" cy=\"30\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"74\" cy=\"110\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"154.0\" y=\"29.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">A(1, 8)</text><text x=\"44.0\" y=\"111.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">B(-2, 3)</text></svg>"
           }
+        },
+        {
+          "id": "khs18-y8-y-s1-q5",
+          "type": "mc",
+          "stem": "Which of the following equations shows a linear relationship?",
+          "options": [
+            "\\(y = x + 5\\)",
+            "\\(y = x^2 + 5\\)",
+            "\\(y = \\frac{2}{x} + 5\\)",
+            "\\(y = (x + 5)^2\\)"
+          ],
+          "answer": 0,
+          "hint": "A linear equation has the form \\(y = mx + c\\), where the highest power of \\(x\\) is \\(1\\) and \\(x\\) is not in a denominator.",
+          "keyPoints": [
+            {
+              "text": "linear relationship",
+              "note": "Matches y = mx + c with x to the power of 1 only."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that a linear relationship has the form \\(y = mx + c\\), meaning \\(x\\) has exponent \\(1\\) and appears in the numerator.",
+              "work": "y = mx + c"
+            },
+            {
+              "explain": "Eliminate \\(y = x^2 + 5\\) and \\(y = (x + 5)^2\\) because both contain \\(x^2\\) (quadratic, curved parabola).",
+              "work": "x^2 \\rightarrow \\text{non-linear}"
+            },
+            {
+              "explain": "Eliminate \\(y = \\frac{2}{x} + 5\\) because \\(x\\) is in the denominator (\\(x^{-1}\\), hyperbola).",
+              "work": "\\frac{2}{x} \\rightarrow \\text{non-linear}"
+            },
+            {
+              "explain": "Check \\(y = x + 5\\): it has gradient \\(m = 1\\) and \\(y\\)-intercept \\(c = 5\\), so it is linear.",
+              "work": "y = x + 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs18-y8-y-s2-q2-a",
+          "type": "mc",
+          "stem": "For the matchstick pattern shown (where Shape \\(1\\) uses \\(6\\) matches), what are the numbers of matches \\(y\\) for shapes \\(x = 1, 2, 3, 4\\) and the equation linking \\(y\\) and \\(x\\)?",
+          "options": [
+            "\\(y = 6, 9, 12, 15\\) and \\(y = 3x + 3\\)",
+            "\\(y = 6, 10, 14, 18\\) and \\(y = 4x + 2\\)",
+            "\\(y = 6, 12, 18, 24\\) and \\(y = 6x\\)",
+            "\\(y = 6, 9, 12, 15\\) and \\(y = 3x + 6\\)"
+          ],
+          "answer": 0,
+          "hint": "Count how many new matches are added each time a square is attached on the right (\\(+3\\) matches each step), then find the constant term using \\(x = 1, y = 6\\).",
+          "keyPoints": [
+            {
+              "text": "Shape \\(1\\) uses \\(6\\) matches",
+              "note": "Each extra shape adds 3 matches (top, right, bottom of the new square)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count the matches added to go from Shape \\(1\\) to Shape \\(2\\) and Shape \\(3\\) (highlighted in red): each new square shares its left side, so it adds \\(3\\) matches.",
+              "work": "+3\\text{ matches per shape}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 120\" width=\"65%\" height=\"auto\" style=\"max-width:455px;display:block;margin:0 auto;\"><polyline points=\"18,52 35,24 52,52\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"18\" y=\"52\" width=\"34\" height=\"34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"35\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\" dominant-baseline=\"middle\">Shape 1 (6)</text><polyline points=\"88,52 105,24 122,52\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"88\" y=\"52\" width=\"34\" height=\"34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polyline points=\"122,52 156,52 156,86 122,86\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"122\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\" dominant-baseline=\"middle\">Shape 2 (+3 = 9)</text><polyline points=\"192,52 209,24 226,52\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"192\" y=\"52\" width=\"34\" height=\"34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polyline points=\"226,52 260,52 260,86 226,86\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><polyline points=\"260,52 294,52 294,86 260,86\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"243\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\" dominant-baseline=\"middle\">Shape 3 (+3 = 12)</text></svg>"
+              }
+            },
+            {
+              "explain": "Build the table of values by repeatedly adding \\(3\\) starting from \\(6\\).",
+              "work": "x = 1, 2, 3, 4 \\implies y = 6, 9, 12, 15"
+            },
+            {
+              "explain": "Since \\(y\\) increases by \\(3\\) for each \\(+1\\) in \\(x\\), the rule has the form \\(y = 3x + c\\). Substitute \\(x = 1, y = 6\\).",
+              "work": "6 = 3(1) + c \\implies c = 3"
+            },
+            {
+              "explain": "Write the equation \\(y = 3x + 3\\) and verify for \\(x = 4\\): \\(3(4) + 3 = 15\\).",
+              "work": "y = 3x + 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 120\" width=\"65%\" height=\"auto\" style=\"max-width:455px;display:block;margin:0 auto;\"><polyline points=\"18,52 35,24 52,52\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"18\" y=\"52\" width=\"34\" height=\"34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"35\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\" dominant-baseline=\"middle\">Shape 1 (6)</text><polyline points=\"88,52 105,24 122,52\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"88\" y=\"52\" width=\"34\" height=\"34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polyline points=\"122,52 156,52 156,86 122,86\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"122\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\" dominant-baseline=\"middle\">Shape 2</text><polyline points=\"192,52 209,24 226,52\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"192\" y=\"52\" width=\"34\" height=\"34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polyline points=\"226,52 260,52 260,86 226,86\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polyline points=\"260,52 294,52 294,86 260,86\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"243\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\" dominant-baseline=\"middle\">Shape 3</text></svg>"
+          }
+        },
+        {
+          "id": "khs18-y8-y-s2-q2-b",
+          "type": "mc",
+          "stem": "Find the value of \\(p\\) such that the point \\((-4, p)\\) lies on the line \\(y = 1 - 2x\\).",
+          "options": [
+            "\\(p = -7\\)",
+            "\\(p = 9\\)",
+            "\\(p = 7\\)",
+            "\\(p = -9\\)"
+          ],
+          "answer": 1,
+          "hint": "Substitute \\(x = -4\\) and \\(y = p\\) into \\(y = 1 - 2x\\). Watch the double negative: \\(-2 \\times (-4) = +8\\).",
+          "keyPoints": [
+            {
+              "text": "(-4, p)",
+              "note": "First coordinate is x = -4, second coordinate is y = p."
+            },
+            {
+              "text": "y = 1 - 2x",
+              "note": "Substitute x = -4 carefully: 1 - 2(-4) = 1 + 8 = 9."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Because \\((-4, p)\\) lies on the line, substituting \\(x = -4\\) and \\(y = p\\) makes the equation true.",
+              "work": "p = 1 - 2(-4)"
+            },
+            {
+              "explain": "Multiply \\(-2\\) by \\(-4\\): a negative times a negative gives \\(+8\\).",
+              "work": "-2 \\times (-4) = +8"
+            },
+            {
+              "explain": "Add \\(1\\) and \\(8\\).",
+              "work": "p = 1 + 8 = 9"
+            },
+            {
+              "explain": "Therefore, \\(p = 9\\) (the point is \\((-4, 9)\\)).",
+              "work": "p = 9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs18-y8-y-s2-q2-c",
+          "type": "mc",
+          "stem": "Find the equation of the straight line shown on the Cartesian plane.",
+          "options": [
+            "\\(y = 2x + 3\\)",
+            "\\(y = \\frac{1}{2}x - 3\\)",
+            "\\(y = \\frac{1}{2}x + 3\\)",
+            "\\(y = -\\frac{1}{2}x + 3\\)"
+          ],
+          "answer": 2,
+          "hint": "Read the \\(y\\)-intercept where the line crosses the \\(y\\)-axis (\\(c = 3\\)), then find the gradient \\(m = \\frac{\\text{rise}}{\\text{run}}\\) between two grid points such as \\((0, 3)\\) and \\((2, 4)\\).",
+          "keyPoints": [
+            {
+              "text": "equation of the straight line",
+              "note": "Find c (y-intercept) and m = rise/run, then write y = mx + c."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the \\(y\\)-intercept where the line crosses the \\(y\\)-axis (highlighted in red): \\((0, 3)\\), so \\(c = 3\\).",
+              "work": "c = 3",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 225\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><line x1=\"40\" y1=\"27\" x2=\"40\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"58\" y1=\"27\" x2=\"58\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"76\" y1=\"27\" x2=\"76\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"94\" y1=\"27\" x2=\"94\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"112\" y1=\"27\" x2=\"112\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"130\" y1=\"27\" x2=\"130\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"148\" y1=\"27\" x2=\"148\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"166\" y1=\"27\" x2=\"166\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"184\" y1=\"27\" x2=\"184\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"202\" y1=\"27\" x2=\"202\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"220\" y1=\"27\" x2=\"220\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"207\" x2=\"220\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"189\" x2=\"220\" y2=\"189\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"171\" x2=\"220\" y2=\"171\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"153\" x2=\"220\" y2=\"153\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"135\" x2=\"220\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"117\" x2=\"220\" y2=\"117\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"99\" x2=\"220\" y2=\"99\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"81\" x2=\"220\" y2=\"81\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"63\" x2=\"220\" y2=\"63\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"45\" x2=\"220\" y2=\"45\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"27\" x2=\"220\" y2=\"27\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"32.8\" y1=\"135\" x2=\"229\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"212.39999999999998\" x2=\"130\" y2=\"19.799999999999997\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"58\" y=\"147\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">-4</text><text x=\"94\" y=\"147\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">-2</text><text x=\"166\" y=\"147\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">2</text><text x=\"202\" y=\"147\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"120\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">-3</text><text x=\"120\" y=\"153\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">-1</text><text x=\"120\" y=\"117\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">1</text><text x=\"120\" y=\"81\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">3</text><text x=\"120\" y=\"45\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">5</text><text x=\"230.8\" y=\"146\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">x</text><text x=\"120\" y=\"21.60000000000001\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">y</text><line x1=\"40\" y1=\"126\" x2=\"220\" y2=\"36\" stroke=\"#0284c7\" stroke-width=\"2.3\"/><circle cx=\"130\" cy=\"81\" r=\"5\" fill=\"#dc2626\"/><text x=\"140\" y=\"71\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"start\" dominant-baseline=\"middle\">(0, 3)</text></svg>"
+              }
+            },
+            {
+              "explain": "Choose two clean lattice points on the line, \\((0, 3)\\) and \\((2, 4)\\), and form a rise/run triangle (highlighted in green).",
+              "work": "\\text{rise} = 4 - 3 = 1, \\quad \\text{run} = 2 - 0 = 2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 225\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><line x1=\"40\" y1=\"27\" x2=\"40\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"58\" y1=\"27\" x2=\"58\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"76\" y1=\"27\" x2=\"76\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"94\" y1=\"27\" x2=\"94\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"112\" y1=\"27\" x2=\"112\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"130\" y1=\"27\" x2=\"130\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"148\" y1=\"27\" x2=\"148\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"166\" y1=\"27\" x2=\"166\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"184\" y1=\"27\" x2=\"184\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"202\" y1=\"27\" x2=\"202\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"220\" y1=\"27\" x2=\"220\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"207\" x2=\"220\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"189\" x2=\"220\" y2=\"189\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"171\" x2=\"220\" y2=\"171\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"153\" x2=\"220\" y2=\"153\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"135\" x2=\"220\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"117\" x2=\"220\" y2=\"117\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"99\" x2=\"220\" y2=\"99\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"81\" x2=\"220\" y2=\"81\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"63\" x2=\"220\" y2=\"63\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"45\" x2=\"220\" y2=\"45\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"27\" x2=\"220\" y2=\"27\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"32.8\" y1=\"135\" x2=\"229\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"212.39999999999998\" x2=\"130\" y2=\"19.799999999999997\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"58\" y=\"147\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">-4</text><text x=\"94\" y=\"147\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">-2</text><text x=\"166\" y=\"147\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">2</text><text x=\"202\" y=\"147\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"120\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">-3</text><text x=\"120\" y=\"153\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">-1</text><text x=\"120\" y=\"117\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">1</text><text x=\"120\" y=\"81\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">3</text><text x=\"120\" y=\"45\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">5</text><text x=\"230.8\" y=\"146\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">x</text><text x=\"120\" y=\"21.60000000000001\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">y</text><line x1=\"40\" y1=\"126\" x2=\"220\" y2=\"36\" stroke=\"#0284c7\" stroke-width=\"2.3\"/><polyline points=\"130,81 166,81 166,63\" fill=\"none\" stroke=\"#15803d\" stroke-width=\"2.2\" stroke-dasharray=\"4,2\"/><circle cx=\"130\" cy=\"81\" r=\"4\" fill=\"#15803d\"/><circle cx=\"166\" cy=\"63\" r=\"4\" fill=\"#15803d\"/><text x=\"148\" y=\"93\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">run = 2</text><text x=\"172\" y=\"72\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"start\" dominant-baseline=\"middle\">rise = 1</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the gradient \\(m = \\frac{\\text{rise}}{\\text{run}}\\).",
+              "work": "m = \\frac{1}{2}"
+            },
+            {
+              "explain": "Substitute \\(m = \\frac{1}{2}\\) and \\(c = 3\\) into \\(y = mx + c\\).",
+              "work": "y = \\frac{1}{2}x + 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 225\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><line x1=\"40\" y1=\"27\" x2=\"40\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"58\" y1=\"27\" x2=\"58\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"76\" y1=\"27\" x2=\"76\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"94\" y1=\"27\" x2=\"94\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"112\" y1=\"27\" x2=\"112\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"130\" y1=\"27\" x2=\"130\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"148\" y1=\"27\" x2=\"148\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"166\" y1=\"27\" x2=\"166\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"184\" y1=\"27\" x2=\"184\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"202\" y1=\"27\" x2=\"202\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"220\" y1=\"27\" x2=\"220\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"207\" x2=\"220\" y2=\"207\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"189\" x2=\"220\" y2=\"189\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"171\" x2=\"220\" y2=\"171\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"153\" x2=\"220\" y2=\"153\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"135\" x2=\"220\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"117\" x2=\"220\" y2=\"117\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"99\" x2=\"220\" y2=\"99\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"81\" x2=\"220\" y2=\"81\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"63\" x2=\"220\" y2=\"63\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"45\" x2=\"220\" y2=\"45\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"27\" x2=\"220\" y2=\"27\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"32.8\" y1=\"135\" x2=\"229\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"212.39999999999998\" x2=\"130\" y2=\"19.799999999999997\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"58\" y=\"147\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">-4</text><text x=\"94\" y=\"147\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">-2</text><text x=\"166\" y=\"147\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">2</text><text x=\"202\" y=\"147\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"120\" y=\"189\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">-3</text><text x=\"120\" y=\"153\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">-1</text><text x=\"120\" y=\"117\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">1</text><text x=\"120\" y=\"81\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">3</text><text x=\"120\" y=\"45\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\" dominant-baseline=\"middle\">5</text><text x=\"230.8\" y=\"146\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">x</text><text x=\"120\" y=\"21.60000000000001\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">y</text><line x1=\"40\" y1=\"126\" x2=\"220\" y2=\"36\" stroke=\"#0284c7\" stroke-width=\"2.3\"/></svg>"
+          }
+        },
+        {
+          "id": "khs18-y8-y-s2-q2-d",
+          "type": "mc",
+          "stem": "Which of the following equations would result in an increasing graph: \\(y = 3x + 2\\), \\(y = 3x - 2\\), and \\(y = -3x + 2\\)?",
+          "options": [
+            "\\(y = 3x + 2\\) only",
+            "\\(y = -3x + 2\\) only",
+            "All three equations",
+            "\\(y = 3x + 2\\) and \\(y = 3x - 2\\)"
+          ],
+          "answer": 3,
+          "hint": "A straight line is increasing (slopes upwards from left to right) whenever its gradient \\(m\\) (the coefficient of \\(x\\)) is positive.",
+          "keyPoints": [
+            {
+              "text": "increasing graph",
+              "note": "A linear graph increases when its gradient m > 0 (regardless of the y-intercept c)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that in \\(y = mx + c\\), the sign of the gradient \\(m\\) determines whether the line rises (\\(m > 0\\)) or falls (\\(m < 0\\)) from left to right.",
+              "work": "m > 0 \\implies \\text{increasing}"
+            },
+            {
+              "explain": "Check \\(y = 3x + 2\\): gradient \\(m = +3 > 0\\), so it is increasing.",
+              "work": "m = 3 > 0"
+            },
+            {
+              "explain": "Check \\(y = 3x - 2\\): gradient \\(m = +3 > 0\\), so it is ALSO increasing (the \\(-2\\) only shifts the \\(y\\)-intercept down).",
+              "work": "m = 3 > 0"
+            },
+            {
+              "explain": "Check \\(y = -3x + 2\\): gradient \\(m = -3 < 0\\), so it is decreasing. Thus \\(y = 3x + 2\\) and \\(y = 3x - 2\\) are increasing.",
+              "work": "y = 3x + 2, \\quad y = 3x - 2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs18-y8-y-s2-q2-e",
+          "type": "mc",
+          "stem": "What is the value of the gradient and the \\(y\\)-intercept of \\(y = 3x + 4\\)?",
+          "options": [
+            "Gradient \\(= 3\\), \\(y\\)-intercept \\(= 4\\)",
+            "Gradient \\(= 4\\), \\(y\\)-intercept \\(= 3\\)",
+            "Gradient \\(= 3x\\), \\(y\\)-intercept \\(= 4\\)",
+            "Gradient \\(= -3\\), \\(y\\)-intercept \\(= 4\\)"
+          ],
+          "answer": 0,
+          "hint": "Compare \\(y = 3x + 4\\) directly with slope-intercept form \\(y = mx + c\\): \\(m\\) is the gradient (just the number \\(3\\), without \\(x\\)) and \\(c\\) is the \\(y\\)-intercept.",
+          "keyPoints": [
+            {
+              "text": "y = 3x + 4",
+              "note": "Matches y = mx + c with m = 3 and c = 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the gradient-intercept form of a straight line.",
+              "work": "y = mx + c"
+            },
+            {
+              "explain": "Match \\(y = 3x + 4\\) term by term with \\(y = mx + c\\).",
+              "work": "m = 3, \\quad c = 4"
+            },
+            {
+              "explain": "Note that the gradient is the numerical coefficient \\(3\\) (never \\(3x\\)), and the \\(y\\)-intercept is \\(4\\) (at \\((0, 4)\\)).",
+              "work": "\\text{Gradient} = 3, \\quad y\\text{-intercept} = 4"
+            },
+            {
+              "explain": "Therefore, gradient \\(= 3\\) and \\(y\\)-intercept \\(= 4\\).",
+              "work": "m = 3, \\; c = 4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

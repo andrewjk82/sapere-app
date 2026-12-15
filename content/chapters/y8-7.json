@@ -5792,6 +5792,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs18-y8-y-s1-q3",
+          "type": "mc",
+          "stem": "What is \\(40\\%\\) of \\(80\\) books?",
+          "options": [
+            "\\(40\\)",
+            "\\(20\\)",
+            "\\(32\\)",
+            "\\(35\\)"
+          ],
+          "answer": 2,
+          "hint": "Find \\(10\\%\\) of \\(80\\) (which is \\(8\\)), then multiply by \\(4\\) to get \\(40\\%\\).",
+          "keyPoints": [
+            {
+              "text": "40\\%",
+              "note": "40% = 4 x 10% = 4/10."
+            },
+            {
+              "text": "80\\) books",
+              "note": "10% of 80 is 8, so 40% is 4 x 8 = 32."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(40\\%\\) as a fraction out of \\(100\\) and multiply by \\(80\\).",
+              "work": "\\frac{40}{100} \\times 80"
+            },
+            {
+              "explain": "Cancel zeros from numerator and denominator: \\(\\frac{40 \\times 80}{100} = 4 \\times 8\\).",
+              "work": "4 \\times 8"
+            },
+            {
+              "explain": "Evaluate the product.",
+              "work": "4 \\times 8 = 32"
+            },
+            {
+              "explain": "Therefore, \\(40\\%\\) of \\(80\\) books is \\(32\\) books.",
+              "work": "32"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -13603,6 +13646,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs18-y8-y-s2-q7-a",
+          "type": "mc",
+          "stem": "If Harry buys some Doctor Who collectables for \\(\\$50\\) and wants to sell them for a \\(25\\%\\) profit, what would be the new selling price?",
+          "options": [
+            "\\(\\$75.00\\)",
+            "\\(\\$12.50\\)",
+            "\\(\\$62.50\\)",
+            "\\(\\$37.50\\)"
+          ],
+          "answer": 2,
+          "hint": "Calculate \\(25\\%\\) (one quarter) of \\(\\$50\\) and add it to \\(\\$50\\), or multiply \\(\\$50\\) by \\(1.25\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$50\\)",
+              "note": "Cost price = 50 dollars."
+            },
+            {
+              "text": "25\\%\\) profit",
+              "note": "25% of 50 = 12.50; selling price = 50 + 12.50 = 62.50."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(25\\%\\) (one quarter) of \\(\\$50\\).",
+              "work": "\\frac{25}{100} \\times 50 = 12.50"
+            },
+            {
+              "explain": "Add the profit (\\(\\$12.50\\)) to the original purchase price (\\(\\$50\\)).",
+              "work": "50 + 12.50 = 62.50"
+            },
+            {
+              "explain": "Verify using the multiplier \\(1.25\\): \\(50 \\times 1.25 = 62.50\\).",
+              "work": "50 \\times 1.25 = 62.50"
+            },
+            {
+              "explain": "The new selling price is \\(\\$62.50\\).",
+              "work": "62.50"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -15708,6 +15794,49 @@
             {
               "explain": "Since total sales (\\(\\$1{,}920\\)) are less than total cost (\\(\\$2{,}000\\)), Arthur made an overall loss of \\(\\$2{,}000 - \\$1{,}920 = \\$80\\).",
               "work": "2000 - 1920 = 80"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs18-y8-y-s2-q7-b",
+          "type": "mc",
+          "stem": "Chris wants to buy a computer whose retail price is \\(\\$750\\) (including \\(10\\%\\) GST). Shop A offers to sell it at the retail price without GST, while Shop B offers \\(10\\%\\) off the retail price. Which offer should Chris take?",
+          "options": [
+            "Either shop, because removing \\(10\\%\\) GST and taking \\(10\\%\\) off both give \\(\\$675.00\\).",
+            "Shop A, because removing GST gives \\(\\$668.18\\) compared to Shop B's \\(\\$675.00\\).",
+            "Shop A, because it costs \\(\\$675.00\\) while Shop B costs \\(\\$681.82\\).",
+            "Shop B, because it costs \\(\\$675.00\\) compared to Shop A's \\(\\$681.82\\)."
+          ],
+          "answer": 3,
+          "hint": "Removing \\(10\\%\\) GST means dividing by \\(1.10\\) (since \\(\\$750 = 110\\%\\) of the pre-GST price), whereas \\(10\\%\\) off means multiplying by \\(0.90\\). Compare the two prices!",
+          "keyPoints": [
+            {
+              "text": "without GST",
+              "note": "Shop A: 750 / 1.10 = 681.82 dollars."
+            },
+            {
+              "text": "10\\%\\) off the retail price",
+              "note": "Shop B: 750 x 0.90 = 675.00 dollars."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate Shop A's price (without \\(10\\%\\) GST): since \\(\\$750\\) is \\(110\\%\\) of the pre-GST price, divide by \\(1.10\\).",
+              "work": "\\text{Shop A} = \\frac{750}{1.10} \\approx 681.82"
+            },
+            {
+              "explain": "Calculate Shop B's price (\\(10\\%\\) off \\(\\$750\\)): multiply \\(\\$750\\) by \\(0.90\\).",
+              "work": "\\text{Shop B} = 750 \\times 0.90 = 675.00"
+            },
+            {
+              "explain": "Compare the two prices: \\(\\$675.00 < \\$681.82\\), so Shop B is cheaper by \\(\\$6.82\\).",
+              "work": "681.82 - 675.00 = 6.82"
+            },
+            {
+              "explain": "Therefore, Chris should take Shop B's offer (\\(\\$675.00\\)).",
+              "work": "\\text{Shop B}"
             }
           ],
           "timeLimit": 60,

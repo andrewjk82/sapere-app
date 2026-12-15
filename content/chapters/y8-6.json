@@ -10055,6 +10055,205 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs18-y8-y-s2-q1-a",
+          "type": "mc",
+          "stem": "From the group \\(\\{3x + 18 - y,\\; 3x + 8 = 7,\\; 5x = 8,\\; y = 2x + 18,\\; 3x + 4,\\; 4(x + 6)\\}\\), which items are equations?",
+          "options": [
+            "\\(3x + 18 - y\\), \\(3x + 4\\), and \\(4(x + 6)\\)",
+            "\\(3x + 8 = 7\\), \\(5x = 8\\), and \\(y = 2x + 18\\)",
+            "\\(3x + 8 = 7\\) and \\(5x = 8\\) only",
+            "All six items are equations"
+          ],
+          "answer": 1,
+          "hint": "An *equation* always contains an equals sign (\\(=\\)), whereas an *expression* does not.",
+          "keyPoints": [
+            {
+              "text": "which items are equations",
+              "note": "Pick every mathematical statement containing an equals sign (=)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the definition: an equation states that two expressions are equal and therefore MUST contain an equals sign (\\(=\\)).",
+              "work": "\\text{Equation contains } ="
+            },
+            {
+              "explain": "Identify the expressions (no equals sign): \\(3x + 18 - y\\), \\(3x + 4\\), and \\(4(x + 6)\\) are NOT equations.",
+              "work": "3x + 18 - y, \\quad 3x + 4, \\quad 4(x + 6)"
+            },
+            {
+              "explain": "Identify the items with an equals sign: \\(3x + 8 = 7\\), \\(5x = 8\\), and \\(y = 2x + 18\\).",
+              "work": "3x + 8 = 7, \\quad 5x = 8, \\quad y = 2x + 18"
+            },
+            {
+              "explain": "Thus the three equations are \\(3x + 8 = 7\\), \\(5x = 8\\), and \\(y = 2x + 18\\).",
+              "work": "3x + 8 = 7, \\; 5x = 8, \\; y = 2x + 18"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs18-y8-y-s2-q1-b",
+          "type": "mc",
+          "stem": "Is \\(x = -3\\) a solution to the equation \\(15 - x = 12\\)?",
+          "options": [
+            "Yes, because \\(15 - 3 = 12\\).",
+            "No, because substituting \\(x = -3\\) gives \\(-18 \\neq 12\\).",
+            "No, because substituting \\(x = -3\\) gives \\(15 - (-3) = 18 \\neq 12\\).",
+            "Yes, because \\(15 + (-3) = 12\\)."
+          ],
+          "answer": 2,
+          "hint": "Substitute \\(x = -3\\) into the left-hand side \\(15 - x\\) carefully: subtracting a negative adds, so \\(15 - (-3) = 15 + 3\\).",
+          "keyPoints": [
+            {
+              "text": "x = -3",
+              "note": "Substitute -3 inside brackets: 15 - (-3) = 18."
+            },
+            {
+              "text": "15 - x = 12",
+              "note": "The actual solution is x = +3, not -3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = -3\\) into the left-hand side (LHS) of \\(15 - x = 12\\), using brackets around \\(-3\\).",
+              "work": "\\text{LHS} = 15 - (-3)"
+            },
+            {
+              "explain": "Subtracting a negative number is the same as adding its positive value.",
+              "work": "15 - (-3) = 15 + 3 = 18"
+            },
+            {
+              "explain": "Compare the LHS (\\(18\\)) with the right-hand side (\\(12\\)).",
+              "work": "18 \\neq 12"
+            },
+            {
+              "explain": "Since \\(\\text{LHS} \\neq \\text{RHS}\\), \\(x = -3\\) is NOT a solution (the true solution is \\(x = 3\\)).",
+              "work": "\\text{No}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs18-y8-y-s2-q1-c-i",
+          "type": "mc",
+          "stem": "Solve the equation \\(x - 8 = 12\\).",
+          "options": [
+            "\\(x = 4\\)",
+            "\\(x = -4\\)",
+            "\\(x = -20\\)",
+            "\\(x = 20\\)"
+          ],
+          "answer": 3,
+          "hint": "Undo subtracting \\(8\\) by adding \\(8\\) to both sides of the equation.",
+          "keyPoints": [
+            {
+              "text": "x - 8 = 12",
+              "note": "Add 8 to both sides to isolate x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the given equation.",
+              "work": "x - 8 = 12"
+            },
+            {
+              "explain": "Add \\(8\\) to both sides to cancel the \\(-8\\) on the left-hand side.",
+              "work": "x - 8 + 8 = 12 + 8"
+            },
+            {
+              "explain": "Simplify both sides.",
+              "work": "x = 20"
+            },
+            {
+              "explain": "Check: \\(20 - 8 = 12\\), which matches the right-hand side.",
+              "work": "x = 20"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs18-y8-y-s2-q1-c-ii",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\frac{x}{7} + 4 = 5\\).",
+          "options": [
+            "\\(x = 7\\)",
+            "\\(x = 63\\)",
+            "\\(x = 1\\)",
+            "\\(x = 31\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract \\(4\\) from both sides first to get \\(\\frac{x}{7} = 1\\), then multiply both sides by \\(7\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{x}{7} + 4 = 5",
+              "note": "Undo +4 first (giving x/7 = 1), then undo division by 7."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(4\\) from both sides of the equation.",
+              "work": "\\frac{x}{7} = 5 - 4 = 1"
+            },
+            {
+              "explain": "Multiply both sides by \\(7\\) to undo the division by \\(7\\).",
+              "work": "x = 1 \\times 7"
+            },
+            {
+              "explain": "Evaluate the product.",
+              "work": "x = 7"
+            },
+            {
+              "explain": "Check: \\(\\frac{7}{7} + 4 = 1 + 4 = 5\\).",
+              "work": "x = 7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs18-y8-y-s2-q1-d",
+          "type": "mc",
+          "stem": "Solve the equation \\(x^2 = 9\\).",
+          "options": [
+            "\\(x = 3\\) only",
+            "\\(x = 3\\) or \\(x = -3\\)",
+            "\\(x = 4.5\\)",
+            "\\(x = 81\\)"
+          ],
+          "answer": 1,
+          "hint": "Remember that BOTH a positive number and its negative square to \\(9\\): \\(3^2 = 9\\) AND \\((-3)^2 = 9\\)!",
+          "keyPoints": [
+            {
+              "text": "x^2 = 9",
+              "note": "Taking the square root in an equation gives two solutions: +3 and -3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the quadratic equation \\(x^2 = 9\\).",
+              "work": "x^2 = 9"
+            },
+            {
+              "explain": "Take the square root of both sides, including BOTH the positive and negative roots (\\(\\pm\\)).",
+              "work": "x = \\pm\\sqrt{9}"
+            },
+            {
+              "explain": "Evaluate \\(\\sqrt{9} = 3\\) to obtain both solutions.",
+              "work": "x = 3 \\quad \\text{or} \\quad x = -3"
+            },
+            {
+              "explain": "Check both: \\(3^2 = 9\\) and \\((-3)^2 = (-3) \\times (-3) = 9\\).",
+              "work": "x = \\pm 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -12732,6 +12931,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs18-y8-y-s2-q1-e",
+          "type": "mc",
+          "stem": "Solve the equation \\(3(4 - h) = 6(5 - h)\\).",
+          "options": [
+            "\\(h = 2\\)",
+            "\\(h = -6\\)",
+            "\\(h = 6\\)",
+            "\\(h = 18\\)"
+          ],
+          "answer": 2,
+          "hint": "Expand both brackets first (\\(12 - 3h = 30 - 6h\\)), add \\(6h\\) to both sides, then subtract \\(12\\) and divide by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "3(4 - h) = 6(5 - h)",
+              "note": "Expand both sides: 12 - 3h = 30 - 6h."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the brackets on both sides of the equation.",
+              "work": "12 - 3h = 30 - 6h"
+            },
+            {
+              "explain": "Add \\(6h\\) to both sides to collect the \\(h\\) terms on the left.",
+              "work": "12 + 3h = 30"
+            },
+            {
+              "explain": "Subtract \\(12\\) from both sides.",
+              "work": "3h = 30 - 12 = 18"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\) to find \\(h\\). Check: \\(3(4-6) = -6\\) and \\(6(5-6) = -6\\).",
+              "work": "h = \\frac{18}{3} = 6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -15266,6 +15504,92 @@
             {
               "explain": "Test positive integer values of \\(n\\): for \\(n = 5\\), \\(11(5) + 3m = 64 \\implies 3m = 9 \\implies m = 3\\). Thus \\(m \\times n = 3 \\times 5 = 15\\).",
               "work": "m \\times n = 3 \\times 5 = 15"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs18-y8-y-s1-q9",
+          "type": "mc",
+          "stem": "Tim earned \\(\\$400\\) in five days. Each day he earned \\(\\$10\\) more than the day before. How much did he earn on the first day?",
+          "options": [
+            "\\(\\$60\\)",
+            "\\(\\$70\\)",
+            "\\(\\$80\\)",
+            "\\(\\$50\\)"
+          ],
+          "answer": 0,
+          "hint": "Let Day 1 be \\(x\\). Then the five days are \\(x, x+10, x+20, x+30, x+40\\), which sum to \\(5x + 100 = 400\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$400\\) in five days",
+              "note": "Sum of the 5 daily earnings equals 400."
+            },
+            {
+              "text": "\\(\\$10\\) more than the day before",
+              "note": "Earnings are x, x+10, x+20, x+30, x+40."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let Tim's earnings on the first day be \\(x\\). Write expressions for all five days and sum them to \\(400\\).",
+              "work": "x + (x + 10) + (x + 20) + (x + 30) + (x + 40) = 400"
+            },
+            {
+              "explain": "Collect like terms: there are five \\(x\\)'s and \\(10 + 20 + 30 + 40 = 100\\).",
+              "work": "5x + 100 = 400"
+            },
+            {
+              "explain": "Subtract \\(100\\) from both sides.",
+              "work": "5x = 300"
+            },
+            {
+              "explain": "Divide by \\(5\\): \\(x = 60\\). Check: \\(60 + 70 + 80 + 90 + 100 = 400\\). He earned \\(\\$60\\) on the first day.",
+              "work": "x = 60"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs18-y8-y-s2-q1-f",
+          "type": "mc",
+          "stem": "The sum of \\(3\\) consecutive odd numbers is \\(63\\). Letting \\(x\\) be the smallest number, what equation describes this situation and what are the \\(3\\) numbers?",
+          "options": [
+            "\\(x + (x + 1) + (x + 2) = 63\\); numbers are \\(20, 21, 22\\)",
+            "\\(x + (x + 2) + (x + 4) = 63\\); numbers are \\(17, 19, 21\\)",
+            "\\(3x + 3 = 63\\); numbers are \\(20, 21, 22\\)",
+            "\\(x + (x + 2) + (x + 4) = 63\\); numbers are \\(19, 21, 23\\)"
+          ],
+          "answer": 3,
+          "hint": "Consecutive *odd* numbers differ by \\(2\\) (not \\(1\\)), so they are \\(x\\), \\(x + 2\\), and \\(x + 4\\). Solve \\(3x + 6 = 63\\).",
+          "keyPoints": [
+            {
+              "text": "3\\) consecutive odd numbers",
+              "note": "Odd numbers step by 2: x, x + 2, x + 4."
+            },
+            {
+              "text": "sum of \\(3\\) consecutive odd numbers is \\(63\\)",
+              "note": "3x + 6 = 63 gives x = 19."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Consecutive odd numbers increase by \\(2\\) each time, so if the smallest is \\(x\\), the three numbers are \\(x\\), \\(x + 2\\), and \\(x + 4\\).",
+              "work": "x + (x + 2) + (x + 4) = 63"
+            },
+            {
+              "explain": "Collect like terms on the left-hand side.",
+              "work": "3x + 6 = 63"
+            },
+            {
+              "explain": "Subtract \\(6\\) from both sides and divide by \\(3\\).",
+              "work": "3x = 57 \\implies x = 19"
+            },
+            {
+              "explain": "List all three consecutive odd numbers: \\(19\\), \\(19 + 2 = 21\\), and \\(19 + 4 = 23\\) (check: \\(19 + 21 + 23 = 63\\)).",
+              "work": "19, 21, 23"
             }
           ],
           "timeLimit": 60,
@@ -19628,6 +19952,45 @@
             {
               "explain": "Divide \\(40\\) by \\(8\\) to get \\(5\\).",
               "work": "\\dfrac{40}{8} = 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs18-y8-y-s2-q8-c",
+          "type": "mc",
+          "stem": "Expand and simplify \\(\\frac{x + 3}{2} - \\frac{2x + 1}{5}\\).",
+          "options": [
+            "\\(\\frac{x + 17}{10}\\)",
+            "\\(\\frac{-x + 2}{3}\\)",
+            "\\(\\frac{x + 13}{10}\\)",
+            "\\(\\frac{9x + 17}{10}\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the common denominator \\(10\\): \\(\\frac{5(x + 3) - 2(2x + 1)}{10}\\). Watch the minus sign when expanding \\(-2(2x + 1) = -4x - 2\\)!",
+          "keyPoints": [
+            {
+              "text": "\\frac{x + 3}{2} - \\frac{2x + 1}{5}",
+              "note": "Common denominator is 10; subtract the entire second numerator."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator of \\(2\\) and \\(5\\), which is \\(10\\), and rewrite both fractions over \\(10\\).",
+              "work": "\\frac{5(x + 3)}{10} - \\frac{2(2x + 1)}{10} = \\frac{5(x + 3) - 2(2x + 1)}{10}"
+            },
+            {
+              "explain": "Expand both brackets in the numerator carefully (remember \\(-2 \\times 1 = -2\\)).",
+              "work": "\\frac{5x + 15 - 4x - 2}{10}"
+            },
+            {
+              "explain": "Collect like terms in the numerator: \\(5x - 4x = x\\) and \\(15 - 2 = 13\\).",
+              "work": "\\frac{x + 13}{10}"
+            },
+            {
+              "explain": "Confirm the fraction cannot be simplified further: the final answer is \\(\\frac{x + 13}{10}\\).",
+              "work": "\\frac{x + 13}{10}"
             }
           ],
           "timeLimit": 60,

@@ -8785,6 +8785,114 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 195\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><polygon points=\"68,108 169,128 197,108 96,88\" fill=\"#fef08a\" fill-opacity=\"0.7\" stroke=\"#ca8a04\" stroke-width=\"1.3\"/><polygon points=\"94,160 68,108 169,128\" fill=\"#fef9c3\" fill-opacity=\"0.9\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"160\" x2=\"122\" y2=\"140\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"122\" y1=\"140\" x2=\"272\" y2=\"76\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"122\" y1=\"140\" x2=\"96\" y2=\"88\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><polygon points=\"94,160 244,96 218,44 68,108\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.8\"/><polyline points=\"68,108 96,88 246,24 218,44\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.8\"/><polyline points=\"244,96 272,76 246,24\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.8\"/><text x=\"132\" y=\"60\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\" dominant-baseline=\"middle\">100 cm</text><text x=\"56\" y=\"142\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\" dominant-baseline=\"middle\">60 cm</text><text x=\"272\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\" dominant-baseline=\"middle\">40 cm</text><text x=\"94\" y=\"174\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">A</text><text x=\"252\" y=\"108\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">B</text><text x=\"176\" y=\"140\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">C</text><text x=\"54\" y=\"108\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">D</text></svg>"
           }
+        },
+        {
+          "id": "khs18-y8-y-s2-q6-a",
+          "type": "mc",
+          "stem": "Calculate the volume of the triangular prism shown (cross-sectional area \\(19\\text{ cm}^2\\), length \\(7\\text{ cm}\\)).",
+          "options": [
+            "\\(66.5\\text{ cm}^3\\)",
+            "\\(26\\text{ cm}^3\\)",
+            "\\(126\\text{ cm}^3\\)",
+            "\\(133\\text{ cm}^3\\)"
+          ],
+          "answer": 3,
+          "hint": "Use \\(V = A \\times h\\) with cross-sectional area \\(A = 19\\text{ cm}^2\\) and length \\(h = 7\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "19\\text{ cm}^2",
+              "note": "Cross-sectional area A = 19 cm^2."
+            },
+            {
+              "text": "length \\(7\\text{ cm}\\)",
+              "note": "Multiply A by h = 7 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the triangular cross-sectional area (highlighted in gold, \\(A = 19\\text{ cm}^2\\)) and the prism length (highlighted in red, \\(h = 7\\text{ cm}\\)).",
+              "work": "A = 19\\text{ cm}^2, \\quad h = 7\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 155\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><line x1=\"40\" y1=\"128\" x2=\"86\" y2=\"102\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"86\" y1=\"102\" x2=\"172\" y2=\"102\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"86\" y1=\"102\" x2=\"129\" y2=\"16\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><polygon points=\"83,42 126,128 172,102 129,16\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polygon points=\"40,128 126,128 83,42\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"1.8\"/><line x1=\"126\" y1=\"128\" x2=\"172\" y2=\"102\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"83\" y=\"100\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">Area = 19 cm²</text><text x=\"166\" y=\"122\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">7 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the volume formula for a prism.",
+              "work": "V = A \\times h"
+            },
+            {
+              "explain": "Multiply \\(19\\) by \\(7\\): \\((20 \\times 7) - 7 = 140 - 7 = 133\\).",
+              "work": "V = 19 \\times 7 = 133"
+            },
+            {
+              "explain": "Include cubic units: the volume is \\(133\\text{ cm}^3\\).",
+              "work": "133\\text{ cm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 155\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><line x1=\"40\" y1=\"128\" x2=\"86\" y2=\"102\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"86\" y1=\"102\" x2=\"172\" y2=\"102\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"86\" y1=\"102\" x2=\"129\" y2=\"16\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><polygon points=\"83,42 126,128 172,102 129,16\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polygon points=\"40,128 126,128 83,42\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"83\" y=\"100\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Area = 19 cm²</text><text x=\"166\" y=\"122\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7 cm</text></svg>"
+          }
+        },
+        {
+          "id": "khs18-y8-y-s2-q6-b-i",
+          "type": "mc",
+          "stem": "The Prism family are installing a swimming pool with straight edges \\(12\\text{ m}\\) long, width \\(6\\text{ m}\\), depth \\(2\\text{ m}\\), and two semi-circular ends. Calculate the volume of soil to be removed (equal to the volume of the pool, correct to \\(2\\) decimal places).",
+          "options": [
+            "\\(200.55\\text{ m}^3\\)",
+            "\\(144.00\\text{ m}^3\\)",
+            "\\(172.27\\text{ m}^3\\)",
+            "\\(257.10\\text{ m}^3\\)"
+          ],
+          "answer": 0,
+          "hint": "The top cross-section consists of a \\(12\\text{ m} \\times 6\\text{ m}\\) rectangle plus two semicircles that combine into ONE full circle of radius \\(r = \\frac{6}{2} = 3\\text{ m}\\). Multiply the total surface area by depth \\(2\\text{ m}\\).",
+          "keyPoints": [
+            {
+              "text": "12\\text{ m}\\) long, width \\(6\\text{ m}\\)",
+              "note": "Rectangular middle area = 12 x 6 = 72 m^2."
+            },
+            {
+              "text": "two semi-circular ends",
+              "note": "Together they form 1 full circle with diameter 6 m (radius 3 m), area = 9 pi m^2."
+            },
+            {
+              "text": "depth \\(2\\text{ m}\\)",
+              "note": "Volume = (72 + 9 pi) x 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area of the middle rectangular section (highlighted in green): \\(12\\text{ m} \\times 6\\text{ m}\\).",
+              "work": "A_1 = 12 \\times 6 = 72\\text{ m}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><path d=\"M 78 44 A 32 32 0 0 0 78 108 Z\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><path d=\"M 206 44 A 32 32 0 0 1 206 108 Z\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><rect x=\"78\" y=\"44\" width=\"128\" height=\"64\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"2\"/><text x=\"142\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">12 m</text><text x=\"96\" y=\"76\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">6 m</text><text x=\"250\" y=\"76\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"start\" dominant-baseline=\"middle\">Depth = 2 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Combine the two semi-circular ends (highlighted in gold) into one full circle of diameter \\(6\\text{ m}\\) (radius \\(r = 3\\text{ m}\\)) and find its area.",
+              "work": "A_2 = \\pi \\times 3^2 = 9\\pi \\approx 28.2743\\text{ m}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><path d=\"M 78 44 A 32 32 0 0 0 78 108 Z\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"2\"/><path d=\"M 206 44 A 32 32 0 0 1 206 108 Z\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"2\"/><rect x=\"78\" y=\"44\" width=\"128\" height=\"64\" fill=\"#f0f9ff\" stroke=\"#0284c7\" stroke-width=\"2\"/><text x=\"142\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">12 m</text><text x=\"96\" y=\"76\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6 m</text><text x=\"250\" y=\"76\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"start\" dominant-baseline=\"middle\">Depth = 2 m</text><text x=\"142\" y=\"130\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">2 semicircles = 1 full circle (r = 3 m)</text></svg>"
+              }
+            },
+            {
+              "explain": "Add the two areas to get the total top surface area, then multiply by the uniform depth \\(2\\text{ m}\\).",
+              "work": "V = (72 + 9\\pi) \\times 2 \\approx 100.2743 \\times 2 = 200.5487\\text{ m}^3",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><path d=\"M 78 44 A 32 32 0 0 0 78 108 Z\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><path d=\"M 206 44 A 32 32 0 0 1 206 108 Z\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><rect x=\"78\" y=\"44\" width=\"128\" height=\"64\" fill=\"#f0f9ff\" stroke=\"#0284c7\" stroke-width=\"2\"/><text x=\"142\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">12 m</text><text x=\"96\" y=\"76\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6 m</text><text x=\"250\" y=\"76\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"start\" dominant-baseline=\"middle\">Depth = 2 m</text><text x=\"142\" y=\"130\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">V = (72 + 9π) × 2 ≈ 200.55 m³</text></svg>"
+              }
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places: \\(200.55\\text{ m}^3\\) of soil must be removed.",
+              "work": "200.55\\text{ m}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><path d=\"M 78 44 A 32 32 0 0 0 78 108 Z\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><path d=\"M 206 44 A 32 32 0 0 1 206 108 Z\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><rect x=\"78\" y=\"44\" width=\"128\" height=\"64\" fill=\"#f0f9ff\" stroke=\"#0284c7\" stroke-width=\"2\"/><text x=\"142\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">12 m</text><text x=\"96\" y=\"76\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6 m</text><text x=\"250\" y=\"76\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"start\" dominant-baseline=\"middle\">Depth = 2 m</text></svg>"
+          }
         }
       ]
     },
@@ -10919,6 +11027,58 @@
           "xp": 1,
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 175\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><path d=\"M 58 36 L 58 140 A 44 15 0 0 0 146 140 L 146 36\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"1.8\"/><ellipse cx=\"102\" cy=\"140\" rx=\"44\" ry=\"15\" fill=\"#bae6fd\" fill-opacity=\"0.55\" stroke=\"#0284c7\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><ellipse cx=\"102\" cy=\"36\" rx=\"44\" ry=\"15\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"1.8\"/><circle cx=\"102\" cy=\"36\" r=\"2.6\" fill=\"#0284c7\"/><line x1=\"102\" y1=\"36\" x2=\"146\" y2=\"36\" stroke=\"#0284c7\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><text x=\"124\" y=\"24\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6 cm</text><text x=\"158\" y=\"88\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"start\" dominant-baseline=\"middle\">15 cm</text></svg>"
+          }
+        },
+        {
+          "id": "khs18-y8-y-s1-q10",
+          "type": "mc",
+          "stem": "A cylindrical beaker with \\(5\\) equal volume divisions can hold \\(150\\text{ mL}\\) of water. When tilted as shown, the water surface reaches the first mark on the left and the top rim on the right. How much water is in the beaker?",
+          "options": [
+            "\\(75\\text{ mL}\\)",
+            "\\(90\\text{ mL}\\)",
+            "\\(105\\text{ mL}\\)",
+            "\\(60\\text{ mL}\\)"
+          ],
+          "answer": 1,
+          "hint": "On a tilted cylinder, the true upright water level is the *average* of the heights on the two opposite walls: \\(\\frac{\\frac{1}{5} + \\frac{5}{5}}{2} = \\frac{3}{5}\\) of the beaker.",
+          "keyPoints": [
+            {
+              "text": "5\\) equal volume divisions",
+              "note": "Each division represents 150 / 5 = 30 mL."
+            },
+            {
+              "text": "first mark on the left and the top rim on the right",
+              "note": "Left height = 1/5, right height = 5/5; average height = (1/5 + 5/5)/2 = 3/5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count the equal intervals along the side of the beaker (highlighted in red): there are \\(5\\) equal sections, so each mark represents \\(\\frac{150}{5} = 30\\text{ mL}\\).",
+              "work": "1\\text{ division} = \\frac{150}{5} = 30\\text{ mL}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 195\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><polygon points=\"56,114 116,174 191,99 71,99\" fill=\"#cbd5e1\" stroke=\"none\"/><line x1=\"71\" y1=\"99\" x2=\"191\" y2=\"99\" stroke=\"#64748b\" stroke-width=\"1.6\"/><polyline points=\"131,39 56,114 116,174 191,99\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"131\" y1=\"39\" x2=\"191\" y2=\"99\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"71\" y1=\"99\" x2=\"83\" y2=\"111\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"61\" y=\"91\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">1/5</text><line x1=\"86\" y1=\"84\" x2=\"98\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"76\" y=\"76\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\" dominant-baseline=\"middle\">2/5</text><line x1=\"101\" y1=\"69\" x2=\"113\" y2=\"81\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"91\" y=\"61\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\" dominant-baseline=\"middle\">3/5</text><line x1=\"116\" y1=\"54\" x2=\"128\" y2=\"66\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"106\" y=\"46\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\" dominant-baseline=\"middle\">4/5</text><text x=\"206\" y=\"98\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">5/5</text></svg>"
+              }
+            },
+            {
+              "explain": "Read the water height on the left wall (\\(\\frac{1}{5}\\)) and on the opposite right wall (\\(\\frac{5}{5}\\)).",
+              "work": "h_L = \\frac{1}{5}, \\quad h_R = \\frac{5}{5}"
+            },
+            {
+              "explain": "By symmetry of a tilted cylinder, the upright water level (red dashed line) is the average of the two wall heights.",
+              "work": "\\text{Average fraction} = \\frac{\\frac{1}{5} + \\frac{5}{5}}{2} = \\frac{6}{10} = \\frac{3}{5}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 195\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><polygon points=\"56,114 116,174 191,99 71,99\" fill=\"#93c5fd\" stroke=\"none\"/><line x1=\"71\" y1=\"99\" x2=\"191\" y2=\"99\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><polyline points=\"131,39 56,114 116,174 191,99\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"131\" y1=\"39\" x2=\"191\" y2=\"99\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"71\" y1=\"99\" x2=\"83\" y2=\"111\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"86\" y1=\"84\" x2=\"98\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"101\" y1=\"69\" x2=\"113\" y2=\"81\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"116\" y1=\"54\" x2=\"128\" y2=\"66\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"101\" y1=\"69\" x2=\"161\" y2=\"129\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"5,3\"/><text x=\"192\" y=\"146\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">Avg = 3/5</text><text x=\"192\" y=\"162\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">= 90 mL</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply \\(\\frac{3}{5}\\) by the full capacity \\(150\\text{ mL}\\).",
+              "work": "\\frac{3}{5} \\times 150 = 90\\text{ mL}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 195\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><polygon points=\"56,114 116,174 191,99 71,99\" fill=\"#cbd5e1\" stroke=\"none\"/><line x1=\"71\" y1=\"99\" x2=\"191\" y2=\"99\" stroke=\"#64748b\" stroke-width=\"1.6\"/><polyline points=\"131,39 56,114 116,174 191,99\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"131\" y1=\"39\" x2=\"191\" y2=\"99\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"71\" y1=\"99\" x2=\"83\" y2=\"111\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"86\" y1=\"84\" x2=\"98\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"101\" y1=\"69\" x2=\"113\" y2=\"81\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"116\" y1=\"54\" x2=\"128\" y2=\"66\" stroke=\"#1e293b\" stroke-width=\"1.5\"/></svg>"
           }
         }
       ]
@@ -14600,6 +14760,94 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs18-y8-y-s1-q8",
+          "type": "mc",
+          "stem": "Convert \\(200\\text{ mm}^2\\) to square metres (\\(\\text{m}^2\\)).",
+          "options": [
+            "\\(0.002\\text{ m}^2\\)",
+            "\\(0.2\\text{ m}^2\\)",
+            "\\(0.02\\text{ m}^2\\)",
+            "\\(0.0002\\text{ m}^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Since \\(1\\text{ m} = 1{,}000\\text{ mm}\\), for *area* square the conversion factor: \\(1\\text{ m}^2 = 1{,}000^2\\text{ mm}^2 = 1{,}000{,}000\\text{ mm}^2\\). Divide \\(200\\) by \\(1{,}000{,}000\\).",
+          "keyPoints": [
+            {
+              "text": "200\\text{ mm}^2",
+              "note": "Divide by 1000^2 = 1000000 to convert mm^2 to m^2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the linear conversion \\(1\\text{ m} = 1{,}000\\text{ mm}\\).",
+              "work": "1\\text{ m} = 1000\\text{ mm}"
+            },
+            {
+              "explain": "Square both sides to obtain the area conversion factor.",
+              "work": "1\\text{ m}^2 = 1000^2\\text{ mm}^2 = 1000000\\text{ mm}^2"
+            },
+            {
+              "explain": "Divide \\(200\\) by \\(1{,}000{,}000\\) (shift the decimal point \\(6\\) places to the left).",
+              "work": "\\frac{200}{1000000} = \\frac{2}{10000}"
+            },
+            {
+              "explain": "Write as a decimal: \\(0.0002\\text{ m}^2\\).",
+              "work": "0.0002\\text{ m}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs18-y8-y-s2-q6-b-ii",
+          "type": "mc",
+          "stem": "Using the exact volume of the Prism family's swimming pool (\\(200.5487\\text{ m}^3\\)), calculate the amount of water required to completely fill the pool (to the nearest litre).",
+          "options": [
+            "\\(20{,}055\\text{ L}\\)",
+            "\\(200{,}549\\text{ L}\\)",
+            "\\(2{,}005{,}487\\text{ L}\\)",
+            "\\(144{,}000\\text{ L}\\)"
+          ],
+          "answer": 1,
+          "hint": "Recall that \\(1\\text{ m}^3 = 1{,}000\\text{ L}\\). Multiply the pool's volume in \\(\\text{m}^3\\) by \\(1{,}000\\) and round to the nearest litre.",
+          "keyPoints": [
+            {
+              "text": "200.5487\\text{ m}^3",
+              "note": "Multiply cubic metres by 1000 to convert to litres."
+            },
+            {
+              "text": "nearest litre",
+              "note": "200548.7 rounds up to 200549 L."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the metric volume-to-capacity conversion: \\(1\\text{ m}^3 = 1{,}000\\text{ L}\\).",
+              "work": "1\\text{ m}^3 = 1000\\text{ L}"
+            },
+            {
+              "explain": "Multiply the pool's volume (highlighted in red) by \\(1{,}000\\).",
+              "work": "200.5487 \\times 1000 = 200548.7\\text{ L}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><path d=\"M 78 44 A 32 32 0 0 0 78 108 Z\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><path d=\"M 206 44 A 32 32 0 0 1 206 108 Z\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><rect x=\"78\" y=\"44\" width=\"128\" height=\"64\" fill=\"#f0f9ff\" stroke=\"#0284c7\" stroke-width=\"2\"/><text x=\"142\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">12 m</text><text x=\"96\" y=\"76\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6 m</text><text x=\"250\" y=\"76\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"start\" dominant-baseline=\"middle\">Depth = 2 m</text><text x=\"142\" y=\"130\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">V = (72 + 9π) × 2 ≈ 200.55 m³</text></svg>"
+              }
+            },
+            {
+              "explain": "Round \\(200{,}548.7\\) to the nearest whole litre: the tenths digit is \\(7 \\ge 5\\), so round up.",
+              "work": "200549\\text{ L}"
+            },
+            {
+              "explain": "Therefore, \\(200{,}549\\text{ L}\\) of water is required to completely fill the pool.",
+              "work": "200549\\text{ L}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><path d=\"M 78 44 A 32 32 0 0 0 78 108 Z\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><path d=\"M 206 44 A 32 32 0 0 1 206 108 Z\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><rect x=\"78\" y=\"44\" width=\"128\" height=\"64\" fill=\"#f0f9ff\" stroke=\"#0284c7\" stroke-width=\"2\"/><text x=\"142\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">12 m</text><text x=\"96\" y=\"76\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6 m</text><text x=\"250\" y=\"76\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"start\" dominant-baseline=\"middle\">Depth = 2 m</text></svg>"
+          }
         }
       ]
     },
