@@ -7028,6 +7028,178 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t2-q1-ei",
+          "type": "mc",
+          "stem": "Solve the equation \\(4(x + 3) = 76\\) for \\(x\\).",
+          "options": [
+            "\\(x = 16\\)",
+            "\\(x = 19\\)",
+            "\\(x = 22\\)",
+            "\\(x = 18\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide both sides by \\(4\\) first (since \\(76 \\div 4 = 19\\)), then subtract \\(3\\) from both sides.",
+          "keyPoints": [
+            {
+              "text": "\\(4(x + 3) = 76\\)",
+              "note": "Dividing both sides by 4 first avoids expanding brackets."
+            },
+            {
+              "text": "for \\(x\\)",
+              "note": "Check your final value by substituting back into 4(x + 3)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the given equation.",
+              "work": "4(x + 3) = 76"
+            },
+            {
+              "explain": "Divide both sides by \\(4\\) to remove the coefficient outside the bracket.",
+              "work": "x + 3 = \\dfrac{76}{4} = 19"
+            },
+            {
+              "explain": "Subtract \\(3\\) from both sides to isolate \\(x\\).",
+              "work": "x = 19 - 3 = 16"
+            },
+            {
+              "explain": "Check by substituting \\(x = 16\\): \\(4(16 + 3) = 4(19) = 76\\).",
+              "work": "x = 16"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t2-q1-eii",
+          "type": "mc",
+          "stem": "Solve the equation \\(-\\dfrac{1}{2}(3a + 4) = 64\\) for \\(a\\).",
+          "options": [
+            "\\(a = 44\\)",
+            "\\(a = -44\\)",
+            "\\(a = -41\\dfrac{1}{3}\\)",
+            "\\(a = -12\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply both sides by \\(-2\\) first to clear \\(-\\dfrac{1}{2}\\), giving \\(3a + 4 = -128\\), then subtract \\(4\\) and divide by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "\\(-\\dfrac{1}{2}(3a + 4) = 64\\)",
+              "note": "Multiplying both sides by -2 eliminates the negative fraction immediately."
+            },
+            {
+              "text": "for \\(a\\)",
+              "note": "Watch the negative sign when multiplying 64 by -2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the equation and notice that the bracket is multiplied by \\(-\\dfrac{1}{2}\\).",
+              "work": "-\\dfrac{1}{2}(3a + 4) = 64"
+            },
+            {
+              "explain": "Multiply both sides by \\(-2\\) to cancel \\(-\\dfrac{1}{2}\\).",
+              "work": "3a + 4 = 64 \\times (-2) = -128"
+            },
+            {
+              "explain": "Subtract \\(4\\) from both sides to isolate \\(3a\\).",
+              "work": "3a = -128 - 4 = -132"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\) to find \\(a\\), and check: \\(-\\dfrac{1}{2}(3(-44) + 4) = -\\dfrac{1}{2}(-128) = 64\\).",
+              "work": "a = \\dfrac{-132}{3} = -44"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t2-q1-eiii",
+          "type": "mc",
+          "stem": "Solve the equation \\(2(2x + 5) - 3(1 - x) = 56\\) for \\(x\\).",
+          "options": [
+            "\\(x = 49\\)",
+            "\\(x = 9\\)",
+            "\\(x = 7\\)",
+            "\\(x = 5\\)"
+          ],
+          "answer": 2,
+          "hint": "Expand both brackets carefully — remember \\(-3 \\times (-x) = +3x\\) — then collect like terms and solve.",
+          "keyPoints": [
+            {
+              "text": "\\(2(2x + 5) - 3(1 - x) = 56\\)",
+              "note": "Be very careful with -3(1 - x): it expands to -3 + 3x, NOT -3 - 3x."
+            },
+            {
+              "text": "for \\(x\\)",
+              "note": "Collect all x terms and constants before moving terms across the equals sign."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand both brackets carefully, paying special attention to the double negative in \\(-3 \\times (-x) = +3x\\).",
+              "work": "4x + 10 - 3 + 3x = 56"
+            },
+            {
+              "explain": "Collect like terms on the left-hand side: \\(4x + 3x = 7x\\) and \\(10 - 3 = 7\\).",
+              "work": "7x + 7 = 56"
+            },
+            {
+              "explain": "Subtract \\(7\\) from both sides to isolate \\(7x\\).",
+              "work": "7x = 56 - 7 = 49"
+            },
+            {
+              "explain": "Divide both sides by \\(7\\) to find \\(x\\), and check: \\(2(19) - 3(-6) = 38 + 18 = 56\\).",
+              "work": "x = \\dfrac{49}{7} = 7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t2-q1-eiv",
+          "type": "mc",
+          "stem": "Solve the equation \\(10 - \\dfrac{2x}{2} = \\dfrac{3 + x}{5}\\) for \\(x\\).",
+          "options": [
+            "\\(x = \\dfrac{53}{6}\\)",
+            "\\(x = \\dfrac{47}{4}\\)",
+            "\\(x = \\dfrac{7}{6}\\)",
+            "\\(x = \\dfrac{47}{6}\\)"
+          ],
+          "answer": 3,
+          "hint": "Simplify \\(\\dfrac{2x}{2} = x\\) first (or multiply every term by \\(10\\)), then multiply both sides by \\(5\\) to clear the fraction.",
+          "keyPoints": [
+            {
+              "text": "\\(10 - \\dfrac{2x}{2} = \\dfrac{3 + x}{5}\\)",
+              "note": "Notice 2x/2 simplifies to x, or multiply all terms by LCM(2, 5) = 10."
+            },
+            {
+              "text": "for \\(x\\)",
+              "note": "Remember to multiply the 10 on the left-hand side by 5 (or 10) as well."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify \\(\\dfrac{2x}{2} = x\\) (equivalently, multiplying every term by \\(10\\) gives \\(100 - 10x = 6 + 2x\\)).",
+              "work": "10 - x = \\dfrac{3 + x}{5}"
+            },
+            {
+              "explain": "Multiply both sides by \\(5\\) to eliminate the denominator.",
+              "work": "5(10 - x) = 3 + x \\implies 50 - 5x = 3 + x"
+            },
+            {
+              "explain": "Add \\(5x\\) to both sides and subtract \\(3\\) from both sides to collect \\(x\\) terms on the right.",
+              "work": "50 - 3 = x + 5x \\implies 47 = 6x"
+            },
+            {
+              "explain": "Divide both sides by \\(6\\) to solve for \\(x\\) (also equal to \\(7\\dfrac{5}{6}\\)).",
+              "work": "x = \\dfrac{47}{6}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9314,6 +9486,92 @@
             {
               "explain": "Combine the \\(b\\)-terms: \\(2b - 1b = 1b = b\\), giving the final expression.",
               "work": "17 - 2a + b"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t2-q1-ai",
+          "type": "mc",
+          "stem": "Simplify the following by collecting like terms: \\(3a + b - 2a - 5b\\).",
+          "options": [
+            "\\(a - 4b\\)",
+            "\\(a + 4b\\)",
+            "\\(5a - 4b\\)",
+            "\\(a - 6b\\)"
+          ],
+          "answer": 0,
+          "hint": "Group the \\(a\\) terms together (\\(3a - 2a\\)) and the \\(b\\) terms together (\\(+b - 5b\\)), keeping the sign in front of each term.",
+          "keyPoints": [
+            {
+              "text": "collecting like terms",
+              "note": "Only terms with the exact same pronumeral and power can be combined."
+            },
+            {
+              "text": "\\(3a + b - 2a - 5b\\)",
+              "note": "Remember that +b means +1b, and the minus sign belongs to the term immediately after it."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two pairs of like terms: the \\(a\\)-terms (\\(3a\\) and \\(-2a\\)) and the \\(b\\)-terms (\\(+b\\) and \\(-5b\\)).",
+              "work": "(3a - 2a) + (b - 5b)"
+            },
+            {
+              "explain": "Combine the \\(a\\)-terms by subtracting their coefficients: \\(3 - 2 = 1\\).",
+              "work": "3a - 2a = 1a = a"
+            },
+            {
+              "explain": "Combine the \\(b\\)-terms by subtracting their coefficients: \\(1 - 5 = -4\\).",
+              "work": "1b - 5b = -4b"
+            },
+            {
+              "explain": "Put the simplified terms together for the final expression.",
+              "work": "a - 4b"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t2-q1-aii",
+          "type": "mc",
+          "stem": "Simplify the following by collecting like terms: \\(3x^2 + 2x^3 - x^2 + 8x\\).",
+          "options": [
+            "\\(4x^2 + 2x^3 + 8x\\)",
+            "\\(2x^3 + 2x^2 + 8x\\)",
+            "\\(2x^3 + 3x^2 + 8x\\)",
+            "\\(12x^6\\)"
+          ],
+          "answer": 1,
+          "hint": "Terms with different powers of \\(x\\) (\\(x^3\\), \\(x^2\\), and \\(x\\)) are NOT like terms. Only \\(3x^2\\) and \\(-x^2\\) can be combined.",
+          "keyPoints": [
+            {
+              "text": "collecting like terms",
+              "note": "x^3, x^2, and x have different exponents, so they cannot be added together."
+            },
+            {
+              "text": "\\(3x^2 + 2x^3 - x^2 + 8x\\)",
+              "note": "Only 3x^2 and -x^2 are like terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Classify each term by its power of \\(x\\): \\(2x^3\\) (cubic), \\(3x^2\\) and \\(-x^2\\) (quadratic), and \\(8x\\) (linear).",
+              "work": "2x^3 + (3x^2 - x^2) + 8x"
+            },
+            {
+              "explain": "Combine the only pair of like terms, \\(3x^2 - 1x^2\\), by subtracting their coefficients.",
+              "work": "3x^2 - 1x^2 = 2x^2"
+            },
+            {
+              "explain": "Leave \\(2x^3\\) and \\(8x\\) unchanged because they have no matching like terms.",
+              "work": "2x^3 + 2x^2 + 8x"
+            },
+            {
+              "explain": "Check that the result is written neatly in descending powers of \\(x\\).",
+              "work": "2x^3 + 2x^2 + 8x"
             }
           ],
           "timeLimit": 60,
@@ -15565,6 +15823,49 @@
             {
               "explain": "Combine the simplified coefficient and pronumerals.",
               "work": "20ab"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t2-q1-bii",
+          "type": "mc",
+          "stem": "Simplify completely: \\(10m^2n \\div 2nm\\).",
+          "options": [
+            "\\(5mn\\)",
+            "\\(8m\\)",
+            "\\(5m^2\\)",
+            "\\(5m\\)"
+          ],
+          "answer": 3,
+          "hint": "Write the division as a fraction \\(\\dfrac{10m^2n}{2mn}\\), divide \\(10 \\div 2\\), and cancel common factors of \\(m\\) and \\(n\\).",
+          "keyPoints": [
+            {
+              "text": "\\(10m^2n \\div 2nm\\)",
+              "note": "Remember that 2nm is the same as 2mn."
+            },
+            {
+              "text": "Simplify completely",
+              "note": "Divide the numbers and subtract the indices of like bases."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the division as an algebraic fraction with pronumerals in alphabetical order.",
+              "work": "\\dfrac{10m^2n}{2mn}"
+            },
+            {
+              "explain": "Divide the numerical coefficients: \\(10 \\div 2 = 5\\).",
+              "work": "\\dfrac{10}{2} = 5"
+            },
+            {
+              "explain": "Simplify the pronumerals using index division: \\(\\dfrac{m^2}{m^1} = m^{2-1} = m\\) and \\(\\dfrac{n^1}{n^1} = n^0 = 1\\).",
+              "work": "\\dfrac{m^2}{m} = m, \\quad \\dfrac{n}{n} = 1"
+            },
+            {
+              "explain": "Combine the results to get the simplified expression.",
+              "work": "5 \\times m \\times 1 = 5m"
             }
           ],
           "timeLimit": 60,

@@ -6296,6 +6296,307 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t2-q1-bi",
+          "type": "mc",
+          "stem": "Simplify completely: \\(x \\times x \\times x^3 \\times 3x\\).",
+          "options": [
+            "\\(3x^5\\)",
+            "\\(3x^4\\)",
+            "\\(3x^6\\)",
+            "\\(4x^6\\)"
+          ],
+          "answer": 2,
+          "hint": "Write every bare \\(x\\) as \\(x^1\\), keep the coefficient \\(3\\) in front, and add all the indices of \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "\\(x \\times x \\times x^3 \\times 3x\\)",
+              "note": "Each plain x has an invisible exponent of 1: x = x^1."
+            },
+            {
+              "text": "Simplify completely",
+              "note": "Multiply the coefficients (1 * 1 * 1 * 3 = 3) and add the indices."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write every factor of \\(x\\) with an explicit index so none are missed.",
+              "work": "x^1 \\times x^1 \\times x^3 \\times 3x^1"
+            },
+            {
+              "explain": "Multiply the numerical coefficients together: \\(1 \\times 1 \\times 1 \\times 3 = 3\\).",
+              "work": "3 \\times x^1 \\times x^1 \\times x^3 \\times x^1"
+            },
+            {
+              "explain": "Apply the index multiplication law \\(x^a \\times x^b = x^{a+b}\\) by adding all the powers of \\(x\\).",
+              "work": "3x^{1 + 1 + 3 + 1}"
+            },
+            {
+              "explain": "Compute the sum of the exponents: \\(1 + 1 + 3 + 1 = 6\\).",
+              "work": "3x^6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t2-q1-biii",
+          "type": "mc",
+          "stem": "Simplify completely: \\((4x^2)^3\\).",
+          "options": [
+            "\\(64x^6\\)",
+            "\\(12x^6\\)",
+            "\\(64x^5\\)",
+            "\\(4x^6\\)"
+          ],
+          "answer": 0,
+          "hint": "Raise BOTH the coefficient \\(4\\) and the power \\(x^2\\) to the power of \\(3\\): \\(4^3 = 64\\) and \\((x^2)^3 = x^{2 \\times 3}\\).",
+          "keyPoints": [
+            {
+              "text": "\\((4x^2)^3\\)",
+              "note": "The outer power 3 applies to both 4 and x^2 inside the brackets."
+            },
+            {
+              "text": "Simplify completely",
+              "note": "Multiply the exponents for a power of a power, and compute 4^3 = 4 * 4 * 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the power-of-a-product law \\((ab)^n = a^n b^n\\) to separate the coefficient and the variable.",
+              "work": "(4x^2)^3 = 4^3 \\times (x^2)^3"
+            },
+            {
+              "explain": "Evaluate the numerical cube \\(4^3 = 4 \\times 4 \\times 4\\).",
+              "work": "4^3 = 64"
+            },
+            {
+              "explain": "Apply the power-of-a-power law \\((x^m)^n = x^{mn}\\) to \\((x^2)^3\\).",
+              "work": "(x^2)^3 = x^{2 \\times 3} = x^6"
+            },
+            {
+              "explain": "Combine the coefficient and power of \\(x\\) for the final answer.",
+              "work": "64x^6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t2-q1-ci",
+          "type": "mc",
+          "stem": "Simplify \\(4x^0\\), writing your answer without fractional or negative indices.",
+          "options": [
+            "\\(1\\)",
+            "\\(4\\)",
+            "\\(0\\)",
+            "\\(4x\\)"
+          ],
+          "answer": 1,
+          "hint": "The zero index applies ONLY to \\(x\\), not to \\(4\\). Since \\(x^0 = 1\\) (for \\(x \\neq 0\\)), multiply \\(4\\) by \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "\\(4x^0\\)",
+              "note": "Only x is raised to the power 0, not the 4."
+            },
+            {
+              "text": "without fractional or negative indices",
+              "note": "Use the zero index law x^0 = 1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the base of the exponent \\(0\\): because there are no brackets around \\(4x\\), only \\(x\\) is raised to the power \\(0\\).",
+              "work": "4x^0 = 4 \\times x^0"
+            },
+            {
+              "explain": "Recall the zero index law: any non-zero base raised to the power \\(0\\) equals \\(1\\).",
+              "work": "x^0 = 1"
+            },
+            {
+              "explain": "Substitute \\(x^0 = 1\\) into the expression.",
+              "work": "4 \\times 1"
+            },
+            {
+              "explain": "Multiply to obtain the simplified value.",
+              "work": "4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t2-q1-cii",
+          "type": "mc",
+          "stem": "Simplify \\(x^{-2}\\), writing your answer without fractional or negative indices.",
+          "options": [
+            "\\(-x^2\\)",
+            "\\(-2x\\)",
+            "\\(\\dfrac{1}{x^2}\\)",
+            "\\(\\dfrac{1}{2x}\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the negative index law \\(a^{-n} = \\dfrac{1}{a^n}\\): a negative exponent means take the reciprocal with a positive exponent.",
+          "keyPoints": [
+            {
+              "text": "\\(x^{-2}\\)",
+              "note": "A negative exponent does NOT make the term negative; it indicates a reciprocal."
+            },
+            {
+              "text": "without fractional or negative indices",
+              "note": "Move x^{-2} to the denominator as x^2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the negative index law for any non-zero base \\(a\\) and positive exponent \\(n\\).",
+              "work": "a^{-n} = \\dfrac{1}{a^n}"
+            },
+            {
+              "explain": "Match \\(x^{-2}\\) to the rule with \\(a = x\\) and \\(n = 2\\).",
+              "work": "a = x, \\quad n = 2"
+            },
+            {
+              "explain": "Rewrite \\(x^{-2}\\) as the reciprocal with a positive power \\(2\\) in the denominator.",
+              "work": "x^{-2} = \\dfrac{1}{x^2}"
+            },
+            {
+              "explain": "Verify that no negative or fractional indices remain.",
+              "work": "\\dfrac{1}{x^2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t2-q1-d",
+          "type": "mc",
+          "stem": "What is the meaning of the expression \\(a^{\\frac{1}{3}}\\)?",
+          "options": [
+            "\\(\\dfrac{a}{3}\\) (one third of \\(a\\))",
+            "\\(\\dfrac{1}{a^3}\\) (the reciprocal of \\(a\\) cubed)",
+            "\\(3\\sqrt{a}\\) (three times the square root of \\(a\\))",
+            "\\(\\sqrt[3]{a}\\) (the cube root of \\(a\\))"
+          ],
+          "answer": 3,
+          "hint": "Recall the fractional index law \\(a^{\\frac{1}{n}} = \\sqrt[n]{a}\\), where the denominator \\(n\\) of the exponent gives the root.",
+          "keyPoints": [
+            {
+              "text": "\\(a^{\\frac{1}{3}}\\)",
+              "note": "The denominator 3 in the fractional exponent means the 3rd (cube) root."
+            },
+            {
+              "text": "meaning of the expression",
+              "note": "Notice that (a^(1/3))^3 = a^1 = a, which is the definition of the cube root."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the general fractional index law connecting unit-fraction exponents to roots.",
+              "work": "a^{\\frac{1}{n}} = \\sqrt[n]{a}"
+            },
+            {
+              "explain": "Check this property by cubing \\(a^{\\frac{1}{3}}\\) using the power-of-a-power law.",
+              "work": "\\left(a^{\\frac{1}{3}}\\right)^3 = a^{\\frac{1}{3} \\times 3} = a^1 = a"
+            },
+            {
+              "explain": "Because cubing \\(a^{\\frac{1}{3}}\\) produces \\(a\\), \\(a^{\\frac{1}{3}}\\) must be the cube root of \\(a\\).",
+              "work": "a^{\\frac{1}{3}} = \\sqrt[3]{a}"
+            },
+            {
+              "explain": "Match this exact meaning to the correct option: \\(\\sqrt[3]{a}\\) (the cube root of \\(a\\)).",
+              "work": "\\sqrt[3]{a}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t2-q4-ai",
+          "type": "mc",
+          "stem": "Find the values of \\(k\\), \\(m\\) and \\(n\\) to make the statement \\(32x^k \\div (4x^2 y^m) = n x^{\\frac{1}{4}} y^2\\) true.",
+          "options": [
+            "\\(k = \\dfrac{7}{4},\\; m = -2,\\; n = 8\\)",
+            "\\(k = \\dfrac{9}{4},\\; m = 2,\\; n = 8\\)",
+            "\\(k = \\dfrac{9}{4},\\; m = -2,\\; n = 8\\)",
+            "\\(k = \\dfrac{9}{4},\\; m = -2,\\; n = 28\\)"
+          ],
+          "answer": 2,
+          "hint": "Match coefficients and exponents separately after dividing: \\(32 \\div 4 = n\\), \\(k - 2 = \\dfrac{1}{4}\\), and \\(0 - m = 2\\) (since \\(y^0 = 1\\) in the numerator).",
+          "keyPoints": [
+            {
+              "text": "\\(32x^k \\div (4x^2 y^m) = n x^{\\frac{1}{4}} y^2\\)",
+              "note": "Write the left-hand side as a single fraction and apply the index division law to x and y."
+            },
+            {
+              "text": "values of \\(k\\), \\(m\\) and \\(n\\)",
+              "note": "Remember the numerator has y^0, so dividing by y^m gives y^{0 - m} = y^{-m}."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the left-hand side as a fraction, including \\(y^0 = 1\\) in the numerator so both bases \\(x\\) and \\(y\\) are visible.",
+              "work": "\\dfrac{32x^k y^0}{4x^2 y^m} = n x^{\\frac{1}{4}} y^2"
+            },
+            {
+              "explain": "Apply the division index law \\(\\dfrac{a^p}{a^q} = a^{p-q}\\) to the numerical coefficients and each base.",
+              "work": "8 x^{k - 2} y^{-m} = n x^{\\frac{1}{4}} y^2"
+            },
+            {
+              "explain": "Equate the numerical coefficients and the exponents of \\(x\\) and \\(y\\) on both sides.",
+              "work": "n = 8, \\quad k - 2 = \\dfrac{1}{4}, \\quad -m = 2"
+            },
+            {
+              "explain": "Solve each simple equation: \\(k = 2 + \\dfrac{1}{4} = \\dfrac{9}{4}\\), \\(m = -2\\), and \\(n = 8\\).",
+              "work": "k = \\dfrac{9}{4}, \\quad m = -2, \\quad n = 8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t2-q4-aii",
+          "type": "mc",
+          "stem": "Find the value of \\(k\\) to make the statement \\(\\left(y^k\\right)^{\\frac{2}{3}} = y^5\\) true.",
+          "options": [
+            "\\(k = \\dfrac{10}{3}\\)",
+            "\\(k = \\dfrac{13}{3}\\)",
+            "\\(k = \\dfrac{2}{15}\\)",
+            "\\(k = \\dfrac{15}{2}\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the power-of-a-power law \\((y^k)^{\\frac{2}{3}} = y^{\\frac{2}{3}k}\\), then equate the exponents \\(\\dfrac{2}{3}k = 5\\) and solve for \\(k\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\left(y^k\\right)^{\\frac{2}{3}} = y^5\\)",
+              "note": "Multiply the exponents k and 2/3 when raising a power to a power."
+            },
+            {
+              "text": "value of \\(k\\)",
+              "note": "Solve (2/3)k = 5 by multiplying both sides by 3/2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the power-of-a-power index law \\((y^a)^b = y^{ab}\\) to the left-hand side.",
+              "work": "y^{\\frac{2}{3}k} = y^5"
+            },
+            {
+              "explain": "Since the bases on both sides are equal (\\(y\\)), equate their exponents.",
+              "work": "\\dfrac{2}{3}k = 5"
+            },
+            {
+              "explain": "Multiply both sides by \\(3\\) to clear the denominator.",
+              "work": "2k = 15"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\) to find \\(k\\) (also equal to \\(7.5\\)).",
+              "work": "k = \\dfrac{15}{2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
