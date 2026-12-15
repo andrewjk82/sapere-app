@@ -8849,6 +8849,365 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 76\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"76\" fill=\"#ffffff\"/><line x1=\"20\" y1=\"44\" x2=\"240\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 28 40 L 20 44 L 28 48 M 232 40 L 240 44 L 232 48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"40\" y1=\"39\" x2=\"40\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"40\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" fill=\"#1e293b\">-2</text><line x1=\"76\" y1=\"39\" x2=\"76\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"76\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" fill=\"#1e293b\">-1</text><line x1=\"112\" y1=\"39\" x2=\"112\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"112\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" fill=\"#1e293b\">0</text><line x1=\"148\" y1=\"39\" x2=\"148\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"148\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" fill=\"#1e293b\">1</text><line x1=\"184\" y1=\"39\" x2=\"184\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"184\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" fill=\"#1e293b\">2</text><line x1=\"220\" y1=\"39\" x2=\"220\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"220\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" fill=\"#1e293b\">3</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs19-y8-t1-q1-a",
+          "type": "mc",
+          "stem": "Solve the equation \\(2x + 3 = -7\\) for \\(x\\).",
+          "options": [
+            "\\(x = -5\\)",
+            "\\(x = -2\\)",
+            "\\(x = 5\\)",
+            "\\(x = -10\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract \\(3\\) from both sides first (\\(-7 - 3 = -10\\)), then divide both sides by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(2x + 3 = -7\\)",
+              "note": "Undo +3 first: -7 - 3 = -10, NOT -4."
+            },
+            {
+              "text": "for \\(x\\)",
+              "note": "Divide by 2 to isolate x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the linear equation.",
+              "work": "2x + 3 = -7"
+            },
+            {
+              "explain": "Subtract \\(3\\) from both sides to isolate \\(2x\\).",
+              "work": "2x = -7 - 3 = -10"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\) to solve for \\(x\\).",
+              "work": "x = \\dfrac{-10}{2} = -5"
+            },
+            {
+              "explain": "Check: \\(2(-5) + 3 = -10 + 3 = -7\\).",
+              "work": "x = -5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-t1-q1-b",
+          "type": "mc",
+          "stem": "Solve the equation \\(1 - 2a = 2a - 1\\) for \\(a\\).",
+          "options": [
+            "\\(a = 2\\)",
+            "\\(a = \\dfrac{1}{2}\\)",
+            "\\(a = 0\\)",
+            "\\(a = -\\dfrac{1}{2}\\)"
+          ],
+          "answer": 1,
+          "hint": "Add \\(2a\\) to both sides and add \\(1\\) to both sides to get \\(2 = 4a\\), then divide by \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "\\(1 - 2a = 2a - 1\\)",
+              "note": "Add 2a to both sides so the coefficient of a is positive (4a)."
+            },
+            {
+              "text": "for \\(a\\)",
+              "note": "Simplify 2/4 to 1/2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the equation.",
+              "work": "1 - 2a = 2a - 1"
+            },
+            {
+              "explain": "Add \\(2a\\) to both sides to collect all \\(a\\)-terms on the right.",
+              "work": "1 = 2a + 2a - 1 \\implies 1 = 4a - 1"
+            },
+            {
+              "explain": "Add \\(1\\) to both sides to isolate \\(4a\\).",
+              "work": "1 + 1 = 4a \\implies 2 = 4a"
+            },
+            {
+              "explain": "Divide both sides by \\(4\\) and simplify to \\(\\dfrac{1}{2}\\). Check: \\(1 - 1 = 0\\) and \\(1 - 1 = 0\\).",
+              "work": "a = \\dfrac{2}{4} = \\dfrac{1}{2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-t1-q1-c",
+          "type": "mc",
+          "stem": "Solve the equation \\(1 - \\dfrac{x}{3} = -2\\) for \\(x\\).",
+          "options": [
+            "\\(x = -9\\)",
+            "\\(x = -3\\)",
+            "\\(x = 9\\)",
+            "\\(x = 3\\)"
+          ],
+          "answer": 2,
+          "hint": "Subtract \\(1\\) from both sides to get \\(-\\dfrac{x}{3} = -3\\), then multiply both sides by \\(-3\\).",
+          "keyPoints": [
+            {
+              "text": "\\(1 - \\dfrac{x}{3} = -2\\)",
+              "note": "Keep the minus sign attached to x/3 when moving 1 across."
+            },
+            {
+              "text": "for \\(x\\)",
+              "note": "Check: 1 - 9/3 = 1 - 3 = -2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the equation.",
+              "work": "1 - \\dfrac{x}{3} = -2"
+            },
+            {
+              "explain": "Subtract \\(1\\) from both sides to isolate \\(-\\dfrac{x}{3}\\).",
+              "work": "-\\dfrac{x}{3} = -2 - 1 = -3"
+            },
+            {
+              "explain": "Multiply both sides by \\(-3\\) to isolate \\(x\\).",
+              "work": "x = (-3) \\times (-3) = 9"
+            },
+            {
+              "explain": "Check: \\(1 - \\dfrac{9}{3} = 1 - 3 = -2\\).",
+              "work": "x = 9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-t1-q1-d",
+          "type": "mc",
+          "stem": "Solve the equation \\(-3(y + 2) = 12 - 2(y - 3)\\) for \\(y\\).",
+          "options": [
+            "\\(y = 24\\)",
+            "\\(y = -12\\)",
+            "\\(y = -6\\)",
+            "\\(y = -24\\)"
+          ],
+          "answer": 3,
+          "hint": "Expand both brackets carefully — remember \\(-2 \\times (-3) = +6\\) (do NOT subtract \\(12 - 2\\) first!) — then collect \\(y\\)-terms.",
+          "keyPoints": [
+            {
+              "text": "\\(-3(y + 2) = 12 - 2(y - 3)\\)",
+              "note": "Expand -2(y - 3) = -2y + 6 BEFORE combining with 12."
+            },
+            {
+              "text": "for \\(y\\)",
+              "note": "Solving -y = 24 gives y = -24."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand both brackets carefully: \\(-3(y + 2) = -3y - 6\\) and \\(-2(y - 3) = -2y + 6\\).",
+              "work": "-3y - 6 = 12 - 2y + 6"
+            },
+            {
+              "explain": "Simplify the right-hand side: \\(12 + 6 = 18\\).",
+              "work": "-3y - 6 = 18 - 2y"
+            },
+            {
+              "explain": "Add \\(2y\\) to both sides and add \\(6\\) to both sides.",
+              "work": "-3y + 2y = 18 + 6 \\implies -y = 24"
+            },
+            {
+              "explain": "Multiply both sides by \\(-1\\) to find \\(y = -24\\). Check: LHS \\(= -3(-22) = 66\\), RHS \\(= 12 - 2(-27) = 66\\).",
+              "work": "y = -24"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-t1-q1-e",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\dfrac{c + 2}{3} - \\dfrac{3 - c}{2} = 5\\) for \\(c\\).",
+          "options": [
+            "\\(c = 7\\)",
+            "\\(c = 35\\)",
+            "\\(c = -5\\)",
+            "\\(c = 5\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply every term by \\(\\text{LCM}(3, 2) = 6\\) to get \\(2(c + 2) - 3(3 - c) = 30\\), watch \\(-3 \\times (-c) = +3c\\), and solve for \\(c\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{c + 2}{3} - \\dfrac{3 - c}{2} = 5\\)",
+              "note": "Multiply EVERY term (including 5!) by 6."
+            },
+            {
+              "text": "for \\(c\\)",
+              "note": "Be careful: -3(3 - c) = -9 + 3c."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term on both sides by \\(6\\) to eliminate both denominators.",
+              "work": "2(c + 2) - 3(3 - c) = 30"
+            },
+            {
+              "explain": "Expand both brackets carefully, noting \\(-3 \\times (-c) = +3c\\).",
+              "work": "2c + 4 - 9 + 3c = 30"
+            },
+            {
+              "explain": "Collect like terms on the left-hand side: \\(2c + 3c = 5c\\) and \\(4 - 9 = -5\\).",
+              "work": "5c - 5 = 30 \\implies 5c = 35"
+            },
+            {
+              "explain": "Divide both sides by \\(5\\) to find \\(c = 7\\). Check: \\(\\dfrac{9}{3} - \\dfrac{-4}{2} = 3 - (-2) = 5\\).",
+              "work": "c = \\dfrac{35}{5} = 7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-t1-q2",
+          "type": "mc",
+          "stem": "Solve the equation \\(1 - 4x^2 = -35\\) for \\(x\\).",
+          "options": [
+            "\\(x = 3\\) only",
+            "\\(x = 3\\) or \\(x = -3\\)",
+            "\\(x = 9\\) or \\(x = -9\\)",
+            "\\(x = \\sqrt{8.5}\\) or \\(x = -\\sqrt{8.5}\\)"
+          ],
+          "answer": 1,
+          "hint": "Subtract \\(1\\) from both sides to get \\(-4x^2 = -36\\), divide by \\(-4\\) to get \\(x^2 = 9\\), and remember BOTH positive and negative square roots!",
+          "keyPoints": [
+            {
+              "text": "\\(1 - 4x^2 = -35\\)",
+              "note": "Isolate x^2 first before taking square roots."
+            },
+            {
+              "text": "for \\(x\\)",
+              "note": "Both (+3)^2 = 9 and (-3)^2 = 9."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(1\\) from both sides to isolate \\(-4x^2\\).",
+              "work": "-4x^2 = -35 - 1 = -36"
+            },
+            {
+              "explain": "Divide both sides by \\(-4\\) to isolate \\(x^2\\).",
+              "work": "x^2 = \\dfrac{-36}{-4} = 9"
+            },
+            {
+              "explain": "Take the square root of both sides, including both \\(+\\) and \\(-\\) roots.",
+              "work": "x = \\pm\\sqrt{9} = \\pm 3"
+            },
+            {
+              "explain": "Check both solutions: \\(1 - 4(3)^2 = -35\\) and \\(1 - 4(-3)^2 = -35\\).",
+              "work": "x = 3 \\text{ or } x = -3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-t1-q4-a",
+          "type": "mc",
+          "stem": "Solve the inequality \\(1 - \\dfrac{x}{2} \\le 5\\) for \\(x\\).",
+          "options": [
+            "\\(x \\le -8\\)",
+            "\\(x \\ge 8\\)",
+            "\\(x \\ge -12\\)",
+            "\\(x \\ge -8\\)"
+          ],
+          "answer": 3,
+          "hint": "Subtract \\(1\\) from both sides to get \\(-\\dfrac{x}{2} \\le 4\\), then multiply both sides by \\(-2\\) — and REMEMBER to reverse the inequality sign!",
+          "keyPoints": [
+            {
+              "text": "\\(1 - \\dfrac{x}{2} \\le 5\\)",
+              "note": "Multiplying an inequality by a negative number (-2) flips <= to >=."
+            },
+            {
+              "text": "for \\(x\\)",
+              "note": "Test x = 0 (which satisfies x >= -8): 1 <= 5 is true."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the inequality.",
+              "work": "1 - \\dfrac{x}{2} \\le 5"
+            },
+            {
+              "explain": "Subtract \\(1\\) from both sides to isolate \\(-\\dfrac{x}{2}\\).",
+              "work": "-\\dfrac{x}{2} \\le 5 - 1 \\implies -\\dfrac{x}{2} \\le 4"
+            },
+            {
+              "explain": "Multiply both sides by \\(-2\\) and REVERSE the inequality sign from \\(\\le\\) to \\(\\ge\\).",
+              "work": "x \\ge 4 \\times (-2) \\implies x \\ge -8"
+            },
+            {
+              "explain": "Check with \\(x = 0\\): \\(1 - 0 = 1 \\le 5\\) (true), confirming \\(x \\ge -8\\).",
+              "work": "x \\ge -8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-t1-q4-b",
+          "type": "mc",
+          "stem": "Which number-line graph correctly represents the solution to \\(1 - \\dfrac{x}{2} \\le 5\\) (that is, \\(x \\ge -8\\))?",
+          "options": [
+            "A closed (solid) circle at \\(-8\\) with an arrow pointing to the right",
+            "An open (hollow) circle at \\(-8\\) with an arrow pointing to the right",
+            "A closed (solid) circle at \\(-8\\) with an arrow pointing to the left",
+            "An open (hollow) circle at \\(8\\) with an arrow pointing to the left"
+          ],
+          "answer": 0,
+          "hint": "Because \\(\\ge\\) includes equality (\\(=\\)), use a CLOSED (solid) circle at \\(-8\\), and \"greater than or equal to\" points to the right.",
+          "keyPoints": [
+            {
+              "text": "\\(x \\ge -8\\)",
+              "note": "Inclusive inequality (>=) -> solid circle at -8; values greater than -8 lie to the right."
+            },
+            {
+              "text": "number-line graph",
+              "note": "Open circles are only for strict < or >."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate the boundary value \\(x = -8\\) on the number line.",
+              "work": "\\text{Boundary point: } x = -8",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 76\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"76\" fill=\"#ffffff\"/><line x1=\"12\" y1=\"44\" x2=\"268\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 20 40 L 12 44 L 20 48 M 260 40 L 268 44 L 260 48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"26\" y1=\"39\" x2=\"26\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"26\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">-10</text><line x1=\"64\" y1=\"39\" x2=\"64\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"64\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">-8</text><line x1=\"102\" y1=\"39\" x2=\"102\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"102\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">-6</text><line x1=\"140\" y1=\"39\" x2=\"140\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"140\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">-4</text><line x1=\"178\" y1=\"39\" x2=\"178\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"178\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">-2</text><line x1=\"216\" y1=\"39\" x2=\"216\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"216\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">0</text><line x1=\"254\" y1=\"39\" x2=\"254\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"254\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">2</text><line x1=\"64\" y1=\"28\" x2=\"262\" y2=\"28\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><path d=\"M 254 23 L 264 28 L 254 33\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"64\" y1=\"44\" x2=\"64\" y2=\"28\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"2,2\"/><circle cx=\"64\" cy=\"28\" r=\"5\" fill=\"#dc2626\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"108\" y=\"20\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-style=\"italic\" fill=\"#dc2626\">x ≥ -8</text></svg>"
+              }
+            },
+            {
+              "explain": "Since \\(\\ge\\) includes \\(x = -8\\) itself, draw a CLOSED (solid) red circle at \\(-8\\).",
+              "work": "\\ge \\implies \\text{closed (solid) circle}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 76\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"76\" fill=\"#ffffff\"/><line x1=\"12\" y1=\"44\" x2=\"268\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 20 40 L 12 44 L 20 48 M 260 40 L 268 44 L 260 48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"26\" y1=\"39\" x2=\"26\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"26\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">-10</text><line x1=\"64\" y1=\"39\" x2=\"64\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"64\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">-8</text><line x1=\"102\" y1=\"39\" x2=\"102\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"102\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">-6</text><line x1=\"140\" y1=\"39\" x2=\"140\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"140\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">-4</text><line x1=\"178\" y1=\"39\" x2=\"178\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"178\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">-2</text><line x1=\"216\" y1=\"39\" x2=\"216\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"216\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">0</text><line x1=\"254\" y1=\"39\" x2=\"254\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"254\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">2</text><line x1=\"64\" y1=\"28\" x2=\"262\" y2=\"28\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><path d=\"M 254 23 L 264 28 L 254 33\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"64\" y1=\"44\" x2=\"64\" y2=\"28\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"2,2\"/><circle cx=\"64\" cy=\"28\" r=\"5\" fill=\"#dc2626\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"108\" y=\"20\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-style=\"italic\" fill=\"#dc2626\">x ≥ -8</text></svg>"
+              }
+            },
+            {
+              "explain": "Values greater than \\(-8\\) (such as \\(-6, 0, 2\\)) lie to the RIGHT of \\(-8\\), so draw the red arrow extending to the right.",
+              "work": "x \\ge -8 \\implies \\text{arrow right}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 76\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"76\" fill=\"#ffffff\"/><line x1=\"12\" y1=\"44\" x2=\"268\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 20 40 L 12 44 L 20 48 M 260 40 L 268 44 L 260 48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"26\" y1=\"39\" x2=\"26\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"26\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">-10</text><line x1=\"64\" y1=\"39\" x2=\"64\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"64\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">-8</text><line x1=\"102\" y1=\"39\" x2=\"102\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"102\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">-6</text><line x1=\"140\" y1=\"39\" x2=\"140\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"140\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">-4</text><line x1=\"178\" y1=\"39\" x2=\"178\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"178\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">-2</text><line x1=\"216\" y1=\"39\" x2=\"216\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"216\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">0</text><line x1=\"254\" y1=\"39\" x2=\"254\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"254\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">2</text><line x1=\"64\" y1=\"28\" x2=\"262\" y2=\"28\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><path d=\"M 254 23 L 264 28 L 254 33\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"64\" y1=\"44\" x2=\"64\" y2=\"28\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"2,2\"/><circle cx=\"64\" cy=\"28\" r=\"5\" fill=\"#dc2626\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"108\" y=\"20\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-style=\"italic\" fill=\"#dc2626\">x ≥ -8</text></svg>"
+              }
+            },
+            {
+              "explain": "Confirm the matching description: a closed (solid) circle at \\(-8\\) with an arrow pointing to the right.",
+              "work": "\\text{Closed circle at -8, arrow right}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 76\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"76\" fill=\"#ffffff\"/><line x1=\"12\" y1=\"44\" x2=\"268\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 20 40 L 12 44 L 20 48 M 260 40 L 268 44 L 260 48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"26\" y1=\"39\" x2=\"26\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"26\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">-10</text><line x1=\"64\" y1=\"39\" x2=\"64\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"64\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">-8</text><line x1=\"102\" y1=\"39\" x2=\"102\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"102\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">-6</text><line x1=\"140\" y1=\"39\" x2=\"140\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"140\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">-4</text><line x1=\"178\" y1=\"39\" x2=\"178\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"178\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">-2</text><line x1=\"216\" y1=\"39\" x2=\"216\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"216\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">0</text><line x1=\"254\" y1=\"39\" x2=\"254\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"254\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">2</text><line x1=\"64\" y1=\"28\" x2=\"262\" y2=\"28\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><path d=\"M 254 23 L 264 28 L 254 33\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"64\" y1=\"44\" x2=\"64\" y2=\"28\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"2,2\"/><circle cx=\"64\" cy=\"28\" r=\"5\" fill=\"#dc2626\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"108\" y=\"20\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-style=\"italic\" fill=\"#dc2626\">x ≥ -8</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 76\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"76\" fill=\"#ffffff\"/><line x1=\"12\" y1=\"44\" x2=\"268\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 20 40 L 12 44 L 20 48 M 260 40 L 268 44 L 260 48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"26\" y1=\"39\" x2=\"26\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"26\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">-10</text><line x1=\"64\" y1=\"39\" x2=\"64\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"64\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">-8</text><line x1=\"102\" y1=\"39\" x2=\"102\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"102\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">-6</text><line x1=\"140\" y1=\"39\" x2=\"140\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"140\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">-4</text><line x1=\"178\" y1=\"39\" x2=\"178\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"178\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">-2</text><line x1=\"216\" y1=\"39\" x2=\"216\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"216\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">0</text><line x1=\"254\" y1=\"39\" x2=\"254\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"254\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#1e293b\">2</text></svg>"
+          }
         }
       ]
     },
@@ -13798,6 +14157,139 @@
             {
               "explain": "Divide both sides by \\(3\\) to find Grandma's age: \\(60\\) years old. Check: \\(60 \\div 2 + 100 = 130\\) and \\(2(60) + 10 = 130\\).",
               "work": "a = \\dfrac{180}{3} = 60"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-t1-q5",
+          "type": "mc",
+          "stem": "Eric has \\(\\$6\\) more than Chris, and Rajan has \\(\\$13\\) less than Eric. How much does each person have if they have \\(\\$29\\) altogether?",
+          "options": [
+            "Eric \\(\\$15\\), Chris \\(\\$9\\), Rajan \\(\\$5\\)",
+            "Eric \\(\\$16\\), Chris \\(\\$10\\), Rajan \\(\\$3\\)",
+            "Eric \\(\\$17\\), Chris \\(\\$11\\), Rajan \\(\\$1\\)",
+            "Eric \\(\\$14\\), Chris \\(\\$8\\), Rajan \\(\\$7\\)"
+          ],
+          "answer": 1,
+          "hint": "Let Eric have \\(x\\) dollars. Then Chris has \\(x - 6\\) dollars and Rajan has \\(x - 13\\) dollars. Set their sum equal to \\(29\\) and solve for \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$6\\) more than Chris",
+              "note": "If Eric = x, then Chris = x - 6."
+            },
+            {
+              "text": "\\(\\$13\\) less than Eric",
+              "note": "Rajan = x - 13."
+            },
+            {
+              "text": "\\(\\$29\\) altogether",
+              "note": "x + (x - 6) + (x - 13) = 29."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let Eric's amount be \\(x\\) dollars. Then Chris has \\(x - 6\\) dollars and Rajan has \\(x - 13\\) dollars. Write an equation for the total of \\(\\$29\\).",
+              "work": "x + (x - 6) + (x - 13) = 29"
+            },
+            {
+              "explain": "Collect like terms on the left-hand side: \\(x + x + x = 3x\\) and \\(-6 - 13 = -19\\).",
+              "work": "3x - 19 = 29"
+            },
+            {
+              "explain": "Add \\(19\\) to both sides and divide by \\(3\\) to find Eric's amount: \\(\\$16\\).",
+              "work": "3x = 48 \\implies x = 16"
+            },
+            {
+              "explain": "Find Chris (\\(16 - 6 = 10\\)) and Rajan (\\(16 - 13 = 3\\)). Check: \\(16 + 10 + 3 = 29\\).",
+              "work": "16, \\; 10, \\; 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-t1-q8",
+          "type": "mc",
+          "stem": "David is \\(28\\) years younger than Alec. Chris is one-quarter the age of David. Martin is \\(18\\) years older than Chris. If Martin is \\(28\\), how old is Alec?",
+          "options": [
+            "\\(40\\) years old",
+            "\\(68\\) years old",
+            "\\(58\\) years old",
+            "\\(72\\) years old"
+          ],
+          "answer": 1,
+          "hint": "Work backwards from Martin's age (\\(28\\)): find Chris's age first (\\(28 - 18\\)), multiply by \\(4\\) to get David's age, then add \\(28\\) to get Alec's age.",
+          "keyPoints": [
+            {
+              "text": "Martin is \\(28\\)",
+              "note": "Start with the known age (Martin = 28) and work backwards."
+            },
+            {
+              "text": "Chris is one-quarter the age of David",
+              "note": "So David is 4 times Chris's age."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since Martin is \\(18\\) years older than Chris and Martin is \\(28\\), find Chris's age \\(C\\).",
+              "work": "C = 28 - 18 = 10"
+            },
+            {
+              "explain": "Since Chris is one-quarter the age of David, David's age \\(D\\) is \\(4\\) times Chris's age.",
+              "work": "D = 4 \\times 10 = 40"
+            },
+            {
+              "explain": "Since David is \\(28\\) years younger than Alec, Alec's age \\(A\\) is \\(28\\) years more than David's age.",
+              "work": "A = D + 28 = 40 + 28"
+            },
+            {
+              "explain": "Compute \\(40 + 28 = 68\\), so Alec is \\(68\\) years old.",
+              "work": "A = 68"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-t1-q11",
+          "type": "mc",
+          "stem": "The sum of four consecutive integers is \\(2018\\). Find the smallest of the four integers.",
+          "options": [
+            "\\(503\\)",
+            "\\(504\\)",
+            "\\(502\\)",
+            "\\(505\\)"
+          ],
+          "answer": 0,
+          "hint": "Represent the four consecutive integers as \\(m, m + 1, m + 2, m + 3\\), set their sum equal to \\(2018\\) (\\(4m + 6 = 2018\\)), and solve for \\(m\\).",
+          "keyPoints": [
+            {
+              "text": "four consecutive integers",
+              "note": "Write them as m, m + 1, m + 2, and m + 3."
+            },
+            {
+              "text": "smallest of the four integers",
+              "note": "m is already the smallest of the four integers."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the smallest integer be \\(m\\). Then the four consecutive integers are \\(m, m + 1, m + 2\\), and \\(m + 3\\). Write an equation for their sum.",
+              "work": "m + (m + 1) + (m + 2) + (m + 3) = 2018"
+            },
+            {
+              "explain": "Collect like terms on the left-hand side: \\(4m\\) and \\(1 + 2 + 3 = 6\\).",
+              "work": "4m + 6 = 2018"
+            },
+            {
+              "explain": "Subtract \\(6\\) from both sides to isolate \\(4m\\).",
+              "work": "4m = 2018 - 6 = 2012"
+            },
+            {
+              "explain": "Divide both sides by \\(4\\) to find the smallest integer: \\(503\\). Check: \\(503 + 504 + 505 + 506 = 2018\\).",
+              "work": "m = \\dfrac{2012}{4} = 503"
             }
           ],
           "timeLimit": 60,

@@ -6329,6 +6329,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-t1-q6-a",
+          "type": "mc",
+          "stem": "Expand and fully simplify \\(4(3 + 5b) - 3(5 - 4b)\\).",
+          "options": [
+            "\\(8b - 3\\)",
+            "\\(32b + 27\\)",
+            "\\(32b - 3\\)",
+            "\\(8b + 27\\)"
+          ],
+          "answer": 2,
+          "hint": "Expand both brackets carefully — remember \\(-3 \\times (-4b) = +12b\\) — then collect the \\(b\\)-terms and constants.",
+          "keyPoints": [
+            {
+              "text": "\\(4(3 + 5b) - 3(5 - 4b)\\)",
+              "note": "Watch the double negative: -3 * (-4b) = +12b."
+            },
+            {
+              "text": "Expand and fully simplify",
+              "note": "Combine 20b + 12b = 32b and 12 - 15 = -3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the first bracket: \\(4(3 + 5b) = 12 + 20b\\).",
+              "work": "4(3 + 5b) = 12 + 20b"
+            },
+            {
+              "explain": "Expand the second bracket carefully: \\(-3(5 - 4b) = -15 + 12b\\).",
+              "work": "-3(5 - 4b) = -15 + 12b"
+            },
+            {
+              "explain": "Combine both expansions and group like terms.",
+              "work": "(20b + 12b) + (12 - 15)"
+            },
+            {
+              "explain": "Simplify each group for the final answer.",
+              "work": "32b - 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
