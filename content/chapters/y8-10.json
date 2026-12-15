@@ -2732,6 +2732,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q5-c",
+          "type": "mc",
+          "stem": "If it takes \\(5\\) men \\(12\\) hours to complete a painting job, how long will it take \\(8\\) men to do the job working at the same rate?",
+          "options": [
+            "\\(19.2\\text{ hours}\\)",
+            "\\(7\\frac{1}{2}\\text{ hours}\\)",
+            "\\(9\\text{ hours}\\)",
+            "\\(6\\text{ hours}\\)"
+          ],
+          "answer": 1,
+          "hint": "This is an *inverse* proportion: more men means *less* time. First find the total person-hours needed (\\(5 \\times 12 = 60\\) hours for \\(1\\) man), then divide by \\(8\\).",
+          "keyPoints": [
+            {
+              "text": "5\\) men \\(12\\) hours",
+              "note": "Total work = 5 x 12 = 60 man-hours."
+            },
+            {
+              "text": "8\\) men",
+              "note": "Divide 60 man-hours by 8 men."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find how long it would take \\(1\\) man working alone by multiplying \\(5\\) men by \\(12\\) hours.",
+              "work": "5 \\times 12 = 60\\text{ hours}"
+            },
+            {
+              "explain": "With \\(8\\) men sharing the \\(60\\) hours of work equally, divide \\(60\\) by \\(8\\).",
+              "work": "\\frac{60}{8}"
+            },
+            {
+              "explain": "Simplify the fraction by dividing numerator and denominator by \\(4\\).",
+              "work": "\\frac{60 \\div 4}{8 \\div 4} = \\frac{15}{2} = 7.5"
+            },
+            {
+              "explain": "Write as a mixed numeral: it will take \\(7\\frac{1}{2}\\text{ hours}\\) (or \\(7\\) hours \\(30\\) minutes).",
+              "work": "7\\frac{1}{2}\\text{ hours}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6757,6 +6800,49 @@
             {
               "explain": "Convert the decimal part \\(0.25\\text{ hours}\\) into minutes: \\(0.25 \\times 60 = 15\\text{ minutes}\\). So the time is \\(2.25\\text{ hours}\\) (\\(2\\) hours \\(15\\) minutes).",
               "work": "2\\text{ hours } 15\\text{ minutes}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q5-b",
+          "type": "mc",
+          "stem": "Express \\(7.6\\text{ m/s}\\) as \\(\\text{km/h}\\).",
+          "options": [
+            "\\(27.36\\text{ km/h}\\)",
+            "\\(2.11\\text{ km/h}\\)",
+            "\\(273.6\\text{ km/h}\\)",
+            "\\(25.2\\text{ km/h}\\)"
+          ],
+          "answer": 0,
+          "hint": "To convert \\(\\text{m/s}\\) to \\(\\text{km/h}\\), multiply by \\(3{,}600\\) (seconds per hour) and divide by \\(1{,}000\\) (metres per km) — i.e., multiply by \\(3.6\\).",
+          "keyPoints": [
+            {
+              "text": "7.6\\text{ m/s}",
+              "note": "Distance travelled in 1 second is 7.6 m."
+            },
+            {
+              "text": "\\text{km/h}",
+              "note": "Multiply m/s by 3.6 to convert to km/h."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find how many metres are travelled in \\(1\\) hour (\\(3{,}600\\) seconds) by multiplying \\(7.6\\) by \\(3{,}600\\).",
+              "work": "7.6 \\times 3600 = 27360\\text{ m/h}"
+            },
+            {
+              "explain": "Convert metres per hour to kilometres per hour by dividing by \\(1{,}000\\) (since \\(1\\text{ km} = 1{,}000\\text{ m}\\)).",
+              "work": "27360 \\div 1000 = 27.36\\text{ km/h}"
+            },
+            {
+              "explain": "Verify using the shortcut \\(\\times 3.6\\): \\(7.6 \\times 3.6 = 27.36\\).",
+              "work": "7.6 \\times 3.6 = 27.36"
+            },
+            {
+              "explain": "State the speed with units: \\(27.36\\text{ km/h}\\).",
+              "work": "27.36\\text{ km/h}"
             }
           ],
           "timeLimit": 60,
@@ -10815,6 +10901,213 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q1-c-i",
+          "type": "mc",
+          "stem": "A jar of mixed nuts contains \\(330\\text{ g}\\) cashews, \\(240\\text{ g}\\) peanuts and \\(360\\text{ g}\\) hazelnuts. Find the simplest ratio of hazelnuts to the whole jar.",
+          "options": [
+            "\\(12 : 19\\)",
+            "\\(12 : 31\\)",
+            "\\(36 : 93\\)",
+            "\\(6 : 15\\)"
+          ],
+          "answer": 1,
+          "hint": "First add all three weights to find the mass of the whole jar (\\(330 + 240 + 360 = 930\\text{ g}\\)), then simplify \\(360 : 930\\).",
+          "keyPoints": [
+            {
+              "text": "360\\text{ g}\\) hazelnuts",
+              "note": "First term of the ratio is 360."
+            },
+            {
+              "text": "whole jar",
+              "note": "Total mass = 330 + 240 + 360 = 930 g."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the total mass of the whole jar by adding all three nut masses.",
+              "work": "330 + 240 + 360 = 930\\text{ g}"
+            },
+            {
+              "explain": "Write the ratio of hazelnuts to the whole jar in the stated order.",
+              "work": "360 : 930"
+            },
+            {
+              "explain": "Divide both terms by \\(10\\) to remove the trailing zeros.",
+              "work": "36 : 93"
+            },
+            {
+              "explain": "Divide both terms by their HCF, which is \\(3\\). Since \\(31\\) is prime, \\(12 : 31\\) is in simplest form.",
+              "work": "(36 \\div 3) : (93 \\div 3) = 12 : 31"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q1-c-ii",
+          "type": "mc",
+          "stem": "A jar of mixed nuts contains \\(330\\text{ g}\\) cashews, \\(240\\text{ g}\\) peanuts and \\(360\\text{ g}\\) hazelnuts. Find the simplest ratio of peanuts to cashews.",
+          "options": [
+            "\\(11 : 8\\)",
+            "\\(24 : 33\\)",
+            "\\(8 : 11\\)",
+            "\\(4 : 5\\)"
+          ],
+          "answer": 2,
+          "hint": "Pay attention to the order: peanuts first (\\(240\\text{ g}\\)), cashews second (\\(330\\text{ g}\\)). Divide both by their HCF (\\(30\\)).",
+          "keyPoints": [
+            {
+              "text": "peanuts to cashews",
+              "note": "Order matters: peanuts (240) first, cashews (330) second."
+            },
+            {
+              "text": "240\\text{ g}\\) peanuts",
+              "note": "Both 240 and 330 are divisible by 30."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the ratio of peanuts to cashews in the exact order requested.",
+              "work": "240 : 330"
+            },
+            {
+              "explain": "Divide both terms by \\(10\\) to cancel the trailing zeros.",
+              "work": "24 : 33"
+            },
+            {
+              "explain": "Find the HCF of \\(24\\) and \\(33\\), which is \\(3\\), and divide both terms by \\(3\\).",
+              "work": "(24 \\div 3) : (33 \\div 3) = 8 : 11"
+            },
+            {
+              "explain": "Since \\(8\\) and \\(11\\) share no common factor greater than \\(1\\), \\(8 : 11\\) is in simplest form.",
+              "work": "8 : 11"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q1-d-i",
+          "type": "mc",
+          "stem": "Simplify fully the ratio \\(1.2\\) to \\(1\\).",
+          "options": [
+            "\\(12 : 10\\)",
+            "\\(12 : 1\\)",
+            "\\(5 : 6\\)",
+            "\\(6 : 5\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply both terms by \\(10\\) to clear the decimal (\\(12 : 10\\)), then divide both by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "1.2\\) to \\(1",
+              "note": "Multiply both numbers by 10 to get whole numbers 12 : 10."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the ratio using a colon.",
+              "work": "1.2 : 1"
+            },
+            {
+              "explain": "Multiply both terms by \\(10\\) to clear the decimal point.",
+              "work": "(1.2 \\times 10) : (1 \\times 10) = 12 : 10"
+            },
+            {
+              "explain": "Divide both terms by their HCF, which is \\(2\\).",
+              "work": "(12 \\div 2) : (10 \\div 2) = 6 : 5"
+            },
+            {
+              "explain": "Verify that \\(6\\) and \\(5\\) share no common factor greater than \\(1\\).",
+              "work": "6 : 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q1-d-ii",
+          "type": "mc",
+          "stem": "Simplify fully the ratio \\(560\\text{ mL}\\) to \\(1.5\\text{ L}\\).",
+          "options": [
+            "\\(28 : 75\\)",
+            "\\(56 : 15\\)",
+            "\\(14 : 35\\)",
+            "\\(56 : 150\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert \\(1.5\\text{ L}\\) to millilitres (\\(1{,}500\\text{ mL}\\)) so both units match, then simplify \\(560 : 1{,}500\\).",
+          "keyPoints": [
+            {
+              "text": "560\\text{ mL}",
+              "note": "Already in millilitres."
+            },
+            {
+              "text": "1.5\\text{ L}",
+              "note": "Convert to millilitres using 1 L = 1000 mL, giving 1500 mL."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(1.5\\text{ L}\\) to millilitres using \\(1\\text{ L} = 1{,}000\\text{ mL}\\).",
+              "work": "1.5\\text{ L} = 1.5 \\times 1000\\text{ mL} = 1500\\text{ mL}"
+            },
+            {
+              "explain": "Write both quantities in millilitres and drop the identical units.",
+              "work": "560 : 1500"
+            },
+            {
+              "explain": "Divide both terms by \\(10\\) to remove the trailing zero.",
+              "work": "56 : 150"
+            },
+            {
+              "explain": "Divide both terms by their HCF, which is \\(2\\). Since \\(28 = 2^2 \\times 7\\) and \\(75 = 3 \\times 5^2\\) share no common prime factors, \\(28 : 75\\) is simplest.",
+              "work": "(56 \\div 2) : (150 \\div 2) = 28 : 75"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q1-d-iii",
+          "type": "mc",
+          "stem": "Simplify fully the ratio \\(\\frac{2}{3}\\) to \\(\\frac{3}{4}\\).",
+          "options": [
+            "\\(9 : 8\\)",
+            "\\(8 : 9\\)",
+            "\\(2 : 4\\)",
+            "\\(6 : 12\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply both fractions by the LCM of \\(3\\) and \\(4\\), which is \\(12\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{2}{3}\\) to \\(\\frac{3}{4}",
+              "note": "The denominators are 3 and 4, whose LCM is 12."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common multiple (LCM) of the denominators \\(3\\) and \\(4\\).",
+              "work": "\\text{LCM}(3, 4) = 12"
+            },
+            {
+              "explain": "Multiply both fractions in the ratio by \\(12\\) to clear the denominators.",
+              "work": "\\left(\\frac{2}{3} \\times 12\\right) : \\left(\\frac{3}{4} \\times 12\\right)"
+            },
+            {
+              "explain": "Evaluate each product: \\(\\frac{2}{3} \\times 12 = 2 \\times 4 = 8\\) and \\(\\frac{3}{4} \\times 12 = 3 \\times 3 = 9\\).",
+              "work": "8 : 9"
+            },
+            {
+              "explain": "Since \\(8\\) and \\(9\\) are consecutive integers, their HCF is \\(1\\), so \\(8 : 9\\) is fully simplified.",
+              "work": "8 : 9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -14195,6 +14488,320 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 195\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"58\" y=\"42\" width=\"165\" height=\"112\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><polyline points=\"70,42 70,54 58,54\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"140.5\" y=\"24\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4400 mm</text><text x=\"233\" y=\"98\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"start\" dominant-baseline=\"middle\">3300 mm</text><text x=\"140.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">Minnie's Bedroom</text><text x=\"140.5\" y=\"110\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Scale 1 : 100</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs10-y8-t1-q2-a",
+          "type": "mc",
+          "stem": "Divide \\(\\$165\\) in the ratio \\(3 : 8\\).",
+          "options": [
+            "\\(\\$55\\) and \\(\\$110\\)",
+            "\\(\\$40\\) and \\(\\$125\\)",
+            "\\(\\$45\\) and \\(\\$120\\)",
+            "\\(\\$30\\) and \\(\\$135\\)"
+          ],
+          "answer": 2,
+          "hint": "Add the ratio parts (\\(3 + 8 = 11\\)), divide \\(165\\) by \\(11\\) to find \\(1\\) part, then multiply by \\(3\\) and \\(8\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$165\\)",
+              "note": "Total amount to be divided."
+            },
+            {
+              "text": "3 : 8",
+              "note": "Total parts = 3 + 8 = 11."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of equal parts in the ratio.",
+              "work": "3 + 8 = 11"
+            },
+            {
+              "explain": "Divide \\(\\$165\\) by \\(11\\) to find the value of \\(1\\) part.",
+              "work": "165 \\div 11 = 15"
+            },
+            {
+              "explain": "Multiply \\(1\\) part (\\(\\$15\\)) by \\(3\\) and by \\(8\\) to find the two shares.",
+              "work": "3 \\times 15 = 45, \\quad 8 \\times 15 = 120"
+            },
+            {
+              "explain": "Check that the shares sum to \\(\\$165\\): \\(45 + 120 = 165\\). The shares are \\(\\$45\\) and \\(\\$120\\).",
+              "work": "45 + 120 = 165"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q2-b",
+          "type": "mc",
+          "stem": "Increase \\(350\\text{ kg}\\) in the ratio \\(5 : 9\\).",
+          "options": [
+            "\\(194.4\\text{ kg}\\)",
+            "\\(490\\text{ kg}\\)",
+            "\\(700\\text{ kg}\\)",
+            "\\(630\\text{ kg}\\)"
+          ],
+          "answer": 3,
+          "hint": "To *increase* a quantity in the ratio \\(5 : 9\\), the original amount is \\(5\\) parts and the new larger amount is \\(9\\) parts, so multiply by \\(\\frac{9}{5}\\).",
+          "keyPoints": [
+            {
+              "text": "Increase \\(350\\text{ kg}\\)",
+              "note": "New value must be larger than 350 kg, so use the improper fraction 9/5."
+            },
+            {
+              "text": "5 : 9",
+              "note": "5 parts = 350 kg, so 1 part = 70 kg and 9 parts = 630 kg."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since we are increasing \\(350\\text{ kg}\\) in the ratio \\(5 : 9\\), the original mass represents \\(5\\) parts and the new mass represents \\(9\\) parts.",
+              "work": "5\\text{ parts} = 350\\text{ kg}"
+            },
+            {
+              "explain": "Find the mass of \\(1\\) part by dividing \\(350\\text{ kg}\\) by \\(5\\).",
+              "work": "1\\text{ part} = 350 \\div 5 = 70\\text{ kg}"
+            },
+            {
+              "explain": "Multiply \\(1\\) part by \\(9\\) to find the increased mass.",
+              "work": "9 \\times 70 = 630\\text{ kg}"
+            },
+            {
+              "explain": "Verify using the fraction multiplier: \\(350 \\times \\frac{9}{5} = 70 \\times 9 = 630\\text{ kg}\\).",
+              "work": "630\\text{ kg}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q2-c",
+          "type": "mc",
+          "stem": "The ratio of a son's weight to his father's weight is \\(3 : 11\\). Find the son's weight if the father weighs \\(71\\frac{1}{2}\\text{ kg}\\).",
+          "options": [
+            "\\(19\\frac{1}{2}\\text{ kg}\\)",
+            "\\(21\\frac{1}{2}\\text{ kg}\\)",
+            "\\(24\\text{ kg}\\)",
+            "\\(16\\frac{1}{2}\\text{ kg}\\)"
+          ],
+          "answer": 0,
+          "hint": "The father's weight corresponds to \\(11\\) parts. Divide \\(71.5\\) by \\(11\\) to find \\(1\\) part (\\(6.5\\text{ kg}\\)), then multiply by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "3 : 11",
+              "note": "Son is 3 parts and father is 11 parts."
+            },
+            {
+              "text": "71\\frac{1}{2}\\text{ kg}",
+              "note": "11 parts = 71.5 kg, so 1 part = 6.5 kg."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match the father's weight to his ratio term: \\(11\\) parts represent \\(71.5\\text{ kg}\\).",
+              "work": "11\\text{ parts} = 71.5\\text{ kg}"
+            },
+            {
+              "explain": "Divide \\(71.5\\) by \\(11\\) to find the weight of \\(1\\) part.",
+              "work": "1\\text{ part} = \\frac{71.5}{11} = 6.5\\text{ kg}"
+            },
+            {
+              "explain": "The son's weight is \\(3\\) parts, so multiply \\(6.5\\text{ kg}\\) by \\(3\\).",
+              "work": "3 \\times 6.5 = 19.5\\text{ kg}"
+            },
+            {
+              "explain": "Write \\(19.5\\text{ kg}\\) as a mixed numeral: \\(19\\frac{1}{2}\\text{ kg}\\).",
+              "work": "19\\frac{1}{2}\\text{ kg}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q2-d-i",
+          "type": "mc",
+          "stem": "A topographical map is drawn with a scale of \\(1 : 125{,}000\\). The distance on the map between Bungy Falls and Gasping Lookout is \\(15\\text{ cm}\\). How far is this in kilometres?",
+          "options": [
+            "\\(1.875\\text{ km}\\)",
+            "\\(18.75\\text{ km}\\)",
+            "\\(187.5\\text{ km}\\)",
+            "\\(12.5\\text{ km}\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply \\(15\\text{ cm}\\) by \\(125{,}000\\) to get centimetres, then divide by \\(100{,}000\\) (since \\(1\\text{ km} = 100{,}000\\text{ cm}\\)).",
+          "keyPoints": [
+            {
+              "text": "1 : 125{,}000",
+              "note": "1 cm on the map represents 125000 cm = 1.25 km in real life."
+            },
+            {
+              "text": "15\\text{ cm}",
+              "note": "Multiply 15 by 1.25 km (or 15 x 125000 / 100000)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the map distance \\(15\\text{ cm}\\) by the scale factor \\(125{,}000\\) to find the real distance in centimetres.",
+              "work": "15 \\times 125000 = 1875000\\text{ cm}"
+            },
+            {
+              "explain": "Convert centimetres to metres by dividing by \\(100\\).",
+              "work": "1875000 \\div 100 = 18750\\text{ m}"
+            },
+            {
+              "explain": "Convert metres to kilometres by dividing by \\(1{,}000\\).",
+              "work": "18750 \\div 1000 = 18.75\\text{ km}"
+            },
+            {
+              "explain": "Check: \\(125{,}000\\text{ cm} = 1.25\\text{ km}\\), and \\(15 \\times 1.25 = 18.75\\text{ km}\\).",
+              "work": "18.75\\text{ km}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q2-d-ii",
+          "type": "mc",
+          "stem": "A topographical map is drawn with a scale of \\(1 : 125{,}000\\). The real distance between Mt Bungle and Warrum Flat is \\(12\\text{ km}\\). What length would represent this on the map?",
+          "options": [
+            "\\(0.96\\text{ cm}\\)",
+            "\\(15\\text{ cm}\\)",
+            "\\(9.6\\text{ cm}\\)",
+            "\\(96\\text{ cm}\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert \\(12\\text{ km}\\) into centimetres (multiply by \\(100{,}000\\)), then divide by the scale factor \\(125{,}000\\).",
+          "keyPoints": [
+            {
+              "text": "1 : 125{,}000",
+              "note": "Divide the real distance in cm by 125000 to get map cm."
+            },
+            {
+              "text": "12\\text{ km}",
+              "note": "12 km = 12000 m = 1200000 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the real distance \\(12\\text{ km}\\) into metres by multiplying by \\(1{,}000\\).",
+              "work": "12\\text{ km} = 12000\\text{ m}"
+            },
+            {
+              "explain": "Convert \\(12{,}000\\text{ m}\\) into centimetres by multiplying by \\(100\\).",
+              "work": "12000 \\times 100 = 1200000\\text{ cm}"
+            },
+            {
+              "explain": "Divide by the scale factor \\(125{,}000\\) to find the map length in centimetres.",
+              "work": "\\frac{1200000}{125000} = \\frac{1200}{125}"
+            },
+            {
+              "explain": "Simplify \\(\\frac{1200}{125} = \\frac{48}{5} = 9.6\\text{ cm}\\).",
+              "work": "9.6\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q2-e",
+          "type": "mc",
+          "stem": "The house shown has been drawn with the scale \\(1\\text{ cm}\\) represents \\(1.8\\text{ m}\\). From the bottom of the steps to the roof peak, the drawing measures \\(5.2\\text{ cm}\\). Determine the actual height of the building.",
+          "options": [
+            "\\(7.00\\text{ m}\\)",
+            "\\(2.89\\text{ m}\\)",
+            "\\(93.6\\text{ m}\\)",
+            "\\(9.36\\text{ m}\\)"
+          ],
+          "answer": 3,
+          "hint": "Since each \\(1\\text{ cm}\\) on the drawing represents \\(1.8\\text{ m}\\) in real life, multiply the measured height \\(5.2\\text{ cm}\\) by \\(1.8\\).",
+          "keyPoints": [
+            {
+              "text": "1\\text{ cm}\\) represents \\(1.8\\text{ m}",
+              "note": "Scale factor: multiply drawing centimetres by 1.8 to get real metres."
+            },
+            {
+              "text": "5.2\\text{ cm}",
+              "note": "Measured vertical height from bottom of steps to roof peak."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the measured vertical height on the scale drawing (highlighted in red): from the bottom of the steps to the top of the roof is \\(5.2\\text{ cm}\\).",
+              "work": "\\text{Drawing height} = 5.2\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 215\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"65\" y=\"72\" width=\"128\" height=\"114\" fill=\"#f5b7b1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"56,74 128,24 202,74\" fill=\"#c7b89e\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"108,58 128,44 148,58\" fill=\"#a8987e\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"116\" y=\"54\" width=\"24\" height=\"14\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"128\" y1=\"54\" x2=\"128\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"1\"/><polygon points=\"52,78 92,38 132,78\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"48,78 92,33 136,78 130,78 92,41 54,78\" fill=\"#475569\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"60\" y=\"78\" width=\"64\" height=\"108\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"70\" y=\"86\" width=\"18\" height=\"24\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"79\" y1=\"86\" x2=\"79\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"70\" y1=\"98\" x2=\"88\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"96\" y=\"86\" width=\"18\" height=\"24\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"105\" y1=\"86\" x2=\"105\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"96\" y1=\"98\" x2=\"114\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"148\" y=\"86\" width=\"32\" height=\"22\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"164\" y1=\"86\" x2=\"164\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"148\" y1=\"97\" x2=\"180\" y2=\"97\" stroke=\"#1e293b\" stroke-width=\"1\"/><polygon points=\"84,132 118,108 152,132\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"104\" y=\"136\" width=\"24\" height=\"34\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"68\" y=\"136\" width=\"22\" height=\"26\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"146\" y=\"136\" width=\"38\" height=\"26\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"159\" y1=\"136\" x2=\"159\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"172\" y1=\"136\" x2=\"172\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"98\" y=\"170\" width=\"36\" height=\"7\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"94\" y=\"177\" width=\"44\" height=\"7\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"90\" y=\"184\" width=\"52\" height=\"8\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><ellipse cx=\"64\" cy=\"184\" rx=\"18\" ry=\"10\" fill=\"#86efac\" stroke=\"#15803d\" stroke-width=\"1.3\"/><ellipse cx=\"170\" cy=\"184\" rx=\"24\" ry=\"11\" fill=\"#86efac\" stroke=\"#15803d\" stroke-width=\"1.3\"/><line x1=\"128\" y1=\"24\" x2=\"232\" y2=\"24\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"142\" y1=\"192\" x2=\"232\" y2=\"192\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"224\" y1=\"28\" x2=\"224\" y2=\"188\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><polygon points=\"224,24 220,32 228,32\" fill=\"#dc2626\"/><polygon points=\"224,192 220,184 228,184\" fill=\"#dc2626\"/><text x=\"236\" y=\"98\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"start\" dominant-baseline=\"middle\">5.2 cm</text><text x=\"236\" y=\"118\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#475569\" text-anchor=\"start\" dominant-baseline=\"middle\">Scale:</text><text x=\"236\" y=\"134\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#475569\" text-anchor=\"start\" dominant-baseline=\"middle\">1 cm = 1.8 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Note the given scale: every \\(1\\text{ cm}\\) on the diagram represents \\(1.8\\text{ m}\\) in real life.",
+              "work": "1\\text{ cm} \\rightarrow 1.8\\text{ m}"
+            },
+            {
+              "explain": "Multiply the drawing height \\(5.2\\text{ cm}\\) by \\(1.8\\text{ m/cm}\\) (highlighted in green).",
+              "work": "5.2 \\times 1.8 = 9.36\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 215\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"65\" y=\"72\" width=\"128\" height=\"114\" fill=\"#f5b7b1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"56,74 128,24 202,74\" fill=\"#c7b89e\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"108,58 128,44 148,58\" fill=\"#a8987e\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"116\" y=\"54\" width=\"24\" height=\"14\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"128\" y1=\"54\" x2=\"128\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"1\"/><polygon points=\"52,78 92,38 132,78\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"48,78 92,33 136,78 130,78 92,41 54,78\" fill=\"#475569\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"60\" y=\"78\" width=\"64\" height=\"108\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"70\" y=\"86\" width=\"18\" height=\"24\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"79\" y1=\"86\" x2=\"79\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"70\" y1=\"98\" x2=\"88\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"96\" y=\"86\" width=\"18\" height=\"24\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"105\" y1=\"86\" x2=\"105\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"96\" y1=\"98\" x2=\"114\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"148\" y=\"86\" width=\"32\" height=\"22\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"164\" y1=\"86\" x2=\"164\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"148\" y1=\"97\" x2=\"180\" y2=\"97\" stroke=\"#1e293b\" stroke-width=\"1\"/><polygon points=\"84,132 118,108 152,132\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"104\" y=\"136\" width=\"24\" height=\"34\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"68\" y=\"136\" width=\"22\" height=\"26\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"146\" y=\"136\" width=\"38\" height=\"26\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"159\" y1=\"136\" x2=\"159\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"172\" y1=\"136\" x2=\"172\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"98\" y=\"170\" width=\"36\" height=\"7\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"94\" y=\"177\" width=\"44\" height=\"7\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"90\" y=\"184\" width=\"52\" height=\"8\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><ellipse cx=\"64\" cy=\"184\" rx=\"18\" ry=\"10\" fill=\"#86efac\" stroke=\"#15803d\" stroke-width=\"1.3\"/><ellipse cx=\"170\" cy=\"184\" rx=\"24\" ry=\"11\" fill=\"#86efac\" stroke=\"#15803d\" stroke-width=\"1.3\"/><line x1=\"128\" y1=\"24\" x2=\"232\" y2=\"24\" stroke=\"#15803d\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"142\" y1=\"192\" x2=\"232\" y2=\"192\" stroke=\"#15803d\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"224\" y1=\"28\" x2=\"224\" y2=\"188\" stroke=\"#15803d\" stroke-width=\"2.4\"/><polygon points=\"224,24 220,32 228,32\" fill=\"#15803d\"/><polygon points=\"224,192 220,184 228,184\" fill=\"#15803d\"/><text x=\"236\" y=\"98\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"start\" dominant-baseline=\"middle\">5.2 cm</text><text x=\"236\" y=\"118\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"start\" dominant-baseline=\"middle\">× 1.8 m/cm</text><text x=\"236\" y=\"136\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"start\" dominant-baseline=\"middle\">= 9.36 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Check: \\(5 \\times 1.8 = 9.0\\) and \\(0.2 \\times 1.8 = 0.36\\), giving \\(9.0 + 0.36 = 9.36\\text{ m}\\).",
+              "work": "9.36\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 215\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"65\" y=\"72\" width=\"128\" height=\"114\" fill=\"#f5b7b1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"56,74 128,24 202,74\" fill=\"#c7b89e\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"108,58 128,44 148,58\" fill=\"#a8987e\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"116\" y=\"54\" width=\"24\" height=\"14\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"128\" y1=\"54\" x2=\"128\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"1\"/><polygon points=\"52,78 92,38 132,78\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"48,78 92,33 136,78 130,78 92,41 54,78\" fill=\"#475569\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"60\" y=\"78\" width=\"64\" height=\"108\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"70\" y=\"86\" width=\"18\" height=\"24\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"79\" y1=\"86\" x2=\"79\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"70\" y1=\"98\" x2=\"88\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"96\" y=\"86\" width=\"18\" height=\"24\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"105\" y1=\"86\" x2=\"105\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"96\" y1=\"98\" x2=\"114\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"148\" y=\"86\" width=\"32\" height=\"22\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"164\" y1=\"86\" x2=\"164\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"148\" y1=\"97\" x2=\"180\" y2=\"97\" stroke=\"#1e293b\" stroke-width=\"1\"/><polygon points=\"84,132 118,108 152,132\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"104\" y=\"136\" width=\"24\" height=\"34\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"68\" y=\"136\" width=\"22\" height=\"26\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"146\" y=\"136\" width=\"38\" height=\"26\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"159\" y1=\"136\" x2=\"159\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"172\" y1=\"136\" x2=\"172\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"98\" y=\"170\" width=\"36\" height=\"7\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"94\" y=\"177\" width=\"44\" height=\"7\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"90\" y=\"184\" width=\"52\" height=\"8\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><ellipse cx=\"64\" cy=\"184\" rx=\"18\" ry=\"10\" fill=\"#86efac\" stroke=\"#15803d\" stroke-width=\"1.3\"/><ellipse cx=\"170\" cy=\"184\" rx=\"24\" ry=\"11\" fill=\"#86efac\" stroke=\"#15803d\" stroke-width=\"1.3\"/><line x1=\"128\" y1=\"24\" x2=\"232\" y2=\"24\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"142\" y1=\"192\" x2=\"232\" y2=\"192\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"224\" y1=\"28\" x2=\"224\" y2=\"188\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><polygon points=\"224,24 220,32 228,32\" fill=\"#2563eb\"/><polygon points=\"224,192 220,184 228,184\" fill=\"#2563eb\"/><text x=\"236\" y=\"98\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"start\" dominant-baseline=\"middle\">5.2 cm</text><text x=\"236\" y=\"118\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#475569\" text-anchor=\"start\" dominant-baseline=\"middle\">Scale:</text><text x=\"236\" y=\"134\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#475569\" text-anchor=\"start\" dominant-baseline=\"middle\">1 cm = 1.8 m</text></svg>"
+          }
+        },
+        {
+          "id": "nsbhs10-y8-t1-q5-a",
+          "type": "mc",
+          "stem": "The ratio of Mark's investment to Louise's is \\(4 : 7\\) and that of Louise's to Alison's is \\(3 : 11\\). If Alison has \\(\\$210{,}000\\), find to the nearest dollar the value of Mark's investment.",
+          "options": [
+            "\\(\\$57{,}273\\)",
+            "\\(\\$76{,}364\\)",
+            "\\(\\$32{,}728\\)",
+            "\\(\\$32{,}727\\)"
+          ],
+          "answer": 3,
+          "hint": "Combine the two ratios by making Louise's term equal to \\(\\text{LCM}(7, 3) = 21\\), giving \\(M : L : A = 12 : 21 : 77\\). Then \\(77\\) parts \\(= \\$210{,}000\\).",
+          "keyPoints": [
+            {
+              "text": "4 : 7",
+              "note": "Mark : Louise = 4 : 7. Multiply by 3 to make Louise = 21."
+            },
+            {
+              "text": "3 : 11",
+              "note": "Louise : Alison = 3 : 11. Multiply by 7 to make Louise = 21."
+            },
+            {
+              "text": "\\(\\$210{,}000\\)",
+              "note": "Alison is 77 parts; find 1 part and multiply by Mark (12 parts)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match Louise's term in both ratios using \\(\\text{LCM}(7, 3) = 21\\): multiply \\(4 : 7\\) by \\(3\\) and multiply \\(3 : 11\\) by \\(7\\).",
+              "work": "M : L = 12 : 21, \\quad L : A = 21 : 77"
+            },
+            {
+              "explain": "Combine into a single three-part ratio for Mark, Louise, and Alison.",
+              "work": "M : L : A = 12 : 21 : 77"
+            },
+            {
+              "explain": "Alison's \\(77\\) parts equal \\(\\$210{,}000\\). Divide by \\(77\\) to find \\(1\\) part, then multiply by Mark's \\(12\\) parts.",
+              "work": "M = \\frac{210000}{77} \\times 12 = \\frac{2520000}{77} \\approx 32727.27"
+            },
+            {
+              "explain": "Round \\(32{,}727.27\\) to the nearest dollar: Mark's investment is \\(\\$32{,}727\\).",
+              "work": "32727"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

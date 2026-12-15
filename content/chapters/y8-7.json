@@ -5491,6 +5491,131 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q3-a",
+          "type": "mc",
+          "stem": "Find \\(7.5\\%\\) of \\(\\$850\\).",
+          "options": [
+            "\\(\\$63.75\\)",
+            "\\(\\$637.50\\)",
+            "\\(\\$59.50\\)",
+            "\\(\\$67.50\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert \\(7.5\\%\\) to the decimal \\(0.075\\) and multiply by \\(850\\).",
+          "keyPoints": [
+            {
+              "text": "7.5\\%",
+              "note": "7.5% = 7.5 / 100 = 0.075."
+            },
+            {
+              "text": "\\(\\$850\\)",
+              "note": "Multiply 0.075 by 850."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(7.5\\%\\) into a decimal by dividing by \\(100\\).",
+              "work": "7.5\\% = \\frac{7.5}{100} = 0.075"
+            },
+            {
+              "explain": "Multiply \\(0.075\\) by \\(850\\).",
+              "work": "0.075 \\times 850"
+            },
+            {
+              "explain": "Break it down: \\(10\\%\\) of \\(850 = 85\\), \\(5\\% = 42.50\\), and \\(2.5\\% = 21.25\\), so \\(7.5\\% = 42.50 + 21.25 = 63.75\\).",
+              "work": "42.50 + 21.25 = 63.75"
+            },
+            {
+              "explain": "State the answer with the dollar sign: \\(\\$63.75\\).",
+              "work": "63.75"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q3-b",
+          "type": "mc",
+          "stem": "Horatio received \\(56\\) out of \\(80\\) for his Hamlet assignment. Express this mark as a percentage.",
+          "options": [
+            "\\(56\\%\\)",
+            "\\(70\\%\\)",
+            "\\(65\\%\\)",
+            "\\(75\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "Write the fraction \\(\\frac{56}{80}\\), simplify it by dividing numerator and denominator by \\(8\\) to get \\(\\frac{7}{10}\\), then multiply by \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "56\\) out of \\(80",
+              "note": "Form the fraction 56/80 and multiply by 100%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write Horatio's score as a fraction of the total marks and multiply by \\(100\\%\\).",
+              "work": "\\frac{56}{80} \\times 100\\%"
+            },
+            {
+              "explain": "Simplify \\(\\frac{56}{80}\\) by dividing both numerator and denominator by \\(8\\).",
+              "work": "\\frac{56 \\div 8}{80 \\div 8} = \\frac{7}{10}"
+            },
+            {
+              "explain": "Multiply \\(\\frac{7}{10}\\) by \\(100\\%\\).",
+              "work": "\\frac{7}{10} \\times 100\\% = 7 \\times 10\\% = 70\\%"
+            },
+            {
+              "explain": "Horatio's mark as a percentage is \\(70\\%\\).",
+              "work": "70\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q3-c",
+          "type": "mc",
+          "stem": "Express \\(12\\) hours as a percentage of one week (give the exact mixed numeral or round to \\(1\\) decimal place).",
+          "options": [
+            "\\(14\\frac{2}{7}\\%\\) (\\(\\approx 14.3\\%\\))",
+            "\\(50\\%\\)",
+            "\\(7\\frac{1}{7}\\%\\) (\\(\\approx 7.1\\%\\))",
+            "\\(5\\%\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert one week to hours first: \\(7\\text{ days} \\times 24\\text{ hours/day} = 168\\text{ hours}\\). Then calculate \\(\\frac{12}{168} \\times 100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "12\\) hours",
+              "note": "Numerator is 12 hours."
+            },
+            {
+              "text": "one week",
+              "note": "Convert 1 week to hours: 7 x 24 = 168 hours."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(1\\) week into hours so both quantities have the same unit.",
+              "work": "1\\text{ week} = 7 \\times 24 = 168\\text{ hours}"
+            },
+            {
+              "explain": "Form the fraction \\(\\frac{12}{168}\\) and multiply by \\(100\\%\\).",
+              "work": "\\frac{12}{168} \\times 100\\%"
+            },
+            {
+              "explain": "Simplify \\(\\frac{12}{168}\\) by dividing numerator and denominator by \\(12\\) (since \\(12 \\times 14 = 168\\)).",
+              "work": "\\frac{1}{14} \\times 100\\% = \\frac{100}{14}\\% = \\frac{50}{7}\\%"
+            },
+            {
+              "explain": "Convert \\(\\frac{50}{7}\\%\\) to a mixed numeral (and decimal): \\(50 \\div 7 = 7\\) remainder \\(1\\), giving \\(7\\frac{1}{7}\\% \\approx 7.1\\%\\).",
+              "work": "7\\frac{1}{7}\\% \\approx 7.1\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7626,6 +7751,171 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q1-b-1",
+          "type": "mc",
+          "stem": "In the conversion table shown, find the missing decimal i) and simplest fraction ii) corresponding to \\(18\\%\\).",
+          "options": [
+            "i) \\(1.8\\), ii) \\(\\frac{9}{50}\\)",
+            "i) \\(0.18\\), ii) \\(\\frac{18}{50}\\)",
+            "i) \\(0.18\\), ii) \\(\\frac{9}{50}\\)",
+            "i) \\(0.018\\), ii) \\(\\frac{9}{500}\\)"
+          ],
+          "answer": 2,
+          "hint": "Divide \\(18\\) by \\(100\\) to get the decimal, and simplify \\(\\frac{18}{100}\\) by dividing numerator and denominator by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "18\\%",
+              "note": "Percent means out of 100, so 18% = 18/100."
+            },
+            {
+              "text": "simplest fraction",
+              "note": "Divide 18 and 100 by their HCF (2)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "To find i) (highlighted in gold), convert \\(18\\%\\) to a decimal by dividing by \\(100\\).",
+              "work": "18\\% = \\frac{18}{100} = 0.18",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 152\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Per cent</text><rect x=\"108\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Decimal</text><rect x=\"201\" y=\"12\" width=\"94\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Fraction</text><rect x=\"15\" y=\"42\" width=\"93\" height=\"32\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">18%</text><rect x=\"108\" y=\"42\" width=\"93\" height=\"32\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"154.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">0.18</text><rect x=\"201\" y=\"42\" width=\"94\" height=\"32\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">ii)</text><rect x=\"15\" y=\"74\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">iii)</text><rect x=\"108\" y=\"74\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">0.045</text><rect x=\"201\" y=\"74\" width=\"94\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">iv)</text><rect x=\"15\" y=\"106\" width=\"93\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">v)</text><rect x=\"108\" y=\"106\" width=\"93\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">vi)</text><rect x=\"201\" y=\"106\" width=\"94\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">1 3/8</text></svg>"
+              }
+            },
+            {
+              "explain": "To find ii) (highlighted in gold), write \\(18\\%\\) as the fraction \\(\\frac{18}{100}\\).",
+              "work": "\\frac{18}{100}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 152\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Per cent</text><rect x=\"108\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Decimal</text><rect x=\"201\" y=\"12\" width=\"94\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Fraction</text><rect x=\"15\" y=\"42\" width=\"93\" height=\"32\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">18%</text><rect x=\"108\" y=\"42\" width=\"93\" height=\"32\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">i)</text><rect x=\"201\" y=\"42\" width=\"94\" height=\"32\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"248\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">9/50</text><rect x=\"15\" y=\"74\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">iii)</text><rect x=\"108\" y=\"74\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">0.045</text><rect x=\"201\" y=\"74\" width=\"94\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">iv)</text><rect x=\"15\" y=\"106\" width=\"93\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">v)</text><rect x=\"108\" y=\"106\" width=\"93\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">vi)</text><rect x=\"201\" y=\"106\" width=\"94\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">1 3/8</text></svg>"
+              }
+            },
+            {
+              "explain": "Simplify \\(\\frac{18}{100}\\) by dividing both numerator and denominator by their HCF, which is \\(2\\).",
+              "work": "\\frac{18 \\div 2}{100 \\div 2} = \\frac{9}{50}"
+            },
+            {
+              "explain": "The completed first row of the table (highlighted in green) gives i) \\(0.18\\) and ii) \\(\\frac{9}{50}\\).",
+              "work": "0.18, \\quad \\frac{9}{50}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 152\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Per cent</text><rect x=\"108\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Decimal</text><rect x=\"201\" y=\"12\" width=\"94\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Fraction</text><rect x=\"15\" y=\"42\" width=\"93\" height=\"32\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"1.8\"/><text x=\"61.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">18%</text><rect x=\"108\" y=\"42\" width=\"93\" height=\"32\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"1.8\"/><text x=\"154.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">0.18</text><rect x=\"201\" y=\"42\" width=\"94\" height=\"32\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"1.8\"/><text x=\"248\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">9/50</text><rect x=\"15\" y=\"74\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">iii)</text><rect x=\"108\" y=\"74\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">0.045</text><rect x=\"201\" y=\"74\" width=\"94\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">iv)</text><rect x=\"15\" y=\"106\" width=\"93\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">v)</text><rect x=\"108\" y=\"106\" width=\"93\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">vi)</text><rect x=\"201\" y=\"106\" width=\"94\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">1 3/8</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 152\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Per cent</text><rect x=\"108\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Decimal</text><rect x=\"201\" y=\"12\" width=\"94\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Fraction</text><rect x=\"15\" y=\"42\" width=\"93\" height=\"32\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">18%</text><rect x=\"108\" y=\"42\" width=\"93\" height=\"32\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">i)</text><rect x=\"201\" y=\"42\" width=\"94\" height=\"32\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">ii)</text><rect x=\"15\" y=\"74\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">iii)</text><rect x=\"108\" y=\"74\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">0.045</text><rect x=\"201\" y=\"74\" width=\"94\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">iv)</text><rect x=\"15\" y=\"106\" width=\"93\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">v)</text><rect x=\"108\" y=\"106\" width=\"93\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">vi)</text><rect x=\"201\" y=\"106\" width=\"94\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">1 3/8</text></svg>"
+          }
+        },
+        {
+          "id": "nsbhs10-y8-t1-q1-b-2",
+          "type": "mc",
+          "stem": "In the conversion table shown, find the missing percentage iii) and simplest fraction iv) corresponding to \\(0.045\\).",
+          "options": [
+            "iii) \\(45\\%\\), iv) \\(\\frac{9}{20}\\)",
+            "iii) \\(0.45\\%\\), iv) \\(\\frac{9}{200}\\)",
+            "iii) \\(4.5\\%\\), iv) \\(\\frac{45}{100}\\)",
+            "iii) \\(4.5\\%\\), iv) \\(\\frac{9}{200}\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply \\(0.045\\) by \\(100\\%\\) to get the percentage, and write \\(0.045\\) as \\(\\frac{45}{1000}\\) before simplifying by \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "0.045",
+              "note": "Three decimal places means 45 thousandths (45/1000)."
+            },
+            {
+              "text": "simplest fraction",
+              "note": "Divide 45 and 1000 by their HCF (5)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "To find iii) (highlighted in gold), multiply the decimal \\(0.045\\) by \\(100\\%\\) (moving the decimal point \\(2\\) places right).",
+              "work": "0.045 \\times 100\\% = 4.5\\%",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 152\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Per cent</text><rect x=\"108\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Decimal</text><rect x=\"201\" y=\"12\" width=\"94\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Fraction</text><rect x=\"15\" y=\"42\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">18%</text><rect x=\"108\" y=\"42\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">i)</text><rect x=\"201\" y=\"42\" width=\"94\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">ii)</text><rect x=\"15\" y=\"74\" width=\"93\" height=\"32\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"61.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">4.5%</text><rect x=\"108\" y=\"74\" width=\"93\" height=\"32\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">0.045</text><rect x=\"201\" y=\"74\" width=\"94\" height=\"32\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">iv)</text><rect x=\"15\" y=\"106\" width=\"93\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">v)</text><rect x=\"108\" y=\"106\" width=\"93\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">vi)</text><rect x=\"201\" y=\"106\" width=\"94\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">1 3/8</text></svg>"
+              }
+            },
+            {
+              "explain": "To find iv) (highlighted in gold), write \\(0.045\\) as a fraction with denominator \\(1000\\) since it has \\(3\\) decimal places.",
+              "work": "0.045 = \\frac{45}{1000}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 152\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Per cent</text><rect x=\"108\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Decimal</text><rect x=\"201\" y=\"12\" width=\"94\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Fraction</text><rect x=\"15\" y=\"42\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">18%</text><rect x=\"108\" y=\"42\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">i)</text><rect x=\"201\" y=\"42\" width=\"94\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">ii)</text><rect x=\"15\" y=\"74\" width=\"93\" height=\"32\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">iii)</text><rect x=\"108\" y=\"74\" width=\"93\" height=\"32\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">0.045</text><rect x=\"201\" y=\"74\" width=\"94\" height=\"32\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"248\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">9/200</text><rect x=\"15\" y=\"106\" width=\"93\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">v)</text><rect x=\"108\" y=\"106\" width=\"93\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">vi)</text><rect x=\"201\" y=\"106\" width=\"94\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">1 3/8</text></svg>"
+              }
+            },
+            {
+              "explain": "Divide both numerator and denominator by their HCF, which is \\(5\\).",
+              "work": "\\frac{45 \\div 5}{1000 \\div 5} = \\frac{9}{200}"
+            },
+            {
+              "explain": "The completed second row (highlighted in green) gives iii) \\(4.5\\%\\) (or \\(4\\frac{1}{2}\\%\\)) and iv) \\(\\frac{9}{200}\\).",
+              "work": "4.5\\%, \\quad \\frac{9}{200}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 152\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Per cent</text><rect x=\"108\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Decimal</text><rect x=\"201\" y=\"12\" width=\"94\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Fraction</text><rect x=\"15\" y=\"42\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">18%</text><rect x=\"108\" y=\"42\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">i)</text><rect x=\"201\" y=\"42\" width=\"94\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">ii)</text><rect x=\"15\" y=\"74\" width=\"93\" height=\"32\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"1.8\"/><text x=\"61.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">4.5%</text><rect x=\"108\" y=\"74\" width=\"93\" height=\"32\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"1.8\"/><text x=\"154.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">0.045</text><rect x=\"201\" y=\"74\" width=\"94\" height=\"32\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"1.8\"/><text x=\"248\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">9/200</text><rect x=\"15\" y=\"106\" width=\"93\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">v)</text><rect x=\"108\" y=\"106\" width=\"93\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">vi)</text><rect x=\"201\" y=\"106\" width=\"94\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">1 3/8</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 152\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Per cent</text><rect x=\"108\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Decimal</text><rect x=\"201\" y=\"12\" width=\"94\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Fraction</text><rect x=\"15\" y=\"42\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">18%</text><rect x=\"108\" y=\"42\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">i)</text><rect x=\"201\" y=\"42\" width=\"94\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">ii)</text><rect x=\"15\" y=\"74\" width=\"93\" height=\"32\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">iii)</text><rect x=\"108\" y=\"74\" width=\"93\" height=\"32\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">0.045</text><rect x=\"201\" y=\"74\" width=\"94\" height=\"32\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">iv)</text><rect x=\"15\" y=\"106\" width=\"93\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">v)</text><rect x=\"108\" y=\"106\" width=\"93\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">vi)</text><rect x=\"201\" y=\"106\" width=\"94\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">1 3/8</text></svg>"
+          }
+        },
+        {
+          "id": "nsbhs10-y8-t1-q1-b-3",
+          "type": "mc",
+          "stem": "In the conversion table shown, find the missing percentage v) and decimal vi) corresponding to \\(1\\frac{3}{8}\\).",
+          "options": [
+            "v) \\(137.5\\%\\), vi) \\(1.375\\)",
+            "v) \\(13.75\\%\\), vi) \\(1.375\\)",
+            "v) \\(137.5\\%\\), vi) \\(1.38\\)",
+            "v) \\(37.5\\%\\), vi) \\(0.375\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert \\(\\frac{3}{8}\\) to a decimal first (\\(3 \\div 8 = 0.375\\)), add \\(1\\) to get \\(1.375\\), then multiply by \\(100\\%\\) to get the percentage.",
+          "keyPoints": [
+            {
+              "text": "1\\frac{3}{8}",
+              "note": "Mixed numeral: 1 + 3/8 = 1 + 0.375 = 1.375."
+            },
+            {
+              "text": "missing percentage",
+              "note": "Multiply the decimal 1.375 by 100%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the fractional part \\(\\frac{3}{8}\\) to a decimal by dividing \\(3\\) by \\(8\\).",
+              "work": "\\frac{3}{8} = 3 \\div 8 = 0.375"
+            },
+            {
+              "explain": "Add the whole number \\(1\\) to find vi) (highlighted in gold).",
+              "work": "1\\frac{3}{8} = 1 + 0.375 = 1.375",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 152\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Per cent</text><rect x=\"108\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Decimal</text><rect x=\"201\" y=\"12\" width=\"94\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Fraction</text><rect x=\"15\" y=\"42\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">18%</text><rect x=\"108\" y=\"42\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">i)</text><rect x=\"201\" y=\"42\" width=\"94\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">ii)</text><rect x=\"15\" y=\"74\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">iii)</text><rect x=\"108\" y=\"74\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">0.045</text><rect x=\"201\" y=\"74\" width=\"94\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">iv)</text><rect x=\"15\" y=\"106\" width=\"93\" height=\"34\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">v)</text><rect x=\"108\" y=\"106\" width=\"93\" height=\"34\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"154.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">1.375</text><rect x=\"201\" y=\"106\" width=\"94\" height=\"34\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">1 3/8</text></svg>"
+              }
+            },
+            {
+              "explain": "To find v) (highlighted in gold), multiply the decimal \\(1.375\\) by \\(100\\%\\).",
+              "work": "1.375 \\times 100\\% = 137.5\\%",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 152\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Per cent</text><rect x=\"108\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Decimal</text><rect x=\"201\" y=\"12\" width=\"94\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Fraction</text><rect x=\"15\" y=\"42\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">18%</text><rect x=\"108\" y=\"42\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">i)</text><rect x=\"201\" y=\"42\" width=\"94\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">ii)</text><rect x=\"15\" y=\"74\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">iii)</text><rect x=\"108\" y=\"74\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">0.045</text><rect x=\"201\" y=\"74\" width=\"94\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">iv)</text><rect x=\"15\" y=\"106\" width=\"93\" height=\"34\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"61.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">137.5%</text><rect x=\"108\" y=\"106\" width=\"93\" height=\"34\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">vi)</text><rect x=\"201\" y=\"106\" width=\"94\" height=\"34\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">1 3/8</text></svg>"
+              }
+            },
+            {
+              "explain": "The completed third row (highlighted in green) gives v) \\(137.5\\%\\) and vi) \\(1.375\\).",
+              "work": "137.5\\%, \\quad 1.375",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 152\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Per cent</text><rect x=\"108\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Decimal</text><rect x=\"201\" y=\"12\" width=\"94\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Fraction</text><rect x=\"15\" y=\"42\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">18%</text><rect x=\"108\" y=\"42\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">i)</text><rect x=\"201\" y=\"42\" width=\"94\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">ii)</text><rect x=\"15\" y=\"74\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">iii)</text><rect x=\"108\" y=\"74\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">0.045</text><rect x=\"201\" y=\"74\" width=\"94\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">iv)</text><rect x=\"15\" y=\"106\" width=\"93\" height=\"34\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"1.8\"/><text x=\"61.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">137.5%</text><rect x=\"108\" y=\"106\" width=\"93\" height=\"34\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"1.8\"/><text x=\"154.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">1.375</text><rect x=\"201\" y=\"106\" width=\"94\" height=\"34\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"1.8\"/><text x=\"248\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">1 3/8</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 152\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Per cent</text><rect x=\"108\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Decimal</text><rect x=\"201\" y=\"12\" width=\"94\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Fraction</text><rect x=\"15\" y=\"42\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">18%</text><rect x=\"108\" y=\"42\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">i)</text><rect x=\"201\" y=\"42\" width=\"94\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">ii)</text><rect x=\"15\" y=\"74\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">iii)</text><rect x=\"108\" y=\"74\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">0.045</text><rect x=\"201\" y=\"74\" width=\"94\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">iv)</text><rect x=\"15\" y=\"106\" width=\"93\" height=\"34\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">v)</text><rect x=\"108\" y=\"106\" width=\"93\" height=\"34\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">vi)</text><rect x=\"201\" y=\"106\" width=\"94\" height=\"34\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">1 3/8</text></svg>"
+          }
         }
       ]
     },
@@ -7958,6 +8248,96 @@
             {
               "explain": "Include the dollar sign: Cynthia earns \\(\\$20{,}000\\) in commission.",
               "work": "20000"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q7-b-i",
+          "type": "mc",
+          "stem": "A Real Estate Agent charges commission on a sliding scale: \\(3\\%\\) on the first \\(\\$500{,}000\\) or less, \\(2\\frac{1}{2}\\%\\) on the next \\(\\$200{,}000\\), and \\(1\\frac{1}{2}\\%\\) on the remainder above \\(\\$700{,}000\\). Find the commission on a house selling for \\(\\$1.2\\) million.",
+          "options": [
+            "\\(\\$27{,}500\\)",
+            "\\(\\$18{,}000\\)",
+            "\\(\\$36{,}000\\)",
+            "\\(\\$25{,}000\\)"
+          ],
+          "answer": 0,
+          "hint": "Split \\(\\$1{,}200{,}000\\) into the three brackets: \\(\\$500{,}000\\) at \\(3\\%\\), \\(\\$200{,}000\\) at \\(2.5\\%\\), and the remaining \\(\\$500{,}000\\) at \\(1.5\\%\\), then add the three commissions.",
+          "keyPoints": [
+            {
+              "text": "first \\(\\$500{,}000\\)",
+              "note": "3% of 500000 = 15000."
+            },
+            {
+              "text": "next \\(\\$200{,}000\\)",
+              "note": "2.5% of 200000 = 5000."
+            },
+            {
+              "text": "remainder above \\(\\$700{,}000\\)",
+              "note": "1200000 - 700000 = 500000 at 1.5% = 7500."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the commission on the first \\(\\$500{,}000\\) at \\(3\\%\\).",
+              "work": "0.03 \\times 500000 = 15000"
+            },
+            {
+              "explain": "Calculate the commission on the next \\(\\$200{,}000\\) (from \\(\\$500{,}000\\) to \\(\\$700{,}000\\)) at \\(2.5\\%\\).",
+              "work": "0.025 \\times 200000 = 5000"
+            },
+            {
+              "explain": "Find the remainder above \\(\\$700{,}000\\): \\(1{,}200{,}000 - 700{,}000 = 500{,}000\\), and apply \\(1.5\\%\\).",
+              "work": "0.015 \\times 500000 = 7500"
+            },
+            {
+              "explain": "Add the commissions from all three tiers: \\(15{,}000 + 5{,}000 + 7{,}500 = 27{,}500\\). The total commission is \\(\\$27{,}500\\).",
+              "work": "15000 + 5000 + 7500 = 27500"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q7-b-ii",
+          "type": "mc",
+          "stem": "Using the same sliding scale (\\(3\\%\\) on the first \\(\\$500{,}000\\), \\(2\\frac{1}{2}\\%\\) on the next \\(\\$200{,}000\\), and \\(1\\frac{1}{2}\\%\\) above \\(\\$700{,}000\\)), find the selling price of a home if the commission is \\(\\$18{,}000\\).",
+          "options": [
+            "\\(\\$600{,}000\\)",
+            "\\(\\$620{,}000\\)",
+            "\\(\\$720{,}000\\)",
+            "\\(\\$575{,}000\\)"
+          ],
+          "answer": 1,
+          "hint": "The first \\(\\$500{,}000\\) produces \\(\\$15{,}000\\) commission. That leaves \\(\\$3{,}000\\) commission earned at \\(2.5\\%\\) in the second tier. Divide \\(3{,}000\\) by \\(0.025\\) and add to \\(\\$500{,}000\\).",
+          "keyPoints": [
+            {
+              "text": "first \\(\\$500{,}000\\)",
+              "note": "3% of 500000 = 15000, leaving 3000 commission for the second bracket."
+            },
+            {
+              "text": "commission is \\(\\$18{,}000\\)",
+              "note": "18000 lies between 15000 (at 500k) and 20000 (at 700k), so price is in the 2.5% tier."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the maximum commission from the first bracket (\\(\\$500{,}000\\) at \\(3\\%\\)).",
+              "work": "0.03 \\times 500000 = 15000"
+            },
+            {
+              "explain": "Subtract \\(\\$15{,}000\\) from the total commission \\(\\$18{,}000\\) to find the commission earned in the second bracket (\\(2.5\\%\\)).",
+              "work": "18000 - 15000 = 3000"
+            },
+            {
+              "explain": "Since \\(\\$3{,}000\\) is less than the \\(\\$5{,}000\\) cap for the second bracket, find the sale amount \\(x\\) in this bracket where \\(2.5\\%\\) of \\(x\\) equals \\(3{,}000\\).",
+              "work": "x = \\frac{3000}{0.025} = 120000"
+            },
+            {
+              "explain": "Add this \\(\\$120{,}000\\) to the first \\(\\$500{,}000\\) to get the total selling price: \\(\\$620{,}000\\).",
+              "work": "500000 + 120000 = 620000"
             }
           ],
           "timeLimit": 60,
@@ -8855,6 +9235,229 @@
             {
               "explain": "Multiply \\(5{,}500 \\times 0.21 = 55 \\times 21 = 1{,}155\\). The simple interest earned is \\(\\$1{,}155\\).",
               "work": "I = 1155"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q6-a",
+          "type": "mc",
+          "stem": "Find the simple interest on \\(\\$15{,}000\\) invested at \\(5\\frac{1}{2}\\%\\) p.a. for \\(3\\) years.",
+          "options": [
+            "\\(\\$825\\)",
+            "\\(\\$17{,}475\\)",
+            "\\(\\$2{,}475\\)",
+            "\\(\\$2{,}250\\)"
+          ],
+          "answer": 2,
+          "hint": "Use \\(I = P \\times r \\times n\\) with \\(P = 15{,}000\\), \\(r = 5.5\\% = 0.055\\), and \\(n = 3\\).",
+          "keyPoints": [
+            {
+              "text": "simple interest",
+              "note": "Use I = P x r x n."
+            },
+            {
+              "text": "\\(\\$15{,}000\\)",
+              "note": "Principal P = 15000."
+            },
+            {
+              "text": "5\\frac{1}{2}\\%\\) p.a. for \\(3\\) years",
+              "note": "r = 0.055 and n = 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the simple interest formula and list \\(P = 15{,}000\\), \\(r = 5.5\\% = 0.055\\), and \\(n = 3\\).",
+              "work": "I = P \\times r \\times n"
+            },
+            {
+              "explain": "Substitute the values into the formula.",
+              "work": "I = 15000 \\times 0.055 \\times 3"
+            },
+            {
+              "explain": "Calculate one year's interest first: \\(15{,}000 \\times 0.055 = 825\\).",
+              "work": "I = 825 \\times 3"
+            },
+            {
+              "explain": "Multiply by \\(3\\) years: \\(825 \\times 3 = 2{,}475\\). The simple interest is \\(\\$2{,}475\\).",
+              "work": "I = 2475"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q6-d",
+          "type": "mc",
+          "stem": "An amount of \\(\\$A\\) was invested at \\(5\\frac{1}{2}\\%\\) p.a. over \\(2\\) years and paid \\(\\$770\\) simple interest. Calculate the value of \\(A\\).",
+          "options": [
+            "\\(A = 14{,}000\\)",
+            "\\(A = 3{,}500\\)",
+            "\\(A = 7{,}000\\)",
+            "\\(A = 700\\)"
+          ],
+          "answer": 2,
+          "hint": "Substitute \\(I = 770\\), \\(r = 0.055\\), and \\(n = 2\\) into \\(I = P \\times r \\times n\\), simplify \\(0.055 \\times 2 = 0.11\\), then divide \\(770\\) by \\(0.11\\).",
+          "keyPoints": [
+            {
+              "text": "5\\frac{1}{2}\\%\\) p.a. over \\(2\\) years",
+              "note": "Total interest fraction = 0.055 x 2 = 0.11 (11%)."
+            },
+            {
+              "text": "\\(\\$770\\) simple interest",
+              "note": "Solve A x 0.11 = 770."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the simple interest formula with principal \\(A\\), rate \\(r = 5.5\\% = 0.055\\), time \\(n = 2\\), and interest \\(I = 770\\).",
+              "work": "770 = A \\times 0.055 \\times 2"
+            },
+            {
+              "explain": "Multiply \\(0.055 \\times 2\\) to simplify the right-hand side.",
+              "work": "770 = 0.11A"
+            },
+            {
+              "explain": "Divide both sides by \\(0.11\\) to isolate \\(A\\).",
+              "work": "A = \\frac{770}{0.11} = \\frac{77000}{11}"
+            },
+            {
+              "explain": "Evaluate \\(77{,}000 \\div 11 = 7{,}000\\). So \\(A = 7{,}000\\) (\\(\\$7{,}000\\)).",
+              "work": "A = 7000"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q7-c-i",
+          "type": "mc",
+          "stem": "A new car costs \\(\\$42{,}000\\). The buyer has a trade-in valued at \\(\\$13{,}000\\) and must borrow the balance. How much must she borrow?",
+          "options": [
+            "\\(\\$55{,}000\\)",
+            "\\(\\$31{,}000\\)",
+            "\\(\\$29{,}000\\)",
+            "\\(\\$28{,}000\\)"
+          ],
+          "answer": 2,
+          "hint": "Subtract the trade-in value (\\(\\$13{,}000\\)) from the car's cost (\\(\\$42{,}000\\)) to find the balance borrowed.",
+          "keyPoints": [
+            {
+              "text": "\\(\\$42{,}000\\)",
+              "note": "Total price of the new car."
+            },
+            {
+              "text": "trade-in valued at \\(\\$13{,}000\\)",
+              "note": "Trade-in acts like a deposit and reduces the amount borrowed."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the total price of the car (\\(\\$42{,}000\\)) and the trade-in value (\\(\\$13{,}000\\)).",
+              "work": "\\text{Balance} = \\text{Cost} - \\text{Trade-in}"
+            },
+            {
+              "explain": "Subtract the trade-in value from the total cost.",
+              "work": "42000 - 13000"
+            },
+            {
+              "explain": "Compute the difference: \\(42 - 13 = 29\\), giving \\(29{,}000\\).",
+              "work": "42000 - 13000 = 29000"
+            },
+            {
+              "explain": "Include the dollar sign: she must borrow \\(\\$29{,}000\\).",
+              "work": "29000"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q7-c-ii",
+          "type": "mc",
+          "stem": "A car loan of \\(\\$29{,}000\\) is to be paid back over \\(4\\) years at \\(9\\%\\) p.a. simple interest. Find the simple interest on this loan and the total amount that must be paid back to the bank.",
+          "options": [
+            "Interest \\(\\$2{,}610\\), Total \\(\\$31{,}610\\)",
+            "Interest \\(\\$10{,}440\\), Total \\(\\$52{,}440\\)",
+            "Interest \\(\\$15{,}120\\), Total \\(\\$44{,}120\\)",
+            "Interest \\(\\$10{,}440\\), Total \\(\\$39{,}440\\)"
+          ],
+          "answer": 3,
+          "hint": "Use \\(I = P \\times r \\times n = 29{,}000 \\times 0.09 \\times 4\\), then add the principal \\(\\$29{,}000\\) to get the total repayment.",
+          "keyPoints": [
+            {
+              "text": "\\(\\$29{,}000\\)",
+              "note": "Loan principal P = 29000."
+            },
+            {
+              "text": "4\\) years at \\(9\\%\\) p.a.",
+              "note": "n = 4 and r = 0.09."
+            },
+            {
+              "text": "total amount",
+              "note": "Total repayment = Principal + Interest."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the simple interest formula with \\(P = 29{,}000\\), \\(r = 9\\% = 0.09\\), and \\(n = 4\\).",
+              "work": "I = 29000 \\times 0.09 \\times 4"
+            },
+            {
+              "explain": "Calculate \\(0.09 \\times 4 = 0.36\\), then multiply by \\(29{,}000\\) to find the simple interest.",
+              "work": "I = 29000 \\times 0.36 = 10440"
+            },
+            {
+              "explain": "Add the simple interest \\(\\$10{,}440\\) to the borrowed principal \\(\\$29{,}000\\) to find the total amount to repay.",
+              "work": "A = 29000 + 10440 = 39440"
+            },
+            {
+              "explain": "State both values clearly: simple interest is \\(\\$10{,}440\\) and the total amount to pay back is \\(\\$39{,}440\\).",
+              "work": "I = 10440, \\quad A = 39440"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q7-c-iii",
+          "type": "mc",
+          "stem": "If the total amount to be paid back on a \\(4\\)-year car loan is \\(\\$39{,}440\\), calculate the monthly payment (to the nearest cent).",
+          "options": [
+            "\\(\\$821.67\\)",
+            "\\(\\$604.17\\)",
+            "\\(\\$9{,}860.00\\)",
+            "\\(\\$820.67\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the total number of monthly repayments in \\(4\\) years (\\(4 \\times 12 = 48\\) months), then divide \\(\\$39{,}440\\) by \\(48\\).",
+          "keyPoints": [
+            {
+              "text": "4\\)-year",
+              "note": "Convert 4 years into months: 4 x 12 = 48 months."
+            },
+            {
+              "text": "\\(\\$39{,}440\\)",
+              "note": "Divide total repayment 39440 by 48 months."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the \\(4\\)-year loan term into months.",
+              "work": "4 \\times 12 = 48\\text{ months}"
+            },
+            {
+              "explain": "Divide the total amount to be repaid (\\(\\$39{,}440\\)) by \\(48\\) equal monthly payments.",
+              "work": "\\frac{39440}{48}"
+            },
+            {
+              "explain": "Compute the division: \\(39{,}440 \\div 48 = 821.6666\\dots\\).",
+              "work": "39440 \\div 48 = 821.6667"
+            },
+            {
+              "explain": "Round to the nearest cent (\\(2\\) decimal places): the third decimal digit is \\(6 \\ge 5\\), giving \\(\\$821.67\\) per month.",
+              "work": "821.67"
             }
           ],
           "timeLimit": 60,
@@ -12140,6 +12743,139 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q3-d",
+          "type": "mc",
+          "stem": "Increase \\(980\\text{ L}\\) by \\(24\\%\\).",
+          "options": [
+            "\\(235.2\\text{ L}\\)",
+            "\\(1{,}004\\text{ L}\\)",
+            "\\(744.8\\text{ L}\\)",
+            "\\(1{,}215.2\\text{ L}\\)"
+          ],
+          "answer": 3,
+          "hint": "Increasing by \\(24\\%\\) gives \\(100\\% + 24\\% = 124\\%\\) of the original volume, so multiply \\(980\\) by \\(1.24\\).",
+          "keyPoints": [
+            {
+              "text": "Increase \\(980\\text{ L}\\)",
+              "note": "Add 24% of 980 L to 980 L (or multiply by 1.24)."
+            },
+            {
+              "text": "24\\%",
+              "note": "Multiplier for a 24% increase is 1 + 0.24 = 1.24."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the percentage multiplier for a \\(24\\%\\) increase: \\(100\\% + 24\\% = 124\\% = 1.24\\).",
+              "work": "100\\% + 24\\% = 124\\% = 1.24"
+            },
+            {
+              "explain": "Multiply \\(980\\text{ L}\\) by \\(1.24\\).",
+              "work": "980 \\times 1.24"
+            },
+            {
+              "explain": "Compute \\(980 \\times 0.24 = 235.2\\) and add to \\(980\\): \\(980 + 235.2 = 1{,}215.2\\).",
+              "work": "980 + 235.2 = 1215.2"
+            },
+            {
+              "explain": "Include the units: the increased volume is \\(1{,}215.2\\text{ L}\\).",
+              "work": "1215.2\\text{ L}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q3-e",
+          "type": "mc",
+          "stem": "Decrease \\(465\\text{ g}\\) by \\(15\\%\\).",
+          "options": [
+            "\\(395.25\\text{ g}\\)",
+            "\\(69.75\\text{ g}\\)",
+            "\\(534.75\\text{ g}\\)",
+            "\\(450\\text{ g}\\)"
+          ],
+          "answer": 0,
+          "hint": "Decreasing by \\(15\\%\\) leaves \\(100\\% - 15\\% = 85\\%\\) of the original mass, so multiply \\(465\\) by \\(0.85\\).",
+          "keyPoints": [
+            {
+              "text": "Decrease \\(465\\text{ g}\\)",
+              "note": "Subtract 15% of 465 g from 465 g (or multiply by 0.85)."
+            },
+            {
+              "text": "15\\%",
+              "note": "Multiplier for a 15% decrease is 1 - 0.15 = 0.85."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the remaining percentage after a \\(15\\%\\) decrease: \\(100\\% - 15\\% = 85\\% = 0.85\\).",
+              "work": "100\\% - 15\\% = 85\\% = 0.85"
+            },
+            {
+              "explain": "Multiply \\(465\\text{ g}\\) by \\(0.85\\).",
+              "work": "465 \\times 0.85"
+            },
+            {
+              "explain": "Check by finding \\(15\\%\\) of \\(465\\): \\(10\\% = 46.5\\) and \\(5\\% = 23.25\\), so \\(15\\% = 69.75\\). Subtract from \\(465\\).",
+              "work": "465 - 69.75 = 395.25"
+            },
+            {
+              "explain": "State the final mass with units: \\(395.25\\text{ g}\\).",
+              "work": "395.25\\text{ g}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q7-a",
+          "type": "mc",
+          "stem": "The cost price of an LCD television is \\(\\$1{,}295\\). The profit is \\(22\\%\\) of the cost price. This then has \\(10\\%\\) GST added to it to give the selling price. Find the selling price.",
+          "options": [
+            "\\(\\$1{,}709.40\\)",
+            "\\(\\$1{,}579.90\\)",
+            "\\(\\$1{,}737.90\\)",
+            "\\(\\$1{,}737.89\\)"
+          ],
+          "answer": 3,
+          "hint": "Apply the two percentage increases successively (not added as \\(32\\%\\)): first multiply \\(\\$1{,}295\\) by \\(1.22\\) for the profit, then multiply that result by \\(1.10\\) for GST.",
+          "keyPoints": [
+            {
+              "text": "\\(\\$1{,}295\\)",
+              "note": "Cost price = 1295 dollars."
+            },
+            {
+              "text": "profit is \\(22\\%\\)",
+              "note": "Pre-GST price = 1295 x 1.22 = 1579.90 dollars."
+            },
+            {
+              "text": "10\\%\\) GST added",
+              "note": "Multiply the pre-GST price by 1.10."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the \\(22\\%\\) profit to the cost price by multiplying \\(\\$1{,}295\\) by \\(1.22\\).",
+              "work": "1295 \\times 1.22 = 1579.90"
+            },
+            {
+              "explain": "Now add \\(10\\%\\) GST onto the pre-GST price \\(\\$1{,}579.90\\) by multiplying by \\(1.10\\).",
+              "work": "1579.90 \\times 1.10"
+            },
+            {
+              "explain": "Calculate \\(10\\%\\) of \\(1{,}579.90 = 157.99\\) and add it to \\(1{,}579.90\\).",
+              "work": "1579.90 + 157.99 = 1737.89"
+            },
+            {
+              "explain": "Check in one line: \\(1{,}295 \\times 1.22 \\times 1.10 = 1{,}737.89\\). The selling price is \\(\\$1{,}737.89\\).",
+              "work": "1737.89"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -14734,6 +15470,147 @@
             {
               "explain": "Since \\(9.88\\) is slightly closer to \\(10.00\\) (\\(n \\approx 28.48\\)), to the nearest year it takes \\(28\\) years.",
               "work": "n \\approx 28"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q6-b-i",
+          "type": "mc",
+          "stem": "Find the total amount when \\(\\$11{,}500\\) is invested at \\(6\\frac{1}{2}\\%\\) p.a. over \\(3\\) years, compounding annually (to the nearest cent).",
+          "options": [
+            "\\(\\$13{,}742.50\\)",
+            "\\(\\$2{,}391.42\\)",
+            "\\(\\$13{,}043.59\\)",
+            "\\(\\$13{,}891.42\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the compound interest formula \\(A = P(1 + r)^n\\) with \\(P = 11{,}500\\), \\(r = 0.065\\), and \\(n = 3\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$11{,}500\\)",
+              "note": "Principal P = 11500."
+            },
+            {
+              "text": "6\\frac{1}{2}\\%\\) p.a.",
+              "note": "Annual rate r = 0.065, so 1 + r = 1.065."
+            },
+            {
+              "text": "compounding annually",
+              "note": "n = 3 compounding periods; use A = P(1 + r)^n."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the compound interest amount formula \\(A = P(1 + r)^n\\) with \\(P = 11{,}500\\), \\(r = 6.5\\% = 0.065\\), and \\(n = 3\\).",
+              "work": "A = P(1 + r)^n"
+            },
+            {
+              "explain": "Substitute the values into the formula.",
+              "work": "A = 11500 \\times (1.065)^3"
+            },
+            {
+              "explain": "Evaluate \\((1.065)^3 \\approx 1.207949625\\) and multiply by \\(11{,}500\\).",
+              "work": "A = 11500 \\times 1.207949625 = 13891.4207"
+            },
+            {
+              "explain": "Round to the nearest cent: the total amount is \\(\\$13{,}891.42\\).",
+              "work": "13891.42"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q6-b-ii",
+          "type": "mc",
+          "stem": "When \\(\\$11{,}500\\) is invested at \\(6\\frac{1}{2}\\%\\) p.a. over \\(3\\) years compounding annually, the final amount is \\(\\$13{,}891.42\\). Find the total compound interest earned.",
+          "options": [
+            "\\(\\$2{,}391.42\\)",
+            "\\(\\$2{,}242.50\\)",
+            "\\(\\$2{,}491.42\\)",
+            "\\(\\$1{,}391.42\\)"
+          ],
+          "answer": 0,
+          "hint": "Compound interest is the final amount minus the original principal: \\(I = A - P\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$11{,}500\\)",
+              "note": "Original principal P = 11500."
+            },
+            {
+              "text": "\\(\\$13{,}891.42\\)",
+              "note": "Final amount A = 13891.42."
+            },
+            {
+              "text": "total compound interest",
+              "note": "Subtract principal from final amount: I = A - P."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the formula relating compound interest \\(I\\), final amount \\(A\\), and principal \\(P\\).",
+              "work": "I = A - P"
+            },
+            {
+              "explain": "Substitute \\(A = 13{,}891.42\\) and \\(P = 11{,}500\\).",
+              "work": "I = 13891.42 - 11500"
+            },
+            {
+              "explain": "Perform the subtraction.",
+              "work": "I = 2391.42"
+            },
+            {
+              "explain": "State the answer with the dollar sign: the total interest earned is \\(\\$2{,}391.42\\).",
+              "work": "2391.42"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q6-c",
+          "type": "mc",
+          "stem": "Calculate the compound interest on \\(\\$20{,}000\\), invested at \\(8\\%\\) p.a. compounding \\(6\\)-monthly over \\(2\\) years (to the nearest cent).",
+          "options": [
+            "\\(\\$3{,}200.00\\)",
+            "\\(\\$3{,}397.17\\)",
+            "\\(\\$23{,}397.17\\)",
+            "\\(\\$3{,}328.00\\)"
+          ],
+          "answer": 1,
+          "hint": "Compounding \\(6\\)-monthly means \\(2\\) periods per year: halve the annual rate to \\(4\\% = 0.04\\) per period and double the years to \\(n = 4\\) periods. Then subtract \\(\\$20{,}000\\) from \\(A\\).",
+          "keyPoints": [
+            {
+              "text": "8\\%\\) p.a. compounding \\(6\\)-monthly",
+              "note": "Rate per 6-month period = 8% / 2 = 4% = 0.04."
+            },
+            {
+              "text": "2\\) years",
+              "note": "Number of 6-month periods = 2 x 2 = 4."
+            },
+            {
+              "text": "compound interest",
+              "note": "Remember to subtract P = 20000 from A at the end."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Adjust the rate and number of periods for \\(6\\)-monthly (twice-yearly) compounding.",
+              "work": "r = \\frac{8\\%}{2} = 4\\% = 0.04, \\quad n = 2 \\times 2 = 4"
+            },
+            {
+              "explain": "Substitute \\(P = 20{,}000\\), \\(r = 0.04\\), and \\(n = 4\\) into \\(A = P(1 + r)^n\\).",
+              "work": "A = 20000 \\times (1.04)^4"
+            },
+            {
+              "explain": "Evaluate \\((1.04)^4 = 1.16985856\\) and multiply by \\(20{,}000\\).",
+              "work": "A = 20000 \\times 1.16985856 = 23397.1712"
+            },
+            {
+              "explain": "Subtract the principal \\(\\$20{,}000\\) to find the compound interest and round to the nearest cent: \\(\\$3{,}397.17\\).",
+              "work": "I = 23397.17 - 20000 = 3397.17"
             }
           ],
           "timeLimit": 60,

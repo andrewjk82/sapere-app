@@ -6550,6 +6550,96 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q1-a-i",
+          "type": "mc",
+          "stem": "Calculate \\(\\sqrt{\\frac{14.6 - 7.3}{2.5}}\\) correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(1.71\\)",
+            "\\(1.70\\)",
+            "\\(2.92\\)",
+            "\\(1.72\\)"
+          ],
+          "answer": 0,
+          "hint": "Work from the inside out: subtract \\(14.6 - 7.3\\), divide by \\(2.5\\), take the square root, and round to \\(2\\) decimal places.",
+          "keyPoints": [
+            {
+              "text": "14.6 - 7.3",
+              "note": "Evaluate the numerator inside the square root first: 14.6 - 7.3 = 7.3."
+            },
+            {
+              "text": "2\\) decimal places",
+              "note": "Look at the third decimal digit (8) to decide whether to round up."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the subtraction in the numerator inside the square root.",
+              "work": "14.6 - 7.3 = 7.3"
+            },
+            {
+              "explain": "Divide the numerator \\(7.3\\) by the denominator \\(2.5\\).",
+              "work": "\\frac{7.3}{2.5} = 2.92"
+            },
+            {
+              "explain": "Take the square root of \\(2.92\\).",
+              "work": "\\sqrt{2.92} \\approx 1.708801"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places: the third decimal digit is \\(8 \\ge 5\\), so round the hundredths digit \\(0\\) up to \\(1\\).",
+              "work": "1.71"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t1-q1-a-ii",
+          "type": "mc",
+          "stem": "Calculate \\(\\sqrt[3]{85} + \\frac{1}{9}\\) correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(4.50\\)",
+            "\\(4.51\\)",
+            "\\(4.40\\)",
+            "\\(9.33\\)"
+          ],
+          "answer": 1,
+          "hint": "Evaluate the cube root \\(\\sqrt[3]{85}\\) (note \\(4^3 = 64\\) and \\(5^3 = 125\\)), add \\(\\frac{1}{9} \\approx 0.1111\\), then round to \\(2\\) decimal places.",
+          "keyPoints": [
+            {
+              "text": "\\sqrt[3]{85}",
+              "note": "Cube root of 85 is approximately 4.3968."
+            },
+            {
+              "text": "\\frac{1}{9}",
+              "note": "1/9 as a decimal is 0.1111..."
+            },
+            {
+              "text": "2\\) decimal places",
+              "note": "Look at the third decimal digit (7) to round up."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the cube root of \\(85\\) to several decimal places (keeping extra digits until the final rounding step).",
+              "work": "\\sqrt[3]{85} \\approx 4.396830"
+            },
+            {
+              "explain": "Express \\(\\frac{1}{9}\\) as a repeating decimal.",
+              "work": "\\frac{1}{9} \\approx 0.111111"
+            },
+            {
+              "explain": "Add the two decimal values together.",
+              "work": "4.396830 + 0.111111 = 4.507941"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places: the third decimal digit is \\(7 \\ge 5\\), so round \\(4.5079\\dots\\) up to \\(4.51\\).",
+              "work": "4.51"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
