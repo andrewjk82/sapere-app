@@ -3212,6 +3212,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-t1-q2-ci",
+          "type": "mc",
+          "stem": "If \\(T = P\\sqrt{LM}\\), find \\(T\\) when \\(P = 10\\), \\(L = 9\\) and \\(M = 8\\), correct to \\(3\\) decimal places.",
+          "options": [
+            "\\(84.852\\)",
+            "\\(720.000\\)",
+            "\\(84.853\\)",
+            "\\(240.000\\)"
+          ],
+          "answer": 2,
+          "hint": "Substitute \\(P = 10, L = 9, M = 8\\) into \\(T = P\\sqrt{LM}\\) to get \\(10\\sqrt{72}\\) and round to \\(3\\) decimal places.",
+          "keyPoints": [
+            {
+              "text": "\\(T = P\\sqrt{LM}\\)",
+              "note": "Multiply L and M inside the square root first: 9 * 8 = 72."
+            },
+            {
+              "text": "\\(3\\) decimal places",
+              "note": "84.85281... rounds UP to 84.853."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(P = 10\\), \\(L = 9\\), and \\(M = 8\\) into the formula.",
+              "work": "T = 10\\sqrt{9 \\times 8}"
+            },
+            {
+              "explain": "Multiply inside the square root: \\(9 \\times 8 = 72\\).",
+              "work": "T = 10\\sqrt{72}"
+            },
+            {
+              "explain": "Evaluate \\(\\sqrt{72} \\approx 8.485281\\) and multiply by \\(10\\).",
+              "work": "T \\approx 84.85281"
+            },
+            {
+              "explain": "Round to \\(3\\) decimal places (the fourth digit is \\(8\\), so round up).",
+              "work": "T \\approx 84.853"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-t1-q2-cii",
+          "type": "mc",
+          "stem": "If \\(T = P\\sqrt{LM}\\), find \\(M\\) when \\(T = 100\\), \\(P = 50.6\\) and \\(L = 60\\), correct to \\(3\\) decimal places.",
+          "options": [
+            "\\(0.033\\)",
+            "\\(3.906\\)",
+            "\\(0.064\\)",
+            "\\(0.065\\)"
+          ],
+          "answer": 3,
+          "hint": "Substitute to get \\(100 = 50.6\\sqrt{60M}\\), divide by \\(50.6\\), SQUARE both sides to remove the square root, then divide by \\(60\\).",
+          "keyPoints": [
+            {
+              "text": "\\(T = P\\sqrt{LM}\\)",
+              "note": "Divide by P first, then square both sides to eliminate the square root."
+            },
+            {
+              "text": "\\(3\\) decimal places",
+              "note": "0.065095... rounds to 0.065."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(T = 100\\), \\(P = 50.6\\), and \\(L = 60\\) into the formula.",
+              "work": "100 = 50.6\\sqrt{60M}"
+            },
+            {
+              "explain": "Divide both sides by \\(50.6\\) to isolate the square root.",
+              "work": "\\sqrt{60M} = \\dfrac{100}{50.6}"
+            },
+            {
+              "explain": "Square both sides to remove the square root.",
+              "work": "60M = \\left(\\dfrac{100}{50.6}\\right)^2 \\approx 3.90570"
+            },
+            {
+              "explain": "Divide by \\(60\\) and round to \\(3\\) decimal places.",
+              "work": "M = \\dfrac{3.90570\\dots}{60} = 0.065095\\dots \\approx 0.065"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
