@@ -6372,6 +6372,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t1-q6-a",
+          "type": "mc",
+          "stem": "Expand and fully simplify \\(8(t + 3) - t(4 - 3t)\\).",
+          "options": [
+            "\\(-3t^2 + 4t + 24\\)",
+            "\\(3t^2 + 4t + 24\\)",
+            "\\(3t^2 + 12t + 24\\)",
+            "\\(3t^2 + 4t + 3\\)"
+          ],
+          "answer": 1,
+          "hint": "Expand both brackets carefully — remember \\(-t \\times (-3t) = +3t^2\\) — then collect the \\(t\\)-terms.",
+          "keyPoints": [
+            {
+              "text": "\\(8(t + 3) - t(4 - 3t)\\)",
+              "note": "Watch the double negative: -t * (-3t) = +3t^2."
+            },
+            {
+              "text": "Expand and fully simplify",
+              "note": "Combine 8t - 4t = +4t."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the first bracket: \\(8(t + 3) = 8t + 24\\).",
+              "work": "8(t + 3) = 8t + 24"
+            },
+            {
+              "explain": "Expand the second bracket carefully: \\(-t(4 - 3t) = -4t + 3t^2\\).",
+              "work": "-t(4 - 3t) = -4t + 3t^2"
+            },
+            {
+              "explain": "Combine both expansions and group like terms in descending powers of \\(t\\).",
+              "work": "3t^2 + (8t - 4t) + 24"
+            },
+            {
+              "explain": "Simplify \\(8t - 4t = 4t\\) for the final expression.",
+              "work": "3t^2 + 4t + 24"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

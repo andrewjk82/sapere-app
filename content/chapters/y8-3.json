@@ -7187,6 +7187,49 @@
             "school": "Year 8 End of Year Assessment Revision"
           },
           "keyPoints": []
+        },
+        {
+          "id": "nsbhs18-y8-t1-q10",
+          "type": "mc",
+          "stem": "Mary has four children of different ages, all under \\(10\\), and the product of their ages is \\(2016\\). What is the sum of their ages?",
+          "options": [
+            "\\(26\\)",
+            "\\(29\\)",
+            "\\(28\\)",
+            "\\(27\\)"
+          ],
+          "answer": 2,
+          "hint": "Find the prime factorisation of \\(2016\\) (\\(2^5 \\times 3^2 \\times 7\\)), then group the prime factors into FOUR DIFFERENT single-digit integers (under \\(10\\)).",
+          "keyPoints": [
+            {
+              "text": "different ages, all under \\(10\\)",
+              "note": "The four factors must all be distinct integers from 1 to 9."
+            },
+            {
+              "text": "product of their ages is \\(2016\\)",
+              "note": "Start with the prime factorisation 2016 = 2^5 * 3^2 * 7."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the prime factorisation of \\(2016\\) by dividing by small primes.",
+              "work": "2016 = 2 \\times 1008 = 2^5 \\times 63 = 2^5 \\times 3^2 \\times 7"
+            },
+            {
+              "explain": "Since all four ages are under \\(10\\), the prime factor \\(7\\) MUST be one child's age by itself (any multiple like \\(14\\) is \\(\\ge 10\\)). The remaining product for the other three children is \\(2^5 \\times 3^2 = 288\\).",
+              "work": "288 = 2^5 \\times 3^2"
+            },
+            {
+              "explain": "Group \\(2^5 \\times 3^2\\) into three DIFFERENT integers under \\(10\\). If \\(3^2 = 9\\) is one age, the remaining \\(2^5 = 32\\) splits uniquely into two distinct powers of \\(2\\) under \\(10\\): \\(8\\) and \\(4\\). (Note using \\(6\\) would leave \\(48 = 6 \\times 8\\), repeating \\(6\\).)",
+              "work": "2016 = 9 \\times 8 \\times 7 \\times 4"
+            },
+            {
+              "explain": "Add the four distinct ages together to find their sum.",
+              "work": "9 + 8 + 7 + 4 = 28"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
