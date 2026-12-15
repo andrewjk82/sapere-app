@@ -6200,6 +6200,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t2-q2",
+          "type": "mc",
+          "stem": "The expanded form of \\(8(2y + 4)\\) is:",
+          "options": [
+            "\\(48y\\)",
+            "\\(16y + 32\\)",
+            "\\(10y + 12\\)",
+            "\\(48 + y\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply \\(8\\) by BOTH \\(2y\\) and \\(4\\) inside the brackets.",
+          "keyPoints": [
+            {
+              "text": "\\(8(2y + 4)\\)",
+              "note": "Distribute 8 to both terms: 8 * 2y and 8 * 4."
+            },
+            {
+              "text": "expanded form",
+              "note": "Do NOT add 16y and 32 together — they are unlike terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the distributive law \\(a(b + c) = ab + ac\\).",
+              "work": "8 \\times 2y + 8 \\times 4"
+            },
+            {
+              "explain": "Evaluate the first product: \\(8 \\times 2y = 16y\\).",
+              "work": "16y"
+            },
+            {
+              "explain": "Evaluate the second product: \\(8 \\times 4 = 32\\).",
+              "work": "32"
+            },
+            {
+              "explain": "Write the expanded expression combining both unlike terms.",
+              "work": "16y + 32"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t2-q18",
+          "type": "mc",
+          "stem": "Expand \\(-4(9 - 3z)\\).",
+          "options": [
+            "\\(-36 - 12z\\)",
+            "\\(-36 + 12z\\)",
+            "\\(36 - 12z\\)",
+            "\\(-36 + 3z\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply \\(-4\\) by \\(9\\) and by \\(-3z\\), remembering that negative times negative gives positive.",
+          "keyPoints": [
+            {
+              "text": "\\(-4(9 - 3z)\\)",
+              "note": "-4 * 9 = -36 and -4 * (-3z) = +12z."
+            },
+            {
+              "text": "Expand",
+              "note": "Keep the pronumeral z unchanged."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(-4\\) to both terms inside the brackets.",
+              "work": "(-4)(9) + (-4)(-3z)"
+            },
+            {
+              "explain": "Evaluate the first product: \\(-4 \\times 9 = -36\\).",
+              "work": "-36"
+            },
+            {
+              "explain": "Evaluate the second product: \\((-4) \\times (-3z) = +12z\\).",
+              "work": "+12z"
+            },
+            {
+              "explain": "Combine both unlike terms for the expanded result.",
+              "work": "-36 + 12z"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
