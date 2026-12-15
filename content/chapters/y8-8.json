@@ -4215,6 +4215,281 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 166\" width=\"65%\" height=\"auto\" style=\"max-width:260px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"166\" fill=\"#ffffff\"/><circle cx=\"100\" cy=\"84\" r=\"74\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"60\" y=\"62\" width=\"64\" height=\"64\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"60,62 78,46 142,46 142,110 124,126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"124\" y1=\"62\" x2=\"142\" y2=\"46\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"100\" cy=\"84\" r=\"32\" fill=\"rgba(37,99,235,0.08)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/></svg>"
           }
+        },
+        {
+          "id": "nsbhs10-y8-t2-pa-2",
+          "type": "mc",
+          "stem": "Which of the following triplets are the sides of a right-angled triangle? (i) \\(15, 20, 25\\) (ii) \\(15, 24, 28\\) (iii) \\(10, 24, 26\\).",
+          "options": [
+            "(i) only",
+            "(i), (ii) and (iii)",
+            "(i) and (iii) only",
+            "(ii) and (iii) only"
+          ],
+          "answer": 2,
+          "hint": "Test \\(a^2 + b^2 = c^2\\) for all three triplets: notice \\((15, 20, 25) = 5 \\times (3, 4, 5)\\) and \\((10, 24, 26) = 2 \\times (5, 12, 13)\\).",
+          "keyPoints": [
+            {
+              "text": "sides of a right-angled triangle",
+              "note": "A triplet forms a right-angled triangle if and only if a^2 + b^2 = c^2."
+            },
+            {
+              "text": "\\(15, 24, 28\\)",
+              "note": "Check 15^2 + 24^2 = 801 against 28^2 = 784."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Test (i) \\(15, 20, 25\\): compare \\(15^2 + 20^2\\) with \\(25^2\\).",
+              "work": "15^2 + 20^2 = 225 + 400 = 625 = 25^2"
+            },
+            {
+              "explain": "Test (ii) \\(15, 24, 28\\): compare \\(15^2 + 24^2\\) with \\(28^2\\). They are not equal.",
+              "work": "15^2 + 24^2 = 225 + 576 = 801 \\neq 784 = 28^2"
+            },
+            {
+              "explain": "Test (iii) \\(10, 24, 26\\): compare \\(10^2 + 24^2\\) with \\(26^2\\).",
+              "work": "10^2 + 24^2 = 100 + 576 = 676 = 26^2"
+            },
+            {
+              "explain": "Therefore both (i) and (iii) form right-angled triangles, while (ii) does not.",
+              "work": "\\text{(i) and (iii) only}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t2-pa-3",
+          "type": "mc",
+          "stem": "The areas of the squares drawn on sides \\(AB\\) and \\(BC\\) of right-angled triangle \\(ABC\\) are \\(784\\text{ cm}^2\\) and \\(441\\text{ cm}^2\\) respectively. Find the value of \\(x\\).",
+          "options": [
+            "\\(x = 49\\text{ cm}\\)",
+            "\\(x = 1225\\text{ cm}\\)",
+            "\\(x = 18.5\\text{ cm}\\)",
+            "\\(x = 35\\text{ cm}\\)"
+          ],
+          "answer": 3,
+          "hint": "Because the areas of the squares on \\(AB\\) and \\(BC\\) ALREADY equal \\(AB^2\\) and \\(BC^2\\), simply add \\(784 + 441\\) and take the square root!",
+          "keyPoints": [
+            {
+              "text": "\\(784\\text{ cm}^2\\) and \\(441\\text{ cm}^2\\)",
+              "note": "Square areas directly give AB^2 = 784 and BC^2 = 441 — no need to square them again!"
+            },
+            {
+              "text": "value of \\(x\\)",
+              "note": "Remember to take the square root of 784 + 441 to get the length x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise that the area of a square on a side equals the square of that side's length: the blue square gives \\(AB^2 = 784\\) and the green square gives \\(BC^2 = 441\\).",
+              "work": "AB^2 = 784, \\quad BC^2 = 441",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 166\" width=\"65%\" height=\"auto\" style=\"max-width:273px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"210\" height=\"166\" fill=\"#ffffff\"/><rect x=\"22\" y=\"26\" width=\"72\" height=\"72\" fill=\"rgba(37,99,235,0.2)\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"94\" y=\"98\" width=\"58\" height=\"58\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polygon points=\"94,26 94,98 152,98\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 94.0 90.0 L 102.0 90.0 L 102.0 98.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"98\" y=\"22\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">A</text><text x=\"82\" y=\"111\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">B</text><text x=\"157\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">C</text><rect x=\"32.4\" y=\"53.5\" width=\"51.1\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"58.0\" y=\"65.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">784 cm²</text><rect x=\"97.4\" y=\"119.5\" width=\"51.1\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"123.0\" y=\"131.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">441 cm²</text><rect x=\"123.0\" y=\"44.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"134.0\" y=\"58.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">x</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply Pythagoras' Theorem to right-angled triangle \\(ABC\\) for the red hypotenuse \\(x = AC\\).",
+              "work": "x^2 = AB^2 + BC^2 = 784 + 441",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 166\" width=\"65%\" height=\"auto\" style=\"max-width:273px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"210\" height=\"166\" fill=\"#ffffff\"/><rect x=\"22\" y=\"26\" width=\"72\" height=\"72\" fill=\"rgba(100,116,139,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"94\" y=\"98\" width=\"58\" height=\"58\" fill=\"rgba(148,163,184,0.14)\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polygon points=\"94,26 94,98 152,98\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"94\" y1=\"26\" x2=\"152\" y2=\"98\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><path d=\"M 94.0 90.0 L 102.0 90.0 L 102.0 98.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"98\" y=\"22\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">A</text><text x=\"82\" y=\"111\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">B</text><text x=\"157\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">C</text><rect x=\"32.4\" y=\"53.5\" width=\"51.1\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"58.0\" y=\"65.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">784 cm²</text><rect x=\"97.4\" y=\"119.5\" width=\"51.1\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"123.0\" y=\"131.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">441 cm²</text><rect x=\"123.0\" y=\"44.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"134.0\" y=\"58.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#dc2626\" style=\"font-style:italic;\">x</text></svg>"
+              }
+            },
+            {
+              "explain": "Add the two areas together.",
+              "work": "x^2 = 1225",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 166\" width=\"65%\" height=\"auto\" style=\"max-width:273px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"210\" height=\"166\" fill=\"#ffffff\"/><rect x=\"22\" y=\"26\" width=\"72\" height=\"72\" fill=\"rgba(100,116,139,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"94\" y=\"98\" width=\"58\" height=\"58\" fill=\"rgba(148,163,184,0.14)\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polygon points=\"94,26 94,98 152,98\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"94\" y1=\"26\" x2=\"152\" y2=\"98\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><path d=\"M 94.0 90.0 L 102.0 90.0 L 102.0 98.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"98\" y=\"22\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">A</text><text x=\"82\" y=\"111\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">B</text><text x=\"157\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">C</text><rect x=\"32.4\" y=\"53.5\" width=\"51.1\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"58.0\" y=\"65.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">784 cm²</text><rect x=\"97.4\" y=\"119.5\" width=\"51.1\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"123.0\" y=\"131.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">441 cm²</text><rect x=\"123.0\" y=\"44.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"134.0\" y=\"58.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#dc2626\" style=\"font-style:italic;\">x</text></svg>"
+              }
+            },
+            {
+              "explain": "Take the positive square root of \\(1225\\) to find the exact length \\(x\\).",
+              "work": "x = \\sqrt{1225} = 35",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 166\" width=\"65%\" height=\"auto\" style=\"max-width:273px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"210\" height=\"166\" fill=\"#ffffff\"/><rect x=\"22\" y=\"26\" width=\"72\" height=\"72\" fill=\"rgba(100,116,139,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"94\" y=\"98\" width=\"58\" height=\"58\" fill=\"rgba(148,163,184,0.14)\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polygon points=\"94,26 94,98 152,98\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"94\" y1=\"26\" x2=\"152\" y2=\"98\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><path d=\"M 94.0 90.0 L 102.0 90.0 L 102.0 98.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"98\" y=\"22\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">A</text><text x=\"82\" y=\"111\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">B</text><text x=\"157\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">C</text><rect x=\"32.4\" y=\"53.5\" width=\"51.1\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"58.0\" y=\"65.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">784 cm²</text><rect x=\"97.4\" y=\"119.5\" width=\"51.1\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"123.0\" y=\"131.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">441 cm²</text><rect x=\"123.0\" y=\"44.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"134.0\" y=\"58.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#dc2626\" style=\"font-style:italic;\">x</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 166\" width=\"65%\" height=\"auto\" style=\"max-width:273px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"210\" height=\"166\" fill=\"#ffffff\"/><rect x=\"22\" y=\"26\" width=\"72\" height=\"72\" fill=\"rgba(100,116,139,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"94\" y=\"98\" width=\"58\" height=\"58\" fill=\"rgba(148,163,184,0.14)\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polygon points=\"94,26 94,98 152,98\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 94.0 90.0 L 102.0 90.0 L 102.0 98.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"98\" y=\"22\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">A</text><text x=\"82\" y=\"111\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">B</text><text x=\"157\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">C</text><rect x=\"32.4\" y=\"53.5\" width=\"51.1\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"58.0\" y=\"65.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">784 cm²</text><rect x=\"97.4\" y=\"119.5\" width=\"51.1\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"123.0\" y=\"131.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">441 cm²</text><rect x=\"123.0\" y=\"44.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"134.0\" y=\"58.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">x</text></svg>"
+          }
+        },
+        {
+          "id": "nsbhs10-y8-t2-pf-1a",
+          "type": "mc",
+          "stem": "Two vertical poles of heights \\(5\\text{ m}\\) and \\(8\\text{ m}\\) stand \\(4\\text{ m}\\) apart on level ground. What is the distance between the tops of the two poles?",
+          "options": [
+            "\\(5\\text{ m}\\)",
+            "\\(3\\text{ m}\\)",
+            "\\(7\\text{ m}\\)",
+            "\\(6.4\\text{ m}\\)"
+          ],
+          "answer": 0,
+          "hint": "Draw a horizontal line from the top of the \\(5\\text{ m}\\) pole to the \\(8\\text{ m}\\) pole to form a right-angled triangle with legs \\(4\\text{ m}\\) and \\(8 - 5 = 3\\text{ m}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(5\\text{ m}\\) and \\(8\\text{ m}\\)",
+              "note": "The difference in height is 8 - 5 = 3 m."
+            },
+            {
+              "text": "distance between the tops",
+              "note": "Legs 3 m and 4 m give a classic (3, 4, 5) right-angled triangle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw the blue dashed horizontal line from the top of the \\(5\\text{ m}\\) pole across to the \\(8\\text{ m}\\) pole, forming the blue-shaded right-angled triangle.",
+              "work": "\\text{Horizontal leg} = 4",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 136\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"136\" fill=\"#ffffff\"/><polygon points=\"56,54 156,54 156,18\" fill=\"rgba(37,99,235,0.16)\"/><line x1=\"56\" y1=\"54\" x2=\"156\" y2=\"54\" stroke=\"#2563eb\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><path d=\"M 148.0 54.0 L 148.0 46.0 L 156.0 46.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><line x1=\"56\" y1=\"54\" x2=\"156\" y2=\"18\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><rect x=\"160.8\" y=\"27.5\" width=\"26.5\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"174.0\" y=\"39.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">3 m</text><line x1=\"28\" y1=\"114\" x2=\"188\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"56\" y1=\"114\" x2=\"56\" y2=\"54\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"156\" y1=\"114\" x2=\"156\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><path d=\"M 64.0 114.0 L 64.0 106.0 L 56.0 106.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 148.0 114.0 L 148.0 106.0 L 156.0 106.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"20.3\" y=\"75.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"34.0\" y=\"87.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">5 m</text><rect x=\"166.3\" y=\"73.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"180.0\" y=\"85.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 m</text><rect x=\"92.3\" y=\"117.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"106.0\" y=\"129.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">4 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the vertical leg of this right-angled triangle by subtracting the pole heights: \\(8 - 5 = 3\\text{ m}\\).",
+              "work": "\\text{Vertical leg} = 8 - 5 = 3",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 136\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"136\" fill=\"#ffffff\"/><polygon points=\"56,54 156,54 156,18\" fill=\"rgba(37,99,235,0.16)\"/><line x1=\"56\" y1=\"54\" x2=\"156\" y2=\"54\" stroke=\"#2563eb\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><path d=\"M 148.0 54.0 L 148.0 46.0 L 156.0 46.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><line x1=\"56\" y1=\"54\" x2=\"156\" y2=\"18\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><rect x=\"160.8\" y=\"27.5\" width=\"26.5\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"174.0\" y=\"39.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">3 m</text><line x1=\"28\" y1=\"114\" x2=\"188\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"56\" y1=\"114\" x2=\"56\" y2=\"54\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"156\" y1=\"114\" x2=\"156\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><path d=\"M 64.0 114.0 L 64.0 106.0 L 56.0 106.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 148.0 114.0 L 148.0 106.0 L 156.0 106.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"20.3\" y=\"75.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"34.0\" y=\"87.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">5 m</text><rect x=\"166.3\" y=\"73.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"180.0\" y=\"85.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 m</text><rect x=\"92.3\" y=\"117.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"106.0\" y=\"129.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">4 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply Pythagoras' Theorem to find the red hypotenuse \\(d\\) between the two tops.",
+              "work": "d^2 = 4^2 + 3^2 = 16 + 9 = 25",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 136\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"136\" fill=\"#ffffff\"/><polygon points=\"56,54 156,54 156,18\" fill=\"rgba(37,99,235,0.16)\"/><line x1=\"56\" y1=\"54\" x2=\"156\" y2=\"54\" stroke=\"#2563eb\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><path d=\"M 148.0 54.0 L 148.0 46.0 L 156.0 46.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><line x1=\"56\" y1=\"54\" x2=\"156\" y2=\"18\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><rect x=\"160.8\" y=\"27.5\" width=\"26.5\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"174.0\" y=\"39.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">3 m</text><line x1=\"28\" y1=\"114\" x2=\"188\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"56\" y1=\"114\" x2=\"56\" y2=\"54\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"156\" y1=\"114\" x2=\"156\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><path d=\"M 64.0 114.0 L 64.0 106.0 L 56.0 106.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 148.0 114.0 L 148.0 106.0 L 156.0 106.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"20.3\" y=\"75.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"34.0\" y=\"87.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">5 m</text><rect x=\"166.3\" y=\"73.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"180.0\" y=\"85.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 m</text><rect x=\"92.3\" y=\"117.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"106.0\" y=\"129.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">4 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Take the positive square root of \\(25\\) to obtain \\(5\\text{ m}\\).",
+              "work": "d = \\sqrt{25} = 5",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 136\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"136\" fill=\"#ffffff\"/><polygon points=\"56,54 156,54 156,18\" fill=\"rgba(37,99,235,0.16)\"/><line x1=\"56\" y1=\"54\" x2=\"156\" y2=\"54\" stroke=\"#2563eb\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><path d=\"M 148.0 54.0 L 148.0 46.0 L 156.0 46.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><line x1=\"56\" y1=\"54\" x2=\"156\" y2=\"18\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><rect x=\"160.8\" y=\"27.5\" width=\"26.5\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"174.0\" y=\"39.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">3 m</text><line x1=\"28\" y1=\"114\" x2=\"188\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"56\" y1=\"114\" x2=\"56\" y2=\"54\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"156\" y1=\"114\" x2=\"156\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><path d=\"M 64.0 114.0 L 64.0 106.0 L 56.0 106.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 148.0 114.0 L 148.0 106.0 L 156.0 106.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"20.3\" y=\"75.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"34.0\" y=\"87.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">5 m</text><rect x=\"166.3\" y=\"73.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"180.0\" y=\"85.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 m</text><rect x=\"92.3\" y=\"117.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"106.0\" y=\"129.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">4 m</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 136\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"136\" fill=\"#ffffff\"/><line x1=\"28\" y1=\"114\" x2=\"188\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"56\" y1=\"114\" x2=\"56\" y2=\"54\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"156\" y1=\"114\" x2=\"156\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><path d=\"M 64.0 114.0 L 64.0 106.0 L 56.0 106.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 148.0 114.0 L 148.0 106.0 L 156.0 106.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"20.3\" y=\"75.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"34.0\" y=\"87.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">5 m</text><rect x=\"166.3\" y=\"73.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"180.0\" y=\"85.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 m</text><rect x=\"92.3\" y=\"117.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"106.0\" y=\"129.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">4 m</text></svg>"
+          }
+        },
+        {
+          "id": "nsbhs10-y8-t2-pf-1b",
+          "type": "mc",
+          "stem": "Two vertical poles of heights \\(5\\text{ m}\\) and \\(8\\text{ m}\\) stand \\(4\\text{ m}\\) apart on level ground. What are the distances between the top of each pole and the base of the other, correct to \\(1\\) decimal place?",
+          "options": [
+            "\\(6.4\\text{ m}\\) and \\(9.0\\text{ m}\\)",
+            "\\(6.4\\text{ m}\\) and \\(8.9\\text{ m}\\)",
+            "\\(3.0\\text{ m}\\) and \\(6.9\\text{ m}\\)",
+            "\\(5.0\\text{ m}\\) and \\(8.9\\text{ m}\\)"
+          ],
+          "answer": 1,
+          "hint": "Form two separate right-angled triangles on the ground: one with legs \\(5\\text{ m}\\) and \\(4\\text{ m}\\), and the other with legs \\(8\\text{ m}\\) and \\(4\\text{ m}\\).",
+          "keyPoints": [
+            {
+              "text": "top of each pole and the base of the other",
+              "note": "There are TWO cross-diagonals to calculate: one from the 5 m pole top and one from the 8 m pole top."
+            },
+            {
+              "text": "\\(1\\) decimal place",
+              "note": "Evaluate sqrt(41) and sqrt(80) to 1 decimal place."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "First find the blue dashed distance \\(L\\) from the top of the \\(5\\text{ m}\\) pole to the base of the \\(8\\text{ m}\\) pole (legs \\(5\\text{ m}\\) and \\(4\\text{ m}\\)).",
+              "work": "L^2 = 5^2 + 4^2 = 25 + 16 = 41",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 136\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"136\" fill=\"#ffffff\"/><line x1=\"56\" y1=\"54\" x2=\"156\" y2=\"114\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-dasharray=\"4,3\"/><line x1=\"156\" y1=\"18\" x2=\"56\" y2=\"114\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"4,3\"/><line x1=\"28\" y1=\"114\" x2=\"188\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"56\" y1=\"114\" x2=\"56\" y2=\"54\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"156\" y1=\"114\" x2=\"156\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><path d=\"M 64.0 114.0 L 64.0 106.0 L 56.0 106.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 148.0 114.0 L 148.0 106.0 L 156.0 106.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"20.3\" y=\"75.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"34.0\" y=\"87.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">5 m</text><rect x=\"166.3\" y=\"73.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"180.0\" y=\"85.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 m</text><rect x=\"92.3\" y=\"117.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"106.0\" y=\"129.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">4 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Take the positive square root of \\(41\\) and round to \\(1\\) decimal place.",
+              "work": "L = \\sqrt{41} = 6.4031\\dots \\approx 6.4",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 136\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"136\" fill=\"#ffffff\"/><line x1=\"56\" y1=\"54\" x2=\"156\" y2=\"114\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-dasharray=\"4,3\"/><line x1=\"156\" y1=\"18\" x2=\"56\" y2=\"114\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"4,3\"/><line x1=\"28\" y1=\"114\" x2=\"188\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"56\" y1=\"114\" x2=\"56\" y2=\"54\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"156\" y1=\"114\" x2=\"156\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><path d=\"M 64.0 114.0 L 64.0 106.0 L 56.0 106.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 148.0 114.0 L 148.0 106.0 L 156.0 106.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"20.3\" y=\"75.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"34.0\" y=\"87.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">5 m</text><rect x=\"166.3\" y=\"73.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"180.0\" y=\"85.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 m</text><rect x=\"92.3\" y=\"117.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"106.0\" y=\"129.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">4 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Next find the red dashed distance \\(D\\) from the top of the \\(8\\text{ m}\\) pole to the base of the \\(5\\text{ m}\\) pole (legs \\(8\\text{ m}\\) and \\(4\\text{ m}\\)).",
+              "work": "D^2 = 8^2 + 4^2 = 64 + 16 = 80",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 136\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"136\" fill=\"#ffffff\"/><line x1=\"56\" y1=\"54\" x2=\"156\" y2=\"114\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-dasharray=\"4,3\"/><line x1=\"156\" y1=\"18\" x2=\"56\" y2=\"114\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"4,3\"/><line x1=\"28\" y1=\"114\" x2=\"188\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"56\" y1=\"114\" x2=\"56\" y2=\"54\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"156\" y1=\"114\" x2=\"156\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><path d=\"M 64.0 114.0 L 64.0 106.0 L 56.0 106.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 148.0 114.0 L 148.0 106.0 L 156.0 106.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"20.3\" y=\"75.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"34.0\" y=\"87.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">5 m</text><rect x=\"166.3\" y=\"73.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"180.0\" y=\"85.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 m</text><rect x=\"92.3\" y=\"117.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"106.0\" y=\"129.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">4 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Take the positive square root of \\(80\\) and round to \\(1\\) decimal place. The two distances are \\(6.4\\text{ m}\\) and \\(8.9\\text{ m}\\).",
+              "work": "D = \\sqrt{80} = 8.9442\\dots \\approx 8.9",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 136\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"136\" fill=\"#ffffff\"/><line x1=\"56\" y1=\"54\" x2=\"156\" y2=\"114\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-dasharray=\"4,3\"/><line x1=\"156\" y1=\"18\" x2=\"56\" y2=\"114\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"4,3\"/><line x1=\"28\" y1=\"114\" x2=\"188\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"56\" y1=\"114\" x2=\"56\" y2=\"54\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"156\" y1=\"114\" x2=\"156\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><path d=\"M 64.0 114.0 L 64.0 106.0 L 56.0 106.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 148.0 114.0 L 148.0 106.0 L 156.0 106.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"20.3\" y=\"75.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"34.0\" y=\"87.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">5 m</text><rect x=\"166.3\" y=\"73.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"180.0\" y=\"85.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 m</text><rect x=\"92.3\" y=\"117.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"106.0\" y=\"129.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">4 m</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 136\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"136\" fill=\"#ffffff\"/><line x1=\"28\" y1=\"114\" x2=\"188\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"56\" y1=\"114\" x2=\"56\" y2=\"54\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"156\" y1=\"114\" x2=\"156\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><path d=\"M 64.0 114.0 L 64.0 106.0 L 56.0 106.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 148.0 114.0 L 148.0 106.0 L 156.0 106.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"20.3\" y=\"75.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"34.0\" y=\"87.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">5 m</text><rect x=\"166.3\" y=\"73.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"180.0\" y=\"85.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 m</text><rect x=\"92.3\" y=\"117.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"106.0\" y=\"129.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">4 m</text></svg>"
+          }
+        },
+        {
+          "id": "nsbhs10-y8-t2-pf-2",
+          "type": "mc",
+          "stem": "Find the length \\(y\\) of the space diagonal \\(YB\\) of the rectangular box below, correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(12.81\\)",
+            "\\(11.66\\)",
+            "\\(14.14\\)",
+            "\\(24.00\\)"
+          ],
+          "answer": 2,
+          "hint": "Apply Pythagoras' Theorem twice: first find the square of the base diagonal (\\(10^2 + 8^2 = 164\\)), then combine it with the vertical height \\(6\\) (\\(y^2 = 164 + 6^2\\)).",
+          "keyPoints": [
+            {
+              "text": "space diagonal \\(YB\\)",
+              "note": "In a 3D rectangular prism with edges l, w, h, the space diagonal satisfies y^2 = l^2 + w^2 + h^2."
+            },
+            {
+              "text": "\\(2\\) decimal places",
+              "note": "Evaluate sqrt(200) to 2 decimal places."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "First look at the blue-shaded right-angled triangle on the rectangular base (sides \\(10\\) and \\(8\\)) to find the square of the blue base diagonal \\(d\\).",
+              "work": "d^2 = 10^2 + 8^2 = 100 + 64 = 164",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 148\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"148\" fill=\"#ffffff\"/><polygon points=\"34,118 66,92 148,118\" fill=\"rgba(37,99,235,0.16)\"/><line x1=\"66\" y1=\"92\" x2=\"148\" y2=\"118\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><rect x=\"34\" y=\"52\" width=\"114\" height=\"66\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"34,52 66,26 180,26 180,92 148,118\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"148\" y1=\"52\" x2=\"180\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"66\" y1=\"26\" x2=\"66\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"34\" y1=\"118\" x2=\"66\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"66\" y1=\"92\" x2=\"180\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"66\" y1=\"26\" x2=\"148\" y2=\"118\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><text x=\"62\" y=\"19\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">Y</text><text x=\"146\" y=\"133\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">B</text><rect x=\"80.0\" y=\"123.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"91.0\" y=\"135.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">10</text><rect x=\"167.0\" y=\"103.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"178.0\" y=\"115.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8</text><rect x=\"183.0\" y=\"51.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"194.0\" y=\"63.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6</text><rect x=\"105.0\" y=\"58.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"116.0\" y=\"72.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">y</text></svg>"
+              }
+            },
+            {
+              "explain": "Now look at the green-shaded vertical right-angled triangle whose legs are the base diagonal \\(d\\) and the vertical edge \\(6\\), and whose red hypotenuse is the space diagonal \\(y\\).",
+              "work": "y^2 = d^2 + 6^2 = 164 + 36",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 148\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"148\" fill=\"#ffffff\"/><polygon points=\"66,26 66,92 148,118\" fill=\"rgba(22,163,74,0.16)\"/><line x1=\"66\" y1=\"92\" x2=\"148\" y2=\"118\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><rect x=\"34\" y=\"52\" width=\"114\" height=\"66\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"34,52 66,26 180,26 180,92 148,118\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"148\" y1=\"52\" x2=\"180\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"66\" y1=\"26\" x2=\"66\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"34\" y1=\"118\" x2=\"66\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"66\" y1=\"92\" x2=\"180\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"66\" y1=\"26\" x2=\"148\" y2=\"118\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"62\" y=\"19\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">Y</text><text x=\"146\" y=\"133\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">B</text><rect x=\"80.0\" y=\"123.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"91.0\" y=\"135.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">10</text><rect x=\"167.0\" y=\"103.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"178.0\" y=\"115.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8</text><rect x=\"183.0\" y=\"51.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"194.0\" y=\"63.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6</text><rect x=\"105.0\" y=\"58.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"116.0\" y=\"72.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"font-style:italic;\">y</text></svg>"
+              }
+            },
+            {
+              "explain": "Add \\(164 + 36\\) to find \\(y^2\\).",
+              "work": "y^2 = 200",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 148\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"148\" fill=\"#ffffff\"/><polygon points=\"66,26 66,92 148,118\" fill=\"rgba(22,163,74,0.16)\"/><line x1=\"66\" y1=\"92\" x2=\"148\" y2=\"118\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><rect x=\"34\" y=\"52\" width=\"114\" height=\"66\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"34,52 66,26 180,26 180,92 148,118\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"148\" y1=\"52\" x2=\"180\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"66\" y1=\"26\" x2=\"66\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"34\" y1=\"118\" x2=\"66\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"66\" y1=\"92\" x2=\"180\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"66\" y1=\"26\" x2=\"148\" y2=\"118\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"62\" y=\"19\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">Y</text><text x=\"146\" y=\"133\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">B</text><rect x=\"80.0\" y=\"123.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"91.0\" y=\"135.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">10</text><rect x=\"167.0\" y=\"103.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"178.0\" y=\"115.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8</text><rect x=\"183.0\" y=\"51.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"194.0\" y=\"63.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6</text><rect x=\"105.0\" y=\"58.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"116.0\" y=\"72.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"font-style:italic;\">y</text></svg>"
+              }
+            },
+            {
+              "explain": "Take the positive square root of \\(200\\) and round to \\(2\\) decimal places.",
+              "work": "y = \\sqrt{200} = 14.1421\\dots \\approx 14.14",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 148\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"148\" fill=\"#ffffff\"/><polygon points=\"66,26 66,92 148,118\" fill=\"rgba(22,163,74,0.16)\"/><line x1=\"66\" y1=\"92\" x2=\"148\" y2=\"118\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><rect x=\"34\" y=\"52\" width=\"114\" height=\"66\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"34,52 66,26 180,26 180,92 148,118\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"148\" y1=\"52\" x2=\"180\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"66\" y1=\"26\" x2=\"66\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"34\" y1=\"118\" x2=\"66\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"66\" y1=\"92\" x2=\"180\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"66\" y1=\"26\" x2=\"148\" y2=\"118\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"62\" y=\"19\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">Y</text><text x=\"146\" y=\"133\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">B</text><rect x=\"80.0\" y=\"123.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"91.0\" y=\"135.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">10</text><rect x=\"167.0\" y=\"103.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"178.0\" y=\"115.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8</text><rect x=\"183.0\" y=\"51.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"194.0\" y=\"63.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6</text><rect x=\"105.0\" y=\"58.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"116.0\" y=\"72.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"font-style:italic;\">y</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 148\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"148\" fill=\"#ffffff\"/><rect x=\"34\" y=\"52\" width=\"114\" height=\"66\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"34,52 66,26 180,26 180,92 148,118\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"148\" y1=\"52\" x2=\"180\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"66\" y1=\"26\" x2=\"66\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"34\" y1=\"118\" x2=\"66\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"66\" y1=\"92\" x2=\"180\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"66\" y1=\"26\" x2=\"148\" y2=\"118\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><text x=\"62\" y=\"19\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">Y</text><text x=\"146\" y=\"133\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">B</text><rect x=\"80.0\" y=\"123.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"91.0\" y=\"135.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">10</text><rect x=\"167.0\" y=\"103.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"178.0\" y=\"115.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8</text><rect x=\"183.0\" y=\"51.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"194.0\" y=\"63.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6</text><rect x=\"105.0\" y=\"58.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"116.0\" y=\"72.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">y</text></svg>"
+          }
         }
       ]
     },
@@ -6218,6 +6493,122 @@
           "xp": 1,
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 152\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"230\" height=\"152\" fill=\"#ffffff\"/><polygon points=\"48,18 192,76 128,138 48,76\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"48\" y1=\"76\" x2=\"192\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 48.0 67.0 L 57.0 67.0 L 57.0 76.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 120.9 132.5 L 127.4 126.2 L 134.5 131.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"21.0\" y=\"39.0\" width=\"22.0\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"32.0\" y=\"52.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8</text><rect x=\"115.0\" y=\"27.0\" width=\"22.0\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"126.0\" y=\"40.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">17</text><rect x=\"65.0\" y=\"105.0\" width=\"22.0\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"76.0\" y=\"118.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">12</text><rect x=\"163.0\" y=\"104.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"174.0\" y=\"118.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">x</text></svg>"
+          }
+        },
+        {
+          "id": "nsbhs10-y8-t2-pa-1a",
+          "type": "mc",
+          "stem": "Calculate the value of the pronumeral \\(a\\) in the right-angled triangle below.",
+          "options": [
+            "\\(a = 45\\)",
+            "\\(a = 60\\)",
+            "\\(a = 25\\)",
+            "\\(a = 43\\)"
+          ],
+          "answer": 0,
+          "hint": "Since \\(53\\text{ cm}\\) is opposite the right angle, it is the hypotenuse. Subtract the squares: \\(a^2 = 53^2 - 28^2\\).",
+          "keyPoints": [
+            {
+              "text": "pronumeral \\(a\\)",
+              "note": "a is a shorter side (leg), so subtract 28^2 from 53^2."
+            },
+            {
+              "text": "right-angled triangle",
+              "note": "(28, 45, 53) is an exact Pythagorean triad."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate the right angle. The side opposite it, highlighted in blue, is the hypotenuse \\(53\\text{ cm}\\), and the vertical leg is \\(28\\text{ cm}\\).",
+              "work": "c = 53, \\quad b = 28",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 235 122\" width=\"65%\" height=\"auto\" style=\"max-width:306px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"235\" height=\"122\" fill=\"#ffffff\"/><polygon points=\"56,20 56,94 204,94\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"56\" y1=\"20\" x2=\"204\" y2=\"94\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><path d=\"M 56.0 85.0 L 65.0 85.0 L 65.0 94.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"5.9\" y=\"49.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"26.0\" y=\"61.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">28 cm</text><rect x=\"125.9\" y=\"37.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"146.0\" y=\"49.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">53 cm</text><rect x=\"112.6\" y=\"99.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"130.0\" y=\"112.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">a cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Set up Pythagoras' Theorem for the unknown red leg \\(a\\).",
+              "work": "a^2 + 28^2 = 53^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 235 122\" width=\"65%\" height=\"auto\" style=\"max-width:306px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"235\" height=\"122\" fill=\"#ffffff\"/><polygon points=\"56,20 56,94 204,94\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"56\" y1=\"94\" x2=\"204\" y2=\"94\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><path d=\"M 56.0 85.0 L 65.0 85.0 L 65.0 94.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"5.9\" y=\"49.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"26.0\" y=\"61.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">28 cm</text><rect x=\"125.9\" y=\"37.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"146.0\" y=\"49.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">53 cm</text><rect x=\"112.6\" y=\"99.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"130.0\" y=\"112.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#dc2626\" style=\"font-style:italic;\">a cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Rearrange to isolate \\(a^2\\) and evaluate both squares: \\(53^2 = 2809\\) and \\(28^2 = 784\\).",
+              "work": "a^2 = 53^2 - 28^2 = 2809 - 784 = 2025",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 235 122\" width=\"65%\" height=\"auto\" style=\"max-width:306px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"235\" height=\"122\" fill=\"#ffffff\"/><polygon points=\"56,20 56,94 204,94\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"56\" y1=\"94\" x2=\"204\" y2=\"94\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><path d=\"M 56.0 85.0 L 65.0 85.0 L 65.0 94.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"5.9\" y=\"49.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"26.0\" y=\"61.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">28 cm</text><rect x=\"125.9\" y=\"37.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"146.0\" y=\"49.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">53 cm</text><rect x=\"112.6\" y=\"99.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"130.0\" y=\"112.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#dc2626\" style=\"font-style:italic;\">a cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Take the positive square root of \\(2025\\) to find \\(a\\).",
+              "work": "a = \\sqrt{2025} = 45",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 235 122\" width=\"65%\" height=\"auto\" style=\"max-width:306px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"235\" height=\"122\" fill=\"#ffffff\"/><polygon points=\"56,20 56,94 204,94\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"56\" y1=\"94\" x2=\"204\" y2=\"94\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><path d=\"M 56.0 85.0 L 65.0 85.0 L 65.0 94.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"5.9\" y=\"49.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"26.0\" y=\"61.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">28 cm</text><rect x=\"125.9\" y=\"37.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"146.0\" y=\"49.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">53 cm</text><rect x=\"112.6\" y=\"99.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"130.0\" y=\"112.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#dc2626\" style=\"font-style:italic;\">a cm</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 235 122\" width=\"65%\" height=\"auto\" style=\"max-width:306px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"235\" height=\"122\" fill=\"#ffffff\"/><polygon points=\"56,20 56,94 204,94\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 56.0 85.0 L 65.0 85.0 L 65.0 94.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"5.9\" y=\"49.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"26.0\" y=\"61.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">28 cm</text><rect x=\"125.9\" y=\"37.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"146.0\" y=\"49.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">53 cm</text><rect x=\"112.6\" y=\"99.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"130.0\" y=\"112.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">a cm</text></svg>"
+          }
+        },
+        {
+          "id": "nsbhs10-y8-t2-pa-1b",
+          "type": "mc",
+          "stem": "Calculate the values of the pronumerals \\(x\\) and \\(y\\) in the diagram below.",
+          "options": [
+            "\\(x = 24,\\; y = 42\\)",
+            "\\(x = 24,\\; y = 30\\)",
+            "\\(x = 26,\\; y = 30\\)",
+            "\\(x = 18,\\; y = 25\\)"
+          ],
+          "answer": 1,
+          "hint": "First find \\(x\\) in the left right-angled triangle using \\(x^2 = 25^2 - 7^2\\), then use \\(x\\) as a leg of the right-hand triangle to find the hypotenuse \\(y\\).",
+          "keyPoints": [
+            {
+              "text": "pronumerals \\(x\\) and \\(y\\)",
+              "note": "Solve for the shared vertical leg x first, then find hypotenuse y."
+            },
+            {
+              "text": "in the diagram below",
+              "note": "Recognise the (7, 24, 25) and (18, 24, 30) Pythagorean triads."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Focus on the blue-shaded left right-angled triangle (hypotenuse \\(25\\text{ m}\\), top leg \\(7\\text{ m}\\)). Set up Pythagoras' Theorem to find the shared vertical leg \\(x\\).",
+              "work": "x^2 = 25^2 - 7^2 = 625 - 49 = 576",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 245 118\" width=\"65%\" height=\"auto\" style=\"max-width:319px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"245\" height=\"118\" fill=\"#ffffff\"/><polygon points=\"46,24 104,24 104,92\" fill=\"rgba(37,99,235,0.16)\"/><polygon points=\"46,24 104,24 212,92 104,92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"104\" y1=\"24\" x2=\"104\" y2=\"92\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><path d=\"M 96.0 24.0 L 96.0 32.0 L 104.0 32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 112.0 92.0 L 112.0 84.0 L 104.0 84.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"61.3\" y=\"4.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"75.0\" y=\"16.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">7 m</text><rect x=\"33.1\" y=\"59.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"50.0\" y=\"71.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">25 m</text><rect x=\"103.1\" y=\"49.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"120.0\" y=\"61.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">24 m</text><rect x=\"141.1\" y=\"96.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"158.0\" y=\"108.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">18 m</text><rect x=\"164.3\" y=\"39.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"178.0\" y=\"51.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">y m</text></svg>"
+              }
+            },
+            {
+              "explain": "Take the positive square root of \\(576\\) to find \\(x\\).",
+              "work": "x = \\sqrt{576} = 24",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 245 118\" width=\"65%\" height=\"auto\" style=\"max-width:319px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"245\" height=\"118\" fill=\"#ffffff\"/><polygon points=\"46,24 104,24 104,92\" fill=\"rgba(37,99,235,0.16)\"/><polygon points=\"46,24 104,24 212,92 104,92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"104\" y1=\"24\" x2=\"104\" y2=\"92\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><path d=\"M 96.0 24.0 L 96.0 32.0 L 104.0 32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 112.0 92.0 L 112.0 84.0 L 104.0 84.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"61.3\" y=\"4.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"75.0\" y=\"16.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">7 m</text><rect x=\"33.1\" y=\"59.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"50.0\" y=\"71.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">25 m</text><rect x=\"103.1\" y=\"49.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"120.0\" y=\"61.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">24 m</text><rect x=\"141.1\" y=\"96.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"158.0\" y=\"108.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">18 m</text><rect x=\"164.3\" y=\"39.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"178.0\" y=\"51.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">y m</text></svg>"
+              }
+            },
+            {
+              "explain": "Now focus on the green-shaded right-hand triangle with legs \\(x = 24\\text{ m}\\) and \\(18\\text{ m}\\). Apply Pythagoras' Theorem to find the red hypotenuse \\(y\\).",
+              "work": "y^2 = 24^2 + 18^2 = 576 + 324 = 900",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 245 118\" width=\"65%\" height=\"auto\" style=\"max-width:319px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"245\" height=\"118\" fill=\"#ffffff\"/><polygon points=\"104,24 104,92 212,92\" fill=\"rgba(22,163,74,0.16)\"/><polygon points=\"46,24 104,24 212,92 104,92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"104\" y1=\"24\" x2=\"104\" y2=\"92\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"104\" y1=\"24\" x2=\"212\" y2=\"92\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><path d=\"M 96.0 24.0 L 96.0 32.0 L 104.0 32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 112.0 92.0 L 112.0 84.0 L 104.0 84.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"61.3\" y=\"4.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"75.0\" y=\"16.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">7 m</text><rect x=\"33.1\" y=\"59.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"50.0\" y=\"71.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">25 m</text><rect x=\"103.1\" y=\"49.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"120.0\" y=\"61.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">24 m</text><rect x=\"141.1\" y=\"96.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"158.0\" y=\"108.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">18 m</text><rect x=\"164.3\" y=\"39.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"178.0\" y=\"51.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"font-style:italic;\">y m</text></svg>"
+              }
+            },
+            {
+              "explain": "Take the positive square root of \\(900\\) to obtain \\(y = 30\\).",
+              "work": "y = \\sqrt{900} = 30",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 245 118\" width=\"65%\" height=\"auto\" style=\"max-width:319px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"245\" height=\"118\" fill=\"#ffffff\"/><polygon points=\"104,24 104,92 212,92\" fill=\"rgba(22,163,74,0.16)\"/><polygon points=\"46,24 104,24 212,92 104,92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"104\" y1=\"24\" x2=\"104\" y2=\"92\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"104\" y1=\"24\" x2=\"212\" y2=\"92\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><path d=\"M 96.0 24.0 L 96.0 32.0 L 104.0 32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 112.0 92.0 L 112.0 84.0 L 104.0 84.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"61.3\" y=\"4.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"75.0\" y=\"16.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">7 m</text><rect x=\"33.1\" y=\"59.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"50.0\" y=\"71.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">25 m</text><rect x=\"103.1\" y=\"49.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"120.0\" y=\"61.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">24 m</text><rect x=\"141.1\" y=\"96.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"158.0\" y=\"108.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">18 m</text><rect x=\"164.3\" y=\"39.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"178.0\" y=\"51.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"font-style:italic;\">y m</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 245 118\" width=\"65%\" height=\"auto\" style=\"max-width:319px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"245\" height=\"118\" fill=\"#ffffff\"/><polygon points=\"46,24 104,24 212,92 104,92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"104\" y1=\"24\" x2=\"104\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 96.0 24.0 L 96.0 32.0 L 104.0 32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 112.0 92.0 L 112.0 84.0 L 104.0 84.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"61.3\" y=\"4.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"75.0\" y=\"16.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">7 m</text><rect x=\"33.1\" y=\"59.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"50.0\" y=\"71.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">25 m</text><rect x=\"106.3\" y=\"49.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"120.0\" y=\"61.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">x m</text><rect x=\"141.1\" y=\"96.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"158.0\" y=\"108.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">18 m</text><rect x=\"164.3\" y=\"39.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"178.0\" y=\"51.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">y m</text></svg>"
           }
         }
       ]

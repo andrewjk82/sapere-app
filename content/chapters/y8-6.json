@@ -3105,6 +3105,135 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t2-pb-3a",
+          "type": "mc",
+          "stem": "If \\(d = -2\\), \\(e = -12\\) and \\(f = 9\\), find the value of \\(def\\).",
+          "options": [
+            "\\(-216\\)",
+            "\\(216\\)",
+            "\\(-5\\)",
+            "\\(108\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply \\((-2) \\times (-12) = +24\\) first (negative times negative is positive), then multiply by \\(9\\).",
+          "keyPoints": [
+            {
+              "text": "\\(d = -2\\), \\(e = -12\\) and \\(f = 9\\)",
+              "note": "Two negative factors multiply to give a positive result."
+            },
+            {
+              "text": "\\(def\\)",
+              "note": "def means d * e * f."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(d = -2\\), \\(e = -12\\), and \\(f = 9\\) into the product \\(def\\).",
+              "work": "(-2) \\times (-12) \\times 9"
+            },
+            {
+              "explain": "Multiply the first two negative numbers: \\((-2) \\times (-12) = +24\\).",
+              "work": "24 \\times 9"
+            },
+            {
+              "explain": "Multiply \\(24 \\times 9\\) (for example, \\(24 \\times 10 - 24 = 240 - 24\\)).",
+              "work": "24 \\times 9 = 216"
+            },
+            {
+              "explain": "Confirm the sign is positive and state the final value.",
+              "work": "216"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t2-pb-3b",
+          "type": "mc",
+          "stem": "If \\(d = -2\\), \\(e = -12\\) and \\(f = 9\\), find the value of \\(d^2 - e^2\\).",
+          "options": [
+            "\\(140\\)",
+            "\\(148\\)",
+            "\\(-140\\)",
+            "\\(-148\\)"
+          ],
+          "answer": 2,
+          "hint": "Use brackets when substituting negatives: \\((-2)^2 = +4\\) and \\((-12)^2 = +144\\), then subtract \\(4 - 144\\).",
+          "keyPoints": [
+            {
+              "text": "\\(d^2 - e^2\\)",
+              "note": "Square each negative number inside brackets FIRST, then subtract."
+            },
+            {
+              "text": "\\(d = -2\\), \\(e = -12\\)",
+              "note": "(-2)^2 = 4 and (-12)^2 = 144, so d^2 - e^2 = 4 - 144."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(d = -2\\) and \\(e = -12\\) using brackets around each negative value.",
+              "work": "(-2)^2 - (-12)^2"
+            },
+            {
+              "explain": "Evaluate each square: \\((-2)^2 = 4\\) and \\((-12)^2 = 144\\).",
+              "work": "4 - 144"
+            },
+            {
+              "explain": "Subtract \\(144\\) from \\(4\\).",
+              "work": "4 - 144 = -140"
+            },
+            {
+              "explain": "Double-check using difference of two squares: \\((d - e)(d + e) = (10)(-14) = -140\\).",
+              "work": "-140"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t2-pb-3c",
+          "type": "mc",
+          "stem": "If \\(d = -2\\), \\(e = -12\\) and \\(f = 9\\), find the value of \\(\\dfrac{3(d + e - f)}{2}\\).",
+          "options": [
+            "\\(-7.5\\)",
+            "\\(34.5\\)",
+            "\\(-28.5\\)",
+            "\\(-34.5\\)"
+          ],
+          "answer": 3,
+          "hint": "Evaluate inside the brackets first: \\(-2 + (-12) - 9 = -23\\), then multiply by \\(3\\) and divide by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{3(d + e - f)}{2}\\)",
+              "note": "Follow order of operations: brackets first, then multiply by 3, then divide by 2."
+            },
+            {
+              "text": "\\(d = -2\\), \\(e = -12\\) and \\(f = 9\\)",
+              "note": "-2 + (-12) - 9 = -23."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(d = -2\\), \\(e = -12\\), and \\(f = 9\\) into the expression.",
+              "work": "\\dfrac{3(-2 + (-12) - 9)}{2}"
+            },
+            {
+              "explain": "Evaluate inside the brackets: \\(-2 - 12 = -14\\), then \\(-14 - 9 = -23\\).",
+              "work": "\\dfrac{3(-23)}{2}"
+            },
+            {
+              "explain": "Multiply \\(3 \\times (-23) = -69\\).",
+              "work": "\\dfrac{-69}{2}"
+            },
+            {
+              "explain": "Divide \\(-69\\) by \\(2\\) to express the exact decimal value.",
+              "work": "-34.5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7759,6 +7888,221 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t2-pd-a",
+          "type": "mc",
+          "stem": "Solve the equation \\(-12m = 144\\) for \\(m\\).",
+          "options": [
+            "\\(m = 12\\)",
+            "\\(m = -12\\)",
+            "\\(m = 156\\)",
+            "\\(m = -132\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide both sides by \\(-12\\); a positive number divided by a negative number is negative.",
+          "keyPoints": [
+            {
+              "text": "\\(-12m = 144\\)",
+              "note": "Divide by -12 (do NOT add 12 to both sides!)."
+            },
+            {
+              "text": "for \\(m\\)",
+              "note": "144 / (-12) = -12."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the equation and note that \\(m\\) is multiplied by \\(-12\\).",
+              "work": "-12m = 144"
+            },
+            {
+              "explain": "Divide both sides of the equation by \\(-12\\) to isolate \\(m\\).",
+              "work": "m = \\dfrac{144}{-12}"
+            },
+            {
+              "explain": "Evaluate the quotient: \\(144 \\div 12 = 12\\), and positive divided by negative is negative.",
+              "work": "m = -12"
+            },
+            {
+              "explain": "Check: \\(-12 \\times (-12) = +144\\).",
+              "work": "m = -12"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t2-pd-b",
+          "type": "mc",
+          "stem": "Solve the equation \\(5(p + 4) = 65\\) for \\(p\\).",
+          "options": [
+            "\\(p = 17\\)",
+            "\\(p = 13\\)",
+            "\\(p = 9\\)",
+            "\\(p = 12.2\\)"
+          ],
+          "answer": 2,
+          "hint": "Divide both sides by \\(5\\) first (\\(65 \\div 5 = 13\\)), then subtract \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "\\(5(p + 4) = 65\\)",
+              "note": "65 is divisible by 5, so dividing by 5 first keeps the numbers small."
+            },
+            {
+              "text": "for \\(p\\)",
+              "note": "Check by substituting back into 5(p + 4)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the equation.",
+              "work": "5(p + 4) = 65"
+            },
+            {
+              "explain": "Divide both sides by \\(5\\) to remove the factor outside the bracket.",
+              "work": "p + 4 = \\dfrac{65}{5} = 13"
+            },
+            {
+              "explain": "Subtract \\(4\\) from both sides to isolate \\(p\\).",
+              "work": "p = 13 - 4 = 9"
+            },
+            {
+              "explain": "Check: \\(5(9 + 4) = 5(13) = 65\\).",
+              "work": "p = 9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t2-pd-c",
+          "type": "mc",
+          "stem": "Solve the equation \\(x + 11 = 3x - 2\\) for \\(x\\).",
+          "options": [
+            "\\(x = 4.5\\)",
+            "\\(x = 3.25\\)",
+            "\\(x = 13\\)",
+            "\\(x = 6.5\\)"
+          ],
+          "answer": 3,
+          "hint": "Subtract \\(x\\) from both sides and add \\(2\\) to both sides to get \\(13 = 2x\\), then divide by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(x + 11 = 3x - 2\\)",
+              "note": "Collect x terms on the side with the larger coefficient (3x - x = 2x)."
+            },
+            {
+              "text": "for \\(x\\)",
+              "note": "13 / 2 = 6.5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the equation.",
+              "work": "x + 11 = 3x - 2"
+            },
+            {
+              "explain": "Subtract \\(x\\) from both sides to collect \\(x\\)-terms on the right.",
+              "work": "11 = 3x - x - 2 \\implies 11 = 2x - 2"
+            },
+            {
+              "explain": "Add \\(2\\) to both sides to isolate \\(2x\\).",
+              "work": "11 + 2 = 2x \\implies 13 = 2x"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\) to find \\(x = \\dfrac{13}{2} = 6.5\\).",
+              "work": "x = \\dfrac{13}{2} = 6.5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t2-pd-d",
+          "type": "mc",
+          "stem": "Solve the equation \\(6(2y - 3) = 3(2y + 1)\\) for \\(y\\).",
+          "options": [
+            "\\(y = 3.5\\)",
+            "\\(y = 2.5\\)",
+            "\\(y = -3.5\\)",
+            "\\(y = 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide both sides by \\(3\\) first to get \\(2(2y - 3) = 2y + 1\\) (or expand both sides directly), then collect \\(y\\)-terms.",
+          "keyPoints": [
+            {
+              "text": "\\(6(2y - 3) = 3(2y + 1)\\)",
+              "note": "Both 6 and 3 are multiples of 3, so dividing by 3 simplifies the arithmetic."
+            },
+            {
+              "text": "for \\(y\\)",
+              "note": "7 / 2 = 3.5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide both sides of the equation by \\(3\\) to simplify the brackets.",
+              "work": "2(2y - 3) = 2y + 1"
+            },
+            {
+              "explain": "Expand the bracket on the left-hand side.",
+              "work": "4y - 6 = 2y + 1"
+            },
+            {
+              "explain": "Subtract \\(2y\\) from both sides and add \\(6\\) to both sides.",
+              "work": "4y - 2y = 1 + 6 \\implies 2y = 7"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\) to get \\(y = \\dfrac{7}{2} = 3.5\\).",
+              "work": "y = \\dfrac{7}{2} = 3.5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t2-pd-e",
+          "type": "mc",
+          "stem": "Solve the equation \\(7(x + 2) - (2x - 5) = 10\\) for \\(x\\).",
+          "options": [
+            "\\(x = \\dfrac{1}{5}\\)",
+            "\\(x = -\\dfrac{9}{5}\\)",
+            "\\(x = \\dfrac{9}{5}\\)",
+            "\\(x = -\\dfrac{19}{5}\\)"
+          ],
+          "answer": 1,
+          "hint": "Remember the minus sign in front of \\((2x - 5)\\) changes BOTH signs inside: \\(-(2x - 5) = -2x + 5\\).",
+          "keyPoints": [
+            {
+              "text": "\\(7(x + 2) - (2x - 5) = 10\\)",
+              "note": "-(2x - 5) expands to -2x + 5 (NOT -2x - 5)."
+            },
+            {
+              "text": "for \\(x\\)",
+              "note": "5x + 19 = 10 gives a negative answer: x = -9/5 = -1.8."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand both brackets carefully, distributing \\(-1\\) across \\((2x - 5)\\).",
+              "work": "7x + 14 - 2x + 5 = 10"
+            },
+            {
+              "explain": "Collect like terms on the left-hand side: \\(7x - 2x = 5x\\) and \\(14 + 5 = 19\\).",
+              "work": "5x + 19 = 10"
+            },
+            {
+              "explain": "Subtract \\(19\\) from both sides to isolate \\(5x\\).",
+              "work": "5x = 10 - 19 = -9"
+            },
+            {
+              "explain": "Divide both sides by \\(5\\) to find \\(x = -\\dfrac{9}{5}\\) (also equal to \\(-1.8\\)).",
+              "work": "x = -\\dfrac{9}{5}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -10303,6 +10647,92 @@
             {
               "explain": "Leave \\(-3e\\) separate since \\(de\\) and \\(e\\) are unlike terms.",
               "work": "14de - 3e"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t2-pb-1a",
+          "type": "mc",
+          "stem": "Simplify fully: \\(13y - 3x + 4 + 2x\\).",
+          "options": [
+            "\\(13y - x + 4\\)",
+            "\\(13y - 5x + 4\\)",
+            "\\(12xy + 4\\)",
+            "\\(13y + x + 4\\)"
+          ],
+          "answer": 0,
+          "hint": "Only \\(-3x\\) and \\(+2x\\) are like terms; combine \\(-3x + 2x = -x\\) and keep \\(13y\\) and \\(+4\\) unchanged.",
+          "keyPoints": [
+            {
+              "text": "\\(13y - 3x + 4 + 2x\\)",
+              "note": "Only the x-terms (-3x and +2x) can be combined."
+            },
+            {
+              "text": "Simplify fully",
+              "note": "-3 + 2 = -1, written as -x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the like \\(x\\)-terms together while keeping \\(13y\\) and \\(+4\\) separate.",
+              "work": "13y + (-3x + 2x) + 4"
+            },
+            {
+              "explain": "Combine the coefficients of \\(x\\): \\(-3 + 2 = -1\\).",
+              "work": "-3x + 2x = -1x = -x"
+            },
+            {
+              "explain": "Rewrite the full expression with the simplified \\(x\\)-term.",
+              "work": "13y - x + 4"
+            },
+            {
+              "explain": "Verify no further like terms remain.",
+              "work": "13y - x + 4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t2-pb-1c",
+          "type": "mc",
+          "stem": "Simplify fully: \\(y - 3y^2 + 4y + 7y^2\\).",
+          "options": [
+            "\\(5y + 10y^2\\)",
+            "\\(4y + 4y^2\\)",
+            "\\(5y + 4y^2\\)",
+            "\\(9y^3\\)"
+          ],
+          "answer": 2,
+          "hint": "Group the \\(y\\)-terms (\\(1y + 4y\\)) separately from the \\(y^2\\)-terms (\\(-3y^2 + 7y^2\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(y - 3y^2 + 4y + 7y^2\\)",
+              "note": "y and y^2 are unlike terms because their powers differ."
+            },
+            {
+              "text": "Simplify fully",
+              "note": "Remember bare y = 1y, so y + 4y = 5y."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the \\(y\\)-terms and the \\(y^2\\)-terms separately.",
+              "work": "(y + 4y) + (-3y^2 + 7y^2)"
+            },
+            {
+              "explain": "Combine the \\(y\\)-terms: \\(1y + 4y = 5y\\).",
+              "work": "1y + 4y = 5y"
+            },
+            {
+              "explain": "Combine the \\(y^2\\)-terms: \\(-3 + 7 = 4\\).",
+              "work": "-3y^2 + 7y^2 = 4y^2"
+            },
+            {
+              "explain": "Write the simplified expression combining both unlike terms.",
+              "work": "5y + 4y^2"
             }
           ],
           "timeLimit": 60,
@@ -16812,6 +17242,92 @@
             {
               "explain": "Combine all simplified factors.",
               "work": "9f^3 g^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t2-pb-1d",
+          "type": "mc",
+          "stem": "Simplify fully: \\(\\dfrac{mn}{3} \\div \\dfrac{mp}{6}\\).",
+          "options": [
+            "\\(\\dfrac{n}{2p}\\)",
+            "\\(\\dfrac{2mn}{p}\\)",
+            "\\(\\dfrac{m^2 np}{18}\\)",
+            "\\(\\dfrac{2n}{p}\\)"
+          ],
+          "answer": 3,
+          "hint": "Change division to multiplication by the reciprocal (\\(\\dfrac{mn}{3} \\times \\dfrac{6}{mp}\\)), then cancel common factors \\(m\\) and \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{mn}{3} \\div \\dfrac{mp}{6}\\)",
+              "note": "Keep the first fraction, change divide to multiply, and flip the second fraction."
+            },
+            {
+              "text": "Simplify fully",
+              "note": "Cancel both the pronumeral m and the numerical factor 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite division by a fraction as multiplication by its reciprocal.",
+              "work": "\\dfrac{mn}{3} \\times \\dfrac{6}{mp}"
+            },
+            {
+              "explain": "Multiply numerators and denominators into a single fraction.",
+              "work": "\\dfrac{6mn}{3mp}"
+            },
+            {
+              "explain": "Cancel the common factor \\(m\\) from numerator and denominator, and divide \\(6 \\div 3 = 2\\).",
+              "work": "\\dfrac{6}{3} \\times \\dfrac{m}{m} \\times \\dfrac{n}{p} = 2 \\times 1 \\times \\dfrac{n}{p}"
+            },
+            {
+              "explain": "Write the final simplified fraction.",
+              "work": "\\dfrac{2n}{p}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t2-pb-1f",
+          "type": "mc",
+          "stem": "Simplify fully: \\(\\dfrac{48p - 8p}{5p + 3p}\\).",
+          "options": [
+            "\\(5p\\)",
+            "\\(5\\)",
+            "\\(4\\)",
+            "\\(32p\\)"
+          ],
+          "answer": 1,
+          "hint": "Combine like terms in the numerator (\\(48p - 8p = 40p\\)) and denominator (\\(5p + 3p = 8p\\)) first, then cancel \\(p\\) and divide \\(40 \\div 8\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{48p - 8p}{5p + 3p}\\)",
+              "note": "Simplify numerator and denominator separately before cancelling."
+            },
+            {
+              "text": "Simplify fully",
+              "note": "p / p = 1, so the final answer is a pure number (5)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify the numerator by subtracting like terms: \\(48p - 8p = 40p\\).",
+              "work": "48p - 8p = 40p"
+            },
+            {
+              "explain": "Simplify the denominator by adding like terms: \\(5p + 3p = 8p\\).",
+              "work": "5p + 3p = 8p"
+            },
+            {
+              "explain": "Write the simplified fraction and cancel the common factor \\(p\\) (for \\(p \\neq 0\\)).",
+              "work": "\\dfrac{40p}{8p} = \\dfrac{40}{8}"
+            },
+            {
+              "explain": "Divide \\(40\\) by \\(8\\) to get \\(5\\).",
+              "work": "\\dfrac{40}{8} = 5"
             }
           ],
           "timeLimit": 60,

@@ -6071,6 +6071,135 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t2-pb-2a",
+          "type": "mc",
+          "stem": "Expand and simplify \\(4p(p + 2q)\\).",
+          "options": [
+            "\\(4p^2 + 2q\\)",
+            "\\(4p + 8pq\\)",
+            "\\(4p^2 + 8pq\\)",
+            "\\(4p^2 + 6pq\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply \\(4p\\) by BOTH \\(p\\) and \\(2q\\) inside the bracket.",
+          "keyPoints": [
+            {
+              "text": "\\(4p(p + 2q)\\)",
+              "note": "Distribute 4p across both terms inside the brackets."
+            },
+            {
+              "text": "Expand and simplify",
+              "note": "4p * p = 4p^2 and 4p * 2q = 8pq."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the distributive law to multiply \\(4p\\) by each term inside the brackets.",
+              "work": "4p \\times p + 4p \\times 2q"
+            },
+            {
+              "explain": "Simplify the first product: \\(4p \\times p = 4p^2\\).",
+              "work": "4p^2"
+            },
+            {
+              "explain": "Simplify the second product: \\(4 \\times 2 = 8\\), giving \\(8pq\\).",
+              "work": "8pq"
+            },
+            {
+              "explain": "Combine both unlike terms for the final answer.",
+              "work": "4p^2 + 8pq"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t2-pb-2b",
+          "type": "mc",
+          "stem": "Expand and simplify \\(-m(2n - 10)\\).",
+          "options": [
+            "\\(-2mn - 10m\\)",
+            "\\(-2mn - 10\\)",
+            "\\(2mn + 10m\\)",
+            "\\(-2mn + 10m\\)"
+          ],
+          "answer": 3,
+          "hint": "Watch the double negative: \\(-m \\times (-10) = +10m\\).",
+          "keyPoints": [
+            {
+              "text": "\\(-m(2n - 10)\\)",
+              "note": "Multiplying a negative term by a negative term gives a positive term."
+            },
+            {
+              "text": "Expand and simplify",
+              "note": "-m * 2n = -2mn and -m * (-10) = +10m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(-m\\) to both terms inside the brackets.",
+              "work": "(-m)(2n) + (-m)(-10)"
+            },
+            {
+              "explain": "Evaluate the first product: a negative times a positive is negative.",
+              "work": "(-m)(2n) = -2mn"
+            },
+            {
+              "explain": "Evaluate the second product: a negative times a negative is positive.",
+              "work": "(-m)(-10) = +10m"
+            },
+            {
+              "explain": "Combine both terms for the final expanded expression.",
+              "work": "-2mn + 10m"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t2-pb-2c",
+          "type": "mc",
+          "stem": "Expand and simplify \\(x(x + 4) - 5(x - 5) - 15\\).",
+          "options": [
+            "\\(x^2 - x + 10\\)",
+            "\\(x^2 - x - 40\\)",
+            "\\(x^2 + 9x + 10\\)",
+            "\\(x^2 - x + 40\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand both brackets carefully — remember \\(-5 \\times (-5) = +25\\) — then collect the \\(x\\)-terms and constants.",
+          "keyPoints": [
+            {
+              "text": "\\(x(x + 4) - 5(x - 5) - 15\\)",
+              "note": "Be careful: -5(x - 5) = -5x + 25, NOT -5x - 25."
+            },
+            {
+              "text": "Expand and simplify",
+              "note": "Combine 4x - 5x = -x and 25 - 15 = +10."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the first bracket: \\(x(x + 4) = x^2 + 4x\\).",
+              "work": "x(x + 4) = x^2 + 4x"
+            },
+            {
+              "explain": "Expand the second bracket carefully with the negative sign: \\(-5(x - 5) = -5x + 25\\).",
+              "work": "-5(x - 5) = -5x + 25"
+            },
+            {
+              "explain": "Write all terms together and group like terms.",
+              "work": "x^2 + (4x - 5x) + (25 - 15)"
+            },
+            {
+              "explain": "Simplify each group: \\(4x - 5x = -x\\) and \\(25 - 15 = 10\\).",
+              "work": "x^2 - x + 10"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

@@ -7027,6 +7027,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t2-pb-1b",
+          "type": "mc",
+          "stem": "Simplify fully: \\(4x^2 \\times 3x^0\\).",
+          "options": [
+            "\\(0\\)",
+            "\\(12x^2\\)",
+            "\\(12\\)",
+            "\\(7x^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply \\(4 \\times 3 = 12\\) and add the indices \\(2 + 0 = 2\\) (remember \\(x^0 = 1\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(4x^2 \\times 3x^0\\)",
+              "note": "Remember x^0 = 1 (not 0), so 3x^0 = 3."
+            },
+            {
+              "text": "Simplify fully",
+              "note": "Multiply the coefficients and add the exponents of x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the zero index law \\(x^0 = 1\\) to \\(3x^0\\).",
+              "work": "3x^0 = 3 \\times 1 = 3"
+            },
+            {
+              "explain": "Rewrite the product as \\(4x^2 \\times 3\\).",
+              "work": "4x^2 \\times 3"
+            },
+            {
+              "explain": "Multiply the numerical coefficients: \\(4 \\times 3 = 12\\).",
+              "work": "12x^2"
+            },
+            {
+              "explain": "Check via index addition: \\(x^2 \\times x^0 = x^{2+0} = x^2\\), confirming \\(12x^2\\).",
+              "work": "12x^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t2-pb-1e",
+          "type": "mc",
+          "stem": "Simplify fully: \\((n^3)^4 \\div (n^2)^5\\).",
+          "options": [
+            "\\(n^2\\)",
+            "\\(n^{22}\\)",
+            "\\(n^0\\)",
+            "\\(n\\)"
+          ],
+          "answer": 0,
+          "hint": "First multiply indices inside each power-of-a-power (\\(n^{12} \\div n^{10}\\)), then subtract the exponents.",
+          "keyPoints": [
+            {
+              "text": "\\((n^3)^4 \\div (n^2)^5\\)",
+              "note": "Use (n^a)^b = n^{ab} first, then n^p / n^q = n^{p-q}."
+            },
+            {
+              "text": "Simplify fully",
+              "note": "3 * 4 = 12 and 2 * 5 = 10, then 12 - 10 = 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the power-of-a-power law to the first term: \\((n^3)^4 = n^{3 \\times 4} = n^{12}\\).",
+              "work": "(n^3)^4 = n^{12}"
+            },
+            {
+              "explain": "Apply the power-of-a-power law to the second term: \\((n^2)^5 = n^{2 \\times 5} = n^{10}\\).",
+              "work": "(n^2)^5 = n^{10}"
+            },
+            {
+              "explain": "Divide \\(n^{12}\\) by \\(n^{10}\\) by subtracting the exponents.",
+              "work": "n^{12} \\div n^{10} = n^{12 - 10}"
+            },
+            {
+              "explain": "Compute \\(12 - 10 = 2\\).",
+              "work": "n^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
