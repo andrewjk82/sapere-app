@@ -83,6 +83,7 @@ import HscPastPaperPanel from "./studentDetail/HscPastPaperPanel";
 import ScholarshipPanel from "./studentDetail/ScholarshipPanel";
 import SpecialProgressPanel from "./studentDetail/SpecialProgressPanel";
 import MistakeReview from "./studentDetail/MistakeReview";
+import PaperHomeworkPanel from "./studentDetail/PaperHomeworkPanel";
 import EditStudentModal from "./studentDetail/EditStudentModal";
 import ScheduleModal from "./studentDetail/ScheduleModal";
 import StudentHeaderCard from "./studentDetail/StudentHeaderCard";
@@ -2035,7 +2036,12 @@ const StudentDetail = ({ studentId, onBack }) => {
           </div>
         );
       case "special":
-        return <SpecialProgressPanel student={student} />;
+        return (
+          <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
+            <PaperHomeworkPanel student={student} />
+            <SpecialProgressPanel student={student} />
+          </div>
+        );
       case "homework":
         return (
           <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>

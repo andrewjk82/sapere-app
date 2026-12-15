@@ -61,7 +61,7 @@ export default function SpecialWeeklyPanel({ student, limit = 8 }) {
                   {Object.entries(w.exams).map(([examId, e]) => {
                     const ep = pct(e.marks, e.total);
                     const weak = Object.entries(e.types).filter(([, v]) => v[1] >= 4).map(([k, v]) => ({ name: k, p: pct(v[0], v[1]), m: v[0], t: v[1] })).sort((a, b) => a.p - b.p).slice(0, 3);
-                    const kinds = [e.kinds.mock && `${e.kinds.mock} mock`, e.kinds.daily && `${e.kinds.daily} daily`, e.kinds.topic && `${e.kinds.topic} topic`].filter(Boolean).join(' · ');
+                    const kinds = [e.kinds.mock && `${e.kinds.mock} mock`, e.kinds.daily && `${e.kinds.daily} daily`, e.kinds.topic && `${e.kinds.topic} topic`, e.kinds.homework && `${e.kinds.homework} paper homework`].filter(Boolean).join(' · ');
                     return (
                       <div key={examId} style={{ padding: '10px 12px', marginBottom: 8, background: '#fff', border: `1px solid ${C.line}`, borderRadius: 10 }}>
                         <div style={{ display: 'flex', alignItems: 'baseline', gap: 8, flexWrap: 'wrap' }}>

@@ -3,7 +3,7 @@
 const { chromium } = require('playwright');
 (async () => {
   const [dir, ...jobs] = process.argv.slice(2);
-  const b = await chromium.launch();
+  const b = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : {});
   let failed = false;
   for (const job of jobs) {
     const [f, label] = job.split('|');
