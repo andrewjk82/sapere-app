@@ -5143,6 +5143,135 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q2-b",
+          "type": "mc",
+          "stem": "A \\(375\\text{ mL}\\) can of Coca-Cola contains \\(33\\text{ g}\\) of sugar. Assuming \\(1\\text{ mL}\\) weighs \\(1\\text{ g}\\), what percentage of the drink is sugar?",
+          "options": [
+            "\\(8.8\\%\\)",
+            "\\(11.4\\%\\)",
+            "\\(8.0\\%\\)",
+            "\\(0.88\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Express \\(33\\text{ g}\\) out of \\(375\\text{ g}\\) as a percentage: \\(\\dfrac{33}{375} \\times 100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "\\(375\\text{ mL}\\)",
+              "note": "Since 1 mL = 1 g, the total drink weighs 375 g."
+            },
+            {
+              "text": "percentage of the drink is sugar",
+              "note": "Compute (33 / 375) * 100%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the total drink volume to grams using \\(1\\text{ mL} = 1\\text{ g}\\): \\(375\\text{ mL} = 375\\text{ g}\\).",
+              "work": "\\text{Total mass} = 375\\text{ g}"
+            },
+            {
+              "explain": "Write sugar as a fraction of the total mass and multiply by \\(100\\%\\).",
+              "work": "\\dfrac{33}{375} \\times 100\\%"
+            },
+            {
+              "explain": "Simplify \\(\\dfrac{33}{375} = \\dfrac{11}{125} = 0.088\\).",
+              "work": "0.088 \\times 100\\%"
+            },
+            {
+              "explain": "Multiply by \\(100\\) to obtain \\(8.8\\%\\).",
+              "work": "8.8\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q2-c",
+          "type": "mc",
+          "stem": "It is known that watermelons are \\(92\\%\\) water. A particular watermelon weighs \\(3{,}600\\text{ g}\\). How much does the actual water in this watermelon weigh?",
+          "options": [
+            "\\(288\\text{ g}\\)",
+            "\\(3{,}312\\text{ g}\\)",
+            "\\(3{,}320\\text{ g}\\)",
+            "\\(3{,}913\\text{ g}\\)"
+          ],
+          "answer": 1,
+          "hint": "Find \\(92\\%\\) of \\(3{,}600\\text{ g}\\) by multiplying \\(0.92 \\times 3600\\).",
+          "keyPoints": [
+            {
+              "text": "\\(92\\%\\) water",
+              "note": "Convert 92% to 0.92."
+            },
+            {
+              "text": "\\(3{,}600\\text{ g}\\)",
+              "note": "Multiply 0.92 * 3600."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(92\\%\\) to a decimal: \\(0.92\\).",
+              "work": "92\\% = 0.92"
+            },
+            {
+              "explain": "Multiply \\(0.92\\) by the total mass \\(3{,}600\\text{ g}\\).",
+              "work": "0.92 \\times 3600 = 92 \\times 36"
+            },
+            {
+              "explain": "Evaluate \\(92 \\times 36 = (100 - 8) \\times 36 = 3600 - 288 = 3312\\).",
+              "work": "3600 - 288 = 3312"
+            },
+            {
+              "explain": "State the mass of water: \\(3{,}312\\text{ g}\\).",
+              "work": "3312\\text{ g}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q4-cii",
+          "type": "mc",
+          "stem": "If the steepness (gradient) of a road is \\(5.25\\%\\), how many metres would the road rise over a horizontal length of \\(800\\text{ m}\\)?",
+          "options": [
+            "\\(4.2\\text{ m}\\)",
+            "\\(42\\text{ m}\\)",
+            "\\(420\\text{ m}\\)",
+            "\\(152.4\\text{ m}\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply the horizontal length (\\(800\\text{ m}\\)) by \\(5.25\\% = 0.0525\\) (or write \\(5.25\\% = \\dfrac{21}{400}\\) and scale to \\(800\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(5.25\\%\\)",
+              "note": "5.25% = 0.0525 = 21/400."
+            },
+            {
+              "text": "horizontal length of \\(800\\text{ m}\\)",
+              "note": "Rise = 5.25% of 800 m = 0.0525 * 800 = 42 m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the percentage steepness \\(5.25\\%\\) into a decimal (or fraction \\(\\dfrac{21}{400}\\)).",
+              "work": "5.25\\% = \\dfrac{5.25}{100} = 0.0525"
+            },
+            {
+              "explain": "Use \\(\\text{rise} = \\text{gradient} \\times \\text{run}\\) with horizontal length \\(800\\text{ m}\\).",
+              "work": "\\text{Rise} = 0.0525 \\times 800"
+            },
+            {
+              "explain": "Compute \\(0.0525 \\times 800 = 5.25 \\times 8 = 42\\).",
+              "work": "42"
+            },
+            {
+              "explain": "State the vertical rise: \\(42\\text{ m}\\).",
+              "work": "42\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7106,6 +7235,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q2-a",
+          "type": "mc",
+          "stem": "Express \\(16\\dfrac{2}{3}\\%\\) as a fraction in simplest form.",
+          "options": [
+            "\\(\\dfrac{1}{3}\\)",
+            "\\(\\dfrac{5}{30}\\)",
+            "\\(\\dfrac{1}{8}\\)",
+            "\\(\\dfrac{1}{6}\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert \\(16\\dfrac{2}{3}\\) to the improper fraction \\(\\dfrac{50}{3}\\), then divide by \\(100\\) (multiply by \\(\\dfrac{1}{100}\\)) and simplify.",
+          "keyPoints": [
+            {
+              "text": "\\(16\\dfrac{2}{3}\\%\\)",
+              "note": "Write 16 2/3 as 50/3 first, then divide by 100."
+            },
+            {
+              "text": "simplest form",
+              "note": "50 / 300 simplifies to 1/6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the mixed number \\(16\\dfrac{2}{3}\\) into an improper fraction.",
+              "work": "16\\dfrac{2}{3} = \\dfrac{16 \\times 3 + 2}{3} = \\dfrac{50}{3}"
+            },
+            {
+              "explain": "Divide by \\(100\\) (multiply by \\(\\dfrac{1}{100}\\)) to convert from percentage to fraction.",
+              "work": "\\dfrac{50}{3} \\times \\dfrac{1}{100} = \\dfrac{50}{300}"
+            },
+            {
+              "explain": "Divide numerator and denominator by \\(50\\) to simplify.",
+              "work": "\\dfrac{50 \\div 50}{300 \\div 50} = \\dfrac{1}{6}"
+            },
+            {
+              "explain": "Confirm \\(\\dfrac{1}{6}\\) is in simplest form.",
+              "work": "\\dfrac{1}{6}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7309,6 +7481,92 @@
             {
               "explain": "Add both commission amounts together: \\(\\$12{,}500 + \\$9{,}000 = \\$21{,}500\\).",
               "work": "12500 + 9000 = 21500"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q2-e",
+          "type": "mc",
+          "stem": "Find the commission paid to a real estate agent if they are paid \\(3.3\\%\\) of the sale price of a \\(\\$600{,}000\\) home.",
+          "options": [
+            "\\(\\$1{,}980\\)",
+            "\\(\\$198{,}000\\)",
+            "\\(\\$18{,}000\\)",
+            "\\(\\$19{,}800\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert \\(3.3\\%\\) to \\(0.033\\) and multiply \\(0.033 \\times 600{,}000\\).",
+          "keyPoints": [
+            {
+              "text": "\\(3.3\\%\\)",
+              "note": "3.3% = 3.3 / 100 = 0.033."
+            },
+            {
+              "text": "\\(\\$600{,}000\\)",
+              "note": "1% of 600,000 is 6,000, so 3.3% is 3.3 * 6,000 = 19,800."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(3.3\\%\\) to a decimal.",
+              "work": "3.3\\% = 0.033"
+            },
+            {
+              "explain": "Multiply \\(0.033\\) by the sale price \\(600{,}000\\).",
+              "work": "0.033 \\times 600000 = 33 \\times 600"
+            },
+            {
+              "explain": "Compute \\(33 \\times 600 = 19{,}800\\).",
+              "work": "19800"
+            },
+            {
+              "explain": "State the commission earned: \\(\\$19{,}800\\).",
+              "work": "19800"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q2-g",
+          "type": "mc",
+          "stem": "Calculate \\(23\\%\\) of \\(77\\%\\) of \\(\\$45\\), correct to the nearest cent.",
+          "options": [
+            "\\(\\$7.96\\)",
+            "\\(\\$7.97\\)",
+            "\\(\\$45.00\\)",
+            "\\(\\$10.35\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert both percentages to decimals and multiply straight across: \\(0.23 \\times 0.77 \\times 45\\).",
+          "keyPoints": [
+            {
+              "text": "\\(23\\%\\) of \\(77\\%\\) of \\(\\$45\\)",
+              "note": "In mathematics, \"of\" means multiply: 0.23 * 0.77 * 45."
+            },
+            {
+              "text": "nearest cent",
+              "note": "7.9695 rounds UP to 7.97."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert both percentages to decimals: \\(23\\% = 0.23\\) and \\(77\\% = 0.77\\).",
+              "work": "0.23 \\times 0.77 \\times 45"
+            },
+            {
+              "explain": "Multiply \\(0.23 \\times 0.77 = 0.1771\\).",
+              "work": "0.1771 \\times 45"
+            },
+            {
+              "explain": "Multiply \\(0.1771 \\times 45 = 7.9695\\).",
+              "work": "7.9695"
+            },
+            {
+              "explain": "Round to the nearest cent (\\(2\\) decimal places): \\(\\$7.97\\).",
+              "work": "7.97"
             }
           ],
           "timeLimit": 60,
@@ -8116,6 +8374,49 @@
             {
               "explain": "State the total simple interest earned: \\(\\$228.15\\).",
               "work": "228.15"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q1-d",
+          "type": "mc",
+          "stem": "Find the simple interest earned if \\(\\$7{,}000\\) is invested at \\(5.75\\%\\) per annum for four years.",
+          "options": [
+            "\\(\\$1{,}610\\)",
+            "\\(\\$402.50\\)",
+            "\\(\\$8{,}610\\)",
+            "\\(\\$1{,}540\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the simple interest formula \\(I = Prn\\) with \\(P = 7000\\), \\(r = 0.0575\\), and \\(n = 4\\).",
+          "keyPoints": [
+            {
+              "text": "simple interest earned",
+              "note": "Find ONLY the interest I = Prn, not the total amount P + I."
+            },
+            {
+              "text": "\\(5.75\\%\\) per annum",
+              "note": "Convert 5.75% to decimal 0.0575."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the simple interest formula \\(I = Prn\\) and list the values.",
+              "work": "P = 7000, \\quad r = 0.0575, \\quad n = 4"
+            },
+            {
+              "explain": "Substitute the values into \\(I = Prn\\).",
+              "work": "I = 7000 \\times 0.0575 \\times 4"
+            },
+            {
+              "explain": "Compute \\(7000 \\times 0.0575 = 402.50\\) (one year's interest), then multiply by \\(4\\).",
+              "work": "I = 402.50 \\times 4 = 1610"
+            },
+            {
+              "explain": "State the simple interest earned: \\(\\$1{,}610\\).",
+              "work": "1610"
             }
           ],
           "timeLimit": 60,
@@ -9156,6 +9457,49 @@
             {
               "explain": "Check with a \\(\\$100\\) board: \\(\\$100 \\to \\$75 \\to \\$67.50\\), which is \\(\\$32.50\\) (\\(32.5\\%\\)) off.",
               "work": "32.5\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q2-d",
+          "type": "mc",
+          "stem": "Calculate the sale price if a discount of \\(15\\%\\) is applied to a purchase of \\(\\$27\\).",
+          "options": [
+            "\\(\\$4.05\\)",
+            "\\(\\$31.05\\)",
+            "\\(\\$22.95\\)",
+            "\\(\\$23.05\\)"
+          ],
+          "answer": 2,
+          "hint": "A \\(15\\%\\) discount means you pay \\(100\\% - 15\\% = 85\\%\\) of \\(\\$27\\): compute \\(0.85 \\times 27\\).",
+          "keyPoints": [
+            {
+              "text": "discount of \\(15\\%\\)",
+              "note": "Sale price = 85% of original price (subtracting 15%, NOT adding 15%)."
+            },
+            {
+              "text": "\\(\\$27\\)",
+              "note": "27 * 0.85 = 22.95."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the percentage paid after a \\(15\\%\\) discount: \\(100\\% - 15\\% = 85\\% = 0.85\\).",
+              "work": "1 - 0.15 = 0.85"
+            },
+            {
+              "explain": "Multiply the original price \\(\\$27\\) by \\(0.85\\).",
+              "work": "27 \\times 0.85 = 22.95"
+            },
+            {
+              "explain": "Double-check by finding \\(15\\%\\) of \\(27\\) (\\(0.15 \\times 27 = 4.05\\)) and subtracting: \\(27 - 4.05 = 22.95\\).",
+              "work": "27 - 4.05 = 22.95"
+            },
+            {
+              "explain": "State the sale price: \\(\\$22.95\\).",
+              "work": "22.95"
             }
           ],
           "timeLimit": 60,
@@ -10947,6 +11291,92 @@
             {
               "explain": "State the final mass: \\(92.4\\text{ kg}\\).",
               "work": "92.4\\text{ kg}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q2-f",
+          "type": "mc",
+          "stem": "Calculate the percentage profit that Apple makes on an iPhone 5 if the cost of materials and manufacturing is \\(\\$207\\) and the phone retails for \\(\\$649\\). Give your answer correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(213.53\\%\\)",
+            "\\(68.10\\%\\)",
+            "\\(313.53\\%\\)",
+            "\\(31.90\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "First find the dollar profit (\\(649 - 207 = 442\\)), then divide by the COST price (\\(207\\), NOT \\(649\\)!) and multiply by \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "percentage profit",
+              "note": "Percentage profit = (profit / cost price) * 100%."
+            },
+            {
+              "text": "\\(\\$207\\)",
+              "note": "Always divide by the cost price (207), NOT the retail price (649)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the profit in dollars by subtracting the cost price from the retail price.",
+              "work": "\\text{Profit} = 649 - 207 = 442"
+            },
+            {
+              "explain": "Divide the profit (\\(442\\)) by the cost price (\\(207\\)) and multiply by \\(100\\%\\).",
+              "work": "\\dfrac{442}{207} \\times 100\\%"
+            },
+            {
+              "explain": "Evaluate the quotient: \\(\\dfrac{442}{207} \\approx 2.135266\\), so \\(\\times 100\\% = 213.5266\\%\\).",
+              "work": "213.5266\\dots\\%"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places to obtain \\(213.53\\%\\).",
+              "work": "213.53\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q4-bi",
+          "type": "mc",
+          "stem": "Assume that inflation in Australia is a constant \\(2.5\\%\\) per annum, and the \\(2013\\) cost of a Big Mac is \\(\\$4.95\\). How much would the Big Mac cost in \\(2014\\) (correct to the nearest cent)?",
+          "options": [
+            "\\(\\$5.08\\)",
+            "\\(\\$5.07\\)",
+            "\\(\\$5.20\\)",
+            "\\(\\$4.83\\)"
+          ],
+          "answer": 1,
+          "hint": "Increase \\(\\$4.95\\) by \\(2.5\\%\\) by multiplying by \\(1.025\\).",
+          "keyPoints": [
+            {
+              "text": "\\(2.5\\%\\) per annum",
+              "note": "A 2.5% increase multiplies the price by 1 + 0.025 = 1.025."
+            },
+            {
+              "text": "nearest cent",
+              "note": "5.07375 rounds to 5.07."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the annual growth multiplier for \\(2.5\\%\\) inflation: \\(1 + 0.025 = 1.025\\).",
+              "work": "1 + 0.025 = 1.025"
+            },
+            {
+              "explain": "Multiply the \\(2013\\) price (\\(\\$4.95\\)) by \\(1.025\\) for \\(1\\) year of inflation.",
+              "work": "4.95 \\times 1.025 = 5.07375"
+            },
+            {
+              "explain": "Round \\(5.07375\\) to the nearest cent (\\(2\\) decimal places).",
+              "work": "5.07"
+            },
+            {
+              "explain": "State the \\(2014\\) price: \\(\\$5.07\\).",
+              "work": "5.07"
             }
           ],
           "timeLimit": 60,
@@ -13330,6 +13760,92 @@
             {
               "explain": "Round to the nearest cent: \\(\\$6{,}083.26\\).",
               "work": "6083.26"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q4-bii",
+          "type": "mc",
+          "stem": "Assume that inflation in Australia is a constant \\(2.5\\%\\) per annum, and the \\(2013\\) cost of a Big Mac is \\(\\$4.95\\). How much would the Big Mac cost in \\(2018\\) (correct to the nearest cent)?",
+          "options": [
+            "\\(\\$5.57\\)",
+            "\\(\\$5.46\\)",
+            "\\(\\$5.60\\)",
+            "\\(\\$5.74\\)"
+          ],
+          "answer": 2,
+          "hint": "From \\(2013\\) to \\(2018\\) is \\(5\\) years of compound inflation: compute \\(4.95 \\times (1.025)^5\\).",
+          "keyPoints": [
+            {
+              "text": "\\(2018\\)",
+              "note": "2018 - 2013 = 5 years of compound 2.5% inflation."
+            },
+            {
+              "text": "\\(\\$4.95\\)",
+              "note": "Use A = 4.95 * (1.025)^5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the number of years from \\(2013\\) to \\(2018\\): \\(2018 - 2013 = 5\\) years.",
+              "work": "n = 2018 - 2013 = 5"
+            },
+            {
+              "explain": "Apply the compound growth formula \\(A = P(1 + r)^n\\) with \\(P = 4.95\\), \\(r = 0.025\\), \\(n = 5\\).",
+              "work": "A = 4.95(1.025)^5"
+            },
+            {
+              "explain": "Evaluate \\((1.025)^5 \\approx 1.131408\\) and multiply by \\(4.95\\).",
+              "work": "A \\approx 4.95 \\times 1.131408 = 5.60047"
+            },
+            {
+              "explain": "Round to the nearest cent: \\(\\$5.60\\).",
+              "work": "5.60"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q4-biii",
+          "type": "mc",
+          "stem": "Assume that inflation is a constant \\(2.5\\%\\) per annum and a Big Mac currently costs \\(\\$4.95\\). In how many years (to the nearest year) will a Big Mac cost \\(\\$10.00\\) due to inflation?",
+          "options": [
+            "\\(20\\) years",
+            "\\(25\\) years",
+            "\\(35\\) years",
+            "\\(28\\) years"
+          ],
+          "answer": 3,
+          "hint": "Test values of \\(n\\) in \\(4.95 \\times (1.025)^n \\approx 10.00\\) (trial and error on a calculator). Check \\(n = 28\\) and \\(n = 29\\)!",
+          "keyPoints": [
+            {
+              "text": "cost \\(\\$10.00\\)",
+              "note": "Solve 4.95 * (1.025)^n = 10 by trial and error."
+            },
+            {
+              "text": "nearest year",
+              "note": "At n = 28, price is 9.88 (0.12 below 10); at n = 29, price is 10.13 (0.13 above 10), so 28 is nearest."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the compound inflation equation for the price reaching \\(\\$10.00\\).",
+              "work": "4.95(1.025)^n = 10"
+            },
+            {
+              "explain": "Test \\(n = 25\\): \\(4.95(1.025)^{25} \\approx 9.18\\) (still below \\(\\$10.00\\), so try larger \\(n\\)).",
+              "work": "4.95(1.025)^{25} \\approx 9.18"
+            },
+            {
+              "explain": "Test \\(n = 28\\) and \\(n = 29\\): \\(4.95(1.025)^{28} \\approx 9.88\\) and \\(4.95(1.025)^{29} \\approx 10.13\\).",
+              "work": "A_{28} \\approx 9.88, \\quad A_{29} \\approx 10.13"
+            },
+            {
+              "explain": "Since \\(9.88\\) is slightly closer to \\(10.00\\) (\\(n \\approx 28.48\\)), to the nearest year it takes \\(28\\) years.",
+              "work": "n \\approx 28"
             }
           ],
           "timeLimit": 60,

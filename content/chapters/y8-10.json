@@ -2560,6 +2560,135 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q3-a",
+          "type": "mc",
+          "stem": "Calculate the amount of petrol that can be purchased with \\(\\$40.00\\) at \\(\\$1.47\\) per litre, correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(58.80\\text{ L}\\)",
+            "\\(27.22\\text{ L}\\)",
+            "\\(27.21\\text{ L}\\)",
+            "\\(26.85\\text{ L}\\)"
+          ],
+          "answer": 2,
+          "hint": "Divide the total money (\\(\\$40.00\\)) by the price per litre (\\(\\$1.47\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$40.00\\) at \\(\\$1.47\\) per litre",
+              "note": "Litres = total cost / price per litre = 40 / 1.47."
+            },
+            {
+              "text": "\\(2\\) decimal places",
+              "note": "27.21088... rounds to 27.21."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the division: total budget divided by cost per litre.",
+              "work": "\\dfrac{40}{1.47}"
+            },
+            {
+              "explain": "Evaluate the quotient on a calculator.",
+              "work": "27.21088\\dots"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places (the third digit is \\(0\\), so keep \\(27.21\\)).",
+              "work": "27.21"
+            },
+            {
+              "explain": "State the answer with units: \\(27.21\\text{ L}\\).",
+              "work": "27.21\\text{ L}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q3-b",
+          "type": "mc",
+          "stem": "A school is staffed at a rate of \\(18.6\\) students per teacher. How many students would there be at a school with \\(85\\) teachers?",
+          "options": [
+            "\\(1{,}530\\) students",
+            "\\(1{,}615\\) students",
+            "\\(457\\) students",
+            "\\(1{,}581\\) students"
+          ],
+          "answer": 3,
+          "hint": "Multiply the rate (\\(18.6\\) students per teacher) by the number of teachers (\\(85\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(18.6\\) students per teacher",
+              "note": "Total students = rate * number of teachers."
+            },
+            {
+              "text": "\\(85\\) teachers",
+              "note": "18.6 * 85 = 1581."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the staffing rate: \\(18.6\\) students for each \\(1\\) teacher.",
+              "work": "\\text{Students} = 18.6 \\times 85"
+            },
+            {
+              "explain": "Break down the multiplication: \\(18 \\times 85 = 1530\\) and \\(0.6 \\times 85 = 51\\).",
+              "work": "1530 + 51"
+            },
+            {
+              "explain": "Add the two partial products.",
+              "work": "1581"
+            },
+            {
+              "explain": "Check: \\(1581 \\div 85 = 18.6\\) students per teacher.",
+              "work": "1581"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q3-c",
+          "type": "mc",
+          "stem": "A two-litre bottle of juice costs \\(\\$4.79\\), while a three-litre bottle costs \\(\\$6.99\\). Which is the better value, and why?",
+          "options": [
+            "The \\(3\\text{ L}\\) bottle, because it costs \\(\\$2.33/\\text{L}\\) compared to \\(\\$2.395/\\text{L}\\)",
+            "The \\(2\\text{ L}\\) bottle, because \\(\\$4.79\\) is less than \\(\\$6.99\\)",
+            "The \\(2\\text{ L}\\) bottle, because it costs \\(\\$2.33/\\text{L}\\) compared to \\(\\$2.395/\\text{L}\\)",
+            "Both are the exact same value per litre"
+          ],
+          "answer": 0,
+          "hint": "Compare the unit price (cost per \\(1\\text{ L}\\)) of each bottle by dividing price by volume: \\(\\dfrac{4.79}{2}\\) versus \\(\\dfrac{6.99}{3}\\).",
+          "keyPoints": [
+            {
+              "text": "better value",
+              "note": "Better value means the LOWER cost per litre (unit price)."
+            },
+            {
+              "text": "two-litre bottle",
+              "note": "Divide 4.79 by 2 and 6.99 by 3 to compare per-litre prices."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the unit price (cost per litre) of the \\(2\\text{ L}\\) bottle.",
+              "work": "\\dfrac{4.79}{2} = 2.395"
+            },
+            {
+              "explain": "Calculate the unit price (cost per litre) of the \\(3\\text{ L}\\) bottle.",
+              "work": "\\dfrac{6.99}{3} = 2.33"
+            },
+            {
+              "explain": "Compare the two unit prices: \\(\\$2.33/\\text{L} < \\$2.395/\\text{L}\\).",
+              "work": "2.33 < 2.395"
+            },
+            {
+              "explain": "Conclude that the \\(3\\text{ L}\\) bottle is the better value.",
+              "work": "3\\text{ L bottle is cheaper per litre}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6499,6 +6628,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q3-d",
+          "type": "mc",
+          "stem": "Convert \\(120\\text{ km/h}\\) to metres per second (\\(\\text{m/s}\\)).",
+          "options": [
+            "\\(432\\text{ m/s}\\)",
+            "\\(33\\dfrac{1}{3}\\text{ m/s}\\)",
+            "\\(2\\text{ m/s}\\)",
+            "\\(30\\text{ m/s}\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert \\(120\\text{ km}\\) to \\(120{,}000\\text{ m}\\) and divide by \\(3600\\text{ seconds}\\) (equivalently, divide \\(\\text{km/h}\\) by \\(3.6\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(120\\text{ km/h}\\)",
+              "note": "Divide km/h by 3.6 to convert to m/s."
+            },
+            {
+              "text": "metres per second",
+              "note": "120,000 / 3,600 = 100 / 3 = 33 1/3 m/s."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert kilometres to metres: \\(120\\text{ km} = 120 \\times 1000 = 120{,}000\\text{ m}\\).",
+              "work": "120\\text{ km} = 120000\\text{ m}"
+            },
+            {
+              "explain": "Convert \\(1\\text{ hour}\\) to seconds: \\(60 \\times 60 = 3600\\text{ s}\\).",
+              "work": "1\\text{ h} = 3600\\text{ s}"
+            },
+            {
+              "explain": "Divide metres by seconds and simplify the fraction.",
+              "work": "\\dfrac{120000}{3600} = \\dfrac{1200}{36} = \\dfrac{100}{3}"
+            },
+            {
+              "explain": "Write \\(\\dfrac{100}{3}\\) as the exact mixed number \\(33\\dfrac{1}{3}\\text{ m/s}\\).",
+              "work": "33\\dfrac{1}{3}\\text{ m/s}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9963,6 +10135,135 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q1-ai",
+          "type": "mc",
+          "stem": "Express the ratio \\(7\\text{ minutes} : 1\\text{ hour}\\) in simplest form.",
+          "options": [
+            "\\(7 : 60\\)",
+            "\\(7 : 1\\)",
+            "\\(7 : 24\\)",
+            "\\(1 : 60\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert \\(1\\text{ hour}\\) into \\(60\\text{ minutes}\\) so both quantities share the same unit.",
+          "keyPoints": [
+            {
+              "text": "\\(7\\text{ minutes} : 1\\text{ hour}\\)",
+              "note": "Always convert both parts to the same unit (minutes) before writing a ratio."
+            },
+            {
+              "text": "simplest form",
+              "note": "7 and 60 share no common factor greater than 1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(1\\text{ hour}\\) to minutes using \\(1\\text{ hour} = 60\\text{ minutes}\\).",
+              "work": "1\\text{ hour} = 60\\text{ minutes}"
+            },
+            {
+              "explain": "Rewrite the ratio with both quantities in minutes and drop the units.",
+              "work": "7 : 60"
+            },
+            {
+              "explain": "Check whether \\(7\\) and \\(60\\) share any common factor: \\(7\\) is prime and does not divide \\(60\\).",
+              "work": "\\text{HCF}(7, 60) = 1"
+            },
+            {
+              "explain": "State the ratio in simplest form.",
+              "work": "7 : 60"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q1-aii",
+          "type": "mc",
+          "stem": "Express the ratio \\(\\dfrac{7}{2} : \\dfrac{2}{5}\\) in simplest form.",
+          "options": [
+            "\\(14 : 10\\)",
+            "\\(35 : 4\\)",
+            "\\(4 : 35\\)",
+            "\\(7 : 2\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply both fractions by \\(\\text{LCM}(2, 5) = 10\\) to clear the denominators.",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{7}{2} : \\dfrac{2}{5}\\)",
+              "note": "Multiply both sides by 10 to turn fractions into whole numbers."
+            },
+            {
+              "text": "simplest form",
+              "note": "35 and 4 share no common factor greater than 1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common multiple of the denominators \\(2\\) and \\(5\\): \\(\\text{LCM}(2, 5) = 10\\).",
+              "work": "\\text{LCM}(2, 5) = 10"
+            },
+            {
+              "explain": "Multiply both parts of the ratio by \\(10\\).",
+              "work": "\\left(\\dfrac{7}{2} \\times 10\\right) : \\left(\\dfrac{2}{5} \\times 10\\right)"
+            },
+            {
+              "explain": "Evaluate each product: \\(7 \\times 5 = 35\\) and \\(2 \\times 2 = 4\\).",
+              "work": "35 : 4"
+            },
+            {
+              "explain": "Confirm \\(\\text{HCF}(35, 4) = 1\\), so \\(35 : 4\\) is in simplest form.",
+              "work": "35 : 4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q1-b",
+          "type": "mc",
+          "stem": "Find the value of \\(a\\) in the proportion \\(\\dfrac{a}{9} = \\dfrac{7}{3}\\).",
+          "options": [
+            "\\(a = 27\\)",
+            "\\(a = 14\\)",
+            "\\(a = 21\\)",
+            "\\(a = 63\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply both sides by \\(9\\) (or notice \\(9 = 3 \\times 3\\), so multiply the numerator \\(7\\) by \\(3\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{a}{9} = \\dfrac{7}{3}\\)",
+              "note": "Multiply both sides by 9 to isolate a."
+            },
+            {
+              "text": "value of \\(a\\)",
+              "note": "Check: 21/9 simplifies to 7/3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the proportion.",
+              "work": "\\dfrac{a}{9} = \\dfrac{7}{3}"
+            },
+            {
+              "explain": "Multiply both sides by \\(9\\) to isolate \\(a\\).",
+              "work": "a = \\dfrac{7}{3} \\times 9"
+            },
+            {
+              "explain": "Cancel \\(9 \\div 3 = 3\\), then multiply \\(7 \\times 3\\).",
+              "work": "a = 7 \\times 3 = 21"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{21}{9} = \\dfrac{7}{3}\\).",
+              "work": "a = 21"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -12582,6 +12883,309 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q1-c",
+          "type": "mc",
+          "stem": "The ratio of radio listeners to TV watchers is \\(4 : 7\\). If there are \\(511\\) TV watchers, how many radio listeners are there?",
+          "options": [
+            "\\(186\\) radio listeners",
+            "\\(280\\) radio listeners",
+            "\\(894\\) radio listeners",
+            "\\(292\\) radio listeners"
+          ],
+          "answer": 3,
+          "hint": "Since \\(7\\) parts equal \\(511\\) TV watchers, divide \\(511 \\div 7 = 73\\) to find \\(1\\) part, then multiply by \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "radio listeners to TV watchers is \\(4 : 7\\)",
+              "note": "7 parts corresponds to the 511 TV watchers."
+            },
+            {
+              "text": "\\(511\\) TV watchers",
+              "note": "1 part = 511 / 7 = 73, so 4 parts = 4 * 73 = 292."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the ratio match: \\(7\\) parts \\(= 511\\) TV watchers.",
+              "work": "7\\text{ parts} = 511"
+            },
+            {
+              "explain": "Divide by \\(7\\) to find the value of \\(1\\) part.",
+              "work": "1\\text{ part} = \\dfrac{511}{7} = 73"
+            },
+            {
+              "explain": "Multiply \\(1\\) part (\\(73\\)) by \\(4\\) to find the number of radio listeners.",
+              "work": "4 \\times 73 = 292"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{292}{511} = \\dfrac{4}{7}\\).",
+              "work": "292"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q1-e",
+          "type": "mc",
+          "stem": "Ben and Casey decide to share their weekly pocket money of \\(\\$15\\) in the ratio \\(5 : 7\\). How much does each receive?",
+          "options": [
+            "Ben \\(\\$5.00\\), Casey \\(\\$10.00\\)",
+            "Ben \\(\\$6.25\\), Casey \\(\\$8.75\\)",
+            "Ben \\(\\$6.50\\), Casey \\(\\$8.50\\)",
+            "Ben \\(\\$8.75\\), Casey \\(\\$6.25\\)"
+          ],
+          "answer": 1,
+          "hint": "Add the parts (\\(5 + 7 = 12\\)), divide \\(\\$15\\) by \\(12\\) to find \\(1\\) part (\\(\\$1.25\\)), then multiply by \\(5\\) and \\(7\\).",
+          "keyPoints": [
+            {
+              "text": "ratio \\(5 : 7\\)",
+              "note": "Total parts = 5 + 7 = 12."
+            },
+            {
+              "text": "\\(\\$15\\)",
+              "note": "1 part = 15 / 12 = 1.25 dollars."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of equal parts: \\(5 + 7 = 12\\).",
+              "work": "5 + 7 = 12"
+            },
+            {
+              "explain": "Divide \\(\\$15\\) by \\(12\\) to find the value of \\(1\\) part.",
+              "work": "\\dfrac{15}{12} = 1.25"
+            },
+            {
+              "explain": "Multiply \\(1.25\\) by \\(5\\) for Ben and by \\(7\\) for Casey.",
+              "work": "5 \\times 1.25 = 6.25, \\quad 7 \\times 1.25 = 8.75"
+            },
+            {
+              "explain": "Check: \\(\\$6.25 + \\$8.75 = \\$15.00\\).",
+              "work": "6.25 + 8.75 = 15"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q1-f",
+          "type": "mc",
+          "stem": "Divide \\(\\$2{,}248\\) in the ratio \\(9 : 3 : 4\\).",
+          "options": [
+            "\\(\\$1{,}260.00,\\; \\$420.00,\\; \\$568.00\\)",
+            "\\(\\$1{,}124.00,\\; \\$562.00,\\; \\$562.00\\)",
+            "\\(\\$1{,}264.50,\\; \\$421.50,\\; \\$562.00\\)",
+            "\\(\\$1{,}264.50,\\; \\$562.00,\\; \\$421.50\\)"
+          ],
+          "answer": 2,
+          "hint": "Find total parts (\\(9 + 3 + 4 = 16\\)), divide \\(2248 \\div 16 = 140.50\\) to find \\(1\\) part, then multiply by \\(9\\), \\(3\\), and \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "ratio \\(9 : 3 : 4\\)",
+              "note": "Total parts = 9 + 3 + 4 = 16."
+            },
+            {
+              "text": "\\(\\$2{,}248\\)",
+              "note": "1 part = 2248 / 16 = 140.50 dollars."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the ratio parts to get the total number of parts.",
+              "work": "9 + 3 + 4 = 16"
+            },
+            {
+              "explain": "Divide \\(\\$2{,}248\\) by \\(16\\) to find \\(1\\) part.",
+              "work": "\\dfrac{2248}{16} = 140.5"
+            },
+            {
+              "explain": "Multiply \\(140.5\\) by \\(9\\), \\(3\\), and \\(4\\) in order.",
+              "work": "9 \\times 140.5 = 1264.5, \\quad 3 \\times 140.5 = 421.5, \\quad 4 \\times 140.5 = 562"
+            },
+            {
+              "explain": "Check: \\(1264.50 + 421.50 + 562.00 = 2248.00\\).",
+              "work": "1264.50 + 421.50 + 562.00 = 2248"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q4-a",
+          "type": "mc",
+          "stem": "A bottle full of cordial has a \\(1 : 5\\) ratio of concentrate to water. Another bottle, which has half the capacity of the first bottle (and is also full), has a \\(1 : 4\\) ratio of concentrate to water. When the contents of both bottles are tipped into a third container, what is the ratio of concentrate to water in the new mixture?",
+          "options": [
+            "\\(8 : 37\\)",
+            "\\(2 : 9\\)",
+            "\\(11 : 49\\)",
+            "\\(7 : 23\\)"
+          ],
+          "answer": 0,
+          "hint": "Choose a convenient volume for Bottle 1 — say \\(60\\text{ L}\\) (so Bottle 2 is \\(30\\text{ L}\\)) — find the litres of concentrate and water in each bottle separately, add them up, and simplify!",
+          "keyPoints": [
+            {
+              "text": "half the capacity of the first bottle",
+              "note": "Bottle 1 has capacity x (or 60) and Bottle 2 has capacity x/2 (or 30) — do NOT just add 1+1 : 5+4!"
+            },
+            {
+              "text": "ratio of concentrate to water",
+              "note": "Bottle 1: 1/6 conc, 5/6 water. Bottle 2 (half size): (1/5)(1/2) = 1/10 conc, (4/5)(1/2) = 2/5 water."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let Bottle 1 have capacity \\(60\\) units (a convenient multiple of \\(6\\) and \\(10\\)), so Bottle 2 has half that capacity: \\(30\\) units.",
+              "work": "V_1 = 60, \\quad V_2 = 30",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 136\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"136\" fill=\"#ffffff\"/><rect x=\"26\" y=\"16\" width=\"70\" height=\"80\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"26\" y=\"96\" width=\"70\" height=\"16\" fill=\"rgba(220,38,38,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"61.0\" y=\"59.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">5 parts water</text><text x=\"61.0\" y=\"107.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">1 part conc.</text><text x=\"61.0\" y=\"129.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">Bottle 1 (1 : 5)</text><rect x=\"144\" y=\"64\" width=\"70\" height=\"38\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"144\" y=\"102\" width=\"70\" height=\"10\" fill=\"rgba(220,38,38,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"179.0\" y=\"86.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">4 parts water</text><text x=\"179.0\" y=\"53.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#475569\" style=\"\">Half capacity</text><text x=\"179.0\" y=\"129.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">Bottle 2 (1 : 4)</text></svg>"
+              }
+            },
+            {
+              "explain": "Split Bottle 1 (\\(60\\) units) in the ratio \\(1 : 5\\) (\\(6\\) parts total): \\(10\\) units of red concentrate and \\(50\\) units of blue water.",
+              "work": "C_1 = 10, \\quad W_1 = 50",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 136\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"136\" fill=\"#ffffff\"/><rect x=\"26\" y=\"16\" width=\"70\" height=\"80\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"26\" y=\"96\" width=\"70\" height=\"16\" fill=\"rgba(220,38,38,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"61.0\" y=\"59.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">5 parts water</text><text x=\"61.0\" y=\"107.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">1 part conc.</text><text x=\"61.0\" y=\"129.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">Bottle 1 (1 : 5)</text><rect x=\"144\" y=\"64\" width=\"70\" height=\"38\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"144\" y=\"102\" width=\"70\" height=\"10\" fill=\"rgba(220,38,38,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"179.0\" y=\"86.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">4 parts water</text><text x=\"179.0\" y=\"53.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#475569\" style=\"\">Half capacity</text><text x=\"179.0\" y=\"129.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">Bottle 2 (1 : 4)</text></svg>"
+              }
+            },
+            {
+              "explain": "Split Bottle 2 (\\(30\\) units) in the ratio \\(1 : 4\\) (\\(5\\) parts total): \\(6\\) units of red concentrate and \\(24\\) units of blue water.",
+              "work": "C_2 = 6, \\quad W_2 = 24",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 136\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"136\" fill=\"#ffffff\"/><rect x=\"26\" y=\"16\" width=\"70\" height=\"80\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"26\" y=\"96\" width=\"70\" height=\"16\" fill=\"rgba(220,38,38,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"61.0\" y=\"59.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">5 parts water</text><text x=\"61.0\" y=\"107.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">1 part conc.</text><text x=\"61.0\" y=\"129.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">Bottle 1 (1 : 5)</text><rect x=\"144\" y=\"64\" width=\"70\" height=\"38\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"144\" y=\"102\" width=\"70\" height=\"10\" fill=\"rgba(220,38,38,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"179.0\" y=\"86.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">4 parts water</text><text x=\"179.0\" y=\"53.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#475569\" style=\"\">Half capacity</text><text x=\"179.0\" y=\"129.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">Bottle 2 (1 : 4)</text></svg>"
+              }
+            },
+            {
+              "explain": "Add the concentrate and water from both bottles and simplify the ratio by dividing by \\(2\\).",
+              "work": "(10 + 6) : (50 + 24) = 16 : 74 = 8 : 37",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 136\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"136\" fill=\"#ffffff\"/><rect x=\"26\" y=\"16\" width=\"70\" height=\"80\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"26\" y=\"96\" width=\"70\" height=\"16\" fill=\"rgba(220,38,38,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"61.0\" y=\"59.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">5 parts water</text><text x=\"61.0\" y=\"107.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">1 part conc.</text><text x=\"61.0\" y=\"129.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">Bottle 1 (1 : 5)</text><rect x=\"144\" y=\"64\" width=\"70\" height=\"38\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"144\" y=\"102\" width=\"70\" height=\"10\" fill=\"rgba(220,38,38,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"179.0\" y=\"86.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">4 parts water</text><text x=\"179.0\" y=\"53.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#475569\" style=\"\">Half capacity</text><text x=\"179.0\" y=\"129.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">Bottle 2 (1 : 4)</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 136\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"136\" fill=\"#ffffff\"/><rect x=\"26\" y=\"16\" width=\"70\" height=\"80\" fill=\"rgba(59,130,246,0.08)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"26\" y=\"96\" width=\"70\" height=\"16\" fill=\"rgba(220,38,38,0.1)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"61.0\" y=\"59.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">5 parts water</text><text x=\"61.0\" y=\"107.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">1 part conc.</text><text x=\"61.0\" y=\"129.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">Bottle 1 (1 : 5)</text><rect x=\"144\" y=\"64\" width=\"70\" height=\"38\" fill=\"rgba(59,130,246,0.08)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"144\" y=\"102\" width=\"70\" height=\"10\" fill=\"rgba(220,38,38,0.1)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"179.0\" y=\"86.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">4 parts water</text><text x=\"179.0\" y=\"53.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#475569\" style=\"\">Half capacity</text><text x=\"179.0\" y=\"129.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">Bottle 2 (1 : 4)</text></svg>"
+          }
+        },
+        {
+          "id": "nsbhs13-y8-t1-q4-ci",
+          "type": "mc",
+          "stem": "A road has a gradient of \\(3\\) in \\(56\\) (it rises \\(3\\text{ m}\\) for every \\(56\\text{ m}\\) of horizontal distance, or \\(\\dfrac{3}{56}\\)). What is the percentage steepness of the road, correct to \\(2\\) decimal places?",
+          "options": [
+            "\\(5.36\\%\\)",
+            "\\(5.35\\%\\)",
+            "\\(18.67\\%\\)",
+            "\\(0.05\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert the gradient fraction \\(\\dfrac{3}{56}\\) to a percentage by multiplying by \\(100\\%\\), then round to \\(2\\) decimal places.",
+          "keyPoints": [
+            {
+              "text": "gradient of \\(3\\) in \\(56\\)",
+              "note": "Gradient = rise / run = 3 / 56."
+            },
+            {
+              "text": "percentage steepness",
+              "note": "Multiply 3/56 by 100%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the red vertical rise (\\(3\\)) and the blue horizontal run (\\(56\\)) on the diagram.",
+              "work": "\\text{Gradient} = \\dfrac{3}{56}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 265 84\" width=\"65%\" height=\"auto\" style=\"max-width:345px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"265\" height=\"84\" fill=\"#ffffff\"/><polygon points=\"24,52 224,52 224,24\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"224\" y1=\"52\" x2=\"224\" y2=\"24\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"24\" y1=\"52\" x2=\"224\" y2=\"52\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><path d=\"M 217.0 52.0 L 217.0 45.0 L 224.0 45.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"120.0\" y=\"29.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">road</text><text x=\"124.0\" y=\"71.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">56</text><text x=\"242.0\" y=\"41.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">3</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply the fraction by \\(100\\%\\) to express the steepness as a percentage.",
+              "work": "\\dfrac{3}{56} \\times 100\\% = \\dfrac{300}{56}\\%",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 265 84\" width=\"65%\" height=\"auto\" style=\"max-width:345px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"265\" height=\"84\" fill=\"#ffffff\"/><polygon points=\"24,52 224,52 224,24\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"224\" y1=\"52\" x2=\"224\" y2=\"24\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"24\" y1=\"52\" x2=\"224\" y2=\"52\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><path d=\"M 217.0 52.0 L 217.0 45.0 L 224.0 45.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"120.0\" y=\"29.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">road</text><text x=\"124.0\" y=\"71.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">56</text><text x=\"242.0\" y=\"41.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">3</text></svg>"
+              }
+            },
+            {
+              "explain": "Evaluate the decimal value.",
+              "work": "5.35714\\dots\\%",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 265 84\" width=\"65%\" height=\"auto\" style=\"max-width:345px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"265\" height=\"84\" fill=\"#ffffff\"/><polygon points=\"24,52 224,52 224,24\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"224\" y1=\"52\" x2=\"224\" y2=\"24\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"24\" y1=\"52\" x2=\"224\" y2=\"52\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><path d=\"M 217.0 52.0 L 217.0 45.0 L 224.0 45.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"120.0\" y=\"29.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">road</text><text x=\"124.0\" y=\"71.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">56</text><text x=\"242.0\" y=\"41.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">3</text></svg>"
+              }
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places to get \\(5.36\\%\\).",
+              "work": "5.36\\%",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 265 84\" width=\"65%\" height=\"auto\" style=\"max-width:345px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"265\" height=\"84\" fill=\"#ffffff\"/><polygon points=\"24,52 224,52 224,24\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"224\" y1=\"52\" x2=\"224\" y2=\"24\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"24\" y1=\"52\" x2=\"224\" y2=\"52\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><path d=\"M 217.0 52.0 L 217.0 45.0 L 224.0 45.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"120.0\" y=\"29.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">road</text><text x=\"124.0\" y=\"71.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">56</text><text x=\"242.0\" y=\"41.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">3</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 265 84\" width=\"65%\" height=\"auto\" style=\"max-width:345px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"265\" height=\"84\" fill=\"#ffffff\"/><polygon points=\"24,52 224,52 224,24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 217.0 52.0 L 217.0 45.0 L 224.0 45.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"120.0\" y=\"29.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">road</text><text x=\"124.0\" y=\"71.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">56</text><text x=\"242.0\" y=\"41.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">3</text></svg>"
+          }
+        },
+        {
+          "id": "nsbhs13-y8-t1-q4-ciii",
+          "type": "mc",
+          "stem": "A section of a road with a steepness of \\(1\\) in \\(60\\) is shown on a cross-sectional map with scale \\(1 : 250{,}000\\). If it measures \\(2\\text{ cm}\\) horizontally on the map, how far does it rise in reality, correct to \\(1\\) decimal place?",
+          "options": [
+            "\\(8.3\\text{ m}\\)",
+            "\\(833.3\\text{ m}\\)",
+            "\\(83.3\\text{ m}\\)",
+            "\\(120.0\\text{ m}\\)"
+          ],
+          "answer": 2,
+          "hint": "First convert the map horizontal distance \\(2\\text{ cm}\\) into real metres using the scale \\(1 : 250{,}000\\) (\\(2 \\times 250{,}000\\text{ cm} = 5{,}000\\text{ m}\\)), then divide by \\(60\\) for the rise!",
+          "keyPoints": [
+            {
+              "text": "scale \\(1 : 250{,}000\\)",
+              "note": "2 cm on map = 500,000 cm = 5,000 m in reality."
+            },
+            {
+              "text": "steepness of \\(1\\) in \\(60\\)",
+              "note": "Rise = (1/60) * 5,000 m = 83.33... m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the real horizontal length by multiplying the map distance \\(2\\text{ cm}\\) by the scale factor \\(250{,}000\\).",
+              "work": "2 \\times 250000 = 500000\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 98\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"98\" fill=\"#ffffff\"/><polygon points=\"30,54 204,54 204,26\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"54\" x2=\"204\" y2=\"54\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"204\" y1=\"54\" x2=\"204\" y2=\"26\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><path d=\"M 197.0 54.0 L 197.0 47.0 L 204.0 47.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"112.0\" y=\"31.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">road</text><text x=\"117.0\" y=\"71.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">5000 m (real)</text><text x=\"226.0\" y=\"43.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"font-style:italic;\">x</text><text x=\"117.0\" y=\"89.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">Measures 2 cm on map</text></svg>"
+              }
+            },
+            {
+              "explain": "Convert \\(500{,}000\\text{ cm}\\) to metres by dividing by \\(100\\): this is the blue horizontal run \\(5{,}000\\text{ m}\\).",
+              "work": "\\dfrac{500000}{100} = 5000\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 98\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"98\" fill=\"#ffffff\"/><polygon points=\"30,54 204,54 204,26\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"54\" x2=\"204\" y2=\"54\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"204\" y1=\"54\" x2=\"204\" y2=\"26\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><path d=\"M 197.0 54.0 L 197.0 47.0 L 204.0 47.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"112.0\" y=\"31.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">road</text><text x=\"117.0\" y=\"71.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">5000 m (real)</text><text x=\"226.0\" y=\"43.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"font-style:italic;\">x</text><text x=\"117.0\" y=\"89.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">Measures 2 cm on map</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply the road steepness \\(\\dfrac{1}{60}\\) to find the red vertical rise \\(x\\).",
+              "work": "\\dfrac{x}{5000} = \\dfrac{1}{60} \\implies x = \\dfrac{5000}{60}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 98\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"98\" fill=\"#ffffff\"/><polygon points=\"30,54 204,54 204,26\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"54\" x2=\"204\" y2=\"54\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"204\" y1=\"54\" x2=\"204\" y2=\"26\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><path d=\"M 197.0 54.0 L 197.0 47.0 L 204.0 47.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"112.0\" y=\"31.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">road</text><text x=\"117.0\" y=\"71.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">5000 m (real)</text><text x=\"226.0\" y=\"43.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"font-style:italic;\">x</text><text x=\"117.0\" y=\"89.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">Measures 2 cm on map</text></svg>"
+              }
+            },
+            {
+              "explain": "Evaluate \\(\\dfrac{5000}{60} = 83.333\\dots\\) and round to \\(1\\) decimal place: \\(83.3\\text{ m}\\).",
+              "work": "x \\approx 83.3\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 98\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"98\" fill=\"#ffffff\"/><polygon points=\"30,54 204,54 204,26\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"54\" x2=\"204\" y2=\"54\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"204\" y1=\"54\" x2=\"204\" y2=\"26\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><path d=\"M 197.0 54.0 L 197.0 47.0 L 204.0 47.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"112.0\" y=\"31.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">road</text><text x=\"117.0\" y=\"71.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">5000 m (real)</text><text x=\"226.0\" y=\"43.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"font-style:italic;\">x</text><text x=\"117.0\" y=\"89.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">Measures 2 cm on map</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 98\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"98\" fill=\"#ffffff\"/><polygon points=\"30,54 204,54 204,26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 197.0 54.0 L 197.0 47.0 L 204.0 47.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"112.0\" y=\"31.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">road</text><text x=\"117.0\" y=\"71.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">60</text><text x=\"226.0\" y=\"43.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">1</text><text x=\"117.0\" y=\"89.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">Measures 2 cm on map</text></svg>"
+          }
         }
       ]
     },
