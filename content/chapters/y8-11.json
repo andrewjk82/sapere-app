@@ -6286,6 +6286,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t1-q2-ai",
+          "type": "mc",
+          "stem": "Expand and simplify \\(2(3x - 4) - 5(1 - x)\\).",
+          "options": [
+            "\\(x - 13\\)",
+            "\\(11x - 3\\)",
+            "\\(11x - 13\\)",
+            "\\(x - 3\\)"
+          ],
+          "answer": 2,
+          "hint": "Expand both brackets carefully — remember \\(-5 \\times (-x) = +5x\\) — then collect the \\(x\\)-terms and constants.",
+          "keyPoints": [
+            {
+              "text": "\\(2(3x - 4) - 5(1 - x)\\)",
+              "note": "Be careful with -5(1 - x): it expands to -5 + 5x."
+            },
+            {
+              "text": "Expand and simplify",
+              "note": "Combine 6x + 5x = 11x and -8 - 5 = -13."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the first bracket: \\(2(3x - 4) = 6x - 8\\).",
+              "work": "2(3x - 4) = 6x - 8"
+            },
+            {
+              "explain": "Expand the second bracket carefully with the minus sign: \\(-5(1 - x) = -5 + 5x\\).",
+              "work": "-5(1 - x) = -5 + 5x"
+            },
+            {
+              "explain": "Combine both expansions and group like terms.",
+              "work": "(6x + 5x) + (-8 - 5)"
+            },
+            {
+              "explain": "Simplify each group: \\(6 + 5 = 11\\) and \\(-8 - 5 = -13\\).",
+              "work": "11x - 13"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

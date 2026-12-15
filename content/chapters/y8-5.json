@@ -4737,6 +4737,64 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 116\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"230\" height=\"116\" fill=\"#ffffff\"/><line x1=\"36\" y1=\"96\" x2=\"216\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"36,96 92,20 176,96\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"78.3\" y=\"33.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"92.0\" y=\"45.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">70°</text><rect x=\"47.0\" y=\"77.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"58.0\" y=\"89.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">m</text><rect x=\"177.1\" y=\"69.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"194.0\" y=\"81.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">135°</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs20-y8-t1-q3-a",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) in the triangle below.",
+          "options": [
+            "\\(x = 19\\)",
+            "\\(x = 17\\)",
+            "\\(x = 18\\)",
+            "\\(x = 16\\)"
+          ],
+          "answer": 1,
+          "hint": "Add the three interior angles of the triangle and set their sum equal to \\(180^\\circ\\): \\((2x + 4) + (3x + 2) + (5x + 4) = 180\\).",
+          "keyPoints": [
+            {
+              "text": "value of \\(x\\)",
+              "note": "Collect all x terms (2x + 3x + 5x = 10x) and all constants (4 + 2 + 4 = 10)."
+            },
+            {
+              "text": "triangle below",
+              "note": "Angle sum of a triangle is 180 degrees."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Sum the three highlighted interior angles of the triangle (blue, green, and red) and set the total equal to \\(180^\\circ\\).",
+              "work": "(2x + 4) + (3x + 2) + (5x + 4) = 180",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 152\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"152\" fill=\"#ffffff\"/><polygon points=\"34,134 196,134 194,22\" fill=\"rgba(37,99,235,0.1)\"/><path d=\"M 34 134 L 53.7 120.2 A 24 24 0 0 1 58.0 134.0 Z\" fill=\"rgba(37,99,235,0.2)\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><path d=\"M 194 22 L 193.6 46.0 A 24 24 0 0 1 174.3 35.8 Z\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><path d=\"M 196 134 L 174.0 134.0 A 22 22 0 0 1 195.6 112.0 Z\" fill=\"rgba(220,38,38,0.2)\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><polygon points=\"34,134 196,134 194,22\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><rect x=\"44.3\" y=\"115.5\" width=\"63.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"76.0\" y=\"127.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">(2x + 4)°</text><rect x=\"138.3\" y=\"47.5\" width=\"63.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"170.0\" y=\"59.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">(3x + 2)°</text><rect x=\"132.3\" y=\"113.5\" width=\"63.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"164.0\" y=\"125.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">(5x + 4)°</text></svg>"
+              }
+            },
+            {
+              "explain": "Collect like terms: \\(2x + 3x + 5x = 10x\\) and \\(4 + 2 + 4 = 10\\).",
+              "work": "10x + 10 = 180",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 152\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"152\" fill=\"#ffffff\"/><polygon points=\"34,134 196,134 194,22\" fill=\"rgba(37,99,235,0.1)\"/><path d=\"M 34 134 L 53.7 120.2 A 24 24 0 0 1 58.0 134.0 Z\" fill=\"rgba(37,99,235,0.2)\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><path d=\"M 194 22 L 193.6 46.0 A 24 24 0 0 1 174.3 35.8 Z\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><path d=\"M 196 134 L 174.0 134.0 A 22 22 0 0 1 195.6 112.0 Z\" fill=\"rgba(220,38,38,0.2)\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><polygon points=\"34,134 196,134 194,22\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><rect x=\"44.3\" y=\"115.5\" width=\"63.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"76.0\" y=\"127.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">(2x + 4)°</text><rect x=\"138.3\" y=\"47.5\" width=\"63.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"170.0\" y=\"59.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">(3x + 2)°</text><rect x=\"132.3\" y=\"113.5\" width=\"63.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"164.0\" y=\"125.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">(5x + 4)°</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract \\(10\\) from both sides to isolate \\(10x\\).",
+              "work": "10x = 180 - 10 = 170",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 152\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"152\" fill=\"#ffffff\"/><polygon points=\"34,134 196,134 194,22\" fill=\"rgba(37,99,235,0.1)\"/><path d=\"M 34 134 L 53.7 120.2 A 24 24 0 0 1 58.0 134.0 Z\" fill=\"rgba(37,99,235,0.2)\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><path d=\"M 194 22 L 193.6 46.0 A 24 24 0 0 1 174.3 35.8 Z\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><path d=\"M 196 134 L 174.0 134.0 A 22 22 0 0 1 195.6 112.0 Z\" fill=\"rgba(220,38,38,0.2)\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><polygon points=\"34,134 196,134 194,22\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><rect x=\"44.3\" y=\"115.5\" width=\"63.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"76.0\" y=\"127.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">(2x + 4)°</text><rect x=\"138.3\" y=\"47.5\" width=\"63.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"170.0\" y=\"59.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">(3x + 2)°</text><rect x=\"132.3\" y=\"113.5\" width=\"63.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"164.0\" y=\"125.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">(5x + 4)°</text></svg>"
+              }
+            },
+            {
+              "explain": "Divide both sides by \\(10\\) to find \\(x = 17\\). Check: \\(38^\\circ + 53^\\circ + 89^\\circ = 180^\\circ\\).",
+              "work": "x = \\dfrac{170}{10} = 17",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 152\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"152\" fill=\"#ffffff\"/><polygon points=\"34,134 196,134 194,22\" fill=\"rgba(37,99,235,0.1)\"/><path d=\"M 34 134 L 53.7 120.2 A 24 24 0 0 1 58.0 134.0 Z\" fill=\"rgba(37,99,235,0.2)\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><path d=\"M 194 22 L 193.6 46.0 A 24 24 0 0 1 174.3 35.8 Z\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><path d=\"M 196 134 L 174.0 134.0 A 22 22 0 0 1 195.6 112.0 Z\" fill=\"rgba(220,38,38,0.2)\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><polygon points=\"34,134 196,134 194,22\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><rect x=\"44.3\" y=\"115.5\" width=\"63.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"76.0\" y=\"127.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">(2x + 4)°</text><rect x=\"138.3\" y=\"47.5\" width=\"63.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"170.0\" y=\"59.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">(3x + 2)°</text><rect x=\"132.3\" y=\"113.5\" width=\"63.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"164.0\" y=\"125.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">(5x + 4)°</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 152\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"152\" fill=\"#ffffff\"/><polygon points=\"34,134 196,134 194,22\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><rect x=\"44.3\" y=\"115.5\" width=\"63.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"76.0\" y=\"127.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">(2x + 4)°</text><rect x=\"138.3\" y=\"47.5\" width=\"63.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"170.0\" y=\"59.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">(3x + 2)°</text><rect x=\"132.3\" y=\"113.5\" width=\"63.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"164.0\" y=\"125.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">(5x + 4)°</text></svg>"
+          }
         }
       ]
     },

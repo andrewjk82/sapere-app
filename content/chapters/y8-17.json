@@ -2954,6 +2954,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t1-q1-c",
+          "type": "mc",
+          "stem": "Given that \\(v^2 = u^2 + 2as\\), find the value of \\(a\\) if \\(v = 8\\), \\(u = -2\\) and \\(s = 3\\).",
+          "options": [
+            "\\(a = \\dfrac{34}{3}\\)",
+            "\\(a = 12\\)",
+            "\\(a = 20\\)",
+            "\\(a = 10\\)"
+          ],
+          "answer": 3,
+          "hint": "Substitute \\(v = 8\\), \\(u = -2\\), and \\(s = 3\\) carefully — remember \\((-2)^2 = +4\\), NOT \\(-4\\) — then solve \\(64 = 4 + 6a\\).",
+          "keyPoints": [
+            {
+              "text": "\\(v^2 = u^2 + 2as\\)",
+              "note": "Substitute the three known values and solve the resulting linear equation for a."
+            },
+            {
+              "text": "\\(u = -2\\)",
+              "note": "Put brackets around -2 when squaring: (-2)^2 = +4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(v = 8\\), \\(u = -2\\), and \\(s = 3\\) into the formula.",
+              "work": "8^2 = (-2)^2 + 2a(3)"
+            },
+            {
+              "explain": "Evaluate the squares and product: \\(8^2 = 64\\), \\((-2)^2 = 4\\), and \\(2 \\times 3 = 6\\).",
+              "work": "64 = 4 + 6a"
+            },
+            {
+              "explain": "Subtract \\(4\\) from both sides to isolate \\(6a\\).",
+              "work": "64 - 4 = 6a \\implies 60 = 6a"
+            },
+            {
+              "explain": "Divide both sides by \\(6\\) to find \\(a\\).",
+              "work": "a = \\dfrac{60}{6} = 10"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t1-q3-c",
+          "type": "mc",
+          "stem": "Make \\(x\\) the subject of the equation \\(2x - 1 = y - mx\\).",
+          "options": [
+            "\\(x = \\dfrac{y - 1}{2 + m}\\)",
+            "\\(x = \\dfrac{y + 1}{2 - m}\\)",
+            "\\(x = \\dfrac{y + 1 - mx}{2}\\)",
+            "\\(x = \\dfrac{y + 1}{2 + m}\\)"
+          ],
+          "answer": 3,
+          "hint": "Move all terms containing \\(x\\) to the left-hand side (\\(2x + mx = y + 1\\)), FACTORISE out \\(x\\) as \\(x(2 + m)\\), and divide by \\((2 + m)\\).",
+          "keyPoints": [
+            {
+              "text": "Make \\(x\\) the subject",
+              "note": "The final formula must have x alone on the left and NO x on the right!"
+            },
+            {
+              "text": "\\(2x - 1 = y - mx\\)",
+              "note": "Collect 2x and mx on one side, then factor out x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add \\(mx\\) to both sides so all terms containing \\(x\\) are on the left-hand side.",
+              "work": "2x + mx - 1 = y"
+            },
+            {
+              "explain": "Add \\(1\\) to both sides so all terms without \\(x\\) are on the right-hand side.",
+              "work": "2x + mx = y + 1"
+            },
+            {
+              "explain": "Factorise the common factor \\(x\\) out of \\(2x + mx\\).",
+              "work": "x(2 + m) = y + 1"
+            },
+            {
+              "explain": "Divide both sides by \\(2 + m\\) (for \\(m \\neq -2\\)) to make \\(x\\) the subject.",
+              "work": "x = \\dfrac{y + 1}{2 + m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9001,6 +9087,479 @@
             {
               "explain": "Check by expanding: \\(a^2 - ax - 2a + 2x\\).",
               "work": "(a - 2)(a - x)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t1-q2-aii",
+          "type": "mc",
+          "stem": "Expand and simplify \\((1 + 2x)(x - 2)\\).",
+          "options": [
+            "\\(2x^2 + 3x - 2\\)",
+            "\\(2x^2 - 5x - 2\\)",
+            "\\(2x^2 - 2\\)",
+            "\\(2x^2 - 3x - 2\\)"
+          ],
+          "answer": 3,
+          "hint": "Use FOIL (multiply each term in the first bracket by each term in the second bracket): \\(1(x - 2) + 2x(x - 2)\\), then collect the \\(x\\)-terms.",
+          "keyPoints": [
+            {
+              "text": "\\((1 + 2x)(x - 2)\\)",
+              "note": "Multiply all four pairs: 1*x, 1*(-2), 2x*x, 2x*(-2)."
+            },
+            {
+              "text": "Expand and simplify",
+              "note": "Combine x - 4x = -3x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute each term of the first bracket across the second bracket.",
+              "work": "1(x - 2) + 2x(x - 2)"
+            },
+            {
+              "explain": "Expand both products.",
+              "work": "x - 2 + 2x^2 - 4x"
+            },
+            {
+              "explain": "Group like terms and arrange in descending powers of \\(x\\).",
+              "work": "2x^2 + (x - 4x) - 2"
+            },
+            {
+              "explain": "Combine \\(x - 4x = -3x\\) for the final answer.",
+              "work": "2x^2 - 3x - 2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t1-q2-aiii",
+          "type": "mc",
+          "stem": "Expand and simplify \\((5x + 2)^2\\).",
+          "options": [
+            "\\(25x^2 + 20x + 4\\)",
+            "\\(25x^2 + 4\\)",
+            "\\(25x^2 + 10x + 4\\)",
+            "\\(10x^2 + 20x + 4\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the perfect square formula \\((a + b)^2 = a^2 + 2ab + b^2\\) with \\(a = 5x\\) and \\(b = 2\\) — do NOT forget the middle term \\(2ab\\)!",
+          "keyPoints": [
+            {
+              "text": "\\((5x + 2)^2\\)",
+              "note": "(5x + 2)^2 means (5x + 2)(5x + 2), NOT 25x^2 + 4."
+            },
+            {
+              "text": "Expand and simplify",
+              "note": "Middle term is 2 * (5x) * 2 = 20x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the perfect square expansion \\((a + b)^2 = a^2 + 2ab + b^2\\) with \\(a = 5x\\) and \\(b = 2\\).",
+              "work": "(5x)^2 + 2(5x)(2) + 2^2"
+            },
+            {
+              "explain": "Evaluate the first term: \\((5x)^2 = 25x^2\\).",
+              "work": "25x^2"
+            },
+            {
+              "explain": "Evaluate the middle and last terms: \\(2(5x)(2) = 20x\\) and \\(2^2 = 4\\).",
+              "work": "20x + 4"
+            },
+            {
+              "explain": "Combine all three terms for the final expansion.",
+              "work": "25x^2 + 20x + 4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t1-q2-aiv",
+          "type": "mc",
+          "stem": "Expand and simplify \\((2x - y)(y - 2x)\\).",
+          "options": [
+            "\\(4x^2 - y^2\\)",
+            "\\(-4x^2 + 4xy - y^2\\)",
+            "\\(4x^2 - 4xy + y^2\\)",
+            "\\(-4x^2 - y^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Be careful! This is NOT a difference of two squares — notice \\(y - 2x = -(2x - y)\\), so multiply out all four terms carefully.",
+          "keyPoints": [
+            {
+              "text": "\\((2x - y)(y - 2x)\\)",
+              "note": "Notice y - 2x is the exact negative of 2x - y, so the middle xy terms ADD instead of cancelling!"
+            },
+            {
+              "text": "Expand and simplify",
+              "note": "2xy + 2xy = +4xy."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply each term in the first bracket by each term in the second bracket.",
+              "work": "2x(y - 2x) - y(y - 2x)"
+            },
+            {
+              "explain": "Expand both products carefully, noting \\(-y \\times (-2x) = +2xy\\).",
+              "work": "2xy - 4x^2 - y^2 + 2xy"
+            },
+            {
+              "explain": "Combine the like \\(xy\\)-terms: \\(2xy + 2xy = 4xy\\).",
+              "work": "-4x^2 + 4xy - y^2"
+            },
+            {
+              "explain": "Verify with \\(x = 1, y = 1\\): \\((2 - 1)(1 - 2) = -1\\), and \\(-4 + 4 - 1 = -1\\).",
+              "work": "-4x^2 + 4xy - y^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t1-q2-av",
+          "type": "mc",
+          "stem": "Expand and simplify \\(-2(2x^3 - 5y)(2x^3 + 5y)\\).",
+          "options": [
+            "\\(-8x^6 - 50y^2\\)",
+            "\\(-8x^9 + 50y^2\\)",
+            "\\(-8x^6 + 50y^2\\)",
+            "\\(-4x^6 + 25y^2\\)"
+          ],
+          "answer": 2,
+          "hint": "First recognise the difference of two squares \\((2x^3 - 5y)(2x^3 + 5y) = (2x^3)^2 - (5y)^2 = 4x^6 - 25y^2\\), then multiply both terms by \\(-2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(-2(2x^3 - 5y)(2x^3 + 5y)\\)",
+              "note": "Expand the difference of two squares first, then distribute -2."
+            },
+            {
+              "text": "Expand and simplify",
+              "note": "(2x^3)^2 = 4x^6 (multiply exponents 3 * 2 = 6), and -2 * (-25y^2) = +50y^2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the difference of two squares identity \\((a - b)(a + b) = a^2 - b^2\\) with \\(a = 2x^3\\) and \\(b = 5y\\).",
+              "work": "-2\\left((2x^3)^2 - (5y)^2\\right)"
+            },
+            {
+              "explain": "Evaluate each square inside the brackets: \\((2x^3)^2 = 4x^6\\) and \\((5y)^2 = 25y^2\\).",
+              "work": "-2(4x^6 - 25y^2)"
+            },
+            {
+              "explain": "Distribute \\(-2\\) to both terms inside the bracket, watching the double negative.",
+              "work": "-2(4x^6) - 2(-25y^2)"
+            },
+            {
+              "explain": "Simplify to obtain the final expression.",
+              "work": "-8x^6 + 50y^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t1-q2-bi",
+          "type": "mc",
+          "stem": "Fully factorise \\(6x^2 y^3 z + 20xyz^5\\).",
+          "options": [
+            "\\(2xyz(3xy^2 + 10z^5)\\)",
+            "\\(xyz(6xy^2 + 20z^4)\\)",
+            "\\(2x^2 y^3 z(3 + 10z^4)\\)",
+            "\\(2xyz(3xy^2 + 10z^4)\\)"
+          ],
+          "answer": 3,
+          "hint": "Find the highest common factor (HCF) of \\(6x^2 y^3 z\\) and \\(20xyz^5\\): \\(\\text{HCF}(6, 20) = 2\\), and take the lowest power of each common variable (\\(x, y, z\\)).",
+          "keyPoints": [
+            {
+              "text": "Fully factorise",
+              "note": "Take out the HIGHEST common factor (2xyz), not just xyz."
+            },
+            {
+              "text": "\\(6x^2 y^3 z + 20xyz^5\\)",
+              "note": "Divide each term by 2xyz to find what stays inside the bracket."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of the numerical coefficients \\(6\\) and \\(20\\): \\(\\text{HCF}(6, 20) = 2\\).",
+              "work": "\\text{HCF}(6, 20) = 2"
+            },
+            {
+              "explain": "Find the highest common power of each variable present in both terms: \\(x^1\\), \\(y^1\\), and \\(z^1\\), giving overall HCF \\(= 2xyz\\).",
+              "work": "\\text{HCF} = 2xyz"
+            },
+            {
+              "explain": "Divide each original term by \\(2xyz\\): \\(\\dfrac{6x^2 y^3 z}{2xyz} = 3xy^2\\) and \\(\\dfrac{20xyz^5}{2xyz} = 10z^4\\).",
+              "work": "2xyz(3xy^2 + 10z^4)"
+            },
+            {
+              "explain": "Check that \\(3xy^2\\) and \\(10z^4\\) share no common factors, confirming full factorisation.",
+              "work": "2xyz(3xy^2 + 10z^4)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t1-q2-bii",
+          "type": "mc",
+          "stem": "Fully factorise \\(2(x + 2) - y(x + 2)\\).",
+          "options": [
+            "\\((x + 2)(2 - y)\\)",
+            "\\((x + 2)(2 + y)\\)",
+            "\\(2x + 4 - xy - 2y\\)",
+            "\\((x - 2)(2 - y)\\)"
+          ],
+          "answer": 0,
+          "hint": "Notice that the entire bracket \\((x + 2)\\) is a common factor of both terms! Pull \\((x + 2)\\) out to the front.",
+          "keyPoints": [
+            {
+              "text": "\\(2(x + 2) - y(x + 2)\\)",
+              "note": "Treat the repeated bracket (x + 2) as a single common factor."
+            },
+            {
+              "text": "Fully factorise",
+              "note": "Collect the remaining coefficients 2 and -y into the second bracket."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the common binomial factor \\((x + 2)\\) shared by both terms.",
+              "work": "2(x + 2) - y(x + 2)"
+            },
+            {
+              "explain": "Factor \\((x + 2)\\) out to the front and place the remaining factors \\(2\\) and \\(-y\\) inside a second bracket.",
+              "work": "(x + 2)(2 - y)"
+            },
+            {
+              "explain": "Check by expanding: \\((x + 2)(2 - y) = 2(x + 2) - y(x + 2)\\).",
+              "work": "(x + 2)(2 - y)"
+            },
+            {
+              "explain": "Confirm no further factorisation is possible.",
+              "work": "(x + 2)(2 - y)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t1-q2-biii",
+          "type": "mc",
+          "stem": "Fully factorise \\(x + 2y + 3xz + 6yz\\).",
+          "options": [
+            "\\((x + 2y)(3z)\\)",
+            "\\((x + 2y)(1 + 3z)\\)",
+            "\\((x + 3z)(1 + 2y)\\)",
+            "\\((x + 2y)(1 - 3z)\\)"
+          ],
+          "answer": 1,
+          "hint": "Factorise in pairs (grouping): write \\(1(x + 2y) + 3z(x + 2y)\\), then pull out the common bracket \\((x + 2y)\\) — do NOT forget the \\(1\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(x + 2y + 3xz + 6yz\\)",
+              "note": "Group the first two terms and the last two terms."
+            },
+            {
+              "text": "Fully factorise",
+              "note": "When factoring (x + 2y) out of (x + 2y), a coefficient of 1 remains."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the four terms into two pairs: \\((x + 2y)\\) and \\((3xz + 6yz)\\).",
+              "work": "1(x + 2y) + (3xz + 6yz)"
+            },
+            {
+              "explain": "Factor out the HCF \\(3z\\) from the second pair.",
+              "work": "1(x + 2y) + 3z(x + 2y)"
+            },
+            {
+              "explain": "Factor out the common binomial \\((x + 2y)\\) from both terms.",
+              "work": "(x + 2y)(1 + 3z)"
+            },
+            {
+              "explain": "Check by expanding: \\(x + 3xz + 2y + 6yz\\), which matches the original expression.",
+              "work": "(x + 2y)(1 + 3z)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t1-q2-biv",
+          "type": "mc",
+          "stem": "Fully factorise \\(x^2 - 7x + 10\\).",
+          "options": [
+            "\\((x + 2)(x + 5)\\)",
+            "\\((x - 10)(x + 1)\\)",
+            "\\((x - 2)(x - 5)\\)",
+            "\\((x - 2)(x + 5)\\)"
+          ],
+          "answer": 2,
+          "hint": "Find two numbers that multiply to \\(+10\\) and add to \\(-7\\). Both numbers must be negative!",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 - 7x + 10\\)",
+              "note": "Product = +10 (positive -> same signs) and sum = -7 (negative -> both negative)."
+            },
+            {
+              "text": "Fully factorise",
+              "note": "(-2) * (-5) = +10 and (-2) + (-5) = -7."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "For the monic quadratic \\(x^2 + bx + c\\), we need two integers \\(p\\) and \\(q\\) such that \\(pq = 10\\) and \\(p + q = -7\\).",
+              "work": "pq = 10, \\quad p + q = -7"
+            },
+            {
+              "explain": "Since the product is positive and the sum is negative, both integers must be negative. Test negative factor pairs of \\(10\\): \\((-1, -10)\\) sums to \\(-11\\), while \\((-2, -5)\\) sums to \\(-7\\).",
+              "work": "p = -2, \\quad q = -5"
+            },
+            {
+              "explain": "Write the factorised form \\((x + p)(x + q)\\).",
+              "work": "(x - 2)(x - 5)"
+            },
+            {
+              "explain": "Check by expanding: \\((x - 2)(x - 5) = x^2 - 5x - 2x + 10 = x^2 - 7x + 10\\).",
+              "work": "(x - 2)(x - 5)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t1-q2-bv",
+          "type": "mc",
+          "stem": "Fully factorise \\(3x^2 + 30x + 75\\).",
+          "options": [
+            "\\(3(x^2 + 10x + 25)\\)",
+            "\\((3x + 15)(x + 5)\\)",
+            "\\(3(x + 5)(x - 5)\\)",
+            "\\(3(x + 5)^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Always take out the common factor \\(3\\) FIRST to get \\(3(x^2 + 10x + 25)\\), then factorise the perfect square trinomial inside the brackets!",
+          "keyPoints": [
+            {
+              "text": "Fully factorise",
+              "note": "Stopping at 3(x^2 + 10x + 25) is NOT fully factorised — factorise the quadratic too!"
+            },
+            {
+              "text": "\\(3x^2 + 30x + 75\\)",
+              "note": "Pull out HCF = 3 first, then recognise x^2 + 10x + 25 = (x + 5)^2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out the highest common numerical factor \\(3\\) from all three terms first.",
+              "work": "3(x^2 + 10x + 25)"
+            },
+            {
+              "explain": "Factorise \\(x^2 + 10x + 25\\): find two numbers multiplying to \\(25\\) and adding to \\(10\\), which are \\(5\\) and \\(5\\).",
+              "work": "3(x + 5)(x + 5)"
+            },
+            {
+              "explain": "Write the repeated factor compactly as a square.",
+              "work": "3(x + 5)^2"
+            },
+            {
+              "explain": "Check by expanding: \\(3(x^2 + 10x + 25) = 3x^2 + 30x + 75\\).",
+              "work": "3(x + 5)^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t1-q2-bvi",
+          "type": "mc",
+          "stem": "Fully factorise \\(16x^2 - 100y^2\\).",
+          "options": [
+            "\\(4(2x - 5y)(2x + 5y)\\)",
+            "\\((4x - 10y)(4x + 10y)\\)",
+            "\\(4(4x^2 - 25y^2)\\)",
+            "\\(4(2x - 5y)^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Take out the common factor \\(4\\) FIRST to get \\(4(4x^2 - 25y^2)\\), then apply the difference of two squares \\(a^2 - b^2 = (a - b)(a + b)\\)!",
+          "keyPoints": [
+            {
+              "text": "Fully factorise",
+              "note": "Note (4x - 10y)(4x + 10y) is NOT fully factorised because 2 can still be factored out of each bracket!"
+            },
+            {
+              "text": "\\(16x^2 - 100y^2\\)",
+              "note": "Factor out HCF = 4 first, then factor 4x^2 - 25y^2 = (2x)^2 - (5y)^2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out the highest common factor \\(\\text{HCF}(16, 100) = 4\\) first.",
+              "work": "4(4x^2 - 25y^2)"
+            },
+            {
+              "explain": "Rewrite the expression inside the brackets as a difference of two squares: \\(4x^2 = (2x)^2\\) and \\(25y^2 = (5y)^2\\).",
+              "work": "4\\left((2x)^2 - (5y)^2\\right)"
+            },
+            {
+              "explain": "Apply \\(a^2 - b^2 = (a - b)(a + b)\\) with \\(a = 2x\\) and \\(b = 5y\\).",
+              "work": "4(2x - 5y)(2x + 5y)"
+            },
+            {
+              "explain": "Verify that neither \\(2x - 5y\\) nor \\(2x + 5y\\) has any further common factor.",
+              "work": "4(2x - 5y)(2x + 5y)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t1-q3-d",
+          "type": "mc",
+          "stem": "Solve for \\(x\\): \\((x - 1)(x + 1)(x^2 + 1)(x^4 + 1)(x^8 + 1) = 43046720\\).",
+          "options": [
+            "\\(x = 3\\) or \\(x = -3\\)",
+            "\\(x = 3\\) only",
+            "\\(x = 9\\) or \\(x = -9\\)",
+            "\\(x = 2\\) or \\(x = -2\\)"
+          ],
+          "answer": 0,
+          "hint": "Apply the difference of two squares repeatedly from left to right: \\((x - 1)(x + 1) = x^2 - 1\\), then \\((x^2 - 1)(x^2 + 1) = x^4 - 1\\), and keep collapsing until you get \\(x^{16} - 1 = 43046720\\)!",
+          "keyPoints": [
+            {
+              "text": "\\((x - 1)(x + 1)(x^2 + 1)(x^4 + 1)(x^8 + 1) = 43046720\\)",
+              "note": "Repeated difference of two squares collapses the entire product to x^{16} - 1!"
+            },
+            {
+              "text": "Solve for \\(x\\)",
+              "note": "Because the exponent 16 is EVEN, x^{16} = 3^{16} has TWO real solutions: x = 3 and x = -3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the difference of two squares \\((a - b)(a + b) = a^2 - b^2\\) to the first two brackets, then combine with \\((x^2 + 1)\\).",
+              "work": "(x - 1)(x + 1)(x^2 + 1) = (x^2 - 1)(x^2 + 1) = x^4 - 1"
+            },
+            {
+              "explain": "Continue applying the difference of two squares with \\((x^4 + 1)\\) and \\((x^8 + 1)\\).",
+              "work": "(x^4 - 1)(x^4 + 1)(x^8 + 1) = (x^8 - 1)(x^8 + 1) = x^{16} - 1"
+            },
+            {
+              "explain": "Rewrite the equation and add \\(1\\) to both sides.",
+              "work": "x^{16} - 1 = 43046720 \\implies x^{16} = 43046721"
+            },
+            {
+              "explain": "Take the \\(16\\)th root: since \\(3^{16} = (3^4)^4 = 81^4 = 43046721\\) and \\(16\\) is even, both \\(x = 3\\) and \\(x = -3\\) are solutions.",
+              "work": "x = \\pm\\sqrt[16]{43046721} = \\pm 3"
             }
           ],
           "timeLimit": 60,
