@@ -207,6 +207,7 @@ const OcSelectivePrep = ({ examId, profile }) => {
           profile={profile}
           storageId={running.mock ? mockStorageId(running.exam.id) : undefined}
           seconds={running.mock ? running.seconds : undefined}
+          timed={Boolean(running.mock)}
           pickQuestions={running.mock ? ({ questions, state }) => {
             const doneSet = new Set(state.done.map(String));
             const paper = pickMockPaper({ questions, done: state.done, targetMarks: running.marks, blueprint: MOCK_BLUEPRINT[running.topic.id] || {} });

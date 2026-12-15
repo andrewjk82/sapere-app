@@ -5057,6 +5057,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sb-3",
+          "type": "mc",
+          "stem": "Find \\(6\\dfrac{1}{2}\\%\\) of \\(\\$2600\\).",
+          "options": [
+            "\\(\\$169\\)",
+            "\\(\\$156\\)",
+            "\\(\\$1690\\)",
+            "\\(\\$16.90\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(6\\dfrac{1}{2}\\% = 6.5\\% = 0.065\\) and multiply \\(0.065 \\times 2600\\).",
+          "keyPoints": [
+            {
+              "text": "\\(6\\dfrac{1}{2}\\%\\)",
+              "note": "6.5% = 6.5 / 100 = 0.065."
+            },
+            {
+              "text": "\\(\\$2600\\)",
+              "note": "1% of 2600 is 26, so 6.5% is 6.5 * 26 = 169."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(6\\dfrac{1}{2}\\%\\) to decimal form.",
+              "work": "6\\dfrac{1}{2}\\% = 6.5\\% = \\dfrac{6.5}{100} = 0.065"
+            },
+            {
+              "explain": "Multiply \\(0.065\\) by \\(2600\\).",
+              "work": "0.065 \\times 2600 = 6.5 \\times 26"
+            },
+            {
+              "explain": "Compute \\(6 \\times 26 = 156\\) and \\(0.5 \\times 26 = 13\\), then add them.",
+              "work": "156 + 13 = 169"
+            },
+            {
+              "explain": "State the final dollar amount: \\(\\$169\\).",
+              "work": "169"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sb-8",
+          "type": "mc",
+          "stem": "Ender travels to school a total of \\(12\\) hours a week. He spends \\(6\\) hours a day at school (for \\(5\\) school days) and sleeps an average of \\(8\\) hours every day. What percentage of his time does he have available to do other things in a seven-day week?",
+          "options": [
+            "\\(58\\dfrac{1}{3}\\%\\)",
+            "\\(41\\dfrac{2}{3}\\%\\)",
+            "\\(34\\dfrac{11}{21}\\%\\)",
+            "\\(45\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "Find total hours in a week (\\(7 \\times 24 = 168\\)), subtract hours used (\\(12 + 5 \\times 6 + 7 \\times 8 = 98\\)), then compute \\(\\dfrac{70}{168} \\times 100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "seven-day week",
+              "note": "Total hours in a 7-day week = 7 * 24 = 168 hours."
+            },
+            {
+              "text": "\\(5\\) school days",
+              "note": "School time = 5 * 6 = 30 h; sleep = 7 * 8 = 56 h; travel = 12 h -> total used = 98 h."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the total hours used in a week: travel (\\(12\\)), school (\\(5 \\times 6 = 30\\)), and sleep (\\(7 \\times 8 = 56\\)).",
+              "work": "12 + 30 + 56 = 98"
+            },
+            {
+              "explain": "Find the total hours in a \\(7\\)-day week (\\(7 \\times 24 = 168\\)) and subtract the \\(98\\) used hours to find available hours.",
+              "work": "168 - 98 = 70"
+            },
+            {
+              "explain": "Express \\(70\\) out of \\(168\\) hours as a percentage.",
+              "work": "\\dfrac{70}{168} \\times 100\\% = \\dfrac{5}{12} \\times 100\\%"
+            },
+            {
+              "explain": "Simplify \\(\\dfrac{500}{12} = \\dfrac{125}{3} = 41\\dfrac{2}{3}\\%\\) (approximately \\(41.67\\%\\)).",
+              "work": "41\\dfrac{2}{3}\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6934,6 +7020,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sb-1",
+          "type": "mc",
+          "stem": "Express \\(160\\%\\) as a fraction in lowest terms.",
+          "options": [
+            "\\(\\dfrac{16}{10}\\)",
+            "\\(\\dfrac{8}{50}\\)",
+            "\\(\\dfrac{8}{5}\\)",
+            "\\(\\dfrac{5}{8}\\)"
+          ],
+          "answer": 2,
+          "hint": "Write \\(160\\%\\) as \\(\\dfrac{160}{100}\\), then divide numerator and denominator by their HCF (\\(20\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(160\\%\\)",
+              "note": "Per cent means out of 100, so 160% = 160/100."
+            },
+            {
+              "text": "lowest terms",
+              "note": "Divide both 160 and 100 by 20 to get 8/5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the percentage as a fraction with denominator \\(100\\).",
+              "work": "160\\% = \\dfrac{160}{100}"
+            },
+            {
+              "explain": "Divide numerator and denominator by \\(10\\).",
+              "work": "\\dfrac{16}{10}"
+            },
+            {
+              "explain": "Divide numerator and denominator by \\(2\\) to reach lowest terms.",
+              "work": "\\dfrac{16 \\div 2}{10 \\div 2} = \\dfrac{8}{5}"
+            },
+            {
+              "explain": "Confirm \\(\\text{HCF}(8, 5) = 1\\) (also equal to \\(1\\dfrac{3}{5}\\)).",
+              "work": "\\dfrac{8}{5}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sb-2",
+          "type": "mc",
+          "stem": "Write \\(0.03\\%\\) as a decimal.",
+          "options": [
+            "\\(0.003\\)",
+            "\\(0.03\\)",
+            "\\(0.3\\)",
+            "\\(0.0003\\)"
+          ],
+          "answer": 3,
+          "hint": "To convert a percentage to a decimal, divide by \\(100\\) (move the decimal point TWO places to the left).",
+          "keyPoints": [
+            {
+              "text": "\\(0.03\\%\\)",
+              "note": "Divide by 100: moving the decimal point 2 places left adds two more zeros after the decimal point."
+            },
+            {
+              "text": "as a decimal",
+              "note": "0.03 / 100 = 0.0003."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that \\(\\%\\) means divided by \\(100\\).",
+              "work": "0.03\\% = \\dfrac{0.03}{100}"
+            },
+            {
+              "explain": "Move the decimal point in \\(0.03\\) two places to the left.",
+              "work": "0.03 \\div 10 = 0.003, \\quad 0.003 \\div 10 = 0.0003"
+            },
+            {
+              "explain": "Verify by multiplying back by \\(100\\%\\): \\(0.0003 \\times 100\\% = 0.03\\%\\).",
+              "work": "0.0003"
+            },
+            {
+              "explain": "State the final decimal.",
+              "work": "0.0003"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7094,6 +7266,49 @@
             {
               "explain": "Cross-check by finding girls: \\(40\\%\\) of \\(700 = 280\\), and \\(280 + 420 = 700\\) total pupils.",
               "work": "700 - 280 = 420"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sb-9",
+          "type": "mc",
+          "stem": "Fran is a real estate agent. She gets \\(2.5\\%\\) commission on the first \\(\\$500{,}000\\) of any sale, and \\(1.5\\%\\) on the rest. How much commission would she receive on a property sold for \\(\\$1.1\\text{ million}\\)?",
+          "options": [
+            "\\(\\$16{,}500\\)",
+            "\\(\\$27{,}500\\)",
+            "\\(\\$21{,}500\\)",
+            "\\(\\$29{,}000\\)"
+          ],
+          "answer": 2,
+          "hint": "Split \\(\\$1{,}100{,}000\\) into the first \\(\\$500{,}000\\) (at \\(2.5\\%\\)) and the remaining \\(\\$600{,}000\\) (at \\(1.5\\%\\)), then add both commissions.",
+          "keyPoints": [
+            {
+              "text": "first \\(\\$500{,}000\\)",
+              "note": "2.5% of 500,000 = 12,500."
+            },
+            {
+              "text": "\\(1.5\\%\\) on the rest",
+              "note": "The remaining amount above 500,000 is 1,100,000 - 500,000 = 600,000."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(\\$1.1\\text{ million}\\) as \\(\\$1{,}100{,}000\\) and find the amount above \\(\\$500{,}000\\).",
+              "work": "1100000 - 500000 = 600000"
+            },
+            {
+              "explain": "Calculate \\(2.5\\%\\) commission on the first \\(\\$500{,}000\\).",
+              "work": "0.025 \\times 500000 = 12500"
+            },
+            {
+              "explain": "Calculate \\(1.5\\%\\) commission on the remaining \\(\\$600{,}000\\).",
+              "work": "0.015 \\times 600000 = 9000"
+            },
+            {
+              "explain": "Add both commission amounts together: \\(\\$12{,}500 + \\$9{,}000 = \\$21{,}500\\).",
+              "work": "12500 + 9000 = 21500"
             }
           ],
           "timeLimit": 60,
@@ -7815,6 +8030,92 @@
             {
               "explain": "Convert \\(0.125\\) to a percentage: \\(12.5\\%\\text{ p.a.}\\).",
               "work": "0.125 \\times 100 = 12.5\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-d-6a",
+          "type": "mc",
+          "stem": "Dimitri is advised to deposit his \\(\\$2500\\) savings at a simple interest rate of \\(4.8\\%\\) per annum (calculated annually). What will his total savings be after \\(2\\) years?",
+          "options": [
+            "\\(\\$2740\\)",
+            "\\(\\$240\\)",
+            "\\(\\$2620\\)",
+            "\\(\\$2745.76\\)"
+          ],
+          "answer": 0,
+          "hint": "Calculate simple interest \\(I = 2500 \\times 0.048 \\times 2 = \\$240\\), then ADD it to his \\(\\$2500\\) principal for total savings!",
+          "keyPoints": [
+            {
+              "text": "\\(\\$2500\\) savings at a simple interest rate of \\(4.8\\%\\) per annum",
+              "note": "Simple interest \\(I = 2500 \\times 0.048 \\times 2\\)."
+            },
+            {
+              "text": "total savings be after \\(2\\) years",
+              "note": "Add interest \\(I\\) to principal \\(\\$2500\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the simple interest formula \\(I = Prn\\) with \\(P = 2500\\), \\(r = 0.048\\), \\(n = 2\\).",
+              "work": "I = 2500 \\times 0.048 \\times 2"
+            },
+            {
+              "explain": "Multiply: \\(2500 \\times 0.048 = 120\\), then \\(120 \\times 2 = 240\\).",
+              "work": "I = 240"
+            },
+            {
+              "explain": "Add the \\(\\$240\\) interest to the \\(\\$2500\\) initial deposit.",
+              "work": "2500 + 240 = 2740"
+            },
+            {
+              "explain": "Conclude Dimitri’s total savings after \\(2\\) years will be \\(\\$2740\\).",
+              "work": "2740"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sb-7",
+          "type": "mc",
+          "stem": "Ronny invested \\(\\$4{,}680\\) in a term deposit paying \\(3.9\\%\\) simple interest per annum. If he invested it for \\(15\\) months, how much interest would he earn?",
+          "options": [
+            "\\(\\$228.15\\)",
+            "\\(\\$182.52\\)",
+            "\\(\\$2{,}737.80\\)",
+            "\\(\\$234.00\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(I = Prn\\) with \\(P = 4680\\), \\(r = 0.039\\), and convert \\(15\\) months to years: \\(n = \\dfrac{15}{12} = 1.25\\) years!",
+          "keyPoints": [
+            {
+              "text": "\\(3.9\\%\\) simple interest per annum",
+              "note": "Rate is per year, so convert 15 months into years: 15/12 = 1.25 years."
+            },
+            {
+              "text": "how much interest",
+              "note": "Use I = P * r * n."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the values for the simple interest formula \\(I = Prn\\), converting \\(15\\) months to years.",
+              "work": "P = 4680, \\quad r = 0.039, \\quad n = \\dfrac{15}{12} = 1.25"
+            },
+            {
+              "explain": "Substitute into \\(I = Prn\\).",
+              "work": "I = 4680 \\times 0.039 \\times 1.25"
+            },
+            {
+              "explain": "Compute \\(4680 \\times 0.039 = 182.52\\) (interest for \\(1\\) year), then multiply by \\(1.25\\).",
+              "work": "I = 182.52 \\times 1.25 = 228.15"
+            },
+            {
+              "explain": "State the total simple interest earned: \\(\\$228.15\\).",
+              "work": "228.15"
             }
           ],
           "timeLimit": 60,
@@ -8726,6 +9027,135 @@
             {
               "explain": "Compare both final prices: \\(\\$170 < \\$171\\), so Kelly’s is the best buy.",
               "work": "170 < 171"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-d-3",
+          "type": "mc",
+          "stem": "A computer shop imports \\(500\\) school laptops from China for a total of \\(\\$200\\,000\\) (including all expenses). Each is sold for \\(\\$700\\). What percentage profit is made on each laptop?",
+          "options": [
+            "\\(42.9\\%\\)",
+            "\\(75\\%\\)",
+            "\\(57.1\\%\\)",
+            "\\(175\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "First find the cost per laptop (\\(200\\,000 \\div 500 = \\$400\\)), then find the profit per laptop (\\(700 - 400 = \\$300\\)), and divide profit by COST PRICE (\\(\\$400\\)) \\(\\times 100\\%\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(500\\) school laptops from China for a total of \\(\\$200\\,000\\)",
+              "note": "Cost price per laptop \\(= 200\\,000 \\div 500 = \\$400\\)."
+            },
+            {
+              "text": "sold for \\(\\$700\\)",
+              "note": "Profit \\(= 700 - 400 = \\$300\\); divide by cost \\(400\\) and multiply by \\(100\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the cost price of each laptop by dividing \\(\\$200\\,000\\) by \\(500\\).",
+              "work": "200000 \\div 500 = 400"
+            },
+            {
+              "explain": "Find the profit made on each laptop: selling price minus cost price.",
+              "work": "700 - 400 = 300"
+            },
+            {
+              "explain": "Divide the profit (\\(\\$300\\)) by the cost price (\\(\\$400\\)) and multiply by \\(100\\%\\).",
+              "work": "\\frac{300}{400} \\times 100"
+            },
+            {
+              "explain": "Simplify \\(\\frac{3}{4} \\times 100 = 75\\%\\).",
+              "work": "\\frac{3}{4} \\times 100 = 75\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-d-4",
+          "type": "mc",
+          "stem": "A \\(1\\text{ kg}\\) box of Weetbix normally sells at Coles for \\(\\$5.20\\), and at Aldi for \\(\\$4.65\\). Coles has a \"10% OFF EVERYTHING\" sale on Mondays. Which shop has the cheapest Weetbix on Monday?",
+          "options": [
+            "Coles (\\(\\$4.68\\) vs Aldi \\(\\$4.65\\))",
+            "Coles (\\(\\$4.60\\) vs Aldi \\(\\$4.65\\))",
+            "Aldi (\\(\\$4.65\\) vs Coles \\(\\$4.68\\))",
+            "Both shops sell it for the exact same price on Monday"
+          ],
+          "answer": 2,
+          "hint": "Calculate Coles’ Monday sale price by taking \\(10\\%\\) off \\(\\$5.20\\) (\\(0.9 \\times 5.20 = \\$4.68\\)), then compare with Aldi’s \\(\\$4.65\\)!",
+          "keyPoints": [
+            {
+              "text": "Coles for \\(\\$5.20\\)",
+              "note": "Coles Monday price \\(= 0.9 \\times 5.20 = \\$4.68\\)."
+            },
+            {
+              "text": "Aldi for \\(\\$4.65\\)",
+              "note": "Compare \\(\\$4.65\\) directly with \\(\\$4.68\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(10\\%\\) of Coles’ normal price \\(\\$5.20\\) by dividing by \\(10\\).",
+              "work": "5.20 \\div 10 = 0.52"
+            },
+            {
+              "explain": "Subtract the \\(\\$0.52\\) discount from \\(\\$5.20\\) (or compute \\(0.9 \\times 5.20\\)).",
+              "work": "5.20 - 0.52 = 4.68"
+            },
+            {
+              "explain": "Compare Coles’ Monday price (\\(\\$4.68\\)) with Aldi’s price (\\(\\$4.65\\)).",
+              "work": "4.65 < 4.68"
+            },
+            {
+              "explain": "Conclude Aldi is still cheaper by \\(3\\text{ cents}\\).",
+              "work": "4.68 - 4.65 = 0.03"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sc-1",
+          "type": "mc",
+          "stem": "A surf shop has a special featuring \\(25\\%\\) off all boards. When Ross buys a surfboard he gets a further \\(10\\%\\) discount since he is an NSB student. What single percentage discount is equivalent to these two successive discounts?",
+          "options": [
+            "\\(35\\%\\)",
+            "\\(33\\%\\)",
+            "\\(32.5\\%\\)",
+            "\\(67.5\\%\\)"
+          ],
+          "answer": 2,
+          "hint": "Never just add successive discounts! Paying \\(25\\%\\) off means paying \\(0.75\\) of the price, and a further \\(10\\%\\) off multiplies by \\(0.90\\): compute \\(0.75 \\times 0.90\\) and subtract from \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "two successive discounts",
+              "note": "Successive discounts multiply the remaining price factors: 0.75 * 0.90 = 0.675."
+            },
+            {
+              "text": "single percentage discount",
+              "note": "Paying 67.5% means a total discount of 100% - 67.5% = 32.5%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "After the first \\(25\\%\\) discount, Ross pays \\(100\\% - 25\\% = 75\\% = 0.75\\) of the original price.",
+              "work": "1 - 0.25 = 0.75"
+            },
+            {
+              "explain": "After the second \\(10\\%\\) discount on that reduced price, Ross pays \\(90\\% = 0.90\\) of the reduced price.",
+              "work": "0.75 \\times 0.90 = 0.675 = 67.5\\%"
+            },
+            {
+              "explain": "Subtract the final percentage paid (\\(67.5\\%\\)) from \\(100\\%\\) to find the equivalent single discount.",
+              "work": "100\\% - 67.5\\% = 32.5\\%"
+            },
+            {
+              "explain": "Check with a \\(\\$100\\) board: \\(\\$100 \\to \\$75 \\to \\$67.50\\), which is \\(\\$32.50\\) (\\(32.5\\%\\)) off.",
+              "work": "32.5\\%"
             }
           ],
           "timeLimit": 60,
@@ -10435,6 +10865,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-d-5",
+          "type": "mc",
+          "stem": "House prices in Wagga Wagga increased by \\(2.3\\%\\) in \\(2013\\) and \\(1.2\\%\\) in \\(2014\\). If the price of a house on 1 Jan \\(2013\\) was \\(\\$330\\,000\\), what would be its expected price on 1 Jan \\(2015\\)?",
+          "options": [
+            "\\(\\$342\\,100.00\\)",
+            "\\(\\$341\\,550.00\\)",
+            "\\(\\$337\\,590.00\\)",
+            "\\(\\$341\\,641.08\\)"
+          ],
+          "answer": 3,
+          "hint": "Apply the two increases successively! Multiply \\(\\$330\\,000\\) by \\(1.023\\) (for 2013), and then multiply THAT result by \\(1.012\\) (for 2014)!",
+          "keyPoints": [
+            {
+              "text": "increased by \\(2.3\\%\\) in \\(2013\\) and \\(1.2\\%\\) in \\(2014\\)",
+              "note": "Multiply successively by \\(1.023\\) and \\(1.012\\) (NOT \\(1.035\\))."
+            },
+            {
+              "text": "\\(\\$330\\,000\\)",
+              "note": "Compute \\(330\\,000 \\times 1.023 \\times 1.012\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the house price after the \\(2.3\\%\\) increase in 2013 by multiplying by \\(1.023\\).",
+              "work": "330000 \\times 1.023 = 337590"
+            },
+            {
+              "explain": "Apply the \\(1.2\\%\\) increase in 2014 to the new price by multiplying by \\(1.012\\).",
+              "work": "337590 \\times 1.012"
+            },
+            {
+              "explain": "Compute \\(337590 \\times 1.012 = 341641.08\\).",
+              "work": "337590 \\times 1.012 = 341641.08"
+            },
+            {
+              "explain": "State the expected price on 1 Jan 2015: \\(\\$341\\,641.08\\).",
+              "work": "341641.08"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sb-4",
+          "type": "mc",
+          "stem": "Decrease \\(120\\text{ kg}\\) by \\(23\\%\\).",
+          "options": [
+            "\\(27.6\\text{ kg}\\)",
+            "\\(92.4\\text{ kg}\\)",
+            "\\(147.6\\text{ kg}\\)",
+            "\\(97.0\\text{ kg}\\)"
+          ],
+          "answer": 1,
+          "hint": "Decreasing by \\(23\\%\\) leaves \\(100\\% - 23\\% = 77\\%\\) of the original mass. Multiply \\(120 \\times 0.77\\).",
+          "keyPoints": [
+            {
+              "text": "Decrease \\(120\\text{ kg}\\) by \\(23\\%\\)",
+              "note": "Multiply by (1 - 0.23) = 0.77, or find 23% (27.6) and subtract from 120."
+            },
+            {
+              "text": "\\(23\\%\\)",
+              "note": "Do not stop at 27.6 kg — that is the amount subtracted, not the final value!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the percentage remaining after a \\(23\\%\\) decrease: \\(100\\% - 23\\% = 77\\%\\).",
+              "work": "100\\% - 23\\% = 77\\% = 0.77"
+            },
+            {
+              "explain": "Multiply \\(120\\text{ kg}\\) by \\(0.77\\).",
+              "work": "120 \\times 0.77 = 92.4"
+            },
+            {
+              "explain": "Double-check by finding \\(23\\%\\) of \\(120\\) (\\(0.23 \\times 120 = 27.6\\)) and subtracting from \\(120\\).",
+              "work": "120 - 27.6 = 92.4"
+            },
+            {
+              "explain": "State the final mass: \\(92.4\\text{ kg}\\).",
+              "work": "92.4\\text{ kg}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -11938,6 +12454,221 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-d-2a",
+          "type": "mc",
+          "stem": "The price of a car is \\(\\$22\\,121\\) including \\(10\\%\\) GST. How much GST is paid when purchasing the car?",
+          "options": [
+            "\\(\\$2111\\)",
+            "\\(\\$2212.10\\)",
+            "\\(\\$20\\,110\\)",
+            "\\(\\$2011\\)"
+          ],
+          "answer": 3,
+          "hint": "Since \\(\\$22\\,121\\) INCLUDES \\(10\\%\\) GST, it equals \\(110\\%\\)! Divide \\(22\\,121\\) by \\(11\\) to find the \\(10\\%\\) GST!",
+          "keyPoints": [
+            {
+              "text": "\\(\\$22\\,121\\) including \\(10\\%\\) GST",
+              "note": "\\(\\$22\\,121\\) represents \\(110\\%\\) of the pre-GST price."
+            },
+            {
+              "text": "How much GST is paid",
+              "note": "Divide \\(22\\,121\\) by \\(11\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise that the GST-inclusive price equals \\(100\\% + 10\\% = 110\\%\\).",
+              "work": "100 + 10 = 110"
+            },
+            {
+              "explain": "Divide \\(110\\%\\) by \\(11\\) to isolate the \\(10\\%\\) GST component.",
+              "work": "110 \\div 11 = 10"
+            },
+            {
+              "explain": "Divide \\(22\\,121\\) by \\(11\\) to find the GST paid.",
+              "work": "22121 \\div 11 = 2011"
+            },
+            {
+              "explain": "Check: pre-GST \\(\\$20\\,110 + 10\\%\\) GST (\\(\\$2011\\)) \\(= \\$22\\,121\\).",
+              "work": "20110 + 2011 = 22121"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-d-2b",
+          "type": "mc",
+          "stem": "A car costs \\(\\$22\\,121\\) including \\(10\\%\\) GST (so the ex-GST price is \\(\\$20\\,110\\)). If the government increases the GST to \\(12\\%\\), what would the car sell for?",
+          "options": [
+            "\\(\\$22\\,523.20\\)",
+            "\\(\\$22\\,563.42\\)",
+            "\\(\\$24\\,775.52\\)",
+            "\\(\\$22\\,322.10\\)"
+          ],
+          "answer": 0,
+          "hint": "Apply the new \\(12\\%\\) GST to the EX-GST price (\\(\\$20\\,110\\)), NOT to \\(\\$22\\,121\\): multiply \\(20\\,110 \\times 1.12\\)!",
+          "keyPoints": [
+            {
+              "text": "ex-GST price is \\(\\$20\\,110\\)",
+              "note": "Start from the pre-GST base \\(\\$20\\,110\\)."
+            },
+            {
+              "text": "increases the GST to \\(12\\%\\)",
+              "note": "Multiply \\(20\\,110\\) by \\(1.12\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the pre-GST car price: \\(22\\,121 \\div 1.1 = \\$20\\,110\\).",
+              "work": "22121 \\div 1.1 = 20110"
+            },
+            {
+              "explain": "Calculate \\(12\\%\\) GST on \\(\\$20\\,110\\) (or multiply directly by \\(1.12\\)).",
+              "work": "20110 \\times 0.12 = 2413.20"
+            },
+            {
+              "explain": "Add the \\(12\\%\\) GST to the pre-GST price.",
+              "work": "20110 + 2413.20 = 22523.20"
+            },
+            {
+              "explain": "Confirm: \\(20\\,110 \\times 1.12 = \\$22\\,523.20\\).",
+              "work": "20110 \\times 1.12 = 22523.20"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sb-5",
+          "type": "mc",
+          "stem": "Joe bought a new golf club for \\(\\$198\\). If the GST rate is \\(10\\%\\), how much GST was included in the price?",
+          "options": [
+            "\\(\\$19.80\\)",
+            "\\(\\$180\\)",
+            "\\(\\$18\\)",
+            "\\(\\$20\\)"
+          ],
+          "answer": 2,
+          "hint": "The \\(\\$198\\) price ALREADY includes \\(10\\%\\) GST, so \\(\\$198 = 110\\%\\) of the pre-GST price! Divide by \\(11\\) (NOT \\(10\\)) to find the \\(10\\%\\) GST.",
+          "keyPoints": [
+            {
+              "text": "included in the price",
+              "note": "GST-inclusive price = 110%, so GST = price / 11!"
+            },
+            {
+              "text": "\\(\\$198\\)",
+              "note": "198 / 11 = 18 dollars (check: 180 + 10% of 180 = 180 + 18 = 198)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Because \\(10\\%\\) GST is already included in \\(\\$198\\), \\(\\$198\\) represents \\(100\\% + 10\\% = 110\\%\\) of the pre-GST price.",
+              "work": "110\\% = 198"
+            },
+            {
+              "explain": "Divide by \\(110\\) to find \\(1\\%\\) of the pre-GST price.",
+              "work": "1\\% = \\dfrac{198}{110} = 1.8"
+            },
+            {
+              "explain": "Multiply by \\(10\\) to find the \\(10\\%\\) GST component (equivalently \\(198 \\div 11 = 18\\)).",
+              "work": "10\\% = 10 \\times 1.8 = 18"
+            },
+            {
+              "explain": "Check: pre-GST price is \\(\\$180\\), plus \\(10\\%\\) GST (\\(\\$18\\)) equals \\(\\$198\\).",
+              "work": "18"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sb-6",
+          "type": "mc",
+          "stem": "A total of \\(1{,}955\\) people went to a concert, filling \\(85\\%\\) of the hall. What is the full capacity of the hall?",
+          "options": [
+            "\\(1{,}662\\) people",
+            "\\(2{,}248\\) people",
+            "\\(2{,}150\\) people",
+            "\\(2{,}300\\) people"
+          ],
+          "answer": 3,
+          "hint": "Use the unitary method: \\(85\\% = 1955\\), so divide \\(1955\\) by \\(85\\) to find \\(1\\%\\), then multiply by \\(100\\) to find \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "filling \\(85\\%\\) of the hall",
+              "note": "85% = 1955; do NOT multiply 1955 by 0.85!"
+            },
+            {
+              "text": "full capacity",
+              "note": "Full capacity is 100% = (1955 / 85) * 100 = 2300."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the given percentage relationship.",
+              "work": "85\\% = 1955"
+            },
+            {
+              "explain": "Divide by \\(85\\) to find \\(1\\%\\) of the hall's capacity.",
+              "work": "1\\% = \\dfrac{1955}{85} = 23"
+            },
+            {
+              "explain": "Multiply by \\(100\\) to find \\(100\\%\\) (the full capacity).",
+              "work": "100\\% = 23 \\times 100 = 2300"
+            },
+            {
+              "explain": "Check: \\(85\\%\\) of \\(2300 = 0.85 \\times 2300 = 1955\\).",
+              "work": "2300"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sc-3",
+          "type": "mc",
+          "stem": "A bag contains \\(100\\) balls and \\(95\\%\\) of them are red. Some of the red balls are removed from the bag, and after this \\(75\\%\\) of the balls in the bag are red. How many balls were removed from the bag?",
+          "options": [
+            "\\(80\\) balls",
+            "\\(20\\) balls",
+            "\\(75\\) balls",
+            "\\(25\\) balls"
+          ],
+          "answer": 0,
+          "hint": "Focus on the NON-RED balls, whose count NEVER changes! There are \\(5\\) non-red balls, and afterwards those \\(5\\) balls make up \\(100\\% - 75\\% = 25\\%\\) of the remaining bag!",
+          "keyPoints": [
+            {
+              "text": "\\(100\\) balls and \\(95\\%\\) of them are red",
+              "note": "That means 95 red balls and 5 non-red balls initially."
+            },
+            {
+              "text": "Some of the red balls are removed",
+              "note": "Only red balls are removed, so the 5 non-red balls stay in the bag and become 25% of the new total!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the number of non-red balls initially: \\(100 - 95 = 5\\) non-red balls. Because only red balls are removed, there are STILL \\(5\\) non-red balls afterwards.",
+              "work": "\\text{Non-red balls} = 5"
+            },
+            {
+              "explain": "After removal, \\(75\\%\\) of the remaining balls are red, so the \\(5\\) non-red balls make up \\(100\\% - 75\\% = 25\\%\\) of the remaining balls.",
+              "work": "25\\% = 5"
+            },
+            {
+              "explain": "Multiply by \\(4\\) to find \\(100\\%\\) (the total number of balls remaining in the bag).",
+              "work": "100\\% = 5 \\times 4 = 20"
+            },
+            {
+              "explain": "Subtract the \\(20\\) remaining balls from the original \\(100\\) balls to find how many red balls were removed: \\(80\\) balls. Check: \\(15\\) red out of \\(20\\) total \\(= 75\\%\\).",
+              "work": "100 - 20 = 80"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -12517,6 +13248,88 @@
             {
               "explain": "Subtract the original \\(\\$5000\\) principal to find the compound interest earned: \\(\\$1326.60\\).",
               "work": "I = 6326.60 - 5000 = 1326.60"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-d-6b",
+          "type": "mc",
+          "stem": "Dimitri can earn \\(\\$2740\\) total by investing \\(\\$2500\\) at \\(4.8\\%\\text{ p.a.}\\) simple interest for \\(2\\) years. His friend advises him to deposit his \\(\\$2500\\) for \\(2\\) years at \\(4.5\\%\\text{ p.a.}\\) compound interest (compounded annually) because \"it’s better\". Is his friend correct?",
+          "options": [
+            "Yes — compound interest gives \\(\\$2750.06\\), which is more than \\(\\$2740\\)",
+            "No — compound interest gives \\(\\$2730.06\\), which is less than \\(\\$2740\\)",
+            "Yes — compound interest is always better than simple interest regardless of rate",
+            "No — compound interest gives \\(\\$2725.00\\), which is less than \\(\\$2740\\)"
+          ],
+          "answer": 1,
+          "hint": "Calculate the compound interest total using \\(A = 2500(1.045)^2\\) and compare it directly with \\(\\$2740\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(4.5\\%\\text{ p.a.}\\) compound interest",
+              "note": "Compute \\(A = 2500 \\times (1.045)^2\\) and compare with \\(\\$2740\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the compound interest formula \\(A = P(1 + r)^n\\) with \\(P = 2500\\), \\(r = 0.045\\), \\(n = 2\\).",
+              "work": "A = 2500(1.045)^2"
+            },
+            {
+              "explain": "Square \\(1.045\\): \\(1.045 \\times 1.045 = 1.092025\\).",
+              "work": "1.045^2 = 1.092025"
+            },
+            {
+              "explain": "Multiply by \\(2500\\) and round to the nearest cent.",
+              "work": "2500 \\times 1.092025 = 2730.0625 \\approx 2730.06"
+            },
+            {
+              "explain": "Compare: \\(\\$2730.06 < \\$2740\\), so his friend is NOT correct (the higher simple interest rate yields \\(\\$9.94\\) more).",
+              "work": "2730.06 < 2740"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sb-10",
+          "type": "mc",
+          "stem": "Dean put \\(\\$5{,}000\\) in a term deposit paying \\(4\\%\\) per annum compound interest, compounded annually. What would his investment grow to after \\(5\\) years (to the nearest cent)?",
+          "options": [
+            "\\(\\$6{,}000.00\\)",
+            "\\(\\$1{,}083.26\\)",
+            "\\(\\$6{,}083.25\\)",
+            "\\(\\$6{,}083.26\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the compound interest formula \\(A = P(1 + r)^n\\) with \\(P = 5000\\), \\(r = 0.04\\), and \\(n = 5\\).",
+          "keyPoints": [
+            {
+              "text": "compound interest",
+              "note": "Use A = P(1 + r)^n, NOT simple interest (which would give 6,000)."
+            },
+            {
+              "text": "grow to after \\(5\\) years",
+              "note": "This asks for the TOTAL final amount A, not just the interest."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the compound interest formula \\(A = P(1 + r)^n\\) and identify \\(P = 5000\\), \\(r = 0.04\\), \\(n = 5\\).",
+              "work": "A = 5000(1 + 0.04)^5 = 5000(1.04)^5"
+            },
+            {
+              "explain": "Evaluate \\(1.04^5 \\approx 1.2166529\\).",
+              "work": "1.04^5 \\approx 1.2166529"
+            },
+            {
+              "explain": "Multiply by \\(5000\\).",
+              "work": "A \\approx 5000 \\times 1.2166529 = 6083.2645"
+            },
+            {
+              "explain": "Round to the nearest cent: \\(\\$6{,}083.26\\).",
+              "work": "6083.26"
             }
           ],
           "timeLimit": 60,

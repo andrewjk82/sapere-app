@@ -58,10 +58,13 @@ const normalizeCurriculumTopics = (chapters) => (Array.isArray(chapters) ? chapt
 // Touch device whose screen is tablet-sized (iPhones are under 600pt on the short side).
 const isTabletDevice = () => {
   if (typeof window === 'undefined') return false;
-  const touch = navigator.maxTouchPoints > 0 || window.matchMedia('(pointer: coarse)').matches;
+  const coarse = window.matchMedia('(pointer: coarse)').matches;
+  const touch = navigator.maxTouchPoints > 0 || coarse;
   const short = Math.min(window.screen?.width || 0, window.screen?.height || 0);
   const long = Math.max(window.screen?.width || 0, window.screen?.height || 0);
-  return touch && short >= PHONE_MAX_SHORT_SIDE && long <= 1600;
+  // The size cap only keeps touch laptops out. A finger-first device can be any size: many Android tablets
+  // report a long side over 1600, and were shown the PDF with no notes.
+  return touch && short >= PHONE_MAX_SHORT_SIDE && (coarse || long <= 1600);
 };
 
 const worksheetNavBtn = (enabled) => ({

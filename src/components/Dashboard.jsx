@@ -428,7 +428,8 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
       const setDone = user?.uid ? dailySetDoneToday(user.uid, examId) : false;
       rows.push({
         key: `special-${examId}`,
-        kind: 'extra',
+        // The teacher switched this exam on for the student, so its daily set is one of today's tasks.
+        kind: 'must',
         icon: examId === 'sch-acer' ? Award : Target,
         title: `${dailySetFor(examId, profile).label} daily`,
         sub: setDone ? 'Completed today' : "Today's set is ready",

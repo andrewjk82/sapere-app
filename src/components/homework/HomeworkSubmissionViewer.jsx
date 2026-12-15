@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import HomeworkMarkingPanel from './HomeworkMarkingPanel';
 import { createPortal } from 'react-dom';
 import { X, ChevronLeft, ChevronRight, CheckCircle2, ZoomIn, ZoomOut, Loader2 } from 'lucide-react';
-import { fetchSubmission, fetchSubmissionPages, markHomeworkChecked } from '../../services/homeworkService';
+import { fetchSubmission, fetchSubmissionPages, markHomeworkChecked, reopenHomework } from '../../services/homeworkService';
 import { loadHomeworkLocal } from '../../utils/homeworkLocalStore';
 import { isSafeImageDataUrl } from '../../utils/homework';
 import { groupMarksByTopic } from '../../utils/homeworkMarking';
@@ -73,7 +73,7 @@ const StudentMarks = ({ info, topicId, uid, onRedo }) => {
 // only when this device has no copy is the submission doc read once for its
 // thumbnails. `info` ({ date, topics, status }) comes from the in-memory
 // session so the header doesn't need that doc either.
-const HomeworkSubmissionViewer = ({ sessionId, mode, uid, info, onClose, onChecked, onRedo }) => {
+const HomeworkSubmissionViewer = ({ sessionId, mode, uid, info, onClose, onChecked, onReopened, onRedo }) => {
   const [submission, setSubmission] = useState(null);
   const [pages, setPages] = useState([]);
   const [isThumbnailOnly, setIsThumbnailOnly] = useState(false);
@@ -154,6 +154,20 @@ const HomeworkSubmissionViewer = ({ sessionId, mode, uid, info, onClose, onCheck
     }
   };
 
+  const handleReopen = async () => {
+    if (!window.confirm('Let the student submit this homework again? It will no longer count as checked.')) return;
+    setChecking(true);
+    setError('');
+    try {
+      await reopenHomework(sessionId, { hasSubmission: Boolean(submission) });
+      onReopened?.(sessionId);
+      onClose();
+    } catch {
+      setError('Could not reopen. Try again.');
+      setChecking(false);
+    }
+  };
+
   const homeworkTopics = submission?.topics || info?.topics || [];
   const topicSummary = homeworkTopics.map((t) => t.label).join(', ');
   const subtitle = [submission?.sessionDate || info?.date, topicSummary].filter(Boolean).join(' · ');
@@ -193,6 +207,11 @@ const HomeworkSubmissionViewer = ({ sessionId, mode, uid, info, onClose, onCheck
         {mode === 'teacher' && submission?.status === 'submitted' && !(submission?.topics || []).length && (
           <button type="button" disabled={checking} onClick={() => handleCheck()} style={{ display: 'flex', alignItems: 'center', gap: 6, padding: '8px 14px', borderRadius: 12, border: 0, background: '#10b981', color: '#fff', fontWeight: 800, cursor: checking ? 'default' : 'pointer' }}>
             {checking ? <Loader2 size={16} style={SPIN} /> : <CheckCircle2 size={16} />} Mark as checked
+          </button>
+        )}
+        {mode === 'teacher' && status === 'checked' && (
+          <button type="button" disabled={checking} onClick={handleReopen} style={{ padding: '8px 14px', borderRadius: 12, border: '1px solid rgba(255,255,255,0.35)', background: 'transparent', color: '#fff', fontWeight: 800, cursor: checking ? 'default' : 'pointer' }}>
+            Allow resubmit
           </button>
         )}
         {status === 'checked' && (

@@ -2,7 +2,7 @@ import { buildCheckedNotification } from '../utils/homeworkMarking';
 import { withTimeout, TIMEOUT_MESSAGE } from '../utils/withTimeout';
 import { clearHomeworkTopicHistoryCache } from './homeworkTopicHistoryService';
 import {
-  collection, doc, getDoc, getDocs, query, updateDoc, where, writeBatch, serverTimestamp,
+  collection, doc, getDoc, getDocs, query, updateDoc, where, writeBatch, serverTimestamp, deleteField,
 } from 'firebase/firestore';
 import { db, ADMIN_UID, ADMIN_EMAIL } from '../firebase/config';
 import { resizeDataUrlImage } from '../utils/imageResize';
@@ -314,6 +314,23 @@ export async function markHomeworkChecked(sessionId, grade = null, notify = null
     notifyStudentHomeworkChecked({ studentId: notify.studentId, sessionId, topics: notify.topics || [], grade })
       .catch((err) => console.warn('[homework] student notify failed (non-fatal):', err?.message || err));
   }
+}
+
+// The teacher hands checked homework back (the student sent it unfinished): it is open again and can be resubmitted.
+// The earlier marks stay on the session until the next check overwrites them.
+export async function reopenHomework(sessionId, { hasSubmission }) {
+  const batch = writeBatch(db);
+  if (hasSubmission) {
+    batch.update(doc(db, SUBMISSIONS, sessionId), { status: 'submitted', checkedAt: null, purgeAfter: deleteField() });
+  }
+  batch.update(doc(db, 'sessions', sessionId), {
+    isHomeworkCompleted: false,
+    homeworkCompletedAt: null,
+    homeworkStatus: deleteField(),
+  });
+  await batch.commit();
+  assignmentsCache = null;
+  clearHomeworkTopicHistoryCache();
 }
 
 const notifyStudentHomeworkChecked = async ({ studentId, sessionId, topics, grade }) => {

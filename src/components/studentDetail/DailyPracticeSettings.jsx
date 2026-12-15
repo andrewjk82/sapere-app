@@ -12,6 +12,15 @@ export default function DailyPracticeSettings({
   onToggleDailyChapter,
 }) {
   const [dailyYearsOpen, setDailyYearsOpen] = useState(false);
+  // What is being typed; saved on blur/Enter so clearing the box to retype doesn't snap back to 10.
+  const [countDraft, setCountDraft] = useState(null);
+  const commitCount = () => {
+    const n = parseInt(countDraft, 10);
+    setCountDraft(null);
+    if (Number.isNaN(n)) return;
+    const next = Math.max(1, Math.min(50, n));
+    if (next !== (student.dailyQuestionCount || 10)) onUpdateCurriculumSetting("dailyQuestionCount", next);
+  };
 
   return (
     <div style={styles.card} className="profile-card-mobile">
@@ -26,9 +35,12 @@ export default function DailyPracticeSettings({
         <div style={{ display: "flex", gap: "10px", alignItems: "center", background: "#ecfdf5", padding: "8px 14px", borderRadius: "20px", border: "1.5px solid #a7f3d0" }}>
           <span style={{ fontSize: "0.7rem", fontWeight: 900, color: "#059669", textTransform: "uppercase" }}>Daily:</span>
           <input
-            type="number" min="1" max="50"
-            value={student.dailyQuestionCount || 10}
-            onChange={(e) => onUpdateCurriculumSetting("dailyQuestionCount", Math.max(1, Math.min(50, parseInt(e.target.value, 10) || 10)))}
+            type="number" min="1" max="50" inputMode="numeric" aria-label="Questions per day"
+            value={countDraft ?? (student.dailyQuestionCount || 10)}
+            onFocus={(e) => e.target.select()}
+            onChange={(e) => setCountDraft(e.target.value)}
+            onBlur={commitCount}
+            onKeyDown={(e) => { if (e.key === "Enter") e.currentTarget.blur(); }}
             style={{ width: "54px", background: "white", border: "1.5px solid #6ee7b7", borderRadius: "12px", fontWeight: 900, color: "#047857", outline: "none", textAlign: "center", fontSize: "0.95rem", padding: "4px 0" }}
           />
           <span style={{ fontSize: "0.7rem", fontWeight: 800, color: "#059669" }}>questions</span>
