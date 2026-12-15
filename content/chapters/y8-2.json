@@ -3874,6 +3874,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs14-y8-y-nc-q7",
+          "type": "mc",
+          "stem": "Evaluate \\(\\frac{1}{2 \\times 3} + \\frac{1}{3 \\times 4} + \\frac{1}{4 \\times 5} + \\frac{1}{5 \\times 6}\\).",
+          "options": [
+            "\\(\\frac{2}{3}\\)",
+            "\\(\\frac{1}{3}\\)",
+            "\\(\\frac{1}{6}\\)",
+            "\\(\\frac{4}{15}\\)"
+          ],
+          "answer": 1,
+          "hint": "Compute the denominators (\\(\\frac{1}{6} + \\frac{1}{12} + \\frac{1}{20} + \\frac{1}{30}\\)) and convert all four fractions to the common denominator \\(60\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{1}{2 \\times 3} + \\frac{1}{3 \\times 4} + \\frac{1}{4 \\times 5} + \\frac{1}{5 \\times 6}",
+              "note": "Equals 1/6 + 1/12 + 1/20 + 1/30; LCM of denominators is 60."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate each denominator product.",
+              "work": "\\frac{1}{6} + \\frac{1}{12} + \\frac{1}{20} + \\frac{1}{30}"
+            },
+            {
+              "explain": "Convert all four fractions to the lowest common denominator of \\(60\\).",
+              "work": "\\frac{10}{60} + \\frac{5}{60} + \\frac{3}{60} + \\frac{2}{60}"
+            },
+            {
+              "explain": "Add the numerators over the common denominator \\(60\\).",
+              "work": "\\frac{10 + 5 + 3 + 2}{60} = \\frac{20}{60}"
+            },
+            {
+              "explain": "Simplify \\(\\frac{20}{60}\\) by dividing numerator and denominator by \\(20\\).",
+              "work": "\\frac{20 \\div 20}{60 \\div 20} = \\frac{1}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

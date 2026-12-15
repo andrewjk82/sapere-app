@@ -5835,6 +5835,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs14-y8-y-nc-q1",
+          "type": "mc",
+          "stem": "To conduct a Mental Health survey it is decided that \\(20\\%\\) of each year group will be randomly chosen. If there are \\(240\\) students in Year \\(8\\), how many will be chosen to do this survey?",
+          "options": [
+            "\\(48\\)",
+            "\\(24\\)",
+            "\\(60\\)",
+            "\\(40\\)"
+          ],
+          "answer": 0,
+          "hint": "Find \\(10\\%\\) of \\(240\\) (divide by \\(10\\) to get \\(24\\)), then double it to get \\(20\\%\\).",
+          "keyPoints": [
+            {
+              "text": "20\\%",
+              "note": "20% = 2 x 10% = 1/5."
+            },
+            {
+              "text": "240\\) students",
+              "note": "10% of 240 is 24, so 20% is 48."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(20\\%\\) as a fraction out of \\(100\\) and multiply by \\(240\\).",
+              "work": "\\frac{20}{100} \\times 240"
+            },
+            {
+              "explain": "Simplify \\(\\frac{20}{100} = \\frac{1}{5}\\) (or find \\(10\\% = 24\\)).",
+              "work": "10\\% \\text{ of } 240 = 24"
+            },
+            {
+              "explain": "Double \\(10\\%\\) to find \\(20\\%\\).",
+              "work": "20\\% \\text{ of } 240 = 2 \\times 24 = 48"
+            },
+            {
+              "explain": "Therefore, \\(48\\) Year \\(8\\) students will be chosen.",
+              "work": "48"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

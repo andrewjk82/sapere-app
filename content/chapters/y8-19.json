@@ -10158,6 +10158,219 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs14-y8-y-nc-q6-a",
+          "type": "mc",
+          "stem": "This stem-and-leaf plot represents the marks earned by class \\(8I_2\\) in their term test. What is the highest mark?",
+          "options": [
+            "\\(91\\)",
+            "\\(88\\)",
+            "\\(97\\)",
+            "\\(93\\)"
+          ],
+          "answer": 2,
+          "hint": "Read the last leaf in the bottom (largest stem) row: stem \\(9\\), leaf \\(7\\).",
+          "keyPoints": [
+            {
+              "text": "highest mark",
+              "note": "Combine the largest stem (9) with its largest leaf (7)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate the largest stem at the bottom of the stem-and-leaf plot: stem \\(9\\).",
+              "work": "\\text{Stem} = 9",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 165\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><text x=\"48\" y=\"18\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Stem</text><text x=\"135\" y=\"18\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Leaf</text><line x1=\"20\" y1=\"30\" x2=\"230\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"8\" x2=\"70\" y2=\"156\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"52\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"84\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">1</text><text x=\"101\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"52\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"84\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">0</text><text x=\"101\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"118\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"135\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"152\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">9</text><text x=\"52\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6</text><text x=\"84\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">2</text><text x=\"101\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">*</text><text x=\"118\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"135\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6</text><text x=\"152\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6</text><text x=\"169\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"186\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"203\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"52\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"84\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">1</text><text x=\"101\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"118\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"135\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"152\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"169\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"186\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">9</text><text x=\"52\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"84\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">0</text><text x=\"101\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"118\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"135\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"152\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"52\" y=\"144\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">9</text><text x=\"84\" y=\"144\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">1</text><text x=\"101\" y=\"144\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><circle cx=\"118\" cy=\"144\" r=\"8\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><text x=\"118\" y=\"144\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text></svg>"
+              }
+            },
+            {
+              "explain": "Read the largest leaf in that row (circled in red): \\(7\\).",
+              "work": "\\text{Leaf} = 7"
+            },
+            {
+              "explain": "Combine the tens digit \\(9\\) and units digit \\(7\\) to form the mark \\(97\\).",
+              "work": "9 \\times 10 + 7 = 97"
+            },
+            {
+              "explain": "Therefore, the highest mark is \\(97\\).",
+              "work": "97"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 165\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><text x=\"48\" y=\"18\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Stem</text><text x=\"135\" y=\"18\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Leaf</text><line x1=\"20\" y1=\"30\" x2=\"230\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"8\" x2=\"70\" y2=\"156\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"52\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"84\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">1</text><text x=\"101\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"52\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"84\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">0</text><text x=\"101\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"118\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"135\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"152\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">9</text><text x=\"52\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6</text><text x=\"84\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">2</text><text x=\"101\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">*</text><text x=\"118\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"135\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6</text><text x=\"152\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6</text><text x=\"169\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"186\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"203\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"52\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"84\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">1</text><text x=\"101\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"118\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"135\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"152\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"169\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"186\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">9</text><text x=\"52\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"84\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">0</text><text x=\"101\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"118\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"135\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"152\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"52\" y=\"144\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">9</text><text x=\"84\" y=\"144\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">1</text><text x=\"101\" y=\"144\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"118\" y=\"144\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text></svg>"
+          }
+        },
+        {
+          "id": "khs14-y8-y-nc-q6-b",
+          "type": "mc",
+          "stem": "Using the stem-and-leaf plot of class \\(8I_2\\)'s marks, what is the most frequent score (mode)?",
+          "options": [
+            "\\(66\\)",
+            "\\(68\\)",
+            "\\(84\\)",
+            "\\(73\\)"
+          ],
+          "answer": 3,
+          "hint": "Look for the leaf digit that repeats the most times in a single row (not across different stems!).",
+          "keyPoints": [
+            {
+              "text": "most frequent score",
+              "note": "In stem 7, the leaf 3 appears three times (73, 73, 73)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Scan each row of leaves for repeated digits within the same stem.",
+              "work": "\\text{Check repeated leaves per stem}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 165\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><text x=\"48\" y=\"18\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Stem</text><text x=\"135\" y=\"18\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Leaf</text><line x1=\"20\" y1=\"30\" x2=\"230\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"8\" x2=\"70\" y2=\"156\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"52\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"84\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">1</text><text x=\"101\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"52\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"84\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">0</text><text x=\"101\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"118\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"135\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"152\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">9</text><text x=\"52\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6</text><text x=\"84\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">2</text><text x=\"101\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">*</text><text x=\"118\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"135\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6</text><text x=\"152\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6</text><text x=\"169\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"186\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"203\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"52\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"84\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">1</text><circle cx=\"101\" cy=\"104\" r=\"7.5\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"1.3\"/><text x=\"101\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><circle cx=\"118\" cy=\"104\" r=\"7.5\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"1.3\"/><text x=\"118\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><circle cx=\"135\" cy=\"104\" r=\"7.5\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"1.3\"/><text x=\"135\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"152\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"169\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"186\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">9</text><text x=\"52\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"84\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">0</text><text x=\"101\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"118\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"135\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"152\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"52\" y=\"144\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">9</text><text x=\"84\" y=\"144\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">1</text><text x=\"101\" y=\"144\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"118\" y=\"144\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text></svg>"
+              }
+            },
+            {
+              "explain": "In stem \\(6\\), both \\(66\\) and \\(68\\) appear twice; in stem \\(8\\), \\(84\\) appears twice.",
+              "work": "66 \\; (\\times 2), \\quad 68 \\; (\\times 2), \\quad 84 \\; (\\times 2)"
+            },
+            {
+              "explain": "In stem \\(7\\) (circled in green), the leaf \\(3\\) appears THREE times, representing \\(73, 73, 73\\).",
+              "work": "73 \\; (\\times 3)"
+            },
+            {
+              "explain": "Since \\(3\\) occurrences is the highest frequency, the mode is \\(73\\).",
+              "work": "73"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 165\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><text x=\"48\" y=\"18\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Stem</text><text x=\"135\" y=\"18\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Leaf</text><line x1=\"20\" y1=\"30\" x2=\"230\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"8\" x2=\"70\" y2=\"156\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"52\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"84\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">1</text><text x=\"101\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"52\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"84\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">0</text><text x=\"101\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"118\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"135\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"152\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">9</text><text x=\"52\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6</text><text x=\"84\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">2</text><text x=\"101\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">*</text><text x=\"118\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"135\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6</text><text x=\"152\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6</text><text x=\"169\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"186\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"203\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"52\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"84\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">1</text><text x=\"101\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"118\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"135\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"152\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"169\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"186\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">9</text><text x=\"52\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"84\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">0</text><text x=\"101\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"118\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"135\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"152\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"52\" y=\"144\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">9</text><text x=\"84\" y=\"144\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">1</text><text x=\"101\" y=\"144\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"118\" y=\"144\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text></svg>"
+          }
+        },
+        {
+          "id": "khs14-y8-y-nc-q6-c",
+          "type": "mc",
+          "stem": "In the ordered stem-and-leaf plot of class \\(8I_2\\)'s marks, the symbol \\(*\\) represents a missing digit in the row \\(6 \\mid 2\\; *\\; 5\\; 6\\; 6\\; 7\\; 8\\; 8\\). Which marks could be represented by \\(*\\)?",
+          "options": [
+            "\\(62, 63, 64,\\) or \\(65\\)",
+            "\\(63\\) or \\(64\\) only",
+            "\\(62, 63, 64\\) only",
+            "\\(2, 3, 4,\\) or \\(5\\)"
+          ],
+          "answer": 0,
+          "hint": "In an ordered stem-and-leaf plot, leaves go in non-decreasing order (repeats are allowed!). So \\(*\\) can be any digit from \\(2\\) to \\(5\\) inclusive, with stem \\(6\\).",
+          "keyPoints": [
+            {
+              "text": "6 \\mid 2\\; *\\; 5",
+              "note": "Ordered leaves allow ties, so * can be 2, 3, 4, or 5 -> marks 62, 63, 64, 65."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate \\(*\\) (circled in red) in stem \\(6\\): it sits directly between leaf \\(2\\) and leaf \\(5\\) (in blue).",
+              "work": "2 \\le * \\le 5",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 165\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><text x=\"48\" y=\"18\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Stem</text><text x=\"135\" y=\"18\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Leaf</text><line x1=\"20\" y1=\"30\" x2=\"230\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"8\" x2=\"70\" y2=\"156\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"52\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"84\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">1</text><text x=\"101\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"52\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"84\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">0</text><text x=\"101\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"118\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"135\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"152\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">9</text><text x=\"52\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6</text><text x=\"84\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"middle\">2</text><circle cx=\"101\" cy=\"84\" r=\"8\" fill=\"#fef3c7\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><text x=\"101\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">*</text><text x=\"118\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"135\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6</text><text x=\"152\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6</text><text x=\"169\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"186\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"203\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"52\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"84\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">1</text><text x=\"101\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"118\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"135\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"152\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"169\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"186\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">9</text><text x=\"52\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"84\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">0</text><text x=\"101\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"118\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"135\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"152\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"52\" y=\"144\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">9</text><text x=\"84\" y=\"144\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">1</text><text x=\"101\" y=\"144\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"118\" y=\"144\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text></svg>"
+              }
+            },
+            {
+              "explain": "Because repeated marks are allowed in an ordered stem-and-leaf plot, the digit \\(*\\) can be \\(2, 3, 4,\\) or \\(5\\).",
+              "work": "* \\in \\{2, 3, 4, 5\\}"
+            },
+            {
+              "explain": "Combine each possible leaf digit with the stem \\(6\\) (tens digit).",
+              "work": "62, 63, 64, 65"
+            },
+            {
+              "explain": "Therefore, the missing mark could be \\(62, 63, 64,\\) or \\(65\\).",
+              "work": "62, 63, 64, 65"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 165\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><text x=\"48\" y=\"18\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Stem</text><text x=\"135\" y=\"18\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Leaf</text><line x1=\"20\" y1=\"30\" x2=\"230\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"8\" x2=\"70\" y2=\"156\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"52\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"84\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">1</text><text x=\"101\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"52\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"84\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">0</text><text x=\"101\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"118\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"135\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"152\" y=\"64\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">9</text><text x=\"52\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6</text><text x=\"84\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">2</text><text x=\"101\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">*</text><text x=\"118\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"135\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6</text><text x=\"152\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6</text><text x=\"169\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"186\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"203\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"52\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"84\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">1</text><text x=\"101\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"118\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"135\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"152\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"169\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"186\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">9</text><text x=\"52\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"84\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">0</text><text x=\"101\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"118\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4</text><text x=\"135\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"152\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"52\" y=\"144\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">9</text><text x=\"84\" y=\"144\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">1</text><text x=\"101\" y=\"144\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text><text x=\"118\" y=\"144\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text></svg>"
+          }
+        },
+        {
+          "id": "khs14-y8-y-d-q1-c",
+          "type": "mc",
+          "stem": "In the survey asking students to choose their favourite spectator sport (Cricket, Basketball, Soccer, etc.), what type of data is being collected?",
+          "options": [
+            "Categorical",
+            "Continuous numerical",
+            "Discrete numerical",
+            "Quantitative continuous"
+          ],
+          "answer": 0,
+          "hint": "Each student's answer is the *name* of a sport (a word/category), not a number.",
+          "keyPoints": [
+            {
+              "text": "favourite spectator sport",
+              "note": "Sport names are non-numerical categories."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Look at the response each student gives: \"Cricket\", \"Basketball\", \"Soccer\", etc.",
+              "work": "\\{\\text{Cricket}, \\text{Basketball}, \\text{Soccer}, \\dots\\}"
+            },
+            {
+              "explain": "These responses are descriptive word categories, not numerical measurements or counts.",
+              "work": "\\text{Non-numerical labels}"
+            },
+            {
+              "explain": "Data sorted into named groups is called categorical data.",
+              "work": "\\text{Categorical data}"
+            },
+            {
+              "explain": "Therefore, favourite spectator sport is categorical data.",
+              "work": "\\text{Categorical}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-y-d-q5",
+          "type": "mc",
+          "stem": "Emily surveyed \\(30\\) students to find the number of children in each family: \\(2, 3, 1, 2, 5, 4, 1, 2, 3, 3, 2, 4, 6, 4, 4, 2, 3, 1, 1, 3, 2, 1, 5, 3, 3, 2, 1, 2, 4, 2\\). What are the frequencies for scores \\(1, 2, 3, 4, 5, 6\\) in order?",
+          "options": [
+            "\\(6, 9, 7, 5, 2, 1\\)",
+            "\\(6, 8, 8, 5, 2, 1\\)",
+            "\\(5, 9, 7, 6, 2, 1\\)",
+            "\\(6, 9, 6, 6, 2, 1\\)"
+          ],
+          "answer": 0,
+          "hint": "Tally each number carefully and check that all six frequencies add up to \\(30\\).",
+          "keyPoints": [
+            {
+              "text": "30\\) students",
+              "note": "Check that the 6 frequencies sum to 30."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count how many times \\(1\\) and \\(2\\) appear in the list of \\(30\\) values: \\(1\\) appears \\(6\\) times and \\(2\\) appears \\(9\\) times.",
+              "work": "f(1) = 6, \\quad f(2) = 9"
+            },
+            {
+              "explain": "Count \\(3\\) and \\(4\\): \\(3\\) appears \\(7\\) times and \\(4\\) appears \\(5\\) times.",
+              "work": "f(3) = 7, \\quad f(4) = 5"
+            },
+            {
+              "explain": "Count \\(5\\) and \\(6\\): \\(5\\) appears \\(2\\) times and \\(6\\) appears \\(1\\) time.",
+              "work": "f(5) = 2, \\quad f(6) = 1"
+            },
+            {
+              "explain": "Check the total frequency: \\(6 + 9 + 7 + 5 + 2 + 1 = 30\\), matching all \\(30\\) students.",
+              "work": "6 + 9 + 7 + 5 + 2 + 1 = 30"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -11733,6 +11946,313 @@
             {
               "explain": "By contrast, the \"Number of survey questions\" alone does not determine validity — a short 1-question survey can be just as valid as a longer one.",
               "work": "\\text{Number of survey questions}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-y-nc-q3-i",
+          "type": "mc",
+          "stem": "The sector graph represents the transport used by students coming to school (Train \\(90^\\circ\\), Walk \\(80^\\circ\\), Car \\(40^\\circ\\)). What angle represents the students coming to school by bus?",
+          "options": [
+            "\\(140^\\circ\\)",
+            "\\(160^\\circ\\)",
+            "\\(150^\\circ\\)",
+            "\\(210^\\circ\\)"
+          ],
+          "answer": 2,
+          "hint": "Angles around the centre of a circle add to \\(360^\\circ\\). Add \\(90^\\circ + 80^\\circ + 40^\\circ\\) and subtract from \\(360^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "Train \\(90^\\circ\\), Walk \\(80^\\circ\\), Car \\(40^\\circ\\)",
+              "note": "Known angles sum to 90 + 80 + 40 = 210 degrees."
+            },
+            {
+              "text": "by bus",
+              "note": "Bus angle = 360 - 210 = 150 degrees."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that the angles of all sectors in a full circle sum to \\(360^\\circ\\).",
+              "work": "\\text{Total angle} = 360^\\circ"
+            },
+            {
+              "explain": "Add the three known sector angles (noting the right-angle square for Train means \\(90^\\circ\\)).",
+              "work": "90^\\circ + 80^\\circ + 40^\\circ = 210^\\circ"
+            },
+            {
+              "explain": "Subtract \\(210^\\circ\\) from \\(360^\\circ\\) to find the Bus sector angle (highlighted in gold).",
+              "work": "360^\\circ - 210^\\circ = 150^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 205\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><path d=\"M 130 104 L 130.0 30.0 A 74 74 0 0 1 204.0 104.0 Z\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.5\"/><text x=\"158.7792459942925\" y=\"68.22075400570752\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Train</text><text x=\"158.7792459942925\" y=\"83.22075400570752\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">90°</text><path d=\"M 130 104 L 204.0 104.0 A 74 74 0 0 1 142.8 176.9 Z\" fill=\"#f1f5f9\" stroke=\"#334155\" stroke-width=\"1.5\"/><text x=\"161.1780088349424\" y=\"123.16145571424215\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Walk</text><text x=\"161.1780088349424\" y=\"138.16145571424215\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">80°</text><path d=\"M 130 104 L 142.8 176.9 A 74 74 0 0 1 93.0 168.1 Z\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"1.5\"/><text x=\"121.64752265422065\" y=\"144.3692529198872\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Car</text><text x=\"121.64752265422065\" y=\"159.3692529198872\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">40°</text><path d=\"M 130 104 L 93.0 168.1 A 74 74 0 0 1 130.0 30.0 Z\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"2.4\"/><text x=\"90.68681887003491\" y=\"86.46606486432742\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">Bus</text><text x=\"90.68681887003491\" y=\"101.46606486432742\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">150°</text><polyline points=\"130,92 142,92 142,104\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/></svg>"
+              }
+            },
+            {
+              "explain": "Therefore, the Bus sector angle is \\(150^\\circ\\).",
+              "work": "150^\\circ"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 205\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><path d=\"M 130 104 L 130.0 30.0 A 74 74 0 0 1 204.0 104.0 Z\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.5\"/><text x=\"158.7792459942925\" y=\"68.22075400570752\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Train</text><text x=\"158.7792459942925\" y=\"83.22075400570752\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">90°</text><path d=\"M 130 104 L 204.0 104.0 A 74 74 0 0 1 142.8 176.9 Z\" fill=\"#f1f5f9\" stroke=\"#334155\" stroke-width=\"1.5\"/><text x=\"161.1780088349424\" y=\"123.16145571424215\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Walk</text><text x=\"161.1780088349424\" y=\"138.16145571424215\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">80°</text><path d=\"M 130 104 L 142.8 176.9 A 74 74 0 0 1 93.0 168.1 Z\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"1.5\"/><text x=\"121.64752265422065\" y=\"144.3692529198872\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Car</text><text x=\"121.64752265422065\" y=\"159.3692529198872\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">40°</text><path d=\"M 130 104 L 93.0 168.1 A 74 74 0 0 1 130.0 30.0 Z\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.5\"/><text x=\"90.68681887003491\" y=\"93.46606486432742\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Bus</text><polyline points=\"130,92 142,92 142,104\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/></svg>"
+          }
+        },
+        {
+          "id": "khs14-y8-y-nc-q3-ii",
+          "type": "mc",
+          "stem": "Using the transport sector graph shown, what fraction of the whole circle (in simplest form) is represented by the sector for \"Car\" (\\(40^\\circ\\))?",
+          "options": [
+            "\\(\\frac{1}{8}\\)",
+            "\\(\\frac{2}{9}\\)",
+            "\\(\\frac{1}{4}\\)",
+            "\\(\\frac{1}{9}\\)"
+          ],
+          "answer": 3,
+          "hint": "Write \\(40^\\circ\\) over \\(360^\\circ\\) and simplify \\(\\frac{40}{360}\\) by dividing numerator and denominator by \\(40\\).",
+          "keyPoints": [
+            {
+              "text": "40^\\circ",
+              "note": "Put 40 over 360 and simplify."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate the Car sector (highlighted in gold), which has an angle of \\(40^\\circ\\).",
+              "work": "\\text{Car angle} = 40^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 205\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><path d=\"M 130 104 L 130.0 30.0 A 74 74 0 0 1 204.0 104.0 Z\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.5\"/><text x=\"158.7792459942925\" y=\"68.22075400570752\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Train</text><text x=\"158.7792459942925\" y=\"83.22075400570752\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">90°</text><path d=\"M 130 104 L 204.0 104.0 A 74 74 0 0 1 142.8 176.9 Z\" fill=\"#f1f5f9\" stroke=\"#334155\" stroke-width=\"1.5\"/><text x=\"161.1780088349424\" y=\"123.16145571424215\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Walk</text><text x=\"161.1780088349424\" y=\"138.16145571424215\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">80°</text><path d=\"M 130 104 L 142.8 176.9 A 74 74 0 0 1 93.0 168.1 Z\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"2.4\"/><text x=\"121.64752265422065\" y=\"144.3692529198872\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">Car</text><text x=\"121.64752265422065\" y=\"159.3692529198872\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">40°</text><path d=\"M 130 104 L 93.0 168.1 A 74 74 0 0 1 130.0 30.0 Z\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.5\"/><text x=\"90.68681887003491\" y=\"93.46606486432742\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Bus</text><polyline points=\"130,92 142,92 142,104\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/></svg>"
+              }
+            },
+            {
+              "explain": "Write this angle as a fraction of the full \\(360^\\circ\\) circle.",
+              "work": "\\frac{40}{360}"
+            },
+            {
+              "explain": "Cancel a zero to get \\(\\frac{4}{36}\\), then divide numerator and denominator by \\(4\\).",
+              "work": "\\frac{4 \\div 4}{36 \\div 4} = \\frac{1}{9}"
+            },
+            {
+              "explain": "Thus the Car sector represents \\(\\frac{1}{9}\\) of the whole circle.",
+              "work": "\\frac{1}{9}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 205\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><path d=\"M 130 104 L 130.0 30.0 A 74 74 0 0 1 204.0 104.0 Z\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.5\"/><text x=\"158.7792459942925\" y=\"68.22075400570752\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Train</text><text x=\"158.7792459942925\" y=\"83.22075400570752\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">90°</text><path d=\"M 130 104 L 204.0 104.0 A 74 74 0 0 1 142.8 176.9 Z\" fill=\"#f1f5f9\" stroke=\"#334155\" stroke-width=\"1.5\"/><text x=\"161.1780088349424\" y=\"123.16145571424215\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Walk</text><text x=\"161.1780088349424\" y=\"138.16145571424215\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">80°</text><path d=\"M 130 104 L 142.8 176.9 A 74 74 0 0 1 93.0 168.1 Z\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"1.5\"/><text x=\"121.64752265422065\" y=\"144.3692529198872\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Car</text><text x=\"121.64752265422065\" y=\"159.3692529198872\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">40°</text><path d=\"M 130 104 L 93.0 168.1 A 74 74 0 0 1 130.0 30.0 Z\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.5\"/><text x=\"90.68681887003491\" y=\"93.46606486432742\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Bus</text><polyline points=\"130,92 142,92 142,104\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/></svg>"
+          }
+        },
+        {
+          "id": "khs14-y8-y-d-q1-a",
+          "type": "mc",
+          "stem": "Killara High School's Sports Council wants to provide games for students to watch at lunchtime. They discuss whether to conduct a census or a sample survey of all students. Which method is more practical and why?",
+          "options": [
+            "A census, because a sample survey can never represent a school.",
+            "A census, because it is always faster and cheaper than a sample survey.",
+            "A sample survey, because surveying every student in the school (a census) would take too much time and effort.",
+            "A sample survey, because a census only asks one year group."
+          ],
+          "answer": 2,
+          "hint": "A *census* asks every single person in the population, whereas a *sample survey* asks a representative subset to save time and cost.",
+          "keyPoints": [
+            {
+              "text": "census or a sample survey",
+              "note": "A census covers 100% of the school (slow/costly); a sample survey is faster and practical."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Define both methods: a census collects data from EVERY student in the school, while a sample survey collects data from a representative group of students.",
+              "work": "\\text{Census} = \\text{all students}, \\quad \\text{Survey} = \\text{sample}"
+            },
+            {
+              "explain": "Consider the size of a large high school (over \\(1{,}000\\) students): interviewing everyone just to choose lunchtime spectator games is overly time-consuming.",
+              "work": "\\text{Census takes too long}"
+            },
+            {
+              "explain": "A stratified sample (e.g. \\(30\\) students from each year group) is fast, inexpensive, and accurately reflects student preferences.",
+              "work": "\\text{Sample survey is practical}"
+            },
+            {
+              "explain": "Therefore, a sample survey is the better method.",
+              "work": "\\text{Sample survey}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-y-d-q1-b",
+          "type": "mc",
+          "stem": "A survey of \\(180\\) students recorded favourite spectator sports: Cricket \\(15\\), Basketball \\(30\\), Soccer \\(35\\), European Handball \\(23\\), Ultimate Frisbee \\(32\\), and Baseball \\(45\\). What are the corresponding sector graph angles?",
+          "options": [
+            "\\(15^\\circ, 30^\\circ, 35^\\circ, 23^\\circ, 32^\\circ, 45^\\circ\\)",
+            "\\(30^\\circ, 60^\\circ, 70^\\circ, 48^\\circ, 62^\\circ, 90^\\circ\\)",
+            "\\(25^\\circ, 50^\\circ, 65^\\circ, 46^\\circ, 64^\\circ, 110^\\circ\\)",
+            "\\(30^\\circ, 60^\\circ, 70^\\circ, 46^\\circ, 64^\\circ, 90^\\circ\\)"
+          ],
+          "answer": 3,
+          "hint": "Since there are \\(180\\) students in total and \\(360^\\circ\\) in a circle, each student represents \\(\\frac{360^\\circ}{180} = 2^\\circ\\). Multiply every student count by \\(2^\\circ\\)!",
+          "keyPoints": [
+            {
+              "text": "180\\) students",
+              "note": "360 degrees / 180 students = 2 degrees per student."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the angle per student by dividing \\(360^\\circ\\) by the total \\(180\\) students.",
+              "work": "\\frac{360^\\circ}{180} = 2^\\circ \\text{ per student}"
+            },
+            {
+              "explain": "Multiply the first three counts by \\(2^\\circ\\): Cricket \\(15\\times 2 = 30^\\circ\\), Basketball \\(30\\times 2 = 60^\\circ\\), Soccer \\(35\\times 2 = 70^\\circ\\).",
+              "work": "30^\\circ, \\; 60^\\circ, \\; 70^\\circ"
+            },
+            {
+              "explain": "Multiply the last three counts by \\(2^\\circ\\): Handball \\(23\\times 2 = 46^\\circ\\), Ultimate Frisbee \\(32\\times 2 = 64^\\circ\\), Baseball \\(45\\times 2 = 90^\\circ\\).",
+              "work": "46^\\circ, \\; 64^\\circ, \\; 90^\\circ"
+            },
+            {
+              "explain": "Check that all six angles sum to \\(360^\\circ\\): \\(30 + 60 + 70 + 46 + 64 + 90 = 360^\\circ\\).",
+              "work": "30^\\circ + 60^\\circ + 70^\\circ + 46^\\circ + 64^\\circ + 90^\\circ = 360^\\circ"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-y-d-q2",
+          "type": "mc",
+          "stem": "A survey of \\(200\\) students chose charities to support: World Vision (WV) \\(48\\), Red Cross (RC) \\(16\\), The Black Dog (BD) \\(60\\), Careflight Helicopters (CH) \\(22\\), and Youth off the Streets (YS) \\(54\\). On a \\(100\\text{ mm}\\) divided bar graph, what are the lengths of the five segments?",
+          "options": [
+            "WV \\(48\\text{ mm}\\), RC \\(16\\text{ mm}\\), BD \\(60\\text{ mm}\\), CH \\(22\\text{ mm}\\), YS \\(54\\text{ mm}\\)",
+            "WV \\(24\\text{ mm}\\), RC \\(8\\text{ mm}\\), BD \\(30\\text{ mm}\\), CH \\(11\\text{ mm}\\), YS \\(27\\text{ mm}\\)",
+            "WV \\(24\\text{ mm}\\), RC \\(16\\text{ mm}\\), BD \\(30\\text{ mm}\\), CH \\(11\\text{ mm}\\), YS \\(19\\text{ mm}\\)",
+            "WV \\(20\\text{ mm}\\), RC \\(10\\text{ mm}\\), BD \\(30\\text{ mm}\\), CH \\(15\\text{ mm}\\), YS \\(25\\text{ mm}\\)"
+          ],
+          "answer": 1,
+          "hint": "Since \\(200\\) students are represented by \\(100\\text{ mm}\\), divide every student count by \\(2\\) (i.e., \\(\\frac{\\text{count}}{200} \\times 100\\text{ mm}\\)).",
+          "keyPoints": [
+            {
+              "text": "200\\) students",
+              "note": "Total students = 200."
+            },
+            {
+              "text": "100\\text{ mm}\\) divided bar graph",
+              "note": "Length in mm = (count / 200) x 100 = count / 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the scale of the divided bar graph: \\(100\\text{ mm}\\) represents \\(200\\) students, so \\(1\\text{ student} = 0.5\\text{ mm}\\).",
+              "work": "\\frac{100}{200} = 0.5\\text{ mm per student}"
+            },
+            {
+              "explain": "Halve each charity's count (shown on the highlighted bar graph): WV \\(= 48 \\div 2 = 24\\text{ mm}\\), RC \\(= 16 \\div 2 = 8\\text{ mm}\\), BD \\(= 60 \\div 2 = 30\\text{ mm}\\).",
+              "work": "24\\text{ mm}, \\; 8\\text{ mm}, \\; 30\\text{ mm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 95\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"26\" width=\"72\" height=\"36\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"51\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">WV</text><text x=\"51\" y=\"77\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">24 mm</text><rect x=\"87\" y=\"26\" width=\"24\" height=\"36\" fill=\"#fee2e2\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"99\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">RC</text><text x=\"99\" y=\"77\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">8 mm</text><rect x=\"111\" y=\"26\" width=\"90\" height=\"36\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"156\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">BD</text><text x=\"156\" y=\"77\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">30 mm</text><rect x=\"201\" y=\"26\" width=\"33\" height=\"36\" fill=\"#e0e7ff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"217.5\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">CH</text><text x=\"217.5\" y=\"77\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">11 mm</text><rect x=\"234\" y=\"26\" width=\"81\" height=\"36\" fill=\"#dcfce7\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"274.5\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">YS</text><text x=\"274.5\" y=\"77\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">27 mm</text><text x=\"165\" y=\"13\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Divided Bar Graph (Total length = 100 mm)</text></svg>"
+              }
+            },
+            {
+              "explain": "Compute the last two lengths: CH \\(= 22 \\div 2 = 11\\text{ mm}\\) and YS \\(= 54 \\div 2 = 27\\text{ mm}\\).",
+              "work": "11\\text{ mm}, \\; 27\\text{ mm}"
+            },
+            {
+              "explain": "Check that all five lengths sum to \\(100\\text{ mm}\\): \\(24 + 8 + 30 + 11 + 27 = 100\\text{ mm}\\).",
+              "work": "24 + 8 + 30 + 11 + 27 = 100\\text{ mm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 95\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"26\" width=\"72\" height=\"36\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"51\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">WV</text><rect x=\"87\" y=\"26\" width=\"24\" height=\"36\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"99\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">RC</text><rect x=\"111\" y=\"26\" width=\"90\" height=\"36\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"156\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">BD</text><rect x=\"201\" y=\"26\" width=\"33\" height=\"36\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"217.5\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">CH</text><rect x=\"234\" y=\"26\" width=\"81\" height=\"36\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"274.5\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">YS</text><text x=\"165\" y=\"13\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Divided Bar Graph (Total length = 100 mm)</text></svg>"
+          }
+        },
+        {
+          "id": "khs14-y8-y-d-q3",
+          "type": "mc",
+          "stem": "Why would asking \\(50\\) randomly chosen Year \\(7\\) students about the Killara High School canteen NOT be a fair survey of the school?",
+          "options": [
+            "Because \\(50\\) students is too large a sample to analyse.",
+            "Because random selection always produces a biased sample.",
+            "Because it only samples Year \\(7\\) students and excludes students from Years \\(8\\) to \\(12\\), making the sample biased.",
+            "Because Year \\(7\\) students are not allowed to use the school canteen."
+          ],
+          "answer": 2,
+          "hint": "A fair (representative) school-wide survey must include students from *all* year groups, not just one year.",
+          "keyPoints": [
+            {
+              "text": "Year \\(7\\) students",
+              "note": "Sampling only one year group introduces selection bias."
+            },
+            {
+              "text": "NOT be a fair survey",
+              "note": "Students from Years 8 to 12 have no chance of being chosen."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the target population: all students at Killara High School (Years \\(7\\) through \\(12\\)).",
+              "work": "\\text{Population} = \\text{Years } 7\\text{–}12"
+            },
+            {
+              "explain": "Compare with the sample: only Year \\(7\\) students were asked, giving Years \\(8\\) to \\(12\\) zero chance of inclusion.",
+              "work": "\\text{Sample} = \\text{Year } 7 \\text{ only}"
+            },
+            {
+              "explain": "Older students may have very different canteen preferences from Year \\(7\\) students, so the sample is biased and unrepresentative.",
+              "work": "\\text{Biased sample}"
+            },
+            {
+              "explain": "To make it fair, students should be randomly sampled from every year group across the school.",
+              "work": "\\text{Must include Years } 7\\text{–}12"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-y-d-q4",
+          "type": "mc",
+          "stem": "The KHS Arts Council is surveying students about lunchtime musical entertainment. Which pair correctly gives a \"Yes/No\" question and an \"open-ended\" question?",
+          "options": [
+            "Yes/No: \"What sort of music do you like?\"; Open-ended: \"Do you like music at lunchtime?\"",
+            "Yes/No: \"Choose A, B, or C\"; Open-ended: \"Do you want rock music?\"",
+            "Yes/No: \"How many songs should be played?\"; Open-ended: \"Is lunchtime music good? (Yes/No)\"",
+            "Yes/No: \"Would you like to hear rock music at lunchtime?\"; Open-ended: \"What sort of music would you like to listen to at lunchtime?\""
+          ],
+          "answer": 3,
+          "hint": "A \"Yes/No\" question can be answered with just Yes or No, while an \"open-ended\" question invites a free-text response without fixed choices.",
+          "keyPoints": [
+            {
+              "text": "\"Yes/No\" question",
+              "note": "Answered simply with Yes or No."
+            },
+            {
+              "text": "\"open-ended\" question",
+              "note": "Allows respondents to write any answer in their own words."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check the definition of a Yes/No question: it is a closed question whose only valid responses are \"Yes\" or \"No\".",
+              "work": "\\text{Yes/No} \\rightarrow \\text{closed binary choice}"
+            },
+            {
+              "explain": "\"Would you like to hear rock music at lunchtime?\" is clearly answered with \"Yes\" or \"No\".",
+              "work": "\\text{Valid Yes/No question}"
+            },
+            {
+              "explain": "Check the definition of an open-ended question: it allows respondents to answer freely in their own words without preset choices.",
+              "work": "\\text{Open-ended} \\rightarrow \\text{free response}"
+            },
+            {
+              "explain": "\"What sort of music would you like to listen to at lunchtime?\" invites any genre or artist, making it a valid open-ended question.",
+              "work": "\\text{Valid open-ended question}"
             }
           ],
           "timeLimit": 60,
