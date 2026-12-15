@@ -3234,6 +3234,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sb-12",
+          "type": "mc",
+          "stem": "Evaluate \\(3x^5 y^3\\) if \\(x = 2.1\\) and \\(y = \\dfrac{1}{3}\\), correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(4.53\\)",
+            "\\(4.54\\)",
+            "\\(13.61\\)",
+            "\\(40.84\\)"
+          ],
+          "answer": 1,
+          "hint": "Substitute \\(x = 2.1\\) and \\(y = \\dfrac{1}{3}\\) to compute \\(3 \\times (2.1)^5 \\times \\left(\\dfrac{1}{3}\\right)^3\\) (note \\(3 \\times \\dfrac{1}{27} = \\dfrac{1}{9}\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(3x^5 y^3\\)",
+              "note": "Only y is cubed and only x is raised to the 5th power."
+            },
+            {
+              "text": "\\(2\\) decimal places",
+              "note": "4.53789... rounds to 4.54."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = 2.1\\) and \\(y = \\dfrac{1}{3}\\) into the expression.",
+              "work": "3 \\times (2.1)^5 \\times \\left(\\dfrac{1}{3}\\right)^3"
+            },
+            {
+              "explain": "Evaluate \\((2.1)^5 = 40.84101\\) and \\(\\left(\\dfrac{1}{3}\\right)^3 = \\dfrac{1}{27}\\).",
+              "work": "3 \\times 40.84101 \\times \\dfrac{1}{27} = \\dfrac{40.84101}{9}"
+            },
+            {
+              "explain": "Divide \\(40.84101\\) by \\(9\\).",
+              "work": "4.53789\\dots"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places to get \\(4.54\\).",
+              "work": "4.54"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

@@ -2388,6 +2388,178 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sa-2",
+          "type": "mc",
+          "stem": "A recipe requires \\(1.5\\text{ kg}\\) of meat for four people. How much meat is needed for six people?",
+          "options": [
+            "\\(2.25\\text{ kg}\\)",
+            "\\(2.0\\text{ kg}\\)",
+            "\\(2.5\\text{ kg}\\)",
+            "\\(1.0\\text{ kg}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the unitary method: divide \\(1.5\\text{ kg}\\) by \\(4\\) to find the amount for \\(1\\) person, then multiply by \\(6\\).",
+          "keyPoints": [
+            {
+              "text": "\\(1.5\\text{ kg}\\) of meat for four people",
+              "note": "Amount per person = 1.5 / 4 = 0.375 kg."
+            },
+            {
+              "text": "for six people",
+              "note": "Multiply the per-person amount by 6 (equivalently multiply 1.5 by 6/4 = 1.5)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the amount of meat needed for \\(1\\) person by dividing \\(1.5\\text{ kg}\\) by \\(4\\).",
+              "work": "\\dfrac{1.5}{4} = 0.375"
+            },
+            {
+              "explain": "Multiply the per-person amount by \\(6\\) people.",
+              "work": "0.375 \\times 6"
+            },
+            {
+              "explain": "Compute the product: \\(0.375 \\times 6 = 2.25\\).",
+              "work": "2.25"
+            },
+            {
+              "explain": "Check via ratio scaling: \\(\\dfrac{6}{4} \\times 1.5 = 1.5 \\times 1.5 = 2.25\\text{ kg}\\).",
+              "work": "2.25\\text{ kg}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sa-8",
+          "type": "mc",
+          "stem": "If \\(15\\) boys take \\(8\\) hours to do a certain job, how long would it take \\(4\\) boys working at the same rate?",
+          "options": [
+            "\\(2.13\\) hours",
+            "\\(120\\) hours",
+            "\\(30\\) hours",
+            "\\(24\\) hours"
+          ],
+          "answer": 2,
+          "hint": "This is INVERSE proportion (fewer boys take MORE time!). First find the total boy-hours (\\(15 \\times 8 = 120\\)), then divide by \\(4\\) boys.",
+          "keyPoints": [
+            {
+              "text": "\\(15\\) boys take \\(8\\) hours",
+              "note": "Total work = 15 * 8 = 120 boy-hours."
+            },
+            {
+              "text": "take \\(4\\) boys",
+              "note": "Divide total work (120 boy-hours) by 4 boys -> 30 hours."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise this is inverse proportion: the total amount of work (in boy-hours) stays constant.",
+              "work": "\\text{Total work} = 15 \\times 8 = 120"
+            },
+            {
+              "explain": "Divide the \\(120\\) boy-hours of work equally among \\(4\\) boys.",
+              "work": "\\text{Time} = \\dfrac{120}{4}"
+            },
+            {
+              "explain": "Evaluate \\(120 \\div 4 = 30\\).",
+              "work": "30"
+            },
+            {
+              "explain": "Check reasonableness: \\(4\\) boys is nearly one-quarter of \\(15\\) boys, so taking \\(30\\) hours (nearly four times \\(8\\) hours) makes sense.",
+              "work": "30\\text{ hours}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sa-10a",
+          "type": "mc",
+          "stem": "A typical human heart pumps \\(65\\text{ mL}\\) of blood per beat at an average of \\(70\\) beats per minute. How many litres are pumped in \\(1\\) minute?",
+          "options": [
+            "\\(4.55\\text{ L}\\)",
+            "\\(45.5\\text{ L}\\)",
+            "\\(4550\\text{ L}\\)",
+            "\\(0.455\\text{ L}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply \\(65\\text{ mL} \\times 70\\) to find the millilitres pumped in \\(1\\) minute, then divide by \\(1000\\) to convert \\(\\text{mL}\\) to litres.",
+          "keyPoints": [
+            {
+              "text": "\\(65\\text{ mL}\\) of blood per beat",
+              "note": "Multiply by 70 beats per minute to get mL/min."
+            },
+            {
+              "text": "How many litres",
+              "note": "1000 mL = 1 L, so divide mL by 1000."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the volume per beat (\\(65\\text{ mL}\\)) by the number of beats per minute (\\(70\\)).",
+              "work": "65 \\times 70 = 4550\\text{ mL}"
+            },
+            {
+              "explain": "Recall that \\(1\\text{ L} = 1000\\text{ mL}\\), so divide by \\(1000\\) to convert to litres.",
+              "work": "\\dfrac{4550}{1000}"
+            },
+            {
+              "explain": "Move the decimal point three places left to obtain \\(4.55\\).",
+              "work": "4.55"
+            },
+            {
+              "explain": "State the answer with units: \\(4.55\\text{ L}\\) per minute.",
+              "work": "4.55\\text{ L}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sa-10b",
+          "type": "mc",
+          "stem": "Using a pumping rate of \\(4.55\\text{ L}\\) per minute (and \\(365\\) days per year), how many litres of blood has Leo's heart pumped over his \\(14\\) years?",
+          "options": [
+            "\\(2{,}391{,}480\\text{ L}\\)",
+            "\\(33{,}480{,}720\\text{ L}\\)",
+            "\\(558{,}012\\text{ L}\\)",
+            "\\(33{,}480{,}720{,}000\\text{ L}\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply step by step: \\(4.55 \\times 60\\) (per hour) \\(\\times 24\\) (per day) \\(\\times 365\\) (per year) \\(\\times 14\\) (years).",
+          "keyPoints": [
+            {
+              "text": "\\(4.55\\text{ L}\\) per minute",
+              "note": "Convert minutes to hours (*60), days (*24), years (*365), and 14 years (*14)."
+            },
+            {
+              "text": "\\(14\\) years",
+              "note": "Check each intermediate product carefully."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the litres pumped in \\(1\\) hour by multiplying by \\(60\\) minutes.",
+              "work": "4.55 \\times 60 = 273\\text{ L/h}"
+            },
+            {
+              "explain": "Find the litres pumped in \\(1\\) day by multiplying by \\(24\\) hours.",
+              "work": "273 \\times 24 = 6552\\text{ L/day}"
+            },
+            {
+              "explain": "Find the litres pumped in \\(1\\) year by multiplying by \\(365\\) days.",
+              "work": "6552 \\times 365 = 2391480\\text{ L/year}"
+            },
+            {
+              "explain": "Multiply by \\(14\\) years to find the total litres pumped.",
+              "work": "2391480 \\times 14 = 33480720"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6241,6 +6413,92 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 275 148\" width=\"65%\" height=\"auto\" style=\"max-width:358px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"275\" height=\"148\" fill=\"#ffffff\"/><line x1=\"16\" y1=\"26\" x2=\"66\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"66\" y1=\"26\" x2=\"66\" y2=\"122\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"66\" y1=\"122\" x2=\"246\" y2=\"122\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"66\" y1=\"26\" x2=\"126\" y2=\"122\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"66\" y1=\"26\" x2=\"246\" y2=\"122\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 74.0 122.0 L 74.0 114.0 L 66.0 114.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"16\" y=\"18\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#1e293b\">Top of Cliff</text><text x=\"122\" y=\"137\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">A</text><text x=\"242\" y=\"137\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-style=\"italic\" fill=\"#1e293b\">B</text><text x=\"44.0\" y=\"79.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">60 m</text><text x=\"104.0\" y=\"71.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">100 m</text><text x=\"168.0\" y=\"65.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">250 m</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs14-y8-t1-sa-9",
+          "type": "mc",
+          "stem": "Jeff can run \\(100\\text{ m}\\) in \\(10\\text{ seconds}\\). What is his average speed in \\(\\text{km/h}\\)?",
+          "options": [
+            "\\(10\\text{ km/h}\\)",
+            "\\(3.6\\text{ km/h}\\)",
+            "\\(60\\text{ km/h}\\)",
+            "\\(36\\text{ km/h}\\)"
+          ],
+          "answer": 3,
+          "hint": "First find his speed in \\(\\text{m/s}\\) (\\(100 \\div 10 = 10\\text{ m/s}\\)), then multiply by \\(3.6\\) to convert \\(\\text{m/s}\\) to \\(\\text{km/h}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(100\\text{ m}\\) in \\(10\\text{ seconds}\\)",
+              "note": "Speed = 100 / 10 = 10 m/s."
+            },
+            {
+              "text": "in \\(\\text{km/h}\\)",
+              "note": "Multiply m/s by 3.6 (since 3600 s/h divided by 1000 m/km = 3.6)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate Jeff's speed in metres per second using \\(\\text{speed} = \\dfrac{\\text{distance}}{\\text{time}}\\).",
+              "work": "\\dfrac{100}{10} = 10\\text{ m/s}"
+            },
+            {
+              "explain": "Convert metres per second to metres per hour by multiplying by \\(3600\\) seconds per hour.",
+              "work": "10 \\times 3600 = 36000\\text{ m/h}"
+            },
+            {
+              "explain": "Convert metres per hour to kilometres per hour by dividing by \\(1000\\).",
+              "work": "\\dfrac{36000}{1000} = 36"
+            },
+            {
+              "explain": "Verify with the shortcut: \\(10\\text{ m/s} \\times 3.6 = 36\\text{ km/h}\\).",
+              "work": "36\\text{ km/h}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sc-2",
+          "type": "mc",
+          "stem": "Tony drives away from Coolangatta at \\(60\\text{ km/h}\\). Ben sets off an hour later at \\(80\\text{ km/h}\\). If Ben leaves at \\(10:00\\text{ am}\\), at what time will Ben catch up to Tony, and how far will Ben have travelled?",
+          "options": [
+            "\\(1:00\\text{ pm}\\), \\(180\\text{ km}\\)",
+            "\\(2:00\\text{ pm}\\), \\(320\\text{ km}\\)",
+            "\\(12:00\\text{ pm}\\), \\(160\\text{ km}\\)",
+            "\\(1:00\\text{ pm}\\), \\(240\\text{ km}\\)"
+          ],
+          "answer": 3,
+          "hint": "Let Ben drive for \\(t\\) hours (distance \\(80t\\)). Since Tony left \\(1\\) hour earlier, Tony has driven for \\(t + 1\\) hours (distance \\(60(t + 1)\\)). Set \\(80t = 60(t + 1)\\) and solve!",
+          "keyPoints": [
+            {
+              "text": "sets off an hour later",
+              "note": "Tony has a 60 km head start when Ben leaves at 10:00 am."
+            },
+            {
+              "text": "catch up to Tony",
+              "note": "Ben closes the 60 km gap at 80 - 60 = 20 km/h, taking 60 / 20 = 3 hours."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(t\\) be the number of hours Ben drives until he catches Tony. Then Ben travels \\(80t\\text{ km}\\), while Tony (who left \\(1\\) hour earlier) travels \\(60(t + 1)\\text{ km}\\).",
+              "work": "80t = 60(t + 1)"
+            },
+            {
+              "explain": "Expand the right-hand side and solve for \\(t\\).",
+              "work": "80t = 60t + 60 \\implies 20t = 60 \\implies t = 3"
+            },
+            {
+              "explain": "Add \\(3\\) hours to Ben's departure time of \\(10:00\\text{ am}\\) to get the catch-up time: \\(1:00\\text{ pm}\\).",
+              "work": "10:00\\text{ am} + 3\\text{ h} = 1:00\\text{ pm}"
+            },
+            {
+              "explain": "Find the distance Ben has travelled in \\(3\\) hours at \\(80\\text{ km/h}\\): \\(80 \\times 3 = 240\\text{ km}\\).",
+              "work": "80 \\times 3 = 240\\text{ km}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9490,6 +9748,221 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sa-1a",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(\\dfrac{3}{5} : 0.03\\), writing it in simplest form.",
+          "options": [
+            "\\(20 : 1\\)",
+            "\\(2 : 1\\)",
+            "\\(1 : 20\\)",
+            "\\(200 : 1\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert both numbers to decimals (\\(0.6 : 0.03\\)), multiply both sides by \\(100\\) to clear decimals, then divide by their HCF.",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{3}{5} : 0.03\\)",
+              "note": "Write 3/5 as 0.60 so both sides have two decimal places."
+            },
+            {
+              "text": "simplest form",
+              "note": "Multiply by 100 to get 60 : 3, then divide by 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the fraction \\(\\dfrac{3}{5}\\) to a decimal so both parts are in the same format.",
+              "work": "\\dfrac{3}{5} = 0.6 = 0.60"
+            },
+            {
+              "explain": "Rewrite the ratio using decimals.",
+              "work": "0.60 : 0.03"
+            },
+            {
+              "explain": "Multiply both parts of the ratio by \\(100\\) to obtain whole numbers.",
+              "work": "60 : 3"
+            },
+            {
+              "explain": "Divide both parts by their highest common factor \\(3\\).",
+              "work": "\\dfrac{60}{3} : \\dfrac{3}{3} = 20 : 1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sa-1b",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(\\dfrac{2}{3} : \\dfrac{3}{4}\\), writing it in simplest form.",
+          "options": [
+            "\\(6 : 12\\)",
+            "\\(8 : 9\\)",
+            "\\(9 : 8\\)",
+            "\\(2 : 3\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply both fractions by the lowest common denominator \\(\\text{LCM}(3, 4) = 12\\) to convert to whole numbers.",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{2}{3} : \\dfrac{3}{4}\\)",
+              "note": "Multiply both sides by 12 to clear the denominators."
+            },
+            {
+              "text": "simplest form",
+              "note": "8 and 9 share no common factor greater than 1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common multiple of the denominators \\(3\\) and \\(4\\): \\(\\text{LCM}(3, 4) = 12\\).",
+              "work": "\\text{LCM}(3, 4) = 12"
+            },
+            {
+              "explain": "Multiply both parts of the ratio by \\(12\\).",
+              "work": "\\left(\\dfrac{2}{3} \\times 12\\right) : \\left(\\dfrac{3}{4} \\times 12\\right)"
+            },
+            {
+              "explain": "Evaluate each product: \\(\\dfrac{2}{3} \\times 12 = 8\\) and \\(\\dfrac{3}{4} \\times 12 = 9\\).",
+              "work": "8 : 9"
+            },
+            {
+              "explain": "Check that \\(\\text{HCF}(8, 9) = 1\\), so \\(8 : 9\\) is in simplest form.",
+              "work": "8 : 9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sa-1c",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(6\\text{ mm} : 15\\text{ cm}\\), writing it in simplest form.",
+          "options": [
+            "\\(2 : 5\\)",
+            "\\(1 : 250\\)",
+            "\\(1 : 25\\)",
+            "\\(25 : 1\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert both measurements to the SAME unit first (\\(15\\text{ cm} = 150\\text{ mm}\\)), then divide both numbers by \\(6\\).",
+          "keyPoints": [
+            {
+              "text": "\\(6\\text{ mm} : 15\\text{ cm}\\)",
+              "note": "Always convert to matching units (mm) before simplifying a ratio!"
+            },
+            {
+              "text": "simplest form",
+              "note": "6 : 150 divides cleanly by 6 to give 1 : 25."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(15\\text{ cm}\\) to millimetres using \\(1\\text{ cm} = 10\\text{ mm}\\).",
+              "work": "15\\text{ cm} = 15 \\times 10 = 150\\text{ mm}"
+            },
+            {
+              "explain": "Write both parts in the same unit (millimetres) and drop the units.",
+              "work": "6 : 150"
+            },
+            {
+              "explain": "Divide both sides by their highest common factor \\(6\\).",
+              "work": "\\dfrac{6}{6} : \\dfrac{150}{6}"
+            },
+            {
+              "explain": "Compute the simplified ratio.",
+              "work": "1 : 25"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sa-1d",
+          "type": "mc",
+          "stem": "Simplify the algebraic ratio \\(54xy : 36y^2\\), writing it in simplest form.",
+          "options": [
+            "\\(3x : 2y^2\\)",
+            "\\(9x : 6y\\)",
+            "\\(3xy : 2y^2\\)",
+            "\\(3x : 2y\\)"
+          ],
+          "answer": 3,
+          "hint": "Divide both parts by their highest common factor \\(18y\\) (note \\(\\text{HCF}(54, 36) = 18\\) and both parts contain a factor of \\(y\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(54xy : 36y^2\\)",
+              "note": "Divide both sides by the numerical HCF (18) AND the common pronumeral (y)."
+            },
+            {
+              "text": "simplest form",
+              "note": "3x and 2y have no common factors remaining."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of the numerical coefficients \\(54\\) and \\(36\\): \\(\\text{HCF}(54, 36) = 18\\).",
+              "work": "\\text{HCF}(54, 36) = 18"
+            },
+            {
+              "explain": "Identify the common algebraic factor shared by \\(xy\\) and \\(y^2\\), which is \\(y\\). Thus overall HCF \\(= 18y\\).",
+              "work": "\\text{HCF} = 18y"
+            },
+            {
+              "explain": "Divide both parts of the ratio by \\(18y\\).",
+              "work": "\\dfrac{54xy}{18y} : \\dfrac{36y^2}{18y}"
+            },
+            {
+              "explain": "Cancel common factors to get the simplest form.",
+              "work": "3x : 2y"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sa-7",
+          "type": "mc",
+          "stem": "If \\(A : B = 3 : 5\\) and \\(B : C = 4 : 9\\), find the ratio \\(A : C\\) in simplest form.",
+          "options": [
+            "\\(12 : 45\\)",
+            "\\(4 : 15\\)",
+            "\\(3 : 9\\)",
+            "\\(1 : 3\\)"
+          ],
+          "answer": 1,
+          "hint": "Make the middle term \\(B\\) the same in both ratios using \\(\\text{LCM}(5, 4) = 20\\), combine to \\(A : B : C\\), then simplify \\(A : C\\).",
+          "keyPoints": [
+            {
+              "text": "\\(A : B = 3 : 5\\) and \\(B : C = 4 : 9\\)",
+              "note": "Scale both ratios so B = 20: A:B = 12:20 and B:C = 20:45."
+            },
+            {
+              "text": "in simplest form",
+              "note": "Simplify 12 : 45 by dividing both numbers by 3 to get 4 : 15."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common multiple of the two values for \\(B\\) (\\(5\\) and \\(4\\)): \\(\\text{LCM}(5, 4) = 20\\).",
+              "work": "\\text{LCM}(5, 4) = 20"
+            },
+            {
+              "explain": "Scale \\(A : B = 3 : 5\\) by \\(4\\) and scale \\(B : C = 4 : 9\\) by \\(5\\) so both have \\(B = 20\\).",
+              "work": "A : B = 12 : 20, \\quad B : C = 20 : 45"
+            },
+            {
+              "explain": "Combine into \\(A : B : C = 12 : 20 : 45\\), so \\(A : C = 12 : 45\\).",
+              "work": "A : C = 12 : 45"
+            },
+            {
+              "explain": "Divide both sides by their highest common factor \\(3\\) to write in simplest form.",
+              "work": "\\dfrac{12}{3} : \\dfrac{45}{3} = 4 : 15"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -11933,6 +12406,178 @@
             {
               "explain": "Conclude \\(2333\\text{ kg}\\) of copper and \\(667\\text{ kg}\\) of tin are required.",
               "work": "2333 + 667 = 3000"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sa-3",
+          "type": "mc",
+          "stem": "Divide \\(68\\) eggs into two piles in the ratio \\(14 : 3\\).",
+          "options": [
+            "\\(54\\) eggs and \\(14\\) eggs",
+            "\\(56\\) eggs and \\(12\\) eggs",
+            "\\(51\\) eggs and \\(17\\) eggs",
+            "\\(60\\) eggs and \\(8\\) eggs"
+          ],
+          "answer": 1,
+          "hint": "Find the total number of parts (\\(14 + 3 = 17\\)), divide \\(68\\) by \\(17\\) to find \\(1\\) part, then multiply by \\(14\\) and \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "ratio \\(14 : 3\\)",
+              "note": "Total parts = 14 + 3 = 17."
+            },
+            {
+              "text": "\\(68\\) eggs",
+              "note": "1 part = 68 / 17 = 4 eggs."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of equal parts in the ratio \\(14 : 3\\).",
+              "work": "14 + 3 = 17"
+            },
+            {
+              "explain": "Divide \\(68\\) eggs by \\(17\\) parts to find the value of \\(1\\) part.",
+              "work": "\\dfrac{68}{17} = 4"
+            },
+            {
+              "explain": "Multiply \\(1\\) part (\\(4\\) eggs) by \\(14\\) and by \\(3\\) to find the size of each pile.",
+              "work": "14 \\times 4 = 56, \\quad 3 \\times 4 = 12"
+            },
+            {
+              "explain": "Check that the two piles add back to \\(68\\): \\(56 + 12 = 68\\).",
+              "work": "56 + 12 = 68"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sa-4",
+          "type": "mc",
+          "stem": "The ratio of snowboarders to skaters is \\(3 : 7\\). If there are \\(91\\) skaters, how many snowboarders are there?",
+          "options": [
+            "\\(27\\) snowboarders",
+            "\\(30\\) snowboarders",
+            "\\(39\\) snowboarders",
+            "\\(42\\) snowboarders"
+          ],
+          "answer": 2,
+          "hint": "Since \\(7\\) parts correspond to \\(91\\) skaters, divide \\(91 \\div 7 = 13\\) to find \\(1\\) part, then multiply by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "snowboarders to skaters is \\(3 : 7\\)",
+              "note": "7 parts = 91 skaters (NOT total = 91!)."
+            },
+            {
+              "text": "\\(91\\) skaters",
+              "note": "1 part = 91 / 7 = 13, so 3 parts = 3 * 13 = 39."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match the given number of skaters to its share in the ratio: \\(7\\) parts \\(= 91\\) skaters.",
+              "work": "7\\text{ parts} = 91"
+            },
+            {
+              "explain": "Divide by \\(7\\) to find the value of \\(1\\) part.",
+              "work": "1\\text{ part} = \\dfrac{91}{7} = 13"
+            },
+            {
+              "explain": "Multiply \\(1\\) part by \\(3\\) to find the number of snowboarders.",
+              "work": "3 \\times 13 = 39"
+            },
+            {
+              "explain": "Check the ratio: \\(39 : 91 = 3 : 7\\).",
+              "work": "39"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sa-5",
+          "type": "mc",
+          "stem": "A map has a scale of \\(1 : 2000\\). What actual distance in metres is represented by a scale distance of \\(4.5\\text{ cm}\\)?",
+          "options": [
+            "\\(900\\text{ m}\\)",
+            "\\(9\\text{ m}\\)",
+            "\\(9000\\text{ m}\\)",
+            "\\(90\\text{ m}\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply \\(4.5\\text{ cm}\\) by \\(2000\\) to get the actual distance in centimetres, then divide by \\(100\\) to convert centimetres to metres.",
+          "keyPoints": [
+            {
+              "text": "scale of \\(1 : 2000\\)",
+              "note": "1 cm on the map represents 2000 cm = 20 m in real life."
+            },
+            {
+              "text": "distance in metres",
+              "note": "Do not forget to convert cm to m by dividing by 100."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the map distance \\(4.5\\text{ cm}\\) by the scale factor \\(2000\\) to find the real distance in centimetres.",
+              "work": "4.5 \\times 2000 = 9000"
+            },
+            {
+              "explain": "Recall the conversion between centimetres and metres: \\(100\\text{ cm} = 1\\text{ m}\\).",
+              "work": "\\dfrac{9000}{100}"
+            },
+            {
+              "explain": "Divide \\(9000\\) by \\(100\\) to convert to metres.",
+              "work": "90"
+            },
+            {
+              "explain": "Check: since \\(1\\text{ cm} = 20\\text{ m}\\), \\(4.5 \\times 20 = 90\\text{ m}\\).",
+              "work": "90\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sa-6",
+          "type": "mc",
+          "stem": "A stamp collection was originally valued at \\(\\$48{,}000\\). If it increased in value in the ratio \\(23 : 20\\), what is its new value?",
+          "options": [
+            "\\(\\$55{,}200\\)",
+            "\\(\\$41{,}739\\)",
+            "\\(\\$52{,}800\\)",
+            "\\(\\$57{,}600\\)"
+          ],
+          "answer": 0,
+          "hint": "To increase a quantity in the ratio \\(23 : 20\\), multiply the original value by the improper fraction \\(\\dfrac{23}{20}\\).",
+          "keyPoints": [
+            {
+              "text": "increased in value in the ratio \\(23 : 20\\)",
+              "note": "An increase uses the larger number on top: multiply by 23/20."
+            },
+            {
+              "text": "\\(\\$48{,}000\\)",
+              "note": "48000 / 20 = 2400, then 2400 * 23 = 55200."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "An increase in the ratio \\(23 : 20\\) means \\(20\\) original parts become \\(23\\) new parts, so multiply by \\(\\dfrac{23}{20}\\).",
+              "work": "\\dfrac{23}{20} \\times 48000"
+            },
+            {
+              "explain": "Divide \\(48{,}000\\) by \\(20\\) first to find \\(1\\) part.",
+              "work": "\\dfrac{48000}{20} = 2400"
+            },
+            {
+              "explain": "Multiply \\(2400\\) by \\(23\\).",
+              "work": "23 \\times 2400 = 55200"
+            },
+            {
+              "explain": "State the new value of the stamp collection: \\(\\$55{,}200\\).",
+              "work": "55200"
             }
           ],
           "timeLimit": 60,

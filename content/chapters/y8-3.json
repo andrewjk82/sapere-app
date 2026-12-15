@@ -7113,6 +7113,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t1-sb-11",
+          "type": "mc",
+          "stem": "Evaluate \\(\\dfrac{4^5 - 5^4}{\\sqrt{228} - \\sqrt{60}}\\), giving your answer correct to \\(1\\) decimal place.",
+          "options": [
+            "\\(54.3\\)",
+            "\\(54.2\\)",
+            "\\(17.5\\)",
+            "\\(30.8\\)"
+          ],
+          "answer": 0,
+          "hint": "Compute the numerator (\\(1024 - 625 = 399\\)) and denominator (\\(\\sqrt{228} - \\sqrt{60} \\approx 7.3537\\)) separately using brackets on your calculator, then divide.",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{4^5 - 5^4}{\\sqrt{228} - \\sqrt{60}}\\)",
+              "note": "Use brackets around both numerator and denominator on a calculator."
+            },
+            {
+              "text": "\\(1\\) decimal place",
+              "note": "54.258... rounds UP to 54.3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the two powers in the numerator: \\(4^5 = 1024\\) and \\(5^4 = 625\\).",
+              "work": "4^5 - 5^4 = 1024 - 625 = 399"
+            },
+            {
+              "explain": "Evaluate the square roots in the denominator: \\(\\sqrt{228} \\approx 15.09967\\) and \\(\\sqrt{60} \\approx 7.74597\\).",
+              "work": "\\sqrt{228} - \\sqrt{60} \\approx 7.35370"
+            },
+            {
+              "explain": "Divide the numerator by the denominator.",
+              "work": "\\dfrac{399}{7.35370\\dots} \\approx 54.2584"
+            },
+            {
+              "explain": "Round \\(54.2584\\dots\\) to \\(1\\) decimal place to get \\(54.3\\).",
+              "work": "54.3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
