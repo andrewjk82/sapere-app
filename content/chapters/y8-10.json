@@ -2560,6 +2560,178 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q3-a",
+          "type": "mc",
+          "stem": "Calculate the amount of petrol that can be purchased with \\(\\$40.00\\) at \\(\\$1.47\\) per litre, correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(58.80\\text{ L}\\)",
+            "\\(27.22\\text{ L}\\)",
+            "\\(27.21\\text{ L}\\)",
+            "\\(26.85\\text{ L}\\)"
+          ],
+          "answer": 2,
+          "hint": "Divide the total money (\\(\\$40.00\\)) by the price per litre (\\(\\$1.47\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$40.00\\) at \\(\\$1.47\\) per litre",
+              "note": "Litres = total cost / price per litre = 40 / 1.47."
+            },
+            {
+              "text": "\\(2\\) decimal places",
+              "note": "27.21088... rounds to 27.21."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the division: total budget divided by cost per litre.",
+              "work": "\\dfrac{40}{1.47}"
+            },
+            {
+              "explain": "Evaluate the quotient on a calculator.",
+              "work": "27.21088\\dots"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places (the third digit is \\(0\\), so keep \\(27.21\\)).",
+              "work": "27.21"
+            },
+            {
+              "explain": "State the answer with units: \\(27.21\\text{ L}\\).",
+              "work": "27.21\\text{ L}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q3-b",
+          "type": "mc",
+          "stem": "A school is staffed at a rate of \\(18.6\\) students per teacher. How many students would there be at a school with \\(85\\) teachers?",
+          "options": [
+            "\\(1{,}530\\) students",
+            "\\(1{,}615\\) students",
+            "\\(457\\) students",
+            "\\(1{,}581\\) students"
+          ],
+          "answer": 3,
+          "hint": "Multiply the rate (\\(18.6\\) students per teacher) by the number of teachers (\\(85\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(18.6\\) students per teacher",
+              "note": "Total students = rate * number of teachers."
+            },
+            {
+              "text": "\\(85\\) teachers",
+              "note": "18.6 * 85 = 1581."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the staffing rate: \\(18.6\\) students for each \\(1\\) teacher.",
+              "work": "\\text{Students} = 18.6 \\times 85"
+            },
+            {
+              "explain": "Break down the multiplication: \\(18 \\times 85 = 1530\\) and \\(0.6 \\times 85 = 51\\).",
+              "work": "1530 + 51"
+            },
+            {
+              "explain": "Add the two partial products.",
+              "work": "1581"
+            },
+            {
+              "explain": "Check: \\(1581 \\div 85 = 18.6\\) students per teacher.",
+              "work": "1581"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q3-c",
+          "type": "mc",
+          "stem": "A two-litre bottle of juice costs \\(\\$4.79\\), while a three-litre bottle costs \\(\\$6.99\\). Which is the better value, and why?",
+          "options": [
+            "The \\(3\\text{ L}\\) bottle, because it costs \\(\\$2.33/\\text{L}\\) compared to \\(\\$2.395/\\text{L}\\)",
+            "The \\(2\\text{ L}\\) bottle, because \\(\\$4.79\\) is less than \\(\\$6.99\\)",
+            "The \\(2\\text{ L}\\) bottle, because it costs \\(\\$2.33/\\text{L}\\) compared to \\(\\$2.395/\\text{L}\\)",
+            "Both are the exact same value per litre"
+          ],
+          "answer": 0,
+          "hint": "Compare the unit price (cost per \\(1\\text{ L}\\)) of each bottle by dividing price by volume: \\(\\dfrac{4.79}{2}\\) versus \\(\\dfrac{6.99}{3}\\).",
+          "keyPoints": [
+            {
+              "text": "better value",
+              "note": "Better value means the LOWER cost per litre (unit price)."
+            },
+            {
+              "text": "two-litre bottle",
+              "note": "Divide 4.79 by 2 and 6.99 by 3 to compare per-litre prices."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the unit price (cost per litre) of the \\(2\\text{ L}\\) bottle.",
+              "work": "\\dfrac{4.79}{2} = 2.395"
+            },
+            {
+              "explain": "Calculate the unit price (cost per litre) of the \\(3\\text{ L}\\) bottle.",
+              "work": "\\dfrac{6.99}{3} = 2.33"
+            },
+            {
+              "explain": "Compare the two unit prices: \\(\\$2.33/\\text{L} < \\$2.395/\\text{L}\\).",
+              "work": "2.33 < 2.395"
+            },
+            {
+              "explain": "Conclude that the \\(3\\text{ L}\\) bottle is the better value.",
+              "work": "3\\text{ L bottle is cheaper per litre}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t1-q10",
+          "type": "mc",
+          "stem": "Water drips from a tap at a rate of \\(6\\) drops per minute. How many seconds apart are consecutive drops of water?",
+          "options": [
+            "\\(10\\) seconds",
+            "\\(6\\) seconds",
+            "\\(12\\) seconds",
+            "\\(15\\) seconds"
+          ],
+          "answer": 0,
+          "hint": "There are \\(60\\) seconds in \\(1\\) minute. Divide \\(60\\) seconds by \\(6\\) drops to find the time per drop.",
+          "keyPoints": [
+            {
+              "text": "6\\) drops per minute",
+              "note": "Convert 1 minute to 60 seconds to match the required unit."
+            },
+            {
+              "text": "seconds apart",
+              "note": "Divide total seconds (60) by the number of drops (6)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the time interval of \\(1\\) minute into seconds.",
+              "work": "1\\text{ minute} = 60\\text{ seconds}"
+            },
+            {
+              "explain": "State the rate in drops per \\(60\\) seconds: \\(6\\) drops occur in \\(60\\) seconds.",
+              "work": "6\\text{ drops} \\rightarrow 60\\text{ seconds}"
+            },
+            {
+              "explain": "Divide \\(60\\) seconds by \\(6\\) drops to find the time between consecutive drops.",
+              "work": "\\frac{60}{6} = 10"
+            },
+            {
+              "explain": "State the answer with units: consecutive drops fall \\(10\\) seconds apart.",
+              "work": "10\\text{ seconds}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6499,6 +6671,96 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q3-d",
+          "type": "mc",
+          "stem": "Convert \\(120\\text{ km/h}\\) to metres per second (\\(\\text{m/s}\\)).",
+          "options": [
+            "\\(432\\text{ m/s}\\)",
+            "\\(33\\dfrac{1}{3}\\text{ m/s}\\)",
+            "\\(2\\text{ m/s}\\)",
+            "\\(30\\text{ m/s}\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert \\(120\\text{ km}\\) to \\(120{,}000\\text{ m}\\) and divide by \\(3600\\text{ seconds}\\) (equivalently, divide \\(\\text{km/h}\\) by \\(3.6\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(120\\text{ km/h}\\)",
+              "note": "Divide km/h by 3.6 to convert to m/s."
+            },
+            {
+              "text": "metres per second",
+              "note": "120,000 / 3,600 = 100 / 3 = 33 1/3 m/s."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert kilometres to metres: \\(120\\text{ km} = 120 \\times 1000 = 120{,}000\\text{ m}\\).",
+              "work": "120\\text{ km} = 120000\\text{ m}"
+            },
+            {
+              "explain": "Convert \\(1\\text{ hour}\\) to seconds: \\(60 \\times 60 = 3600\\text{ s}\\).",
+              "work": "1\\text{ h} = 3600\\text{ s}"
+            },
+            {
+              "explain": "Divide metres by seconds and simplify the fraction.",
+              "work": "\\dfrac{120000}{3600} = \\dfrac{1200}{36} = \\dfrac{100}{3}"
+            },
+            {
+              "explain": "Write \\(\\dfrac{100}{3}\\) as the exact mixed number \\(33\\dfrac{1}{3}\\text{ m/s}\\).",
+              "work": "33\\dfrac{1}{3}\\text{ m/s}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t1-q33",
+          "type": "mc",
+          "stem": "A train travelling out of Wallabadah suffered a breakdown and had to reverse back to the station at \\(27\\text{ km/h}\\), taking \\(5\\) hours to get back. If the train normally travels at \\(60\\text{ km/h}\\), how long will it take to travel back to the exact spot where it broke down?",
+          "options": [
+            "\\(2.25\\text{ hours}\\) (\\(2\\) hours \\(15\\) minutes)",
+            "\\(2.15\\text{ hours}\\) (\\(2\\) hours \\(9\\) minutes)",
+            "\\(2.5\\text{ hours}\\) (\\(2\\) hours \\(30\\) minutes)",
+            "\\(3\\text{ hours}\\)"
+          ],
+          "answer": 0,
+          "hint": "First find the distance from Wallabadah to the breakdown spot using \\(\\text{Distance} = \\text{Speed} \\times \\text{Time} = 27 \\times 5\\), then divide that distance by \\(60\\text{ km/h}\\).",
+          "keyPoints": [
+            {
+              "text": "27\\text{ km/h}",
+              "note": "Reverse speed used to find the distance to the breakdown spot."
+            },
+            {
+              "text": "5\\) hours",
+              "note": "Distance = 27 x 5 = 135 km."
+            },
+            {
+              "text": "60\\text{ km/h}",
+              "note": "Divide 135 km by 60 km/h to get the normal travel time."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use \\(\\text{Distance} = \\text{Speed} \\times \\text{Time}\\) to find how far the train was from Wallabadah when it broke down.",
+              "work": "D = 27 \\times 5 = 135\\text{ km}"
+            },
+            {
+              "explain": "Use \\(\\text{Time} = \\frac{\\text{Distance}}{\\text{Speed}}\\) with the normal forward speed of \\(60\\text{ km/h}\\).",
+              "work": "T = \\frac{135}{60}"
+            },
+            {
+              "explain": "Simplify the fraction by dividing numerator and denominator by \\(15\\).",
+              "work": "T = \\frac{135 \\div 15}{60 \\div 15} = \\frac{9}{4} = 2.25\\text{ hours}"
+            },
+            {
+              "explain": "Convert the decimal part \\(0.25\\text{ hours}\\) into minutes: \\(0.25 \\times 60 = 15\\text{ minutes}\\). So the time is \\(2.25\\text{ hours}\\) (\\(2\\) hours \\(15\\) minutes).",
+              "work": "2\\text{ hours } 15\\text{ minutes}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9963,6 +10225,596 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q1-ai",
+          "type": "mc",
+          "stem": "Express the ratio \\(7\\text{ minutes} : 1\\text{ hour}\\) in simplest form.",
+          "options": [
+            "\\(7 : 60\\)",
+            "\\(7 : 1\\)",
+            "\\(7 : 24\\)",
+            "\\(1 : 60\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert \\(1\\text{ hour}\\) into \\(60\\text{ minutes}\\) so both quantities share the same unit.",
+          "keyPoints": [
+            {
+              "text": "\\(7\\text{ minutes} : 1\\text{ hour}\\)",
+              "note": "Always convert both parts to the same unit (minutes) before writing a ratio."
+            },
+            {
+              "text": "simplest form",
+              "note": "7 and 60 share no common factor greater than 1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(1\\text{ hour}\\) to minutes using \\(1\\text{ hour} = 60\\text{ minutes}\\).",
+              "work": "1\\text{ hour} = 60\\text{ minutes}"
+            },
+            {
+              "explain": "Rewrite the ratio with both quantities in minutes and drop the units.",
+              "work": "7 : 60"
+            },
+            {
+              "explain": "Check whether \\(7\\) and \\(60\\) share any common factor: \\(7\\) is prime and does not divide \\(60\\).",
+              "work": "\\text{HCF}(7, 60) = 1"
+            },
+            {
+              "explain": "State the ratio in simplest form.",
+              "work": "7 : 60"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q1-aii",
+          "type": "mc",
+          "stem": "Express the ratio \\(\\dfrac{7}{2} : \\dfrac{2}{5}\\) in simplest form.",
+          "options": [
+            "\\(14 : 10\\)",
+            "\\(35 : 4\\)",
+            "\\(4 : 35\\)",
+            "\\(7 : 2\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply both fractions by \\(\\text{LCM}(2, 5) = 10\\) to clear the denominators.",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{7}{2} : \\dfrac{2}{5}\\)",
+              "note": "Multiply both sides by 10 to turn fractions into whole numbers."
+            },
+            {
+              "text": "simplest form",
+              "note": "35 and 4 share no common factor greater than 1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common multiple of the denominators \\(2\\) and \\(5\\): \\(\\text{LCM}(2, 5) = 10\\).",
+              "work": "\\text{LCM}(2, 5) = 10"
+            },
+            {
+              "explain": "Multiply both parts of the ratio by \\(10\\).",
+              "work": "\\left(\\dfrac{7}{2} \\times 10\\right) : \\left(\\dfrac{2}{5} \\times 10\\right)"
+            },
+            {
+              "explain": "Evaluate each product: \\(7 \\times 5 = 35\\) and \\(2 \\times 2 = 4\\).",
+              "work": "35 : 4"
+            },
+            {
+              "explain": "Confirm \\(\\text{HCF}(35, 4) = 1\\), so \\(35 : 4\\) is in simplest form.",
+              "work": "35 : 4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q1-b",
+          "type": "mc",
+          "stem": "Find the value of \\(a\\) in the proportion \\(\\dfrac{a}{9} = \\dfrac{7}{3}\\).",
+          "options": [
+            "\\(a = 27\\)",
+            "\\(a = 14\\)",
+            "\\(a = 21\\)",
+            "\\(a = 63\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply both sides by \\(9\\) (or notice \\(9 = 3 \\times 3\\), so multiply the numerator \\(7\\) by \\(3\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{a}{9} = \\dfrac{7}{3}\\)",
+              "note": "Multiply both sides by 9 to isolate a."
+            },
+            {
+              "text": "value of \\(a\\)",
+              "note": "Check: 21/9 simplifies to 7/3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the proportion.",
+              "work": "\\dfrac{a}{9} = \\dfrac{7}{3}"
+            },
+            {
+              "explain": "Multiply both sides by \\(9\\) to isolate \\(a\\).",
+              "work": "a = \\dfrac{7}{3} \\times 9"
+            },
+            {
+              "explain": "Cancel \\(9 \\div 3 = 3\\), then multiply \\(7 \\times 3\\).",
+              "work": "a = 7 \\times 3 = 21"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{21}{9} = \\dfrac{7}{3}\\).",
+              "work": "a = 21"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t1-q1-a",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(6 : 15\\).",
+          "options": [
+            "\\(2 : 5\\)",
+            "\\(3 : 5\\)",
+            "\\(1 : 3\\)",
+            "\\(6 : 5\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the highest common factor (HCF) of \\(6\\) and \\(15\\), then divide both parts of the ratio by that number.",
+          "keyPoints": [
+            {
+              "text": "Simplify the ratio",
+              "note": "Divide every term by the highest common factor so only 1 divides all terms."
+            },
+            {
+              "text": "6 : 15",
+              "note": "Both 6 and 15 are divisible by 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the given ratio and list the factors of each number to find the highest common factor (HCF).",
+              "work": "6 : 15"
+            },
+            {
+              "explain": "Factors of \\(6\\) are \\(1, 2, 3, 6\\) and factors of \\(15\\) are \\(1, 3, 5, 15\\). The highest common factor is \\(3\\).",
+              "work": "\\text{HCF}(6, 15) = 3"
+            },
+            {
+              "explain": "Divide both terms of the ratio by \\(3\\).",
+              "work": "(6 \\div 3) : (15 \\div 3) = 2 : 5"
+            },
+            {
+              "explain": "Check that \\(2\\) and \\(5\\) share no common factor greater than \\(1\\), so \\(2 : 5\\) is in simplest form.",
+              "work": "2 : 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t1-q1-b",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(48 : 12 : 96\\).",
+          "options": [
+            "\\(4 : 2 : 8\\)",
+            "\\(4 : 1 : 8\\)",
+            "\\(8 : 2 : 16\\)",
+            "\\(6 : 1 : 12\\)"
+          ],
+          "answer": 1,
+          "hint": "Notice that the smallest term, \\(12\\), divides evenly into both \\(48\\) and \\(96\\). Divide all three terms by \\(12\\).",
+          "keyPoints": [
+            {
+              "text": "Simplify the ratio",
+              "note": "Divide all three terms by the same highest common factor."
+            },
+            {
+              "text": "48 : 12 : 96",
+              "note": "All three numbers are multiples of 12."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Inspect the three terms \\(48\\), \\(12\\), and \\(96\\) to find their highest common factor.",
+              "work": "48 : 12 : 96"
+            },
+            {
+              "explain": "Check whether the smallest term \\(12\\) divides into the other two terms: \\(48 = 12 \\times 4\\) and \\(96 = 12 \\times 8\\). So the HCF is \\(12\\).",
+              "work": "\\text{HCF}(48, 12, 96) = 12"
+            },
+            {
+              "explain": "Divide every term in the ratio by \\(12\\).",
+              "work": "(48 \\div 12) : (12 \\div 12) : (96 \\div 12) = 4 : 1 : 8"
+            },
+            {
+              "explain": "Since the middle term is \\(1\\), the ratio cannot be simplified any further.",
+              "work": "4 : 1 : 8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t1-q1-c",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(3.5 : 1.4\\).",
+          "options": [
+            "\\(7 : 2\\)",
+            "\\(5 : 3\\)",
+            "\\(5 : 2\\)",
+            "\\(35 : 14\\)"
+          ],
+          "answer": 2,
+          "hint": "First multiply both sides by \\(10\\) to clear the decimals, then divide both whole numbers by their HCF.",
+          "keyPoints": [
+            {
+              "text": "Simplify the ratio",
+              "note": "Clear decimals first, then divide by the highest common factor."
+            },
+            {
+              "text": "3.5 : 1.4",
+              "note": "Both numbers have one decimal place, so multiplying by 10 makes them whole numbers."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both terms by \\(10\\) to remove the decimal points and obtain whole numbers.",
+              "work": "(3.5 \\times 10) : (1.4 \\times 10) = 35 : 14"
+            },
+            {
+              "explain": "Find the highest common factor of \\(35\\) and \\(14\\). Both are multiples of \\(7\\).",
+              "work": "\\text{HCF}(35, 14) = 7"
+            },
+            {
+              "explain": "Divide both terms by \\(7\\).",
+              "work": "(35 \\div 7) : (14 \\div 7) = 5 : 2"
+            },
+            {
+              "explain": "Verify that \\(5\\) and \\(2\\) have no common factor greater than \\(1\\), confirming \\(5 : 2\\) is simplest.",
+              "work": "5 : 2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t1-q1-d",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(3\\text{ cm} : 1\\text{ mm}\\).",
+          "options": [
+            "\\(3 : 1\\)",
+            "\\(300 : 1\\)",
+            "\\(1 : 30\\)",
+            "\\(30 : 1\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert both measurements to the same unit first using \\(1\\text{ cm} = 10\\text{ mm}\\), then drop the units.",
+          "keyPoints": [
+            {
+              "text": "3\\text{ cm}",
+              "note": "Convert centimetres to millimetres by multiplying by 10."
+            },
+            {
+              "text": "1\\text{ mm}",
+              "note": "Keep the smaller unit (mm) so both terms are whole numbers."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Before simplifying a ratio with different units, convert both quantities to the same unit. Recall that \\(1\\text{ cm} = 10\\text{ mm}\\).",
+              "work": "1\\text{ cm} = 10\\text{ mm}"
+            },
+            {
+              "explain": "Convert \\(3\\text{ cm}\\) into millimetres by multiplying by \\(10\\).",
+              "work": "3\\text{ cm} = 3 \\times 10\\text{ mm} = 30\\text{ mm}"
+            },
+            {
+              "explain": "Substitute \\(30\\text{ mm}\\) into the ratio so both terms are in millimetres.",
+              "work": "30\\text{ mm} : 1\\text{ mm}"
+            },
+            {
+              "explain": "Since both units are identical, drop the units. The ratio \\(30 : 1\\) is already in simplest form.",
+              "work": "30 : 1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t1-q1-e",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(\\frac{2}{3} : \\frac{3}{5}\\).",
+          "options": [
+            "\\(10 : 9\\)",
+            "\\(6 : 15\\)",
+            "\\(2 : 5\\)",
+            "\\(9 : 10\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply both fractions by the lowest common multiple (LCM) of the denominators \\(3\\) and \\(5\\), which is \\(15\\).",
+          "keyPoints": [
+            {
+              "text": "Simplify the ratio",
+              "note": "Multiply both fractions by the LCM of their denominators to clear fractions."
+            },
+            {
+              "text": "\\frac{2}{3} : \\frac{3}{5}",
+              "note": "The denominators are 3 and 5, whose LCM is 15."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common multiple (LCM) of the denominators \\(3\\) and \\(5\\).",
+              "work": "\\text{LCM}(3, 5) = 15"
+            },
+            {
+              "explain": "Multiply both fractions in the ratio by \\(15\\) to eliminate the denominators.",
+              "work": "\\left(\\frac{2}{3} \\times 15\\right) : \\left(\\frac{3}{5} \\times 15\\right)"
+            },
+            {
+              "explain": "Evaluate each product: \\(\\frac{2}{3} \\times 15 = 2 \\times 5 = 10\\) and \\(\\frac{3}{5} \\times 15 = 3 \\times 3 = 9\\).",
+              "work": "10 : 9"
+            },
+            {
+              "explain": "Check that \\(10\\) and \\(9\\) share no common factor greater than \\(1\\), so \\(10 : 9\\) is in simplest form.",
+              "work": "10 : 9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t1-q2",
+          "type": "mc",
+          "stem": "If \\(800\\text{ mL}\\) of water is mixed with \\(12\\text{ L}\\) of concrete, what is the simplest ratio of water to concrete?",
+          "options": [
+            "\\(2 : 3\\)",
+            "\\(1 : 15\\)",
+            "\\(1 : 12\\)",
+            "\\(8 : 12\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert \\(12\\text{ L}\\) to millilitres using \\(1\\text{ L} = 1{,}000\\text{ mL}\\), then simplify \\(800 : 12{,}000\\).",
+          "keyPoints": [
+            {
+              "text": "800\\text{ mL}",
+              "note": "Water amount is already in millilitres."
+            },
+            {
+              "text": "12\\text{ L}",
+              "note": "Convert litres to millilitres by multiplying by 1000."
+            },
+            {
+              "text": "water to concrete",
+              "note": "Keep the order as water first, concrete second."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(12\\text{ L}\\) of concrete into millilitres using \\(1\\text{ L} = 1{,}000\\text{ mL}\\).",
+              "work": "12\\text{ L} = 12 \\times 1000\\text{ mL} = 12000\\text{ mL}"
+            },
+            {
+              "explain": "Write the ratio of water to concrete in the same units (millilitres) and drop the units.",
+              "work": "800 : 12000"
+            },
+            {
+              "explain": "Divide both terms by \\(100\\) to remove the trailing zeros.",
+              "work": "(800 \\div 100) : (12000 \\div 100) = 8 : 120"
+            },
+            {
+              "explain": "Divide both terms by their HCF, which is \\(8\\), to obtain the simplest ratio.",
+              "work": "(8 \\div 8) : (120 \\div 8) = 1 : 15"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t1-q3-a",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) if \\(4 : 5 = x : 10\\).",
+          "options": [
+            "\\(x = 9\\)",
+            "\\(x = 12\\)",
+            "\\(x = 8\\)",
+            "\\(x = 2\\)"
+          ],
+          "answer": 2,
+          "hint": "Compare the second terms: \\(5\\) is multiplied by \\(2\\) to get \\(10\\), so multiply the first term \\(4\\) by \\(2\\) as well.",
+          "keyPoints": [
+            {
+              "text": "4 : 5 = x : 10",
+              "note": "Equivalent ratios multiply both terms by the same scale factor."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the equivalent ratios side by side and compare the known second terms \\(5\\) and \\(10\\).",
+              "work": "4 : 5 = x : 10"
+            },
+            {
+              "explain": "Find the scale factor from \\(5\\) to \\(10\\) by dividing \\(10\\) by \\(5\\).",
+              "work": "10 \\div 5 = 2"
+            },
+            {
+              "explain": "Multiply the first term \\(4\\) by the same scale factor \\(2\\) to find \\(x\\).",
+              "work": "x = 4 \\times 2 = 8"
+            },
+            {
+              "explain": "Verify by simplifying \\(8 : 10\\): dividing both terms by \\(2\\) gives \\(4 : 5\\).",
+              "work": "x = 8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t1-q3-b",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) if \\(16 : x = 4 : 7\\).",
+          "options": [
+            "\\(x = 19\\)",
+            "\\(x = 21\\)",
+            "\\(x = 32\\)",
+            "\\(x = 28\\)"
+          ],
+          "answer": 3,
+          "hint": "Compare the first terms: \\(4 \\times 4 = 16\\), so multiply the second term \\(7\\) by \\(4\\) to get \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "16 : x = 4 : 7",
+              "note": "Match corresponding positions: first term 16 corresponds to 4, and x corresponds to 7."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the proportion so the known ratio \\(4 : 7\\) scales up to \\(16 : x\\).",
+              "work": "4 : 7 = 16 : x"
+            },
+            {
+              "explain": "Find the scale factor from \\(4\\) to \\(16\\) by dividing \\(16\\) by \\(4\\).",
+              "work": "16 \\div 4 = 4"
+            },
+            {
+              "explain": "Multiply the second term \\(7\\) by the same scale factor \\(4\\) to find \\(x\\).",
+              "work": "x = 7 \\times 4 = 28"
+            },
+            {
+              "explain": "Verify by simplifying \\(16 : 28\\): dividing both terms by \\(4\\) gives \\(4 : 7\\).",
+              "work": "x = 28"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t1-q3-c",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) if \\(\\frac{3}{x} = \\frac{12}{32}\\).",
+          "options": [
+            "\\(x = 8\\)",
+            "\\(x = 6\\)",
+            "\\(x = 12\\)",
+            "\\(x = 9\\)"
+          ],
+          "answer": 0,
+          "hint": "Notice that the numerator \\(12\\) is \\(4\\) times \\(3\\), so divide the denominator \\(32\\) by \\(4\\) (or cross-multiply).",
+          "keyPoints": [
+            {
+              "text": "\\frac{3}{x} = \\frac{12}{32}",
+              "note": "Simplify the right-hand fraction or cross-multiply to solve for x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the equation of equal fractions.",
+              "work": "\\frac{3}{x} = \\frac{12}{32}"
+            },
+            {
+              "explain": "Cross-multiply to clear the denominators: multiply \\(3\\) by \\(32\\) and \\(12\\) by \\(x\\).",
+              "work": "12x = 3 \\times 32"
+            },
+            {
+              "explain": "Compute the product on the right-hand side.",
+              "work": "12x = 96"
+            },
+            {
+              "explain": "Divide both sides by \\(12\\) to find \\(x\\).",
+              "work": "x = \\frac{96}{12} = 8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t1-q3-d",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) if \\(\\frac{3}{x + 4} = \\frac{12}{32}\\).",
+          "options": [
+            "\\(x = 8\\)",
+            "\\(x = 4\\)",
+            "\\(x = 12\\)",
+            "\\(x = 2\\)"
+          ],
+          "answer": 1,
+          "hint": "First simplify \\(\\frac{12}{32}\\) to \\(\\frac{3}{8}\\). Then the denominators must be equal: \\(x + 4 = 8\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{3}{x + 4} = \\frac{12}{32}",
+              "note": "Simplify 12/32 by dividing numerator and denominator by 4 to match the numerator 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify the fraction \\(\\frac{12}{32}\\) by dividing both numerator and denominator by \\(4\\).",
+              "work": "\\frac{12 \\div 4}{32 \\div 4} = \\frac{3}{8}"
+            },
+            {
+              "explain": "Rewrite the equation using the simplified fraction.",
+              "work": "\\frac{3}{x + 4} = \\frac{3}{8}"
+            },
+            {
+              "explain": "Because the numerators are both \\(3\\), the denominators must be equal.",
+              "work": "x + 4 = 8"
+            },
+            {
+              "explain": "Subtract \\(4\\) from both sides to solve for \\(x\\).",
+              "work": "x = 8 - 4 = 4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t1-q11-a",
+          "type": "mc",
+          "stem": "Christian and Sienna bought a house together. Christian invested \\(\\$2y\\) while Sienna invested \\(\\$10x\\). Simplify the ratio of Christian's ownership to Sienna's ownership.",
+          "options": [
+            "\\(2y : 10x\\)",
+            "\\(y : 5x\\)",
+            "\\(1 : 5\\)",
+            "\\(5x : y\\)"
+          ],
+          "answer": 1,
+          "hint": "Write the ratio \\(2y : 10x\\) and divide both terms by the numerical HCF of \\(2\\) and \\(10\\), which is \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$2y\\)",
+              "note": "Christian invested 2y, so this is the first term."
+            },
+            {
+              "text": "\\(\\$10x\\)",
+              "note": "Sienna invested 10x, so this is the second term."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the ratio of Christian's investment to Sienna's investment in the stated order.",
+              "work": "2y : 10x"
+            },
+            {
+              "explain": "Find the highest common factor of the coefficients \\(2\\) and \\(10\\). Both are divisible by \\(2\\), while \\(y\\) and \\(x\\) are different variables.",
+              "work": "\\text{HCF}(2y, 10x) = 2"
+            },
+            {
+              "explain": "Divide both terms of the ratio by \\(2\\).",
+              "work": "\\frac{2y}{2} : \\frac{10x}{2} = y : 5x"
+            },
+            {
+              "explain": "Verify that \\(y\\) and \\(5x\\) share no common factor other than \\(1\\), so \\(y : 5x\\) is in simplest form.",
+              "work": "y : 5x"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -12582,6 +13434,767 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q1-c",
+          "type": "mc",
+          "stem": "The ratio of radio listeners to TV watchers is \\(4 : 7\\). If there are \\(511\\) TV watchers, how many radio listeners are there?",
+          "options": [
+            "\\(186\\) radio listeners",
+            "\\(280\\) radio listeners",
+            "\\(894\\) radio listeners",
+            "\\(292\\) radio listeners"
+          ],
+          "answer": 3,
+          "hint": "Since \\(7\\) parts equal \\(511\\) TV watchers, divide \\(511 \\div 7 = 73\\) to find \\(1\\) part, then multiply by \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "radio listeners to TV watchers is \\(4 : 7\\)",
+              "note": "7 parts corresponds to the 511 TV watchers."
+            },
+            {
+              "text": "\\(511\\) TV watchers",
+              "note": "1 part = 511 / 7 = 73, so 4 parts = 4 * 73 = 292."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the ratio match: \\(7\\) parts \\(= 511\\) TV watchers.",
+              "work": "7\\text{ parts} = 511"
+            },
+            {
+              "explain": "Divide by \\(7\\) to find the value of \\(1\\) part.",
+              "work": "1\\text{ part} = \\dfrac{511}{7} = 73"
+            },
+            {
+              "explain": "Multiply \\(1\\) part (\\(73\\)) by \\(4\\) to find the number of radio listeners.",
+              "work": "4 \\times 73 = 292"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{292}{511} = \\dfrac{4}{7}\\).",
+              "work": "292"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q1-e",
+          "type": "mc",
+          "stem": "Ben and Casey decide to share their weekly pocket money of \\(\\$15\\) in the ratio \\(5 : 7\\). How much does each receive?",
+          "options": [
+            "Ben \\(\\$5.00\\), Casey \\(\\$10.00\\)",
+            "Ben \\(\\$6.25\\), Casey \\(\\$8.75\\)",
+            "Ben \\(\\$6.50\\), Casey \\(\\$8.50\\)",
+            "Ben \\(\\$8.75\\), Casey \\(\\$6.25\\)"
+          ],
+          "answer": 1,
+          "hint": "Add the parts (\\(5 + 7 = 12\\)), divide \\(\\$15\\) by \\(12\\) to find \\(1\\) part (\\(\\$1.25\\)), then multiply by \\(5\\) and \\(7\\).",
+          "keyPoints": [
+            {
+              "text": "ratio \\(5 : 7\\)",
+              "note": "Total parts = 5 + 7 = 12."
+            },
+            {
+              "text": "\\(\\$15\\)",
+              "note": "1 part = 15 / 12 = 1.25 dollars."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of equal parts: \\(5 + 7 = 12\\).",
+              "work": "5 + 7 = 12"
+            },
+            {
+              "explain": "Divide \\(\\$15\\) by \\(12\\) to find the value of \\(1\\) part.",
+              "work": "\\dfrac{15}{12} = 1.25"
+            },
+            {
+              "explain": "Multiply \\(1.25\\) by \\(5\\) for Ben and by \\(7\\) for Casey.",
+              "work": "5 \\times 1.25 = 6.25, \\quad 7 \\times 1.25 = 8.75"
+            },
+            {
+              "explain": "Check: \\(\\$6.25 + \\$8.75 = \\$15.00\\).",
+              "work": "6.25 + 8.75 = 15"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q1-f",
+          "type": "mc",
+          "stem": "Divide \\(\\$2{,}248\\) in the ratio \\(9 : 3 : 4\\).",
+          "options": [
+            "\\(\\$1{,}260.00,\\; \\$420.00,\\; \\$568.00\\)",
+            "\\(\\$1{,}124.00,\\; \\$562.00,\\; \\$562.00\\)",
+            "\\(\\$1{,}264.50,\\; \\$421.50,\\; \\$562.00\\)",
+            "\\(\\$1{,}264.50,\\; \\$562.00,\\; \\$421.50\\)"
+          ],
+          "answer": 2,
+          "hint": "Find total parts (\\(9 + 3 + 4 = 16\\)), divide \\(2248 \\div 16 = 140.50\\) to find \\(1\\) part, then multiply by \\(9\\), \\(3\\), and \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "ratio \\(9 : 3 : 4\\)",
+              "note": "Total parts = 9 + 3 + 4 = 16."
+            },
+            {
+              "text": "\\(\\$2{,}248\\)",
+              "note": "1 part = 2248 / 16 = 140.50 dollars."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the ratio parts to get the total number of parts.",
+              "work": "9 + 3 + 4 = 16"
+            },
+            {
+              "explain": "Divide \\(\\$2{,}248\\) by \\(16\\) to find \\(1\\) part.",
+              "work": "\\dfrac{2248}{16} = 140.5"
+            },
+            {
+              "explain": "Multiply \\(140.5\\) by \\(9\\), \\(3\\), and \\(4\\) in order.",
+              "work": "9 \\times 140.5 = 1264.5, \\quad 3 \\times 140.5 = 421.5, \\quad 4 \\times 140.5 = 562"
+            },
+            {
+              "explain": "Check: \\(1264.50 + 421.50 + 562.00 = 2248.00\\).",
+              "work": "1264.50 + 421.50 + 562.00 = 2248"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q4-a",
+          "type": "mc",
+          "stem": "A bottle full of cordial has a \\(1 : 5\\) ratio of concentrate to water. Another bottle, which has half the capacity of the first bottle (and is also full), has a \\(1 : 4\\) ratio of concentrate to water. When the contents of both bottles are tipped into a third container, what is the ratio of concentrate to water in the new mixture?",
+          "options": [
+            "\\(8 : 37\\)",
+            "\\(2 : 9\\)",
+            "\\(11 : 49\\)",
+            "\\(7 : 23\\)"
+          ],
+          "answer": 0,
+          "hint": "Choose a convenient volume for Bottle 1 — say \\(60\\text{ L}\\) (so Bottle 2 is \\(30\\text{ L}\\)) — find the litres of concentrate and water in each bottle separately, add them up, and simplify!",
+          "keyPoints": [
+            {
+              "text": "half the capacity of the first bottle",
+              "note": "Bottle 1 has capacity x (or 60) and Bottle 2 has capacity x/2 (or 30) — do NOT just add 1+1 : 5+4!"
+            },
+            {
+              "text": "ratio of concentrate to water",
+              "note": "Bottle 1: 1/6 conc, 5/6 water. Bottle 2 (half size): (1/5)(1/2) = 1/10 conc, (4/5)(1/2) = 2/5 water."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let Bottle 1 have capacity \\(60\\) units (a convenient multiple of \\(6\\) and \\(10\\)), so Bottle 2 has half that capacity: \\(30\\) units.",
+              "work": "V_1 = 60, \\quad V_2 = 30",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 136\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"136\" fill=\"#ffffff\"/><rect x=\"26\" y=\"16\" width=\"70\" height=\"80\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"26\" y=\"96\" width=\"70\" height=\"16\" fill=\"rgba(220,38,38,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"61.0\" y=\"59.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">5 parts water</text><text x=\"61.0\" y=\"107.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">1 part conc.</text><text x=\"61.0\" y=\"129.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">Bottle 1 (1 : 5)</text><rect x=\"144\" y=\"64\" width=\"70\" height=\"38\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"144\" y=\"102\" width=\"70\" height=\"10\" fill=\"rgba(220,38,38,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"179.0\" y=\"86.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">4 parts water</text><text x=\"179.0\" y=\"53.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#475569\" style=\"\">Half capacity</text><text x=\"179.0\" y=\"129.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">Bottle 2 (1 : 4)</text></svg>"
+              }
+            },
+            {
+              "explain": "Split Bottle 1 (\\(60\\) units) in the ratio \\(1 : 5\\) (\\(6\\) parts total): \\(10\\) units of red concentrate and \\(50\\) units of blue water.",
+              "work": "C_1 = 10, \\quad W_1 = 50",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 136\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"136\" fill=\"#ffffff\"/><rect x=\"26\" y=\"16\" width=\"70\" height=\"80\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"26\" y=\"96\" width=\"70\" height=\"16\" fill=\"rgba(220,38,38,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"61.0\" y=\"59.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">5 parts water</text><text x=\"61.0\" y=\"107.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">1 part conc.</text><text x=\"61.0\" y=\"129.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">Bottle 1 (1 : 5)</text><rect x=\"144\" y=\"64\" width=\"70\" height=\"38\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"144\" y=\"102\" width=\"70\" height=\"10\" fill=\"rgba(220,38,38,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"179.0\" y=\"86.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">4 parts water</text><text x=\"179.0\" y=\"53.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#475569\" style=\"\">Half capacity</text><text x=\"179.0\" y=\"129.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">Bottle 2 (1 : 4)</text></svg>"
+              }
+            },
+            {
+              "explain": "Split Bottle 2 (\\(30\\) units) in the ratio \\(1 : 4\\) (\\(5\\) parts total): \\(6\\) units of red concentrate and \\(24\\) units of blue water.",
+              "work": "C_2 = 6, \\quad W_2 = 24",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 136\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"136\" fill=\"#ffffff\"/><rect x=\"26\" y=\"16\" width=\"70\" height=\"80\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"26\" y=\"96\" width=\"70\" height=\"16\" fill=\"rgba(220,38,38,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"61.0\" y=\"59.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">5 parts water</text><text x=\"61.0\" y=\"107.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">1 part conc.</text><text x=\"61.0\" y=\"129.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">Bottle 1 (1 : 5)</text><rect x=\"144\" y=\"64\" width=\"70\" height=\"38\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"144\" y=\"102\" width=\"70\" height=\"10\" fill=\"rgba(220,38,38,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"179.0\" y=\"86.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">4 parts water</text><text x=\"179.0\" y=\"53.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#475569\" style=\"\">Half capacity</text><text x=\"179.0\" y=\"129.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">Bottle 2 (1 : 4)</text></svg>"
+              }
+            },
+            {
+              "explain": "Add the concentrate and water from both bottles and simplify the ratio by dividing by \\(2\\).",
+              "work": "(10 + 6) : (50 + 24) = 16 : 74 = 8 : 37",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 136\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"136\" fill=\"#ffffff\"/><rect x=\"26\" y=\"16\" width=\"70\" height=\"80\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"26\" y=\"96\" width=\"70\" height=\"16\" fill=\"rgba(220,38,38,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"61.0\" y=\"59.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">5 parts water</text><text x=\"61.0\" y=\"107.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">1 part conc.</text><text x=\"61.0\" y=\"129.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">Bottle 1 (1 : 5)</text><rect x=\"144\" y=\"64\" width=\"70\" height=\"38\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"144\" y=\"102\" width=\"70\" height=\"10\" fill=\"rgba(220,38,38,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"179.0\" y=\"86.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">4 parts water</text><text x=\"179.0\" y=\"53.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#475569\" style=\"\">Half capacity</text><text x=\"179.0\" y=\"129.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">Bottle 2 (1 : 4)</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 136\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"136\" fill=\"#ffffff\"/><rect x=\"26\" y=\"16\" width=\"70\" height=\"80\" fill=\"rgba(59,130,246,0.08)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"26\" y=\"96\" width=\"70\" height=\"16\" fill=\"rgba(220,38,38,0.1)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"61.0\" y=\"59.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">5 parts water</text><text x=\"61.0\" y=\"107.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"9.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">1 part conc.</text><text x=\"61.0\" y=\"129.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">Bottle 1 (1 : 5)</text><rect x=\"144\" y=\"64\" width=\"70\" height=\"38\" fill=\"rgba(59,130,246,0.08)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"144\" y=\"102\" width=\"70\" height=\"10\" fill=\"rgba(220,38,38,0.1)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"179.0\" y=\"86.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">4 parts water</text><text x=\"179.0\" y=\"53.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#475569\" style=\"\">Half capacity</text><text x=\"179.0\" y=\"129.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">Bottle 2 (1 : 4)</text></svg>"
+          }
+        },
+        {
+          "id": "nsbhs13-y8-t1-q4-ci",
+          "type": "mc",
+          "stem": "A road has a gradient of \\(3\\) in \\(56\\) (it rises \\(3\\text{ m}\\) for every \\(56\\text{ m}\\) of horizontal distance, or \\(\\dfrac{3}{56}\\)). What is the percentage steepness of the road, correct to \\(2\\) decimal places?",
+          "options": [
+            "\\(5.36\\%\\)",
+            "\\(5.35\\%\\)",
+            "\\(18.67\\%\\)",
+            "\\(0.05\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert the gradient fraction \\(\\dfrac{3}{56}\\) to a percentage by multiplying by \\(100\\%\\), then round to \\(2\\) decimal places.",
+          "keyPoints": [
+            {
+              "text": "gradient of \\(3\\) in \\(56\\)",
+              "note": "Gradient = rise / run = 3 / 56."
+            },
+            {
+              "text": "percentage steepness",
+              "note": "Multiply 3/56 by 100%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the red vertical rise (\\(3\\)) and the blue horizontal run (\\(56\\)) on the diagram.",
+              "work": "\\text{Gradient} = \\dfrac{3}{56}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 265 84\" width=\"65%\" height=\"auto\" style=\"max-width:345px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"265\" height=\"84\" fill=\"#ffffff\"/><polygon points=\"24,52 224,52 224,24\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"224\" y1=\"52\" x2=\"224\" y2=\"24\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"24\" y1=\"52\" x2=\"224\" y2=\"52\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><path d=\"M 217.0 52.0 L 217.0 45.0 L 224.0 45.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"120.0\" y=\"29.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">road</text><text x=\"124.0\" y=\"71.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">56</text><text x=\"242.0\" y=\"41.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">3</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply the fraction by \\(100\\%\\) to express the steepness as a percentage.",
+              "work": "\\dfrac{3}{56} \\times 100\\% = \\dfrac{300}{56}\\%",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 265 84\" width=\"65%\" height=\"auto\" style=\"max-width:345px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"265\" height=\"84\" fill=\"#ffffff\"/><polygon points=\"24,52 224,52 224,24\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"224\" y1=\"52\" x2=\"224\" y2=\"24\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"24\" y1=\"52\" x2=\"224\" y2=\"52\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><path d=\"M 217.0 52.0 L 217.0 45.0 L 224.0 45.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"120.0\" y=\"29.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">road</text><text x=\"124.0\" y=\"71.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">56</text><text x=\"242.0\" y=\"41.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">3</text></svg>"
+              }
+            },
+            {
+              "explain": "Evaluate the decimal value.",
+              "work": "5.35714\\dots\\%",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 265 84\" width=\"65%\" height=\"auto\" style=\"max-width:345px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"265\" height=\"84\" fill=\"#ffffff\"/><polygon points=\"24,52 224,52 224,24\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"224\" y1=\"52\" x2=\"224\" y2=\"24\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"24\" y1=\"52\" x2=\"224\" y2=\"52\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><path d=\"M 217.0 52.0 L 217.0 45.0 L 224.0 45.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"120.0\" y=\"29.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">road</text><text x=\"124.0\" y=\"71.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">56</text><text x=\"242.0\" y=\"41.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">3</text></svg>"
+              }
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places to get \\(5.36\\%\\).",
+              "work": "5.36\\%",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 265 84\" width=\"65%\" height=\"auto\" style=\"max-width:345px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"265\" height=\"84\" fill=\"#ffffff\"/><polygon points=\"24,52 224,52 224,24\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"224\" y1=\"52\" x2=\"224\" y2=\"24\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"24\" y1=\"52\" x2=\"224\" y2=\"52\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><path d=\"M 217.0 52.0 L 217.0 45.0 L 224.0 45.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"120.0\" y=\"29.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">road</text><text x=\"124.0\" y=\"71.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">56</text><text x=\"242.0\" y=\"41.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">3</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 265 84\" width=\"65%\" height=\"auto\" style=\"max-width:345px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"265\" height=\"84\" fill=\"#ffffff\"/><polygon points=\"24,52 224,52 224,24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 217.0 52.0 L 217.0 45.0 L 224.0 45.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"120.0\" y=\"29.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">road</text><text x=\"124.0\" y=\"71.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">56</text><text x=\"242.0\" y=\"41.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">3</text></svg>"
+          }
+        },
+        {
+          "id": "nsbhs13-y8-t1-q4-ciii",
+          "type": "mc",
+          "stem": "A section of a road with a steepness of \\(1\\) in \\(60\\) is shown on a cross-sectional map with scale \\(1 : 250{,}000\\). If it measures \\(2\\text{ cm}\\) horizontally on the map, how far does it rise in reality, correct to \\(1\\) decimal place?",
+          "options": [
+            "\\(8.3\\text{ m}\\)",
+            "\\(833.3\\text{ m}\\)",
+            "\\(83.3\\text{ m}\\)",
+            "\\(120.0\\text{ m}\\)"
+          ],
+          "answer": 2,
+          "hint": "First convert the map horizontal distance \\(2\\text{ cm}\\) into real metres using the scale \\(1 : 250{,}000\\) (\\(2 \\times 250{,}000\\text{ cm} = 5{,}000\\text{ m}\\)), then divide by \\(60\\) for the rise!",
+          "keyPoints": [
+            {
+              "text": "scale \\(1 : 250{,}000\\)",
+              "note": "2 cm on map = 500,000 cm = 5,000 m in reality."
+            },
+            {
+              "text": "steepness of \\(1\\) in \\(60\\)",
+              "note": "Rise = (1/60) * 5,000 m = 83.33... m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the real horizontal length by multiplying the map distance \\(2\\text{ cm}\\) by the scale factor \\(250{,}000\\).",
+              "work": "2 \\times 250000 = 500000\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 98\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"98\" fill=\"#ffffff\"/><polygon points=\"30,54 204,54 204,26\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"54\" x2=\"204\" y2=\"54\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"204\" y1=\"54\" x2=\"204\" y2=\"26\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><path d=\"M 197.0 54.0 L 197.0 47.0 L 204.0 47.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"112.0\" y=\"31.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">road</text><text x=\"117.0\" y=\"71.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">5000 m (real)</text><text x=\"226.0\" y=\"43.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"font-style:italic;\">x</text><text x=\"117.0\" y=\"89.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">Measures 2 cm on map</text></svg>"
+              }
+            },
+            {
+              "explain": "Convert \\(500{,}000\\text{ cm}\\) to metres by dividing by \\(100\\): this is the blue horizontal run \\(5{,}000\\text{ m}\\).",
+              "work": "\\dfrac{500000}{100} = 5000\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 98\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"98\" fill=\"#ffffff\"/><polygon points=\"30,54 204,54 204,26\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"54\" x2=\"204\" y2=\"54\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"204\" y1=\"54\" x2=\"204\" y2=\"26\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><path d=\"M 197.0 54.0 L 197.0 47.0 L 204.0 47.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"112.0\" y=\"31.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">road</text><text x=\"117.0\" y=\"71.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">5000 m (real)</text><text x=\"226.0\" y=\"43.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"font-style:italic;\">x</text><text x=\"117.0\" y=\"89.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">Measures 2 cm on map</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply the road steepness \\(\\dfrac{1}{60}\\) to find the red vertical rise \\(x\\).",
+              "work": "\\dfrac{x}{5000} = \\dfrac{1}{60} \\implies x = \\dfrac{5000}{60}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 98\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"98\" fill=\"#ffffff\"/><polygon points=\"30,54 204,54 204,26\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"54\" x2=\"204\" y2=\"54\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"204\" y1=\"54\" x2=\"204\" y2=\"26\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><path d=\"M 197.0 54.0 L 197.0 47.0 L 204.0 47.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"112.0\" y=\"31.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">road</text><text x=\"117.0\" y=\"71.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">5000 m (real)</text><text x=\"226.0\" y=\"43.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"font-style:italic;\">x</text><text x=\"117.0\" y=\"89.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">Measures 2 cm on map</text></svg>"
+              }
+            },
+            {
+              "explain": "Evaluate \\(\\dfrac{5000}{60} = 83.333\\dots\\) and round to \\(1\\) decimal place: \\(83.3\\text{ m}\\).",
+              "work": "x \\approx 83.3\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 98\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"98\" fill=\"#ffffff\"/><polygon points=\"30,54 204,54 204,26\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"54\" x2=\"204\" y2=\"54\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"204\" y1=\"54\" x2=\"204\" y2=\"26\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><path d=\"M 197.0 54.0 L 197.0 47.0 L 204.0 47.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"112.0\" y=\"31.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">road</text><text x=\"117.0\" y=\"71.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">5000 m (real)</text><text x=\"226.0\" y=\"43.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"font-style:italic;\">x</text><text x=\"117.0\" y=\"89.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">Measures 2 cm on map</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 98\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"98\" fill=\"#ffffff\"/><polygon points=\"30,54 204,54 204,26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 197.0 54.0 L 197.0 47.0 L 204.0 47.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"112.0\" y=\"31.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">road</text><text x=\"117.0\" y=\"71.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">60</text><text x=\"226.0\" y=\"43.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">1</text><text x=\"117.0\" y=\"89.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">Measures 2 cm on map</text></svg>"
+          }
+        },
+        {
+          "id": "nsbhs12-y8-t1-q4",
+          "type": "mc",
+          "stem": "Divide \\(\\$81\\) in the ratio \\(2 : 7\\).",
+          "options": [
+            "\\(\\$20\\) and \\(\\$61\\)",
+            "\\(\\$27\\) and \\(\\$54\\)",
+            "\\(\\$18\\) and \\(\\$63\\)",
+            "\\(\\$16\\) and \\(\\$65\\)"
+          ],
+          "answer": 2,
+          "hint": "Add the parts of the ratio (\\(2 + 7 = 9\\) parts), find the value of \\(1\\) part by dividing \\(81\\) by \\(9\\), then multiply by \\(2\\) and \\(7\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$81\\)",
+              "note": "Total amount to be shared across all parts."
+            },
+            {
+              "text": "2 : 7",
+              "note": "There are 2 + 7 = 9 equal parts in total."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of equal parts by adding the two terms of the ratio.",
+              "work": "2 + 7 = 9"
+            },
+            {
+              "explain": "Find the value of \\(1\\) part by dividing the total amount \\(\\$81\\) by \\(9\\).",
+              "work": "81 \\div 9 = 9"
+            },
+            {
+              "explain": "Calculate each share by multiplying \\(1\\) part (\\(\\$9\\)) by \\(2\\) and by \\(7\\).",
+              "work": "2 \\times 9 = 18, \\quad 7 \\times 9 = 63"
+            },
+            {
+              "explain": "Check that the two shares add back to \\(\\$81\\): \\(18 + 63 = 81\\). The shares are \\(\\$18\\) and \\(\\$63\\).",
+              "work": "18 + 63 = 81"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t1-q5",
+          "type": "mc",
+          "stem": "The ratio of cars to motorbikes on a stretch of highway is \\(17 : 2\\). If there are \\(6\\) motorbikes on the stretch of highway, how many cars are there?",
+          "options": [
+            "\\(34\\) cars",
+            "\\(102\\) cars",
+            "\\(21\\) cars",
+            "\\(51\\) cars"
+          ],
+          "answer": 3,
+          "hint": "In the ratio \\(17 : 2\\), the \\(2\\) parts represent \\(6\\) motorbikes. Find \\(1\\) part, then multiply by \\(17\\).",
+          "keyPoints": [
+            {
+              "text": "cars to motorbikes",
+              "note": "Cars correspond to 17 parts and motorbikes correspond to 2 parts."
+            },
+            {
+              "text": "17 : 2",
+              "note": "2 parts equal 6 motorbikes."
+            },
+            {
+              "text": "6\\) motorbikes",
+              "note": "Divide 6 by 2 to find the value of 1 part."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify which term of the ratio matches the given quantity: \\(2\\) parts represent \\(6\\) motorbikes.",
+              "work": "2\\text{ parts} = 6"
+            },
+            {
+              "explain": "Find the value of \\(1\\) part by dividing \\(6\\) by \\(2\\).",
+              "work": "1\\text{ part} = 6 \\div 2 = 3"
+            },
+            {
+              "explain": "Multiply the \\(17\\) parts for cars by \\(3\\) vehicles per part.",
+              "work": "17 \\times 3 = 51"
+            },
+            {
+              "explain": "Check that \\(51 : 6\\) simplifies to \\(17 : 2\\) when divided by \\(3\\). So there are \\(51\\) cars.",
+              "work": "51 : 6 = 17 : 2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t1-q6",
+          "type": "mc",
+          "stem": "The ratio of the speed of a motorcycle to the speed of a bicycle is \\(10 : 3\\). If the motorcycle is travelling at \\(65\\text{ km/h}\\), what is the speed of the bicycle?",
+          "options": [
+            "\\(19.5\\text{ km/h}\\)",
+            "\\(21.5\\text{ km/h}\\)",
+            "\\(18\\text{ km/h}\\)",
+            "\\(6.5\\text{ km/h}\\)"
+          ],
+          "answer": 0,
+          "hint": "In the ratio \\(10 : 3\\), \\(10\\) parts equal \\(65\\text{ km/h}\\). Divide by \\(10\\) to find \\(1\\) part, then multiply by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "10 : 3",
+              "note": "Motorcycle speed is 10 parts and bicycle speed is 3 parts."
+            },
+            {
+              "text": "65\\text{ km/h}",
+              "note": "10 parts correspond to 65 km/h."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match the motorcycle speed to its ratio term: \\(10\\) parts represent \\(65\\text{ km/h}\\).",
+              "work": "10\\text{ parts} = 65"
+            },
+            {
+              "explain": "Find the speed represented by \\(1\\) part by dividing \\(65\\) by \\(10\\).",
+              "work": "1\\text{ part} = 65 \\div 10 = 6.5"
+            },
+            {
+              "explain": "The bicycle speed is \\(3\\) parts, so multiply \\(6.5\\) by \\(3\\).",
+              "work": "3 \\times 6.5 = 19.5"
+            },
+            {
+              "explain": "Include the units: the bicycle is travelling at \\(19.5\\text{ km/h}\\).",
+              "work": "19.5\\text{ km/h}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t1-q7",
+          "type": "mc",
+          "stem": "Priscilla, Elvis and Madonna ate a total of \\(140\\) sweets in the ratio \\(1 : 2 : 4\\). How many sweets did each person eat?",
+          "options": [
+            "Priscilla \\(25\\), Elvis \\(45\\), Madonna \\(70\\)",
+            "Priscilla \\(20\\), Elvis \\(40\\), Madonna \\(80\\)",
+            "Priscilla \\(10\\), Elvis \\(30\\), Madonna \\(100\\)",
+            "Priscilla \\(20\\), Elvis \\(60\\), Madonna \\(60\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the total number of parts (\\(1 + 2 + 4 = 7\\)), divide \\(140\\) by \\(7\\) to get \\(1\\) part, then multiply by \\(1\\), \\(2\\), and \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "140\\) sweets",
+              "note": "Total number of sweets shared across all parts."
+            },
+            {
+              "text": "1 : 2 : 4",
+              "note": "Total parts = 1 + 2 + 4 = 7."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the three terms in the ratio to find the total number of parts.",
+              "work": "1 + 2 + 4 = 7"
+            },
+            {
+              "explain": "Divide the total \\(140\\) sweets by \\(7\\) parts to find how many sweets are in \\(1\\) part.",
+              "work": "140 \\div 7 = 20"
+            },
+            {
+              "explain": "Multiply \\(20\\) sweets per part by each person's share: Priscilla gets \\(1\\) part, Elvis gets \\(2\\) parts, and Madonna gets \\(4\\) parts.",
+              "work": "1 \\times 20 = 20, \\quad 2 \\times 20 = 40, \\quad 4 \\times 20 = 80"
+            },
+            {
+              "explain": "Verify the total: \\(20 + 40 + 80 = 140\\) sweets.",
+              "work": "20 + 40 + 80 = 140"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t1-q8",
+          "type": "mc",
+          "stem": "Marcus and Melanie decide to buy a boat worth \\(\\$2{,}780\\). Melanie puts in three times more money than Marcus. How much did Marcus contribute?",
+          "options": [
+            "\\(\\$926.67\\)",
+            "\\(\\$2{,}085\\)",
+            "\\(\\$695\\)",
+            "\\(\\$1{,}390\\)"
+          ],
+          "answer": 2,
+          "hint": "If Marcus puts in \\(1\\) part and Melanie puts in \\(3\\) parts, there are \\(1 + 3 = 4\\) parts in total (not \\(3\\)). Divide \\(\\$2{,}780\\) by \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$2{,}780\\)",
+              "note": "Combined cost paid by Marcus and Melanie together."
+            },
+            {
+              "text": "three times more money than Marcus",
+              "note": "Ratio Marcus to Melanie is 1 : 3, giving 4 equal parts in total."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express their contributions as a ratio. Marcus contributes \\(1\\) part and Melanie contributes \\(3\\) parts.",
+              "work": "1 : 3"
+            },
+            {
+              "explain": "Add the parts to find the total number of equal parts making up the boat's price.",
+              "work": "1 + 3 = 4"
+            },
+            {
+              "explain": "Divide the total cost \\(\\$2{,}780\\) by \\(4\\) to find the value of \\(1\\) part (Marcus's share).",
+              "work": "2780 \\div 4 = 695"
+            },
+            {
+              "explain": "Check: Melanie puts in \\(3 \\times 695 = 2{,}085\\), and \\(695 + 2{,}085 = 2{,}780\\). Marcus contributed \\(\\$695\\).",
+              "work": "695 + 2085 = 2780"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t1-q9",
+          "type": "mc",
+          "stem": "Danielle has \\(48\\) chocolates in a box. The ratio of hard chocolates to soft chocolates is \\(7 : 9\\). If she eats \\(5\\) of each type, what is the new simplest ratio of hard chocolates to soft chocolates?",
+          "options": [
+            "\\(2 : 4\\)",
+            "\\(16 : 22\\)",
+            "\\(7 : 9\\)",
+            "\\(8 : 11\\)"
+          ],
+          "answer": 3,
+          "hint": "First find the original counts of hard and soft chocolates out of \\(48\\) (\\(7 + 9 = 16\\) parts), subtract \\(5\\) from each count, and then simplify the new ratio.",
+          "keyPoints": [
+            {
+              "text": "48\\) chocolates",
+              "note": "Total chocolates before eating any."
+            },
+            {
+              "text": "7 : 9",
+              "note": "Total parts = 7 + 9 = 16, so 1 part = 48 / 16 = 3 chocolates."
+            },
+            {
+              "text": "eats \\(5\\) of each type",
+              "note": "Subtract 5 from the actual counts, never from the ratio terms directly."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of parts in the original ratio \\(7 : 9\\) and the number of chocolates per part.",
+              "work": "7 + 9 = 16, \\quad 48 \\div 16 = 3"
+            },
+            {
+              "explain": "Calculate the original number of hard and soft chocolates by multiplying each ratio term by \\(3\\).",
+              "work": "\\text{Hard} = 7 \\times 3 = 21, \\quad \\text{Soft} = 9 \\times 3 = 27"
+            },
+            {
+              "explain": "Subtract \\(5\\) from each type after Danielle eats \\(5\\) hard and \\(5\\) soft chocolates.",
+              "work": "\\text{New Hard} = 21 - 5 = 16, \\quad \\text{New Soft} = 27 - 5 = 22"
+            },
+            {
+              "explain": "Write the new ratio \\(16 : 22\\) and divide both terms by their HCF (\\(2\\)) to simplify.",
+              "work": "16 : 22 = (16 \\div 2) : (22 \\div 2) = 8 : 11"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t1-q11-b",
+          "type": "mc",
+          "stem": "Christian and Sienna own a house in the ratio \\(y : 5x\\) (Christian to Sienna). When they sell the house, Christian receives \\(\\$5y^2\\). How much does Sienna receive?",
+          "options": [
+            "\\(\\$25x^2\\)",
+            "\\(\\$5xy\\)",
+            "\\(\\$25xy\\)",
+            "\\(\\$25y^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Find the scale factor that turns Christian's ratio term \\(y\\) into \\(5y^2\\) (multiply by \\(5y\\)), then multiply Sienna's term \\(5x\\) by that same factor.",
+          "keyPoints": [
+            {
+              "text": "y : 5x",
+              "note": "Christian is y parts and Sienna is 5x parts."
+            },
+            {
+              "text": "\\(\\$5y^2\\)",
+              "note": "Find the multiplier from y to 5y^2 by dividing 5y^2 by y."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let Sienna's payout be \\(S\\). Set up the equivalent ratio equation matching Christian's share to Sienna's share.",
+              "work": "y : 5x = 5y^2 : S"
+            },
+            {
+              "explain": "Find the scale factor from \\(y\\) to \\(5y^2\\) by dividing \\(5y^2\\) by \\(y\\).",
+              "work": "\\frac{5y^2}{y} = 5y"
+            },
+            {
+              "explain": "Multiply Sienna's ratio term \\(5x\\) by the same scale factor \\(5y\\).",
+              "work": "S = 5x \\times 5y = 25xy"
+            },
+            {
+              "explain": "Check by simplifying \\(5y^2 : 25xy\\): dividing both terms by \\(5y\\) returns \\(y : 5x\\). So Sienna receives \\(\\$25xy\\).",
+              "work": "25xy"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t1-q12",
+          "type": "mc",
+          "stem": "A scale drawing of a van uses a scale of \\(1 : 100\\). In the drawing, the van measures \\(5.7\\text{ cm}\\) in length. What is the length of the van in real life?",
+          "options": [
+            "\\(57\\text{ cm}\\) (or \\(0.57\\text{ m}\\))",
+            "\\(5{,}700\\text{ cm}\\) (or \\(57\\text{ m}\\))",
+            "\\(0.057\\text{ cm}\\)",
+            "\\(570\\text{ cm}\\) (or \\(5.7\\text{ m}\\))"
+          ],
+          "answer": 3,
+          "hint": "A scale of \\(1 : 100\\) means every \\(1\\text{ cm}\\) on the drawing represents \\(100\\text{ cm}\\) in real life. Multiply \\(5.7\\text{ cm}\\) by \\(100\\).",
+          "keyPoints": [
+            {
+              "text": "1 : 100",
+              "note": "Real-life length is 100 times the drawing length."
+            },
+            {
+              "text": "5.7\\text{ cm}",
+              "note": "Multiply 5.7 cm by 100 to get real-life length in centimetres."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Interpret the scale \\(1 : 100\\): \\(1\\text{ cm}\\) on the drawing corresponds to \\(100\\text{ cm}\\) in real life.",
+              "work": "1\\text{ cm} \\rightarrow 100\\text{ cm}"
+            },
+            {
+              "explain": "Multiply the drawing length of \\(5.7\\text{ cm}\\) by \\(100\\) to find the real-life length in centimetres.",
+              "work": "5.7 \\times 100 = 570\\text{ cm}"
+            },
+            {
+              "explain": "Convert \\(570\\text{ cm}\\) to metres by dividing by \\(100\\) (since \\(1\\text{ m} = 100\\text{ cm}\\)).",
+              "work": "570 \\div 100 = 5.7\\text{ m}"
+            },
+            {
+              "explain": "Both \\(570\\text{ cm}\\) and \\(5.7\\text{ m}\\) represent the same real-life length of the van.",
+              "work": "570\\text{ cm} = 5.7\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t1-q13",
+          "type": "mc",
+          "stem": "A map has a scale of \\(1 : 500\\). What real-life distance, in metres, is represented by \\(6\\text{ cm}\\) on the map?",
+          "options": [
+            "\\(30\\text{ m}\\)",
+            "\\(300\\text{ m}\\)",
+            "\\(3\\text{ m}\\)",
+            "\\(3{,}000\\text{ m}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply \\(6\\text{ cm}\\) by \\(500\\) to get the real-life distance in centimetres, then divide by \\(100\\) to convert centimetres to metres.",
+          "keyPoints": [
+            {
+              "text": "1 : 500",
+              "note": "Multiply map distance by 500 to get real-life distance in the same unit."
+            },
+            {
+              "text": "6\\text{ cm}",
+              "note": "First find 6 x 500 cm, then convert cm to metres."
+            },
+            {
+              "text": "in metres",
+              "note": "Divide centimetres by 100 to convert to metres."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the scale \\(1 : 500\\): \\(1\\text{ cm}\\) on the map equals \\(500\\text{ cm}\\) in real life.",
+              "work": "1\\text{ cm} \\rightarrow 500\\text{ cm}"
+            },
+            {
+              "explain": "Multiply the map distance \\(6\\text{ cm}\\) by \\(500\\) to find the real-life distance in centimetres.",
+              "work": "6 \\times 500 = 3000\\text{ cm}"
+            },
+            {
+              "explain": "Convert \\(3{,}000\\text{ cm}\\) to metres by dividing by \\(100\\) (since \\(100\\text{ cm} = 1\\text{ m}\\)).",
+              "work": "3000 \\div 100 = 30\\text{ m}"
+            },
+            {
+              "explain": "Thus \\(6\\text{ cm}\\) on the map represents \\(30\\text{ m}\\) in real life.",
+              "work": "30\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t1-q14",
+          "type": "mc",
+          "stem": "Minnie's bedroom is \\(4{,}400\\text{ mm}\\) long by \\(3{,}300\\text{ mm}\\) wide. On a scale diagram drawn using a scale of \\(1 : 100\\), what are the dimensions of her bedroom in centimetres?",
+          "options": [
+            "\\(44\\text{ cm}\\) by \\(33\\text{ cm}\\)",
+            "\\(4.4\\text{ cm}\\) by \\(3.3\\text{ cm}\\)",
+            "\\(0.44\\text{ cm}\\) by \\(0.33\\text{ cm}\\)",
+            "\\(4.4\\text{ cm}\\) by \\(33\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert both real-life dimensions from mm to cm (divide by \\(10\\)), then divide by the scale factor \\(100\\) to get the drawing lengths in cm.",
+          "keyPoints": [
+            {
+              "text": "4{,}400\\text{ mm}",
+              "note": "Divide by 10 to convert mm to cm, giving 440 cm."
+            },
+            {
+              "text": "3{,}300\\text{ mm}",
+              "note": "Divide by 10 to convert mm to cm, giving 330 cm."
+            },
+            {
+              "text": "1 : 100",
+              "note": "Divide actual measurements by 100 to obtain drawing measurements."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the bedroom's length (highlighted in red) from millimetres to centimetres using \\(10\\text{ mm} = 1\\text{ cm}\\).",
+              "work": "4400\\text{ mm} = 4400 \\div 10 = 440\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 195\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"58\" y=\"42\" width=\"165\" height=\"112\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"58\" y1=\"42\" x2=\"223\" y2=\"42\" stroke=\"#dc2626\" stroke-width=\"3.2\"/><polyline points=\"70,42 70,54 58,54\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"140.5\" y=\"24\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">4400 mm = 440 cm</text><text x=\"233\" y=\"98\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"start\" dominant-baseline=\"middle\">3300 mm</text><text x=\"140.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">Minnie's Bedroom</text><text x=\"140.5\" y=\"110\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Scale 1 : 100</text></svg>"
+              }
+            },
+            {
+              "explain": "Convert the bedroom's width (highlighted in blue) from millimetres to centimetres by dividing by \\(10\\).",
+              "work": "3300\\text{ mm} = 3300 \\div 10 = 330\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 195\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"58\" y=\"42\" width=\"165\" height=\"112\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"223\" y1=\"42\" x2=\"223\" y2=\"154\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><polyline points=\"70,42 70,54 58,54\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"140.5\" y=\"24\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4400 mm</text><text x=\"233\" y=\"98\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"start\" dominant-baseline=\"middle\">330 cm</text><text x=\"233\" y=\"114\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"600\" fill=\"#2563eb\" text-anchor=\"start\" dominant-baseline=\"middle\">(3300 mm)</text><text x=\"140.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">Minnie's Bedroom</text><text x=\"140.5\" y=\"110\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Scale 1 : 100</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply the scale \\(1 : 100\\) by dividing both actual dimensions in centimetres by \\(100\\).",
+              "work": "\\text{Length} = \\frac{440}{100} = 4.4\\text{ cm}, \\quad \\text{Width} = \\frac{330}{100} = 3.3\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 195\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"58\" y=\"42\" width=\"165\" height=\"112\" fill=\"#eff6ff\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"58\" y1=\"42\" x2=\"223\" y2=\"42\" stroke=\"#dc2626\" stroke-width=\"3.2\"/><line x1=\"223\" y1=\"42\" x2=\"223\" y2=\"154\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><polyline points=\"70,42 70,54 58,54\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"140.5\" y=\"24\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">4.4 cm (4400 mm ÷ 100)</text><text x=\"233\" y=\"98\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"start\" dominant-baseline=\"middle\">3.3 cm</text><text x=\"233\" y=\"114\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"600\" fill=\"#2563eb\" text-anchor=\"start\" dominant-baseline=\"middle\">(÷ 100)</text><text x=\"140.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">Minnie's Bedroom</text><text x=\"140.5\" y=\"110\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#059669\" text-anchor=\"middle\" dominant-baseline=\"middle\">Scale 1 : 100</text><text x=\"140.5\" y=\"176\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#059669\" text-anchor=\"middle\" dominant-baseline=\"middle\">Drawing: 4.4 cm × 3.3 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Therefore, the scale diagram of Minnie's bedroom measures \\(4.4\\text{ cm}\\) by \\(3.3\\text{ cm}\\).",
+              "work": "4.4\\text{ cm} \\times 3.3\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 195\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"58\" y=\"42\" width=\"165\" height=\"112\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><polyline points=\"70,42 70,54 58,54\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"140.5\" y=\"24\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4400 mm</text><text x=\"233\" y=\"98\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"start\" dominant-baseline=\"middle\">3300 mm</text><text x=\"140.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">Minnie's Bedroom</text><text x=\"140.5\" y=\"110\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Scale 1 : 100</text></svg>"
+          }
         }
       ]
     },

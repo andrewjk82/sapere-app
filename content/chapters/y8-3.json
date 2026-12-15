@@ -7156,6 +7156,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q3-ei",
+          "type": "mc",
+          "stem": "Write \\(a^6 \\times a^7\\) in simplest index form.",
+          "options": [
+            "\\(a^{42}\\)",
+            "\\(2a^{13}\\)",
+            "\\(a^{13}\\)",
+            "\\(a\\)"
+          ],
+          "answer": 2,
+          "hint": "When multiplying powers with the same base, KEEP the base and ADD the indices: \\(6 + 7\\).",
+          "keyPoints": [
+            {
+              "text": "\\(a^6 \\times a^7\\)",
+              "note": "Use the index multiplication law a^m * a^n = a^{m+n}."
+            },
+            {
+              "text": "simplest index form",
+              "note": "Add 6 + 7 = 13 (do NOT multiply 6 * 7)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Confirm both factors share the same base \\(a\\).",
+              "work": "a^6 \\times a^7"
+            },
+            {
+              "explain": "Apply the index multiplication law \\(a^m \\times a^n = a^{m+n}\\).",
+              "work": "a^{6 + 7}"
+            },
+            {
+              "explain": "Add the exponents: \\(6 + 7 = 13\\).",
+              "work": "a^{13}"
+            },
+            {
+              "explain": "State the answer in simplest index form.",
+              "work": "a^{13}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t1-q3-eii",
+          "type": "mc",
+          "stem": "Write \\((x^{11})^3 \\div (x^2)^2\\) in simplest index form.",
+          "options": [
+            "\\(x^{10}\\)",
+            "\\(x^{37}\\)",
+            "\\(x^{15}\\)",
+            "\\(x^{29}\\)"
+          ],
+          "answer": 3,
+          "hint": "Apply the power-of-a-power law FIRST (\\(x^{33} \\div x^4\\)), then subtract the exponents (\\(33 - 4\\)).",
+          "keyPoints": [
+            {
+              "text": "\\((x^{11})^3 \\div (x^2)^2\\)",
+              "note": "Multiply exponents inside each bracket first: 11*3 = 33 and 2*2 = 4."
+            },
+            {
+              "text": "simplest index form",
+              "note": "Subtract exponents when dividing: 33 - 4 = 29."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the power-of-a-power law to the first term: \\((x^{11})^3 = x^{11 \\times 3} = x^{33}\\).",
+              "work": "(x^{11})^3 = x^{33}"
+            },
+            {
+              "explain": "Apply the power-of-a-power law to the second term: \\((x^2)^2 = x^{2 \\times 2} = x^4\\).",
+              "work": "(x^2)^2 = x^4"
+            },
+            {
+              "explain": "Apply the index division law by subtracting the exponents.",
+              "work": "x^{33} \\div x^4 = x^{33 - 4}"
+            },
+            {
+              "explain": "Compute \\(33 - 4 = 29\\) for the final answer.",
+              "work": "x^{29}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
