@@ -7640,6 +7640,201 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s2-q4",
+          "type": "mc",
+          "stem": "Write \\(\\left(\\frac{9}{4}\\right)^{-2}\\) as a fraction without indices.",
+          "options": [
+            "\\(\\frac{16}{81}\\)",
+            "\\(\\frac{81}{16}\\)",
+            "\\(-\\frac{81}{16}\\)",
+            "\\(\\frac{8}{18}\\)"
+          ],
+          "answer": 0,
+          "hint": "First handle the negative exponent by flipping the fraction to \\(\\left(\\frac{4}{9}\\right)^2\\), then square both numerator and denominator.",
+          "keyPoints": [
+            {
+              "text": "\\left(\\frac{9}{4}\\right)^{-2}",
+              "note": "Flip the fraction to remove the minus sign: (4/9)^2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the negative index law for fractions: \\(\\left(\\frac{a}{b}\\right)^{-n} = \\left(\\frac{b}{a}\\right)^n\\).",
+              "work": "\\left(\\frac{9}{4}\\right)^{-2} = \\left(\\frac{4}{9}\\right)^2"
+            },
+            {
+              "explain": "Apply the square to both the numerator and the denominator.",
+              "work": "\\frac{4^2}{9^2}"
+            },
+            {
+              "explain": "Evaluate \\(4^2 = 16\\) and \\(9^2 = 81\\).",
+              "work": "\\frac{16}{81}"
+            },
+            {
+              "explain": "Confirm \\(16\\) and \\(81\\) share no common factors, so \\(\\frac{16}{81}\\) is the simplified fraction.",
+              "work": "\\frac{16}{81}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s2-q5-a",
+          "type": "mc",
+          "stem": "Evaluate \\((2 \\times 3^4)^0\\).",
+          "options": [
+            "\\(0\\)",
+            "\\(1\\)",
+            "\\(162\\)",
+            "\\(2\\)"
+          ],
+          "answer": 1,
+          "hint": "Recall the zero index law: any non-zero quantity raised to the power of \\(0\\) equals \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "(2 \\times 3^4)^0",
+              "note": "The entire non-zero bracket is raised to power 0, which always equals 1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the zero index law: for any non-zero number \\(a\\), \\(a^0 = 1\\).",
+              "work": "a^0 = 1 \\quad (a \\neq 0)"
+            },
+            {
+              "explain": "Verify that the expression inside the brackets is non-zero: \\(2 \\times 3^4 = 2 \\times 81 = 162 \\neq 0\\).",
+              "work": "2 \\times 3^4 = 162"
+            },
+            {
+              "explain": "Apply the zero index law to \\(162^0\\).",
+              "work": "162^0 = 1"
+            },
+            {
+              "explain": "Therefore, \\((2 \\times 3^4)^0 = 1\\).",
+              "work": "1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s2-q5-b",
+          "type": "mc",
+          "stem": "Evaluate \\(\\left(\\frac{4}{9}\\right)^{-\\frac{1}{2}}\\).",
+          "options": [
+            "\\(\\frac{2}{3}\\)",
+            "\\(-\\frac{2}{3}\\)",
+            "\\(\\frac{3}{2}\\)",
+            "\\(\\frac{9}{4}\\)"
+          ],
+          "answer": 2,
+          "hint": "First flip the fraction to remove the negative sign: \\(\\left(\\frac{9}{4}\\right)^{\\frac{1}{2}}\\). Then take the square root of both \\(9\\) and \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "\\left(\\frac{4}{9}\\right)^{-\\frac{1}{2}}",
+              "note": "Negative flips the fraction to 9/4; power 1/2 takes the square root."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Remove the negative sign in the exponent by taking the reciprocal of the fraction.",
+              "work": "\\left(\\frac{4}{9}\\right)^{-\\frac{1}{2}} = \\left(\\frac{9}{4}\\right)^{\\frac{1}{2}}"
+            },
+            {
+              "explain": "Rewrite the exponent \\(\\frac{1}{2}\\) as a square root.",
+              "work": "\\sqrt{\\frac{9}{4}} = \\frac{\\sqrt{9}}{\\sqrt{4}}"
+            },
+            {
+              "explain": "Evaluate \\(\\sqrt{9} = 3\\) and \\(\\sqrt{4} = 2\\).",
+              "work": "\\frac{3}{2}"
+            },
+            {
+              "explain": "The exact value is \\(\\frac{3}{2}\\) (or \\(1\\frac{1}{2}\\)).",
+              "work": "\\frac{3}{2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s2-q6-a",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) if \\(125^x = 5\\).",
+          "options": [
+            "\\(x = 3\\)",
+            "\\(x = \\frac{1}{25}\\)",
+            "\\(x = -3\\)",
+            "\\(x = \\frac{1}{3}\\)"
+          ],
+          "answer": 3,
+          "hint": "Rewrite \\(125\\) as a power of \\(5\\) (\\(125 = 5^3\\)), so \\((5^3)^x = 5^1\\), then equate the indices.",
+          "keyPoints": [
+            {
+              "text": "125^x = 5",
+              "note": "Express both sides with base 5: 125 = 5^3 and 5 = 5^1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express \\(125\\) as a power of \\(5\\): \\(5 \\times 5 \\times 5 = 125\\), so \\(125 = 5^3\\).",
+              "work": "(5^3)^x = 5^1"
+            },
+            {
+              "explain": "Apply the power-of-a-power law on the left-hand side.",
+              "work": "5^{3x} = 5^1"
+            },
+            {
+              "explain": "Since the bases are equal, equate the exponents.",
+              "work": "3x = 1"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\) to solve for \\(x\\).",
+              "work": "x = \\frac{1}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s2-q6-b",
+          "type": "mc",
+          "stem": "Find the value of \\(y\\) if \\(169^y = 13\\).",
+          "options": [
+            "\\(y = \\frac{1}{2}\\)",
+            "\\(y = 2\\)",
+            "\\(y = \\frac{1}{13}\\)",
+            "\\(y = -2\\)"
+          ],
+          "answer": 0,
+          "hint": "Recognise that \\(169 = 13^2\\), so \\((13^2)^y = 13^1\\), then equate the indices.",
+          "keyPoints": [
+            {
+              "text": "169^y = 13",
+              "note": "169 = 13^2, so (13^2)^y = 13^1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express \\(169\\) as a power of \\(13\\): \\(13 \\times 13 = 169\\), so \\(169 = 13^2\\).",
+              "work": "(13^2)^y = 13^1"
+            },
+            {
+              "explain": "Apply the power-of-a-power law on the left-hand side.",
+              "work": "13^{2y} = 13^1"
+            },
+            {
+              "explain": "Since the bases are identical, set the exponents equal.",
+              "work": "2y = 1"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\) to solve for \\(y\\).",
+              "work": "y = \\frac{1}{2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

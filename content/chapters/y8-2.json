@@ -6640,6 +6640,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s2-q8-a",
+          "type": "mc",
+          "stem": "Write \\(\\sqrt{9 - (1.2)^2}\\) correct to \\(1\\) decimal place.",
+          "options": [
+            "\\(2.8\\)",
+            "\\(1.8\\)",
+            "\\(2.7\\)",
+            "\\(2.6\\)"
+          ],
+          "answer": 2,
+          "hint": "Calculate \\((1.2)^2 = 1.44\\), subtract from \\(9\\) to get \\(7.56\\), take the square root (\\(2.7495\\dots\\)), and round to \\(1\\) decimal place.",
+          "keyPoints": [
+            {
+              "text": "9 - (1.2)^2",
+              "note": "(1.2)^2 = 1.44, so 9 - 1.44 = 7.56."
+            },
+            {
+              "text": "1\\) decimal place",
+              "note": "Look at the second decimal digit (4 < 5), so do NOT round up."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the square inside the root: \\((1.2)^2 = 1.44\\).",
+              "work": "(1.2)^2 = 1.44"
+            },
+            {
+              "explain": "Subtract \\(1.44\\) from \\(9\\).",
+              "work": "9 - 1.44 = 7.56"
+            },
+            {
+              "explain": "Take the square root of \\(7.56\\).",
+              "work": "\\sqrt{7.56} \\approx 2.749545"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place: the second decimal digit is \\(4 < 5\\), so round down to \\(2.7\\).",
+              "work": "2.7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s2-q8-b",
+          "type": "mc",
+          "stem": "Write \\(\\sqrt{9 - (1.2)^2}\\) correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(2.74\\)",
+            "\\(2.76\\)",
+            "\\(7.56\\)",
+            "\\(2.75\\)"
+          ],
+          "answer": 3,
+          "hint": "From \\(\\sqrt{7.56} \\approx 2.749545\\), look at the third decimal digit (\\(9\\)) to round to \\(2\\) decimal places.",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{9 - (1.2)^2}",
+              "note": "Square root of 7.56 is approximately 2.749545."
+            },
+            {
+              "text": "2\\) decimal places",
+              "note": "The third decimal digit is 9 >= 5, so 4 rounds up to 5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the expression inside the square root: \\(9 - (1.2)^2 = 9 - 1.44 = 7.56\\).",
+              "work": "9 - 1.44 = 7.56"
+            },
+            {
+              "explain": "Compute the square root of \\(7.56\\) to several decimal places.",
+              "work": "\\sqrt{7.56} \\approx 2.749545"
+            },
+            {
+              "explain": "Inspect the third decimal digit: it is \\(9\\), which is \\(5\\) or greater.",
+              "work": "2.74\\mathbf{9}545"
+            },
+            {
+              "explain": "Round the second decimal digit \\(4\\) up to \\(5\\), giving \\(2.75\\).",
+              "work": "2.75"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
