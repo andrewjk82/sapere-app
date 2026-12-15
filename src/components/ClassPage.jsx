@@ -10,6 +10,7 @@ import ClassMonthCalendar from './ClassMonthCalendar';
 import MakeupClasses from './MakeupClasses';
 import ExamMistakesButton from './class/ExamMistakes';
 import StudentColumn from './class/TestScores';
+import SpecialTests from './class/SpecialTests';
 import { subscribeScheduleSessions, subscribeSessionHistory, resetSessionHistory } from '../services/teacherSessions';
 import WaitingList from './WaitingList';
 import LessonWorkspace from './LessonWorkspace';
@@ -758,6 +759,8 @@ function SoloView({ openReports, pendingGrading, onOpenReports, lessonNav, openL
             <ExamMistakesButton students={[{ id: student?.id, name: firstName(lesson.studentName) }]} />
           </article>
         </aside>
+
+        <SpecialTests key={`special:${studentId}`} student={student} name={studentName} />
     </>
   );
 }
@@ -823,6 +826,7 @@ function GroupView({ typeSwitch, lessonNav, openLesson, mistakes, onCheckMistake
             >
               <div className="cls-col-line"><span className="cls-muted">Daily</span><WeekDots week={week} small /></div>
               <div className="cls-col-line"><span className="cls-muted">Homework</span>{!sessions ? <span className="cls-muted">…</span> : hw ? <span className="cls-hw-state">{hw} open</span> : <span className="cls-muted">nothing outstanding</span>}</div>
+              <SpecialTests student={m.student} name={m.name} compact />
             </StudentColumn>
           );
         })}
@@ -1036,6 +1040,7 @@ function MemberCard({ member, unit, sessions, patchSessions, week, mistakes, onC
 
       <p className="cls-modal-label">Daily Practice · {week.filter((d) => d.state === 'done').length}/{week.filter((d) => !d.future).length} this week</p>
       <WeekDots week={week} small />
+      <SpecialTests student={student} name={name} compact />
       <div className="cls-member-acts">
         {reports > 0 && <button type="button" className="cls-link" onClick={() => go('reports')}>{reports} {reports === 1 ? 'report' : 'reports'}</button>}
         {reviews > 0 && <button type="button" className="cls-link" onClick={() => go('grading')}>{reviews} to review</button>}
