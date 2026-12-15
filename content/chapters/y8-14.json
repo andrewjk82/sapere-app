@@ -1130,6 +1130,58 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs18-y8-y-s1-q6",
+          "type": "mc",
+          "stem": "In the two circle diagrams shown, which list correctly matches the labels \\(A\\) to \\(I\\) using the terms Arc, Radius, Diameter, Segment, Chord, Centre, Sector, Circumference, and Tangent?",
+          "options": [
+            "\\(A\\): Chord, \\(B\\): Diameter, \\(C\\): Radius, \\(D\\): Sector, \\(E\\): Arc, \\(F\\): Centre, \\(G\\): Segment, \\(H\\): Circumference, \\(I\\): Tangent",
+            "\\(A\\): Arc, \\(B\\): Radius, \\(C\\): Diameter, \\(D\\): Segment, \\(E\\): Chord, \\(F\\): Centre, \\(G\\): Sector, \\(H\\): Circumference, \\(I\\): Tangent",
+            "\\(A\\): Arc, \\(B\\): Radius, \\(C\\): Diameter, \\(D\\): Sector, \\(E\\): Chord, \\(F\\): Centre, \\(G\\): Segment, \\(H\\): Tangent, \\(I\\): Circumference",
+            "\\(A\\): Circumference, \\(B\\): Radius, \\(C\\): Chord, \\(D\\): Segment, \\(E\\): Diameter, \\(F\\): Centre, \\(G\\): Sector, \\(H\\): Arc, \\(I\\): Tangent"
+          ],
+          "answer": 1,
+          "hint": "Remember: a *segment* is cut off by a chord (D), a *sector* is a pizza slice bounded by two radii (G), and a *tangent* touches the outside of the circle at one point (I).",
+          "keyPoints": [
+            {
+              "text": "Segment, Chord",
+              "note": "A chord connects two points on the circle; a segment is the region between a chord and an arc."
+            },
+            {
+              "text": "Sector, Circumference, and Tangent",
+              "note": "A sector is bounded by two radii; a tangent touches the circle externally at one point."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the parts on the left circle (highlighted): \\(A\\) is a bold portion of the edge (Arc), \\(B\\) goes from centre to edge (Radius), and \\(C\\) passes straight through the centre from edge to edge (Diameter).",
+              "work": "A = \\text{Arc}, \\quad B = \\text{Radius}, \\quad C = \\text{Diameter}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 195\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\"><path d=\"M 42 110 A 56 56 0 0 0 142 128 Z\" fill=\"#16a34a\" fill-opacity=\"0.9\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"96\" cy=\"96\" r=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 43 78 A 56 56 0 0 1 62 52\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"5\"/><line x1=\"40\" y1=\"96\" x2=\"152\" y2=\"96\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"96\" y1=\"96\" x2=\"124\" y2=\"48\" stroke=\"#d97706\" stroke-width=\"2\"/><circle cx=\"96\" cy=\"96\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"30\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">Arc</text><line x1=\"42\" y1=\"48\" x2=\"51\" y2=\"64\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"126\" y=\"26\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#d97706\" text-anchor=\"middle\" dominant-baseline=\"middle\">Radius</text><line x1=\"126\" y1=\"34\" x2=\"114\" y2=\"66\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"166\" y=\"78\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"middle\">Diameter</text><line x1=\"158\" y1=\"84\" x2=\"132\" y2=\"96\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"52\" y=\"174\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">Segment</text><line x1=\"66\" y1=\"166\" x2=\"82\" y2=\"132\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"146\" y=\"174\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">Chord</text><line x1=\"138\" y1=\"166\" x2=\"120\" y2=\"124\" stroke=\"#64748b\" stroke-width=\"1\"/><path d=\"M 258 96 L 258 40 A 56 56 0 0 1 314 96 Z\" fill=\"#16a34a\" fill-opacity=\"0.78\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"258\" cy=\"96\" r=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"3.2\"/><circle cx=\"258\" cy=\"96\" r=\"4\" fill=\"#1e293b\"/><line x1=\"284\" y1=\"158\" x2=\"332\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><text x=\"212\" y=\"24\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">F</text><line x1=\"220\" y1=\"32\" x2=\"256\" y2=\"93\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"332\" y=\"42\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">G</text><line x1=\"316\" y1=\"48\" x2=\"286\" y2=\"72\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"218\" y=\"178\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">H</text><line x1=\"232\" y1=\"170\" x2=\"244\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"328\" y=\"174\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">I</text><line x1=\"318\" y1=\"166\" x2=\"304\" y2=\"136\" stroke=\"#64748b\" stroke-width=\"1\"/></svg>"
+              }
+            },
+            {
+              "explain": "Still on the left circle: \\(D\\) is the green region cut off by a straight line (Segment), and \\(E\\) is that straight line joining two points on the circle (Chord).",
+              "work": "D = \\text{Segment}, \\quad E = \\text{Chord}"
+            },
+            {
+              "explain": "Identify the parts on the right circle (highlighted): \\(F\\) is the middle dot (Centre), and \\(G\\) is the green pizza-slice region bounded by two radii (Sector).",
+              "work": "F = \\text{Centre}, \\quad G = \\text{Sector}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 195\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\"><path d=\"M 42 110 A 56 56 0 0 0 142 128 Z\" fill=\"#16a34a\" fill-opacity=\"0.78\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"96\" cy=\"96\" r=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 43 78 A 56 56 0 0 1 62 52\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"5\"/><line x1=\"40\" y1=\"96\" x2=\"152\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"96\" y1=\"96\" x2=\"124\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"96\" cy=\"96\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"30\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">A</text><line x1=\"42\" y1=\"48\" x2=\"51\" y2=\"64\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"126\" y=\"26\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">B</text><line x1=\"126\" y1=\"34\" x2=\"114\" y2=\"66\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"166\" y=\"78\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">C</text><line x1=\"158\" y1=\"84\" x2=\"132\" y2=\"96\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"52\" y=\"174\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">D</text><line x1=\"66\" y1=\"166\" x2=\"82\" y2=\"132\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"146\" y=\"174\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">E</text><line x1=\"138\" y1=\"166\" x2=\"120\" y2=\"124\" stroke=\"#64748b\" stroke-width=\"1\"/><path d=\"M 258 96 L 258 40 A 56 56 0 0 1 314 96 Z\" fill=\"#16a34a\" fill-opacity=\"0.9\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"258\" cy=\"96\" r=\"56\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><circle cx=\"258\" cy=\"96\" r=\"4\" fill=\"#dc2626\"/><line x1=\"284\" y1=\"158\" x2=\"332\" y2=\"104\" stroke=\"#d97706\" stroke-width=\"2.2\"/><text x=\"212\" y=\"24\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">Centre</text><line x1=\"220\" y1=\"32\" x2=\"256\" y2=\"93\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"332\" y=\"42\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">Sector</text><line x1=\"316\" y1=\"48\" x2=\"286\" y2=\"72\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"218\" y=\"178\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"middle\">Circumference</text><line x1=\"232\" y1=\"170\" x2=\"244\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"328\" y=\"174\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#d97706\" text-anchor=\"middle\" dominant-baseline=\"middle\">Tangent</text><line x1=\"318\" y1=\"166\" x2=\"304\" y2=\"136\" stroke=\"#64748b\" stroke-width=\"1\"/></svg>"
+              }
+            },
+            {
+              "explain": "Finally on the right circle: \\(H\\) is the entire bold perimeter (Circumference), and \\(I\\) is the outside line touching the circle at one point (Tangent).",
+              "work": "H = \\text{Circumference}, \\quad I = \\text{Tangent}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 195\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\"><path d=\"M 42 110 A 56 56 0 0 0 142 128 Z\" fill=\"#16a34a\" fill-opacity=\"0.78\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"96\" cy=\"96\" r=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 43 78 A 56 56 0 0 1 62 52\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"5\"/><line x1=\"40\" y1=\"96\" x2=\"152\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"96\" y1=\"96\" x2=\"124\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"96\" cy=\"96\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"30\" y=\"44\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">A</text><line x1=\"42\" y1=\"48\" x2=\"51\" y2=\"64\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"126\" y=\"26\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">B</text><line x1=\"126\" y1=\"34\" x2=\"114\" y2=\"66\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"166\" y=\"78\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">C</text><line x1=\"158\" y1=\"84\" x2=\"132\" y2=\"96\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"52\" y=\"174\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">D</text><line x1=\"66\" y1=\"166\" x2=\"82\" y2=\"132\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"146\" y=\"174\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">E</text><line x1=\"138\" y1=\"166\" x2=\"120\" y2=\"124\" stroke=\"#64748b\" stroke-width=\"1\"/><path d=\"M 258 96 L 258 40 A 56 56 0 0 1 314 96 Z\" fill=\"#16a34a\" fill-opacity=\"0.78\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"258\" cy=\"96\" r=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"3.2\"/><circle cx=\"258\" cy=\"96\" r=\"4\" fill=\"#1e293b\"/><line x1=\"284\" y1=\"158\" x2=\"332\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><text x=\"212\" y=\"24\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">F</text><line x1=\"220\" y1=\"32\" x2=\"256\" y2=\"93\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"332\" y=\"42\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">G</text><line x1=\"316\" y1=\"48\" x2=\"286\" y2=\"72\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"218\" y=\"178\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">H</text><line x1=\"232\" y1=\"170\" x2=\"244\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"328\" y=\"174\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">I</text><line x1=\"318\" y1=\"166\" x2=\"304\" y2=\"136\" stroke=\"#64748b\" stroke-width=\"1\"/></svg>"
+          }
         }
       ]
     },
@@ -4242,6 +4294,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs18-y8-y-s2-q4-a-i",
+          "type": "mc",
+          "stem": "Find the area of the circle shown (radius \\(5\\) units), correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(78.54\\) square units",
+            "\\(31.42\\) square units",
+            "\\(15.71\\) square units",
+            "\\(19.63\\) square units"
+          ],
+          "answer": 0,
+          "hint": "Use the circle area formula \\(A = \\pi r^2\\) with \\(r = 5\\).",
+          "keyPoints": [
+            {
+              "text": "radius \\(5\\)",
+              "note": "A = pi x 5^2 = 25 pi."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the radius (highlighted in red): \\(r = 5\\).",
+              "work": "r = 5",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 150\" width=\"65%\" height=\"auto\" style=\"max-width:247px;display:block;margin:0 auto;\"><circle cx=\"95\" cy=\"75\" r=\"56\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"95\" cy=\"75\" r=\"2.8\" fill=\"#1e293b\"/><line x1=\"95\" y1=\"75\" x2=\"151\" y2=\"75\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"123\" y=\"63\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the formula for the area of a circle.",
+              "work": "A = \\pi r^2"
+            },
+            {
+              "explain": "Substitute \\(r = 5\\) and evaluate \\(5^2 = 25\\).",
+              "work": "A = \\pi \\times 5^2 = 25\\pi \\approx 78.5398"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places: \\(78.54\\) square units.",
+              "work": "78.54"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 150\" width=\"65%\" height=\"auto\" style=\"max-width:247px;display:block;margin:0 auto;\"><circle cx=\"95\" cy=\"75\" r=\"56\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"95\" cy=\"75\" r=\"2.8\" fill=\"#1e293b\"/><line x1=\"95\" y1=\"75\" x2=\"151\" y2=\"75\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"123\" y=\"63\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text></svg>"
+          }
         }
       ]
     },
@@ -6282,6 +6379,58 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs18-y8-y-s2-q4-a-ii",
+          "type": "mc",
+          "stem": "Find the shaded blue area of the shape shown, where the two white circles inside have diameters \\(10\\text{ cm}\\) and \\(12\\text{ cm}\\) (correct to \\(2\\) decimal places).",
+          "options": [
+            "\\(380.13\\text{ cm}^2\\)",
+            "\\(188.50\\text{ cm}^2\\)",
+            "\\(191.64\\text{ cm}^2\\)",
+            "\\(753.98\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the radii of the two inner circles (\\(5\\text{ cm}\\) and \\(6\\text{ cm}\\)) and the outer circle (diameter \\(= 10 + 12 = 22\\text{ cm}\\), so \\(R = 11\\text{ cm}\\)). Subtract the two inner areas from the outer area.",
+          "keyPoints": [
+            {
+              "text": "diameters \\(10\\text{ cm}\\) and \\(12\\text{ cm}\\)",
+              "note": "Inner radii are 5 cm and 6 cm; outer diameter = 10 + 12 = 22 cm, so outer radius = 11 cm."
+            },
+            {
+              "text": "shaded blue area",
+              "note": "Shaded area = outer area - sum of inner areas = 121 pi - (25 pi + 36 pi) = 60 pi."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the combined area of the two white inner circles (highlighted in gold) with radii \\(r_1 = \\frac{10}{2} = 5\\text{ cm}\\) and \\(r_2 = \\frac{12}{2} = 6\\text{ cm}\\).",
+              "work": "A_1 + A_2 = \\pi(5^2) + \\pi(6^2) = 25\\pi + 36\\pi = 61\\pi\\text{ cm}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 180\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><circle cx=\"110\" cy=\"90\" r=\"72\" fill=\"#3b82f6\" stroke=\"#1e40af\" stroke-width=\"2\"/><circle cx=\"70.7\" cy=\"90\" r=\"32.7\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/><circle cx=\"142.7\" cy=\"90\" r=\"39.3\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/><line x1=\"38\" y1=\"90\" x2=\"182\" y2=\"90\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"70.72727272727272\" y=\"80\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">10 cm</text><text x=\"142.72727272727275\" y=\"80\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">12 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the radius and area of the large outer circle: its diameter is \\(10 + 12 = 22\\text{ cm}\\), so \\(R = 11\\text{ cm}\\).",
+              "work": "A_3 = \\pi(11^2) = 121\\pi\\text{ cm}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 180\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><circle cx=\"110\" cy=\"90\" r=\"72\" fill=\"#2563eb\" stroke=\"#1e40af\" stroke-width=\"2\"/><circle cx=\"70.7\" cy=\"90\" r=\"32.7\" fill=\"#ffffff\" stroke=\"#1e40af\" stroke-width=\"1.6\"/><circle cx=\"142.7\" cy=\"90\" r=\"39.3\" fill=\"#ffffff\" stroke=\"#1e40af\" stroke-width=\"1.6\"/><line x1=\"38\" y1=\"90\" x2=\"182\" y2=\"90\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"70.72727272727272\" y=\"80\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">10 cm</text><text x=\"142.72727272727275\" y=\"80\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">12 cm</text><text x=\"110\" y=\"170\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e40af\" text-anchor=\"middle\" dominant-baseline=\"middle\">Outer diameter = 10 + 12 = 22 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract the unshaded inner area from the outer circle area.",
+              "work": "A = 121\\pi - 61\\pi = 60\\pi"
+            },
+            {
+              "explain": "Evaluate \\(60\\pi \\approx 188.4956\\) and round to \\(2\\) decimal places: \\(188.50\\text{ cm}^2\\).",
+              "work": "188.50\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 180\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><circle cx=\"110\" cy=\"90\" r=\"72\" fill=\"#3b82f6\" stroke=\"#1e40af\" stroke-width=\"2\"/><circle cx=\"70.7\" cy=\"90\" r=\"32.7\" fill=\"#ffffff\" stroke=\"#1e40af\" stroke-width=\"1.6\"/><circle cx=\"142.7\" cy=\"90\" r=\"39.3\" fill=\"#ffffff\" stroke=\"#1e40af\" stroke-width=\"1.6\"/><line x1=\"38\" y1=\"90\" x2=\"182\" y2=\"90\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"70.72727272727272\" y=\"80\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">10 cm</text><text x=\"142.72727272727275\" y=\"80\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">12 cm</text></svg>"
+          }
         }
       ]
     },

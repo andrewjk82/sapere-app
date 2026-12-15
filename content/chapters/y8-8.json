@@ -5040,6 +5040,188 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 152\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"152\" fill=\"#ffffff\"/><line x1=\"46\" y1=\"122\" x2=\"148\" y2=\"122\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"148\" y1=\"122\" x2=\"212\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"46\" y1=\"122\" x2=\"110\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5,3\"/><line x1=\"110\" y1=\"74\" x2=\"212\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5,3\"/><line x1=\"46\" y1=\"122\" x2=\"46\" y2=\"72\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"74\" x2=\"110\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5,3\"/><line x1=\"46\" y1=\"72\" x2=\"110\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"46\" y1=\"72\" x2=\"148\" y2=\"122\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"24\" x2=\"212\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"46\" y1=\"72\" x2=\"212\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 54.0 122.0 L 54.0 114.0 L 46.0 114.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 117.0 74.0 L 117.0 67.0 L 110.0 67.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"34.0\" y=\"76.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">A</text><text x=\"34.0\" y=\"132.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">D</text><text x=\"154.0\" y=\"136.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">C</text><text x=\"224.0\" y=\"78.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">B</text><text x=\"100.0\" y=\"78.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">E</text><text x=\"110.0\" y=\"18.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">F</text><text x=\"32.0\" y=\"102.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">9</text><text x=\"96.0\" y=\"140.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">40</text><text x=\"194.0\" y=\"110.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">30</text></svg>"
           }
+        },
+        {
+          "id": "khs18-y8-y-s1-q4",
+          "type": "mc",
+          "stem": "Which of the following is a possible set of side lengths for a right-angled triangle (Pythagorean triad)?",
+          "options": [
+            "\\(3, 4, 6\\)",
+            "\\(5, 8, 13\\)",
+            "\\(7, 8, 9\\)",
+            "\\(5, 12, 13\\)"
+          ],
+          "answer": 3,
+          "hint": "Test Pythagoras' theorem \\(a^2 + b^2 = c^2\\) where \\(c\\) is the longest side in each triple.",
+          "keyPoints": [
+            {
+              "text": "Pythagorean triad",
+              "note": "Three positive integers satisfying a^2 + b^2 = c^2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Test \\(3, 4, 6\\): \\(3^2 + 4^2 = 9 + 16 = 25 \\neq 6^2 = 36\\).",
+              "work": "3^2 + 4^2 = 25 \\neq 36"
+            },
+            {
+              "explain": "Test \\(5, 8, 13\\): \\(5 + 8 = 13\\) (not even a triangle!) and \\(5^2 + 8^2 = 89 \\neq 169\\). Test \\(7, 8, 9\\): \\(49 + 64 = 113 \\neq 81\\).",
+              "work": "7^2 + 8^2 = 113 \\neq 81"
+            },
+            {
+              "explain": "Test \\(5, 12, 13\\): compute \\(5^2 + 12^2\\) and compare with \\(13^2\\).",
+              "work": "5^2 + 12^2 = 25 + 144 = 169 = 13^2"
+            },
+            {
+              "explain": "Since \\(5^2 + 12^2 = 13^2\\), the Pythagorean triad is \\(5, 12, 13\\).",
+              "work": "5, 12, 13"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs18-y8-y-s1-q13",
+          "type": "mc",
+          "stem": "Find the exact value of \\(x\\) in the right-angled triangle shown (legs \\(x\\text{ cm}\\) and \\(2x\\text{ cm}\\), hypotenuse \\(20\\text{ cm}\\)).",
+          "options": [
+            "\\(x = 4\\sqrt{5}\\) (\\(\\approx 8.94\\))",
+            "\\(x = 10\\)",
+            "\\(x = 2\\sqrt{5}\\) (\\(\\approx 4.47\\))",
+            "\\(x = 8\\sqrt{5}\\) (\\(\\approx 17.89\\))"
+          ],
+          "answer": 0,
+          "hint": "Apply Pythagoras' theorem: \\(x^2 + (2x)^2 = 20^2\\). Remember \\((2x)^2 = 4x^2\\), NOT \\(2x^2\\)!",
+          "keyPoints": [
+            {
+              "text": "legs \\(x\\text{ cm}\\) and \\(2x\\text{ cm}\\)",
+              "note": "(2x)^2 = 4x^2, so x^2 + 4x^2 = 5x^2."
+            },
+            {
+              "text": "hypotenuse \\(20\\text{ cm}\\)",
+              "note": "20^2 = 400, so 5x^2 = 400."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply Pythagoras' theorem to the right-angled triangle (legs in blue, hypotenuse \\(20\\text{ cm}\\) in red).",
+              "work": "x^2 + (2x)^2 = 20^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 145\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><polygon points=\"56,26 56,114 206,114\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polyline points=\"56,102 68,102 68,114\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"56\" y1=\"26\" x2=\"206\" y2=\"114\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"30\" y=\"70\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">x cm</text><text x=\"131\" y=\"130\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">2x cm</text><text x=\"146\" y=\"56\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">20 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Expand \\((2x)^2 = 4x^2\\) and \\(20^2 = 400\\), then collect like terms.",
+              "work": "x^2 + 4x^2 = 400 \\implies 5x^2 = 400"
+            },
+            {
+              "explain": "Divide both sides by \\(5\\).",
+              "work": "x^2 = \\frac{400}{5} = 80"
+            },
+            {
+              "explain": "Take the positive square root and simplify \\(\\sqrt{80} = \\sqrt{16 \\times 5} = 4\\sqrt{5} \\approx 8.94\\).",
+              "work": "x = \\sqrt{80} = 4\\sqrt{5}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 145\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><polygon points=\"56,26 56,114 206,114\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polyline points=\"56,102 68,102 68,114\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"30\" y=\"70\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">x cm</text><text x=\"131\" y=\"130\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">2x cm</text><text x=\"146\" y=\"56\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">20 cm</text></svg>"
+          }
+        },
+        {
+          "id": "khs18-y8-y-s2-q3-a",
+          "type": "mc",
+          "stem": "What is the value of \\(x\\) in the right-angled triangle shown (legs \\(6\\text{ cm}\\) and \\(8\\text{ cm}\\))?",
+          "options": [
+            "\\(x = 14\\)",
+            "\\(x = 10\\)",
+            "\\(x = 100\\)",
+            "\\(x = 5.3\\)"
+          ],
+          "answer": 1,
+          "hint": "Since \\(x\\) is the hypotenuse (opposite the right angle), use \\(x^2 = 6^2 + 8^2\\).",
+          "keyPoints": [
+            {
+              "text": "legs \\(6\\text{ cm}\\) and \\(8\\text{ cm}\\)",
+              "note": "Hypotenuse squared = 6^2 + 8^2 = 36 + 64 = 100."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the hypotenuse \\(x\\) (highlighted in red, opposite the right angle) and the two shorter sides \\(6\\text{ cm}\\) and \\(8\\text{ cm}\\) (in blue).",
+              "work": "x^2 = 6^2 + 8^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 145\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><polygon points=\"52,24 52,114 188,114\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polyline points=\"52,102 64,102 64,114\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"52\" y1=\"24\" x2=\"188\" y2=\"114\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"28\" y=\"69\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"middle\">6 cm</text><text x=\"120\" y=\"130\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"middle\">8 cm</text><text x=\"138\" y=\"56\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">x cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Square both shorter sides.",
+              "work": "x^2 = 36 + 64"
+            },
+            {
+              "explain": "Add the squares.",
+              "work": "x^2 = 100"
+            },
+            {
+              "explain": "Take the positive square root to find \\(x\\).",
+              "work": "x = \\sqrt{100} = 10"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 145\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><polygon points=\"52,24 52,114 188,114\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polyline points=\"52,102 64,102 64,114\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"28\" y=\"69\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6 cm</text><text x=\"120\" y=\"130\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8 cm</text><text x=\"138\" y=\"56\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">x cm</text></svg>"
+          }
+        },
+        {
+          "id": "khs18-y8-y-s2-q3-b-i",
+          "type": "mc",
+          "stem": "A pyramid has a rectangular base \\(ABCD\\) of side lengths \\(16\\text{ m}\\) and \\(12\\text{ m}\\), and sloping edges of length \\(26\\text{ m}\\). Find the length of the base diagonal \\(AC\\).",
+          "options": [
+            "\\(28\\text{ m}\\)",
+            "\\(14\\text{ m}\\)",
+            "\\(20\\text{ m}\\)",
+            "\\(400\\text{ m}\\)"
+          ],
+          "answer": 2,
+          "hint": "Look at the right-angled triangle \\(ABC\\) on the rectangular base: its legs are \\(AB = 16\\text{ m}\\) and \\(BC = 12\\text{ m}\\), and \\(AC\\) is the hypotenuse.",
+          "keyPoints": [
+            {
+              "text": "rectangular base \\(ABCD\\) of side lengths \\(16\\text{ m}\\) and \\(12\\text{ m}\\)",
+              "note": "Triangle ABC is right-angled at B with legs 16 m and 12 m."
+            },
+            {
+              "text": "diagonal \\(AC\\)",
+              "note": "AC^2 = 16^2 + 12^2 = 256 + 144 = 400."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Focus on right-angled triangle \\(ABC\\) in the base (highlighted in gold/red) with legs \\(16\\text{ m}\\) and \\(12\\text{ m}\\).",
+              "work": "AC^2 = 16^2 + 12^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 195\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><polygon points=\"44,144 150,166 208,114\" fill=\"#fef3c7\" fill-opacity=\"0.8\" stroke=\"none\"/><line x1=\"44\" y1=\"144\" x2=\"102\" y2=\"92\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"102\" y1=\"92\" x2=\"208\" y2=\"114\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"126\" y1=\"24\" x2=\"102\" y2=\"92\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"44\" y1=\"144\" x2=\"208\" y2=\"114\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"4,3\"/><line x1=\"126\" y1=\"24\" x2=\"126\" y2=\"129\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><polyline points=\"44,144 150,166 208,114\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"126\" y1=\"24\" x2=\"44\" y2=\"144\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"126\" y1=\"24\" x2=\"150\" y2=\"166\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"126\" y1=\"24\" x2=\"208\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polyline points=\"126,118 136,116 136,127\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.2\"/><polyline points=\"140,164 146,156 156,158\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.2\"/><text x=\"32\" y=\"148\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">A</text><text x=\"152\" y=\"180\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">B</text><text x=\"220\" y=\"114\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">C</text><text x=\"90\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">D</text><text x=\"94\" y=\"168\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">16 m</text><text x=\"196\" y=\"150\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">12 m</text><text x=\"186\" y=\"62\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">26 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Evaluate the squares: \\(16^2 = 256\\) and \\(12^2 = 144\\).",
+              "work": "AC^2 = 256 + 144"
+            },
+            {
+              "explain": "Add the two values.",
+              "work": "AC^2 = 400"
+            },
+            {
+              "explain": "Take the positive square root to find \\(AC\\).",
+              "work": "AC = \\sqrt{400} = 20\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 195\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><line x1=\"44\" y1=\"144\" x2=\"102\" y2=\"92\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"102\" y1=\"92\" x2=\"208\" y2=\"114\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"126\" y1=\"24\" x2=\"102\" y2=\"92\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"44\" y1=\"144\" x2=\"208\" y2=\"114\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"126\" y1=\"24\" x2=\"126\" y2=\"129\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><polyline points=\"44,144 150,166 208,114\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"126\" y1=\"24\" x2=\"44\" y2=\"144\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"126\" y1=\"24\" x2=\"150\" y2=\"166\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"126\" y1=\"24\" x2=\"208\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polyline points=\"126,118 136,116 136,127\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.2\"/><polyline points=\"140,164 146,156 156,158\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.2\"/><text x=\"32\" y=\"148\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">A</text><text x=\"152\" y=\"180\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">B</text><text x=\"220\" y=\"114\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">C</text><text x=\"90\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">D</text><text x=\"94\" y=\"168\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">16 m</text><text x=\"196\" y=\"150\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">12 m</text><text x=\"186\" y=\"62\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">26 m</text></svg>"
+          }
         }
       ]
     },
@@ -7449,6 +7631,55 @@
           "xp": 1,
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 122\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"230\" height=\"122\" fill=\"#ffffff\"/><rect x=\"38\" y=\"22\" width=\"150\" height=\"74\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"38,22 188,56 128,96 38,22\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"28.0\" y=\"22.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">A</text><text x=\"198.0\" y=\"22.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">D</text><text x=\"28.0\" y=\"106.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">B</text><text x=\"128.0\" y=\"112.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">E</text><text x=\"198.0\" y=\"106.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">C</text><text x=\"198.0\" y=\"60.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">F</text></svg>"
+          }
+        },
+        {
+          "id": "khs18-y8-y-s2-q3-b-ii",
+          "type": "mc",
+          "stem": "In the same rectangular pyramid (base diagonal \\(AC = 20\\text{ m}\\) and sloping edge \\(26\\text{ m}\\)), find the vertical height \\(h\\) of the pyramid.",
+          "options": [
+            "\\(h = 16\\text{ m}\\)",
+            "\\(h = 22\\text{ m}\\)",
+            "\\(h = 27.9\\text{ m}\\)",
+            "\\(h = 24\\text{ m}\\)"
+          ],
+          "answer": 3,
+          "hint": "The vertical height \\(h\\) drops to the *midpoint* \\(M\\) of \\(AC\\), so \\(MC = \\frac{20}{2} = 10\\text{ m}\\). Use Pythagoras in the vertical right triangle with hypotenuse \\(26\\text{ m}\\) and base \\(10\\text{ m}\\).",
+          "keyPoints": [
+            {
+              "text": "base diagonal \\(AC = 20\\text{ m}\\)",
+              "note": "Half the diagonal is MC = 20 / 2 = 10 m."
+            },
+            {
+              "text": "sloping edge \\(26\\text{ m}\\)",
+              "note": "Hypotenuse of vertical triangle is 26 m, so h^2 = 26^2 - 10^2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the distance from the centre \\(M\\) of the base to corner \\(C\\): half of the diagonal \\(AC\\).",
+              "work": "MC = \\frac{20}{2} = 10\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 195\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><polygon points=\"126,24 126,129 208,114\" fill=\"#dcfce7\" fill-opacity=\"0.85\" stroke=\"none\"/><line x1=\"44\" y1=\"144\" x2=\"102\" y2=\"92\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"102\" y1=\"92\" x2=\"208\" y2=\"114\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"126\" y1=\"24\" x2=\"102\" y2=\"92\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"44\" y1=\"144\" x2=\"208\" y2=\"114\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"126\" y1=\"24\" x2=\"126\" y2=\"129\" stroke=\"#15803d\" stroke-width=\"2.5\" stroke-dasharray=\"4,3\"/><polyline points=\"44,144 150,166 208,114\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"126\" y1=\"24\" x2=\"44\" y2=\"144\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"126\" y1=\"24\" x2=\"150\" y2=\"166\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"126\" y1=\"24\" x2=\"208\" y2=\"114\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><polyline points=\"126,118 136,116 136,127\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.2\"/><polyline points=\"140,164 146,156 156,158\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.2\"/><text x=\"32\" y=\"148\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">A</text><text x=\"152\" y=\"180\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">B</text><text x=\"220\" y=\"114\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">C</text><text x=\"90\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">D</text><text x=\"94\" y=\"168\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">16 m</text><text x=\"196\" y=\"150\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">12 m</text><text x=\"186\" y=\"62\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">26 m</text><text x=\"114\" y=\"78\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">h</text><text x=\"166\" y=\"130\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">10 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply Pythagoras' theorem to the vertical right-angled triangle (highlighted in green) with height \\(h\\), base \\(10\\text{ m}\\), and hypotenuse \\(26\\text{ m}\\).",
+              "work": "h^2 + 10^2 = 26^2"
+            },
+            {
+              "explain": "Evaluate \\(26^2 = 676\\) and \\(10^2 = 100\\), then subtract \\(100\\) from both sides.",
+              "work": "h^2 = 676 - 100 = 576"
+            },
+            {
+              "explain": "Take the positive square root to find the height \\(h\\).",
+              "work": "h = \\sqrt{576} = 24\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 195\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><line x1=\"44\" y1=\"144\" x2=\"102\" y2=\"92\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"102\" y1=\"92\" x2=\"208\" y2=\"114\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"126\" y1=\"24\" x2=\"102\" y2=\"92\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"44\" y1=\"144\" x2=\"208\" y2=\"114\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"126\" y1=\"24\" x2=\"126\" y2=\"129\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><polyline points=\"44,144 150,166 208,114\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"126\" y1=\"24\" x2=\"44\" y2=\"144\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"126\" y1=\"24\" x2=\"150\" y2=\"166\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"126\" y1=\"24\" x2=\"208\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polyline points=\"126,118 136,116 136,127\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.2\"/><polyline points=\"140,164 146,156 156,158\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.2\"/><text x=\"32\" y=\"148\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">A</text><text x=\"152\" y=\"180\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">B</text><text x=\"220\" y=\"114\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">C</text><text x=\"90\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">D</text><text x=\"94\" y=\"168\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">16 m</text><text x=\"196\" y=\"150\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">12 m</text><text x=\"186\" y=\"62\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">26 m</text></svg>"
           }
         }
       ]

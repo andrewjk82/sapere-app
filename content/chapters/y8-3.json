@@ -7999,6 +7999,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs18-y8-y-s1-q1",
+          "type": "mc",
+          "stem": "What is the index form for \\(a \\times a \\times a \\times a\\)?",
+          "options": [
+            "\\(a^4\\)",
+            "\\(4a\\)",
+            "\\(a + 4\\)",
+            "\\(2a^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Count how many times the base \\(a\\) is multiplied by itself; that count becomes the index (exponent).",
+          "keyPoints": [
+            {
+              "text": "a \\times a \\times a \\times a",
+              "note": "Repeated multiplication of a four times is written as a^4 (not 4a, which is a+a+a+a)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the repeated factor (base): it is \\(a\\).",
+              "work": "\\text{Base} = a"
+            },
+            {
+              "explain": "Count how many times \\(a\\) is multiplied by itself: \\(4\\) times.",
+              "work": "\\text{Index} = 4"
+            },
+            {
+              "explain": "Write the base with the count as its exponent.",
+              "work": "a \\times a \\times a \\times a = a^4"
+            },
+            {
+              "explain": "Distinguish from addition: \\(a + a + a + a = 4a\\), whereas repeated multiplication gives \\(a^4\\).",
+              "work": "a^4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs18-y8-y-s2-q8-b",
+          "type": "mc",
+          "stem": "Simplify \\(x^3 \\times x^4\\).",
+          "options": [
+            "\\(x^{12}\\)",
+            "\\(x^7\\)",
+            "\\(2x^7\\)",
+            "\\(x^1\\)"
+          ],
+          "answer": 1,
+          "hint": "When multiplying powers with the same base, *add* the indices: \\(a^m \\times a^n = a^{m + n}\\).",
+          "keyPoints": [
+            {
+              "text": "x^3 \\times x^4",
+              "note": "Same base x: add the indices 3 + 4 = 7 (do not multiply them)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the multiplication index law for powers with the same base.",
+              "work": "a^m \\times a^n = a^{m + n}"
+            },
+            {
+              "explain": "Apply the law to \\(x^3 \\times x^4\\) by adding the indices \\(3\\) and \\(4\\).",
+              "work": "x^{3 + 4}"
+            },
+            {
+              "explain": "Evaluate the sum in the exponent.",
+              "work": "x^7"
+            },
+            {
+              "explain": "Therefore, \\(x^3 \\times x^4 = x^7\\).",
+              "work": "x^7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
