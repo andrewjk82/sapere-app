@@ -1305,7 +1305,9 @@ const StudentDetail = ({ studentId, onBack }) => {
     }
   };
 
+  // `field` may also be an object of several fields, saved as one write (one version bump, not one per field).
   const handleUpdateCurriculumSetting = async (field, value) => {
+    const fields = field && typeof field === "object" ? field : { [field]: value };
     // Write to BOTH the teacher's record and the linked registered account
     // (users/{registeredUid}) so the student app — which reads its profile
     // from users/{uid} — sees the change. Without this mirror, fields like
@@ -1318,14 +1320,14 @@ const StudentDetail = ({ studentId, onBack }) => {
     try {
       await Promise.all(
         targets.map((ref) =>
-          updateDoc(ref, { [field]: value }).catch((e) => {
+          updateDoc(ref, fields).catch((e) => {
             // Mirror is best-effort: log and continue rather than failing
             // the whole write if the registered doc isn't writable.
             console.warn("curriculum setting mirror failed:", e?.code || e);
           })
         )
       );
-      updateLocalStudentProfileCache({ [field]: value });
+      updateLocalStudentProfileCache(fields);
       touchStudentListMeta();
     } catch (e) {
       console.error(e);
@@ -1860,9 +1862,7 @@ const StudentDetail = ({ studentId, onBack }) => {
             sessions={progressSessions || []}
             editable
             onSaveDeadlines={async ({ deadlines, starts, stages }) => {
-              await handleUpdateCurriculumSetting("pathDeadlines", deadlines);
-              await handleUpdateCurriculumSetting("pathStarts", starts);
-              await handleUpdateCurriculumSetting("pathStages", stages);
+              await handleUpdateCurriculumSetting({ pathDeadlines: deadlines, pathStarts: starts, pathStages: stages });
               setStudent((prev) => (prev ? { ...prev, pathDeadlines: deadlines, pathStarts: starts, pathStages: stages } : prev));
             }}
           />
