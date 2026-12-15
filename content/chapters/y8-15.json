@@ -3003,6 +3003,58 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 225 138\" width=\"65%\" height=\"auto\" style=\"max-width:293px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"225\" height=\"138\" fill=\"#ffffff\"/><rect x=\"36\" y=\"26\" width=\"136\" height=\"86\" fill=\"rgba(59,130,246,0.08)\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"36\" y1=\"112\" x2=\"172\" y2=\"26\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M 163.0 112.0 L 163.0 103.0 L 172.0 103.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"104.0\" y=\"16.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">width</text><text x=\"198.0\" y=\"72.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">height</text><text x=\"104.0\" y=\"72.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">19 in</text></svg>"
           }
+        },
+        {
+          "id": "khs19-y8-t4a-t3-q2",
+          "type": "mc",
+          "stem": "In the diagram, \\(ABCD\\) and \\(EFGH\\) are squares with \\(AF = 2 \\times FB\\) and \\(AF = BG = CH = DE\\). What fraction of the area of square \\(ABCD\\) is the area of square \\(EFGH\\)?",
+          "options": [
+            "\\(\\frac{4}{9}\\)",
+            "\\(\\frac{2}{3}\\)",
+            "\\(\\frac{5}{9}\\)",
+            "\\(\\frac{5}{8}\\)"
+          ],
+          "answer": 2,
+          "hint": "Let \\(FB = 1\\) unit, so \\(AF = 2\\) units and the big square has side \\(3\\) (area \\(9\\)). Each corner right triangle has legs \\(1\\) and \\(2\\), so by Pythagoras \\(EF^2 = 1^2 + 2^2 = 5\\).",
+          "keyPoints": [
+            {
+              "text": "AF = 2 \\times FB",
+              "note": "Let FB = 1 and AF = 2, making side AB = 3 and Area(ABCD) = 9."
+            },
+            {
+              "text": "AF = BG = CH = DE",
+              "note": "All 4 corner triangles are congruent right triangles with legs 1 and 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set \\(FB = 1\\) unit (without loss of generality). Then \\(AF = 2\\) units, so the side length of square \\(ABCD\\) is \\(AB = 2 + 1 = 3\\) units.",
+              "work": "AB = 3 \\implies \\text{Area}(ABCD) = 3^2 = 9"
+            },
+            {
+              "explain": "Inspect corner right-angled triangle \\(AEF\\) (highlighted in gold/red): \\(AF = 2\\) and \\(AE = AD - DE = 3 - 2 = 1\\).",
+              "work": "AE = 1, \\quad AF = 2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 210\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"40\" y=\"32\" width=\"138\" height=\"138\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"40,78 132,32 178,124 86,170\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"40,32 132,32 40,78\" fill=\"#fef3c7\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><text x=\"86\" y=\"20\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">2</text><text x=\"28\" y=\"55\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">1</text><text x=\"90\" y=\"63\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">√5</text><text x=\"28\" y=\"26\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">A</text><text x=\"190\" y=\"26\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">B</text><text x=\"190\" y=\"178\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">C</text><text x=\"28\" y=\"178\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">D</text><text x=\"132\" y=\"20\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">F</text><text x=\"191\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">G</text><text x=\"86\" y=\"184\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">H</text><text x=\"27\" y=\"78\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">E</text></svg>"
+              }
+            },
+            {
+              "explain": "Use Pythagoras' theorem in \\(\\triangle AEF\\) to find \\(EF^2\\), which is directly the area of square \\(EFGH\\).",
+              "work": "\\text{Area}(EFGH) = EF^2 = 1^2 + 2^2 = 1 + 4 = 5"
+            },
+            {
+              "explain": "Divide the area of \\(EFGH\\) by the area of \\(ABCD\\) (highlighted in green): \\(\\frac{5}{9}\\).",
+              "work": "\\frac{A_2}{A_1} = \\frac{5}{9}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 210\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"40\" y=\"32\" width=\"138\" height=\"138\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"40,78 132,32 178,124 86,170\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"2\"/><text x=\"109\" y=\"101\" font-family=\"KaTeX_Main, serif\" font-size=\"15\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">5 / 9</text><text x=\"28\" y=\"26\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">A</text><text x=\"190\" y=\"26\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">B</text><text x=\"190\" y=\"178\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">C</text><text x=\"28\" y=\"178\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">D</text><text x=\"132\" y=\"20\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">F</text><text x=\"191\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">G</text><text x=\"86\" y=\"184\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">H</text><text x=\"27\" y=\"78\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">E</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 210\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"40\" y=\"32\" width=\"138\" height=\"138\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"40,78 132,32 178,124 86,170\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"28\" y=\"26\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">A</text><text x=\"190\" y=\"26\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">B</text><text x=\"190\" y=\"178\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">C</text><text x=\"28\" y=\"178\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">D</text><text x=\"132\" y=\"20\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">F</text><text x=\"191\" y=\"124\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">G</text><text x=\"86\" y=\"184\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">H</text><text x=\"27\" y=\"78\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">E</text></svg>"
+          }
         }
       ]
     },
@@ -5694,6 +5746,256 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs19-y8-t4a-t2-q2-a",
+          "type": "mc",
+          "stem": "Find the area of the kite \\(EFGH\\) shown.",
+          "options": [
+            "\\(70\\text{ cm}^2\\)",
+            "\\(35\\text{ cm}^2\\)",
+            "\\(17\\text{ cm}^2\\)",
+            "\\(17.5\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the kite area formula \\(A = \\frac{1}{2}xy\\), where \\(x = 10\\text{ cm}\\) and \\(y = 7\\text{ cm}\\) are the two perpendicular diagonals.",
+          "keyPoints": [
+            {
+              "text": "area of the kite",
+              "note": "Use A = (1/2) x d1 x d2 with diagonals 10 cm and 7 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two perpendicular diagonals of the kite (highlighted in red): \\(HF = 10\\text{ cm}\\) and \\(EG = 7\\text{ cm}\\).",
+              "work": "x = 10\\text{ cm}, \\quad y = 7\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 185\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><polygon points=\"48,86 138,34 178,86 138,138\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"2\"/><line x1=\"48\" y1=\"86\" x2=\"178\" y2=\"86\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"5,4\"/><line x1=\"138\" y1=\"34\" x2=\"138\" y2=\"138\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"5,4\"/><polyline points=\"138,96 148,96 148,86\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"36\" y=\"86\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">H</text><text x=\"138\" y=\"22\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">E</text><text x=\"190\" y=\"86\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">F</text><text x=\"138\" y=\"152\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">G</text><line x1=\"48\" y1=\"168\" x2=\"178\" y2=\"168\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><text x=\"113\" y=\"160\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">10 cm</text><line x1=\"212\" y1=\"34\" x2=\"212\" y2=\"138\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><text x=\"220\" y=\"86\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"start\" dominant-baseline=\"middle\">7 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the formula for the area of a kite.",
+              "work": "A = \\frac{1}{2}xy"
+            },
+            {
+              "explain": "Substitute \\(x = 10\\) and \\(y = 7\\) into the formula.",
+              "work": "A = \\frac{1}{2} \\times 10 \\times 7 = 5 \\times 7 = 35",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 185\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><polygon points=\"48,86 138,34 178,86 138,138\" fill=\"#dcfce7\" stroke=\"#0284c7\" stroke-width=\"2\"/><line x1=\"48\" y1=\"86\" x2=\"178\" y2=\"86\" stroke=\"#0284c7\" stroke-width=\"1.3\" stroke-dasharray=\"5,4\"/><line x1=\"138\" y1=\"34\" x2=\"138\" y2=\"138\" stroke=\"#0284c7\" stroke-width=\"1.3\" stroke-dasharray=\"5,4\"/><polyline points=\"138,96 148,96 148,86\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"36\" y=\"86\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">H</text><text x=\"138\" y=\"22\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">E</text><text x=\"190\" y=\"86\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">F</text><text x=\"138\" y=\"152\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">G</text><line x1=\"48\" y1=\"168\" x2=\"178\" y2=\"168\" stroke=\"#0284c7\" stroke-width=\"1.4\"/><text x=\"113\" y=\"160\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0284c7\" text-anchor=\"middle\" dominant-baseline=\"middle\">10 cm</text><line x1=\"212\" y1=\"34\" x2=\"212\" y2=\"138\" stroke=\"#0284c7\" stroke-width=\"1.4\"/><text x=\"220\" y=\"86\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0284c7\" text-anchor=\"start\" dominant-baseline=\"middle\">7 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Include square units: the area of kite \\(EFGH\\) is \\(35\\text{ cm}^2\\).",
+              "work": "35\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 185\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><polygon points=\"48,86 138,34 178,86 138,138\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"2\"/><line x1=\"48\" y1=\"86\" x2=\"178\" y2=\"86\" stroke=\"#0284c7\" stroke-width=\"1.3\" stroke-dasharray=\"5,4\"/><line x1=\"138\" y1=\"34\" x2=\"138\" y2=\"138\" stroke=\"#0284c7\" stroke-width=\"1.3\" stroke-dasharray=\"5,4\"/><polyline points=\"138,96 148,96 148,86\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"36\" y=\"86\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">H</text><text x=\"138\" y=\"22\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">E</text><text x=\"190\" y=\"86\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">F</text><text x=\"138\" y=\"152\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">G</text><line x1=\"48\" y1=\"168\" x2=\"178\" y2=\"168\" stroke=\"#0284c7\" stroke-width=\"1.4\"/><text x=\"113\" y=\"160\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0284c7\" text-anchor=\"middle\" dominant-baseline=\"middle\">10 cm</text><line x1=\"212\" y1=\"34\" x2=\"212\" y2=\"138\" stroke=\"#0284c7\" stroke-width=\"1.4\"/><text x=\"220\" y=\"86\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0284c7\" text-anchor=\"start\" dominant-baseline=\"middle\">7 cm</text></svg>"
+          }
+        },
+        {
+          "id": "khs19-y8-t4a-t2-q2-b",
+          "type": "mc",
+          "stem": "Find the area of the parallelogram shown.",
+          "options": [
+            "\\(35.625\\text{ mm}^2\\)",
+            "\\(17.65\\text{ mm}^2\\)",
+            "\\(71.25\\text{ mm}^2\\)",
+            "\\(70.25\\text{ mm}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Use \\(A = b \\times h\\) with base \\(b = 11.4\\text{ mm}\\) and perpendicular height \\(h = 6.25\\text{ mm}\\) (do NOT divide by \\(2\\)).",
+          "keyPoints": [
+            {
+              "text": "area of the parallelogram",
+              "note": "Area = base x perpendicular height = 11.4 x 6.25."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the base (highlighted in red, \\(11.4\\text{ mm}\\)) and the perpendicular height between the parallel sides (highlighted in blue, \\(6.25\\text{ mm}\\)).",
+              "work": "b = 11.4\\text{ mm}, \\quad h = 6.25\\text{ mm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 165\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><polygon points=\"52,46 124,30 194,114 122,130\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"2\"/><line x1=\"52\" y1=\"46\" x2=\"122\" y2=\"130\" stroke=\"#dc2626\" stroke-width=\"3\"/><line x1=\"87\" y1=\"88\" x2=\"159\" y2=\"72\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-dasharray=\"5,4\"/><polyline points=\"94,96 104,94 97,86\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"42\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">11.4 mm</text><text x=\"192\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\" dominant-baseline=\"middle\">6.25 mm</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the area formula for a parallelogram.",
+              "work": "A = b \\times h"
+            },
+            {
+              "explain": "Substitute \\(b = 11.4\\) and \\(h = 6.25\\) and multiply.",
+              "work": "A = 11.4 \\times 6.25 = 71.25",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 165\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><polygon points=\"52,46 124,30 194,114 122,130\" fill=\"#dcfce7\" stroke=\"#0284c7\" stroke-width=\"2\"/><line x1=\"52\" y1=\"46\" x2=\"122\" y2=\"130\" stroke=\"#dc2626\" stroke-width=\"3\"/><line x1=\"87\" y1=\"88\" x2=\"159\" y2=\"72\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><polyline points=\"94,96 104,94 97,86\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"42\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">11.4 mm</text><text x=\"192\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6.25 mm</text></svg>"
+              }
+            },
+            {
+              "explain": "Attach the square units: the area of the parallelogram is \\(71.25\\text{ mm}^2\\).",
+              "work": "71.25\\text{ mm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 165\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><polygon points=\"52,46 124,30 194,114 122,130\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"2\"/><line x1=\"87\" y1=\"88\" x2=\"159\" y2=\"72\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><polyline points=\"94,96 104,94 97,86\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"42\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">11.4 mm</text><text x=\"192\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6.25 mm</text></svg>"
+          }
+        },
+        {
+          "id": "khs19-y8-t4a-t2-q4-a",
+          "type": "mc",
+          "stem": "For the right trapezium shown (top \\(9\\text{ cm}\\), bottom \\(17\\text{ cm}\\), slanted side \\(10\\text{ cm}\\)), find the value of \\(y\\).",
+          "options": [
+            "\\(y = 6\\text{ cm}\\)",
+            "\\(y = 8\\text{ cm}\\)",
+            "\\(y = 7\\text{ cm}\\)",
+            "\\(y = 12.8\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Drop a vertical line of height \\(y\\) from the top-left corner to form a right-angled triangle with hypotenuse \\(10\\text{ cm}\\) and base \\(17 - 9 = 8\\text{ cm}\\), then use Pythagoras' theorem.",
+          "keyPoints": [
+            {
+              "text": "right trapezium",
+              "note": "Drop a vertical height to split off a right triangle with base 17 - 9 = 8 cm."
+            },
+            {
+              "text": "slanted side \\(10\\text{ cm}\\)",
+              "note": "Hypotenuse of the right triangle is 10 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Drop a perpendicular height \\(y\\) from the top-left vertex to the bottom base, forming a right-angled triangle (highlighted in gold/red).",
+              "work": "\\text{Base of triangle} = 17 - 9 = 8\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 165\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><polygon points=\"108,38 200,38 200,124 38,124\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"2\"/><polyline points=\"188,38 188,50 200,50\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.3\"/><polyline points=\"188,124 188,112 200,112\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.3\"/><polygon points=\"108,38 108,124 38,124\" fill=\"#fef3c7\" fill-opacity=\"0.8\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"108\" y1=\"38\" x2=\"108\" y2=\"124\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><polyline points=\"108,112 96,112 96,124\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.3\"/><text x=\"74\" y=\"112\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">8 cm</text><text x=\"122\" y=\"82\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-style=\"italic\">y</text><text x=\"154\" y=\"24\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">9 cm</text><text x=\"119\" y=\"142\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">17 cm</text><text x=\"56\" y=\"72\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">10 cm</text><text x=\"212\" y=\"82\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"start\" dominant-baseline=\"middle\">y cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply Pythagoras' theorem to the highlighted right-angled triangle with legs \\(y\\) and \\(8\\) and hypotenuse \\(10\\).",
+              "work": "y^2 + 8^2 = 10^2"
+            },
+            {
+              "explain": "Evaluate the squares and subtract \\(64\\) from both sides.",
+              "work": "y^2 = 100 - 64 = 36"
+            },
+            {
+              "explain": "Take the positive square root to find \\(y\\).",
+              "work": "y = \\sqrt{36} = 6\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 165\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><polygon points=\"108,38 200,38 200,124 38,124\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"2\"/><polyline points=\"188,38 188,50 200,50\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.3\"/><polyline points=\"188,124 188,112 200,112\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"154\" y=\"24\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">9 cm</text><text x=\"119\" y=\"142\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">17 cm</text><text x=\"56\" y=\"72\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">10 cm</text><text x=\"212\" y=\"82\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"start\" dominant-baseline=\"middle\">y cm</text></svg>"
+          }
+        },
+        {
+          "id": "khs19-y8-t4a-t2-q4-b",
+          "type": "mc",
+          "stem": "Given that the perpendicular height of the trapezium shown is \\(y = 6\\text{ cm}\\), calculate the area of the trapezium.",
+          "options": [
+            "\\(130\\text{ cm}^2\\)",
+            "\\(78\\text{ cm}^2\\)",
+            "\\(156\\text{ cm}^2\\)",
+            "\\(54\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the trapezium area formula \\(A = \\frac{1}{2}(a + b)h\\) with parallel sides \\(a = 9\\text{ cm}\\), \\(b = 17\\text{ cm}\\), and perpendicular height \\(h = 6\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "y = 6\\text{ cm}",
+              "note": "Perpendicular height h = 6 cm (do not use the slanted side 10 cm)."
+            },
+            {
+              "text": "area of the trapezium",
+              "note": "Use A = (1/2)(a + b)h with a = 9 and b = 17."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two parallel sides \\(a = 9\\text{ cm}\\), \\(b = 17\\text{ cm}\\) and the perpendicular height \\(h = 6\\text{ cm}\\) (highlighted in green).",
+              "work": "a = 9, \\quad b = 17, \\quad h = 6",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 165\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><polygon points=\"108,38 200,38 200,124 38,124\" fill=\"#dcfce7\" stroke=\"#0284c7\" stroke-width=\"2\"/><polyline points=\"188,38 188,50 200,50\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.3\"/><polyline points=\"188,124 188,112 200,112\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"154\" y=\"24\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">9 cm</text><text x=\"119\" y=\"142\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">17 cm</text><text x=\"56\" y=\"72\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">10 cm</text><text x=\"212\" y=\"82\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"start\" dominant-baseline=\"middle\">6 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the formula for the area of a trapezium.",
+              "work": "A = \\frac{1}{2}(a + b)h"
+            },
+            {
+              "explain": "Substitute the values and add inside the brackets first.",
+              "work": "A = \\frac{1}{2}(9 + 17) \\times 6 = \\frac{1}{2} \\times 26 \\times 6"
+            },
+            {
+              "explain": "Compute \\(13 \\times 6 = 78\\text{ cm}^2\\).",
+              "work": "78\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 165\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><polygon points=\"108,38 200,38 200,124 38,124\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"2\"/><polyline points=\"188,38 188,50 200,50\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.3\"/><polyline points=\"188,124 188,112 200,112\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"154\" y=\"24\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">9 cm</text><text x=\"119\" y=\"142\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">17 cm</text><text x=\"56\" y=\"72\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">10 cm</text><text x=\"212\" y=\"82\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"start\" dominant-baseline=\"middle\">y cm</text></svg>"
+          }
+        },
+        {
+          "id": "khs19-y8-t4a-t3-q1",
+          "type": "mc",
+          "stem": "Find the total area of the shape shown, which is formed by three congruent rhombuses with an overall height of \\(30\\text{ cm}\\) and each rhombus having a horizontal width of \\(16\\text{ cm}\\).",
+          "options": [
+            "\\(360\\text{ cm}^2\\)",
+            "\\(480\\text{ cm}^2\\)",
+            "\\(240\\text{ cm}^2\\)",
+            "\\(720\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Notice the total height \\(30\\text{ cm}\\) equals \\(1.5\\) vertical diagonals (one full rhombus plus half of an upper rhombus), so each rhombus has vertical diagonal \\(d_1 = 20\\text{ cm}\\) and horizontal diagonal \\(d_2 = 16\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "three congruent rhombuses",
+              "note": "Find the area of 1 rhombus using (1/2) x d1 x d2, then multiply by 3."
+            },
+            {
+              "text": "overall height of \\(30\\text{ cm}\\)",
+              "note": "30 cm spans 3 half-diagonals vertically, so 1 half-diagonal = 10 cm and d1 = 20 cm."
+            },
+            {
+              "text": "horizontal width of \\(16\\text{ cm}\\)",
+              "note": "Horizontal diagonal d2 = 16 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Look vertically down the shape: from the bottom vertex to the top vertices spans \\(3\\) equal half-diagonals (\\(1.5\\) full vertical diagonals).",
+              "work": "3 \\times \\frac{d_1}{2} = 30\\text{ cm} \\implies \\frac{d_1}{2} = 10\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 215\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><polygon points=\"84,22 120,74 84,126 48,74\" fill=\"#f8fafc\" stroke=\"#1d4ed8\" stroke-width=\"2.2\"/><polygon points=\"156,22 192,74 156,126 120,74\" fill=\"#f8fafc\" stroke=\"#1d4ed8\" stroke-width=\"2.2\"/><polygon points=\"120,74 156,126 120,178 84,126\" fill=\"#f8fafc\" stroke=\"#1d4ed8\" stroke-width=\"2.2\"/><line x1=\"120\" y1=\"74\" x2=\"120\" y2=\"178\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"4,3\"/><line x1=\"84\" y1=\"126\" x2=\"156\" y2=\"126\" stroke=\"#15803d\" stroke-width=\"2.2\" stroke-dasharray=\"4,3\"/><text x=\"134\" y=\"114\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">20</text><text x=\"106\" y=\"138\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">16</text><line x1=\"205\" y1=\"22\" x2=\"205\" y2=\"178\" stroke=\"#0284c7\" stroke-width=\"1.4\"/><polygon points=\"205,22 201,29 209,29\" fill=\"#0284c7\"/><polygon points=\"205,178 201,171 209,171\" fill=\"#0284c7\"/><text x=\"214\" y=\"100\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"start\" dominant-baseline=\"middle\">30 cm</text><line x1=\"84\" y1=\"194\" x2=\"156\" y2=\"194\" stroke=\"#0284c7\" stroke-width=\"1.4\"/><polygon points=\"84,194 91,190 91,198\" fill=\"#0284c7\"/><polygon points=\"156,194 149,190 149,198\" fill=\"#0284c7\"/><text x=\"120\" y=\"207\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">16 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Double the half-diagonal to find the full vertical diagonal \\(d_1\\) (highlighted in red); the horizontal diagonal is \\(d_2 = 16\\text{ cm}\\) (highlighted in green).",
+              "work": "d_1 = 20\\text{ cm}, \\quad d_2 = 16\\text{ cm}"
+            },
+            {
+              "explain": "Calculate the area of one rhombus using \\(A = \\frac{1}{2}d_1 d_2\\).",
+              "work": "A_1 = \\frac{1}{2} \\times 20 \\times 16 = 160\\text{ cm}^2"
+            },
+            {
+              "explain": "Multiply by \\(3\\) for the three congruent rhombuses (shaded gold, green, and blue).",
+              "work": "A = 3 \\times 160 = 480\\text{ cm}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 215\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><polygon points=\"84,22 120,74 84,126 48,74\" fill=\"#fde68a\" stroke=\"#1d4ed8\" stroke-width=\"2.2\"/><polygon points=\"156,22 192,74 156,126 120,74\" fill=\"#bbf7d0\" stroke=\"#1d4ed8\" stroke-width=\"2.2\"/><polygon points=\"120,74 156,126 120,178 84,126\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"2.2\"/><line x1=\"205\" y1=\"22\" x2=\"205\" y2=\"178\" stroke=\"#0284c7\" stroke-width=\"1.4\"/><polygon points=\"205,22 201,29 209,29\" fill=\"#0284c7\"/><polygon points=\"205,178 201,171 209,171\" fill=\"#0284c7\"/><text x=\"214\" y=\"100\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"start\" dominant-baseline=\"middle\">30 cm</text><line x1=\"84\" y1=\"194\" x2=\"156\" y2=\"194\" stroke=\"#0284c7\" stroke-width=\"1.4\"/><polygon points=\"84,194 91,190 91,198\" fill=\"#0284c7\"/><polygon points=\"156,194 149,190 149,198\" fill=\"#0284c7\"/><text x=\"120\" y=\"207\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">16 cm</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 215\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><polygon points=\"84,22 120,74 84,126 48,74\" fill=\"#f8fafc\" stroke=\"#1d4ed8\" stroke-width=\"2.2\"/><polygon points=\"156,22 192,74 156,126 120,74\" fill=\"#f8fafc\" stroke=\"#1d4ed8\" stroke-width=\"2.2\"/><polygon points=\"120,74 156,126 120,178 84,126\" fill=\"#f8fafc\" stroke=\"#1d4ed8\" stroke-width=\"2.2\"/><line x1=\"205\" y1=\"22\" x2=\"205\" y2=\"178\" stroke=\"#0284c7\" stroke-width=\"1.4\"/><polygon points=\"205,22 201,29 209,29\" fill=\"#0284c7\"/><polygon points=\"205,178 201,171 209,171\" fill=\"#0284c7\"/><text x=\"214\" y=\"100\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"start\" dominant-baseline=\"middle\">30 cm</text><line x1=\"84\" y1=\"194\" x2=\"156\" y2=\"194\" stroke=\"#0284c7\" stroke-width=\"1.4\"/><polygon points=\"84,194 91,190 91,198\" fill=\"#0284c7\"/><polygon points=\"156,194 149,190 149,198\" fill=\"#0284c7\"/><text x=\"120\" y=\"207\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">16 cm</text></svg>"
+          }
         }
       ]
     },
@@ -6492,6 +6794,98 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs19-y8-t4a-t2-q7-b",
+          "type": "mc",
+          "stem": "A cubic container has a volume of \\(125\\text{ cm}^3\\). Find the side length of the container.",
+          "options": [
+            "\\(5\\text{ cm}\\)",
+            "\\(25\\text{ cm}\\)",
+            "\\(11.2\\text{ cm}\\)",
+            "\\(15\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "For a cube of side length \\(s\\), \\(V = s^3\\). Take the cube root of \\(125\\).",
+          "keyPoints": [
+            {
+              "text": "cubic container",
+              "note": "All three edges are equal, so V = s^3."
+            },
+            {
+              "text": "125\\text{ cm}^3",
+              "note": "Find s such that s^3 = 125."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the volume formula for a cube of side length \\(s\\).",
+              "work": "V = s^3"
+            },
+            {
+              "explain": "Substitute \\(V = 125\\).",
+              "work": "s^3 = 125"
+            },
+            {
+              "explain": "Take the cube root of both sides: since \\(5 \\times 5 \\times 5 = 125\\), we get \\(s = 5\\).",
+              "work": "s = \\sqrt[3]{125} = 5\\text{ cm}"
+            },
+            {
+              "explain": "The side length of the cubic container is \\(5\\text{ cm}\\).",
+              "work": "5\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs19-y8-t4a-t3-q3-b",
+          "type": "mc",
+          "stem": "The fish tank (\\(100\\text{ cm}\\) long, \\(60\\text{ cm}\\) high and \\(40\\text{ cm}\\) wide) holds \\(60{,}000\\text{ cm}^3\\) of water. Find the depth of water once \\(AB\\) is returned to its horizontal position.",
+          "options": [
+            "\\(15\\text{ cm}\\)",
+            "\\(30\\text{ cm}\\)",
+            "\\(12\\text{ cm}\\)",
+            "\\(20\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "When horizontal, the water forms a rectangular prism with base \\(100\\text{ cm} \\times 40\\text{ cm} = 4{,}000\\text{ cm}^2\\). Divide the water volume \\(60{,}000\\text{ cm}^3\\) by \\(4{,}000\\text{ cm}^2\\).",
+          "keyPoints": [
+            {
+              "text": "60{,}000\\text{ cm}^3",
+              "note": "Water volume stays constant when the tank is levelled."
+            },
+            {
+              "text": "horizontal position",
+              "note": "Horizontal base area = 100 x 40 = 4000 cm^2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area of the horizontal rectangular base of the tank (length \\(100\\text{ cm}\\) by width \\(40\\text{ cm}\\)).",
+              "work": "A = 100 \\times 40 = 4000\\text{ cm}^2"
+            },
+            {
+              "explain": "Use the rectangular prism volume formula \\(V = A \\times d\\), where \\(d\\) is the horizontal water depth.",
+              "work": "60000 = 4000 \\times d"
+            },
+            {
+              "explain": "Divide the volume by the base area to solve for \\(d\\) (highlighted in green).",
+              "work": "d = \\frac{60000}{4000} = 15\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 195\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><polygon points=\"68,108 169,128 197,108 96,88\" fill=\"#fef08a\" fill-opacity=\"0.7\" stroke=\"#ca8a04\" stroke-width=\"1.3\"/><polygon points=\"94,160 68,108 169,128\" fill=\"#fef9c3\" fill-opacity=\"0.9\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"160\" x2=\"122\" y2=\"140\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"122\" y1=\"140\" x2=\"272\" y2=\"76\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"122\" y1=\"140\" x2=\"96\" y2=\"88\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><polygon points=\"94,160 244,96 218,44 68,108\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.8\"/><polyline points=\"68,108 96,88 246,24 218,44\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.8\"/><polyline points=\"244,96 272,76 246,24\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.8\"/><text x=\"132\" y=\"60\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\" dominant-baseline=\"middle\">100 cm</text><text x=\"56\" y=\"142\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\" dominant-baseline=\"middle\">60 cm</text><text x=\"272\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">40 cm</text><text x=\"94\" y=\"174\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">A</text><text x=\"252\" y=\"108\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">B</text><text x=\"176\" y=\"140\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">C</text><text x=\"54\" y=\"108\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">D</text><text x=\"175\" y=\"174\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">Horizontal depth = 15 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Check: \\(60{,}000\\text{ cm}^3\\) is one quarter of the full tank volume (\\(240{,}000\\text{ cm}^3\\)), and \\(\\frac{1}{4} \\times 60\\text{ cm} = 15\\text{ cm}\\).",
+              "work": "15\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 195\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><polygon points=\"68,108 169,128 197,108 96,88\" fill=\"#fef08a\" fill-opacity=\"0.7\" stroke=\"#ca8a04\" stroke-width=\"1.3\"/><polygon points=\"94,160 68,108 169,128\" fill=\"#fef9c3\" fill-opacity=\"0.9\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"160\" x2=\"122\" y2=\"140\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"122\" y1=\"140\" x2=\"272\" y2=\"76\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"122\" y1=\"140\" x2=\"96\" y2=\"88\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><polygon points=\"94,160 244,96 218,44 68,108\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.8\"/><polyline points=\"68,108 96,88 246,24 218,44\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.8\"/><polyline points=\"244,96 272,76 246,24\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.8\"/><text x=\"132\" y=\"60\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\" dominant-baseline=\"middle\">100 cm</text><text x=\"56\" y=\"142\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\" dominant-baseline=\"middle\">60 cm</text><text x=\"272\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\" dominant-baseline=\"middle\">40 cm</text><text x=\"94\" y=\"174\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">A</text><text x=\"252\" y=\"108\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">B</text><text x=\"176\" y=\"140\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">C</text><text x=\"54\" y=\"108\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">D</text></svg>"
+          }
         }
       ]
     },
@@ -8103,6 +8497,294 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs19-y8-t4a-t2-q3",
+          "type": "mc",
+          "stem": "Name the three-dimensional solid shown on the grid and identify its uniform cross-section.",
+          "options": [
+            "Pentagonal prism (uniform cross-section is a pentagon)",
+            "Octagonal prism (uniform cross-section is an octagon)",
+            "Hexagonal pyramid (base is a hexagon)",
+            "Hexagonal prism (uniform cross-section is a hexagon)"
+          ],
+          "answer": 3,
+          "hint": "Count the number of sides on the top and bottom parallel faces (the uniform cross-section). A prism is named after its cross-section.",
+          "keyPoints": [
+            {
+              "text": "uniform cross-section",
+              "note": "Count the sides of the identical parallel top and bottom faces (6 sides = hexagon)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Observe that the solid has two congruent, parallel end faces connected by rectangular side faces, so it is a prism (not a pyramid).",
+              "work": "\\text{Prism}"
+            },
+            {
+              "explain": "Shade and count the sides of the top uniform cross-section (highlighted in gold): there are \\(6\\) straight sides.",
+              "work": "6\\text{ sides} \\rightarrow \\text{Hexagon}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 185\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><line x1=\"40\" y1=\"15\" x2=\"40\" y2=\"170\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"60\" y1=\"15\" x2=\"60\" y2=\"170\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"80\" y1=\"15\" x2=\"80\" y2=\"170\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"100\" y1=\"15\" x2=\"100\" y2=\"170\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"120\" y1=\"15\" x2=\"120\" y2=\"170\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"140\" y1=\"15\" x2=\"140\" y2=\"170\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"160\" y1=\"15\" x2=\"160\" y2=\"170\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"180\" y1=\"15\" x2=\"180\" y2=\"170\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"15\" x2=\"180\" y2=\"15\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"35\" x2=\"180\" y2=\"35\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"55\" x2=\"180\" y2=\"55\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"75\" x2=\"180\" y2=\"75\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"95\" x2=\"180\" y2=\"95\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"115\" x2=\"180\" y2=\"115\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"135\" x2=\"180\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"155\" x2=\"180\" y2=\"155\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><polyline points=\"60,135 80,115 140,115 160,135\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><polyline points=\"60,135 80,155 140,155 160,135\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"1.8\"/><line x1=\"60\" y1=\"55\" x2=\"60\" y2=\"135\" stroke=\"#0284c7\" stroke-width=\"1.8\"/><line x1=\"80\" y1=\"75\" x2=\"80\" y2=\"155\" stroke=\"#0284c7\" stroke-width=\"1.8\"/><line x1=\"140\" y1=\"75\" x2=\"140\" y2=\"155\" stroke=\"#0284c7\" stroke-width=\"1.8\"/><line x1=\"160\" y1=\"55\" x2=\"160\" y2=\"135\" stroke=\"#0284c7\" stroke-width=\"1.8\"/><polygon points=\"80,35 140,35 160,55 140,75 80,75 60,55\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"2.6\"/><text x=\"110\" y=\"55\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">6 sides</text></svg>"
+              }
+            },
+            {
+              "explain": "Name the prism after its \\(6\\)-sided hexagonal cross-section.",
+              "work": "\\text{Hexagonal prism}"
+            },
+            {
+              "explain": "Therefore, the solid is a hexagonal prism with a hexagonal uniform cross-section.",
+              "work": "\\text{Hexagonal prism}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 185\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><line x1=\"40\" y1=\"15\" x2=\"40\" y2=\"170\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"60\" y1=\"15\" x2=\"60\" y2=\"170\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"80\" y1=\"15\" x2=\"80\" y2=\"170\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"100\" y1=\"15\" x2=\"100\" y2=\"170\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"120\" y1=\"15\" x2=\"120\" y2=\"170\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"140\" y1=\"15\" x2=\"140\" y2=\"170\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"160\" y1=\"15\" x2=\"160\" y2=\"170\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"180\" y1=\"15\" x2=\"180\" y2=\"170\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"15\" x2=\"180\" y2=\"15\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"35\" x2=\"180\" y2=\"35\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"55\" x2=\"180\" y2=\"55\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"75\" x2=\"180\" y2=\"75\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"95\" x2=\"180\" y2=\"95\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"115\" x2=\"180\" y2=\"115\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"135\" x2=\"180\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"155\" x2=\"180\" y2=\"155\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><polyline points=\"60,135 80,115 140,115 160,135\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><polyline points=\"60,135 80,155 140,155 160,135\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"1.8\"/><line x1=\"60\" y1=\"55\" x2=\"60\" y2=\"135\" stroke=\"#0284c7\" stroke-width=\"1.8\"/><line x1=\"80\" y1=\"75\" x2=\"80\" y2=\"155\" stroke=\"#0284c7\" stroke-width=\"1.8\"/><line x1=\"140\" y1=\"75\" x2=\"140\" y2=\"155\" stroke=\"#0284c7\" stroke-width=\"1.8\"/><line x1=\"160\" y1=\"55\" x2=\"160\" y2=\"135\" stroke=\"#0284c7\" stroke-width=\"1.8\"/><polygon points=\"80,35 140,35 160,55 140,75 80,75 60,55\" fill=\"#f0f9ff\" stroke=\"#0284c7\" stroke-width=\"1.8\"/></svg>"
+          }
+        },
+        {
+          "id": "khs19-y8-t4a-t2-q5-a",
+          "type": "mc",
+          "stem": "Find the volume of the pentagonal prism shown (cross-sectional area \\(25\\text{ cm}^2\\), length \\(7\\text{ cm}\\)).",
+          "options": [
+            "\\(87.5\\text{ cm}^3\\)",
+            "\\(32\\text{ cm}^3\\)",
+            "\\(175\\text{ cm}^3\\)",
+            "\\(350\\text{ cm}^3\\)"
+          ],
+          "answer": 2,
+          "hint": "For any prism, \\(V = A \\times h\\), where \\(A = 25\\text{ cm}^2\\) is the cross-sectional area and \\(h = 7\\text{ cm}\\) is the length.",
+          "keyPoints": [
+            {
+              "text": "25\\text{ cm}^2",
+              "note": "Uniform cross-sectional area A = 25 cm^2."
+            },
+            {
+              "text": "length \\(7\\text{ cm}\\)",
+              "note": "Prism depth/height h = 7 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the uniform cross-sectional area (highlighted in gold): \\(A = 25\\text{ cm}^2\\).",
+              "work": "A = 25\\text{ cm}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><polyline points=\"128,74 152,96\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"48\" y1=\"104\" x2=\"128\" y2=\"74\" stroke=\"#0284c7\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><polygon points=\"60,68 100,66 180,36 140,38\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"1.7\"/><polygon points=\"100,66 112,108 192,78 180,36\" fill=\"#f1f5f9\" stroke=\"#0284c7\" stroke-width=\"1.7\"/><polygon points=\"72,126 112,108 192,78 152,96\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"1.7\"/><polygon points=\"48,104 72,126 112,108 100,66 60,68\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"2.5\"/><text x=\"80\" y=\"96\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">25 cm²</text><text x=\"162\" y=\"108\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Identify the prism length perpendicular to the cross-section (highlighted in red): \\(h = 7\\text{ cm}\\).",
+              "work": "h = 7\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><polyline points=\"128,74 152,96\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"48\" y1=\"104\" x2=\"128\" y2=\"74\" stroke=\"#0284c7\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><polygon points=\"60,68 100,66 180,36 140,38\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"1.7\"/><polygon points=\"100,66 112,108 192,78 180,36\" fill=\"#f1f5f9\" stroke=\"#0284c7\" stroke-width=\"1.7\"/><polygon points=\"72,126 112,108 192,78 152,96\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"1.7\"/><polygon points=\"48,104 72,126 112,108 100,66 60,68\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"1.8\"/><line x1=\"112\" y1=\"108\" x2=\"192\" y2=\"78\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"80\" y=\"96\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">25 cm²</text><text x=\"162\" y=\"108\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">7 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply the prism volume formula \\(V = A \\times h\\).",
+              "work": "V = 25 \\times 7 = 175"
+            },
+            {
+              "explain": "State the volume with cubic units: \\(175\\text{ cm}^3\\).",
+              "work": "175\\text{ cm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><polyline points=\"128,74 152,96\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"48\" y1=\"104\" x2=\"128\" y2=\"74\" stroke=\"#0284c7\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><polygon points=\"60,68 100,66 180,36 140,38\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"1.7\"/><polygon points=\"100,66 112,108 192,78 180,36\" fill=\"#f1f5f9\" stroke=\"#0284c7\" stroke-width=\"1.7\"/><polygon points=\"72,126 112,108 192,78 152,96\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"1.7\"/><polygon points=\"48,104 72,126 112,108 100,66 60,68\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"1.8\"/><text x=\"80\" y=\"96\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">25 cm²</text><text x=\"162\" y=\"108\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7 cm</text></svg>"
+          }
+        },
+        {
+          "id": "khs19-y8-t4a-t2-q5-b",
+          "type": "mc",
+          "stem": "Find the volume of the right-triangular prism shown.",
+          "options": [
+            "\\(360\\text{ cm}^3\\)",
+            "\\(90\\text{ cm}^3\\)",
+            "\\(230\\text{ cm}^3\\)",
+            "\\(180\\text{ cm}^3\\)"
+          ],
+          "answer": 3,
+          "hint": "First find the area of the right-angled triangular cross-section (\\(A = \\frac{1}{2} \\times 4 \\times 9 = 18\\text{ cm}^2\\)), then multiply by the prism length \\(10\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "right-triangular prism",
+              "note": "Volume = (1/2 x base x height of triangle) x length of prism."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area of the right-angled triangular cross-section (highlighted in gold) with base \\(4\\text{ cm}\\) and height \\(9\\text{ cm}\\).",
+              "work": "A = \\frac{1}{2} \\times 4 \\times 9 = 18\\text{ cm}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 165\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><line x1=\"62\" y1=\"130\" x2=\"138\" y2=\"102\" stroke=\"#0284c7\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"138\" y1=\"26\" x2=\"138\" y2=\"102\" stroke=\"#0284c7\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"138\" y1=\"102\" x2=\"198\" y2=\"102\" stroke=\"#0284c7\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><polygon points=\"62,54 122,130 198,102 138,26\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"1.7\"/><polygon points=\"62,54 62,130 122,130\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"2.5\"/><polyline points=\"62,118 74,118 74,130\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"40\" y=\"92\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">9 cm</text><text x=\"92\" y=\"146\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">4 cm</text><text x=\"176\" y=\"126\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">10 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Identify the length of the prism (highlighted in red): \\(h = 10\\text{ cm}\\).",
+              "work": "h = 10\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 165\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><line x1=\"62\" y1=\"130\" x2=\"138\" y2=\"102\" stroke=\"#0284c7\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"138\" y1=\"26\" x2=\"138\" y2=\"102\" stroke=\"#0284c7\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"138\" y1=\"102\" x2=\"198\" y2=\"102\" stroke=\"#0284c7\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><polygon points=\"62,54 122,130 198,102 138,26\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"1.7\"/><polygon points=\"62,54 62,130 122,130\" fill=\"#f0f9ff\" stroke=\"#0284c7\" stroke-width=\"1.8\"/><polyline points=\"62,118 74,118 74,130\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"122\" y1=\"130\" x2=\"198\" y2=\"102\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"40\" y=\"92\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">9 cm</text><text x=\"92\" y=\"146\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4 cm</text><text x=\"176\" y=\"126\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">10 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply the cross-sectional area by the prism length using \\(V = A \\times h\\).",
+              "work": "V = 18 \\times 10 = 180"
+            },
+            {
+              "explain": "Include cubic units: the volume of the triangular prism is \\(180\\text{ cm}^3\\).",
+              "work": "180\\text{ cm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 165\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><line x1=\"62\" y1=\"130\" x2=\"138\" y2=\"102\" stroke=\"#0284c7\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"138\" y1=\"26\" x2=\"138\" y2=\"102\" stroke=\"#0284c7\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"138\" y1=\"102\" x2=\"198\" y2=\"102\" stroke=\"#0284c7\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><polygon points=\"62,54 122,130 198,102 138,26\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"1.7\"/><polygon points=\"62,54 62,130 122,130\" fill=\"#f0f9ff\" stroke=\"#0284c7\" stroke-width=\"1.8\"/><polyline points=\"62,118 74,118 74,130\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"40\" y=\"92\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">9 cm</text><text x=\"92\" y=\"146\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">4 cm</text><text x=\"176\" y=\"126\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">10 cm</text></svg>"
+          }
+        },
+        {
+          "id": "khs19-y8-t4a-t2-q6-a",
+          "type": "mc",
+          "stem": "Find the area of the L-shaped uniform cross-section of the solid shown.",
+          "options": [
+            "\\(31\\) square units",
+            "\\(37\\) square units",
+            "\\(43\\) square units",
+            "\\(72\\) square units"
+          ],
+          "answer": 1,
+          "hint": "Split the L-shape into two rectangles: a tall left rectangle (width \\(2\\), total height \\(5 + 3 = 8\\)) and a lower-right rectangle (width \\(7\\), height \\(3\\)).",
+          "keyPoints": [
+            {
+              "text": "L-shaped uniform cross-section",
+              "note": "Split into two non-overlapping rectangles and add their areas."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split the L-shaped cross-section vertically into two rectangles (highlighted in gold and green).",
+              "work": "\\text{Total height of left part} = 5 + 3 = 8",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 285 185\" width=\"65%\" height=\"auto\" style=\"max-width:371px;display:block;margin:0 auto;\"><polygon points=\"46,62 76,62 148,28 118,28\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"1.6\"/><polygon points=\"76,62 76,118 148,84 148,28\" fill=\"#f1f5f9\" stroke=\"#0284c7\" stroke-width=\"1.6\"/><polygon points=\"76,118 164,118 236,84 148,84\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"1.6\"/><polygon points=\"164,118 164,152 236,118 236,84\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"1.6\"/><polygon points=\"46,62 76,62 76,118 164,118 164,152 46,152\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"1.8\"/><polygon points=\"46,62 76,62 76,152 46,152\" fill=\"#fde68a\" fill-opacity=\"0.85\" stroke=\"#d97706\" stroke-width=\"2\"/><polygon points=\"76,118 164,118 164,152 76,152\" fill=\"#bbf7d0\" fill-opacity=\"0.85\" stroke=\"#15803d\" stroke-width=\"2\"/><text x=\"61\" y=\"108\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">16</text><text x=\"120\" y=\"136\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">21</text><text x=\"74\" y=\"34\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"134\" y=\"18\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">2</text><text x=\"158\" y=\"56\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"192\" y=\"74\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"246\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the area of the tall left rectangle (highlighted in gold): width \\(2\\) by height \\(8\\).",
+              "work": "A_1 = 2 \\times 8 = 16"
+            },
+            {
+              "explain": "Calculate the area of the lower-right rectangle (highlighted in green): width \\(7\\) by height \\(3\\).",
+              "work": "A_2 = 7 \\times 3 = 21"
+            },
+            {
+              "explain": "Add the two areas together: \\(16 + 21 = 37\\) square units.",
+              "work": "A = 16 + 21 = 37"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 285 185\" width=\"65%\" height=\"auto\" style=\"max-width:371px;display:block;margin:0 auto;\"><polygon points=\"46,62 76,62 148,28 118,28\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"1.6\"/><polygon points=\"76,62 76,118 148,84 148,28\" fill=\"#f1f5f9\" stroke=\"#0284c7\" stroke-width=\"1.6\"/><polygon points=\"76,118 164,118 236,84 148,84\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"1.6\"/><polygon points=\"164,118 164,152 236,118 236,84\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"1.6\"/><polygon points=\"46,62 76,62 76,118 164,118 164,152 46,152\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"1.8\"/><text x=\"74\" y=\"34\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"134\" y=\"18\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">2</text><text x=\"158\" y=\"56\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"192\" y=\"74\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"246\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text></svg>"
+          }
+        },
+        {
+          "id": "khs19-y8-t4a-t2-q6-b",
+          "type": "mc",
+          "stem": "Given that the L-shaped cross-sectional area of the prism shown is \\(37\\) square units and its depth is \\(8\\) units, find the volume of the solid.",
+          "options": [
+            "\\(248\\) cubic units",
+            "\\(344\\) cubic units",
+            "\\(296\\) cubic units",
+            "\\(148\\) cubic units"
+          ],
+          "answer": 2,
+          "hint": "Use \\(V = A \\times h\\) with cross-sectional area \\(A = 37\\) and prism depth \\(h = 8\\).",
+          "keyPoints": [
+            {
+              "text": "37\\) square units",
+              "note": "Uniform cross-sectional area A = 37."
+            },
+            {
+              "text": "depth is \\(8\\) units",
+              "note": "Multiply A = 37 by h = 8."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the cross-sectional area (\\(A = 37\\), shaded green) and the prism depth (\\(h = 8\\), highlighted in red).",
+              "work": "A = 37, \\quad h = 8",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 285 185\" width=\"65%\" height=\"auto\" style=\"max-width:371px;display:block;margin:0 auto;\"><polygon points=\"46,62 76,62 148,28 118,28\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"1.6\"/><polygon points=\"76,62 76,118 148,84 148,28\" fill=\"#f1f5f9\" stroke=\"#0284c7\" stroke-width=\"1.6\"/><polygon points=\"76,118 164,118 236,84 148,84\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"1.6\"/><polygon points=\"164,118 164,152 236,118 236,84\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"1.6\"/><polygon points=\"46,62 76,62 76,118 164,118 164,152 46,152\" fill=\"#dcfce7\" stroke=\"#0284c7\" stroke-width=\"1.8\"/><line x1=\"46\" y1=\"62\" x2=\"118\" y2=\"28\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"74\" y=\"34\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"134\" y=\"18\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">2</text><text x=\"158\" y=\"56\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"192\" y=\"74\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"246\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the prism volume formula \\(V = A \\times h\\).",
+              "work": "V = 37 \\times 8"
+            },
+            {
+              "explain": "Compute \\(37 \\times 8 = (30 \\times 8) + (7 \\times 8) = 240 + 56 = 296\\).",
+              "work": "240 + 56 = 296"
+            },
+            {
+              "explain": "The volume of the solid is \\(296\\) cubic units.",
+              "work": "296"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 285 185\" width=\"65%\" height=\"auto\" style=\"max-width:371px;display:block;margin:0 auto;\"><polygon points=\"46,62 76,62 148,28 118,28\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"1.6\"/><polygon points=\"76,62 76,118 148,84 148,28\" fill=\"#f1f5f9\" stroke=\"#0284c7\" stroke-width=\"1.6\"/><polygon points=\"76,118 164,118 236,84 148,84\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"1.6\"/><polygon points=\"164,118 164,152 236,118 236,84\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"1.6\"/><polygon points=\"46,62 76,62 76,118 164,118 164,152 46,152\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"1.8\"/><text x=\"74\" y=\"34\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"134\" y=\"18\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">2</text><text x=\"158\" y=\"56\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">5</text><text x=\"192\" y=\"74\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7</text><text x=\"246\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">3</text></svg>"
+          }
+        },
+        {
+          "id": "khs19-y8-t4a-t3-q3-a",
+          "type": "mc",
+          "stem": "A rectangular fish tank is \\(100\\text{ cm}\\) long, \\(60\\text{ cm}\\) high and \\(40\\text{ cm}\\) wide. The tank is tilted, resting on a \\(40\\text{ cm}\\) edge, with the water level reaching \\(C\\), the midpoint of \\(AB\\). Find the volume of water in the tank.",
+          "options": [
+            "\\(120{,}000\\text{ cm}^3\\) (or \\(120\\text{ L}\\))",
+            "\\(30{,}000\\text{ cm}^3\\) (or \\(30\\text{ L}\\))",
+            "\\(80{,}000\\text{ cm}^3\\) (or \\(80\\text{ L}\\))",
+            "\\(60{,}000\\text{ cm}^3\\) (or \\(60\\text{ L}\\))"
+          ],
+          "answer": 3,
+          "hint": "The water forms a right-triangular prism! The triangle \\(ADC\\) has legs \\(AD = 60\\text{ cm}\\) and \\(AC = \\frac{100}{2} = 50\\text{ cm}\\), and the prism width is \\(40\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "100\\text{ cm}\\) long, \\(60\\text{ cm}\\) high and \\(40\\text{ cm}\\) wide",
+              "note": "AD = 60 cm, AB = 100 cm, width = 40 cm."
+            },
+            {
+              "text": "midpoint of \\(AB\\)",
+              "note": "AC = 100 / 2 = 50 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Because \\(C\\) is the midpoint of \\(AB = 100\\text{ cm}\\), find the base \\(AC\\) of the right-angled triangular water cross-section \\(ADC\\) (highlighted in red/gold).",
+              "work": "AC = \\frac{100}{2} = 50\\text{ cm}, \\quad AD = 60\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 195\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><polygon points=\"68,108 169,128 197,108 96,88\" fill=\"#fef08a\" fill-opacity=\"0.7\" stroke=\"#ca8a04\" stroke-width=\"1.3\"/><polygon points=\"94,160 68,108 169,128\" fill=\"#fde68a\" fill-opacity=\"0.9\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><line x1=\"94\" y1=\"160\" x2=\"122\" y2=\"140\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"122\" y1=\"140\" x2=\"272\" y2=\"76\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"122\" y1=\"140\" x2=\"96\" y2=\"88\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><polygon points=\"94,160 244,96 218,44 68,108\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.8\"/><polyline points=\"68,108 96,88 246,24 218,44\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.8\"/><polyline points=\"244,96 272,76 246,24\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.8\"/><text x=\"132\" y=\"60\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\" dominant-baseline=\"middle\">100 cm</text><text x=\"56\" y=\"142\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">60 cm</text><text x=\"272\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\" dominant-baseline=\"middle\">40 cm</text><text x=\"94\" y=\"174\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">A</text><text x=\"252\" y=\"108\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">B</text><text x=\"176\" y=\"140\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">C</text><text x=\"54\" y=\"108\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">D</text><text x=\"132\" y=\"158\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">AC = 50 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the area of right-angled triangle \\(ADC\\).",
+              "work": "A = \\frac{1}{2} \\times 50 \\times 60 = 1500\\text{ cm}^2"
+            },
+            {
+              "explain": "Multiply the triangular cross-section area by the tank width of \\(40\\text{ cm}\\) to find the volume of the water prism.",
+              "work": "V = 1500 \\times 40 = 60000\\text{ cm}^3"
+            },
+            {
+              "explain": "Converting to litres (\\(\\div 1{,}000\\)) also gives \\(60\\text{ L}\\). So the volume of water is \\(60{,}000\\text{ cm}^3\\).",
+              "work": "60000\\text{ cm}^3 = 60\\text{ L}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 195\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><polygon points=\"68,108 169,128 197,108 96,88\" fill=\"#fef08a\" fill-opacity=\"0.7\" stroke=\"#ca8a04\" stroke-width=\"1.3\"/><polygon points=\"94,160 68,108 169,128\" fill=\"#fef9c3\" fill-opacity=\"0.9\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"160\" x2=\"122\" y2=\"140\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"122\" y1=\"140\" x2=\"272\" y2=\"76\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"122\" y1=\"140\" x2=\"96\" y2=\"88\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><polygon points=\"94,160 244,96 218,44 68,108\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.8\"/><polyline points=\"68,108 96,88 246,24 218,44\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.8\"/><polyline points=\"244,96 272,76 246,24\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.8\"/><text x=\"132\" y=\"60\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\" dominant-baseline=\"middle\">100 cm</text><text x=\"56\" y=\"142\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\" dominant-baseline=\"middle\">60 cm</text><text x=\"272\" y=\"102\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\" dominant-baseline=\"middle\">40 cm</text><text x=\"94\" y=\"174\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">A</text><text x=\"252\" y=\"108\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">B</text><text x=\"176\" y=\"140\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">C</text><text x=\"54\" y=\"108\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">D</text></svg>"
+          }
         }
       ]
     },
@@ -10186,6 +10868,58 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs19-y8-t4a-t2-q5-c",
+          "type": "mc",
+          "stem": "Find the volume of the cylinder shown (radius \\(6\\text{ cm}\\), height \\(15\\text{ cm}\\)), correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(1{,}696.46\\text{ cm}^3\\)",
+            "\\(565.49\\text{ cm}^3\\)",
+            "\\(282.74\\text{ cm}^3\\)",
+            "\\(1{,}696.45\\text{ cm}^3\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the cylinder volume formula \\(V = \\pi r^2 h\\) with \\(r = 6\\text{ cm}\\) and \\(h = 15\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "radius \\(6\\text{ cm}\\)",
+              "note": "Base area = pi x 6^2 = 36 pi cm^2."
+            },
+            {
+              "text": "height \\(15\\text{ cm}\\)",
+              "note": "Multiply base area by 15 to get 540 pi cm^3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the radius of the circular base (highlighted in gold/red): \\(r = 6\\text{ cm}\\), and find the circular base area.",
+              "work": "A = \\pi r^2 = \\pi \\times 6^2 = 36\\pi\\text{ cm}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 175\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><path d=\"M 58 36 L 58 140 A 44 15 0 0 0 146 140 L 146 36\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"1.8\"/><ellipse cx=\"102\" cy=\"140\" rx=\"44\" ry=\"15\" fill=\"#bae6fd\" fill-opacity=\"0.55\" stroke=\"#0284c7\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><ellipse cx=\"102\" cy=\"36\" rx=\"44\" ry=\"15\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"2.4\"/><circle cx=\"102\" cy=\"36\" r=\"2.6\" fill=\"#0284c7\"/><line x1=\"102\" y1=\"36\" x2=\"146\" y2=\"36\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"4,3\"/><text x=\"124\" y=\"24\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\" dominant-baseline=\"middle\">6 cm</text><text x=\"158\" y=\"88\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"start\" dominant-baseline=\"middle\">15 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Identify the height of the cylinder (highlighted in red): \\(h = 15\\text{ cm}\\).",
+              "work": "h = 15\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 175\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><path d=\"M 58 36 L 58 140 A 44 15 0 0 0 146 140 L 146 36\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"1.8\"/><ellipse cx=\"102\" cy=\"140\" rx=\"44\" ry=\"15\" fill=\"#bae6fd\" fill-opacity=\"0.55\" stroke=\"#0284c7\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><ellipse cx=\"102\" cy=\"36\" rx=\"44\" ry=\"15\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"1.8\"/><circle cx=\"102\" cy=\"36\" r=\"2.6\" fill=\"#0284c7\"/><line x1=\"102\" y1=\"36\" x2=\"146\" y2=\"36\" stroke=\"#0284c7\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"146\" y1=\"36\" x2=\"146\" y2=\"140\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"124\" y=\"24\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6 cm</text><text x=\"158\" y=\"88\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"start\" dominant-baseline=\"middle\">15 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply the base area by the height: \\(V = 36\\pi \\times 15 = 540\\pi\\).",
+              "work": "V = 540\\pi \\approx 1696.4600"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places: the volume of the cylinder is \\(1{,}696.46\\text{ cm}^3\\).",
+              "work": "1696.46\\text{ cm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 175\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><path d=\"M 58 36 L 58 140 A 44 15 0 0 0 146 140 L 146 36\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"1.8\"/><ellipse cx=\"102\" cy=\"140\" rx=\"44\" ry=\"15\" fill=\"#bae6fd\" fill-opacity=\"0.55\" stroke=\"#0284c7\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><ellipse cx=\"102\" cy=\"36\" rx=\"44\" ry=\"15\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"1.8\"/><circle cx=\"102\" cy=\"36\" r=\"2.6\" fill=\"#0284c7\"/><line x1=\"102\" y1=\"36\" x2=\"146\" y2=\"36\" stroke=\"#0284c7\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><text x=\"124\" y=\"24\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">6 cm</text><text x=\"158\" y=\"88\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"start\" dominant-baseline=\"middle\">15 cm</text></svg>"
+          }
         }
       ]
     },
@@ -13741,6 +14475,127 @@
             {
               "explain": "Write the area in square metres: \\(10\\,000\\,000\\text{ m}^2\\).",
               "work": "10000000"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs19-y8-t4a-t2-q1-a",
+          "type": "mc",
+          "stem": "Convert \\(5\\text{ cm}^3\\) to \\(\\text{mm}^3\\).",
+          "options": [
+            "\\(50\\text{ mm}^3\\)",
+            "\\(500\\text{ mm}^3\\)",
+            "\\(50{,}000\\text{ mm}^3\\)",
+            "\\(5{,}000\\text{ mm}^3\\)"
+          ],
+          "answer": 3,
+          "hint": "Since \\(1\\text{ cm} = 10\\text{ mm}\\), for *volume* (cubic units) cube the conversion factor: \\(1\\text{ cm}^3 = 10^3\\text{ mm}^3 = 1{,}000\\text{ mm}^3\\).",
+          "keyPoints": [
+            {
+              "text": "5\\text{ cm}^3",
+              "note": "Multiply by 10^3 = 1000 to convert cubic cm to cubic mm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the linear conversion between centimetres and millimetres: \\(1\\text{ cm} = 10\\text{ mm}\\).",
+              "work": "1\\text{ cm} = 10\\text{ mm}"
+            },
+            {
+              "explain": "Cube both sides to get the volume conversion factor.",
+              "work": "1\\text{ cm}^3 = 10^3\\text{ mm}^3 = 1000\\text{ mm}^3"
+            },
+            {
+              "explain": "Multiply \\(5\\) by \\(1{,}000\\).",
+              "work": "5 \\times 1000 = 5000\\text{ mm}^3"
+            },
+            {
+              "explain": "Therefore, \\(5\\text{ cm}^3 = 5{,}000\\text{ mm}^3\\).",
+              "work": "5000\\text{ mm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs19-y8-t4a-t2-q1-b",
+          "type": "mc",
+          "stem": "Convert \\(456{,}000\\text{ cm}^3\\) to litres (\\(\\text{L}\\)).",
+          "options": [
+            "\\(456\\text{ L}\\)",
+            "\\(45.6\\text{ L}\\)",
+            "\\(4{,}560\\text{ L}\\)",
+            "\\(4.56\\text{ L}\\)"
+          ],
+          "answer": 0,
+          "hint": "Recall that \\(1\\text{ cm}^3 = 1\\text{ mL}\\) and \\(1{,}000\\text{ mL} = 1\\text{ L}\\), so divide by \\(1{,}000\\).",
+          "keyPoints": [
+            {
+              "text": "456{,}000\\text{ cm}^3",
+              "note": "1 cm^3 = 1 mL, so 456000 cm^3 = 456000 mL."
+            },
+            {
+              "text": "litres",
+              "note": "Divide mL by 1000 to convert to litres."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the capacity-volume equivalence \\(1\\text{ cm}^3 = 1\\text{ mL}\\).",
+              "work": "456000\\text{ cm}^3 = 456000\\text{ mL}"
+            },
+            {
+              "explain": "Recall that \\(1\\text{ L} = 1{,}000\\text{ mL}\\), so divide by \\(1{,}000\\) to convert to litres.",
+              "work": "456000 \\div 1000"
+            },
+            {
+              "explain": "Cancel three zeros.",
+              "work": "456\\text{ L}"
+            },
+            {
+              "explain": "Thus \\(456{,}000\\text{ cm}^3 = 456\\text{ L}\\).",
+              "work": "456\\text{ L}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs19-y8-t4a-t2-q7-a",
+          "type": "mc",
+          "stem": "A cubic container has a capacity of \\(125\\text{ mL}\\). What is the volume of the container in \\(\\text{cm}^3\\)?",
+          "options": [
+            "\\(12.5\\text{ cm}^3\\)",
+            "\\(1{,}250\\text{ cm}^3\\)",
+            "\\(0.125\\text{ cm}^3\\)",
+            "\\(125\\text{ cm}^3\\)"
+          ],
+          "answer": 3,
+          "hint": "Remember the direct link between millilitres and cubic centimetres: \\(1\\text{ mL} = 1\\text{ cm}^3\\).",
+          "keyPoints": [
+            {
+              "text": "125\\text{ mL}",
+              "note": "1 mL equals exactly 1 cm^3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the metric equivalence between capacity and volume: \\(1\\text{ mL} = 1\\text{ cm}^3\\).",
+              "work": "1\\text{ mL} = 1\\text{ cm}^3"
+            },
+            {
+              "explain": "Substitute the given capacity of \\(125\\text{ mL}\\).",
+              "work": "125\\text{ mL} = 125 \\times 1\\text{ cm}^3"
+            },
+            {
+              "explain": "Evaluate to obtain the volume in cubic centimetres.",
+              "work": "125\\text{ cm}^3"
+            },
+            {
+              "explain": "Therefore, the volume of the container is \\(125\\text{ cm}^3\\).",
+              "work": "125\\text{ cm}^3"
             }
           ],
           "timeLimit": 60,
