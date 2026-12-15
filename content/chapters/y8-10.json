@@ -2775,6 +2775,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s1-q6",
+          "type": "mc",
+          "stem": "If a man can read \\(450\\) words in \\(4\\frac{1}{2}\\) minutes, how many words can he read in \\(7\\) minutes?",
+          "options": [
+            "\\(700\\) words",
+            "\\(630\\) words",
+            "\\(750\\) words",
+            "\\(675\\) words"
+          ],
+          "answer": 0,
+          "hint": "Find his reading rate per minute by dividing \\(450\\) by \\(4.5\\) (giving \\(100\\) words/min), then multiply by \\(7\\) minutes.",
+          "keyPoints": [
+            {
+              "text": "450\\) words in \\(4\\frac{1}{2}\\) minutes",
+              "note": "Unit rate = 450 / 4.5 = 100 words per minute."
+            },
+            {
+              "text": "7\\) minutes",
+              "note": "Multiply the unit rate by 7."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(4\\frac{1}{2}\\) minutes as the decimal \\(4.5\\) minutes.",
+              "work": "4\\frac{1}{2} = 4.5\\text{ minutes}"
+            },
+            {
+              "explain": "Find the unitary reading rate (words per \\(1\\) minute) by dividing \\(450\\) by \\(4.5\\).",
+              "work": "\\frac{450}{4.5} = \\frac{4500}{45} = 100\\text{ words/min}"
+            },
+            {
+              "explain": "Multiply the rate of \\(100\\) words per minute by \\(7\\) minutes.",
+              "work": "100 \\times 7 = 700"
+            },
+            {
+              "explain": "State the answer: he can read \\(700\\) words in \\(7\\) minutes.",
+              "work": "700\\text{ words}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q12",
+          "type": "mc",
+          "stem": "A pipe leaks at the rate of \\(25\\text{ mL}\\) every second. How many litres are lost in one hour?",
+          "options": [
+            "\\(1.5\\text{ L}\\)",
+            "\\(900\\text{ L}\\)",
+            "\\(9\\text{ L}\\)",
+            "\\(90\\text{ L}\\)"
+          ],
+          "answer": 3,
+          "hint": "There are \\(3{,}600\\) seconds in one hour. Multiply \\(25\\text{ mL}\\) by \\(3{,}600\\) to get millilitres, then divide by \\(1{,}000\\) to convert to litres.",
+          "keyPoints": [
+            {
+              "text": "25\\text{ mL}\\) every second",
+              "note": "Multiply by 3600 seconds to get mL lost in 1 hour."
+            },
+            {
+              "text": "litres are lost in one hour",
+              "note": "Divide mL by 1000 to convert to litres."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the number of seconds in one hour.",
+              "work": "1\\text{ hour} = 60 \\times 60 = 3600\\text{ seconds}"
+            },
+            {
+              "explain": "Multiply the leak rate \\(25\\text{ mL/s}\\) by \\(3{,}600\\) seconds to find the volume lost in millilitres.",
+              "work": "25 \\times 3600 = 90000\\text{ mL}"
+            },
+            {
+              "explain": "Convert millilitres to litres by dividing by \\(1{,}000\\) (since \\(1\\text{ L} = 1{,}000\\text{ mL}\\)).",
+              "work": "90000 \\div 1000 = 90\\text{ L}"
+            },
+            {
+              "explain": "So \\(90\\text{ L}\\) of water is lost in one hour.",
+              "work": "90\\text{ L}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6843,6 +6929,178 @@
             {
               "explain": "State the speed with units: \\(27.36\\text{ km/h}\\).",
               "work": "27.36\\text{ km/h}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s1-q3",
+          "type": "mc",
+          "stem": "Convert \\(50\\text{ km/h}\\) to \\(\\text{m/s}\\).",
+          "options": [
+            "\\(180\\text{ m/s}\\)",
+            "\\(13\\frac{8}{9}\\text{ m/s}\\)",
+            "\\(14\\frac{1}{9}\\text{ m/s}\\)",
+            "\\(12.5\\text{ m/s}\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert \\(50\\text{ km}\\) to \\(50{,}000\\text{ m}\\) and \\(1\\text{ hour}\\) to \\(3{,}600\\text{ seconds}\\), then simplify \\(\\frac{50{,}000}{3{,}600}\\) (equivalent to dividing \\(50\\) by \\(3.6\\)).",
+          "keyPoints": [
+            {
+              "text": "50\\text{ km/h}",
+              "note": "50 km = 50000 m travelled in 1 hour = 3600 seconds."
+            },
+            {
+              "text": "\\text{m/s}",
+              "note": "Divide km/h by 3.6 to convert to m/s."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(50\\text{ km}\\) to metres and \\(1\\text{ hour}\\) to seconds.",
+              "work": "50\\text{ km} = 50000\\text{ m}, \\quad 1\\text{ h} = 60 \\times 60 = 3600\\text{ s}"
+            },
+            {
+              "explain": "Divide the distance in metres by the time in seconds.",
+              "work": "\\frac{50000}{3600}"
+            },
+            {
+              "explain": "Cancel \\(100\\) from numerator and denominator, then divide both by \\(4\\).",
+              "work": "\\frac{500}{36} = \\frac{125}{9}"
+            },
+            {
+              "explain": "Convert \\(\\frac{125}{9}\\) to a mixed numeral: \\(125 = 9 \\times 13 + 8\\), giving \\(13\\frac{8}{9}\\text{ m/s}\\) (or \\(13.888\\dots\\text{ m/s}\\)).",
+              "work": "13\\frac{8}{9}\\text{ m/s}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q11-a",
+          "type": "mc",
+          "stem": "The speed of sound in air at \\(20^\\circ\\text{C}\\) is \\(344\\text{ m/s}\\). What is this speed in \\(\\text{km/h}\\)?",
+          "options": [
+            "\\(95.6\\text{ km/h}\\)",
+            "\\(1{,}238.4\\text{ km/h}\\)",
+            "\\(123.84\\text{ km/h}\\)",
+            "\\(1{,}200\\text{ km/h}\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply \\(344\\text{ m/s}\\) by \\(3{,}600\\) (to get \\(\\text{m/h}\\)) and divide by \\(1{,}000\\) (to get \\(\\text{km/h}\\)), which is the same as multiplying by \\(3.6\\).",
+          "keyPoints": [
+            {
+              "text": "344\\text{ m/s}",
+              "note": "Multiply m/s by 3.6 to convert to km/h."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find how many metres sound travels in \\(1\\) hour (\\(3{,}600\\) seconds).",
+              "work": "344 \\times 3600 = 1238400\\text{ m/h}"
+            },
+            {
+              "explain": "Convert metres per hour into kilometres per hour by dividing by \\(1{,}000\\).",
+              "work": "1238400 \\div 1000 = 1238.4\\text{ km/h}"
+            },
+            {
+              "explain": "Verify with the shortcut \\(\\times 3.6\\): \\(344 \\times 3.6 = 1{,}238.4\\).",
+              "work": "344 \\times 3.6 = 1238.4"
+            },
+            {
+              "explain": "The speed of sound is \\(1{,}238.4\\text{ km/h}\\).",
+              "work": "1238.4\\text{ km/h}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q11-b",
+          "type": "mc",
+          "stem": "The speed of sound in air at \\(20^\\circ\\text{C}\\) is \\(344\\text{ m/s}\\). If a bomb blast occurred \\(5\\text{ km}\\) away, how long would it take for the noise to reach us (correct to \\(1\\) decimal place)?",
+          "options": [
+            "\\(1.5\\text{ seconds}\\)",
+            "\\(68.8\\text{ seconds}\\)",
+            "\\(14.5\\text{ seconds}\\)",
+            "\\(14.6\\text{ seconds}\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert \\(5\\text{ km}\\) to \\(5{,}000\\text{ m}\\), then use \\(\\text{Time} = \\frac{\\text{Distance}}{\\text{Speed}} = \\frac{5{,}000}{344}\\).",
+          "keyPoints": [
+            {
+              "text": "344\\text{ m/s}",
+              "note": "Speed is in metres per second."
+            },
+            {
+              "text": "5\\text{ km}",
+              "note": "Convert 5 km to 5000 m so units match."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the distance \\(5\\text{ km}\\) into metres to match the speed in \\(\\text{m/s}\\).",
+              "work": "5\\text{ km} = 5000\\text{ m}"
+            },
+            {
+              "explain": "Use the formula \\(\\text{Time} = \\frac{\\text{Distance}}{\\text{Speed}}\\).",
+              "work": "T = \\frac{5000}{344}"
+            },
+            {
+              "explain": "Evaluate the division.",
+              "work": "5000 \\div 344 \\approx 14.5349\\text{ seconds}"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place: the second decimal digit is \\(3 < 5\\), giving \\(14.5\\text{ seconds}\\).",
+              "work": "14.5\\text{ seconds}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q24",
+          "type": "mc",
+          "stem": "Kyle paddled his kayak across Lake Baikal for \\(30\\) minutes at an average speed of \\(16\\text{ km/h}\\). He then slackened his speed, continuing to paddle at a slower \\(12\\text{ km/h}\\) for the next \\(45\\) minutes. What was Kyle's average speed over the whole trip?",
+          "options": [
+            "\\(14\\text{ km/h}\\)",
+            "\\(13.2\\text{ km/h}\\)",
+            "\\(13.6\\text{ km/h}\\)",
+            "\\(14.4\\text{ km/h}\\)"
+          ],
+          "answer": 2,
+          "hint": "Average speed \\(= \\frac{\\text{Total Distance}}{\\text{Total Time}}\\) (NOT the average of \\(16\\) and \\(12\\)!). Find each leg's distance in km and divide total km by total hours (\\(1.25\\text{ h}\\)).",
+          "keyPoints": [
+            {
+              "text": "30\\) minutes at an average speed of \\(16\\text{ km/h}",
+              "note": "0.5 h x 16 km/h = 8 km."
+            },
+            {
+              "text": "12\\text{ km/h}\\) for the next \\(45\\) minutes",
+              "note": "0.75 h x 12 km/h = 9 km."
+            },
+            {
+              "text": "average speed over the whole trip",
+              "note": "Total distance (17 km) divided by total time (1.25 h)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the distance paddled in the first \\(30\\) minutes (\\(0.5\\) hours) at \\(16\\text{ km/h}\\).",
+              "work": "D_1 = 16 \\times 0.5 = 8\\text{ km}"
+            },
+            {
+              "explain": "Find the distance paddled in the next \\(45\\) minutes (\\(0.75\\) hours) at \\(12\\text{ km/h}\\).",
+              "work": "D_2 = 12 \\times 0.75 = 9\\text{ km}"
+            },
+            {
+              "explain": "Add the distances and add the times to get the totals for the whole trip.",
+              "work": "\\text{Total Distance} = 8 + 9 = 17\\text{ km}, \\quad \\text{Total Time} = 0.5 + 0.75 = 1.25\\text{ h}"
+            },
+            {
+              "explain": "Divide total distance by total time to find the average speed over the whole trip.",
+              "work": "\\text{Average Speed} = \\frac{17}{1.25} = 13.6\\text{ km/h}"
             }
           ],
           "timeLimit": 60,
@@ -11108,6 +11366,420 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s1-q1-a",
+          "type": "mc",
+          "stem": "Express the ratio \\(25 : 125\\) in simplest form.",
+          "options": [
+            "\\(1 : 5\\)",
+            "\\(5 : 25\\)",
+            "\\(1 : 4\\)",
+            "\\(5 : 1\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the highest common factor of \\(25\\) and \\(125\\) (note \\(25 \\times 5 = 125\\)), then divide both terms by \\(25\\).",
+          "keyPoints": [
+            {
+              "text": "25 : 125",
+              "note": "Both 25 and 125 are multiples of 25."
+            },
+            {
+              "text": "simplest form",
+              "note": "Divide both terms by their HCF (25)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the given ratio and look for the highest common factor of \\(25\\) and \\(125\\).",
+              "work": "25 : 125"
+            },
+            {
+              "explain": "Check whether \\(25\\) divides evenly into \\(125\\): \\(25 \\times 5 = 125\\), so \\(\\text{HCF}(25, 125) = 25\\).",
+              "work": "\\text{HCF}(25, 125) = 25"
+            },
+            {
+              "explain": "Divide both terms of the ratio by \\(25\\).",
+              "work": "(25 \\div 25) : (125 \\div 25) = 1 : 5"
+            },
+            {
+              "explain": "Since the first term is \\(1\\), the ratio \\(1 : 5\\) cannot be simplified any further.",
+              "work": "1 : 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s1-q1-b",
+          "type": "mc",
+          "stem": "Express the ratio \\(\\frac{1}{2} : \\frac{1}{3}\\) in simplest form.",
+          "options": [
+            "\\(2 : 3\\)",
+            "\\(3 : 2\\)",
+            "\\(1 : 6\\)",
+            "\\(6 : 1\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply both fractions by the lowest common multiple of \\(2\\) and \\(3\\), which is \\(6\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{1}{2} : \\frac{1}{3}",
+              "note": "Clear fractions by multiplying both terms by LCM(2, 3) = 6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common multiple (LCM) of the denominators \\(2\\) and \\(3\\).",
+              "work": "\\text{LCM}(2, 3) = 6"
+            },
+            {
+              "explain": "Multiply both terms of the ratio by \\(6\\) to clear the fractions.",
+              "work": "\\left(\\frac{1}{2} \\times 6\\right) : \\left(\\frac{1}{3} \\times 6\\right)"
+            },
+            {
+              "explain": "Evaluate each product: \\(\\frac{6}{2} = 3\\) and \\(\\frac{6}{3} = 2\\).",
+              "work": "3 : 2"
+            },
+            {
+              "explain": "Confirm that \\(3\\) and \\(2\\) have no common factor greater than \\(1\\), so \\(3 : 2\\) is simplest.",
+              "work": "3 : 2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s1-q1-c",
+          "type": "mc",
+          "stem": "Express the ratio \\(0.7 : 2.1\\) in simplest form.",
+          "options": [
+            "\\(7 : 21\\)",
+            "\\(3 : 1\\)",
+            "\\(1 : 3\\)",
+            "\\(1 : 30\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply both terms by \\(10\\) to clear the decimals (\\(7 : 21\\)), then divide both terms by \\(7\\).",
+          "keyPoints": [
+            {
+              "text": "0.7 : 2.1",
+              "note": "Multiply by 10 to get 7 : 21, then divide by 7."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both terms by \\(10\\) to remove the decimal points.",
+              "work": "(0.7 \\times 10) : (2.1 \\times 10) = 7 : 21"
+            },
+            {
+              "explain": "Find the highest common factor of \\(7\\) and \\(21\\). Since \\(7 \\times 3 = 21\\), the HCF is \\(7\\).",
+              "work": "\\text{HCF}(7, 21) = 7"
+            },
+            {
+              "explain": "Divide both terms by \\(7\\).",
+              "work": "(7 \\div 7) : (21 \\div 7) = 1 : 3"
+            },
+            {
+              "explain": "Since the first term is \\(1\\), the simplest form is \\(1 : 3\\).",
+              "work": "1 : 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s1-q1-d",
+          "type": "mc",
+          "stem": "Express the ratio \\(20\\text{ cm} : 50\\text{ m}\\) in simplest form.",
+          "options": [
+            "\\(1 : 25\\)",
+            "\\(2 : 5\\)",
+            "\\(1 : 2{,}500\\)",
+            "\\(1 : 250\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert \\(50\\text{ m}\\) to centimetres first using \\(1\\text{ m} = 100\\text{ cm}\\) (giving \\(5{,}000\\text{ cm}\\)), then simplify \\(20 : 5{,}000\\).",
+          "keyPoints": [
+            {
+              "text": "20\\text{ cm}",
+              "note": "Already in centimetres."
+            },
+            {
+              "text": "50\\text{ m}",
+              "note": "Convert metres to centimetres: 50 x 100 = 5000 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(50\\text{ m}\\) into centimetres using \\(1\\text{ m} = 100\\text{ cm}\\) so both quantities share the same unit.",
+              "work": "50\\text{ m} = 50 \\times 100\\text{ cm} = 5000\\text{ cm}"
+            },
+            {
+              "explain": "Write both terms in centimetres and drop the identical units.",
+              "work": "20 : 5000"
+            },
+            {
+              "explain": "Divide both terms by \\(10\\) to remove a trailing zero.",
+              "work": "2 : 500"
+            },
+            {
+              "explain": "Divide both terms by \\(2\\) to obtain the simplest ratio.",
+              "work": "(2 \\div 2) : (500 \\div 2) = 1 : 250"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s1-q7",
+          "type": "mc",
+          "stem": "If \\(t : w = 5 : 6\\) and \\(w : y = 4 : 7\\), what is the simplest ratio of \\(t : w : y\\)?",
+          "options": [
+            "\\(20 : 24 : 42\\)",
+            "\\(10 : 12 : 21\\)",
+            "\\(5 : 10 : 7\\)",
+            "\\(10 : 24 : 21\\)"
+          ],
+          "answer": 1,
+          "hint": "Match the common term \\(w\\) using \\(\\text{LCM}(6, 4) = 12\\): multiply \\(5 : 6\\) by \\(2\\) and multiply \\(4 : 7\\) by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "t : w = 5 : 6",
+              "note": "Multiply by 2 so w becomes 12: t : w = 10 : 12."
+            },
+            {
+              "text": "w : y = 4 : 7",
+              "note": "Multiply by 3 so w becomes 12: w : y = 12 : 21."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the shared variable \\(w\\), which has values \\(6\\) in the first ratio and \\(4\\) in the second. Find \\(\\text{LCM}(6, 4)\\).",
+              "work": "\\text{LCM}(6, 4) = 12"
+            },
+            {
+              "explain": "Scale the first ratio \\(t : w = 5 : 6\\) by \\(2\\) so that \\(w = 12\\).",
+              "work": "t : w = (5 \\times 2) : (6 \\times 2) = 10 : 12"
+            },
+            {
+              "explain": "Scale the second ratio \\(w : y = 4 : 7\\) by \\(3\\) so that \\(w = 12\\).",
+              "work": "w : y = (4 \\times 3) : (7 \\times 3) = 12 : 21"
+            },
+            {
+              "explain": "Combine the two ratios into \\(t : w : y = 10 : 12 : 21\\). Since \\(\\text{HCF}(10, 12, 21) = 1\\), it is in simplest form.",
+              "work": "t : w : y = 10 : 12 : 21"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q5-a",
+          "type": "mc",
+          "stem": "Express the ratio \\(42 : 24\\) in its simplest form.",
+          "options": [
+            "\\(21 : 12\\)",
+            "\\(14 : 8\\)",
+            "\\(4 : 7\\)",
+            "\\(7 : 4\\)"
+          ],
+          "answer": 3,
+          "hint": "Find the highest common factor of \\(42\\) and \\(24\\) (which is \\(6\\)), then divide both terms by \\(6\\).",
+          "keyPoints": [
+            {
+              "text": "42 : 24",
+              "note": "Both 42 and 24 are divisible by 6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the highest common factor of \\(42\\) and \\(24\\).",
+              "work": "\\text{HCF}(42, 24) = 6"
+            },
+            {
+              "explain": "Divide both terms of the ratio by \\(6\\).",
+              "work": "(42 \\div 6) : (24 \\div 6)"
+            },
+            {
+              "explain": "Evaluate both divisions.",
+              "work": "7 : 4"
+            },
+            {
+              "explain": "Check that \\(7\\) and \\(4\\) share no common factor greater than \\(1\\), so \\(7 : 4\\) is simplest.",
+              "work": "7 : 4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q5-b",
+          "type": "mc",
+          "stem": "Express the ratio \\(2\\frac{1}{3} : 3\\frac{1}{2}\\) in its simplest form.",
+          "options": [
+            "\\(2 : 3\\)",
+            "\\(3 : 2\\)",
+            "\\(4 : 7\\)",
+            "\\(7 : 6\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert both mixed numerals to improper fractions (\\(\\frac{7}{3} : \\frac{7}{2}\\)), multiply both by \\(6\\), then divide by \\(7\\).",
+          "keyPoints": [
+            {
+              "text": "2\\frac{1}{3} : 3\\frac{1}{2}",
+              "note": "Convert to improper fractions: 7/3 : 7/2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert both mixed numerals to improper fractions.",
+              "work": "2\\frac{1}{3} = \\frac{7}{3}, \\quad 3\\frac{1}{2} = \\frac{7}{2}"
+            },
+            {
+              "explain": "Write the ratio of improper fractions and multiply both terms by \\(\\text{LCM}(3, 2) = 6\\).",
+              "work": "\\left(\\frac{7}{3} \\times 6\\right) : \\left(\\frac{7}{2} \\times 6\\right) = 14 : 21"
+            },
+            {
+              "explain": "Divide both terms of \\(14 : 21\\) by their HCF, which is \\(7\\).",
+              "work": "(14 \\div 7) : (21 \\div 7) = 2 : 3"
+            },
+            {
+              "explain": "Verify that \\(2 : 3\\) cannot be simplified further.",
+              "work": "2 : 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q5-c",
+          "type": "mc",
+          "stem": "Express the ratio \\(12x^2y : 30xy^3\\) in its simplest form.",
+          "options": [
+            "\\(2x^2 : 5y^3\\)",
+            "\\(2x : 5y^2\\)",
+            "\\(6x : 15y^2\\)",
+            "\\(2xy : 5y^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the HCF of both the numbers (\\(\\text{HCF}(12, 30) = 6\\)) and the variables (\\(xy\\)), then divide both terms by \\(6xy\\).",
+          "keyPoints": [
+            {
+              "text": "12x^2y : 30xy^3",
+              "note": "Common factor of both terms is 6xy."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of the numerical coefficients \\(12\\) and \\(30\\), which is \\(6\\).",
+              "work": "\\text{HCF}(12, 30) = 6"
+            },
+            {
+              "explain": "Find the HCF of the variable parts \\(x^2y\\) and \\(xy^3\\): take the lowest power of each common variable, giving \\(xy\\).",
+              "work": "\\text{HCF}(12x^2y, 30xy^3) = 6xy"
+            },
+            {
+              "explain": "Divide both terms of the ratio by \\(6xy\\).",
+              "work": "\\frac{12x^2y}{6xy} : \\frac{30xy^3}{6xy}"
+            },
+            {
+              "explain": "Cancel common factors in each term to get \\(2x : 5y^2\\).",
+              "work": "2x : 5y^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q5-d",
+          "type": "mc",
+          "stem": "Express the ratio \\(800\\text{ metres}\\) to \\(3.6\\text{ kilometres}\\) in its simplest form.",
+          "options": [
+            "\\(8 : 36\\)",
+            "\\(4 : 18\\)",
+            "\\(2 : 9\\)",
+            "\\(20 : 9\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert \\(3.6\\text{ km}\\) into metres (\\(3{,}600\\text{ m}\\)), then simplify \\(800 : 3{,}600\\).",
+          "keyPoints": [
+            {
+              "text": "800\\text{ metres}",
+              "note": "Already in metres."
+            },
+            {
+              "text": "3.6\\text{ kilometres}",
+              "note": "Convert to metres: 3.6 x 1000 = 3600 m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(3.6\\text{ km}\\) into metres using \\(1\\text{ km} = 1{,}000\\text{ m}\\).",
+              "work": "3.6\\text{ km} = 3.6 \\times 1000 = 3600\\text{ m}"
+            },
+            {
+              "explain": "Write both terms in metres and drop the identical units.",
+              "work": "800 : 3600"
+            },
+            {
+              "explain": "Divide both terms by \\(100\\) to cancel the trailing zeros.",
+              "work": "8 : 36"
+            },
+            {
+              "explain": "Divide both terms by their HCF (\\(4\\)) to get the simplest ratio \\(2 : 9\\).",
+              "work": "(8 \\div 4) : (36 \\div 4) = 2 : 9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q9",
+          "type": "mc",
+          "stem": "If \\(A : B = 8 : 3\\) and \\(B : C = 5 : 12\\), find the ratio \\(A : C\\) in simplest form.",
+          "options": [
+            "\\(40 : 36\\)",
+            "\\(2 : 3\\)",
+            "\\(9 : 10\\)",
+            "\\(10 : 9\\)"
+          ],
+          "answer": 3,
+          "hint": "Make the middle term \\(B\\) equal to \\(\\text{LCM}(3, 5) = 15\\) in both ratios to get \\(A : B : C = 40 : 15 : 36\\), then simplify \\(A : C = 40 : 36\\).",
+          "keyPoints": [
+            {
+              "text": "A : B = 8 : 3",
+              "note": "Multiply by 5 so B = 15: A : B = 40 : 15."
+            },
+            {
+              "text": "B : C = 5 : 12",
+              "note": "Multiply by 3 so B = 15: B : C = 15 : 36."
+            },
+            {
+              "text": "A : C",
+              "note": "Take A and C (40 : 36) and divide both by 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the LCM of the two values of \\(B\\) (\\(3\\) and \\(5\\)): \\(\\text{LCM}(3, 5) = 15\\).",
+              "work": "\\text{LCM}(3, 5) = 15"
+            },
+            {
+              "explain": "Scale \\(A : B = 8 : 3\\) by \\(5\\) and \\(B : C = 5 : 12\\) by \\(3\\) so \\(B = 15\\) in both.",
+              "work": "A : B = 40 : 15, \\quad B : C = 15 : 36"
+            },
+            {
+              "explain": "Combine to get \\(A : B : C = 40 : 15 : 36\\), then extract \\(A : C\\).",
+              "work": "A : C = 40 : 36"
+            },
+            {
+              "explain": "Simplify \\(40 : 36\\) by dividing both terms by their HCF, which is \\(4\\).",
+              "work": "(40 \\div 4) : (36 \\div 4) = 10 : 9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -14798,6 +15470,659 @@
             {
               "explain": "Round \\(32{,}727.27\\) to the nearest dollar: Mark's investment is \\(\\$32{,}727\\).",
               "work": "32727"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s1-q2",
+          "type": "mc",
+          "stem": "Divide \\(\\$192\\) in the ratio \\(5 : 7\\).",
+          "options": [
+            "\\(\\$80\\) and \\(\\$112\\)",
+            "\\(\\$72\\) and \\(\\$120\\)",
+            "\\(\\$85\\) and \\(\\$107\\)",
+            "\\(\\$64\\) and \\(\\$128\\)"
+          ],
+          "answer": 0,
+          "hint": "Add the parts (\\(5 + 7 = 12\\)), divide \\(\\$192\\) by \\(12\\) to get \\(1\\) part (\\(\\$16\\)), then multiply by \\(5\\) and \\(7\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$192\\)",
+              "note": "Total amount shared across all 12 parts."
+            },
+            {
+              "text": "5 : 7",
+              "note": "Total parts = 5 + 7 = 12."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the ratio terms to find the total number of equal parts.",
+              "work": "5 + 7 = 12"
+            },
+            {
+              "explain": "Divide \\(\\$192\\) by \\(12\\) to find the value of \\(1\\) part.",
+              "work": "192 \\div 12 = 16"
+            },
+            {
+              "explain": "Multiply \\(1\\) part (\\(\\$16\\)) by \\(5\\) and by \\(7\\) to find each share.",
+              "work": "5 \\times 16 = 80, \\quad 7 \\times 16 = 112"
+            },
+            {
+              "explain": "Check that the two shares add back to \\(\\$192\\): \\(80 + 112 = 192\\). The shares are \\(\\$80\\) and \\(\\$112\\).",
+              "work": "80 + 112 = 192"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s1-q4",
+          "type": "mc",
+          "stem": "Petrol and oil are mixed in the ratio \\(25 : 1\\) to make lawn mower fuel. How much oil needs to be added to \\(4\\) litres of petrol to make the fuel?",
+          "options": [
+            "\\(100\\text{ mL}\\)",
+            "\\(250\\text{ mL}\\)",
+            "\\(160\\text{ mL}\\)",
+            "\\(40\\text{ mL}\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert \\(4\\text{ L}\\) of petrol to \\(4{,}000\\text{ mL}\\). Since \\(25\\) parts represent \\(4{,}000\\text{ mL}\\), divide \\(4{,}000\\) by \\(25\\) to find \\(1\\) part (the oil).",
+          "keyPoints": [
+            {
+              "text": "25 : 1",
+              "note": "Petrol is 25 parts and oil is 1 part."
+            },
+            {
+              "text": "4\\) litres of petrol",
+              "note": "Convert 4 L to 4000 mL, then divide by 25."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(4\\text{ litres}\\) of petrol into millilitres using \\(1\\text{ L} = 1{,}000\\text{ mL}\\).",
+              "work": "4\\text{ L} = 4000\\text{ mL}"
+            },
+            {
+              "explain": "Match petrol to its ratio term: \\(25\\) parts represent \\(4{,}000\\text{ mL}\\).",
+              "work": "25\\text{ parts} = 4000\\text{ mL}"
+            },
+            {
+              "explain": "Divide \\(4{,}000\\text{ mL}\\) by \\(25\\) to find \\(1\\) part, which is the volume of oil needed.",
+              "work": "\\frac{4000}{25} = 160\\text{ mL}"
+            },
+            {
+              "explain": "Check: \\(25 \\times 160\\text{ mL} = 4{,}000\\text{ mL} = 4\\text{ L}\\). So \\(160\\text{ mL}\\) of oil is needed.",
+              "work": "160\\text{ mL}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s1-q5",
+          "type": "mc",
+          "stem": "In a pack of R & G lollies that consist of only red and green lollies, the ratio of red lollies to green lollies is \\(3 : 5\\). Which of the following could be the total number of lollies in the packet?",
+          "options": [
+            "\\(20\\)",
+            "\\(25\\)",
+            "\\(30\\)",
+            "\\(32\\)"
+          ],
+          "answer": 3,
+          "hint": "A ratio of \\(3 : 5\\) has \\(3 + 5 = 8\\) equal parts. Since each lolly is a whole item, the total number of lollies MUST be a multiple of \\(8\\).",
+          "keyPoints": [
+            {
+              "text": "3 : 5",
+              "note": "Total parts = 3 + 5 = 8, so the total must be divisible by 8."
+            },
+            {
+              "text": "total number of lollies",
+              "note": "Check which option is an exact multiple of 8."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of parts in the simplified ratio \\(3 : 5\\).",
+              "work": "3 + 5 = 8"
+            },
+            {
+              "explain": "Because the packet contains only whole red and green lollies, the total count must be an exact multiple of \\(8\\) (i.e., \\(8, 16, 24, 32, 40, \\dots\\)).",
+              "work": "\\text{Total} = 8k"
+            },
+            {
+              "explain": "Test the given options for divisibility by \\(8\\): \\(20 \\div 8 = 2.5\\), \\(25 \\div 8 = 3.125\\), \\(30 \\div 8 = 3.75\\), while \\(32 \\div 8 = 4\\).",
+              "work": "32 \\div 8 = 4"
+            },
+            {
+              "explain": "With \\(32\\) lollies, there are \\(3 \\times 4 = 12\\) red and \\(5 \\times 4 = 20\\) green lollies (\\(12 : 20 = 3 : 5\\)). Only \\(32\\) is possible.",
+              "work": "32"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s1-q8",
+          "type": "mc",
+          "stem": "The ratio of tin to lead in a figurine is \\(7 : 5\\). How much tin is needed to mix with \\(17.5\\text{ g}\\) of lead to create a batch of figurines?",
+          "options": [
+            "\\(12.5\\text{ g}\\)",
+            "\\(21\\text{ g}\\)",
+            "\\(24.5\\text{ g}\\)",
+            "\\(28\\text{ g}\\)"
+          ],
+          "answer": 2,
+          "hint": "In the ratio \\(7 : 5\\), lead is \\(5\\) parts (\\(17.5\\text{ g}\\)). Divide \\(17.5\\) by \\(5\\) to get \\(1\\) part (\\(3.5\\text{ g}\\)), then multiply by \\(7\\).",
+          "keyPoints": [
+            {
+              "text": "tin to lead",
+              "note": "Tin is 7 parts and lead is 5 parts."
+            },
+            {
+              "text": "17.5\\text{ g}\\) of lead",
+              "note": "5 parts = 17.5 g, so 1 part = 3.5 g."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match the mass of lead to its ratio term: \\(5\\) parts represent \\(17.5\\text{ g}\\).",
+              "work": "5\\text{ parts} = 17.5\\text{ g}"
+            },
+            {
+              "explain": "Find the mass of \\(1\\) part by dividing \\(17.5\\text{ g}\\) by \\(5\\).",
+              "work": "1\\text{ part} = \\frac{17.5}{5} = 3.5\\text{ g}"
+            },
+            {
+              "explain": "Tin corresponds to \\(7\\) parts, so multiply \\(3.5\\text{ g}\\) by \\(7\\).",
+              "work": "7 \\times 3.5 = 24.5\\text{ g}"
+            },
+            {
+              "explain": "Check: \\(24.5 : 17.5 = 245 : 175 = 7 : 5\\). So \\(24.5\\text{ g}\\) of tin is needed.",
+              "work": "24.5\\text{ g}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s1-q9-a",
+          "type": "mc",
+          "stem": "A wooden model of a yacht is \\(50\\text{ cm}\\) long. The actual yacht is \\(12\\text{ m}\\) long. What is the scale used in the model (model to actual) in simplest form?",
+          "options": [
+            "\\(1 : 240\\)",
+            "\\(5 : 12\\)",
+            "\\(1 : 12\\)",
+            "\\(1 : 24\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert \\(12\\text{ m}\\) into centimetres (\\(1{,}200\\text{ cm}\\)), then simplify \\(50 : 1{,}200\\).",
+          "keyPoints": [
+            {
+              "text": "50\\text{ cm}",
+              "note": "Model length in centimetres."
+            },
+            {
+              "text": "12\\text{ m}",
+              "note": "Convert actual length to centimetres: 12 x 100 = 1200 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the actual yacht length \\(12\\text{ m}\\) into centimetres using \\(1\\text{ m} = 100\\text{ cm}\\).",
+              "work": "12\\text{ m} = 12 \\times 100 = 1200\\text{ cm}"
+            },
+            {
+              "explain": "Write the scale ratio as model length to actual length in the same unit.",
+              "work": "50 : 1200"
+            },
+            {
+              "explain": "Divide both terms by \\(10\\) to remove a trailing zero.",
+              "work": "5 : 120"
+            },
+            {
+              "explain": "Divide both terms by \\(5\\) to simplify: \\(120 \\div 5 = 24\\), giving the scale \\(1 : 24\\).",
+              "work": "(5 \\div 5) : (120 \\div 5) = 1 : 24"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s1-q9-b",
+          "type": "mc",
+          "stem": "A wooden model of a yacht is built to a scale of \\(1 : 24\\). The mast of the actual yacht is \\(15\\text{ m}\\) high. How high is the mast in the model?",
+          "options": [
+            "\\(62.5\\text{ cm}\\)",
+            "\\(6.25\\text{ cm}\\)",
+            "\\(360\\text{ cm}\\)",
+            "\\(75\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert \\(15\\text{ m}\\) into centimetres (\\(1{,}500\\text{ cm}\\)), then divide by the scale factor \\(24\\).",
+          "keyPoints": [
+            {
+              "text": "1 : 24",
+              "note": "Model length = actual length divided by 24."
+            },
+            {
+              "text": "15\\text{ m}",
+              "note": "Convert 15 m to 1500 cm before dividing by 24."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the actual mast height \\(15\\text{ m}\\) into centimetres.",
+              "work": "15\\text{ m} = 15 \\times 100 = 1500\\text{ cm}"
+            },
+            {
+              "explain": "Using the scale \\(1 : 24\\), divide the actual height by \\(24\\) to find the model height.",
+              "work": "\\frac{1500}{24}"
+            },
+            {
+              "explain": "Simplify the fraction by dividing numerator and denominator by \\(12\\).",
+              "work": "\\frac{1500 \\div 12}{24 \\div 12} = \\frac{125}{2}"
+            },
+            {
+              "explain": "Divide \\(125\\) by \\(2\\) to get \\(62.5\\text{ cm}\\).",
+              "work": "62.5\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s1-q9-c",
+          "type": "mc",
+          "stem": "On the same \\(1 : 24\\) yacht model, the letters of the yacht's name are \\(6\\text{ mm}\\) high. How high are the actual letters on the yacht?",
+          "options": [
+            "\\(1.44\\text{ cm}\\) (or \\(14.4\\text{ mm}\\))",
+            "\\(14.4\\text{ cm}\\) (or \\(144\\text{ mm}\\))",
+            "\\(24\\text{ cm}\\)",
+            "\\(4\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "Since the scale is \\(1 : 24\\), multiply the model letter height (\\(6\\text{ mm}\\)) by \\(24\\) to get the actual height in millimetres, then convert to centimetres.",
+          "keyPoints": [
+            {
+              "text": "1 : 24",
+              "note": "Actual height is 24 times the model height."
+            },
+            {
+              "text": "6\\text{ mm}",
+              "note": "Multiply 6 mm by 24 = 144 mm = 14.4 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the scale \\(1 : 24\\): every \\(1\\text{ mm}\\) on the model represents \\(24\\text{ mm}\\) on the actual yacht.",
+              "work": "1\\text{ mm} \\rightarrow 24\\text{ mm}"
+            },
+            {
+              "explain": "Multiply the model letter height \\(6\\text{ mm}\\) by \\(24\\).",
+              "work": "6 \\times 24 = 144\\text{ mm}"
+            },
+            {
+              "explain": "Convert \\(144\\text{ mm}\\) to centimetres by dividing by \\(10\\) (since \\(10\\text{ mm} = 1\\text{ cm}\\)).",
+              "work": "144 \\div 10 = 14.4\\text{ cm}"
+            },
+            {
+              "explain": "The actual letters on the yacht are \\(144\\text{ mm}\\) (or \\(14.4\\text{ cm}\\)) high.",
+              "work": "14.4\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s3-q5-a",
+          "type": "mc",
+          "stem": "The variables \\(x\\) and \\(y\\) are directly proportional. When \\(x = 8\\), \\(y = 32\\). Find the value of \\(y\\) when \\(x = 5\\).",
+          "options": [
+            "\\(y = 20\\)",
+            "\\(y = 29\\)",
+            "\\(y = 51.2\\)",
+            "\\(y = 16\\)"
+          ],
+          "answer": 0,
+          "hint": "Direct proportion means \\(y = kx\\). Use \\(x = 8, y = 32\\) to find the constant \\(k = 4\\), then substitute \\(x = 5\\).",
+          "keyPoints": [
+            {
+              "text": "directly proportional",
+              "note": "Use the relationship y = kx (constant ratio y/x = k)."
+            },
+            {
+              "text": "x = 8\\), \\(y = 32",
+              "note": "Find k = 32 / 8 = 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the direct proportion equation \\(y = kx\\), where \\(k\\) is the constant of proportionality.",
+              "work": "y = kx"
+            },
+            {
+              "explain": "Substitute the known pair \\(x = 8\\) and \\(y = 32\\) to solve for \\(k\\).",
+              "work": "32 = k \\times 8 \\implies k = \\frac{32}{8} = 4"
+            },
+            {
+              "explain": "Write the specific formula \\(y = 4x\\) and substitute \\(x = 5\\).",
+              "work": "y = 4 \\times 5 = 20"
+            },
+            {
+              "explain": "Check: the ratio \\(\\frac{y}{x} = \\frac{20}{5} = 4 = \\frac{32}{8}\\), confirming \\(y = 20\\).",
+              "work": "y = 20"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s3-q5-b",
+          "type": "mc",
+          "stem": "The variables \\(x\\) and \\(y\\) are inversely proportional. When \\(x = 8\\), \\(y = 32\\). Find the value of \\(y\\) when \\(x = 16\\).",
+          "options": [
+            "\\(y = 64\\)",
+            "\\(y = 16\\)",
+            "\\(y = 24\\)",
+            "\\(y = 8\\)"
+          ],
+          "answer": 1,
+          "hint": "Inverse proportion means \\(x \\times y = k\\) is constant (or \\(y = \\frac{k}{x}\\)). When \\(x\\) doubles from \\(8\\) to \\(16\\), \\(y\\) must halve.",
+          "keyPoints": [
+            {
+              "text": "inversely proportional",
+              "note": "Use xy = k (constant product) or y = k/x."
+            },
+            {
+              "text": "x = 8\\), \\(y = 32",
+              "note": "Constant k = 8 x 32 = 256."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the inverse proportion equation \\(y = \\frac{k}{x}\\) (equivalently \\(xy = k\\)).",
+              "work": "y = \\frac{k}{x}"
+            },
+            {
+              "explain": "Substitute \\(x = 8\\) and \\(y = 32\\) to find the constant \\(k\\).",
+              "work": "k = 8 \\times 32 = 256"
+            },
+            {
+              "explain": "Substitute \\(k = 256\\) and \\(x = 16\\) into \\(y = \\frac{k}{x}\\).",
+              "work": "y = \\frac{256}{16} = 16"
+            },
+            {
+              "explain": "Check: since \\(x\\) doubled from \\(8\\) to \\(16\\), \\(y\\) halved from \\(32\\) to \\(16\\) (and \\(16 \\times 16 = 256\\)).",
+              "work": "y = 16"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q6",
+          "type": "mc",
+          "stem": "Divide \\(\\$165\\) between Pete and Dud in the ratio \\(3 : 8\\).",
+          "options": [
+            "Pete \\(\\$55\\), Dud \\(\\$110\\)",
+            "Pete \\(\\$120\\), Dud \\(\\$45\\)",
+            "Pete \\(\\$33\\), Dud \\(\\$132\\)",
+            "Pete \\(\\$45\\), Dud \\(\\$120\\)"
+          ],
+          "answer": 3,
+          "hint": "Find the total parts (\\(3 + 8 = 11\\)), divide \\(\\$165\\) by \\(11\\) to get \\(\\$15\\) per part, then give Pete \\(3\\) parts and Dud \\(8\\) parts.",
+          "keyPoints": [
+            {
+              "text": "\\(\\$165\\)",
+              "note": "Total amount shared between Pete and Dud."
+            },
+            {
+              "text": "3 : 8",
+              "note": "Total parts = 3 + 8 = 11; Pete gets 3 parts, Dud gets 8 parts."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the parts of the ratio to find the total number of equal parts.",
+              "work": "3 + 8 = 11"
+            },
+            {
+              "explain": "Divide \\(\\$165\\) by \\(11\\) to find the value of \\(1\\) part.",
+              "work": "165 \\div 11 = 15"
+            },
+            {
+              "explain": "Multiply \\(\\$15\\) by \\(3\\) for Pete and by \\(8\\) for Dud.",
+              "work": "\\text{Pete} = 3 \\times 15 = 45, \\quad \\text{Dud} = 8 \\times 15 = 120"
+            },
+            {
+              "explain": "Check: \\(45 + 120 = 165\\). Pete receives \\(\\$45\\) and Dud receives \\(\\$120\\).",
+              "work": "45 + 120 = 165"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q7-a",
+          "type": "mc",
+          "stem": "An alloy is made up of copper, tin and zinc in the ratio \\(8 : 3 : 4\\). What percentage of the alloy does tin constitute?",
+          "options": [
+            "\\(20\\%\\)",
+            "\\(30\\%\\)",
+            "\\(25\\%\\)",
+            "\\(15\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Add all parts (\\(8 + 3 + 4 = 15\\)), form the fraction of tin (\\(\\frac{3}{15}\\)), and multiply by \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "copper, tin and zinc",
+              "note": "Tin is the second term (3 parts)."
+            },
+            {
+              "text": "8 : 3 : 4",
+              "note": "Total parts = 8 + 3 + 4 = 15."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add all three parts of the ratio to find the total number of parts in the alloy.",
+              "work": "8 + 3 + 4 = 15"
+            },
+            {
+              "explain": "Write tin's share (\\(3\\) parts) as a fraction of the total (\\(15\\) parts).",
+              "work": "\\frac{3}{15} = \\frac{1}{5}"
+            },
+            {
+              "explain": "Multiply the fraction by \\(100\\%\\) to convert to a percentage.",
+              "work": "\\frac{1}{5} \\times 100\\% = 20\\%"
+            },
+            {
+              "explain": "Tin constitutes \\(20\\%\\) of the alloy.",
+              "work": "20\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q7-b",
+          "type": "mc",
+          "stem": "An alloy is made up of copper, tin and zinc in the ratio \\(8 : 3 : 4\\). How many kilograms of zinc would be needed to make \\(600\\text{ kg}\\) of the alloy?",
+          "options": [
+            "\\(120\\text{ kg}\\)",
+            "\\(160\\text{ kg}\\)",
+            "\\(320\\text{ kg}\\)",
+            "\\(150\\text{ kg}\\)"
+          ],
+          "answer": 1,
+          "hint": "There are \\(8 + 3 + 4 = 15\\) parts in total. Divide \\(600\\text{ kg}\\) by \\(15\\) to find \\(1\\) part (\\(40\\text{ kg}\\)), then multiply by zinc's \\(4\\) parts.",
+          "keyPoints": [
+            {
+              "text": "8 : 3 : 4",
+              "note": "Total parts = 15; zinc is 4 parts."
+            },
+            {
+              "text": "600\\text{ kg}",
+              "note": "1 part = 600 / 15 = 40 kg."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of parts in the alloy.",
+              "work": "8 + 3 + 4 = 15"
+            },
+            {
+              "explain": "Divide \\(600\\text{ kg}\\) by \\(15\\) parts to find the mass of \\(1\\) part.",
+              "work": "600 \\div 15 = 40\\text{ kg}"
+            },
+            {
+              "explain": "Zinc is the third component (\\(4\\) parts), so multiply \\(40\\text{ kg}\\) by \\(4\\).",
+              "work": "4 \\times 40 = 160\\text{ kg}"
+            },
+            {
+              "explain": "Check: copper \\(320\\text{ kg}\\) + tin \\(120\\text{ kg}\\) + zinc \\(160\\text{ kg} = 600\\text{ kg}\\).",
+              "work": "160\\text{ kg}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q8",
+          "type": "mc",
+          "stem": "If the ratio of women to men in a dance class is \\(7 : 4\\), how many people are there in total in a class which contains \\(12\\) men?",
+          "options": [
+            "\\(21\\) people",
+            "\\(28\\) people",
+            "\\(33\\) people",
+            "\\(44\\) people"
+          ],
+          "answer": 2,
+          "hint": "Read carefully: the question asks for the *total number of people*, not just women! Find \\(1\\) part from \\(4\\text{ parts} = 12\\) men, then multiply by \\(7 + 4 = 11\\) parts.",
+          "keyPoints": [
+            {
+              "text": "7 : 4",
+              "note": "Women = 7 parts, men = 4 parts, total = 11 parts."
+            },
+            {
+              "text": "12\\) men",
+              "note": "4 parts = 12, so 1 part = 3 people."
+            },
+            {
+              "text": "how many people",
+              "note": "Multiply 1 part (3) by total parts (11), or add 21 women + 12 men."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match the \\(12\\) men to their ratio term: \\(4\\) parts represent \\(12\\) men.",
+              "work": "4\\text{ parts} = 12"
+            },
+            {
+              "explain": "Divide by \\(4\\) to find how many people make up \\(1\\) part.",
+              "work": "1\\text{ part} = 12 \\div 4 = 3"
+            },
+            {
+              "explain": "Find the number of women (\\(7\\) parts): \\(7 \\times 3 = 21\\) women.",
+              "work": "\\text{Women} = 7 \\times 3 = 21"
+            },
+            {
+              "explain": "Add women and men together to find the total number of people in the class.",
+              "work": "21 + 12 = 33"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q10",
+          "type": "mc",
+          "stem": "Vishy wants to draw a map showing Chrisville and Luketown. If the two towns are \\(14\\text{ km}\\) apart, and the scale of the drawing is \\(1 : 80{,}000\\), how far apart should he draw them on the map?",
+          "options": [
+            "\\(17.5\\text{ cm}\\)",
+            "\\(1.75\\text{ cm}\\)",
+            "\\(11.2\\text{ cm}\\)",
+            "\\(175\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert \\(14\\text{ km}\\) to centimetres (\\(14 \\times 100{,}000 = 1{,}400{,}000\\text{ cm}\\)), then divide by \\(80{,}000\\).",
+          "keyPoints": [
+            {
+              "text": "14\\text{ km}",
+              "note": "14 km = 14000 m = 1400000 cm."
+            },
+            {
+              "text": "1 : 80{,}000",
+              "note": "Divide the real distance in cm by 80000."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(14\\text{ km}\\) into metres by multiplying by \\(1{,}000\\).",
+              "work": "14\\text{ km} = 14000\\text{ m}"
+            },
+            {
+              "explain": "Convert \\(14{,}000\\text{ m}\\) into centimetres by multiplying by \\(100\\).",
+              "work": "14000 \\times 100 = 1400000\\text{ cm}"
+            },
+            {
+              "explain": "Divide the real distance in centimetres by the scale factor \\(80{,}000\\).",
+              "work": "\\frac{1400000}{80000} = \\frac{140}{8}"
+            },
+            {
+              "explain": "Simplify \\(\\frac{140}{8} = \\frac{35}{2} = 17.5\\text{ cm}\\).",
+              "work": "17.5\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q22",
+          "type": "mc",
+          "stem": "Daniel's maths marks are inversely proportional to the amount of time he plays on the internet each night. If he achieves a \\(70\\%\\) mark when he plays for \\(2\\) hours and \\(30\\) minutes, what mark would he achieve if he played for \\(3\\) hours a night?",
+          "options": [
+            "\\(58\\frac{1}{3}\\%\\) (\\(\\approx 58.3\\%\\))",
+            "\\(84\\%\\)",
+            "\\(60\\%\\)",
+            "\\(55\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Inverse proportion means \\(\\text{Mark} \\times \\text{Time} = k\\) is constant. Convert \\(2\\) hours \\(30\\) minutes to \\(2.5\\) hours, find \\(k = 70 \\times 2.5 = 175\\), then divide by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "inversely proportional",
+              "note": "Product of mark and time is constant: M x T = k."
+            },
+            {
+              "text": "70\\%\\) mark when he plays for \\(2\\) hours and \\(30\\) minutes",
+              "note": "2 h 30 min = 2.5 h, so k = 70 x 2.5 = 175."
+            },
+            {
+              "text": "3\\) hours",
+              "note": "Divide k = 175 by 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(2\\) hours and \\(30\\) minutes into hours: \\(2.5\\) hours.",
+              "work": "T_1 = 2.5\\text{ hours}"
+            },
+            {
+              "explain": "Because mark \\(M\\) and time \\(T\\) are inversely proportional, their product \\(M \\times T = k\\) is constant. Substitute \\(M = 70\\) and \\(T = 2.5\\).",
+              "work": "k = 70 \\times 2.5 = 175"
+            },
+            {
+              "explain": "Use \\(M = \\frac{k}{T}\\) with \\(T = 3\\) hours to find Daniel's new mark.",
+              "work": "M = \\frac{175}{3}"
+            },
+            {
+              "explain": "Convert \\(\\frac{175}{3}\\) to a mixed numeral: \\(175 = 3 \\times 58 + 1\\), giving \\(58\\frac{1}{3}\\% \\approx 58.3\\%\\).",
+              "work": "58\\frac{1}{3}\\%"
             }
           ],
           "timeLimit": 60,

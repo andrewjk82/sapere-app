@@ -5616,6 +5616,182 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s2-q3-a",
+          "type": "mc",
+          "stem": "Find \\(5\\frac{1}{2}\\%\\) of \\(\\$2{,}500\\).",
+          "options": [
+            "\\(\\$137.50\\)",
+            "\\(\\$125.00\\)",
+            "\\(\\$1375.00\\)",
+            "\\(\\$13.75\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert \\(5\\frac{1}{2}\\% = 5.5\\%\\) to the decimal \\(0.055\\), then multiply by \\(2{,}500\\).",
+          "keyPoints": [
+            {
+              "text": "5\\frac{1}{2}\\%",
+              "note": "5.5% = 5.5 / 100 = 0.055."
+            },
+            {
+              "text": "\\(\\$2{,}500\\)",
+              "note": "Multiply 0.055 by 2500."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(5\\frac{1}{2}\\%\\) to a decimal: \\(5.5 \\div 100 = 0.055\\).",
+              "work": "5\\frac{1}{2}\\% = 0.055"
+            },
+            {
+              "explain": "Multiply \\(0.055\\) by \\(2{,}500\\).",
+              "work": "0.055 \\times 2500"
+            },
+            {
+              "explain": "Split into \\(5\\%\\) and \\(0.5\\%\\): \\(5\\%\\) of \\(2{,}500 = 125\\), and \\(0.5\\%\\) of \\(2{,}500 = 12.50\\).",
+              "work": "125 + 12.50 = 137.50"
+            },
+            {
+              "explain": "Include the dollar sign: the answer is \\(\\$137.50\\).",
+              "work": "137.50"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s3-q1",
+          "type": "mc",
+          "stem": "Max has completed \\(4\\) out of the \\(5\\) tasks for the year in English and he is presently averaging \\(73\\%\\). Max wishes to do better and wants his end-of-year average to be \\(80\\%\\). Is this possible?",
+          "options": [
+            "No, because he would need \\(108\\%\\) on the fifth task, which is impossible.",
+            "Yes, because he only needs \\(87\\%\\) on the fifth task.",
+            "Yes, because he needs \\(98\\%\\) on the fifth task, which is achievable.",
+            "No, because he would need \\(120\\%\\) on the fifth task."
+          ],
+          "answer": 0,
+          "hint": "Compare the total marks Max currently has across \\(4\\) tasks (\\(4 \\times 73 = 292\\)) with the total marks needed across \\(5\\) tasks for an \\(80\\%\\) average (\\(5 \\times 80 = 400\\)).",
+          "keyPoints": [
+            {
+              "text": "4\\) out of the \\(5\\) tasks",
+              "note": "4 tasks done, 1 task remaining."
+            },
+            {
+              "text": "averaging \\(73\\%\\)",
+              "note": "Current total across 4 tasks = 4 x 73 = 292."
+            },
+            {
+              "text": "average to be \\(80\\%\\)",
+              "note": "Target total across 5 tasks = 5 x 80 = 400."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the sum of Max's percentage scores across his first \\(4\\) tasks.",
+              "work": "4 \\times 73 = 292"
+            },
+            {
+              "explain": "Calculate the total score needed across all \\(5\\) tasks to achieve an \\(80\\%\\) average.",
+              "work": "5 \\times 80 = 400"
+            },
+            {
+              "explain": "Subtract Max's current total from the target total to find the score he needs on the \\(5\\)th task.",
+              "work": "400 - 292 = 108"
+            },
+            {
+              "explain": "Since the maximum possible mark on any task is \\(100\\%\\), scoring \\(108\\%\\) is impossible. Therefore, Max cannot reach an \\(80\\%\\) average.",
+              "work": "108\\% > 100\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q15",
+          "type": "mc",
+          "stem": "Calculate \\(35\\%\\) of \\(220\\).",
+          "options": [
+            "\\(70\\)",
+            "\\(88\\)",
+            "\\(66\\)",
+            "\\(77\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert \\(35\\%\\) to \\(0.35\\) (or \\(\\frac{35}{100}\\)) and multiply by \\(220\\).",
+          "keyPoints": [
+            {
+              "text": "35\\%",
+              "note": "35% = 0.35 (or 30% + 5%)."
+            },
+            {
+              "text": "220",
+              "note": "10% of 220 is 22, so 30% is 66 and 5% is 11."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(35\\%\\) as a fraction out of \\(100\\) and multiply by \\(220\\).",
+              "work": "\\frac{35}{100} \\times 220"
+            },
+            {
+              "explain": "Simplify \\(\\frac{35}{100} = \\frac{7}{20}\\).",
+              "work": "\\frac{7}{20} \\times 220"
+            },
+            {
+              "explain": "Divide \\(220\\) by \\(20\\) to get \\(11\\), then multiply by \\(7\\).",
+              "work": "7 \\times 11 = 77"
+            },
+            {
+              "explain": "Check: \\(30\\%\\) of \\(220 = 66\\) and \\(5\\%\\) of \\(220 = 11\\), giving \\(66 + 11 = 77\\).",
+              "work": "77"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q17",
+          "type": "mc",
+          "stem": "A \\(20\\text{ L}\\) gas cylinder contains \\(4\\) litres of nitrogen, \\(7\\) litres of oxygen, and the rest is argon. What is the percentage composition of the cylinder?",
+          "options": [
+            "\\(20\\%\\) nitrogen, \\(35\\%\\) oxygen, \\(55\\%\\) argon",
+            "\\(4\\%\\) nitrogen, \\(7\\%\\) oxygen, \\(9\\%\\) argon",
+            "\\(20\\%\\) nitrogen, \\(35\\%\\) oxygen, \\(45\\%\\) argon",
+            "\\(25\\%\\) nitrogen, \\(35\\%\\) oxygen, \\(40\\%\\) argon"
+          ],
+          "answer": 2,
+          "hint": "Find the volume of argon (\\(20 - 4 - 7 = 9\\text{ L}\\)), then convert each gas volume out of \\(20\\text{ L}\\) to a percentage by multiplying by \\(5\\) (since \\(\\frac{100}{20} = 5\\)).",
+          "keyPoints": [
+            {
+              "text": "20\\text{ L}",
+              "note": "Total volume is 20 L, so each 1 L equals 5%."
+            },
+            {
+              "text": "rest is argon",
+              "note": "Argon volume = 20 - 4 - 7 = 9 L."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the volume of argon by subtracting nitrogen and oxygen from the total \\(20\\text{ L}\\).",
+              "work": "\\text{Argon} = 20 - 4 - 7 = 9\\text{ L}"
+            },
+            {
+              "explain": "Calculate the percentage of nitrogen out of \\(20\\text{ L}\\).",
+              "work": "\\frac{4}{20} \\times 100\\% = 20\\%"
+            },
+            {
+              "explain": "Calculate the percentages of oxygen and argon out of \\(20\\text{ L}\\).",
+              "work": "\\frac{7}{20} \\times 100\\% = 35\\%, \\quad \\frac{9}{20} \\times 100\\% = 45\\%"
+            },
+            {
+              "explain": "Check that the three percentages sum to \\(100\\%\\): \\(20\\% + 35\\% + 45\\% = 100\\%\\).",
+              "work": "20\\% + 35\\% + 45\\% = 100\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7916,6 +8092,209 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 152\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Per cent</text><rect x=\"108\" y=\"12\" width=\"93\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Decimal</text><rect x=\"201\" y=\"12\" width=\"94\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"27\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" dominant-baseline=\"middle\">Fraction</text><rect x=\"15\" y=\"42\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">18%</text><rect x=\"108\" y=\"42\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">i)</text><rect x=\"201\" y=\"42\" width=\"94\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"58\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">ii)</text><rect x=\"15\" y=\"74\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">iii)</text><rect x=\"108\" y=\"74\" width=\"93\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">0.045</text><rect x=\"201\" y=\"74\" width=\"94\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"90\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" text-anchor=\"middle\" dominant-baseline=\"middle\">iv)</text><rect x=\"15\" y=\"106\" width=\"93\" height=\"34\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"61.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">v)</text><rect x=\"108\" y=\"106\" width=\"93\" height=\"34\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"154.5\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">vi)</text><rect x=\"201\" y=\"106\" width=\"94\" height=\"34\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"248\" y=\"123\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">1 3/8</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs09-y8-t1-s2-q2",
+          "type": "mc",
+          "stem": "Express \\(2.5\\%\\) as a decimal.",
+          "options": [
+            "\\(0.25\\)",
+            "\\(0.0025\\)",
+            "\\(2.5\\)",
+            "\\(0.025\\)"
+          ],
+          "answer": 3,
+          "hint": "Divide \\(2.5\\) by \\(100\\) by shifting the decimal point \\(2\\) places to the left.",
+          "keyPoints": [
+            {
+              "text": "2.5\\%",
+              "note": "Percent means divide by 100: move decimal point 2 places left."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(2.5\\%\\) as a division by \\(100\\).",
+              "work": "2.5\\% = \\frac{2.5}{100}"
+            },
+            {
+              "explain": "Dividing by \\(100\\) moves the decimal point \\(2\\) places to the left: \\(2.5 \\rightarrow 0.25 \\rightarrow 0.025\\).",
+              "work": "2.5 \\div 100 = 0.025"
+            },
+            {
+              "explain": "Check by multiplying back by \\(100\\%\\): \\(0.025 \\times 100\\% = 2.5\\%\\).",
+              "work": "0.025"
+            },
+            {
+              "explain": "Thus \\(2.5\\%\\) as a decimal is \\(0.025\\).",
+              "work": "0.025"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s2-q3-c",
+          "type": "mc",
+          "stem": "Write \\(23\\frac{1}{4}\\%\\) as a fraction in simplest form.",
+          "options": [
+            "\\(\\frac{93}{100}\\)",
+            "\\(\\frac{23}{100}\\)",
+            "\\(\\frac{93}{400}\\)",
+            "\\(\\frac{47}{200}\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert \\(23\\frac{1}{4}\\) to an improper fraction (\\(\\frac{93}{4}\\)), then divide by \\(100\\) (multiply the denominator by \\(100\\)).",
+          "keyPoints": [
+            {
+              "text": "23\\frac{1}{4}\\%",
+              "note": "23 1/4 = 93/4, and percent divides by 100."
+            },
+            {
+              "text": "simplest form",
+              "note": "Check if 93 and 400 share any common factors."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the mixed numeral \\(23\\frac{1}{4}\\) into an improper fraction: \\(23 \\times 4 + 1 = 92 + 1 = 93\\).",
+              "work": "23\\frac{1}{4} = \\frac{93}{4}"
+            },
+            {
+              "explain": "Convert the percentage to a fraction by dividing by \\(100\\).",
+              "work": "\\frac{93}{4} \\div 100 = \\frac{93}{4} \\times \\frac{1}{100}"
+            },
+            {
+              "explain": "Multiply the numerators and denominators.",
+              "work": "\\frac{93}{400}"
+            },
+            {
+              "explain": "Check for common factors: \\(93 = 3 \\times 31\\) and \\(400 = 2^4 \\times 5^2\\), so they share no common factor. Thus \\(\\frac{93}{400}\\) is simplest.",
+              "work": "\\frac{93}{400}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q13-a",
+          "type": "mc",
+          "stem": "Write \\(5\\frac{1}{4}\\%\\) as a decimal.",
+          "options": [
+            "\\(0.0525\\)",
+            "\\(0.525\\)",
+            "\\(5.25\\)",
+            "\\(0.054\\)"
+          ],
+          "answer": 0,
+          "hint": "First write \\(5\\frac{1}{4}\\%\\) as \\(5.25\\%\\), then divide by \\(100\\) (move the decimal point \\(2\\) places to the left).",
+          "keyPoints": [
+            {
+              "text": "5\\frac{1}{4}\\%",
+              "note": "1/4 = 0.25, so 5 1/4 % = 5.25%."
+            },
+            {
+              "text": "decimal",
+              "note": "Divide 5.25 by 100 to get 0.0525."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the mixed numeral \\(5\\frac{1}{4}\\) to a decimal using \\(\\frac{1}{4} = 0.25\\).",
+              "work": "5\\frac{1}{4}\\% = 5.25\\%"
+            },
+            {
+              "explain": "Divide by \\(100\\) to remove the percent sign.",
+              "work": "5.25\\% = \\frac{5.25}{100}"
+            },
+            {
+              "explain": "Shift the decimal point \\(2\\) places to the left: \\(5.25 \\rightarrow 0.525 \\rightarrow 0.0525\\).",
+              "work": "0.0525"
+            },
+            {
+              "explain": "Check: \\(0.0525 \\times 100\\% = 5.25\\% = 5\\frac{1}{4}\\%\\).",
+              "work": "0.0525"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q13-b",
+          "type": "mc",
+          "stem": "Write \\(5\\frac{1}{4}\\%\\) as a fraction in simplest form.",
+          "options": [
+            "\\(\\frac{21}{100}\\)",
+            "\\(\\frac{21}{400}\\)",
+            "\\(\\frac{5}{400}\\)",
+            "\\(\\frac{7}{100}\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert \\(5\\frac{1}{4}\\) to the improper fraction \\(\\frac{21}{4}\\), then divide by \\(100\\) (giving \\(\\frac{21}{400}\\)).",
+          "keyPoints": [
+            {
+              "text": "5\\frac{1}{4}\\%",
+              "note": "5 1/4 = 21/4; dividing by 100 gives 21/400."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(5\\frac{1}{4}\\) to an improper fraction: \\(5 \\times 4 + 1 = 21\\).",
+              "work": "5\\frac{1}{4} = \\frac{21}{4}"
+            },
+            {
+              "explain": "Convert the percentage to a fraction by dividing by \\(100\\).",
+              "work": "\\frac{21}{4} \\div 100 = \\frac{21}{4} \\times \\frac{1}{100}"
+            },
+            {
+              "explain": "Multiply the numerators and denominators.",
+              "work": "\\frac{21}{400}"
+            },
+            {
+              "explain": "Check for common factors: \\(21 = 3 \\times 7\\) and \\(400 = 2^4 \\times 5^2\\) share no common factors, so \\(\\frac{21}{400}\\) is simplest.",
+              "work": "\\frac{21}{400}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q14",
+          "type": "mc",
+          "stem": "Write \\(\\frac{5}{16}\\) as a percentage.",
+          "options": [
+            "\\(31.5\\%\\)",
+            "\\(32\\%\\)",
+            "\\(31.25\\%\\)",
+            "\\(3.125\\%\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply \\(\\frac{5}{16}\\) by \\(100\\%\\): simplify \\(\\frac{500}{16} = \\frac{125}{4} = 31.25\\%\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{5}{16}",
+              "note": "Multiply by 100% to convert a fraction to a percentage."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the fraction \\(\\frac{5}{16}\\) by \\(100\\%\\).",
+              "work": "\\frac{5}{16} \\times 100\\% = \\frac{500}{16}\\%"
+            },
+            {
+              "explain": "Simplify by dividing numerator and denominator by \\(4\\).",
+              "work": "\\frac{500 \\div 4}{16 \\div 4}\\% = \\frac{125}{4}\\%"
+            },
+            {
+              "explain": "Divide \\(125\\) by \\(4\\): \\(125 = 4 \\times 31 + 1\\), so \\(\\frac{125}{4} = 31\\frac{1}{4} = 31.25\\).",
+              "work": "31.25\\%"
+            },
+            {
+              "explain": "Verify using \\(5 \\div 16 = 0.3125\\), and \\(0.3125 \\times 100\\% = 31.25\\%\\).",
+              "work": "31.25\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8338,6 +8717,49 @@
             {
               "explain": "Add this \\(\\$120{,}000\\) to the first \\(\\$500{,}000\\) to get the total selling price: \\(\\$620{,}000\\).",
               "work": "500000 + 120000 = 620000"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s3-q4",
+          "type": "mc",
+          "stem": "A real estate agent sold a property for \\(\\$360{,}000\\). If she receives \\(2.4\\%\\) commission for the first \\(\\$200{,}000\\) and \\(0.5\\%\\) for the remainder, find the agent's total commission.",
+          "options": [
+            "\\(\\$4{,}800\\)",
+            "\\(\\$6{,}400\\)",
+            "\\(\\$8{,}640\\)",
+            "\\(\\$5{,}600\\)"
+          ],
+          "answer": 3,
+          "hint": "Split \\(\\$360{,}000\\) into \\(\\$200{,}000\\) (at \\(2.4\\%\\)) and the remainder \\(\\$160{,}000\\) (at \\(0.5\\%\\)), calculate each commission, and add them.",
+          "keyPoints": [
+            {
+              "text": "first \\(\\$200{,}000\\)",
+              "note": "2.4% of 200000 = 4800."
+            },
+            {
+              "text": "0.5\\%\\) for the remainder",
+              "note": "Remainder = 360000 - 200000 = 160000; 0.5% of 160000 = 800."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the commission on the first \\(\\$200{,}000\\) at \\(2.4\\% = 0.024\\).",
+              "work": "0.024 \\times 200000 = 4800"
+            },
+            {
+              "explain": "Find the remainder of the sale price above \\(\\$200{,}000\\).",
+              "work": "360000 - 200000 = 160000"
+            },
+            {
+              "explain": "Calculate the commission on the \\(\\$160{,}000\\) remainder at \\(0.5\\% = 0.005\\).",
+              "work": "0.005 \\times 160000 = 800"
+            },
+            {
+              "explain": "Add the two commissions to find the agent's total commission: \\(\\$4{,}800 + \\$800 = \\$5{,}600\\).",
+              "work": "4800 + 800 = 5600"
             }
           ],
           "timeLimit": 60,
@@ -9458,6 +9880,49 @@
             {
               "explain": "Round to the nearest cent (\\(2\\) decimal places): the third decimal digit is \\(6 \\ge 5\\), giving \\(\\$821.67\\) per month.",
               "work": "821.67"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q20",
+          "type": "mc",
+          "stem": "Warren invested \\(\\$5{,}700\\) in a term deposit at \\(7\\frac{1}{4}\\%\\) p.a. for \\(4\\) years. Find the simple interest earned by the end of the term, to the nearest dollar.",
+          "options": [
+            "\\(\\$413\\)",
+            "\\(\\$7{,}353\\)",
+            "\\(\\$1{,}653\\)",
+            "\\(\\$1{,}596\\)"
+          ],
+          "answer": 2,
+          "hint": "Use \\(I = P \\times r \\times n\\) with \\(P = 5{,}700\\), \\(r = 7.25\\% = 0.0725\\), and \\(n = 4\\). Notice \\(0.0725 \\times 4 = 0.29\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(\\$5{,}700\\)",
+              "note": "Principal P = 5700."
+            },
+            {
+              "text": "7\\frac{1}{4}\\%\\) p.a. for \\(4\\) years",
+              "note": "r = 0.0725 and n = 4, so r x n = 0.29."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the simple interest formula with \\(P = 5{,}700\\), \\(r = 7.25\\% = 0.0725\\), and \\(n = 4\\).",
+              "work": "I = 5700 \\times 0.0725 \\times 4"
+            },
+            {
+              "explain": "Multiply \\(0.0725 \\times 4 = 0.29\\) (total interest rate over \\(4\\) years is \\(29\\%\\)).",
+              "work": "I = 5700 \\times 0.29"
+            },
+            {
+              "explain": "Evaluate \\(5{,}700 \\times 0.29 = 57 \\times 29 = 1{,}653\\).",
+              "work": "I = 1653"
+            },
+            {
+              "explain": "State the simple interest earned: \\(\\$1{,}653\\).",
+              "work": "1653"
             }
           ],
           "timeLimit": 60,
@@ -12876,6 +13341,268 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s2-q1",
+          "type": "mc",
+          "stem": "What is the final amount if \\(\\$800\\) is increased by \\(10\\%\\) and the result is decreased by \\(10\\%\\)?",
+          "options": [
+            "\\(\\$800\\)",
+            "\\(\\$808\\)",
+            "\\(\\$792\\)",
+            "\\(\\$720\\)"
+          ],
+          "answer": 2,
+          "hint": "The two \\(10\\%\\) changes do NOT cancel out! First find \\(110\\%\\) of \\(\\$800\\) (\\(\\$880\\)), then decrease \\(\\$880\\) by \\(10\\%\\).",
+          "keyPoints": [
+            {
+              "text": "increased by \\(10\\%\\)",
+              "note": "800 x 1.10 = 880 dollars."
+            },
+            {
+              "text": "decreased by \\(10\\%\\)",
+              "note": "880 x 0.90 = 792 dollars."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Increase \\(\\$800\\) by \\(10\\%\\) by multiplying by \\(1.10\\).",
+              "work": "800 \\times 1.10 = 880"
+            },
+            {
+              "explain": "Decrease the new amount (\\(\\$880\\)) by \\(10\\%\\) by multiplying by \\(0.90\\).",
+              "work": "880 \\times 0.90"
+            },
+            {
+              "explain": "Compute \\(10\\%\\) of \\(880 = 88\\), and subtract \\(88\\) from \\(880\\).",
+              "work": "880 - 88 = 792"
+            },
+            {
+              "explain": "Check in one line: \\(800 \\times 1.1 \\times 0.9 = 800 \\times 0.99 = 792\\). The final amount is \\(\\$792\\).",
+              "work": "792"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s2-q3-b",
+          "type": "mc",
+          "stem": "Increase \\(25\\text{ cm}\\) by \\(12\\%\\).",
+          "options": [
+            "\\(37\\text{ cm}\\)",
+            "\\(28\\text{ cm}\\)",
+            "\\(27\\text{ cm}\\)",
+            "\\(3\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "Find \\(12\\%\\) of \\(25\\text{ cm}\\) (which is \\(3\\text{ cm}\\)) and add it to \\(25\\text{ cm}\\), or multiply \\(25\\) by \\(1.12\\).",
+          "keyPoints": [
+            {
+              "text": "Increase \\(25\\text{ cm}\\)",
+              "note": "Add 12% of 25 cm to 25 cm."
+            },
+            {
+              "text": "12\\%",
+              "note": "12% of 25 = (12/100) x 25 = 3 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(12\\%\\) of \\(25\\text{ cm}\\).",
+              "work": "\\frac{12}{100} \\times 25 = \\frac{12}{4} = 3\\text{ cm}"
+            },
+            {
+              "explain": "Add the increase of \\(3\\text{ cm}\\) to the original length \\(25\\text{ cm}\\).",
+              "work": "25 + 3 = 28\\text{ cm}"
+            },
+            {
+              "explain": "Verify using the multiplier \\(1.12\\): \\(25 \\times 1.12 = 28\\text{ cm}\\).",
+              "work": "25 \\times 1.12 = 28\\text{ cm}"
+            },
+            {
+              "explain": "The increased length is \\(28\\text{ cm}\\).",
+              "work": "28\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q16-a",
+          "type": "mc",
+          "stem": "Increase \\(250\\text{ kg}\\) by \\(12\\%\\).",
+          "options": [
+            "\\(280\\text{ kg}\\)",
+            "\\(262\\text{ kg}\\)",
+            "\\(30\\text{ kg}\\)",
+            "\\(220\\text{ kg}\\)"
+          ],
+          "answer": 0,
+          "hint": "Find \\(12\\%\\) of \\(250\\text{ kg}\\) (\\(30\\text{ kg}\\)) and add it to \\(250\\text{ kg}\\), or multiply \\(250\\) by \\(1.12\\).",
+          "keyPoints": [
+            {
+              "text": "Increase \\(250\\text{ kg}\\)",
+              "note": "Add 12% of 250 kg to 250 kg."
+            },
+            {
+              "text": "12\\%",
+              "note": "12% of 250 = 30 kg."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate \\(12\\%\\) of \\(250\\text{ kg}\\).",
+              "work": "\\frac{12}{100} \\times 250 = 12 \\times 2.5 = 30\\text{ kg}"
+            },
+            {
+              "explain": "Add the increase of \\(30\\text{ kg}\\) to the original mass \\(250\\text{ kg}\\).",
+              "work": "250 + 30 = 280\\text{ kg}"
+            },
+            {
+              "explain": "Verify with the multiplier \\(1.12\\): \\(250 \\times 1.12 = 280\\text{ kg}\\).",
+              "work": "250 \\times 1.12 = 280\\text{ kg}"
+            },
+            {
+              "explain": "The increased mass is \\(280\\text{ kg}\\).",
+              "work": "280\\text{ kg}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q16-b",
+          "type": "mc",
+          "stem": "Decrease \\(\\$144\\) by \\(8\\frac{1}{3}\\%\\).",
+          "options": [
+            "\\(\\$156\\)",
+            "\\(\\$132\\)",
+            "\\(\\$12\\)",
+            "\\(\\$135.67\\)"
+          ],
+          "answer": 1,
+          "hint": "Notice that \\(8\\frac{1}{3}\\% = \\frac{25}{3} \\div 100 = \\frac{1}{12}\\). Find \\(\\frac{1}{12}\\) of \\(\\$144\\) (which is \\(\\$12\\)) and subtract it from \\(\\$144\\).",
+          "keyPoints": [
+            {
+              "text": "Decrease \\(\\$144\\)",
+              "note": "Subtract the percentage amount from 144 dollars."
+            },
+            {
+              "text": "8\\frac{1}{3}\\%",
+              "note": "Convert 8 1/3 % to an exact fraction: (25/3)/100 = 1/12."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(8\\frac{1}{3}\\%\\) to an exact fraction: \\(8\\frac{1}{3} = \\frac{25}{3}\\), then divide by \\(100\\).",
+              "work": "8\\frac{1}{3}\\% = \\frac{25}{3} \\times \\frac{1}{100} = \\frac{25}{300} = \\frac{1}{12}"
+            },
+            {
+              "explain": "Calculate \\(\\frac{1}{12}\\) of \\(\\$144\\).",
+              "work": "\\frac{1}{12} \\times 144 = 12"
+            },
+            {
+              "explain": "Subtract \\(\\$12\\) from the original amount \\(\\$144\\).",
+              "work": "144 - 12 = 132"
+            },
+            {
+              "explain": "Therefore, decreasing \\(\\$144\\) by \\(8\\frac{1}{3}\\%\\) gives \\(\\$132\\).",
+              "work": "132"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q19-a",
+          "type": "mc",
+          "stem": "Damon bought \\(25\\) Magic cards for \\(\\$22\\) and sold them for \\(\\$35\\). What was his profit as a percentage of the cost price (correct to \\(1\\) decimal place)?",
+          "options": [
+            "\\(59.1\\%\\)",
+            "\\(37.1\\%\\)",
+            "\\(59.0\\%\\)",
+            "\\(62.9\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "First find the profit (\\(\\$35 - \\$22 = \\$13\\)), then divide by the *cost price* (\\(\\$22\\)) and multiply by \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "for \\(\\$22\\)",
+              "note": "Cost price = 22 dollars (denominator)."
+            },
+            {
+              "text": "sold them for \\(\\$35\\)",
+              "note": "Profit = 35 - 22 = 13 dollars."
+            },
+            {
+              "text": "percentage of the cost price",
+              "note": "Calculate (13 / 22) x 100%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the dollar profit by subtracting the cost price from the selling price.",
+              "work": "35 - 22 = 13"
+            },
+            {
+              "explain": "Divide the profit (\\(13\\)) by the cost price (\\(22\\)) and multiply by \\(100\\%\\).",
+              "work": "\\frac{13}{22} \\times 100\\%"
+            },
+            {
+              "explain": "Evaluate the division: \\(1{,}300 \\div 22 \\approx 59.0909\\%\\).",
+              "work": "59.0909\\%"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place: the second decimal digit is \\(9 \\ge 5\\), giving \\(59.1\\%\\).",
+              "work": "59.1\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q19-b",
+          "type": "mc",
+          "stem": "Damon bought \\(25\\) Magic cards for \\(\\$22\\) and sold them for \\(\\$35\\). What was his profit as a percentage of the selling price (correct to \\(1\\) decimal place)?",
+          "options": [
+            "\\(59.1\\%\\)",
+            "\\(37.1\\%\\)",
+            "\\(37.2\\%\\)",
+            "\\(62.9\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the same profit (\\(\\$13\\)), but this time divide by the *selling price* (\\(\\$35\\)) and multiply by \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "sold them for \\(\\$35\\)",
+              "note": "Selling price = 35 dollars (denominator here)."
+            },
+            {
+              "text": "percentage of the selling price",
+              "note": "Calculate (13 / 35) x 100%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the dollar profit: \\(35 - 22 = 13\\).",
+              "work": "35 - 22 = 13"
+            },
+            {
+              "explain": "Divide the profit (\\(13\\)) by the selling price (\\(35\\)) and multiply by \\(100\\%\\).",
+              "work": "\\frac{13}{35} \\times 100\\%"
+            },
+            {
+              "explain": "Evaluate: \\(1{,}300 \\div 35 \\approx 37.1429\\%\\).",
+              "work": "37.1429\\%"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place: the second decimal digit is \\(4 < 5\\), giving \\(37.1\\%\\).",
+              "work": "37.1\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -14723,6 +15450,268 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s2-q3-d",
+          "type": "mc",
+          "stem": "If \\(12\\%\\) of a number is \\(75\\), what is the number?",
+          "options": [
+            "\\(9\\)",
+            "\\(600\\)",
+            "\\(650\\)",
+            "\\(625\\)"
+          ],
+          "answer": 3,
+          "hint": "Set \\(0.12x = 75\\) and divide \\(75\\) by \\(0.12\\) (or divide by \\(12\\) to find \\(1\\%\\), then multiply by \\(100\\)).",
+          "keyPoints": [
+            {
+              "text": "12\\%\\) of a number is \\(75",
+              "note": "12% = 75, so 100% = (75 / 12) x 100."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the unknown number be \\(x\\) and write the equation for \\(12\\%\\) of \\(x\\).",
+              "work": "0.12x = 75"
+            },
+            {
+              "explain": "Divide both sides by \\(0.12\\) to isolate \\(x\\).",
+              "work": "x = \\frac{75}{0.12} = \\frac{7500}{12}"
+            },
+            {
+              "explain": "Simplify by dividing numerator and denominator by \\(3\\): \\(\\frac{2500}{4}\\).",
+              "work": "x = \\frac{2500}{4} = 625"
+            },
+            {
+              "explain": "Check: \\(12\\%\\) of \\(625 = 0.12 \\times 625 = 75\\). So the number is \\(625\\).",
+              "work": "625"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s3-q2",
+          "type": "mc",
+          "stem": "A bill for dinner costs \\(\\$483\\), which includes \\(15\\%\\) GST. What was the cost of the dinner before GST was added?",
+          "options": [
+            "\\(\\$410.55\\)",
+            "\\(\\$420\\)",
+            "\\(\\$430\\)",
+            "\\(\\$468\\)"
+          ],
+          "answer": 1,
+          "hint": "The bill \\(\\$483\\) represents \\(100\\% + 15\\% = 115\\%\\) of the pre-GST cost. Divide \\(483\\) by \\(1.15\\) (do NOT subtract \\(15\\%\\) of \\(483\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$483\\)",
+              "note": "GST-inclusive total equals 115% of the original dinner cost."
+            },
+            {
+              "text": "includes \\(15\\%\\) GST",
+              "note": "Divide by 1.15 to remove 15% GST."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise that adding \\(15\\%\\) GST makes the final bill \\(100\\% + 15\\% = 115\\%\\) of the pre-GST cost.",
+              "work": "115\\% = 483"
+            },
+            {
+              "explain": "Let the pre-GST cost be \\(C\\) and write \\(115\\%\\) as the decimal \\(1.15\\).",
+              "work": "1.15C = 483"
+            },
+            {
+              "explain": "Divide both sides by \\(1.15\\) to find \\(C\\).",
+              "work": "C = \\frac{483}{1.15} = \\frac{48300}{115} = 420"
+            },
+            {
+              "explain": "Check: \\(15\\%\\) of \\(\\$420 = \\$63\\), and \\(\\$420 + \\$63 = \\$483\\). So the dinner cost \\(\\$420\\) before GST.",
+              "work": "420"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s3-q3",
+          "type": "mc",
+          "stem": "If \\(50\\%\\) of \\(x\\) is equal to \\(40\\%\\) of \\(y\\), and \\(50\\%\\) of \\(y\\) is equal to \\(180\\), evaluate \\(x\\) and \\(y\\).",
+          "options": [
+            "\\(x = 144\\) and \\(y = 360\\)",
+            "\\(x = 450\\) and \\(y = 360\\)",
+            "\\(x = 288\\) and \\(y = 360\\)",
+            "\\(x = 288\\) and \\(y = 90\\)"
+          ],
+          "answer": 2,
+          "hint": "Start with the second fact: \\(50\\%\\) (half) of \\(y\\) is \\(180\\), so \\(y = 360\\). Then find \\(40\\%\\) of \\(360\\) (\\(144\\)), which equals \\(50\\%\\) of \\(x\\), so double it to get \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "50\\%\\) of \\(y\\) is equal to \\(180",
+              "note": "Half of y is 180, so y = 360."
+            },
+            {
+              "text": "50\\%\\) of \\(x\\) is equal to \\(40\\%\\) of \\(y",
+              "note": "0.5x = 0.4y; substitute y = 360 to find x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the second statement (\\(50\\%\\) of \\(y = 180\\)) to find \\(y\\).",
+              "work": "0.5y = 180 \\implies y = \\frac{180}{0.5} = 360"
+            },
+            {
+              "explain": "Calculate \\(40\\%\\) of \\(y = 360\\).",
+              "work": "0.4 \\times 360 = 144"
+            },
+            {
+              "explain": "Use the first statement: \\(50\\%\\) of \\(x\\) equals \\(40\\%\\) of \\(y\\) (which is \\(144\\)).",
+              "work": "0.5x = 144"
+            },
+            {
+              "explain": "Multiply both sides by \\(2\\) to solve for \\(x\\): \\(x = 288\\). Thus \\(x = 288\\) and \\(y = 360\\).",
+              "work": "x = 288, \\quad y = 360"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q18",
+          "type": "mc",
+          "stem": "Cosi lost \\(3.9\\text{ kg}\\), which was \\(2.8\\%\\) of his starting weight. What was his original weight (correct to \\(1\\) decimal place)?",
+          "options": [
+            "\\(139.2\\text{ kg}\\)",
+            "\\(109.2\\text{ kg}\\)",
+            "\\(143.2\\text{ kg}\\)",
+            "\\(139.3\\text{ kg}\\)"
+          ],
+          "answer": 3,
+          "hint": "Set \\(2.8\\% = 3.9\\text{ kg}\\). Divide \\(3.9\\) by \\(2.8\\) to find \\(1\\%\\), then multiply by \\(100\\) (equivalently, \\(3.9 \\div 0.028\\)).",
+          "keyPoints": [
+            {
+              "text": "3.9\\text{ kg}",
+              "note": "Weight lost corresponds to 2.8% of the starting weight."
+            },
+            {
+              "text": "2.8\\%",
+              "note": "Divide 3.9 by 0.028 to find 100%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Relate the weight lost to its percentage of Cosi's original weight \\(W\\).",
+              "work": "2.8\\% \\text{ of } W = 3.9\\text{ kg}"
+            },
+            {
+              "explain": "Write \\(2.8\\%\\) as the decimal \\(0.028\\).",
+              "work": "0.028W = 3.9"
+            },
+            {
+              "explain": "Divide both sides by \\(0.028\\) to find \\(W\\).",
+              "work": "W = \\frac{3.9}{0.028} \\approx 139.2857\\text{ kg}"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place: the second decimal digit is \\(8 \\ge 5\\), giving \\(139.3\\text{ kg}\\).",
+              "work": "139.3\\text{ kg}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q23",
+          "type": "mc",
+          "stem": "In a \\(25\\%\\)-off sale, a \\(10\\%\\) further discount was given for paying in cash. A customer who received both discounts paid \\(\\$135\\). What was the original full price?",
+          "options": [
+            "\\(\\$207.69\\)",
+            "\\(\\$200\\)",
+            "\\(\\$180\\)",
+            "\\(\\$182.25\\)"
+          ],
+          "answer": 1,
+          "hint": "Work backwards step by step (do NOT combine as \\(35\\%\\) off): after the \\(10\\%\\) cash discount, \\(\\$135\\) is \\(90\\%\\) of the sale price (\\(\\$150\\)), and \\(\\$150\\) is \\(75\\%\\) of the original price.",
+          "keyPoints": [
+            {
+              "text": "25\\%\\)-off sale",
+              "note": "First multiplier is 1 - 0.25 = 0.75."
+            },
+            {
+              "text": "10\\%\\) further discount",
+              "note": "Second multiplier is 1 - 0.10 = 0.90; combined multiplier = 0.75 x 0.90 = 0.675."
+            },
+            {
+              "text": "\\(\\$135\\)",
+              "note": "Divide 135 by 0.675 to find the original full price."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the original full price be \\(P\\). After a \\(25\\%\\) discount, the price is \\(0.75P\\); after a further \\(10\\%\\) discount, the customer pays \\(90\\%\\) of that.",
+              "work": "P \\times 0.75 \\times 0.90 = 135"
+            },
+            {
+              "explain": "Multiply the two discount multipliers: \\(0.75 \\times 0.90 = 0.675\\).",
+              "work": "0.675P = 135"
+            },
+            {
+              "explain": "Divide both sides by \\(0.675\\) to solve for \\(P\\).",
+              "work": "P = \\frac{135}{0.675} = 200"
+            },
+            {
+              "explain": "Check forward: \\(\\$200\\) minus \\(25\\%\\) is \\(\\$150\\), and \\(\\$150\\) minus \\(10\\%\\) (\\(\\$15\\)) is \\(\\$135\\). The original full price was \\(\\$200\\).",
+              "work": "200"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q25",
+          "type": "mc",
+          "stem": "Arthur sold two bicycles at \\(\\$960\\) each. On one he made a profit of \\(20\\%\\) (based on the cost price) and on the other, a loss of \\(20\\%\\). Did he gain, lose, or break even on the transaction overall?",
+          "options": [
+            "He broke even (\\(\\$0\\) profit or loss).",
+            "He gained \\(\\$80\\).",
+            "He lost \\(\\$40\\).",
+            "He lost \\(\\$80\\)."
+          ],
+          "answer": 3,
+          "hint": "Find the original *cost price* of each bicycle separately: \\(1.20 \\times C_1 = 960\\) and \\(0.80 \\times C_2 = 960\\). Then compare total cost price (\\(C_1 + C_2\\)) with total selling price (\\(\\$1{,}920\\)).",
+          "keyPoints": [
+            {
+              "text": "two bicycles at \\(\\$960\\) each",
+              "note": "Total selling price = 960 x 2 = 1920 dollars."
+            },
+            {
+              "text": "profit of \\(20\\%\\)",
+              "note": "960 is 120% of cost price 1, so C1 = 960 / 1.20 = 800."
+            },
+            {
+              "text": "loss of \\(20\\%\\)",
+              "note": "960 is 80% of cost price 2, so C2 = 960 / 0.80 = 1200."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the cost price \\(C_1\\) of the bicycle sold at a \\(20\\%\\) profit (\\(\\$960 = 120\\%\\) of \\(C_1\\)).",
+              "work": "C_1 = \\frac{960}{1.20} = 800"
+            },
+            {
+              "explain": "Find the cost price \\(C_2\\) of the bicycle sold at a \\(20\\%\\) loss (\\(\\$960 = 80\\%\\) of \\(C_2\\)).",
+              "work": "C_2 = \\frac{960}{0.80} = 1200"
+            },
+            {
+              "explain": "Compare total cost price and total selling price for both bicycles.",
+              "work": "\\text{Total Cost} = 800 + 1200 = 2000, \\quad \\text{Total Sales} = 960 + 960 = 1920"
+            },
+            {
+              "explain": "Since total sales (\\(\\$1{,}920\\)) are less than total cost (\\(\\$2{,}000\\)), Arthur made an overall loss of \\(\\$2{,}000 - \\$1{,}920 = \\$80\\).",
+              "work": "2000 - 1920 = 80"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -15611,6 +16600,100 @@
             {
               "explain": "Subtract the principal \\(\\$20{,}000\\) to find the compound interest and round to the nearest cent: \\(\\$3{,}397.17\\).",
               "work": "I = 23397.17 - 20000 = 3397.17"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t1-s2-q7",
+          "type": "mc",
+          "stem": "An amount of \\(\\$3{,}000\\) is invested at \\(19\\%\\) p.a. compound interest (compounding annually). What is the value of the investment after \\(3\\) years (to the nearest cent)?",
+          "options": [
+            "\\(\\$4{,}710.00\\)",
+            "\\(\\$5{,}055.48\\)",
+            "\\(\\$3{,}885.09\\)",
+            "\\(\\$5{,}055.47\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the compound interest formula \\(A = P(1 + r)^n\\) with \\(P = 3{,}000\\), \\(r = 19\\% = 0.19\\), and \\(n = 3\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$3{,}000\\)",
+              "note": "Principal P = 3000."
+            },
+            {
+              "text": "19\\%\\) p.a. compound interest",
+              "note": "Rate r = 0.19, so 1 + r = 1.19."
+            },
+            {
+              "text": "3\\) years",
+              "note": "n = 3 compounding periods."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the compound interest formula \\(A = P(1 + r)^n\\) and identify \\(P = 3{,}000\\), \\(r = 19\\% = 0.19\\), and \\(n = 3\\).",
+              "work": "A = P(1 + r)^n"
+            },
+            {
+              "explain": "Substitute the values into the formula.",
+              "work": "A = 3000 \\times (1.19)^3"
+            },
+            {
+              "explain": "Evaluate \\((1.19)^3 = 1.685159\\) and multiply by \\(3{,}000\\).",
+              "work": "A = 3000 \\times 1.685159 = 5055.477"
+            },
+            {
+              "explain": "Round \\(5{,}055.477\\) to the nearest cent: the third decimal digit is \\(7 \\ge 5\\), giving \\(\\$5{,}055.48\\).",
+              "work": "5055.48"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q21",
+          "type": "mc",
+          "stem": "If Mr. Fang invested \\(\\$13{,}500\\) at \\(6\\%\\) p.a. compound interest for three years (compounding annually), what would his investment grow to (to the nearest cent)?",
+          "options": [
+            "\\(\\$15{,}930.00\\)",
+            "\\(\\$2{,}578.72\\)",
+            "\\(\\$16{,}078.71\\)",
+            "\\(\\$16{,}078.72\\)"
+          ],
+          "answer": 3,
+          "hint": "Use \\(A = P(1 + r)^n\\) with \\(P = 13{,}500\\), \\(r = 0.06\\), and \\(n = 3\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$13{,}500\\)",
+              "note": "Principal P = 13500."
+            },
+            {
+              "text": "6\\%\\) p.a. compound interest",
+              "note": "Annual multiplier is 1 + 0.06 = 1.06."
+            },
+            {
+              "text": "three years",
+              "note": "n = 3 compounding periods."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the compound interest formula \\(A = P(1 + r)^n\\) with \\(P = 13{,}500\\), \\(r = 0.06\\), and \\(n = 3\\).",
+              "work": "A = 13500 \\times (1.06)^3"
+            },
+            {
+              "explain": "Evaluate \\((1.06)^3 = 1.191016\\).",
+              "work": "(1.06)^3 = 1.191016"
+            },
+            {
+              "explain": "Multiply \\(13{,}500\\) by \\(1.191016\\).",
+              "work": "A = 13500 \\times 1.191016 = 16078.716"
+            },
+            {
+              "explain": "Round \\(16{,}078.716\\) to the nearest cent: the third decimal digit is \\(6 \\ge 5\\), giving \\(\\$16{,}078.72\\).",
+              "work": "16078.72"
             }
           ],
           "timeLimit": 60,
