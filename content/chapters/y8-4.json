@@ -706,6 +706,45 @@
             }
           ],
           "xp": 2
+        },
+        {
+          "id": "khs10-y8-t4-nc2",
+          "type": "mc",
+          "stem": "What is \\(18 - 3 \\times 4\\)?",
+          "options": [
+            "\\(60\\)",
+            "\\(6\\)",
+            "\\(12\\)",
+            "\\(11\\)"
+          ],
+          "answer": 1,
+          "hint": "Follow order of operations (BIDMAS): multiply \\(3 \\times 4\\) BEFORE subtracting from \\(18\\).",
+          "keyPoints": [
+            {
+              "text": "18 - 3 \\times 4",
+              "note": "Multiplication must be performed before subtraction."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall BIDMAS: multiplication takes priority over subtraction.",
+              "work": "18 - (3 \\times 4)"
+            },
+            {
+              "explain": "Multiply \\(3 \\times 4 = 12\\).",
+              "work": "3 \\times 4 = 12"
+            },
+            {
+              "explain": "Subtract \\(12\\) from \\(18\\).",
+              "work": "18 - 12 = 6"
+            },
+            {
+              "explain": "Confirm the result is \\(6\\) (not \\(15 \\times 4 = 60\\)).",
+              "work": "6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -810,6 +849,45 @@
             "\\(-\\frac16\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "khs10-y8-t4-nc1",
+          "type": "mc",
+          "stem": "Evaluate \\(-4 \\times 3\\).",
+          "options": [
+            "\\(-12\\)",
+            "\\(12\\)",
+            "\\(-7\\)",
+            "\\(-1\\)"
+          ],
+          "answer": 0,
+          "hint": "A negative number multiplied by a positive number always gives a negative result.",
+          "keyPoints": [
+            {
+              "text": "-4 \\times 3",
+              "note": "Different signs in multiplication produce a negative answer."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the absolute values of the two numbers: \\(4 \\times 3 = 12\\).",
+              "work": "4 \\times 3 = 12"
+            },
+            {
+              "explain": "Determine the sign: negative \\(\\times\\) positive \\(=\\) negative.",
+              "work": "(-) \\times (+) = (-)"
+            },
+            {
+              "explain": "Attach the negative sign to \\(12\\).",
+              "work": "-12"
+            },
+            {
+              "explain": "Confirm the final answer is \\(-12\\).",
+              "work": "-12"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

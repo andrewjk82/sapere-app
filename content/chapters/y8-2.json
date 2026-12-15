@@ -3913,6 +3913,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-q8a",
+          "type": "mc",
+          "stem": "If half of all students walk to school, \\(\\dfrac{2}{5}\\) come by bus, and the rest come by car, what fraction of students come by car?",
+          "options": [
+            "\\(\\dfrac{9}{10}\\)",
+            "\\(\\dfrac{1}{5}\\)",
+            "\\(\\dfrac{1}{10}\\)",
+            "\\(\\dfrac{3}{10}\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert \\(\\dfrac{1}{2}\\) and \\(\\dfrac{2}{5}\\) to tenths (\\(\\dfrac{5}{10}\\) and \\(\\dfrac{4}{10}\\)), add them, and subtract from \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "half of all students",
+              "note": "1/2 = 5/10."
+            },
+            {
+              "text": "\\dfrac{2}{5}",
+              "note": "2/5 = 4/10; the remaining fraction is 1 − (5/10 + 4/10)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(\\dfrac{1}{2}\\) and \\(\\dfrac{2}{5}\\) to equivalent fractions with common denominator \\(10\\).",
+              "work": "\\frac{1}{2} = \\frac{5}{10}, \\quad \\frac{2}{5} = \\frac{4}{10}"
+            },
+            {
+              "explain": "Add the fractions for walking and bus.",
+              "work": "\\frac{5}{10} + \\frac{4}{10} = \\frac{9}{10}"
+            },
+            {
+              "explain": "Subtract from \\(1 = \\dfrac{10}{10}\\) to find the fraction coming by car.",
+              "work": "\\frac{10}{10} - \\frac{9}{10} = \\frac{1}{10}"
+            },
+            {
+              "explain": "Therefore, \\(\\dfrac{1}{10}\\) of the students come by car.",
+              "work": "\\frac{1}{10}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6007,6 +6050,45 @@
             {
               "explain": "State the answer with the dollar sign: \\(\\$262.50\\).",
               "work": "262.50"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-nc9",
+          "type": "mc",
+          "stem": "What is \\(3\\dfrac{4}{7} \\times 2\\dfrac{4}{5}\\)?",
+          "options": [
+            "\\(10\\)",
+            "\\(6\\dfrac{16}{35}\\)",
+            "\\(8\\)",
+            "\\(12\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert both mixed numbers to improper fractions first (\\(\\dfrac{25}{7}\\) and \\(\\dfrac{14}{5}\\)), then cross-cancel before multiplying.",
+          "keyPoints": [
+            {
+              "text": "3\\dfrac{4}{7} \\times 2\\dfrac{4}{5}",
+              "note": "Never multiply whole parts and fractional parts separately; convert to improper fractions first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(3\\dfrac{4}{7}\\) to an improper fraction: \\(\\dfrac{3 \\times 7 + 4}{7} = \\dfrac{25}{7}\\).",
+              "work": "3\\frac{4}{7} = \\frac{25}{7}"
+            },
+            {
+              "explain": "Convert \\(2\\dfrac{4}{5}\\) to an improper fraction: \\(\\dfrac{2 \\times 5 + 4}{5} = \\dfrac{14}{5}\\).",
+              "work": "2\\frac{4}{5} = \\frac{14}{5}"
+            },
+            {
+              "explain": "Multiply and cross-cancel: \\(25 \\div 5 = 5\\) and \\(14 \\div 7 = 2\\).",
+              "work": "\\frac{25}{7} \\times \\frac{14}{5} = 5 \\times 2"
+            },
+            {
+              "explain": "Evaluate the product.",
+              "work": "10"
             }
           ],
           "timeLimit": 60,

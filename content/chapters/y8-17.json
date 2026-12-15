@@ -10924,6 +10924,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-nc20",
+          "type": "mc",
+          "stem": "Factorise \\(12xy - 6x\\).",
+          "options": [
+            "\\(6x(2y)\\)",
+            "\\(6(2xy - x)\\)",
+            "\\(6x(2y - 6)\\)",
+            "\\(6x(2y - 1)\\)"
+          ],
+          "answer": 3,
+          "hint": "Take out the HCF \\(6x\\), and remember that \\(-6x \\div 6x = -1\\) (do not drop the \\(-1\\)!).",
+          "keyPoints": [
+            {
+              "text": "12xy - 6x",
+              "note": "HCF is 6x; dividing −6x by 6x leaves −1 inside the bracket."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(12xy\\) and \\(6x\\): \\(\\text{HCF}(12, 6) = 6\\) and both terms contain \\(x\\).",
+              "work": "\\text{HCF} = 6x"
+            },
+            {
+              "explain": "Divide each term by \\(6x\\).",
+              "work": "\\frac{12xy}{6x} = 2y, \\quad \\frac{-6x}{6x} = -1"
+            },
+            {
+              "explain": "Write the factorised form.",
+              "work": "6x(2y - 1)"
+            },
+            {
+              "explain": "Check by expanding: \\(6x(2y - 1) = 12xy - 6x\\).",
+              "work": "6x(2y - 1)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

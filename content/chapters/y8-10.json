@@ -3133,6 +3133,88 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 310 178\" width=\"310\" height=\"178\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <rect x=\"14\" y=\"10\" width=\"282\" height=\"158\" fill=\"#fefce8\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"28\" y=\"34\" font-size=\"13.5\" font-weight=\"800\" fill=\"#0f172a\">HEALTHY ANZAC BISCUITS</text>\n    <text x=\"28\" y=\"50\" font-size=\"11.5\" font-style=\"italic\" font-weight=\"600\" fill=\"#334155\">Makes 16 biscuits</text>\n    <text x=\"28\" y=\"70\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Ingredients</text>\n    <text x=\"28\" y=\"88\" font-size=\"11.5\" fill=\"#1e293b\">1½ cups rolled oats</text>\n    <text x=\"28\" y=\"105\" font-size=\"11.5\" font-weight=\"400\" fill=\"#1e293b\">3 cups wholemeal flour</text>\n    <text x=\"28\" y=\"122\" font-size=\"11.5\" fill=\"#1e293b\">1 cup coconut</text>\n    <text x=\"28\" y=\"139\" font-size=\"11.5\" font-weight=\"400\" fill=\"#1e293b\">40 g brown sugar</text>\n    <text x=\"28\" y=\"156\" font-size=\"11.5\" fill=\"#1e293b\">1 pinch of salt  •  250 mL water</text>\n  </svg>"
           }
+        },
+        {
+          "id": "khs10-y8-t4-q9b",
+          "type": "mc",
+          "stem": "If \\(6\\) men dig \\(6\\) holes in \\(6\\) hours, how many men would it take to dig \\(3\\) holes in \\(2\\) hours?",
+          "options": [
+            "\\(3\\text{ men}\\)",
+            "\\(6\\text{ men}\\)",
+            "\\(1\\text{ man}\\)",
+            "\\(9\\text{ men}\\)"
+          ],
+          "answer": 3,
+          "hint": "First find how long \\(1\\) man takes to dig \\(1\\) hole (still \\(6\\) hours, not \\(1\\) hour!). Then scale to \\(3\\) holes in \\(2\\) hours.",
+          "keyPoints": [
+            {
+              "text": "6\\) men dig \\(6\\) holes in \\(6\\) hours",
+              "note": "Each man digs 1 hole in 6 hours."
+            },
+            {
+              "text": "3\\) holes in \\(2\\) hours",
+              "note": "To work 3 times faster (2 hours instead of 6), you need 3 times as many men."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "From \\(6\\) men digging \\(6\\) holes in \\(6\\) hours, each individual man digs \\(1\\) hole in \\(6\\) hours.",
+              "work": "1\\text{ man} \\to 1\\text{ hole in } 6\\text{ hours}"
+            },
+            {
+              "explain": "Therefore, \\(3\\) men can dig \\(3\\) holes in \\(6\\) hours.",
+              "work": "3\\text{ men} \\to 3\\text{ holes in } 6\\text{ hours}"
+            },
+            {
+              "explain": "To finish those \\(3\\) holes in \\(2\\) hours instead of \\(6\\) hours (\\(3\\) times faster), we need \\(3\\) times as many men.",
+              "work": "3 \\times 3 = 9"
+            },
+            {
+              "explain": "Therefore, it takes \\(9\\) men to dig \\(3\\) holes in \\(2\\) hours.",
+              "work": "9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-q9c",
+          "type": "mc",
+          "stem": "In the roll-out of optic fibre cables, a team installed \\(170\\text{ km}\\) of cable in \\(62\\) days. At the same rate, how many days (to the nearest whole day) would it take to roll out \\(274\\text{ km}\\)?",
+          "options": [
+            "\\(100\\text{ days}\\)",
+            "\\(99\\text{ days}\\)",
+            "\\(104\\text{ days}\\)",
+            "\\(38\\text{ days}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the unitary method: find the number of days per kilometre (\\(\\dfrac{62}{170}\\)), then multiply by \\(274\\).",
+          "keyPoints": [
+            {
+              "text": "170\\text{ km}\\) of cable in \\(62\\) days",
+              "note": "Time per km = 62 ÷ 170 days/km."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the time required to install \\(1\\text{ km}\\) of cable.",
+              "work": "\\frac{62}{170}\\text{ days/km}"
+            },
+            {
+              "explain": "Multiply by \\(274\\text{ km}\\) to find the total number of days.",
+              "work": "\\frac{62}{170} \\times 274 = \\frac{16988}{170}"
+            },
+            {
+              "explain": "Evaluate on a calculator.",
+              "work": "99.9294..."
+            },
+            {
+              "explain": "Round to the nearest whole day.",
+              "work": "100"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -12468,6 +12550,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-q8b",
+          "type": "mc",
+          "stem": "Express the ratio \\(5\\dfrac{1}{3} : 2\\dfrac{2}{3}\\) in its simplest form.",
+          "options": [
+            "\\(5 : 2\\)",
+            "\\(16 : 8\\)",
+            "\\(3 : 1\\)",
+            "\\(2 : 1\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert both mixed numbers to improper fractions over \\(3\\), clear the denominator \\(3\\), and simplify.",
+          "keyPoints": [
+            {
+              "text": "5\\dfrac{1}{3} : 2\\dfrac{2}{3}",
+              "note": "Convert to 16/3 : 8/3, then simplify."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert both mixed numbers to improper fractions.",
+              "work": "5\\frac{1}{3} = \\frac{16}{3}, \\quad 2\\frac{2}{3} = \\frac{8}{3}"
+            },
+            {
+              "explain": "Multiply both sides of the ratio by \\(3\\) to clear the denominators.",
+              "work": "\\frac{16}{3} : \\frac{8}{3} = 16 : 8"
+            },
+            {
+              "explain": "Divide both sides by their HCF of \\(8\\).",
+              "work": "(16 \\div 8) : (8 \\div 8) = 2 : 1"
+            },
+            {
+              "explain": "Write the simplified ratio.",
+              "work": "2 : 1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -16991,6 +17112,88 @@
             {
               "explain": "Check that the two shares add back to \\(\\$500\\): \\(150 + 350 = 500\\). The shares are \\(\\$150\\) and \\(\\$350\\).",
               "work": "150 + 350 = 500"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-q8c",
+          "type": "mc",
+          "stem": "A bag of sweets contains red, yellow, and blue sweets in the ratio \\(8 : 3 : 1\\). In a bag of \\(180\\) sweets, how many are yellow?",
+          "options": [
+            "\\(45\\)",
+            "\\(120\\)",
+            "\\(15\\)",
+            "\\(60\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the total number of parts (\\(8 + 3 + 1 = 12\\)), divide \\(180\\) by \\(12\\) to find \\(1\\) part, then multiply by \\(3\\) for yellow.",
+          "keyPoints": [
+            {
+              "text": "8 : 3 : 1",
+              "note": "Total parts = 8 + 3 + 1 = 12; yellow is 3 parts."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the ratio parts to get the total number of equal parts.",
+              "work": "8 + 3 + 1 = 12"
+            },
+            {
+              "explain": "Find the number of sweets in \\(1\\) part by dividing \\(180\\) by \\(12\\).",
+              "work": "\\frac{180}{12} = 15"
+            },
+            {
+              "explain": "Multiply \\(15\\) by \\(3\\) (yellow's share in the ratio).",
+              "work": "3 \\times 15 = 45"
+            },
+            {
+              "explain": "Check: red \\(= 120\\), yellow \\(= 45\\), blue \\(= 15\\); \\(120 + 45 + 15 = 180\\).",
+              "work": "45"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-q8d",
+          "type": "mc",
+          "stem": "Wealthy old Charles decided to divide his money between his \\(3\\) children in the ratio \\(4 : 3 : 2\\) so his eldest child received the most. In this way the eldest received \\(\\$122\\,000\\). How much money did Charles have altogether?",
+          "options": [
+            "\\(\\$366\\,000\\)",
+            "\\(\\$274\\,500\\)",
+            "\\(\\$244\\,000\\)",
+            "\\(\\$305\\,000\\)"
+          ],
+          "answer": 1,
+          "hint": "The eldest child's \\(\\$122\\,000\\) represents \\(4\\) parts. Divide by \\(4\\) to get \\(1\\) part, then multiply by the total number of parts (\\(4 + 3 + 2 = 9\\)).",
+          "keyPoints": [
+            {
+              "text": "4 : 3 : 2",
+              "note": "Total parts = 4 + 3 + 2 = 9; eldest receives 4 parts."
+            },
+            {
+              "text": "\\$122\\,000",
+              "note": "4 parts = 122 000, so 1 part = 30 500."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of parts in the ratio.",
+              "work": "4 + 3 + 2 = 9"
+            },
+            {
+              "explain": "Since the eldest child received the largest share (\\(4\\) parts \\(= \\$122\\,000\\)), divide by \\(4\\) to find \\(1\\) part.",
+              "work": "\\frac{122000}{4} = 30500"
+            },
+            {
+              "explain": "Multiply \\(1\\) part by the total \\(9\\) parts to find the total amount of money.",
+              "work": "30500 \\times 9 = 274500"
+            },
+            {
+              "explain": "Therefore, Charles had \\(\\$274\\,500\\) altogether.",
+              "work": "274500"
             }
           ],
           "timeLimit": 60,

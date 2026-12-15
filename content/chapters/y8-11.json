@@ -6688,6 +6688,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-nc12",
+          "type": "mc",
+          "stem": "Expand \\(-4(3 - x)\\).",
+          "options": [
+            "\\(-12 - 4x\\)",
+            "\\(12 - 4x\\)",
+            "\\(-12 - x\\)",
+            "\\(-12 + 4x\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply \\(-4\\) by BOTH \\(3\\) and \\(-x\\). Remember a negative times a negative is positive: \\(-4 \\times (-x) = +4x\\).",
+          "keyPoints": [
+            {
+              "text": "-4(3 - x)",
+              "note": "Watch the double negative: −4 × (−x) = +4x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply \\(-4\\) by the first term \\(3\\).",
+              "work": "-4 \\times 3 = -12"
+            },
+            {
+              "explain": "Multiply \\(-4\\) by the second term \\(-x\\): negative times negative is positive.",
+              "work": "-4 \\times (-x) = +4x"
+            },
+            {
+              "explain": "Combine the two terms.",
+              "work": "-12 + 4x"
+            },
+            {
+              "explain": "Note this is equivalent to \\(4x - 12\\).",
+              "work": "-12 + 4x"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

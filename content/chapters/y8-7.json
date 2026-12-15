@@ -8674,6 +8674,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-nc4",
+          "type": "mc",
+          "stem": "Write \\(45\\%\\) as a fraction in simplest form.",
+          "options": [
+            "\\(\\dfrac{45}{100}\\)",
+            "\\(\\dfrac{9}{10}\\)",
+            "\\(\\dfrac{4}{9}\\)",
+            "\\(\\dfrac{9}{20}\\)"
+          ],
+          "answer": 3,
+          "hint": "Write \\(45\\%\\) as \\(\\dfrac{45}{100}\\), then divide numerator and denominator by their HCF of \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "simplest form",
+              "note": "Divide both 45 and 100 by their highest common factor, 5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the percentage as a fraction over \\(100\\).",
+              "work": "45\\% = \\frac{45}{100}"
+            },
+            {
+              "explain": "Find the highest common factor of \\(45\\) and \\(100\\), which is \\(5\\).",
+              "work": "\\text{HCF}(45, 100) = 5"
+            },
+            {
+              "explain": "Divide numerator and denominator by \\(5\\).",
+              "work": "\\frac{45 \\div 5}{100 \\div 5} = \\frac{9}{20}"
+            },
+            {
+              "explain": "Check that \\(9\\) and \\(20\\) have no common factor greater than \\(1\\).",
+              "work": "\\frac{9}{20}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-nc5",
+          "type": "mc",
+          "stem": "Change \\(\\dfrac{6}{40}\\) to a percentage.",
+          "options": [
+            "\\(15\\%\\)",
+            "\\(6\\%\\)",
+            "\\(12\\%\\)",
+            "\\(24\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Simplify \\(\\dfrac{6}{40}\\) to \\(\\dfrac{3}{20}\\) first, then multiply by \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{6}{40}",
+              "note": "Divide top and bottom by 2 to get 3/20, then scale to /100."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify \\(\\dfrac{6}{40}\\) by dividing numerator and denominator by \\(2\\).",
+              "work": "\\frac{6}{40} = \\frac{3}{20}"
+            },
+            {
+              "explain": "Multiply by \\(100\\%\\) to convert to a percentage.",
+              "work": "\\frac{3}{20} \\times 100\\%"
+            },
+            {
+              "explain": "Since \\(100 \\div 20 = 5\\), multiply \\(3 \\times 5\\).",
+              "work": "3 \\times 5 = 15"
+            },
+            {
+              "explain": "Write the final percentage.",
+              "work": "15\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -14271,6 +14349,45 @@
             {
               "explain": "Round to \\(1\\) decimal place: the second decimal digit is \\(5\\), so round up to \\(167.9\\%\\).",
               "work": "167.9\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-nc10",
+          "type": "mc",
+          "stem": "Increase \\(\\$85\\) by \\(10\\%\\).",
+          "options": [
+            "\\(\\$95.00\\)",
+            "\\(\\$93.50\\)",
+            "\\(\\$76.50\\)",
+            "\\(\\$85.10\\)"
+          ],
+          "answer": 1,
+          "hint": "Find \\(10\\%\\) of \\(85\\) by dividing by \\(10\\) (\\(8.50\\)), then add it to \\(85\\).",
+          "keyPoints": [
+            {
+              "text": "Increase \\(\\$85\\) by \\(10\\%\\)",
+              "note": "10% of 85 is 8.50; add this to the original 85."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(10\\%\\) of \\(85\\) by dividing \\(85\\) by \\(10\\).",
+              "work": "0.10 \\times 85 = 8.50"
+            },
+            {
+              "explain": "Add the \\(10\\%\\) increase to the original amount \\(85\\).",
+              "work": "85 + 8.50 = 93.50"
+            },
+            {
+              "explain": "Write the final dollar amount with two decimal places: \\(\\$93.50\\).",
+              "work": "93.50"
+            },
+            {
+              "explain": "Check: \\(85 \\times 1.1 = 93.50\\).",
+              "work": "93.50"
             }
           ],
           "timeLimit": 60,

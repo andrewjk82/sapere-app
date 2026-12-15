@@ -2915,6 +2915,100 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 150\" width=\"65%\" height=\"auto\" style=\"max-width:247px;display:block;margin:0 auto;\"><circle cx=\"95\" cy=\"75\" r=\"54\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"95\" cy=\"75\" r=\"3\" fill=\"#1e293b\"/><line x1=\"95\" y1=\"75\" x2=\"149\" y2=\"75\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"122\" y=\"63\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">7.5 cm</text></svg>"
           }
+        },
+        {
+          "id": "khs10-y8-t4-q5a",
+          "type": "mc",
+          "stem": "In the circle shown below, the diameter is \\(1.5\\text{ cm}\\). What is the length of the circumference, correct to 2 decimal places?",
+          "options": [
+            "\\(9.42\\text{ cm}\\)",
+            "\\(1.77\\text{ cm}\\)",
+            "\\(2.36\\text{ cm}\\)",
+            "\\(4.71\\text{ cm}\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the circumference formula \\(C = \\pi d\\) with \\(d = 1.5\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "diameter is \\(1.5\\text{ cm}\\)",
+              "note": "Use C = πd directly when given the diameter."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the circumference formula in terms of diameter \\(d\\) (highlighted in red).",
+              "work": "C = \\pi d",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 220 145\" width=\"220\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <circle cx=\"110\" cy=\"72\" r=\"52\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\"/>\n    \n      <line x1=\"58\" y1=\"72\" x2=\"162\" y2=\"72\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"4,3\"/>\n      <text x=\"110\" y=\"64\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">d = 1.5 cm</text>\n      <text x=\"110\" y=\"138\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">C = π × 1.5 ≈ 4.71 cm</text>\n    \n  </svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(d = 1.5\\text{ cm}\\).",
+              "work": "C = \\pi \\times 1.5"
+            },
+            {
+              "explain": "Evaluate on a calculator.",
+              "work": "C \\approx 4.71239"
+            },
+            {
+              "explain": "Round to 2 decimal places.",
+              "work": "4.71\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 220 145\" width=\"220\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <circle cx=\"110\" cy=\"72\" r=\"52\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs10-y8-t4-q5b",
+          "type": "mc",
+          "stem": "\\(AB\\) is an arc of a circle with centre \\(O\\) and radius \\(7\\text{ cm}\\). If \\(\\angle AOB = 60^\\circ\\), what is the perimeter of the sector \\(AOB\\), correct to 2 decimal places?",
+          "options": [
+            "\\(21.33\\text{ cm}\\)",
+            "\\(7.33\\text{ cm}\\)",
+            "\\(14.33\\text{ cm}\\)",
+            "\\(25.66\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "The perimeter of a sector includes BOTH straight radii (\\(7 + 7 = 14\\text{ cm}\\)) PLUS the curved arc length \\(\\dfrac{60}{360} \\times 2\\pi r\\).",
+          "keyPoints": [
+            {
+              "text": "perimeter of the sector",
+              "note": "Perimeter = radius + radius + curved arc length."
+            },
+            {
+              "text": "\\angle AOB = 60^\\circ",
+              "note": "60°/360° = 1/6 of a full circle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find what fraction of a full circle the \\(60^\\circ\\) sector is.",
+              "work": "\\frac{60^\\circ}{360^\\circ} = \\frac{1}{6}"
+            },
+            {
+              "explain": "Calculate the curved arc length \\(AB\\) (highlighted in red) using \\(\\dfrac{1}{6} \\times 2\\pi r\\) with \\(r = 7\\).",
+              "work": "L = \\frac{1}{6} \\times 2\\pi(7) = \\frac{7\\pi}{3} \\approx 7.3304",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 255 162\" width=\"255\" height=\"162\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"74\" y1=\"134\" x2=\"184\" y2=\"134\" stroke=\"#2563eb\" stroke-width=\"2.8\"/>\n    <line x1=\"74\" y1=\"134\" x2=\"129\" y2=\"38.7\" stroke=\"#2563eb\" stroke-width=\"2.8\"/>\n    <path d=\"M 129 38.7 A 110 110 0 0 1 184 134\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.8\"/>\n    <path d=\"M 104 134 A 30 30 0 0 0 89 108\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"98\" y=\"126\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">60°</text>\n    <text x=\"58\" y=\"140\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">O</text>\n    <text x=\"122\" y=\"30\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"192\" y=\"140\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    \n      <text x=\"80\" y=\"80\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">7 cm</text>\n      <text x=\"128\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">7 cm</text>\n      <text x=\"176\" y=\"76\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">arc ≈ 7.33 cm</text>\n    \n  </svg>"
+              }
+            },
+            {
+              "explain": "Add the two straight radii \\(OA = 7\\text{ cm}\\) and \\(OB = 7\\text{ cm}\\) (highlighted in blue) to the arc length.",
+              "work": "P = 7 + 7 + 7.3304 = 21.3304"
+            },
+            {
+              "explain": "Round to 2 decimal places.",
+              "work": "21.33\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 255 162\" width=\"255\" height=\"162\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"74\" y1=\"134\" x2=\"184\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"74\" y1=\"134\" x2=\"129\" y2=\"38.7\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <path d=\"M 129 38.7 A 110 110 0 0 1 184 134\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <path d=\"M 104 134 A 30 30 0 0 0 89 108\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"98\" y=\"126\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">60°</text>\n    <text x=\"58\" y=\"140\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">O</text>\n    <text x=\"122\" y=\"30\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"192\" y=\"140\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    \n  </svg>"
+          }
         }
       ]
     },
@@ -6812,6 +6906,55 @@
           "xp": 1,
           "figure": {
             "svg": "<svg viewBox=\"0 0 340 215\" width=\"340\" height=\"215\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <!-- Optional ring highlights -->\n    \n    <!-- Full circles matching original -->\n    <circle cx=\"180\" cy=\"128\" r=\"110\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <circle cx=\"180\" cy=\"128\" r=\"66\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <circle cx=\"180\" cy=\"128\" r=\"22\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <circle cx=\"180\" cy=\"128\" r=\"2.2\" fill=\"#1e293b\"/>\n    <!-- Dividing rays -->\n    <line x1=\"191.0\" y1=\"108.9\" x2=\"213.0\" y2=\"70.8\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"169.0\" y1=\"108.9\" x2=\"147.0\" y2=\"70.8\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <line x1=\"233.4\" y1=\"89.2\" x2=\"269.0\" y2=\"63.3\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"200.4\" y1=\"65.2\" x2=\"214.0\" y2=\"23.4\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"159.6\" y1=\"65.2\" x2=\"146.0\" y2=\"23.4\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"126.6\" y1=\"89.2\" x2=\"91.0\" y2=\"63.3\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <!-- Axes -->\n    <line x1=\"70\" y1=\"205\" x2=\"70\" y2=\"12\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"70,8 66,17 74,17\" fill=\"#1e293b\"/>\n    <line x1=\"36\" y1=\"128\" x2=\"320\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"325,128 316,124 316,132\" fill=\"#1e293b\"/>\n    <text x=\"58\" y=\"20\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">y</text>\n    <text x=\"326\" y=\"142\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x</text>\n    <!-- x-axis labels -->\n    <text x=\"60\" y=\"143\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">0</text>\n    <text x=\"114\" y=\"143\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">2</text>\n    <text x=\"158\" y=\"143\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">4</text>\n    <text x=\"202\" y=\"143\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">6</text>\n    <text x=\"246\" y=\"143\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">8</text>\n    <text x=\"290\" y=\"143\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">10</text>\n    <text x=\"218.1\" y=\"106.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"180.0\" y=\"84.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"141.9\" y=\"106.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"263.7\" y=\"100.8\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"231.7\" y=\"56.8\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"180.0\" y=\"40.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"128.3\" y=\"56.8\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"96.3\" y=\"100.8\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs10-y8-t4-q5c",
+          "type": "mc",
+          "stem": "\\(ABCD\\) is a rectangular yard \\(15\\text{ m}\\) by \\(10\\text{ m}\\). Inside it is a pool with a semicircular end, where \\(EF = 4\\text{ m}\\) and \\(EH = FG = 8\\text{ m}\\). Calculate the area of the paving around the pool covering the whole yard, correct to 2 decimal places.",
+          "options": [
+            "\\(38.28\\text{ m}^2\\)",
+            "\\(111.72\\text{ m}^2\\)",
+            "\\(105.43\\text{ m}^2\\)",
+            "\\(118.00\\text{ m}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the total yard area (\\(15 \\times 10\\)), then subtract the pool area (a \\(4 \\times 8\\) rectangle plus a semicircle of diameter \\(4\\text{ m}\\), so radius \\(2\\text{ m}\\)).",
+          "keyPoints": [
+            {
+              "text": "15\\text{ m}\\) by \\(10\\text{ m}",
+              "note": "Total yard area = 15 × 10 = 150 m²."
+            },
+            {
+              "text": "EF = 4\\text{ m}\\) and \\(EH = FG = 8\\text{ m}",
+              "note": "Pool = (4 × 8) rectangle + semicircle with radius r = 4 ÷ 2 = 2 m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the total area of the rectangular yard \\(ABCD\\) (green outline).",
+              "work": "A_1 = 15 \\times 10 = 150",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 260 200\" width=\"260\" height=\"200\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <!-- Yard ABCD -->\n    <rect x=\"64\" y=\"28\" width=\"120\" height=\"150\" fill=\"rgba(34,197,94,0.14)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Pool: rect EFGH (x=96..152, y=28..108) + semicircle r=28 -->\n    <path d=\"M 96 28 L 96 108 A 28 28 0 0 0 152 108 L 152 28 Z\" fill=\"rgba(59,130,246,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"96\" y1=\"108\" x2=\"152\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/>\n    <text x=\"124\" y=\"68\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">POOL</text>\n    <!-- Vertex labels -->\n    <text x=\"58\" y=\"22\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"96\" y=\"22\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">E</text>\n    <text x=\"152\" y=\"22\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">F</text>\n    <text x=\"188\" y=\"22\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"54\" y=\"184\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"190\" y=\"184\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"84\" y=\"112\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">H</text>\n    <text x=\"158\" y=\"112\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">G</text>\n    \n      <text x=\"124\" y=\"22\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">4 m</text>\n      <text x=\"196\" y=\"106\" font-size=\"11.5\" font-weight=\"700\" fill=\"#16a34a\">15 m</text>\n      <text x=\"124\" y=\"194\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#16a34a\">10 m</text>\n      <text x=\"124\" y=\"124\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">r = 2 m</text>\n    \n  </svg>"
+              }
+            },
+            {
+              "explain": "Calculate the area of the rectangular part of the pool (\\(4\\text{ m} \\times 8\\text{ m}\\)).",
+              "work": "A_2 = 4 \\times 8 = 32"
+            },
+            {
+              "explain": "Calculate the area of the semicircular end (diameter \\(4\\text{ m}\\), so radius \\(r = 2\\text{ m}\\)).",
+              "work": "A_3 = \\frac{1}{2}\\pi(2^2) = 2\\pi \\approx 6.2832"
+            },
+            {
+              "explain": "Subtract the total pool area (\\(32 + 6.2832 = 38.2832\\text{ m}^2\\)) from \\(150\\text{ m}^2\\) and round to 2 decimal places.",
+              "work": "A = 150 - 38.2832 = 111.7168 \\approx 111.72"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 260 200\" width=\"260\" height=\"200\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <!-- Yard ABCD -->\n    <rect x=\"64\" y=\"28\" width=\"120\" height=\"150\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Pool: rect EFGH (x=96..152, y=28..108) + semicircle r=28 -->\n    <path d=\"M 96 28 L 96 108 A 28 28 0 0 0 152 108 L 152 28 Z\" fill=\"#e0f2fe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"96\" y1=\"108\" x2=\"152\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/>\n    <text x=\"124\" y=\"68\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">POOL</text>\n    <!-- Vertex labels -->\n    <text x=\"58\" y=\"22\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"96\" y=\"22\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">E</text>\n    <text x=\"152\" y=\"22\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">F</text>\n    <text x=\"188\" y=\"22\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"54\" y=\"184\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"190\" y=\"184\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"84\" y=\"112\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">H</text>\n    <text x=\"158\" y=\"112\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">G</text>\n    \n  </svg>"
           }
         }
       ]

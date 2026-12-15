@@ -8436,6 +8436,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-nc14",
+          "type": "mc",
+          "stem": "If \\(\\sqrt{x} = 12.25\\), what is \\(\\sqrt{4x}\\) equal to?",
+          "options": [
+            "\\(49\\)",
+            "\\(24.5\\)",
+            "\\(16.25\\)",
+            "\\(6.125\\)"
+          ],
+          "answer": 1,
+          "hint": "Split the square root using \\(\\sqrt{4x} = \\sqrt{4} \\times \\sqrt{x} = 2\\sqrt{x}\\).",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{4x}",
+              "note": "Use the surd rule \\(\\sqrt{ab} = \\sqrt{a} \\times \\sqrt{b}\\), where \\(\\sqrt{4} = 2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the product property of square roots to separate \\(4\\) and \\(x\\).",
+              "work": "\\sqrt{4x} = \\sqrt{4} \\times \\sqrt{x}"
+            },
+            {
+              "explain": "Evaluate \\(\\sqrt{4} = 2\\).",
+              "work": "\\sqrt{4x} = 2\\sqrt{x}"
+            },
+            {
+              "explain": "Substitute the given value \\(\\sqrt{x} = 12.25\\).",
+              "work": "2 \\times 12.25"
+            },
+            {
+              "explain": "Multiply to get the final answer.",
+              "work": "24.5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

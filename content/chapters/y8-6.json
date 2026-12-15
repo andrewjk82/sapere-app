@@ -3398,6 +3398,318 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-nc7",
+          "type": "mc",
+          "stem": "If \\(A = 3\\) and \\(B = -2\\), evaluate \\(AB^2\\).",
+          "options": [
+            "\\(-12\\)",
+            "\\(36\\)",
+            "\\(12\\)",
+            "\\(-36\\)"
+          ],
+          "answer": 2,
+          "hint": "Square \\(B = -2\\) first (\\((-2)^2 = 4\\)), then multiply by \\(A = 3\\).",
+          "keyPoints": [
+            {
+              "text": "AB^2",
+              "note": "Only B is squared, and (−2)² = +4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(A = 3\\) and \\(B = -2\\) into \\(AB^2\\), using brackets around \\(-2\\).",
+              "work": "3 \\times (-2)^2"
+            },
+            {
+              "explain": "Evaluate the square first: \\((-2)^2 = (-2) \\times (-2) = 4\\).",
+              "work": "(-2)^2 = 4"
+            },
+            {
+              "explain": "Multiply \\(3\\) by \\(4\\).",
+              "work": "3 \\times 4 = 12"
+            },
+            {
+              "explain": "Confirm the final answer is \\(12\\).",
+              "work": "12"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-q4b-i",
+          "type": "mc",
+          "stem": "If \\(x = 8\\), \\(y = -5\\), and \\(z = 3\\), what is the value of \\((x + y)^2\\)?",
+          "options": [
+            "\\(9\\)",
+            "\\(169\\)",
+            "\\(39\\)",
+            "\\(89\\)"
+          ],
+          "answer": 0,
+          "hint": "Add \\(x + y = 8 + (-5) = 3\\) inside the brackets FIRST, then square the result.",
+          "keyPoints": [
+            {
+              "text": "(x + y)^2",
+              "note": "Evaluate inside the brackets before squaring."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = 8\\) and \\(y = -5\\) into \\((x + y)^2\\).",
+              "work": "(8 + (-5))^2"
+            },
+            {
+              "explain": "Simplify inside the brackets: \\(8 - 5 = 3\\).",
+              "work": "(3)^2"
+            },
+            {
+              "explain": "Square the result \\(3\\) to evaluate the power.",
+              "work": "3^2 = 9"
+            },
+            {
+              "explain": "Confirm the final answer is \\(9\\).",
+              "work": "9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-q4b-ii",
+          "type": "mc",
+          "stem": "If \\(x = 8\\), \\(y = -5\\), and \\(z = 3\\), what is the value of \\(4xy^2\\)?",
+          "options": [
+            "\\(-800\\)",
+            "\\(800\\)",
+            "\\(160\\)",
+            "\\(-160\\)"
+          ],
+          "answer": 1,
+          "hint": "Square \\(y = -5\\) first (\\((-5)^2 = +25\\)), then multiply \\(4 \\times 8 \\times 25\\).",
+          "keyPoints": [
+            {
+              "text": "4xy^2",
+              "note": "Only y is squared, and (−5)² = +25."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = 8\\) and \\(y = -5\\) into \\(4xy^2\\).",
+              "work": "4 \\times 8 \\times (-5)^2"
+            },
+            {
+              "explain": "Evaluate the square first: \\((-5)^2 = 25\\).",
+              "work": "(-5)^2 = 25"
+            },
+            {
+              "explain": "Multiply \\(4 \\times 8 = 32\\).",
+              "work": "32 \\times 25"
+            },
+            {
+              "explain": "Multiply \\(32 \\times 25 = 800\\).",
+              "work": "800"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-q4b-iii",
+          "type": "mc",
+          "stem": "If \\(x = 8\\), \\(y = -5\\), and \\(z = 3\\), what is the value of \\(2x + 3y - 2z\\)?",
+          "options": [
+            "\\(25\\)",
+            "\\(7\\)",
+            "\\(-5\\)",
+            "\\(-7\\)"
+          ],
+          "answer": 2,
+          "hint": "Evaluate each term separately: \\(2(8) = 16\\), \\(3(-5) = -15\\), and \\(-2(3) = -6\\), then combine.",
+          "keyPoints": [
+            {
+              "text": "2x + 3y - 2z",
+              "note": "Watch the negative sign when multiplying 3 × (−5) = −15."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = 8\\), \\(y = -5\\), and \\(z = 3\\) into the expression.",
+              "work": "2(8) + 3(-5) - 2(3)"
+            },
+            {
+              "explain": "Evaluate each product.",
+              "work": "16 - 15 - 6"
+            },
+            {
+              "explain": "Work from left to right: \\(16 - 15 = 1\\).",
+              "work": "1 - 6"
+            },
+            {
+              "explain": "Subtract \\(6\\) from \\(1\\).",
+              "work": "-5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-q4b-iv",
+          "type": "mc",
+          "stem": "If \\(x = 8\\), \\(y = -5\\), and \\(z = 3\\), what is the value of \\(4x - 5y\\)?",
+          "options": [
+            "\\(7\\)",
+            "\\(37\\)",
+            "\\(-57\\)",
+            "\\(57\\)"
+          ],
+          "answer": 3,
+          "hint": "Be careful with the double negative: \\(-5y = -5(-5) = +25\\).",
+          "keyPoints": [
+            {
+              "text": "4x - 5y",
+              "note": "Subtracting a negative adds: 32 − (−25) = 32 + 25."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = 8\\) and \\(y = -5\\) into \\(4x - 5y\\).",
+              "work": "4(8) - 5(-5)"
+            },
+            {
+              "explain": "Evaluate \\(4 \\times 8 = 32\\).",
+              "work": "32 - 5(-5)"
+            },
+            {
+              "explain": "Evaluate \\(-5 \\times (-5) = +25\\).",
+              "work": "32 + 25"
+            },
+            {
+              "explain": "Add the two positive numbers.",
+              "work": "57"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-q4b-v",
+          "type": "mc",
+          "stem": "If \\(x = 8\\), \\(y = -5\\), and \\(z = 3\\), what is the value of \\(2xyz\\)?",
+          "options": [
+            "\\(-240\\)",
+            "\\(240\\)",
+            "\\(-120\\)",
+            "\\(-160\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply \\(2 \\times 8 \\times (-5) \\times 3\\). Because there is one negative factor, the product is negative.",
+          "keyPoints": [
+            {
+              "text": "2xyz",
+              "note": "One negative factor in a product makes the final answer negative."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = 8\\), \\(y = -5\\), and \\(z = 3\\).",
+              "work": "2 \\times 8 \\times (-5) \\times 3"
+            },
+            {
+              "explain": "Multiply \\(2 \\times (-5) = -10\\) first for easy arithmetic.",
+              "work": "-10 \\times 8 \\times 3"
+            },
+            {
+              "explain": "Multiply \\(8 \\times 3 = 24\\).",
+              "work": "-10 \\times 24"
+            },
+            {
+              "explain": "Compute the final product.",
+              "work": "-240"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-q4b-vi",
+          "type": "mc",
+          "stem": "If \\(x = 8\\), \\(y = -5\\), and \\(z = 3\\), what is the value of \\(x^2 + y^2 + z^2\\)?",
+          "options": [
+            "\\(48\\)",
+            "\\(98\\)",
+            "\\(36\\)",
+            "\\(80\\)"
+          ],
+          "answer": 1,
+          "hint": "Remember that \\(y^2 = (-5)^2 = +25\\), so all three squared terms are positive.",
+          "keyPoints": [
+            {
+              "text": "x^2 + y^2 + z^2",
+              "note": "Every real number squared is non-negative: (−5)² = +25."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = 8\\), \\(y = -5\\), and \\(z = 3\\) into \\(x^2 + y^2 + z^2\\).",
+              "work": "8^2 + (-5)^2 + 3^2"
+            },
+            {
+              "explain": "Evaluate each square: \\(64\\), \\(25\\), and \\(9\\).",
+              "work": "64 + 25 + 9"
+            },
+            {
+              "explain": "Add \\(64 + 25 = 89\\).",
+              "work": "89 + 9"
+            },
+            {
+              "explain": "Add \\(9\\) to get the final answer.",
+              "work": "98"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-q4c",
+          "type": "mc",
+          "stem": "What is the difference between \\(3x\\) and \\(x^3\\) if \\(x = 2\\)?",
+          "options": [
+            "\\(0\\)",
+            "\\(14\\)",
+            "\\(2\\)",
+            "\\(6\\)"
+          ],
+          "answer": 2,
+          "hint": "Evaluate \\(3x = 3 \\times 2 = 6\\) and \\(x^3 = 2^3 = 8\\), then find the difference between them.",
+          "keyPoints": [
+            {
+              "text": "3x\\) and \\(x^3",
+              "note": "3x means 3 × x, whereas x³ means x × x × x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate \\(3x\\) when \\(x = 2\\).",
+              "work": "3(2) = 6"
+            },
+            {
+              "explain": "Evaluate \\(x^3\\) when \\(x = 2\\).",
+              "work": "2^3 = 2 \\times 2 \\times 2 = 8"
+            },
+            {
+              "explain": "Find the difference between the two values by subtracting the smaller from the larger.",
+              "work": "8 - 6 = 2"
+            },
+            {
+              "explain": "Confirm the difference is \\(2\\).",
+              "work": "2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -10729,6 +11041,204 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-q7a-i",
+          "type": "mc",
+          "stem": "Solve \\(4x + 1 = 17\\).",
+          "options": [
+            "\\(x = 4.5\\)",
+            "\\(x = 4\\)",
+            "\\(x = 12\\)",
+            "\\(x = 3\\)"
+          ],
+          "answer": 1,
+          "hint": "Subtract \\(1\\) from both sides, then divide both sides by \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "4x + 1 = 17",
+              "note": "Undo +1 first, then undo ×4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the equation.",
+              "work": "4x + 1 = 17"
+            },
+            {
+              "explain": "Subtract \\(1\\) from both sides.",
+              "work": "4x = 17 - 1 = 16"
+            },
+            {
+              "explain": "Divide both sides by \\(4\\).",
+              "work": "x = \\frac{16}{4} = 4"
+            },
+            {
+              "explain": "Check: \\(4(4) + 1 = 16 + 1 = 17\\).",
+              "work": "x = 4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-q7a-ii",
+          "type": "mc",
+          "stem": "Solve \\(3(x + 7) = 2x + 5\\).",
+          "options": [
+            "\\(x = -2\\)",
+            "\\(x = 16\\)",
+            "\\(x = -16\\)",
+            "\\(x = -26\\)"
+          ],
+          "answer": 2,
+          "hint": "Expand \\(3(x + 7) = 3x + 21\\) first, then collect \\(x\\) terms on the left and constants on the right.",
+          "keyPoints": [
+            {
+              "text": "3(x + 7)",
+              "note": "Multiply 3 by both x and 7 to get 3x + 21."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the bracket on the left-hand side.",
+              "work": "3x + 21 = 2x + 5"
+            },
+            {
+              "explain": "Subtract \\(2x\\) from both sides.",
+              "work": "x + 21 = 5"
+            },
+            {
+              "explain": "Subtract \\(21\\) from both sides.",
+              "work": "x = 5 - 21 = -16"
+            },
+            {
+              "explain": "Check: LHS \\(= 3(-16 + 7) = -27\\) and RHS \\(= 2(-16) + 5 = -27\\).",
+              "work": "x = -16"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-q7a-iii",
+          "type": "mc",
+          "stem": "Solve \\(\\dfrac{x + 9}{5} = 4\\).",
+          "options": [
+            "\\(x = 29\\)",
+            "\\(x = -5\\)",
+            "\\(x = 20\\)",
+            "\\(x = 11\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply both sides by \\(5\\) first to remove the denominator, then subtract \\(9\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{x + 9}{5} = 4",
+              "note": "Multiply both sides by 5 before subtracting 9."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides by \\(5\\) to eliminate the denominator.",
+              "work": "x + 9 = 4 \\times 5"
+            },
+            {
+              "explain": "Simplify the right-hand side.",
+              "work": "x + 9 = 20"
+            },
+            {
+              "explain": "Subtract \\(9\\) from both sides.",
+              "work": "x = 20 - 9 = 11"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{11 + 9}{5} = \\dfrac{20}{5} = 4\\).",
+              "work": "x = 11"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-q7a-iv",
+          "type": "mc",
+          "stem": "Solve \\(-3(3 - x) = 15\\).",
+          "options": [
+            "\\(x = 8\\)",
+            "\\(x = -2\\)",
+            "\\(x = -8\\)",
+            "\\(x = 2\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide both sides by \\(-3\\) first (giving \\(3 - x = -5\\)), or expand \\(-9 + 3x = 15\\).",
+          "keyPoints": [
+            {
+              "text": "-3(3 - x) = 15",
+              "note": "Remember −3 × (−x) = +3x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the left-hand side carefully: \\(-3 \\times 3 = -9\\) and \\(-3 \\times (-x) = +3x\\).",
+              "work": "-9 + 3x = 15"
+            },
+            {
+              "explain": "Add \\(9\\) to both sides.",
+              "work": "3x = 15 + 9 = 24"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\).",
+              "work": "x = \\frac{24}{3} = 8"
+            },
+            {
+              "explain": "Check: \\(-3(3 - 8) = -3(-5) = 15\\).",
+              "work": "x = 8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-q7b",
+          "type": "mc",
+          "stem": "Solve the inequality \\(x + 5 \\ge 7\\).",
+          "options": [
+            "\\(x \\le 2\\)",
+            "\\(x \\ge 2\\)",
+            "\\(x \\ge 12\\)",
+            "\\(x > 2\\)"
+          ],
+          "answer": 1,
+          "hint": "Subtract \\(5\\) from both sides — subtracting a number does NOT reverse the inequality sign.",
+          "keyPoints": [
+            {
+              "text": "x + 5 \\ge 7",
+              "note": "Keep the ≥ sign (closed circle at 2, arrow pointing right)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the given inequality.",
+              "work": "x + 5 \\ge 7"
+            },
+            {
+              "explain": "Subtract \\(5\\) from both sides.",
+              "work": "x \\ge 7 - 5"
+            },
+            {
+              "explain": "Simplify the right-hand side.",
+              "work": "x \\ge 2"
+            },
+            {
+              "explain": "On a number line, draw a closed circle at \\(2\\) with an arrow pointing right.",
+              "work": "x \\ge 2",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 330 82\" width=\"330\" height=\"82\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"20\" y1=\"42\" x2=\"314\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"318,42 309,38 309,46\" fill=\"#1e293b\"/>\n    <polygon points=\"16,42 25,38 25,46\" fill=\"#1e293b\"/>\n    <line x1=\"60\" y1=\"36\" x2=\"60\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n              <text x=\"60\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">-1</text><line x1=\"94\" y1=\"36\" x2=\"94\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n              <text x=\"94\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">0</text><line x1=\"128\" y1=\"36\" x2=\"128\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n              <text x=\"128\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">1</text><line x1=\"162\" y1=\"36\" x2=\"162\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n              <text x=\"162\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">2</text><line x1=\"196\" y1=\"36\" x2=\"196\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n              <text x=\"196\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">3</text><line x1=\"230\" y1=\"36\" x2=\"230\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n              <text x=\"230\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">4</text><line x1=\"264\" y1=\"36\" x2=\"264\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n              <text x=\"264\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">5</text><line x1=\"298\" y1=\"36\" x2=\"298\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n              <text x=\"298\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">6</text>\n    <line x1=\"162\" y1=\"22\" x2=\"306\" y2=\"22\" stroke=\"#dc2626\" stroke-width=\"3\"/>\n    <polygon points=\"312,22 302,17 302,27\" fill=\"#dc2626\"/>\n    <circle cx=\"162\" cy=\"22\" r=\"5\" fill=\"#dc2626\"/>\n    <text x=\"162\" y=\"12\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">x ≥ 2</text>\n  </svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -13601,6 +14111,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-nc15",
+          "type": "mc",
+          "stem": "Simplify \\(3A + B - 2A + 6\\).",
+          "options": [
+            "\\(5A + B + 6\\)",
+            "\\(AB + 6\\)",
+            "\\(A + B + 6\\)",
+            "\\(A + 7B\\)"
+          ],
+          "answer": 2,
+          "hint": "Only \\(3A\\) and \\(-2A\\) are like terms. Combine them and keep \\(+ B + 6\\) unchanged.",
+          "keyPoints": [
+            {
+              "text": "3A + B - 2A + 6",
+              "note": "Combine 3A − 2A = 1A = A."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the like terms together: \\(3A\\) and \\(-2A\\).",
+              "work": "(3A - 2A) + B + 6"
+            },
+            {
+              "explain": "Subtract the coefficients of \\(A\\): \\(3 - 2 = 1\\).",
+              "work": "1A + B + 6"
+            },
+            {
+              "explain": "Omit the coefficient \\(1\\) in front of \\(A\\).",
+              "work": "A + B + 6"
+            },
+            {
+              "explain": "Verify \\(A\\), \\(B\\), and \\(6\\) are all unlike terms.",
+              "work": "A + B + 6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -16346,6 +16895,139 @@
             {
               "explain": "Convert \\(\\dfrac{8}{9}\\) hours to minutes by multiplying by \\(60\\) and rounding to the nearest minute.",
               "work": "\\frac{8}{9} \\times 60 = \\frac{480}{9} = 53.33... \\approx 53"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-nc18",
+          "type": "mc",
+          "stem": "Two consecutive numbers add up to \\(55\\). What is the larger number?",
+          "options": [
+            "\\(27\\)",
+            "\\(28\\)",
+            "\\(29\\)",
+            "\\(27.5\\)"
+          ],
+          "answer": 1,
+          "hint": "Let the two consecutive numbers be \\(n\\) and \\(n + 1\\), solve \\(n + (n + 1) = 55\\), and make sure you give the LARGER number (\\(n + 1\\)).",
+          "keyPoints": [
+            {
+              "text": "consecutive numbers",
+              "note": "Consecutive whole numbers differ by 1: n and n + 1."
+            },
+            {
+              "text": "larger number",
+              "note": "After finding n = 27, add 1 to get the larger number."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the smaller number be \\(n\\) and the next consecutive number be \\(n + 1\\).",
+              "work": "n + (n + 1) = 55"
+            },
+            {
+              "explain": "Combine like terms on the left-hand side.",
+              "work": "2n + 1 = 55"
+            },
+            {
+              "explain": "Subtract \\(1\\) and divide by \\(2\\) to find the smaller number \\(n\\).",
+              "work": "2n = 54 \\implies n = 27"
+            },
+            {
+              "explain": "Find the larger number \\(n + 1\\) and check: \\(27 + 28 = 55\\).",
+              "work": "n + 1 = 28"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-nc19",
+          "type": "mc",
+          "stem": "If twice a number plus \\(6\\) is one fewer than three times the number, what is the number?",
+          "options": [
+            "\\(5\\)",
+            "\\(6\\)",
+            "\\(7\\)",
+            "\\(8\\)"
+          ],
+          "answer": 2,
+          "hint": "Translate the sentence into algebra: \"twice a number plus 6\" is \\(2x + 6\\), and \"one fewer than three times the number\" is \\(3x - 1\\).",
+          "keyPoints": [
+            {
+              "text": "twice a number plus \\(6\\)",
+              "note": "Translates to 2x + 6."
+            },
+            {
+              "text": "one fewer than three times the number",
+              "note": "Translates to 3x − 1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the unknown number be \\(x\\) and translate both sides of the statement into an equation.",
+              "work": "2x + 6 = 3x - 1"
+            },
+            {
+              "explain": "Subtract \\(2x\\) from both sides.",
+              "work": "6 = x - 1"
+            },
+            {
+              "explain": "Add \\(1\\) to both sides to solve for \\(x\\).",
+              "work": "x = 6 + 1 = 7"
+            },
+            {
+              "explain": "Check: twice \\(7\\) plus \\(6\\) is \\(20\\), and one fewer than \\(3 \\times 7 = 21\\) is also \\(20\\).",
+              "work": "x = 7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-q9d",
+          "type": "mc",
+          "stem": "Ms Gambino arrived at school on Monday morning to find a number of assignments to mark. She spent the day marking \\(75\\) assignments. Overnight another \\(21\\) assignments came in, and on Tuesday she marked another \\(57\\), leaving \\(168\\) assignments still to mark. How many assignments were there to be marked on Monday morning?",
+          "options": [
+            "\\(321\\)",
+            "\\(279\\)",
+            "\\(300\\)",
+            "\\(258\\)"
+          ],
+          "answer": 1,
+          "hint": "Let \\(x\\) be the Monday morning count, write \\(x - 75 + 21 - 57 = 168\\), and work backwards (or solve for \\(x\\)).",
+          "keyPoints": [
+            {
+              "text": "marking \\(75\\) assignments",
+              "note": "Subtract 75 from x."
+            },
+            {
+              "text": "another \\(21\\) assignments came in",
+              "note": "Add 21 to the pile."
+            },
+            {
+              "text": "marked another \\(57\\)",
+              "note": "Subtract 57, leaving 168."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(x\\) be the number of assignments on Monday morning, and write an equation tracking each change.",
+              "work": "x - 75 + 21 - 57 = 168"
+            },
+            {
+              "explain": "Combine the marked and newly arrived assignments: \\(-75 + 21 - 57 = -111\\).",
+              "work": "x - 111 = 168"
+            },
+            {
+              "explain": "Add \\(111\\) to both sides to solve for \\(x\\).",
+              "work": "x = 168 + 111 = 279"
+            },
+            {
+              "explain": "Check: \\(279 - 75 = 204\\); \\(204 + 21 = 225\\); \\(225 - 57 = 168\\). Exact!",
+              "work": "279"
             }
           ],
           "timeLimit": 60,
@@ -20864,6 +21546,45 @@
             {
               "explain": "Write the final simplified fraction.",
               "work": "\\frac{w}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-nc6",
+          "type": "mc",
+          "stem": "Simplify \\(18x^2y \\div 3x\\).",
+          "options": [
+            "\\(6x^2y\\)",
+            "\\(6xy\\)",
+            "\\(15xy\\)",
+            "\\(6x^3y\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide the coefficients (\\(18 \\div 3 = 6\\)) and subtract the index of \\(x\\) (\\(x^2 \\div x = x\\)).",
+          "keyPoints": [
+            {
+              "text": "18x^2y \\div 3x",
+              "note": "Rewrite as a fraction and cancel 3 and one factor of x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the division as a fraction.",
+              "work": "\\frac{18x^2y}{3x}"
+            },
+            {
+              "explain": "Divide the numerical coefficients: \\(18 \\div 3 = 6\\).",
+              "work": "\\frac{18}{3} = 6"
+            },
+            {
+              "explain": "Divide the \\(x\\) terms by subtracting indices: \\(x^{2-1} = x\\), leaving \\(y\\) unchanged.",
+              "work": "\\frac{x^2y}{x} = xy"
+            },
+            {
+              "explain": "Combine to write the simplified result.",
+              "work": "6xy"
             }
           ],
           "timeLimit": 60,

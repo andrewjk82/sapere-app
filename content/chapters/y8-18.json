@@ -6516,6 +6516,94 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 325 86\" width=\"325\" height=\"86\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <rect x=\"20\" y=\"18\" width=\"48\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"44\" y=\"37\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#0f172a\">x</text>\n    <rect x=\"20\" y=\"46\" width=\"48\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"44\" y=\"65\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#0f172a\">y</text>\n    \n      <rect x=\"68\" y=\"18\" width=\"48\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n      <text x=\"92\" y=\"37\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1e293b\">1</text>\n      <rect x=\"68\" y=\"46\" width=\"48\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n      <text x=\"92\" y=\"65\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"400\" fill=\"#1e293b\">6</text>\n    \n      <rect x=\"116\" y=\"18\" width=\"48\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n      <text x=\"140\" y=\"37\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1e293b\">2</text>\n      <rect x=\"116\" y=\"46\" width=\"48\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n      <text x=\"140\" y=\"65\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"400\" fill=\"#1e293b\">12</text>\n    \n      <rect x=\"164\" y=\"18\" width=\"48\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n      <text x=\"188\" y=\"37\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1e293b\">3</text>\n      <rect x=\"164\" y=\"46\" width=\"48\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n      <text x=\"188\" y=\"65\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"400\" fill=\"#1e293b\">18</text>\n    \n      <rect x=\"212\" y=\"18\" width=\"48\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n      <text x=\"236\" y=\"37\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1e293b\">4</text>\n      <rect x=\"212\" y=\"46\" width=\"48\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n      <text x=\"236\" y=\"65\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"400\" fill=\"#1e293b\">24</text>\n    \n      <rect x=\"260\" y=\"18\" width=\"48\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n      <text x=\"284\" y=\"37\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1e293b\">5</text>\n      <rect x=\"260\" y=\"46\" width=\"48\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n      <text x=\"284\" y=\"65\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"400\" fill=\"#1e293b\">30</text>\n    \n    \n  </svg>"
           }
+        },
+        {
+          "id": "khs10-y8-t4-q1a",
+          "type": "mc",
+          "stem": "The straight lines \\(y = x - 1\\) and \\(y = 3 - x\\) are plotted on the number plane below. What are the coordinates of their point of intersection?",
+          "options": [
+            "\\((2, 1)\\)",
+            "\\((1, 2)\\)",
+            "\\((0, 3)\\)",
+            "\\((3, 0)\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(x = 2\\) into both equations (or read where the two lines cross on the number plane): both give the same \\(y\\)-value.",
+          "keyPoints": [
+            {
+              "text": "y = x - 1",
+              "note": "Passes through (−2, −3), (0, −1), (2, 1), and (4, 3)."
+            },
+            {
+              "text": "y = 3 - x",
+              "note": "Passes through (−1, 4), (0, 3), and (2, 1)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Complete the table of values for \\(y = x - 1\\): when \\(x = -2, 0, 2, 4\\), \\(y = -3, -1, 1, 3\\).",
+              "work": "(-2,-3), (0,-1), (2,1), (4,3)"
+            },
+            {
+              "explain": "Complete the table of values for \\(y = 3 - x\\): when \\(x = -1, 0, 2\\), \\(y = 4, 3, 1\\).",
+              "work": "(-1,4), (0,3), (2,1)"
+            },
+            {
+              "explain": "Locate the common point where both lines cross on the number plane (highlighted in red).",
+              "work": "x - 1 = 3 - x \\implies 2x = 4 \\implies x = 2",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 280 225\" width=\"280\" height=\"225\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"47\" y1=\"27\" x2=\"47\" y2=\"203\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"47\" y=\"129\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">-4</text><line x1=\"69\" y1=\"27\" x2=\"69\" y2=\"203\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"91\" y1=\"27\" x2=\"91\" y2=\"203\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"91\" y=\"129\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">-2</text><line x1=\"113\" y1=\"27\" x2=\"113\" y2=\"203\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"135\" y1=\"27\" x2=\"135\" y2=\"203\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"157\" y1=\"27\" x2=\"157\" y2=\"203\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"179\" y1=\"27\" x2=\"179\" y2=\"203\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"179\" y=\"129\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">2</text><line x1=\"201\" y1=\"27\" x2=\"201\" y2=\"203\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"223\" y1=\"27\" x2=\"223\" y2=\"203\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"223\" y=\"129\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">4</text><line x1=\"245\" y1=\"27\" x2=\"245\" y2=\"203\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"47\" y1=\"203\" x2=\"245\" y2=\"203\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"127\" y=\"207\" text-anchor=\"end\" font-size=\"10\" fill=\"#475569\">-4</text><line x1=\"47\" y1=\"181\" x2=\"245\" y2=\"181\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"47\" y1=\"159\" x2=\"245\" y2=\"159\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"127\" y=\"163\" text-anchor=\"end\" font-size=\"10\" fill=\"#475569\">-2</text><line x1=\"47\" y1=\"137\" x2=\"245\" y2=\"137\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"47\" y1=\"115\" x2=\"245\" y2=\"115\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"47\" y1=\"93\" x2=\"245\" y2=\"93\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"47\" y1=\"71\" x2=\"245\" y2=\"71\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"127\" y=\"75\" text-anchor=\"end\" font-size=\"10\" fill=\"#475569\">2</text><line x1=\"47\" y1=\"49\" x2=\"245\" y2=\"49\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"47\" y1=\"27\" x2=\"245\" y2=\"27\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"127\" y=\"31\" text-anchor=\"end\" font-size=\"10\" fill=\"#475569\">4</text>\n    <line x1=\"40.400000000000006\" y1=\"115\" x2=\"251.6\" y2=\"115\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"135\" y1=\"209.6\" x2=\"135\" y2=\"20.400000000000006\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"253.8\" y=\"119\" font-size=\"11.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x</text>\n    <text x=\"141\" y=\"24.80000000000001\" font-size=\"11.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">y</text>\n    <!-- y = x - 1 from (-3,-4) to (5,4) -->\n    <line x1=\"69\" y1=\"203\" x2=\"245\" y2=\"27\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n    <text x=\"209.8\" y=\"35.8\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">y = x − 1</text>\n    <!-- y = 3 - x from (-1,4) to (5,-2) -->\n    <line x1=\"113\" y1=\"27\" x2=\"245\" y2=\"159\" stroke=\"#16a34a\" stroke-width=\"2.2\"/>\n    <text x=\"205.4\" y=\"167.8\" font-size=\"10.5\" font-weight=\"700\" fill=\"#16a34a\">y = 3 − x</text>\n    <circle cx=\"179\" cy=\"93\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"187.8\" y=\"86.4\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">(2, 1)</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(x = 2\\) into either equation to get \\(y = 2 - 1 = 1\\), so the intersection is \\((2, 1)\\).",
+              "work": "(2, 1)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 280 225\" width=\"280\" height=\"225\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"47\" y1=\"27\" x2=\"47\" y2=\"203\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"47\" y=\"129\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">-4</text><line x1=\"69\" y1=\"27\" x2=\"69\" y2=\"203\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"91\" y1=\"27\" x2=\"91\" y2=\"203\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"91\" y=\"129\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">-2</text><line x1=\"113\" y1=\"27\" x2=\"113\" y2=\"203\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"135\" y1=\"27\" x2=\"135\" y2=\"203\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"157\" y1=\"27\" x2=\"157\" y2=\"203\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"179\" y1=\"27\" x2=\"179\" y2=\"203\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"179\" y=\"129\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">2</text><line x1=\"201\" y1=\"27\" x2=\"201\" y2=\"203\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"223\" y1=\"27\" x2=\"223\" y2=\"203\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"223\" y=\"129\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">4</text><line x1=\"245\" y1=\"27\" x2=\"245\" y2=\"203\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"47\" y1=\"203\" x2=\"245\" y2=\"203\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"127\" y=\"207\" text-anchor=\"end\" font-size=\"10\" fill=\"#475569\">-4</text><line x1=\"47\" y1=\"181\" x2=\"245\" y2=\"181\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"47\" y1=\"159\" x2=\"245\" y2=\"159\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"127\" y=\"163\" text-anchor=\"end\" font-size=\"10\" fill=\"#475569\">-2</text><line x1=\"47\" y1=\"137\" x2=\"245\" y2=\"137\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"47\" y1=\"115\" x2=\"245\" y2=\"115\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"47\" y1=\"93\" x2=\"245\" y2=\"93\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"47\" y1=\"71\" x2=\"245\" y2=\"71\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"127\" y=\"75\" text-anchor=\"end\" font-size=\"10\" fill=\"#475569\">2</text><line x1=\"47\" y1=\"49\" x2=\"245\" y2=\"49\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"47\" y1=\"27\" x2=\"245\" y2=\"27\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"127\" y=\"31\" text-anchor=\"end\" font-size=\"10\" fill=\"#475569\">4</text>\n    <line x1=\"40.400000000000006\" y1=\"115\" x2=\"251.6\" y2=\"115\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"135\" y1=\"209.6\" x2=\"135\" y2=\"20.400000000000006\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"253.8\" y=\"119\" font-size=\"11.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x</text>\n    <text x=\"141\" y=\"24.80000000000001\" font-size=\"11.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">y</text>\n    <!-- y = x - 1 from (-3,-4) to (5,4) -->\n    <line x1=\"69\" y1=\"203\" x2=\"245\" y2=\"27\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n    <text x=\"209.8\" y=\"35.8\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">y = x − 1</text>\n    <!-- y = 3 - x from (-1,4) to (5,-2) -->\n    <line x1=\"113\" y1=\"27\" x2=\"245\" y2=\"159\" stroke=\"#16a34a\" stroke-width=\"2.2\"/>\n    <text x=\"205.4\" y=\"167.8\" font-size=\"10.5\" font-weight=\"700\" fill=\"#16a34a\">y = 3 − x</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs10-y8-t4-q4a",
+          "type": "mc",
+          "stem": "In the number pattern \\(2, 6, 11, 17, \\dots\\), what are the next two numbers?",
+          "options": [
+            "\\(23, 30\\)",
+            "\\(24, 31\\)",
+            "\\(25, 34\\)",
+            "\\(24, 32\\)"
+          ],
+          "answer": 3,
+          "hint": "Look at the differences between consecutive terms: \\(+4, +5, +6\\). The differences increase by \\(1\\) each time!",
+          "keyPoints": [
+            {
+              "text": "2, 6, 11, 17",
+              "note": "Differences are +4, +5, +6, so the next differences are +7 and +8."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the differences between consecutive terms in the pattern.",
+              "work": "6 - 2 = 4, \\quad 11 - 6 = 5, \\quad 17 - 11 = 6"
+            },
+            {
+              "explain": "Notice that each difference increases by \\(1\\), so the next two differences are \\(+7\\) and \\(+8\\).",
+              "work": "+7, \\quad +8"
+            },
+            {
+              "explain": "Add \\(7\\) to \\(17\\) to find the 5th term.",
+              "work": "17 + 7 = 24"
+            },
+            {
+              "explain": "Add \\(8\\) to \\(24\\) to find the 6th term.",
+              "work": "24 + 8 = 32"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -12563,6 +12651,88 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 350 230\" width=\"350\" height=\"230\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <text x=\"186\" y=\"22\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">Petrol in tank against kilometres travelled</text>\n    <line x1=\"66\" y1=\"44\" x2=\"66\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><line x1=\"106\" y1=\"44\" x2=\"106\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"106\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">50</text><line x1=\"146\" y1=\"44\" x2=\"146\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"146\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">100</text><line x1=\"186\" y1=\"44\" x2=\"186\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"186\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">150</text><line x1=\"226\" y1=\"44\" x2=\"226\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"226\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">200</text><line x1=\"266\" y1=\"44\" x2=\"266\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"266\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">250</text><line x1=\"306\" y1=\"44\" x2=\"306\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"306\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">300</text><line x1=\"66\" y1=\"188\" x2=\"306\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><line x1=\"66\" y1=\"164\" x2=\"306\" y2=\"164\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"58\" y=\"168\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">10</text><line x1=\"66\" y1=\"140\" x2=\"306\" y2=\"140\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"58\" y=\"144\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">20</text><line x1=\"66\" y1=\"116\" x2=\"306\" y2=\"116\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"58\" y=\"120\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">30</text><line x1=\"66\" y1=\"92\" x2=\"306\" y2=\"92\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"58\" y=\"96\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">40</text><line x1=\"66\" y1=\"68\" x2=\"306\" y2=\"68\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"58\" y=\"72\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">50</text><line x1=\"66\" y1=\"44\" x2=\"306\" y2=\"44\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"58\" y=\"48\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">60</text>\n    <line x1=\"66\" y1=\"44\" x2=\"66\" y2=\"188\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"66\" y1=\"188\" x2=\"306\" y2=\"188\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"66\" y1=\"44\" x2=\"306\" y2=\"188\" stroke=\"#0f172a\" stroke-width=\"2.4\"/>\n    \n    <text x=\"186\" y=\"222\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\">Kilometres travelled (k)</text>\n    <text x=\"20\" y=\"116\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\" transform=\"rotate(-90 20 116)\">Petrol in tank in litres (p)</text>\n  </svg>"
           }
+        },
+        {
+          "id": "khs10-y8-t4-q1b-i",
+          "type": "mc",
+          "stem": "The cost of hiring a taxi is \\(\\$4\\) flag fall (just to get in) and \\(\\$6\\) per kilometre travelled. How far can you travel for \\(\\$15\\)?",
+          "options": [
+            "\\(2\\dfrac{1}{2}\\text{ km}\\)",
+            "\\(1\\dfrac{5}{6}\\text{ km}\\)",
+            "\\(3\\dfrac{1}{6}\\text{ km}\\)",
+            "\\(1\\dfrac{1}{2}\\text{ km}\\)"
+          ],
+          "answer": 1,
+          "hint": "Subtract the \\(\\$4\\) flag fall from \\(\\$15\\) first, then divide the remaining \\(\\$11\\) by \\(\\$6\\) per kilometre.",
+          "keyPoints": [
+            {
+              "text": "\\$4\\) flag fall",
+              "note": "Fixed starting cost is 4, so Cost C = 4 + 6d."
+            },
+            {
+              "text": "\\$6\\) per kilometre",
+              "note": "Solve 4 + 6d = 15 for distance d."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the linear cost equation for distance \\(d\\) km: flag fall plus \\(\\$6\\) per km.",
+              "work": "C = 4 + 6d"
+            },
+            {
+              "explain": "Substitute \\(C = 15\\) into the equation.",
+              "work": "4 + 6d = 15"
+            },
+            {
+              "explain": "Subtract \\(4\\) from both sides to find how much money is left for kilometres.",
+              "work": "6d = 15 - 4 = 11"
+            },
+            {
+              "explain": "Divide by \\(6\\) and write as a mixed number.",
+              "work": "d = \\frac{11}{6} = 1\\frac{5}{6}\\text{ km}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-q1b-ii",
+          "type": "mc",
+          "stem": "The cost of hiring a taxi is \\(\\$4\\) flag fall and \\(\\$6\\) per kilometre travelled. How much would it cost to travel \\(25\\text{ km}\\)?",
+          "options": [
+            "\\(\\$150\\)",
+            "\\(\\$106\\)",
+            "\\(\\$154\\)",
+            "\\(\\$160\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply \\(25\\text{ km}\\) by \\(\\$6\\) per km, then add the \\(\\$4\\) flag fall.",
+          "keyPoints": [
+            {
+              "text": "25\\text{ km}",
+              "note": "Substitute d = 25 into C = 4 + 6d."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the taxi cost rule \\(C = 4 + 6d\\).",
+              "work": "C = 4 + 6d"
+            },
+            {
+              "explain": "Substitute \\(d = 25\\) into the rule.",
+              "work": "C = 4 + 6(25)"
+            },
+            {
+              "explain": "Multiply \\(6 \\times 25 = 150\\).",
+              "work": "6 \\times 25 = 150"
+            },
+            {
+              "explain": "Add the \\(\\$4\\) flag fall to get \\(\\$154\\).",
+              "work": "4 + 150 = 154"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }
