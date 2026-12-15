@@ -7819,6 +7819,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-d-6a",
+          "type": "mc",
+          "stem": "Dimitri is advised to deposit his \\(\\$2500\\) savings at a simple interest rate of \\(4.8\\%\\) per annum (calculated annually). What will his total savings be after \\(2\\) years?",
+          "options": [
+            "\\(\\$2740\\)",
+            "\\(\\$240\\)",
+            "\\(\\$2620\\)",
+            "\\(\\$2745.76\\)"
+          ],
+          "answer": 0,
+          "hint": "Calculate simple interest \\(I = 2500 \\times 0.048 \\times 2 = \\$240\\), then ADD it to his \\(\\$2500\\) principal for total savings!",
+          "keyPoints": [
+            {
+              "text": "\\(\\$2500\\) savings at a simple interest rate of \\(4.8\\%\\) per annum",
+              "note": "Simple interest \\(I = 2500 \\times 0.048 \\times 2\\)."
+            },
+            {
+              "text": "total savings be after \\(2\\) years",
+              "note": "Add interest \\(I\\) to principal \\(\\$2500\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the simple interest formula \\(I = Prn\\) with \\(P = 2500\\), \\(r = 0.048\\), \\(n = 2\\).",
+              "work": "I = 2500 \\times 0.048 \\times 2"
+            },
+            {
+              "explain": "Multiply: \\(2500 \\times 0.048 = 120\\), then \\(120 \\times 2 = 240\\).",
+              "work": "I = 240"
+            },
+            {
+              "explain": "Add the \\(\\$240\\) interest to the \\(\\$2500\\) initial deposit.",
+              "work": "2500 + 240 = 2740"
+            },
+            {
+              "explain": "Conclude Dimitri’s total savings after \\(2\\) years will be \\(\\$2740\\).",
+              "work": "2740"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8726,6 +8769,92 @@
             {
               "explain": "Compare both final prices: \\(\\$170 < \\$171\\), so Kelly’s is the best buy.",
               "work": "170 < 171"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-d-3",
+          "type": "mc",
+          "stem": "A computer shop imports \\(500\\) school laptops from China for a total of \\(\\$200\\,000\\) (including all expenses). Each is sold for \\(\\$700\\). What percentage profit is made on each laptop?",
+          "options": [
+            "\\(42.9\\%\\)",
+            "\\(75\\%\\)",
+            "\\(57.1\\%\\)",
+            "\\(175\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "First find the cost per laptop (\\(200\\,000 \\div 500 = \\$400\\)), then find the profit per laptop (\\(700 - 400 = \\$300\\)), and divide profit by COST PRICE (\\(\\$400\\)) \\(\\times 100\\%\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(500\\) school laptops from China for a total of \\(\\$200\\,000\\)",
+              "note": "Cost price per laptop \\(= 200\\,000 \\div 500 = \\$400\\)."
+            },
+            {
+              "text": "sold for \\(\\$700\\)",
+              "note": "Profit \\(= 700 - 400 = \\$300\\); divide by cost \\(400\\) and multiply by \\(100\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the cost price of each laptop by dividing \\(\\$200\\,000\\) by \\(500\\).",
+              "work": "200000 \\div 500 = 400"
+            },
+            {
+              "explain": "Find the profit made on each laptop: selling price minus cost price.",
+              "work": "700 - 400 = 300"
+            },
+            {
+              "explain": "Divide the profit (\\(\\$300\\)) by the cost price (\\(\\$400\\)) and multiply by \\(100\\%\\).",
+              "work": "\\frac{300}{400} \\times 100"
+            },
+            {
+              "explain": "Simplify \\(\\frac{3}{4} \\times 100 = 75\\%\\).",
+              "work": "\\frac{3}{4} \\times 100 = 75\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-d-4",
+          "type": "mc",
+          "stem": "A \\(1\\text{ kg}\\) box of Weetbix normally sells at Coles for \\(\\$5.20\\), and at Aldi for \\(\\$4.65\\). Coles has a \"10% OFF EVERYTHING\" sale on Mondays. Which shop has the cheapest Weetbix on Monday?",
+          "options": [
+            "Coles (\\(\\$4.68\\) vs Aldi \\(\\$4.65\\))",
+            "Coles (\\(\\$4.60\\) vs Aldi \\(\\$4.65\\))",
+            "Aldi (\\(\\$4.65\\) vs Coles \\(\\$4.68\\))",
+            "Both shops sell it for the exact same price on Monday"
+          ],
+          "answer": 2,
+          "hint": "Calculate Coles’ Monday sale price by taking \\(10\\%\\) off \\(\\$5.20\\) (\\(0.9 \\times 5.20 = \\$4.68\\)), then compare with Aldi’s \\(\\$4.65\\)!",
+          "keyPoints": [
+            {
+              "text": "Coles for \\(\\$5.20\\)",
+              "note": "Coles Monday price \\(= 0.9 \\times 5.20 = \\$4.68\\)."
+            },
+            {
+              "text": "Aldi for \\(\\$4.65\\)",
+              "note": "Compare \\(\\$4.65\\) directly with \\(\\$4.68\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(10\\%\\) of Coles’ normal price \\(\\$5.20\\) by dividing by \\(10\\).",
+              "work": "5.20 \\div 10 = 0.52"
+            },
+            {
+              "explain": "Subtract the \\(\\$0.52\\) discount from \\(\\$5.20\\) (or compute \\(0.9 \\times 5.20\\)).",
+              "work": "5.20 - 0.52 = 4.68"
+            },
+            {
+              "explain": "Compare Coles’ Monday price (\\(\\$4.68\\)) with Aldi’s price (\\(\\$4.65\\)).",
+              "work": "4.65 < 4.68"
+            },
+            {
+              "explain": "Conclude Aldi is still cheaper by \\(3\\text{ cents}\\).",
+              "work": "4.68 - 4.65 = 0.03"
             }
           ],
           "timeLimit": 60,
@@ -10435,6 +10564,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-d-5",
+          "type": "mc",
+          "stem": "House prices in Wagga Wagga increased by \\(2.3\\%\\) in \\(2013\\) and \\(1.2\\%\\) in \\(2014\\). If the price of a house on 1 Jan \\(2013\\) was \\(\\$330\\,000\\), what would be its expected price on 1 Jan \\(2015\\)?",
+          "options": [
+            "\\(\\$342\\,100.00\\)",
+            "\\(\\$341\\,550.00\\)",
+            "\\(\\$337\\,590.00\\)",
+            "\\(\\$341\\,641.08\\)"
+          ],
+          "answer": 3,
+          "hint": "Apply the two increases successively! Multiply \\(\\$330\\,000\\) by \\(1.023\\) (for 2013), and then multiply THAT result by \\(1.012\\) (for 2014)!",
+          "keyPoints": [
+            {
+              "text": "increased by \\(2.3\\%\\) in \\(2013\\) and \\(1.2\\%\\) in \\(2014\\)",
+              "note": "Multiply successively by \\(1.023\\) and \\(1.012\\) (NOT \\(1.035\\))."
+            },
+            {
+              "text": "\\(\\$330\\,000\\)",
+              "note": "Compute \\(330\\,000 \\times 1.023 \\times 1.012\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the house price after the \\(2.3\\%\\) increase in 2013 by multiplying by \\(1.023\\).",
+              "work": "330000 \\times 1.023 = 337590"
+            },
+            {
+              "explain": "Apply the \\(1.2\\%\\) increase in 2014 to the new price by multiplying by \\(1.012\\).",
+              "work": "337590 \\times 1.012"
+            },
+            {
+              "explain": "Compute \\(337590 \\times 1.012 = 341641.08\\).",
+              "work": "337590 \\times 1.012 = 341641.08"
+            },
+            {
+              "explain": "State the expected price on 1 Jan 2015: \\(\\$341\\,641.08\\).",
+              "work": "341641.08"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -11938,6 +12110,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-d-2a",
+          "type": "mc",
+          "stem": "The price of a car is \\(\\$22\\,121\\) including \\(10\\%\\) GST. How much GST is paid when purchasing the car?",
+          "options": [
+            "\\(\\$2111\\)",
+            "\\(\\$2212.10\\)",
+            "\\(\\$20\\,110\\)",
+            "\\(\\$2011\\)"
+          ],
+          "answer": 3,
+          "hint": "Since \\(\\$22\\,121\\) INCLUDES \\(10\\%\\) GST, it equals \\(110\\%\\)! Divide \\(22\\,121\\) by \\(11\\) to find the \\(10\\%\\) GST!",
+          "keyPoints": [
+            {
+              "text": "\\(\\$22\\,121\\) including \\(10\\%\\) GST",
+              "note": "\\(\\$22\\,121\\) represents \\(110\\%\\) of the pre-GST price."
+            },
+            {
+              "text": "How much GST is paid",
+              "note": "Divide \\(22\\,121\\) by \\(11\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise that the GST-inclusive price equals \\(100\\% + 10\\% = 110\\%\\).",
+              "work": "100 + 10 = 110"
+            },
+            {
+              "explain": "Divide \\(110\\%\\) by \\(11\\) to isolate the \\(10\\%\\) GST component.",
+              "work": "110 \\div 11 = 10"
+            },
+            {
+              "explain": "Divide \\(22\\,121\\) by \\(11\\) to find the GST paid.",
+              "work": "22121 \\div 11 = 2011"
+            },
+            {
+              "explain": "Check: pre-GST \\(\\$20\\,110 + 10\\%\\) GST (\\(\\$2011\\)) \\(= \\$22\\,121\\).",
+              "work": "20110 + 2011 = 22121"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-d-2b",
+          "type": "mc",
+          "stem": "A car costs \\(\\$22\\,121\\) including \\(10\\%\\) GST (so the ex-GST price is \\(\\$20\\,110\\)). If the government increases the GST to \\(12\\%\\), what would the car sell for?",
+          "options": [
+            "\\(\\$22\\,523.20\\)",
+            "\\(\\$22\\,563.42\\)",
+            "\\(\\$24\\,775.52\\)",
+            "\\(\\$22\\,322.10\\)"
+          ],
+          "answer": 0,
+          "hint": "Apply the new \\(12\\%\\) GST to the EX-GST price (\\(\\$20\\,110\\)), NOT to \\(\\$22\\,121\\): multiply \\(20\\,110 \\times 1.12\\)!",
+          "keyPoints": [
+            {
+              "text": "ex-GST price is \\(\\$20\\,110\\)",
+              "note": "Start from the pre-GST base \\(\\$20\\,110\\)."
+            },
+            {
+              "text": "increases the GST to \\(12\\%\\)",
+              "note": "Multiply \\(20\\,110\\) by \\(1.12\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the pre-GST car price: \\(22\\,121 \\div 1.1 = \\$20\\,110\\).",
+              "work": "22121 \\div 1.1 = 20110"
+            },
+            {
+              "explain": "Calculate \\(12\\%\\) GST on \\(\\$20\\,110\\) (or multiply directly by \\(1.12\\)).",
+              "work": "20110 \\times 0.12 = 2413.20"
+            },
+            {
+              "explain": "Add the \\(12\\%\\) GST to the pre-GST price.",
+              "work": "20110 + 2413.20 = 22523.20"
+            },
+            {
+              "explain": "Confirm: \\(20\\,110 \\times 1.12 = \\$22\\,523.20\\).",
+              "work": "20110 \\times 1.12 = 22523.20"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -12517,6 +12775,45 @@
             {
               "explain": "Subtract the original \\(\\$5000\\) principal to find the compound interest earned: \\(\\$1326.60\\).",
               "work": "I = 6326.60 - 5000 = 1326.60"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-d-6b",
+          "type": "mc",
+          "stem": "Dimitri can earn \\(\\$2740\\) total by investing \\(\\$2500\\) at \\(4.8\\%\\text{ p.a.}\\) simple interest for \\(2\\) years. His friend advises him to deposit his \\(\\$2500\\) for \\(2\\) years at \\(4.5\\%\\text{ p.a.}\\) compound interest (compounded annually) because \"it’s better\". Is his friend correct?",
+          "options": [
+            "Yes — compound interest gives \\(\\$2750.06\\), which is more than \\(\\$2740\\)",
+            "No — compound interest gives \\(\\$2730.06\\), which is less than \\(\\$2740\\)",
+            "Yes — compound interest is always better than simple interest regardless of rate",
+            "No — compound interest gives \\(\\$2725.00\\), which is less than \\(\\$2740\\)"
+          ],
+          "answer": 1,
+          "hint": "Calculate the compound interest total using \\(A = 2500(1.045)^2\\) and compare it directly with \\(\\$2740\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(4.5\\%\\text{ p.a.}\\) compound interest",
+              "note": "Compute \\(A = 2500 \\times (1.045)^2\\) and compare with \\(\\$2740\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the compound interest formula \\(A = P(1 + r)^n\\) with \\(P = 2500\\), \\(r = 0.045\\), \\(n = 2\\).",
+              "work": "A = 2500(1.045)^2"
+            },
+            {
+              "explain": "Square \\(1.045\\): \\(1.045 \\times 1.045 = 1.092025\\).",
+              "work": "1.045^2 = 1.092025"
+            },
+            {
+              "explain": "Multiply by \\(2500\\) and round to the nearest cent.",
+              "work": "2500 \\times 1.092025 = 2730.0625 \\approx 2730.06"
+            },
+            {
+              "explain": "Compare: \\(\\$2730.06 < \\$2740\\), so his friend is NOT correct (the higher simple interest rate yields \\(\\$9.94\\) more).",
+              "work": "2730.06 < 2740"
             }
           ],
           "timeLimit": 60,

@@ -6376,6 +6376,64 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-e-1",
+          "type": "mc",
+          "stem": "A rectangular-based fuel tank has height \\(x\\text{ m}\\), length \\((x + 2)\\text{ m}\\), and width \\((x - 2)\\text{ m}\\). If the area of ground available for the base is \\(12\\text{ m}^2\\), what are the dimensions of the tank (length, width, and height)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 155\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"155\" fill=\"#ffffff\"/><line x1=\"82\" y1=\"26\" x2=\"82\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"36\" y1=\"126\" x2=\"82\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"82\" y1=\"98\" x2=\"232\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><rect x=\"36\" y=\"54\" width=\"150\" height=\"72\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><polyline points=\"36,54 82,26 232,26 232,98 186,126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"186\" y1=\"54\" x2=\"232\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><rect x=\"88.8\" y=\"132.5\" width=\"44.4\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"111.0\" y=\"146.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">x + 2</text><rect x=\"202.8\" y=\"112.5\" width=\"44.4\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"225.0\" y=\"126.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">x − 2</text><rect x=\"241.0\" y=\"52.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"252.0\" y=\"66.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">x</text></svg>"
+          },
+          "options": [
+            "\\(6\\text{ m}\\) long, \\(4\\text{ m}\\) wide, \\(2\\text{ m}\\) high",
+            "\\(4\\text{ m}\\) long, \\(3\\text{ m}\\) wide, \\(2\\text{ m}\\) high",
+            "\\(6\\text{ m}\\) long, \\(2\\text{ m}\\) wide, \\(4\\text{ m}\\) high",
+            "\\(8\\text{ m}\\) long, \\(4\\text{ m}\\) wide, \\(6\\text{ m}\\) high"
+          ],
+          "answer": 2,
+          "hint": "Set the rectangular base area equal to \\(12\\): \\((x + 2)(x - 2) = 12\\)! Expand the difference of two squares to \\(x^2 - 4 = 12\\), solve for positive \\(x\\), then find all three dimensions!",
+          "keyPoints": [
+            {
+              "text": "length \\((x + 2)\\text{ m}\\), and width \\((x - 2)\\text{ m}\\)",
+              "note": "Base area \\(= (x + 2)(x - 2) = x^2 - 4\\)."
+            },
+            {
+              "text": "area of ground available for the base is \\(12\\text{ m}^2\\)",
+              "note": "Solve \\(x^2 - 4 = 12\\) for \\(x > 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the blue shaded rectangular base (length \\(x + 2\\), width \\(x - 2\\)) to write the area equation.",
+              "work": "(x + 2)(x - 2) = 12",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 155\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"155\" fill=\"#ffffff\"/><polygon points=\"36,126 186,126 232,98 82,98\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"82\" y1=\"26\" x2=\"82\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"36\" y1=\"126\" x2=\"82\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"82\" y1=\"98\" x2=\"232\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><rect x=\"36\" y=\"54\" width=\"150\" height=\"72\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><polyline points=\"36,54 82,26 232,26 232,98 186,126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"186\" y1=\"54\" x2=\"232\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><rect x=\"88.8\" y=\"132.5\" width=\"44.4\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"111.0\" y=\"146.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#2563eb\" style=\"font-style:italic;\">x + 2</text><rect x=\"202.8\" y=\"112.5\" width=\"44.4\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"225.0\" y=\"126.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#2563eb\" style=\"font-style:italic;\">x − 2</text><rect x=\"241.0\" y=\"52.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"252.0\" y=\"66.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">x</text></svg>"
+              }
+            },
+            {
+              "explain": "Expand the difference of two squares on the left: \\((x + 2)(x - 2) = x^2 - 4\\).",
+              "work": "x^2 - 4 = 12",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 155\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"155\" fill=\"#ffffff\"/><polygon points=\"36,126 186,126 232,98 82,98\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"82\" y1=\"26\" x2=\"82\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"36\" y1=\"126\" x2=\"82\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"82\" y1=\"98\" x2=\"232\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><rect x=\"36\" y=\"54\" width=\"150\" height=\"72\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><polyline points=\"36,54 82,26 232,26 232,98 186,126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"186\" y1=\"54\" x2=\"232\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><rect x=\"88.8\" y=\"132.5\" width=\"44.4\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"111.0\" y=\"146.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#2563eb\" style=\"font-style:italic;\">x + 2</text><rect x=\"202.8\" y=\"112.5\" width=\"44.4\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"225.0\" y=\"126.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#2563eb\" style=\"font-style:italic;\">x − 2</text><rect x=\"241.0\" y=\"52.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"252.0\" y=\"66.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">x</text></svg>"
+              }
+            },
+            {
+              "explain": "Add \\(4\\) to both sides (\\(x^2 = 16\\)) and take the positive root since height \\(x > 0\\).",
+              "work": "x^2 = 16 \\implies x = 4",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 155\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"155\" fill=\"#ffffff\"/><polygon points=\"36,126 186,126 232,98 82,98\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"82\" y1=\"26\" x2=\"82\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"36\" y1=\"126\" x2=\"82\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"82\" y1=\"98\" x2=\"232\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><rect x=\"36\" y=\"54\" width=\"150\" height=\"72\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><polyline points=\"36,54 82,26 232,26 232,98 186,126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"186\" y1=\"54\" x2=\"232\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><rect x=\"96.1\" y=\"132.5\" width=\"29.8\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"111.0\" y=\"146.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">6 m</text><rect x=\"210.1\" y=\"112.5\" width=\"29.8\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"225.0\" y=\"126.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">2 m</text><rect x=\"237.1\" y=\"52.5\" width=\"29.8\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"252.0\" y=\"66.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">4 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(x = 4\\) to find all three dimensions: length \\(4 + 2 = 6\\text{ m}\\), width \\(4 - 2 = 2\\text{ m}\\), height \\(4\\text{ m}\\).",
+              "work": "6 \\times 2 = 12, \\quad h = 4",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 155\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"155\" fill=\"#ffffff\"/><polygon points=\"36,126 186,126 232,98 82,98\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"82\" y1=\"26\" x2=\"82\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"36\" y1=\"126\" x2=\"82\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"82\" y1=\"98\" x2=\"232\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><rect x=\"36\" y=\"54\" width=\"150\" height=\"72\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><polyline points=\"36,54 82,26 232,26 232,98 186,126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"186\" y1=\"54\" x2=\"232\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><rect x=\"96.1\" y=\"132.5\" width=\"29.8\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"111.0\" y=\"146.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">6 m</text><rect x=\"210.1\" y=\"112.5\" width=\"29.8\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"225.0\" y=\"126.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">2 m</text><rect x=\"237.1\" y=\"52.5\" width=\"29.8\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"252.0\" y=\"66.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#15803d\" style=\"\">4 m</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

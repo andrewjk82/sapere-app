@@ -5571,6 +5571,162 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-a-2",
+          "type": "mc",
+          "stem": "What expression is equivalent to \\(3(x - 2) - 2(4 - x)\\)?",
+          "options": [
+            "\\(x - 14\\)",
+            "\\(5x - 14\\)",
+            "\\(x - 2\\)",
+            "\\(14 - 5x\\)"
+          ],
+          "answer": 1,
+          "hint": "Expand BOTH brackets carefully, watching \\((-2) \\times (-x) = +2x\\), then collect \\(3x + 2x\\) and \\(-6 - 8\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(3(x - 2) - 2(4 - x)\\)",
+              "note": "Distribute \\(-2\\) across \\((4 - x)\\) to get \\(-8 + 2x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the first bracket: \\(3 \\times x = 3x\\) and \\(3 \\times (-2) = -6\\).",
+              "work": "3x - 6 - 2(4 - x)"
+            },
+            {
+              "explain": "Expand the second bracket: \\(-2 \\times 4 = -8\\) and \\((-2) \\times (-x) = +2x\\).",
+              "work": "3x - 6 - 8 + 2x"
+            },
+            {
+              "explain": "Collect like terms: \\(3x + 2x = 5x\\) and \\(-6 - 8 = -14\\).",
+              "work": "(3x + 2x) + (-6 - 8)"
+            },
+            {
+              "explain": "Write the simplified equivalent expression.",
+              "work": "5x - 14"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-b-1",
+          "type": "mc",
+          "stem": "Expand \\(3(2x - 5)\\).",
+          "options": [
+            "\\(6x - 5\\)",
+            "\\(6x - 15\\)",
+            "\\(5x - 15\\)",
+            "\\(6x + 15\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply \\(3\\) by BOTH \\(2x\\) and \\(-5\\).",
+          "keyPoints": [
+            {
+              "text": "\\(3(2x - 5)\\)",
+              "note": "Distribute \\(3\\) to each term inside the brackets."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply \\(3\\) by the first term \\(2x\\).",
+              "work": "3 \\times 2x = 6x"
+            },
+            {
+              "explain": "Multiply \\(3\\) by the second term \\(-5\\).",
+              "work": "3 \\times (-5) = -15"
+            },
+            {
+              "explain": "Combine both expanded terms.",
+              "work": "6x - 15"
+            },
+            {
+              "explain": "Check with \\(x = 3\\): \\(3(6 - 5) = 3\\) and \\(6(3) - 15 = 3\\).",
+              "work": "6x - 15"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-b-2",
+          "type": "mc",
+          "stem": "Expand and simplify \\((4x - 1)(3x - 2)\\).",
+          "options": [
+            "\\(12x^2 - 5x + 2\\)",
+            "\\(12x^2 - 11x - 2\\)",
+            "\\(12x^2 - 11x + 2\\)",
+            "\\(12x^2 + 2\\)"
+          ],
+          "answer": 2,
+          "hint": "Use FOIL: \\(4x(3x - 2) - 1(3x - 2)\\), watching \\((-1) \\times (-2) = +2\\) and \\(-8x - 3x = -11x\\).",
+          "keyPoints": [
+            {
+              "text": "\\((4x - 1)(3x - 2)\\)",
+              "note": "Multiply all four pairs and combine \\(-8x - 3x = -11x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(4x\\) and \\(-1\\) across \\((3x - 2)\\).",
+              "work": "4x(3x - 2) - 1(3x - 2)"
+            },
+            {
+              "explain": "Expand all four products carefully: \\((-1)(-2) = +2\\).",
+              "work": "12x^2 - 8x - 3x + 2"
+            },
+            {
+              "explain": "Combine the middle like terms: \\(-8x - 3x = -11x\\).",
+              "work": "12x^2 + (-8 - 3)x + 2"
+            },
+            {
+              "explain": "Write the simplified quadratic.",
+              "work": "12x^2 - 11x + 2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-b-3",
+          "type": "mc",
+          "stem": "Expand and simplify \\((2x - 3)^2\\).",
+          "options": [
+            "\\(4x^2 - 6x + 9\\)",
+            "\\(4x^2 - 9\\)",
+            "\\(4x^2 + 9\\)",
+            "\\(4x^2 - 12x + 9\\)"
+          ],
+          "answer": 3,
+          "hint": "Write \\((2x - 3)^2\\) as \\((2x - 3)(2x - 3)\\) so you don’t forget the middle \\(-12x\\) term!",
+          "keyPoints": [
+            {
+              "text": "\\((2x - 3)^2\\)",
+              "note": "Square \\(2x\\) to \\(4x^2\\), double the product \\(2(2x)(-3) = -12x\\), and square \\(-3\\) to \\(+9\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the square as two identical brackets multiplied together.",
+              "work": "(2x - 3)(2x - 3)"
+            },
+            {
+              "explain": "Distribute \\(2x\\) and \\(-3\\) across \\((2x - 3)\\).",
+              "work": "2x(2x - 3) - 3(2x - 3)"
+            },
+            {
+              "explain": "Expand all four products: \\(4x^2 - 6x - 6x + 9\\).",
+              "work": "4x^2 - 6x - 6x + 9"
+            },
+            {
+              "explain": "Combine the middle terms: \\(-6x - 6x = -12x\\).",
+              "work": "4x^2 - 12x + 9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

@@ -4203,6 +4203,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-a-4",
+          "type": "mc",
+          "stem": "The formula for the area of a circle is \\(\\pi r^2\\) where \\(r\\) is the radius. If the formula is expressed in terms of the diameter \\(d\\), what would the formula be?",
+          "options": [
+            "\\(\\frac{1}{2}\\pi d^2\\)",
+            "\\(2\\pi d^2\\)",
+            "\\(\\frac{\\pi d}{2}\\)",
+            "\\(\\frac{1}{4}\\pi d^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Substitute \\(r = \\frac{d}{2}\\) into \\(A = \\pi r^2\\) and remember to square BOTH \\(d\\) and \\(2\\) inside \\(\\left(\\frac{d}{2}\\right)^2\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(\\pi r^2\\)",
+              "note": "Replace \\(r\\) with \\(\\frac{d}{2}\\) and square the denominator \\(2^2 = 4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Relate radius \\(r\\) to diameter \\(d\\): radius is half the diameter.",
+              "work": "r = \\frac{d}{2}"
+            },
+            {
+              "explain": "Substitute \\(r = \\frac{d}{2}\\) into the area formula \\(A = \\pi r^2\\).",
+              "work": "A = \\pi\\left(\\frac{d}{2}\\right)^2"
+            },
+            {
+              "explain": "Square both the numerator and denominator: \\(\\left(\\frac{d}{2}\\right)^2 = \\frac{d^2}{4}\\).",
+              "work": "A = \\pi \\cdot \\frac{d^2}{4}"
+            },
+            {
+              "explain": "Write the formula cleanly as \\(\\frac{1}{4}\\pi d^2\\).",
+              "work": "A = \\frac{1}{4}\\pi d^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

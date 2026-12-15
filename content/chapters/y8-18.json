@@ -5461,6 +5461,60 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-e-2",
+          "type": "mc",
+          "stem": "Students in an exam give \\(4\\) different answers for the coordinates of the point \\(M\\) shown on the number plane: \\((m^3, m^2)\\), \\((m^2, m^3)\\), \\((m, -m^2)\\), or \\((-m, -2m)\\). Only \\(1\\) answer is correct. Which one is it?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 165\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"230\" height=\"165\" fill=\"#ffffff\"/><line x1=\"22\" y1=\"114\" x2=\"210\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"142\" y1=\"154\" x2=\"142\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"94\" cy=\"64\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"64\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">M (.. , ..)</text><text x=\"138\" y=\"12\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">y</text><text x=\"214\" y=\"122\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">x</text></svg>"
+          },
+          "options": [
+            "\\((-m, -2m)\\)",
+            "\\((m^2, m^3)\\)",
+            "\\((m, -m^2)\\)",
+            "\\((m^3, m^2)\\)"
+          ],
+          "answer": 3,
+          "hint": "Point \\(M\\) lies in Quadrant II, where \\(x < 0\\) (negative) and \\(y > 0\\) (positive)! Check the signs of each coordinate pair — remember \\(m^2\\) is ALWAYS \\(\\ge 0\\), while \\(m^3\\) can be negative when \\(m < 0\\)!",
+          "keyPoints": [
+            {
+              "text": "point \\(M\\) shown on the number plane",
+              "note": "\\(M\\) is in the top-left quadrant (Quadrant II), so \\(x < 0\\) and \\(y > 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Observe where point \\(M\\) lies on the number plane: Quadrant II (shaded blue), which requires \\(x < 0\\) and \\(y > 0\\).",
+              "work": "x < 0, \\quad y > 0",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 165\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"230\" height=\"165\" fill=\"#ffffff\"/><rect x=\"18\" y=\"18\" width=\"124\" height=\"96\" fill=\"rgba(37,99,235,0.12)\"/><rect x=\"33.4\" y=\"25.3\" width=\"85.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"76.0\" y=\"37.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">x < 0, y > 0</text><line x1=\"22\" y1=\"114\" x2=\"210\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"142\" y1=\"154\" x2=\"142\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"94\" cy=\"64\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"64\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#dc2626\">M (.. , ..)</text><text x=\"138\" y=\"12\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">y</text><text x=\"214\" y=\"122\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">x</text></svg>"
+              }
+            },
+            {
+              "explain": "Eliminate \\((m^2, m^3)\\) because \\(m^2 \\ge 0\\) can never be negative, and eliminate \\((m, -m^2)\\) because \\(-m^2 \\le 0\\) can never be positive.",
+              "work": "m^2 \\ge 0, \\quad -m^2 \\le 0",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 165\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"230\" height=\"165\" fill=\"#ffffff\"/><rect x=\"18\" y=\"18\" width=\"124\" height=\"96\" fill=\"rgba(37,99,235,0.12)\"/><rect x=\"33.4\" y=\"25.3\" width=\"85.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"76.0\" y=\"37.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">x < 0, y > 0</text><line x1=\"22\" y1=\"114\" x2=\"210\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"142\" y1=\"154\" x2=\"142\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"94\" cy=\"64\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"64\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#dc2626\">M (.. , ..)</text><text x=\"138\" y=\"12\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">y</text><text x=\"214\" y=\"122\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">x</text></svg>"
+              }
+            },
+            {
+              "explain": "Eliminate \\((-m, -2m)\\) because \\(-m\\) and \\(-2m = 2(-m)\\) always have the SAME sign (so cannot have \\(x < 0\\) and \\(y > 0\\)).",
+              "work": "-2m = 2(-m)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 165\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"230\" height=\"165\" fill=\"#ffffff\"/><rect x=\"18\" y=\"18\" width=\"124\" height=\"96\" fill=\"rgba(37,99,235,0.12)\"/><rect x=\"33.4\" y=\"25.3\" width=\"85.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"76.0\" y=\"37.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">x < 0, y > 0</text><line x1=\"22\" y1=\"114\" x2=\"210\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"142\" y1=\"154\" x2=\"142\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"94\" cy=\"64\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"64\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#dc2626\">M (.. , ..)</text><text x=\"138\" y=\"12\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">y</text><text x=\"214\" y=\"122\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">x</text></svg>"
+              }
+            },
+            {
+              "explain": "Check \\((m^3, m^2)\\): whenever \\(m < 0\\) (for example \\(m = -2\\)), \\(m^3 = -8 < 0\\) and \\(m^2 = 4 > 0\\), placing \\(M\\) in Quadrant II!",
+              "work": "m = -2 \\implies (-8, 4)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 165\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"230\" height=\"165\" fill=\"#ffffff\"/><rect x=\"18\" y=\"18\" width=\"124\" height=\"96\" fill=\"rgba(37,99,235,0.12)\"/><rect x=\"33.4\" y=\"25.3\" width=\"85.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"76.0\" y=\"37.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1d4ed8\" style=\"\">x < 0, y > 0</text><line x1=\"22\" y1=\"114\" x2=\"210\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"142\" y1=\"154\" x2=\"142\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"94\" cy=\"64\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"64\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#dc2626\">M (m³, m²)</text><text x=\"138\" y=\"12\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">y</text><text x=\"214\" y=\"122\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">x</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

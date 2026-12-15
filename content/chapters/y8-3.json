@@ -5980,6 +5980,279 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-a-1",
+          "type": "mc",
+          "stem": "What is the value of \\(2x^0\\) (for \\(x \\neq 0\\))?",
+          "options": [
+            "\\(2\\)",
+            "\\(0\\)",
+            "\\(1\\)",
+            "Undefined"
+          ],
+          "answer": 0,
+          "hint": "The exponent \\(0\\) applies ONLY to \\(x\\) (not to the coefficient \\(2\\)): so \\(x^0 = 1\\), and \\(2 \\times 1 = 2\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(2x^0\\)",
+              "note": "Since there are no brackets around \\(2x\\), only \\(x\\) is raised to the power \\(0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write out the hidden multiplication sign between \\(2\\) and \\(x^0\\).",
+              "work": "2 \\times x^0"
+            },
+            {
+              "explain": "Apply the zero index law: for any non-zero \\(x\\), \\(x^0 = 1\\).",
+              "work": "x^0 = 1"
+            },
+            {
+              "explain": "Substitute \\(x^0 = 1\\) into the product.",
+              "work": "2 \\times 1 = 2"
+            },
+            {
+              "explain": "Note that \\((2x)^0\\) would equal \\(1\\), whereas \\(2x^0 = 2\\).",
+              "work": "2x^0 = 2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-c-1a",
+          "type": "mc",
+          "stem": "Simplify \\(a^2 \\times a^3\\).",
+          "options": [
+            "\\(a^5\\)",
+            "\\(a^6\\)",
+            "\\(2a^5\\)",
+            "\\(a^1\\)"
+          ],
+          "answer": 0,
+          "hint": "When multiplying powers with the same base, ADD the indices: \\(a^m \\times a^n = a^{m + n}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(a^2 \\times a^3\\)",
+              "note": "Add the exponents \\(2 + 3 = 5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Confirm both powers share the same base \\(a\\).",
+              "work": "a^2 \\times a^3"
+            },
+            {
+              "explain": "Apply the multiplication index law \\(a^m \\times a^n = a^{m+n}\\).",
+              "work": "a^{2 + 3}"
+            },
+            {
+              "explain": "Add the exponents: \\(2 + 3 = 5\\).",
+              "work": "a^5"
+            },
+            {
+              "explain": "Confirm by expanding: \\((a \\cdot a) \\times (a \\cdot a \\cdot a) = a^5\\).",
+              "work": "a^5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-c-1b",
+          "type": "mc",
+          "stem": "Simplify \\(a^7 b^8 \\div b^7\\).",
+          "options": [
+            "\\(a^7 b^{15}\\)",
+            "\\(a^7 b\\)",
+            "\\(a b\\)",
+            "\\(a^7\\)"
+          ],
+          "answer": 1,
+          "hint": "Keep \\(a^7\\) unchanged and subtract exponents on base \\(b\\): \\(b^8 \\div b^7 = b^{8 - 7} = b^1 = b\\).",
+          "keyPoints": [
+            {
+              "text": "\\(a^7 b^8 \\div b^7\\)",
+              "note": "Subtract the indices on base \\(b\\): \\(8 - 7 = 1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the division as a fraction.",
+              "work": "\\frac{a^7 b^8}{b^7}"
+            },
+            {
+              "explain": "Keep \\(a^7\\) untouched since there is no \\(a\\) in the denominator.",
+              "work": "a^7 \\times \\frac{b^8}{b^7}"
+            },
+            {
+              "explain": "Apply the division index law to \\(b\\): \\(b^{8 - 7} = b^1 = b\\).",
+              "work": "a^7 \\times b^1"
+            },
+            {
+              "explain": "Write the simplified expression without exponent \\(1\\).",
+              "work": "a^7 b"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-c-1c",
+          "type": "mc",
+          "stem": "Simplify \\(2(x^2 y^3)^3\\).",
+          "options": [
+            "\\(2x^5 y^6\\)",
+            "\\(8x^6 y^9\\)",
+            "\\(2x^6 y^9\\)",
+            "\\(6x^6 y^9\\)"
+          ],
+          "answer": 2,
+          "hint": "Notice \\(2\\) is OUTSIDE the brackets, so ONLY \\(x^2 y^3\\) is cubed! Multiply each exponent inside by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "\\(2(x^2 y^3)^3\\)",
+              "note": "Keep \\(2\\) unchanged; apply power-of-a-power to \\(x^2\\) and \\(y^3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Observe that \\(2\\) is outside the brackets, so only \\((x^2 y^3)^3\\) is raised to the 3rd power.",
+              "work": "2 \\times (x^2)^3 \\times (y^3)^3"
+            },
+            {
+              "explain": "Apply the power-of-a-power law \\((a^m)^n = a^{mn}\\) to \\(x^2\\): \\(2 \\times 3 = 6\\).",
+              "work": "2 \\times x^6 \\times (y^3)^3"
+            },
+            {
+              "explain": "Apply the power-of-a-power law to \\(y^3\\): \\(3 \\times 3 = 9\\).",
+              "work": "2 \\times x^6 \\times y^9"
+            },
+            {
+              "explain": "Combine into the simplified expression.",
+              "work": "2x^6 y^9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-c-1d",
+          "type": "mc",
+          "stem": "Simplify \\((2a)^5 \\times (4a)^2\\).",
+          "options": [
+            "\\(8a^7\\)",
+            "\\(128a^7\\)",
+            "\\(512a^{10}\\)",
+            "\\(512a^7\\)"
+          ],
+          "answer": 3,
+          "hint": "Raise the numerical coefficients to their powers first: \\(2^5 = 32\\) and \\(4^2 = 16\\). Multiply \\(32 \\times 16 = 512\\), and add exponents on \\(a\\) (\\(5 + 2 = 7\\))!",
+          "keyPoints": [
+            {
+              "text": "\\((2a)^5 \\times (4a)^2\\)",
+              "note": "Expand \\(2^5 a^5 \\times 4^2 a^2 = 32a^5 \\times 16a^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the power of a product rule to both brackets.",
+              "work": "(2^5 \\times a^5) \\times (4^2 \\times a^2)"
+            },
+            {
+              "explain": "Evaluate the numerical powers: \\(2^5 = 32\\) and \\(4^2 = 16\\).",
+              "work": "32a^5 \\times 16a^2"
+            },
+            {
+              "explain": "Multiply the coefficients (\\(32 \\times 16 = 512\\)) and add the indices on \\(a\\) (\\(5 + 2 = 7\\)).",
+              "work": "(32 \\times 16)a^{5 + 2}"
+            },
+            {
+              "explain": "Write the final simplified term.",
+              "work": "512a^7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-c-1e",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{4(ab)^2}{c^2} \\div \\frac{ab}{(2c)^2}\\).",
+          "options": [
+            "\\(16ab\\)",
+            "\\(8ab\\)",
+            "\\(4ab\\)",
+            "\\(\\frac{16ab}{c^4}\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand both squared brackets FIRST (\\((ab)^2 = a^2b^2\\) and \\((2c)^2 = 4c^2\\)), then Keep-Change-Flip to multiply by \\(\\frac{4c^2}{ab}\\) and cancel \\(c^2\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{4(ab)^2}{c^2} \\div \\frac{ab}{(2c)^2}\\)",
+              "note": "Expand squares, multiply by reciprocal \\(\\frac{4c^2}{ab}\\), and cancel."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the squared brackets in both fractions: \\((ab)^2 = a^2b^2\\) and \\((2c)^2 = 4c^2\\).",
+              "work": "\\frac{4a^2b^2}{c^2} \\div \\frac{ab}{4c^2}"
+            },
+            {
+              "explain": "Change division to multiplication by flipping the second fraction.",
+              "work": "\\frac{4a^2b^2}{c^2} \\times \\frac{4c^2}{ab}"
+            },
+            {
+              "explain": "Cancel \\(c^2\\) from numerator and denominator, and multiply \\(4 \\times 4 = 16\\).",
+              "work": "\\frac{16a^2b^2}{ab}"
+            },
+            {
+              "explain": "Subtract exponents on \\(a\\) and \\(b\\): \\(\\frac{a^2b^2}{ab} = ab\\), giving \\(16ab\\).",
+              "work": "16ab"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-c-2",
+          "type": "mc",
+          "stem": "Find \\(x\\) if \\(2^{4x - 1} = 1\\).",
+          "options": [
+            "\\(x = 0\\)",
+            "\\(x = \\frac{1}{4}\\)",
+            "\\(x = 1\\)",
+            "\\(x = -\\frac{1}{4}\\)"
+          ],
+          "answer": 1,
+          "hint": "Rewrite \\(1\\) as \\(2^0\\)! Since the bases match (\\(2^{4x - 1} = 2^0\\)), equate the exponents: \\(4x - 1 = 0\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(2^{4x - 1} = 1\\)",
+              "note": "Write \\(1 = 2^0\\) and solve \\(4x - 1 = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express \\(1\\) as a power of \\(2\\) using the zero index law: \\(1 = 2^0\\).",
+              "work": "2^{4x - 1} = 2^0"
+            },
+            {
+              "explain": "Since the bases are equal, equate the exponents.",
+              "work": "4x - 1 = 0"
+            },
+            {
+              "explain": "Add \\(1\\) to both sides: \\(4x = 1\\).",
+              "work": "4x = 1"
+            },
+            {
+              "explain": "Divide both sides by \\(4\\) to solve for \\(x\\).",
+              "work": "x = \\frac{1}{4}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

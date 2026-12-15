@@ -2345,6 +2345,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-d-1",
+          "type": "mc",
+          "stem": "A \\(450\\text{ g}\\) jar of honey is on special at the supermarket for \\(\\$5.20\\). An \\(800\\text{ g}\\) jar (not on special) sells for \\(\\$9.25\\). Which is the best buy?",
+          "options": [
+            "The \\(800\\text{ g}\\) jar because larger jars are always cheaper per gram",
+            "The \\(800\\text{ g}\\) jar (\\(1.1556\\text{ c/g}\\) vs \\(1.1563\\text{ c/g}\\))",
+            "The \\(450\\text{ g}\\) jar (\\(1.1556\\text{ c/g}\\) vs \\(1.1563\\text{ c/g}\\))",
+            "Both jars cost the exact same per gram"
+          ],
+          "answer": 2,
+          "hint": "Convert prices to cents and divide by grams to compare unit prices accurately to 4 decimal places (they are very close!): \\(520 \\div 450\\) vs \\(925 \\div 800\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(450\\text{ g}\\) jar of honey is on special at the supermarket for \\(\\$5.20\\)",
+              "note": "\\(520 \\div 450 = 1.1555...\\text{ cents/g}\\)."
+            },
+            {
+              "text": "\\(800\\text{ g}\\) jar (not on special) sells for \\(\\$9.25\\)",
+              "note": "\\(925 \\div 800 = 1.15625\\text{ cents/g}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the unit price of the \\(450\\text{ g}\\) jar in cents per gram: \\(520 \\div 450\\).",
+              "work": "520 \\div 450 = 1.1555..."
+            },
+            {
+              "explain": "Find the unit price of the \\(800\\text{ g}\\) jar in cents per gram: \\(925 \\div 800\\).",
+              "work": "925 \\div 800 = 1.15625"
+            },
+            {
+              "explain": "Compare carefully at the third decimal place: \\(1.1555... < 1.15625\\).",
+              "work": "1.1556 < 1.1563"
+            },
+            {
+              "explain": "Conclude the \\(450\\text{ g}\\) jar on special is slightly cheaper per gram and is the best buy.",
+              "work": "1.1556 < 1.1563"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

@@ -2840,6 +2840,99 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-a-3",
+          "type": "mc",
+          "stem": "In the diagram showing an acute angle of \\((x^2 - 3x - 15)\\) degrees on a straight line, which one of the following is a possible value for \\(x\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 95\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"95\" fill=\"#ffffff\"/><line x1=\"20\" y1=\"76\" x2=\"290\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"104\" y1=\"76\" x2=\"176\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"218\" y=\"65\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1e293b\">(x² − 3x − 15) degrees</text></svg>"
+          },
+          "options": [
+            "\\(20\\)",
+            "\\(5\\)",
+            "\\(-4\\)",
+            "\\(3\\)"
+          ],
+          "answer": 2,
+          "hint": "An acute angle on a straight line must be strictly between \\(0^\\circ\\) and \\(90^\\circ\\) (or at least between \\(0^\\circ\\) and \\(180^\\circ\\)). Substitute each option into \\(x^2 - 3x - 15\\) and check which one gives a valid positive angle!",
+          "keyPoints": [
+            {
+              "text": "\\((x^2 - 3x - 15)\\) degrees",
+              "note": "Substitute each option and check which yields a valid acute angle (\\(0^\\circ < \\theta < 90^\\circ\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "From the diagram, the angle (blue) is an acute angle on a straight line, so its size must satisfy \\(0 < x^2 - 3x - 15 < 90\\).",
+              "work": "0 < x^2 - 3x - 15 < 90",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 95\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"95\" fill=\"#ffffff\"/><path d=\"M 104 76 L 131.5 56.0 A 34 34 0 0 1 138.0 76.0 Z\" fill=\"rgba(37,99,235,0.2)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"20\" y1=\"76\" x2=\"290\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"104\" y1=\"76\" x2=\"176\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"218\" y=\"65\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1d4ed8\">(x² − 3x − 15) degrees</text></svg>"
+              }
+            },
+            {
+              "explain": "Test \\(x = 5\\) and \\(x = 3\\): both give negative values, which are impossible for an angle.",
+              "work": "5^2 - 3(5) - 15 = -5, \\quad 3^2 - 3(3) - 15 = -15",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 95\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"95\" fill=\"#ffffff\"/><path d=\"M 104 76 L 131.5 56.0 A 34 34 0 0 1 138.0 76.0 Z\" fill=\"rgba(37,99,235,0.2)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"20\" y1=\"76\" x2=\"290\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"104\" y1=\"76\" x2=\"176\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"218\" y=\"65\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1d4ed8\">(x² − 3x − 15) degrees</text></svg>"
+              }
+            },
+            {
+              "explain": "Test \\(x = 20\\): \\(400 - 60 - 15 = 325^\\circ\\), which is larger than \\(180^\\circ\\) and impossible on a straight line.",
+              "work": "20^2 - 3(20) - 15 = 325",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 95\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"95\" fill=\"#ffffff\"/><path d=\"M 104 76 L 131.5 56.0 A 34 34 0 0 1 138.0 76.0 Z\" fill=\"rgba(37,99,235,0.2)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"20\" y1=\"76\" x2=\"290\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"104\" y1=\"76\" x2=\"176\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"218\" y=\"65\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#1d4ed8\">(x² − 3x − 15) degrees</text></svg>"
+              }
+            },
+            {
+              "explain": "Test \\(x = -4\\): \\((-4)^2 - 3(-4) - 15 = 16 + 12 - 15 = 13^\\circ\\), which is a valid acute angle!",
+              "work": "(-4)^2 - 3(-4) - 15 = 16 + 12 - 15 = 13",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 95\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"95\" fill=\"#ffffff\"/><path d=\"M 104 76 L 131.5 56.0 A 34 34 0 0 1 138.0 76.0 Z\" fill=\"rgba(22,163,74,0.22)\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><line x1=\"20\" y1=\"76\" x2=\"290\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"104\" y1=\"76\" x2=\"176\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"218\" y=\"65\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" fill=\"#15803d\">13° (x = −4)</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-a-5",
+          "type": "mc",
+          "stem": "For the expression \\(\\frac{1}{x(x^2 - 1)}\\), which one of the following values for \\(x\\) is possible?",
+          "options": [
+            "\\(2\\)",
+            "\\(-1\\)",
+            "\\(0\\)",
+            "\\(1\\)"
+          ],
+          "answer": 0,
+          "hint": "You can NEVER divide by zero! Check which option does NOT make the denominator \\(x(x^2 - 1)\\) equal to \\(0\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{1}{x(x^2 - 1)}\\)",
+              "note": "Denominator \\(x(x - 1)(x + 1) = 0\\) when \\(x = 0, 1,\\) or \\(-1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify when the expression is undefined: whenever the denominator equals \\(0\\).",
+              "work": "x(x^2 - 1) = 0"
+            },
+            {
+              "explain": "Factorise \\(x^2 - 1 = (x - 1)(x + 1)\\) to see all excluded values.",
+              "work": "x(x - 1)(x + 1) = 0"
+            },
+            {
+              "explain": "Thus \\(x = 0\\), \\(x = 1\\), and \\(x = -1\\) all cause division by zero and are impossible.",
+              "work": "x \\neq 0, 1, -1"
+            },
+            {
+              "explain": "Test \\(x = 2\\): \\(\\frac{1}{2(2^2 - 1)} = \\frac{1}{6}\\), which is valid!",
+              "work": "\\frac{1}{2(4 - 1)} = \\frac{1}{6}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -15007,6 +15100,123 @@
             {
               "explain": "Collect like terms in the numerator: \\(9 + 4 = 13\\) and \\(3x - 4x = -x\\).",
               "work": "\\frac{13 - x}{12}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-b-4",
+          "type": "mc",
+          "stem": "Simplify \\(4(3x - y) \\div 2(y - 3x)\\).",
+          "options": [
+            "\\(-2\\)",
+            "\\(2\\)",
+            "\\(-\\frac{1}{2}\\)",
+            "\\(2(3x - y)\\)"
+          ],
+          "answer": 0,
+          "hint": "Notice that \\((y - 3x)\\) is the exact NEGATIVE of \\((3x - y)\\): \\(y - 3x = -(3x - y)\\)! Factor out \\(-1\\) and cancel the matching brackets!",
+          "keyPoints": [
+            {
+              "text": "\\(4(3x - y) \\div 2(y - 3x)\\)",
+              "note": "Rewrite \\(y - 3x = -(3x - y)\\), then cancel \\((3x - y)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the division as a single algebraic fraction.",
+              "work": "\\frac{4(3x - y)}{2(y - 3x)}"
+            },
+            {
+              "explain": "Factor \\(-1\\) out of the denominator bracket so it matches the numerator: \\(y - 3x = -(3x - y)\\).",
+              "work": "\\frac{4(3x - y)}{-2(3x - y)}"
+            },
+            {
+              "explain": "Cancel the common bracket \\((3x - y)\\) from numerator and denominator.",
+              "work": "\\frac{4}{-2}"
+            },
+            {
+              "explain": "Divide \\(4\\) by \\(-2\\) to get \\(-2\\).",
+              "work": "-2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-b-8",
+          "type": "mc",
+          "stem": "Factorise and simplify \\(\\frac{4x - 2}{6x - 3}\\).",
+          "options": [
+            "\\(\\frac{2}{3}\\)",
+            "\\(\\frac{2x - 1}{3x - 1}\\)",
+            "\\(\\frac{4}{6}\\)",
+            "\\(\\frac{2}{3x}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factor out the HCF from the numerator (\\(2\\)) AND the HCF from the denominator (\\(3\\)) — both leave the exact same bracket \\((2x - 1)\\), which cancels!",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{4x - 2}{6x - 3}\\)",
+              "note": "Factor top as \\(2(2x - 1)\\) and bottom as \\(3(2x - 1)\\), then cancel."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out \\(2\\) from the numerator: \\(4x - 2 = 2(2x - 1)\\).",
+              "work": "4x - 2 = 2(2x - 1)"
+            },
+            {
+              "explain": "Factor out \\(3\\) from the denominator: \\(6x - 3 = 3(2x - 1)\\).",
+              "work": "6x - 3 = 3(2x - 1)"
+            },
+            {
+              "explain": "Rewrite the fraction with both factored forms.",
+              "work": "\\frac{2(2x - 1)}{3(2x - 1)}"
+            },
+            {
+              "explain": "Cancel the common bracket \\((2x - 1)\\) (for \\(x \\neq \\frac{1}{2}\\)) to get \\(\\frac{2}{3}\\).",
+              "work": "\\frac{2}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t2-b-11",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{k^2 - 5k + 6}{k^3 - 4k} \\times \\frac{k^2 - k - 6}{k^2 - 6k + 9}\\).",
+          "options": [
+            "\\(k\\)",
+            "\\(\\frac{k - 3}{k}\\)",
+            "\\(\\frac{1}{k(k - 3)}\\)",
+            "\\(\\frac{1}{k}\\)"
+          ],
+          "answer": 3,
+          "hint": "Factorise ALL FOUR quadratics/cubics FIRST before cancelling! Notice \\(k^3 - 4k = k(k^2 - 4) = k(k - 2)(k + 2)\\) and \\(k^2 - 6k + 9 = (k - 3)^2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{k^2 - 5k + 6}{k^3 - 4k} \\times \\frac{k^2 - k - 6}{k^2 - 6k + 9}\\)",
+              "note": "Factor every numerator and denominator completely, then cancel all matching brackets."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise both numerators: \\(k^2 - 5k + 6 = (k - 3)(k - 2)\\) and \\(k^2 - k - 6 = (k - 3)(k + 2)\\).",
+              "work": "(k - 3)(k - 2), \\quad (k - 3)(k + 2)"
+            },
+            {
+              "explain": "Factorise both denominators: \\(k^3 - 4k = k(k - 2)(k + 2)\\) and \\(k^2 - 6k + 9 = (k - 3)(k - 3)\\).",
+              "work": "k(k - 2)(k + 2), \\quad (k - 3)(k - 3)"
+            },
+            {
+              "explain": "Write the full product of factored fractions.",
+              "work": "\\frac{(k - 3)(k - 2)}{k(k - 2)(k + 2)} \\times \\frac{(k - 3)(k + 2)}{(k - 3)(k - 3)}"
+            },
+            {
+              "explain": "Cancel \\((k - 2)\\), \\((k + 2)\\), and both \\((k - 3)\\) factors top and bottom, leaving \\(\\frac{1}{k}\\).",
+              "work": "\\frac{1}{k}"
             }
           ],
           "timeLimit": 60,
