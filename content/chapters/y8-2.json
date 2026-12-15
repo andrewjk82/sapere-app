@@ -6726,6 +6726,139 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q1-a",
+          "type": "mc",
+          "stem": "Evaluate \\(\\frac{17.9 + 12.31}{6.05 - 4.8}\\) correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(24.17\\)",
+            "\\(24.16\\)",
+            "\\(15.13\\)",
+            "\\(24.20\\)"
+          ],
+          "answer": 0,
+          "hint": "Evaluate the numerator and denominator separately first (use brackets on a calculator), then divide and round to \\(2\\) decimal places.",
+          "keyPoints": [
+            {
+              "text": "17.9 + 12.31",
+              "note": "Numerator = 30.21."
+            },
+            {
+              "text": "6.05 - 4.8",
+              "note": "Denominator = 1.25."
+            },
+            {
+              "text": "2\\) decimal places",
+              "note": "24.168 rounds up to 24.17."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the sum in the numerator.",
+              "work": "17.9 + 12.31 = 30.21"
+            },
+            {
+              "explain": "Evaluate the difference in the denominator.",
+              "work": "6.05 - 4.8 = 1.25"
+            },
+            {
+              "explain": "Divide the numerator by the denominator.",
+              "work": "\\frac{30.21}{1.25} = 24.168"
+            },
+            {
+              "explain": "Round \\(24.168\\) to \\(2\\) decimal places: the third decimal digit is \\(8 \\ge 5\\), so round up to \\(24.17\\).",
+              "work": "24.17"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q1-b",
+          "type": "mc",
+          "stem": "Evaluate \\(\\frac{1}{26.7} + \\frac{1}{17.2^2}\\) correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(0.09\\)",
+            "\\(0.04\\)",
+            "\\(0.10\\)",
+            "\\(0.05\\)"
+          ],
+          "answer": 1,
+          "hint": "Evaluate \\(17.2^2 = 295.84\\) first, compute both reciprocals, add them together, and round to \\(2\\) decimal places.",
+          "keyPoints": [
+            {
+              "text": "17.2^2",
+              "note": "Square 17.2 first to get 295.84."
+            },
+            {
+              "text": "2\\) decimal places",
+              "note": "0.04083... rounds to 0.04."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the first reciprocal \\(\\frac{1}{26.7}\\) to several decimal places.",
+              "work": "\\frac{1}{26.7} \\approx 0.037453"
+            },
+            {
+              "explain": "Evaluate \\(17.2^2 = 295.84\\) and then find its reciprocal.",
+              "work": "\\frac{1}{17.2^2} = \\frac{1}{295.84} \\approx 0.003380"
+            },
+            {
+              "explain": "Add the two decimal values together.",
+              "work": "0.037453 + 0.003380 = 0.040833"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places: the third decimal digit is \\(0 < 5\\), giving \\(0.04\\).",
+              "work": "0.04"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t1-q1-c",
+          "type": "mc",
+          "stem": "Evaluate \\(\\frac{30 - 3.3}{\\sqrt{41 + 2.3^2}}\\) correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(3.93\\)",
+            "\\(0.58\\)",
+            "\\(3.92\\)",
+            "\\(4.17\\)"
+          ],
+          "answer": 2,
+          "hint": "Compute the numerator (\\(26.7\\)) and the radicand (\\(41 + 5.29 = 46.29\\)), take its square root, then divide and round to \\(2\\) decimal places.",
+          "keyPoints": [
+            {
+              "text": "30 - 3.3",
+              "note": "Numerator = 26.7."
+            },
+            {
+              "text": "\\sqrt{41 + 2.3^2}",
+              "note": "41 + 5.29 = 46.29; square root is about 6.8037."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the subtraction in the numerator.",
+              "work": "30 - 3.3 = 26.7"
+            },
+            {
+              "explain": "Evaluate the expression inside the square root: \\(2.3^2 = 5.29\\), then add \\(41\\).",
+              "work": "41 + 2.3^2 = 41 + 5.29 = 46.29"
+            },
+            {
+              "explain": "Take the square root of \\(46.29\\) and divide \\(26.7\\) by the result.",
+              "work": "\\frac{26.7}{\\sqrt{46.29}} \\approx \\frac{26.7}{6.803675} \\approx 3.924349"
+            },
+            {
+              "explain": "Round \\(3.9243\\dots\\) to \\(2\\) decimal places: the third decimal digit is \\(4 < 5\\), giving \\(3.92\\).",
+              "work": "3.92"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
