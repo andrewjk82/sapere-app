@@ -6855,6 +6855,178 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t2-q1-aiii",
+          "type": "mc",
+          "stem": "Simplify the expression \\(9a \\times \\dfrac{-2}{3}a^3\\).",
+          "options": [
+            "\\(-6a^3\\)",
+            "\\(6a^4\\)",
+            "\\(-6a^4\\)",
+            "\\(-18a^4\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply the coefficients \\(9 \\times \\left(-\\dfrac{2}{3}\\right) = -6\\), and add the powers of \\(a\\) (\\(a^1 \\times a^3 = a^4\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(9a \\times \\dfrac{-2}{3}a^3\\)",
+              "note": "Remember a = a^1, and cancel 9/3 = 3 before multiplying by -2."
+            },
+            {
+              "text": "Simplify the expression",
+              "note": "A positive times a negative gives a negative coefficient."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Separate the numerical coefficients from the powers of \\(a\\), writing \\(a = a^1\\).",
+              "work": "\\left(9 \\times \\dfrac{-2}{3}\\right) \\times (a^1 \\times a^3)"
+            },
+            {
+              "explain": "Multiply the coefficients: \\(9 \\div 3 = 3\\), then \\(3 \\times (-2) = -6\\).",
+              "work": "9 \\times \\dfrac{-2}{3} = -6"
+            },
+            {
+              "explain": "Apply the index multiplication law to add the powers of \\(a\\).",
+              "work": "a^1 \\times a^3 = a^{1+3} = a^4"
+            },
+            {
+              "explain": "Combine the coefficient and power for the final answer.",
+              "work": "-6a^4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t2-q1-bi",
+          "type": "mc",
+          "stem": "Simplify \\(x^2 \\times x^5 \\div x^3\\) and leave your answer in index form.",
+          "options": [
+            "\\(x^{10}\\)",
+            "\\(x^4\\)",
+            "\\(x^7\\)",
+            "\\(x^6\\)"
+          ],
+          "answer": 1,
+          "hint": "Add indices when multiplying and subtract indices when dividing: \\(2 + 5 - 3\\).",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 \\times x^5 \\div x^3\\)",
+              "note": "All three terms share the same base x."
+            },
+            {
+              "text": "in index form",
+              "note": "Apply multiplication law (add) and division law (subtract)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the index multiplication law to the first two factors: \\(x^2 \\times x^5 = x^{2+5}\\).",
+              "work": "x^{2+5} \\div x^3 = x^7 \\div x^3"
+            },
+            {
+              "explain": "Apply the index division law by subtracting the exponent \\(3\\) from \\(7\\).",
+              "work": "x^{7-3}"
+            },
+            {
+              "explain": "Compute \\(7 - 3 = 4\\).",
+              "work": "x^4"
+            },
+            {
+              "explain": "Confirm the result is left in index form.",
+              "work": "x^4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t2-q1-bii",
+          "type": "mc",
+          "stem": "Simplify \\(d^5 \\div d^{-1} \\times d^2\\) and leave your answer in index form.",
+          "options": [
+            "\\(d^6\\)",
+            "\\(d^2\\)",
+            "\\(d^8\\)",
+            "\\(d^4\\)"
+          ],
+          "answer": 2,
+          "hint": "Subtracting a negative exponent turns into addition: \\(5 - (-1) + 2 = 5 + 1 + 2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(d^5 \\div d^{-1} \\times d^2\\)",
+              "note": "Dividing by d^{-1} means subtracting -1 from the exponent, which adds 1!"
+            },
+            {
+              "text": "in index form",
+              "note": "Work left to right: divide first, then multiply."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Work from left to right. First evaluate \\(d^5 \\div d^{-1}\\) by subtracting the second exponent from the first.",
+              "work": "d^{5 - (-1)} \\times d^2"
+            },
+            {
+              "explain": "Simplify \\(5 - (-1) = 5 + 1 = 6\\).",
+              "work": "d^6 \\times d^2"
+            },
+            {
+              "explain": "Now apply the index multiplication law by adding \\(6 + 2\\).",
+              "work": "d^{6 + 2}"
+            },
+            {
+              "explain": "Write the final answer in index form.",
+              "work": "d^8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t2-q1-biii",
+          "type": "mc",
+          "stem": "Simplify \\(\\left(\\dfrac{4x^2 + 5x}{3x^9}\\right)^0\\).",
+          "options": [
+            "\\(0\\)",
+            "\\(\\dfrac{4x^2 + 5x}{3x^9}\\)",
+            "\\(\\dfrac{9}{3}\\)",
+            "\\(1\\)"
+          ],
+          "answer": 3,
+          "hint": "Any non-zero expression enclosed completely in brackets and raised to the power of \\(0\\) equals \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\left(\\dfrac{4x^2 + 5x}{3x^9}\\right)^0\\)",
+              "note": "The entire fraction is inside the brackets raised to power 0."
+            },
+            {
+              "text": "Simplify",
+              "note": "Recall the zero index law: A^0 = 1 for any non-zero A."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Observe that the entire algebraic fraction is inside brackets raised to the power \\(0\\).",
+              "work": "A^0 = 1 \\quad (A \\neq 0)"
+            },
+            {
+              "explain": "We do not need to simplify inside the brackets at all (assuming the expression is defined and non-zero).",
+              "work": "\\left(\\dfrac{4x^2 + 5x}{3x^9}\\right)^0 = 1"
+            },
+            {
+              "explain": "Double-check against the common mistake: raising to the power \\(0\\) gives \\(1\\), NEVER \\(0\\).",
+              "work": "1"
+            },
+            {
+              "explain": "State the final simplified value.",
+              "work": "1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

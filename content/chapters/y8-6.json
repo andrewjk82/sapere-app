@@ -7544,6 +7544,221 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t2-q2-a",
+          "type": "mc",
+          "stem": "Solve the equation \\(3a + 4a - a = 30\\) for \\(a\\).",
+          "options": [
+            "\\(a = 5\\)",
+            "\\(a = 6\\)",
+            "\\(a = 4\\)",
+            "\\(a = 24\\)"
+          ],
+          "answer": 0,
+          "hint": "Collect the like terms on the left-hand side first (\\(3 + 4 - 1 = 6\\)), then divide both sides by \\(6\\).",
+          "keyPoints": [
+            {
+              "text": "\\(3a + 4a - a = 30\\)",
+              "note": "Remember -a means -1a, so 3a + 4a - a = 6a."
+            },
+            {
+              "text": "for \\(a\\)",
+              "note": "Divide both sides by 6 to isolate a."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the equation and note that \\(-a = -1a\\).",
+              "work": "3a + 4a - 1a = 30"
+            },
+            {
+              "explain": "Combine the like terms on the left-hand side: \\(3 + 4 - 1 = 6\\).",
+              "work": "6a = 30"
+            },
+            {
+              "explain": "Divide both sides by \\(6\\) to solve for \\(a\\).",
+              "work": "a = \\dfrac{30}{6} = 5"
+            },
+            {
+              "explain": "Check: \\(3(5) + 4(5) - 5 = 15 + 20 - 5 = 30\\).",
+              "work": "a = 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t2-q2-b",
+          "type": "mc",
+          "stem": "Solve the equation \\(5g + 3 = 6g - 2\\) for \\(g\\).",
+          "options": [
+            "\\(g = 1\\)",
+            "\\(g = 5\\)",
+            "\\(g = -5\\)",
+            "\\(g = -1\\)"
+          ],
+          "answer": 1,
+          "hint": "Subtract \\(5g\\) from both sides to get \\(3 = g - 2\\), then add \\(2\\) to both sides.",
+          "keyPoints": [
+            {
+              "text": "\\(5g + 3 = 6g - 2\\)",
+              "note": "Moving 5g to the right keeps the coefficient of g positive."
+            },
+            {
+              "text": "for \\(g\\)",
+              "note": "Check your value on both sides of the equals sign."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the equation with \\(g\\) on both sides.",
+              "work": "5g + 3 = 6g - 2"
+            },
+            {
+              "explain": "Subtract \\(5g\\) from both sides so the \\(g\\)-term has a positive coefficient on the right.",
+              "work": "3 = 6g - 5g - 2 \\implies 3 = g - 2"
+            },
+            {
+              "explain": "Add \\(2\\) to both sides to isolate \\(g\\).",
+              "work": "3 + 2 = g \\implies g = 5"
+            },
+            {
+              "explain": "Check: LHS \\(= 5(5) + 3 = 28\\), RHS \\(= 6(5) - 2 = 28\\).",
+              "work": "g = 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t2-q2-c",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\dfrac{5x}{4} = 25\\) for \\(x\\).",
+          "options": [
+            "\\(x = 100\\)",
+            "\\(x = 5\\)",
+            "\\(x = 20\\)",
+            "\\(x = 125\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply both sides by \\(4\\) to clear the denominator, then divide both sides by \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{5x}{4} = 25\\)",
+              "note": "Multiply by 4 first, then divide by 5."
+            },
+            {
+              "text": "for \\(x\\)",
+              "note": "Check by substituting x = 20 into 5x / 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the equation.",
+              "work": "\\dfrac{5x}{4} = 25"
+            },
+            {
+              "explain": "Multiply both sides by \\(4\\) to remove the denominator.",
+              "work": "5x = 25 \\times 4 = 100"
+            },
+            {
+              "explain": "Divide both sides by \\(5\\) to solve for \\(x\\).",
+              "work": "x = \\dfrac{100}{5} = 20"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{5(20)}{4} = \\dfrac{100}{4} = 25\\).",
+              "work": "x = 20"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t2-q2-d",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\dfrac{3}{8}(x + 1) = 3\\) for \\(x\\).",
+          "options": [
+            "\\(x = 8\\)",
+            "\\(x = 9\\)",
+            "\\(x = 5\\)",
+            "\\(x = 7\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply both sides by \\(8\\) (or divide both sides by \\(3\\) first!), giving \\(x + 1 = 8\\), then subtract \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{3}{8}(x + 1) = 3\\)",
+              "note": "Multiplying both sides by 8/3 cancels 3/8 in one step."
+            },
+            {
+              "text": "for \\(x\\)",
+              "note": "Remember to subtract 1 after isolating x + 1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the equation.",
+              "work": "\\dfrac{3}{8}(x + 1) = 3"
+            },
+            {
+              "explain": "Multiply both sides by \\(8\\) to clear the denominator.",
+              "work": "3(x + 1) = 24"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\) to isolate \\(x + 1\\).",
+              "work": "x + 1 = \\dfrac{24}{3} = 8"
+            },
+            {
+              "explain": "Subtract \\(1\\) from both sides to find \\(x\\). Check: \\(\\dfrac{3}{8}(7 + 1) = \\dfrac{3}{8}(8) = 3\\).",
+              "work": "x = 8 - 1 = 7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t2-q2-e",
+          "type": "mc",
+          "stem": "Solve the equation \\(3(x - 3) - 2(x + 4) = 34\\) for \\(x\\).",
+          "options": [
+            "\\(x = 51\\)",
+            "\\(x = 35\\)",
+            "\\(x = 17\\)",
+            "\\(x = 41\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand both brackets carefully — remember \\(-2 \\times 4 = -8\\) — collect like terms to get \\(x - 17 = 34\\), then add \\(17\\).",
+          "keyPoints": [
+            {
+              "text": "\\(3(x - 3) - 2(x + 4) = 34\\)",
+              "note": "Distribute -2 to both x and +4 so -2(x + 4) = -2x - 8."
+            },
+            {
+              "text": "for \\(x\\)",
+              "note": "Combine -9 - 8 = -17 carefully."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand both brackets carefully: \\(3(x - 3) = 3x - 9\\) and \\(-2(x + 4) = -2x - 8\\).",
+              "work": "3x - 9 - 2x - 8 = 34"
+            },
+            {
+              "explain": "Collect like terms on the left-hand side: \\(3x - 2x = x\\) and \\(-9 - 8 = -17\\).",
+              "work": "x - 17 = 34"
+            },
+            {
+              "explain": "Add \\(17\\) to both sides to isolate \\(x\\).",
+              "work": "x = 34 + 17 = 51"
+            },
+            {
+              "explain": "Check: \\(3(51 - 3) - 2(51 + 4) = 3(48) - 2(55) = 144 - 110 = 34\\).",
+              "work": "x = 51"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -10006,6 +10221,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t2-q1-ai",
+          "type": "mc",
+          "stem": "Simplify the expression \\(3ab + 4a^2 - 2ab\\).",
+          "options": [
+            "\\(ab + 4a^2\\)",
+            "\\(5ab + 4a^2\\)",
+            "\\(5a^2b\\)",
+            "\\(ab - 4a^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Only \\(3ab\\) and \\(-2ab\\) are like terms; \\(4a^2\\) cannot be combined with \\(ab\\).",
+          "keyPoints": [
+            {
+              "text": "\\(3ab + 4a^2 - 2ab\\)",
+              "note": "Group 3ab - 2ab together and leave 4a^2 separate."
+            },
+            {
+              "text": "Simplify the expression",
+              "note": "3ab - 2ab = 1ab = ab."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the like terms: \\(3ab\\) and \\(-2ab\\) share the exact same pronumerals \\(ab\\), while \\(4a^2\\) is an unlike term.",
+              "work": "(3ab - 2ab) + 4a^2"
+            },
+            {
+              "explain": "Subtract the coefficients of the \\(ab\\)-terms: \\(3 - 2 = 1\\).",
+              "work": "3ab - 2ab = 1ab = ab"
+            },
+            {
+              "explain": "Keep \\(4a^2\\) unchanged because it is not a like term with \\(ab\\).",
+              "work": "ab + 4a^2"
+            },
+            {
+              "explain": "State the final simplified expression.",
+              "work": "ab + 4a^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t2-q1-aii",
+          "type": "mc",
+          "stem": "Simplify the expression \\(4d \\times 3e - 3e + 2de\\).",
+          "options": [
+            "\\(11de\\)",
+            "\\(14de - 3e\\)",
+            "\\(9de - 3e\\)",
+            "\\(12de - e\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply \\(4d \\times 3e = 12de\\) first by order of operations, then collect the like terms \\(12de + 2de\\).",
+          "keyPoints": [
+            {
+              "text": "\\(4d \\times 3e - 3e + 2de\\)",
+              "note": "Always perform multiplication before addition and subtraction."
+            },
+            {
+              "text": "Simplify the expression",
+              "note": "12de and 2de are like terms, while -3e is unlike."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply order of operations: multiply \\(4d \\times 3e\\) first.",
+              "work": "4d \\times 3e = 12de"
+            },
+            {
+              "explain": "Substitute \\(12de\\) back into the expression.",
+              "work": "12de - 3e + 2de"
+            },
+            {
+              "explain": "Group and combine the like \\(de\\)-terms: \\(12de + 2de = 14de\\).",
+              "work": "(12de + 2de) - 3e = 14de - 3e"
+            },
+            {
+              "explain": "Leave \\(-3e\\) separate since \\(de\\) and \\(e\\) are unlike terms.",
+              "work": "14de - 3e"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -12192,6 +12493,49 @@
             {
               "explain": "Collect the like \\(x\\)-terms (\\(10x - 2x = 8x\\)) to get the final simplified expression.",
               "work": "8x - 3y"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t2-q6-a",
+          "type": "mc",
+          "stem": "A bank teller has \\(50\\) coins, all of which are \\(10\\text{c}\\) or \\(5\\text{c}\\) coins. He finds that the total value of the coins is \\(\\$4.20\\). How many of each coin must he have?",
+          "options": [
+            "\\(34\\) ten-cent coins and \\(16\\) five-cent coins",
+            "\\(16\\) ten-cent coins and \\(34\\) five-cent coins",
+            "\\(32\\) ten-cent coins and \\(18\\) five-cent coins",
+            "\\(36\\) ten-cent coins and \\(14\\) five-cent coins"
+          ],
+          "answer": 0,
+          "hint": "Let the number of \\(10\\text{c}\\) coins be \\(x\\); then there are \\(50 - x\\) five-cent coins. Work in cents: \\(10x + 5(50 - x) = 420\\).",
+          "keyPoints": [
+            {
+              "text": "\\(50\\) coins",
+              "note": "If x coins are 10c, the remaining (50 - x) coins are 5c."
+            },
+            {
+              "text": "\\(\\$4.20\\)",
+              "note": "Convert 4.20 dollars to 420 cents so every term in the equation is in cents."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(x\\) be the number of \\(10\\text{c}\\) coins. Since there are \\(50\\) coins in total, there are \\(50 - x\\) five-cent coins. Convert \\(\\$4.20\\) to \\(420\\) cents and form an equation.",
+              "work": "10x + 5(50 - x) = 420"
+            },
+            {
+              "explain": "Expand the bracket and collect like terms on the left-hand side.",
+              "work": "10x + 250 - 5x = 420 \\implies 5x + 250 = 420"
+            },
+            {
+              "explain": "Subtract \\(250\\) from both sides and divide by \\(5\\) to find \\(x\\).",
+              "work": "5x = 170 \\implies x = \\dfrac{170}{5} = 34"
+            },
+            {
+              "explain": "Find the number of \\(5\\text{c}\\) coins: \\(50 - 34 = 16\\). Check: \\(34(10) + 16(5) = 340 + 80 = 420\\text{ cents} = \\$4.20\\).",
+              "work": "50 - 34 = 16"
             }
           ],
           "timeLimit": 60,
@@ -16382,6 +16726,92 @@
             {
               "explain": "Combine the results to get the simplified expression.",
               "work": "5 \\times m \\times 1 = 5m"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t2-q1-aiv",
+          "type": "mc",
+          "stem": "Simplify the expression \\(\\dfrac{7a^3 + 5a^3}{6a}\\).",
+          "options": [
+            "\\(2a^3\\)",
+            "\\(6a^2\\)",
+            "\\(2a^4\\)",
+            "\\(2a^2\\)"
+          ],
+          "answer": 3,
+          "hint": "First add the like terms in the numerator (\\(7a^3 + 5a^3 = 12a^3\\)), then divide \\(12 \\div 6\\) and subtract the powers of \\(a\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{7a^3 + 5a^3}{6a}\\)",
+              "note": "Combine like terms in the numerator before dividing by the denominator."
+            },
+            {
+              "text": "Simplify the expression",
+              "note": "a^3 / a^1 = a^{3-1} = a^2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the like terms in the numerator: \\(7a^3 + 5a^3 = 12a^3\\).",
+              "work": "\\dfrac{12a^3}{6a}"
+            },
+            {
+              "explain": "Divide the numerical coefficients: \\(12 \\div 6 = 2\\).",
+              "work": "\\dfrac{12}{6} = 2"
+            },
+            {
+              "explain": "Apply the index division law to the powers of \\(a\\): \\(\\dfrac{a^3}{a^1} = a^{3-1} = a^2\\).",
+              "work": "\\dfrac{a^3}{a} = a^2"
+            },
+            {
+              "explain": "Combine the coefficient and variable for the final simplified answer.",
+              "work": "2a^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t2-q1-av",
+          "type": "mc",
+          "stem": "Simplify the expression \\(18f^4 g^5 \\div 2fg^2\\).",
+          "options": [
+            "\\(9f^3 g^3\\)",
+            "\\(9f^4 g^3\\)",
+            "\\(16f^3 g^3\\)",
+            "\\(9f^5 g^7\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide \\(18 \\div 2 = 9\\), and subtract the indices of matching bases: \\(f^{4-1}\\) and \\(g^{5-2}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(18f^4 g^5 \\div 2fg^2\\)",
+              "note": "Remember bare f means f^1."
+            },
+            {
+              "text": "Simplify the expression",
+              "note": "Divide the numbers and subtract the exponents of like bases."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the division as an algebraic fraction with \\(f = f^1\\).",
+              "work": "\\dfrac{18f^4 g^5}{2f^1 g^2}"
+            },
+            {
+              "explain": "Divide the numerical coefficients: \\(18 \\div 2 = 9\\).",
+              "work": "\\dfrac{18}{2} = 9"
+            },
+            {
+              "explain": "Subtract the indices of \\(f\\) and \\(g\\) separately.",
+              "work": "f^{4-1} = f^3, \\quad g^{5-2} = g^3"
+            },
+            {
+              "explain": "Combine all simplified factors.",
+              "work": "9f^3 g^3"
             }
           ],
           "timeLimit": 60,

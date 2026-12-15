@@ -5899,6 +5899,178 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t2-q1-ci",
+          "type": "mc",
+          "stem": "Expand and simplify \\(4a(4a - 2)\\).",
+          "options": [
+            "\\(16a^2 - 8a\\)",
+            "\\(8a^2 - 8a\\)",
+            "\\(16a - 8\\)",
+            "\\(16a^2 - 2\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply \\(4a\\) by BOTH \\(4a\\) and \\(-2\\) inside the bracket.",
+          "keyPoints": [
+            {
+              "text": "\\(4a(4a - 2)\\)",
+              "note": "Use the distributive law: 4a * 4a - 4a * 2."
+            },
+            {
+              "text": "Expand and simplify",
+              "note": "Remember 4a * 4a = 16a^2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(4a\\) to both terms inside the brackets.",
+              "work": "4a \\times 4a - 4a \\times 2"
+            },
+            {
+              "explain": "Simplify the first product: \\(4 \\times 4 = 16\\) and \\(a \\times a = a^2\\).",
+              "work": "16a^2"
+            },
+            {
+              "explain": "Simplify the second product: \\(4a \\times 2 = 8a\\).",
+              "work": "-8a"
+            },
+            {
+              "explain": "Combine the two unlike terms.",
+              "work": "16a^2 - 8a"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t2-q1-cii",
+          "type": "mc",
+          "stem": "Expand and simplify \\(2(a - 3b) + 8b\\).",
+          "options": [
+            "\\(2a + 5b\\)",
+            "\\(2a + 2b\\)",
+            "\\(2a - 14b\\)",
+            "\\(2a - 2b\\)"
+          ],
+          "answer": 1,
+          "hint": "Expand \\(2(a - 3b) = 2a - 6b\\) first, then combine \\(-6b + 8b\\).",
+          "keyPoints": [
+            {
+              "text": "\\(2(a - 3b) + 8b\\)",
+              "note": "Multiply 2 by both a and -3b before adding 8b."
+            },
+            {
+              "text": "Expand and simplify",
+              "note": "-6b + 8b = +2b."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the bracket by multiplying \\(2\\) by \\(a\\) and by \\(-3b\\).",
+              "work": "2a - 6b + 8b"
+            },
+            {
+              "explain": "Identify the like \\(b\\)-terms: \\(-6b\\) and \\(+8b\\).",
+              "work": "2a + (-6b + 8b)"
+            },
+            {
+              "explain": "Combine the coefficients of \\(b\\): \\(-6 + 8 = 2\\).",
+              "work": "2a + 2b"
+            },
+            {
+              "explain": "Verify no further like terms can be combined.",
+              "work": "2a + 2b"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t2-q1-ciii",
+          "type": "mc",
+          "stem": "Expand and simplify \\(5c(b - 2) - 3c(b - 2)\\).",
+          "options": [
+            "\\(2bc - 16c\\)",
+            "\\(8bc - 16c\\)",
+            "\\(2bc - 4c\\)",
+            "\\(2bc + 4c\\)"
+          ],
+          "answer": 2,
+          "hint": "Expand both brackets carefully — remember \\(-3c \\times (-2) = +6c\\) — or combine the common bracket first: \\((5c - 3c)(b - 2) = 2c(b - 2)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(5c(b - 2) - 3c(b - 2)\\)",
+              "note": "Notice -3c * (-2) = +6c (negative times negative is positive)."
+            },
+            {
+              "text": "Expand and simplify",
+              "note": "Collect the bc-terms and the c-terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the first bracket: \\(5c \\times b = 5bc\\) and \\(5c \\times (-2) = -10c\\).",
+              "work": "5c(b - 2) = 5bc - 10c"
+            },
+            {
+              "explain": "Expand the second bracket carefully with the minus sign: \\(-3c \\times b = -3bc\\) and \\(-3c \\times (-2) = +6c\\).",
+              "work": "-3c(b - 2) = -3bc + 6c"
+            },
+            {
+              "explain": "Put both expansions together and group like terms.",
+              "work": "(5bc - 3bc) + (-10c + 6c)"
+            },
+            {
+              "explain": "Simplify each group: \\(5 - 3 = 2\\) and \\(-10 + 6 = -4\\).",
+              "work": "2bc - 4c"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t2-q1-civ",
+          "type": "mc",
+          "stem": "Expand and simplify \\(\\dfrac{6}{7}a(a^2 + 7)\\).",
+          "options": [
+            "\\(\\dfrac{6}{7}a^2 + 6a\\)",
+            "\\(\\dfrac{6}{7}a^3 + 7\\)",
+            "\\(\\dfrac{6}{7}a^3 + 42a\\)",
+            "\\(\\dfrac{6}{7}a^3 + 6a\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply \\(\\dfrac{6}{7}a\\) by \\(a^2\\) (adding indices to get \\(a^3\\)) and by \\(7\\) (where the \\(7\\)s cancel cleanly to give \\(6a\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{6}{7}a(a^2 + 7)\\)",
+              "note": "Cancel the 7 in the denominator when multiplying (6/7)a by 7."
+            },
+            {
+              "text": "Expand and simplify",
+              "note": "a * a^2 = a^3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(\\dfrac{6}{7}a\\) to both terms inside the bracket.",
+              "work": "\\dfrac{6}{7}a \\times a^2 + \\dfrac{6}{7}a \\times 7"
+            },
+            {
+              "explain": "Simplify the first term using \\(a^1 \\times a^2 = a^3\\).",
+              "work": "\\dfrac{6}{7}a^3"
+            },
+            {
+              "explain": "Simplify the second term by cancelling the factor of \\(7\\) in the numerator and denominator.",
+              "work": "\\dfrac{6}{7}a \\times 7 = 6a"
+            },
+            {
+              "explain": "Combine both unlike terms for the final answer.",
+              "work": "\\dfrac{6}{7}a^3 + 6a"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
