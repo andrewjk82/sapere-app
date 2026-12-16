@@ -8592,6 +8592,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs08-y8-t4-p1-q6",
+          "type": "mc",
+          "stem": "What is the basic numeral for \\(5.7 \\times 10^4\\)?",
+          "options": [
+            "\\(5.700\\)",
+            "\\(57\\,000\\)",
+            "\\(0.5700\\)",
+            "\\(5700\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiplying by \\(10^4 = 10\\,000\\) moves the decimal point \\(4\\) places to the right.",
+          "keyPoints": [
+            {
+              "text": "5.7 \\times 10^4",
+              "note": "Shift the decimal point 4 places right: 5.7 → 57 000."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the power of \\(10\\): \\(10^4 = 10\\,000\\).",
+              "work": "10^4 = 10000"
+            },
+            {
+              "explain": "Multiply \\(5.7\\) by \\(10\\,000\\).",
+              "work": "5.7 \\times 10000"
+            },
+            {
+              "explain": "Move the decimal point \\(4\\) places to the right (past \\(7\\) and add three zeros).",
+              "work": "57000"
+            },
+            {
+              "explain": "Confirm the basic numeral is \\(57\\,000\\).",
+              "work": "57000"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

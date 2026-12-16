@@ -11366,6 +11366,84 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 250 155\" width=\"250\" height=\"155\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <text x=\"140\" y=\"18\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Cost of computers</text>\n    <line x1=\"68\" y1=\"126\" x2=\"68\" y2=\"28\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"68\" y1=\"126\" x2=\"220\" y2=\"126\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <circle cx=\"102\" cy=\"56\" r=\"4\" fill=\"#0f172a\"/>\n    <text x=\"102\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">A</text>\n    <circle cx=\"182\" cy=\"98\" r=\"4\" fill=\"#0f172a\"/>\n    <text x=\"182\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">B</text>\n    <text x=\"144\" y=\"144\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\">Age (years)</text>\n    <text x=\"36\" y=\"80\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\">Price ($)</text>\n    \n  </svg>"
           }
+        },
+        {
+          "id": "khs08-y8-t4-p1-q16",
+          "type": "mc",
+          "stem": "Find the mean of \\(6, 10, 4, 6\\).",
+          "options": [
+            "\\(6\\)",
+            "\\(7\\)",
+            "\\(5.5\\)",
+            "\\(6.5\\)"
+          ],
+          "answer": 3,
+          "hint": "Add all \\(4\\) numbers and divide by \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "mean",
+              "note": "Mean = (6 + 10 + 4 + 6) ÷ 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add all four scores together.",
+              "work": "6 + 10 + 4 + 6 = 26"
+            },
+            {
+              "explain": "Divide the sum by the number of scores (\\(4\\)).",
+              "work": "\\frac{26}{4}"
+            },
+            {
+              "explain": "Simplify the fraction to a decimal.",
+              "work": "\\frac{13}{2} = 6.5"
+            },
+            {
+              "explain": "Confirm the mean is \\(6.5\\).",
+              "work": "6.5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs08-y8-t4-p1-q20",
+          "type": "mc",
+          "stem": "For the set of scores \\(3, 9, 4, 8, 5, 4, 10\\), find the median score.",
+          "options": [
+            "\\(4\\)",
+            "\\(8\\)",
+            "\\(6\\)",
+            "\\(5\\)"
+          ],
+          "answer": 3,
+          "hint": "Always ARRANGE the scores in ascending order FIRST before picking the middle score!",
+          "keyPoints": [
+            {
+              "text": "median score",
+              "note": "Sort the 7 scores in order first, then pick the 4th score."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Sort all \\(7\\) scores from smallest to largest.",
+              "work": "3, 4, 4, 5, 8, 9, 10"
+            },
+            {
+              "explain": "Find the middle position for \\(n = 7\\) scores.",
+              "work": "\\frac{7 + 1}{2} = 4"
+            },
+            {
+              "explain": "Count to the \\(4\\)th score in the sorted list: \\(3, 4, 4, \\mathbf{5}\\).",
+              "work": "5"
+            },
+            {
+              "explain": "Therefore, the median score is \\(5\\).",
+              "work": "5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

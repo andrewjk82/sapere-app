@@ -1779,6 +1779,51 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 250 110\" width=\"250\" height=\"110\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"28\" y1=\"80\" x2=\"222\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"120\" y1=\"80\" x2=\"216\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"92\" y=\"72\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x°</text>\n    <text x=\"158\" y=\"72\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\">40°</text>\n    \n  </svg>"
           }
+        },
+        {
+          "id": "khs08-y8-t4-p1-q9",
+          "type": "mc",
+          "stem": "In the diagram below, find the value of \\(n\\).",
+          "options": [
+            "\\(50\\)",
+            "\\(40\\)",
+            "\\(60\\)",
+            "\\(90\\)"
+          ],
+          "answer": 0,
+          "hint": "Transfer the \\(40^\\circ\\) angle into the top-right quadrant using vertically opposite angles, then use the \\(90^\\circ\\) right angle: \\(n + 40 = 90\\).",
+          "keyPoints": [
+            {
+              "text": "value of \\(n\\)",
+              "note": "Vertically opposite angles are equal, and complementary angles sum to 90°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use vertically opposite angles: the angle directly opposite \\(40^\\circ\\) in the top-right quadrant is also \\(40^\\circ\\) (shown in blue).",
+              "work": "40^\\circ",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 220 145\" width=\"220\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"36\" y1=\"74\" x2=\"184\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"110\" y1=\"20\" x2=\"110\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"56\" y1=\"114\" x2=\"164\" y2=\"34\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n    <rect x=\"98\" y=\"62\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"72\" y=\"92\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">40°</text>\n    <text x=\"118\" y=\"54\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">n=50°</text>\n    <text x=\"142\" y=\"68\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">40°</text><text x=\"110\" y=\"140\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">Vert. opp. 40°, then n + 40 = 90</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Because the horizontal and vertical lines meet at \\(90^\\circ\\), \\(n^\\circ\\) and \\(40^\\circ\\) are complementary.",
+              "work": "n + 40 = 90"
+            },
+            {
+              "explain": "Subtract \\(40\\) from \\(90\\).",
+              "work": "n = 90 - 40 = 50"
+            },
+            {
+              "explain": "Check: \\(50^\\circ + 40^\\circ = 90^\\circ\\).",
+              "work": "n = 50"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 220 145\" width=\"220\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"36\" y1=\"74\" x2=\"184\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"110\" y1=\"20\" x2=\"110\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"56\" y1=\"114\" x2=\"164\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <rect x=\"98\" y=\"62\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"72\" y=\"92\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">40°</text>\n    <text x=\"118\" y=\"54\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">n°</text>\n    \n  </svg>"
+          }
         }
       ]
     },
@@ -2551,6 +2596,51 @@
           "xp": 1,
           "figure": {
             "svg": "<svg viewBox=\"0 0 280 155\" width=\"280\" height=\"155\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <!-- Two tilted parallel lines -->\n    <line x1=\"28\" y1=\"92\" x2=\"242\" y2=\"28\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"46\" y1=\"136\" x2=\"256\" y2=\"72\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Parallel arrows -->\n    <polygon points=\"186,45 176,44 179,51\" fill=\"#1e293b\"/>\n    <polygon points=\"204,88 194,87 197,94\" fill=\"#1e293b\"/>\n    <!-- Transversal -->\n    <line x1=\"58\" y1=\"62\" x2=\"236\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <!-- Arcs & labels -->\n    <path d=\"M 74 66 A 22 22 0 0 1 114 66\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"92\" y=\"56\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">150°</text>\n    <path d=\"M 164 100 A 22 22 0 0 0 202 100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"184\" y=\"116\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x°</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs08-y8-t4-p1-q25",
+          "type": "mc",
+          "stem": "What is the value of \\(y\\) in the parallel-lines diagram below?",
+          "options": [
+            "\\(128\\)",
+            "\\(38\\)",
+            "\\(142\\)",
+            "\\(52\\)"
+          ],
+          "answer": 3,
+          "hint": "The \\(52^\\circ\\) angle and \\(y^\\circ\\) lie on opposite sides of the transversal between the parallel lines (alternate interior angles), so they are equal.",
+          "keyPoints": [
+            {
+              "text": "parallel-lines diagram",
+              "note": "Alternate interior angles between parallel lines are equal."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two parallel lines marked with arrows and the transversal cutting across them (blue).",
+              "work": "y^\\circ \\text{ alt. to } 52^\\circ",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 240 130\" width=\"240\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"76\" y1=\"22\" x2=\"76\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"162\" y1=\"22\" x2=\"162\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <polygon points=\"76,46 72,38 80,38\" fill=\"#1e293b\"/>\n    <polygon points=\"162,46 158,38 166,38\" fill=\"#1e293b\"/>\n    <line x1=\"36\" y1=\"36\" x2=\"202\" y2=\"98\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n    <text x=\"84\" y=\"76\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">52°</text>\n    <text x=\"142\" y=\"72\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">y=52°</text>\n    <text x=\"120\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">Alternate interior angles are equal</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Notice that \\(52^\\circ\\) and \\(y^\\circ\\) form a Z-shape between the parallel lines (alternate interior angles).",
+              "work": "y = 52"
+            },
+            {
+              "explain": "Alternate angles on parallel lines are equal.",
+              "work": "y = 52"
+            },
+            {
+              "explain": "Confirm visually that both angles are acute and equal to \\(52^\\circ\\).",
+              "work": "52"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 240 130\" width=\"240\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"76\" y1=\"22\" x2=\"76\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"162\" y1=\"22\" x2=\"162\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <polygon points=\"76,46 72,38 80,38\" fill=\"#1e293b\"/>\n    <polygon points=\"162,46 158,38 166,38\" fill=\"#1e293b\"/>\n    <line x1=\"36\" y1=\"36\" x2=\"202\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <text x=\"84\" y=\"76\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">52°</text>\n    <text x=\"142\" y=\"72\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">y°</text>\n    \n  </svg>"
           }
         }
       ]
@@ -3825,6 +3915,96 @@
           "xp": 1,
           "figure": {
             "svg": "<svg viewBox=\"0 0 290 165\" width=\"290\" height=\"165\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <!-- Two tilted parallel lines -->\n    <line x1=\"28\" y1=\"112\" x2=\"212\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <polygon points=\"216,24 205,25 209,32\" fill=\"#1e293b\"/>\n    <line x1=\"82\" y1=\"148\" x2=\"268\" y2=\"62\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <polygon points=\"272,60 261,61 265,68\" fill=\"#1e293b\"/>\n    <!-- Triangle edges: top-left (78,89), top-right (168,47), bottom (178,104) -->\n    <line x1=\"78\" y1=\"89\" x2=\"178\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <line x1=\"168\" y1=\"47\" x2=\"178\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <!-- Labels -->\n    <text x=\"106\" y=\"88\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"150\" y=\"68\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"160\" y=\"96\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"136\" y=\"114\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">60°</text>\n    <text x=\"184\" y=\"94\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">80°</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs08-y8-t4-p2-d27-x",
+          "type": "mc",
+          "stem": "In the parallel-lines diagram below, find the value of \\(x\\).",
+          "options": [
+            "\\(85\\)",
+            "\\(95\\)",
+            "\\(75\\)",
+            "\\(105\\)"
+          ],
+          "answer": 2,
+          "hint": "Find the third angle of the triangle containing \\(20^\\circ\\) and \\(85^\\circ\\) (\\(180 - 20 - 85 = 75^\\circ\\)), then use vertically opposite angles to get \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "value of \\(x\\)",
+              "note": "Third angle in the triangle with 20° and 85° is 75°, which is vertically opposite to x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Look at the triangle bounded by the left two transversals and the bottom parallel line: two of its interior angles are \\(20^\\circ\\) and \\(85^\\circ\\).",
+              "work": "20^\\circ + 85^\\circ = 105^\\circ",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 310 175\" width=\"310\" height=\"175\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <!-- Three parallel lines -->\n    <line x1=\"24\" y1=\"34\" x2=\"286\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"24\" y1=\"80\" x2=\"286\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"24\" y1=\"126\" x2=\"286\" y2=\"126\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"248,34 240,30 240,38\" fill=\"#1e293b\"/>\n    <polygon points=\"248,80 240,76 240,84\" fill=\"#1e293b\"/>\n    <polygon points=\"248,126 240,122 240,130\" fill=\"#1e293b\"/>\n    <!-- Left transversal (down-left) and middle transversal (down-right) meeting at (110, 34) -->\n    <line x1=\"115\" y1=\"14\" x2=\"82\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"104\" y1=\"16\" x2=\"146\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Right transversal (down-left) passing through (156, 34) and (136, 126) -->\n    <line x1=\"162\" y1=\"14\" x2=\"128\" y2=\"162\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n    <text x=\"72\" y=\"54\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">20°</text>\n    <text x=\"164\" y=\"48\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">95°</text>\n    <text x=\"156\" y=\"96\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">3m − 25°</text>\n    <text x=\"98\" y=\"120\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">85°</text>\n    <text x=\"148\" y=\"120\" font-size=\"11\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">5y</text>\n    <text x=\"128\" y=\"150\" font-size=\"11.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#16a34a\">x=75°</text>\n    <text x=\"155\" y=\"170\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">x=75, 5y+95=180→y=17, 3m−25=95→m=40</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Subtract from \\(180^\\circ\\) to find the third interior angle at the bottom-right corner of that triangle.",
+              "work": "180^\\circ - 105^\\circ = 75^\\circ"
+            },
+            {
+              "explain": "Notice that \\(x\\) is vertically opposite to this \\(75^\\circ\\) angle.",
+              "work": "x = 75"
+            },
+            {
+              "explain": "Therefore, \\(x = 75\\).",
+              "work": "75"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 310 175\" width=\"310\" height=\"175\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <!-- Three parallel lines -->\n    <line x1=\"24\" y1=\"34\" x2=\"286\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"24\" y1=\"80\" x2=\"286\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"24\" y1=\"126\" x2=\"286\" y2=\"126\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"248,34 240,30 240,38\" fill=\"#1e293b\"/>\n    <polygon points=\"248,80 240,76 240,84\" fill=\"#1e293b\"/>\n    <polygon points=\"248,126 240,122 240,130\" fill=\"#1e293b\"/>\n    <!-- Left transversal (down-left) and middle transversal (down-right) meeting at (110, 34) -->\n    <line x1=\"115\" y1=\"14\" x2=\"82\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"104\" y1=\"16\" x2=\"146\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Right transversal (down-left) passing through (156, 34) and (136, 126) -->\n    <line x1=\"162\" y1=\"14\" x2=\"128\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"72\" y=\"54\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">20°</text>\n    <text x=\"164\" y=\"48\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">95°</text>\n    <text x=\"156\" y=\"96\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">3m − 25°</text>\n    <text x=\"98\" y=\"120\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">85°</text>\n    <text x=\"148\" y=\"120\" font-size=\"11\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">5y</text>\n    <text x=\"128\" y=\"150\" font-size=\"11.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs08-y8-t4-p2-d27-ym",
+          "type": "mc",
+          "stem": "In the same parallel-lines diagram below, find the values of \\(y\\) and \\(m\\).",
+          "options": [
+            "\\(y = 19, \\; m = 40\\)",
+            "\\(y = 17, \\; m = 23\\)",
+            "\\(y = 15, \\; m = 35\\)",
+            "\\(y = 17, \\; m = 40\\)"
+          ],
+          "answer": 3,
+          "hint": "Along the blue right-hand transversal: \\(5y\\) and \\(95^\\circ\\) are co-interior (\\(5y + 95 = 180\\)), and \\(3m - 25\\) and \\(95^\\circ\\) are corresponding (\\(3m - 25 = 95\\)).",
+          "keyPoints": [
+            {
+              "text": "values of \\(y\\) and \\(m\\)",
+              "note": "Use co-interior angles for y (5y + 95 = 180) and corresponding angles for m (3m − 25 = 95)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Along the blue transversal between the top and bottom parallel lines, \\(5y\\) and \\(95^\\circ\\) are co-interior angles (sum to \\(180^\\circ\\)).",
+              "work": "5y + 95 = 180",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 310 175\" width=\"310\" height=\"175\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <!-- Three parallel lines -->\n    <line x1=\"24\" y1=\"34\" x2=\"286\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"24\" y1=\"80\" x2=\"286\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"24\" y1=\"126\" x2=\"286\" y2=\"126\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"248,34 240,30 240,38\" fill=\"#1e293b\"/>\n    <polygon points=\"248,80 240,76 240,84\" fill=\"#1e293b\"/>\n    <polygon points=\"248,126 240,122 240,130\" fill=\"#1e293b\"/>\n    <!-- Left transversal (down-left) and middle transversal (down-right) meeting at (110, 34) -->\n    <line x1=\"115\" y1=\"14\" x2=\"82\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"104\" y1=\"16\" x2=\"146\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Right transversal (down-left) passing through (156, 34) and (136, 126) -->\n    <line x1=\"162\" y1=\"14\" x2=\"128\" y2=\"162\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n    <text x=\"72\" y=\"54\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">20°</text>\n    <text x=\"164\" y=\"48\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">95°</text>\n    <text x=\"156\" y=\"96\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">3m − 25°</text>\n    <text x=\"98\" y=\"120\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">85°</text>\n    <text x=\"148\" y=\"120\" font-size=\"11\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">5y</text>\n    <text x=\"128\" y=\"150\" font-size=\"11.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#16a34a\">x=75°</text>\n    <text x=\"155\" y=\"170\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">x=75, 5y+95=180→y=17, 3m−25=95→m=40</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Solve for \\(y\\): subtract \\(95\\) and divide by \\(5\\).",
+              "work": "5y = 85 \\implies y = 17"
+            },
+            {
+              "explain": "Between the top and middle parallel lines, \\(3m - 25^\\circ\\) and \\(95^\\circ\\) are corresponding angles (equal).",
+              "work": "3m - 25 = 95"
+            },
+            {
+              "explain": "Solve for \\(m\\): add \\(25\\) and divide by \\(3\\).",
+              "work": "3m = 120 \\implies m = 40"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 310 175\" width=\"310\" height=\"175\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <!-- Three parallel lines -->\n    <line x1=\"24\" y1=\"34\" x2=\"286\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"24\" y1=\"80\" x2=\"286\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"24\" y1=\"126\" x2=\"286\" y2=\"126\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"248,34 240,30 240,38\" fill=\"#1e293b\"/>\n    <polygon points=\"248,80 240,76 240,84\" fill=\"#1e293b\"/>\n    <polygon points=\"248,126 240,122 240,130\" fill=\"#1e293b\"/>\n    <!-- Left transversal (down-left) and middle transversal (down-right) meeting at (110, 34) -->\n    <line x1=\"115\" y1=\"14\" x2=\"82\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"104\" y1=\"16\" x2=\"146\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Right transversal (down-left) passing through (156, 34) and (136, 126) -->\n    <line x1=\"162\" y1=\"14\" x2=\"128\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"72\" y=\"54\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">20°</text>\n    <text x=\"164\" y=\"48\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">95°</text>\n    <text x=\"156\" y=\"96\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">3m − 25°</text>\n    <text x=\"98\" y=\"120\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">85°</text>\n    <text x=\"148\" y=\"120\" font-size=\"11\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">5y</text>\n    <text x=\"128\" y=\"150\" font-size=\"11.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x</text>\n    \n  </svg>"
           }
         }
       ]
@@ -5147,6 +5327,141 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 285 175\" width=\"285\" height=\"175\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"36\" y1=\"146\" x2=\"256\" y2=\"146\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"36\" y1=\"146\" x2=\"112\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"112\" y1=\"34\" x2=\"220\" y2=\"146\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"220\" y1=\"146\" x2=\"220\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"36\" y1=\"146\" x2=\"220\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <rect x=\"220\" y=\"134\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <!-- Bisector dots at B -->\n    <circle cx=\"62\" cy=\"122\" r=\"3\" fill=\"#1e293b\"/>\n    <circle cx=\"72\" cy=\"136\" r=\"3\" fill=\"#1e293b\"/>\n    <text x=\"112\" y=\"26\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"22\" y=\"152\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"216\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"224\" y=\"38\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"112\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">40°</text>\n    <text x=\"200\" y=\"122\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">68°</text>\n    <text x=\"198\" y=\"66\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x°</text>\n    \n  </svg>"
           }
+        },
+        {
+          "id": "khs08-y8-t4-p2-b13a",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) in the triangle shown below.",
+          "options": [
+            "\\(40\\)",
+            "\\(20\\)",
+            "\\(30\\)",
+            "\\(150\\)"
+          ],
+          "answer": 2,
+          "hint": "The three interior angles of a triangle add up to \\(180^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "triangle",
+              "note": "Angle sum of a triangle is 180°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the angle sum of a triangle (\\(180^\\circ\\)).",
+              "work": "x + 80 + 70 = 180",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 240 130\" width=\"240\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"140,22 44,106 196,106\" fill=\"rgba(59,130,246,0.1)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"136\" y=\"44\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">80°</text>\n    <text x=\"166\" y=\"100\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">70°</text>\n    <text x=\"72\" y=\"100\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x=30°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Add the two known angles: \\(80 + 70 = 150\\).",
+              "work": "x + 150 = 180"
+            },
+            {
+              "explain": "Subtract \\(150\\) from \\(180\\).",
+              "work": "x = 180 - 150 = 30"
+            },
+            {
+              "explain": "Check: \\(30 + 80 + 70 = 180^\\circ\\).",
+              "work": "x = 30"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 240 130\" width=\"240\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"140,22 44,106 196,106\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"136\" y=\"44\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">80°</text>\n    <text x=\"166\" y=\"100\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">70°</text>\n    <text x=\"72\" y=\"100\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x°</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs08-y8-t4-p2-b13c",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) in the triangle shown below (interior angles \\(3x^\\circ\\), \\(2x^\\circ\\), and \\(60^\\circ\\)).",
+          "options": [
+            "\\(24\\)",
+            "\\(30\\)",
+            "\\(20\\)",
+            "\\(120\\)"
+          ],
+          "answer": 0,
+          "hint": "Sum the three angles to \\(180^\\circ\\): \\(3x + 2x + 60 = 180\\).",
+          "keyPoints": [
+            {
+              "text": "3x^\\circ\\), \\(2x^\\circ\\), and \\(60^\\circ",
+              "note": "Combine 3x + 2x = 5x, then solve 5x + 60 = 180."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the angle sum equation for the triangle.",
+              "work": "3x + 2x + 60 = 180",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 240 130\" width=\"240\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"126,24 44,106 196,106\" fill=\"rgba(59,130,246,0.1)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"126\" y=\"48\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">2x°</text>\n    <text x=\"68\" y=\"100\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">3x°</text>\n    <text x=\"164\" y=\"100\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">60°</text>\n    <text x=\"120\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">5x + 60 = 180 → x = 24</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Combine like terms: \\(3x + 2x = 5x\\).",
+              "work": "5x + 60 = 180"
+            },
+            {
+              "explain": "Subtract \\(60\\) from both sides.",
+              "work": "5x = 120"
+            },
+            {
+              "explain": "Divide by \\(5\\) to find \\(x\\).",
+              "work": "x = \\frac{120}{5} = 24"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 240 130\" width=\"240\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"126,24 44,106 196,106\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"126\" y=\"48\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">2x°</text>\n    <text x=\"68\" y=\"100\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">3x°</text>\n    <text x=\"164\" y=\"100\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">60°</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs08-y8-t4-p2-b13d",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) in the triangle diagram below (exterior angle \\(72^\\circ\\), opposite interior angles \\(4x^\\circ\\) and \\(2x^\\circ\\)).",
+          "options": [
+            "\\(18\\)",
+            "\\(12\\)",
+            "\\(36\\)",
+            "\\(9\\)"
+          ],
+          "answer": 1,
+          "hint": "The exterior angle equals the sum of the two opposite interior angles: \\(4x + 2x = 72\\).",
+          "keyPoints": [
+            {
+              "text": "exterior angle \\(72^\\circ\\)",
+              "note": "Exterior angle theorem: 4x + 2x = 72."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the exterior angle theorem (blue opposite interiors sum to red exterior angle).",
+              "work": "4x + 2x = 72",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 255 130\" width=\"255\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"36\" y1=\"104\" x2=\"226\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"36\" y1=\"104\" x2=\"174\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"174\" y1=\"24\" x2=\"118\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"64\" y=\"98\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#2563eb\">4x°</text>\n    <text x=\"142\" y=\"54\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#2563eb\">2x°</text>\n    <text x=\"134\" y=\"96\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">72°</text>\n    <text x=\"128\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">4x + 2x = 72 → 6x = 72 → x = 12</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Combine like terms on the left-hand side.",
+              "work": "6x = 72"
+            },
+            {
+              "explain": "Divide both sides by \\(6\\).",
+              "work": "x = \\frac{72}{6} = 12"
+            },
+            {
+              "explain": "Check: \\(4(12) + 2(12) = 48 + 24 = 72^\\circ\\).",
+              "work": "x = 12"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 255 130\" width=\"255\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"36\" y1=\"104\" x2=\"226\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"36\" y1=\"104\" x2=\"174\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"174\" y1=\"24\" x2=\"118\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"64\" y=\"98\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">4x°</text>\n    <text x=\"142\" y=\"54\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">2x°</text>\n    <text x=\"134\" y=\"96\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">72°</text>\n    \n  </svg>"
+          }
         }
       ]
     },
@@ -6044,6 +6359,51 @@
           "xp": 1,
           "figure": {
             "svg": "<svg viewBox=\"0 0 230 145\" width=\"230\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"115,24 44,122 186,122\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"74\" y1=\"68\" x2=\"86\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"156\" y1=\"68\" x2=\"144\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"115\" y=\"54\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x°</text>\n    <text x=\"64\" y=\"114\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\">25°</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs08-y8-t4-p2-b13b",
+          "type": "mc",
+          "stem": "Find the value of \\(m\\) in the isosceles triangle shown below.",
+          "options": [
+            "\\(84\\)",
+            "\\(48\\)",
+            "\\(96\\)",
+            "\\(42\\)"
+          ],
+          "answer": 3,
+          "hint": "The two base angles are equal (both \\(m^\\circ\\)), so \\(96 + 2m = 180\\).",
+          "keyPoints": [
+            {
+              "text": "isosceles triangle",
+              "note": "Both base angles equal m°, so 2m + 96 = 180."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Both base angles opposite the equal sides are \\(m^\\circ\\) (highlighted in red).",
+              "work": "96 + m + m = 180",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 240 130\" width=\"240\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"120,24 44,106 196,106\" fill=\"rgba(59,130,246,0.1)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"78\" y1=\"60\" x2=\"88\" y2=\"69\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <line x1=\"162\" y1=\"60\" x2=\"152\" y2=\"69\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <text x=\"120\" y=\"50\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">96°</text>\n    <text x=\"158\" y=\"100\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">m=42°</text>\n    <text x=\"68\" y=\"100\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">m°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Subtract \\(96\\) from \\(180\\).",
+              "work": "2m = 180 - 96 = 84"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\).",
+              "work": "m = \\frac{84}{2} = 42"
+            },
+            {
+              "explain": "Check: \\(96 + 42 + 42 = 180^\\circ\\).",
+              "work": "m = 42"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 240 130\" width=\"240\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"120,24 44,106 196,106\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"78\" y1=\"60\" x2=\"88\" y2=\"69\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"162\" y1=\"60\" x2=\"152\" y2=\"69\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"120\" y=\"50\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">96°</text>\n    <text x=\"158\" y=\"100\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">m°</text>\n    \n  </svg>"
           }
         }
       ]
@@ -8301,6 +8661,186 @@
           "xp": 1,
           "figure": {
             "svg": "<svg viewBox=\"0 0 265 175\" width=\"265\" height=\"175\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"154,20 42,102 184,148 134,82\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <path d=\"M 140 72 A 14 14 0 1 0 142 92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"138\" y=\"42\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">n°</text>\n    <text x=\"58\" y=\"102\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">(2n + 7)°</text>\n    <text x=\"148\" y=\"136\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">46°</text>\n    <text x=\"80\" y=\"80\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">(5n − 13)°</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs08-y8-t4-p2-b13e",
+          "type": "mc",
+          "stem": "Find the value of \\(a\\) in the quadrilateral shown below (angles \\(120^\\circ, 95^\\circ, 60^\\circ, a^\\circ\\)).",
+          "options": [
+            "\\(75\\)",
+            "\\(95\\)",
+            "\\(85\\)",
+            "\\(275\\)"
+          ],
+          "answer": 2,
+          "hint": "Add \\(120 + 95 + 60 = 275\\), then subtract from \\(360\\).",
+          "keyPoints": [
+            {
+              "text": "quadrilateral",
+              "note": "Four interior angles of a quadrilateral sum to 360°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set the sum of all four interior angles equal to \\(360^\\circ\\).",
+              "work": "a + 120 + 95 + 60 = 360",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 250 140\" width=\"250\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"56,56 184,26 212,116 44,82\" fill=\"rgba(59,130,246,0.1)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"68\" y=\"68\" font-size=\"11.5\" font-weight=\"600\" fill=\"#2563eb\">120°</text>\n    <text x=\"160\" y=\"48\" font-size=\"11.5\" font-weight=\"600\" fill=\"#2563eb\">95°</text>\n    <text x=\"180\" y=\"106\" font-size=\"11.5\" font-weight=\"600\" fill=\"#2563eb\">60°</text>\n    <text x=\"58\" y=\"84\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">a=85°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Add the three known angles.",
+              "work": "120 + 95 + 60 = 275"
+            },
+            {
+              "explain": "Subtract \\(275\\) from \\(360\\).",
+              "work": "a = 360 - 275 = 85"
+            },
+            {
+              "explain": "Check: \\(85 + 120 + 95 + 60 = 360^\\circ\\).",
+              "work": "a = 85"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 250 140\" width=\"250\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"56,56 184,26 212,116 44,82\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"68\" y=\"68\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">120°</text>\n    <text x=\"160\" y=\"48\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">95°</text>\n    <text x=\"180\" y=\"106\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">60°</text>\n    <text x=\"58\" y=\"84\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">a°</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs08-y8-t4-p2-b13f",
+          "type": "mc",
+          "stem": "Find the values of \\(a\\) and \\(b\\) in the trapezium shown below.",
+          "options": [
+            "\\(a = 20, \\; b = 40\\)",
+            "\\(a = 40, \\; b = 60\\)",
+            "\\(a = 60, \\; b = 20\\)",
+            "\\(a = 40, \\; b = 20\\)"
+          ],
+          "answer": 3,
+          "hint": "First use alternate interior angles on the parallel top and bottom sides to get \\(a = 40\\), then use the angle sum of the bottom-left triangle (\\(120 + a + b = 180\\)).",
+          "keyPoints": [
+            {
+              "text": "trapezium",
+              "note": "Parallel top and bottom edges make a° and 40° alternate interior angles."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Because the top and bottom edges are parallel, \\(a^\\circ\\) and \\(40^\\circ\\) are alternate interior angles (highlighted in blue).",
+              "work": "a = 40",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 255 145\" width=\"255\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"44,32 214,32 200,116 86,116\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"44\" y1=\"32\" x2=\"200\" y2=\"116\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n    <polygon points=\"136,32 128,28 128,36\" fill=\"#1e293b\"/>\n    <polygon points=\"150,116 142,112 142,120\" fill=\"#1e293b\"/>\n    <text x=\"80\" y=\"48\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">40°</text>\n    <text x=\"66\" y=\"64\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">b=20°</text>\n    <text x=\"94\" y=\"110\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">120°</text>\n    <text x=\"166\" y=\"110\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#2563eb\">a=40°</text>\n    <text x=\"128\" y=\"138\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">Alternate: a=40°; triangle: b=180−120−40=20°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Now use the angle sum of the lower-left triangle containing \\(120^\\circ\\), \\(a^\\circ = 40^\\circ\\), and \\(b^\\circ\\).",
+              "work": "b + 120 + 40 = 180"
+            },
+            {
+              "explain": "Add \\(120 + 40 = 160\\) and subtract from \\(180\\).",
+              "work": "b = 180 - 160 = 20"
+            },
+            {
+              "explain": "Therefore, \\(a = 40\\) and \\(b = 20\\).",
+              "work": "a = 40, \\; b = 20"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 255 145\" width=\"255\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"44,32 214,32 200,116 86,116\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"44\" y1=\"32\" x2=\"200\" y2=\"116\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"136,32 128,28 128,36\" fill=\"#1e293b\"/>\n    <polygon points=\"150,116 142,112 142,120\" fill=\"#1e293b\"/>\n    <text x=\"80\" y=\"48\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">40°</text>\n    <text x=\"66\" y=\"64\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">b°</text>\n    <text x=\"94\" y=\"110\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">120°</text>\n    <text x=\"166\" y=\"110\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">a°</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs08-y8-t4-p2-b14",
+          "type": "mc",
+          "stem": "In the quadrilateral shown below (with angles \\(x^\\circ\\), \\(2x^\\circ\\), \\((x + 50)^\\circ\\), and \\((x + 10)^\\circ\\)), find the value of \\(x\\).",
+          "options": [
+            "\\(60\\)",
+            "\\(50\\)",
+            "\\(72\\)",
+            "\\(48\\)"
+          ],
+          "answer": 0,
+          "hint": "Add all four angles to \\(360^\\circ\\): \\(x + 2x + (x + 50) + (x + 10) = 360\\).",
+          "keyPoints": [
+            {
+              "text": "quadrilateral",
+              "note": "Combine 5x + 60 = 360."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Sum all four interior angles of the quadrilateral to \\(360^\\circ\\).",
+              "work": "x + 2x + (x + 50) + (x + 10) = 360",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 265 140\" width=\"265\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"78,34 186,34 226,114 38,114\" fill=\"rgba(59,130,246,0.1)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"88\" y=\"52\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">2x°</text>\n    <text x=\"150\" y=\"52\" font-size=\"11.5\" font-weight=\"600\" fill=\"#dc2626\">x + 50°</text>\n    <text x=\"54\" y=\"108\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x°</text>\n    <text x=\"176\" y=\"108\" font-size=\"11.5\" font-weight=\"600\" fill=\"#dc2626\">x + 10°</text>\n    <text x=\"132\" y=\"134\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">5x + 60 = 360 → x = 60</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Collect like terms: \\(5x\\) and \\(60\\).",
+              "work": "5x + 60 = 360"
+            },
+            {
+              "explain": "Subtract \\(60\\) from both sides.",
+              "work": "5x = 300"
+            },
+            {
+              "explain": "Divide by \\(5\\) to find \\(x\\).",
+              "work": "x = \\frac{300}{5} = 60"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 265 140\" width=\"265\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"78,34 186,34 226,114 38,114\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"88\" y=\"52\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">2x°</text>\n    <text x=\"150\" y=\"52\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">x + 50°</text>\n    <text x=\"54\" y=\"108\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x°</text>\n    <text x=\"176\" y=\"108\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">x + 10°</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs08-y8-t4-p2-d26",
+          "type": "mc",
+          "stem": "The two shapes shown below are regular similar hexagons. Find the value of the interior angle \\(a^\\circ\\).",
+          "options": [
+            "\\(108^\\circ\\)",
+            "\\(120^\\circ\\)",
+            "\\(60^\\circ\\)",
+            "\\(135^\\circ\\)"
+          ],
+          "answer": 1,
+          "hint": "A hexagon has \\(n = 6\\) sides. Find its interior angle sum using \\((n - 2) \\times 180^\\circ = 720^\\circ\\), then divide by \\(6\\).",
+          "keyPoints": [
+            {
+              "text": "regular similar hexagons",
+              "note": "Interior angle sum of a hexagon is (6 − 2) × 180° = 720°, shared equally among 6 angles."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the polygon angle sum formula \\(S = (n - 2) \\times 180^\\circ\\) with \\(n = 6\\).",
+              "work": "S = (6 - 2) \\times 180^\\circ = 720^\\circ",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 265 130\" width=\"265\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"106.0,66.0 88.0,97.2 52.0,97.2 34.0,66.0 52.0,34.8 88.0,34.8\" fill=\"rgba(59,130,246,0.12)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <polygon points=\"234.0,66.0 209.0,109.3 159.0,109.3 134.0,66.0 159.0,22.7 209.0,22.7\" fill=\"rgba(59,130,246,0.12)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"58\" y=\"48\" font-size=\"11.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">120°</text>\n    <text x=\"166\" y=\"42\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">120°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Because each hexagon is regular, all \\(6\\) interior angles are equal.",
+              "work": "a = \\frac{720^\\circ}{6}"
+            },
+            {
+              "explain": "Divide \\(720^\\circ\\) by \\(6\\).",
+              "work": "a = 120^\\circ"
+            },
+            {
+              "explain": "Note that similar regular hexagons always have the same interior angle \\(120^\\circ\\) regardless of size.",
+              "work": "120^\\circ"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 265 130\" width=\"265\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"106.0,66.0 88.0,97.2 52.0,97.2 34.0,66.0 52.0,34.8 88.0,34.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <polygon points=\"234.0,66.0 209.0,109.3 159.0,109.3 134.0,66.0 159.0,22.7 209.0,22.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"58\" y=\"48\" font-size=\"11.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">a°</text>\n    <text x=\"166\" y=\"42\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">a°</text>\n  </svg>"
           }
         }
       ]

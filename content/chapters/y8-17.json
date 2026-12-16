@@ -11002,6 +11002,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs08-y8-t4-p1-q21",
+          "type": "mc",
+          "stem": "Factorise \\(16wp + 8p\\).",
+          "options": [
+            "\\(8p(2w + 1)\\)",
+            "\\(8p(2w)\\)",
+            "\\(8(2wp + p)\\)",
+            "\\(8p(2w + 8)\\)"
+          ],
+          "answer": 0,
+          "hint": "Take out the HCF \\(8p\\), and remember \\(8p \\div 8p = 1\\) (do not drop the \\(+1\\)!).",
+          "keyPoints": [
+            {
+              "text": "16wp + 8p",
+              "note": "HCF is 8p; dividing 8p by 8p leaves 1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(16wp\\) and \\(8p\\): it is \\(8p\\).",
+              "work": "\\text{HCF} = 8p"
+            },
+            {
+              "explain": "Divide each term by \\(8p\\).",
+              "work": "\\frac{16wp}{8p} = 2w, \\quad \\frac{8p}{8p} = 1"
+            },
+            {
+              "explain": "Write the factorised form.",
+              "work": "8p(2w + 1)"
+            },
+            {
+              "explain": "Check by expanding: \\(8p(2w + 1) = 16wp + 8p\\).",
+              "work": "8p(2w + 1)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

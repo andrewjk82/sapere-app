@@ -6093,6 +6093,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs08-y8-t4-p1-q3",
+          "type": "mc",
+          "stem": "Evaluate \\(6\\dfrac{3}{4} \\times 2\\dfrac{2}{3}\\).",
+          "options": [
+            "\\(12\\dfrac{1}{2}\\)",
+            "\\(13\\dfrac{5}{12}\\)",
+            "\\(18\\)",
+            "\\(15\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert both mixed numbers to improper fractions (\\(\\dfrac{27}{4}\\) and \\(\\dfrac{8}{3}\\)), then cross-cancel before multiplying.",
+          "keyPoints": [
+            {
+              "text": "6\\dfrac{3}{4} \\times 2\\dfrac{2}{3}",
+              "note": "Convert to improper fractions: 27/4 × 8/3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(6\\dfrac{3}{4}\\) into an improper fraction.",
+              "work": "6\\frac{3}{4} = \\frac{6 \\times 4 + 3}{4} = \\frac{27}{4}"
+            },
+            {
+              "explain": "Convert \\(2\\dfrac{2}{3}\\) into an improper fraction.",
+              "work": "2\\frac{2}{3} = \\frac{2 \\times 3 + 2}{3} = \\frac{8}{3}"
+            },
+            {
+              "explain": "Multiply and cross-cancel: \\(27 \\div 3 = 9\\) and \\(8 \\div 4 = 2\\).",
+              "work": "\\frac{27}{4} \\times \\frac{8}{3} = 9 \\times 2"
+            },
+            {
+              "explain": "Evaluate the product.",
+              "work": "18"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6374,6 +6413,168 @@
             {
               "explain": "Therefore, the answer is \\(0.775\\).",
               "work": "\\(\\text{Answer: } 0.775\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs08-y8-t4-p1-q2",
+          "type": "mc",
+          "stem": "Which of the following numbers has the smallest value?",
+          "options": [
+            "\\(1.0079\\)",
+            "\\(0.79001\\)",
+            "\\(17.009\\)",
+            "\\(109.07\\)"
+          ],
+          "answer": 1,
+          "hint": "Compare the whole-number parts to the left of the decimal point first: \\(0, 1, 17, 109\\).",
+          "keyPoints": [
+            {
+              "text": "smallest value",
+              "note": "Compare the integer part first: 0 is smaller than 1, 17, and 109."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compare the whole-number parts of the four decimals: \\(0\\), \\(1\\), \\(17\\), and \\(109\\).",
+              "work": "0 < 1 < 17 < 109"
+            },
+            {
+              "explain": "Only \\(0.79001\\) is less than \\(1\\).",
+              "work": "0.79001 < 1"
+            },
+            {
+              "explain": "Order all four numbers from smallest to largest to verify.",
+              "work": "0.79001 < 1.0079 < 17.009 < 109.07"
+            },
+            {
+              "explain": "Therefore, \\(0.79001\\) has the smallest value.",
+              "work": "0.79001"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs08-y8-t4-p1-q4",
+          "type": "mc",
+          "stem": "To make a school uniform, exactly \\(2.25\\text{ metres}\\) of material are needed. What length of material is needed to make \\(10\\) identical uniforms?",
+          "options": [
+            "\\(20.5\\text{ m}\\)",
+            "\\(2.250\\text{ m}\\)",
+            "\\(0.225\\text{ m}\\)",
+            "\\(22.5\\text{ m}\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiplying a decimal by \\(10\\) shifts the decimal point one place to the right.",
+          "keyPoints": [
+            {
+              "text": "10\\) identical uniforms",
+              "note": "Multiply 2.25 by 10."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the material for \\(1\\) uniform by \\(10\\).",
+              "work": "2.25 \\times 10"
+            },
+            {
+              "explain": "Shift the decimal point one place to the right.",
+              "work": "22.5"
+            },
+            {
+              "explain": "Check by estimation: \\(10 \\times 2 = 20\\), so \\(22.5\\text{ m}\\) is reasonable.",
+              "work": "22.5"
+            },
+            {
+              "explain": "Write the final length with units.",
+              "work": "22.5\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs08-y8-t4-p1-q7",
+          "type": "mc",
+          "stem": "What is the position on the scale indicated by the arrow?",
+          "options": [
+            "\\(1.004\\)",
+            "\\(1.08\\)",
+            "\\(1.04\\)",
+            "\\(1.4\\)"
+          ],
+          "answer": 2,
+          "hint": "The interval from \\(1.0\\) to \\(1.1\\) (width \\(0.1\\)) is divided into \\(5\\) equal steps, so each step is \\(0.1 \\div 5 = 0.02\\).",
+          "keyPoints": [
+            {
+              "text": "position on the scale",
+              "note": "5 equal intervals between 1.0 and 1.1 means each tick adds 0.02."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total span between \\(1.0\\) and \\(1.1\\).",
+              "work": "1.1 - 1.0 = 0.1"
+            },
+            {
+              "explain": "Count the number of equal divisions: there are \\(5\\) steps, so divide \\(0.1\\) by \\(5\\).",
+              "work": "\\frac{0.1}{5} = 0.02",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 300 95\" width=\"300\" height=\"95\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"40\" y1=\"42\" x2=\"260\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"40\" y1=\"26\" x2=\"40\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"84\" y1=\"33\" x2=\"84\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"84\" y=\"22\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">1.02</text><line x1=\"128\" y1=\"33\" x2=\"128\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"128\" y=\"22\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">1.04</text><line x1=\"172\" y1=\"33\" x2=\"172\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"172\" y=\"22\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">1.06</text><line x1=\"216\" y1=\"33\" x2=\"216\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"216\" y=\"22\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">1.08</text><line x1=\"260\" y1=\"26\" x2=\"260\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"40\" y=\"60\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">1.0</text>\n    <text x=\"260\" y=\"60\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">1.1</text>\n    <!-- Arrow at i=2 (x=128) -->\n    <line x1=\"128\" y1=\"82\" x2=\"128\" y2=\"48\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polygon points=\"128,44 123,54 133,54\" fill=\"#dc2626\"/>\n  </svg>"
+              }
+            },
+            {
+              "explain": "The arrow points to the \\(2\\)nd tick mark past \\(1.0\\).",
+              "work": "1.0 + 2(0.02) = 1.04"
+            },
+            {
+              "explain": "Confirm the reading is \\(1.04\\).",
+              "work": "1.04"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 300 95\" width=\"300\" height=\"95\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"40\" y1=\"42\" x2=\"260\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"40\" y1=\"26\" x2=\"40\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"84\" y1=\"33\" x2=\"84\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"128\" y1=\"33\" x2=\"128\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"172\" y1=\"33\" x2=\"172\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"216\" y1=\"33\" x2=\"216\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"260\" y1=\"26\" x2=\"260\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"40\" y=\"60\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">1.0</text>\n    <text x=\"260\" y=\"60\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">1.1</text>\n    <!-- Arrow at i=2 (x=128) -->\n    <line x1=\"128\" y1=\"82\" x2=\"128\" y2=\"48\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polygon points=\"128,44 123,54 133,54\" fill=\"#dc2626\"/>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs08-y8-t4-p1-q17",
+          "type": "mc",
+          "stem": "Bruce bought three chocolate bars for \\(\\$2.15\\) each. How much change should he get from \\(\\$50\\)?",
+          "options": [
+            "\\(\\$43.55\\)",
+            "\\(\\$43.45\\)",
+            "\\(\\$44.55\\)",
+            "\\(\\$6.45\\)"
+          ],
+          "answer": 0,
+          "hint": "First multiply \\(3 \\times 2.15 = 6.45\\) for the total cost, then subtract \\(6.45\\) from \\(50.00\\).",
+          "keyPoints": [
+            {
+              "text": "three chocolate bars for \\(\\$2.15\\) each",
+              "note": "Total cost = 3 × 2.15 = 6.45; subtract from 50."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total cost of \\(3\\) chocolate bars at \\(\\$2.15\\) each.",
+              "work": "3 \\times 2.15 = 6.45"
+            },
+            {
+              "explain": "Subtract the total cost from \\(\\$50.00\\).",
+              "work": "50.00 - 6.45"
+            },
+            {
+              "explain": "Calculate \\(50 - 6 = 44\\), then \\(44 - 0.45 = 43.55\\).",
+              "work": "43.55"
+            },
+            {
+              "explain": "Bruce should receive \\(\\$43.55\\) in change.",
+              "work": "43.55"
             }
           ],
           "timeLimit": 60,
@@ -7179,6 +7380,45 @@
             {
               "explain": "Round to 2 decimal places: the third decimal digit is \\(4\\) (less than \\(5\\)), so round down.",
               "work": "0.94"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs08-y8-t4-p1-q1",
+          "type": "mc",
+          "stem": "The fraction \\(\\dfrac{5}{3}\\) expressed correct to two decimal places is:",
+          "options": [
+            "\\(1.67\\)",
+            "\\(1.33\\)",
+            "\\(1.34\\)",
+            "\\(1.66\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide \\(5 \\div 3 = 1.6666...\\); since the third decimal digit is \\(6 \\ge 5\\), round UP.",
+          "keyPoints": [
+            {
+              "text": "two decimal places",
+              "note": "5 ÷ 3 = 1.666..., which rounds up to 1.67."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(\\dfrac{5}{3}\\) to a mixed number: \\(1\\dfrac{2}{3}\\).",
+              "work": "\\frac{5}{3} = 1\\frac{2}{3}"
+            },
+            {
+              "explain": "Recall that \\(\\dfrac{2}{3} = 0.6666...\\).",
+              "work": "1\\frac{2}{3} = 1.6666..."
+            },
+            {
+              "explain": "Inspect the third decimal digit: it is \\(6\\) (which is \\(5\\) or more), so round the second decimal digit up from \\(6\\) to \\(7\\).",
+              "work": "1.67"
+            },
+            {
+              "explain": "Confirm the answer to 2 decimal places is \\(1.67\\).",
+              "work": "1.67"
             }
           ],
           "timeLimit": 60,

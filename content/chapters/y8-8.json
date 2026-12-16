@@ -5735,6 +5735,45 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 310 134\" width=\"310\" height=\"134\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    \n    <line x1=\"16\" y1=\"108\" x2=\"94\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <line x1=\"28\" y1=\"118\" x2=\"28\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <line x1=\"28\" y1=\"58\" x2=\"73\" y2=\"108\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <text x=\"20\" y=\"62\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">5</text>\n    <text x=\"73\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">5</text>\n    <text x=\"42\" y=\"96\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">I</text>\n    \n  \n    \n    <line x1=\"114\" y1=\"108\" x2=\"192\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <line x1=\"126\" y1=\"118\" x2=\"126\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <line x1=\"126\" y1=\"68\" x2=\"180\" y2=\"108\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <text x=\"118\" y=\"72\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">4</text>\n    <text x=\"180\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">6</text>\n    <text x=\"140\" y=\"96\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">II</text>\n    \n  \n    \n    <line x1=\"214\" y1=\"108\" x2=\"292\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <line x1=\"226\" y1=\"118\" x2=\"226\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <line x1=\"226\" y1=\"38\" x2=\"253\" y2=\"108\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <text x=\"218\" y=\"42\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">7</text>\n    <text x=\"253\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">3</text>\n    <text x=\"240\" y=\"96\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">III</text>\n    \n  \n  </svg>"
           }
+        },
+        {
+          "id": "khs08-y8-t4-p1-q22",
+          "type": "mc",
+          "stem": "Evaluate \\(\\sqrt{3^2 + 4^2}\\).",
+          "options": [
+            "\\(7\\)",
+            "\\(5\\)",
+            "\\(25\\)",
+            "\\(12\\)"
+          ],
+          "answer": 1,
+          "hint": "Evaluate the squares and add INSIDE the square root first: \\(3^2 + 4^2 = 9 + 16 = 25\\) (do NOT take \\(\\sqrt{3^2} + \\sqrt{4^2} = 7\\)!).",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{3^2 + 4^2}",
+              "note": "Evaluate 9 + 16 = 25 inside the radical before taking the square root."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Square both numbers inside the square root.",
+              "work": "3^2 = 9, \\quad 4^2 = 16"
+            },
+            {
+              "explain": "Add the two squares together.",
+              "work": "9 + 16 = 25"
+            },
+            {
+              "explain": "Take the square root of \\(25\\).",
+              "work": "\\sqrt{25} = 5"
+            },
+            {
+              "explain": "Confirm the result is \\(5\\) (the classic 3-4-5 Pythagorean triple).",
+              "work": "5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8378,6 +8417,51 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 250 145\" width=\"250\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <rect x=\"42\" y=\"22\" width=\"166\" height=\"100\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"3\"/>\n    <line x1=\"42\" y1=\"122\" x2=\"208\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <line x1=\"208\" y1=\"22\" x2=\"208\" y2=\"122\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <rect x=\"196\" y=\"110\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"108\" y=\"64\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">34 cm</text>\n    <text x=\"125\" y=\"114\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">27 cm</text>\n    <text x=\"198\" y=\"76\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">h cm</text>\n  </svg>"
           }
+        },
+        {
+          "id": "khs08-y8-t4-p1-q11",
+          "type": "mc",
+          "stem": "In the right-angled trapezium shown below, find the value of \\(X\\).",
+          "options": [
+            "\\(4\\)",
+            "\\(6\\)",
+            "\\(8\\)",
+            "\\(10\\)"
+          ],
+          "answer": 2,
+          "hint": "Draw a horizontal dashed line across at height \\(10\\text{ m}\\). The top triangle has vertical leg \\(16 - 10 = 6\\text{ m}\\) and hypotenuse \\(10\\text{ m}\\); find its horizontal leg \\(X\\).",
+          "keyPoints": [
+            {
+              "text": "value of \\(X\\)",
+              "note": "Split into a rectangle (10 m high) and a right triangle (legs 6 m and X m, hypotenuse 10 m)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw a horizontal dashed line across at height \\(10\\text{ m}\\) to form a red right triangle at the top with vertical leg \\(16 - 10 = 6\\text{ m}\\).",
+              "work": "16 - 10 = 6",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 220 165\" width=\"220\" height=\"165\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"74,24 148,74 148,136 74,136\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <rect x=\"74\" y=\"124\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <rect x=\"136\" y=\"124\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    \n      <polygon points=\"74,24 148,74 74,74\" fill=\"rgba(220,38,38,0.14)\" stroke=\"none\"/>\n      <line x1=\"74\" y1=\"74\" x2=\"148\" y2=\"74\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"4,3\"/>\n      <text x=\"64\" y=\"54\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">6 m</text>\n      <text x=\"112\" y=\"90\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">8 m</text>\n    \n    <text x=\"64\" y=\"96\" text-anchor=\"end\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">16 m</text>\n    <text x=\"120\" y=\"44\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\">10 m</text>\n    <text x=\"156\" y=\"110\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">10 m</text>\n    <text x=\"111\" y=\"154\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">X = 8 m</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Apply Pythagoras' Theorem to the right triangle with hypotenuse \\(10\\text{ m}\\) and vertical leg \\(6\\text{ m}\\).",
+              "work": "X^2 = 10^2 - 6^2"
+            },
+            {
+              "explain": "Evaluate the squares and subtract.",
+              "work": "X^2 = 100 - 36 = 64"
+            },
+            {
+              "explain": "Take the positive square root.",
+              "work": "X = \\sqrt{64} = 8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 220 165\" width=\"220\" height=\"165\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"74,24 148,74 148,136 74,136\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <rect x=\"74\" y=\"124\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <rect x=\"136\" y=\"124\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    \n    <text x=\"64\" y=\"96\" text-anchor=\"end\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">16 m</text>\n    <text x=\"120\" y=\"44\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">10 m</text>\n    <text x=\"156\" y=\"110\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">10 m</text>\n    <text x=\"111\" y=\"154\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">X m</text>\n  </svg>"
+          }
         }
       ]
     },
@@ -10837,6 +10921,51 @@
           "xp": 1,
           "figure": {
             "svg": "<svg viewBox=\"0 0 310 215\" width=\"310\" height=\"215\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <path d=\"M 70 105 A 91 91 0 0 1 238 175\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"70\" y1=\"105\" x2=\"70\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"70\" y1=\"175\" x2=\"238\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"70\" y1=\"105\" x2=\"238\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"1.6\" />\n    <rect x=\"70\" y=\"163\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <circle cx=\"218\" cy=\"76\" r=\"2.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"54\" y=\"106\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"54\" y=\"186\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"246\" y=\"186\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"226\" y=\"72\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"46\" y=\"144\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\">10</text>\n    <text x=\"154\" y=\"196\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\">24</text>\n    \n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs08-y8-t4-p2-d25",
+          "type": "mc",
+          "stem": "A cylindrical soft drink can has a diameter of \\(6\\text{ cm}\\) and a height of \\(13\\text{ cm}\\). A bee walks in a straight helical path from \\(A\\) to \\(B\\) travelling once around the can (where \\(A\\) is directly above \\(B\\)). How far does the bee walk, correct to 1 decimal place?",
+          "options": [
+            "\\(22.9\\text{ cm}\\)",
+            "\\(19.0\\text{ cm}\\)",
+            "\\(14.3\\text{ cm}\\)",
+            "\\(31.8\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Unwrap the curved surface of the cylinder into a flat rectangle of width \\(C = \\pi d = 6\\pi\\text{ cm}\\) and height \\(13\\text{ cm}\\). The bee's path is the diagonal of this rectangle!",
+          "keyPoints": [
+            {
+              "text": "once around the can",
+              "note": "Unwrapping the cylinder gives a right triangle with legs 13 cm and circumference 6π cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Unwrap the curved side of the cylinder into a flat rectangle (shown below): its width is the circumference \\(C = \\pi d = 6\\pi\\text{ cm}\\) and its height is \\(13\\text{ cm}\\).",
+              "work": "C = 6\\pi \\approx 18.8496",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 280 145\" width=\"280\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n      <rect x=\"44\" y=\"28\" width=\"168\" height=\"84\" fill=\"rgba(59,130,246,0.1)\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n      <line x1=\"44\" y1=\"112\" x2=\"212\" y2=\"28\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n      <rect x=\"198\" y=\"98\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n      <text x=\"128\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">C = 6π cm ≈ 18.85 cm</text>\n      <text x=\"220\" y=\"74\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">13 cm</text>\n      <text x=\"128\" y=\"64\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">d ≈ 22.9 cm</text>\n    </svg>"
+              }
+            },
+            {
+              "explain": "The bee's shortest path is the red diagonal of this rectangle, so apply Pythagoras' Theorem.",
+              "work": "d^2 = 13^2 + (6\\pi)^2"
+            },
+            {
+              "explain": "Evaluate the sum of squares on a calculator.",
+              "work": "d^2 = 169 + 355.3058 = 524.3058"
+            },
+            {
+              "explain": "Take the square root and round to 1 decimal place.",
+              "work": "d = \\sqrt{524.3058} \\approx 22.898 \\approx 22.9\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 220 155\" width=\"220\" height=\"155\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <path d=\"M 66 34 L 66 122 A 44 13 0 0 0 154 122 L 154 34\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <ellipse cx=\"110\" cy=\"34\" rx=\"44\" ry=\"13\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <path d=\"M 88 46 Q 154 66 154 78 Q 66 94 88 134\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <circle cx=\"88\" cy=\"46\" r=\"3\" fill=\"#0f172a\"/>\n    <circle cx=\"88\" cy=\"134\" r=\"3\" fill=\"#0f172a\"/>\n    <text x=\"94\" y=\"42\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">A</text>\n    <text x=\"72\" y=\"142\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">B</text>\n    <text x=\"162\" y=\"82\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">13 cm</text>\n    <text x=\"110\" y=\"16\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">d = 6 cm</text>\n  </svg>"
           }
         }
       ]
