@@ -286,6 +286,86 @@
               "work": "\\sin 258^\\circ = -\\sin 78^\\circ"
             }
           ]
+        },
+        {
+          "id": "fortst2020-y10-t2-sc-q1a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "What is the exact value of \\(\\tan 240^\\circ\\)?",
+          "options": [
+            "\\(\\sqrt{3}\\)",
+            "\\(-\\sqrt{3}\\)",
+            "\\(\\dfrac{1}{\\sqrt{3}}\\)",
+            "\\(-\\dfrac{1}{\\sqrt{3}}\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the related acute angle for \\(240^\\circ\\) in Quadrant 3 (\\(240^\\circ - 180^\\circ = 60^\\circ\\)), and remember tangent is positive in Quadrant 3.",
+          "keyPoints": [
+            {
+              "text": "\\(\\tan 240^\\circ\\)",
+              "note": "In Quadrant 3, \\(\\tan(180^\\circ + \\theta) = +\\tan\\theta\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the quadrant of \\(240^\\circ\\): it lies between \\(180^\\circ\\) and \\(270^\\circ\\) (Quadrant 3).",
+              "work": "\\(240^\\circ = 180^\\circ + 60^\\circ\\)"
+            },
+            {
+              "explain": "In Quadrant 3, tangent is positive (ASTC rule).",
+              "work": "\\(\\tan 240^\\circ = +\\tan 60^\\circ\\)"
+            },
+            {
+              "explain": "Recall the exact value of \\(\\tan 60^\\circ\\).",
+              "work": "\\(\\tan 60^\\circ = \\sqrt{3}\\)"
+            },
+            {
+              "explain": "State the exact value.",
+              "work": "\\(\\sqrt{3}\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2020-y10-t2-sc-q1b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "What is the exact value of \\(\\sin 300^\\circ\\)?",
+          "options": [
+            "\\(\\dfrac{\\sqrt{3}}{2}\\)",
+            "\\(-\\dfrac{\\sqrt{3}}{2}\\)",
+            "\\(-\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{1}{2}\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the related acute angle in Quadrant 4 (\\(360^\\circ - 300^\\circ = 60^\\circ\\)), and remember sine is negative in Quadrant 4.",
+          "keyPoints": [
+            {
+              "text": "\\(\\sin 300^\\circ\\)",
+              "note": "In Quadrant 4, \\(\\sin(360^\\circ - \\theta) = -\\sin\\theta\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the quadrant of \\(300^\\circ\\): it lies between \\(270^\\circ\\) and \\(360^\\circ\\) (Quadrant 4).",
+              "work": "\\(300^\\circ = 360^\\circ - 60^\\circ\\)"
+            },
+            {
+              "explain": "In Quadrant 4, sine is negative (ASTC rule).",
+              "work": "\\(\\sin 300^\\circ = -\\sin 60^\\circ\\)"
+            },
+            {
+              "explain": "Recall the exact value of \\(\\sin 60^\\circ = \\dfrac{\\sqrt{3}}{2}\\).",
+              "work": "\\(-\\sin 60^\\circ = -\\dfrac{\\sqrt{3}}{2}\\)"
+            },
+            {
+              "explain": "State the exact value.",
+              "work": "\\(-\\dfrac{\\sqrt{3}}{2}\\)"
+            }
+          ]
         }
       ]
     },
@@ -699,6 +779,46 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "fortst2020-y10-t2-sc-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(\\tan\\alpha = -\\sqrt{3}\\) for \\(0^\\circ \\le \\alpha \\le 360^\\circ\\).",
+          "options": [
+            "\\(\\alpha = 120^\\circ, \\; 300^\\circ\\)",
+            "\\(\\alpha = 60^\\circ, \\; 240^\\circ\\)",
+            "\\(\\alpha = 150^\\circ, \\; 330^\\circ\\)",
+            "\\(\\alpha = 120^\\circ, \\; 240^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the related acute angle (\\(\\tan 60^\\circ = \\sqrt{3}\\)), then place it in the two quadrants where tangent is negative (Quadrants 2 and 4).",
+          "keyPoints": [
+            {
+              "text": "\\(\\tan\\alpha = -\\sqrt{3}\\)",
+              "note": "Tangent is negative in Quadrants 2 and 4, with related acute angle \\(60^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the related acute angle ignoring the minus sign.",
+              "work": "\\(\\tan 60^\\circ = \\sqrt{3} \\Rightarrow \\theta = 60^\\circ\\)"
+            },
+            {
+              "explain": "Identify the two quadrants where tangent is negative: Quadrant 2 and Quadrant 4.",
+              "work": "\\(\\text{Q2: } 180^\\circ - \\theta, \\quad \\text{Q4: } 360^\\circ - \\theta\\)"
+            },
+            {
+              "explain": "Compute both angles in the domain \\(0^\\circ \\le \\alpha \\le 360^\\circ\\).",
+              "work": "\\(\\alpha = 180^\\circ - 60^\\circ = 120^\\circ, \\quad \\alpha = 360^\\circ - 60^\\circ = 300^\\circ\\)"
+            },
+            {
+              "explain": "State both solutions.",
+              "work": "\\(\\alpha = 120^\\circ, \\; 300^\\circ\\)"
+            }
+          ]
         }
       ]
     }

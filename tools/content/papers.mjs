@@ -141,6 +141,7 @@ export const PAPERS = [
   ['baulko-y10-2020', 'Baulkham Hills High School', 2020, 10, 'Yearly'],
   ['bhhs2010-y10', 'Baulkham Hills High School', 2010, 10, 'Yearly'],
   ['cgs-y10-2024', 'Canberra Grammar School', 2024, 10, 'Yearly'],
+  ['fortst2020-y10-t2', 'Fort Street High School', 2020, 10, 'Task 2'],
   ['fortst2023y10', 'Fort Street High School', 2023, 10, 'Task 2'],
   ['jr2012', 'James Ruse Agricultural High School', 2012, 10, 'Yearly'],
   ['jr2013', 'James Ruse Agricultural High School', 2013, 10, 'Yearly'],

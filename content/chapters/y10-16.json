@@ -1741,6 +1741,126 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "fortst2020-y10-t2-sd-q3a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The stopping distance, \\(d\\), of a car on a certain road is directly proportional to the square of its speed, \\(S\\), given by \\(d = kS^2\\). What does \\(k\\) represent?",
+          "options": [
+            "The stopping distance of the car",
+            "The speed of the car when the brakes are applied",
+            "The constant of proportionality (variation)",
+            "The time taken for the car to stop"
+          ],
+          "answer": 2,
+          "hint": "In any direct variation equation \\(y = kx^n\\), the fixed multiplier \\(k\\) has a standard mathematical name.",
+          "keyPoints": [
+            {
+              "text": "What does \\(k\\) represent",
+              "note": "In direct proportion \\(d = kS^2\\), \\(k\\) is the constant of proportionality."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the general form of a direct variation equation.",
+              "work": "\\(d = kS^2\\)"
+            },
+            {
+              "explain": "Here \\(d\\) is the stopping distance and \\(S\\) is the speed.",
+              "work": "\\(d = \\text{distance}, \\quad S = \\text{speed}\\)"
+            },
+            {
+              "explain": "The fixed number \\(k\\) relating \\(d\\) and \\(S^2\\) is called the constant of proportionality (or variation).",
+              "work": "\\(k = \\text{constant of proportionality}\\)"
+            },
+            {
+              "explain": "Select the matching description.",
+              "work": "\\(\\text{The constant of proportionality}\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2020-y10-t2-sd-q3b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The stopping distance of a car is given by \\(d = kS^2\\) (with \\(d\\) in \\(\\text{km}\\) and \\(S\\) in km/h). Find the value of \\(k\\) if a car travelling at \\(70\\) km/h takes \\(58.8\\text{ m}\\) to stop.",
+          "options": [
+            "\\(8.4 \\times 10^{-4}\\)",
+            "\\(1.2 \\times 10^{-3}\\)",
+            "\\(8.3 \\times 10^{4}\\)",
+            "\\(1.2 \\times 10^{-5}\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert \\(58.8\\text{ m}\\) to kilometres (\\(0.0588\\text{ km}\\)) to match km/h, then substitute into \\(d = kS^2\\) and divide by \\(70^2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(58.8\\text{ m}\\)",
+              "note": "Convert \\(58.8\\text{ m} = 0.0588\\text{ km}\\) first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(58.8\\text{ m}\\) into kilometres by dividing by \\(1000\\).",
+              "work": "\\(d = \\dfrac{58.8}{1000} = 0.0588\\text{ km}\\)"
+            },
+            {
+              "explain": "Substitute \\(d = 0.0588\\) and \\(S = 70\\) into \\(d = kS^2\\).",
+              "work": "\\(0.0588 = k \\times 70^2 = 4900k\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(4900\\) to solve for \\(k\\).",
+              "work": "\\(k = \\dfrac{0.0588}{4900} = 0.000012\\)"
+            },
+            {
+              "explain": "Write \\(0.000012\\) in scientific notation.",
+              "work": "\\(k = 1.2 \\times 10^{-5}\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2020-y10-t2-sd-q3c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The stopping distance of a car is given by \\(d = kS^2\\), where a car travelling at \\(70\\) km/h takes \\(58.8\\text{ m}\\) to stop. What would be the stopping distance for a car travelling at \\(105\\) km/h, to one decimal place?",
+          "options": [
+            "\\(132.3\\text{ m}\\)",
+            "\\(88.2\\text{ m}\\)",
+            "\\(117.6\\text{ m}\\)",
+            "\\(176.4\\text{ m}\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(k = 1.2 \\times 10^{-5}\\) and \\(S = 105\\) into \\(d = kS^2\\), then convert kilometres back to metres.",
+          "keyPoints": [
+            {
+              "text": "\\(105\\) km/h",
+              "note": "Notice \\(105\\) is \\(1.5\\) times \\(70\\), so stopping distance multiplies by \\(1.5^2 = 2.25\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use \\(k = 1.2 \\times 10^{-5}\\) (from \\(d = 0.0588\\text{ km}\\) at \\(S = 70\\) km/h).",
+              "work": "\\(d = 1.2 \\times 10^{-5} \\times 105^2\\)"
+            },
+            {
+              "explain": "Square \\(105\\) to get \\(11025\\) and multiply by \\(1.2 \\times 10^{-5}\\).",
+              "work": "\\(d = 1.2 \\times 10^{-5} \\times 11025 = 0.1323\\text{ km}\\)"
+            },
+            {
+              "explain": "Convert \\(0.1323\\text{ km}\\) back into metres by multiplying by \\(1000\\).",
+              "work": "\\(0.1323 \\times 1000 = 132.3\\text{ m}\\)"
+            },
+            {
+              "explain": "State the stopping distance to one decimal place.",
+              "work": "\\(132.3\\text{ m}\\)"
+            }
+          ]
         }
       ]
     },

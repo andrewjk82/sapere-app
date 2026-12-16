@@ -4917,6 +4917,46 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "fortst2020-y10-t2-sb-q4ii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "State the transformations that need to be applied to the graph of \\(y = 2^x\\) to obtain the graph of \\(y = -2^{x - 3}\\).",
+          "options": [
+            "Reflected in the \\(y\\)-axis and translated \\(3\\) units to the right",
+            "Reflected in the \\(x\\)-axis and translated \\(3\\) units to the right",
+            "Reflected in the \\(x\\)-axis and translated \\(3\\) units to the left",
+            "Reflected in the \\(x\\)-axis and translated \\(3\\) units down"
+          ],
+          "answer": 1,
+          "hint": "The negative sign in front of \\(2^{x - 3}\\) negates all \\(y\\)-values (reflection in the \\(x\\)-axis), while \\(x - 3\\) in the exponent shifts horizontally.",
+          "keyPoints": [
+            {
+              "text": "\\(y = -2^{x - 3}\\)",
+              "note": "Minus outside reflects in the \\(x\\)-axis; \\(x - 3\\) shifts right by \\(3\\) units."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compare \\(y = -2^{x - 3}\\) with the base exponential curve \\(y = 2^x\\).",
+              "work": "\\(y = 2^x \\rightarrow y = -2^{x - 3}\\)"
+            },
+            {
+              "explain": "The negative sign outside changes \\(y\\) to \\(-y\\), reflecting the graph in the \\(x\\)-axis.",
+              "work": "\\(y = -2^x \\text{ (reflection in } x\\text{-axis)}\\)"
+            },
+            {
+              "explain": "Replacing \\(x\\) by \\(x - 3\\) shifts every point \\(3\\) units to the right.",
+              "work": "\\(y = -2^{x - 3} \\text{ (right } 3 \\text{ units)}\\)"
+            },
+            {
+              "explain": "Combine both transformations.",
+              "work": "\\(\\text{Reflected in } x\\text{-axis, translated } 3 \\text{ units right}\\)"
+            }
+          ]
         }
       ]
     },
@@ -5595,6 +5635,126 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "fortst2020-y10-t2-sb-q8a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A single bacterium divides into three every second, so that one cell becomes \\(3\\) in the first second and in the next second three cells become \\(9\\) and so on. Write the rule for the number of bacteria, \\(N\\), after \\(t\\) seconds.",
+          "options": [
+            "\\(N = 3t\\)",
+            "\\(N = 3^t\\)",
+            "\\(N = t^3\\)",
+            "\\(N = 3^{t - 1}\\)"
+          ],
+          "answer": 1,
+          "hint": "Check the pattern: at \\(t = 0\\), \\(N = 1\\); at \\(t = 1\\), \\(N = 3\\); at \\(t = 2\\), \\(N = 9 = 3^2\\).",
+          "keyPoints": [
+            {
+              "text": "rule for the number of bacteria",
+              "note": "Multiplying by \\(3\\) every second is exponential growth with base \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List the number of bacteria at \\(t = 0, 1, 2, 3\\) seconds.",
+              "work": "\\(t = 0: 1, \\quad t = 1: 3, \\quad t = 2: 9, \\quad t = 3: 27\\)"
+            },
+            {
+              "explain": "Express each count as a power of \\(3\\).",
+              "work": "\\(3^0, \\quad 3^1, \\quad 3^2, \\quad 3^3\\)"
+            },
+            {
+              "explain": "Generalise the exponential rule for \\(t\\) seconds.",
+              "work": "\\(N = 3^t\\)"
+            },
+            {
+              "explain": "Select \\(N = 3^t\\).",
+              "work": "\\(N = 3^t\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2020-y10-t2-sb-q8b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A single bacterium divides into three every second (so \\(N = 3^t\\)). How many bacteria will there be after \\(10\\) seconds?",
+          "options": [
+            "\\(30\\)",
+            "\\(19683\\)",
+            "\\(59049\\)",
+            "\\(177147\\)"
+          ],
+          "answer": 2,
+          "hint": "Substitute \\(t = 10\\) into the exponential formula \\(N = 3^t\\) and evaluate \\(3^{10}\\).",
+          "keyPoints": [
+            {
+              "text": "after \\(10\\) seconds",
+              "note": "Evaluate \\(N = 3^{10}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the bacterial growth formula \\(N = 3^t\\).",
+              "work": "\\(N = 3^t\\)"
+            },
+            {
+              "explain": "Substitute \\(t = 10\\) into the formula.",
+              "work": "\\(N = 3^{10}\\)"
+            },
+            {
+              "explain": "Evaluate \\(3^{10} = (3^5)^2 = 243^2\\).",
+              "work": "\\(3^{10} = 59049\\)"
+            },
+            {
+              "explain": "State the number of bacteria.",
+              "work": "\\(59049\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2020-y10-t2-sb-q8c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A single bacterium divides into three every second (so \\(N = 3^t\\)). Find how long it takes for the population to exceed \\(6000\\), correct to the nearest second.",
+          "options": [
+            "\\(7\\text{ seconds}\\)",
+            "\\(9\\text{ seconds}\\)",
+            "\\(6\\text{ seconds}\\)",
+            "\\(8\\text{ seconds}\\)"
+          ],
+          "answer": 3,
+          "hint": "Test consecutive integer powers of \\(3\\) (e.g., \\(3^7\\) and \\(3^8\\)) to see when \\(3^t\\) first exceeds \\(6000\\).",
+          "keyPoints": [
+            {
+              "text": "exceed \\(6000\\)",
+              "note": "Compare \\(3^7 = 2187\\) and \\(3^8 = 6561\\) against \\(6000\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the inequality for the population exceeding \\(6000\\).",
+              "work": "\\(3^t > 6000\\)"
+            },
+            {
+              "explain": "Test \\(t = 7\\): \\(3^7 = 2187\\), which is still less than \\(6000\\).",
+              "work": "\\(3^7 = 2187 < 6000\\)"
+            },
+            {
+              "explain": "Test \\(t = 8\\): \\(3^8 = 6561\\), which exceeds \\(6000\\) (exact value \\(t = \\dfrac{\\ln 6000}{\\ln 3} \\approx 7.92\\)).",
+              "work": "\\(3^8 = 6561 > 6000\\)"
+            },
+            {
+              "explain": "Round \\(7.92\\) to the nearest second.",
+              "work": "\\(8\\text{ seconds}\\)"
+            }
+          ]
         }
       ]
     }

@@ -3139,6 +3139,46 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "fortst2020-y10-t2-sb-q4i",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "What is the equation of the parabola obtained when the graph of \\(y = x^2\\) is translated \\(4\\) units to the left and \\(2\\) units down?",
+          "options": [
+            "\\(y = (x + 4)^2 - 2\\)",
+            "\\(y = (x - 4)^2 - 2\\)",
+            "\\(y = (x + 4)^2 + 2\\)",
+            "\\(y = (x - 4)^2 + 2\\)"
+          ],
+          "answer": 0,
+          "hint": "Replacing \\(x\\) with \\((x + 4)\\) shifts left by \\(4\\) units, and subtracting \\(2\\) outside shifts down by \\(2\\) units.",
+          "keyPoints": [
+            {
+              "text": "\\(4\\) units to the left and \\(2\\) units down",
+              "note": "Left shift uses \\(+4\\) inside the bracket; down shift uses \\(-2\\) outside."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the basic parabola \\(y = x^2\\) with vertex at \\((0, 0)\\).",
+              "work": "\\(y = x^2\\)"
+            },
+            {
+              "explain": "To translate \\(4\\) units to the left, replace \\(x\\) with \\(x + 4\\).",
+              "work": "\\(y = (x + 4)^2\\)"
+            },
+            {
+              "explain": "To translate \\(2\\) units down, subtract \\(2\\) from the right-hand side.",
+              "work": "\\(y = (x + 4)^2 - 2\\)"
+            },
+            {
+              "explain": "Verify the new vertex is at \\((-4, -2)\\), which is \\(4\\) left and \\(2\\) down from \\((0, 0)\\).",
+              "work": "\\(y = (x + 4)^2 - 2\\)"
+            }
+          ]
         }
       ]
     },
@@ -3749,6 +3789,46 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "fortst2020-y10-t2-sa-q4",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find the equation of a monic quadratic that passes through the points \\((-2, 18)\\) and \\((1, 0)\\).",
+          "options": [
+            "\\(y = x^2 + 5x - 6\\)",
+            "\\(y = x^2 - 3x + 2\\)",
+            "\\(y = x^2 - 4x + 3\\)",
+            "\\(y = x^2 - 5x + 4\\)"
+          ],
+          "answer": 3,
+          "hint": "A monic quadratic has the form \\(y = x^2 + bx + c\\). Substitute both points to form two simultaneous equations for \\(b\\) and \\(c\\).",
+          "keyPoints": [
+            {
+              "text": "monic quadratic",
+              "note": "Monic means the leading coefficient of \\(x^2\\) is \\(1\\): \\(y = x^2 + bx + c\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the general monic quadratic equation.",
+              "work": "\\(y = x^2 + bx + c\\)"
+            },
+            {
+              "explain": "Substitute \\((-2, 18)\\) and \\((1, 0)\\) to create two linear equations in \\(b\\) and \\(c\\).",
+              "work": "\\(4 - 2b + c = 18 \\Rightarrow -2b + c = 14, \\quad 1 + b + c = 0 \\Rightarrow b + c = -1\\)"
+            },
+            {
+              "explain": "Subtract the first equation from the second to eliminate \\(c\\) and solve for \\(b\\).",
+              "work": "\\(3b = -15 \\Rightarrow b = -5\\)"
+            },
+            {
+              "explain": "Substitute \\(b = -5\\) into \\(b + c = -1\\) to find \\(c = 4\\), and state the equation.",
+              "work": "\\(y = x^2 - 5x + 4\\)"
+            }
+          ]
         }
       ]
     },
@@ -5154,6 +5234,250 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "fortst2020-y10-t2-sb-q1a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "For the parabola with equation \\(y = 2x^2 - 4x + 3\\), find the coordinates of the vertex.",
+          "options": [
+            "\\((-1, 9)\\)",
+            "\\((1, 1)\\)",
+            "\\((1, 3)\\)",
+            "\\((2, 3)\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the axis of symmetry using \\(x = -\\dfrac{b}{2a}\\), then substitute that \\(x\\)-value back into the equation to find \\(y\\).",
+          "keyPoints": [
+            {
+              "text": "coordinates of the vertex",
+              "note": "Use \\(x = -\\dfrac{b}{2a}\\) with \\(a = 2\\) and \\(b = -4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify \\(a = 2\\), \\(b = -4\\), and \\(c = 3\\) from the quadratic equation.",
+              "work": "\\(a = 2, \\quad b = -4, \\quad c = 3\\)"
+            },
+            {
+              "explain": "Calculate the \\(x\\)-coordinate of the vertex using the axis of symmetry formula.",
+              "work": "\\(x = -\\dfrac{-4}{2(2)} = \\dfrac{4}{4} = 1\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 1\\) into \\(y = 2x^2 - 4x + 3\\) to find the \\(y\\)-coordinate.",
+              "work": "\\(y = 2(1)^2 - 4(1) + 3 = 2 - 4 + 3 = 1\\)"
+            },
+            {
+              "explain": "Write the vertex as a coordinate pair.",
+              "work": "\\((1, 1)\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2020-y10-t2-sb-q1b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "For the parabola with equation \\(y = 2x^2 - 4x + 3\\), find the \\(y\\)-intercept.",
+          "options": [
+            "\\(2\\)",
+            "\\(-4\\)",
+            "\\(3\\)",
+            "\\(1\\)"
+          ],
+          "answer": 2,
+          "hint": "The \\(y\\)-intercept occurs where \\(x = 0\\). Substitute \\(x = 0\\) into the equation.",
+          "keyPoints": [
+            {
+              "text": "\\(y\\)-intercept",
+              "note": "Substitute \\(x = 0\\) into \\(y = 2x^2 - 4x + 3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that the \\(y\\)-intercept occurs on the \\(y\\)-axis where \\(x = 0\\).",
+              "work": "\\(x = 0\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 0\\) into \\(y = 2x^2 - 4x + 3\\).",
+              "work": "\\(y = 2(0)^2 - 4(0) + 3\\)"
+            },
+            {
+              "explain": "Simplify to obtain the constant term.",
+              "work": "\\(y = 3\\)"
+            },
+            {
+              "explain": "State the \\(y\\)-intercept.",
+              "work": "\\(3\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2020-y10-t2-sb-q1c",
+          "type": "review",
+          "manual": true,
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "For the parabola with equation \\(y = 2x^2 - 4x + 3\\), sketch the graph of the parabola, showing the \\(y\\)-intercept and vertex.",
+          "answer": "An upward-opening parabola with minimum vertex at \\((1, 1)\\), axis of symmetry \\(x = 1\\), \\(y\\)-intercept at \\((0, 3)\\), and symmetric point \\((2, 3)\\).",
+          "hint": "Find and plot the vertex \\((1, 1)\\) and \\(y\\)-intercept \\((0, 3)\\) first, reflect \\((0, 3)\\) across \\(x = 1\\) to get \\((2, 3)\\), then draw a smooth upward-opening curve.",
+          "keyPoints": [
+            {
+              "text": "showing the \\(y\\)-intercept and vertex",
+              "note": "Since \\(a = 2 > 0\\), the parabola is concave up with minimum at \\((1, 1)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the vertex using \\(x = -\\dfrac{-4}{2(2)} = 1\\) and \\(y = 2(1)^2 - 4(1) + 3 = 1\\), and plot \\((1, 1)\\) on the axis of symmetry \\(x = 1\\).",
+              "work": "\\(V = (1, 1)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 205\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"20\" y1=\"21\" x2=\"20\" y2=\"189\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"20\" y=\"191\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">-2</text><line x1=\"60\" y1=\"21\" x2=\"60\" y2=\"189\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"60\" y=\"191\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">-1</text><line x1=\"100\" y1=\"21\" x2=\"100\" y2=\"189\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"140\" y1=\"21\" x2=\"140\" y2=\"189\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"140\" y=\"191\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">1</text><line x1=\"180\" y1=\"21\" x2=\"180\" y2=\"189\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"180\" y=\"191\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">2</text><line x1=\"220\" y1=\"21\" x2=\"220\" y2=\"189\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"220\" y=\"191\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">3</text><line x1=\"260\" y1=\"21\" x2=\"260\" y2=\"189\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"260\" y=\"191\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">4</text><line x1=\"20\" y1=\"175\" x2=\"260\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20\" y1=\"147\" x2=\"260\" y2=\"147\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"94\" y=\"151\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">2</text><line x1=\"20\" y1=\"119\" x2=\"260\" y2=\"119\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"94\" y=\"123\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">4</text><line x1=\"20\" y1=\"91\" x2=\"260\" y2=\"91\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"94\" y=\"95\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">6</text><line x1=\"20\" y1=\"63\" x2=\"260\" y2=\"63\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"94\" y=\"67\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">8</text><line x1=\"20\" y1=\"35\" x2=\"260\" y2=\"35\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"94\" y=\"39\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">10</text>\n    <line x1=\"20\" y1=\"175\" x2=\"265\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"100\" y1=\"189\" x2=\"100\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"268\" y=\"179\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">x</text>\n    <text x=\"88\" y=\"20\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">y</text>\n    <line x1=\"140\" y1=\"21\" x2=\"140\" y2=\"189\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><circle cx=\"140\" cy=\"161\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"148\" y=\"165\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"11\">(1, 1)</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(x = 0\\) to find the \\(y\\)-intercept \\((0, 3)\\), and use symmetry across \\(x = 1\\) to plot \\((2, 3)\\).",
+              "work": "\\((0, 3) \\text{ and } (2, 3)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 205\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"20\" y1=\"21\" x2=\"20\" y2=\"189\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"20\" y=\"191\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">-2</text><line x1=\"60\" y1=\"21\" x2=\"60\" y2=\"189\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"60\" y=\"191\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">-1</text><line x1=\"100\" y1=\"21\" x2=\"100\" y2=\"189\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"140\" y1=\"21\" x2=\"140\" y2=\"189\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"140\" y=\"191\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">1</text><line x1=\"180\" y1=\"21\" x2=\"180\" y2=\"189\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"180\" y=\"191\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">2</text><line x1=\"220\" y1=\"21\" x2=\"220\" y2=\"189\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"220\" y=\"191\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">3</text><line x1=\"260\" y1=\"21\" x2=\"260\" y2=\"189\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"260\" y=\"191\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">4</text><line x1=\"20\" y1=\"175\" x2=\"260\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20\" y1=\"147\" x2=\"260\" y2=\"147\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"94\" y=\"151\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">2</text><line x1=\"20\" y1=\"119\" x2=\"260\" y2=\"119\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"94\" y=\"123\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">4</text><line x1=\"20\" y1=\"91\" x2=\"260\" y2=\"91\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"94\" y=\"95\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">6</text><line x1=\"20\" y1=\"63\" x2=\"260\" y2=\"63\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"94\" y=\"67\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">8</text><line x1=\"20\" y1=\"35\" x2=\"260\" y2=\"35\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"94\" y=\"39\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">10</text>\n    <line x1=\"20\" y1=\"175\" x2=\"265\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"100\" y1=\"189\" x2=\"100\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"268\" y=\"179\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">x</text>\n    <text x=\"88\" y=\"20\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">y</text>\n    <line x1=\"140\" y1=\"21\" x2=\"140\" y2=\"189\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><circle cx=\"140\" cy=\"161\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"148\" y=\"165\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"11\">(1, 1)</text><circle cx=\"100\" cy=\"133\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"66\" y=\"129\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"11\">(0, 3)</text><circle cx=\"180\" cy=\"133\" r=\"4\" fill=\"#2563eb\"/><text x=\"188\" y=\"137\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"11\">(2, 3)</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Since the leading coefficient \\(a = 2 > 0\\), draw a smooth concave-up parabola passing through all three labelled points.",
+              "work": "\\(y = 2x^2 - 4x + 3\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 205\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"20\" y1=\"21\" x2=\"20\" y2=\"189\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"20\" y=\"191\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">-2</text><line x1=\"60\" y1=\"21\" x2=\"60\" y2=\"189\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"60\" y=\"191\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">-1</text><line x1=\"100\" y1=\"21\" x2=\"100\" y2=\"189\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"140\" y1=\"21\" x2=\"140\" y2=\"189\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"140\" y=\"191\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">1</text><line x1=\"180\" y1=\"21\" x2=\"180\" y2=\"189\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"180\" y=\"191\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">2</text><line x1=\"220\" y1=\"21\" x2=\"220\" y2=\"189\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"220\" y=\"191\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">3</text><line x1=\"260\" y1=\"21\" x2=\"260\" y2=\"189\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"260\" y=\"191\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">4</text><line x1=\"20\" y1=\"175\" x2=\"260\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20\" y1=\"147\" x2=\"260\" y2=\"147\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"94\" y=\"151\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">2</text><line x1=\"20\" y1=\"119\" x2=\"260\" y2=\"119\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"94\" y=\"123\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">4</text><line x1=\"20\" y1=\"91\" x2=\"260\" y2=\"91\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"94\" y=\"95\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">6</text><line x1=\"20\" y1=\"63\" x2=\"260\" y2=\"63\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"94\" y=\"67\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">8</text><line x1=\"20\" y1=\"35\" x2=\"260\" y2=\"35\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"94\" y=\"39\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">10</text>\n    <line x1=\"20\" y1=\"175\" x2=\"265\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"100\" y1=\"189\" x2=\"100\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"268\" y=\"179\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">x</text>\n    <text x=\"88\" y=\"20\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">y</text>\n    <line x1=\"140\" y1=\"21\" x2=\"140\" y2=\"189\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><circle cx=\"140\" cy=\"161\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"148\" y=\"165\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"11\">(1, 1)</text><circle cx=\"100\" cy=\"133\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"66\" y=\"129\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"11\">(0, 3)</text><circle cx=\"180\" cy=\"133\" r=\"4\" fill=\"#2563eb\"/><text x=\"188\" y=\"137\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"11\">(2, 3)</text><polyline points=\"56.0,37.5 60.0,49.0 64.0,59.9 68.0,70.3 72.0,80.1 76.0,89.3 80.0,98.0 84.0,106.1 88.0,113.7 92.0,120.7 96.0,127.1 100.0,133.0 104.0,138.3 108.0,143.1 112.0,147.3 116.0,150.9 120.0,154.0 124.0,156.5 128.0,158.5 132.0,159.9 136.0,160.7 140.0,161.0 144.0,160.7 148.0,159.9 152.0,158.5 156.0,156.5 160.0,154.0 164.0,150.9 168.0,147.3 172.0,143.1 176.0,138.3 180.0,133.0 184.0,127.1 188.0,120.7 192.0,113.7 196.0,106.1 200.0,98.0 204.0,89.3 208.0,80.1 212.0,70.3 216.0,59.9 220.0,49.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.5\"/>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Confirm the graph stays above the \\(x\\)-axis (no \\(x\\)-intercepts) and both vertex \\((1, 1)\\) and \\(y\\)-intercept \\((0, 3)\\) are clearly labelled.",
+              "work": "\\(\\text{Vertex } (1, 1), \\; y\\text{-int } (0, 3)\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2020-y10-t2-sd-q1a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A new internet software company's share price (\\(\\$y\\)) is modelled by \\(y = -t^2 + 20t + 2\\), where \\(t\\) is the time in months after launch. What was the company's share price when it was first launched?",
+          "options": [
+            "\\(\\$0\\)",
+            "\\(\\$20\\)",
+            "\\(\\$2\\)",
+            "\\(\\$21\\)"
+          ],
+          "answer": 2,
+          "hint": "When first launched, the time elapsed is \\(t = 0\\) months. Substitute \\(t = 0\\) into the rule.",
+          "keyPoints": [
+            {
+              "text": "when it was first launched",
+              "note": "First launched means \\(t = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set \\(t = 0\\) to represent the launch moment.",
+              "work": "\\(t = 0\\)"
+            },
+            {
+              "explain": "Substitute \\(t = 0\\) into \\(y = -t^2 + 20t + 2\\).",
+              "work": "\\(y = -(0)^2 + 20(0) + 2\\)"
+            },
+            {
+              "explain": "Simplify to find the initial share price.",
+              "work": "\\(y = 2\\)"
+            },
+            {
+              "explain": "State the launch share price in dollars.",
+              "work": "\\(2\\text{ dollars}\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2020-y10-t2-sd-q1b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A new internet software company's share price (\\(\\$y\\)) is modelled by \\(y = -t^2 + 20t + 2\\), where \\(t\\) is the time in months after launch. Find the share price after \\(1\\) year on the stock exchange.",
+          "options": [
+            "\\(\\$21\\)",
+            "\\(\\$102\\)",
+            "\\(\\$386\\)",
+            "\\(\\$98\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert \\(1\\) year into months (\\(t = 12\\)) before substituting into the equation.",
+          "keyPoints": [
+            {
+              "text": "after \\(1\\) year",
+              "note": "Since \\(t\\) is in months, \\(1\\) year corresponds to \\(t = 12\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(1\\) year to months because \\(t\\) is measured in months.",
+              "work": "\\(t = 12\\text{ months}\\)"
+            },
+            {
+              "explain": "Substitute \\(t = 12\\) into \\(y = -t^2 + 20t + 2\\) (note \\(-12^2 = -144\\)).",
+              "work": "\\(y = -(12)^2 + 20(12) + 2\\)"
+            },
+            {
+              "explain": "Evaluate each term and simplify.",
+              "work": "\\(y = -144 + 240 + 2 = 98\\)"
+            },
+            {
+              "explain": "State the share price after \\(1\\) year in dollars.",
+              "work": "\\(98\\text{ dollars}\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2020-y10-t2-sd-q1c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A new internet software company's share price (\\(\\$y\\)) is modelled by \\(y = -t^2 + 20t + 2\\), where \\(t\\) is the time in months after launch. Calculate the highest share price reached by the company.",
+          "options": [
+            "\\(\\$102\\)",
+            "\\(\\$100\\)",
+            "\\(\\$10\\)",
+            "\\(\\$122\\)"
+          ],
+          "answer": 0,
+          "hint": "Because the parabola opens downwards (\\(a = -1 < 0\\)), the highest share price occurs at the vertex \\(t = -\\dfrac{b}{2a}\\).",
+          "keyPoints": [
+            {
+              "text": "highest share price",
+              "note": "Find the maximum turning point at \\(t = -\\dfrac{20}{2(-1)} = 10\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since \\(a = -1 < 0\\), the parabola is concave down and attains a maximum at its vertex.",
+              "work": "\\(a = -1, \\quad b = 20, \\quad c = 2\\)"
+            },
+            {
+              "explain": "Find the time \\(t\\) of the vertex using \\(t = -\\dfrac{b}{2a}\\).",
+              "work": "\\(t = -\\dfrac{20}{2(-1)} = 10\\text{ months}\\)"
+            },
+            {
+              "explain": "Substitute \\(t = 10\\) into \\(y = -t^2 + 20t + 2\\).",
+              "work": "\\(y = -(10)^2 + 20(10) + 2 = -100 + 200 + 2 = 102\\)"
+            },
+            {
+              "explain": "State the highest share price in dollars.",
+              "work": "\\(102\\text{ dollars}\\)"
+            }
+          ]
         }
       ]
     },

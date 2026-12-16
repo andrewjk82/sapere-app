@@ -5940,6 +5940,98 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "fortst2020-y10-t2-sc-q2a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In the diagram shown (\\(\\angle ABC = 90^\\circ\\), \\(BD \\perp AC\\), \\(AB = 24\\text{ cm}\\), \\(\\angle BAD = 30^\\circ\\)), find the exact value of \\(AD\\).",
+          "options": [
+            "\\(12\\text{ cm}\\)",
+            "\\(24\\sqrt{3}\\text{ cm}\\)",
+            "\\(12\\sqrt{3}\\text{ cm}\\)",
+            "\\(8\\sqrt{3}\\text{ cm}\\)"
+          ],
+          "answer": 2,
+          "hint": "In right-angled triangle \\(ABD\\), \\(AD\\) is adjacent to \\(30^\\circ\\) and \\(AB = 24\\text{ cm}\\) is the hypotenuse, so use \\(\\cos 30^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "exact value of \\(AD\\)",
+              "note": "Use \\(\\cos 30^\\circ = \\dfrac{AD}{24}\\) with \\(\\cos 30^\\circ = \\dfrac{\\sqrt{3}}{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Focus on right-angled triangle \\(ABD\\) with hypotenuse \\(AB = 24\\text{ cm}\\) and adjacent side \\(AD\\) (red).",
+              "work": "\\(\\cos 30^\\circ = \\dfrac{AD}{24}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 155\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"35,125 190,35 242,125\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"190\" y1=\"35\" x2=\"190\" y2=\"125\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <polyline points=\"178,125 178,113 190,113\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- right angle at B -->\n    <polyline points=\"180,41 186,51 196,45\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"35\" y1=\"125\" x2=\"190\" y2=\"125\" stroke=\"#dc2626\" stroke-width=\"3.6\"/>\n    \n    <text x=\"20\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"188\" y=\"25\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"248\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"186\" y=\"144\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"82\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">24 cm</text>\n    <text x=\"68\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">30°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Multiply both sides by \\(24\\) to isolate \\(AD\\).",
+              "work": "\\(AD = 24\\cos 30^\\circ\\)"
+            },
+            {
+              "explain": "Substitute the exact value \\(\\cos 30^\\circ = \\dfrac{\\sqrt{3}}{2}\\).",
+              "work": "\\(AD = 24 \\times \\dfrac{\\sqrt{3}}{2} = 12\\sqrt{3}\\)"
+            },
+            {
+              "explain": "State the exact length with units.",
+              "work": "\\(12\\sqrt{3}\\text{ cm}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 155\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"35,125 190,35 242,125\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"190\" y1=\"35\" x2=\"190\" y2=\"125\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <polyline points=\"178,125 178,113 190,113\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- right angle at B -->\n    <polyline points=\"180,41 186,51 196,45\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    \n    \n    <text x=\"20\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"188\" y=\"25\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"248\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"186\" y=\"144\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"82\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">24 cm</text>\n    <text x=\"68\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">30°</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "fortst2020-y10-t2-sc-q2b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In the diagram shown (\\(\\angle ABC = 90^\\circ\\), \\(BD \\perp AC\\), \\(AB = 24\\text{ cm}\\), \\(\\angle BAD = 30^\\circ\\)), find the exact value of \\(DC\\).",
+          "options": [
+            "\\(12\\sqrt{3}\\text{ cm}\\)",
+            "\\(6\\sqrt{3}\\text{ cm}\\)",
+            "\\(12\\text{ cm}\\)",
+            "\\(4\\sqrt{3}\\text{ cm}\\)"
+          ],
+          "answer": 3,
+          "hint": "First find \\(BD = 24\\sin 30^\\circ = 12\\text{ cm}\\), then note \\(\\angle CBD = 30^\\circ\\) in right-angled triangle \\(BDC\\) and use \\(\\tan 30^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "exact value of \\(DC\\)",
+              "note": "Find \\(BD = 12\\text{ cm}\\) first, then use \\(\\tan 30^\\circ = \\dfrac{DC}{BD}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In right-angled triangle \\(ABD\\), find the altitude \\(BD\\) (blue) using sine.",
+              "work": "\\(BD = 24\\sin 30^\\circ = 24 \\times \\dfrac{1}{2} = 12\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 155\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"35,125 190,35 242,125\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"190\" y1=\"35\" x2=\"190\" y2=\"125\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <polyline points=\"178,125 178,113 190,113\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- right angle at B -->\n    <polyline points=\"180,41 186,51 196,45\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    \n    <line x1=\"190\" y1=\"125\" x2=\"242\" y2=\"125\" stroke=\"#dc2626\" stroke-width=\"3.6\"/>\n                     <text x=\"195\" y=\"86\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">12</text>\n                     <text x=\"195\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"11\">30°</text>\n    <text x=\"20\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"188\" y=\"25\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"248\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"186\" y=\"144\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"82\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">24 cm</text>\n    <text x=\"68\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">30°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "In \\(\\triangle ABD\\), \\(\\angle ABD = 60^\\circ\\). Since \\(\\angle ABC = 90^\\circ\\), \\(\\angle CBD = 90^\\circ - 60^\\circ = 30^\\circ\\).",
+              "work": "\\(\\angle CBD = 30^\\circ\\)"
+            },
+            {
+              "explain": "In right-angled triangle \\(BDC\\), use tangent to relate \\(DC\\) (red) and \\(BD\\).",
+              "work": "\\(\\tan 30^\\circ = \\dfrac{DC}{12} \\Rightarrow DC = 12\\tan 30^\\circ\\)"
+            },
+            {
+              "explain": "Substitute \\(\\tan 30^\\circ = \\dfrac{1}{\\sqrt{3}}\\) and rationalise the denominator.",
+              "work": "\\(DC = \\dfrac{12}{\\sqrt{3}} = \\dfrac{12\\sqrt{3}}{3} = 4\\sqrt{3}\\text{ cm}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 155\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"35,125 190,35 242,125\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"190\" y1=\"35\" x2=\"190\" y2=\"125\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <polyline points=\"178,125 178,113 190,113\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- right angle at B -->\n    <polyline points=\"180,41 186,51 196,45\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    \n    \n    <text x=\"20\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"188\" y=\"25\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"248\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"186\" y=\"144\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"82\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">24 cm</text>\n    <text x=\"68\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">30°</text>\n  </svg>"
+          }
         }
       ]
     },
@@ -8336,6 +8428,134 @@
             "school": "Killara High School",
             "grade": "10",
             "origin": "teacher"
+          }
+        },
+        {
+          "id": "fortst2020-y10-t2-sc-q8a",
+          "type": "review",
+          "manual": true,
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "The angle of elevation of a tower \\(PQ\\) of height \\(h\\) metres at point \\(A\\) due east of it is \\(15^\\circ\\). Point \\(B\\) is due south of the tower and the angle of elevation is \\(12^\\circ\\). The points \\(A\\) and \\(B\\) are \\(800\\) metres apart and on the same level as the base \\(Q\\) of the tower. Show that \\(AQ = h\\tan 75^\\circ\\).",
+          "answer": "In right-angled \\(\\triangle PQA\\), \\(\\angle QPA = 90^\\circ - 15^\\circ = 75^\\circ\\). Using tangent, \\(\\tan 75^\\circ = \\dfrac{AQ}{PQ} = \\dfrac{AQ}{h}\\), hence \\(AQ = h\\tan 75^\\circ\\).",
+          "hint": "In right-angled triangle \\(PQA\\), find the top angle \\(\\angle QPA = 90^\\circ - 15^\\circ = 75^\\circ\\), then apply tangent from vertex \\(P\\).",
+          "keyPoints": [
+            {
+              "text": "Show that \\(AQ = h\\tan 75^\\circ\\)",
+              "note": "Use the complementary angle \\(\\angle QPA = 75^\\circ\\) in \\(\\triangle PQA\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Consider the vertical right-angled triangle \\(PQA\\) with right angle at \\(Q\\) and \\(\\angle PAQ = 15^\\circ\\).",
+              "work": "\\(\\angle PQA = 90^\\circ, \\quad \\angle PAQ = 15^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 185\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:0 auto;\">\n    <!-- Base triangle QAB -->\n    <polygon points=\"150,115 55,155 245,138\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- Vertical tower PQ -->\n    <line x1=\"150\" y1=\"22\" x2=\"150\" y2=\"115\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n    <!-- Slant sightlines PA, PB -->\n    <line x1=\"150\" y1=\"22\" x2=\"55\" y2=\"155\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"150\" y1=\"22\" x2=\"245\" y2=\"138\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <line x1=\"150\" y1=\"115\" x2=\"245\" y2=\"138\" stroke=\"#16a34a\" stroke-width=\"3.2\"/><text x=\"158\" y=\"56\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"11\">75°</text>\n    \n    \n    <text x=\"146\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >P</text> <text x=\"146\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >Q</text> <text x=\"252\" y=\"144\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"36\" y=\"162\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text>\n    <text x=\"134\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"13\">h</text>\n    <text x=\"206\" y=\"128\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">15°</text>\n    <text x=\"84\" y=\"138\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">12°</text>\n    <text x=\"145\" y=\"168\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">800 m</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Find the angle at the top of the tower \\(\\angle QPA\\) using the angle sum of a triangle.",
+              "work": "\\(\\angle QPA = 180^\\circ - 90^\\circ - 15^\\circ = 75^\\circ\\)"
+            },
+            {
+              "explain": "Apply the tangent ratio from \\(\\angle QPA = 75^\\circ\\) (opposite \\(AQ\\), adjacent \\(PQ = h\\)).",
+              "work": "\\(\\tan 75^\\circ = \\dfrac{AQ}{h}\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(h\\) to obtain the required expression.",
+              "work": "\\(AQ = h\\tan 75^\\circ\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 185\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:0 auto;\">\n    <!-- Base triangle QAB -->\n    <polygon points=\"150,115 55,155 245,138\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- Vertical tower PQ -->\n    <line x1=\"150\" y1=\"22\" x2=\"150\" y2=\"115\" stroke=\"#1e293b\" stroke-width=\"2.6\"/>\n    <!-- Slant sightlines PA, PB -->\n    <line x1=\"150\" y1=\"22\" x2=\"55\" y2=\"155\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"150\" y1=\"22\" x2=\"245\" y2=\"138\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    \n    \n    \n    <text x=\"146\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >P</text> <text x=\"146\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >Q</text> <text x=\"252\" y=\"144\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"36\" y=\"162\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text>\n    <text x=\"134\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"13\">h</text>\n    <text x=\"206\" y=\"128\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">15°</text>\n    <text x=\"84\" y=\"138\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">12°</text>\n    <text x=\"145\" y=\"168\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">800 m</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "fortst2020-y10-t2-sc-q8b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The angle of elevation of a tower \\(PQ\\) of height \\(h\\) metres at point \\(A\\) due east of it is \\(15^\\circ\\). Point \\(B\\) is due south of the tower and the angle of elevation is \\(12^\\circ\\). Find a similar expression for \\(BQ\\).",
+          "options": [
+            "\\(BQ = h\\tan 12^\\circ\\)",
+            "\\(BQ = h\\tan 78^\\circ\\)",
+            "\\(BQ = \\dfrac{h}{\\tan 78^\\circ}\\)",
+            "\\(BQ = h\\sin 78^\\circ\\)"
+          ],
+          "answer": 1,
+          "hint": "In right-angled triangle \\(PQB\\), find \\(\\angle QPB = 90^\\circ - 12^\\circ = 78^\\circ\\), then use tangent from vertex \\(P\\).",
+          "keyPoints": [
+            {
+              "text": "expression for \\(BQ\\)",
+              "note": "Since \\(\\angle PBQ = 12^\\circ\\), the complementary angle at \\(P\\) is \\(78^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Consider the vertical right-angled triangle \\(PQB\\) with \\(\\angle PQB = 90^\\circ\\) and \\(\\angle PBQ = 12^\\circ\\).",
+              "work": "\\(\\angle QPB = 90^\\circ - 12^\\circ = 78^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 185\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:0 auto;\">\n    <!-- Base triangle QAB -->\n    <polygon points=\"150,115 55,155 245,138\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- Vertical tower PQ -->\n    <line x1=\"150\" y1=\"22\" x2=\"150\" y2=\"115\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n    <!-- Slant sightlines PA, PB -->\n    <line x1=\"150\" y1=\"22\" x2=\"55\" y2=\"155\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <line x1=\"150\" y1=\"22\" x2=\"245\" y2=\"138\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    \n    <line x1=\"150\" y1=\"115\" x2=\"55\" y2=\"155\" stroke=\"#16a34a\" stroke-width=\"3.2\"/><text x=\"122\" y=\"56\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"11\">78°</text>\n    \n    <text x=\"146\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >P</text> <text x=\"146\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >Q</text> <text x=\"252\" y=\"144\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"36\" y=\"162\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text>\n    <text x=\"134\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"13\">h</text>\n    <text x=\"206\" y=\"128\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">15°</text>\n    <text x=\"84\" y=\"138\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">12°</text>\n    <text x=\"145\" y=\"168\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">800 m</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Apply the tangent ratio from \\(\\angle QPB = 78^\\circ\\) (opposite \\(BQ\\), adjacent \\(PQ = h\\)).",
+              "work": "\\(\\tan 78^\\circ = \\dfrac{BQ}{h}\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(h\\) to isolate \\(BQ\\).",
+              "work": "\\(BQ = h\\tan 78^\\circ\\)"
+            },
+            {
+              "explain": "Select \\(BQ = h\\tan 78^\\circ\\).",
+              "work": "\\(BQ = h\\tan 78^\\circ\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 185\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:0 auto;\">\n    <!-- Base triangle QAB -->\n    <polygon points=\"150,115 55,155 245,138\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- Vertical tower PQ -->\n    <line x1=\"150\" y1=\"22\" x2=\"150\" y2=\"115\" stroke=\"#1e293b\" stroke-width=\"2.6\"/>\n    <!-- Slant sightlines PA, PB -->\n    <line x1=\"150\" y1=\"22\" x2=\"55\" y2=\"155\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"150\" y1=\"22\" x2=\"245\" y2=\"138\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    \n    \n    \n    <text x=\"146\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >P</text> <text x=\"146\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >Q</text> <text x=\"252\" y=\"144\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"36\" y=\"162\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text>\n    <text x=\"134\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"13\">h</text>\n    <text x=\"206\" y=\"128\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">15°</text>\n    <text x=\"84\" y=\"138\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">12°</text>\n    <text x=\"145\" y=\"168\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">800 m</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "fortst2020-y10-t2-sc-q8c",
+          "type": "review",
+          "manual": true,
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "The angle of elevation of a tower \\(PQ\\) of height \\(h\\) metres at point \\(A\\) due east of it is \\(15^\\circ\\). Point \\(B\\) is due south of the tower and the angle of elevation is \\(12^\\circ\\). The points \\(A\\) and \\(B\\) are \\(800\\) metres apart and on the same level as the base \\(Q\\) of the tower. Show that the height of the tower is \\(h = \\dfrac{800}{\\sqrt{(\\tan 75^\\circ)^2 + (\\tan 78^\\circ)^2}}\\).",
+          "answer": "Since \\(A\\) is due east and \\(B\\) is due south of \\(Q\\), \\(\\angle AQB = 90^\\circ\\). By Pythagoras' Theorem, \\(AQ^2 + BQ^2 = 800^2\\). Substituting \\(AQ = h\\tan 75^\\circ\\) and \\(BQ = h\\tan 78^\\circ\\) gives \\(h^2((\\tan 75^\\circ)^2 + (\\tan 78^\\circ)^2) = 800^2\\), hence \\(h = \\dfrac{800}{\\sqrt{(\\tan 75^\\circ)^2 + (\\tan 78^\\circ)^2}}\\).",
+          "hint": "Use the fact that East and South are perpendicular (\\(\\angle AQB = 90^\\circ\\)) to apply Pythagoras' Theorem in horizontal triangle \\(AQB\\), then factor out \\(h^2\\).",
+          "keyPoints": [
+            {
+              "text": "Show that the height of the tower",
+              "note": "Apply Pythagoras' Theorem to right-angled ground triangle \\(AQB\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Because \\(A\\) is due east and \\(B\\) is due south of \\(Q\\), the horizontal base triangle \\(AQB\\) (yellow) has \\(\\angle AQB = 90^\\circ\\).",
+              "work": "\\(AQ^2 + BQ^2 = AB^2 = 800^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 185\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:0 auto;\">\n    <!-- Base triangle QAB -->\n    <polygon points=\"150,115 55,155 245,138\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- Vertical tower PQ -->\n    <line x1=\"150\" y1=\"22\" x2=\"150\" y2=\"115\" stroke=\"#1e293b\" stroke-width=\"2.6\"/>\n    <!-- Slant sightlines PA, PB -->\n    <line x1=\"150\" y1=\"22\" x2=\"55\" y2=\"155\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"150\" y1=\"22\" x2=\"245\" y2=\"138\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    \n    \n    <line x1=\"55\" y1=\"155\" x2=\"245\" y2=\"138\" stroke=\"#dc2626\" stroke-width=\"3.2\"/>\n    <text x=\"146\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >P</text> <text x=\"146\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >Q</text> <text x=\"252\" y=\"144\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"36\" y=\"162\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text>\n    <text x=\"134\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"13\">h</text>\n    <text x=\"206\" y=\"128\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">15°</text>\n    <text x=\"84\" y=\"138\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">12°</text>\n    <text x=\"145\" y=\"168\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">800 m</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(AQ = h\\tan 75^\\circ\\) and \\(BQ = h\\tan 78^\\circ\\) into Pythagoras' Theorem.",
+              "work": "\\((h\\tan 75^\\circ)^2 + (h\\tan 78^\\circ)^2 = 800^2\\)"
+            },
+            {
+              "explain": "Factor out \\(h^2\\) on the left-hand side.",
+              "work": "\\(h^2\\left((\\tan 75^\\circ)^2 + (\\tan 78^\\circ)^2\\right) = 800^2\\)"
+            },
+            {
+              "explain": "Divide and take the positive square root of both sides to isolate \\(h\\).",
+              "work": "\\(h = \\dfrac{800}{\\sqrt{(\\tan 75^\\circ)^2 + (\\tan 78^\\circ)^2}}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 185\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:0 auto;\">\n    <!-- Base triangle QAB -->\n    <polygon points=\"150,115 55,155 245,138\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- Vertical tower PQ -->\n    <line x1=\"150\" y1=\"22\" x2=\"150\" y2=\"115\" stroke=\"#1e293b\" stroke-width=\"2.6\"/>\n    <!-- Slant sightlines PA, PB -->\n    <line x1=\"150\" y1=\"22\" x2=\"55\" y2=\"155\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"150\" y1=\"22\" x2=\"245\" y2=\"138\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    \n    \n    \n    <text x=\"146\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >P</text> <text x=\"146\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >Q</text> <text x=\"252\" y=\"144\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"36\" y=\"162\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text>\n    <text x=\"134\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"13\">h</text>\n    <text x=\"206\" y=\"128\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">15°</text>\n    <text x=\"84\" y=\"138\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">12°</text>\n    <text x=\"145\" y=\"168\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">800 m</text>\n  </svg>"
           }
         }
       ]
@@ -11634,6 +11854,134 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 180\" width=\"270\" height=\"180\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <!-- North arrow at B -->\n    <line x1=\"70\" y1=\"95\" x2=\"70\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n    <text x=\"66\" y=\"15\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">N</text>\n    <!-- North arrow at A -->\n    <line x1=\"130\" y1=\"35\" x2=\"130\" y2=\"10\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"3,2\"/>\n    <line x1=\"130\" y1=\"35\" x2=\"130\" y2=\"115\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/>\n    <polygon points=\"70,95 130,35 168,142\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    \n    \n    <text x=\"54\" y=\"102\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"136\" y=\"36\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"175\" y=\"148\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text>\n    <text x=\"76\" y=\"56\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">12 km</text>\n    <text x=\"96\" y=\"136\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">15 km</text>\n    <text x=\"74\" y=\"42\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"10\" fill=\"#475569\">45°</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "fortst2020-y10-t2-sc-q7",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Calculate the obtuse angle, \\(\\theta\\), in the triangle shown, correct to the nearest degree.",
+          "options": [
+            "\\(140^\\circ\\)",
+            "\\(40^\\circ\\)",
+            "\\(120^\\circ\\)",
+            "\\(150^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the Sine Rule to find \\(\\sin\\theta\\), get the acute reference angle from \\(\\sin^{-1}\\), then subtract from \\(180^\\circ\\) because \\(\\theta\\) is obtuse.",
+          "keyPoints": [
+            {
+              "text": "obtuse angle, \\(\\theta\\)",
+              "note": "Remember \\(\\sin^{-1}\\) gives the acute angle; subtract from \\(180^\\circ\\) for the obtuse angle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the Sine Rule pairing \\(\\theta\\) with opposite side \\(15\\text{ cm}\\) (red) and \\(20^\\circ\\) with opposite side \\(8\\text{ cm}\\) (blue).",
+              "work": "\\(\\dfrac{\\sin\\theta}{15} = \\dfrac{\\sin 20^\\circ}{8}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 130\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"30,100 135,28 245,100\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"30\" y1=\"100\" x2=\"245\" y2=\"100\" stroke=\"#dc2626\" stroke-width=\"3.2\"/>\n            <line x1=\"135\" y1=\"28\" x2=\"245\" y2=\"100\" stroke=\"#2563eb\" stroke-width=\"3.2\"/>\n    <text x=\"64\" y=\"94\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">20°</text>\n    <text x=\"132\" y=\"54\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"13\">θ</text>\n    <text x=\"196\" y=\"56\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">8 cm</text>\n    <text x=\"124\" y=\"120\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"12\">15 cm</text>\n    <text x=\"225\" y=\"36\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"10\" fill=\"#64748b\">Not to Scale</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Multiply both sides by \\(15\\) to solve for \\(\\sin\\theta\\).",
+              "work": "\\(\\sin\\theta = \\dfrac{15\\sin 20^\\circ}{8} \\approx 0.64129\\)"
+            },
+            {
+              "explain": "Find the acute solution using \\(\\sin^{-1}\\): \\(\\theta_1 \\approx 39.89^\\circ\\).",
+              "work": "\\(\\sin^{-1}(0.64129) \\approx 39.89^\\circ\\)"
+            },
+            {
+              "explain": "Since \\(\\theta\\) is obtuse, subtract the acute angle from \\(180^\\circ\\) and round to the nearest degree.",
+              "work": "\\(\\theta = 180^\\circ - 39.89^\\circ \\approx 140.11^\\circ \\approx 140^\\circ\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 130\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"30,100 135,28 245,100\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    \n    <text x=\"64\" y=\"94\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">20°</text>\n    <text x=\"132\" y=\"54\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"13\">θ</text>\n    <text x=\"196\" y=\"56\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">8 cm</text>\n    <text x=\"124\" y=\"120\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">15 cm</text>\n    <text x=\"225\" y=\"36\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"10\" fill=\"#64748b\">Not to Scale</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "fortst2020-y10-t2-sd-q4a",
+          "type": "review",
+          "manual": true,
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "In the diagram, \\(AD \\perp BC\\), \\(\\angle BAC = \\alpha\\), \\(\\angle BAD = \\beta\\), \\(BC = y\\), and \\(AB = x\\). Show that \\(\\angle ACB = 90^\\circ - (\\alpha - \\beta)\\), giving a reason for your answer.",
+          "answer": "Since \\(\\angle BAC = \\alpha\\) and \\(\\angle BAD = \\beta\\), \\(\\angle DAC = \\alpha - \\beta\\). In right-angled \\(\\triangle ADC\\) (\\(\\angle ADC = 90^\\circ\\)), the two acute angles are complementary, so \\(\\angle ACB = 90^\\circ - \\angle DAC = 90^\\circ - (\\alpha - \\beta)\\).",
+          "hint": "First express \\(\\angle DAC\\) as \\(\\alpha - \\beta\\), then use the angle sum of right-angled triangle \\(ADC\\).",
+          "keyPoints": [
+            {
+              "text": "Show that \\(\\angle ACB = 90^\\circ - (\\alpha - \\beta)\\)",
+              "note": "Acute angles in right-angled \\(\\triangle ADC\\) are complementary."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(\\angle BAD = \\beta\\) from the full top angle \\(\\angle BAC = \\alpha\\) to find \\(\\angle DAC\\) (blue).",
+              "work": "\\(\\angle DAC = \\alpha - \\beta\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 165\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"40,130 165,28 240,130\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"165\" y1=\"28\" x2=\"165\" y2=\"130\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <polyline points=\"153,130 153,118 165,118\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    \n    <text x=\"162\" y=\"20\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"24\" y=\"138\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"246\" y=\"138\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"160\" y=\"148\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"86\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >x</text>\n    <text x=\"136\" y=\"156\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >y</text>\n    <text x=\"145\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">β</text>\n    <text x=\"170\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"11\">α−β</text>\n    <text x=\"162\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">α</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Observe that \\(\\triangle ADC\\) is right-angled at \\(D\\) (\\(\\angle ADC = 90^\\circ\\)).",
+              "work": "\\(\\angle ADC = 90^\\circ\\)"
+            },
+            {
+              "explain": "Use the angle sum of a triangle (\\(180^\\circ\\)), so the two acute angles \\(\\angle DAC\\) and \\(\\angle ACB\\) are complementary.",
+              "work": "\\(\\angle ACB + (\\alpha - \\beta) = 90^\\circ\\)"
+            },
+            {
+              "explain": "Subtract \\((\\alpha - \\beta)\\) from \\(90^\\circ\\) to obtain the required result.",
+              "work": "\\(\\angle ACB = 90^\\circ - (\\alpha - \\beta)\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 165\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"40,130 165,28 240,130\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"165\" y1=\"28\" x2=\"165\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <polyline points=\"153,130 153,118 165,118\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    \n    <text x=\"162\" y=\"20\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"24\" y=\"138\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"246\" y=\"138\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"160\" y=\"148\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"86\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >x</text>\n    <text x=\"136\" y=\"156\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >y</text>\n    <text x=\"145\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">β</text>\n    <text x=\"170\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"11\"></text>\n    <text x=\"162\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">α</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "fortst2020-y10-t2-sd-q4b",
+          "type": "review",
+          "manual": true,
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "In the diagram, \\(AD \\perp BC\\), \\(\\angle BAC = \\alpha\\), \\(\\angle BAD = \\beta\\), \\(BC = y\\), and \\(AB = x\\) (with \\(\\angle ACB = 90^\\circ - (\\alpha - \\beta)\\)). Hence, show that \\(y = \\dfrac{x\\sin\\alpha}{\\cos(\\alpha - \\beta)}\\).",
+          "answer": "Applying the Sine Rule to \\(\\triangle ABC\\): \\(\\dfrac{y}{\\sin\\alpha} = \\dfrac{x}{\\sin(90^\\circ - (\\alpha - \\beta))}\\). Since \\(\\sin(90^\\circ - \\theta) = \\cos\\theta\\), this becomes \\(\\dfrac{y}{\\sin\\alpha} = \\dfrac{x}{\\cos(\\alpha - \\beta)}\\), hence \\(y = \\dfrac{x\\sin\\alpha}{\\cos(\\alpha - \\beta)}\\).",
+          "hint": "Apply the Sine Rule to the large triangle \\(ABC\\) using side \\(y\\) (opposite \\(\\alpha\\)) and side \\(x\\) (opposite \\(\\angle ACB\\)), then apply the complementary angle identity \\(\\sin(90^\\circ - \\theta) = \\cos\\theta\\).",
+          "keyPoints": [
+            {
+              "text": "Hence, show that \\(y = \\dfrac{x\\sin\\alpha}{\\cos(\\alpha - \\beta)}\\)",
+              "note": "Use the Sine Rule in \\(\\triangle ABC\\) and \\(\\sin(90^\\circ - \\theta) = \\cos\\theta\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the Sine Rule in \\(\\triangle ABC\\), pairing \\(y\\) (red) with \\(\\alpha\\) and \\(x\\) (blue) with \\(\\angle ACB\\).",
+              "work": "\\(\\dfrac{y}{\\sin\\alpha} = \\dfrac{x}{\\sin\\angle ACB}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 165\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"40,130 165,28 240,130\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"165\" y1=\"28\" x2=\"165\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <polyline points=\"153,130 153,118 165,118\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"40\" y1=\"130\" x2=\"240\" y2=\"130\" stroke=\"#dc2626\" stroke-width=\"3.2\"/>\n                       <line x1=\"40\" y1=\"130\" x2=\"165\" y2=\"28\" stroke=\"#2563eb\" stroke-width=\"3.2\"/>\n    <text x=\"162\" y=\"20\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"24\" y=\"138\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"246\" y=\"138\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"160\" y=\"148\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"86\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\">x</text>\n    <text x=\"136\" y=\"156\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">y</text>\n    <text x=\"145\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">β</text>\n    <text x=\"170\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"11\"></text>\n    <text x=\"162\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">α</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(\\angle ACB = 90^\\circ - (\\alpha - \\beta)\\) from part (a).",
+              "work": "\\(\\dfrac{y}{\\sin\\alpha} = \\dfrac{x}{\\sin(90^\\circ - (\\alpha - \\beta))}\\)"
+            },
+            {
+              "explain": "Apply the complementary angle identity \\(\\sin(90^\\circ - \\theta) = \\cos\\theta\\).",
+              "work": "\\(\\dfrac{y}{\\sin\\alpha} = \\dfrac{x}{\\cos(\\alpha - \\beta)}\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(\\sin\\alpha\\) to make \\(y\\) the subject.",
+              "work": "\\(y = \\dfrac{x\\sin\\alpha}{\\cos(\\alpha - \\beta)}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 165\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"40,130 165,28 240,130\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"165\" y1=\"28\" x2=\"165\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <polyline points=\"153,130 153,118 165,118\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    \n    <text x=\"162\" y=\"20\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"24\" y=\"138\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"246\" y=\"138\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"160\" y=\"148\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"86\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >x</text>\n    <text x=\"136\" y=\"156\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >y</text>\n    <text x=\"145\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">β</text>\n    <text x=\"170\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"11\"></text>\n    <text x=\"162\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">α</text>\n  </svg>"
           }
         }
       ]
@@ -15146,6 +15494,93 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 180\" width=\"270\" height=\"180\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <!-- North arrow at B -->\n    <line x1=\"70\" y1=\"95\" x2=\"70\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n    <text x=\"66\" y=\"15\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">N</text>\n    <!-- North arrow at A -->\n    <line x1=\"130\" y1=\"35\" x2=\"130\" y2=\"10\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"3,2\"/>\n    <line x1=\"130\" y1=\"35\" x2=\"130\" y2=\"115\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/>\n    <polygon points=\"70,95 130,35 168,142\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    \n    \n    <text x=\"54\" y=\"102\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"136\" y=\"36\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"175\" y=\"148\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text>\n    <text x=\"76\" y=\"56\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">12 km</text>\n    <text x=\"96\" y=\"136\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">15 km</text>\n    <text x=\"74\" y=\"42\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"10\" fill=\"#475569\">45°</text>\n  </svg>"
           }
+        },
+        {
+          "id": "fortst2020-y10-t2-sc-q5a",
+          "type": "review",
+          "manual": true,
+          "difficulty": "easy",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "Jessica leaves home and walks for \\(5\\text{ km}\\) on a bearing of \\(075^\\circ\\). She then turns and walks for \\(3\\text{ km}\\) on a bearing of \\(115^\\circ\\) until she reaches her destination. Draw a diagram to represent this situation.",
+          "answer": "A triangle \\(HAD\\) with north arrows at \\(H\\) and \\(A\\), segment \\(HA = 5\\text{ km}\\) at clockwise bearing \\(075^\\circ\\) from North at \\(H\\), segment \\(AD = 3\\text{ km}\\) at clockwise bearing \\(115^\\circ\\) from North at \\(A\\), and interior angle \\(\\angle HAD = 140^\\circ\\).",
+          "hint": "Draw a vertical North line at Home (\\(H\\)), measure \\(075^\\circ\\) clockwise for \\(5\\text{ km}\\) to point \\(A\\), draw a second North line at \\(A\\), and measure \\(115^\\circ\\) clockwise for \\(3\\text{ km}\\) to destination \\(D\\).",
+          "keyPoints": [
+            {
+              "text": "Draw a diagram",
+              "note": "Include North lines at both \\(H\\) and \\(A\\) and label both bearings and distances."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw point \\(H\\) (Home) with a vertical North line, then draw a \\(5\\text{ km}\\) segment \\(HA\\) at clockwise bearing \\(075^\\circ\\).",
+              "work": "\\(HA = 5\\text{ km}, \\quad \\text{bearing } 075^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 160\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"45\" y1=\"95\" x2=\"45\" y2=\"25\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"165\" y1=\"63\" x2=\"165\" y2=\"15\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n    <text x=\"41\" y=\"18\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">N</text>\n    <text x=\"161\" y=\"12\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">N</text>\n    <polyline points=\"45,95 165,63 240,98\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/>\n    \n    <text x=\"28\" y=\"102\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >H</text> <text x=\"172\" y=\"58\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"246\" y=\"104\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"94\" y=\"70\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">5 km</text>\n    <text x=\"206\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">3 km</text>\n    <text x=\"52\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">75°</text>\n    <text x=\"172\" y=\"42\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">115°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "At point \\(A\\), draw a parallel North line and draw a \\(3\\text{ km}\\) segment \\(AD\\) at clockwise bearing \\(115^\\circ\\).",
+              "work": "\\(AD = 3\\text{ km}, \\quad \\text{bearing } 115^\\circ\\)"
+            },
+            {
+              "explain": "Use co-interior angles on the parallel North lines: the angle south-west of \\(A\\) is \\(180^\\circ - 75^\\circ = 105^\\circ\\), so interior \\(\\angle HAD = 360^\\circ - 105^\\circ - 115^\\circ = 140^\\circ\\).",
+              "work": "\\(\\angle HAD = 140^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 160\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"45\" y1=\"95\" x2=\"45\" y2=\"25\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"165\" y1=\"63\" x2=\"165\" y2=\"15\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n    <text x=\"41\" y=\"18\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">N</text>\n    <text x=\"161\" y=\"12\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">N</text>\n    <polyline points=\"45,95 165,63 240,98\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/>\n    <line x1=\"45\" y1=\"95\" x2=\"240\" y2=\"98\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-dasharray=\"5,3\"/>\n            <text x=\"152\" y=\"86\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">140°</text>\n            <text x=\"130\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"13\">d</text>\n    <text x=\"28\" y=\"102\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >H</text> <text x=\"172\" y=\"58\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"246\" y=\"104\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"94\" y=\"70\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">5 km</text>\n    <text x=\"206\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">3 km</text>\n    <text x=\"52\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">75°</text>\n    <text x=\"172\" y=\"42\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">115°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Join \\(H\\) to \\(D\\) (red dashed line) to complete the triangle representing Jessica's journey.",
+              "work": "\\(\\triangle HAD\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2020-y10-t2-sc-q5b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Jessica leaves home and walks for \\(5\\text{ km}\\) on a bearing of \\(075^\\circ\\). She then turns and walks for \\(3\\text{ km}\\) on a bearing of \\(115^\\circ\\) until she reaches her destination. How far is she from home, correct to two decimal places?",
+          "options": [
+            "\\(5.83\\text{ km}\\)",
+            "\\(3.32\\text{ km}\\)",
+            "\\(7.55\\text{ km}\\)",
+            "\\(7.07\\text{ km}\\)"
+          ],
+          "answer": 2,
+          "hint": "Find the interior angle at the turning point (\\(140^\\circ\\)) using parallel North lines, then apply the cosine rule with sides \\(5\\text{ km}\\) and \\(3\\text{ km}\\).",
+          "keyPoints": [
+            {
+              "text": "How far is she from home",
+              "note": "Use the cosine rule with \\(a = 5\\), \\(b = 3\\), and included angle \\(140^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Using parallel North lines at \\(H\\) and \\(A\\), the co-interior angle is \\(180^\\circ - 75^\\circ = 105^\\circ\\), so interior \\(\\angle HAD = 360^\\circ - 105^\\circ - 115^\\circ = 140^\\circ\\).",
+              "work": "\\(\\angle HAD = 140^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 160\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"45\" y1=\"95\" x2=\"45\" y2=\"25\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"165\" y1=\"63\" x2=\"165\" y2=\"15\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n    <text x=\"41\" y=\"18\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">N</text>\n    <text x=\"161\" y=\"12\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">N</text>\n    <polyline points=\"45,95 165,63 240,98\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/>\n    <line x1=\"45\" y1=\"95\" x2=\"240\" y2=\"98\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-dasharray=\"5,3\"/>\n            <text x=\"152\" y=\"86\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">140°</text>\n            <text x=\"130\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"13\">d</text>\n    <text x=\"28\" y=\"102\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >H</text> <text x=\"172\" y=\"58\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"246\" y=\"104\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"94\" y=\"70\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">5 km</text>\n    <text x=\"206\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">3 km</text>\n    <text x=\"52\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">75°</text>\n    <text x=\"172\" y=\"42\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">115°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Apply the cosine rule to find \\(d^2\\) (red dashed distance \\(HD\\)).",
+              "work": "\\(d^2 = 5^2 + 3^2 - 2(5)(3)\\cos 140^\\circ\\)"
+            },
+            {
+              "explain": "Evaluate: \\(25 + 9 - 30(-0.766044) = 34 + 22.9813 = 56.9813\\).",
+              "work": "\\(d^2 \\approx 56.9813\\)"
+            },
+            {
+              "explain": "Take the square root and round to two decimal places.",
+              "work": "\\(d = \\sqrt{56.9813} \\approx 7.55\\text{ km}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 160\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"45\" y1=\"95\" x2=\"45\" y2=\"25\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"165\" y1=\"63\" x2=\"165\" y2=\"15\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n    <text x=\"41\" y=\"18\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">N</text>\n    <text x=\"161\" y=\"12\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">N</text>\n    <polyline points=\"45,95 165,63 240,98\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/>\n    \n    <text x=\"28\" y=\"102\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >H</text> <text x=\"172\" y=\"58\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"246\" y=\"104\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"94\" y=\"70\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">5 km</text>\n    <text x=\"206\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">3 km</text>\n    <text x=\"52\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">75°</text>\n    <text x=\"172\" y=\"42\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">115°</text>\n  </svg>"
+          }
         }
       ]
     },
@@ -16085,6 +16520,52 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 140\" width=\"260\" height=\"140\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"35,110 115,35 225,110\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    \n    <text x=\"20\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"112\" y=\"24\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"232\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text>\n    <text x=\"46\" y=\"68\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">a = 23</text>\n    <text x=\"166\" y=\"66\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">b = 11</text>\n    <text x=\"106\" y=\"130\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">c = √903</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "fortst2020-y10-t2-sc-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A parallelogram \\(ABCD\\) has sides \\(AB = DC = 47\\text{ mm}\\) and \\(AD = BC = 29\\text{ mm}\\). The longer diagonal \\(BD\\) is \\(60\\text{ mm}\\). Use the cosine rule to find the size of \\(\\angle BCD\\) to the nearest degree.",
+          "options": [
+            "\\(78^\\circ\\)",
+            "\\(102^\\circ\\)",
+            "\\(98^\\circ\\)",
+            "\\(112^\\circ\\)"
+          ],
+          "answer": 1,
+          "hint": "Apply the cosine rule to triangle \\(BCD\\) with sides \\(47\\text{ mm}\\), \\(29\\text{ mm}\\), and opposite side \\(BD = 60\\text{ mm}\\).",
+          "keyPoints": [
+            {
+              "text": "size of \\(\\angle BCD\\)",
+              "note": "In \\(\\triangle BCD\\), \\(\\cos\\angle BCD = \\dfrac{47^2 + 29^2 - 60^2}{2 \\times 47 \\times 29}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw the longer diagonal \\(BD = 60\\text{ mm}\\) (red) to form \\(\\triangle BCD\\) with angle \\(\\angle BCD\\) (blue).",
+              "work": "\\(\\cos\\angle BCD = \\dfrac{47^2 + 29^2 - 60^2}{2(47)(29)}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 145\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"75,30 225,30 185,115 35,115\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"225\" y1=\"30\" x2=\"35\" y2=\"115\" stroke=\"#dc2626\" stroke-width=\"3\"/>\n            <path d=\"M 164,115 A 22,22 0 0,1 194,95\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n            <text x=\"115\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"12\">60 mm</text>\n            <text x=\"154\" y=\"108\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">C</text>\n    <text x=\"60\" y=\"28\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"232\" y=\"28\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"190\" y=\"130\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"20\" y=\"130\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"134\" y=\"22\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">47 mm</text>\n    <text x=\"212\" y=\"78\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">29 mm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Evaluate the numerator and denominator.",
+              "work": "\\(\\cos\\angle BCD = \\dfrac{2209 + 841 - 3600}{2726} = \\dfrac{-550}{2726}\\)"
+            },
+            {
+              "explain": "Compute the inverse cosine (negative cosine confirms an obtuse angle).",
+              "work": "\\(\\angle BCD = \\cos^{-1}(-0.20176) \\approx 101.64^\\circ\\)"
+            },
+            {
+              "explain": "Round to the nearest degree.",
+              "work": "\\(102^\\circ\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 145\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"75,30 225,30 185,115 35,115\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    \n    <text x=\"60\" y=\"28\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"232\" y=\"28\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"190\" y=\"130\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"20\" y=\"130\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"134\" y=\"22\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">47 mm</text>\n    <text x=\"212\" y=\"78\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">29 mm</text>\n  </svg>"
           }
         }
       ]
@@ -20022,6 +20503,52 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 140\" width=\"260\" height=\"140\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"35,110 115,35 225,110\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    \n    <text x=\"20\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"112\" y=\"24\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"232\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text>\n    <text x=\"46\" y=\"68\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">a = 23</text>\n    <text x=\"166\" y=\"66\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">b = 11</text>\n    <text x=\"106\" y=\"130\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">c = √903</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "fortst2020-y10-t2-sc-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The vertical angle of an isosceles triangle is \\(35^\\circ\\), and its area is \\(35\\text{ cm}^2\\). Find the length of the equal sides, correct to the nearest \\(\\text{cm}\\).",
+          "options": [
+            "\\(8\\text{ cm}\\)",
+            "\\(12\\text{ cm}\\)",
+            "\\(14\\text{ cm}\\)",
+            "\\(11\\text{ cm}\\)"
+          ],
+          "answer": 3,
+          "hint": "Substitute \\(A = 35\\), \\(a = b\\), and \\(C = 35^\\circ\\) into \\(A = \\dfrac{1}{2}a^2\\sin C\\) and solve for \\(a\\).",
+          "keyPoints": [
+            {
+              "text": "length of the equal sides",
+              "note": "Solve \\(35 = \\dfrac{1}{2}a^2\\sin 35^\\circ\\) for \\(a\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let each equal side be \\(a\\) (red) enclosing the \\(35^\\circ\\) angle (blue).",
+              "work": "\\(A = \\dfrac{1}{2}a^2\\sin 35^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 165\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"115,20 55,145 175,145\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"78\" y1=\"80\" x2=\"90\" y2=\"85\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <line x1=\"140\" y1=\"85\" x2=\"152\" y2=\"80\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"115\" y=\"58\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\">35°</text>\n    <text x=\"64\" y=\"84\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">a</text><text x=\"158\" y=\"84\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">a</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(A = 35\\) and multiply both sides by \\(2\\).",
+              "work": "\\(70 = a^2\\sin 35^\\circ\\)"
+            },
+            {
+              "explain": "Divide by \\(\\sin 35^\\circ\\) to isolate \\(a^2\\).",
+              "work": "\\(a^2 = \\dfrac{70}{\\sin 35^\\circ} \\approx 122.041\\)"
+            },
+            {
+              "explain": "Take the positive square root and round to the nearest centimetre.",
+              "work": "\\(a = \\sqrt{122.041} \\approx 11.05 \\approx 11\\text{ cm}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 165\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"115,20 55,145 175,145\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"78\" y1=\"80\" x2=\"90\" y2=\"85\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"140\" y1=\"85\" x2=\"152\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <text x=\"115\" y=\"58\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">35°</text>\n    \n  </svg>"
           }
         }
       ]

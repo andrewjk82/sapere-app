@@ -13921,6 +13921,46 @@
               "work": "(a - b)(a + b)"
             }
           ]
+        },
+        {
+          "id": "fortst2020-y10-t2-sa-q1c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Factorise fully: \\(-64x^2 + 4\\).",
+          "options": [
+            "\\(4(1 - 16x^2)\\)",
+            "\\(-4(4x - 1)^2\\)",
+            "\\(4(1 - 4x)(1 + 4x)\\)",
+            "\\((2 - 8x)(2 + 8x)\\)"
+          ],
+          "answer": 2,
+          "hint": "Take out the highest common factor \\(4\\) first, then factorise the resulting difference of two squares.",
+          "keyPoints": [
+            {
+              "text": "\\(-64x^2 + 4\\)",
+              "note": "Always take out the common factor \\(4\\) before applying difference of two squares."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Reorder the terms so the positive term comes first.",
+              "work": "\\(4 - 64x^2\\)"
+            },
+            {
+              "explain": "Factor out the highest common factor \\(4\\).",
+              "work": "\\(4(1 - 16x^2)\\)"
+            },
+            {
+              "explain": "Recognise \\(1 - 16x^2 = 1^2 - (4x)^2\\) as a difference of two squares.",
+              "work": "\\(4(1 - 4x)(1 + 4x)\\)"
+            },
+            {
+              "explain": "Confirm no further factorisation is possible.",
+              "work": "\\(4(1 - 4x)(1 + 4x)\\)"
+            }
+          ]
         }
       ]
     },
@@ -16767,6 +16807,126 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "fortst2020-y10-t2-sa-q1a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Factorise fully: \\(x^2 + 12x + 27\\).",
+          "options": [
+            "\\((x + 3)(x + 9)\\)",
+            "\\((x - 3)(x - 9)\\)",
+            "\\((x + 1)(x + 27)\\)",
+            "\\((x + 4)(x + 8)\\)"
+          ],
+          "answer": 0,
+          "hint": "Find two positive integers that multiply to \\(27\\) and add to \\(12\\).",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 + 12x + 27\\)",
+              "note": "Look for two numbers with product \\(27\\) and sum \\(12\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the constant term \\(27\\) and the middle coefficient \\(12\\).",
+              "work": "\\(\\text{Product} = 27, \\quad \\text{Sum} = 12\\)"
+            },
+            {
+              "explain": "List factor pairs of \\(27\\): \\(1 \\times 27\\) and \\(3 \\times 9\\), and check which pair sums to \\(12\\).",
+              "work": "\\(3 \\times 9 = 27, \\quad 3 + 9 = 12\\)"
+            },
+            {
+              "explain": "Write the monic quadratic as the product of two binomials.",
+              "work": "\\((x + 3)(x + 9)\\)"
+            },
+            {
+              "explain": "Verify by expanding: \\(x^2 + 9x + 3x + 27 = x^2 + 12x + 27\\).",
+              "work": "\\((x + 3)(x + 9)\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2020-y10-t2-sa-q1b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Factorise fully: \\(x^2 - 6x + 9\\).",
+          "options": [
+            "\\((x + 3)^2\\)",
+            "\\((x - 3)^2\\)",
+            "\\((x - 3)(x + 3)\\)",
+            "\\((x - 9)(x + 1)\\)"
+          ],
+          "answer": 1,
+          "hint": "Find two numbers that multiply to \\(+9\\) and add to \\(-6\\), or recognise a perfect square trinomial.",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 - 6x + 9\\)",
+              "note": "Both factors are identical, forming a perfect square."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check for two numbers with product \\(+9\\) and sum \\(-6\\).",
+              "work": "\\((-3) \\times (-3) = 9, \\quad (-3) + (-3) = -6\\)"
+            },
+            {
+              "explain": "Write the factorised form as a product of two identical binomials.",
+              "work": "\\((x - 3)(x - 3)\\)"
+            },
+            {
+              "explain": "Combine the repeated factor using square notation.",
+              "work": "\\((x - 3)^2\\)"
+            },
+            {
+              "explain": "Verify using \\((a - b)^2 = a^2 - 2ab + b^2\\).",
+              "work": "\\((x - 3)^2\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2020-y10-t2-sa-q1d",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Factorise fully: \\(c^4 - 8c^2 - 9\\).",
+          "options": [
+            "\\((c^2 - 9)(c^2 + 1)\\)",
+            "\\((c - 3)(c + 3)(c - 1)(c + 1)\\)",
+            "\\((c^2 - 1)(c^2 + 9)\\)",
+            "\\((c - 3)(c + 3)(c^2 + 1)\\)"
+          ],
+          "answer": 3,
+          "hint": "Treat the expression as a quadratic in \\(c^2\\) first, then factorise \\(c^2 - 9\\) further using difference of two squares.",
+          "keyPoints": [
+            {
+              "text": "\\(c^4 - 8c^2 - 9\\)",
+              "note": "Factorise into \\((c^2 - 9)(c^2 + 1)\\), then split \\(c^2 - 9\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(u = c^2\\) to view the expression as a monic quadratic \\(u^2 - 8u - 9\\).",
+              "work": "\\(u^2 - 8u - 9\\)"
+            },
+            {
+              "explain": "Find two numbers multiplying to \\(-9\\) and adding to \\(-8\\): \\(-9\\) and \\(+1\\).",
+              "work": "\\((u - 9)(u + 1)\\)"
+            },
+            {
+              "explain": "Substitute \\(u = c^2\\) back into the product.",
+              "work": "\\((c^2 - 9)(c^2 + 1)\\)"
+            },
+            {
+              "explain": "Factorise \\(c^2 - 9\\) as a difference of two squares; \\(c^2 + 1\\) cannot be factorised over the reals.",
+              "work": "\\((c - 3)(c + 3)(c^2 + 1)\\)"
+            }
+          ]
         }
       ]
     },

@@ -3565,6 +3565,46 @@
               "work": "x = 3 \\text{ or } x = 4"
             }
           ]
+        },
+        {
+          "id": "fortst2020-y10-t2-sa-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(x^2 = 4x\\).",
+          "options": [
+            "\\(x = 0\\) or \\(x = 4\\)",
+            "\\(x = 4\\) only",
+            "\\(x = 2\\) or \\(x = -2\\)",
+            "\\(x = 0\\) or \\(x = -4\\)"
+          ],
+          "answer": 0,
+          "hint": "Never divide both sides by \\(x\\) (that loses the solution \\(x = 0\\)). Move \\(4x\\) to the left-hand side and factorise.",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 = 4x\\)",
+              "note": "Rearrange to \\(x^2 - 4x = 0\\) and factor out \\(x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(4x\\) from both sides so the right-hand side equals zero.",
+              "work": "\\(x^2 - 4x = 0\\)"
+            },
+            {
+              "explain": "Factor out the common factor \\(x\\).",
+              "work": "\\(x(x - 4) = 0\\)"
+            },
+            {
+              "explain": "Apply the Null Factor Law to each factor.",
+              "work": "\\(x = 0 \\quad \\text{or} \\quad x - 4 = 0\\)"
+            },
+            {
+              "explain": "State both solutions.",
+              "work": "\\(x = 0 \\text{ or } x = 4\\)"
+            }
+          ]
         }
       ]
     },
@@ -4332,6 +4372,46 @@
               "work": "x = 7 \\pm 2\\sqrt{2}"
             }
           ]
+        },
+        {
+          "id": "fortst2020-y10-t2-sa-q3b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(2g^2 - 3g - 4 = 0\\) by completing the square. Leave your answer in exact form.",
+          "options": [
+            "\\(g = \\dfrac{-3 \\pm \\sqrt{41}}{4}\\)",
+            "\\(g = \\dfrac{3 \\pm \\sqrt{23}}{4}\\)",
+            "\\(g = \\dfrac{3 \\pm \\sqrt{41}}{4}\\)",
+            "\\(g = \\dfrac{3 \\pm \\sqrt{41}}{2}\\)"
+          ],
+          "answer": 2,
+          "hint": "Divide every term by \\(2\\) first to make the equation monic, then add \\(\\left(\\dfrac{3}{4}\\right)^2 = \\dfrac{9}{16}\\) to both sides.",
+          "keyPoints": [
+            {
+              "text": "completing the square",
+              "note": "Divide by \\(2\\) first so the coefficient of \\(g^2\\) is \\(1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide the entire equation by \\(2\\) and move the constant term to the right-hand side.",
+              "work": "\\(g^2 - \\dfrac{3}{2}g = 2\\)"
+            },
+            {
+              "explain": "Halve the coefficient of \\(g\\) to get \\(-\\dfrac{3}{4}\\), square it to get \\(\\dfrac{9}{16}\\), and add to both sides.",
+              "work": "\\(g^2 - \\dfrac{3}{2}g + \\dfrac{9}{16} = 2 + \\dfrac{9}{16} = \\dfrac{41}{16}\\)"
+            },
+            {
+              "explain": "Write the left-hand side as a perfect square and take square roots of both sides.",
+              "work": "\\(\\left(g - \\dfrac{3}{4}\\right)^2 = \\dfrac{41}{16} \\Rightarrow g - \\dfrac{3}{4} = \\pm\\dfrac{\\sqrt{41}}{4}\\)"
+            },
+            {
+              "explain": "Add \\(\\dfrac{3}{4}\\) to both sides to isolate \\(g\\).",
+              "work": "\\(g = \\dfrac{3 \\pm \\sqrt{41}}{4}\\)"
+            }
+          ]
         }
       ]
     },
@@ -4860,6 +4940,86 @@
             {
               "explain": "Simplify to the final exact surd form.",
               "work": "x = \\frac{7 \\pm \\sqrt{145}}{6}"
+            }
+          ]
+        },
+        {
+          "id": "fortst2020-y10-t2-sa-q3a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(2x^2 + 8x + 5 = 0\\) by using the quadratic formula. Give your answer correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(x = 0.78\\) or \\(x = 3.22\\)",
+            "\\(x = -0.78\\) or \\(x = -3.22\\)",
+            "\\(x = -0.55\\) or \\(x = -3.45\\)",
+            "\\(x = -1.55\\) or \\(x = -6.45\\)"
+          ],
+          "answer": 1,
+          "hint": "Substitute \\(a = 2\\), \\(b = 8\\), and \\(c = 5\\) into \\(x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\\).",
+          "keyPoints": [
+            {
+              "text": "quadratic formula",
+              "note": "Here \\(a = 2\\), \\(b = 8\\), and \\(c = 5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the coefficients \\(a = 2\\), \\(b = 8\\), and \\(c = 5\\).",
+              "work": "\\(a = 2, \\quad b = 8, \\quad c = 5\\)"
+            },
+            {
+              "explain": "Substitute into the quadratic formula.",
+              "work": "\\(x = \\dfrac{-8 \\pm \\sqrt{8^2 - 4(2)(5)}}{2(2)}\\)"
+            },
+            {
+              "explain": "Evaluate the discriminant \\(64 - 40 = 24\\).",
+              "work": "\\(x = \\dfrac{-8 \\pm \\sqrt{24}}{4}\\)"
+            },
+            {
+              "explain": "Compute both decimal values and round to \\(2\\) decimal places.",
+              "work": "\\(x \\approx -0.78 \\text{ or } x \\approx -3.22\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2020-y10-t2-sa-q5",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find the exact values of \\(k\\) for which the equation \\(x^2 - 3kx + (4 - 2k) = 0\\) has one real solution.",
+          "options": [
+            "\\(k = \\dfrac{-4 \\pm 4\\sqrt{10}}{9}\\)",
+            "\\(k = \\dfrac{4 \\pm 4\\sqrt{10}}{9}\\)",
+            "\\(k = \\dfrac{-8 \\pm 4\\sqrt{10}}{9}\\)",
+            "\\(k = \\dfrac{-4 \\pm 2\\sqrt{10}}{9}\\)"
+          ],
+          "answer": 0,
+          "hint": "A quadratic equation has exactly one real solution when its discriminant equals zero (\\(\\Delta = b^2 - 4ac = 0\\)).",
+          "keyPoints": [
+            {
+              "text": "one real solution",
+              "note": "Set the discriminant \\(b^2 - 4ac = 0\\) with \\(a = 1\\), \\(b = -3k\\), \\(c = 4 - 2k\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set the discriminant \\(\\Delta = b^2 - 4ac\\) equal to zero.",
+              "work": "\\((-3k)^2 - 4(1)(4 - 2k) = 0\\)"
+            },
+            {
+              "explain": "Expand and rearrange into a quadratic equation in \\(k\\).",
+              "work": "\\(9k^2 + 8k - 16 = 0\\)"
+            },
+            {
+              "explain": "Apply the quadratic formula to solve for \\(k\\).",
+              "work": "\\(k = \\dfrac{-8 \\pm \\sqrt{8^2 - 4(9)(-16)}}{2(9)} = \\dfrac{-8 \\pm \\sqrt{640}}{18}\\)"
+            },
+            {
+              "explain": "Simplify \\(\\sqrt{640} = 8\\sqrt{10}\\) and divide numerator and denominator by \\(2\\).",
+              "work": "\\(k = \\dfrac{-8 \\pm 8\\sqrt{10}}{18} = \\dfrac{-4 \\pm 4\\sqrt{10}}{9}\\)"
             }
           ]
         }
