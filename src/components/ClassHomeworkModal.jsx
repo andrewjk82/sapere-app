@@ -19,7 +19,7 @@ import './class-page.css';
 // the same "New homework assigned" notice the Schedule sends.
 
 //
-// From a student's Weak points it opens with `focus` = { topic, kind }: the topic is already picked, or, for a topic that
+// From a student's Weak points it opens with `focus` = { topic, kind, baseline }: the topic is already picked, or, for a topic that
 // is weak in exams, exam questions on it are offered first. `lessonPicker` chooses the lesson; `soloNote` warns for a group.
 
 const esc = (v = '') => String(v).replace(/[<>&]/g, (c) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;' }[c]));
@@ -72,12 +72,15 @@ export default function ClassHomeworkModal({ unit, student, sessions, onSaved, o
       const homework = composeHomework(selected, withPaperLines(extra, papers));
       const stamp = new Date().toISOString();
       const patches = new Map();
+      // What the weak topic was at when its homework was set, so Weak points can tell later whether it worked.
+      const focusKept = focus?.baseline && (selected.some((t) => t.id === focus.topic.id) || papers.some((p) => p.topicId === focus.topic.id));
       const batch = writeBatch(db);
       unit.sessions.forEach((s) => {
         const sid = s.studentId || studentId;
         const fields = {
           learnedTopics: selected, homeworkPapers: papers, homework, reminderSent: false, updatedAt: stamp,
           homeworkDueDate: homework ? nextLessonDate(sessions, sid, lesson.date) : '',
+          ...(focusKept ? { homeworkFocus: [...(s.homeworkFocus || []).filter((f) => f.topicId !== focus.topic.id), { topicId: focus.topic.id, kind: focus.kind || '', before: focus.baseline.before, setOn: todayKey() }] } : {}),
         };
         patches.set(s.id, fields);
         batch.update(doc(db, 'sessions', s.id), fields);

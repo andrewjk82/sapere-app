@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { limitPaper, paperPart, papersGiven } from '../src/utils/pastPapers.js';
-import { homeworkLessons, markedPaperIds, studentWeakness, topicsSet, weaknessByChapter } from '../src/utils/studentWeakness.js';
+import { baselineOf, homeworkLessons, markedPaperIds, studentWeakness, topicsSet, weaknessByChapter } from '../src/utils/studentWeakness.js';
 
 const today = '2026-12-16';
 const T = 'y8-1a'; const U = 'y7-8a'; const V = 'y7-7a';
@@ -79,3 +79,27 @@ t = only({ sessions: [{ ...partLesson, paperMarks: { p1: { marks: { a: 3 } } } }
 assert.deepEqual([t.topicId, t.sources.paper.got, t.sources.paper.total], [T, 3, 4]);
 assert.deepEqual(papersGiven([partLesson]), {});
 console.log('weak point homework ok');
+
+// Did the homework work? Only answers after it was set count
+const set = (marks, x = {}) => ({ id: 'f', date: '2026-12-08', homework: 'x', learnedTopics: [{ id: T }], homeworkFocus: [{ topicId: T, kind: 'concept', before: 35, setOn: '2026-12-09' }], homeworkMarks: Object.fromEntries(Object.entries(marks).map(([k, m]) => [`${T}|A|${k}`, m])), ...x });
+const follow = (x) => { const r = run(x); return [r.followUps[0]?.status, r.followUps[0]?.after, r.fixFirst.length]; };
+const old = stat('2026-12-01', T, 2, 20);
+const ok9 = { 1: 'c', 2: 'c', 3: 'c', 4: 'c', 5: 'c', 6: 'c', 7: 'c', 8: 'c', 9: 'c', 10: 'x' };
+assert.deepEqual(follow({ sessions: [set(ok9)], practice: [old] }), ['fixed', 90, 0]);            // no longer in "Fix first"
+assert.deepEqual(follow({ sessions: [set({ 1: 'c', 2: 'c', 3: 'x', 4: 'x', 5: 'x' })], practice: [old] }), ['weak', 40, 1]);
+assert.deepEqual(follow({ sessions: [set({ 1: 'c', 2: 'c', 3: 'c', 4: 'x', 5: 'x' })], practice: [old] }).slice(0, 2), ['better', 60]);
+const note = (x) => run(x).followUps[0]?.note;
+assert.equal(note({ sessions: [set({})], practice: [old] }), 'Homework not handed in yet.');
+assert.equal(note({ sessions: [set({}, { homeworkStatus: 'submitted' })] }), 'Handed in, not marked yet.');
+assert.equal(note({ sessions: [set({})], practice: [stat('2026-12-09', T, 9, 9), stat('2026-12-10', T, 1, 2)] }), '2 of 5 questions so far.');
+assert.equal(note({ sessions: [set(allWrong)] }), 'The homework looks not done.');
+// Replaced (topic no longer in the homework) or excused: nothing to follow. Set on a coming lesson: followed straight away
+assert.equal(run({ sessions: [set(ok9, { learnedTopics: [] })] }).followUps.length, 0);
+assert.equal(run({ sessions: [set(ok9, { homeworkStatus: 'excused' })] }).followUps.length, 0);
+assert.equal(run({ sessions: [set({}, { date: '2026-12-22' })], practice: [old] }).followUps.length, 1);
+// Weak in exams: good homework is not enough, exam questions decide
+const exam = [{ topicId: T, kind: 'exam', before: 12, setOn: '2026-12-09' }];
+assert.equal(note({ sessions: [set(ok9, { homeworkFocus: exam })] }), 'Homework not handed in yet.');
+v = run({ sessions: [marked], papers: { p1: paper }, practice: [stat('2026-12-10', T, 18, 20)] });
+assert.equal(baselineOf(v.topics.find((x) => x.topicId === T)), 13);
+console.log('weak point follow-up ok');

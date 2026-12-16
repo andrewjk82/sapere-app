@@ -5,7 +5,7 @@ import { db } from '../../firebase/config';
 import { getPastPaper } from '../../services/contentLoader';
 import { sectionName } from '../../utils/pastPapers';
 import { getAssignedCurriculumTopics } from '../../utils/curriculumTopicOptions';
-import { homeworkLessons, kindInfo, markedPaperIds, MIN_QUESTIONS, SOURCE_LABEL, SOURCES, studentWeakness, topicsSet, weaknessByChapter } from '../../utils/studentWeakness';
+import { baselineOf, homeworkLessons, kindInfo, markedPaperIds, MIN_QUESTIONS, SOURCE_LABEL, SOURCES, studentWeakness, topicsSet, weaknessByChapter } from '../../utils/studentWeakness';
 import { useToast } from '../../context/ToastContext';
 import { ReviewPage } from '../class/ExamMistakes';
 import ClassHomeworkModal from '../ClassHomeworkModal';
@@ -14,6 +14,8 @@ import ClassHomeworkModal from '../ClassHomeworkModal';
 // Lessons and practice results are already loaded by the page; opening this tab adds one Firestore read (Exam Prep).
 const TONE = { weak: 'r', watch: 'a', good: 'g', few: 'n' };
 const LEVEL = { weak: 'Weak', watch: 'Watch', good: 'Good', few: 'Too few' };
+const FOLLOW = { weak: ['r', 'Still weak'], better: ['a', 'Better'], waiting: ['n', 'Waiting'], fixed: ['g', 'Fixed'] };
+const FOLLOW_NEXT = { weak: 'Teach it again before more practice.', better: 'One more set should do it.' };
 const FILTERS = [['attention', 'Weak and watch'], ['all', 'All topics']];
 const shortDate = (k) => (k ? new Date(`${k}T12:00:00`).toLocaleDateString('en-AU', { day: 'numeric', month: 'short' }) : '');
 const num = (n) => (Number.isInteger(n) ? n : n.toFixed(1));
@@ -59,7 +61,7 @@ function SetHomework({ topic, student, sessions, onClose }) {
       unit={{ sessions: [lesson] }}
       student={student}
       sessions={sessions}
-      focus={{ topic: option, kind: topic.kind }}
+      focus={{ topic: option, kind: topic.kind, baseline: { before: baselineOf(topic) } }}
       soloNote={lesson.groupId ? 'For this student only, not the whole group. If you save homework for the group later, it replaces this.' : ''}
       lessonPicker={(
         <div className="cls-pp-courses cls-hw-lessons" role="group" aria-label="Lesson this homework is set on">
@@ -135,6 +137,8 @@ export default function WeakPoints({ student, accountUid, sessions, practice, ca
     }
   };
   const show = (id) => {
+    if (!view.topics.some((t) => t.topicId === id)) return;
+    if (!view.topics.some((t) => t.topicId === id && (t.level === 'weak' || t.level === 'watch'))) setFilter('all');
     setOpen(id);
     setTimeout(() => document.getElementById(`wp-${id}`)?.scrollIntoView({ block: 'center' }), 0);
   };
@@ -167,6 +171,24 @@ export default function WeakPoints({ student, accountUid, sessions, practice, ca
         ) : <p className="sd-muted" style={{ margin: 0 }}>No weak topic in what has been marked so far.</p>}
         {view.calculation && <p className="sd-wp-calc">Daily Calculation: <b>{view.calculation.pct}%</b> of the last {view.calculation.n} questions right.</p>}
       </section>
+
+      {view.followUps.length > 0 && (
+        <section className="sd-tile">
+          <h3 className="sd-h">Did it work? <small>only questions answered after the homework was set</small></h3>
+          {view.followUps.map((f) => (
+            <div key={f.topicId} className="sd-ch">
+              <button type="button" className="sd-wp-row" onClick={() => show(f.topicId)}>
+                <span className={`sd-tag sd-tag--${FOLLOW[f.status][0]}`}>{FOLLOW[f.status][1]}</span>
+                <span className="sd-wp-name">
+                  <b>{name(f)}</b>
+                  <small>Set {shortDate(f.setOn)}{f.note ? ` · ${f.note}` : ` · ${f.n} ${f.kind === 'exam' ? 'exam ' : ''}questions since. ${FOLLOW_NEXT[f.status] || ''}`}</small>
+                </span>
+                <span className="sd-wp-after">{f.before}%{f.status !== 'waiting' && <> → <b>{f.after}%</b></>}</span>
+              </button>
+            </div>
+          ))}
+        </section>
+      )}
 
       <section className="sd-tile">
         <h3 className="sd-h">By topic

@@ -164,10 +164,44 @@ const topicView = (topicId, everyRow, info, today, calcWeak) => {
   };
 };
 
+/** The % a follow-up starts from: a topic weak in exams is measured in papers only, the rest by the overall mastery. */
+export const baselineOf = (topic) => (topic.kind === 'exam' ? topic.sources.paper.pct : topic.mastery);
+
+const FOLLOW_UP_DAYS = 120;
+const BETTER_BY = 15;
+const STATUS_ORDER = ['weak', 'better', 'waiting', 'fixed'];
+
+/**
+ * Did the homework set from Weak points work? Lessons keep `homeworkFocus: [{ topicId, kind, before, setOn }]`. Only answers
+ * given afterwards count: that homework itself, and anything dated after the day it was set (Exam Prep's running totals
+ * have no dates, so they are left out). Latest homework per topic: [{ topicId, status, before, after, n, setOn, kind, note }].
+ */
+const followUpsOf = (sessions, byTopic, info, today) => {
+  const latest = new Map();
+  sessions.forEach((s) => (Array.isArray(s.homeworkFocus) ? s.homeworkFocus : []).forEach((f) => {
+    if (!info.has(f?.topicId) || !f.setOn || ['excused', 'deleted'].includes(s.homeworkStatus)) return;
+    const still = (s.learnedTopics || []).some((t) => t?.id === f.topicId) || lessonPapers(s).some((p) => p.topicId === f.topicId);
+    if (!still || new Date(today) - new Date(f.setOn) > FOLLOW_UP_DAYS * DAY) return;
+    if (!latest.has(f.topicId) || latest.get(f.topicId).f.setOn <= f.setOn) latest.set(f.topicId, { f, s });
+  }));
+  return [...latest.values()].map(({ f, s }) => {
+    const rows = (byTopic.get(f.topicId) || []).filter((r) => !r.running && (f.kind !== 'exam' || r.source === 'paper') && (r.sessionId === s.id || r.date > f.setOn));
+    const counted = rows.filter((r) => !r.skipped);
+    const n = counted.reduce((a, r) => a + r.n, 0);
+    const after = n ? round(counted.reduce((a, r) => a + r.n * pct(r.got, r.total), 0) / n) : null;
+    const status = n < MIN_QUESTIONS ? 'waiting' : after >= WATCH_BELOW ? 'fixed' : after >= WEAK_BELOW || after - f.before >= BETTER_BY ? 'better' : 'weak';
+    const note = status !== 'waiting' ? '' : rows.some((r) => r.skipped) ? 'The homework looks not done.'
+      : n ? `${n} of ${MIN_QUESTIONS} ${f.kind === 'exam' ? 'exam ' : ''}questions so far.`
+        : s.homeworkStatus === 'submitted' ? 'Handed in, not marked yet.'
+          : s.homeworkStatus === 'checked' || s.isHomeworkCompleted === true ? 'Homework done, but no marks for this topic.' : 'Homework not handed in yet.';
+    return { ...info.get(f.topicId), topicId: f.topicId, kind: f.kind, before: f.before, after, n, setOn: f.setOn, status, note };
+  }).sort((a, b) => STATUS_ORDER.indexOf(a.status) - STATUS_ORDER.indexOf(b.status) || b.setOn.localeCompare(a.setOn));
+};
+
 /**
  * @param sessions the student's lessons · papers { paperId: paper file } · practice daily_stats documents ·
  *        calculation calc_stats documents · examPrep users/{uid}/examPrep/state
- * @returns {{ topics, fixFirst, calculation: { pct, n } | null, counts }}
+ * @returns {{ topics, followUps, fixFirst, calculation: { pct, n } | null, counts }}
  */
 export const studentWeakness = ({ sessions = [], papers = {}, practice = [], calculation = [], examPrep = null, today = new Date().toLocaleDateString('en-CA') }) => {
   const info = topicInfo();
@@ -183,10 +217,13 @@ export const studentWeakness = ({ sessions = [], papers = {}, practice = [], cal
   const topics = [...byTopic.entries()]
     .map(([id, rows]) => topicView(id, rows, info.get(id), today, calcPct !== null && calcPct < WATCH_BELOW ? calcPct : 0))
     .sort((a, b) => a.order - b.order);
+  const followUps = followUpsOf(past.concat((sessions || []).filter((s) => s.date > today)), byTopic, info, today);
+  const fixed = new Set(followUps.filter((f) => f.status === 'fixed').map((f) => f.topicId));
   const count = (level) => topics.filter((t) => t.level === level).length;
   return {
     topics,
-    fixFirst: topics.filter((t) => t.level === 'weak').sort((a, b) => b.priority - a.priority).slice(0, 3),
+    followUps,
+    fixFirst: topics.filter((t) => t.level === 'weak' && !fixed.has(t.topicId)).sort((a, b) => b.priority - a.priority).slice(0, 3),
     calculation: calcPct === null ? null : { pct: calcPct, n: calc.n },
     counts: { weak: count('weak'), watch: count('watch'), good: count('good'), few: count('few') },
   };

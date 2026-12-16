@@ -328,6 +328,8 @@ button.sd-t { cursor: pointer; min-height: 32px; }
 .sd-wp-row .sd-tag { min-width: 58px; text-align: center; }
 .sd-wp-name, .sd-wp-what { flex: 1; min-width: 0; display: grid; gap: 1px; }
 .sd-wp-name b, .sd-wp-what b { font-weight: 900; overflow-wrap: anywhere; }
+.sd-wp-after { flex: none; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.sd-wp-after b { font-weight: 900; }
 .sd-wp-change { flex: none; font-weight: 900; font-size: 0.82rem; }
 .sd-wp-mastery { flex: none; width: 46px; text-align: right; font-weight: 900; font-variant-numeric: tabular-nums; }
 .sd-wp-row:focus-visible, .sd-wp-first button:focus-visible, .sd-wp-evidence button:focus-visible { outline: 3px solid #b9a6f0; outline-offset: 2px; }
