@@ -2,12 +2,13 @@ import { useEffect, useMemo, useState } from 'react';
 import { doc, getDocFromServer } from 'firebase/firestore';
 import { db } from '../../firebase/config';
 import { CheckCircle2, Clock, PenLine, ClipboardCheck, History } from 'lucide-react';
-import { getHomeworkItems, getHomeworkHistory, mergeFreshSessions, submittedSessionsToRecheck, getHomeworkStatus } from '../../utils/homework';
+import { HOMEWORK_ACTIVE_WINDOW_DAYS, getHomeworkItems, getHomeworkHistory, mergeFreshSessions, submittedSessionsToRecheck, getHomeworkStatus } from '../../utils/homework';
 import HomeworkWorkspace from './HomeworkWorkspace';
 import HomeworkSubmissionViewer from './HomeworkSubmissionViewer';
 import HomeworkHistory from './HomeworkHistory';
 import HomeworkRedo from './HomeworkRedo';
 import { wrongQuestions } from '../../utils/homeworkRedo';
+import { lessonPapers } from '../../utils/pastPapers';
 import HubItem from '../challenge/HubItem';
 
 export const OPEN_HOMEWORK_FLAG = 'sapere:openHomework:v1';
@@ -18,6 +19,8 @@ const BADGE = {
   submitted: { label: 'Submitted', color: '#b45309', bg: '#fffbeb', Icon: Clock },
   checked: { label: 'Checked', color: '#15803d', bg: '#f0fdf4', Icon: CheckCircle2 },
 };
+
+const isAssignedLongAgo = (date) => (date || '') < new Date(Date.now() - HOMEWORK_ACTIVE_WINDOW_DAYS * 86400000).toLocaleDateString('en-CA');
 
 const Row = ({ item, onOpen }) => {
   const b = BADGE[item.status] || BADGE.todo;
@@ -124,7 +127,12 @@ const HomeworkCard = ({ sessions: liveSessions, profile, user }) => {
     if (target) setRedoItem(target);
   }
 
-  if (items.length === 0) return null;
+  // Past papers are done on paper and marked by the teacher in class: listed here, nothing to open or hand in.
+  const papers = (sessions || []).filter((s) => ['todo', 'submitted'].includes(getHomeworkStatus(s)) && !isAssignedLongAgo(s.date))
+    .flatMap((s) => lessonPapers(s).filter((p) => !s.paperMarks?.[p.id]).map((p) => ({ ...p, key: `${s.id}:${p.id}`, date: s.date || '', due: s.homeworkDueDate || '' })))
+    .sort((a, b) => b.date.localeCompare(a.date));
+
+  if (items.length === 0 && papers.length === 0) return null;
 
   const openSession = openItem ? (sessions || []).find((s) => s.id === openItem.sessionId) : null;
   const todoCount = active.filter((i) => i.status === 'todo').length;
@@ -132,7 +140,7 @@ const HomeworkCard = ({ sessions: liveSessions, profile, user }) => {
   const allChecked = active.length === 0;
   const otherActive = active.slice(1);
 
-  const statusLabel = todoCount > 0 ? `${todoCount} to do` : allChecked ? 'All checked' : 'Submitted';
+  const statusLabel = papers.length > 0 ? `${todoCount + papers.length} to do` : todoCount > 0 ? `${todoCount} to do` : allChecked ? 'All checked' : 'Submitted';
   const history = `${pastCount} past assignment${pastCount === 1 ? '' : 's'}`;
 
   return (
@@ -142,15 +150,21 @@ const HomeworkCard = ({ sessions: liveSessions, profile, user }) => {
         icon={ClipboardCheck}
         title="Homework"
         sub={statusLabel}
-        tone={todoCount > 0 ? 'plain' : 'done'}
-        done={todoCount === 0}
-        text={todoCount > 0 ? 'You have homework to hand in.' : allChecked ? 'Everything is checked.' : 'Handed in. Waiting for your teacher to check it.'}
+        tone={todoCount + papers.length > 0 ? 'plain' : 'done'}
+        done={todoCount + papers.length === 0}
+        text={papers.length > 0 && todoCount === 0 ? 'Do the past paper by hand and bring it to your lesson.' : todoCount > 0 ? 'You have homework to hand in.' : allChecked ? 'Everything is checked.' : 'Handed in. Waiting for your teacher to check it.'}
         actions={[
           ...(latest ? [{ label: latest.status === 'todo' ? 'Start homework' : 'View homework', onClick: () => setOpenItem(latest) }] : []),
           { label: 'Homework history', onClick: () => setShowHistory(true), secondary: Boolean(latest) },
         ]}
       >
         <div className="hub-view__extra">
+          {papers.map((p) => (
+            <div key={p.key} style={{ textAlign: 'left', padding: '12px 14px', borderRadius: 14, border: '1px solid #eef2f7', background: '#fff' }}>
+              <div style={{ fontSize: '0.75rem', fontWeight: 800, color: '#64748b' }}>Past paper{p.due ? ` · due ${p.due}` : ''}</div>
+              <div style={{ fontWeight: 700, color: '#1e1b4b' }}>{p.title}</div>
+            </div>
+          ))}
           <p style={{ textAlign: 'center', maxWidth: 'none' }}><History size={14} aria-hidden="true" style={{ verticalAlign: '-2px' }} /> {history}</p>
           {otherActive.map((item) => <Row key={item.sessionId} item={item} onOpen={setOpenItem} />)}
         </div>

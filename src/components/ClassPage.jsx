@@ -17,6 +17,7 @@ import LessonWorkspace from './LessonWorkspace';
 import { readLessonResume } from '../utils/lessonResume';
 import ErrorBoundary from './ErrorBoundary';
 import ClassHomeworkModal from './ClassHomeworkModal';
+import PaperMarkList from './class/PaperMarkList';
 import ClassProgressCard from './ClassProgressCard';
 import { courseTopics } from '../utils/topicProgress';
 import HomeworkRedo from './homework/HomeworkRedo';
@@ -286,7 +287,7 @@ function PaperRecord({ lessons }) {
 }
 
 // Compact card: just whether there is homework / mistakes to go through. Tap it for the details (modal).
-function HomeworkCard({ title, sessions, openList, mistakes, onAssign, onCheck, showWho = false }) {
+function HomeworkCard({ patchSessions, title, sessions, openList, mistakes, onAssign, onCheck, showWho = false }) {
   const [open, setOpen] = useState(false);
   const toggleKey = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setOpen(true); } };
   return (
@@ -331,6 +332,7 @@ function HomeworkCard({ title, sessions, openList, mistakes, onAssign, onCheck, 
                 ))}
               </ul>
             )}
+            <PaperMarkList sessions={sessions} patchSessions={patchSessions} showWho={showWho} />
             <p className="cls-modal-label">Mistakes to check together</p>
             {mistakes.length === 0 ? <p className="cls-muted">None.</p> : (
               <div className="cls-hw-actions">
@@ -744,6 +746,7 @@ function SoloView({ openReports, pendingGrading, onOpenReports, lessonNav, openL
           />
 
           <HomeworkCard
+            patchSessions={patchSessions}
             title={studentName}
             sessions={sessions}
             openList={allOpenHomework}
@@ -767,7 +770,7 @@ function SoloView({ openReports, pendingGrading, onOpenReports, lessonNav, openL
 
 const STUDENT_COLOURS = ['#6f55c8', '#1f8f6a', '#c8701c', '#bd3d76'];
 
-function GroupView({ typeSwitch, lessonNav, openLesson, mistakes, onCheckMistake, onAssignHomework, unit, sessions, isNow, today, weekFor, findStudent, onSelectStudent, offline }) {
+function GroupView({ typeSwitch, lessonNav, openLesson, mistakes, onCheckMistake, onAssignHomework, unit, sessions, patchSessions, isNow, today, weekFor, findStudent, onSelectStudent, offline }) {
   const members = unit.sessions.map((s) => {
     const id = sessionStudentId(s);
     const student = findStudent(id);
@@ -836,6 +839,7 @@ function GroupView({ typeSwitch, lessonNav, openLesson, mistakes, onCheckMistake
       <div className="cls-grid">
         {sessions ? <PaperRecord key={unit.groupId} lessons={paperLessons} /> : <article className="cls-card"><p className="cls-muted">Loading…</p></article>}
         <HomeworkCard
+          patchSessions={patchSessions}
           title={`Group · ${members.length} students`}
           sessions={sessions}
           openList={groupOpenHomework}
@@ -908,6 +912,7 @@ function LessonGroupView({ typeSwitch, openReports, pendingGrading, onOpenReport
         onChange={patchSessions}
       >
         <HomeworkCard
+          patchSessions={patchSessions}
           title={`Group · ${members.length} students`}
           sessions={sessions}
           openList={(sessions || []).filter(homeworkOpen).sort((a, b) => (b.date || '').localeCompare(a.date || ''))}
@@ -1035,6 +1040,7 @@ function MemberCard({ member, unit, sessions, patchSessions, week, mistakes, onC
         </ul>
       )}
       {mistakes.length > 0 && <div className="cls-hw-actions"><MistakeButtons mistakes={mistakes} onCheck={onCheckMistake} /></div>}
+      <PaperMarkList sessions={mine} patchSessions={patchSessions} />
 
       <ClassProgressCard student={student} sessions={mine} />
 

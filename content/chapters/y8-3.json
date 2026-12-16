@@ -2002,6 +2002,45 @@
             "school": "Year 8 End of Year Assessment Revision"
           },
           "keyPoints": []
+        },
+        {
+          "id": "khs09-y8-t4-nc-s",
+          "type": "mc",
+          "stem": "Find the highest common factor of \\(18\\) and \\(24\\).",
+          "options": [
+            "\\(3\\)",
+            "\\(12\\)",
+            "\\(6\\)",
+            "\\(72\\)"
+          ],
+          "answer": 2,
+          "hint": "List the factors of \\(18\\) and \\(24\\) and choose the largest factor that appears in BOTH lists.",
+          "keyPoints": [
+            {
+              "text": "highest common factor",
+              "note": "Largest whole number that divides both 18 and 24 with no remainder."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List all factors of \\(18\\).",
+              "work": "1, 2, 3, 6, 9, 18"
+            },
+            {
+              "explain": "List all factors of \\(24\\).",
+              "work": "1, 2, 3, 4, 6, 8, 12, 24"
+            },
+            {
+              "explain": "Identify the common factors: \\(1, 2, 3, 6\\).",
+              "work": "1, 2, 3, 6"
+            },
+            {
+              "explain": "Select the highest common factor.",
+              "work": "6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8073,6 +8112,989 @@
             {
               "explain": "Therefore, \\(x^3 \\times x^4 = x^7\\).",
               "work": "x^7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-y-nc-q8",
+          "type": "mc",
+          "stem": "Insert one pair of brackets into \\(3 + 2^2 \\times 2^3 - 7^2 = 7\\) to make the statement true.",
+          "options": [
+            "\\(3 + (2^2 \\times 2^3) - 7^2 = 7\\)",
+            "\\(3 + 2^2 \\times (2^3 - 7^2) = 7\\)",
+            "\\((3 + 2^2) \\times 2^3 - 7^2 = 7\\)",
+            "\\((3 + 2)^2 \\times 2^3 - 7^2 = 7\\)"
+          ],
+          "answer": 2,
+          "hint": "Since \\(7^2 = 49\\), we need the part before \\(- 49\\) to equal \\(49 + 7 = 56\\). Notice \\(56 = 7 \\times 8 = (3 + 2^2) \\times 2^3\\)!",
+          "keyPoints": [
+            {
+              "text": "3 + 2^2 \\times 2^3 - 7^2 = 7",
+              "note": "Need 56 - 49 = 7, and 56 = 7 x 8 = (3 + 4) x 8."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the powers first: \\(2^2 = 4\\), \\(2^3 = 8\\), and \\(7^2 = 49\\).",
+              "work": "3 + 4 \\times 8 - 49"
+            },
+            {
+              "explain": "To end up with \\(7\\) after subtracting \\(49\\), the quantity before \\(- 49\\) must equal \\(49 + 7 = 56\\).",
+              "work": "56 - 49 = 7"
+            },
+            {
+              "explain": "Grouping \\((3 + 2^2)\\) gives \\(3 + 4 = 7\\), and multiplying by \\(2^3 = 8\\) gives \\(7 \\times 8 = 56\\).",
+              "work": "(3 + 2^2) \\times 2^3 - 7^2 = 7 \\times 8 - 49 = 56 - 49 = 7"
+            },
+            {
+              "explain": "Therefore, the true statement is \\((3 + 2^2) \\times 2^3 - 7^2 = 7\\).",
+              "work": "(3 + 2^2) \\times 2^3 - 7^2 = 7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q4-a",
+          "type": "mc",
+          "stem": "Write \\(p \\times p \\times p \\times p\\) in index form.",
+          "options": [
+            "\\(p^4\\)",
+            "\\(4p\\)",
+            "\\(p + 4\\)",
+            "\\(4^p\\)"
+          ],
+          "answer": 0,
+          "hint": "The base \\(p\\) is multiplied by itself \\(4\\) times, so the index is \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "p \\times p \\times p \\times p",
+              "note": "Repeated multiplication 4 times = p^4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the repeated base: \\(p\\).",
+              "work": "\\text{Base} = p"
+            },
+            {
+              "explain": "Count the number of factors of \\(p\\): \\(4\\).",
+              "work": "\\text{Index} = 4"
+            },
+            {
+              "explain": "Write in index form.",
+              "work": "p \\times p \\times p \\times p = p^4"
+            },
+            {
+              "explain": "Therefore, the index form is \\(p^4\\).",
+              "work": "p^4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q4-b-v",
+          "type": "mc",
+          "stem": "Simplify \\(c^5 \\times c^3\\).",
+          "options": [
+            "\\(c^{15}\\)",
+            "\\(c^8\\)",
+            "\\(2c^8\\)",
+            "\\(c^2\\)"
+          ],
+          "answer": 1,
+          "hint": "When multiplying powers with the same base, add the indices: \\(5 + 3 = 8\\).",
+          "keyPoints": [
+            {
+              "text": "c^5 \\times c^3",
+              "note": "Same base c: add indices 5 + 3 = 8."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the multiplication index law \\(a^m \\times a^n = a^{m + n}\\).",
+              "work": "c^{5 + 3}"
+            },
+            {
+              "explain": "Add the exponents: \\(5 + 3 = 8\\).",
+              "work": "c^8"
+            },
+            {
+              "explain": "Confirm you added rather than multiplied the indices.",
+              "work": "c^8"
+            },
+            {
+              "explain": "Therefore, \\(c^5 \\times c^3 = c^8\\).",
+              "work": "c^8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q4-b-vi",
+          "type": "mc",
+          "stem": "Simplify \\(y^{24} \\div y^{12}\\).",
+          "options": [
+            "\\(y^2\\)",
+            "\\(y^{36}\\)",
+            "\\(y^{12}\\)",
+            "\\(12y\\)"
+          ],
+          "answer": 2,
+          "hint": "When dividing powers with the same base, *subtract* the indices (\\(24 - 12 = 12\\)) — do NOT divide \\(24\\) by \\(12\\)!",
+          "keyPoints": [
+            {
+              "text": "y^{24} \\div y^{12}",
+              "note": "Subtract indices: 24 - 12 = 12 (not 24 / 12 = 2)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the division index law \\(a^m \\div a^n = a^{m - n}\\).",
+              "work": "y^{24 - 12}"
+            },
+            {
+              "explain": "Subtract the indices: \\(24 - 12 = 12\\).",
+              "work": "y^{12}"
+            },
+            {
+              "explain": "Check by multiplying back: \\(y^{12} \\times y^{12} = y^{12 + 12} = y^{24}\\).",
+              "work": "y^{12}"
+            },
+            {
+              "explain": "Therefore, \\(y^{24} \\div y^{12} = y^{12}\\).",
+              "work": "y^{12}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q4-b-vii",
+          "type": "mc",
+          "stem": "Simplify \\(24h^8 \\div 6h^6 \\times 4h^2\\).",
+          "options": [
+            "\\(h^4\\)",
+            "\\(16h^0\\)",
+            "\\(16h^{16}\\)",
+            "\\(16h^4\\)"
+          ],
+          "answer": 3,
+          "hint": "Work from left to right: first compute \\(24h^8 \\div 6h^6 = 4h^2\\), then multiply by \\(4h^2\\).",
+          "keyPoints": [
+            {
+              "text": "24h^8 \\div 6h^6 \\times 4h^2",
+              "note": "Order of operations: divide left to right first, then multiply."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Perform division and multiplication from left to right. First divide \\(24h^8\\) by \\(6h^6\\).",
+              "work": "(24 \\div 6)h^{8 - 6} = 4h^2"
+            },
+            {
+              "explain": "Now multiply \\(4h^2\\) by \\(4h^2\\).",
+              "work": "4h^2 \\times 4h^2"
+            },
+            {
+              "explain": "Multiply the coefficients (\\(4 \\times 4 = 16\\)) and add the indices (\\(2 + 2 = 4\\)).",
+              "work": "16h^{2 + 2} = 16h^4"
+            },
+            {
+              "explain": "The simplified result is \\(16h^4\\).",
+              "work": "16h^4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q4-b-viii",
+          "type": "mc",
+          "stem": "Simplify \\((-2m)^2 \\times (-5m)\\).",
+          "options": [
+            "\\(-20m^3\\)",
+            "\\(20m^3\\)",
+            "\\(10m^3\\)",
+            "\\(-20m^2\\)"
+          ],
+          "answer": 0,
+          "hint": "First square the bracket: \\((-2m)^2 = (-2)^2 m^2 = +4m^2\\). Then multiply \\(4m^2 \\times (-5m)\\).",
+          "keyPoints": [
+            {
+              "text": "(-2m)^2",
+              "note": "Squaring a negative gives a positive: (-2)^2 m^2 = 4m^2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the squared bracket first: \\((-2)^2 = +4\\) and \\(m^2 = m^2\\).",
+              "work": "(-2m)^2 = 4m^2"
+            },
+            {
+              "explain": "Substitute \\(4m^2\\) back into the product.",
+              "work": "4m^2 \\times (-5m)"
+            },
+            {
+              "explain": "Multiply the coefficients (\\(4 \\times (-5) = -20\\)) and add the indices (\\(m^2 \\times m^1 = m^3\\)).",
+              "work": "-20m^{2 + 1} = -20m^3"
+            },
+            {
+              "explain": "The simplified expression is \\(-20m^3\\).",
+              "work": "-20m^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q8-i",
+          "type": "mc",
+          "stem": "A horse has \\(4\\) shoes with \\(6\\) nails in each shoe. Andy gets the horse for free if he pays for the nails: \\(1\\) cent for the first nail, \\(2\\) cents for the second, \\(4\\) cents for the third, doubling for each nail until the last nail. How much will the last nail cost?",
+          "options": [
+            "\\(\\$167{,}772.16\\)",
+            "\\(\\$83{,}886.08\\)",
+            "\\(\\$41{,}943.04\\)",
+            "\\(\\$24.00\\)"
+          ],
+          "answer": 1,
+          "hint": "There are \\(4 \\times 6 = 24\\) nails in total. The \\(n\\)th nail costs \\(2^{n - 1}\\) cents, so the \\(24\\)th nail costs \\(2^{23}\\) cents. Divide by \\(100\\) to convert cents to dollars.",
+          "keyPoints": [
+            {
+              "text": "4\\) shoes with \\(6\\) nails in each shoe",
+              "note": "Total nails = 4 x 6 = 24."
+            },
+            {
+              "text": "1\\) cent for the first nail, \\(2\\) cents for the second, \\(4\\) cents for the third",
+              "note": "Pattern is 2^(n-1) cents for the nth nail."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of nails in the \\(4\\) shoes.",
+              "work": "4 \\times 6 = 24\\text{ nails}"
+            },
+            {
+              "explain": "Spot the power-of-\\(2\\) pattern: nail \\(1\\) is \\(2^0 = 1\\) cent, nail \\(2\\) is \\(2^1 = 2\\) cents, nail \\(3\\) is \\(2^2 = 4\\) cents, so nail \\(24\\) is \\(2^{23}\\) cents.",
+              "work": "\\text{Nail } 24 = 2^{23}\\text{ cents}"
+            },
+            {
+              "explain": "Evaluate \\(2^{23}\\) cents.",
+              "work": "2^{23} = 8388608\\text{ cents}"
+            },
+            {
+              "explain": "Divide by \\(100\\) to convert cents to dollars: \\(\\$83{,}886.08\\).",
+              "work": "83886.08"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q8-ii",
+          "type": "mc",
+          "stem": "In the same horseshoe-nail deal (\\(24\\) nails costing \\(1\\text{c}, 2\\text{c}, 4\\text{c}, \\dots, 2^{23}\\text{c}\\)), how much in total will Andy pay for all \\(24\\) nails?",
+          "options": [
+            "\\(\\$83{,}886.08\\)",
+            "\\(\\$167{,}772.16\\)",
+            "\\(\\$167{,}772.15\\)",
+            "\\(\\$335{,}544.31\\)"
+          ],
+          "answer": 2,
+          "hint": "Notice the pattern of sums of powers of \\(2\\): \\(1 + 2 = 4 - 1\\), \\(1 + 2 + 4 = 8 - 1\\), so \\(1 + 2 + 4 + \\dots + 2^{23} = 2^{24} - 1\\) cents!",
+          "keyPoints": [
+            {
+              "text": "total will Andy pay for all \\(24\\) nails",
+              "note": "Sum 2^0 + 2^1 + ... + 2^23 = 2^24 - 1 cents."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Observe the pattern for sums of powers of \\(2\\): \\(1 = 2^1 - 1\\), \\(1 + 2 = 2^2 - 1\\), \\(1 + 2 + 4 = 2^3 - 1\\).",
+              "work": "1 + 2 + 4 + \\dots + 2^{n - 1} = 2^n - 1"
+            },
+            {
+              "explain": "Substitute \\(n = 24\\) nails to find the total cost in cents.",
+              "work": "\\text{Total} = 2^{24} - 1\\text{ cents}"
+            },
+            {
+              "explain": "Evaluate \\(2^{24} = 16{,}777{,}216\\), then subtract \\(1\\).",
+              "work": "16777216 - 1 = 16777215\\text{ cents}"
+            },
+            {
+              "explain": "Divide by \\(100\\) to convert cents to dollars: \\(\\$167{,}772.15\\).",
+              "work": "167772.15"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q4b-v",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{(2a^2b)^3 \\times (-3a)}{36ab}\\).",
+          "options": [
+            "\\(-\\dfrac{a^6b^2}{2}\\)",
+            "\\(-\\dfrac{2a^5b^2}{3}\\)",
+            "\\(-\\dfrac{2a^6b^2}{3}\\)",
+            "\\(\\dfrac{2a^6b^2}{3}\\)"
+          ],
+          "answer": 2,
+          "hint": "First apply the power of a product rule to \\((2a^2b)^3 = 2^3 a^6 b^3 = 8a^6b^3\\), then multiply by \\(-3a\\) before cancelling with \\(36ab\\).",
+          "keyPoints": [
+            {
+              "text": "(2a^2b)^3",
+              "note": "Raise every factor inside the bracket to the power of 3, including the coefficient 2."
+            },
+            {
+              "text": "36ab",
+              "note": "Subtract indices when dividing powers with the same base."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand \\((2a^2b)^3\\) by cubing the coefficient \\(2\\) and multiplying each index by \\(3\\).",
+              "work": "(2a^2b)^3 = 2^3 a^{2 \\times 3} b^3 = 8a^6b^3"
+            },
+            {
+              "explain": "Multiply the numerator: \\(8a^6b^3 \\times (-3a)\\), adding indices on \\(a\\).",
+              "work": "8a^6b^3 \\times (-3a) = -24a^7b^3"
+            },
+            {
+              "explain": "Form the fraction over \\(36ab\\) and simplify \\(\\dfrac{-24}{36} = -\\dfrac{2}{3}\\).",
+              "work": "\\frac{-24a^7b^3}{36ab} = -\\frac{2}{3} \\cdot a^{7-1} b^{3-1}"
+            },
+            {
+              "explain": "Write the final simplified expression.",
+              "work": "-\\frac{2a^6b^2}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-nc14",
+          "type": "mc",
+          "stem": "If \\(\\sqrt{x} = 12.25\\), what is \\(\\sqrt{4x}\\) equal to?",
+          "options": [
+            "\\(49\\)",
+            "\\(24.5\\)",
+            "\\(16.25\\)",
+            "\\(6.125\\)"
+          ],
+          "answer": 1,
+          "hint": "Split the square root using \\(\\sqrt{4x} = \\sqrt{4} \\times \\sqrt{x} = 2\\sqrt{x}\\).",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{4x}",
+              "note": "Use the surd rule \\(\\sqrt{ab} = \\sqrt{a} \\times \\sqrt{b}\\), where \\(\\sqrt{4} = 2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the product property of square roots to separate \\(4\\) and \\(x\\).",
+              "work": "\\sqrt{4x} = \\sqrt{4} \\times \\sqrt{x}"
+            },
+            {
+              "explain": "Evaluate \\(\\sqrt{4} = 2\\).",
+              "work": "\\sqrt{4x} = 2\\sqrt{x}"
+            },
+            {
+              "explain": "Substitute the given value \\(\\sqrt{x} = 12.25\\).",
+              "work": "2 \\times 12.25"
+            },
+            {
+              "explain": "Multiply to get the final answer.",
+              "work": "24.5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-nc-c",
+          "type": "mc",
+          "stem": "Find the value of \\(4^3\\).",
+          "options": [
+            "\\(12\\)",
+            "\\(16\\)",
+            "\\(64\\)",
+            "\\(81\\)"
+          ],
+          "answer": 2,
+          "hint": "\\(4^3\\) means \\(4 \\times 4 \\times 4\\) (not \\(4 \\times 3\\)).",
+          "keyPoints": [
+            {
+              "text": "4^3",
+              "note": "Multiply 4 by itself three times."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(4^3\\) in expanded multiplication form.",
+              "work": "4^3 = 4 \\times 4 \\times 4"
+            },
+            {
+              "explain": "Multiply the first two factors: \\(4 \\times 4 = 16\\).",
+              "work": "16 \\times 4"
+            },
+            {
+              "explain": "Multiply \\(16 \\times 4\\).",
+              "work": "64"
+            },
+            {
+              "explain": "Confirm the final answer is \\(64\\).",
+              "work": "64"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-nc-g",
+          "type": "mc",
+          "stem": "Simplify \\((x^2)^3\\).",
+          "options": [
+            "\\(x^5\\)",
+            "\\(x^8\\)",
+            "\\(x^6\\)",
+            "\\(3x^2\\)"
+          ],
+          "answer": 2,
+          "hint": "When raising a power to another power, MULTIPLY the indices: \\((a^m)^n = a^{mn}\\).",
+          "keyPoints": [
+            {
+              "text": "(x^2)^3",
+              "note": "Power of a power rule: multiply the exponents 2 × 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the power-of-a-power index law.",
+              "work": "(a^m)^n = a^{m \\times n}"
+            },
+            {
+              "explain": "Apply the law to \\((x^2)^3\\) by multiplying the indices \\(2\\) and \\(3\\).",
+              "work": "x^{2 \\times 3}"
+            },
+            {
+              "explain": "Evaluate \\(2 \\times 3 = 6\\).",
+              "work": "x^6"
+            },
+            {
+              "explain": "Check by expanding: \\(x^2 \\times x^2 \\times x^2 = x^{2+2+2} = x^6\\).",
+              "work": "x^6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs08-y8-t4-p1-q6",
+          "type": "mc",
+          "stem": "What is the basic numeral for \\(5.7 \\times 10^4\\)?",
+          "options": [
+            "\\(5.700\\)",
+            "\\(57\\,000\\)",
+            "\\(0.5700\\)",
+            "\\(5700\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiplying by \\(10^4 = 10\\,000\\) moves the decimal point \\(4\\) places to the right.",
+          "keyPoints": [
+            {
+              "text": "5.7 \\times 10^4",
+              "note": "Shift the decimal point 4 places right: 5.7 → 57 000."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the power of \\(10\\): \\(10^4 = 10\\,000\\).",
+              "work": "10^4 = 10000"
+            },
+            {
+              "explain": "Multiply \\(5.7\\) by \\(10\\,000\\).",
+              "work": "5.7 \\times 10000"
+            },
+            {
+              "explain": "Move the decimal point \\(4\\) places to the right (past \\(7\\) and add three zeros).",
+              "work": "57000"
+            },
+            {
+              "explain": "Confirm the basic numeral is \\(57\\,000\\).",
+              "work": "57000"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q3",
+          "type": "mc",
+          "stem": "Evaluate \\(\\sqrt{16} + \\sqrt{9}\\).",
+          "options": [
+            "\\(5\\)",
+            "\\(25\\)",
+            "\\(7\\)",
+            "\\(12\\)"
+          ],
+          "answer": 2,
+          "hint": "Take each square root SEPARATELY first (\\(\\sqrt{16} = 4\\) and \\(\\sqrt{9} = 3\\)), then add them.",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{16} + \\sqrt{9}",
+              "note": "Evaluate each root individually before adding."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate \\(\\sqrt{16} = 4\\) since \\(4^2 = 16\\).",
+              "work": "\\sqrt{16} = 4"
+            },
+            {
+              "explain": "Evaluate \\(\\sqrt{9} = 3\\) since \\(3^2 = 9\\).",
+              "work": "\\sqrt{9} = 3"
+            },
+            {
+              "explain": "Add the two results together.",
+              "work": "4 + 3 = 7"
+            },
+            {
+              "explain": "Confirm the final answer is \\(7\\).",
+              "work": "7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q4",
+          "type": "mc",
+          "stem": "Evaluate \\(\\sqrt{16 + 9}\\).",
+          "options": [
+            "\\(7\\)",
+            "\\(25\\)",
+            "\\(12.5\\)",
+            "\\(5\\)"
+          ],
+          "answer": 3,
+          "hint": "Add INSIDE the square root first (\\(16 + 9 = 25\\)), then take the square root.",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{16 + 9}",
+              "note": "Add under the radical sign before taking the square root."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the two numbers inside the square root sign first.",
+              "work": "16 + 9 = 25"
+            },
+            {
+              "explain": "Rewrite the expression as \\(\\sqrt{25}\\).",
+              "work": "\\sqrt{25}"
+            },
+            {
+              "explain": "Take the positive square root of \\(25\\) since \\(5^2 = 25\\).",
+              "work": "5"
+            },
+            {
+              "explain": "Notice that \\(\\sqrt{16 + 9} = 5 \\neq 7 = \\sqrt{16} + \\sqrt{9}\\).",
+              "work": "5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q12",
+          "type": "mc",
+          "stem": "Evaluate \\(8^2 - 3^2\\).",
+          "options": [
+            "\\(25\\)",
+            "\\(10\\)",
+            "\\(58\\)",
+            "\\(55\\)"
+          ],
+          "answer": 3,
+          "hint": "Square each number first (\\(8^2 = 64\\), \\(3^2 = 9\\)), then subtract (do NOT do \\((8 - 3)^2 = 25\\)!).",
+          "keyPoints": [
+            {
+              "text": "8^2 - 3^2",
+              "note": "Evaluate 64 − 9."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate \\(8^2 = 8 \\times 8 = 64\\).",
+              "work": "8^2 = 64"
+            },
+            {
+              "explain": "Evaluate \\(3^2 = 3 \\times 3 = 9\\).",
+              "work": "3^2 = 9"
+            },
+            {
+              "explain": "Subtract \\(9\\) from \\(64\\).",
+              "work": "64 - 9 = 55"
+            },
+            {
+              "explain": "Confirm the result is \\(55\\).",
+              "work": "55"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q24",
+          "type": "mc",
+          "stem": "If \\(x^2 = 62\\), between which two consecutive positive whole numbers does \\(x\\) lie?",
+          "options": [
+            "\\(6\\) and \\(7\\)",
+            "\\(8\\) and \\(9\\)",
+            "\\(30\\) and \\(31\\)",
+            "\\(7\\) and \\(8\\)"
+          ],
+          "answer": 3,
+          "hint": "Compare \\(62\\) to nearby perfect squares: \\(7^2 = 49\\) and \\(8^2 = 64\\).",
+          "keyPoints": [
+            {
+              "text": "x^2 = 62",
+              "note": "49 < 62 < 64, so 7 < x < 8."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List perfect squares near \\(62\\): \\(7^2 = 49\\) and \\(8^2 = 64\\).",
+              "work": "7^2 = 49, \\quad 8^2 = 64"
+            },
+            {
+              "explain": "Notice that \\(62\\) lies strictly between \\(49\\) and \\(64\\).",
+              "work": "49 < 62 < 64"
+            },
+            {
+              "explain": "Take the positive square root of all three parts.",
+              "work": "7 < \\sqrt{62} < 8"
+            },
+            {
+              "explain": "Therefore, \\(x\\) lies between \\(7\\) and \\(8\\).",
+              "work": "7 < x < 8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s1-q2",
+          "type": "mc",
+          "stem": "Find the value of \\(\\sqrt{16} + \\sqrt{9}\\).",
+          "options": [
+            "\\(5\\)",
+            "\\(7\\)",
+            "\\(25\\)",
+            "\\(12\\)"
+          ],
+          "answer": 1,
+          "hint": "Evaluate each square root separately (\\(\\sqrt{16} = 4\\) and \\(\\sqrt{9} = 3\\)) before adding.",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{16} + \\sqrt{9}",
+              "note": "Evaluate each root first; do not add 16 and 9 under one root."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the positive square root of \\(16\\) since \\(4^2 = 16\\).",
+              "work": "\\sqrt{16} = 4"
+            },
+            {
+              "explain": "Find the positive square root of \\(9\\) since \\(3^2 = 9\\).",
+              "work": "\\sqrt{9} = 3"
+            },
+            {
+              "explain": "Add the two square root values together.",
+              "work": "4 + 3"
+            },
+            {
+              "explain": "State the final numerical value.",
+              "work": "7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q17",
+          "type": "mc",
+          "stem": "Simplify \\(4m^2 \\times 2m^4\\).",
+          "options": [
+            "\\(8m^6\\)",
+            "\\(8m^8\\)",
+            "\\(6m^6\\)",
+            "\\(6m^8\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the coefficients (\\(4 \\times 2 = 8\\)) and ADD the indices (\\(2 + 4 = 6\\)).",
+          "keyPoints": [
+            {
+              "text": "4m^2 \\times 2m^4",
+              "note": "Multiply numbers (4 × 2 = 8) and add powers (2 + 4 = 6)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the numerical coefficients \\(4\\) and \\(2\\).",
+              "work": "4 \\times 2 = 8"
+            },
+            {
+              "explain": "Apply the index multiplication law \\(m^a \\times m^b = m^{a+b}\\).",
+              "work": "m^2 \\times m^4 = m^{2+4}"
+            },
+            {
+              "explain": "Add the exponents: \\(2 + 4 = 6\\).",
+              "work": "m^6"
+            },
+            {
+              "explain": "Combine the coefficient and power.",
+              "work": "8m^6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q29",
+          "type": "mc",
+          "stem": "Simplify \\(m^2 \\times m^2 \\times m^2\\).",
+          "options": [
+            "\\(m^6\\)",
+            "\\(m^8\\)",
+            "\\(3m^2\\)",
+            "\\(6m\\)"
+          ],
+          "answer": 0,
+          "hint": "When multiplying powers with the same base \\(m\\), ADD the indices: \\(2 + 2 + 2 = 6\\).",
+          "keyPoints": [
+            {
+              "text": "m^2 \\times m^2 \\times m^2",
+              "note": "Same base m: add indices 2 + 2 + 2 = 6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the index multiplication law: keep the base and add the powers.",
+              "work": "m^a \\times m^b \\times m^c = m^{a+b+c}"
+            },
+            {
+              "explain": "Add the three exponents: \\(2 + 2 + 2\\).",
+              "work": "m^{2+2+2}"
+            },
+            {
+              "explain": "Evaluate the sum of the exponents.",
+              "work": "m^6"
+            },
+            {
+              "explain": "Do not confuse with \\(2 \\times 2 \\times 2 = 8\\).",
+              "work": "m^6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q30",
+          "type": "mc",
+          "stem": "Simplify \\(\\sqrt{100p^2q^4}\\) (assuming \\(p, q \\ge 0\\)).",
+          "options": [
+            "\\(50pq^2\\)",
+            "\\(10pq^2\\)",
+            "\\(10p^2q^2\\)",
+            "\\(10pq\\)"
+          ],
+          "answer": 1,
+          "hint": "Take the square root of \\(100\\) (\\(10\\)) and halve each exponent (\\(2 \\div 2 = 1\\), \\(4 \\div 2 = 2\\)).",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{100p^2q^4}",
+              "note": "Square root of 100 is 10; halve exponents of p² and q⁴."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split the square root across each factor.",
+              "work": "\\sqrt{100} \\times \\sqrt{p^2} \\times \\sqrt{q^4}"
+            },
+            {
+              "explain": "Take the square root of \\(100\\).",
+              "work": "\\sqrt{100} = 10"
+            },
+            {
+              "explain": "Halve each variable exponent: \\(\\sqrt{p^2} = p\\) and \\(\\sqrt{q^4} = q^2\\).",
+              "work": "p \\times q^2"
+            },
+            {
+              "explain": "Multiply all simplified factors together.",
+              "work": "10pq^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q3",
+          "type": "mc",
+          "stem": "Simplify \\(\\sqrt{64a^2b^4}\\) (assuming \\(a, b \\ge 0\\)).",
+          "options": [
+            "\\(32ab^2\\)",
+            "\\(8a^2b^2\\)",
+            "\\(8ab^2\\)",
+            "\\(8ab\\)"
+          ],
+          "answer": 2,
+          "hint": "Take \\(\\sqrt{64} = 8\\) and halve each power: \\(\\sqrt{a^2} = a\\), \\(\\sqrt{b^4} = b^2\\).",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{64a^2b^4}",
+              "note": "Square root of 64 is 8; halve the indices of a² and b⁴."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split the square root across each factor.",
+              "work": "\\sqrt{64} \\times \\sqrt{a^2} \\times \\sqrt{b^4}"
+            },
+            {
+              "explain": "Evaluate \\(\\sqrt{64} = 8\\).",
+              "work": "8"
+            },
+            {
+              "explain": "Halve each variable exponent.",
+              "work": "\\sqrt{a^2} = a, \\quad \\sqrt{b^4} = b^2"
+            },
+            {
+              "explain": "Combine all factors.",
+              "work": "8ab^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q1c",
+          "type": "mc",
+          "stem": "Evaluate \\(\\sqrt[3]{125}\\).",
+          "options": [
+            "\\(25\\)",
+            "\\(5\\)",
+            "\\(15\\)",
+            "\\(3\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the number whose cube equals \\(125\\): \\(5 \\times 5 \\times 5 = 125\\).",
+          "keyPoints": [
+            {
+              "text": "\\sqrt[3]{125}",
+              "note": "Cube root asks what number cubed equals 125: 5³ = 125."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the meaning of a cube root: find \\(x\\) such that \\(x^3 = 125\\).",
+              "work": "x^3 = 125"
+            },
+            {
+              "explain": "Test \\(5^3 = 5 \\times 5 \\times 5\\).",
+              "work": "25 \\times 5 = 125"
+            },
+            {
+              "explain": "Therefore the cube root of \\(125\\) is \\(5\\).",
+              "work": "\\sqrt[3]{125} = 5"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q1d",
+          "type": "mc",
+          "stem": "Evaluate \\(56^2 + 23^3\\).",
+          "options": [
+            "\\(3665\\)",
+            "\\(15\\,203\\)",
+            "\\(15\\,303\\)",
+            "\\(12\\,279\\)"
+          ],
+          "answer": 2,
+          "hint": "Compute \\(56^2 = 3136\\) and \\(23^3 = 12\\,167\\), then add them together.",
+          "keyPoints": [
+            {
+              "text": "56^2 + 23^3",
+              "note": "3136 + 12 167 = 15 303."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate \\(56^2 = 56 \\times 56\\).",
+              "work": "56^2 = 3136"
+            },
+            {
+              "explain": "Evaluate \\(23^3 = 23 \\times 23 \\times 23 = 529 \\times 23\\).",
+              "work": "23^3 = 12\\,167"
+            },
+            {
+              "explain": "Add the two values together.",
+              "work": "3136 + 12\\,167"
+            },
+            {
+              "explain": "State the final sum.",
+              "work": "15\\,303"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q2h",
+          "type": "mc",
+          "stem": "Simplify \\((5x)^5\\).",
+          "options": [
+            "\\(3125x^5\\)",
+            "\\(5x^5\\)",
+            "\\(25x^5\\)",
+            "\\(625x^5\\)"
+          ],
+          "answer": 0,
+          "hint": "Raise BOTH the coefficient \\(5\\) and the variable \\(x\\) to the power of \\(5\\): \\(5^5 = 3125\\).",
+          "keyPoints": [
+            {
+              "text": "(5x)^5",
+              "note": "(5x)⁵ = 5⁵ × x⁵ = 3125x⁵."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the power of a product rule \\((ab)^n = a^n b^n\\).",
+              "work": "5^5 \\times x^5"
+            },
+            {
+              "explain": "Calculate \\(5^5 = 5 \\times 5 \\times 5 \\times 5 \\times 5\\).",
+              "work": "25 \\times 25 \\times 5 = 625 \\times 5 = 3125"
+            },
+            {
+              "explain": "Attach \\(x^5\\).",
+              "work": "3125x^5"
+            },
+            {
+              "explain": "State the simplified expression.",
+              "work": "3125x^5"
             }
           ],
           "timeLimit": 60,

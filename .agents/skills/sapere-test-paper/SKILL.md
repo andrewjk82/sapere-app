@@ -70,3 +70,11 @@ The teacher prints the question pages themselves — do NOT make a separate stud
 - `build.py` must print `ok` for both PDFs (it fails on KaTeX errors).
 - Render pages with `pdftoppm -r 60` and look: cover, MC pages, a figure page, the answer key.
 - Report: item/mark totals, scope exclusions, any bank errors found.
+
+## Personal Selective papers + homework marking (2026-12-16)
+Per-student Maths Reasoning / Thinking Skills papers: pick from the bank by the student's weak types (`yena_select.py`),
+build with `python3 tools/test-paper/yena_build.py "<Name>"` (needs Chrome via `CHROME=` for `pdf.cjs`; system Python 3.9),
+then register as homework: `node tools/test-paper/assignPaper.mjs <uid> tools/test-paper/out/*.manifest.json`.
+The teacher marks wrong questions on the student page (Special tab → "Practice paper homework"); marks are stored in
+`homeworkPapers.<key>` and folded into `specialWeekly` (utils/paperHomework.js) so trends/types/mistake review include them.
+Never include questions you haven't checked: several bank logic questions had wrong keys (see sch-selective fixes 2026-12-16).

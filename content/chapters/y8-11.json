@@ -6454,6 +6454,396 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q4-b-i",
+          "type": "mc",
+          "stem": "Simplify \\(12x + 5x - 8x\\).",
+          "options": [
+            "\\(25x\\)",
+            "\\(9x\\)",
+            "\\(15x\\)",
+            "\\(9\\)"
+          ],
+          "answer": 1,
+          "hint": "All three terms are like terms in \\(x\\). Combine their coefficients: \\(12 + 5 - 8\\).",
+          "keyPoints": [
+            {
+              "text": "12x + 5x - 8x",
+              "note": "Combine coefficients: 12 + 5 - 8 = 9."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Confirm all three terms share the exact same variable \\(x\\).",
+              "work": "(12 + 5 - 8)x"
+            },
+            {
+              "explain": "Add the first two coefficients: \\(12 + 5 = 17\\).",
+              "work": "(17 - 8)x"
+            },
+            {
+              "explain": "Subtract \\(8\\): \\(17 - 8 = 9\\).",
+              "work": "9x"
+            },
+            {
+              "explain": "The simplified expression is \\(9x\\).",
+              "work": "9x"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q4-b-ii",
+          "type": "mc",
+          "stem": "Simplify \\(6y + 5x + 18y + 10x\\).",
+          "options": [
+            "\\(39xy\\)",
+            "\\(11x + 28y\\)",
+            "\\(15x + 24y\\)",
+            "\\(24x + 15y\\)"
+          ],
+          "answer": 2,
+          "hint": "Collect the \\(x\\) terms together (\\(5x + 10x\\)) and the \\(y\\) terms together (\\(6y + 18y\\)).",
+          "keyPoints": [
+            {
+              "text": "6y + 5x + 18y + 10x",
+              "note": "5x + 10x = 15x and 6y + 18y = 24y."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group like terms: place \\(x\\) terms together and \\(y\\) terms together.",
+              "work": "(5x + 10x) + (6y + 18y)"
+            },
+            {
+              "explain": "Combine the \\(x\\) terms: \\(5x + 10x = 15x\\).",
+              "work": "15x"
+            },
+            {
+              "explain": "Combine the \\(y\\) terms: \\(6y + 18y = 24y\\).",
+              "work": "24y"
+            },
+            {
+              "explain": "Write the simplified sum (do not combine \\(x\\) and \\(y\\)).",
+              "work": "15x + 24y"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q4-b-iii",
+          "type": "mc",
+          "stem": "Simplify \\(7ab - 6ba + 3\\).",
+          "options": [
+            "\\(7ab - 6ba + 3\\)",
+            "\\(13ab + 3\\)",
+            "\\(4ab\\)",
+            "\\(ab + 3\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiplication is commutative, so \\(ba = ab\\)! That makes \\(7ab\\) and \\(-6ba\\) like terms.",
+          "keyPoints": [
+            {
+              "text": "7ab - 6ba + 3",
+              "note": "Since ba = ab, 7ab - 6ab = 1ab = ab."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(6ba\\) in alphabetical order as \\(6ab\\) (since \\(b \\times a = a \\times b\\)).",
+              "work": "7ab - 6ab + 3"
+            },
+            {
+              "explain": "Combine the like terms \\(7ab - 6ab = 1ab\\).",
+              "work": "1ab + 3"
+            },
+            {
+              "explain": "Drop the coefficient \\(1\\) in front of \\(ab\\).",
+              "work": "ab + 3"
+            },
+            {
+              "explain": "Since \\(ab\\) and \\(3\\) are unlike terms, \\(ab + 3\\) is fully simplified.",
+              "work": "ab + 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q4c-i",
+          "type": "mc",
+          "stem": "Expand and simplify \\(3(4a - b)\\).",
+          "options": [
+            "\\(12a - b\\)",
+            "\\(7a - 3b\\)",
+            "\\(12a + 3b\\)",
+            "\\(12a - 3b\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply \\(3\\) by EVERY term inside the brackets: both \\(4a\\) and \\(-b\\).",
+          "keyPoints": [
+            {
+              "text": "3(4a - b)",
+              "note": "Use the distributive law: a(b − c) = ab − ac."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the distributive law by multiplying \\(3\\) by the first term \\(4a\\).",
+              "work": "3 \\times 4a = 12a"
+            },
+            {
+              "explain": "Multiply \\(3\\) by the second term \\(-b\\).",
+              "work": "3 \\times (-b) = -3b"
+            },
+            {
+              "explain": "Combine the two expanded terms.",
+              "work": "12a - 3b"
+            },
+            {
+              "explain": "Since \\(12a\\) and \\(-3b\\) are unlike terms, the expression is fully simplified.",
+              "work": "12a - 3b"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q4c-ii",
+          "type": "mc",
+          "stem": "Expand and simplify \\(6(y + 1) - (y - 5)\\).",
+          "options": [
+            "\\(5y + 11\\)",
+            "\\(5y + 1\\)",
+            "\\(5y - 4\\)",
+            "\\(7y + 11\\)"
+          ],
+          "answer": 0,
+          "hint": "Be careful with the minus sign in front of \\((y - 5)\\): subtracting \\(-5\\) becomes \\(+5\\).",
+          "keyPoints": [
+            {
+              "text": "- (y - 5)",
+              "note": "Distribute −1 across both terms: −1 × y = −y and −1 × (−5) = +5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the first bracket \\(6(y + 1)\\) by multiplying both terms by \\(6\\).",
+              "work": "6(y + 1) = 6y + 6"
+            },
+            {
+              "explain": "Expand \\(-(y - 5)\\) by multiplying both terms by \\(-1\\).",
+              "work": "-(y - 5) = -y + 5"
+            },
+            {
+              "explain": "Write all expanded terms together and group like terms.",
+              "work": "6y + 6 - y + 5 = (6y - y) + (6 + 5)"
+            },
+            {
+              "explain": "Combine the \\(y\\) terms and the constant terms.",
+              "work": "5y + 11"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs11-y8-t4a-q1",
+          "type": "mc",
+          "stem": "Expand \\(x(x - 4)\\).",
+          "options": [
+            "\\(x^2 - 4x\\)",
+            "\\(x^2 - 4\\)",
+            "\\(2x - 4\\)",
+            "\\(x^2 + 4x\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply \\(x\\) outside the bracket by BOTH terms inside: \\(x \\times x\\) and \\(x \\times (-4)\\).",
+          "keyPoints": [
+            {
+              "text": "x(x - 4)",
+              "note": "Use the distributive law: a(b − c) = ab − ac, remembering x × x = x²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the distributive law by multiplying \\(x\\) by the first term \\(x\\).",
+              "work": "x \\times x = x^2"
+            },
+            {
+              "explain": "Multiply \\(x\\) by the second term \\(-4\\).",
+              "work": "x \\times (-4) = -4x"
+            },
+            {
+              "explain": "Combine the two expanded terms.",
+              "work": "x^2 - 4x"
+            },
+            {
+              "explain": "Since \\(x^2\\) and \\(-4x\\) are unlike terms, the expansion is complete.",
+              "work": "x^2 - 4x"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-nc12",
+          "type": "mc",
+          "stem": "Expand \\(-4(3 - x)\\).",
+          "options": [
+            "\\(-12 - 4x\\)",
+            "\\(12 - 4x\\)",
+            "\\(-12 - x\\)",
+            "\\(-12 + 4x\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply \\(-4\\) by BOTH \\(3\\) and \\(-x\\). Remember a negative times a negative is positive: \\(-4 \\times (-x) = +4x\\).",
+          "keyPoints": [
+            {
+              "text": "-4(3 - x)",
+              "note": "Watch the double negative: −4 × (−x) = +4x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply \\(-4\\) by the first term \\(3\\).",
+              "work": "-4 \\times 3 = -12"
+            },
+            {
+              "explain": "Multiply \\(-4\\) by the second term \\(-x\\): negative times negative is positive.",
+              "work": "-4 \\times (-x) = +4x"
+            },
+            {
+              "explain": "Combine the two terms.",
+              "work": "-12 + 4x"
+            },
+            {
+              "explain": "Note this is equivalent to \\(4x - 12\\).",
+              "work": "-12 + 4x"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s2-q2",
+          "type": "mc",
+          "stem": "Which one of the following expressions is equivalent to \\(2(5m + 1)\\)?",
+          "options": [
+            "\\(7m + 1\\)",
+            "\\(10m + 1\\)",
+            "\\(12m\\)",
+            "\\(10m + 2\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply \\(2\\) by BOTH terms inside the bracket: \\(5m\\) and \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "2(5m + 1)",
+              "note": "Distribute 2 to both 5m and 1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply \\(2\\) by the first term \\(5m\\).",
+              "work": "2 \\times 5m = 10m"
+            },
+            {
+              "explain": "Multiply \\(2\\) by the second term \\(1\\).",
+              "work": "2 \\times 1 = 2"
+            },
+            {
+              "explain": "Combine the expanded terms.",
+              "work": "10m + 2"
+            },
+            {
+              "explain": "Since \\(10m\\) and \\(2\\) are unlike terms, do not add them together.",
+              "work": "10m + 2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s2-q8",
+          "type": "mc",
+          "stem": "What term replaces \\(?\\) to make the equation \\(2(2x - 3) + 2 + ? = 7x - 4\\) true for all values of \\(x\\)?",
+          "options": [
+            "\\(5x\\)",
+            "\\(3x\\)",
+            "\\(3x - 4\\)",
+            "\\(3x + 4\\)"
+          ],
+          "answer": 1,
+          "hint": "Expand and simplify the left-hand side \\(2(2x - 3) + 2\\) first, then compare with \\(7x - 4\\).",
+          "keyPoints": [
+            {
+              "text": "2(2x - 3) + 2",
+              "note": "Expand 2(2x − 3) = 4x − 6, then add 2 to get 4x − 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the bracket \\(2(2x - 3)\\).",
+              "work": "2(2x - 3) = 4x - 6"
+            },
+            {
+              "explain": "Add \\(2\\) to simplify the known part of the left-hand side.",
+              "work": "4x - 6 + 2 = 4x - 4"
+            },
+            {
+              "explain": "Rewrite the equation: \\(4x - 4 + ? = 7x - 4\\).",
+              "work": "4x - 4 + ? = 7x - 4"
+            },
+            {
+              "explain": "Subtract \\(4x - 4\\) from \\(7x - 4\\) to find the missing term.",
+              "work": "(7x - 4) - (4x - 4) = 3x"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q10",
+          "type": "mc",
+          "stem": "Expand \\(-2(x - 8)\\).",
+          "options": [
+            "\\(-2x - 16\\)",
+            "\\(-2x + 16\\)",
+            "\\(-2x - 8\\)",
+            "\\(2x - 16\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply \\(-2\\) by BOTH \\(x\\) and \\(-8\\), noting \\(-2 \\times (-8) = +16\\).",
+          "keyPoints": [
+            {
+              "text": "-2(x - 8)",
+              "note": "Negative × negative = positive: −2 × (−8) = +16."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply \\(-2\\) by \\(x\\).",
+              "work": "-2 \\times x = -2x"
+            },
+            {
+              "explain": "Multiply \\(-2\\) by \\(-8\\).",
+              "work": "-2 \\times (-8) = +16"
+            },
+            {
+              "explain": "Combine the expanded terms.",
+              "work": "-2x + 16"
+            },
+            {
+              "explain": "Confirm no further simplification is possible.",
+              "work": "-2x + 16"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

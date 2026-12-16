@@ -20,6 +20,8 @@
  *                                                                  multipart question instead of rendering that part in isolation, out of
  *                                                                  context. Parts are never independently listed elsewhere (allIds, ids,
  *                                                                  hscTypes) — a part is only ever reachable as .parts[] of its parent.
+ *                                 ├─ papers.<hash>.json            the past-paper list (tools/content/papers.mjs), no question numbers
+ *                                 └─ papers/<paper>.<hash>.json    one paper: { id, title, …, topics: {id: title}, qs: [[questionId, label, section, topicId]] }
  *
  * Rules:
  *   - inactive questions are NOT published (they stay in git)
@@ -34,6 +36,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { mergeSourceReferenceIndex } from './sourceReferences.mjs';
+import { buildPapers } from './papers.mjs';
 
 const SRC = 'content/chapters';
 const FIG = 'content/figures';
@@ -69,6 +72,7 @@ fs.mkdirSync(path.join(OUT, 'topics'), { recursive: true });
 const manifest = { builtAt: new Date().toISOString(), topics: {}, chapters: {} };
 const idToTopic = {}; const extra = {}; const hscTypes = {}; const dnaTypes = {}; const allIds = []; const adminDocs = []; const partIndex = {};
 const sourceRefs = {};
+const paperEntries = []; const topicTitles = {};
 let nQ = 0, nInactive = 0, bytes = 0;
 
 for (const f of fs.readdirSync(SRC).filter((x) => x.endsWith('.json')).sort(natural)) {
@@ -77,6 +81,8 @@ for (const f of fs.readdirSync(SRC).filter((x) => x.endsWith('.json')).sort(natu
   for (const t of ch.topics) {
     const active = t.questions.filter((q) => !q.inactive);
     mergeSourceReferenceIndex(sourceRefs, active, t.topicId);
+    if (!topicTitles[t.topicId]) topicTitles[t.topicId] = t.title || '';
+    for (const q of active) paperEntries.push({ q, topicId: t.topicId });
     nInactive += t.questions.length - active.length;
     const ctx = { topicId: t.topicId, synthetic: t.synthetic === true, code: t.code, title: t.title, chapterId: ch.chapterId, chapterTitle: ch.title, year: ch.year };
     for (const q of t.questions) if (q.inactive) adminDocs.push({ ctx, q: inlineQuestion(q) });
@@ -111,6 +117,16 @@ const [adminName] = side('admin', { inactive: adminDocs });
 const [partsName] = side('parts', partIndex);
 for (const refs of Object.values(sourceRefs)) refs.sort((a, b) => a.questionId.localeCompare(b.questionId));
 const [sourceRefsName] = side('source-refs', sourceRefs);
+fs.mkdirSync(path.join(OUT, 'papers'), { recursive: true });
+const { papers } = buildPapers(paperEntries);
+const paperList = papers.map(({ qs, ...p }) => {
+  const body = JSON.stringify({ ...p, topics: Object.fromEntries([...new Set(qs.map((x) => x[3]))].map((id) => [id, topicTitles[id] || ''])), qs });
+  const file = `papers/${fileSafe(p.id)}.${sha(body)}.json`;
+  fs.writeFileSync(path.join(OUT, file), body);
+  return { ...p, file };
+});
+const [papersName] = side('papers', paperList);
+manifest.papers = papersName;
 manifest.ids = idsName; manifest.extra = extraName; manifest.hscTypes = hscName; manifest.allIds = allIdsName; manifest.admin = adminName; manifest.parts = partsName; manifest.sourceRefs = sourceRefsName;
 manifest.contentHash = sha(Object.values(manifest.chapters).flatMap((c) => Object.values(c).map((v) => v[0])).join(''));
 fs.writeFileSync(path.join(OUT, 'manifest.json'), JSON.stringify(manifest, null, 1));
@@ -118,4 +134,5 @@ fs.writeFileSync(path.join(OUT, 'manifest.json'), JSON.stringify(manifest, null,
 const mSize = fs.statSync(path.join(OUT, 'manifest.json')).size;
 const nFiles = Object.values(manifest.chapters).reduce((a, c) => a + Object.keys(c).length, 0);
 console.log(`published ${nQ} questions (${nInactive} inactive skipped) → ${nFiles} (chapter,topic) files, ${Object.keys(manifest.topics).length} distinct topicIds, ${(bytes / 1048576).toFixed(1)}MB raw`);
+console.log(`past papers: ${paperList.length} (${paperList.reduce((n, p) => n + p.count, 0)} questions)`);
 console.log(`manifest ${(mSize / 1024).toFixed(0)}KB, ids map ${(idsLen / 1024).toFixed(0)}KB (${Object.keys(idToTopic).length} ids), extra chapters ${Object.keys(extra).length}, hscTypes ${Object.keys(hscTypes).length}, contentHash ${manifest.contentHash}`);

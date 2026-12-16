@@ -5,12 +5,15 @@ import LessonTopicPicker from './schedule/LessonTopicPicker';
 import { getAssignedCurriculumTopics, getStudentDisplayYear } from '../utils/curriculumTopicOptions';
 import { findPreviousCoveredSession, findNextTopic, splitHomeworkExtra, composeHomework } from '../utils/lessonTopics';
 import { toHistoryRow, topicHomeworkStates } from '../utils/homeworkTopicHistory';
+import PastPaperPicker from './class/PastPaperPicker';
+import { lessonPapers, papersGiven, withPaperLines, withoutPaperLines } from '../utils/pastPapers';
 import { useToast } from '../context/ToastContext';
 import { notifyHomework } from '../utils/notifyHomework';
 
 // "Assign homework" from the Class page: the same "Today covered" topic picker the Schedule lesson editor uses.
 // The picked topics are the lesson's learnedTopics AND the homework (worksheet PDFs); the optional extra note is
-// appended to the homework text. One batched write to the lesson's session doc(s) — one per student in a group — and
+// appended to the homework text. Past papers are a second tab: each is kept in `homeworkPapers` and as a line of the
+// homework text, and does not count as a covered topic. One batched write to the lesson's session doc(s) — one per student in a group — and
 // the same "New homework assigned" notice the Schedule sends.
 
 const esc = (v = '') => String(v).replace(/[<>&]/g, (c) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;' }[c]));
@@ -24,7 +27,9 @@ export default function ClassHomeworkModal({ unit, student, sessions, onSaved, o
   const lesson = unit.sessions[0];
   const studentId = lesson.studentId || lesson.groupStudents?.[0]?.studentId || '';
   const [selected, setSelected] = useState(() => (Array.isArray(lesson.learnedTopics) ? lesson.learnedTopics : []));
-  const [extra, setExtra] = useState(() => splitHomeworkExtra(lesson.homework, Array.isArray(lesson.learnedTopics) ? lesson.learnedTopics : []));
+  const [papers, setPapers] = useState(() => lessonPapers(lesson));
+  const [tab, setTab] = useState('topics');
+  const [extra, setExtra] = useState(() => withoutPaperLines(splitHomeworkExtra(lesson.homework, Array.isArray(lesson.learnedTopics) ? lesson.learnedTopics : []), lessonPapers(lesson)));
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
 
@@ -40,17 +45,25 @@ export default function ClassHomeworkModal({ unit, student, sessions, onSaved, o
 
   const toggle = (topic) => setSelected((cur) => (cur.some((t) => t.id === topic.id) ? cur.filter((t) => t.id !== topic.id) : [...cur, topic]));
 
+  // Papers any student of this lesson has had before, so the same one is not set twice by accident.
+  const given = useMemo(() => {
+    const who = new Set(unit.sessions.map((s) => s.studentId || studentId));
+    return papersGiven((sessions || []).filter((s) => who.has(s.studentId)), { excludeIds: unit.sessions.map((s) => s.id) });
+  }, [sessions, unit.sessions, studentId]);
+  const studentYears = useMemo(() => [].concat(student?.assignedYear || student?.year || []).map((y) => Number(String(y).replace(/\D/g, ''))).filter(Boolean), [student]);
+  const togglePaper = (paper) => setPapers((cur) => (cur.some((p) => p.id === paper.id) ? cur.filter((p) => p.id !== paper.id) : [...cur, paper]));
+
   const save = async () => {
     setBusy(true); setError('');
     try {
-      const homework = composeHomework(selected, extra);
+      const homework = composeHomework(selected, withPaperLines(extra, papers));
       const stamp = new Date().toISOString();
       const patches = new Map();
       const batch = writeBatch(db);
       unit.sessions.forEach((s) => {
         const sid = s.studentId || studentId;
         const fields = {
-          learnedTopics: selected, homework, reminderSent: false, updatedAt: stamp,
+          learnedTopics: selected, homeworkPapers: papers, homework, reminderSent: false, updatedAt: stamp,
           homeworkDueDate: homework ? nextLessonDate(sessions, sid, lesson.date) : '',
         };
         patches.set(s.id, fields);
@@ -94,16 +107,26 @@ export default function ClassHomeworkModal({ unit, student, sessions, onSaved, o
         <p className="cls-muted cls-modal-for">
           {unit.sessions.length > 1 ? `Group · ${unit.sessions.length} students` : (lesson.studentName || student?.name || 'Student')} · {lesson.date} {lesson.startTime}
         </p>
-        <p className="cls-modal-label">Today covered — these become the homework</p>
-        <LessonTopicPicker
-          key={`${lesson.id}:${options.length > 0}`}
-          options={options}
-          selected={selected}
-          onToggle={toggle}
-          nextUp={nextUp}
-          homeworkStates={hwStates}
-          emptyText={`No assigned curriculum found${student ? ` for ${getStudentDisplayYear(student)}` : ''}.`}
-        />
+        <div className="cls-hw-tabs" role="tablist" aria-label="Homework type">
+          <button type="button" role="tab" aria-selected={tab === 'topics'} onClick={() => setTab('topics')}>Topics{selected.length ? ` (${selected.length})` : ''}</button>
+          <button type="button" role="tab" aria-selected={tab === 'papers'} onClick={() => setTab('papers')}>Past papers{papers.length ? ` (${papers.length})` : ''}</button>
+        </div>
+        {tab === 'topics' ? (
+          <>
+            <p className="cls-modal-label">Today covered — these become the homework</p>
+            <LessonTopicPicker
+              key={`${lesson.id}:${options.length > 0}`}
+              options={options}
+              selected={selected}
+              onToggle={toggle}
+              nextUp={nextUp}
+              homeworkStates={hwStates}
+              emptyText={`No assigned curriculum found${student ? ` for ${getStudentDisplayYear(student)}` : ''}.`}
+            />
+          </>
+        ) : (
+          <PastPaperPicker selected={papers} onToggle={togglePaper} given={given} studentYears={studentYears} />
+        )}
         <p className="cls-modal-label">Extra note (optional)</p>
         <textarea className="cls-modal-text" rows={2} value={extra} onChange={(e) => setExtra(e.target.value)} placeholder="e.g. Exercise 5C Q1–10" />
         {error && <p className="cls-flag" role="alert">{error}</p>}

@@ -1549,6 +1549,7 @@ function App() {
           <TimesTableSprint
             key={`sprint-${user?.uid}`}
             onBack={() => handleTabChange('Dashboard')}
+            onGoStudy={() => handleTabChange('Challenge')}
             setIsLocked={setIsLocked}
             onQuizActiveChange={setSprintQuizInProgress}
           />

@@ -1608,6 +1608,90 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-paq3",
+          "type": "mc",
+          "stem": "Write \\(\\dfrac{56}{200}\\) in its simplest form.",
+          "options": [
+            "\\(\\dfrac{14}{50}\\)",
+            "\\(\\dfrac{28}{100}\\)",
+            "\\(\\dfrac{7}{50}\\)",
+            "\\(\\dfrac{7}{25}\\)"
+          ],
+          "answer": 3,
+          "hint": "Divide numerator and denominator by their highest common factor \\(8\\): \\(56 \\div 8 = 7\\) and \\(200 \\div 8 = 25\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{56}{200}",
+              "note": "HCF(56, 200) = 8 → 7/25."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(56\\) and \\(200\\).",
+              "work": "\\text{HCF}(56, 200) = 8"
+            },
+            {
+              "explain": "Divide the numerator by \\(8\\).",
+              "work": "56 \\div 8 = 7"
+            },
+            {
+              "explain": "Divide the denominator by \\(8\\).",
+              "work": "200 \\div 8 = 25"
+            },
+            {
+              "explain": "Since \\(7\\) is prime and does not divide \\(25\\), \\(\\frac{7}{25}\\) is simplest.",
+              "work": "\\frac{7}{25}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pb-q1",
+          "type": "mc",
+          "stem": "Which of the four figures shown below does NOT show one quarter (\\(\\dfrac{1}{4}\\)) of its area shaded?",
+          "options": [
+            "Figure (A)",
+            "Figure (B)",
+            "Figure (C)",
+            "Figure (D)"
+          ],
+          "answer": 3,
+          "hint": "Count the shaded fraction in each figure: (A) \\(\\dfrac{2}{8} = \\dfrac{1}{4}\\), (B) \\(\\dfrac{2}{8} = \\dfrac{1}{4}\\), (C) \\(\\dfrac{1}{4}\\), while (D) has \\(\\dfrac{1}{4} + \\dfrac{1}{8} = \\dfrac{3}{8}\\) shaded!",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 95\" width=\"320\" height=\"95\" style=\"max-width:100%;height:auto\">\n  <rect x=\"10\" y=\"15\" width=\"44\" height=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <rect x=\"10\" y=\"29\" width=\"22\" height=\"14\" fill=\"#94a3b8\"/>\n  <rect x=\"32\" y=\"43\" width=\"22\" height=\"14\" fill=\"#94a3b8\"/>\n  <text x=\"32\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">(A) 2/8</text>\n\n  <circle cx=\"100\" cy=\"43\" r=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <path d=\"M100,43 L100,15 A28,28 0 0,1 120,23 Z\" fill=\"#94a3b8\"/>\n  <path d=\"M100,43 L72,43 A28,28 0 0,0 80,63 Z\" fill=\"#94a3b8\"/>\n  <text x=\"100\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">(B) 2/8</text>\n\n  <rect x=\"148\" y=\"15\" width=\"56\" height=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <polygon points=\"148,15 204,15 176,43\" fill=\"#94a3b8\"/>\n  <line x1=\"148\" y1=\"15\" x2=\"204\" y2=\"71\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <line x1=\"204\" y1=\"15\" x2=\"148\" y2=\"71\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <text x=\"176\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">(C) 1/4</text>\n\n  <rect x=\"224\" y=\"15\" width=\"84\" height=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <polygon points=\"224,71 308,71 266,43\" fill=\"#94a3b8\"/>\n  <polygon points=\"266,15 308,15 266,43\" fill=\"#94a3b8\"/>\n  <line x1=\"224\" y1=\"15\" x2=\"308\" y2=\"71\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <line x1=\"308\" y1=\"15\" x2=\"224\" y2=\"71\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <line x1=\"266\" y1=\"15\" x2=\"266\" y2=\"71\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <text x=\"266\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">(D) 3/8</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "does NOT show one quarter",
+              "note": "Figure (D) has 1/4 + 1/8 = 3/8 shaded, not 1/4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check (A): \\(2\\) of \\(8\\) equal rectangles are shaded (\\(\\frac{2}{8} = \\frac{1}{4}\\)).",
+              "work": "\\text{(A)}: \\frac{2}{8} = \\frac{1}{4}"
+            },
+            {
+              "explain": "Check (B): \\(2\\) of \\(8\\) equal circle sectors are shaded (\\(\\frac{2}{8} = \\frac{1}{4}\\)).",
+              "work": "\\text{(B)}: \\frac{2}{8} = \\frac{1}{4}"
+            },
+            {
+              "explain": "Check (C): \\(1\\) of \\(4\\) equal diagonal triangles is shaded (\\(\\frac{1}{4}\\)).",
+              "work": "\\text{(C)}: \\frac{1}{4}"
+            },
+            {
+              "explain": "Check (D) (red): the bottom triangle is \\(\\frac{1}{4}\\) PLUS the top-right half-triangle is \\(\\frac{1}{8}\\), totalling \\(\\frac{3}{8} \\ne \\frac{1}{4}\\).",
+              "work": "\\text{(D)}: \\frac{1}{4} + \\frac{1}{8} = \\frac{3}{8}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 95\" width=\"320\" height=\"95\" style=\"max-width:100%;height:auto\">\n  <rect x=\"10\" y=\"15\" width=\"44\" height=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <rect x=\"10\" y=\"29\" width=\"22\" height=\"14\" fill=\"#94a3b8\"/>\n  <rect x=\"32\" y=\"43\" width=\"22\" height=\"14\" fill=\"#94a3b8\"/>\n  <text x=\"32\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">(A) 2/8</text>\n\n  <circle cx=\"100\" cy=\"43\" r=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <path d=\"M100,43 L100,15 A28,28 0 0,1 120,23 Z\" fill=\"#94a3b8\"/>\n  <path d=\"M100,43 L72,43 A28,28 0 0,0 80,63 Z\" fill=\"#94a3b8\"/>\n  <text x=\"100\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">(B) 2/8</text>\n\n  <rect x=\"148\" y=\"15\" width=\"56\" height=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <polygon points=\"148,15 204,15 176,43\" fill=\"#94a3b8\"/>\n  <line x1=\"148\" y1=\"15\" x2=\"204\" y2=\"71\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <line x1=\"204\" y1=\"15\" x2=\"148\" y2=\"71\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <text x=\"176\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">(C) 1/4</text>\n\n  <rect x=\"224\" y=\"15\" width=\"84\" height=\"56\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n  <polygon points=\"224,71 308,71 266,43\" fill=\"#fecaca\"/>\n  <polygon points=\"266,15 308,15 266,43\" fill=\"#fecaca\"/>\n  <line x1=\"224\" y1=\"15\" x2=\"308\" y2=\"71\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <line x1=\"308\" y1=\"15\" x2=\"224\" y2=\"71\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <line x1=\"266\" y1=\"15\" x2=\"266\" y2=\"71\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <text x=\"266\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">(D) 3/8</text>\n</svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3874,6 +3958,127 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs14-y8-y-nc-q7",
+          "type": "mc",
+          "stem": "Evaluate \\(\\frac{1}{2 \\times 3} + \\frac{1}{3 \\times 4} + \\frac{1}{4 \\times 5} + \\frac{1}{5 \\times 6}\\).",
+          "options": [
+            "\\(\\frac{2}{3}\\)",
+            "\\(\\frac{1}{3}\\)",
+            "\\(\\frac{1}{6}\\)",
+            "\\(\\frac{4}{15}\\)"
+          ],
+          "answer": 1,
+          "hint": "Compute the denominators (\\(\\frac{1}{6} + \\frac{1}{12} + \\frac{1}{20} + \\frac{1}{30}\\)) and convert all four fractions to the common denominator \\(60\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{1}{2 \\times 3} + \\frac{1}{3 \\times 4} + \\frac{1}{4 \\times 5} + \\frac{1}{5 \\times 6}",
+              "note": "Equals 1/6 + 1/12 + 1/20 + 1/30; LCM of denominators is 60."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate each denominator product.",
+              "work": "\\frac{1}{6} + \\frac{1}{12} + \\frac{1}{20} + \\frac{1}{30}"
+            },
+            {
+              "explain": "Convert all four fractions to the lowest common denominator of \\(60\\).",
+              "work": "\\frac{10}{60} + \\frac{5}{60} + \\frac{3}{60} + \\frac{2}{60}"
+            },
+            {
+              "explain": "Add the numerators over the common denominator \\(60\\).",
+              "work": "\\frac{10 + 5 + 3 + 2}{60} = \\frac{20}{60}"
+            },
+            {
+              "explain": "Simplify \\(\\frac{20}{60}\\) by dividing numerator and denominator by \\(20\\).",
+              "work": "\\frac{20 \\div 20}{60 \\div 20} = \\frac{1}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-q8a",
+          "type": "mc",
+          "stem": "If half of all students walk to school, \\(\\dfrac{2}{5}\\) come by bus, and the rest come by car, what fraction of students come by car?",
+          "options": [
+            "\\(\\dfrac{9}{10}\\)",
+            "\\(\\dfrac{1}{5}\\)",
+            "\\(\\dfrac{1}{10}\\)",
+            "\\(\\dfrac{3}{10}\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert \\(\\dfrac{1}{2}\\) and \\(\\dfrac{2}{5}\\) to tenths (\\(\\dfrac{5}{10}\\) and \\(\\dfrac{4}{10}\\)), add them, and subtract from \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "half of all students",
+              "note": "1/2 = 5/10."
+            },
+            {
+              "text": "\\dfrac{2}{5}",
+              "note": "2/5 = 4/10; the remaining fraction is 1 − (5/10 + 4/10)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(\\dfrac{1}{2}\\) and \\(\\dfrac{2}{5}\\) to equivalent fractions with common denominator \\(10\\).",
+              "work": "\\frac{1}{2} = \\frac{5}{10}, \\quad \\frac{2}{5} = \\frac{4}{10}"
+            },
+            {
+              "explain": "Add the fractions for walking and bus.",
+              "work": "\\frac{5}{10} + \\frac{4}{10} = \\frac{9}{10}"
+            },
+            {
+              "explain": "Subtract from \\(1 = \\dfrac{10}{10}\\) to find the fraction coming by car.",
+              "work": "\\frac{10}{10} - \\frac{9}{10} = \\frac{1}{10}"
+            },
+            {
+              "explain": "Therefore, \\(\\dfrac{1}{10}\\) of the students come by car.",
+              "work": "\\frac{1}{10}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q35",
+          "type": "mc",
+          "stem": "Evaluate \\(3\\dfrac{3}{4} + 5\\dfrac{3}{4}\\).",
+          "options": [
+            "\\(8\\dfrac{1}{2}\\)",
+            "\\(-2\\)",
+            "\\(9\\dfrac{1}{2}\\)",
+            "\\(8\\dfrac{6}{8}\\)"
+          ],
+          "answer": 2,
+          "hint": "Add the whole numbers (\\(3 + 5 = 8\\)) and add the fractions (\\(\\dfrac{3}{4} + \\dfrac{3}{4} = \\dfrac{6}{4} = 1\\dfrac{1}{2}\\)), then combine!",
+          "keyPoints": [
+            {
+              "text": "3\\dfrac{3}{4} + 5\\dfrac{3}{4}",
+              "note": "8 + 6/4 = 8 + 1½ = 9½."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the whole number parts: \\(3 + 5 = 8\\).",
+              "work": "3 + 5 = 8"
+            },
+            {
+              "explain": "Add the fraction parts with common denominator \\(4\\).",
+              "work": "\\frac{3}{4} + \\frac{3}{4} = \\frac{6}{4}"
+            },
+            {
+              "explain": "Convert \\(\\frac{6}{4}\\) to a simplified mixed numeral.",
+              "work": "\\frac{6}{4} = 1\\frac{2}{4} = 1\\frac{1}{2}"
+            },
+            {
+              "explain": "Combine \\(8 + 1\\frac{1}{2}\\).",
+              "work": "9\\frac{1}{2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5933,6 +6138,240 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q1-d",
+          "type": "mc",
+          "stem": "What is \\(\\frac{35}{200}\\) of \\(\\$1{,}500\\)?",
+          "options": [
+            "\\(\\$525.00\\)",
+            "\\(\\$250.00\\)",
+            "\\(\\$275.00\\)",
+            "\\(\\$262.50\\)"
+          ],
+          "answer": 3,
+          "hint": "Replace \"of\" with multiplication: \\(\\frac{35}{200} \\times 1{,}500\\). Cancel \\(100\\) first to get \\(\\frac{35 \\times 15}{2}\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{35}{200}",
+              "note": "Multiply 35/200 by 1500."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the multiplication expression.",
+              "work": "\\frac{35}{200} \\times 1500"
+            },
+            {
+              "explain": "Divide \\(1{,}500\\) and \\(200\\) both by \\(100\\) to simplify.",
+              "work": "\\frac{35 \\times 15}{2}"
+            },
+            {
+              "explain": "Multiply \\(35 \\times 15 = 525\\), then divide by \\(2\\).",
+              "work": "\\frac{525}{2} = 262.50"
+            },
+            {
+              "explain": "State the answer with the dollar sign: \\(\\$262.50\\).",
+              "work": "262.50"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-nc9",
+          "type": "mc",
+          "stem": "What is \\(3\\dfrac{4}{7} \\times 2\\dfrac{4}{5}\\)?",
+          "options": [
+            "\\(10\\)",
+            "\\(6\\dfrac{16}{35}\\)",
+            "\\(8\\)",
+            "\\(12\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert both mixed numbers to improper fractions first (\\(\\dfrac{25}{7}\\) and \\(\\dfrac{14}{5}\\)), then cross-cancel before multiplying.",
+          "keyPoints": [
+            {
+              "text": "3\\dfrac{4}{7} \\times 2\\dfrac{4}{5}",
+              "note": "Never multiply whole parts and fractional parts separately; convert to improper fractions first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(3\\dfrac{4}{7}\\) to an improper fraction: \\(\\dfrac{3 \\times 7 + 4}{7} = \\dfrac{25}{7}\\).",
+              "work": "3\\frac{4}{7} = \\frac{25}{7}"
+            },
+            {
+              "explain": "Convert \\(2\\dfrac{4}{5}\\) to an improper fraction: \\(\\dfrac{2 \\times 5 + 4}{5} = \\dfrac{14}{5}\\).",
+              "work": "2\\frac{4}{5} = \\frac{14}{5}"
+            },
+            {
+              "explain": "Multiply and cross-cancel: \\(25 \\div 5 = 5\\) and \\(14 \\div 7 = 2\\).",
+              "work": "\\frac{25}{7} \\times \\frac{14}{5} = 5 \\times 2"
+            },
+            {
+              "explain": "Evaluate the product.",
+              "work": "10"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs08-y8-t4-p1-q3",
+          "type": "mc",
+          "stem": "Evaluate \\(6\\dfrac{3}{4} \\times 2\\dfrac{2}{3}\\).",
+          "options": [
+            "\\(12\\dfrac{1}{2}\\)",
+            "\\(13\\dfrac{5}{12}\\)",
+            "\\(18\\)",
+            "\\(15\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert both mixed numbers to improper fractions (\\(\\dfrac{27}{4}\\) and \\(\\dfrac{8}{3}\\)), then cross-cancel before multiplying.",
+          "keyPoints": [
+            {
+              "text": "6\\dfrac{3}{4} \\times 2\\dfrac{2}{3}",
+              "note": "Convert to improper fractions: 27/4 × 8/3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(6\\dfrac{3}{4}\\) into an improper fraction.",
+              "work": "6\\frac{3}{4} = \\frac{6 \\times 4 + 3}{4} = \\frac{27}{4}"
+            },
+            {
+              "explain": "Convert \\(2\\dfrac{2}{3}\\) into an improper fraction.",
+              "work": "2\\frac{2}{3} = \\frac{2 \\times 3 + 2}{3} = \\frac{8}{3}"
+            },
+            {
+              "explain": "Multiply and cross-cancel: \\(27 \\div 3 = 9\\) and \\(8 \\div 4 = 2\\).",
+              "work": "\\frac{27}{4} \\times \\frac{8}{3} = 9 \\times 2"
+            },
+            {
+              "explain": "Evaluate the product.",
+              "work": "18"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q7",
+          "type": "mc",
+          "stem": "Evaluate \\(\\dfrac{2}{3} \\times \\dfrac{3}{2}\\).",
+          "options": [
+            "\\(\\dfrac{4}{9}\\)",
+            "\\(\\dfrac{5}{5}\\)",
+            "\\(1\\)",
+            "\\(0\\)"
+          ],
+          "answer": 2,
+          "hint": "These two fractions are reciprocals of each other: multiplying across gives \\(\\dfrac{6}{6} = 1\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{2}{3} \\times \\dfrac{3}{2}",
+              "note": "A fraction multiplied by its reciprocal always equals 1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply numerators together and denominators together.",
+              "work": "\\frac{2 \\times 3}{3 \\times 2}"
+            },
+            {
+              "explain": "Evaluate top and bottom.",
+              "work": "\\frac{6}{6}"
+            },
+            {
+              "explain": "Any non-zero number divided by itself equals \\(1\\).",
+              "work": "1"
+            },
+            {
+              "explain": "Confirm: a fraction times its reciprocal is always \\(1\\).",
+              "work": "1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q12",
+          "type": "mc",
+          "stem": "Calculate \\(\\dfrac{3}{4}\\) of \\(28\\).",
+          "options": [
+            "\\(7\\)",
+            "\\(21\\)",
+            "\\(24\\)",
+            "\\(14\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide \\(28\\) by \\(4\\) first (\\(7\\)), then multiply by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{3}{4}\\) of \\(28",
+              "note": "28 ÷ 4 = 7, then 7 × 3 = 21."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \"of\" as multiplication.",
+              "work": "\\frac{3}{4} \\times 28"
+            },
+            {
+              "explain": "Divide \\(28\\) by the denominator \\(4\\).",
+              "work": "28 \\div 4 = 7"
+            },
+            {
+              "explain": "Multiply the result by the numerator \\(3\\).",
+              "work": "3 \\times 7 = 21"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "21"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pa-q4",
+          "type": "mc",
+          "stem": "Evaluate \\(3\\dfrac{4}{7} \\times \\left(-8\\dfrac{11}{13}\\right)\\).",
+          "options": [
+            "\\(31\\dfrac{54}{91}\\)",
+            "\\(-24\\dfrac{44}{91}\\)",
+            "\\(-31\\dfrac{44}{91}\\)",
+            "\\(-31\\dfrac{54}{91}\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert both to improper fractions (\\(\\dfrac{25}{7}\\) and \\(-\\dfrac{115}{13}\\)), multiply across to get \\(-\\dfrac{2875}{91}\\), and convert back to a mixed numeral.",
+          "keyPoints": [
+            {
+              "text": "3\\dfrac{4}{7} \\times \\left(-8\\dfrac{11}{13}\\right)",
+              "note": "(25/7) × (−115/13) = −2875/91 = −31 54/91."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert both mixed numerals to improper fractions.",
+              "work": "3\\frac{4}{7} = \\frac{25}{7}, \\quad -8\\frac{11}{13} = -\\frac{115}{13}"
+            },
+            {
+              "explain": "Multiply numerators and denominators (positive times negative is negative).",
+              "work": "-\\frac{25 \\times 115}{7 \\times 13} = -\\frac{2875}{91}"
+            },
+            {
+              "explain": "Divide \\(2875 \\div 91\\): \\(91 \\times 31 = 2821\\) with remainder \\(2875 - 2821 = 54\\).",
+              "work": "2875 = 91 \\times 31 + 54"
+            },
+            {
+              "explain": "Write the negative mixed numeral.",
+              "work": "-31\\frac{54}{91}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6214,6 +6653,246 @@
             {
               "explain": "Therefore, the answer is \\(0.775\\).",
               "work": "\\(\\text{Answer: } 0.775\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs08-y8-t4-p1-q2",
+          "type": "mc",
+          "stem": "Which of the following numbers has the smallest value?",
+          "options": [
+            "\\(1.0079\\)",
+            "\\(0.79001\\)",
+            "\\(17.009\\)",
+            "\\(109.07\\)"
+          ],
+          "answer": 1,
+          "hint": "Compare the whole-number parts to the left of the decimal point first: \\(0, 1, 17, 109\\).",
+          "keyPoints": [
+            {
+              "text": "smallest value",
+              "note": "Compare the integer part first: 0 is smaller than 1, 17, and 109."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compare the whole-number parts of the four decimals: \\(0\\), \\(1\\), \\(17\\), and \\(109\\).",
+              "work": "0 < 1 < 17 < 109"
+            },
+            {
+              "explain": "Only \\(0.79001\\) is less than \\(1\\).",
+              "work": "0.79001 < 1"
+            },
+            {
+              "explain": "Order all four numbers from smallest to largest to verify.",
+              "work": "0.79001 < 1.0079 < 17.009 < 109.07"
+            },
+            {
+              "explain": "Therefore, \\(0.79001\\) has the smallest value.",
+              "work": "0.79001"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs08-y8-t4-p1-q4",
+          "type": "mc",
+          "stem": "To make a school uniform, exactly \\(2.25\\text{ metres}\\) of material are needed. What length of material is needed to make \\(10\\) identical uniforms?",
+          "options": [
+            "\\(20.5\\text{ m}\\)",
+            "\\(2.250\\text{ m}\\)",
+            "\\(0.225\\text{ m}\\)",
+            "\\(22.5\\text{ m}\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiplying a decimal by \\(10\\) shifts the decimal point one place to the right.",
+          "keyPoints": [
+            {
+              "text": "10\\) identical uniforms",
+              "note": "Multiply 2.25 by 10."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the material for \\(1\\) uniform by \\(10\\).",
+              "work": "2.25 \\times 10"
+            },
+            {
+              "explain": "Shift the decimal point one place to the right.",
+              "work": "22.5"
+            },
+            {
+              "explain": "Check by estimation: \\(10 \\times 2 = 20\\), so \\(22.5\\text{ m}\\) is reasonable.",
+              "work": "22.5"
+            },
+            {
+              "explain": "Write the final length with units.",
+              "work": "22.5\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs08-y8-t4-p1-q7",
+          "type": "mc",
+          "stem": "What is the position on the scale indicated by the arrow?",
+          "options": [
+            "\\(1.004\\)",
+            "\\(1.08\\)",
+            "\\(1.04\\)",
+            "\\(1.4\\)"
+          ],
+          "answer": 2,
+          "hint": "The interval from \\(1.0\\) to \\(1.1\\) (width \\(0.1\\)) is divided into \\(5\\) equal steps, so each step is \\(0.1 \\div 5 = 0.02\\).",
+          "keyPoints": [
+            {
+              "text": "position on the scale",
+              "note": "5 equal intervals between 1.0 and 1.1 means each tick adds 0.02."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total span between \\(1.0\\) and \\(1.1\\).",
+              "work": "1.1 - 1.0 = 0.1"
+            },
+            {
+              "explain": "Count the number of equal divisions: there are \\(5\\) steps, so divide \\(0.1\\) by \\(5\\).",
+              "work": "\\frac{0.1}{5} = 0.02",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 300 95\" width=\"300\" height=\"95\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"40\" y1=\"42\" x2=\"260\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"40\" y1=\"26\" x2=\"40\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"84\" y1=\"33\" x2=\"84\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"84\" y=\"22\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">1.02</text><line x1=\"128\" y1=\"33\" x2=\"128\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"128\" y=\"22\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">1.04</text><line x1=\"172\" y1=\"33\" x2=\"172\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"172\" y=\"22\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">1.06</text><line x1=\"216\" y1=\"33\" x2=\"216\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"216\" y=\"22\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">1.08</text><line x1=\"260\" y1=\"26\" x2=\"260\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"40\" y=\"60\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">1.0</text>\n    <text x=\"260\" y=\"60\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">1.1</text>\n    <!-- Arrow at i=2 (x=128) -->\n    <line x1=\"128\" y1=\"82\" x2=\"128\" y2=\"48\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polygon points=\"128,44 123,54 133,54\" fill=\"#dc2626\"/>\n  </svg>"
+              }
+            },
+            {
+              "explain": "The arrow points to the \\(2\\)nd tick mark past \\(1.0\\).",
+              "work": "1.0 + 2(0.02) = 1.04"
+            },
+            {
+              "explain": "Confirm the reading is \\(1.04\\).",
+              "work": "1.04"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 300 95\" width=\"300\" height=\"95\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"40\" y1=\"42\" x2=\"260\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"40\" y1=\"26\" x2=\"40\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"84\" y1=\"33\" x2=\"84\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"128\" y1=\"33\" x2=\"128\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"172\" y1=\"33\" x2=\"172\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"216\" y1=\"33\" x2=\"216\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"260\" y1=\"26\" x2=\"260\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"40\" y=\"60\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">1.0</text>\n    <text x=\"260\" y=\"60\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">1.1</text>\n    <!-- Arrow at i=2 (x=128) -->\n    <line x1=\"128\" y1=\"82\" x2=\"128\" y2=\"48\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polygon points=\"128,44 123,54 133,54\" fill=\"#dc2626\"/>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs08-y8-t4-p1-q17",
+          "type": "mc",
+          "stem": "Bruce bought three chocolate bars for \\(\\$2.15\\) each. How much change should he get from \\(\\$50\\)?",
+          "options": [
+            "\\(\\$43.55\\)",
+            "\\(\\$43.45\\)",
+            "\\(\\$44.55\\)",
+            "\\(\\$6.45\\)"
+          ],
+          "answer": 0,
+          "hint": "First multiply \\(3 \\times 2.15 = 6.45\\) for the total cost, then subtract \\(6.45\\) from \\(50.00\\).",
+          "keyPoints": [
+            {
+              "text": "three chocolate bars for \\(\\$2.15\\) each",
+              "note": "Total cost = 3 × 2.15 = 6.45; subtract from 50."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total cost of \\(3\\) chocolate bars at \\(\\$2.15\\) each.",
+              "work": "3 \\times 2.15 = 6.45"
+            },
+            {
+              "explain": "Subtract the total cost from \\(\\$50.00\\).",
+              "work": "50.00 - 6.45"
+            },
+            {
+              "explain": "Calculate \\(50 - 6 = 44\\), then \\(44 - 0.45 = 43.55\\).",
+              "work": "43.55"
+            },
+            {
+              "explain": "Bruce should receive \\(\\$43.55\\) in change.",
+              "work": "43.55"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q9",
+          "type": "mc",
+          "stem": "Convert \\(\\dfrac{3}{4}\\) to a decimal numeral.",
+          "options": [
+            "\\(0.34\\)",
+            "\\(0.25\\)",
+            "\\(0.75\\)",
+            "\\(0.8\\)"
+          ],
+          "answer": 2,
+          "hint": "Divide \\(3\\) by \\(4\\) (or scale to hundredths: \\(\\dfrac{3 \\times 25}{4 \\times 25} = \\dfrac{75}{100}\\)).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{3}{4}",
+              "note": "3/4 = 75/100 = 0.75."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(\\frac{3}{4}\\) with denominator \\(100\\) by multiplying top and bottom by \\(25\\).",
+              "work": "\\frac{3 \\times 25}{4 \\times 25} = \\frac{75}{100}"
+            },
+            {
+              "explain": "Convert \\(\\frac{75}{100}\\) to a decimal.",
+              "work": "0.75"
+            },
+            {
+              "explain": "Check by division: \\(3.00 \\div 4 = 0.75\\).",
+              "work": "0.75"
+            },
+            {
+              "explain": "State the decimal numeral.",
+              "work": "0.75"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q11",
+          "type": "mc",
+          "stem": "Evaluate \\(6.4 + 0.32 + 5.006\\).",
+          "options": [
+            "\\(11.726\\)",
+            "\\(11.438\\)",
+            "\\(12.726\\)",
+            "\\(11.786\\)"
+          ],
+          "answer": 0,
+          "hint": "Line up the decimal points and pad with trailing zeros: \\(6.400 + 0.320 + 5.006\\).",
+          "keyPoints": [
+            {
+              "text": "6.4 + 0.32 + 5.006",
+              "note": "Align decimal points: 6.400 + 0.320 + 5.006 = 11.726."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write all three numbers with three decimal places so place values align.",
+              "work": "6.400 + 0.320 + 5.006"
+            },
+            {
+              "explain": "Add the decimal parts: \\(0.400 + 0.320 + 0.006 = 0.726\\).",
+              "work": "0.726"
+            },
+            {
+              "explain": "Add the whole number parts: \\(6 + 0 + 5 = 11\\).",
+              "work": "11"
+            },
+            {
+              "explain": "Combine whole and decimal parts.",
+              "work": "11.726"
             }
           ],
           "timeLimit": 60,
@@ -6855,6 +7534,560 @@
             {
               "explain": "Round \\(3.9243\\dots\\) to \\(2\\) decimal places: the third decimal digit is \\(4 < 5\\), giving \\(3.92\\).",
               "work": "3.92"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q1-b",
+          "type": "mc",
+          "stem": "Change \\(0.375\\) to a fraction in simplest form.",
+          "options": [
+            "\\(\\frac{3}{4}\\)",
+            "\\(\\frac{3}{8}\\)",
+            "\\(\\frac{7}{20}\\)",
+            "\\(\\frac{37}{100}\\)"
+          ],
+          "answer": 1,
+          "hint": "Write \\(0.375\\) as \\(\\frac{375}{1000}\\), then divide numerator and denominator by their HCF (\\(125\\)).",
+          "keyPoints": [
+            {
+              "text": "0.375",
+              "note": "Three decimal places means 375/1000; divide top and bottom by 125."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(0.375\\) as a fraction with denominator \\(1{,}000\\).",
+              "work": "0.375 = \\frac{375}{1000}"
+            },
+            {
+              "explain": "Divide numerator and denominator by \\(25\\).",
+              "work": "\\frac{375 \\div 25}{1000 \\div 25} = \\frac{15}{40}"
+            },
+            {
+              "explain": "Divide numerator and denominator by \\(5\\).",
+              "work": "\\frac{15 \\div 5}{40 \\div 5} = \\frac{3}{8}"
+            },
+            {
+              "explain": "Since \\(3\\) and \\(8\\) share no common factor greater than \\(1\\), \\(\\frac{3}{8}\\) is in simplest form.",
+              "work": "\\frac{3}{8}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q1-g",
+          "type": "mc",
+          "stem": "Write the recurring decimal \\(0.301301301\\dots\\) using dot notation.",
+          "options": [
+            "\\(0.30\\dot{1}\\)",
+            "\\(0.\\dot{3}\\dot{0}1\\)",
+            "\\(0.\\dot{3}0\\dot{1}\\)",
+            "\\(0.\\dot{3}01\\)"
+          ],
+          "answer": 2,
+          "hint": "The repeating block is \"301\" (3 digits). In dot notation, place a dot above ONLY the *first* and *last* digits of the repeating block.",
+          "keyPoints": [
+            {
+              "text": "0.301301301",
+              "note": "Repeating block is 301: put dots over 3 and 1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the shortest repeating cycle of digits after the decimal point: \"301\" repeats indefinitely.",
+              "work": "0.(301)(301)(301)\\dots"
+            },
+            {
+              "explain": "Recall the rule for dot notation: place a dot over the FIRST digit (\\(3\\)) and LAST digit (\\(1\\)) of the repeating cycle.",
+              "work": "0.\\dot{3}0\\dot{1}"
+            },
+            {
+              "explain": "Check that \\(0.30\\dot{1}\\) would mean \\(0.301111\\dots\\), which is different.",
+              "work": "0.\\dot{3}0\\dot{1} \\neq 0.30\\dot{1}"
+            },
+            {
+              "explain": "Therefore, the correct dot notation is \\(0.\\dot{3}0\\dot{1}\\).",
+              "work": "0.\\dot{3}0\\dot{1}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q1-h",
+          "type": "mc",
+          "stem": "Write the following numbers in ascending order (smallest to largest): \\(0.33,\\; 0.3001,\\; \\frac{1}{3},\\; 30\\%,\\; 0.03\\dot{9}\\).",
+          "options": [
+            "\\(30\\%,\\; 0.03\\dot{9},\\; 0.3001,\\; 0.33,\\; \\frac{1}{3}\\)",
+            "\\(0.03\\dot{9},\\; 30\\%,\\; 0.3001,\\; \\frac{1}{3},\\; 0.33\\)",
+            "\\(0.03\\dot{9},\\; 0.3001,\\; 30\\%,\\; 0.33,\\; \\frac{1}{3}\\)",
+            "\\(0.03\\dot{9},\\; 30\\%,\\; 0.3001,\\; 0.33,\\; \\frac{1}{3}\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert every number to a 4-decimal-place decimal first: \\(0.3300\\), \\(0.3001\\), \\(0.3333\\dots\\), \\(0.3000\\), and \\(0.0399\\dots\\), then order from smallest to largest.",
+          "keyPoints": [
+            {
+              "text": "ascending order",
+              "note": "Convert all 5 numbers to decimals to compare place by place from smallest to largest."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert every value to a decimal with at least \\(4\\) decimal places so they are easy to compare.",
+              "work": "0.3300, \\quad 0.3001, \\quad 0.3333\\dots, \\quad 0.3000, \\quad 0.0399\\dots"
+            },
+            {
+              "explain": "Order the decimals from smallest to largest by comparing tenths, hundredths, thousandths, and ten-thousandths.",
+              "work": "0.0399\\dots < 0.3000 < 0.3001 < 0.3300 < 0.3333\\dots"
+            },
+            {
+              "explain": "Rewrite each value back in its original form.",
+              "work": "0.03\\dot{9}, \\; 30\\%, \\; 0.3001, \\; 0.33, \\; \\frac{1}{3}"
+            },
+            {
+              "explain": "Double-check: \\(\\frac{1}{3} = 0.3333\\dots > 0.33\\), and \\(0.03\\dot{9} = 0.04 < 0.30\\).",
+              "work": "0.03\\dot{9}, \\; 30\\%, \\; 0.3001, \\; 0.33, \\; \\frac{1}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q1a",
+          "type": "mc",
+          "stem": "Use your calculator to evaluate \\(\\sqrt{\\dfrac{275.4}{5.2 \\times 3.9^3}}\\) to 2 decimal places.",
+          "options": [
+            "\\(0.94\\)",
+            "\\(0.89\\)",
+            "\\(0.95\\)",
+            "\\(1.06\\)"
+          ],
+          "answer": 0,
+          "hint": "Evaluate the cube \\(3.9^3\\) first, multiply by \\(5.2\\) to get the entire denominator, divide \\(275.4\\) by that result, and take the square root last before rounding to 2 decimal places.",
+          "keyPoints": [
+            {
+              "text": "5.2 \\times 3.9^3",
+              "note": "Keep the entire denominator grouped in brackets on your calculator."
+            },
+            {
+              "text": "2 decimal places",
+              "note": "Inspect the third decimal digit to decide whether to round up or down."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "First calculate the power \\(3.9^3\\) in the denominator.",
+              "work": "3.9^3 = 59.319"
+            },
+            {
+              "explain": "Multiply this result by \\(5.2\\) to find the complete denominator.",
+              "work": "5.2 \\times 59.319 = 308.4588"
+            },
+            {
+              "explain": "Divide the numerator \\(275.4\\) by the denominator \\(308.4588\\).",
+              "work": "\\frac{275.4}{308.4588} \\approx 0.89282588"
+            },
+            {
+              "explain": "Take the square root of the quotient.",
+              "work": "\\sqrt{0.89282588} \\approx 0.9448946"
+            },
+            {
+              "explain": "Round to 2 decimal places: the third decimal digit is \\(4\\) (less than \\(5\\)), so round down.",
+              "work": "0.94"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs08-y8-t4-p1-q1",
+          "type": "mc",
+          "stem": "The fraction \\(\\dfrac{5}{3}\\) expressed correct to two decimal places is:",
+          "options": [
+            "\\(1.67\\)",
+            "\\(1.33\\)",
+            "\\(1.34\\)",
+            "\\(1.66\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide \\(5 \\div 3 = 1.6666...\\); since the third decimal digit is \\(6 \\ge 5\\), round UP.",
+          "keyPoints": [
+            {
+              "text": "two decimal places",
+              "note": "5 ÷ 3 = 1.666..., which rounds up to 1.67."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(\\dfrac{5}{3}\\) to a mixed number: \\(1\\dfrac{2}{3}\\).",
+              "work": "\\frac{5}{3} = 1\\frac{2}{3}"
+            },
+            {
+              "explain": "Recall that \\(\\dfrac{2}{3} = 0.6666...\\).",
+              "work": "1\\frac{2}{3} = 1.6666..."
+            },
+            {
+              "explain": "Inspect the third decimal digit: it is \\(6\\) (which is \\(5\\) or more), so round the second decimal digit up from \\(6\\) to \\(7\\).",
+              "work": "1.67"
+            },
+            {
+              "explain": "Confirm the answer to 2 decimal places is \\(1.67\\).",
+              "work": "1.67"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q2",
+          "type": "mc",
+          "stem": "Write \\(0.8\\) as a simple fraction in simplest form.",
+          "options": [
+            "\\(\\dfrac{8}{10}\\)",
+            "\\(\\dfrac{4}{5}\\)",
+            "\\(\\dfrac{4}{10}\\)",
+            "\\(\\dfrac{2}{5}\\)"
+          ],
+          "answer": 1,
+          "hint": "\\(0.8 = \\dfrac{8}{10}\\); divide top and bottom by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "0.8",
+              "note": "8 tenths = 8/10, then simplify by dividing by 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(0.8\\) as a fraction over \\(10\\).",
+              "work": "0.8 = \\frac{8}{10}"
+            },
+            {
+              "explain": "Find the HCF of \\(8\\) and \\(10\\): it is \\(2\\).",
+              "work": "\\text{HCF}(8, 10) = 2"
+            },
+            {
+              "explain": "Divide numerator and denominator by \\(2\\).",
+              "work": "\\frac{8 \\div 2}{10 \\div 2} = \\frac{4}{5}"
+            },
+            {
+              "explain": "Confirm \\(\\dfrac{4}{5}\\) is in simplest form.",
+              "work": "\\frac{4}{5}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q14",
+          "type": "mc",
+          "stem": "Express \\(0.\\dot{6}\\) as a fraction in simplest form.",
+          "options": [
+            "\\(\\dfrac{3}{5}\\)",
+            "\\(\\dfrac{2}{3}\\)",
+            "\\(\\dfrac{6}{10}\\)",
+            "\\(\\dfrac{1}{6}\\)"
+          ],
+          "answer": 1,
+          "hint": "Remember \\(0.\\dot{6} = 0.6666\\ldots = \\dfrac{6}{9}\\), which simplifies by dividing by \\(3\\) to \\(\\dfrac{2}{3}\\).",
+          "keyPoints": [
+            {
+              "text": "0.\\dot{6}",
+              "note": "A single recurring digit 6 means 6/9 = 2/3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(x = 0.6666\\ldots\\) and multiply both sides by \\(10\\).",
+              "work": "10x = 6.6666\\ldots"
+            },
+            {
+              "explain": "Subtract the original equation \\(x = 0.6666\\ldots\\) to eliminate the recurring tail.",
+              "work": "9x = 6"
+            },
+            {
+              "explain": "Divide both sides by \\(9\\).",
+              "work": "x = \\frac{6}{9}"
+            },
+            {
+              "explain": "Simplify by dividing numerator and denominator by \\(3\\).",
+              "work": "x = \\frac{2}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-paq2",
+          "type": "mc",
+          "stem": "Evaluate \\(\\sqrt{\\dfrac{5 + 3 \\times 1.4}{12 - 4.6}}\\) correct to 2 decimal places.",
+          "options": [
+            "\\(1.24\\)",
+            "\\(1.11\\)",
+            "\\(1.12\\)",
+            "\\(1.06\\)"
+          ],
+          "answer": 2,
+          "hint": "Evaluate the numerator (\\(5 + 4.2 = 9.2\\)) and denominator (\\(12 - 4.6 = 7.4\\)) first, divide, then take the square root.",
+          "keyPoints": [
+            {
+              "text": "correct to 2 decimal places",
+              "note": "Numerator = 9.2, denominator = 7.4; \\(\\sqrt{9.2/7.4} \\approx 1.115 \\approx 1.12\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the numerator using BODMAS (multiply before adding).",
+              "work": "5 + 3 \\times 1.4 = 5 + 4.2 = 9.2"
+            },
+            {
+              "explain": "Evaluate the denominator.",
+              "work": "12 - 4.6 = 7.4"
+            },
+            {
+              "explain": "Divide numerator by denominator inside the square root.",
+              "work": "\\frac{9.2}{7.4} \\approx 1.24324"
+            },
+            {
+              "explain": "Take the square root and round to 2 decimal places.",
+              "work": "\\sqrt{1.24324} \\approx 1.1150 \\approx 1.12"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-paq4",
+          "type": "mc",
+          "stem": "Evaluate \\(15.3^3\\) correct to 1 decimal place.",
+          "options": [
+            "\\(3581.6\\)",
+            "\\(3581.5\\)",
+            "\\(234.1\\)",
+            "\\(45.9\\)"
+          ],
+          "answer": 0,
+          "hint": "Calculate \\(15.3 \\times 15.3 \\times 15.3 = 3581.577\\), then round to 1 decimal place (the second decimal digit is \\(7 \\ge 5\\)).",
+          "keyPoints": [
+            {
+              "text": "15.3^3",
+              "note": "15.3³ = 3581.577, which rounds up to 3581.6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(15.3^3\\) as repeated multiplication.",
+              "work": "15.3 \\times 15.3 \\times 15.3"
+            },
+            {
+              "explain": "Evaluate \\(15.3^2 = 234.09\\).",
+              "work": "234.09 \\times 15.3"
+            },
+            {
+              "explain": "Multiply by \\(15.3\\) to obtain the exact value.",
+              "work": "3581.577"
+            },
+            {
+              "explain": "Round to 1 decimal place (\\(7 \\ge 5\\), so round \\(5\\) up to \\(6\\)).",
+              "work": "3581.6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q1e",
+          "type": "mc",
+          "stem": "Evaluate \\(\\sqrt{25 + 36}\\) correct to 1 decimal place.",
+          "options": [
+            "\\(11.0\\)",
+            "\\(7.7\\)",
+            "\\(8.0\\)",
+            "\\(7.8\\)"
+          ],
+          "answer": 3,
+          "hint": "Add UNDER the square root first (\\(25 + 36 = 61\\)), then take \\(\\sqrt{61} \\approx 7.81\\) — do NOT split into \\(\\sqrt{25} + \\sqrt{36}\\)!",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{25 + 36}",
+              "note": "Add first: 25 + 36 = 61, then take the square root (≈ 7.8)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the numbers inside the square root first.",
+              "work": "25 + 36 = 61"
+            },
+            {
+              "explain": "Take the square root of \\(61\\).",
+              "work": "\\sqrt{61} \\approx 7.8102"
+            },
+            {
+              "explain": "Round to 1 decimal place (second decimal digit is \\(1 < 5\\)).",
+              "work": "7.8"
+            },
+            {
+              "explain": "Note that \\(\\sqrt{25 + 36} \\ne 5 + 6\\).",
+              "work": "7.8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q1h",
+          "type": "mc",
+          "stem": "Evaluate \\(6.2 \\div 2.5\\) correct to 1 decimal place.",
+          "options": [
+            "\\(2.4\\)",
+            "\\(2.6\\)",
+            "\\(2.5\\)",
+            "\\(15.5\\)"
+          ],
+          "answer": 2,
+          "hint": "Compute \\(6.2 \\div 2.5 = 2.48\\), then round to 1 decimal place (\\(8 \\ge 5\\), so round up to \\(2.5\\)).",
+          "keyPoints": [
+            {
+              "text": "6.2 \\div 2.5",
+              "note": "6.2 ÷ 2.5 = 2.48, which rounds to 2.5 (1 d.p.)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both numbers by \\(10\\) to clear decimals.",
+              "work": "62 \\div 25"
+            },
+            {
+              "explain": "Multiply top and bottom by \\(4\\) to get hundredths.",
+              "work": "\\frac{248}{100} = 2.48"
+            },
+            {
+              "explain": "Inspect the second decimal digit (\\(8 \\ge 5\\)) to round to 1 decimal place.",
+              "work": "2.48 \\approx 2.5"
+            },
+            {
+              "explain": "State the rounded answer.",
+              "work": "2.5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pa-q2",
+          "type": "mc",
+          "stem": "Calculate \\(\\dfrac{1}{14}\\) correct to 3 decimal places.",
+          "options": [
+            "\\(0.072\\)",
+            "\\(0.071\\)",
+            "\\(0.070\\)",
+            "\\(0.714\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide \\(1 \\div 14 = 0.07142\\ldots\\); the fourth decimal digit is \\(4 < 5\\), so keep \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "3 decimal places",
+              "note": "1 ÷ 14 = 0.07142... rounds down to 0.071."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Enter \\(1 \\div 14\\) on a calculator.",
+              "work": "1 \\div 14 = 0.071428\\ldots"
+            },
+            {
+              "explain": "Locate the 3rd decimal place (\\(1\\)) and inspect the 4th decimal digit (\\(4\\)).",
+              "work": "0.071|428\\ldots"
+            },
+            {
+              "explain": "Since \\(4 < 5\\), round down (keep the \\(1\\)).",
+              "work": "0.071"
+            },
+            {
+              "explain": "State the answer to 3 decimal places.",
+              "work": "0.071"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pa-q3",
+          "type": "mc",
+          "stem": "Evaluate \\(\\dfrac{17.9 + 42.1}{58.5 - 46.5}\\).",
+          "options": [
+            "\\(6\\)",
+            "\\(4.5\\)",
+            "\\(5\\)",
+            "\\(12\\)"
+          ],
+          "answer": 2,
+          "hint": "Evaluate the numerator (\\(17.9 + 42.1 = 60\\)) and denominator (\\(58.5 - 46.5 = 12\\)) separately before dividing.",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{17.9 + 42.1}{58.5 - 46.5}",
+              "note": "Numerator = 60, denominator = 12 → 60 ÷ 12 = 5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the numerator terms: \\(17.9 + 42.1\\).",
+              "work": "17.9 + 42.1 = 60"
+            },
+            {
+              "explain": "Subtract the denominator terms: \\(58.5 - 46.5\\).",
+              "work": "58.5 - 46.5 = 12"
+            },
+            {
+              "explain": "Divide the numerator by the denominator.",
+              "work": "\\frac{60}{12}"
+            },
+            {
+              "explain": "Evaluate \\(60 \\div 12 = 5\\).",
+              "work": "5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pb-q2",
+          "type": "mc",
+          "stem": "Which of the following is the greatest?",
+          "options": [
+            "\\(\\dfrac{7}{8}\\)",
+            "\\(86\\%\\)",
+            "\\(0.85\\)",
+            "\\(\\dfrac{4}{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert all four to decimals to compare: \\(\\dfrac{7}{8} = 0.875\\), \\(86\\% = 0.86\\), \\(0.85\\), \\(\\dfrac{4}{5} = 0.80\\).",
+          "keyPoints": [
+            {
+              "text": "greatest",
+              "note": "7/8 = 0.875 > 0.86 > 0.85 > 0.80."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(\\frac{7}{8}\\) to a decimal.",
+              "work": "\\frac{7}{8} = 0.875"
+            },
+            {
+              "explain": "Convert \\(86\\%\\) and \\(\\frac{4}{5}\\) to decimals.",
+              "work": "86\\% = 0.86, \\quad \\frac{4}{5} = 0.80"
+            },
+            {
+              "explain": "Compare all four decimals: \\(0.875, 0.86, 0.85, 0.80\\).",
+              "work": "0.875 > 0.86 > 0.85 > 0.80"
+            },
+            {
+              "explain": "Identify \\(\\frac{7}{8}\\) as the greatest.",
+              "work": "\\frac{7}{8}"
             }
           ],
           "timeLimit": 60,

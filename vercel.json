@@ -62,7 +62,7 @@
       ]
     },
     {
-      "source": "/content/(ids|extra|hsc-types)\\.(.*)",
+      "source": "/content/(ids|extra|hsc-types|papers)\\.(.*)",
       "headers": [
         {
           "key": "Cache-Control",

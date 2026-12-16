@@ -5,6 +5,7 @@ import { weeksForTeacher } from '../../utils/specialWeekly';
 import { pct, buildAlerts } from '../../utils/specialProgress';
 import { HUB_PAGES } from '../../utils/examHub';
 import SpecialProgressPanel from '../studentDetail/SpecialProgressPanel';
+import MistakeReview from '../studentDetail/MistakeReview';
 
 const examLabel = (id) => HUB_PAGES[id]?.label || id;
 const weekLabel = (id) => new Date(`${id}T12:00:00`).toLocaleDateString('en-AU', { day: 'numeric', month: 'short' });
@@ -36,6 +37,7 @@ export default function SpecialTests({ student, name, compact = false }) {
       <div className="cls-modal cls-modal--wide" role="dialog" aria-modal="true" aria-label={`Special tests of ${name}`}>
         <div className="cls-modal-head">
           <h3>{name} · Special tests</h3>
+          <MistakeReview student={current} />
           <button type="button" className="cls-x" aria-label="Close" onClick={() => setOpen(false)}>×</button>
         </div>
         <SpecialProgressPanel student={current} />

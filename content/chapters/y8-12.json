@@ -6846,6 +6846,585 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs11-y8-t4a-q18",
+          "type": "mc",
+          "stem": "How many axes of symmetry does the symmetrical cross shape shown below have?",
+          "options": [
+            "\\(2\\)",
+            "\\(4\\)",
+            "\\(1\\)",
+            "\\(8\\)"
+          ],
+          "answer": 1,
+          "hint": "Count every fold line where the shape folds onto itself exactly: check vertical, horizontal, AND diagonal fold lines.",
+          "keyPoints": [
+            {
+              "text": "axes of symmetry",
+              "note": "An axis of symmetry divides a shape into two exact mirror-image halves."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Test straight fold lines through the centre (shown in red): one vertical axis and one horizontal axis both fold the cross exactly onto itself.",
+              "work": "1 + 1 = 2",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 260 165\" width=\"260\" height=\"165\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"110,28 150,28 150,60 182,60 182,100 150,100 150,132 110,132 110,100 78,100 78,60 110,60\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    \n      <line x1=\"130\" y1=\"12\" x2=\"130\" y2=\"148\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/>\n      <line x1=\"62\" y1=\"80\" x2=\"198\" y2=\"80\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/>\n      <line x1=\"74\" y1=\"24\" x2=\"186\" y2=\"136\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/>\n      <line x1=\"186\" y1=\"24\" x2=\"74\" y2=\"136\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/>\n      <text x=\"130\" y=\"160\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">4 axes: 2 straight (red) + 2 diagonal (blue)</text>\n    \n  </svg>"
+              }
+            },
+            {
+              "explain": "Test diagonal fold lines through the centre (shown in blue): because all four arms have equal length and width, both \\(45^\\circ\\) diagonals are also axes of symmetry.",
+              "work": "1 + 1 = 2"
+            },
+            {
+              "explain": "Add the straight axes and diagonal axes together.",
+              "work": "2 + 2 = 4"
+            },
+            {
+              "explain": "Therefore, the shape has \\(4\\) axes of symmetry in total.",
+              "work": "4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 260 165\" width=\"260\" height=\"165\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"110,28 150,28 150,60 182,60 182,100 150,100 150,132 110,132 110,100 78,100 78,60 110,60\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs08-y8-t4-p2-b17",
+          "type": "mc",
+          "stem": "How many axes of symmetry does the square shown below have?",
+          "options": [
+            "\\(2\\)",
+            "\\(4\\)",
+            "\\(1\\)",
+            "\\(8\\)"
+          ],
+          "answer": 1,
+          "hint": "A square folds onto itself along \\(2\\) midlines (vertical and horizontal) AND \\(2\\) diagonals.",
+          "keyPoints": [
+            {
+              "text": "axes of symmetry",
+              "note": "A square has 4 equal sides and 4 right angles, giving 2 straight + 2 diagonal axes."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the \\(2\\) straight axes through the midpoints of opposite sides (vertical and horizontal, in red).",
+              "work": "1 + 1 = 2",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 210 145\" width=\"210\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <rect x=\"60\" y=\"24\" width=\"90\" height=\"90\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <rect x=\"60\" y=\"104\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <rect x=\"140\" y=\"104\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    \n      <line x1=\"105\" y1=\"10\" x2=\"105\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"5,3\"/>\n      <line x1=\"46\" y1=\"69\" x2=\"164\" y2=\"69\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"5,3\"/>\n      <line x1=\"48\" y1=\"12\" x2=\"162\" y2=\"126\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"5,3\"/>\n      <line x1=\"162\" y1=\"12\" x2=\"48\" y2=\"126\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"5,3\"/>\n      <text x=\"105\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">4 axes of symmetry</text>\n    \n  </svg>"
+              }
+            },
+            {
+              "explain": "Identify the \\(2\\) diagonal axes joining opposite vertices (in blue).",
+              "work": "1 + 1 = 2"
+            },
+            {
+              "explain": "Add the straight and diagonal axes together.",
+              "work": "2 + 2 = 4"
+            },
+            {
+              "explain": "Therefore, a square has \\(4\\) axes of symmetry.",
+              "work": "4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 210 145\" width=\"210\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <rect x=\"60\" y=\"24\" width=\"90\" height=\"90\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <rect x=\"60\" y=\"104\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <rect x=\"140\" y=\"104\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs08-y8-t4-p2-c19",
+          "type": "mc",
+          "stem": "In the diagram below, name the congruent triangles in correct corresponding vertex order and find the sizes of angles \\(x\\) and \\(y\\).",
+          "options": [
+            "\\(\\triangle ACB \\cong \\triangle ACD\\), \\(x = 55^\\circ\\), \\(y = 40^\\circ\\)",
+            "\\(\\triangle ABC \\cong \\triangle ADC\\), \\(x = 40^\\circ\\), \\(y = 40^\\circ\\)",
+            "\\(\\triangle ACB \\cong \\triangle CAD\\), \\(x = 40^\\circ\\), \\(y = 55^\\circ\\)",
+            "\\(\\triangle ACB \\cong \\triangle CAD\\), \\(x = 55^\\circ\\), \\(y = 40^\\circ\\)"
+          ],
+          "answer": 2,
+          "hint": "Match corresponding sides using the tick marks: \\(AB = CD\\) (single tick), \\(BC = DA\\) (double tick), and \\(AC\\) is common, so \\(A \\leftrightarrow C, C \\leftrightarrow A, B \\leftrightarrow D\\).",
+          "keyPoints": [
+            {
+              "text": "corresponding vertex order",
+              "note": "Since AB = CD and BC = DA, vertex A matches C and vertex B matches D."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match the three pairs of equal sides: \\(AB = CD\\) (single tick), \\(BC = DA\\) (double tick), and \\(AC = CA\\) (common side), giving \\(\\triangle ACB \\cong \\triangle CAD\\) (SSS).",
+              "work": "\\triangle ACB \\cong \\triangle CAD",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 275 145\" width=\"275\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"88,30 226,30 184,118 46,118\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"88\" y1=\"30\" x2=\"184\" y2=\"118\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n    <!-- Single ticks on AB and CD -->\n    <line x1=\"62\" y1=\"72\" x2=\"72\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"200\" y1=\"72\" x2=\"210\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Double ticks on AD and BC -->\n    <line x1=\"154\" y1=\"24\" x2=\"154\" y2=\"36\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"159\" y1=\"24\" x2=\"159\" y2=\"36\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"112\" y1=\"112\" x2=\"112\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"117\" y1=\"112\" x2=\"117\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"78\" y=\"26\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"232\" y=\"30\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"188\" y=\"132\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"34\" y=\"132\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"114\" y=\"48\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">40°</text>\n    <text x=\"86\" y=\"58\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">y=55°</text>\n    <text x=\"150\" y=\"110\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#2563eb\">x=40°</text>\n    <text x=\"172\" y=\"94\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">55°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Match corresponding angles: \\(x = \\angle ACB\\) corresponds to \\(\\angle CAD = 40^\\circ\\) (in blue).",
+              "work": "x = 40^\\circ"
+            },
+            {
+              "explain": "Match \\(y = \\angle CAB\\) with its corresponding angle \\(\\angle ACD = 55^\\circ\\) (in red).",
+              "work": "y = 55^\\circ"
+            },
+            {
+              "explain": "Combine the congruence statement and angle values.",
+              "work": "x = 40^\\circ, \\; y = 55^\\circ"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 275 145\" width=\"275\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"88,30 226,30 184,118 46,118\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"88\" y1=\"30\" x2=\"184\" y2=\"118\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Single ticks on AB and CD -->\n    <line x1=\"62\" y1=\"72\" x2=\"72\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"200\" y1=\"72\" x2=\"210\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Double ticks on AD and BC -->\n    <line x1=\"154\" y1=\"24\" x2=\"154\" y2=\"36\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"159\" y1=\"24\" x2=\"159\" y2=\"36\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"112\" y1=\"112\" x2=\"112\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"117\" y1=\"112\" x2=\"117\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"78\" y=\"26\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"232\" y=\"30\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"188\" y=\"132\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"34\" y=\"132\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"114\" y=\"48\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">40°</text>\n    <text x=\"86\" y=\"58\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">y</text>\n    <text x=\"150\" y=\"110\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x</text>\n    <text x=\"172\" y=\"94\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">55°</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs08-y8-t4-p2-c20",
+          "type": "mc",
+          "stem": "Which of the four triangles \\(A, B, C, D\\) is congruent to the top triangle shown (sides \\(8\\text{ cm}\\) and \\(5\\text{ cm}\\) with included angle \\(40^\\circ\\)), and why?",
+          "options": [
+            "Triangle \\(D\\), by SAS (it also has \\(8\\text{ cm}\\), \\(5\\text{ cm}\\), and \\(40^\\circ\\)).",
+            "Triangle \\(B\\), by AAS (it has \\(40^\\circ\\) and \\(85^\\circ\\)).",
+            "Triangle \\(A\\), by SSS (it has a \\(40^\\circ\\) angle).",
+            "Triangle \\(C\\), by SAS (two sides \\(8\\text{ cm}\\) and \\(5\\text{ cm}\\) and the included \\(40^\\circ\\) angle are equal)."
+          ],
+          "answer": 3,
+          "hint": "Check where the \\(40^\\circ\\) angle is located! For SAS congruence, the \\(40^\\circ\\) angle MUST be directly BETWEEN the \\(8\\text{ cm}\\) and \\(5\\text{ cm}\\) sides.",
+          "keyPoints": [
+            {
+              "text": "included angle \\(40^\\circ\\)",
+              "note": "In Triangle D, 40° is NOT between 8 cm and 5 cm; in Triangle C, 40° IS between them."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Inspect the reference triangle: it has sides \\(8\\text{ cm}\\) and \\(5\\text{ cm}\\) with the \\(40^\\circ\\) angle directly between them (SAS).",
+              "work": "8\\text{ cm}, \\; 40^\\circ, \\; 5\\text{ cm}"
+            },
+            {
+              "explain": "Eliminate \\(A\\) and \\(B\\): neither gives side lengths, so congruence cannot be proved.",
+              "work": "A, B \\text{ eliminated}"
+            },
+            {
+              "explain": "Eliminate \\(D\\): the \\(40^\\circ\\) angle is opposite the \\(5\\text{ cm}\\) side, NOT included between \\(8\\text{ cm}\\) and \\(5\\text{ cm}\\).",
+              "work": "D \\text{ is SSA (not SAS)}"
+            },
+            {
+              "explain": "Confirm Triangle \\(C\\) (highlighted in green) has \\(8\\text{ cm}\\), included \\(40^\\circ\\), and \\(5\\text{ cm}\\), so it is congruent by SAS.",
+              "work": "\\text{Triangle C (SAS)}",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 360 175\" width=\"360\" height=\"175\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <!-- Reference triangle -->\n    <polygon points=\"175,18 140,68 210,68\" fill=\"rgba(59,130,246,0.12)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <text x=\"148\" y=\"42\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">8 cm</text>\n    <text x=\"175\" y=\"82\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">5 cm</text>\n    <text x=\"160\" y=\"62\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">40°</text>\n    <!-- A -->\n    <polygon points=\"48,108 22,152 74,152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"14\" y=\"128\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">A</text>\n    <text x=\"34\" y=\"148\" font-size=\"9.5\" fill=\"#1e293b\">40°</text>\n    <!-- B -->\n    <polygon points=\"132,108 106,152 158,152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"98\" y=\"128\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">B</text>\n    <text x=\"116\" y=\"148\" font-size=\"9.5\" fill=\"#1e293b\">40°</text>\n    <text x=\"136\" y=\"148\" font-size=\"9.5\" fill=\"#1e293b\">85°</text>\n    <!-- C (CORRECT: SAS 8 cm, included 40°, 5 cm) -->\n    <polygon points=\"222,108 196,152 248,152\" fill=\"rgba(22,163,74,0.16)\" stroke=\"#16a34a\" stroke-width=\"2.4\"/>\n    <text x=\"188\" y=\"128\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">C</text>\n    <text x=\"242\" y=\"130\" font-size=\"9.5\" font-weight=\"700\" fill=\"#16a34a\">8 cm</text>\n    <text x=\"222\" y=\"164\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#16a34a\">5 cm</text>\n    <text x=\"226\" y=\"148\" font-size=\"9.5\" font-weight=\"700\" fill=\"#dc2626\">40°</text>\n    <!-- D (WRONG: 40° not included between 8 cm and 5 cm) -->\n    <polygon points=\"312,108 286,152 338,152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"278\" y=\"128\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">D</text>\n    <text x=\"292\" y=\"130\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#1e293b\">8 cm</text>\n    <text x=\"332\" y=\"130\" font-size=\"9.5\" fill=\"#1e293b\">5 cm</text>\n    <text x=\"298\" y=\"148\" font-size=\"9.5\" fill=\"#1e293b\">40°</text>\n  </svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 360 175\" width=\"360\" height=\"175\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <!-- Reference triangle -->\n    <polygon points=\"175,18 140,68 210,68\" fill=\"rgba(59,130,246,0.12)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <text x=\"148\" y=\"42\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">8 cm</text>\n    <text x=\"175\" y=\"82\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">5 cm</text>\n    <text x=\"160\" y=\"62\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">40°</text>\n    <!-- A -->\n    <polygon points=\"48,108 22,152 74,152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"14\" y=\"128\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">A</text>\n    <text x=\"34\" y=\"148\" font-size=\"9.5\" fill=\"#1e293b\">40°</text>\n    <!-- B -->\n    <polygon points=\"132,108 106,152 158,152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"98\" y=\"128\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">B</text>\n    <text x=\"116\" y=\"148\" font-size=\"9.5\" fill=\"#1e293b\">40°</text>\n    <text x=\"136\" y=\"148\" font-size=\"9.5\" fill=\"#1e293b\">85°</text>\n    <!-- C (CORRECT: SAS 8 cm, included 40°, 5 cm) -->\n    <polygon points=\"222,108 196,152 248,152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"188\" y=\"128\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">C</text>\n    <text x=\"242\" y=\"130\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">8 cm</text>\n    <text x=\"222\" y=\"164\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">5 cm</text>\n    <text x=\"226\" y=\"148\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">40°</text>\n    <!-- D (WRONG: 40° not included between 8 cm and 5 cm) -->\n    <polygon points=\"312,108 286,152 338,152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"278\" y=\"128\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">D</text>\n    <text x=\"292\" y=\"130\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#1e293b\">8 cm</text>\n    <text x=\"332\" y=\"130\" font-size=\"9.5\" fill=\"#1e293b\">5 cm</text>\n    <text x=\"298\" y=\"148\" font-size=\"9.5\" fill=\"#1e293b\">40°</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs06-y8-t4-s1-q28",
+          "type": "mc",
+          "stem": "The two triangles \\(\\triangle ABC\\) and \\(\\triangle PQR\\) shown below are congruent. Which angle in \\(\\triangle PQR\\) corresponds to \\(\\angle A\\)?",
+          "options": [
+            "\\(\\angle P\\)",
+            "\\(\\angle R\\)",
+            "\\(\\angle C\\)",
+            "\\(\\angle Q\\)"
+          ],
+          "answer": 3,
+          "hint": "Find which side \\(\\angle A\\) is opposite: \\(\\angle A\\) is opposite the double-tick side \\(BC\\). In \\(\\triangle PQR\\), which angle is opposite the double-tick side \\(PR\\)?",
+          "keyPoints": [
+            {
+              "text": "corresponds to \\(\\angle A\\)",
+              "note": "Match angles opposite matching tick-marked sides."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In \\(\\triangle ABC\\), \\(\\angle A\\) lies opposite the double-tick side \\(BC\\) (and between the single-tick side \\(AB\\) and unmarked side \\(AC\\)).",
+              "work": "\\angle A \\text{ opp. } BC",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 290 125\" width=\"290\" height=\"125\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"34,26 52,92 128,92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"37\" y1=\"58\" x2=\"49\" y2=\"55\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <line x1=\"86\" y1=\"86\" x2=\"86\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"91\" y1=\"86\" x2=\"91\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"22\" y=\"28\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">A</text>\n    <text x=\"38\" y=\"98\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"134\" y=\"98\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <polygon points=\"156,64 214,24 268,104\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"181\" y1=\"39\" x2=\"189\" y2=\"49\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <line x1=\"236\" y1=\"62\" x2=\"246\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"240\" y1=\"67\" x2=\"250\" y2=\"61\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"142\" y=\"70\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">Q</text>\n    <text x=\"214\" y=\"18\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">P</text>\n    <text x=\"272\" y=\"112\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">R</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "In \\(\\triangle PQR\\), locate the double-tick side \\(PR\\).",
+              "work": "BC = PR"
+            },
+            {
+              "explain": "The vertex directly opposite \\(PR\\) is \\(Q\\) (highlighted in red).",
+              "work": "\\angle Q \\text{ opp. } PR"
+            },
+            {
+              "explain": "Therefore, \\(\\angle Q\\) corresponds to \\(\\angle A\\).",
+              "work": "\\angle Q"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 290 125\" width=\"290\" height=\"125\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"34,26 52,92 128,92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"37\" y1=\"58\" x2=\"49\" y2=\"55\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"86\" y1=\"86\" x2=\"86\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"91\" y1=\"86\" x2=\"91\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"22\" y=\"28\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"38\" y=\"98\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"134\" y=\"98\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <polygon points=\"156,64 214,24 268,104\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"181\" y1=\"39\" x2=\"189\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"236\" y1=\"62\" x2=\"246\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"240\" y1=\"67\" x2=\"250\" y2=\"61\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"142\" y=\"70\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Q</text>\n    <text x=\"214\" y=\"18\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">P</text>\n    <text x=\"272\" y=\"112\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">R</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs06-y8-t4-s1-q32",
+          "type": "mc",
+          "stem": "Which pair of shapes in the diagram below is congruent?",
+          "options": [
+            "\\(A\\) and \\(B\\)",
+            "\\(D\\) and \\(F\\)",
+            "\\(B\\) and \\(G\\)",
+            "\\(A\\) and \\(C\\)"
+          ],
+          "answer": 3,
+          "hint": "Congruent shapes must have the EXACT same shape (same number of sides) AND the exact same size.",
+          "keyPoints": [
+            {
+              "text": "congruent",
+              "note": "Same shape AND same size (exact match if placed on top of each other)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the shapes by number of sides: \\(A, B, C, G\\) are octagons (8 sides), while \\(D, E, F\\) are hexagons (6 sides).",
+              "work": "A, B, C, G \\text{ (octagons)}"
+            },
+            {
+              "explain": "Compare the sizes of the hexagons \\(D, E, F\\): all three have different sizes, so none are congruent.",
+              "work": "E < F < D"
+            },
+            {
+              "explain": "Compare the sizes of the octagons \\(A, B, C, G\\): \\(G\\) is smallest, \\(B\\) is largest, and \\(A\\) and \\(C\\) are identical in size (highlighted in green).",
+              "work": "A \\cong C",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 310 125\" width=\"310\" height=\"125\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"60.5,43.7 49.7,54.5 34.3,54.5 23.5,43.7 23.5,28.3 34.3,17.5 49.7,17.5 60.5,28.3\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><text x=\"42\" y=\"40\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#16a34a\">A</text>\n    <polygon points=\"136.0,45.9 121.9,60.0 102.1,60.0 88.0,45.9 88.0,26.1 102.1,12.0 121.9,12.0 136.0,26.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"112\" y=\"40\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">B</text>\n    <polygon points=\"202.5,43.7 191.7,54.5 176.3,54.5 165.5,43.7 165.5,28.3 176.3,17.5 191.7,17.5 202.5,28.3\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><text x=\"184\" y=\"40\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#16a34a\">C</text>\n    <polygon points=\"287.6,52.2 262.2,71.7 232.6,59.5 228.4,27.8 253.8,8.3 283.4,20.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"258\" y=\"44\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">D</text>\n    <polygon points=\"96.3,102.4 78.9,115.8 58.5,107.4 55.7,85.6 73.1,72.2 93.5,80.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"76\" y=\"98\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">E</text>\n    <polygon points=\"178.0,103.9 157.4,119.8 133.4,109.8 130.0,84.1 150.6,68.2 174.6,78.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"154\" y=\"98\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">F</text>\n    <polygon points=\"240.9,99.4 233.4,106.9 222.6,106.9 215.1,99.4 215.1,88.6 222.6,81.1 233.4,81.1 240.9,88.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"228\" y=\"98\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">G</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Therefore, \\(A\\) and \\(C\\) form a congruent pair.",
+              "work": "A, C"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 310 125\" width=\"310\" height=\"125\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"60.5,43.7 49.7,54.5 34.3,54.5 23.5,43.7 23.5,28.3 34.3,17.5 49.7,17.5 60.5,28.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"42\" y=\"40\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">A</text>\n    <polygon points=\"136.0,45.9 121.9,60.0 102.1,60.0 88.0,45.9 88.0,26.1 102.1,12.0 121.9,12.0 136.0,26.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"112\" y=\"40\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">B</text>\n    <polygon points=\"202.5,43.7 191.7,54.5 176.3,54.5 165.5,43.7 165.5,28.3 176.3,17.5 191.7,17.5 202.5,28.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"184\" y=\"40\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">C</text>\n    <polygon points=\"287.6,52.2 262.2,71.7 232.6,59.5 228.4,27.8 253.8,8.3 283.4,20.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"258\" y=\"44\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">D</text>\n    <polygon points=\"96.3,102.4 78.9,115.8 58.5,107.4 55.7,85.6 73.1,72.2 93.5,80.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"76\" y=\"98\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">E</text>\n    <polygon points=\"178.0,103.9 157.4,119.8 133.4,109.8 130.0,84.1 150.6,68.2 174.6,78.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"154\" y=\"98\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">F</text>\n    <polygon points=\"240.9,99.4 233.4,106.9 222.6,106.9 215.1,99.4 215.1,88.6 222.6,81.1 233.4,81.1 240.9,88.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"228\" y=\"98\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">G</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs06-y8-t4-s1-q33",
+          "type": "mc",
+          "stem": "Oliver draws arcs of equal radius with centres \\(P\\) and \\(Q\\). These arcs intersect at \\(R\\) and \\(S\\) as shown. Which statement(s) must be true about line \\(RS\\)?",
+          "options": [
+            "Both: \\(RS\\) must be perpendicular to \\(PQ\\), AND \\(RS\\) must bisect \\(PQ\\).",
+            "Only that \\(RS\\) must be perpendicular to \\(PQ\\) (it does not bisect \\(PQ\\)).",
+            "Only that \\(RS\\) must bisect \\(PQ\\) (it is not perpendicular to \\(PQ\\)).",
+            "Neither statement is true."
+          ],
+          "answer": 0,
+          "hint": "Equal-radius arcs from \\(P\\) and \\(Q\\) make \\(PRQS\\) a rhombus! Remember how the diagonals of a rhombus intersect.",
+          "keyPoints": [
+            {
+              "text": "arcs of equal radius",
+              "note": "Standard perpendicular bisector construction: PR = QR = PS = QS forms a rhombus."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Because all four arcs have the same radius, \\(PR = QR = PS = QS\\), meaning quadrilateral \\(PRQS\\) is a rhombus.",
+              "work": "PR = QR = PS = QS",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 230 135\" width=\"230\" height=\"135\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"42\" y1=\"30\" x2=\"186\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <circle cx=\"42\" cy=\"30\" r=\"2.8\" fill=\"#0f172a\"/><text x=\"30\" y=\"34\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">P</text>\n    <circle cx=\"186\" cy=\"112\" r=\"2.8\" fill=\"#0f172a\"/><text x=\"192\" y=\"116\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">Q</text>\n    <text x=\"148\" y=\"26\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">R</text>\n    <text x=\"72\" y=\"122\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">S</text>\n    <line x1=\"138\" y1=\"22\" x2=\"148\" y2=\"32\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n    <line x1=\"148\" y1=\"22\" x2=\"138\" y2=\"32\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n    <line x1=\"80\" y1=\"110\" x2=\"90\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n    <line x1=\"90\" y1=\"110\" x2=\"80\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n    <line x1=\"143\" y1=\"27\" x2=\"85\" y2=\"115\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"5,3\"/><text x=\"140\" y=\"72\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">90° &amp; bisects</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "In any rhombus, the diagonals (\\(PQ\\) and \\(RS\\)) intersect at \\(90^\\circ\\), so \\(RS \\perp PQ\\).",
+              "work": "RS \\perp PQ"
+            },
+            {
+              "explain": "The diagonals of a rhombus also bisect each other, so \\(RS\\) cuts \\(PQ\\) into two equal halves.",
+              "work": "PM = MQ"
+            },
+            {
+              "explain": "Therefore, BOTH statements are true (this is the perpendicular bisector construction).",
+              "work": "RS \\perp PQ"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 230 135\" width=\"230\" height=\"135\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"42\" y1=\"30\" x2=\"186\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <circle cx=\"42\" cy=\"30\" r=\"2.8\" fill=\"#0f172a\"/><text x=\"30\" y=\"34\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">P</text>\n    <circle cx=\"186\" cy=\"112\" r=\"2.8\" fill=\"#0f172a\"/><text x=\"192\" y=\"116\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">Q</text>\n    <text x=\"148\" y=\"26\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">R</text>\n    <text x=\"72\" y=\"122\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">S</text>\n    <line x1=\"138\" y1=\"22\" x2=\"148\" y2=\"32\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n    <line x1=\"148\" y1=\"22\" x2=\"138\" y2=\"32\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n    <line x1=\"80\" y1=\"110\" x2=\"90\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n    <line x1=\"90\" y1=\"110\" x2=\"80\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs06-y8-t4-s1-q34",
+          "type": "mc",
+          "stem": "Which types of symmetry does the regular pentagon shown below have?",
+          "options": [
+            "Line symmetry only.",
+            "Line symmetry and rotational symmetry (but NOT point symmetry).",
+            "Line symmetry, rotational symmetry, and point symmetry.",
+            "Rotational symmetry and point symmetry only."
+          ],
+          "answer": 1,
+          "hint": "A regular pentagon has \\(5\\) mirror lines and order-\\(5\\) rotational symmetry, but rotating it by \\(180^\\circ\\) turns the top vertex upside down (so NO point symmetry!).",
+          "keyPoints": [
+            {
+              "text": "regular pentagon",
+              "note": "Odd-sided regular polygons have line & rotational symmetry, but NOT 180° point symmetry."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Line symmetry: a regular pentagon has \\(5\\) axes of symmetry (each from a vertex to the midpoint of the opposite side, red).",
+              "work": "5\\text{ axes}",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 210 130\" width=\"210\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"105.0,22.0 148.7,53.8 132.0,105.2 78.0,105.2 61.3,53.8\" fill=\"rgba(59,130,246,0.12)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"105\" y1=\"12\" x2=\"105\" y2=\"118\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><circle cx=\"105\" cy=\"68\" r=\"3\" fill=\"#2563eb\"/><text x=\"105\" y=\"126\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">5 lines &amp; order-5 rotation</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Rotational symmetry: rotating by \\(360^\\circ \\div 5 = 72^\\circ\\) maps the pentagon onto itself (order \\(5\\)).",
+              "work": "360^\\circ \\div 5 = 72^\\circ"
+            },
+            {
+              "explain": "Point symmetry requires matching after a \\(180^\\circ\\) half-turn: because \\(5\\) is odd, a \\(180^\\circ\\) rotation flips the top peak downward, so it does NOT have point symmetry.",
+              "work": "180^\\circ \\div 72^\\circ = 2.5"
+            },
+            {
+              "explain": "Therefore, it has line symmetry and rotational symmetry only.",
+              "work": "\\text{Line + Rotational}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 210 130\" width=\"210\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"105.0,22.0 148.7,53.8 132.0,105.2 78.0,105.2 61.3,53.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs02-y8-t4-pb-q10a",
+          "type": "mc",
+          "stem": "From the four figures \\(A, B, C, D\\) shown below, state which pair is congruent and which pair is NOT congruent.",
+          "options": [
+            "\\(A \\equiv D\\) and \\(B \\not\\equiv C\\)",
+            "\\(A \\equiv B\\) and \\(C \\not\\equiv D\\)",
+            "\\(B \\equiv C\\) and \\(A \\not\\equiv D\\)",
+            "\\(B \\equiv D\\) and \\(A \\not\\equiv C\\)"
+          ],
+          "answer": 2,
+          "hint": "Triangles \\(B\\) and \\(C\\) have identical matching side lengths (just flipped vertically), whereas \\(A\\) (parallelogram) and \\(D\\) (square) have different shapes!",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 105\" width=\"310\" height=\"105\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"15,65 25,22 75,22 65,65\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <text x=\"44\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n  <polygon points=\"94,22 146,22 120,76\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <text x=\"120\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n  <polygon points=\"166,76 218,76 192,22\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <text x=\"192\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n  <rect x=\"242\" y=\"22\" width=\"52\" height=\"52\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <text x=\"268\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "congruent and which pair is NOT congruent",
+              "note": "B and C are identical triangles (B ≡ C); A is a parallelogram while D is a square (A ≢ D)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compare triangles \\(B\\) and \\(C\\) (green): all three matching sides are identical (SSS), just rotated/reflected.",
+              "work": "B \\equiv C",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 105\" width=\"310\" height=\"105\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"15,65 25,22 75,22 65,65\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <text x=\"44\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n  <polygon points=\"94,22 146,22 120,76\" fill=\"#dcfce7\" fill-opacity=\"0.5\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n  <text x=\"120\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#16a34a\">B</text>\n  <polygon points=\"166,76 218,76 192,22\" fill=\"#dcfce7\" fill-opacity=\"0.5\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n  <text x=\"192\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#16a34a\">C</text>\n  <rect x=\"242\" y=\"22\" width=\"52\" height=\"52\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <text x=\"268\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Compare quadrilaterals \\(A\\) and \\(D\\): \\(A\\) is a slanted parallelogram while \\(D\\) is a square.",
+              "work": "A \\not\\equiv D"
+            },
+            {
+              "explain": "Confirm \\(A\\) and \\(D\\) do not have identical angles or side lengths.",
+              "work": "A \\not\\equiv D"
+            },
+            {
+              "explain": "Combine both statements.",
+              "work": "B \\equiv C, \\; A \\not\\equiv D"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q10b",
+          "type": "mc",
+          "stem": "In the diagram below, \\(PQ = SU\\), \\(QR = TS\\), and \\(\\angle PQR = \\angle TSU = 90^\\circ\\). Which congruence test proves \\(\\triangle PQR \\equiv \\triangle UST\\)?",
+          "options": [
+            "RHS (hypotenuse and one side)",
+            "SSS (three equal sides)",
+            "AAS (two angles and one side)",
+            "SAS (two sides and the included right angle)"
+          ],
+          "answer": 3,
+          "hint": "Look carefully at which sides are marked equal: the two legs \\(PQ = SU\\) (blue) and \\(QR = TS\\) (green) meet at the \\(90^\\circ\\) INCLUDED angle (red) — the hypotenuse is NOT given, so it is SAS, not RHS!",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 130\" width=\"240\" height=\"130\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"28,24 106,24 106,108\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"94,24 94,36 106,36\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"67\" y1=\"18\" x2=\"67\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"100\" y1=\"62\" x2=\"112\" y2=\"62\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"100\" y1=\"67\" x2=\"112\" y2=\"67\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <text x=\"18\" y=\"28\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">P</text>\n  <text x=\"112\" y=\"24\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Q</text>\n  <text x=\"106\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">R</text>\n\n  <polygon points=\"134,24 212,24 134,108\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"146,24 146,36 134,36\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"173\" y1=\"18\" x2=\"173\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"128\" y1=\"62\" x2=\"140\" y2=\"62\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"128\" y1=\"67\" x2=\"140\" y2=\"67\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <text x=\"122\" y=\"24\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">S</text>\n  <text x=\"218\" y=\"28\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">U</text>\n  <text x=\"134\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">T</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "congruence test",
+              "note": "Two pairs of legs and the included 90° angle are equal → SAS (hypotenuses are not given)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List the first pair of equal sides (blue): \\(PQ = SU\\).",
+              "work": "PQ = SU",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 130\" width=\"240\" height=\"130\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"28,24 106,24 106,108\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"94,24 94,36 106,36\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <line x1=\"67\" y1=\"18\" x2=\"67\" y2=\"30\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <line x1=\"100\" y1=\"62\" x2=\"112\" y2=\"62\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <line x1=\"100\" y1=\"67\" x2=\"112\" y2=\"67\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <text x=\"18\" y=\"28\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">P</text>\n  <text x=\"112\" y=\"24\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Q</text>\n  <text x=\"106\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">R</text>\n\n  <polygon points=\"134,24 212,24 134,108\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"146,24 146,36 134,36\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <line x1=\"173\" y1=\"18\" x2=\"173\" y2=\"30\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <line x1=\"128\" y1=\"62\" x2=\"140\" y2=\"62\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <line x1=\"128\" y1=\"67\" x2=\"140\" y2=\"67\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <text x=\"122\" y=\"24\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">S</text>\n  <text x=\"218\" y=\"28\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">U</text>\n  <text x=\"134\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">T</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "List the equal INCLUDED angle between those sides (red): \\(\\angle PQR = \\angle UST = 90^\\circ\\).",
+              "work": "\\angle PQR = \\angle UST = 90^\\circ"
+            },
+            {
+              "explain": "List the second pair of equal sides (green): \\(QR = ST\\).",
+              "work": "QR = ST"
+            },
+            {
+              "explain": "Since two sides and the included angle match (not the hypotenuse), the test is SAS.",
+              "work": "\\triangle PQR \\equiv \\triangle UST \\text{ (SAS)}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q10c",
+          "type": "mc",
+          "stem": "What does it mean for two geometric figures to be \"congruent\"?",
+          "options": [
+            "They are identical in both shape and size (equal corresponding sides, angles, and area)",
+            "They have the same shape but different sizes",
+            "They have the same area even if their shapes differ",
+            "They have the same perimeter only"
+          ],
+          "answer": 0,
+          "hint": "Congruent figures fit exactly on top of each other after moving, rotating, or flipping.",
+          "keyPoints": [
+            {
+              "text": "congruent",
+              "note": "Congruent = exact same shape AND exact same size."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that congruence requires identical shape AND identical size.",
+              "work": "\\text{Same shape + same size}"
+            },
+            {
+              "explain": "All corresponding sides, corresponding angles, and areas must be equal.",
+              "work": "\\text{Equal sides, angles, area}"
+            },
+            {
+              "explain": "Distinguish from similarity (same shape, possibly different size).",
+              "work": "\\text{Congruent} \\ne \\text{merely similar}"
+            },
+            {
+              "explain": "Select the definition stating identical shape and size.",
+              "work": "\\text{Identical in shape and size}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pa-q12",
+          "type": "mc",
+          "stem": "What condition of congruence is shown by the two right-angled triangles below?",
+          "options": [
+            "RHS",
+            "SAS",
+            "SSS",
+            "AAS"
+          ],
+          "answer": 3,
+          "hint": "Both triangles have two matching angles (\\(90^\\circ\\) and \\(50^\\circ\\)) and one matching non-hypotenuse side (\\(7\\text{ cm}\\) opposite \\(50^\\circ\\)) — that is AAS (not RHS, since the hypotenuse is unknown).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 120\" width=\"260\" height=\"120\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"25,95 105,95 105,22\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"93,95 93,83 105,83\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <text x=\"86\" y=\"54\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">50°</text>\n  <text x=\"65\" y=\"112\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">7 cm</text>\n\n  <polygon points=\"155,22 235,22 235,95\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"223,22 223,34 235,34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <text x=\"215\" y=\"76\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">50°</text>\n  <text x=\"195\" y=\"15\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">7 cm</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "condition of congruence",
+              "note": "Two equal angles (90° and 50°) + corresponding side (7 cm) → AAS."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two pairs of matching angles: \\(90^\\circ\\) (red) and \\(50^\\circ\\) (green).",
+              "work": "90^\\circ = 90^\\circ, \\quad 50^\\circ = 50^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 120\" width=\"260\" height=\"120\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"25,95 105,95 105,22\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"93,95 93,83 105,83\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <text x=\"86\" y=\"54\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">50°</text>\n  <text x=\"65\" y=\"112\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">7 cm</text>\n\n  <polygon points=\"155,22 235,22 235,95\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"223,22 223,34 235,34\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <text x=\"215\" y=\"76\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">50°</text>\n  <text x=\"195\" y=\"15\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">7 cm</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Identify the matching side \\(7\\text{ cm}\\) (blue), which lies opposite the \\(50^\\circ\\) angle in both triangles.",
+              "work": "7\\text{ cm} = 7\\text{ cm}"
+            },
+            {
+              "explain": "Note that RHS cannot be used because the hypotenuses are not given as equal.",
+              "work": "\\text{Not RHS}"
+            },
+            {
+              "explain": "Conclude the congruence test is AAS.",
+              "work": "\\text{AAS}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pc-q2",
+          "type": "mc",
+          "stem": "In \\(\\triangle PQR\\) shown below, \\(PQ = PR\\) and \\(QS = RS\\). Which congruence test directly proves \\(\\triangle PQS \\equiv \\triangle PRS\\) using the common side \\(PS\\)?",
+          "options": [
+            "RHS (right angle, hypotenuse, side)",
+            "AAS (two angles and a side)",
+            "SSS (\\(PQ = PR\\), \\(QS = RS\\), \\(PS\\) is common)",
+            "AAA (three equal angles)"
+          ],
+          "answer": 2,
+          "hint": "Count the three pairs of equal sides: \\(PQ = PR\\) (green), \\(QS = RS\\) (blue), and \\(PS = PS\\) (common side, red) — that is SSS!",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 130\" width=\"190\" height=\"130\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"95,18 35,108 155,108\" fill=\"none\" fill-opacity=\"0.3\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"95\" y1=\"18\" x2=\"95\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"59\" y1=\"60\" x2=\"71\" y2=\"66\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"62\" y1=\"55\" x2=\"74\" y2=\"61\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"119\" y1=\"66\" x2=\"131\" y2=\"60\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"116\" y1=\"61\" x2=\"128\" y2=\"55\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"65\" y1=\"103\" x2=\"65\" y2=\"113\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"125\" y1=\"103\" x2=\"125\" y2=\"113\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <text x=\"95\" y=\"13\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">P</text>\n  <text x=\"24\" y=\"114\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Q</text>\n  <text x=\"95\" y=\"123\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">S</text>\n  <text x=\"162\" y=\"114\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">R</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "common side \\(PS\\)",
+              "note": "Three pairs of equal sides (PQ = PR, QS = RS, PS common) → SSS."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List the first given pair of equal sides (green): \\(PQ = PR\\).",
+              "work": "PQ = PR \\text{ (given)}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 130\" width=\"190\" height=\"130\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"95,18 35,108 155,108\" fill=\"#dbeafe\" fill-opacity=\"0.3\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"95\" y1=\"18\" x2=\"95\" y2=\"108\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n  <line x1=\"59\" y1=\"60\" x2=\"71\" y2=\"66\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <line x1=\"62\" y1=\"55\" x2=\"74\" y2=\"61\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <line x1=\"119\" y1=\"66\" x2=\"131\" y2=\"60\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <line x1=\"116\" y1=\"61\" x2=\"128\" y2=\"55\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <line x1=\"65\" y1=\"103\" x2=\"65\" y2=\"113\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <line x1=\"125\" y1=\"103\" x2=\"125\" y2=\"113\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <text x=\"95\" y=\"13\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">P</text>\n  <text x=\"24\" y=\"114\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Q</text>\n  <text x=\"95\" y=\"123\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">S</text>\n  <text x=\"162\" y=\"114\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">R</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "List the second given pair of equal sides (blue): \\(QS = RS\\).",
+              "work": "QS = RS \\text{ (given)}"
+            },
+            {
+              "explain": "Note the shared middle side (red): \\(PS\\) is common to both triangles.",
+              "work": "PS = PS \\text{ (common)}"
+            },
+            {
+              "explain": "Conclude \\(\\triangle PQS \\equiv \\triangle PRS\\) by SSS.",
+              "work": "\\triangle PQS \\equiv \\triangle PRS \\text{ (SSS)}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -13233,6 +13812,276 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs08-y8-t4-p2-c21a",
+          "type": "mc",
+          "stem": "The diagram below shows a pair of similar isosceles triangles (sides \\(9, 9, 12\\) and \\(3, 3, x\\)). Find the value of \\(x\\).",
+          "options": [
+            "\\(4\\)",
+            "\\(6\\)",
+            "\\(3\\)",
+            "\\(36\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the scale factor from the large triangle to the small triangle (\\(3 \\div 9 = \\dfrac{1}{3}\\)), then multiply \\(12\\) by \\(\\dfrac{1}{3}\\).",
+          "keyPoints": [
+            {
+              "text": "similar isosceles triangles",
+              "note": "Corresponding sides are in proportion: x/12 = 3/9."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the ratio of corresponding sides (blue sides and red bases).",
+              "work": "\\frac{x}{12} = \\frac{3}{9}",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 280 125\" width=\"280\" height=\"125\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"82,22 26,100 138,100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"46\" y=\"60\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">9</text>\n    <text x=\"112\" y=\"60\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">9</text>\n    <text x=\"82\" y=\"116\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">12</text>\n    <polygon points=\"212,54 176,100 248,100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"188\" y=\"76\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">3</text>\n    <text x=\"234\" y=\"76\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">3</text>\n    <text x=\"212\" y=\"116\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x = 4</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Simplify the scale factor \\(\\dfrac{3}{9} = \\dfrac{1}{3}\\).",
+              "work": "\\frac{x}{12} = \\frac{1}{3}"
+            },
+            {
+              "explain": "Multiply both sides by \\(12\\).",
+              "work": "x = \\frac{12}{3} = 4"
+            },
+            {
+              "explain": "Check: every side of the small triangle is \\(\\dfrac{1}{3}\\) of the large triangle.",
+              "work": "x = 4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 280 125\" width=\"280\" height=\"125\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"82,22 26,100 138,100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"46\" y=\"60\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">9</text>\n    <text x=\"112\" y=\"60\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">9</text>\n    <text x=\"82\" y=\"116\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">12</text>\n    <polygon points=\"212,54 176,100 248,100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"188\" y=\"76\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">3</text>\n    <text x=\"234\" y=\"76\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">3</text>\n    <text x=\"212\" y=\"116\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs08-y8-t4-p2-c21b",
+          "type": "mc",
+          "stem": "The diagram below shows a pair of similar triangles (the first triangle has interior angles \\(115^\\circ\\) and \\(35^\\circ\\)). Find the value of \\(a\\).",
+          "options": [
+            "\\(35\\)",
+            "\\(30\\)",
+            "\\(115\\)",
+            "\\(40\\)"
+          ],
+          "answer": 1,
+          "hint": "Corresponding angles in similar triangles are EQUAL! Find the missing third angle of the first triangle: \\(180^\\circ - 115^\\circ - 35^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "similar triangles",
+              "note": "Corresponding angles of similar triangles are equal."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the third angle of the left triangle using the angle sum of a triangle (\\(180^\\circ\\)).",
+              "work": "180^\\circ - 115^\\circ - 35^\\circ = 30^\\circ",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 275 130\" width=\"275\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"94,28 158,28 32,114\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"96\" y=\"46\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">115°</text>\n    <text x=\"58\" y=\"90\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">35°</text>\n    <text x=\"132\" y=\"44\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">30°</text>\n    <polygon points=\"222,22 248,86 184,116\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"196\" y=\"102\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">a=30°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Notice that \\(a^\\circ\\) is the smallest acute angle in the right triangle, corresponding to the \\(30^\\circ\\) angle in the left triangle.",
+              "work": "a = 30"
+            },
+            {
+              "explain": "Because corresponding angles of similar triangles are equal, \\(a = 30\\).",
+              "work": "a = 30"
+            },
+            {
+              "explain": "Check: \\(115 + 35 + 30 = 180^\\circ\\).",
+              "work": "30"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 275 130\" width=\"275\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"94,28 158,28 32,114\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"96\" y=\"46\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">115°</text>\n    <text x=\"58\" y=\"90\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">35°</text>\n    \n    <polygon points=\"222,22 248,86 184,116\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"196\" y=\"102\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">a°</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs08-y8-t4-p2-c22",
+          "type": "mc",
+          "stem": "Are all circles similar, and what is the reduction scale factor that reduces Circle 1 (diameter \\(4.5\\text{ cm}\\)) to Circle 2 (diameter \\(3\\text{ cm}\\))?",
+          "options": [
+            "Yes, all circles are similar; scale factor \\(= \\dfrac{3}{2}\\).",
+            "No, circles of different sizes are not similar; scale factor \\(= \\dfrac{2}{3}\\).",
+            "Yes, all circles are similar; scale factor \\(= \\dfrac{2}{3}\\).",
+            "Yes, all circles are similar; scale factor \\(= \\dfrac{1}{2}\\)."
+          ],
+          "answer": 2,
+          "hint": "All circles have the exact same shape (so they are always similar). A REDUCTION scale factor is \\(\\dfrac{\\text{new diameter}}{\\text{original diameter}} = \\dfrac{3}{4.5}\\).",
+          "keyPoints": [
+            {
+              "text": "reduction scale factor",
+              "note": "Scale factor = image length ÷ original length = 3 ÷ 4.5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Every circle is an enlargement or reduction of any other circle, so ALL circles are similar.",
+              "work": "\\text{All circles are similar}"
+            },
+            {
+              "explain": "Set up the reduction scale factor: Circle 2 diameter divided by Circle 1 diameter.",
+              "work": "k = \\frac{3}{4.5}",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 260 125\" width=\"260\" height=\"125\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <circle cx=\"80\" cy=\"62\" r=\"45\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"35\" y1=\"62\" x2=\"125\" y2=\"62\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n    <text x=\"80\" y=\"54\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">4.5 cm</text>\n    <circle cx=\"192\" cy=\"62\" r=\"30\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"162\" y1=\"62\" x2=\"222\" y2=\"62\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n    <text x=\"192\" y=\"54\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">3 cm</text>\n    <text x=\"130\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">Scale factor = 3 / 4.5 = 2 / 3</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Multiply numerator and denominator by \\(2\\) to clear the decimal.",
+              "work": "k = \\frac{6}{9}"
+            },
+            {
+              "explain": "Simplify by dividing top and bottom by \\(3\\).",
+              "work": "k = \\frac{2}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 260 125\" width=\"260\" height=\"125\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <circle cx=\"80\" cy=\"62\" r=\"45\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"35\" y1=\"62\" x2=\"125\" y2=\"62\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"80\" y=\"54\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">4.5 cm</text>\n    <circle cx=\"192\" cy=\"62\" r=\"30\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"162\" y1=\"62\" x2=\"222\" y2=\"62\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"192\" y=\"54\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">3 cm</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs08-y8-t4-p2-c24",
+          "type": "mc",
+          "stem": "An electric light has a globe which is \\(6\\text{ m}\\) above the ground. How tall is a girl who casts a \\(2\\text{ m}\\) shadow when standing \\(10\\text{ m}\\) from the base of the pole?",
+          "options": [
+            "\\(1.2\\text{ m}\\)",
+            "\\(1.5\\text{ m}\\)",
+            "\\(2\\text{ m}\\)",
+            "\\(1\\text{ m}\\)"
+          ],
+          "answer": 3,
+          "hint": "The total base of the LARGE triangle is \\(2 + 10 = 12\\text{ m}\\) (not \\(10\\text{ m}\\)). Set up \\(\\dfrac{h}{2} = \\dfrac{6}{12}\\).",
+          "keyPoints": [
+            {
+              "text": "2\\text{ m}\\) shadow when standing \\(10\\text{ m}\\) from the base",
+              "note": "Large triangle base = 2 + 10 = 12 m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total horizontal base of the large right triangle: shadow plus distance to pole.",
+              "work": "2 + 10 = 12\\text{ m}",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 280 145\" width=\"280\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"36\" y1=\"116\" x2=\"228\" y2=\"116\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"228\" y1=\"116\" x2=\"228\" y2=\"28\" stroke=\"#2563eb\" stroke-width=\"2.6\"/>\n    <line x1=\"36\" y1=\"116\" x2=\"228\" y2=\"28\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <!-- Girl at x=68 (2m from tip, 10m from pole) -->\n    <line x1=\"68\" y1=\"116\" x2=\"68\" y2=\"101\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n    <circle cx=\"68\" cy=\"98\" r=\"3\" fill=\"#dc2626\"/>\n    <text x=\"52\" y=\"132\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">2 m</text>\n    <text x=\"148\" y=\"132\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">10 m</text>\n    <text x=\"236\" y=\"76\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">6 m</text>\n    <text x=\"132\" y=\"18\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">h / 2 = 6 / (2 + 10) = 6 / 12 → h = 1 m</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Use similar right triangles (red small triangle and blue large triangle) to equate height-to-base ratios.",
+              "work": "\\frac{h}{2} = \\frac{6}{12}"
+            },
+            {
+              "explain": "Simplify \\(\\dfrac{6}{12} = \\dfrac{1}{2}\\).",
+              "work": "\\frac{h}{2} = \\frac{1}{2}"
+            },
+            {
+              "explain": "Multiply both sides by \\(2\\) to find the girl's height.",
+              "work": "h = 1\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 280 145\" width=\"280\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"36\" y1=\"116\" x2=\"228\" y2=\"116\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"228\" y1=\"116\" x2=\"228\" y2=\"28\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"36\" y1=\"116\" x2=\"228\" y2=\"28\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <!-- Girl at x=68 (2m from tip, 10m from pole) -->\n    <line x1=\"68\" y1=\"116\" x2=\"68\" y2=\"101\" stroke=\"#1e293b\" stroke-width=\"2.6\"/>\n    <circle cx=\"68\" cy=\"98\" r=\"3\" fill=\"#1e293b\"/>\n    <text x=\"52\" y=\"132\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">2 m</text>\n    <text x=\"148\" y=\"132\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">10 m</text>\n    <text x=\"236\" y=\"76\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">6 m</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs08-y8-t4-p2-d28a",
+          "type": "mc",
+          "stem": "In the diagram below, which geometric reasoning establishes that \\(\\triangle BAC\\) and \\(\\triangle DEC\\) are similar?",
+          "options": [
+            "\\(\\angle ABC = \\angle EDC = 90^\\circ\\) (given) and \\(\\angle BCA = \\angle DCE\\) (vertically opposite), so the triangles are equiangular (AAA).",
+            "All three pairs of sides are equal in length, so the triangles are similar by SSS.",
+            "\\(BC = CD\\) and \\(AB = DE\\), so the triangles are similar by SAS.",
+            "The triangles share a common hypotenuse, so they are similar by RHS."
+          ],
+          "answer": 0,
+          "hint": "Find two pairs of equal angles in \\(\\triangle BAC\\) and \\(\\triangle DEC\\): one pair is marked \\(90^\\circ\\), and the second pair meets at vertex \\(C\\).",
+          "keyPoints": [
+            {
+              "text": "similar",
+              "note": "Showing two pairs of corresponding angles are equal proves similarity (equiangular / AAA)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check the marked right angles: \\(\\angle ABC = \\angle EDC = 90^\\circ\\) (given).",
+              "work": "\\angle ABC = \\angle EDC = 90^\\circ",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 280 155\" width=\"280\" height=\"155\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"56\" y1=\"92\" x2=\"236\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"56\" y1=\"92\" x2=\"56\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n    <line x1=\"236\" y1=\"92\" x2=\"236\" y2=\"20\" stroke=\"#2563eb\" stroke-width=\"2.6\"/>\n    <line x1=\"56\" y1=\"128\" x2=\"236\" y2=\"20\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <rect x=\"56\" y=\"92\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <rect x=\"226\" y=\"82\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <text x=\"52\" y=\"144\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"50\" y=\"84\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"118\" y=\"108\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"234\" y=\"108\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"242\" y=\"24\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">E</text>\n    <text x=\"48\" y=\"114\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">1.2 m</text>\n    <text x=\"86\" y=\"84\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">x=1.68 m</text>\n    <text x=\"176\" y=\"108\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">4.2 m</text>\n    <text x=\"244\" y=\"60\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">3 m</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Look at vertex \\(C\\) where the straight lines \\(BD\\) and \\(AE\\) cross: \\(\\angle BCA = \\angle DCE\\) (vertically opposite angles are equal).",
+              "work": "\\angle BCA = \\angle DCE"
+            },
+            {
+              "explain": "Because two pairs of angles are equal, the third pair (\\(\\angle BAC\\) and \\(\\angle DEC\\)) must also be equal.",
+              "work": "\\angle BAC = \\angle DEC"
+            },
+            {
+              "explain": "Therefore, \\(\\triangle BAC \\sim \\triangle DEC\\) because they are equiangular (AAA).",
+              "work": "\\triangle BAC \\sim \\triangle DEC"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 280 155\" width=\"280\" height=\"155\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"56\" y1=\"92\" x2=\"236\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"56\" y1=\"92\" x2=\"56\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"236\" y1=\"92\" x2=\"236\" y2=\"20\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"56\" y1=\"128\" x2=\"236\" y2=\"20\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <rect x=\"56\" y=\"92\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <rect x=\"226\" y=\"82\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <text x=\"52\" y=\"144\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"50\" y=\"84\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"118\" y=\"108\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"234\" y=\"108\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"242\" y=\"24\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">E</text>\n    <text x=\"48\" y=\"114\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">1.2 m</text>\n    <text x=\"86\" y=\"84\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">x m</text>\n    <text x=\"176\" y=\"108\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">4.2 m</text>\n    <text x=\"244\" y=\"60\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">3 m</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs08-y8-t4-p2-d28b",
+          "type": "mc",
+          "stem": "Using the similar triangles \\(\\triangle BAC \\sim \\triangle DEC\\) in the diagram below (\\(AB = 1.2\\text{ m}\\), \\(DE = 3\\text{ m}\\), \\(CD = 4.2\\text{ m}\\), \\(BC = x\\text{ m}\\)), find the value of \\(x\\).",
+          "options": [
+            "\\(10.5\\text{ m}\\)",
+            "\\(1.68\\text{ m}\\)",
+            "\\(2.4\\text{ m}\\)",
+            "\\(1.4\\text{ m}\\)"
+          ],
+          "answer": 1,
+          "hint": "Match corresponding sides: \\(\\dfrac{BC}{DC} = \\dfrac{AB}{ED}\\), so \\(\\dfrac{x}{4.2} = \\dfrac{1.2}{3}\\).",
+          "keyPoints": [
+            {
+              "text": "similar triangles",
+              "note": "Equate the ratio of corresponding sides: x / 4.2 = 1.2 / 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match corresponding sides of the red small triangle and blue large triangle: \\(x\\) corresponds to \\(4.2\\), and \\(1.2\\) corresponds to \\(3\\).",
+              "work": "\\frac{x}{4.2} = \\frac{1.2}{3}",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 280 155\" width=\"280\" height=\"155\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"56\" y1=\"92\" x2=\"236\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"56\" y1=\"92\" x2=\"56\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n    <line x1=\"236\" y1=\"92\" x2=\"236\" y2=\"20\" stroke=\"#2563eb\" stroke-width=\"2.6\"/>\n    <line x1=\"56\" y1=\"128\" x2=\"236\" y2=\"20\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <rect x=\"56\" y=\"92\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <rect x=\"226\" y=\"82\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <text x=\"52\" y=\"144\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"50\" y=\"84\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"118\" y=\"108\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"234\" y=\"108\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"242\" y=\"24\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">E</text>\n    <text x=\"48\" y=\"114\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">1.2 m</text>\n    <text x=\"86\" y=\"84\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">x=1.68 m</text>\n    <text x=\"176\" y=\"108\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">4.2 m</text>\n    <text x=\"244\" y=\"60\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">3 m</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Simplify the right-hand side: \\(\\dfrac{1.2}{3} = 0.4\\).",
+              "work": "\\frac{x}{4.2} = 0.4"
+            },
+            {
+              "explain": "Multiply both sides by \\(4.2\\).",
+              "work": "x = 0.4 \\times 4.2 = 1.68"
+            },
+            {
+              "explain": "State the length of \\(x\\) with units.",
+              "work": "1.68\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 280 155\" width=\"280\" height=\"155\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"56\" y1=\"92\" x2=\"236\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"56\" y1=\"92\" x2=\"56\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"236\" y1=\"92\" x2=\"236\" y2=\"20\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"56\" y1=\"128\" x2=\"236\" y2=\"20\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <rect x=\"56\" y=\"92\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <rect x=\"226\" y=\"82\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <text x=\"52\" y=\"144\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"50\" y=\"84\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"118\" y=\"108\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"234\" y=\"108\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"242\" y=\"24\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">E</text>\n    <text x=\"48\" y=\"114\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">1.2 m</text>\n    <text x=\"86\" y=\"84\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">x m</text>\n    <text x=\"176\" y=\"108\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">4.2 m</text>\n    <text x=\"244\" y=\"60\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">3 m</text>\n  </svg>"
+          }
         }
       ]
     }

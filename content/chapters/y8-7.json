@@ -5835,6 +5835,781 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs14-y8-y-nc-q1",
+          "type": "mc",
+          "stem": "To conduct a Mental Health survey it is decided that \\(20\\%\\) of each year group will be randomly chosen. If there are \\(240\\) students in Year \\(8\\), how many will be chosen to do this survey?",
+          "options": [
+            "\\(48\\)",
+            "\\(24\\)",
+            "\\(60\\)",
+            "\\(40\\)"
+          ],
+          "answer": 0,
+          "hint": "Find \\(10\\%\\) of \\(240\\) (divide by \\(10\\) to get \\(24\\)), then double it to get \\(20\\%\\).",
+          "keyPoints": [
+            {
+              "text": "20\\%",
+              "note": "20% = 2 x 10% = 1/5."
+            },
+            {
+              "text": "240\\) students",
+              "note": "10% of 240 is 24, so 20% is 48."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(20\\%\\) as a fraction out of \\(100\\) and multiply by \\(240\\).",
+              "work": "\\frac{20}{100} \\times 240"
+            },
+            {
+              "explain": "Simplify \\(\\frac{20}{100} = \\frac{1}{5}\\) (or find \\(10\\% = 24\\)).",
+              "work": "10\\% \\text{ of } 240 = 24"
+            },
+            {
+              "explain": "Double \\(10\\%\\) to find \\(20\\%\\).",
+              "work": "20\\% \\text{ of } 240 = 2 \\times 24 = 48"
+            },
+            {
+              "explain": "Therefore, \\(48\\) Year \\(8\\) students will be chosen.",
+              "work": "48"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q1-c",
+          "type": "mc",
+          "stem": "Find \\(20\\%\\) of \\(1{,}400\\text{ L}\\).",
+          "options": [
+            "\\(140\\text{ L}\\)",
+            "\\(240\\text{ L}\\)",
+            "\\(280\\text{ L}\\)",
+            "\\(70\\text{ L}\\)"
+          ],
+          "answer": 2,
+          "hint": "Find \\(10\\%\\) of \\(1{,}400\\text{ L}\\) (\\(140\\text{ L}\\)), then double it to get \\(20\\%\\).",
+          "keyPoints": [
+            {
+              "text": "20\\%",
+              "note": "20% = 2 x 10% = 1/5."
+            },
+            {
+              "text": "1{,}400\\text{ L}",
+              "note": "10% is 140 L, so 20% is 280 L."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(20\\%\\) as \\(\\frac{20}{100}\\) and multiply by \\(1{,}400\\).",
+              "work": "\\frac{20}{100} \\times 1400"
+            },
+            {
+              "explain": "Cancel \\(100\\) from \\(1{,}400\\) and \\(100\\).",
+              "work": "20 \\times 14"
+            },
+            {
+              "explain": "Evaluate the product.",
+              "work": "20 \\times 14 = 280"
+            },
+            {
+              "explain": "Attach the units: \\(280\\text{ L}\\).",
+              "work": "280\\text{ L}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q2-a-i",
+          "type": "mc",
+          "stem": "Smruti wishes to purchase a computer that has a selling price of \\(\\$1{,}305 + 10\\%\\) GST. Calculate the amount of GST that Smruti will pay.",
+          "options": [
+            "\\(\\$130.50\\)",
+            "\\(\\$118.64\\)",
+            "\\(\\$1{,}435.50\\)",
+            "\\(\\$13.05\\)"
+          ],
+          "answer": 0,
+          "hint": "Here GST is *added on top* of \\(\\$1{,}305\\), so simply find \\(10\\%\\) of \\(\\$1{,}305\\) (divide by \\(10\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$1{,}305 + 10\\%\\) GST",
+              "note": "10% of 1305 = 1305 / 10 = 130.50 dollars."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify that \\(\\$1{,}305\\) is the pre-GST price, so GST is \\(10\\%\\) of \\(\\$1{,}305\\).",
+              "work": "\\text{GST} = 10\\% \\text{ of } 1305"
+            },
+            {
+              "explain": "Divide \\(1{,}305\\) by \\(10\\).",
+              "work": "\\frac{1305}{10} = 130.50"
+            },
+            {
+              "explain": "Verify using \\(0.10 \\times 1{,}305 = 130.50\\).",
+              "work": "130.50"
+            },
+            {
+              "explain": "Smruti will pay \\(\\$130.50\\) in GST.",
+              "work": "130.50"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q1d",
+          "type": "mc",
+          "stem": "Find \\(15\\%\\) of \\(\\$415\\).",
+          "options": [
+            "\\(\\$41.50\\)",
+            "\\(\\$58.75\\)",
+            "\\(\\$65.25\\)",
+            "\\(\\$62.25\\)"
+          ],
+          "answer": 3,
+          "hint": "Write \\(15\\%\\) as \\(0.15\\) (or split it into \\(10\\% + 5\\%\\)) and multiply by \\(415\\).",
+          "keyPoints": [
+            {
+              "text": "15\\%",
+              "note": "15% equals 0.15 or 10% + 5%."
+            },
+            {
+              "text": "\\$415",
+              "note": "Include cents to two decimal places in your final dollar amount."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(15\\%\\) into a decimal by dividing by \\(100\\).",
+              "work": "15\\% = \\frac{15}{100} = 0.15"
+            },
+            {
+              "explain": "Multiply \\(0.15\\) by \\(415\\).",
+              "work": "0.15 \\times 415"
+            },
+            {
+              "explain": "We can verify using \\(10\\% + 5\\%\\): \\(10\\%\\) of \\(415\\) is \\(41.50\\), and half of that (\\(5\\%\\)) is \\(20.75\\).",
+              "work": "41.50 + 20.75 = 62.25"
+            },
+            {
+              "explain": "Write the final answer in dollars and cents: \\(\\$62.25\\).",
+              "work": "62.25"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q1e",
+          "type": "mc",
+          "stem": "The number of people who enter Luna Park on a particular Sunday is \\(3570\\). Of these, \\(1230\\) purchase a ride on the rollercoaster. What percentage of the \\(3570\\) people had a ride on the rollercoaster? (Give your answer to 2 decimal places.)",
+          "options": [
+            "\\(34.45\\%\\)",
+            "\\(29.02\\%\\)",
+            "\\(35.70\\%\\)",
+            "\\(65.55\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Express the number of rollercoaster riders (\\(1230\\)) as a fraction of the total visitors (\\(3570\\)), then multiply by \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "3570",
+              "note": "Total number of people goes in the denominator."
+            },
+            {
+              "text": "1230",
+              "note": "Part (people who rode the rollercoaster) goes in the numerator."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Form the fraction of people who rode the rollercoaster out of the total number of visitors.",
+              "work": "\\frac{1230}{3570}"
+            },
+            {
+              "explain": "Multiply the fraction by \\(100\\%\\) to convert to a percentage.",
+              "work": "\\frac{1230}{3570} \\times 100\\%"
+            },
+            {
+              "explain": "Evaluate the division and multiplication on a calculator.",
+              "work": "0.3445378 \\times 100\\% = 34.45378\\%"
+            },
+            {
+              "explain": "Round to 2 decimal places: the third decimal digit is \\(3\\), so round down.",
+              "work": "34.45\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-nc-o",
+          "type": "mc",
+          "stem": "Find \\(15\\%\\) of \\(\\$20\\).",
+          "options": [
+            "\\(\\$1.50\\)",
+            "\\(\\$4\\)",
+            "\\(\\$3\\)",
+            "\\(\\$3.50\\)"
+          ],
+          "answer": 2,
+          "hint": "\\(10\\%\\) of \\(\\$20\\) is \\(\\$2\\) and \\(5\\%\\) is \\(\\$1\\), so \\(15\\%\\) is \\(\\$2 + \\$1\\).",
+          "keyPoints": [
+            {
+              "text": "15\\%\\) of \\(\\$20",
+              "note": "Calculate (15/100) × 20."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(15\\%\\) as a fraction over \\(100\\) and multiply by \\(20\\).",
+              "work": "\\frac{15}{100} \\times 20"
+            },
+            {
+              "explain": "Simplify \\(\\dfrac{20}{100} = \\dfrac{1}{5}\\).",
+              "work": "\\frac{15}{5}"
+            },
+            {
+              "explain": "Divide \\(15\\) by \\(5\\).",
+              "work": "3"
+            },
+            {
+              "explain": "Write the final answer in dollars: \\(\\$3\\).",
+              "work": "3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s2-q16",
+          "type": "mc",
+          "stem": "Ann recorded the colour of \\(50\\) cars: \\(25\\) White, \\(4\\) Blue, \\(5\\) Yellow, and the rest Red. What percentage of the cars are red?",
+          "options": [
+            "\\(16\\%\\)",
+            "\\(32\\%\\)",
+            "\\(34\\%\\)",
+            "\\(68\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "First subtract \\(25 + 4 + 5 = 34\\) from \\(50\\) to find the number of red cars (\\(16\\)), then convert \\(\\dfrac{16}{50}\\) to a percentage.",
+          "keyPoints": [
+            {
+              "text": "50\\) cars",
+              "note": "Red cars = 50 − (25 + 4 + 5) = 16; then (16/50) × 100%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the numbers of White, Blue, and Yellow cars.",
+              "work": "25 + 4 + 5 = 34"
+            },
+            {
+              "explain": "Subtract from the total of \\(50\\) cars to find the number of Red cars.",
+              "work": "50 - 34 = 16"
+            },
+            {
+              "explain": "Convert \\(\\dfrac{16}{50}\\) to a percentage by multiplying by \\(100\\%\\).",
+              "work": "\\frac{16}{50} \\times 100\\% = 16 \\times 2\\%"
+            },
+            {
+              "explain": "Evaluate to find the percentage of red cars.",
+              "work": "32\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q21",
+          "type": "mc",
+          "stem": "Find \\(20\\%\\) of \\(\\$280\\).",
+          "options": [
+            "\\(\\$56\\)",
+            "\\(\\$28\\)",
+            "\\(\\$46\\)",
+            "\\(\\$60\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(10\\%\\) of \\(\\$280\\) is \\(\\$28\\), so double it to get \\(20\\%\\).",
+          "keyPoints": [
+            {
+              "text": "20\\%\\) of \\(\\$280",
+              "note": "20% = 1/5, or double 10% (28)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(10\\%\\) of \\(280\\) by dividing by \\(10\\).",
+              "work": "\\frac{280}{10} = 28"
+            },
+            {
+              "explain": "Double \\(10\\%\\) to obtain \\(20\\%\\).",
+              "work": "2 \\times 28 = 56"
+            },
+            {
+              "explain": "Check using \\(\\dfrac{1}{5} \\times 280 = 56\\).",
+              "work": "\\frac{280}{5} = 56"
+            },
+            {
+              "explain": "Write the final answer in dollars: \\(\\$56\\).",
+              "work": "56"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q11",
+          "type": "mc",
+          "stem": "Calculate \\(20\\%\\) of \\(150\\).",
+          "options": [
+            "\\(15\\)",
+            "\\(20\\)",
+            "\\(30\\)",
+            "\\(75\\)"
+          ],
+          "answer": 2,
+          "hint": "Find \\(10\\%\\) of \\(150\\) (which is \\(15\\)), then double it for \\(20\\%\\).",
+          "keyPoints": [
+            {
+              "text": "20\\%\\) of \\(150",
+              "note": "10% of 150 = 15, so 20% = 2 × 15 = 30."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(10\\%\\) of \\(150\\) by dividing by \\(10\\).",
+              "work": "10\\% \\text{ of } 150 = 15"
+            },
+            {
+              "explain": "Double \\(10\\%\\) to get \\(20\\%\\).",
+              "work": "2 \\times 15 = 30"
+            },
+            {
+              "explain": "Check using fractions: \\(20\\% = \\frac{1}{5}\\) and \\(150 \\div 5 = 30\\).",
+              "work": "\\frac{1}{5} \\times 150 = 30"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "30"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q25",
+          "type": "mc",
+          "stem": "How much is a \\(10\\%\\) deposit on a \\(\\$27\\,500\\) car?",
+          "options": [
+            "\\(\\$2750\\)",
+            "\\(\\$275\\)",
+            "\\(\\$24\\,750\\)",
+            "\\(\\$5500\\)"
+          ],
+          "answer": 0,
+          "hint": "Finding \\(10\\%\\) of any amount simply means dividing by \\(10\\) (drop one trailing zero).",
+          "keyPoints": [
+            {
+              "text": "10\\%\\) deposit",
+              "note": "10% of \\(\\$27\\,500 = \\$27\\,500 \\div 10 = \\$2750\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(10\\%\\) to the fraction \\(\\frac{1}{10}\\).",
+              "work": "10\\% = \\frac{1}{10}"
+            },
+            {
+              "explain": "Divide \\(27\\,500\\) by \\(10\\).",
+              "work": "27\\,500 \\div 10"
+            },
+            {
+              "explain": "Remove one trailing zero to get \\(2750\\).",
+              "work": "2750"
+            },
+            {
+              "explain": "State the deposit amount in dollars.",
+              "work": "2750"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q13",
+          "type": "mc",
+          "stem": "Calculate \\(10\\%\\) of \\(65\\text{ m}\\).",
+          "options": [
+            "\\(0.65\\text{ m}\\)",
+            "\\(650\\text{ m}\\)",
+            "\\(6.5\\text{ m}\\)",
+            "\\(5.5\\text{ m}\\)"
+          ],
+          "answer": 2,
+          "hint": "Finding \\(10\\%\\) means dividing by \\(10\\) (move the decimal point one place left).",
+          "keyPoints": [
+            {
+              "text": "10\\%\\) of \\(65\\text{ m}",
+              "note": "65 ÷ 10 = 6.5 m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(10\\%\\) to \\(\\frac{1}{10}\\).",
+              "work": "10\\% = \\frac{1}{10}"
+            },
+            {
+              "explain": "Divide \\(65\\) by \\(10\\).",
+              "work": "65 \\div 10 = 6.5"
+            },
+            {
+              "explain": "Attach the metre unit.",
+              "work": "6.5\\text{ m}"
+            },
+            {
+              "explain": "Confirm \\(6.5 \\times 10 = 65\\).",
+              "work": "6.5\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q14",
+          "type": "mc",
+          "stem": "Calculate \\(25\\%\\) of \\(1\\text{ km}\\) in metres.",
+          "options": [
+            "\\(25\\text{ m}\\)",
+            "\\(500\\text{ m}\\)",
+            "\\(2.5\\text{ m}\\)",
+            "\\(250\\text{ m}\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert \\(1\\text{ km} = 1000\\text{ m}\\) first, then find \\(\\dfrac{1}{4}\\) of \\(1000\\text{ m}\\).",
+          "keyPoints": [
+            {
+              "text": "25\\%\\) of \\(1\\text{ km}",
+              "note": "1 km = 1000 m; ¼ of 1000 m = 250 m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(1\\text{ km}\\) to metres.",
+              "work": "1\\text{ km} = 1000\\text{ m}"
+            },
+            {
+              "explain": "Convert \\(25\\%\\) to the fraction \\(\\frac{1}{4}\\).",
+              "work": "25\\% = \\frac{1}{4}"
+            },
+            {
+              "explain": "Divide \\(1000\\text{ m}\\) by \\(4\\).",
+              "work": "1000 \\div 4 = 250"
+            },
+            {
+              "explain": "State the answer in metres.",
+              "work": "250\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q15",
+          "type": "mc",
+          "stem": "Calculate \\(66\\dfrac{2}{3}\\%\\) of \\(\\$84\\).",
+          "options": [
+            "\\(\\$56\\)",
+            "\\(\\$28\\)",
+            "\\(\\$64\\)",
+            "\\(\\$42\\)"
+          ],
+          "answer": 0,
+          "hint": "Recognise \\(66\\dfrac{2}{3}\\% = \\dfrac{2}{3}\\), then divide \\(84 \\div 3 = 28\\) and multiply by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "66\\dfrac{2}{3}\\%",
+              "note": "66⅔% = 2/3, so (2/3) × 84 = 2 × 28 = 56."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(66\\frac{2}{3}\\%\\) to its exact fraction \\(\\frac{2}{3}\\).",
+              "work": "66\\frac{2}{3}\\% = \\frac{2}{3}"
+            },
+            {
+              "explain": "Divide \\(84\\) by \\(3\\).",
+              "work": "84 \\div 3 = 28"
+            },
+            {
+              "explain": "Multiply by \\(2\\).",
+              "work": "2 \\times 28 = 56"
+            },
+            {
+              "explain": "State the amount in dollars.",
+              "work": "56"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q16",
+          "type": "mc",
+          "stem": "Calculate \\(115\\%\\) of \\(30\\text{ cm}\\).",
+          "options": [
+            "\\(33.5\\text{ cm}\\)",
+            "\\(34.5\\text{ cm}\\)",
+            "\\(4.5\\text{ cm}\\)",
+            "\\(35.0\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "Split \\(115\\% = 100\\% + 10\\% + 5\\%\\): \\(30 + 3 + 1.5 = 34.5\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "115\\%\\) of \\(30\\text{ cm}",
+              "note": "100% = 30, 10% = 3, 5% = 1.5 → total 34.5 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(100\\%\\) of \\(30\\text{ cm}\\).",
+              "work": "100\\% = 30"
+            },
+            {
+              "explain": "Find \\(10\\%\\) (\\(3\\)) and \\(5\\%\\) (half of \\(10\\%\\), which is \\(1.5\\)).",
+              "work": "10\\% = 3, \\quad 5\\% = 1.5"
+            },
+            {
+              "explain": "Add all three parts: \\(30 + 3 + 1.5\\).",
+              "work": "30 + 3 + 1.5 = 34.5"
+            },
+            {
+              "explain": "Include centimetre units.",
+              "work": "34.5\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q18",
+          "type": "mc",
+          "stem": "Calculate \\(12\\dfrac{1}{2}\\%\\) of \\(\\$800\\).",
+          "options": [
+            "\\(100\\)",
+            "\\(812.5\\)",
+            "\\(\\$812.50\\)",
+            "\\(\\$100\\)"
+          ],
+          "answer": 3,
+          "hint": "Recognise \\(12\\dfrac{1}{2}\\% = \\dfrac{1}{8}\\), so \\(\\dfrac{1}{8} \\times \\$800 = \\$100\\) (remember the dollar unit!).",
+          "keyPoints": [
+            {
+              "text": "12\\dfrac{1}{2}\\%",
+              "note": "12.5% = 1/8, and 1/8 of 800 is 100 (in dollars)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(12\\frac{1}{2}\\%\\) to its exact fraction \\(\\frac{1}{8}\\).",
+              "work": "12.5\\% = \\frac{12.5}{100} = \\frac{1}{8}"
+            },
+            {
+              "explain": "Divide \\(800\\) by \\(8\\).",
+              "work": "800 \\div 8 = 100"
+            },
+            {
+              "explain": "Include the dollar unit because the original amount is in dollars.",
+              "work": "100\\text{ dollars}"
+            },
+            {
+              "explain": "Select the option with the dollar sign.",
+              "work": "100"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pb-q5",
+          "type": "mc",
+          "stem": "The sketch shows a sector graph in which the unshaded central angle is \\(72^\\circ\\). What percentage of the graph is shaded?",
+          "options": [
+            "\\(20\\%\\)",
+            "\\(28\\%\\)",
+            "\\(75\\%\\)",
+            "\\(80\\%\\)"
+          ],
+          "answer": 3,
+          "hint": "The unshaded \\(72^\\circ\\) is \\(\\dfrac{72}{360} = 20\\%\\), so the SHADED part is \\(100\\% - 20\\% = 80\\%\\)!",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 125\" width=\"170\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <circle cx=\"85\" cy=\"62\" r=\"46\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <path d=\"M85,62 L44,82 A46,46 0 0,1 63,22 Z\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <text x=\"64\" y=\"66\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">72°</text>\n  \n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "shaded",
+              "note": "Unshaded 72°/360° = 20%, so shaded 288°/360° = 80%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the shaded angle (blue) by subtracting \\(72^\\circ\\) (red) from \\(360^\\circ\\).",
+              "work": "360^\\circ - 72^\\circ = 288^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 125\" width=\"170\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <circle cx=\"85\" cy=\"62\" r=\"46\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <path d=\"M85,62 L44,82 A46,46 0 0,1 63,22 Z\" fill=\"#f8fafc\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <text x=\"64\" y=\"66\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">72°</text>\n  <text x=\"108\" y=\"66\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">288°</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Express \\(288^\\circ\\) as a fraction of a full circle (\\(360^\\circ\\)).",
+              "work": "\\frac{288}{360} = \\frac{4}{5}"
+            },
+            {
+              "explain": "Convert \\(\\frac{4}{5}\\) to a percentage by multiplying by \\(100\\%\\).",
+              "work": "\\frac{4}{5} \\times 100\\% = 80\\%"
+            },
+            {
+              "explain": "State the shaded percentage.",
+              "work": "80\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pb-q15",
+          "type": "mc",
+          "stem": "The divided bar graph below shows weekly income distribution (Rent \\(3\\text{ cm}\\), Food \\(4\\text{ cm}\\), Clothing \\(2\\text{ cm}\\), Misc \\(1\\text{ cm}\\)). What percentage of their income is spent on Food?",
+          "options": [
+            "\\(33\\dfrac{1}{3}\\%\\)",
+            "\\(40\\%\\)",
+            "\\(50\\%\\)",
+            "\\(45\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "Total bar length is \\(3 + 4 + 2 + 1 = 10\\text{ cm}\\), so Food (\\(4\\text{ cm}\\)) is \\(\\dfrac{4}{10} = 40\\%\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 72\" width=\"280\" height=\"72\" style=\"max-width:100%;height:auto\">\n  <rect x=\"15\" y=\"14\" width=\"75\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <rect x=\"90\" y=\"14\" width=\"100\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <rect x=\"190\" y=\"14\" width=\"50\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <rect x=\"240\" y=\"14\" width=\"25\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <text x=\"52\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">Rent</text>\n  <text x=\"140\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">Food</text>\n  <text x=\"215\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#1e293b\">Clothing</text>\n  <text x=\"252\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8\" fill=\"#1e293b\">Misc</text>\n  <text x=\"52\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1e293b\">3 cm</text>\n  <text x=\"140\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">4 cm</text>\n  <text x=\"215\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">2 cm</text>\n  <text x=\"252\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1e293b\">1 cm</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "Food",
+              "note": "Total bar = 10 cm; Food = 4/10 = 40%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Sum all four bar lengths to find the total length.",
+              "work": "3 + 4 + 2 + 1 = 10\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 72\" width=\"280\" height=\"72\" style=\"max-width:100%;height:auto\">\n  <rect x=\"15\" y=\"14\" width=\"75\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <rect x=\"90\" y=\"14\" width=\"100\" height=\"28\" fill=\"#fecaca\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <rect x=\"190\" y=\"14\" width=\"50\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <rect x=\"240\" y=\"14\" width=\"25\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <text x=\"52\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">Rent</text>\n  <text x=\"140\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">Food</text>\n  <text x=\"215\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#1e293b\">Clothing</text>\n  <text x=\"252\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8\" fill=\"#1e293b\">Misc</text>\n  <text x=\"52\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1e293b\">3 cm</text>\n  <text x=\"140\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">4 cm</text>\n  <text x=\"215\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">2 cm</text>\n  <text x=\"252\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1e293b\">1 cm</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Write Food (\\(4\\text{ cm}\\), red) as a fraction of the total \\(10\\text{ cm}\\).",
+              "work": "\\frac{4}{10}"
+            },
+            {
+              "explain": "Multiply by \\(100\\%\\) to convert to a percentage.",
+              "work": "\\frac{4}{10} \\times 100\\% = 40\\%"
+            },
+            {
+              "explain": "State the percentage spent on Food.",
+              "work": "40\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pb-q16",
+          "type": "mc",
+          "stem": "Using the same divided bar graph below (total length \\(10\\text{ cm}\\), Clothing \\(2\\text{ cm}\\)), if their total weekly income was \\(\\$750\\), how much was spent on Clothing?",
+          "options": [
+            "\\(\\$200\\)",
+            "\\(\\$225\\)",
+            "\\(\\$150\\)",
+            "\\(\\$175\\)"
+          ],
+          "answer": 2,
+          "hint": "Clothing is \\(\\dfrac{2}{10} = 20\\%\\) of \\(\\$750\\), which is \\(0.20 \\times \\$750 = \\$150\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 72\" width=\"280\" height=\"72\" style=\"max-width:100%;height:auto\">\n  <rect x=\"15\" y=\"14\" width=\"75\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <rect x=\"90\" y=\"14\" width=\"100\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <rect x=\"190\" y=\"14\" width=\"50\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <rect x=\"240\" y=\"14\" width=\"25\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <text x=\"52\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">Rent</text>\n  <text x=\"140\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">Food</text>\n  <text x=\"215\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#1e293b\">Clothing</text>\n  <text x=\"252\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8\" fill=\"#1e293b\">Misc</text>\n  <text x=\"52\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1e293b\">3 cm</text>\n  <text x=\"140\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">4 cm</text>\n  <text x=\"215\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">2 cm</text>\n  <text x=\"252\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1e293b\">1 cm</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "Clothing",
+              "note": "Clothing is 2/10 = 20% of 750 = 150."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express Clothing (\\(2\\text{ cm}\\), green) as a fraction of the total \\(10\\text{ cm}\\) bar.",
+              "work": "\\frac{2}{10} = \\frac{1}{5}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 72\" width=\"280\" height=\"72\" style=\"max-width:100%;height:auto\">\n  <rect x=\"15\" y=\"14\" width=\"75\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <rect x=\"90\" y=\"14\" width=\"100\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <rect x=\"190\" y=\"14\" width=\"50\" height=\"28\" fill=\"#dcfce7\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <rect x=\"240\" y=\"14\" width=\"25\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <text x=\"52\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">Rent</text>\n  <text x=\"140\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">Food</text>\n  <text x=\"215\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#16a34a\">Clothing</text>\n  <text x=\"252\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8\" fill=\"#1e293b\">Misc</text>\n  <text x=\"52\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1e293b\">3 cm</text>\n  <text x=\"140\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">4 cm</text>\n  <text x=\"215\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#16a34a\">2 cm</text>\n  <text x=\"252\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1e293b\">1 cm</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Multiply \\(\\frac{1}{5}\\) by the weekly income \\(750\\).",
+              "work": "\\frac{1}{5} \\times 750 = 750 \\div 5"
+            },
+            {
+              "explain": "Evaluate \\(750 \\div 5 = 150\\).",
+              "work": "150"
+            },
+            {
+              "explain": "State the amount spent on Clothing.",
+              "work": "150"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pb-q19",
+          "type": "mc",
+          "stem": "Which of the following masses is the smallest?",
+          "options": [
+            "\\(10\\%\\) of \\(3\\text{ kg}\\)",
+            "\\(2.5\\%\\) of \\(4\\text{ kg}\\)",
+            "\\(20\\%\\) of \\(840\\text{ g}\\)",
+            "\\(25\\%\\) of \\(900\\text{ g}\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert all four to grams: \\(2.5\\%\\) of \\(4000\\text{ g} = 100\\text{ g}\\), \\(10\\%\\) of \\(3000\\text{ g} = 300\\text{ g}\\), \\(20\\%\\) of \\(840\\text{ g} = 168\\text{ g}\\), \\(25\\%\\) of \\(900\\text{ g} = 225\\text{ g}\\).",
+          "keyPoints": [
+            {
+              "text": "smallest",
+              "note": "In grams: 100 g < 168 g < 225 g < 300 g."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate \\(2.5\\%\\) of \\(4\\text{ kg} = 4000\\text{ g}\\).",
+              "work": "0.025 \\times 4000 = 100\\text{ g}"
+            },
+            {
+              "explain": "Evaluate \\(10\\%\\) of \\(3\\text{ kg} = 3000\\text{ g}\\).",
+              "work": "0.10 \\times 3000 = 300\\text{ g}"
+            },
+            {
+              "explain": "Evaluate the remaining two options in grams.",
+              "work": "0.20(840) = 168\\text{ g}, \\quad 0.25(900) = 225\\text{ g}"
+            },
+            {
+              "explain": "Compare all four masses: \\(100\\text{ g}\\) is the smallest.",
+              "work": "100\\text{ g} < 168\\text{ g} < 225\\text{ g} < 300\\text{ g}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8338,6 +9113,326 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q1-a",
+          "type": "mc",
+          "stem": "Write \\(\\frac{3}{4}\\) as a percentage.",
+          "options": [
+            "\\(75\\%\\)",
+            "\\(34\\%\\)",
+            "\\(70\\%\\)",
+            "\\(80\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply \\(\\frac{3}{4}\\) by \\(100\\%\\), or multiply numerator and denominator by \\(25\\) to get a denominator of \\(100\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{3}{4}",
+              "note": "4 x 25 = 100, so 3 x 25 = 75 -> 75%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the fraction \\(\\frac{3}{4}\\) by \\(100\\%\\).",
+              "work": "\\frac{3}{4} \\times 100\\%"
+            },
+            {
+              "explain": "Divide \\(100\\) by \\(4\\) first to get \\(25\\).",
+              "work": "3 \\times 25\\%"
+            },
+            {
+              "explain": "Multiply \\(3 \\times 25 = 75\\).",
+              "work": "75\\%"
+            },
+            {
+              "explain": "Therefore, \\(\\frac{3}{4} = 75\\%\\).",
+              "work": "75\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q1b",
+          "type": "mc",
+          "stem": "Write \\(\\dfrac{3}{20}\\) as a percentage.",
+          "options": [
+            "\\(3\\%\\)",
+            "\\(15\\%\\)",
+            "\\(12\\%\\)",
+            "\\(30\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "To convert a fraction to a percentage, multiply by \\(100\\%\\) (or scale the denominator \\(20\\) up to \\(100\\)).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{3}{20}",
+              "note": "Since 20 × 5 = 100, multiply both numerator and denominator by 5."
+            },
+            {
+              "text": "as a percentage",
+              "note": "Percent means out of 100."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that converting a fraction to a percentage means multiplying by \\(100\\%\\).",
+              "work": "\\frac{3}{20} \\times 100\\%"
+            },
+            {
+              "explain": "Simplify by dividing \\(100\\) by \\(20\\).",
+              "work": "\\frac{100}{20} = 5"
+            },
+            {
+              "explain": "Multiply the numerator \\(3\\) by \\(5\\).",
+              "work": "3 \\times 5 = 15"
+            },
+            {
+              "explain": "Attach the percentage symbol to write the final answer.",
+              "work": "15\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q1c",
+          "type": "mc",
+          "stem": "Convert \\(7\\dfrac{1}{4}\\%\\) to a fraction in simplest form.",
+          "options": [
+            "\\(\\dfrac{29}{40}\\)",
+            "\\(\\dfrac{7}{400}\\)",
+            "\\(\\dfrac{29}{400}\\)",
+            "\\(\\dfrac{29}{100}\\)"
+          ],
+          "answer": 2,
+          "hint": "Rewrite \\(7\\dfrac{1}{4}\\) as an improper fraction first, then divide by \\(100\\) (which multiplies the denominator by \\(100\\)).",
+          "keyPoints": [
+            {
+              "text": "7\\dfrac{1}{4}\\%",
+              "note": "Convert the mixed number to an improper fraction before dividing by 100."
+            },
+            {
+              "text": "simplest form",
+              "note": "Check if numerator and denominator share any common factor greater than 1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the mixed number \\(7\\dfrac{1}{4}\\) into an improper fraction.",
+              "work": "7\\frac{1}{4} = \\frac{7 \\times 4 + 1}{4} = \\frac{29}{4}"
+            },
+            {
+              "explain": "A percentage means dividing by \\(100\\), so divide \\(\\dfrac{29}{4}\\) by \\(100\\).",
+              "work": "\\frac{29}{4} \\div 100 = \\frac{29}{4} \\times \\frac{1}{100}"
+            },
+            {
+              "explain": "Multiply the numerators together and the denominators together.",
+              "work": "\\frac{29 \\times 1}{4 \\times 100} = \\frac{29}{400}"
+            },
+            {
+              "explain": "Check for simplification: \\(29\\) is a prime number and does not divide \\(400\\), so the fraction is in simplest form.",
+              "work": "\\frac{29}{400}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-nc4",
+          "type": "mc",
+          "stem": "Write \\(45\\%\\) as a fraction in simplest form.",
+          "options": [
+            "\\(\\dfrac{45}{100}\\)",
+            "\\(\\dfrac{9}{10}\\)",
+            "\\(\\dfrac{4}{9}\\)",
+            "\\(\\dfrac{9}{20}\\)"
+          ],
+          "answer": 3,
+          "hint": "Write \\(45\\%\\) as \\(\\dfrac{45}{100}\\), then divide numerator and denominator by their HCF of \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "simplest form",
+              "note": "Divide both 45 and 100 by their highest common factor, 5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the percentage as a fraction over \\(100\\).",
+              "work": "45\\% = \\frac{45}{100}"
+            },
+            {
+              "explain": "Find the highest common factor of \\(45\\) and \\(100\\), which is \\(5\\).",
+              "work": "\\text{HCF}(45, 100) = 5"
+            },
+            {
+              "explain": "Divide numerator and denominator by \\(5\\).",
+              "work": "\\frac{45 \\div 5}{100 \\div 5} = \\frac{9}{20}"
+            },
+            {
+              "explain": "Check that \\(9\\) and \\(20\\) have no common factor greater than \\(1\\).",
+              "work": "\\frac{9}{20}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-nc5",
+          "type": "mc",
+          "stem": "Change \\(\\dfrac{6}{40}\\) to a percentage.",
+          "options": [
+            "\\(15\\%\\)",
+            "\\(6\\%\\)",
+            "\\(12\\%\\)",
+            "\\(24\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Simplify \\(\\dfrac{6}{40}\\) to \\(\\dfrac{3}{20}\\) first, then multiply by \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{6}{40}",
+              "note": "Divide top and bottom by 2 to get 3/20, then scale to /100."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify \\(\\dfrac{6}{40}\\) by dividing numerator and denominator by \\(2\\).",
+              "work": "\\frac{6}{40} = \\frac{3}{20}"
+            },
+            {
+              "explain": "Multiply by \\(100\\%\\) to convert to a percentage.",
+              "work": "\\frac{3}{20} \\times 100\\%"
+            },
+            {
+              "explain": "Since \\(100 \\div 20 = 5\\), multiply \\(3 \\times 5\\).",
+              "work": "3 \\times 5 = 15"
+            },
+            {
+              "explain": "Write the final percentage.",
+              "work": "15\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q12",
+          "type": "mc",
+          "stem": "Express \\(75\\%\\) as a fraction in simplest form.",
+          "options": [
+            "\\(\\dfrac{3}{5}\\)",
+            "\\(\\dfrac{7}{10}\\)",
+            "\\(\\dfrac{75}{10}\\)",
+            "\\(\\dfrac{3}{4}\\)"
+          ],
+          "answer": 3,
+          "hint": "Write \\(75\\%\\) as \\(\\dfrac{75}{100}\\), then divide numerator and denominator by \\(25\\).",
+          "keyPoints": [
+            {
+              "text": "75\\%",
+              "note": "75/100 ÷ 25/25 = 3/4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the percentage as a fraction over \\(100\\).",
+              "work": "75\\% = \\frac{75}{100}"
+            },
+            {
+              "explain": "Find the highest common factor of \\(75\\) and \\(100\\), which is \\(25\\).",
+              "work": "\\text{HCF}(75, 100) = 25"
+            },
+            {
+              "explain": "Divide numerator and denominator by \\(25\\).",
+              "work": "\\frac{75 \\div 25}{100 \\div 25} = \\frac{3}{4}"
+            },
+            {
+              "explain": "State the simplified fraction.",
+              "work": "\\frac{3}{4}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q13",
+          "type": "mc",
+          "stem": "Express \\(140\\%\\) as a decimal.",
+          "options": [
+            "\\(1.4\\)",
+            "\\(0.14\\)",
+            "\\(14.0\\)",
+            "\\(0.014\\)"
+          ],
+          "answer": 0,
+          "hint": "To convert a percentage to a decimal, divide by \\(100\\) (move the decimal point two places left).",
+          "keyPoints": [
+            {
+              "text": "140\\%",
+              "note": "140 ÷ 100 = 1.4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(140\\%\\) as a division by \\(100\\).",
+              "work": "140\\% = \\frac{140}{100}"
+            },
+            {
+              "explain": "Shift the decimal point two places to the left.",
+              "work": "140.0 \\div 100 = 1.40"
+            },
+            {
+              "explain": "Drop the trailing zero after the decimal.",
+              "work": "1.4"
+            },
+            {
+              "explain": "Check: \\(140\\% > 100\\%\\), so the decimal must be greater than \\(1\\).",
+              "work": "1.4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q10",
+          "type": "mc",
+          "stem": "Change \\(33\\dfrac{1}{3}\\%\\) to a fraction in simplest form.",
+          "options": [
+            "\\(\\dfrac{1}{33}\\)",
+            "\\(\\dfrac{3}{10}\\)",
+            "\\(\\dfrac{2}{3}\\)",
+            "\\(\\dfrac{1}{3}\\)"
+          ],
+          "answer": 3,
+          "hint": "Write \\(33\\dfrac{1}{3} = \\dfrac{100}{3}\\), then divide by \\(100\\): \\(\\dfrac{100}{300} = \\dfrac{1}{3}\\).",
+          "keyPoints": [
+            {
+              "text": "33\\dfrac{1}{3}\\%",
+              "note": "(100/3) ÷ 100 = 1/3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the mixed numeral \\(33\\frac{1}{3}\\) into an improper fraction.",
+              "work": "33\\frac{1}{3} = \\frac{100}{3}"
+            },
+            {
+              "explain": "Divide by \\(100\\) to remove the percentage sign.",
+              "work": "\\frac{100}{3} \\div 100 = \\frac{100}{300}"
+            },
+            {
+              "explain": "Divide numerator and denominator by \\(100\\).",
+              "work": "\\frac{1}{3}"
+            },
+            {
+              "explain": "State the simplified fraction.",
+              "work": "\\frac{1}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9970,6 +11065,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pa-q18",
+          "type": "mc",
+          "stem": "Calculate the simple interest earned on \\(\\$600\\) invested at \\(7\\%\\) per annum for \\(3\\text{ years}\\).",
+          "options": [
+            "\\(\\$42\\)",
+            "\\(\\$126\\)",
+            "\\(\\$726\\)",
+            "\\(\\$1260\\)"
+          ],
+          "answer": 1,
+          "hint": "Use \\(I = P \\times R \\times T = 600 \\times 0.07 \\times 3\\).",
+          "keyPoints": [
+            {
+              "text": "simple interest",
+              "note": "I = PRT = 600 × 0.07 × 3 = 126."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the simple interest formula.",
+              "work": "I = P \\times R \\times T"
+            },
+            {
+              "explain": "Substitute \\(P = 600\\), \\(R = 0.07\\), and \\(T = 3\\).",
+              "work": "I = 600 \\times 0.07 \\times 3"
+            },
+            {
+              "explain": "Multiply \\(600 \\times 0.07 = 42\\) (interest for 1 year).",
+              "work": "I = 42 \\times 3"
+            },
+            {
+              "explain": "Multiply by \\(3\\text{ years}\\) to get total simple interest.",
+              "work": "126"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -11092,6 +12226,170 @@
             {
               "explain": "Convert the improper fraction \\(\\frac{20}{3}\\%\\) to a mixed numeral: \\(20 \\div 3 = 6\\) remainder \\(2\\).",
               "work": "6\\frac{2}{3}\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q1-f",
+          "type": "mc",
+          "stem": "A jacket is on sale. If the original price of \\(\\$350\\) is reduced by \\(23\\%\\), find the sale price.",
+          "options": [
+            "\\(\\$80.50\\)",
+            "\\(\\$269.50\\)",
+            "\\(\\$430.50\\)",
+            "\\(\\$327.00\\)"
+          ],
+          "answer": 1,
+          "hint": "Reducing by \\(23\\%\\) leaves \\(100\\% - 23\\% = 77\\%\\) of the original price, so calculate \\(0.77 \\times 350\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$350\\)",
+              "note": "Original price = 350 dollars."
+            },
+            {
+              "text": "reduced by \\(23\\%\\)",
+              "note": "Sale price is 77% of 350 (multiplier 0.77)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the remaining percentage after a \\(23\\%\\) reduction.",
+              "work": "100\\% - 23\\% = 77\\% = 0.77"
+            },
+            {
+              "explain": "Multiply \\(\\$350\\) by \\(0.77\\).",
+              "work": "350 \\times 0.77 = 269.50"
+            },
+            {
+              "explain": "Check by subtracting \\(23\\%\\) directly: \\(0.23 \\times 350 = 80.50\\), and \\(350 - 80.50 = 269.50\\).",
+              "work": "350 - 80.50 = 269.50"
+            },
+            {
+              "explain": "The sale price of the jacket is \\(\\$269.50\\).",
+              "work": "269.50"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q1f",
+          "type": "mc",
+          "stem": "A discount of \\(15\\%\\) is offered on the price of a book. The discounted price is \\(\\$136\\). What was the original price?",
+          "options": [
+            "\\(\\$156.40\\)",
+            "\\(\\$160\\)",
+            "\\(\\$151\\)",
+            "\\(\\$180\\)"
+          ],
+          "answer": 1,
+          "hint": "After a \\(15\\%\\) discount, you pay \\(100\\% - 15\\% = 85\\%\\) of the original price. Divide \\(136\\) by \\(0.85\\) rather than adding \\(15\\%\\) of \\(136\\).",
+          "keyPoints": [
+            {
+              "text": "discount of \\(15\\%\\)",
+              "note": "A 15% reduction leaves 85% of the original price."
+            },
+            {
+              "text": "discounted price is \\(\\$136\\)",
+              "note": "85% of the original price equals 136."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the percentage of the original price that remains after a \\(15\\%\\) discount.",
+              "work": "100\\% - 15\\% = 85\\%"
+            },
+            {
+              "explain": "Set up an equation where \\(P\\) is the original price in dollars.",
+              "work": "0.85P = 136"
+            },
+            {
+              "explain": "Divide both sides by \\(0.85\\) to solve for \\(P\\).",
+              "work": "P = \\frac{136}{0.85} = 160"
+            },
+            {
+              "explain": "Check: \\(15\\%\\) of \\(\\$160\\) is \\(\\$24\\), and \\(\\$160 - \\$24 = \\$136\\). The original price was \\(\\$160\\).",
+              "work": "160"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-paq5",
+          "type": "mc",
+          "stem": "Calculate a \\(25\\%\\) discount on \\(\\$56\\).",
+          "options": [
+            "\\(\\$42\\)",
+            "\\(\\$14\\)",
+            "\\(\\$12\\)",
+            "\\(\\$28\\)"
+          ],
+          "answer": 1,
+          "hint": "\\(25\\% = \\dfrac{1}{4}\\), so divide \\(\\$56\\) by \\(4\\) to find the discount amount (not the sale price).",
+          "keyPoints": [
+            {
+              "text": "25\\%\\) discount",
+              "note": "Discount = \\(\\frac{1}{4}\\) of \\(\\$56 = \\$14\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(25\\%\\) to the fraction \\(\\frac{1}{4}\\).",
+              "work": "25\\% = \\frac{1}{4}"
+            },
+            {
+              "explain": "Multiply \\(\\frac{1}{4}\\) by \\(56\\).",
+              "work": "\\frac{1}{4} \\times 56 = 56 \\div 4"
+            },
+            {
+              "explain": "Evaluate \\(56 \\div 4 = 14\\).",
+              "work": "14"
+            },
+            {
+              "explain": "Confirm the question asks for the discount itself (\\(14\\)), not the sale price.",
+              "work": "14"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-paq6",
+          "type": "mc",
+          "stem": "What is the sale price of a car marked at \\(\\$22\\,000\\), if \\(15\\%\\) is taken off the price?",
+          "options": [
+            "\\(\\$3300\\)",
+            "\\(\\$19\\,800\\)",
+            "\\(\\$18\\,700\\)",
+            "\\(\\$25\\,300\\)"
+          ],
+          "answer": 2,
+          "hint": "Find \\(15\\%\\) of \\(\\$22\\,000\\) (\\(\\$3300\\)) and subtract it from \\(\\$22\\,000\\), OR directly multiply \\(\\$22\\,000 \\times 0.85\\).",
+          "keyPoints": [
+            {
+              "text": "sale price",
+              "note": "15% off means paying 85%: \\(0.85 \\times \\$22\\,000 = \\$18\\,700\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the \\(15\\%\\) discount: \\(10\\%\\) is \\(2200\\), \\(5\\%\\) is \\(1100\\).",
+              "work": "15\\% \\text{ of } 22\\,000 = 2200 + 1100 = 3300"
+            },
+            {
+              "explain": "Subtract the discount from the marked price.",
+              "work": "22\\,000 - 3300"
+            },
+            {
+              "explain": "Evaluate the subtraction.",
+              "work": "18\\,700"
+            },
+            {
+              "explain": "Check via multiplier: \\(22\\,000 \\times 0.85 = 18\\,700\\).",
+              "work": "18\\,700"
             }
           ],
           "timeLimit": 60,
@@ -13689,6 +14987,287 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q1-e",
+          "type": "mc",
+          "stem": "Increase \\(550\\text{ kg}\\) by \\(18\\%\\).",
+          "options": [
+            "\\(649\\text{ kg}\\)",
+            "\\(99\\text{ kg}\\)",
+            "\\(451\\text{ kg}\\)",
+            "\\(568\\text{ kg}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply \\(550\\) by \\(1.18\\) (or find \\(18\\%\\) of \\(550 = 99\\text{ kg}\\) and add it to \\(550\\text{ kg}\\)).",
+          "keyPoints": [
+            {
+              "text": "Increase \\(550\\text{ kg}\\)",
+              "note": "Add 18% of 550 to 550 (multiplier 1.18)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(18\\%\\) of \\(550\\text{ kg}\\).",
+              "work": "0.18 \\times 550 = 99\\text{ kg}"
+            },
+            {
+              "explain": "Add the increase of \\(99\\text{ kg}\\) to \\(550\\text{ kg}\\).",
+              "work": "550 + 99 = 649\\text{ kg}"
+            },
+            {
+              "explain": "Verify using the multiplier \\(1.18\\): \\(550 \\times 1.18 = 649\\text{ kg}\\).",
+              "work": "550 \\times 1.18 = 649"
+            },
+            {
+              "explain": "The increased mass is \\(649\\text{ kg}\\).",
+              "work": "649\\text{ kg}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q2-a-ii",
+          "type": "mc",
+          "stem": "If Smruti's computer costs \\(\\$1{,}305\\) plus \\(\\$130.50\\) GST, how much in total will Smruti have to pay?",
+          "options": [
+            "\\(\\$1{,}174.50\\)",
+            "\\(\\$1{,}435.50\\)",
+            "\\(\\$1{,}430.50\\)",
+            "\\(\\$1{,}315.00\\)"
+          ],
+          "answer": 1,
+          "hint": "Add the GST amount (\\(\\$130.50\\)) to the pre-GST price (\\(\\$1{,}305\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$1{,}305\\) plus \\(\\$130.50\\) GST",
+              "note": "Total = 1305 + 130.50 = 1435.50."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the total price as pre-GST price plus GST.",
+              "work": "\\text{Total} = 1305 + 130.50"
+            },
+            {
+              "explain": "Add the dollar amounts: \\(1{,}305 + 130 = 1{,}435\\), plus \\(0.50\\).",
+              "work": "1305 + 130.50 = 1435.50"
+            },
+            {
+              "explain": "Verify using the multiplier \\(1.10\\): \\(1{,}305 \\times 1.10 = 1{,}435.50\\).",
+              "work": "1305 \\times 1.10 = 1435.50"
+            },
+            {
+              "explain": "Smruti will pay \\(\\$1{,}435.50\\) in total.",
+              "work": "1435.50"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q2-d-i",
+          "type": "mc",
+          "stem": "It costs a shoe manufacturer \\(\\$17\\) to produce a pair of shoes. The manufacturer sells the shoes to a retailer for \\(\\$28\\). How much profit does the manufacturer make on each pair of shoes?",
+          "options": [
+            "\\(\\$11\\)",
+            "\\(\\$45\\)",
+            "\\(\\$47\\)",
+            "\\(\\$9\\)"
+          ],
+          "answer": 0,
+          "hint": "Profit \\(= \\text{selling price} - \\text{cost price}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$17\\)",
+              "note": "Manufacturer cost = 17 dollars."
+            },
+            {
+              "text": "for \\(\\$28\\)",
+              "note": "Manufacturer selling price = 28 dollars."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the manufacturer's cost price (\\(\\$17\\)) and selling price (\\(\\$28\\)).",
+              "work": "\\text{Profit} = \\text{Selling Price} - \\text{Cost Price}"
+            },
+            {
+              "explain": "Substitute the two values.",
+              "work": "\\text{Profit} = 28 - 17"
+            },
+            {
+              "explain": "Compute the difference.",
+              "work": "28 - 17 = 11"
+            },
+            {
+              "explain": "The manufacturer makes \\(\\$11\\) profit on each pair of shoes.",
+              "work": "11"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q2-d-ii",
+          "type": "mc",
+          "stem": "A retailer buys a pair of shoes from the manufacturer for \\(\\$28\\) and sells them to the public for \\(\\$75\\). What percentage profit (on cost price) does the retailer make, correct to \\(1\\) decimal place?",
+          "options": [
+            "\\(62.7\\%\\)",
+            "\\(167.9\\%\\)",
+            "\\(267.9\\%\\)",
+            "\\(167.8\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "First find the retailer's dollar profit (\\(75 - 28 = 47\\)), then divide by the retailer's cost price (\\(28\\)) and multiply by \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "for \\(\\$28\\)",
+              "note": "Retailer cost price = 28 dollars (denominator)."
+            },
+            {
+              "text": "for \\(\\$75\\)",
+              "note": "Retailer profit = 75 - 28 = 47 dollars."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the retailer's dollar profit on each pair of shoes.",
+              "work": "75 - 28 = 47"
+            },
+            {
+              "explain": "Divide the profit (\\(47\\)) by the retailer's cost price (\\(28\\)) and multiply by \\(100\\%\\).",
+              "work": "\\frac{47}{28} \\times 100\\%"
+            },
+            {
+              "explain": "Evaluate \\(4{,}700 \\div 28 \\approx 167.857\\%\\).",
+              "work": "167.857\\%"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place: the second decimal digit is \\(5\\), so round up to \\(167.9\\%\\).",
+              "work": "167.9\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-nc10",
+          "type": "mc",
+          "stem": "Increase \\(\\$85\\) by \\(10\\%\\).",
+          "options": [
+            "\\(\\$95.00\\)",
+            "\\(\\$93.50\\)",
+            "\\(\\$76.50\\)",
+            "\\(\\$85.10\\)"
+          ],
+          "answer": 1,
+          "hint": "Find \\(10\\%\\) of \\(85\\) by dividing by \\(10\\) (\\(8.50\\)), then add it to \\(85\\).",
+          "keyPoints": [
+            {
+              "text": "Increase \\(\\$85\\) by \\(10\\%\\)",
+              "note": "10% of 85 is 8.50; add this to the original 85."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(10\\%\\) of \\(85\\) by dividing \\(85\\) by \\(10\\).",
+              "work": "0.10 \\times 85 = 8.50"
+            },
+            {
+              "explain": "Add the \\(10\\%\\) increase to the original amount \\(85\\).",
+              "work": "85 + 8.50 = 93.50"
+            },
+            {
+              "explain": "Write the final dollar amount with two decimal places: \\(\\$93.50\\).",
+              "work": "93.50"
+            },
+            {
+              "explain": "Check: \\(85 \\times 1.1 = 93.50\\).",
+              "work": "93.50"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pa-q7",
+          "type": "mc",
+          "stem": "Increase \\(\\$425\\) by \\(10\\%\\).",
+          "options": [
+            "\\(\\$42.50\\)",
+            "\\(\\$382.50\\)",
+            "\\(\\$467.50\\)",
+            "\\(\\$435.00\\)"
+          ],
+          "answer": 2,
+          "hint": "Find \\(10\\%\\) of \\(\\$425\\) (\\(\\$42.50\\)) and ADD it to \\(\\$425\\) (or multiply \\(\\$425 \\times 1.10\\)).",
+          "keyPoints": [
+            {
+              "text": "Increase \\(\\$425\\) by \\(10\\%\\)",
+              "note": "10% is 42.50; 425 + 42.50 = 467.50."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate \\(10\\%\\) of \\(425\\) by dividing by \\(10\\).",
+              "work": "10\\% \\text{ of } 425 = 42.50"
+            },
+            {
+              "explain": "Add the \\(10\\%\\) increase to the original \\(425\\).",
+              "work": "425 + 42.50"
+            },
+            {
+              "explain": "Evaluate the sum.",
+              "work": "467.50"
+            },
+            {
+              "explain": "Check via multiplier: \\(425 \\times 1.1 = 467.50\\).",
+              "work": "467.50"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pa-q11",
+          "type": "mc",
+          "stem": "A TV marked at \\(\\$1200\\) is sold for \\(\\$980\\). Express the loss as a percentage of the marked price (to 1 decimal place).",
+          "options": [
+            "\\(22.4\\%\\)",
+            "\\(81.7\\%\\)",
+            "\\(18.3\\%\\)",
+            "\\(18.0\\%\\)"
+          ],
+          "answer": 2,
+          "hint": "Find the loss (\\(\\$1200 - \\$980 = \\$220\\)), divide by the marked price (\\(\\$1200\\)), and multiply by \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "loss as a percentage of the marked price",
+              "note": "Loss = 220; (220 / 1200) × 100% = 18.33...% ≈ 18.3%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the dollar loss: marked price minus selling price.",
+              "work": "1200 - 980 = 220"
+            },
+            {
+              "explain": "Divide the loss by the marked price (\\(1200\\)) and multiply by \\(100\\%\\).",
+              "work": "\\frac{220}{1200} \\times 100\\%"
+            },
+            {
+              "explain": "Simplify \\(\\frac{220}{12} = \\frac{55}{3} = 18.333\\ldots\\%\\).",
+              "work": "18.\\dot{3}\\%"
+            },
+            {
+              "explain": "Round to 1 decimal place.",
+              "work": "18.3\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -15837,6 +17416,166 @@
             {
               "explain": "Therefore, Chris should take Shop B's offer (\\(\\$675.00\\)).",
               "work": "\\text{Shop B}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs14-y8-t4b-q2-b",
+          "type": "mc",
+          "stem": "The selling price of a dining table is \\(\\$3{,}470.00\\), \\(10\\%\\) GST included. How much GST are you paying if you purchase this dining table (to the nearest cent)?",
+          "options": [
+            "\\(\\$347.00\\)",
+            "\\(\\$3{,}154.55\\)",
+            "\\(\\$315.45\\)",
+            "\\(\\$315.50\\)"
+          ],
+          "answer": 2,
+          "hint": "When \\(10\\%\\) GST is ALREADY included, the total price is \\(110\\%\\) (\\(11\\) parts: \\(10\\) parts price + \\(1\\) part GST), so the GST is \\(\\frac{1}{11}\\) of \\(\\$3{,}470\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(\\$3{,}470.00\\), \\(10\\%\\) GST included",
+              "note": "GST-inclusive price = 110%, so GST = 3470 / 11 (NOT 10% of 3470)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Because \\(10\\%\\) GST is already included, \\(\\$3{,}470\\) represents \\(100\\% + 10\\% = 110\\%\\) of the pre-GST price.",
+              "work": "110\\% = 3470"
+            },
+            {
+              "explain": "Since GST is \\(10\\%\\) out of \\(110\\%\\) (which is \\(\\frac{1}{11}\\) of the total price), divide \\(3{,}470\\) by \\(11\\).",
+              "work": "\\text{GST} = \\frac{3470}{11}"
+            },
+            {
+              "explain": "Evaluate \\(3{,}470 \\div 11 = 315.4545\\dots\\).",
+              "work": "315.4545\\dots"
+            },
+            {
+              "explain": "Round to the nearest cent: \\(\\$315.45\\).",
+              "work": "315.45"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q6e",
+          "type": "mc",
+          "stem": "Tanya makes up a cordial drink so that \\(10\\%\\) of the drink is cordial concentrate and the rest is water. Tanya has \\(350\\text{ mL}\\) of the drink in a jug. She now decides that she wants the cordial concentrate content to be only \\(8\\%\\). How much extra water does she need to pour into the jug?",
+          "options": [
+            "\\(70\\text{ mL}\\)",
+            "\\(87.5\\text{ mL}\\)",
+            "\\(437.5\\text{ mL}\\)",
+            "\\(7\\text{ mL}\\)"
+          ],
+          "answer": 1,
+          "hint": "The amount of cordial concentrate stays constant at \\(10\\%\\) of \\(350\\text{ mL} = 35\\text{ mL}\\). Find the new total volume for which \\(35\\text{ mL}\\) is \\(8\\%\\), then subtract \\(350\\text{ mL}\\).",
+          "keyPoints": [
+            {
+              "text": "10\\%\\) of the drink",
+              "note": "Concentrate volume = 10% of 350 mL = 35 mL, which does not change when water is added."
+            },
+            {
+              "text": "only \\(8\\%\\)",
+              "note": "35 mL must equal 8% of the new total volume."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the volume of pure cordial concentrate currently in the jug (\\(10\\%\\) of \\(350\\text{ mL}\\)).",
+              "work": "0.10 \\times 350 = 35"
+            },
+            {
+              "explain": "When Tanya adds only water, the concentrate remains \\(35\\text{ mL}\\), and this must be \\(8\\%\\) of the new total volume \\(V\\).",
+              "work": "0.08V = 35"
+            },
+            {
+              "explain": "Divide both sides by \\(0.08\\) to find the new total volume of the drink.",
+              "work": "V = \\frac{35}{0.08} = 437.5"
+            },
+            {
+              "explain": "Subtract the original \\(350\\text{ mL}\\) from \\(437.5\\text{ mL}\\) to find the extra water needed.",
+              "work": "437.5 - 350 = 87.5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pb-q8",
+          "type": "mc",
+          "stem": "After a \\(10\\%\\) discount, a skirt is sold at a price of \\(\\$54\\). What is the original price of \\(10\\) such skirts?",
+          "options": [
+            "\\(\\$500\\)",
+            "\\(\\$700\\)",
+            "\\(\\$600\\)",
+            "\\(\\$450\\)"
+          ],
+          "answer": 2,
+          "hint": "\\(\\$54\\) represents \\(90\\%\\) of the original price, so \\(10\\% = \\$6\\) and \\(100\\% = \\$60\\) per skirt. Multiply by \\(10\\) skirts!",
+          "keyPoints": [
+            {
+              "text": "10\\%\\) discount, a skirt is sold at a price of \\(\\$54\\)",
+              "note": "90% = 54 → 100% = 60 per skirt → 10 skirts = 600."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "After a \\(10\\%\\) discount, the sale price is \\(90\\%\\) of the original price.",
+              "work": "90\\% = 54"
+            },
+            {
+              "explain": "Divide by \\(9\\) to find \\(10\\%\\), then multiply by \\(10\\) to get \\(100\\%\\).",
+              "work": "10\\% = 6 \\implies 100\\% = 60"
+            },
+            {
+              "explain": "Multiply the original price of \\(1\\) skirt (\\(60\\)) by \\(10\\) skirts.",
+              "work": "10 \\times 60 = 600"
+            },
+            {
+              "explain": "State the total original price.",
+              "work": "600"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pb-q14",
+          "type": "mc",
+          "stem": "If \\(30\\%\\) of a number is \\(24\\), then \\(40\\%\\) of the number is:",
+          "options": [
+            "\\(32\\)",
+            "\\(18\\)",
+            "\\(20\\)",
+            "\\(36\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide by \\(3\\) to find \\(10\\%\\) of the number (\\(24 \\div 3 = 8\\)), then multiply by \\(4\\) for \\(40\\%\\)!",
+          "keyPoints": [
+            {
+              "text": "30\\%\\) of a number is \\(24\\)",
+              "note": "10% = 24 ÷ 3 = 8, so 40% = 4 × 8 = 32."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the given unitary relationship.",
+              "work": "30\\% = 24"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\) to find \\(10\\%\\).",
+              "work": "10\\% = \\frac{24}{3} = 8"
+            },
+            {
+              "explain": "Multiply both sides by \\(4\\) to find \\(40\\%\\).",
+              "work": "40\\% = 4 \\times 8 = 32"
+            },
+            {
+              "explain": "Check: the full number is \\(80\\), and \\(40\\%\\) of \\(80\\) is \\(32\\).",
+              "work": "32"
             }
           ],
           "timeLimit": 60,

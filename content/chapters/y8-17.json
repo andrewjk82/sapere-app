@@ -3298,6 +3298,322 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-b-q2d",
+          "type": "mc",
+          "stem": "Make \\(L\\) the subject of the equation \\(T = 2\\pi L^2\\) (where \\(L > 0\\)).",
+          "options": [
+            "\\(L = \\dfrac{\\sqrt{T}}{2\\pi}\\)",
+            "\\(L = \\sqrt{\\dfrac{2\\pi}{T}}\\)",
+            "\\(L = \\dfrac{T}{4\\pi^2}\\)",
+            "\\(L = \\sqrt{\\dfrac{T}{2\\pi}}\\)"
+          ],
+          "answer": 3,
+          "hint": "First isolate \\(L^2\\) by dividing both sides by \\(2\\pi\\), then take the square root of the entire fraction.",
+          "keyPoints": [
+            {
+              "text": "Make \\(L\\) the subject",
+              "note": "Undo multiplication by 2π before undoing the square."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the equation with the term containing \\(L\\) on the left.",
+              "work": "2\\pi L^2 = T"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\pi\\) to isolate \\(L^2\\).",
+              "work": "L^2 = \\frac{T}{2\\pi}"
+            },
+            {
+              "explain": "Take the positive square root of both sides (since \\(L > 0\\)).",
+              "work": "L = \\sqrt{\\frac{T}{2\\pi}}"
+            },
+            {
+              "explain": "Confirm the square root covers both \\(T\\) and \\(2\\pi\\).",
+              "work": "L = \\sqrt{\\frac{T}{2\\pi}}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-b-q2e-i",
+          "type": "mc",
+          "stem": "The formula \\(D = \\dfrac{2A}{15}\\) is used to calculate the dosage \\(D\\) (in \\(\\text{mL}\\)) of cough medicine for a child aged \\(A\\) months. George is nine months old. What dosage of cough medicine should be given to him?",
+          "options": [
+            "\\(1.2\\text{ mL}\\)",
+            "\\(0.6\\text{ mL}\\)",
+            "\\(1.8\\text{ mL}\\)",
+            "\\(13.5\\text{ mL}\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(A = 9\\) into \\(D = \\dfrac{2A}{15}\\) and simplify the fraction to a decimal.",
+          "keyPoints": [
+            {
+              "text": "D = \\dfrac{2A}{15}",
+              "note": "Replace A with the child's age in months."
+            },
+            {
+              "text": "nine months old",
+              "note": "Set A = 9."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the given value: George's age is \\(A = 9\\) months.",
+              "work": "A = 9"
+            },
+            {
+              "explain": "Substitute \\(A = 9\\) into the dosage formula.",
+              "work": "D = \\frac{2 \\times 9}{15}"
+            },
+            {
+              "explain": "Multiply the numerator and simplify the fraction by dividing top and bottom by \\(3\\).",
+              "work": "D = \\frac{18}{15} = \\frac{6}{5}"
+            },
+            {
+              "explain": "Convert \\(\\dfrac{6}{5}\\) to a decimal in millilitres.",
+              "work": "D = 1.2\\text{ mL}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-b-q2e-ii",
+          "type": "mc",
+          "stem": "Using the cough medicine formula \\(D = \\dfrac{2A}{15}\\) (where \\(D\\) is dosage in \\(\\text{mL}\\) and \\(A\\) is age in months), the correct dosage for Sam is \\(4\\text{ mL}\\). What is the age of Sam in months?",
+          "options": [
+            "\\(15\\text{ months}\\)",
+            "\\(30\\text{ months}\\)",
+            "\\(60\\text{ months}\\)",
+            "\\(12\\text{ months}\\)"
+          ],
+          "answer": 1,
+          "hint": "Substitute \\(D = 4\\) into \\(D = \\dfrac{2A}{15}\\), multiply both sides by \\(15\\), then divide by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "4\\text{ mL}",
+              "note": "Substitute D = 4 and solve the resulting equation for A."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(D = 4\\) into the formula \\(D = \\dfrac{2A}{15}\\).",
+              "work": "4 = \\frac{2A}{15}"
+            },
+            {
+              "explain": "Multiply both sides by \\(15\\) to eliminate the denominator.",
+              "work": "4 \\times 15 = 2A \\implies 60 = 2A"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\) to find \\(A\\).",
+              "work": "A = \\frac{60}{2} = 30"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{2 \\times 30}{15} = \\dfrac{60}{15} = 4\\text{ mL}\\). Sam is \\(30\\) months old.",
+              "work": "30"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q8",
+          "type": "mc",
+          "stem": "If \\(P = 2l + 2b\\) and \\(P = 24\\), \\(l = 2\\), find \\(b\\).",
+          "options": [
+            "\\(b = 20\\)",
+            "\\(b = 10\\)",
+            "\\(b = 11\\)",
+            "\\(b = 12\\)"
+          ],
+          "answer": 1,
+          "hint": "Substitute \\(P = 24\\) and \\(l = 2\\) to get \\(24 = 4 + 2b\\), subtract \\(4\\), then divide by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "P = 2l + 2b",
+              "note": "24 = 2(2) + 2b → 20 = 2b → b = 10."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(P = 24\\) and \\(l = 2\\) into the formula.",
+              "work": "24 = 2(2) + 2b"
+            },
+            {
+              "explain": "Simplify \\(2(2) = 4\\).",
+              "work": "24 = 4 + 2b"
+            },
+            {
+              "explain": "Subtract \\(4\\) from both sides.",
+              "work": "20 = 2b"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\).",
+              "work": "b = 10"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q4di",
+          "type": "mc",
+          "stem": "Substitute \\(m = 4\\) and \\(v = 3\\) into \\(E = \\dfrac{1}{2}mv^2\\) to find \\(E\\).",
+          "options": [
+            "\\(E = 36\\)",
+            "\\(E = 18\\)",
+            "\\(E = 12\\)",
+            "\\(E = 6\\)"
+          ],
+          "answer": 1,
+          "hint": "Square \\(v = 3\\) first (\\(3^2 = 9\\)), then calculate \\(\\dfrac{1}{2} \\times 4 \\times 9\\).",
+          "keyPoints": [
+            {
+              "text": "E = \\dfrac{1}{2}mv^2",
+              "note": "Evaluate v² = 9 first: ½ × 4 × 9 = 18."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(m = 4\\) and \\(v = 3\\) into the formula.",
+              "work": "E = \\frac{1}{2} \\times 4 \\times 3^2"
+            },
+            {
+              "explain": "Evaluate the exponent first: \\(3^2 = 9\\).",
+              "work": "E = \\frac{1}{2} \\times 4 \\times 9"
+            },
+            {
+              "explain": "Multiply \\(\\frac{1}{2} \\times 4 = 2\\).",
+              "work": "E = 2 \\times 9"
+            },
+            {
+              "explain": "Multiply \\(2 \\times 9\\) to obtain \\(E\\).",
+              "work": "E = 18"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q4dii",
+          "type": "mc",
+          "stem": "In the formula \\(A = \\dfrac{1}{2}dD\\), when \\(d = 6\\) and \\(A = 36\\), find \\(D\\).",
+          "options": [
+            "\\(D = 6\\)",
+            "\\(D = 3\\)",
+            "\\(D = 12\\)",
+            "\\(D = 108\\)"
+          ],
+          "answer": 2,
+          "hint": "Substitute \\(A = 36\\) and \\(d = 6\\): \\(36 = \\dfrac{1}{2}(6)D = 3D\\), then divide by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "A = \\dfrac{1}{2}dD",
+              "note": "36 = 3D, so D = 36 ÷ 3 = 12."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(A = 36\\) and \\(d = 6\\) into \\(A = \\frac{1}{2}dD\\).",
+              "work": "36 = \\frac{1}{2} \\times 6 \\times D"
+            },
+            {
+              "explain": "Simplify \\(\\frac{1}{2} \\times 6 = 3\\).",
+              "work": "36 = 3D"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\).",
+              "work": "D = \\frac{36}{3} = 12"
+            },
+            {
+              "explain": "Check: \\(\\frac{1}{2}(6)(12) = 36\\).",
+              "work": "D = 12"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pa-q5",
+          "type": "mc",
+          "stem": "If \\(s = ut + \\dfrac{1}{2}at^2\\), find \\(s\\) when \\(u = 3\\), \\(t = -5\\), and \\(a = 6\\).",
+          "options": [
+            "\\(60\\)",
+            "\\(-90\\)",
+            "\\(90\\)",
+            "\\(-60\\)"
+          ],
+          "answer": 0,
+          "hint": "Be careful with \\((-5)^2 = +25\\)! So \\(s = 3(-5) + \\dfrac{1}{2}(6)(25) = -15 + 75 = 60\\).",
+          "keyPoints": [
+            {
+              "text": "t = -5",
+              "note": "(−5)² = +25, so s = −15 + 75 = 60."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(u = 3\\), \\(t = -5\\), and \\(a = 6\\) into the formula.",
+              "work": "s = 3(-5) + \\frac{1}{2}(6)(-5)^2"
+            },
+            {
+              "explain": "Evaluate \\(3(-5) = -15\\) and \\((-5)^2 = +25\\).",
+              "work": "s = -15 + 3(25)"
+            },
+            {
+              "explain": "Multiply \\(3 \\times 25 = 75\\).",
+              "work": "s = -15 + 75"
+            },
+            {
+              "explain": "Add \\(-15 + 75 = 60\\).",
+              "work": "s = 60"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pc-q1c",
+          "type": "mc",
+          "stem": "Change the subject of the formula \\(V = \\dfrac{1}{3}\\pi r^2 h\\) to \\(h\\).",
+          "options": [
+            "\\(h = \\dfrac{V}{3\\pi r^2}\\)",
+            "\\(h = \\dfrac{3V}{\\pi r^2}\\)",
+            "\\(h = 3V - \\pi r^2\\)",
+            "\\(h = \\dfrac{3\\pi r^2}{V}\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply both sides by \\(3\\) to clear the fraction (\\(3V = \\pi r^2 h\\)), then divide both sides by \\(\\pi r^2\\).",
+          "keyPoints": [
+            {
+              "text": "V = \\dfrac{1}{3}\\pi r^2 h",
+              "note": "Multiply by 3, then divide by πr² → h = 3V/(πr²)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the cone volume formula.",
+              "work": "V = \\frac{1}{3}\\pi r^2 h"
+            },
+            {
+              "explain": "Multiply both sides by \\(3\\) to clear \\(\\frac{1}{3}\\).",
+              "work": "3V = \\pi r^2 h"
+            },
+            {
+              "explain": "Divide both sides by \\(\\pi r^2\\) to isolate \\(h\\).",
+              "work": "\\frac{3V}{\\pi r^2} = h"
+            },
+            {
+              "explain": "Write with \\(h\\) as the subject on the left.",
+              "work": "h = \\frac{3V}{\\pi r^2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -10721,6 +11037,708 @@
             {
               "explain": "Check by expanding: \\(4(x^2 - 4) = 4x^2 - 16\\).",
               "work": "4(x - 2)(x + 2)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-a-q4d",
+          "type": "mc",
+          "stem": "Factorise \\(6mn - 20m^2 - 8m\\).",
+          "options": [
+            "\\(2m(3n - 10m - 8)\\)",
+            "\\(2m(3n - 10m - 4)\\)",
+            "\\(m(6n - 20m - 8)\\)",
+            "\\(2(3mn - 10m^2 - 4m)\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the highest common factor (HCF) of the numbers (\\(6, 20, 8\\)) AND the pronumerals (\\(mn, m^2, m\\)), then divide each term by that HCF.",
+          "keyPoints": [
+            {
+              "text": "6mn - 20m^2 - 8m",
+              "note": "The HCF of 6, 20, and 8 is 2, and every term contains at least one factor of m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of the numerical coefficients \\(6\\), \\(20\\), and \\(8\\): it is \\(2\\).",
+              "work": "\\text{HCF}(6, 20, 8) = 2"
+            },
+            {
+              "explain": "Find the highest common pronumeral factor shared by \\(mn\\), \\(m^2\\), and \\(m\\): it is \\(m\\). So the overall HCF is \\(2m\\).",
+              "work": "\\text{HCF} = 2m"
+            },
+            {
+              "explain": "Divide each term by \\(2m\\) to find what remains inside the brackets.",
+              "work": "\\frac{6mn}{2m} = 3n, \\quad \\frac{-20m^2}{2m} = -10m, \\quad \\frac{-8m}{2m} = -4"
+            },
+            {
+              "explain": "Write the factorised form and check by expanding: \\(2m(3n - 10m - 4) = 6mn - 20m^2 - 8m\\).",
+              "work": "2m(3n - 10m - 4)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs11-y8-t4a-q12",
+          "type": "mc",
+          "stem": "Factorise fully \\(24x^2 + 36xy\\).",
+          "options": [
+            "\\(6x(4x + 6y)\\)",
+            "\\(12(2x^2 + 3xy)\\)",
+            "\\(12xy(2x + 3)\\)",
+            "\\(12x(2x + 3y)\\)"
+          ],
+          "answer": 3,
+          "hint": "Find the HIGHEST common factor of both the numbers (\\(24\\) and \\(36\\) have HCF \\(12\\)) AND the pronumerals (\\(x^2\\) and \\(xy\\) share \\(x\\)).",
+          "keyPoints": [
+            {
+              "text": "Factorise fully",
+              "note": "Take out the complete HCF (12x), not a partial factor like 6x or 12."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of the numerical coefficients \\(24\\) and \\(36\\).",
+              "work": "\\text{HCF}(24, 36) = 12"
+            },
+            {
+              "explain": "Find the highest common pronumeral factor of \\(x^2\\) and \\(xy\\): both share \\(x\\). So the full HCF is \\(12x\\).",
+              "work": "\\text{HCF} = 12x"
+            },
+            {
+              "explain": "Divide each term by \\(12x\\) to find the terms inside the bracket.",
+              "work": "\\frac{24x^2}{12x} = 2x, \\quad \\frac{36xy}{12x} = 3y"
+            },
+            {
+              "explain": "Write the fully factorised expression and verify by expanding.",
+              "work": "12x(2x + 3y)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs10-y8-t4-nc20",
+          "type": "mc",
+          "stem": "Factorise \\(12xy - 6x\\).",
+          "options": [
+            "\\(6x(2y)\\)",
+            "\\(6(2xy - x)\\)",
+            "\\(6x(2y - 6)\\)",
+            "\\(6x(2y - 1)\\)"
+          ],
+          "answer": 3,
+          "hint": "Take out the HCF \\(6x\\), and remember that \\(-6x \\div 6x = -1\\) (do not drop the \\(-1\\)!).",
+          "keyPoints": [
+            {
+              "text": "12xy - 6x",
+              "note": "HCF is 6x; dividing −6x by 6x leaves −1 inside the bracket."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(12xy\\) and \\(6x\\): \\(\\text{HCF}(12, 6) = 6\\) and both terms contain \\(x\\).",
+              "work": "\\text{HCF} = 6x"
+            },
+            {
+              "explain": "Divide each term by \\(6x\\).",
+              "work": "\\frac{12xy}{6x} = 2y, \\quad \\frac{-6x}{6x} = -1"
+            },
+            {
+              "explain": "Write the factorised form.",
+              "work": "6x(2y - 1)"
+            },
+            {
+              "explain": "Check by expanding: \\(6x(2y - 1) = 12xy - 6x\\).",
+              "work": "6x(2y - 1)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-nc-p",
+          "type": "mc",
+          "stem": "Factorise \\(2a + 4\\).",
+          "options": [
+            "\\(2(a + 4)\\)",
+            "\\(4(a + 1)\\)",
+            "\\(2a(1 + 2)\\)",
+            "\\(2(a + 2)\\)"
+          ],
+          "answer": 3,
+          "hint": "Take out the HCF of \\(2\\) and \\(4\\) (which is \\(2\\)), dividing BOTH terms by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "2a + 4",
+              "note": "HCF(2, 4) = 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(2a\\) and \\(4\\): it is \\(2\\).",
+              "work": "\\text{HCF}(2, 4) = 2"
+            },
+            {
+              "explain": "Divide each term by \\(2\\).",
+              "work": "\\frac{2a}{2} = a, \\quad \\frac{4}{2} = 2"
+            },
+            {
+              "explain": "Write the factorised expression.",
+              "work": "2(a + 2)"
+            },
+            {
+              "explain": "Check by expanding: \\(2(a + 2) = 2a + 4\\).",
+              "work": "2(a + 2)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs08-y8-t4-p1-q21",
+          "type": "mc",
+          "stem": "Factorise \\(16wp + 8p\\).",
+          "options": [
+            "\\(8p(2w + 1)\\)",
+            "\\(8p(2w)\\)",
+            "\\(8(2wp + p)\\)",
+            "\\(8p(2w + 8)\\)"
+          ],
+          "answer": 0,
+          "hint": "Take out the HCF \\(8p\\), and remember \\(8p \\div 8p = 1\\) (do not drop the \\(+1\\)!).",
+          "keyPoints": [
+            {
+              "text": "16wp + 8p",
+              "note": "HCF is 8p; dividing 8p by 8p leaves 1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(16wp\\) and \\(8p\\): it is \\(8p\\).",
+              "work": "\\text{HCF} = 8p"
+            },
+            {
+              "explain": "Divide each term by \\(8p\\).",
+              "work": "\\frac{16wp}{8p} = 2w, \\quad \\frac{8p}{8p} = 1"
+            },
+            {
+              "explain": "Write the factorised form.",
+              "work": "8p(2w + 1)"
+            },
+            {
+              "explain": "Check by expanding: \\(8p(2w + 1) = 16wp + 8p\\).",
+              "work": "8p(2w + 1)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q15",
+          "type": "mc",
+          "stem": "Fully factorise \\(2am - 4pm\\).",
+          "options": [
+            "\\(2(am - 2pm)\\)",
+            "\\(m(2a - 4p)\\)",
+            "\\(2m(a - 4p)\\)",
+            "\\(2m(a - 2p)\\)"
+          ],
+          "answer": 3,
+          "hint": "Take out BOTH common factors: \\(2\\) from the numbers and \\(m\\) from the pronumerals (HCF \\(= 2m\\)).",
+          "keyPoints": [
+            {
+              "text": "Fully factorise",
+              "note": "HCF of 2am and 4pm is 2m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of \\(2am\\) and \\(4pm\\): \\(2\\) divides both coefficients and \\(m\\) appears in both terms.",
+              "work": "\\text{HCF} = 2m"
+            },
+            {
+              "explain": "Divide each term by \\(2m\\).",
+              "work": "\\frac{2am}{2m} = a, \\quad \\frac{-4pm}{2m} = -2p"
+            },
+            {
+              "explain": "Write the fully factorised expression.",
+              "work": "2m(a - 2p)"
+            },
+            {
+              "explain": "Verify by expanding: \\(2m(a - 2p) = 2am - 4pm\\).",
+              "work": "2m(a - 2p)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-paq4",
+          "type": "mc",
+          "stem": "Expand \\(-5x(y - 2)\\).",
+          "options": [
+            "\\(-5xy + 10x\\)",
+            "\\(-5xy - 10x\\)",
+            "\\(-5xy - 2\\)",
+            "\\(5xy - 10x\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply \\(-5x\\) by BOTH terms inside the bracket, and remember negative times negative gives positive (\\(-5x \\times (-2) = +10x\\)).",
+          "keyPoints": [
+            {
+              "text": "-5x(y - 2)",
+              "note": "Distribute −5x to both y and −2; watch the double negative!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the distributive law to multiply \\(-5x\\) by each term inside the brackets.",
+              "work": "(-5x)(y) + (-5x)(-2)"
+            },
+            {
+              "explain": "Evaluate the first product.",
+              "work": "-5xy"
+            },
+            {
+              "explain": "Evaluate the second product: negative times negative is positive.",
+              "work": "(-5x)(-2) = +10x"
+            },
+            {
+              "explain": "Combine both terms for the expanded expression.",
+              "work": "-5xy + 10x"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-paq5",
+          "type": "mc",
+          "stem": "Factorise fully \\(5xy - 12wy\\).",
+          "options": [
+            "\\(xy(5 - 12w)\\)",
+            "\\(y(5x - 12w)\\)",
+            "\\(5y(x - 12w)\\)",
+            "\\(y(5x + 12w)\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the highest common factor of \\(5xy\\) and \\(12wy\\): \\(5\\) and \\(12\\) have no common factor, and only \\(y\\) appears in both terms.",
+          "keyPoints": [
+            {
+              "text": "5xy - 12wy",
+              "note": "HCF of 5xy and 12wy is y."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check the numbers \\(5\\) and \\(12\\): their HCF is \\(1\\).",
+              "work": "\\text{HCF}(5, 12) = 1"
+            },
+            {
+              "explain": "Check the variables \\(xy\\) and \\(wy\\): the common variable factor is \\(y\\).",
+              "work": "\\text{HCF} = y"
+            },
+            {
+              "explain": "Divide each term by \\(y\\) to find what stays inside the bracket.",
+              "work": "\\frac{5xy}{y} = 5x, \\quad \\frac{-12wy}{y} = -12w"
+            },
+            {
+              "explain": "Write the factorised form and check by expanding.",
+              "work": "y(5x - 12w)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-pdq2a",
+          "type": "mc",
+          "stem": "Remove parentheses and simplify \\(6(p - 2q)\\).",
+          "options": [
+            "\\(6p - 12q\\)",
+            "\\(6p - 2q\\)",
+            "\\(6p + 12q\\)",
+            "\\(6p - 8q\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply \\(6\\) by BOTH \\(p\\) and \\(-2q\\).",
+          "keyPoints": [
+            {
+              "text": "6(p - 2q)",
+              "note": "6 × p − 6 × 2q = 6p − 12q."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the distributive law across the bracket.",
+              "work": "6(p) - 6(2q)"
+            },
+            {
+              "explain": "Multiply the first term.",
+              "work": "6p"
+            },
+            {
+              "explain": "Multiply the second term: \\(6 \\times (-2q) = -12q\\).",
+              "work": "-12q"
+            },
+            {
+              "explain": "Combine both terms.",
+              "work": "6p - 12q"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-pdq2b",
+          "type": "mc",
+          "stem": "Remove parentheses and simplify \\(-5(2b + c)\\).",
+          "options": [
+            "\\(-10b + 5c\\)",
+            "\\(-10b - 5c\\)",
+            "\\(-10b + c\\)",
+            "\\(10b - 5c\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply \\(-5\\) by BOTH \\(2b\\) and \\(+c\\); a negative times a positive is negative.",
+          "keyPoints": [
+            {
+              "text": "-5(2b + c)",
+              "note": "Both terms become negative: −10b − 5c."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(-5\\) to both terms inside the bracket.",
+              "work": "(-5)(2b) + (-5)(c)"
+            },
+            {
+              "explain": "Evaluate the first product.",
+              "work": "-10b"
+            },
+            {
+              "explain": "Evaluate the second product.",
+              "work": "-5c"
+            },
+            {
+              "explain": "Combine both terms.",
+              "work": "-10b - 5c"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-pdq2c",
+          "type": "mc",
+          "stem": "Remove parentheses and simplify \\(3m(6 - 2m)\\).",
+          "options": [
+            "\\(18m - 6m\\)",
+            "\\(9m - 6m^2\\)",
+            "\\(18m - 6m^2\\)",
+            "\\(18m + 6m^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Remember \\(3m \\times (-2m) = -6m^2\\) (not \\(-6m\\)!).",
+          "keyPoints": [
+            {
+              "text": "3m(6 - 2m)",
+              "note": "3m × 6 = 18m and 3m × (−2m) = −6m²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(3m\\) to both terms inside the bracket.",
+              "work": "(3m)(6) + (3m)(-2m)"
+            },
+            {
+              "explain": "Multiply \\(3m \\times 6 = 18m\\).",
+              "work": "18m"
+            },
+            {
+              "explain": "Multiply \\(3m \\times (-2m) = -6m^2\\).",
+              "work": "-6m^2"
+            },
+            {
+              "explain": "Combine both terms.",
+              "work": "18m - 6m^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-pdq2d",
+          "type": "mc",
+          "stem": "Remove parentheses and simplify \\((m - n)(m + n)\\).",
+          "options": [
+            "\\(m^2 + n^2\\)",
+            "\\(m^2 - 2mn + n^2\\)",
+            "\\(m^2 + 2mn - n^2\\)",
+            "\\(m^2 - n^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Expand using FOIL: \\(m^2 + mn - mn - n^2\\). Notice the middle \\(+mn\\) and \\(-mn\\) cancel out!",
+          "keyPoints": [
+            {
+              "text": "(m - n)(m + n)",
+              "note": "Difference of two squares: m² + mn − mn − n² = m² − n²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply each term in the first bracket by each term in the second bracket.",
+              "work": "m(m + n) - n(m + n)"
+            },
+            {
+              "explain": "Expand both products.",
+              "work": "m^2 + mn - mn - n^2"
+            },
+            {
+              "explain": "Cancel the opposite middle terms \\(+mn - mn = 0\\).",
+              "work": "m^2 - n^2"
+            },
+            {
+              "explain": "State the difference of two squares.",
+              "work": "m^2 - n^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-pdq2e",
+          "type": "mc",
+          "stem": "Remove parentheses and simplify \\(3a(b + c) - 2b(2a - c)\\).",
+          "options": [
+            "\\(3ac - ab + 2bc\\)",
+            "\\(3ac + 7ab + 2bc\\)",
+            "\\(3ac - ab - 2bc\\)",
+            "\\(3ac + ab + 2bc\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand both brackets carefully (watch \\(-2b \\times (-c) = +2bc\\)): \\(3ab + 3ac - 4ab + 2bc\\), then combine \\(3ab - 4ab = -ab\\).",
+          "keyPoints": [
+            {
+              "text": "- 2b(2a - c)",
+              "note": "−2b × (−c) = +2bc; combine 3ab − 4ab = −ab."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the first bracket \\(3a(b + c)\\).",
+              "work": "3ab + 3ac"
+            },
+            {
+              "explain": "Expand the second bracket \\(-2b(2a - c)\\), noting negative times negative is positive.",
+              "work": "-4ab + 2bc"
+            },
+            {
+              "explain": "Write all four expanded terms together.",
+              "work": "3ab + 3ac - 4ab + 2bc"
+            },
+            {
+              "explain": "Collect the like \\(ab\\)-terms: \\(3ab - 4ab = -ab\\).",
+              "work": "3ac - ab + 2bc"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q2e",
+          "type": "mc",
+          "stem": "Expand \\(3(a + b)\\).",
+          "options": [
+            "\\(3a + b\\)",
+            "\\(3a + 3b\\)",
+            "\\(3ab\\)",
+            "\\(6ab\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply \\(3\\) by BOTH \\(a\\) and \\(b\\).",
+          "keyPoints": [
+            {
+              "text": "3(a + b)",
+              "note": "Distribute 3 to both terms: 3a + 3b."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the distributive law.",
+              "work": "3(a) + 3(b)"
+            },
+            {
+              "explain": "Multiply the first term.",
+              "work": "3a"
+            },
+            {
+              "explain": "Multiply the second term.",
+              "work": "3b"
+            },
+            {
+              "explain": "Combine both terms.",
+              "work": "3a + 3b"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q2f",
+          "type": "mc",
+          "stem": "Expand \\(4m(m + 3n)\\).",
+          "options": [
+            "\\(4m^2 + 3n\\)",
+            "\\(4m + 12mn\\)",
+            "\\(4m^2 + 12mn\\)",
+            "\\(4m^2 + 7mn\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply \\(4m\\) by \\(m\\) (\\(4m^2\\)) and \\(4m\\) by \\(3n\\) (\\(12mn\\)).",
+          "keyPoints": [
+            {
+              "text": "4m(m + 3n)",
+              "note": "4m × m = 4m² and 4m × 3n = 12mn."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(4m\\) to both terms inside the bracket.",
+              "work": "(4m)(m) + (4m)(3n)"
+            },
+            {
+              "explain": "Evaluate \\(4m \\times m = 4m^2\\).",
+              "work": "4m^2"
+            },
+            {
+              "explain": "Evaluate \\(4m \\times 3n = 12mn\\).",
+              "work": "12mn"
+            },
+            {
+              "explain": "Combine both terms.",
+              "work": "4m^2 + 12mn"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q2g",
+          "type": "mc",
+          "stem": "Expand \\(-2p(p - q)\\).",
+          "options": [
+            "\\(-2p^2 - 2pq\\)",
+            "\\(-2p^2 - q\\)",
+            "\\(2p^2 - 2pq\\)",
+            "\\(-2p^2 + 2pq\\)"
+          ],
+          "answer": 3,
+          "hint": "Watch the double negative on the second term: \\(-2p \\times (-q) = +2pq\\)!",
+          "keyPoints": [
+            {
+              "text": "-2p(p - q)",
+              "note": "−2p × p = −2p² and −2p × (−q) = +2pq."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(-2p\\) to both \\(p\\) and \\(-q\\).",
+              "work": "(-2p)(p) + (-2p)(-q)"
+            },
+            {
+              "explain": "Evaluate the first product.",
+              "work": "-2p^2"
+            },
+            {
+              "explain": "Evaluate the second product: negative times negative is positive.",
+              "work": "+2pq"
+            },
+            {
+              "explain": "Combine both terms.",
+              "work": "-2p^2 + 2pq"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q4a",
+          "type": "mc",
+          "stem": "Factorise \\(3m + 6m^2\\) fully.",
+          "options": [
+            "\\(3m(2m)\\)",
+            "\\(3(m + 2m^2)\\)",
+            "\\(m(3 + 6m)\\)",
+            "\\(3m(1 + 2m)\\)"
+          ],
+          "answer": 3,
+          "hint": "The highest common factor is \\(3m\\). Remember \\(3m \\div 3m = 1\\) (do not drop the \\(1\\)!).",
+          "keyPoints": [
+            {
+              "text": "3m + 6m^2",
+              "note": "HCF is 3m, leaving (1 + 2m) inside the bracket."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of \\(3m\\) and \\(6m^2\\), which is \\(3m\\).",
+              "work": "\\text{HCF} = 3m"
+            },
+            {
+              "explain": "Divide each term by \\(3m\\): \\(\\frac{3m}{3m} = 1\\) and \\(\\frac{6m^2}{3m} = 2m\\).",
+              "work": "1 + 2m"
+            },
+            {
+              "explain": "Write the fully factorised expression.",
+              "work": "3m(1 + 2m)"
+            },
+            {
+              "explain": "Check by expanding: \\(3m(1) + 3m(2m) = 3m + 6m^2\\).",
+              "work": "3m(1 + 2m)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q4b",
+          "type": "mc",
+          "stem": "Factorise \\(12x^2y - 6xy^2\\) fully.",
+          "options": [
+            "\\(6xy(2x - y)\\)",
+            "\\(6x(2xy - y^2)\\)",
+            "\\(3xy(4x - 2y)\\)",
+            "\\(6xy(2x + y)\\)"
+          ],
+          "answer": 0,
+          "hint": "HCF of \\(12\\) and \\(6\\) is \\(6\\); common variables are \\(x\\) and \\(y\\), so factor out \\(6xy\\).",
+          "keyPoints": [
+            {
+              "text": "12x^2y - 6xy^2",
+              "note": "HCF is 6xy; dividing gives (2x − y)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the numerical HCF of \\(12\\) and \\(6\\), which is \\(6\\).",
+              "work": "\\text{HCF}(12, 6) = 6"
+            },
+            {
+              "explain": "Find the variable HCF of \\(x^2y\\) and \\(xy^2\\), which is \\(xy\\).",
+              "work": "\\text{HCF} = 6xy"
+            },
+            {
+              "explain": "Divide each term by \\(6xy\\).",
+              "work": "\\frac{12x^2y}{6xy} = 2x, \\quad \\frac{-6xy^2}{6xy} = -y"
+            },
+            {
+              "explain": "Write the fully factorised form.",
+              "work": "6xy(2x - y)"
             }
           ],
           "timeLimit": 60,
