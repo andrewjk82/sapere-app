@@ -6083,6 +6083,129 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pa-q2",
+          "type": "mc",
+          "stem": "A triangle with sides \\(3\\text{ cm}\\), \\(4\\text{ cm}\\) and \\(5\\text{ cm}\\) is:",
+          "options": [
+            "Equilateral",
+            "Right-angled",
+            "Isosceles",
+            "Obtuse-angled"
+          ],
+          "answer": 1,
+          "hint": "Test Pythagoras’ theorem: \\(3^2 + 4^2 = 9 + 16 = 25 = 5^2\\), so it is a right-angled triangle!",
+          "keyPoints": [
+            {
+              "text": "3\\text{ cm}\\), \\(4\\text{ cm}\\) and \\(5\\text{ cm}",
+              "note": "3² + 4² = 5² (9 + 16 = 25) proves it is right-angled."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check if any two sides are equal: \\(3, 4, 5\\) are all different, so it is scalene (not equilateral or isosceles).",
+              "work": "3 \\ne 4 \\ne 5"
+            },
+            {
+              "explain": "Test Pythagoras’ converse using the two shorter sides \\(3\\) and \\(4\\).",
+              "work": "3^2 + 4^2 = 9 + 16 = 25"
+            },
+            {
+              "explain": "Square the longest side \\(5\\).",
+              "work": "5^2 = 25"
+            },
+            {
+              "explain": "Since \\(3^2 + 4^2 = 5^2\\), the triangle is right-angled.",
+              "work": "\\text{Right-angled}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pc-q9",
+          "type": "mc",
+          "stem": "A ship leaves port \\(P\\) and travels \\(15\\text{ km}\\) East and then \\(7\\text{ km}\\) North. Use Pythagoras’ rule to find how far the ship is from the port, to the nearest kilometre.",
+          "options": [
+            "\\(16\\text{ km}\\)",
+            "\\(17\\text{ km}\\)",
+            "\\(22\\text{ km}\\)",
+            "\\(13\\text{ km}\\)"
+          ],
+          "answer": 1,
+          "hint": "East and North meet at \\(90^\\circ\\), so \\(d = \\sqrt{15^2 + 7^2} = \\sqrt{225 + 49} = \\sqrt{274} \\approx 16.55\\text{ km}\\).",
+          "keyPoints": [
+            {
+              "text": "15\\text{ km}\\) East and then \\(7\\text{ km}\\) North",
+              "note": "d = \\(\\sqrt{15^2 + 7^2} = \\sqrt{274} \\approx 16.55 \\approx 17\\text{ km}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "East and North are perpendicular, forming a right-angled triangle with legs \\(15\\text{ km}\\) and \\(7\\text{ km}\\).",
+              "work": "d^2 = 15^2 + 7^2"
+            },
+            {
+              "explain": "Evaluate the squares and add: \\(225 + 49 = 274\\).",
+              "work": "d^2 = 225 + 49 = 274"
+            },
+            {
+              "explain": "Take the positive square root of \\(274\\).",
+              "work": "d = \\sqrt{274} \\approx 16.553"
+            },
+            {
+              "explain": "Round to the nearest kilometre.",
+              "work": "17\\text{ km}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q22",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) in the right-angled triangle shown below (legs \\(5\\text{ cm}\\) and \\(12\\text{ cm}\\)).",
+          "options": [
+            "\\(13\\text{ cm}\\)",
+            "\\(17\\text{ cm}\\)",
+            "\\(10.9\\text{ cm}\\)",
+            "\\(169\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Since \\(x\\) is the hypotenuse, add squares: \\(x^2 = 5^2 + 12^2 = 25 + 144 = 169\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 110\" width=\"210\" height=\"110\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"52,22 52,88 175,88\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"52,76 64,76 64,88\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <line x1=\"52\" y1=\"22\" x2=\"175\" y2=\"88\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <text x=\"30\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">5 cm</text>\n  <text x=\"114\" y=\"105\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">12 cm</text>\n  <text x=\"124\" y=\"48\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#1e293b\">x</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "value of \\(x\\)",
+              "note": "5–12–13 Pythagorean triad: x = \\(\\sqrt{25 + 144} = 13\\text{ cm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two legs \\(5\\text{ cm}\\) (blue) and \\(12\\text{ cm}\\) (green), with hypotenuse \\(x\\) (red).",
+              "work": "x^2 = 5^2 + 12^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 110\" width=\"210\" height=\"110\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"52,22 52,88 175,88\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"52,76 64,76 64,88\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <line x1=\"52\" y1=\"22\" x2=\"175\" y2=\"88\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n  <text x=\"30\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">5 cm</text>\n  <text x=\"114\" y=\"105\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">12 cm</text>\n  <text x=\"124\" y=\"48\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#dc2626\">x</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Square both legs and add: \\(25 + 144 = 169\\).",
+              "work": "x^2 = 169"
+            },
+            {
+              "explain": "Take the positive square root of \\(169\\).",
+              "work": "x = \\sqrt{169} = 13"
+            },
+            {
+              "explain": "Include centimetre units.",
+              "work": "13\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8902,6 +9025,51 @@
             {
               "explain": "Take the square root and round to 1 decimal place.",
               "work": "AB = \\sqrt{564.05} \\approx 23.75 \\approx 23.7\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pa-q10",
+          "type": "mc",
+          "stem": "Use Pythagoras’ theorem to find the exact value of \\(h\\) in the right-angled triangle below (hypotenuse \\(11\\), base \\(4\\)).",
+          "options": [
+            "\\(\\sqrt{137}\\)",
+            "\\(\\sqrt{105}\\)",
+            "\\(7\\)",
+            "\\(15\\)"
+          ],
+          "answer": 1,
+          "hint": "Since \\(11\\) is the hypotenuse, subtract squares: \\(h^2 = 11^2 - 4^2 = 121 - 16 = 105\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 125\" width=\"190\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"62,20 62,102 128,102\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"62,90 74,90 74,102\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"62\" y1=\"20\" x2=\"128\" y2=\"102\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <text x=\"48\" y=\"66\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#1e293b\">h</text>\n  <text x=\"95\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">4</text>\n  <text x=\"110\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">11</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "value of \\(h\\)",
+              "note": "h² = 11² − 4² = 121 − 16 = 105 → h = \\(\\sqrt{105}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the hypotenuse \\(11\\) (red) opposite the right angle and leg \\(4\\) (green).",
+              "work": "h^2 + 4^2 = 11^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 125\" width=\"190\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"62,20 62,102 128,102\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"62,90 74,90 74,102\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <line x1=\"62\" y1=\"20\" x2=\"128\" y2=\"102\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n  <text x=\"48\" y=\"66\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#2563eb\">h</text>\n  <text x=\"95\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#16a34a\">4</text>\n  <text x=\"110\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">11</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Rearrange for the shorter leg \\(h\\) (blue).",
+              "work": "h^2 = 11^2 - 4^2"
+            },
+            {
+              "explain": "Evaluate \\(121 - 16 = 105\\).",
+              "work": "h^2 = 105"
+            },
+            {
+              "explain": "Take the positive square root to keep the exact surd form.",
+              "work": "h = \\sqrt{105}"
             }
           ],
           "timeLimit": 60,

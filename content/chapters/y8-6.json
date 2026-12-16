@@ -4028,6 +4028,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q13",
+          "type": "mc",
+          "stem": "If \\(a = -3\\), find the value of \\(a^2 + 2\\).",
+          "options": [
+            "\\(-7\\)",
+            "\\(-4\\)",
+            "\\(8\\)",
+            "\\(11\\)"
+          ],
+          "answer": 3,
+          "hint": "Remember \\((-3)^2 = (-3) \\times (-3) = +9\\), then add \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "a = -3",
+              "note": "(−3)² = +9, so 9 + 2 = 11."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(a = -3\\) using brackets around the negative value.",
+              "work": "(-3)^2 + 2"
+            },
+            {
+              "explain": "Square \\(-3\\): negative times negative is positive.",
+              "work": "(-3)(-3) = 9"
+            },
+            {
+              "explain": "Add \\(2\\) to \\(9\\).",
+              "work": "9 + 2 = 11"
+            },
+            {
+              "explain": "State the final value.",
+              "work": "11"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q20",
+          "type": "mc",
+          "stem": "If \\(d = 1\\dfrac{1}{2}\\), \\(e = 2\\), and \\(f = 2\\dfrac{1}{2}\\), evaluate \\(\\dfrac{d + f}{e}\\).",
+          "options": [
+            "\\(4\\)",
+            "\\(1.5\\)",
+            "\\(2\\)",
+            "\\(3\\)"
+          ],
+          "answer": 2,
+          "hint": "Add \\(d + f = 1.5 + 2.5 = 4\\) first, then divide by \\(e = 2\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{d + f}{e}",
+              "note": "(1½ + 2½) ÷ 2 = 4 ÷ 2 = 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(d = 1\\frac{1}{2}\\), \\(f = 2\\frac{1}{2}\\), and \\(e = 2\\).",
+              "work": "\\frac{1\\frac{1}{2} + 2\\frac{1}{2}}{2}"
+            },
+            {
+              "explain": "Add the numerator: \\(1.5 + 2.5 = 4\\).",
+              "work": "\\frac{4}{2}"
+            },
+            {
+              "explain": "Divide \\(4\\) by \\(2\\).",
+              "work": "2"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -12661,6 +12739,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pa-q7",
+          "type": "mc",
+          "stem": "Solve \\(4x + 10 = 54\\).",
+          "options": [
+            "\\(x = 4\\)",
+            "\\(x = 16\\)",
+            "\\(x = 11\\)",
+            "\\(x = 44\\)"
+          ],
+          "answer": 2,
+          "hint": "Subtract \\(10\\) from both sides (\\(4x = 44\\)), then divide by \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "4x + 10 = 54",
+              "note": "4x = 44, so x = 11."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the given two-step equation.",
+              "work": "4x + 10 = 54"
+            },
+            {
+              "explain": "Subtract \\(10\\) from both sides.",
+              "work": "4x = 54 - 10 = 44"
+            },
+            {
+              "explain": "Divide both sides by \\(4\\).",
+              "work": "x = \\frac{44}{4} = 11"
+            },
+            {
+              "explain": "Check: \\(4(11) + 10 = 44 + 10 = 54\\).",
+              "work": "x = 11"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q6",
+          "type": "mc",
+          "stem": "Solve \\(7x = 2.1\\).",
+          "options": [
+            "\\(x = 0.3\\)",
+            "\\(x = 3\\)",
+            "\\(x = 0.03\\)",
+            "\\(x = 14.7\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide both sides by \\(7\\): since \\(21 \\div 7 = 3\\), \\(2.1 \\div 7 = 0.3\\).",
+          "keyPoints": [
+            {
+              "text": "7x = 2.1",
+              "note": "2.1 ÷ 7 = 0.3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the given equation.",
+              "work": "7x = 2.1"
+            },
+            {
+              "explain": "Divide both sides by \\(7\\).",
+              "work": "x = \\frac{2.1}{7}"
+            },
+            {
+              "explain": "Use \\(21 \\div 7 = 3\\) and keep one decimal place.",
+              "work": "x = 0.3"
+            },
+            {
+              "explain": "Check: \\(7 \\times 0.3 = 2.1\\).",
+              "work": "x = 0.3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -16163,6 +16319,129 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pa-q11",
+          "type": "mc",
+          "stem": "Simplify \\(2x + 5y - x + 3y\\).",
+          "options": [
+            "\\(2 + 2y\\)",
+            "\\(2 + 8y\\)",
+            "\\(x + 8y\\)",
+            "\\(x + 2y\\)"
+          ],
+          "answer": 2,
+          "hint": "Combine \\(2x - 1x = x\\) and \\(5y + 3y = 8y\\).",
+          "keyPoints": [
+            {
+              "text": "2x + 5y - x + 3y",
+              "note": "2x − x = x and 5y + 3y = 8y."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group like \\(x\\)-terms and like \\(y\\)-terms.",
+              "work": "(2x - x) + (5y + 3y)"
+            },
+            {
+              "explain": "Subtract the \\(x\\)-terms: \\(2x - 1x = x\\).",
+              "work": "x"
+            },
+            {
+              "explain": "Add the \\(y\\)-terms: \\(5y + 3y = 8y\\).",
+              "work": "+8y"
+            },
+            {
+              "explain": "Combine both simplified terms.",
+              "work": "x + 8y"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q12",
+          "type": "mc",
+          "stem": "Simplify \\(2ab + 3ba\\).",
+          "options": [
+            "\\(5a^2b^2\\)",
+            "\\(6ab\\)",
+            "\\(5ab\\)",
+            "\\(2ab + 3ba\\)"
+          ],
+          "answer": 2,
+          "hint": "Since multiplication is commutative, \\(ba = ab\\), so \\(2ab\\) and \\(3ba\\) are like terms!",
+          "keyPoints": [
+            {
+              "text": "2ab + 3ba",
+              "note": "ba = ab, so 2ab + 3ab = 5ab."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(3ba\\) in alphabetical order as \\(3ab\\).",
+              "work": "2ab + 3ab"
+            },
+            {
+              "explain": "Confirm both terms are like \\(ab\\)-terms.",
+              "work": "(2 + 3)ab"
+            },
+            {
+              "explain": "Add the coefficients: \\(2 + 3 = 5\\).",
+              "work": "5ab"
+            },
+            {
+              "explain": "State the simplified expression.",
+              "work": "5ab"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q30",
+          "type": "mc",
+          "stem": "Write a simplified algebraic expression for the perimeter of the parallelogram shown below (adjacent sides \\(2x\\) and \\(3\\)).",
+          "options": [
+            "\\(4x + 6\\)",
+            "\\(2x + 3\\)",
+            "\\(6x\\)",
+            "\\(4x + 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Opposite sides of a parallelogram are equal, so add all four sides: \\(2x + 3 + 2x + 3\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 95\" width=\"210\" height=\"95\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"40,70 65,22 165,22 140,70\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <text x=\"90\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#1e293b\">2x</text>\n  <text x=\"166\" y=\"52\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">3</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "perimeter of the parallelogram",
+              "note": "P = 2(2x + 3) = 4x + 6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Note opposite sides are equal: two sides of \\(2x\\) (blue) and two sides of \\(3\\) (red).",
+              "work": "P = 2x + 3 + 2x + 3",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 95\" width=\"210\" height=\"95\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"40,70 65,22 165,22 140,70\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <text x=\"90\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#2563eb\">2x</text>\n  <text x=\"166\" y=\"52\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">3</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Collect like \\(x\\)-terms: \\(2x + 2x = 4x\\).",
+              "work": "4x"
+            },
+            {
+              "explain": "Add the constants: \\(3 + 3 = 6\\).",
+              "work": "+6"
+            },
+            {
+              "explain": "Write the simplified perimeter expression.",
+              "work": "4x + 6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -19080,6 +19359,84 @@
             {
               "explain": "Check: \\(-2(-5 + 7) = -2(2) = -4\\).",
               "work": "x = -5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pa-q1",
+          "type": "mc",
+          "stem": "Which of the following is equal to: \"half the sum of \\(x\\) and \\(7\\)\"?",
+          "options": [
+            "\\(\\dfrac{x + 7}{2}\\)",
+            "\\(\\dfrac{x}{2} + 7\\)",
+            "\\(x + 3\\dfrac{1}{2}\\)",
+            "\\((x + 7)^{\\frac{1}{2}}\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the sum of \\(x\\) and \\(7\\) first (\\(x + 7\\)), then divide the ENTIRE sum by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "half the sum of \\(x\\) and \\(7\\)",
+              "note": "Sum first (x + 7), then divide all of it by 2 → (x + 7)/2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the sum of \\(x\\) and \\(7\\).",
+              "work": "x + 7"
+            },
+            {
+              "explain": "Take half of that entire sum by dividing by \\(2\\).",
+              "work": "\\frac{x + 7}{2}"
+            },
+            {
+              "explain": "Note that \\(\\frac{x}{2} + 7\\) would mean \"half of \\(x\\), plus \\(7\\)\".",
+              "work": "\\frac{x + 7}{2} \\ne \\frac{x}{2} + 7"
+            },
+            {
+              "explain": "Select \\(\\frac{x + 7}{2}\\).",
+              "work": "\\frac{x + 7}{2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pc-q7",
+          "type": "mc",
+          "stem": "Think of a number (\\(n\\)). Multiply it by \\(4\\) and add \\(5\\). The result is \\(33\\). Find the number \\(n\\).",
+          "options": [
+            "\\(n = 9.5\\)",
+            "\\(n = 8\\)",
+            "\\(n = 7\\)",
+            "\\(n = 6\\)"
+          ],
+          "answer": 2,
+          "hint": "Write the equation \\(4n + 5 = 33\\), subtract \\(5\\) (\\(4n = 28\\)), then divide by \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "Multiply it by \\(4\\) and add \\(5\\). The result is \\(33\\)",
+              "note": "Equation is 4n + 5 = 33 → 4n = 28 → n = 7."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Translate the sentence into an algebraic equation.",
+              "work": "4n + 5 = 33"
+            },
+            {
+              "explain": "Subtract \\(5\\) from both sides.",
+              "work": "4n = 33 - 5 = 28"
+            },
+            {
+              "explain": "Divide both sides by \\(4\\).",
+              "work": "n = \\frac{28}{4} = 7"
+            },
+            {
+              "explain": "Check: \\(4(7) + 5 = 28 + 5 = 33\\).",
+              "work": "n = 7"
             }
           ],
           "timeLimit": 60,
@@ -23949,6 +24306,84 @@
             {
               "explain": "State the simplified expression.",
               "work": "3a"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q18",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{8x^5}{24x^3}\\).",
+          "options": [
+            "\\(\\dfrac{x^2}{3}\\)",
+            "\\(3x^2\\)",
+            "\\(\\dfrac{x^8}{3}\\)",
+            "\\(\\dfrac{1}{3x^2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Simplify \\(\\dfrac{8}{24} = \\dfrac{1}{3}\\) and subtract the powers of \\(x\\): \\(x^{5-3} = x^2\\) in the numerator.",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{8x^5}{24x^3}",
+              "note": "8/24 = 1/3 and x⁵ ÷ x³ = x² → x²/3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify the numerical fraction \\(\\frac{8}{24}\\) by dividing by \\(8\\).",
+              "work": "\\frac{8}{24} = \\frac{1}{3}"
+            },
+            {
+              "explain": "Apply the index division law to the \\(x\\)-powers.",
+              "work": "\\frac{x^5}{x^3} = x^{5-3} = x^2"
+            },
+            {
+              "explain": "Combine the simplified parts.",
+              "work": "\\frac{1}{3} \\times x^2 = \\frac{x^2}{3}"
+            },
+            {
+              "explain": "State the simplified algebraic fraction.",
+              "work": "\\frac{x^2}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q19",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{ab}{c} \\div \\dfrac{b}{ca}\\).",
+          "options": [
+            "\\(\\dfrac{b^2}{c^2}\\)",
+            "\\(a^2\\)",
+            "\\(a\\)",
+            "\\(\\dfrac{a^2}{c^2}\\)"
+          ],
+          "answer": 1,
+          "hint": "Keep-Change-Flip: \\(\\dfrac{ab}{c} \\times \\dfrac{ca}{b}\\), then cancel \\(b\\) and \\(c\\) to leave \\(a \\times a = a^2\\)!",
+          "keyPoints": [
+            {
+              "text": "\\div \\dfrac{b}{ca}",
+              "note": "Multiply by reciprocal ca/b; cancel b and c to get a²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Invert the second fraction and change division to multiplication.",
+              "work": "\\frac{ab}{c} \\times \\frac{ca}{b}"
+            },
+            {
+              "explain": "Multiply across numerators and denominators.",
+              "work": "\\frac{a^2bc}{bc}"
+            },
+            {
+              "explain": "Cancel the common factors \\(b\\) and \\(c\\).",
+              "work": "a^2"
+            },
+            {
+              "explain": "State the simplified result.",
+              "work": "a^2"
             }
           ],
           "timeLimit": 60,

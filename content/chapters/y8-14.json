@@ -3654,6 +3654,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q28",
+          "type": "mc",
+          "stem": "A circle has a diameter of \\(15.2\\text{ cm}\\). Calculate its circumference correct to 1 decimal place.",
+          "options": [
+            "\\(47.7\\text{ cm}\\)",
+            "\\(23.9\\text{ cm}\\)",
+            "\\(47.8\\text{ cm}\\)",
+            "\\(95.5\\text{ cm}\\)"
+          ],
+          "answer": 2,
+          "hint": "Use \\(C = \\pi d = \\pi \\times 15.2 \\approx 47.752\\), which rounds up to \\(47.8\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "diameter of \\(15.2\\text{ cm}\\)",
+              "note": "C = π × 15.2 ≈ 47.752 → 47.8 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the circumference formula using diameter \\(d\\).",
+              "work": "C = \\pi d"
+            },
+            {
+              "explain": "Substitute \\(d = 15.2\\).",
+              "work": "C = \\pi \\times 15.2"
+            },
+            {
+              "explain": "Evaluate on a calculator.",
+              "work": "C \\approx 47.7522"
+            },
+            {
+              "explain": "Round to 1 decimal place (second decimal digit is \\(5\\), so round up).",
+              "work": "47.8\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

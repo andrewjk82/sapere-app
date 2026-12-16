@@ -9099,6 +9099,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q17",
+          "type": "mc",
+          "stem": "Simplify \\(6a^2 \\times 4a^4\\).",
+          "options": [
+            "\\(24a^8\\)",
+            "\\(10a^6\\)",
+            "\\(10a^8\\)",
+            "\\(24a^6\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply the coefficients (\\(6 \\times 4 = 24\\)) and ADD the indices (\\(2 + 4 = 6\\)).",
+          "keyPoints": [
+            {
+              "text": "6a^2 \\times 4a^4",
+              "note": "6 × 4 = 24 and a² × a⁴ = a⁶."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the numerical coefficients \\(6\\) and \\(4\\).",
+              "work": "6 \\times 4 = 24"
+            },
+            {
+              "explain": "Apply the index multiplication law \\(a^2 \\times a^4 = a^{2+4}\\).",
+              "work": "a^{2+4} = a^6"
+            },
+            {
+              "explain": "Combine the coefficient and power.",
+              "work": "24a^6"
+            },
+            {
+              "explain": "State the simplified product.",
+              "work": "24a^6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

@@ -6610,6 +6610,168 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pa-q4",
+          "type": "mc",
+          "stem": "The General’s baseball team won \\(96\\) out of \\(120\\) games and lost all the others. What percentage of their games did they lose?",
+          "options": [
+            "\\(24\\%\\)",
+            "\\(80\\%\\)",
+            "\\(96\\%\\)",
+            "\\(20\\%\\)"
+          ],
+          "answer": 3,
+          "hint": "Find the number of games LOST first (\\(120 - 96 = 24\\)), then compute \\(\\dfrac{24}{120} \\times 100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "lose",
+              "note": "Lost = 120 − 96 = 24 games; (24/120) × 100% = 20%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract wins from total games to find games lost.",
+              "work": "120 - 96 = 24\\text{ games lost}"
+            },
+            {
+              "explain": "Write losses as a fraction of total games.",
+              "work": "\\frac{24}{120} = \\frac{1}{5}"
+            },
+            {
+              "explain": "Convert \\(\\frac{1}{5}\\) to a percentage by multiplying by \\(100\\%\\).",
+              "work": "\\frac{1}{5} \\times 100\\% = 20\\%"
+            },
+            {
+              "explain": "State the percentage of games lost.",
+              "work": "20\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pa-q5",
+          "type": "mc",
+          "stem": "The divided bar graph below shows the ingredients in a Choc Log (\\(20\\) equal divisions in total; sultanas occupy \\(3\\) divisions). What percentage of a Choc Log is sultanas?",
+          "options": [
+            "\\(15\\%\\)",
+            "\\(3\\%\\)",
+            "\\(25\\%\\)",
+            "\\(30\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Each of the \\(20\\) equal tick intervals is \\(5\\%\\), so \\(3\\) intervals = \\(3 \\times 5\\% = 15\\%\\) (or \\(\\dfrac{3}{20} \\times 100\\%\\)).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 68\" width=\"290\" height=\"68\" style=\"max-width:100%;height:auto\">\n  <rect x=\"15\" y=\"15\" width=\"91\" height=\"36\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <rect x=\"106\" y=\"15\" width=\"104\" height=\"36\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <rect x=\"210\" y=\"15\" width=\"39\" height=\"36\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <rect x=\"249\" y=\"15\" width=\"26\" height=\"36\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"28\" y1=\"15\" x2=\"28\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"41\" y1=\"15\" x2=\"41\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"54\" y1=\"15\" x2=\"54\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"67\" y1=\"15\" x2=\"67\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"80\" y1=\"15\" x2=\"80\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"93\" y1=\"15\" x2=\"93\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"106\" y1=\"15\" x2=\"106\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"119\" y1=\"15\" x2=\"119\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"132\" y1=\"15\" x2=\"132\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"145\" y1=\"15\" x2=\"145\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"158\" y1=\"15\" x2=\"158\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"171\" y1=\"15\" x2=\"171\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"184\" y1=\"15\" x2=\"184\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"197\" y1=\"15\" x2=\"197\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"210\" y1=\"15\" x2=\"210\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"223\" y1=\"15\" x2=\"223\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"236\" y1=\"15\" x2=\"236\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"249\" y1=\"15\" x2=\"249\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"262\" y1=\"15\" x2=\"262\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/>\n  <text x=\"60\" y=\"40\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1e293b\">chocolate</text>\n  <text x=\"158\" y=\"40\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1e293b\">fudge</text>\n  <text x=\"229\" y=\"40\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"400\" fill=\"#1e293b\">sultanas</text>\n  <text x=\"262\" y=\"40\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">nuts</text>\n  \n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "sultanas",
+              "note": "3 out of 20 equal intervals = (3/20) × 100% = 15%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count all equal tick intervals across the entire bar: \\(7 + 8 + 3 + 2 = 20\\).",
+              "work": "\\text{Total} = 20\\text{ units}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 68\" width=\"290\" height=\"68\" style=\"max-width:100%;height:auto\">\n  <rect x=\"15\" y=\"15\" width=\"91\" height=\"36\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <rect x=\"106\" y=\"15\" width=\"104\" height=\"36\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <rect x=\"210\" y=\"15\" width=\"39\" height=\"36\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n  <rect x=\"249\" y=\"15\" width=\"26\" height=\"36\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"28\" y1=\"15\" x2=\"28\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"41\" y1=\"15\" x2=\"41\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"54\" y1=\"15\" x2=\"54\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"67\" y1=\"15\" x2=\"67\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"80\" y1=\"15\" x2=\"80\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"93\" y1=\"15\" x2=\"93\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"106\" y1=\"15\" x2=\"106\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"119\" y1=\"15\" x2=\"119\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"132\" y1=\"15\" x2=\"132\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"145\" y1=\"15\" x2=\"145\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"158\" y1=\"15\" x2=\"158\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"171\" y1=\"15\" x2=\"171\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"184\" y1=\"15\" x2=\"184\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"197\" y1=\"15\" x2=\"197\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"210\" y1=\"15\" x2=\"210\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"223\" y1=\"15\" x2=\"223\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"236\" y1=\"15\" x2=\"236\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"249\" y1=\"15\" x2=\"249\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"262\" y1=\"15\" x2=\"262\" y2=\"23\" stroke=\"#1e293b\" stroke-width=\"1\"/>\n  <text x=\"60\" y=\"40\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1e293b\">chocolate</text>\n  <text x=\"158\" y=\"40\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1e293b\">fudge</text>\n  <text x=\"229\" y=\"40\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#dc2626\">sultanas</text>\n  <text x=\"262\" y=\"40\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">nuts</text>\n  <text x=\"229\" y=\"64\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">3 / 20</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Count the intervals occupied by sultanas (red): \\(3\\).",
+              "work": "\\frac{3}{20}"
+            },
+            {
+              "explain": "Multiply by \\(100\\%\\) to convert to a percentage.",
+              "work": "\\frac{3}{20} \\times 100\\% = 3 \\times 5\\%"
+            },
+            {
+              "explain": "Evaluate to obtain \\(15\\%\\).",
+              "work": "15\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pc-q10a",
+          "type": "mc",
+          "stem": "A \\(125\\text{ g}\\) tin of \"Tropical Fruits\" baby food contains \\(20\\%\\) pineapple. How much pineapple is this?",
+          "options": [
+            "\\(20\\text{ g}\\)",
+            "\\(12.5\\text{ g}\\)",
+            "\\(25\\text{ g}\\)",
+            "\\(100\\text{ g}\\)"
+          ],
+          "answer": 2,
+          "hint": "\\(20\\% = \\dfrac{1}{5}\\), so divide \\(125\\text{ g}\\) by \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "20\\%\\) pineapple",
+              "note": "20% = 1/5; 125 ÷ 5 = 25 g."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(20\\%\\) to the fraction \\(\\frac{1}{5}\\).",
+              "work": "20\\% = \\frac{1}{5}"
+            },
+            {
+              "explain": "Multiply \\(\\frac{1}{5}\\) by \\(125\\text{ g}\\).",
+              "work": "\\frac{1}{5} \\times 125 = 125 \\div 5"
+            },
+            {
+              "explain": "Evaluate \\(125 \\div 5 = 25\\).",
+              "work": "25"
+            },
+            {
+              "explain": "Include gram units.",
+              "work": "25\\text{ g}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q11",
+          "type": "mc",
+          "stem": "What percent is \\(\\$28\\) of \\(\\$40\\)?",
+          "options": [
+            "\\(28\\%\\)",
+            "\\(70\\%\\)",
+            "\\(65\\%\\)",
+            "\\(75\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "Write the fraction \\(\\dfrac{28}{40} = \\dfrac{7}{10}\\), then multiply by \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "\\$28\\) of \\(\\$40",
+              "note": "(28/40) × 100% = (7/10) × 100% = 70%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Form the fraction \\(\\frac{28}{40}\\).",
+              "work": "\\frac{28}{40}"
+            },
+            {
+              "explain": "Simplify by dividing top and bottom by \\(4\\).",
+              "work": "\\frac{7}{10}"
+            },
+            {
+              "explain": "Multiply by \\(100\\%\\) to convert to a percentage.",
+              "work": "\\frac{7}{10} \\times 100\\% = 70\\%"
+            },
+            {
+              "explain": "State the percentage.",
+              "work": "70\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -15268,6 +15430,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pc-q10b",
+          "type": "mc",
+          "stem": "A car valued at \\(\\$24\\,000\\) depreciates (loses value) by \\(15\\%\\) each year. How much is it worth after one year?",
+          "options": [
+            "\\(\\$3600\\)",
+            "\\(\\$21\\,600\\)",
+            "\\(\\$27\\,600\\)",
+            "\\(\\$20\\,400\\)"
+          ],
+          "answer": 3,
+          "hint": "Find \\(15\\%\\) of \\(\\$24\\,000\\) (\\(\\$3600\\)) and subtract it from \\(\\$24\\,000\\), or multiply \\(\\$24\\,000 \\times 0.85\\).",
+          "keyPoints": [
+            {
+              "text": "depreciates (loses value) by \\(15\\%\\)",
+              "note": "Retains 85%: 0.85 × 24 000 = 20 400."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the \\(15\\%\\) depreciation: \\(10\\%\\) is \\(2400\\), \\(5\\%\\) is \\(1200\\).",
+              "work": "15\\% \\text{ of } 24\\,000 = 2400 + 1200 = 3600"
+            },
+            {
+              "explain": "Subtract the depreciation from the initial value.",
+              "work": "24\\,000 - 3600"
+            },
+            {
+              "explain": "Evaluate the subtraction.",
+              "work": "20\\,400"
+            },
+            {
+              "explain": "Check via multiplier: \\(24\\,000 \\times 0.85 = 20\\,400\\).",
+              "work": "20\\,400"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q7",
+          "type": "mc",
+          "stem": "Increase \\(\\$580\\) by \\(12\\%\\).",
+          "options": [
+            "\\(\\$69.60\\)",
+            "\\(\\$649.60\\)",
+            "\\(\\$510.40\\)",
+            "\\(\\$650.00\\)"
+          ],
+          "answer": 1,
+          "hint": "Calculate \\(12\\%\\) of \\(\\$580\\) (\\(0.12 \\times 580 = \\$69.60\\)) and ADD it to \\(\\$580\\).",
+          "keyPoints": [
+            {
+              "text": "Increase \\(\\$580\\) by \\(12\\%\\)",
+              "note": "1.12 × 580 = 649.60."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(12\\%\\) of \\(580\\): \\(10\\%\\) is \\(58\\) and \\(2\\%\\) is \\(11.60\\).",
+              "work": "12\\% \\text{ of } 580 = 58 + 11.60 = 69.60"
+            },
+            {
+              "explain": "Add the increase to the original amount.",
+              "work": "580 + 69.60"
+            },
+            {
+              "explain": "Evaluate the sum.",
+              "work": "649.60"
+            },
+            {
+              "explain": "Check via multiplier: \\(580 \\times 1.12 = 649.60\\).",
+              "work": "649.60"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -17576,6 +17816,45 @@
             {
               "explain": "Check: the full number is \\(80\\), and \\(40\\%\\) of \\(80\\) is \\(32\\).",
               "work": "32"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q14",
+          "type": "mc",
+          "stem": "If \\(9\\%\\) of an amount is \\(\\$72\\), what is the full amount?",
+          "options": [
+            "\\(\\$800\\)",
+            "\\(\\$648\\)",
+            "\\(\\$80\\)",
+            "\\(\\$720\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide by \\(9\\) to find \\(1\\%\\) (\\(\\$72 \\div 9 = \\$8\\)), then multiply by \\(100\\) for \\(100\\%\\)!",
+          "keyPoints": [
+            {
+              "text": "9\\%\\) of an amount is \\(\\$72\\)",
+              "note": "1% = 72 ÷ 9 = 8 → 100% = 800."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the unitary equation.",
+              "work": "9\\% = 72"
+            },
+            {
+              "explain": "Divide both sides by \\(9\\) to find \\(1\\%\\).",
+              "work": "1\\% = \\frac{72}{9} = 8"
+            },
+            {
+              "explain": "Multiply by \\(100\\) to find \\(100\\%\\) (the full amount).",
+              "work": "100\\% = 8 \\times 100 = 800"
+            },
+            {
+              "explain": "Check: \\(9\\%\\) of \\(800 = 72\\).",
+              "work": "800"
             }
           ],
           "timeLimit": 60,

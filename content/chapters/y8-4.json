@@ -1564,6 +1564,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q10",
+          "type": "mc",
+          "stem": "Evaluate \\(5 + 4 \\times 8\\).",
+          "options": [
+            "\\(37\\)",
+            "\\(72\\)",
+            "\\(45\\)",
+            "\\(32\\)"
+          ],
+          "answer": 0,
+          "hint": "Follow BODMAS: multiply \\(4 \\times 8 = 32\\) first, then add \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "5 + 4 \\times 8",
+              "note": "Multiply before adding: 5 + 32 = 37."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Perform the multiplication first according to BODMAS.",
+              "work": "4 \\times 8 = 32"
+            },
+            {
+              "explain": "Substitute \\(32\\) back into the expression.",
+              "work": "5 + 32"
+            },
+            {
+              "explain": "Add \\(5 + 32 = 37\\).",
+              "work": "37"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "37"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

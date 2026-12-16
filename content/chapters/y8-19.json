@@ -12450,6 +12450,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q24",
+          "type": "mc",
+          "stem": "Determine the median for the scores \\(51, 47, 51, 48, 49, 49\\).",
+          "options": [
+            "\\(49.5\\)",
+            "\\(48.5\\)",
+            "\\(49\\)",
+            "\\(51\\)"
+          ],
+          "answer": 2,
+          "hint": "Sort all \\(6\\) scores first (\\(47, 48, 49, 49, 51, 51\\)), then average the \\(3\\)rd and \\(4\\)th scores (both are \\(49\\)).",
+          "keyPoints": [
+            {
+              "text": "median",
+              "note": "Ordered: 47, 48, 49, 49, 51, 51 → middle two are 49 and 49."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Sort the \\(6\\) scores in ascending order.",
+              "work": "47, 48, 49, 49, 51, 51"
+            },
+            {
+              "explain": "Identify the \\(3\\)rd and \\(4\\)th middle scores.",
+              "work": "49 \\text{ and } 49"
+            },
+            {
+              "explain": "Average the two middle scores.",
+              "work": "\\frac{49 + 49}{2} = 49"
+            },
+            {
+              "explain": "State the median.",
+              "work": "49"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q25",
+          "type": "mc",
+          "stem": "Find the mean of \\(7, 9, 2, 4, 6, 5\\).",
+          "options": [
+            "\\(5\\)",
+            "\\(6\\)",
+            "\\(5.2\\)",
+            "\\(5.5\\)"
+          ],
+          "answer": 3,
+          "hint": "Add all \\(6\\) scores (\\(33\\)) and divide by \\(6\\).",
+          "keyPoints": [
+            {
+              "text": "mean",
+              "note": "Sum = 33; Mean = 33 ÷ 6 = 5.5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count how many scores are given.",
+              "work": "n = 6"
+            },
+            {
+              "explain": "Sum all \\(6\\) scores.",
+              "work": "7 + 9 + 2 + 4 + 6 + 5 = 33"
+            },
+            {
+              "explain": "Divide the sum by \\(6\\).",
+              "work": "\\bar{x} = \\frac{33}{6} = \\frac{11}{2}"
+            },
+            {
+              "explain": "Write as a decimal.",
+              "work": "5.5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

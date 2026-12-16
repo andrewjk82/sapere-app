@@ -3614,6 +3614,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pa-q9",
+          "type": "mc",
+          "stem": "The surface area \\(A\\) of a cube is given by the formula \\(A = 6s^2\\), where \\(s\\) is the length of one side. Find \\(A\\) when \\(s = 3\\).",
+          "options": [
+            "\\(54\\)",
+            "\\(36\\)",
+            "\\(324\\)",
+            "\\(3969\\)"
+          ],
+          "answer": 0,
+          "hint": "Square \\(s = 3\\) FIRST (\\(3^2 = 9\\)), then multiply by \\(6\\): \\(6 \\times 9 = 54\\) (do not do \\((6 \\times 3)^2\\)!).",
+          "keyPoints": [
+            {
+              "text": "A = 6s^2",
+              "note": "Evaluate 3² = 9 first, then 6 × 9 = 54."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(s = 3\\) into \\(A = 6s^2\\).",
+              "work": "A = 6 \\times 3^2"
+            },
+            {
+              "explain": "Evaluate the exponent first according to BODMAS.",
+              "work": "3^2 = 9"
+            },
+            {
+              "explain": "Multiply \\(6 \\times 9\\).",
+              "work": "A = 6 \\times 9 = 54"
+            },
+            {
+              "explain": "State the surface area.",
+              "work": "54"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q29",
+          "type": "mc",
+          "stem": "If \\(x = \\sqrt{2y}\\), find \\(x\\) when \\(y = 0.32\\).",
+          "options": [
+            "\\(x = 0.64\\)",
+            "\\(x = 0.08\\)",
+            "\\(x = 8\\)",
+            "\\(x = 0.8\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply \\(2 \\times 0.32 = 0.64\\) first, then take \\(\\sqrt{0.64} = 0.8\\).",
+          "keyPoints": [
+            {
+              "text": "x = \\sqrt{2y}",
+              "note": "2(0.32) = 0.64, and \\(\\sqrt{0.64} = 0.8\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(y = 0.32\\) into \\(x = \\sqrt{2y}\\).",
+              "work": "x = \\sqrt{2 \\times 0.32}"
+            },
+            {
+              "explain": "Multiply inside the square root: \\(2 \\times 0.32 = 0.64\\).",
+              "work": "x = \\sqrt{0.64}"
+            },
+            {
+              "explain": "Take the positive square root since \\(0.8^2 = 0.64\\).",
+              "work": "x = 0.8"
+            },
+            {
+              "explain": "Check: \\(0.8 \\times 0.8 = 0.64\\).",
+              "work": "x = 0.8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -11739,6 +11817,84 @@
             {
               "explain": "Write the fully factorised form.",
               "work": "6xy(2x - y)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pa-q3",
+          "type": "mc",
+          "stem": "The simplest expression for \\(2 - (2 - x)\\) is:",
+          "options": [
+            "\\(2 - 2 - x\\)",
+            "\\(-x\\)",
+            "\\(x\\)",
+            "\\(2 - 2 + x\\)"
+          ],
+          "answer": 2,
+          "hint": "Distribute the minus sign across BOTH terms in the bracket: \\(2 - 2 + x = x\\).",
+          "keyPoints": [
+            {
+              "text": "2 - (2 - x)",
+              "note": "−(−x) becomes +x, and 2 − 2 = 0, leaving x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(-1\\) to both terms inside \\((2 - x)\\).",
+              "work": "2 - 2 - (-x)"
+            },
+            {
+              "explain": "Rewrite \\(-(-x)\\) as \\(+x\\).",
+              "work": "2 - 2 + x"
+            },
+            {
+              "explain": "Simplify the constants: \\(2 - 2 = 0\\).",
+              "work": "0 + x"
+            },
+            {
+              "explain": "State the simplest expression.",
+              "work": "x"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q9",
+          "type": "mc",
+          "stem": "Factorise \\(3a - 9b\\).",
+          "options": [
+            "\\(3(a - 9b)\\)",
+            "\\(3a(1 - 3b)\\)",
+            "\\(9(a - b)\\)",
+            "\\(3(a - 3b)\\)"
+          ],
+          "answer": 3,
+          "hint": "The highest common factor of \\(3a\\) and \\(9b\\) is \\(3\\). Divide each term by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "3a - 9b",
+              "note": "Factor out HCF = 3 → 3(a − 3b)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(3\\) and \\(9\\), which is \\(3\\).",
+              "work": "\\text{HCF}(3, 9) = 3"
+            },
+            {
+              "explain": "Divide each term by \\(3\\).",
+              "work": "\\frac{3a}{3} = a, \\quad \\frac{-9b}{3} = -3b"
+            },
+            {
+              "explain": "Write the factorised form.",
+              "work": "3(a - 3b)"
+            },
+            {
+              "explain": "Check by expanding: \\(3(a) - 3(3b) = 3a - 9b\\).",
+              "work": "3(a - 3b)"
             }
           ],
           "timeLimit": 60,

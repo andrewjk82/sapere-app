@@ -8786,6 +8786,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q26",
+          "type": "mc",
+          "stem": "Write \\(220\\text{ km}\\) in \\(4\\text{ hours}\\) as a rate in simplest form.",
+          "options": [
+            "\\(55\\text{ km/h}\\)",
+            "\\(110\\text{ km/h}\\)",
+            "\\(45\\text{ km/h}\\)",
+            "\\(880\\text{ km/h}\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide \\(220\\text{ km}\\) by \\(4\\text{ hours}\\) to get kilometres per \\(1\\text{ hour}\\).",
+          "keyPoints": [
+            {
+              "text": "220\\text{ km}\\) in \\(4\\text{ hours}",
+              "note": "220 ÷ 4 = 55 km/h."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide total distance by total time.",
+              "work": "\\frac{220}{4} = 55"
+            },
+            {
+              "explain": "Halve \\(220\\) twice: \\(220 \\div 2 = 110\\), then \\(110 \\div 2 = 55\\).",
+              "work": "55"
+            },
+            {
+              "explain": "Attach the compound rate unit \\(\\text{km/h}\\).",
+              "work": "55\\text{ km/h}"
+            },
+            {
+              "explain": "State the simplest rate.",
+              "work": "55\\text{ km/h}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q27",
+          "type": "mc",
+          "stem": "A racing car travelled \\(280\\text{ km}\\) from 9 a.m. to 11 a.m. What was its average speed?",
+          "options": [
+            "\\(280\\text{ km/h}\\)",
+            "\\(140\\text{ km/h}\\)",
+            "\\(70\\text{ km/h}\\)",
+            "\\(560\\text{ km/h}\\)"
+          ],
+          "answer": 1,
+          "hint": "From 9 a.m. to 11 a.m. is \\(2\\text{ hours}\\), so divide \\(280\\text{ km} \\div 2\\text{ hours}\\).",
+          "keyPoints": [
+            {
+              "text": "9 a.m. to 11 a.m.",
+              "note": "Time = 2 hours; Speed = 280 ÷ 2 = 140 km/h."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the elapsed time from 9 a.m. to 11 a.m.",
+              "work": "11 - 9 = 2\\text{ hours}"
+            },
+            {
+              "explain": "Apply \\(\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}\\).",
+              "work": "S = \\frac{280}{2}"
+            },
+            {
+              "explain": "Evaluate \\(280 \\div 2 = 140\\).",
+              "work": "140"
+            },
+            {
+              "explain": "Include kilometres per hour units for the average speed.",
+              "work": "140\\text{ km/h}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -14959,6 +15037,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q5",
+          "type": "mc",
+          "stem": "Express \\(24 : 72\\) as a simple ratio.",
+          "options": [
+            "\\(1 : 4\\)",
+            "\\(2 : 6\\)",
+            "\\(3 : 1\\)",
+            "\\(1 : 3\\)"
+          ],
+          "answer": 3,
+          "hint": "Since \\(24 \\times 3 = 72\\), divide both sides by \\(24\\).",
+          "keyPoints": [
+            {
+              "text": "24 : 72",
+              "note": "HCF(24, 72) = 24 → 1 : 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check if \\(24\\) divides evenly into \\(72\\): \\(24 \\times 3 = 72\\).",
+              "work": "\\text{HCF}(24, 72) = 24"
+            },
+            {
+              "explain": "Divide both sides of the ratio by \\(24\\).",
+              "work": "24 \\div 24 : 72 \\div 24"
+            },
+            {
+              "explain": "Evaluate each division.",
+              "work": "1 : 3"
+            },
+            {
+              "explain": "State the simplest ratio.",
+              "work": "1 : 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q16",
+          "type": "mc",
+          "stem": "Express \\(200\\text{ kg} : 1\\text{ tonne}\\) in simplest form.",
+          "options": [
+            "\\(2 : 1\\)",
+            "\\(1 : 50\\)",
+            "\\(1 : 5\\)",
+            "\\(200 : 1\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert \\(1\\text{ tonne} = 1000\\text{ kg}\\) first, then simplify \\(200 : 1000\\) by dividing by \\(200\\).",
+          "keyPoints": [
+            {
+              "text": "1\\text{ tonne}",
+              "note": "1 tonne = 1000 kg; 200 : 1000 simplifies to 1 : 5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(1\\text{ tonne}\\) to kilograms.",
+              "work": "1\\text{ tonne} = 1000\\text{ kg}"
+            },
+            {
+              "explain": "Write the ratio in matching units.",
+              "work": "200 : 1000"
+            },
+            {
+              "explain": "Divide both sides by \\(200\\).",
+              "work": "200 \\div 200 : 1000 \\div 200 = 1 : 5"
+            },
+            {
+              "explain": "State the simplest ratio.",
+              "work": "1 : 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -20699,6 +20855,84 @@
             {
               "explain": "Check the shares sum to \\(91\\): \\(52 + 26 + 13 = 91\\).",
               "work": "52, \\; 26, \\; 13"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pa-q13",
+          "type": "mc",
+          "stem": "On a scale drawing, \\(5\\text{ mm}\\) represents an actual length of \\(100\\text{ mm}\\). What is the scale used?",
+          "options": [
+            "\\(1 : 20\\)",
+            "\\(1 : 5\\)",
+            "\\(1 : 100\\)",
+            "\\(1 : 500\\)"
+          ],
+          "answer": 0,
+          "hint": "Write the ratio \\(5 : 100\\) and divide both sides by \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "5\\text{ mm}\\) represents an actual length of \\(100\\text{ mm}",
+              "note": "5 : 100 simplifies by ÷ 5 to 1 : 20."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Confirm both measurements are in the same unit (\\(\\text{mm}\\)) and write the ratio.",
+              "work": "5 : 100"
+            },
+            {
+              "explain": "Divide both sides by \\(5\\) so the first term is \\(1\\).",
+              "work": "5 \\div 5 : 100 \\div 5"
+            },
+            {
+              "explain": "Evaluate \\(100 \\div 5 = 20\\).",
+              "work": "1 : 20"
+            },
+            {
+              "explain": "State the scale ratio.",
+              "work": "1 : 20"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q15",
+          "type": "mc",
+          "stem": "If \\(12 : 21 = 4 : x\\), what is the value of \\(x\\)?",
+          "options": [
+            "\\(x = 9\\)",
+            "\\(x = 7\\)",
+            "\\(x = 13\\)",
+            "\\(x = 63\\)"
+          ],
+          "answer": 1,
+          "hint": "To go from \\(12\\) to \\(4\\), you divide by \\(3\\), so divide \\(21\\) by \\(3\\) as well!",
+          "keyPoints": [
+            {
+              "text": "12 : 21 = 4 : x",
+              "note": "12 ÷ 3 = 4, so x = 21 ÷ 3 = 7."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the scale factor from \\(12\\) to \\(4\\).",
+              "work": "12 \\div 3 = 4"
+            },
+            {
+              "explain": "Apply the same division by \\(3\\) to \\(21\\).",
+              "work": "x = 21 \\div 3"
+            },
+            {
+              "explain": "Evaluate \\(21 \\div 3 = 7\\).",
+              "work": "x = 7"
+            },
+            {
+              "explain": "Check: both \\(12 : 21\\) and \\(4 : 7\\) are equivalent ratios.",
+              "work": "x = 7"
             }
           ],
           "timeLimit": 60,
