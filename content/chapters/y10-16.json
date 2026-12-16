@@ -3457,6 +3457,46 @@
           ],
           "answer": 0,
           "solution": "The correct answer is \\(1\\)."
+        },
+        {
+          "id": "girr2019-y10-q25e",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "If \\(y\\) varies inversely with \\(x\\) and \\(y = 40\\) when \\(x = 30\\), find the value of \\(y\\) when \\(x = 80\\).",
+          "options": [
+            "\\(106.7\\)",
+            "\\(15\\)",
+            "\\(60\\)",
+            "\\(12\\)"
+          ],
+          "answer": 1,
+          "hint": "Use \\(y = \\dfrac{k}{x}\\) (so \\(k = xy\\)): find \\(k = 40 \\times 30 = 1200\\), then divide by \\(80\\).",
+          "keyPoints": [
+            {
+              "text": "varies inversely",
+              "note": "Inverse variation means \\(xy = k\\) is constant."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the inverse variation equation.",
+              "work": "\\(y = \\dfrac{k}{x} \\Rightarrow k = xy\\)"
+            },
+            {
+              "explain": "Substitute \\(y = 40\\) and \\(x = 30\\) to find \\(k\\).",
+              "work": "\\(k = 40 \\times 30 = 1200\\)"
+            },
+            {
+              "explain": "Substitute \\(k = 1200\\) and \\(x = 80\\) to solve for \\(y\\).",
+              "work": "\\(y = \\dfrac{1200}{80} = 15\\)"
+            },
+            {
+              "explain": "State the value of \\(y\\).",
+              "work": "\\(15\\)"
+            }
+          ]
         }
       ]
     },

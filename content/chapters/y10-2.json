@@ -15427,6 +15427,46 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girr2019-y10-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Expand and simplify \\((\\sqrt{5} - 1)^2\\).",
+          "options": [
+            "\\(4\\)",
+            "\\(6 - 2\\sqrt{5}\\)",
+            "\\(6\\)",
+            "\\(6 - \\sqrt{10}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the perfect square identity \\((a - b)^2 = a^2 - 2ab + b^2\\) with \\(a = \\sqrt{5}\\) and \\(b = 1\\).",
+          "keyPoints": [
+            {
+              "text": "\\((\\sqrt{5} - 1)^2\\)",
+              "note": "Do not forget the middle term \\(-2\\sqrt{5}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the binomial expansion \\((a - b)^2 = a^2 - 2ab + b^2\\).",
+              "work": "\\((\\sqrt{5})^2 - 2(\\sqrt{5})(1) + 1^2\\)"
+            },
+            {
+              "explain": "Evaluate each term: \\((\\sqrt{5})^2 = 5\\) and \\(1^2 = 1\\).",
+              "work": "\\(5 - 2\\sqrt{5} + 1\\)"
+            },
+            {
+              "explain": "Combine the rational constant terms \\(5 + 1 = 6\\).",
+              "work": "\\(6 - 2\\sqrt{5}\\)"
+            },
+            {
+              "explain": "State the simplified surd expression.",
+              "work": "\\(6 - 2\\sqrt{5}\\)"
+            }
+          ]
         }
       ]
     },

@@ -3467,6 +3467,126 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girr2019-y10-q27b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Evaluate using the laws of logarithms: \\(\\log_{10} 5 + \\log_{10} 20\\).",
+          "options": [
+            "\\(100\\)",
+            "\\(25\\)",
+            "\\(2\\)",
+            "\\(10\\)"
+          ],
+          "answer": 2,
+          "hint": "Combine the sum of logarithms into a single logarithm of a product: \\(\\log_{10}(5 \\times 20)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_{10} 5 + \\log_{10} 20\\)",
+              "note": "Use \\(\\log a + \\log b = \\log(ab)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the product law of logarithms \\(\\log_b M + \\log_b N = \\log_b(MN)\\).",
+              "work": "\\(\\log_{10}(5 \\times 20)\\)"
+            },
+            {
+              "explain": "Multiply \\(5 \\times 20 = 100\\).",
+              "work": "\\(\\log_{10} 100\\)"
+            },
+            {
+              "explain": "Rewrite \\(100\\) as \\(10^2\\).",
+              "work": "\\(\\log_{10}(10^2) = 2\\)"
+            },
+            {
+              "explain": "State the evaluated value.",
+              "work": "\\(2\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q27c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(\\log_a 4 + \\log_a 6 - \\log_a 8\\).",
+          "options": [
+            "\\(\\log_a 2\\)",
+            "\\(\\log_a 16\\)",
+            "\\(\\log_a 192\\)",
+            "\\(\\log_a 3\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the product and quotient laws of logarithms: \\(\\log_a\\left(\\dfrac{4 \\times 6}{8}\\right)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_a 4 + \\log_a 6 - \\log_a 8\\)",
+              "note": "Addition multiplies inside the log; subtraction divides."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the product law to the first two terms.",
+              "work": "\\(\\log_a(4 \\times 6) - \\log_a 8 = \\log_a 24 - \\log_a 8\\)"
+            },
+            {
+              "explain": "Apply the quotient law to subtract \\(\\log_a 8\\).",
+              "work": "\\(\\log_a\\left(\\dfrac{24}{8}\\right)\\)"
+            },
+            {
+              "explain": "Simplify \\(\\dfrac{24}{8} = 3\\).",
+              "work": "\\(\\log_a 3\\)"
+            },
+            {
+              "explain": "State the simplified logarithm.",
+              "work": "\\(\\log_a 3\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q27d",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Evaluate \\(\\log_{16}\\left(\\dfrac{1}{\\sqrt{2}}\\right)\\).",
+          "options": [
+            "\\(-\\dfrac{1}{8}\\)",
+            "\\(\\dfrac{1}{8}\\)",
+            "\\(-\\dfrac{1}{4}\\)",
+            "\\(-8\\)"
+          ],
+          "answer": 0,
+          "hint": "Let \\(\\log_{16}\\left(\\dfrac{1}{\\sqrt{2}}\\right) = x\\), rewrite as \\(16^x = 2^{-\\frac{1}{2}}\\), and express both sides with base \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_{16}\\left(\\dfrac{1}{\\sqrt{2}}\\right)\\)",
+              "note": "Write \\(16 = 2^4\\) and \\(\\dfrac{1}{\\sqrt{2}} = 2^{-\\frac{1}{2}}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set the logarithm equal to \\(x\\) and convert to exponential form.",
+              "work": "\\(16^x = \\dfrac{1}{\\sqrt{2}}\\)"
+            },
+            {
+              "explain": "Express both sides as powers of base \\(2\\).",
+              "work": "\\((2^4)^x = 2^{-\\frac{1}{2}} \\Rightarrow 2^{4x} = 2^{-\\frac{1}{2}}\\)"
+            },
+            {
+              "explain": "Equate the exponents.",
+              "work": "\\(4x = -\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(4\\).",
+              "work": "\\(x = -\\dfrac{1}{8}\\)"
+            }
+          ]
         }
       ]
     },
@@ -4457,6 +4577,46 @@
             }
           ],
           "answer": "See the worked solution."
+        },
+        {
+          "id": "girr2019-y10-q27a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve for \\(x\\), correct to \\(3\\) decimal places: \\(3^x = 7\\).",
+          "options": [
+            "\\(2.333\\)",
+            "\\(1.771\\)",
+            "\\(0.565\\)",
+            "\\(1.946\\)"
+          ],
+          "answer": 1,
+          "hint": "Take logarithms of both sides: \\(x = \\dfrac{\\log 7}{\\log 3}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(3^x = 7\\)",
+              "note": "Use the change-of-base formula \\(x = \\dfrac{\\ln 7}{\\ln 3}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Take \\(\\log_{10}\\) (or \\(\\ln\\)) of both sides.",
+              "work": "\\(\\log(3^x) = \\log 7\\)"
+            },
+            {
+              "explain": "Bring the exponent \\(x\\) to the front using the power law of logarithms.",
+              "work": "\\(x\\log 3 = \\log 7\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(\\log 3\\) and evaluate.",
+              "work": "\\(x = \\dfrac{\\log 7}{\\log 3} \\approx 1.77124\\)"
+            },
+            {
+              "explain": "Round to \\(3\\) decimal places.",
+              "work": "\\(1.771\\)"
+            }
+          ]
         }
       ]
     },

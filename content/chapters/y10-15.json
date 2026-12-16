@@ -1789,6 +1789,52 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girr2019-y10-q17",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A die is made in the form of a tetrahedron (triangular pyramid) with faces numbered \\(1, 2, 3,\\) and \\(4\\). The die is rolled twice. Find the probability that the sum of the two recorded numbers is \\(4\\).",
+          "options": [
+            "\\(\\dfrac{3}{16}\\)",
+            "\\(\\dfrac{1}{16}\\)",
+            "\\(\\dfrac{1}{8}\\)",
+            "\\(\\dfrac{1}{4}\\)"
+          ],
+          "answer": 0,
+          "hint": "There are \\(4 \\times 4 = 16\\) equally likely ordered pairs. Count how many pairs add up to \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "sum of the two recorded numbers is \\(4\\)",
+              "note": "List all ordered pairs from \\(\\{1, 2, 3, 4\\}\\) that sum to \\(4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of equally likely outcomes when rolling a 4-sided die twice.",
+              "work": "\\(4 \\times 4 = 16\\text{ outcomes}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 155\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"35,20 185,20 110,145\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polygon points=\"72.5,82.5 147.5,82.5 110,20\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <text x=\"72\" y=\"54\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">3</text>\n    <text x=\"110\" y=\"68\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">4</text>\n    <text x=\"148\" y=\"54\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">1</text>\n    <text x=\"110\" y=\"114\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">2</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "List all ordered pairs whose sum equals \\(4\\).",
+              "work": "\\((1, 3), \\quad (2, 2), \\quad (3, 1)\\)"
+            },
+            {
+              "explain": "Count the favourable outcomes: there are \\(3\\) pairs.",
+              "work": "\\(n(\\text{sum} = 4) = 3\\)"
+            },
+            {
+              "explain": "Divide favourable outcomes by total outcomes.",
+              "work": "\\(P = \\dfrac{3}{16}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 155\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"35,20 185,20 110,145\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polygon points=\"72.5,82.5 147.5,82.5 110,20\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <text x=\"72\" y=\"54\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">3</text>\n    <text x=\"110\" y=\"68\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">4</text>\n    <text x=\"148\" y=\"54\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">1</text>\n    <text x=\"110\" y=\"114\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">2</text>\n  </svg>"
+          }
         }
       ]
     },
@@ -4175,6 +4221,87 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girr2019-y10-q22ai",
+          "type": "review",
+          "manual": true,
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "\\(15\\) people were surveyed to find out whether they run or swim for exercise. \\(6\\) said they run, \\(4\\) said they swim, and \\(8\\) said they neither run nor swim. Draw a Venn diagram to represent the above information.",
+          "answer": "Two overlapping circles labelled Run and Swim inside a rectangle: Run only \\(= 3\\), Both \\(= 3\\), Swim only \\(= 1\\), and Outside (neither) \\(= 8\\).",
+          "hint": "First find how many people run or swim (\\(15 - 8 = 7\\)), then find the overlap using \\(6 + 4 - 7 = 3\\).",
+          "keyPoints": [
+            {
+              "text": "Draw a Venn diagram",
+              "note": "Total in Run \\(\\cup\\) Swim is \\(15 - 8 = 7\\), so the overlap is \\(6 + 4 - 7 = 3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract the \\(8\\) people who do neither from \\(15\\) to find how many run or swim.",
+              "work": "\\(n(R \\cup S) = 15 - 8 = 7\\)"
+            },
+            {
+              "explain": "Find the number who do both using inclusion-exclusion.",
+              "work": "\\(n(R \\cap S) = 6 + 4 - 7 = 3\\)"
+            },
+            {
+              "explain": "Calculate Run only (\\(6 - 3 = 3\\)) and Swim only (\\(4 - 3 = 1\\)).",
+              "work": "\\(\\text{Run only} = 3, \\quad \\text{Swim only} = 1\\)"
+            },
+            {
+              "explain": "Draw the completed Venn diagram with all four regions labelled (\\(3, 3, 1, 8\\)).",
+              "work": "\\(3 + 3 + 1 + 8 = 15\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 175\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"18\" y=\"15\" width=\"244\" height=\"145\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <circle cx=\"110\" cy=\"88\" r=\"48\" fill=\"#dbeafe\" fill-opacity=\"0.55\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <circle cx=\"170\" cy=\"88\" r=\"48\" fill=\"#fef3c7\" fill-opacity=\"0.55\" stroke=\"#d97706\" stroke-width=\"2\"/>\n    <text x=\"84\" y=\"34\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-size=\"12\">Run</text>\n    <text x=\"196\" y=\"34\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" fill=\"#b45309\" font-size=\"12\">Swim</text>\n    <text x=\"92\" y=\"93\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"15\">3</text>\n    <text x=\"140\" y=\"93\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"15\">3</text>\n    <text x=\"188\" y=\"93\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"15\">1</text>\n    <text x=\"240\" y=\"148\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"15\">8</text>\n  </svg>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q22aii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "\\(15\\) people were surveyed: \\(6\\) run, \\(4\\) swim, and \\(8\\) neither run nor swim. Find the probability that a person selected at random (\\(\\alpha\\)) runs or swims, and (\\(\\beta\\)) only swims.",
+          "options": [
+            "(\\(\\alpha\\)) \\(\\dfrac{10}{15}\\), (\\(\\beta\\)) \\(\\dfrac{4}{15}\\)",
+            "(\\(\\alpha\\)) \\(\\dfrac{7}{15}\\), (\\(\\beta\\)) \\(\\dfrac{4}{15}\\)",
+            "(\\(\\alpha\\)) \\(\\dfrac{8}{15}\\), (\\(\\beta\\)) \\(\\dfrac{1}{15}\\)",
+            "(\\(\\alpha\\)) \\(\\dfrac{7}{15}\\), (\\(\\beta\\)) \\(\\dfrac{1}{15}\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the Venn diagram counts: \\(7\\) people run or swim (\\(15 - 8\\)), and \\(1\\) person only swims (\\(4 - 3\\)).",
+          "keyPoints": [
+            {
+              "text": "runs or swims",
+              "note": "Out of \\(15\\) people, \\(7\\) run or swim and \\(1\\) only swims."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the number who run or swim: \\(15 - 8 = 7\\).",
+              "work": "\\(P(\\text{run or swim}) = \\dfrac{7}{15}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 175\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"18\" y=\"15\" width=\"244\" height=\"145\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <circle cx=\"110\" cy=\"88\" r=\"48\" fill=\"#dbeafe\" fill-opacity=\"0.55\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <circle cx=\"170\" cy=\"88\" r=\"48\" fill=\"#fef3c7\" fill-opacity=\"0.55\" stroke=\"#d97706\" stroke-width=\"2\"/>\n    <text x=\"84\" y=\"34\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-size=\"12\">Run</text>\n    <text x=\"196\" y=\"34\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" fill=\"#b45309\" font-size=\"12\">Swim</text>\n    <text x=\"92\" y=\"93\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"15\">3</text>\n    <text x=\"140\" y=\"93\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"15\">3</text>\n    <text x=\"188\" y=\"93\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"15\">1</text>\n    <text x=\"240\" y=\"148\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"15\">8</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Find the overlap (both run and swim): \\(6 + 4 - 7 = 3\\).",
+              "work": "\\(n(R \\cap S) = 3\\)"
+            },
+            {
+              "explain": "Subtract the overlap from \\(4\\) swimmers to get Swim only: \\(4 - 3 = 1\\).",
+              "work": "\\(P(\\text{only swims}) = \\dfrac{1}{15}\\)"
+            },
+            {
+              "explain": "Combine both probabilities.",
+              "work": "\\(\\dfrac{7}{15} \\text{ and } \\dfrac{1}{15}\\)"
+            }
+          ]
         }
       ]
     },
@@ -8685,6 +8812,210 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girr2019-y10-q22bi",
+          "type": "review",
+          "manual": true,
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "In a raffle \\(100\\) tickets are sold and there are \\(2\\) prizes. Aadit buys \\(5\\) tickets. Draw a tree diagram showing all outcomes and probabilities.",
+          "answer": "Two-stage tree diagram (without replacement): Stage 1 branches \\(W \\left(\\dfrac{5}{100}\\right)\\) and \\(L \\left(\\dfrac{95}{100}\\right)\\); Stage 2 from \\(W\\): \\(W \\left(\\dfrac{4}{99}\\right), L \\left(\\dfrac{95}{99}\\right)\\); Stage 2 from \\(L\\): \\(W \\left(\\dfrac{5}{99}\\right), L \\left(\\dfrac{94}{99}\\right)\\).",
+          "hint": "Since tickets are drawn without replacement, the denominator drops from \\(100\\) to \\(99\\) on the second prize draw.",
+          "keyPoints": [
+            {
+              "text": "Draw a tree diagram",
+              "note": "Without replacement: first draw is out of \\(100\\), second draw is out of \\(99\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "For the first prize, Aadit holds \\(5\\) of \\(100\\) tickets, so \\(P(W) = \\dfrac{5}{100}\\) and \\(P(L) = \\dfrac{95}{100}\\).",
+              "work": "\\(P(W_1) = \\dfrac{5}{100}, \\quad P(L_1) = \\dfrac{95}{100}\\)"
+            },
+            {
+              "explain": "If Aadit wins the first prize, \\(4\\) of his tickets remain out of \\(99\\): \\(P(W_2|W_1) = \\dfrac{4}{99}\\) and \\(P(L_2|W_1) = \\dfrac{95}{99}\\).",
+              "work": "\\(P(W_2|W_1) = \\dfrac{4}{99}, \\quad P(L_2|W_1) = \\dfrac{95}{99}\\)"
+            },
+            {
+              "explain": "If Aadit loses the first prize, all \\(5\\) of his tickets remain out of \\(99\\): \\(P(W_2|L_1) = \\dfrac{5}{99}\\) and \\(P(L_2|L_1) = \\dfrac{94}{99}\\).",
+              "work": "\\(P(W_2|L_1) = \\dfrac{5}{99}, \\quad P(L_2|L_1) = \\dfrac{94}{99}\\)"
+            },
+            {
+              "explain": "Draw the complete two-stage tree diagram with all four outcomes \\(WW, WL, LW, LL\\).",
+              "work": "\\(WW, \\; WL, \\; LW, \\; LL\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 190\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:0 auto;\">\n    <!-- Root (30, 95) to W1(145, 50) & L1(145, 140) -->\n    <line x1=\"30\" y1=\"95\" x2=\"140\" y2=\"50\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <line x1=\"30\" y1=\"95\" x2=\"140\" y2=\"140\" stroke=\"#64748b\" stroke-width=\"2\"/>\n    <!-- From W1 to W2(265, 25) & L2(265, 75) -->\n    <line x1=\"158\" y1=\"50\" x2=\"262\" y2=\"25\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n    <line x1=\"158\" y1=\"50\" x2=\"262\" y2=\"75\" stroke=\"#64748b\" stroke-width=\"2\"/>\n    <!-- From L1 to W2(265, 115) & L2(265, 165) -->\n    <line x1=\"158\" y1=\"140\" x2=\"262\" y2=\"115\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <line x1=\"158\" y1=\"140\" x2=\"262\" y2=\"165\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"148\" y=\"54\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" fill=\"#2563eb\">W</text>\n    <text x=\"148\" y=\"144\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">L</text>\n    <text x=\"276\" y=\"29\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#16a34a\" font-size=\"12\">WW</text>\n    <text x=\"276\" y=\"79\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">WL</text>\n    <text x=\"276\" y=\"119\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">LW</text>\n    <text x=\"276\" y=\"169\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"12\">LL</text>\n    <text x=\"72\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#2563eb\">5/100</text>\n    <text x=\"68\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">95/100</text>\n    <text x=\"195\" y=\"30\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#16a34a\">4/99</text>\n    <text x=\"195\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">95/99</text>\n    <text x=\"195\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#2563eb\">5/99</text>\n    <text x=\"195\" y=\"166\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#dc2626\">94/99</text>\n  </svg>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q22biia",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In a raffle \\(100\\) tickets are sold and there are \\(2\\) prizes. Aadit buys \\(5\\) tickets. Find the probability that Aadit wins the first prize.",
+          "options": [
+            "\\(\\dfrac{1}{20}\\)",
+            "\\(\\dfrac{1}{100}\\)",
+            "\\(\\dfrac{1}{5}\\)",
+            "\\(\\dfrac{1}{10}\\)"
+          ],
+          "answer": 0,
+          "hint": "Aadit holds \\(5\\) out of \\(100\\) tickets for the first draw.",
+          "keyPoints": [
+            {
+              "text": "first prize",
+              "note": "Simplify \\(\\dfrac{5}{100}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the number of tickets Aadit bought (\\(5\\)) out of \\(100\\) total tickets.",
+              "work": "\\(P(W_1) = \\dfrac{5}{100}\\)"
+            },
+            {
+              "explain": "Divide numerator and denominator by \\(5\\) to simplify.",
+              "work": "\\(\\dfrac{5 \\div 5}{100 \\div 5} = \\dfrac{1}{20}\\)"
+            },
+            {
+              "explain": "Verify that this equals \\(0.05\\) or \\(5\\%\\).",
+              "work": "\\(\\dfrac{1}{20}\\)"
+            },
+            {
+              "explain": "State the simplified probability.",
+              "work": "\\(\\dfrac{1}{20}\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q22biib",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In a raffle \\(100\\) tickets are sold and there are \\(2\\) prizes (drawn without replacement). Aadit buys \\(5\\) tickets. Find the probability that Aadit wins both prizes.",
+          "options": [
+            "\\(\\dfrac{1}{400}\\)",
+            "\\(\\dfrac{1}{495}\\)",
+            "\\(\\dfrac{1}{99}\\)",
+            "\\(\\dfrac{5}{495}\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply along the \\(WW\\) branch of the tree diagram: \\(\\dfrac{5}{100} \\times \\dfrac{4}{99}\\).",
+          "keyPoints": [
+            {
+              "text": "both prizes",
+              "note": "Without replacement: \\(P(WW) = \\dfrac{5}{100} \\times \\dfrac{4}{99}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the probabilities along the green \\(WW\\) branch.",
+              "work": "\\(P(WW) = \\dfrac{5}{100} \\times \\dfrac{4}{99}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 190\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:0 auto;\">\n    <!-- Root (30, 95) to W1(145, 50) & L1(145, 140) -->\n    <line x1=\"30\" y1=\"95\" x2=\"140\" y2=\"50\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <line x1=\"30\" y1=\"95\" x2=\"140\" y2=\"140\" stroke=\"#64748b\" stroke-width=\"2\"/>\n    <!-- From W1 to W2(265, 25) & L2(265, 75) -->\n    <line x1=\"158\" y1=\"50\" x2=\"262\" y2=\"25\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n    <line x1=\"158\" y1=\"50\" x2=\"262\" y2=\"75\" stroke=\"#64748b\" stroke-width=\"2\"/>\n    <!-- From L1 to W2(265, 115) & L2(265, 165) -->\n    <line x1=\"158\" y1=\"140\" x2=\"262\" y2=\"115\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <line x1=\"158\" y1=\"140\" x2=\"262\" y2=\"165\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"148\" y=\"54\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" fill=\"#2563eb\">W</text>\n    <text x=\"148\" y=\"144\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">L</text>\n    <text x=\"276\" y=\"29\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#16a34a\" font-size=\"12\">WW</text>\n    <text x=\"276\" y=\"79\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">WL</text>\n    <text x=\"276\" y=\"119\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">LW</text>\n    <text x=\"276\" y=\"169\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"12\">LL</text>\n    <text x=\"72\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#2563eb\">5/100</text>\n    <text x=\"68\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">95/100</text>\n    <text x=\"195\" y=\"30\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#16a34a\">4/99</text>\n    <text x=\"195\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">95/99</text>\n    <text x=\"195\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#2563eb\">5/99</text>\n    <text x=\"195\" y=\"166\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#dc2626\">94/99</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Multiply numerators and denominators.",
+              "work": "\\(\\dfrac{20}{9900}\\)"
+            },
+            {
+              "explain": "Divide numerator and denominator by \\(20\\) to simplify.",
+              "work": "\\(\\dfrac{20 \\div 20}{9900 \\div 20} = \\dfrac{1}{495}\\)"
+            },
+            {
+              "explain": "State the probability of winning both prizes.",
+              "work": "\\(\\dfrac{1}{495}\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q22biic",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In a raffle \\(100\\) tickets are sold and there are \\(2\\) prizes (drawn without replacement). Aadit buys \\(5\\) tickets. Find the probability that Aadit wins neither prize.",
+          "options": [
+            "\\(\\dfrac{361}{400}\\)",
+            "\\(\\dfrac{94}{99}\\)",
+            "\\(\\dfrac{893}{990}\\)",
+            "\\(\\dfrac{97}{990}\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply along the \\(LL\\) branch: \\(\\dfrac{95}{100} \\times \\dfrac{94}{99}\\).",
+          "keyPoints": [
+            {
+              "text": "neither prize",
+              "note": "Compute \\(P(LL) = \\dfrac{95}{100} \\times \\dfrac{94}{99}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply along the red \\(LL\\) branch of the tree diagram.",
+              "work": "\\(P(LL) = \\dfrac{95}{100} \\times \\dfrac{94}{99}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 190\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:0 auto;\">\n    <!-- Root (30, 95) to W1(145, 50) & L1(145, 140) -->\n    <line x1=\"30\" y1=\"95\" x2=\"140\" y2=\"50\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <line x1=\"30\" y1=\"95\" x2=\"140\" y2=\"140\" stroke=\"#64748b\" stroke-width=\"2\"/>\n    <!-- From W1 to W2(265, 25) & L2(265, 75) -->\n    <line x1=\"158\" y1=\"50\" x2=\"262\" y2=\"25\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n    <line x1=\"158\" y1=\"50\" x2=\"262\" y2=\"75\" stroke=\"#64748b\" stroke-width=\"2\"/>\n    <!-- From L1 to W2(265, 115) & L2(265, 165) -->\n    <line x1=\"158\" y1=\"140\" x2=\"262\" y2=\"115\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <line x1=\"158\" y1=\"140\" x2=\"262\" y2=\"165\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"148\" y=\"54\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" fill=\"#2563eb\">W</text>\n    <text x=\"148\" y=\"144\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">L</text>\n    <text x=\"276\" y=\"29\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#16a34a\" font-size=\"12\">WW</text>\n    <text x=\"276\" y=\"79\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">WL</text>\n    <text x=\"276\" y=\"119\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">LW</text>\n    <text x=\"276\" y=\"169\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"12\">LL</text>\n    <text x=\"72\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#2563eb\">5/100</text>\n    <text x=\"68\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">95/100</text>\n    <text x=\"195\" y=\"30\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#16a34a\">4/99</text>\n    <text x=\"195\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">95/99</text>\n    <text x=\"195\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#2563eb\">5/99</text>\n    <text x=\"195\" y=\"166\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#dc2626\">94/99</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Multiply numerators and denominators.",
+              "work": "\\(\\dfrac{8930}{9900}\\)"
+            },
+            {
+              "explain": "Divide numerator and denominator by \\(10\\) to simplify.",
+              "work": "\\(\\dfrac{893}{990}\\)"
+            },
+            {
+              "explain": "State the probability of winning neither prize.",
+              "work": "\\(\\dfrac{893}{990}\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q22biid",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In a raffle \\(100\\) tickets are sold and there are \\(2\\) prizes (drawn without replacement). Aadit buys \\(5\\) tickets. Find the probability that Aadit wins at least \\(1\\) prize.",
+          "options": [
+            "\\(\\dfrac{1}{10}\\)",
+            "\\(\\dfrac{95}{990}\\)",
+            "\\(\\dfrac{39}{400}\\)",
+            "\\(\\dfrac{97}{990}\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the complementary event rule: \\(P(\\text{at least } 1) = 1 - P(\\text{neither})\\).",
+          "keyPoints": [
+            {
+              "text": "at least \\(1\\) prize",
+              "note": "Subtract \\(P(LL) = \\dfrac{893}{990}\\) from \\(1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the complement of winning at least one prize is winning neither prize.",
+              "work": "\\(P(\\text{at least } 1) = 1 - P(LL)\\)"
+            },
+            {
+              "explain": "Use \\(P(LL) = \\dfrac{95}{100} \\times \\dfrac{94}{99} = \\dfrac{893}{990}\\).",
+              "work": "\\(1 - \\dfrac{893}{990}\\)"
+            },
+            {
+              "explain": "Subtract using common denominator \\(990\\).",
+              "work": "\\(\\dfrac{990 - 893}{990} = \\dfrac{97}{990}\\)"
+            },
+            {
+              "explain": "State the simplified probability.",
+              "work": "\\(\\dfrac{97}{990}\\)"
+            }
+          ]
         }
       ]
     }

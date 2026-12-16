@@ -365,6 +365,170 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girr2019-y10-q27e",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Which of the following is a monic polynomial?",
+          "options": [
+            "\\(1 + 2x + 3x^5\\)",
+            "\\(2 - 6x + x^7\\)",
+            "\\(\\dfrac{1}{x + 1}\\)",
+            "\\(x^2 + \\sqrt{x}\\)"
+          ],
+          "answer": 1,
+          "hint": "A polynomial has only non-negative integer powers of \\(x\\), and \"monic\" means the coefficient of the highest power is \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "monic polynomial",
+              "note": "Leading coefficient (on the highest power of \\(x\\)) must equal \\(1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Eliminate \\(\\dfrac{1}{x + 1}\\) and \\(x^2 + \\sqrt{x}\\) because they are not polynomials (negative/fractional powers).",
+              "work": "\\(\\text{Only A and B are polynomials}\\)"
+            },
+            {
+              "explain": "Check \\(1 + 2x + 3x^5\\): highest power is \\(x^5\\) with leading coefficient \\(3 \\neq 1\\) (not monic).",
+              "work": "\\(\\text{Leading coeff of A} = 3\\)"
+            },
+            {
+              "explain": "Check \\(2 - 6x + x^7\\): highest power is \\(x^7\\) with leading coefficient \\(1\\) (monic!).",
+              "work": "\\(\\text{Leading coeff of B} = 1\\)"
+            },
+            {
+              "explain": "Select \\(2 - 6x + x^7\\).",
+              "work": "\\(2 - 6x + x^7\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q27h",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "\\(P(x)\\) and \\(Q(x)\\) are two polynomials. \\(P(x)\\) has degree \\(3\\) and \\(Q(x)\\) has degree \\(4\\). What is the degree of \\([P(x) \\times Q(x)]\\)?",
+          "options": [
+            "\\(12\\)",
+            "\\(7\\)",
+            "\\(4\\)",
+            "\\(1\\)"
+          ],
+          "answer": 1,
+          "hint": "When multiplying two polynomials, multiply their leading terms (\\(x^3 \\times x^4 = x^7\\)), so their degrees add.",
+          "keyPoints": [
+            {
+              "text": "degree of \\([P(x) \\times Q(x)]\\)",
+              "note": "Add the degrees: \\(3 + 4 = 7\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Represent the leading terms of \\(P(x)\\) (degree \\(3\\)) and \\(Q(x)\\) (degree \\(4\\)).",
+              "work": "\\(ax^3 \\text{ and } bx^4\\)"
+            },
+            {
+              "explain": "Multiply the leading terms using the multiplication index law.",
+              "work": "\\((ax^3)(bx^4) = abx^{3 + 4} = abx^7\\)"
+            },
+            {
+              "explain": "Read the highest power of \\(x\\) in the product.",
+              "work": "\\(\\deg(P \\times Q) = 7\\)"
+            },
+            {
+              "explain": "State the degree.",
+              "work": "\\(7\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q27i",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Which graph best illustrates \\(F(x) = (x - 1)^2(x - 3)^3\\)?",
+          "options": [
+            "Graph (A)",
+            "Graph (B)",
+            "Graph (D)",
+            "Graph (C)"
+          ],
+          "answer": 2,
+          "hint": "Check the \\(y\\)-intercept \\(F(0) = (-1)^2(-3)^3 = -27\\), and note that \\(x = 1\\) is a double root (touches and bounces) while \\(x = 3\\) is a triple root (crosses with a horizontal inflection).",
+          "keyPoints": [
+            {
+              "text": "\\(F(x) = (x - 1)^2(x - 3)^3\\)",
+              "note": "Evaluate \\(F(0) = -27\\) and check root multiplicities at \\(1\\) (even) and \\(3\\) (odd)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the \\(y\\)-intercept by substituting \\(x = 0\\).",
+              "work": "\\(F(0) = (0 - 1)^2(0 - 3)^3 = (1)(-27) = -27\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 122\" width=\"100%\" style=\"max-width:380px;height:auto;display:block;margin:0 auto;\">\n    \n      <text x=\"12\" y=\"18\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">(A)</text>\n      <line x1=\"26\" y1=\"22\" x2=\"26\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <line x1=\"10\" y1=\"64\" x2=\"86\" y2=\"64\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <path d=\"M 12,108 Q 34,48 46,58 Q 58,68 68,64 Q 76,60 82,24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n      <text x=\"10\" y=\"88\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">-3</text>\n      <text x=\"40\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">1</text>\n      <text x=\"64\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">3</text>\n    \n    \n      <text x=\"96\" y=\"18\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">(B)</text>\n      <line x1=\"110\" y1=\"22\" x2=\"110\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <line x1=\"94\" y1=\"64\" x2=\"170\" y2=\"64\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <path d=\"M 96,108 Q 118,48 130,58 Q 142,68 152,64 Q 160,60 166,24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n      <text x=\"94\" y=\"88\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">-27</text>\n      <text x=\"124\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">1</text>\n      <text x=\"148\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">3</text>\n    \n    \n      <text x=\"180\" y=\"18\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">(C)</text>\n      <line x1=\"194\" y1=\"22\" x2=\"194\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <line x1=\"178\" y1=\"64\" x2=\"254\" y2=\"64\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <path d=\"M 180,108 Q 206,48 216,64 Q 224,80 234,64 Q 240,54 248,24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n      <text x=\"178\" y=\"88\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">-3</text>\n      <text x=\"208\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">1</text>\n      <text x=\"232\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">3</text>\n    \n    \n      <text x=\"264\" y=\"18\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#16a34a\">(D)</text>\n      <line x1=\"278\" y1=\"22\" x2=\"278\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <line x1=\"262\" y1=\"64\" x2=\"338\" y2=\"64\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <path d=\"M 264,108 Q 290,48 300,64 Q 308,80 318,64 Q 324,54 332,24\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.8\"/>\n      <text x=\"262\" y=\"88\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">-27</text>\n      <text x=\"292\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">1</text>\n      <text x=\"316\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">3</text>\n    \n  </svg>"
+              }
+            },
+            {
+              "explain": "Eliminate (A) and (C) because their \\(y\\)-intercept is \\(-3\\) instead of \\(-27\\).",
+              "work": "\\(\\text{Only (B) and (D) have } y\\text{-int } -27\\)"
+            },
+            {
+              "explain": "Check the roots: \\((x - 1)^2\\) has even multiplicity so the graph bounces at \\(x = 1\\); \\((x - 3)^3\\) has odd multiplicity \\(3\\) so it crosses at \\(x = 3\\).",
+              "work": "\\(\\text{Bounce at } x = 1, \\quad \\text{inflection cross at } x = 3\\)"
+            },
+            {
+              "explain": "Select Graph (D) (highlighted in green).",
+              "work": "\\(\\text{Graph (D)}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 122\" width=\"100%\" style=\"max-width:380px;height:auto;display:block;margin:0 auto;\">\n    \n      <text x=\"12\" y=\"18\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">(A)</text>\n      <line x1=\"26\" y1=\"22\" x2=\"26\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <line x1=\"10\" y1=\"64\" x2=\"86\" y2=\"64\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <path d=\"M 12,108 Q 34,48 46,58 Q 58,68 68,64 Q 76,60 82,24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n      <text x=\"10\" y=\"88\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">-3</text>\n      <text x=\"40\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">1</text>\n      <text x=\"64\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">3</text>\n    \n    \n      <text x=\"96\" y=\"18\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">(B)</text>\n      <line x1=\"110\" y1=\"22\" x2=\"110\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <line x1=\"94\" y1=\"64\" x2=\"170\" y2=\"64\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <path d=\"M 96,108 Q 118,48 130,58 Q 142,68 152,64 Q 160,60 166,24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n      <text x=\"94\" y=\"88\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">-27</text>\n      <text x=\"124\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">1</text>\n      <text x=\"148\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">3</text>\n    \n    \n      <text x=\"180\" y=\"18\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">(C)</text>\n      <line x1=\"194\" y1=\"22\" x2=\"194\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <line x1=\"178\" y1=\"64\" x2=\"254\" y2=\"64\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <path d=\"M 180,108 Q 206,48 216,64 Q 224,80 234,64 Q 240,54 248,24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n      <text x=\"178\" y=\"88\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">-3</text>\n      <text x=\"208\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">1</text>\n      <text x=\"232\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">3</text>\n    \n    \n      <text x=\"264\" y=\"18\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">(D)</text>\n      <line x1=\"278\" y1=\"22\" x2=\"278\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <line x1=\"262\" y1=\"64\" x2=\"338\" y2=\"64\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <path d=\"M 264,108 Q 290,48 300,64 Q 308,80 318,64 Q 324,54 332,24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n      <text x=\"262\" y=\"88\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">-27</text>\n      <text x=\"292\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">1</text>\n      <text x=\"316\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">3</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "girr2019-y10-q27j",
+          "type": "review",
+          "manual": true,
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "Sketch the curve \\(y = 2(x + 1)(x - 1)(x - 2)\\). Show clearly the value where the curve cuts the \\(y\\)-axis.",
+          "answer": "A positive cubic curve crossing the \\(x\\)-axis at \\(x = -1, 1, 2\\) and cutting the \\(y\\)-axis at \\((0, 4)\\), rising from \\(-\\infty\\) on the left to \\(+\\infty\\) on the right.",
+          "hint": "Read off the three \\(x\\)-intercepts \\(-1, 1, 2\\), substitute \\(x = 0\\) to find the \\(y\\)-intercept \\(4\\), and sketch a positive cubic (leading term \\(2x^3\\)).",
+          "keyPoints": [
+            {
+              "text": "cuts the \\(y\\)-axis",
+              "note": "Substitute \\(x = 0\\): \\(y = 2(1)(-1)(-2) = 4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set \\(y = 0\\) to find the three \\(x\\)-intercepts.",
+              "work": "\\(x = -1, \\quad x = 1, \\quad x = 2\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 0\\) to find the \\(y\\)-intercept.",
+              "work": "\\(y = 2(0 + 1)(0 - 1)(0 - 2) = 2(1)(-1)(-2) = 4\\)"
+            },
+            {
+              "explain": "Note the leading term is \\(+2x^3\\) (positive cubic), so \\(y \\to -\\infty\\) as \\(x \\to -\\infty\\) and \\(y \\to +\\infty\\) as \\(x \\to +\\infty\\).",
+              "work": "\\(y \\approx 2x^3\\)"
+            },
+            {
+              "explain": "Sketch the smooth cubic curve through \\((-1, 0), (0, 4), (1, 0), (2, 0)\\) with all intercepts labelled.",
+              "work": "\\(y = 2(x + 1)(x - 1)(x - 2)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 200\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"25\" y1=\"105\" x2=\"245\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"125\" y1=\"190\" x2=\"125\" y2=\"16\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polyline points=\"68.7,179.4 72.1,158.6 75.4,139.9 78.8,123.2 82.2,108.4 85.5,95.4 88.9,84.1 92.2,74.5 95.6,66.4 99.0,59.8 102.3,54.6 105.7,50.7 109.0,48.0 112.4,46.4 115.8,45.8 119.1,46.3 122.5,47.5 125.8,49.6 129.2,52.3 132.6,55.7 135.9,59.6 139.3,63.9 142.6,68.6 146.0,73.5 149.4,78.6 152.7,83.8 156.1,89.0 159.4,94.2 162.8,99.1 166.2,103.9 169.5,108.3 172.9,112.2 176.2,115.7 179.6,118.5 183.0,120.7 186.3,122.1 189.7,122.7 193.0,122.3 196.4,120.9 199.8,118.4 203.1,114.6 206.5,109.6 209.8,103.3 213.2,95.5 216.6,86.1 219.9,75.1 223.3,62.4 226.6,47.9\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/>\n    <circle cx=\"83\" cy=\"105\" r=\"4\" fill=\"#16a34a\"/>\n    <circle cx=\"167\" cy=\"105\" r=\"4\" fill=\"#16a34a\"/>\n    <circle cx=\"209\" cy=\"105\" r=\"4\" fill=\"#16a34a\"/>\n    <circle cx=\"125\" cy=\"49\" r=\"4\" fill=\"#dc2626\"/>\n    <text x=\"65\" y=\"121\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#16a34a\" font-size=\"11\">-1</text>\n    <text x=\"161\" y=\"121\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#16a34a\" font-size=\"11\">1</text>\n    <text x=\"215\" y=\"121\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#16a34a\" font-size=\"11\">2</text>\n    <text x=\"133\" y=\"53\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"11\">(0, 4)</text>\n  </svg>"
+              }
+            }
+          ]
         }
       ]
     },
@@ -972,6 +1136,161 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girr2019-y10-q27f",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "\\(P(x) = x^3 + 3x + m\\) has a remainder of \\(10\\) when divided by \\((x - 2)\\). Find the value of \\(m\\).",
+          "options": [
+            "\\(m = 4\\)",
+            "\\(m = 24\\)",
+            "\\(m = -4\\)",
+            "\\(m = -14\\)"
+          ],
+          "answer": 2,
+          "hint": "By the Remainder Theorem, the remainder when dividing by \\((x - 2)\\) equals \\(P(2)\\). Set \\(P(2) = 10\\).",
+          "keyPoints": [
+            {
+              "text": "remainder of \\(10\\)",
+              "note": "Use the Remainder Theorem: \\(P(2) = 10\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the Remainder Theorem: dividing by \\((x - 2)\\) gives remainder \\(P(2)\\).",
+              "work": "\\(P(2) = 10\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 2\\) into \\(P(x) = x^3 + 3x + m\\).",
+              "work": "\\(2^3 + 3(2) + m = 10\\)"
+            },
+            {
+              "explain": "Simplify the left-hand side: \\(8 + 6 + m = 10\\).",
+              "work": "\\(14 + m = 10\\)"
+            },
+            {
+              "explain": "Subtract \\(14\\) from both sides.",
+              "work": "\\(m = 10 - 14 = -4\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q27gi",
+          "type": "review",
+          "manual": true,
+          "difficulty": "easy",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "Show that \\((x + 1)\\) is a factor of \\(x^3 + 2x^2 - 5x - 6\\).",
+          "answer": "Let \\(P(x) = x^3 + 2x^2 - 5x - 6\\). Evaluating \\(P(-1) = (-1)^3 + 2(-1)^2 - 5(-1) - 6 = -1 + 2 + 5 - 6 = 0\\). Since \\(P(-1) = 0\\), \\((x + 1)\\) is a factor by the Factor Theorem.",
+          "hint": "Substitute \\(x = -1\\) into \\(P(x)\\) and show that the result equals \\(0\\), then cite the Factor Theorem.",
+          "keyPoints": [
+            {
+              "text": "Show that \\((x + 1)\\) is a factor",
+              "note": "By the Factor Theorem, \\((x + 1)\\) is a factor if and only if \\(P(-1) = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Define \\(P(x) = x^3 + 2x^2 - 5x - 6\\).",
+              "work": "\\(P(x) = x^3 + 2x^2 - 5x - 6\\)"
+            },
+            {
+              "explain": "Substitute \\(x = -1\\) into \\(P(x)\\).",
+              "work": "\\(P(-1) = (-1)^3 + 2(-1)^2 - 5(-1) - 6\\)"
+            },
+            {
+              "explain": "Evaluate each term carefully.",
+              "work": "\\(P(-1) = -1 + 2 + 5 - 6 = 0\\)"
+            },
+            {
+              "explain": "Conclude by the Factor Theorem that \\((x + 1)\\) is a factor of \\(P(x)\\).",
+              "work": "\\(P(-1) = 0 \\Rightarrow (x + 1) \\text{ is a factor}\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q27gii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Use long division to divide \\((x^3 + 2x^2 - 5x - 6)\\) by \\((x + 1)\\). What is the quotient?",
+          "options": [
+            "\\(x^2 + 3x - 6\\)",
+            "\\(x^2 - x - 6\\)",
+            "\\(x^2 + x + 6\\)",
+            "\\(x^2 + x - 6\\)"
+          ],
+          "answer": 3,
+          "hint": "Perform polynomial long division step-by-step: divide leading terms \\(x^3 \\div x = x^2\\), subtract \\(x^2(x + 1)\\), and repeat.",
+          "keyPoints": [
+            {
+              "text": "divide \\((x^3 + 2x^2 - 5x - 6)\\) by \\((x + 1)\\)",
+              "note": "Check your quotient by multiplying back by \\((x + 1)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide \\(x^3\\) by \\(x\\) to get \\(x^2\\); subtract \\(x^2(x + 1) = x^3 + x^2\\) to leave \\(x^2 - 5x - 6\\).",
+              "work": "\\((x^3 + 2x^2) - (x^3 + x^2) = x^2\\)"
+            },
+            {
+              "explain": "Divide \\(x^2\\) by \\(x\\) to get \\(+x\\); subtract \\(x(x + 1) = x^2 + x\\) to leave \\(-6x - 6\\).",
+              "work": "\\((x^2 - 5x) - (x^2 + x) = -6x\\)"
+            },
+            {
+              "explain": "Divide \\(-6x\\) by \\(x\\) to get \\(-6\\); subtract \\(-6(x + 1) = -6x - 6\\) leaving remainder \\(0\\).",
+              "work": "\\((-6x - 6) - (-6x - 6) = 0\\)"
+            },
+            {
+              "explain": "State the quotient polynomial.",
+              "work": "\\(x^2 + x - 6\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q27giii",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Factorise \\(x^3 + 2x^2 - 5x - 6\\) completely.",
+          "options": [
+            "\\((x + 1)(x + 3)(x - 2)\\)",
+            "\\((x + 1)(x - 3)(x + 2)\\)",
+            "\\((x - 1)(x + 3)(x - 2)\\)",
+            "\\((x + 1)(x - 6)(x + 1)\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise the quadratic quotient \\(x^2 + x - 6\\) and multiply by \\((x + 1)\\).",
+          "keyPoints": [
+            {
+              "text": "Factorise \\(x^3 + 2x^2 - 5x - 6\\) completely",
+              "note": "Combine \\((x + 1)\\) with the two linear factors of \\(x^2 + x - 6\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the long division result \\(x^3 + 2x^2 - 5x - 6 = (x + 1)(x^2 + x - 6)\\).",
+              "work": "\\((x + 1)(x^2 + x - 6)\\)"
+            },
+            {
+              "explain": "Find two numbers multiplying to \\(-6\\) and adding to \\(+1\\): \\(+3\\) and \\(-2\\).",
+              "work": "\\(x^2 + x - 6 = (x + 3)(x - 2)\\)"
+            },
+            {
+              "explain": "Write all three linear factors together.",
+              "work": "\\((x + 1)(x + 3)(x - 2)\\)"
+            },
+            {
+              "explain": "Check the constant term: \\(1 \\times 3 \\times (-2) = -6\\).",
+              "work": "\\((x + 1)(x + 3)(x - 2)\\)"
+            }
+          ]
         }
       ]
     }

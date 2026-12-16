@@ -6032,6 +6032,47 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 155\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"35,125 190,35 242,125\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"190\" y1=\"35\" x2=\"190\" y2=\"125\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <polyline points=\"178,125 178,113 190,113\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- right angle at B -->\n    <polyline points=\"180,41 186,51 196,45\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    \n    \n    <text x=\"20\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"188\" y=\"25\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"248\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"186\" y=\"144\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"82\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">24 cm</text>\n    <text x=\"68\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">30°</text>\n  </svg>"
           }
+        },
+        {
+          "id": "girr2019-y10-q23e",
+          "type": "review",
+          "manual": true,
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "Given the diagram (a right-angled triangle containing a \\(45^\\circ\\) angle on base \\(5\\) and a \\(30^\\circ\\) angle on total base \\(5 + x\\)), show that \\(x = 5(\\sqrt{3} - 1)\\).",
+          "answer": "In the inner \\(45^\\circ\\) right triangle, height \\(h = 5\\tan 45^\\circ = 5\\). In the outer \\(30^\\circ\\) right triangle, \\(\\tan 30^\\circ = \\dfrac{5}{5 + x} = \\dfrac{1}{\\sqrt{3}}\\), so \\(5 + x = 5\\sqrt{3}\\), hence \\(x = 5\\sqrt{3} - 5 = 5(\\sqrt{3} - 1)\\).",
+          "hint": "Find the shared vertical height \\(h\\) from the \\(45^\\circ\\) triangle first, then use \\(\\tan 30^\\circ = \\dfrac{1}{\\sqrt{3}}\\) in the large triangle.",
+          "keyPoints": [
+            {
+              "text": "show that \\(x = 5(\\sqrt{3} - 1)\\)",
+              "note": "Use \\(\\tan 45^\\circ = 1\\) and \\(\\tan 30^\\circ = \\dfrac{1}{\\sqrt{3}}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In the inner right-angled triangle with \\(45^\\circ\\) and adjacent side \\(5\\), find the shared vertical height \\(h\\) (red).",
+              "work": "\\(h = 5\\tan 45^\\circ = 5(1) = 5\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 145\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"35,24 35,110 225,110\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"35\" y1=\"24\" x2=\"121\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <polyline points=\"35,98 47,98 47,110\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"35\" y1=\"24\" x2=\"35\" y2=\"110\" stroke=\"#dc2626\" stroke-width=\"3.2\"/><text x=\"16\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">5</text>\n    <text x=\"82\" y=\"103\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">45°</text>\n    <text x=\"166\" y=\"103\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">30°</text>\n    <text x=\"76\" y=\"128\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">5</text>\n    <text x=\"172\" y=\"128\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">x</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "In the large right-angled triangle with \\(30^\\circ\\), opposite side \\(5\\), and adjacent side \\(5 + x\\), apply tangent.",
+              "work": "\\(\\tan 30^\\circ = \\dfrac{5}{5 + x}\\)"
+            },
+            {
+              "explain": "Substitute the exact value \\(\\tan 30^\\circ = \\dfrac{1}{\\sqrt{3}}\\) and cross-multiply.",
+              "work": "\\(\\dfrac{1}{\\sqrt{3}} = \\dfrac{5}{5 + x} \\Rightarrow 5 + x = 5\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Subtract \\(5\\) and factor out \\(5\\) to obtain the required expression.",
+              "work": "\\(x = 5\\sqrt{3} - 5 = 5(\\sqrt{3} - 1)\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 145\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"35,24 35,110 225,110\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"35\" y1=\"24\" x2=\"121\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <polyline points=\"35,98 47,98 47,110\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    \n    <text x=\"82\" y=\"103\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">45°</text>\n    <text x=\"166\" y=\"103\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">30°</text>\n    <text x=\"76\" y=\"128\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">5</text>\n    <text x=\"172\" y=\"128\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">x</text>\n  </svg>"
+          }
         }
       ]
     },
@@ -8556,6 +8597,52 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 185\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:0 auto;\">\n    <!-- Base triangle QAB -->\n    <polygon points=\"150,115 55,155 245,138\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- Vertical tower PQ -->\n    <line x1=\"150\" y1=\"22\" x2=\"150\" y2=\"115\" stroke=\"#1e293b\" stroke-width=\"2.6\"/>\n    <!-- Slant sightlines PA, PB -->\n    <line x1=\"150\" y1=\"22\" x2=\"55\" y2=\"155\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"150\" y1=\"22\" x2=\"245\" y2=\"138\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    \n    \n    \n    <text x=\"146\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >P</text> <text x=\"146\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >Q</text> <text x=\"252\" y=\"144\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"36\" y=\"162\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text>\n    <text x=\"134\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"13\">h</text>\n    <text x=\"206\" y=\"128\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">15°</text>\n    <text x=\"84\" y=\"138\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">12°</text>\n    <text x=\"145\" y=\"168\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">800 m</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "girr2019-y10-q23d",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The triangular faces of a right square pyramid are at an angle of \\(60^\\circ\\) to the base. The height of the pyramid is \\(30\\text{ m}\\). Find the perimeter of the base of the pyramid, correct to \\(1\\) decimal place.",
+          "options": [
+            "\\(138.6\\text{ m}\\)",
+            "\\(69.3\\text{ m}\\)",
+            "\\(415.7\\text{ m}\\)",
+            "\\(207.8\\text{ m}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use tangent in the vertical right-angled triangle inside the pyramid to find half the base side length \\(x = \\dfrac{30}{\\tan 60^\\circ}\\), then multiply by \\(8\\) for the full perimeter.",
+          "keyPoints": [
+            {
+              "text": "perimeter of the base",
+              "note": "Half-side \\(x = \\dfrac{30}{\\tan 60^\\circ} = 10\\sqrt{3}\\text{ m}\\); perimeter \\(= 4(2x) = 8x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In the internal right-angled triangle (red height \\(30\\text{ m}\\), blue half-side \\(x\\), green slant at \\(60^\\circ\\)), apply tangent.",
+              "work": "\\(\\tan 60^\\circ = \\dfrac{30}{x}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 170\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"45,125 140,145 195,105 100,85\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"120\" y1=\"22\" x2=\"45\" y2=\"125\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"120\" y1=\"22\" x2=\"140\" y2=\"145\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"120\" y1=\"22\" x2=\"195\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"120\" y1=\"22\" x2=\"100\" y2=\"85\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"120\" y1=\"22\" x2=\"120\" y2=\"115\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"120\" y1=\"115\" x2=\"167\" y2=\"125\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"120\" y1=\"22\" x2=\"167\" y2=\"125\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n    <text x=\"14\" y=\"78\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"12\">30 m</text>\n    <text x=\"176\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#16a34a\" font-size=\"12\">60°</text>\n    <text x=\"126\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">x</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Solve for half the base side length \\(x\\).",
+              "work": "\\(x = \\dfrac{30}{\\tan 60^\\circ} = \\dfrac{30}{\\sqrt{3}} = 10\\sqrt{3}\\text{ m}\\)"
+            },
+            {
+              "explain": "Double \\(x\\) to get one full side of the square base, then multiply by \\(4\\) for the perimeter.",
+              "work": "\\(P = 4(2x) = 8(10\\sqrt{3}) = 80\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Evaluate to \\(1\\) decimal place.",
+              "work": "\\(P \\approx 138.6\\text{ m}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 170\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"45,125 140,145 195,105 100,85\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"120\" y1=\"22\" x2=\"45\" y2=\"125\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"120\" y1=\"22\" x2=\"140\" y2=\"145\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"120\" y1=\"22\" x2=\"195\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"120\" y1=\"22\" x2=\"100\" y2=\"85\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"120\" y1=\"22\" x2=\"120\" y2=\"115\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"120\" y1=\"115\" x2=\"167\" y2=\"125\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"120\" y1=\"22\" x2=\"167\" y2=\"125\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <text x=\"14\" y=\"78\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">30 m</text>\n    <text x=\"176\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">60°</text>\n    \n  </svg>"
           }
         }
       ]
@@ -11983,6 +12070,46 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 165\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"40,130 165,28 240,130\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"165\" y1=\"28\" x2=\"165\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <polyline points=\"153,130 153,118 165,118\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    \n    <text x=\"162\" y=\"20\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"24\" y=\"138\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"246\" y=\"138\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"160\" y=\"148\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"86\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >x</text>\n    <text x=\"136\" y=\"156\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >y</text>\n    <text x=\"145\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">β</text>\n    <text x=\"170\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"11\"></text>\n    <text x=\"162\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">α</text>\n  </svg>"
           }
+        },
+        {
+          "id": "girr2019-y10-q23a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In a parallelogram \\(ABCD\\), \\(AB = 10\\text{ cm}\\), \\(DB = 16\\text{ cm}\\), and \\(\\angle A = 100^\\circ\\). Find the size of \\(\\angle ADB\\), correct to the nearest degree.",
+          "options": [
+            "\\(38^\\circ\\)",
+            "\\(42^\\circ\\)",
+            "\\(52^\\circ\\)",
+            "\\(32^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Apply the Sine Rule in \\(\\triangle ABD\\): \\(\\dfrac{\\sin\\angle ADB}{10} = \\dfrac{\\sin 100^\\circ}{16}\\).",
+          "keyPoints": [
+            {
+              "text": "size of \\(\\angle ADB\\)",
+              "note": "Side \\(AB = 10\\text{ cm}\\) is opposite \\(\\angle ADB\\), and \\(DB = 16\\text{ cm}\\) is opposite \\(\\angle A = 100^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the Sine Rule in \\(\\triangle ABD\\).",
+              "work": "\\(\\dfrac{\\sin\\angle ADB}{10} = \\dfrac{\\sin 100^\\circ}{16}\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(10\\).",
+              "work": "\\(\\sin\\angle ADB = \\dfrac{10\\sin 100^\\circ}{16} \\approx 0.61550\\)"
+            },
+            {
+              "explain": "Take the inverse sine (must be acute since \\(\\angle A = 100^\\circ\\) is already obtuse).",
+              "work": "\\(\\angle ADB = \\sin^{-1}(0.61550) \\approx 37.99^\\circ\\)"
+            },
+            {
+              "explain": "Round to the nearest degree.",
+              "work": "\\(38^\\circ\\)"
+            }
+          ]
         }
       ]
     },
@@ -15580,6 +15707,93 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 160\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"45\" y1=\"95\" x2=\"45\" y2=\"25\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"165\" y1=\"63\" x2=\"165\" y2=\"15\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n    <text x=\"41\" y=\"18\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">N</text>\n    <text x=\"161\" y=\"12\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">N</text>\n    <polyline points=\"45,95 165,63 240,98\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/>\n    \n    <text x=\"28\" y=\"102\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >H</text> <text x=\"172\" y=\"58\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"246\" y=\"104\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"94\" y=\"70\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">5 km</text>\n    <text x=\"206\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">3 km</text>\n    <text x=\"52\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">75°</text>\n    <text x=\"172\" y=\"42\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">115°</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "girr2019-y10-q23bi",
+          "type": "review",
+          "manual": true,
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "Two hikers left camp at the same time. The first hiker travelled \\(8\\text{ km}\\) in a direction \\(\\text{S}30^\\circ\\text{E}\\). The second hiker travelled \\(6\\text{ km}\\) in a direction \\(\\text{N}40^\\circ\\text{E}\\). Draw a diagram to represent the above information.",
+          "answer": "A compass North-South line through Camp \\(C\\), ray \\(CH_2 = 6\\text{ km}\\) at \\(40^\\circ\\) east of North, ray \\(CH_1 = 8\\text{ km}\\) at \\(30^\\circ\\) east of South, included angle \\(\\angle H_2CH_1 = 180^\\circ - 40^\\circ - 30^\\circ = 110^\\circ\\), and dashed segment \\(H_1H_2\\).",
+          "hint": "Draw a vertical North-South line through Camp \\(C\\), draw both paths east of the N-S line, and compute the angle between them on the straight line (\\(180^\\circ - 40^\\circ - 30^\\circ\\)).",
+          "keyPoints": [
+            {
+              "text": "Draw a diagram",
+              "note": "Label the North-South line, both angles \\(40^\\circ\\) and \\(30^\\circ\\), and distances \\(6\\text{ km}\\) and \\(8\\text{ km}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw a vertical North-South line through Camp \\(C\\).",
+              "work": "\\(\\text{N-S straight line} = 180^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 195\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"75\" y1=\"15\" x2=\"75\" y2=\"180\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n    <text x=\"71\" y=\"13\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">N</text>\n    <text x=\"71\" y=\"192\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">S</text>\n    <polyline points=\"155,28 75,95 145,175\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    \n    <text x=\"54\" y=\"98\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"162\" y=\"28\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">H₂</text> <text x=\"152\" y=\"182\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">H₁</text>\n    <text x=\"108\" y=\"48\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">6 km</text>\n    <text x=\"92\" y=\"152\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">8 km</text>\n    <text x=\"80\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"10\" fill=\"#475569\">40°</text>\n    <text x=\"80\" y=\"132\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"10\" fill=\"#475569\">30°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Draw \\(CH_2 = 6\\text{ km}\\) at \\(40^\\circ\\) east of North, and \\(CH_1 = 8\\text{ km}\\) at \\(30^\\circ\\) east of South.",
+              "work": "\\(CH_2 = 6\\text{ km}, \\quad CH_1 = 8\\text{ km}\\)"
+            },
+            {
+              "explain": "Calculate the included angle between the two hikers on the straight N-S line.",
+              "work": "\\(\\angle H_2CH_1 = 180^\\circ - 40^\\circ - 30^\\circ = 110^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 195\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"75\" y1=\"15\" x2=\"75\" y2=\"180\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n    <text x=\"71\" y=\"13\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">N</text>\n    <text x=\"71\" y=\"192\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">S</text>\n    <polyline points=\"155,28 75,95 145,175\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"155\" y1=\"28\" x2=\"145\" y2=\"175\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-dasharray=\"5,3\"/>\n            <text x=\"106\" y=\"98\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">110°</text>\n            <text x=\"162\" y=\"108\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">d</text>\n    <text x=\"54\" y=\"98\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"162\" y=\"28\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">H₂</text> <text x=\"152\" y=\"182\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">H₁</text>\n    <text x=\"108\" y=\"48\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">6 km</text>\n    <text x=\"92\" y=\"152\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">8 km</text>\n    <text x=\"80\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"10\" fill=\"#475569\">40°</text>\n    <text x=\"80\" y=\"132\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"10\" fill=\"#475569\">30°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Join \\(H_1\\) and \\(H_2\\) with a dashed line labelled \\(d\\) to show the distance apart.",
+              "work": "\\(\\triangle CH_1H_2\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q23bii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Two hikers left camp at the same time: the first travelled \\(8\\text{ km}\\) in direction \\(\\text{S}30^\\circ\\text{E}\\) and the second travelled \\(6\\text{ km}\\) in direction \\(\\text{N}40^\\circ\\text{E}\\). How far apart are the hikers, correct to \\(2\\) decimal places?",
+          "options": [
+            "\\(10.00\\text{ km}\\)",
+            "\\(11.53\\text{ km}\\)",
+            "\\(8.20\\text{ km}\\)",
+            "\\(12.85\\text{ km}\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the included angle \\(180^\\circ - 40^\\circ - 30^\\circ = 110^\\circ\\), then apply the cosine rule.",
+          "keyPoints": [
+            {
+              "text": "How far apart",
+              "note": "Use \\(d^2 = 8^2 + 6^2 - 2(8)(6)\\cos 110^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the included angle between the two paths on the North-South line.",
+              "work": "\\(\\theta = 180^\\circ - 40^\\circ - 30^\\circ = 110^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 195\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"75\" y1=\"15\" x2=\"75\" y2=\"180\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n    <text x=\"71\" y=\"13\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">N</text>\n    <text x=\"71\" y=\"192\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">S</text>\n    <polyline points=\"155,28 75,95 145,175\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"155\" y1=\"28\" x2=\"145\" y2=\"175\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-dasharray=\"5,3\"/>\n            <text x=\"106\" y=\"98\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">110°</text>\n            <text x=\"162\" y=\"108\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">d</text>\n    <text x=\"54\" y=\"98\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"162\" y=\"28\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">H₂</text> <text x=\"152\" y=\"182\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">H₁</text>\n    <text x=\"108\" y=\"48\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">6 km</text>\n    <text x=\"92\" y=\"152\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">8 km</text>\n    <text x=\"80\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"10\" fill=\"#475569\">40°</text>\n    <text x=\"80\" y=\"132\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"10\" fill=\"#475569\">30°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Apply the cosine rule with sides \\(8\\text{ km}\\) and \\(6\\text{ km}\\).",
+              "work": "\\(d^2 = 8^2 + 6^2 - 2(8)(6)\\cos 110^\\circ\\)"
+            },
+            {
+              "explain": "Evaluate: \\(64 + 36 - 96(-0.34202) = 132.834\\).",
+              "work": "\\(d^2 \\approx 132.834\\)"
+            },
+            {
+              "explain": "Take the square root and round to \\(2\\) decimal places.",
+              "work": "\\(d = \\sqrt{132.834} \\approx 11.53\\text{ km}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 195\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"75\" y1=\"15\" x2=\"75\" y2=\"180\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n    <text x=\"71\" y=\"13\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">N</text>\n    <text x=\"71\" y=\"192\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">S</text>\n    <polyline points=\"155,28 75,95 145,175\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    \n    <text x=\"54\" y=\"98\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"162\" y=\"28\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">H₂</text> <text x=\"152\" y=\"182\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">H₁</text>\n    <text x=\"108\" y=\"48\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">6 km</text>\n    <text x=\"92\" y=\"152\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">8 km</text>\n    <text x=\"80\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"10\" fill=\"#475569\">40°</text>\n    <text x=\"80\" y=\"132\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"10\" fill=\"#475569\">30°</text>\n  </svg>"
           }
         }
       ]
@@ -20549,6 +20763,98 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 165\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"115,20 55,145 175,145\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"78\" y1=\"80\" x2=\"90\" y2=\"85\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"140\" y1=\"85\" x2=\"152\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <text x=\"115\" y=\"58\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">35°</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "girr2019-y10-q15",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find the value of \\(\\sin\\theta\\) if the area of the triangle shown (sides \\(5\\text{ cm}\\) and \\(6\\text{ cm}\\) enclosing \\(\\theta\\)) is \\(10\\text{ cm}^2\\).",
+          "options": [
+            "\\(\\dfrac{1}{3}\\)",
+            "\\(\\dfrac{3}{2}\\)",
+            "\\(\\dfrac{2}{3}\\)",
+            "\\(3\\)"
+          ],
+          "answer": 2,
+          "hint": "Substitute \\(A = 10\\), \\(a = 5\\), and \\(b = 6\\) into \\(A = \\dfrac{1}{2}ab\\sin\\theta\\) and solve for \\(\\sin\\theta\\).",
+          "keyPoints": [
+            {
+              "text": "area of the triangle",
+              "note": "Use \\(10 = \\dfrac{1}{2}(5)(6)\\sin\\theta\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the sine area formula using the two enclosing sides \\(5\\text{ cm}\\) and \\(6\\text{ cm}\\) (blue).",
+              "work": "\\(A = \\dfrac{1}{2}ab\\sin\\theta\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 145\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"35,120 115,24 195,120\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <path d=\"M 60,120 A 25,25 0 0,0 51,101\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"64\" y=\"113\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">θ</text>\n    <text x=\"46\" y=\"68\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">5 cm</text>\n    <text x=\"106\" y=\"138\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">6 cm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(A = 10\\), \\(a = 5\\), and \\(b = 6\\).",
+              "work": "\\(10 = \\dfrac{1}{2}(5)(6)\\sin\\theta = 15\\sin\\theta\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(15\\) and simplify the fraction.",
+              "work": "\\(\\sin\\theta = \\dfrac{10}{15} = \\dfrac{2}{3}\\)"
+            },
+            {
+              "explain": "State the exact value of \\(\\sin\\theta\\).",
+              "work": "\\(\\dfrac{2}{3}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 145\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"35,120 115,24 195,120\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <path d=\"M 60,120 A 25,25 0 0,0 51,101\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <text x=\"64\" y=\"113\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >θ</text>\n    <text x=\"46\" y=\"68\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">5 cm</text>\n    <text x=\"106\" y=\"138\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">6 cm</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "girr2019-y10-q21o",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Calculate the area of \\(\\triangle ABC\\) shown (\\(AB = 54.4\\), \\(AC = 68.8\\), \\(\\angle A = 52^\\circ 17'\\)) correct to \\(1\\) decimal place.",
+          "options": [
+            "\\(2960.6\\)",
+            "\\(1144.8\\)",
+            "\\(1480.3\\)",
+            "\\(1481.0\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the sine area formula \\(A = \\dfrac{1}{2}bc\\sin A\\) with \\(54.4\\), \\(68.8\\), and \\(52^\\circ 17'\\).",
+          "keyPoints": [
+            {
+              "text": "area of \\(\\triangle ABC\\)",
+              "note": "Enter \\(52^\\circ 17'\\) using the DMS key on your calculator."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two enclosing sides \\(54.4\\) and \\(68.8\\) (blue) and included angle \\(52^\\circ 17'\\) (red).",
+              "work": "\\(A = \\dfrac{1}{2}(54.4)(68.8)\\sin 52^\\circ 17'\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 145\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"75,24 55,120 205,115\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"70\" y=\"18\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"36\" y=\"126\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"212\" y=\"122\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text>\n    <text x=\"26\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">54.4</text>\n    <text x=\"144\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">68.8</text>\n    <text x=\"78\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"11\">52°17'</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Multiply \\(\\dfrac{1}{2} \\times 54.4 \\times 68.8 = 1871.36\\).",
+              "work": "\\(A = 1871.36 \\times \\sin 52^\\circ 17'\\)"
+            },
+            {
+              "explain": "Evaluate using \\(\\sin 52^\\circ 17' \\approx 0.791046\\).",
+              "work": "\\(A \\approx 1480.33\\)"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place.",
+              "work": "\\(1480.3\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 145\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"75,24 55,120 205,115\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"70\" y=\"18\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"36\" y=\"126\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"212\" y=\"122\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text>\n    <text x=\"26\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">54.4</text>\n    <text x=\"144\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">68.8</text>\n    <text x=\"78\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">52°17'</text>\n  </svg>"
           }
         }
       ]

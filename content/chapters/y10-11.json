@@ -2961,6 +2961,46 @@
               "work": "\\(b = 25 - 13 = 12\\)"
             }
           ]
+        },
+        {
+          "id": "girr2019-y10-q25c",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find the centre, radius, and \\(x\\)- and \\(y\\)-intercepts of the circle \\(x^2 - 6x + y^2 - 4y - 3 = 0\\).",
+          "options": [
+            "Centre \\((-3, -2)\\), radius \\(4\\), \\(x\\)-intercepts \\(-3 \\pm 2\\sqrt{3}\\), \\(y\\)-intercepts \\(-2 \\pm \\sqrt{7}\\)",
+            "Centre \\((3, 2)\\), radius \\(16\\), \\(x\\)-intercepts \\(3 \\pm 2\\sqrt{3}\\), \\(y\\)-intercepts \\(2 \\pm \\sqrt{7}\\)",
+            "Centre \\((3, 2)\\), radius \\(4\\), \\(x\\)-intercepts \\(3 \\pm 2\\sqrt{3}\\), \\(y\\)-intercepts \\(2 \\pm \\sqrt{7}\\)",
+            "Centre \\((3, 2)\\), radius \\(4\\), \\(x\\)-intercepts \\(3 \\pm \\sqrt{7}\\), \\(y\\)-intercepts \\(2 \\pm 2\\sqrt{3}\\)"
+          ],
+          "answer": 2,
+          "hint": "Complete the square for both \\(x\\) and \\(y\\) to get \\((x - 3)^2 + (y - 2)^2 = 16\\), then set \\(y = 0\\) and \\(x = 0\\) separately.",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 - 6x + y^2 - 4y - 3 = 0\\)",
+              "note": "Add \\(9\\) and \\(4\\) to both sides to complete both squares."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Complete the square for \\(x\\) and \\(y\\): add \\(9 + 4 = 13\\) to both sides.",
+              "work": "\\((x - 3)^2 + (y - 2)^2 = 3 + 9 + 4 = 16\\)"
+            },
+            {
+              "explain": "Read off the centre \\((3, 2)\\) and radius \\(r = \\sqrt{16} = 4\\).",
+              "work": "\\(\\text{Centre } (3, 2), \\quad r = 4\\)"
+            },
+            {
+              "explain": "Set \\(y = 0\\) to find the \\(x\\)-intercepts: \\((x - 3)^2 + 4 = 16 \\Rightarrow (x - 3)^2 = 12\\).",
+              "work": "\\(x = 3 \\pm \\sqrt{12} = 3 \\pm 2\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Set \\(x = 0\\) to find the \\(y\\)-intercepts: \\(9 + (y - 2)^2 = 16 \\Rightarrow (y - 2)^2 = 7\\).",
+              "work": "\\(y = 2 \\pm \\sqrt{7}\\)"
+            }
+          ]
         }
       ]
     },
@@ -6187,6 +6227,124 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"100%\" style=\"max-width:350px;height:auto;display:block;margin:0 auto;\">\n    <!-- Axes -->\n    <line x1=\"25\" y1=\"64\" x2=\"295\" y2=\"64\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"180\" y1=\"168\" x2=\"180\" y2=\"12\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Asymptotes x=-2, y=-3 -->\n    <line x1=\"144\" y1=\"12\" x2=\"144\" y2=\"168\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"5,3\"/>\n    <line x1=\"25\" y1=\"112\" x2=\"295\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"5,3\"/>\n    <!-- Hyperbola branches -->\n    <polyline points=\"39.6,117.5 41.8,117.6 43.9,117.8 46.1,117.9 48.2,118.0 50.4,118.2 52.6,118.3 54.7,118.5 56.9,118.6 59.0,118.8 61.2,119.0 63.4,119.1 65.5,119.3 67.7,119.5 69.8,119.8 72.0,120.0 74.2,120.2 76.3,120.5 78.5,120.8 80.6,121.1 82.8,121.4 85.0,121.8 87.1,122.1 89.3,122.5 91.4,123.0 93.6,123.4 95.8,123.9 97.9,124.5 100.1,125.1 102.2,125.8 104.4,126.5 106.6,127.4 108.7,128.3 110.9,129.4 113.0,130.6 115.2,132.0 117.4,133.6 119.5,135.5 121.7,137.8 123.8,140.6 126.0,144.0 128.2,148.4 130.3,154.1 132.5,162.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/>\n    <polyline points=\"150.3,20.6 152.5,43.9 154.6,57.8 156.8,66.9 158.9,73.4 161.1,78.3 163.3,82.1 165.4,85.1 167.6,87.6 169.7,89.6 171.9,91.4 174.1,92.8 176.2,94.1 178.4,95.2 180.5,96.2 182.7,97.1 184.9,97.9 187.0,98.6 189.2,99.3 191.3,99.8 193.5,100.4 195.7,100.9 197.8,101.3 200.0,101.7 202.1,102.1 204.3,102.4 206.5,102.8 208.6,103.1 210.8,103.4 212.9,103.6 215.1,103.9 217.3,104.1 219.4,104.4 221.6,104.6 223.7,104.8 225.9,105.0 228.1,105.1 230.2,105.3 232.4,105.5 234.5,105.6 236.7,105.8 238.9,105.9 241.0,106.1 243.2,106.2 245.3,106.3 247.5,106.4 249.7,106.5 251.8,106.7 254.0,106.8 256.1,106.9 258.3,107.0 260.5,107.1 262.6,107.1 264.8,107.2 266.9,107.3 269.1,107.4 271.3,107.5 273.4,107.5 275.6,107.6 277.7,107.7 279.9,107.8 282.1,107.8 284.2,107.9\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/>\n    <!-- Point (-4, -4) -->\n    <circle cx=\"108\" cy=\"128\" r=\"4\" fill=\"#1e293b\"/>\n    <text x=\"84\" y=\"120\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">(-4, -4)</text>\n    <text x=\"96\" y=\"28\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">x = -2</text>\n    <text x=\"38\" y=\"106\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">y = -3</text>\n    <text x=\"298\" y=\"68\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">x</text>\n    <text x=\"186\" y=\"18\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">y</text>\n  </svg>"
           }
+        },
+        {
+          "id": "girr2019-y10-q25di",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "For the hyperbola \\(y = \\dfrac{-2}{x - 3} - 2\\), state the equations of the asymptotes.",
+          "options": [
+            "\\(x = -3\\) and \\(y = -2\\)",
+            "\\(x = 3\\) and \\(y = 2\\)",
+            "\\(x = -2\\) and \\(y = 3\\)",
+            "\\(x = 3\\) and \\(y = -2\\)"
+          ],
+          "answer": 3,
+          "hint": "Set the denominator equal to zero for the vertical asymptote, and read the constant term outside the fraction for the horizontal asymptote.",
+          "keyPoints": [
+            {
+              "text": "asymptotes",
+              "note": "For \\(y = \\dfrac{a}{x - h} + k\\), asymptotes are \\(x = h\\) and \\(y = k\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set the denominator equal to zero to find the vertical asymptote.",
+              "work": "\\(x - 3 = 0 \\Rightarrow x = 3\\)"
+            },
+            {
+              "explain": "As \\(|x| \\to \\infty\\), \\(\\dfrac{-2}{x - 3} \\to 0\\), giving the horizontal asymptote.",
+              "work": "\\(y = -2\\)"
+            },
+            {
+              "explain": "Check both equations against \\(y = \\dfrac{a}{x - h} + k\\).",
+              "work": "\\(h = 3, \\quad k = -2\\)"
+            },
+            {
+              "explain": "State both asymptote equations.",
+              "work": "\\(x = 3 \\text{ and } y = -2\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q25dii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "For the hyperbola \\(y = \\dfrac{-2}{x - 3} - 2\\), find the \\(x\\)- and \\(y\\)-intercepts.",
+          "options": [
+            "\\(x\\)-intercept \\(= 2\\), \\(y\\)-intercept \\(= -\\dfrac{4}{3}\\)",
+            "\\(x\\)-intercept \\(= 4\\), \\(y\\)-intercept \\(= -\\dfrac{4}{3}\\)",
+            "\\(x\\)-intercept \\(= 2\\), \\(y\\)-intercept \\(= -\\dfrac{8}{3}\\)",
+            "\\(x\\)-intercept \\(= -2\\), \\(y\\)-intercept \\(= \\dfrac{4}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Set \\(y = 0\\) to solve for the \\(x\\)-intercept, and substitute \\(x = 0\\) to evaluate the \\(y\\)-intercept.",
+          "keyPoints": [
+            {
+              "text": "\\(x\\)- and \\(y\\)-intercepts",
+              "note": "Solve \\(0 = \\dfrac{-2}{x - 3} - 2\\) and evaluate \\(y(0)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set \\(y = 0\\) to find the \\(x\\)-intercept.",
+              "work": "\\(0 = \\dfrac{-2}{x - 3} - 2 \\Rightarrow 2 = \\dfrac{-2}{x - 3}\\)"
+            },
+            {
+              "explain": "Multiply by \\((x - 3)\\) and solve for \\(x\\).",
+              "work": "\\(x - 3 = -1 \\Rightarrow x = 2\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 0\\) to find the \\(y\\)-intercept.",
+              "work": "\\(y = \\dfrac{-2}{0 - 3} - 2 = \\dfrac{2}{3} - 2 = -\\dfrac{4}{3}\\)"
+            },
+            {
+              "explain": "State both intercepts.",
+              "work": "\\(x = 2, \\quad y = -\\dfrac{4}{3}\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q25diii",
+          "type": "review",
+          "manual": true,
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "Sketch the graph of \\(y = \\dfrac{-2}{x - 3} - 2\\), clearly showing asymptotes and intercepts.",
+          "answer": "A rectangular hyperbola with vertical asymptote \\(x = 3\\), horizontal asymptote \\(y = -2\\), branches in the top-left and bottom-right regions (since \\(a = -2 < 0\\)), passing through \\((2, 0)\\) and \\(\\left(0, -\\dfrac{4}{3}\\right)\\).",
+          "hint": "Draw dashed asymptotes \\(x = 3\\) and \\(y = -2\\), plot intercepts \\((2, 0)\\) and \\(\\left(0, -\\dfrac{4}{3}\\right)\\), and sketch the two branches in the top-left and bottom-right regions.",
+          "keyPoints": [
+            {
+              "text": "Sketch the graph",
+              "note": "Since numerator \\(-2 < 0\\), the branches lie in the top-left and bottom-right relative to \\((3, -2)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw the dashed vertical asymptote \\(x = 3\\) and horizontal asymptote \\(y = -2\\) (red).",
+              "work": "\\(x = 3, \\quad y = -2\\)"
+            },
+            {
+              "explain": "Plot the \\(x\\)-intercept \\((2, 0)\\) and \\(y\\)-intercept \\(\\left(0, -\\dfrac{4}{3}\\right)\\) (green).",
+              "work": "\\((2, 0), \\quad \\left(0, -\\dfrac{4}{3}\\right)\\)"
+            },
+            {
+              "explain": "Since \\(a = -2 < 0\\), sketch the two smooth branches in the upper-left and lower-right regions approaching both asymptotes.",
+              "work": "\\(y = \\dfrac{-2}{x - 3} - 2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 195\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"20\" y1=\"75\" x2=\"265\" y2=\"75\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"90\" y1=\"185\" x2=\"90\" y2=\"12\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"162\" y1=\"12\" x2=\"162\" y2=\"185\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"5,3\"/>\n    <line x1=\"20\" y1=\"111\" x2=\"265\" y2=\"111\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"5,3\"/>\n    <polyline points=\"37.2,104.1 39.6,103.9 42.0,103.8 44.4,103.7 46.8,103.5 49.2,103.3 51.6,103.2 54.0,103.0 56.4,102.8 58.8,102.6 61.2,102.4 63.6,102.2 66.0,102.0 68.4,101.8 70.8,101.5 73.2,101.3 75.6,101.0 78.0,100.7 80.4,100.4 82.8,100.1 85.2,99.8 87.6,99.4 90.0,99.0 92.4,98.6 94.8,98.1 97.2,97.7 99.6,97.2 102.0,96.6 104.4,96.0 106.8,95.3 109.2,94.6 111.6,93.9 114.0,93.0 116.4,92.1 118.8,91.0 121.2,89.8 123.6,88.5 126.0,87.0 128.4,85.3 130.8,83.3 133.2,81.0 135.6,78.3 138.0,75.0 140.4,71.0 142.8,66.0 145.2,59.6 147.6,51.0 150.0,39.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/>\n    <polyline points=\"175.2,176.5 177.6,166.4 180.0,159.0 182.4,153.4 184.8,148.9 187.2,145.3 189.6,142.3 192.0,139.8 194.4,137.7 196.8,135.8 199.2,134.2 201.6,132.8 204.0,131.6 206.4,130.5 208.8,129.5 211.2,128.6 213.6,127.7 216.0,127.0 218.4,126.3 220.8,125.7 223.2,125.1 225.6,124.6 228.0,124.1 230.4,123.6 232.8,123.2 235.2,122.8 237.6,122.4 240.0,122.1 242.4,121.7 244.8,121.4 247.2,121.1 249.6,120.9 252.0,120.6 254.4,120.4 256.8,120.1 259.2,119.9 261.6,119.7 264.0,119.5 266.4,119.3 268.8,119.1\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/>\n    <circle cx=\"138\" cy=\"75\" r=\"4\" fill=\"#16a34a\"/>\n    <circle cx=\"90\" cy=\"99\" r=\"4\" fill=\"#16a34a\"/>\n    <text x=\"168\" y=\"26\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"11\">x = 3</text>\n    <text x=\"220\" y=\"105\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"11\">y = -2</text>\n    <text x=\"120\" y=\"67\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#16a34a\" font-size=\"11\">(2, 0)</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Verify all asymptotes and intercepts are clearly labelled.",
+              "work": "\\(\\text{Asymptotes } x = 3, y = -2\\)"
+            }
+          ]
         }
       ]
     },
@@ -8515,6 +8673,41 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girr2019-y10-q25b",
+          "type": "review",
+          "manual": true,
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "Use the discriminant to show that the line \\(y = 2x + 1\\) does not intersect the parabola \\(y = x^2 + 3\\).",
+          "answer": "Equating gives \\(x^2 + 3 = 2x + 1 \\Rightarrow x^2 - 2x + 2 = 0\\). The discriminant is \\(\\Delta = (-2)^2 - 4(1)(2) = 4 - 8 = -4 < 0\\). Since \\(\\Delta < 0\\), there are no real solutions, so the line and parabola do not intersect.",
+          "hint": "Set the two expressions for \\(y\\) equal, rearrange into standard quadratic form, and show that \\(\\Delta = b^2 - 4ac < 0\\).",
+          "keyPoints": [
+            {
+              "text": "Use the discriminant",
+              "note": "Show that \\(\\Delta = b^2 - 4ac\\) is negative, proving no real points of intersection."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Equate the two equations to look for points of intersection.",
+              "work": "\\(x^2 + 3 = 2x + 1\\)"
+            },
+            {
+              "explain": "Rearrange into standard quadratic form \\(ax^2 + bx + c = 0\\).",
+              "work": "\\(x^2 - 2x + 2 = 0\\)"
+            },
+            {
+              "explain": "Compute the discriminant \\(\\Delta = b^2 - 4ac\\) with \\(a = 1, b = -2, c = 2\\).",
+              "work": "\\(\\Delta = (-2)^2 - 4(1)(2) = 4 - 8 = -4\\)"
+            },
+            {
+              "explain": "Since \\(\\Delta = -4 < 0\\), there are no real solutions and the line does not intersect the parabola.",
+              "work": "\\(\\Delta < 0 \\Rightarrow \\text{no intersection}\\)"
+            }
+          ]
         }
       ]
     },
@@ -10154,6 +10347,52 @@
             "school": "Baulkham Hills High School",
             "grade": "10",
             "origin": "teacher"
+          }
+        },
+        {
+          "id": "girr2019-y10-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Which of the regions \\(A, B, C,\\) or \\(D\\) represents the set of points satisfying both \\(x + y \\ge 2\\) and \\(y \\le 2x\\)?",
+          "options": [
+            "Region \\(B\\)",
+            "Region \\(C\\)",
+            "Region \\(A\\)",
+            "Region \\(D\\)"
+          ],
+          "answer": 2,
+          "hint": "Test a point inside each region (such as \\((3, 1)\\) in region \\(A\\)) against both inequalities.",
+          "keyPoints": [
+            {
+              "text": "\\(x + y \\ge 2\\) and \\(y \\le 2x\\)",
+              "note": "Above \\(x + y = 2\\) and below \\(y = 2x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "For \\(x + y \\ge 2\\), test \\((0, 0)\\): \\(0 \\ge 2\\) is false, so shade above the line \\(x + y = 2\\) (regions \\(A\\) and \\(D\\)).",
+              "work": "\\(x + y \\ge 2 \\rightarrow \\text{regions } A, D\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"126.7,98.3 175,20 225,180 126.7,98.3\" fill=\"#bbf7d0\" fill-opacity=\"0.7\"/>\n    <!-- Axes -->\n    <line x1=\"25\" y1=\"125\" x2=\"235\" y2=\"125\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"110\" y1=\"195\" x2=\"110\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Line y = 2x: (-1.5,-3)->(72.5,185) to (2.5,5)->(172.5,25) -->\n    <line x1=\"72\" y1=\"185\" x2=\"173\" y2=\"25\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <!-- Line x + y = 2: (-2,4)->(60,45) to (4,-2)->(210,165) -->\n    <line x1=\"55\" y1=\"41\" x2=\"215\" y2=\"169\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"165\" y=\"92\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#15803d\" font-size=\"15\">A</text>\n    <text x=\"124\" y=\"152\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"14\">B</text>\n    <text x=\"72\" y=\"102\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"14\">C</text>\n    <text x=\"120\" y=\"48\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"14\">D</text>\n    <text x=\"178\" y=\"30\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">y = 2x</text>\n    <text x=\"196\" y=\"184\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">x + y = 2</text>\n    <text x=\"238\" y=\"129\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">x</text>\n    <text x=\"102\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">y</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "For \\(y \\le 2x\\), test \\((3, 1)\\): \\(1 \\le 6\\) is true, so shade below the line \\(y = 2x\\) (regions \\(A\\) and \\(B\\)).",
+              "work": "\\(y \\le 2x \\rightarrow \\text{regions } A, B\\)"
+            },
+            {
+              "explain": "Find the overlap of both shaded half-planes (highlighted in green).",
+              "work": "\\(\\{A, D\\} \\cap \\{A, B\\} = A\\)"
+            },
+            {
+              "explain": "Select Region \\(A\\).",
+              "work": "\\(\\text{Region } A\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    \n    <!-- Axes -->\n    <line x1=\"25\" y1=\"125\" x2=\"235\" y2=\"125\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"110\" y1=\"195\" x2=\"110\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Line y = 2x: (-1.5,-3)->(72.5,185) to (2.5,5)->(172.5,25) -->\n    <line x1=\"72\" y1=\"185\" x2=\"173\" y2=\"25\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <!-- Line x + y = 2: (-2,4)->(60,45) to (4,-2)->(210,165) -->\n    <line x1=\"55\" y1=\"41\" x2=\"215\" y2=\"169\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"165\" y=\"92\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"14\">A</text>\n    <text x=\"124\" y=\"152\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"14\">B</text>\n    <text x=\"72\" y=\"102\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"14\">C</text>\n    <text x=\"120\" y=\"48\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"14\">D</text>\n    <text x=\"178\" y=\"30\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">y = 2x</text>\n    <text x=\"196\" y=\"184\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">x + y = 2</text>\n    <text x=\"238\" y=\"129\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">x</text>\n    <text x=\"102\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">y</text>\n  </svg>"
           }
         }
       ]

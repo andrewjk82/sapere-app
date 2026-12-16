@@ -665,6 +665,86 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girr2019-y10-q21b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find the exact distance between the points \\((3, 2)\\) and \\((5, -3)\\).",
+          "options": [
+            "\\(\\sqrt{5}\\)",
+            "\\(\\sqrt{29}\\)",
+            "\\(\\sqrt{21}\\)",
+            "\\(\\sqrt{65}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the distance formula \\(d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\\).",
+          "keyPoints": [
+            {
+              "text": "exact distance",
+              "note": "Substitute \\((3, 2)\\) and \\((5, -3)\\) into the distance formula."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the coordinate distance formula.",
+              "work": "\\(d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\\)"
+            },
+            {
+              "explain": "Substitute \\((3, 2)\\) and \\((5, -3)\\).",
+              "work": "\\(d = \\sqrt{(5 - 3)^2 + (-3 - 2)^2}\\)"
+            },
+            {
+              "explain": "Simplify inside the square root: \\(2^2 + (-5)^2 = 4 + 25\\).",
+              "work": "\\(d = \\sqrt{4 + 25}\\)"
+            },
+            {
+              "explain": "Leave in exact surd form.",
+              "work": "\\(\\sqrt{29}\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q21c",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find the midpoint of the interval joining \\((-4, 2)\\) and \\((2, -6)\\).",
+          "options": [
+            "\\((-3, 4)\\)",
+            "\\((1, -2)\\)",
+            "\\((-1, -2)\\)",
+            "\\((-1, 4)\\)"
+          ],
+          "answer": 2,
+          "hint": "Average the \\(x\\)-coordinates and average the \\(y\\)-coordinates separately.",
+          "keyPoints": [
+            {
+              "text": "midpoint",
+              "note": "Use \\(M = \\left(\\dfrac{x_1 + x_2}{2}, \\dfrac{y_1 + y_2}{2}\\right)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the midpoint formula.",
+              "work": "\\(M = \\left(\\dfrac{x_1 + x_2}{2}, \\dfrac{y_1 + y_2}{2}\\right)\\)"
+            },
+            {
+              "explain": "Substitute \\((-4, 2)\\) and \\((2, -6)\\).",
+              "work": "\\(M = \\left(\\dfrac{-4 + 2}{2}, \\dfrac{2 + (-6)}{2}\\right)\\)"
+            },
+            {
+              "explain": "Simplify each fraction.",
+              "work": "\\(M = \\left(\\dfrac{-2}{2}, \\dfrac{-4}{2}\\right)\\)"
+            },
+            {
+              "explain": "State the midpoint coordinates.",
+              "work": "\\((-1, -2)\\)"
+            }
+          ]
         }
       ]
     },
@@ -1291,6 +1371,46 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girr2019-y10-q21d",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find the gradient of the line joining \\((-1, 1)\\) and \\((2, 4)\\).",
+          "options": [
+            "\\(3\\)",
+            "\\(-1\\)",
+            "\\(\\dfrac{5}{3}\\)",
+            "\\(1\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the gradient formula \\(m = \\dfrac{y_2 - y_1}{x_2 - x_1}\\).",
+          "keyPoints": [
+            {
+              "text": "gradient",
+              "note": "Compute rise over run: \\(\\dfrac{4 - 1}{2 - (-1)}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the gradient formula.",
+              "work": "\\(m = \\dfrac{y_2 - y_1}{x_2 - x_1}\\)"
+            },
+            {
+              "explain": "Substitute \\((-1, 1)\\) and \\((2, 4)\\).",
+              "work": "\\(m = \\dfrac{4 - 1}{2 - (-1)}\\)"
+            },
+            {
+              "explain": "Evaluate numerator and denominator.",
+              "work": "\\(m = \\dfrac{3}{3}\\)"
+            },
+            {
+              "explain": "Simplify to find the gradient.",
+              "work": "\\(1\\)"
+            }
+          ]
         }
       ]
     },
@@ -2612,6 +2732,46 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girr2019-y10-q21i",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Write the equation \\(2y - \\dfrac{x}{2} + \\dfrac{2}{3} = 0\\) in general form \\(ax + by + c = 0\\) (with integer coefficients and \\(a > 0\\)).",
+          "options": [
+            "\\(3x - 12y - 4 = 0\\)",
+            "\\(3x + 12y + 4 = 0\\)",
+            "\\(x - 4y - 4 = 0\\)",
+            "\\(3x - 12y + 4 = 0\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply every term by \\(6\\) (the LCM of \\(2\\) and \\(3\\)) to clear fractions, then multiply by \\(-1\\) so the \\(x\\)-coefficient is positive.",
+          "keyPoints": [
+            {
+              "text": "general form",
+              "note": "Clear fractions by multiplying by \\(6\\), and make the coefficient of \\(x\\) positive."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term by \\(6\\) to clear the denominators \\(2\\) and \\(3\\).",
+              "work": "\\(12y - 3x + 4 = 0\\)"
+            },
+            {
+              "explain": "Reorder terms into \\(ax + by + c = 0\\) form.",
+              "work": "\\(-3x + 12y + 4 = 0\\)"
+            },
+            {
+              "explain": "Multiply the entire equation by \\(-1\\) so the leading \\(x\\)-coefficient is positive.",
+              "work": "\\(3x - 12y - 4 = 0\\)"
+            },
+            {
+              "explain": "State the equation in general form.",
+              "work": "\\(3x - 12y - 4 = 0\\)"
+            }
+          ]
         }
       ]
     },

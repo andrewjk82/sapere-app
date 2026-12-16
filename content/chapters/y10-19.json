@@ -366,6 +366,46 @@
               "work": "\\(-\\dfrac{\\sqrt{3}}{2}\\)"
             }
           ]
+        },
+        {
+          "id": "girr2019-y10-q21j",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find the exact value of \\(\\cos 225^\\circ\\).",
+          "options": [
+            "\\(\\dfrac{\\sqrt{2}}{2}\\)",
+            "\\(-\\dfrac{\\sqrt{2}}{2}\\)",
+            "\\(-\\dfrac{1}{2}\\)",
+            "\\(-\\dfrac{\\sqrt{3}}{2}\\)"
+          ],
+          "answer": 1,
+          "hint": "In Quadrant 3 (\\(225^\\circ = 180^\\circ + 45^\\circ\\)), cosine is negative, so \\(\\cos 225^\\circ = -\\cos 45^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\cos 225^\\circ\\)",
+              "note": "Related acute angle is \\(45^\\circ\\) in Quadrant 3 where cosine is negative."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate \\(225^\\circ\\) in Quadrant 3: \\(225^\\circ = 180^\\circ + 45^\\circ\\).",
+              "work": "\\(225^\\circ = 180^\\circ + 45^\\circ\\)"
+            },
+            {
+              "explain": "Since cosine is negative in Quadrant 3, write in terms of the acute angle \\(45^\\circ\\).",
+              "work": "\\(\\cos 225^\\circ = -\\cos 45^\\circ\\)"
+            },
+            {
+              "explain": "Substitute the exact value \\(\\cos 45^\\circ = \\dfrac{\\sqrt{2}}{2}\\).",
+              "work": "\\(-\\dfrac{\\sqrt{2}}{2}\\)"
+            },
+            {
+              "explain": "State the exact value.",
+              "work": "\\(-\\dfrac{\\sqrt{2}}{2}\\)"
+            }
+          ]
         }
       ]
     },
@@ -548,6 +588,52 @@
             "school": "Killara High School",
             "grade": "10",
             "origin": "teacher"
+          }
+        },
+        {
+          "id": "girr2019-y10-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Which is the graph of \\(y = \\cos x\\), where \\(x\\) is measured in degrees and \\(0 \\le x \\le 180\\)?",
+          "options": [
+            "Graph (A)",
+            "Graph (C)",
+            "Graph (D)",
+            "Graph (B)"
+          ],
+          "answer": 3,
+          "hint": "Evaluate \\(\\cos x\\) at the key angles \\(0^\\circ\\), \\(90^\\circ\\), and \\(180^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "\\(y = \\cos x\\)",
+              "note": "\\(\\cos 0^\\circ = 1\\), \\(\\cos 90^\\circ = 0\\), \\(\\cos 180^\\circ = -1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compute the key values of \\(y = \\cos x\\) at \\(x = 0^\\circ, 90^\\circ, 180^\\circ\\).",
+              "work": "\\(\\cos 0^\\circ = 1, \\quad \\cos 90^\\circ = 0, \\quad \\cos 180^\\circ = -1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 115\" width=\"100%\" style=\"max-width:380px;height:auto;display:block;margin:0 auto;\">\n    \n      <text x=\"10\" y=\"28\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">(A)</text>\n      <line x1=\"22\" y1=\"92\" x2=\"22\" y2=\"32\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <line x1=\"18\" y1=\"62\" x2=\"90\" y2=\"62\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <polyline points=\"22.0,62.0 25.4,57.8 28.9,53.8 32.3,50.0 35.8,46.6 39.2,43.6 42.7,41.2 46.1,39.4 49.6,38.4 53.0,38.0 56.4,38.4 59.9,39.4 63.3,41.2 66.8,43.6 70.2,46.6 73.7,50.0 77.1,53.8 80.6,57.8 84.0,62.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n      <text x=\"48\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">90</text>\n      <text x=\"76\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">180</text>\n    \n    \n      <text x=\"96\" y=\"28\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#16a34a\">(B)</text>\n      <line x1=\"108\" y1=\"92\" x2=\"108\" y2=\"32\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <line x1=\"104\" y1=\"62\" x2=\"176\" y2=\"62\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <polyline points=\"108.0,38.0 111.4,38.4 114.9,39.4 118.3,41.2 121.8,43.6 125.2,46.6 128.7,50.0 132.1,53.8 135.6,57.8 139.0,62.0 142.4,66.2 145.9,70.2 149.3,74.0 152.8,77.4 156.2,80.4 159.7,82.8 163.1,84.6 166.6,85.6 170.0,86.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.8\"/>\n      <text x=\"134\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">90</text>\n      <text x=\"162\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">180</text>\n    \n    \n      <text x=\"182\" y=\"28\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">(C)</text>\n      <line x1=\"194\" y1=\"92\" x2=\"194\" y2=\"32\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <line x1=\"190\" y1=\"62\" x2=\"262\" y2=\"62\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <polyline points=\"194.0,62.0 197.4,66.2 200.9,70.2 204.3,74.0 207.8,77.4 211.2,80.4 214.7,82.8 218.1,84.6 221.6,85.6 225.0,86.0 228.4,85.6 231.9,84.6 235.3,82.8 238.8,80.4 242.2,77.4 245.7,74.0 249.1,70.2 252.6,66.2 256.0,62.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n      <text x=\"220\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">90</text>\n      <text x=\"248\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">180</text>\n    \n    \n      <text x=\"268\" y=\"28\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">(D)</text>\n      <line x1=\"280\" y1=\"92\" x2=\"280\" y2=\"32\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <line x1=\"276\" y1=\"62\" x2=\"348\" y2=\"62\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <polyline points=\"280.0,86.0 283.4,85.6 286.9,84.6 290.3,82.8 293.8,80.4 297.2,77.4 300.7,74.0 304.1,70.2 307.6,66.2 311.0,62.0 314.4,57.8 317.9,53.8 321.3,50.0 324.8,46.6 328.2,43.6 331.7,41.2 335.1,39.4 338.6,38.4 342.0,38.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n      <text x=\"306\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">90</text>\n      <text x=\"334\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">180</text>\n    \n  </svg>"
+              }
+            },
+            {
+              "explain": "Eliminate (A) and (C) because both start at \\((0, 0)\\) (these are \\(\\sin x\\) and \\(-\\sin x\\)).",
+              "work": "\\(\\text{(A) is } \\sin x, \\quad \\text{(C) is } -\\sin x\\)"
+            },
+            {
+              "explain": "Eliminate (D) because it starts at \\((0, -1)\\) (this is \\(-\\cos x\\)).",
+              "work": "\\(\\text{(D) is } -\\cos x\\)"
+            },
+            {
+              "explain": "Select Graph (B) (highlighted in green), which decreases smoothly from \\((0, 1)\\) through \\((90, 0)\\) to \\((180, -1)\\).",
+              "work": "\\(\\text{Graph (B)}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 115\" width=\"100%\" style=\"max-width:380px;height:auto;display:block;margin:0 auto;\">\n    \n      <text x=\"10\" y=\"28\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">(A)</text>\n      <line x1=\"22\" y1=\"92\" x2=\"22\" y2=\"32\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <line x1=\"18\" y1=\"62\" x2=\"90\" y2=\"62\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <polyline points=\"22.0,62.0 25.4,57.8 28.9,53.8 32.3,50.0 35.8,46.6 39.2,43.6 42.7,41.2 46.1,39.4 49.6,38.4 53.0,38.0 56.4,38.4 59.9,39.4 63.3,41.2 66.8,43.6 70.2,46.6 73.7,50.0 77.1,53.8 80.6,57.8 84.0,62.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n      <text x=\"48\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">90</text>\n      <text x=\"76\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">180</text>\n    \n    \n      <text x=\"96\" y=\"28\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">(B)</text>\n      <line x1=\"108\" y1=\"92\" x2=\"108\" y2=\"32\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <line x1=\"104\" y1=\"62\" x2=\"176\" y2=\"62\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <polyline points=\"108.0,38.0 111.4,38.4 114.9,39.4 118.3,41.2 121.8,43.6 125.2,46.6 128.7,50.0 132.1,53.8 135.6,57.8 139.0,62.0 142.4,66.2 145.9,70.2 149.3,74.0 152.8,77.4 156.2,80.4 159.7,82.8 163.1,84.6 166.6,85.6 170.0,86.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n      <text x=\"134\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">90</text>\n      <text x=\"162\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">180</text>\n    \n    \n      <text x=\"182\" y=\"28\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">(C)</text>\n      <line x1=\"194\" y1=\"92\" x2=\"194\" y2=\"32\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <line x1=\"190\" y1=\"62\" x2=\"262\" y2=\"62\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <polyline points=\"194.0,62.0 197.4,66.2 200.9,70.2 204.3,74.0 207.8,77.4 211.2,80.4 214.7,82.8 218.1,84.6 221.6,85.6 225.0,86.0 228.4,85.6 231.9,84.6 235.3,82.8 238.8,80.4 242.2,77.4 245.7,74.0 249.1,70.2 252.6,66.2 256.0,62.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n      <text x=\"220\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">90</text>\n      <text x=\"248\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">180</text>\n    \n    \n      <text x=\"268\" y=\"28\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">(D)</text>\n      <line x1=\"280\" y1=\"92\" x2=\"280\" y2=\"32\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <line x1=\"276\" y1=\"62\" x2=\"348\" y2=\"62\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n      <polyline points=\"280.0,86.0 283.4,85.6 286.9,84.6 290.3,82.8 293.8,80.4 297.2,77.4 300.7,74.0 304.1,70.2 307.6,66.2 311.0,62.0 314.4,57.8 317.9,53.8 321.3,50.0 324.8,46.6 328.2,43.6 331.7,41.2 335.1,39.4 338.6,38.4 342.0,38.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n      <text x=\"306\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">90</text>\n      <text x=\"334\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"9\" fill=\"#475569\">180</text>\n    \n  </svg>"
           }
         }
       ]
@@ -817,6 +903,86 @@
             {
               "explain": "State both solutions.",
               "work": "\\(\\alpha = 120^\\circ, \\; 300^\\circ\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q23ci",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(\\sin\\theta = 0.2\\) for \\(0^\\circ \\le \\theta \\le 360^\\circ\\). Give answers to the nearest minute.",
+          "options": [
+            "\\(11^\\circ 32'\\) and \\(191^\\circ 32'\\)",
+            "\\(11^\\circ 32'\\) and \\(348^\\circ 28'\\)",
+            "\\(11^\\circ 32'\\) and \\(168^\\circ 28'\\)",
+            "\\(78^\\circ 28'\\) and \\(101^\\circ 32'\\)"
+          ],
+          "answer": 2,
+          "hint": "Find the acute angle \\(\\sin^{-1}(0.2)\\) in Quadrant 1, and its supplement \\(180^\\circ - \\alpha\\) in Quadrant 2 (where sine is also positive).",
+          "keyPoints": [
+            {
+              "text": "\\(\\sin\\theta = 0.2\\)",
+              "note": "Sine is positive in Quadrants 1 and 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the Quadrant 1 acute angle using inverse sine.",
+              "work": "\\(\\theta_1 = \\sin^{-1}(0.2) \\approx 11.537^\\circ = 11^\\circ 32'\\)"
+            },
+            {
+              "explain": "Identify the second quadrant where sine is positive: Quadrant 2.",
+              "work": "\\(\\theta_2 = 180^\\circ - \\theta_1\\)"
+            },
+            {
+              "explain": "Subtract \\(11^\\circ 32'\\) from \\(180^\\circ\\).",
+              "work": "\\(\\theta_2 = 180^\\circ - 11^\\circ 32' = 168^\\circ 28'\\)"
+            },
+            {
+              "explain": "State both solutions in degrees and minutes.",
+              "work": "\\(11^\\circ 32', \\quad 168^\\circ 28'\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q23cii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(\\cos\\theta = -0.8\\) for \\(0^\\circ \\le \\theta \\le 360^\\circ\\). Give answers to the nearest minute.",
+          "options": [
+            "\\(36^\\circ 52'\\) and \\(323^\\circ 08'\\)",
+            "\\(143^\\circ 08'\\) and \\(323^\\circ 08'\\)",
+            "\\(126^\\circ 52'\\) and \\(233^\\circ 08'\\)",
+            "\\(143^\\circ 08'\\) and \\(216^\\circ 52'\\)"
+          ],
+          "answer": 3,
+          "hint": "Find the related acute angle \\(\\cos^{-1}(0.8) \\approx 36^\\circ 52'\\), then place it in Quadrants 2 and 3 where cosine is negative.",
+          "keyPoints": [
+            {
+              "text": "\\(\\cos\\theta = -0.8\\)",
+              "note": "Cosine is negative in Quadrants 2 (\\(180^\\circ - \\alpha\\)) and 3 (\\(180^\\circ + \\alpha\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the related acute angle ignoring the minus sign.",
+              "work": "\\(\\alpha = \\cos^{-1}(0.8) \\approx 36.870^\\circ = 36^\\circ 52'\\)"
+            },
+            {
+              "explain": "Identify the two quadrants where cosine is negative: Quadrant 2 and Quadrant 3.",
+              "work": "\\(180^\\circ - \\alpha, \\quad 180^\\circ + \\alpha\\)"
+            },
+            {
+              "explain": "Compute both angles.",
+              "work": "\\(180^\\circ - 36^\\circ 52' = 143^\\circ 08', \\quad 180^\\circ + 36^\\circ 52' = 216^\\circ 52'\\)"
+            },
+            {
+              "explain": "State both solutions in degrees and minutes.",
+              "work": "\\(143^\\circ 08', \\quad 216^\\circ 52'\\)"
             }
           ]
         }

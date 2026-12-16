@@ -27683,6 +27683,46 @@
           ],
           "answer": 0,
           "solution": "The correct answer is \\(\\$83,695.11\\)."
+        },
+        {
+          "id": "girr2019-y10-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Theo invested \\(\\$3000\\) for a period of \\(2\\) years to earn compound interest of \\(8\\%\\) per annum. The amount of INTEREST that Theo will earn is:",
+          "options": [
+            "\\(\\$499.20\\)",
+            "\\(\\$480.00\\)",
+            "\\(\\$3480.00\\)",
+            "\\(\\$3499.20\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(A = P(1 + r)^n\\) to find the final amount first, then subtract the original \\(\\$3000\\) principal to find the interest earned.",
+          "keyPoints": [
+            {
+              "text": "amount of INTEREST",
+              "note": "Interest equals final amount \\(A\\) minus principal \\(P\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the compound interest formula for final amount \\(A\\).",
+              "work": "\\(A = P(1 + r)^n\\)"
+            },
+            {
+              "explain": "Substitute \\(P = 3000\\), \\(r = 0.08\\), and \\(n = 2\\).",
+              "work": "\\(A = 3000(1.08)^2 = 3000(1.1664) = 3499.20\\)"
+            },
+            {
+              "explain": "Subtract the original principal to obtain the interest earned.",
+              "work": "\\(I = 3499.20 - 3000 = 499.20\\)"
+            },
+            {
+              "explain": "State the compound interest earned.",
+              "work": "\\(499.20\\text{ dollars}\\)"
+            }
+          ]
         }
       ]
     },

@@ -713,6 +713,86 @@
               "work": "\\(6\\)"
             }
           ]
+        },
+        {
+          "id": "girr2019-y10-q21f",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "If \\(f(x) = \\dfrac{2x + 1}{x - 4}\\), find \\(f(-4)\\).",
+          "options": [
+            "\\(-\\dfrac{7}{8}\\)",
+            "\\(\\dfrac{7}{8}\\)",
+            "\\(\\dfrac{9}{8}\\)",
+            "\\(-\\dfrac{9}{8}\\)"
+          ],
+          "answer": 1,
+          "hint": "Substitute \\(x = -4\\) into both numerator and denominator, watching the negative signs carefully.",
+          "keyPoints": [
+            {
+              "text": "\\(f(-4)\\)",
+              "note": "Negative divided by negative gives a positive fraction."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = -4\\) into the function rule.",
+              "work": "\\(f(-4) = \\dfrac{2(-4) + 1}{-4 - 4}\\)"
+            },
+            {
+              "explain": "Evaluate the numerator \\(-8 + 1 = -7\\) and denominator \\(-4 - 4 = -8\\).",
+              "work": "\\(f(-4) = \\dfrac{-7}{-8}\\)"
+            },
+            {
+              "explain": "Simplify the double negative to a positive fraction.",
+              "work": "\\(\\dfrac{7}{8}\\)"
+            },
+            {
+              "explain": "State the final value.",
+              "work": "\\(\\dfrac{7}{8}\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q25f",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find the inverse function for \\(y = 4x - 5\\).",
+          "options": [
+            "\\(y = \\dfrac{x - 5}{4}\\)",
+            "\\(y = \\dfrac{x}{4} + 5\\)",
+            "\\(y = \\dfrac{x + 5}{4}\\)",
+            "\\(y = 4x + 5\\)"
+          ],
+          "answer": 2,
+          "hint": "Swap \\(x\\) and \\(y\\) to get \\(x = 4y - 5\\), then rearrange to make \\(y\\) the subject.",
+          "keyPoints": [
+            {
+              "text": "inverse function",
+              "note": "Swap \\(x\\) and \\(y\\), add \\(5\\), then divide by \\(4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Swap \\(x\\) and \\(y\\) in \\(y = 4x - 5\\).",
+              "work": "\\(x = 4y - 5\\)"
+            },
+            {
+              "explain": "Add \\(5\\) to both sides.",
+              "work": "\\(4y = x + 5\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(4\\) to isolate \\(y\\).",
+              "work": "\\(y = \\dfrac{x + 5}{4}\\)"
+            },
+            {
+              "explain": "State the inverse function.",
+              "work": "\\(y = \\dfrac{x + 5}{4}\\)"
+            }
+          ]
         }
       ]
     }

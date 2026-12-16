@@ -3605,6 +3605,52 @@
               "work": "\\(x = 0 \\text{ or } x = 4\\)"
             }
           ]
+        },
+        {
+          "id": "girr2019-y10-q24d",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Quadrilateral \\(ABCD\\) has a perimeter of \\(64\\text{ cm}\\) with right angles at \\(B\\) and \\(C\\), \\(AB = 6\\text{ cm}\\), and \\(BC = 8\\text{ cm}\\). Find the lengths of \\(AD\\) and \\(CD\\).",
+          "options": [
+            "\\(AD = 26\\text{ cm}\\) and \\(CD = 24\\text{ cm}\\)",
+            "\\(AD = 25\\text{ cm}\\) and \\(CD = 25\\text{ cm}\\)",
+            "\\(AD = 28\\text{ cm}\\) and \\(CD = 22\\text{ cm}\\)",
+            "\\(AD = 30\\text{ cm}\\) and \\(CD = 20\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Find \\(AC = 10\\text{ cm}\\) using Pythagoras in \\(\\triangle ABC\\), express \\(AD = 50 - CD\\) from the perimeter, then apply Pythagoras in \\(\\triangle ACD\\).",
+          "keyPoints": [
+            {
+              "text": "perimeter of \\(64\\text{ cm}\\)",
+              "note": "Since \\(AB + BC = 14\\), \\(AD + CD = 50\\), and \\(AC = \\sqrt{6^2 + 8^2} = 10\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use Pythagoras' Theorem in right-angled \\(\\triangle ABC\\) to find diagonal \\(AC\\) (blue).",
+              "work": "\\(AC = \\sqrt{6^2 + 8^2} = \\sqrt{100} = 10\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 205\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"55,68 88,28 148,74 134,185\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"55\" y1=\"68\" x2=\"148\" y2=\"74\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-dasharray=\"4,3\"/>\n    <polyline points=\"81,36 89,43 96,34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polyline points=\"136,74 135,86 147,87\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"38\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"84\" y=\"20\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"156\" y=\"78\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"130\" y=\"200\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"56\" y=\"44\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">6</text>\n    <text x=\"122\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">8</text>\n    <text x=\"95\" y=\"65\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">10</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Use the perimeter \\(64\\text{ cm}\\) to express \\(AD\\) in terms of \\(CD\\) (let \\(CD = y\\)).",
+              "work": "\\(AD = 64 - 6 - 8 - y = 50 - y\\)"
+            },
+            {
+              "explain": "Apply Pythagoras' Theorem in right-angled \\(\\triangle ACD\\) (right angle at \\(C\\)).",
+              "work": "\\((50 - y)^2 = y^2 + 10^2 \\Rightarrow 2500 - 100y + y^2 = y^2 + 100\\)"
+            },
+            {
+              "explain": "Solve for \\(y = CD\\) and then find \\(AD = 50 - 24\\).",
+              "work": "\\(100y = 2400 \\Rightarrow CD = 24\\text{ cm}, \\quad AD = 26\\text{ cm}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 205\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"55,68 88,28 148,74 134,185\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"55\" y1=\"68\" x2=\"148\" y2=\"74\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/>\n    <polyline points=\"81,36 89,43 96,34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polyline points=\"136,74 135,86 147,87\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"38\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"84\" y=\"20\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"156\" y=\"78\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"130\" y=\"200\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"56\" y=\"44\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">6</text>\n    <text x=\"122\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">8</text>\n    \n  </svg>"
+          }
         }
       ]
     },
@@ -3964,6 +4010,86 @@
             {
               "explain": "Apply the Null Factor Law to solve for x.",
               "work": "x = 2 \\text{ or } x = -3"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q24a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(3x - \\dfrac{4}{x} = 4\\).",
+          "options": [
+            "\\(x = \\dfrac{2}{3}\\) or \\(x = -2\\)",
+            "\\(x = -\\dfrac{2}{3}\\) or \\(x = 2\\)",
+            "\\(x = 4\\) or \\(x = -\\dfrac{1}{3}\\)",
+            "\\(x = 2\\) or \\(x = -2\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply every term by \\(x\\) to clear the fraction, move all terms to one side, and factorise the resulting non-monic quadratic.",
+          "keyPoints": [
+            {
+              "text": "\\(3x - \\dfrac{4}{x} = 4\\)",
+              "note": "Multiply through by \\(x\\) to get \\(3x^2 - 4x - 4 = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term by \\(x\\) (noting \\(x \\neq 0\\)).",
+              "work": "\\(3x^2 - 4 = 4x\\)"
+            },
+            {
+              "explain": "Rearrange into standard quadratic form.",
+              "work": "\\(3x^2 - 4x - 4 = 0\\)"
+            },
+            {
+              "explain": "Factorise the non-monic quadratic (product \\(-12\\), sum \\(-4\\): \\(-6\\) and \\(+2\\)).",
+              "work": "\\((3x + 2)(x - 2) = 0\\)"
+            },
+            {
+              "explain": "Apply the Null Factor Law to solve for \\(x\\).",
+              "work": "\\(x = -\\dfrac{2}{3} \\text{ or } x = 2\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q25g",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve for \\(x\\): \\(2x^3 - 3 = -9\\). Give your answer correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(x = 1.44\\)",
+            "\\(x = -1.82\\)",
+            "\\(x = -1.50\\)",
+            "\\(x = -1.44\\)"
+          ],
+          "answer": 3,
+          "hint": "Add \\(3\\) to both sides, divide by \\(2\\) to get \\(x^3 = -3\\), then take the cube root.",
+          "keyPoints": [
+            {
+              "text": "\\(2x^3 - 3 = -9\\)",
+              "note": "The cube root of a negative number is negative."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add \\(3\\) to both sides of the equation.",
+              "work": "\\(2x^3 = -9 + 3 = -6\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\).",
+              "work": "\\(x^3 = -3\\)"
+            },
+            {
+              "explain": "Take the cube root of both sides.",
+              "work": "\\(x = \\sqrt[3]{-3} \\approx -1.4422\\)"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places.",
+              "work": "\\(x = -1.44\\)"
             }
           ]
         }
@@ -4410,6 +4536,46 @@
             {
               "explain": "Add \\(\\dfrac{3}{4}\\) to both sides to isolate \\(g\\).",
               "work": "\\(g = \\dfrac{3 \\pm \\sqrt{41}}{4}\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q24b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(x^2 + 7x - 3 = 0\\) by the method of completing the square.",
+          "options": [
+            "\\(x = \\dfrac{7 \\pm \\sqrt{61}}{2}\\)",
+            "\\(x = \\dfrac{-7 \\pm \\sqrt{37}}{2}\\)",
+            "\\(x = \\dfrac{-7 \\pm \\sqrt{61}}{2}\\)",
+            "\\(x = \\dfrac{-7 \\pm \\sqrt{61}}{4}\\)"
+          ],
+          "answer": 2,
+          "hint": "Move \\(-3\\) to the right-hand side, then add \\(\\left(\\dfrac{7}{2}\\right)^2 = \\dfrac{49}{4}\\) to both sides.",
+          "keyPoints": [
+            {
+              "text": "completing the square",
+              "note": "Add \\(\\dfrac{49}{4}\\) to both sides to form \\(\\left(x + \\dfrac{7}{2}\\right)^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Move the constant term \\(-3\\) to the right-hand side.",
+              "work": "\\(x^2 + 7x = 3\\)"
+            },
+            {
+              "explain": "Halve \\(7\\) to get \\(\\dfrac{7}{2}\\), square it to get \\(\\dfrac{49}{4}\\), and add to both sides.",
+              "work": "\\(x^2 + 7x + \\dfrac{49}{4} = 3 + \\dfrac{49}{4} = \\dfrac{61}{4}\\)"
+            },
+            {
+              "explain": "Factorise the left-hand side as a perfect square and take square roots.",
+              "work": "\\(\\left(x + \\dfrac{7}{2}\\right)^2 = \\dfrac{61}{4} \\Rightarrow x + \\dfrac{7}{2} = \\pm\\dfrac{\\sqrt{61}}{2}\\)"
+            },
+            {
+              "explain": "Subtract \\(\\dfrac{7}{2}\\) from both sides.",
+              "work": "\\(x = \\dfrac{-7 \\pm \\sqrt{61}}{2}\\)"
             }
           ]
         }
@@ -5020,6 +5186,86 @@
             {
               "explain": "Simplify \\(\\sqrt{640} = 8\\sqrt{10}\\) and divide numerator and denominator by \\(2\\).",
               "work": "\\(k = \\dfrac{-8 \\pm 8\\sqrt{10}}{18} = \\dfrac{-4 \\pm 4\\sqrt{10}}{9}\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(3x^2 - 5x - 1 = 0\\).",
+          "options": [
+            "\\(x = \\dfrac{-5 \\pm \\sqrt{13}}{6}\\)",
+            "\\(x = \\dfrac{5 \\pm \\sqrt{37}}{6}\\)",
+            "\\(x = \\dfrac{-5 \\pm \\sqrt{37}}{6}\\)",
+            "\\(x = \\dfrac{5 \\pm \\sqrt{13}}{6}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the quadratic formula with \\(a = 3\\), \\(b = -5\\), and \\(c = -1\\).",
+          "keyPoints": [
+            {
+              "text": "\\(3x^2 - 5x - 1 = 0\\)",
+              "note": "Watch the signs: \\(-b = +5\\) and \\(-4ac = +12\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify \\(a = 3\\), \\(b = -5\\), and \\(c = -1\\).",
+              "work": "\\(a = 3, \\quad b = -5, \\quad c = -1\\)"
+            },
+            {
+              "explain": "Substitute into the quadratic formula.",
+              "work": "\\(x = \\dfrac{-(-5) \\pm \\sqrt{(-5)^2 - 4(3)(-1)}}{2(3)}\\)"
+            },
+            {
+              "explain": "Evaluate the discriminant \\(25 + 12 = 37\\).",
+              "work": "\\(x = \\dfrac{5 \\pm \\sqrt{25 + 12}}{6}\\)"
+            },
+            {
+              "explain": "Write the final exact solutions.",
+              "work": "\\(x = \\dfrac{5 \\pm \\sqrt{37}}{6}\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q24c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Use the quadratic formula to solve \\(15x^2 + 3x - 9 = 0\\) correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(x = -0.68\\) or \\(x = 0.88\\)",
+            "\\(x = 0.78\\) or \\(x = -0.98\\)",
+            "\\(x = 0.61\\) or \\(x = -0.81\\)",
+            "\\(x = 0.68\\) or \\(x = -0.88\\)"
+          ],
+          "answer": 3,
+          "hint": "Divide by \\(3\\) first to simplify to \\(5x^2 + x - 3 = 0\\), then apply the quadratic formula.",
+          "keyPoints": [
+            {
+              "text": "\\(15x^2 + 3x - 9 = 0\\)",
+              "note": "Dividing by \\(3\\) gives smaller coefficients \\(a = 5, b = 1, c = -3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide every term by the common factor \\(3\\).",
+              "work": "\\(5x^2 + x - 3 = 0\\)"
+            },
+            {
+              "explain": "Substitute \\(a = 5\\), \\(b = 1\\), and \\(c = -3\\) into the quadratic formula.",
+              "work": "\\(x = \\dfrac{-1 \\pm \\sqrt{1^2 - 4(5)(-3)}}{2(5)}\\)"
+            },
+            {
+              "explain": "Simplify the discriminant \\(1 + 60 = 61\\).",
+              "work": "\\(x = \\dfrac{-1 \\pm \\sqrt{61}}{10}\\)"
+            },
+            {
+              "explain": "Compute both decimal solutions to \\(2\\) decimal places.",
+              "work": "\\(x \\approx 0.68 \\text{ or } x \\approx -0.88\\)"
             }
           ]
         }

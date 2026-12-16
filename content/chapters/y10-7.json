@@ -3179,6 +3179,46 @@
               "work": "\\(y = (x + 4)^2 - 2\\)"
             }
           ]
+        },
+        {
+          "id": "girr2019-y10-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The graph \\(y = 2x^2 + b\\) passes through the point \\((-3, 4)\\). What is the value of \\(b\\)?",
+          "options": [
+            "\\(-35\\)",
+            "\\(-32\\)",
+            "\\(-14\\)",
+            "\\(22\\)"
+          ],
+          "answer": 2,
+          "hint": "Substitute \\(x = -3\\) and \\(y = 4\\) into \\(y = 2x^2 + b\\) and solve for \\(b\\).",
+          "keyPoints": [
+            {
+              "text": "passes through the point \\((-3, 4)\\)",
+              "note": "Evaluate \\((-3)^2 = +9\\) before multiplying by \\(2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = -3\\) and \\(y = 4\\) into the equation.",
+              "work": "\\(4 = 2(-3)^2 + b\\)"
+            },
+            {
+              "explain": "Square \\(-3\\) to get \\(9\\), then multiply by \\(2\\).",
+              "work": "\\(4 = 2(9) + b = 18 + b\\)"
+            },
+            {
+              "explain": "Subtract \\(18\\) from both sides to isolate \\(b\\).",
+              "work": "\\(b = 4 - 18 = -14\\)"
+            },
+            {
+              "explain": "State the value of \\(b\\).",
+              "work": "\\(-14\\)"
+            }
+          ]
         }
       ]
     },
@@ -5476,6 +5516,84 @@
             {
               "explain": "State the highest share price in dollars.",
               "work": "\\(102\\text{ dollars}\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q25ai",
+          "type": "review",
+          "manual": true,
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "A parabola has its vertex at \\((1, -27)\\) and it cuts the \\(x\\)-axis at \\((4, 0)\\). Draw a sketch of the parabola.",
+          "answer": "A concave-up parabola with minimum vertex \\((1, -27)\\), \\(x\\)-intercepts at \\((4, 0)\\) and \\((-2, 0)\\) (by symmetry across \\(x = 1\\)), and \\(y\\)-intercept at \\((0, -24)\\).",
+          "hint": "Use symmetry about the vertical axis \\(x = 1\\) to find the second \\(x\\)-intercept \\((-2, 0)\\), then sketch an upward-opening parabola through \\((-2, 0)\\), \\((1, -27)\\), and \\((4, 0)\\).",
+          "keyPoints": [
+            {
+              "text": "Draw a sketch of the parabola",
+              "note": "Since \\((4, 0)\\) is \\(3\\) units right of \\(x = 1\\), the other \\(x\\)-intercept is \\(3\\) units left at \\((-2, 0)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Plot the vertex \\((1, -27)\\) and note the axis of symmetry is \\(x = 1\\).",
+              "work": "\\(V = (1, -27), \\quad x = 1\\)"
+            },
+            {
+              "explain": "Reflect the given \\(x\\)-intercept \\((4, 0)\\) across \\(x = 1\\) to find the second \\(x\\)-intercept \\((1 - 3, 0) = (-2, 0)\\).",
+              "work": "\\((-2, 0) \\text{ and } (4, 0)\\)"
+            },
+            {
+              "explain": "Find the equation \\(y = 3(x - 1)^2 - 27\\) using \\((4, 0)\\) so the \\(y\\)-intercept is \\((0, -24)\\).",
+              "work": "\\(y(0) = 3(-1)^2 - 27 = -24\\)"
+            },
+            {
+              "explain": "Sketch the smooth concave-up parabola through all key points.",
+              "work": "\\(y = 3(x - 1)^2 - 27\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 200\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"25\" y1=\"62\" x2=\"245\" y2=\"62\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"115\" y1=\"190\" x2=\"115\" y2=\"16\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polyline points=\"57.4,29.7 61.0,42.3 64.6,54.3 68.2,65.7 71.8,76.6 75.4,86.9 79.0,96.6 82.6,105.8 86.2,114.4 89.8,122.4 93.4,129.9 97.0,136.8 100.6,143.1 104.2,148.9 107.8,154.1 111.4,158.7 115.0,162.8 118.6,166.3 122.2,169.2 125.8,171.6 129.4,173.4 133.0,174.6 136.6,175.3 140.2,175.4 143.8,174.9 147.4,173.9 151.0,172.3 154.6,170.1 158.2,167.3 161.8,164.0 165.4,160.2 169.0,155.7 172.6,150.7 176.2,145.1 179.8,139.0 183.4,132.3 187.0,125.0 190.6,117.2 194.2,108.7 197.8,99.8 201.4,90.2 205.0,80.1 208.6,69.4 212.2,58.2 215.8,46.4 219.4,34.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/>\n    <circle cx=\"139\" cy=\"175.4\" r=\"4\" fill=\"#dc2626\"/>\n    <circle cx=\"211\" cy=\"62\" r=\"4\" fill=\"#16a34a\"/>\n    <circle cx=\"67\" cy=\"62\" r=\"4\" fill=\"#16a34a\"/>\n    <circle cx=\"115\" cy=\"162.8\" r=\"3.5\" fill=\"#2563eb\"/>\n    <text x=\"147\" y=\"179.4\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"11\">(1, -27)</text>\n    <text x=\"217\" y=\"56\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#16a34a\" font-size=\"11\">(4, 0)</text>\n    <text x=\"25\" y=\"56\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#16a34a\" font-size=\"11\">(-2, 0)</text>\n    <text x=\"69\" y=\"166.8\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"11\">(0, -24)</text>\n  </svg>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q25aii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A parabola has its vertex at \\((1, -27)\\) and it cuts the \\(x\\)-axis at \\((4, 0)\\). Find the equation of the parabola in the form \\(y = ax^2 + bx + c\\).",
+          "options": [
+            "\\(y = 3x^2 + 6x - 24\\)",
+            "\\(y = 3x^2 - 6x - 24\\)",
+            "\\(y = x^2 - 2x - 26\\)",
+            "\\(y = 3x^2 - 6x - 27\\)"
+          ],
+          "answer": 1,
+          "hint": "Start with vertex form \\(y = a(x - 1)^2 - 27\\), substitute \\((4, 0)\\) to find \\(a = 3\\), then expand into general form.",
+          "keyPoints": [
+            {
+              "text": "\\(y = ax^2 + bx + c\\)",
+              "note": "Use vertex form \\(y = a(x - h)^2 + k\\) first, then expand."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the vertex form of a parabola with vertex \\((1, -27)\\).",
+              "work": "\\(y = a(x - 1)^2 - 27\\)"
+            },
+            {
+              "explain": "Substitute the \\(x\\)-intercept \\((4, 0)\\) to solve for \\(a\\).",
+              "work": "\\(0 = a(4 - 1)^2 - 27 \\Rightarrow 9a = 27 \\Rightarrow a = 3\\)"
+            },
+            {
+              "explain": "Expand \\(y = 3(x - 1)^2 - 27\\).",
+              "work": "\\(y = 3(x^2 - 2x + 1) - 27 = 3x^2 - 6x + 3 - 27\\)"
+            },
+            {
+              "explain": "Simplify the constant term.",
+              "work": "\\(y = 3x^2 - 6x - 24\\)"
             }
           ]
         }

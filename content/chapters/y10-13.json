@@ -4981,6 +4981,226 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girr2019-y10-q13",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In the circle with centre \\(O\\), find the value of \\(x\\).",
+          "options": [
+            "\\(75\\)",
+            "\\(30\\)",
+            "\\(45\\)",
+            "\\(90\\)"
+          ],
+          "answer": 0,
+          "hint": "First use the angle at the centre theorem to find the angle at the circumference (\\(30^\\circ\\)), then use the exterior angle of a triangle.",
+          "keyPoints": [
+            {
+              "text": "centre \\(O\\)",
+              "note": "Angle at circumference is half the angle at the centre: \\(\\dfrac{60^\\circ}{2} = 30^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "By the angle at the centre theorem, the angle at the bottom-left circumference (green) is half of \\(60^\\circ\\) (blue).",
+              "work": "\\(\\dfrac{60^\\circ}{2} = 30^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 190\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"105\" cy=\"92\" r=\"68\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <circle cx=\"105\" cy=\"92\" r=\"3\" fill=\"#1e293b\"/>\n    <line x1=\"105\" y1=\"92\" x2=\"171\" y2=\"78\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <line x1=\"105\" y1=\"92\" x2=\"148\" y2=\"145\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <line x1=\"54\" y1=\"138\" x2=\"171\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"54\" y1=\"138\" x2=\"148\" y2=\"145\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <text x=\"88\" y=\"96\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">O</text>\n    <text x=\"122\" y=\"82\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"11\">60°</text>\n    <text x=\"126\" y=\"116\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"12\">x°</text>\n    <text x=\"114\" y=\"138\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">45°</text>\n    <text x=\"74\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#16a34a\" font-size=\"11\">30°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Identify the bottom triangle with interior angles \\(30^\\circ\\) and \\(45^\\circ\\).",
+              "work": "\\(30^\\circ \\text{ and } 45^\\circ\\)"
+            },
+            {
+              "explain": "Notice that \\(x^\\circ\\) (red) is the exterior angle of this triangle, equal to the sum of the two opposite interior angles.",
+              "work": "\\(x = 30 + 45 = 75\\)"
+            },
+            {
+              "explain": "State the value of \\(x\\).",
+              "work": "\\(75\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 190\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"105\" cy=\"92\" r=\"68\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <circle cx=\"105\" cy=\"92\" r=\"3\" fill=\"#1e293b\"/>\n    <line x1=\"105\" y1=\"92\" x2=\"171\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"105\" y1=\"92\" x2=\"148\" y2=\"145\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"54\" y1=\"138\" x2=\"171\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"54\" y1=\"138\" x2=\"148\" y2=\"145\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <text x=\"88\" y=\"96\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">O</text>\n    <text x=\"122\" y=\"82\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">60°</text>\n    <text x=\"126\" y=\"116\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">x°</text>\n    <text x=\"114\" y=\"138\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">45°</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "girr2019-y10-q14",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In the diagram, \\(O\\) is the centre of the circle, \\(AB\\) is a diameter, and \\(BE\\) is a tangent to the circle. Find the value of \\(x\\).",
+          "options": [
+            "\\(50\\)",
+            "\\(40\\)",
+            "\\(60\\)",
+            "\\(70\\)"
+          ],
+          "answer": 1,
+          "hint": "Find \\(\\angle CBE\\) from \\(\\triangle BCE\\), subtract from \\(90^\\circ\\) (radius \\(\\perp\\) tangent) to get \\(\\angle ABC\\), then use the exterior angle of a cyclic quadrilateral.",
+          "keyPoints": [
+            {
+              "text": "\\(BE\\) is a tangent",
+              "note": "Diameter \\(AB \\perp\\) tangent \\(BE\\), so \\(\\angle ABE = 90^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In \\(\\triangle BCE\\), use the angle sum of a triangle to find \\(\\angle CBE\\).",
+              "work": "\\(\\angle CBE = 180^\\circ - 60^\\circ - 70^\\circ = 50^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 195\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"115\" cy=\"92\" r=\"64\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <circle cx=\"115\" cy=\"92\" r=\"3\" fill=\"#1e293b\"/>\n    <!-- Diameter AB -->\n    <line x1=\"51\" y1=\"92\" x2=\"179\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- Tangent BE -->\n    <line x1=\"179\" y1=\"45\" x2=\"179\" y2=\"175\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <!-- Cyclic quad ABCD: A(51,92), B(179,92), C(145,149), D(70,137), extend AD to F(85,168) and DC to E(179,156) -->\n    <line x1=\"51\" y1=\"92\" x2=\"88\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"70\" y1=\"137\" x2=\"195\" y2=\"159\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"179\" y1=\"92\" x2=\"145\" y2=\"149\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"36\" y=\"96\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">A</text> <text x=\"185\" y=\"96\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">B</text>\n    <text x=\"112\" y=\"84\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">O</text> <text x=\"138\" y=\"166\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">C</text>\n    <text x=\"54\" y=\"146\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">D</text> <text x=\"186\" y=\"154\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">E</text>\n    <text x=\"76\" y=\"182\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">F</text>\n    <text x=\"82\" y=\"152\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"12\">x°</text>\n    <text x=\"154\" y=\"142\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"10\">60°</text>\n    <text x=\"162\" y=\"153\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"10\">70°</text>\n    <text x=\"152\" y=\"108\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"11\">40°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Since tangent \\(BE\\) (blue) is perpendicular to diameter \\(AB\\), \\(\\angle ABE = 90^\\circ\\). Subtract \\(50^\\circ\\) to get \\(\\angle ABC\\) (red).",
+              "work": "\\(\\angle ABC = 90^\\circ - 50^\\circ = 40^\\circ\\)"
+            },
+            {
+              "explain": "Since \\(ABCD\\) is a cyclic quadrilateral, exterior angle \\(x^\\circ\\) equals the interior opposite angle \\(\\angle ABC\\).",
+              "work": "\\(x = 40\\)"
+            },
+            {
+              "explain": "State the value of \\(x\\).",
+              "work": "\\(40\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 195\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"115\" cy=\"92\" r=\"64\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <circle cx=\"115\" cy=\"92\" r=\"3\" fill=\"#1e293b\"/>\n    <!-- Diameter AB -->\n    <line x1=\"51\" y1=\"92\" x2=\"179\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- Tangent BE -->\n    <line x1=\"179\" y1=\"45\" x2=\"179\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- Cyclic quad ABCD: A(51,92), B(179,92), C(145,149), D(70,137), extend AD to F(85,168) and DC to E(179,156) -->\n    <line x1=\"51\" y1=\"92\" x2=\"88\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"70\" y1=\"137\" x2=\"195\" y2=\"159\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"179\" y1=\"92\" x2=\"145\" y2=\"149\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <text x=\"36\" y=\"96\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">A</text> <text x=\"185\" y=\"96\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">B</text>\n    <text x=\"112\" y=\"84\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">O</text> <text x=\"138\" y=\"166\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">C</text>\n    <text x=\"54\" y=\"146\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">D</text> <text x=\"186\" y=\"154\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">E</text>\n    <text x=\"76\" y=\"182\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">F</text>\n    <text x=\"82\" y=\"152\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">x°</text>\n    <text x=\"154\" y=\"142\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"10\">60°</text>\n    <text x=\"162\" y=\"153\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"10\">70°</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "girr2019-y10-q26a",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In the figure, \\(O\\) is the centre of the circle, \\(XY\\) is a diameter, and \\(TW\\) is a tangent at \\(T\\) with \\(\\angle TWX = 30^\\circ\\). Find the value of \\(x\\).",
+          "options": [
+            "\\(30\\)",
+            "\\(60\\)",
+            "\\(45\\)",
+            "\\(15\\)"
+          ],
+          "answer": 0,
+          "hint": "Join radius \\(OT\\) (perpendicular to tangent \\(TW\\)) to find \\(\\angle TOW = 60^\\circ\\), then use the exterior angle of isosceles \\(\\triangle OTY\\).",
+          "keyPoints": [
+            {
+              "text": "value of \\(x\\)",
+              "note": "Radius \\(OT \\perp TW\\) gives \\(\\angle OTW = 90^\\circ\\), so \\(\\angle TOW = 60^\\circ = 2x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Join radius \\(OT\\) (red dashed line): a radius to the point of contact is perpendicular to the tangent \\(TW\\).",
+              "work": "\\(\\angle OTW = 90^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 175\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"95\" cy=\"105\" r=\"55\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <circle cx=\"95\" cy=\"105\" r=\"3\" fill=\"#1e293b\"/>\n    <line x1=\"40\" y1=\"50\" x2=\"195\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"47.4\" y1=\"132.5\" x2=\"190\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"47.4\" y1=\"132.5\" x2=\"95\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"95\" y1=\"50\" x2=\"95\" y2=\"105\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"4,3\"/>\n            <polyline points=\"95,62 107,62 107,50\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n            <text x=\"102\" y=\"82\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"11\">60°</text>\n    <text x=\"92\" y=\"42\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >T</text> <text x=\"196\" y=\"54\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >W</text> <text x=\"148\" y=\"88\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >X</text> <text x=\"32\" y=\"144\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >Y</text> <text x=\"94\" y=\"122\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >O</text>\n    <text x=\"154\" y=\"65\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">30°</text>\n    <text x=\"64\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"12\">x°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "In right-angled \\(\\triangle OTW\\), find \\(\\angle TOW\\) (blue).",
+              "work": "\\(\\angle TOW = 180^\\circ - 90^\\circ - 30^\\circ = 60^\\circ\\)"
+            },
+            {
+              "explain": "In \\(\\triangle OTY\\), \\(OT = OY\\) (radii), so \\(\\angle OTY = \\angle OYT = x^\\circ\\). Its exterior angle \\(\\angle TOW = 2x^\\circ\\).",
+              "work": "\\(2x = 60\\)"
+            },
+            {
+              "explain": "Divide by \\(2\\) to find \\(x\\).",
+              "work": "\\(x = 30\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 175\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"95\" cy=\"105\" r=\"55\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <circle cx=\"95\" cy=\"105\" r=\"3\" fill=\"#1e293b\"/>\n    <line x1=\"40\" y1=\"50\" x2=\"195\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"47.4\" y1=\"132.5\" x2=\"190\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"47.4\" y1=\"132.5\" x2=\"95\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    \n    <text x=\"92\" y=\"42\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >T</text> <text x=\"196\" y=\"54\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >W</text> <text x=\"148\" y=\"88\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >X</text> <text x=\"32\" y=\"144\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >Y</text> <text x=\"94\" y=\"122\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >O</text>\n    <text x=\"154\" y=\"65\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">30°</text>\n    <text x=\"64\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">x°</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "girr2019-y10-q26bi",
+          "type": "review",
+          "manual": true,
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "For the diagram of two intersecting circles (meeting at \\(A\\) and \\(B\\), with straight lines \\(PAQ\\) and \\(SBR\\) and \\(\\angle APS = x\\)), show that \\(\\angle PQR = (180 - x)^\\circ\\).",
+          "answer": "Join common chord \\(AB\\). In cyclic quadrilateral \\(PABS\\), opposite angles are supplementary so \\(\\angle ABS = 180^\\circ - x\\). Since \\(SBR\\) is a straight line, \\(\\angle ABR = 180^\\circ - (180^\\circ - x) = x\\). In cyclic quadrilateral \\(ABRQ\\), opposite angles are supplementary so \\(\\angle PQR = \\angle AQR = (180 - x)^\\circ\\).",
+          "hint": "Use the common chord \\(AB\\) to split the figure into two cyclic quadrilaterals \\(PABS\\) and \\(ABRQ\\), and apply opposite angles of a cyclic quadrilateral.",
+          "keyPoints": [
+            {
+              "text": "show that \\(\\angle PQR = (180 - x)^\\circ\\)",
+              "note": "Chain cyclic quadrilateral \\(PABS \\to\\) straight line \\(SBR \\to\\) cyclic quadrilateral \\(ABRQ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Consider the common chord \\(AB\\) (blue), forming cyclic quadrilaterals \\(PABS\\) and \\(ABRQ\\).",
+              "work": "\\(\\text{Cyclic quads } PABS \\text{ and } ABRQ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 185\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"105\" cy=\"92\" r=\"58\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <circle cx=\"185\" cy=\"98\" r=\"64\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- Intersections A(141, 47) and B(141, 137) -->\n    <line x1=\"141\" y1=\"47\" x2=\"141\" y2=\"137\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <!-- P(74, 43) - A(141, 47) - Q(238, 63) -->\n    <line x1=\"74\" y1=\"43\" x2=\"238\" y2=\"63\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- S(49, 108) - B(141, 137) - R(206, 158) -->\n    <line x1=\"49\" y1=\"108\" x2=\"206\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"74\" y1=\"43\" x2=\"49\" y2=\"108\" stroke=\"#dc2626\" stroke-width=\"2.4\"/>\n    <line x1=\"238\" y1=\"63\" x2=\"206\" y2=\"158\" stroke=\"#dc2626\" stroke-width=\"2.4\"/>\n    <text x=\"64\" y=\"36\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >P</text> <text x=\"138\" y=\"38\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"244\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >Q</text>\n    <text x=\"34\" y=\"112\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >S</text> <text x=\"138\" y=\"154\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"208\" y=\"174\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >R</text>\n    <text x=\"76\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">x</text>\n    <text x=\"192\" y=\"82\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"11\">180°−x</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "In cyclic quadrilateral \\(PABS\\), opposite angles are supplementary.",
+              "work": "\\(\\angle ABS = 180^\\circ - x\\)"
+            },
+            {
+              "explain": "Since \\(SBR\\) is a straight line, \\(\\angle ABR\\) is supplementary to \\(\\angle ABS\\).",
+              "work": "\\(\\angle ABR = 180^\\circ - (180^\\circ - x) = x\\)"
+            },
+            {
+              "explain": "In cyclic quadrilateral \\(ABRQ\\), opposite angles \\(\\angle ABR\\) and \\(\\angle AQR\\) are supplementary.",
+              "work": "\\(\\angle PQR = \\angle AQR = (180 - x)^\\circ\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 185\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"105\" cy=\"92\" r=\"58\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <circle cx=\"185\" cy=\"98\" r=\"64\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- Intersections A(141, 47) and B(141, 137) -->\n    <line x1=\"141\" y1=\"47\" x2=\"141\" y2=\"137\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- P(74, 43) - A(141, 47) - Q(238, 63) -->\n    <line x1=\"74\" y1=\"43\" x2=\"238\" y2=\"63\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- S(49, 108) - B(141, 137) - R(206, 158) -->\n    <line x1=\"49\" y1=\"108\" x2=\"206\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"74\" y1=\"43\" x2=\"49\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"2.4\"/>\n    <line x1=\"238\" y1=\"63\" x2=\"206\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"2.4\"/>\n    <text x=\"64\" y=\"36\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >P</text> <text x=\"138\" y=\"38\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"244\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >Q</text>\n    <text x=\"34\" y=\"112\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >S</text> <text x=\"138\" y=\"154\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"208\" y=\"174\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >R</text>\n    <text x=\"76\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">x</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "girr2019-y10-q26bii",
+          "type": "review",
+          "manual": true,
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "Using the same two intersecting circles diagram (where \\(\\angle APS = x\\) and \\(\\angle PQR = (180 - x)^\\circ\\)), show that \\(QR\\) is parallel to \\(PS\\).",
+          "answer": "Adding the two co-interior angles along transversal \\(PQ\\) gives \\(\\angle APS + \\angle PQR = x + (180^\\circ - x) = 180^\\circ\\). Because co-interior angles are supplementary, \\(QR \\parallel PS\\).",
+          "hint": "Add \\(\\angle APS\\) and \\(\\angle PQR\\) together and note they are co-interior angles on transversal \\(PQ\\).",
+          "keyPoints": [
+            {
+              "text": "\\(QR\\) is parallel to \\(PS\\)",
+              "note": "Supplementary co-interior angles prove two lines are parallel."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two red lines \\(PS\\) and \\(QR\\) cut by the straight transversal \\(PAQ\\).",
+              "work": "\\(\\angle APS = x, \\quad \\angle PQR = 180^\\circ - x\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 185\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"105\" cy=\"92\" r=\"58\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <circle cx=\"185\" cy=\"98\" r=\"64\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- Intersections A(141, 47) and B(141, 137) -->\n    <line x1=\"141\" y1=\"47\" x2=\"141\" y2=\"137\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <!-- P(74, 43) - A(141, 47) - Q(238, 63) -->\n    <line x1=\"74\" y1=\"43\" x2=\"238\" y2=\"63\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- S(49, 108) - B(141, 137) - R(206, 158) -->\n    <line x1=\"49\" y1=\"108\" x2=\"206\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"74\" y1=\"43\" x2=\"49\" y2=\"108\" stroke=\"#dc2626\" stroke-width=\"2.4\"/>\n    <line x1=\"238\" y1=\"63\" x2=\"206\" y2=\"158\" stroke=\"#dc2626\" stroke-width=\"2.4\"/>\n    <text x=\"64\" y=\"36\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >P</text> <text x=\"138\" y=\"38\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"244\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >Q</text>\n    <text x=\"34\" y=\"112\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >S</text> <text x=\"138\" y=\"154\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"208\" y=\"174\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >R</text>\n    <text x=\"76\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">x</text>\n    <text x=\"192\" y=\"82\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"11\">180°−x</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Add the pair of co-interior angles \\(\\angle APS\\) and \\(\\angle PQR\\).",
+              "work": "\\(\\angle APS + \\angle PQR = x + (180^\\circ - x) = 180^\\circ\\)"
+            },
+            {
+              "explain": "Recall that if co-interior angles are supplementary, the two lines are parallel.",
+              "work": "\\(\\text{Co-interior angles sum to } 180^\\circ\\)"
+            },
+            {
+              "explain": "Conclude that \\(QR\\) is parallel to \\(PS\\).",
+              "work": "\\(QR \\parallel PS\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 185\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"105\" cy=\"92\" r=\"58\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <circle cx=\"185\" cy=\"98\" r=\"64\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- Intersections A(141, 47) and B(141, 137) -->\n    <line x1=\"141\" y1=\"47\" x2=\"141\" y2=\"137\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- P(74, 43) - A(141, 47) - Q(238, 63) -->\n    <line x1=\"74\" y1=\"43\" x2=\"238\" y2=\"63\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- S(49, 108) - B(141, 137) - R(206, 158) -->\n    <line x1=\"49\" y1=\"108\" x2=\"206\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"74\" y1=\"43\" x2=\"49\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"2.4\"/>\n    <line x1=\"238\" y1=\"63\" x2=\"206\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"2.4\"/>\n    <text x=\"64\" y=\"36\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >P</text> <text x=\"138\" y=\"38\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"244\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >Q</text>\n    <text x=\"34\" y=\"112\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >S</text> <text x=\"138\" y=\"154\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"208\" y=\"174\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >R</text>\n    <text x=\"76\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">x</text>\n    \n  </svg>"
+          }
         }
       ]
     },
@@ -5261,6 +5481,52 @@
             "school": "Baulkham Hills High School",
             "grade": "10",
             "origin": "teacher"
+          }
+        },
+        {
+          "id": "girr2019-y10-q12",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find the value of \\(x\\) in the circle diagram shown.",
+          "options": [
+            "\\(2.5\\)",
+            "\\(10\\)",
+            "\\(12.5\\)",
+            "\\(6.25\\)"
+          ],
+          "answer": 3,
+          "hint": "The intersecting chords form two similar triangles (angles in the same segment are equal), so corresponding sides are in the same ratio: \\(\\dfrac{x}{5} = \\dfrac{5}{4}\\).",
+          "keyPoints": [
+            {
+              "text": "value of \\(x\\)",
+              "note": "Match corresponding sides of the two similar triangles: \\(5\\) corresponds to \\(x\\), and \\(4\\) corresponds to \\(5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Angles standing on the same arc are equal, and vertically opposite angles are equal, so the top and bottom triangles are similar (AAA).",
+              "work": "\\(\\triangle_1 \\sim \\triangle_2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 195\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"110\" cy=\"98\" r=\"76\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <!-- Chord 1: top-left (72,32) to bottom-right (158,156) -->\n    <!-- Chord 2: bottom-left (48,142) to top-right (182,74) -->\n    <!-- Intersection approx (118, 106) -->\n    <line x1=\"72\" y1=\"32\" x2=\"158\" y2=\"156\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"48\" y1=\"142\" x2=\"182\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"72\" y1=\"32\" x2=\"182\" y2=\"74\" stroke=\"#2563eb\" stroke-width=\"3\"/>\n    <line x1=\"48\" y1=\"142\" x2=\"158\" y2=\"156\" stroke=\"#dc2626\" stroke-width=\"3\"/>\n    <text x=\"130\" y=\"48\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\">5</text>\n    <text x=\"84\" y=\"78\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\">4</text>\n    <text x=\"154\" y=\"100\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >2</text>\n    <text x=\"76\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">5</text>\n    <text x=\"102\" y=\"168\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">x</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Match corresponding sides opposite equal angles: side \\(4\\) (blue) corresponds to side \\(5\\) (red), and chord \\(5\\) (blue) corresponds to chord \\(x\\) (red).",
+              "work": "\\(\\dfrac{x}{5} = \\dfrac{5}{4}\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(5\\) to solve for \\(x\\).",
+              "work": "\\(x = \\dfrac{25}{4} = 6.25\\)"
+            },
+            {
+              "explain": "State the value of \\(x\\).",
+              "work": "\\(6.25\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 195\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"110\" cy=\"98\" r=\"76\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <!-- Chord 1: top-left (72,32) to bottom-right (158,156) -->\n    <!-- Chord 2: bottom-left (48,142) to top-right (182,74) -->\n    <!-- Intersection approx (118, 106) -->\n    <line x1=\"72\" y1=\"32\" x2=\"158\" y2=\"156\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"48\" y1=\"142\" x2=\"182\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"72\" y1=\"32\" x2=\"182\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"48\" y1=\"142\" x2=\"158\" y2=\"156\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <text x=\"130\" y=\"48\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >5</text>\n    <text x=\"84\" y=\"78\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >4</text>\n    <text x=\"154\" y=\"100\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >2</text>\n    <text x=\"76\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >5</text>\n    <text x=\"102\" y=\"168\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >x</text>\n  </svg>"
           }
         }
       ]

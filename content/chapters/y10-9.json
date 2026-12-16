@@ -5755,6 +5755,46 @@
               "work": "\\(8\\text{ seconds}\\)"
             }
           ]
+        },
+        {
+          "id": "girr2019-y10-q21a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve for \\(x\\): \\(8^x = 4\\).",
+          "options": [
+            "\\(x = \\dfrac{2}{3}\\)",
+            "\\(x = \\dfrac{1}{2}\\)",
+            "\\(x = \\dfrac{3}{2}\\)",
+            "\\(x = 2\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite both \\(8\\) and \\(4\\) as powers of base \\(2\\), then equate the exponents.",
+          "keyPoints": [
+            {
+              "text": "\\(8^x = 4\\)",
+              "note": "Write \\(8 = 2^3\\) and \\(4 = 2^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express both sides using the common base \\(2\\).",
+              "work": "\\((2^3)^x = 2^2\\)"
+            },
+            {
+              "explain": "Apply the power-of-a-power index law on the left-hand side.",
+              "work": "\\(2^{3x} = 2^2\\)"
+            },
+            {
+              "explain": "Equate the exponents since the bases are equal.",
+              "work": "\\(3x = 2\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\).",
+              "work": "\\(x = \\dfrac{2}{3}\\)"
+            }
+          ]
         }
       ]
     }
