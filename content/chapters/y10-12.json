@@ -3470,6 +3470,48 @@
               "work": "\\(\\tan\\theta\\)"
             }
           ]
+        },
+        {
+          "id": "jr2004-y10-q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In the diagram, \\(\\sin\\theta\\) is equivalent to:",
+          "options": [
+            "\\(\\dfrac{t}{s}\\)",
+            "\\(\\dfrac{r}{t}\\)",
+            "\\(\\dfrac{r}{s}\\)",
+            "\\(\\dfrac{s}{t}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use SOH: \\(\\sin\\theta = \\dfrac{\\text{Opposite}}{\\text{Hypotenuse}}\\). Identify the side opposite \\(\\theta\\) and the hypotenuse opposite the right angle.",
+          "keyPoints": [
+            {
+              "text": "\\(\\sin\\theta\\)",
+              "note": "Side \\(r\\) is opposite \\(\\theta\\) and side \\(t\\) is the hypotenuse."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate angle \\(\\theta\\) (green): the side directly opposite \\(\\theta\\) is \\(r\\) (red).",
+              "work": "\\(\\text{Opposite} = r\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 184\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><polygon points=\"74,154 224,154 224,38\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polyline points=\"212,154 212,142 224,142\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"224\" y1=\"38\" x2=\"224\" y2=\"154\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><line x1=\"74\" y1=\"154\" x2=\"224\" y2=\"38\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><path d=\"M 106,154 A 32,32 0 0,0 100,134\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><text x=\"112\" y=\"146\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#16a34a\">θ</text><text x=\"206\" y=\"68\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">α</text><text x=\"236\" y=\"100\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">r</text><text x=\"150\" y=\"172\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#1e293b\">s</text><text x=\"134\" y=\"88\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#2563eb\">t</text></svg>"
+              }
+            },
+            {
+              "explain": "Identify the hypotenuse opposite the right angle: \\(t\\) (blue).",
+              "work": "\\(\\text{Hypotenuse} = t\\)"
+            },
+            {
+              "explain": "Form the sine ratio \\(\\sin\\theta = \\dfrac{\\text{Opposite}}{\\text{Hypotenuse}}\\).",
+              "work": "\\(\\sin\\theta = \\dfrac{r}{t}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 184\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><polygon points=\"74,154 224,154 224,38\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polyline points=\"212,154 212,142 224,142\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"112\" y=\"146\" font-size=\"13\" font-style=\"italic\" font-weight=\"400\" fill=\"#1e293b\">θ</text><text x=\"206\" y=\"68\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\">α</text><text x=\"236\" y=\"100\" font-size=\"13\" font-style=\"italic\" font-weight=\"400\" fill=\"#1e293b\">r</text><text x=\"150\" y=\"172\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#1e293b\">s</text><text x=\"134\" y=\"88\" font-size=\"13\" font-style=\"italic\" font-weight=\"400\" fill=\"#1e293b\">t</text></svg>"
+          }
         }
       ]
     },
@@ -6245,6 +6287,42 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 190\" width=\"100%\" style=\"max-width:400px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><text x=\"18\" y=\"28\" font-size=\"12\" font-weight=\"700\" fill=\"#64748b\">Not to scale</text><polygon points=\"44,158 132,46 206,46 342,158\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"132\" y1=\"46\" x2=\"132\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-dasharray=\"5,3,1,3\"/><line x1=\"206\" y1=\"46\" x2=\"206\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-dasharray=\"5,3,1,3\"/><polyline points=\"132,146 144,146 144,158\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polyline points=\"206,146 218,146 218,158\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><path d=\"M 115,68 A 28,28 0 0,0 132,74\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"108\" y=\"88\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">45°</text><path d=\"M 182,46 A 24,24 0 0,0 224,62\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"192\" y=\"80\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">150°</text><text x=\"34\" y=\"172\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"126\" y=\"38\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"210\" y=\"38\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"346\" y=\"172\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"128\" y=\"174\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">X</text><text x=\"202\" y=\"174\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">Y</text><text x=\"58\" y=\"98\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">12 m</text><text x=\"169\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">4√2 m</text></svg>"
           }
+        },
+        {
+          "id": "jr2004-y10-q31b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Evaluate \\(\\sqrt{2}\\tan 60^\\circ - \\dfrac{\\cos 30^\\circ}{\\sin 45^\\circ}\\).",
+          "options": [
+            "\\(\\dfrac{\\sqrt{6}}{2}\\)",
+            "\\(\\sqrt{6}\\)",
+            "\\(\\dfrac{\\sqrt{3}}{2}\\)",
+            "\\(0\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute exact trigonometric values: \\(\\tan 60^\\circ = \\sqrt{3}\\), \\(\\cos 30^\\circ = \\dfrac{\\sqrt{3}}{2}\\), and \\(\\sin 45^\\circ = \\dfrac{1}{\\sqrt{2}}\\).",
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Dividing by \\(\\dfrac{1}{\\sqrt{2}}\\) is the same as multiplying by \\(\\sqrt{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute the exact values \\(\\tan 60^\\circ = \\sqrt{3}\\), \\(\\cos 30^\\circ = \\dfrac{\\sqrt{3}}{2}\\), and \\(\\sin 45^\\circ = \\dfrac{1}{\\sqrt{2}}\\).",
+              "work": "\\(\\sqrt{2}(\\sqrt{3}) - \\dfrac{\\sqrt{3}}{2} \\div \\dfrac{1}{\\sqrt{2}}\\)"
+            },
+            {
+              "explain": "Simplify both terms: \\(\\sqrt{2}\\cdot\\sqrt{3} = \\sqrt{6}\\) and \\(\\dfrac{\\sqrt{3}}{2} \\times \\sqrt{2} = \\dfrac{\\sqrt{6}}{2}\\).",
+              "work": "\\(= \\sqrt{6} - \\dfrac{\\sqrt{6}}{2}\\)"
+            },
+            {
+              "explain": "Combine the like surds.",
+              "work": "\\(= \\dfrac{\\sqrt{6}}{2}\\)"
+            }
+          ]
         }
       ]
     },
@@ -12455,6 +12533,48 @@
               "work": "\\(F_{\\text{obtuse}} = 180^\\circ - 69.52^\\circ = 110.48^\\circ \\approx 110^\\circ\\)"
             }
           ]
+        },
+        {
+          "id": "jr2004-y10-q24",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Using the diagram, \\(x\\) is equivalent to:",
+          "options": [
+            "\\(\\dfrac{29\\sin 85^\\circ}{\\sin 50^\\circ}\\)",
+            "\\(\\dfrac{29\\sin 85^\\circ}{\\sin 75^\\circ}\\)",
+            "\\(\\dfrac{29\\sin 60^\\circ}{\\sin 50^\\circ}\\)",
+            "\\(\\dfrac{29\\sin 60^\\circ}{\\sin 75^\\circ}\\)"
+          ],
+          "answer": 3,
+          "hint": "Apply the Sine Rule directly to the left-hand triangle, pairing \\(x\\) with its opposite angle \\(60^\\circ\\) and \\(29\\) with its opposite angle \\(75^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "\\(x\\) is equivalent to",
+              "note": "In the left triangle: \\(\\dfrac{x}{\\sin 60^\\circ} = \\dfrac{29}{\\sin 75^\\circ}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Focus on the left-hand triangle (shaded blue): side \\(x\\) (red) is opposite \\(60^\\circ\\), and side \\(29\\) (blue) is opposite \\(75^\\circ\\).",
+              "work": "\\(\\dfrac{x}{\\sin 60^\\circ} = \\dfrac{29}{\\sin 75^\\circ}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 204\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><polygon points=\"44,154 188,154 198,38\" fill=\"#2563eb\" fill-opacity=\"0.10\"/><polygon points=\"44,154 282,154 198,38\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"198\" y1=\"38\" x2=\"188\" y2=\"154\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"44\" y1=\"154\" x2=\"198\" y2=\"38\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"44\" y1=\"154\" x2=\"188\" y2=\"154\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><text x=\"108\" y=\"84\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">29</text><text x=\"78\" y=\"148\" font-size=\"11\" fill=\"#1e293b\">45°</text><text x=\"168\" y=\"76\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">60°</text><text x=\"158\" y=\"148\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">75°</text><text x=\"206\" y=\"78\" font-size=\"11\" fill=\"#1e293b\">25°</text><text x=\"242\" y=\"148\" font-size=\"11\" fill=\"#1e293b\">50°</text><line x1=\"44\" y1=\"170\" x2=\"104\" y2=\"170\" stroke=\"#dc2626\" stroke-width=\"1.3\"/><line x1=\"128\" y1=\"170\" x2=\"188\" y2=\"170\" stroke=\"#dc2626\" stroke-width=\"1.3\"/><text x=\"116\" y=\"174\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#dc2626\">x</text><text x=\"164\" y=\"194\" font-size=\"11\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#64748b\">Diagram Not To Scale</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply both sides by \\(\\sin 60^\\circ\\) to isolate \\(x\\).",
+              "work": "\\(x = \\dfrac{29\\sin 60^\\circ}{\\sin 75^\\circ}\\)"
+            },
+            {
+              "explain": "Match the exact expression.",
+              "work": "\\(\\dfrac{29\\sin 60^\\circ}{\\sin 75^\\circ}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 204\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><polygon points=\"44,154 282,154 198,38\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"198\" y1=\"38\" x2=\"188\" y2=\"154\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"108\" y=\"84\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">29</text><text x=\"78\" y=\"148\" font-size=\"11\" fill=\"#1e293b\">45°</text><text x=\"168\" y=\"76\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">60°</text><text x=\"158\" y=\"148\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">75°</text><text x=\"206\" y=\"78\" font-size=\"11\" fill=\"#1e293b\">25°</text><text x=\"242\" y=\"148\" font-size=\"11\" fill=\"#1e293b\">50°</text><line x1=\"44\" y1=\"170\" x2=\"104\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"128\" y1=\"170\" x2=\"188\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"116\" y=\"174\" font-size=\"12\" font-style=\"italic\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">x</text><text x=\"164\" y=\"194\" font-size=\"11\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#64748b\">Diagram Not To Scale</text></svg>"
+          }
         }
       ]
     },
@@ -16226,6 +16346,47 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 182\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><polygon points=\"46,148 124,42 282,148\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"76\" y=\"140\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">60°</text><text x=\"46\" y=\"92\" font-size=\"13\" font-style=\"italic\" font-weight=\"400\" fill=\"#1e293b\">x − 3</text><text x=\"164\" y=\"168\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">x + 3</text><text x=\"218\" y=\"88\" font-size=\"13\" font-weight=\"400\" fill=\"#1e293b\">6√3</text></svg>"
           }
+        },
+        {
+          "id": "jr2004-y10-q34ciii",
+          "type": "review",
+          "manual": true,
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "In the same trapezium (\\(AB \\parallel DC\\), \\(AD < BC\\), \\(DC : AB = k : 1\\), and \\(AE : EC = BE : ED = 1 : k\\)), hence show that the ratio \\((AD^2 - BC^2) : (DB^2 - AC^2) = k - 1 : k + 1\\).",
+          "answer": "Let \\(AE = a\\) and \\(BE = b\\), so \\(EC = ka\\) and \\(ED = kb\\). Let \\(\\angle AED = \\angle BEC = \\phi\\) (vertically opposite). By the Cosine Rule: \\(AD^2 = a^2 + k^2 b^2 - 2kab\\cos\\phi\\) and \\(BC^2 = b^2 + k^2 a^2 - 2kab\\cos\\phi\\), so \\(AD^2 - BC^2 = (k^2 - 1)(b^2 - a^2) = (k - 1)(k + 1)(b^2 - a^2)\\). Also \\(DB = (k + 1)b\\) and \\(AC = (k + 1)a\\), so \\(DB^2 - AC^2 = (k + 1)^2(b^2 - a^2)\\). Dividing gives \\(\\dfrac{AD^2 - BC^2}{DB^2 - AC^2} = \\dfrac{k - 1}{k + 1}\\).",
+          "hint": "Let \\(AE = a, BE = b\\) so \\(EC = ka, ED = kb\\). Apply the Cosine Rule to \\(\\triangle AED\\) and \\(\\triangle BEC\\) using the vertically opposite angles at \\(E\\), then subtract so the cosine terms cancel!",
+          "keyPoints": [
+            {
+              "text": "\\((AD^2 - BC^2) : (DB^2 - AC^2) = k - 1 : k + 1\\)",
+              "note": "The \\(-2kab\\cos\\phi\\) terms in \\(AD^2\\) and \\(BC^2\\) are identical and cancel upon subtraction!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(AE = a\\) and \\(BE = b\\). From part (ii), \\(EC = ka\\) and \\(ED = kb\\). Let \\(\\angle AED = \\angle BEC = \\phi\\) (vertically opposite).",
+              "work": "\\(EC = ka, \\quad ED = kb, \\quad \\angle AED = \\angle BEC = \\phi\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 222\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><polygon points=\"88,36 204,36 152.6,87.4\" fill=\"#2563eb\" fill-opacity=\"0.14\"/><polygon points=\"56,184 274,184 152.6,87.4\" fill=\"#16a34a\" fill-opacity=\"0.12\"/><polygon points=\"88,36 204,36 274,184 56,184\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"88\" y1=\"36\" x2=\"274\" y2=\"184\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"204\" y1=\"36\" x2=\"56\" y2=\"184\" stroke=\"#2563eb\" stroke-width=\"2\"/><polyline points=\"142,31 150,36 142,41\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"160,179 168,184 160,189\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"74\" y=\"36\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"210\" y=\"36\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"280\" y=\"190\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"42\" y=\"190\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"166\" y=\"88\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"146\" y=\"26\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2563eb\">AB = 1</text><text x=\"165\" y=\"200\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#16a34a\">DC = k</text><text x=\"276\" y=\"212\" font-size=\"11\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#64748b\">Diagram Not To Scale</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply the Cosine Rule to \\(\\triangle AED\\) and \\(\\triangle BEC\\).",
+              "work": "\\(AD^2 = a^2 + k^2 b^2 - 2kab\\cos\\phi, \\quad BC^2 = b^2 + k^2 a^2 - 2kab\\cos\\phi\\)"
+            },
+            {
+              "explain": "Subtract \\(BC^2\\) from \\(AD^2\\) (the \\(-2kab\\cos\\phi\\) terms cancel completely!) and factorise.",
+              "work": "\\(AD^2 - BC^2 = (k^2 - 1)(b^2 - a^2) = (k - 1)(k + 1)(b^2 - a^2)\\)"
+            },
+            {
+              "explain": "Express diagonals \\(DB = (k + 1)b\\) and \\(AC = (k + 1)a\\), then take the ratio and cancel \\((k + 1)(b^2 - a^2)\\).",
+              "work": "\\(\\dfrac{AD^2 - BC^2}{DB^2 - AC^2} = \\dfrac{(k - 1)(k + 1)(b^2 - a^2)}{(k + 1)^2(b^2 - a^2)} = \\dfrac{k - 1}{k + 1}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 222\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><polygon points=\"88,36 204,36 274,184 56,184\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"88\" y1=\"36\" x2=\"274\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"204\" y1=\"36\" x2=\"56\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"142,31 150,36 142,41\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"160,179 168,184 160,189\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"74\" y=\"36\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"210\" y=\"36\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"280\" y=\"190\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"42\" y=\"190\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"166\" y=\"88\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"276\" y=\"212\" font-size=\"11\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#64748b\">Diagram Not To Scale</text></svg>"
+          }
         }
       ]
     },
@@ -17258,6 +17419,79 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 236\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><text x=\"230\" y=\"34\" font-size=\"12\" font-weight=\"700\" fill=\"#64748b\">Not to scale</text><line x1=\"110\" y1=\"58\" x2=\"110\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><polygon points=\"110,16 105,27 115,27\" fill=\"#1e293b\"/><text x=\"110\" y=\"13\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">N</text><polygon points=\"110,58 110,218 172,168\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"58\" r=\"2.8\" fill=\"#1e293b\"/><circle cx=\"110\" cy=\"218\" r=\"2.8\" fill=\"#1e293b\"/><circle cx=\"172\" cy=\"168\" r=\"2.8\" fill=\"#1e293b\"/><text x=\"94\" y=\"62\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"94\" y=\"222\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"180\" y=\"172\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"64\" y=\"144\" font-size=\"12\" fill=\"#1e293b\">80 km</text><text x=\"150\" y=\"110\" font-size=\"12\" fill=\"#1e293b\">59 km</text><text x=\"148\" y=\"206\" font-size=\"12\" fill=\"#1e293b\">31 km</text></svg>"
           }
+        },
+        {
+          "id": "jr2004-y10-q33ai",
+          "type": "review",
+          "manual": true,
+          "difficulty": "easy",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "\\(\\triangle ABC\\) is drawn such that \\(AB = 7\\text{ cm}\\) and \\(AC = 9\\text{ cm}\\). A line from \\(B\\) is drawn to meet \\(AC\\) at \\(D\\), such that the ratio of \\(AD : DC\\) is \\(4 : 5\\) and \\(BD = CD\\). On your answer sheet, draw a diagram using the above information.",
+          "answer": "A triangle \\(ABC\\) with \\(AB = 7\\text{ cm}\\), point \\(D\\) on \\(AC\\) dividing \\(AC = 9\\text{ cm}\\) into \\(AD = 4\\text{ cm}\\) and \\(DC = 5\\text{ cm}\\), and segment \\(BD = 5\\text{ cm}\\).",
+          "hint": "Divide \\(AC = 9\\text{ cm}\\) in the ratio \\(4 : 5\\) to get \\(AD = 4\\text{ cm}\\) and \\(DC = 5\\text{ cm}\\), then label \\(BD = DC = 5\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "ratio of \\(AD : DC\\) is \\(4 : 5\\)",
+              "note": "Since \\(4 + 5 = 9\\) and \\(AC = 9\\text{ cm}\\), \\(AD = 4\\text{ cm}\\), \\(DC = 5\\text{ cm}\\), and \\(BD = 5\\text{ cm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split \\(AC = 9\\text{ cm}\\) in the ratio \\(4 : 5\\) to find \\(AD\\) and \\(DC\\).",
+              "work": "\\(AD = 4\\text{ cm}, \\quad DC = 5\\text{ cm}\\)"
+            },
+            {
+              "explain": "Since \\(BD = CD\\), label segment \\(BD = 5\\text{ cm}\\) and side \\(AB = 7\\text{ cm}\\).",
+              "work": "\\(BD = 5\\text{ cm}, \\quad AB = 7\\text{ cm}\\)"
+            },
+            {
+              "explain": "Draw the fully labelled diagram of \\(\\triangle ABC\\) with segment \\(BD\\).",
+              "work": "\\(AB = 7, \\; AD = 4, \\; DC = 5, \\; BD = 5\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 206\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><polygon points=\"142,26 66,182 240,164\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"104\" y1=\"104\" x2=\"240\" y2=\"164\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"142\" y=\"19\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">A</text><text x=\"90\" y=\"102\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"54\" y=\"192\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"248\" y=\"170\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"108\" y=\"64\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">4 cm</text><text x=\"58\" y=\"144\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">5 cm</text><text x=\"174\" y=\"128\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">5 cm</text><text x=\"204\" y=\"92\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">7 cm</text></svg>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jr2004-y10-q33aii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In \\(\\triangle ABC\\), \\(AB = 7\\text{ cm}\\), \\(D\\) lies on \\(AC = 9\\text{ cm}\\) with \\(AD = 4\\text{ cm}\\), \\(DC = 5\\text{ cm}\\), and \\(BD = 5\\text{ cm}\\). Find the cosine of \\(\\angle ADB\\) as a rational number.",
+          "options": [
+            "\\(-\\dfrac{1}{5}\\)",
+            "\\(\\dfrac{1}{5}\\)",
+            "\\(-\\dfrac{2}{5}\\)",
+            "\\(-\\dfrac{1}{7}\\)"
+          ],
+          "answer": 0,
+          "hint": "Apply the Cosine Rule to \\(\\triangle ADB\\) with sides \\(AD = 4\\), \\(BD = 5\\), and opposite side \\(AB = 7\\).",
+          "keyPoints": [
+            {
+              "text": "cosine of \\(\\angle ADB\\)",
+              "note": "Use \\(\\cos(\\angle ADB) = \\dfrac{AD^2 + BD^2 - AB^2}{2 \\cdot AD \\cdot BD}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In \\(\\triangle ADB\\), identify the enclosing sides \\(AD = 4\\), \\(BD = 5\\) (blue) and opposite side \\(AB = 7\\) (red).",
+              "work": "\\(\\cos(\\angle ADB) = \\dfrac{4^2 + 5^2 - 7^2}{2(4)(5)}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 206\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><polygon points=\"142,26 66,182 240,164\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"104\" y1=\"104\" x2=\"240\" y2=\"164\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"142\" y1=\"26\" x2=\"104\" y2=\"104\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"142\" y1=\"26\" x2=\"240\" y2=\"164\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><path d=\"M 116,80 A 26,26 0 0,1 128,114\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><text x=\"136\" y=\"96\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">∠ADB</text><text x=\"142\" y=\"19\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">A</text><text x=\"90\" y=\"102\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"54\" y=\"192\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"248\" y=\"170\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"108\" y=\"64\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">4 cm</text><text x=\"58\" y=\"144\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">5 cm</text><text x=\"174\" y=\"128\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">5 cm</text><text x=\"204\" y=\"92\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">7 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Evaluate the numerator and denominator.",
+              "work": "\\(= \\dfrac{16 + 25 - 49}{40} = \\dfrac{-8}{40}\\)"
+            },
+            {
+              "explain": "Simplify the fraction to lowest terms.",
+              "work": "\\(= -\\dfrac{1}{5}\\)"
+            }
+          ]
         }
       ]
     },
@@ -21379,6 +21613,81 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 212\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><text x=\"252\" y=\"32\" font-size=\"12\" font-weight=\"700\" fill=\"#64748b\">Not to scale</text><polygon points=\"140,32 218,88.7 188.2,180.3 91.8,180.3 62,88.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"140\" y1=\"114\" x2=\"140\" y2=\"32\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"5,3,1,3\"/><line x1=\"140\" y1=\"114\" x2=\"218\" y2=\"88.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"5,3,1,3\"/><line x1=\"140\" y1=\"114\" x2=\"188.2\" y2=\"180.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"5,3,1,3\"/><line x1=\"140\" y1=\"114\" x2=\"91.8\" y2=\"180.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"5,3,1,3\"/><line x1=\"140\" y1=\"114\" x2=\"62\" y2=\"88.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"5,3,1,3\"/><text x=\"140\" y=\"24\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"228\" y=\"92.7\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"198.2\" y=\"192.3\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"79.8\" y=\"192.3\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"48\" y=\"92.7\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"128\" y=\"128\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">O</text><text x=\"108\" y=\"78\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">7 cm</text></svg>"
           }
+        },
+        {
+          "id": "jr2004-y10-q33aiii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In the same triangle \\(\\triangle ABC\\) (with \\(AD = 4\\text{ cm}\\), \\(DC = 5\\text{ cm}\\), \\(BD = 5\\text{ cm}\\), and \\(\\cos(\\angle ADB) = -\\dfrac{1}{5}\\)), find the area of \\(\\triangle BCD\\), to \\(4\\) significant figures.",
+          "options": [
+            "\\(10.00\\text{ cm}^2\\)",
+            "\\(12.25\\text{ cm}^2\\)",
+            "\\(12.50\\text{ cm}^2\\)",
+            "\\(24.49\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Since \\(\\angle ADB\\) and \\(\\angle CDB\\) lie on straight line \\(AC\\), \\(\\sin(\\angle CDB) = \\sin(\\angle ADB) = \\sqrt{1 - (-\\dfrac{1}{5})^2} = \\dfrac{\\sqrt{24}}{5}\\). Then use \\(A = \\dfrac{1}{2}(5)(5)\\sin(\\angle CDB)\\).",
+          "keyPoints": [
+            {
+              "text": "area of \\(\\triangle BCD\\)",
+              "note": "Supplementary angles have the exact same sine: \\(\\sin(\\angle CDB) = \\sin(\\angle ADB)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(\\angle ADB = \\cos^{-1}(-0.2) \\approx 101^\\circ 32'\\), so supplementary angle \\(\\angle CDB = 180^\\circ - 101^\\circ 32' = 78^\\circ 28'\\) (green).",
+              "work": "\\(\\angle CDB \\approx 78.463^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 206\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><polygon points=\"104,104 66,182 240,164\" fill=\"#16a34a\" fill-opacity=\"0.14\"/><polygon points=\"142,26 66,182 240,164\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"104\" y1=\"104\" x2=\"240\" y2=\"164\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><path d=\"M 92,128 A 26,26 0 0,0 128,114\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><text x=\"116\" y=\"138\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">78°28'</text><text x=\"142\" y=\"19\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">A</text><text x=\"90\" y=\"102\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"54\" y=\"192\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"248\" y=\"170\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"108\" y=\"64\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">4 cm</text><text x=\"58\" y=\"144\" font-size=\"12\" font-weight=\"700\" fill=\"#16a34a\">5 cm</text><text x=\"174\" y=\"128\" font-size=\"12\" font-weight=\"700\" fill=\"#16a34a\">5 cm</text><text x=\"204\" y=\"92\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">7 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply the sine area formula to \\(\\triangle BCD\\) (shaded green) with \\(BD = 5\\text{ cm}\\) and \\(DC = 5\\text{ cm}\\).",
+              "work": "\\(\\text{Area} = \\dfrac{1}{2}(5)(5)\\sin 78.463^\\circ = 12.5 \\times \\dfrac{\\sqrt{24}}{5} = 5\\sqrt{6}\\)"
+            },
+            {
+              "explain": "Evaluate to \\(4\\) significant figures.",
+              "work": "\\(5\\sqrt{6} \\approx 12.2474 \\approx 12.25\\text{ cm}^2\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2004-y10-q33c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A triangle \\(ABC\\) has area \\(1.7\\text{ km}^2\\). \\(AB = 750\\text{ m}\\) and \\(AC = 4.8\\text{ km}\\). Find the size of \\(\\angle BAC\\), to the nearest minute.",
+          "options": [
+            "\\(70^\\circ 49'\\) or \\(109^\\circ 11'\\)",
+            "\\(70^\\circ 49'\\) only",
+            "\\(62^\\circ 15'\\) or \\(117^\\circ 45'\\)",
+            "\\(19^\\circ 11'\\) or \\(160^\\circ 49'\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert \\(AB = 750\\text{ m} = 0.75\\text{ km}\\) first, substitute into \\(A = \\dfrac{1}{2}bc\\sin A\\), and remember BOTH the acute and obtuse solutions!",
+          "keyPoints": [
+            {
+              "text": "\\(AB = 750\\text{ m}\\)",
+              "note": "Convert \\(750\\text{ m} = 0.75\\text{ km}\\) to match \\(\\text{km}^2\\), and include both acute and obtuse angles."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(AB\\) from metres to kilometres so all units are consistent.",
+              "work": "\\(AB = 750\\text{ m} = 0.75\\text{ km}\\)"
+            },
+            {
+              "explain": "Substitute \\(A = 1.7\\), \\(c = 0.75\\), and \\(b = 4.8\\) into \\(\\text{Area} = \\dfrac{1}{2}bc\\sin(\\angle BAC)\\).",
+              "work": "\\(1.7 = \\dfrac{1}{2}(0.75)(4.8)\\sin(\\angle BAC) = 1.8\\sin(\\angle BAC)\\)"
+            },
+            {
+              "explain": "Solve for \\(\\sin(\\angle BAC)\\) and find both acute and obtuse angles to the nearest minute.",
+              "work": "\\(\\sin(\\angle BAC) = \\dfrac{17}{18} \\implies \\angle BAC = 70^\\circ 49' \\text{ or } 109^\\circ 11'\\)"
+            }
+          ]
         }
       ]
     },

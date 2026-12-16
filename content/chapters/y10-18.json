@@ -8176,6 +8176,78 @@
               "work": "\\(\\text{New SD} < 4\\)"
             }
           ]
+        },
+        {
+          "id": "jr2004-y10-q19",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The mean mass of \\(1000\\) students is \\(62.0\\text{ kg}\\) with a standard deviation of \\(5.8\\text{ kg}\\). From this approximately \\(\\dfrac{2}{3}\\) of the students would have a mass between:",
+          "options": [
+            "\\(62.0\\text{ kg} \\pm \\dfrac{1}{3}\\text{ of } 5.8\\text{ kg}\\)",
+            "\\(62.0\\text{ kg} \\pm \\dfrac{2}{3}\\text{ of } 5.8\\text{ kg}\\)",
+            "\\(62.0\\text{ kg} \\pm 5.8\\text{ kg}\\)",
+            "\\(62.0\\text{ kg} \\pm \\dfrac{1}{2}\\text{ of } 5.8\\text{ kg}\\)"
+          ],
+          "answer": 2,
+          "hint": "Recall the empirical rule: approximately \\(68\\% \\approx \\dfrac{2}{3}\\) of data in a normal distribution lies within \\(1\\) standard deviation of the mean.",
+          "keyPoints": [
+            {
+              "text": "approximately \\(\\dfrac{2}{3}\\)",
+              "note": "About \\(68\\%\\) (roughly \\(\\dfrac{2}{3}\\)) of scores lie within \\(\\bar{x} \\pm 1\\sigma\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the \\(68\\text{-}95\\text{-}99.7\\) empirical rule for normally distributed data.",
+              "work": "\\(\\approx 68\\% \\approx \\dfrac{2}{3} \\text{ within } \\mu \\pm 1\\sigma\\)"
+            },
+            {
+              "explain": "Substitute \\(\\mu = 62.0\\text{ kg}\\) and \\(\\sigma = 5.8\\text{ kg}\\).",
+              "work": "\\(62.0\\text{ kg} \\pm 5.8\\text{ kg}\\)"
+            },
+            {
+              "explain": "Select the matching interval.",
+              "work": "\\(62.0\\text{ kg} \\pm 5.8\\text{ kg}\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2004-y10-q26",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A set of scores has a mean of \\(60\\) and a standard deviation of \\(10\\). If an extra score of \\(30\\) is added then:",
+          "options": [
+            "The mean will increase and the standard deviation will decrease.",
+            "The mean will decrease and the standard deviation will increase.",
+            "Both the mean and standard deviation will increase.",
+            "Both the mean and standard deviation will decrease."
+          ],
+          "answer": 1,
+          "hint": "Compare \\(30\\) to the mean \\(60\\): \\(30\\) is well below the mean (\\(3\\) standard deviations away!), so it pulls the mean down and spreads the data out.",
+          "keyPoints": [
+            {
+              "text": "extra score of \\(30\\)",
+              "note": "A score \\(3\\) standard deviations below the mean lowers the mean and increases spread (standard deviation)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since \\(30 < 60\\), adding a score below the current mean pulls the average downward.",
+              "work": "\\(\\text{New mean} < 60\\)"
+            },
+            {
+              "explain": "Compute how far \\(30\\) lies from the mean: \\(|30 - 60| = 30 = 3\\sigma\\), which is much larger than the existing standard deviation \\(10\\).",
+              "work": "\\(|30 - 60| = 30 > 10\\)"
+            },
+            {
+              "explain": "Adding an extreme value far from the mean increases the spread, so the standard deviation increases.",
+              "work": "\\(\\text{Mean decreases, SD increases}\\)"
+            }
+          ]
         }
       ]
     },

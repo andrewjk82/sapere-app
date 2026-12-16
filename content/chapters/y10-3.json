@@ -6050,6 +6050,42 @@
               "work": "\\(a < -\\dfrac{8}{9}\\)"
             }
           ]
+        },
+        {
+          "id": "jr2004-y10-q14",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "If \\(4 - 2x = \\dfrac{x}{2} + 17\\), then \\(x =\\)",
+          "options": [
+            "\\(8\\dfrac{2}{3}\\)",
+            "\\(-5\\dfrac{1}{5}\\)",
+            "\\(-2\\dfrac{3}{5}\\)",
+            "\\(-8\\dfrac{2}{3}\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply every term by \\(2\\) to clear the fraction first, then collect \\(x\\)-terms on one side.",
+          "keyPoints": [
+            {
+              "text": "\\(4 - 2x = \\dfrac{x}{2} + 17\\)",
+              "note": "Clearing the denominator \\(2\\) gives \\(8 - 4x = x + 34\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term in the equation by \\(2\\) to eliminate the fraction.",
+              "work": "\\(8 - 4x = x + 34\\)"
+            },
+            {
+              "explain": "Add \\(4x\\) to both sides and subtract \\(34\\) from both sides.",
+              "work": "\\(8 - 34 = 5x \\implies -26 = 5x\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(5\\) and express as a mixed numeral.",
+              "work": "\\(x = -\\dfrac{26}{5} = -5\\dfrac{1}{5}\\)"
+            }
+          ]
         }
       ]
     },
@@ -11486,6 +11522,82 @@
               "work": "\\(h = \\dfrac{2D^2}{25}\\)"
             }
           ]
+        },
+        {
+          "id": "jr2004-y10-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "When \\(x = 4\\), then the value of \\(5x^2\\) is:",
+          "options": [
+            "\\(80\\)",
+            "\\(20\\)",
+            "\\(40\\)",
+            "\\(400\\)"
+          ],
+          "answer": 0,
+          "hint": "Follow order of operations: square \\(x\\) first, then multiply by \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "\\(5x^2\\)",
+              "note": "Evaluate the exponent \\(4^2 = 16\\) before multiplying by \\(5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = 4\\) into \\(5x^2\\).",
+              "work": "\\(5(4)^2\\)"
+            },
+            {
+              "explain": "Evaluate the square first: \\(4^2 = 16\\).",
+              "work": "\\(5 \\times 16\\)"
+            },
+            {
+              "explain": "Multiply \\(5 \\times 16\\).",
+              "work": "\\(80\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2004-y10-q18",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Given that \\(S_n = \\dfrac{n}{2}\\{2a + (n - 1)d\\}\\) and \\(S_n = 156\\), \\(n = 41\\), \\(a = 13\\), then \\(d\\) correct to one decimal place is:",
+          "options": [
+            "\\(0.5\\)",
+            "\\(-0.5\\)",
+            "\\(0.7\\)",
+            "\\(-0.4\\)"
+          ],
+          "answer": 1,
+          "hint": "Substitute \\(S_n = 156\\), \\(n = 41\\), and \\(a = 13\\) into the formula and solve the linear equation for \\(d\\).",
+          "keyPoints": [
+            {
+              "text": "\\(S_n = \\dfrac{n}{2}\\{2a + (n - 1)d\\}\\)",
+              "note": "Substitute carefully: \\(156 = \\dfrac{41}{2}(26 + 40d)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(S_n = 156\\), \\(n = 41\\), and \\(a = 13\\) into the given formula.",
+              "work": "\\(156 = \\dfrac{41}{2}\\{2(13) + (41 - 1)d\\}\\)"
+            },
+            {
+              "explain": "Simplify inside the brackets and divide by \\(2\\) (since both \\(26\\) and \\(40\\) are even).",
+              "work": "\\(156 = 41(13 + 20d)\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(41\\), then subtract \\(13\\).",
+              "work": "\\(13 + 20d = \\dfrac{156}{41} \\approx 3.805 \\implies 20d \\approx -9.195\\)"
+            },
+            {
+              "explain": "Divide by \\(20\\) and round to one decimal place.",
+              "work": "\\(d \\approx -0.4598 \\approx -0.5\\)"
+            }
+          ]
         }
       ]
     },
@@ -14263,6 +14375,42 @@
             {
               "explain": "Verify by expanding: \\(9x^2 - 6x + 6x - 4 = 9x^2 - 4\\).",
               "work": "\\((3x + 2)(3x - 2)\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2004-y10-q31aii",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Factorise fully \\(2^{2x} - 1\\).",
+          "options": [
+            "\\((2^x - 1)^2\\)",
+            "\\((2^{2x} - 1)(2^{2x} + 1)\\)",
+            "\\(2(2^x - 1)\\)",
+            "\\((2^x - 1)(2^x + 1)\\)"
+          ],
+          "answer": 3,
+          "hint": "Rewrite \\(2^{2x}\\) as \\((2^x)^2\\) and apply the difference of two squares identity.",
+          "keyPoints": [
+            {
+              "text": "\\(2^{2x} - 1\\)",
+              "note": "Recognise \\((2^x)^2 - 1^2 = (2^x - 1)(2^x + 1)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(2^{2x}\\) as \\((2^x)^2\\) and \\(1\\) as \\(1^2\\).",
+              "work": "\\((2^x)^2 - 1^2\\)"
+            },
+            {
+              "explain": "Apply the difference of two squares \\(A^2 - B^2 = (A - B)(A + B)\\).",
+              "work": "\\(= (2^x - 1)(2^x + 1)\\)"
+            },
+            {
+              "explain": "State the fully factorised expression.",
+              "work": "\\((2^x - 1)(2^x + 1)\\)"
             }
           ]
         }
@@ -17337,6 +17485,42 @@
             {
               "explain": "Verify by expanding: \\(x^2 + 3x + 2x + 6 = x^2 + 5x + 6\\).",
               "work": "\\((x + 2)(x + 3)\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2004-y10-q31ai",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Factorise fully \\(a^3 - b^3 + 8a - 8b\\).",
+          "options": [
+            "\\((a - b)(a^2 - ab + b^2 + 8)\\)",
+            "\\((a + b)(a^2 - ab + b^2 + 8)\\)",
+            "\\((a - b)(a^2 + ab + b^2 + 8)\\)",
+            "\\((a - b)(a^2 + 2ab + b^2 + 8)\\)"
+          ],
+          "answer": 2,
+          "hint": "Factorise \\(a^3 - b^3\\) using the difference of two cubes and factor \\(8\\) from \\(8a - 8b\\), then take out the common factor \\((a - b)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(a^3 - b^3 + 8a - 8b\\)",
+              "note": "Difference of two cubes: \\(a^3 - b^3 = (a - b)(a^2 + ab + b^2)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the first two terms and the last two terms.",
+              "work": "\\((a^3 - b^3) + 8(a - b)\\)"
+            },
+            {
+              "explain": "Apply the difference of two cubes identity to \\(a^3 - b^3\\).",
+              "work": "\\(= (a - b)(a^2 + ab + b^2) + 8(a - b)\\)"
+            },
+            {
+              "explain": "Factor out the common binomial \\((a - b)\\).",
+              "work": "\\(= (a - b)(a^2 + ab + b^2 + 8)\\)"
             }
           ]
         }

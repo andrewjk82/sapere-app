@@ -4017,6 +4017,42 @@
               "work": "\\(= \\dfrac{10}{w^4}\\)"
             }
           ]
+        },
+        {
+          "id": "jr2004-y10-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "\\(3^3 \\times 3^4 =\\)",
+          "options": [
+            "\\(9^{12}\\)",
+            "\\(3^7\\)",
+            "\\(9^7\\)",
+            "\\(3^{12}\\)"
+          ],
+          "answer": 1,
+          "hint": "When multiplying powers with the same base, keep the base and add the indices.",
+          "keyPoints": [
+            {
+              "text": "\\(3^3 \\times 3^4 =\\)",
+              "note": "Use \\(a^m \\times a^n = a^{m+n}\\): keep the base \\(3\\), do not multiply \\(3 \\times 3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the index law \\(a^m \\times a^n = a^{m+n}\\) with base \\(3\\).",
+              "work": "\\(3^3 \\times 3^4 = 3^{3+4}\\)"
+            },
+            {
+              "explain": "Add the exponents \\(3 + 4 = 7\\).",
+              "work": "\\(= 3^7\\)"
+            },
+            {
+              "explain": "State the simplified power.",
+              "work": "\\(3^7\\)"
+            }
+          ]
         }
       ]
     },
@@ -4361,6 +4397,42 @@
             {
               "explain": "Convert \\(265\\,000\\) back into scientific notation.",
               "work": "\\(2.65 \\times 10^5\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2004-y10-q16",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The number \\(4047\\) rounded to \\(2\\) significant figures is:",
+          "options": [
+            "\\(4100\\)",
+            "\\(4050\\)",
+            "\\(4040\\)",
+            "\\(4000\\)"
+          ],
+          "answer": 3,
+          "hint": "Count the first two significant digits (\\(4\\) and \\(0\\)); look at the third digit (\\(4 < 5\\)), so round down.",
+          "keyPoints": [
+            {
+              "text": "\\(2\\) significant figures",
+              "note": "The first two significant figures are \\(4\\) and \\(0\\); since the next digit is \\(4\\), do not round up."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the first two significant figures of \\(4047\\): \\(4\\) (thousands) and \\(0\\) (hundreds).",
+              "work": "\\(4\\underline{0}47\\)"
+            },
+            {
+              "explain": "Inspect the third digit (\\(4\\)): since \\(4 < 5\\), the second digit stays \\(0\\).",
+              "work": "\\(4 < 5 \\implies \\text{round down}\\)"
+            },
+            {
+              "explain": "Replace the remaining digits with zeros to preserve place value.",
+              "work": "\\(4000\\)"
             }
           ]
         }
@@ -4775,6 +4847,42 @@
             {
               "explain": "Move \\(a^{-4}\\) to the denominator so all indices are positive.",
               "work": "\\(= \\dfrac{4}{a^4 b^{12}}\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2004-y10-q15",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(\\left(\\dfrac{2}{3}\\right)^{-2} \\times 27^{-\\frac{1}{3}}\\).",
+          "options": [
+            "\\(\\dfrac{4}{3}\\)",
+            "\\(4\\)",
+            "\\(\\dfrac{3}{4}\\)",
+            "\\(\\dfrac{4}{9}\\)"
+          ],
+          "answer": 2,
+          "hint": "Flip the fraction for the negative exponent \\(\\left(\\dfrac{2}{3}\\right)^{-2} = \\left(\\dfrac{3}{2}\\right)^2\\) and write \\(27^{-\\frac{1}{3}} = \\dfrac{1}{\\sqrt[3]{27}}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\left(\\dfrac{2}{3}\\right)^{-2} \\times 27^{-\\frac{1}{3}}\\)",
+              "note": "\\(\\left(\\dfrac{a}{b}\\right)^{-n} = \\left(\\dfrac{b}{a}\\right)^n\\) and \\(27^{\\frac{1}{3}} = 3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the first factor by inverting the fraction and squaring.",
+              "work": "\\(\\left(\\dfrac{2}{3}\\right)^{-2} = \\left(\\dfrac{3}{2}\\right)^2 = \\dfrac{9}{4}\\)"
+            },
+            {
+              "explain": "Evaluate the second factor using \\(27^{\\frac{1}{3}} = \\sqrt[3]{27} = 3\\).",
+              "work": "\\(27^{-\\frac{1}{3}} = \\dfrac{1}{27^{\\frac{1}{3}}} = \\dfrac{1}{3}\\)"
+            },
+            {
+              "explain": "Multiply the two fractions and simplify.",
+              "work": "\\(\\dfrac{9}{4} \\times \\dfrac{1}{3} = \\dfrac{9}{12} = \\dfrac{3}{4}\\)"
             }
           ]
         }

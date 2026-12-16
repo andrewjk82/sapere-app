@@ -3759,6 +3759,42 @@
               "work": "\\(2x = 5 \\implies x = \\dfrac{5}{2}\\)"
             }
           ]
+        },
+        {
+          "id": "jr2004-y10-q32ai",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(2x^2 - 26x + 72 = 0\\).",
+          "options": [
+            "\\(x = -4\\) or \\(x = -9\\)",
+            "\\(x = 3\\) or \\(x = 12\\)",
+            "\\(x = 6\\) or \\(x = 6\\)",
+            "\\(x = 4\\) or \\(x = 9\\)"
+          ],
+          "answer": 3,
+          "hint": "Divide both sides by \\(2\\) first to get a monic quadratic \\(x^2 - 13x + 36 = 0\\), then factorise.",
+          "keyPoints": [
+            {
+              "text": "\\(2x^2 - 26x + 72 = 0\\)",
+              "note": "Divide by \\(2\\) first: \\(x^2 - 13x + 36 = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide every term by \\(2\\) to simplify the quadratic equation.",
+              "work": "\\(x^2 - 13x + 36 = 0\\)"
+            },
+            {
+              "explain": "Factorise using two numbers that multiply to \\(36\\) and add to \\(-13\\): \\(-4\\) and \\(-9\\).",
+              "work": "\\((x - 4)(x - 9) = 0\\)"
+            },
+            {
+              "explain": "Apply the Null Factor Law.",
+              "work": "\\(x = 4 \\quad \\text{or} \\quad x = 9\\)"
+            }
+          ]
         }
       ]
     },

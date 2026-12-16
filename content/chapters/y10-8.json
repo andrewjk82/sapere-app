@@ -2170,6 +2170,42 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jr2004-y10-q17",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A quadrilateral has a pair of opposite sides equal and parallel. The diagonals must:",
+          "options": [
+            "bisect each other",
+            "be equal",
+            "bisect the angles of the quadrilateral",
+            "be perpendicular to each other"
+          ],
+          "answer": 0,
+          "hint": "A quadrilateral with one pair of opposite sides both equal and parallel is guaranteed to be a parallelogram.",
+          "keyPoints": [
+            {
+              "text": "opposite sides equal and parallel",
+              "note": "This defines a parallelogram; its diagonals always bisect each other."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "A quadrilateral with one pair of opposite sides equal and parallel is always a parallelogram.",
+              "work": "\\(\\text{Quadrilateral is a parallelogram}\\)"
+            },
+            {
+              "explain": "Recall the universal diagonal property of every parallelogram: the diagonals always bisect each other.",
+              "work": "\\(\\text{Diagonals bisect each other}\\)"
+            },
+            {
+              "explain": "Note that equal diagonals require a rectangle, while perpendicular or angle-bisecting diagonals require a rhombus.",
+              "work": "\\(\\text{bisect each other}\\)"
+            }
+          ]
         }
       ]
     },
@@ -2623,6 +2659,42 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 395 396\" width=\"100%\" style=\"max-width:400px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><text x=\"16\" y=\"54\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\">A.</text><polygon points=\"105,16 58,92 178,86\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"98\" y=\"38\" font-size=\"11\" fill=\"#1e293b\">50°</text><text x=\"72\" y=\"84\" font-size=\"11\" fill=\"#1e293b\">70°</text><polygon points=\"222,42 276,22 292,76\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"236\" y=\"47\" font-size=\"11\" fill=\"#1e293b\">60°</text><text x=\"272\" y=\"68\" font-size=\"11\" fill=\"#1e293b\">50°</text><text x=\"16\" y=\"152\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\">B.</text><polygon points=\"94,146 138,116 150,182\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"106\" y=\"128\" font-size=\"11\" fill=\"#1e293b\">8</text><text x=\"148\" y=\"148\" font-size=\"11\" fill=\"#1e293b\">12</text><text x=\"108\" y=\"176\" font-size=\"11\" fill=\"#1e293b\">10</text><polygon points=\"212,114 294,148 186,192\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"252\" y=\"124\" font-size=\"11\" fill=\"#1e293b\">12</text><text x=\"184\" y=\"152\" font-size=\"11\" fill=\"#1e293b\">15</text><text x=\"246\" y=\"184\" font-size=\"11\" fill=\"#1e293b\">18</text><text x=\"16\" y=\"256\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\">C.</text><polygon points=\"72,216 72,288 176,288\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"72,278 82,278 82,288\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"58\" y=\"256\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">6</text><text x=\"120\" y=\"301\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">8</text><text x=\"128\" y=\"246\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">10</text><polygon points=\"212,236 212,284 282,284\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"212,275 221,275 221,284\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"199\" y=\"264\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">2</text><text x=\"244\" y=\"297\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">3</text><text x=\"252\" y=\"254\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">5</text><text x=\"16\" y=\"352\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\">D.</text><polygon points=\"68,322 154,328 168,386\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"110\" y=\"319\" font-size=\"11\" fill=\"#1e293b\">12</text><text x=\"165\" y=\"356\" font-size=\"11\" fill=\"#1e293b\">6</text><text x=\"132\" y=\"342\" font-size=\"11\" fill=\"#1e293b\">95°</text><polygon points=\"208,354 268,376 286,336\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"228\" y=\"376\" font-size=\"11\" fill=\"#1e293b\">8</text><text x=\"282\" y=\"362\" font-size=\"11\" fill=\"#1e293b\">4</text><text x=\"254\" y=\"366\" font-size=\"11\" fill=\"#1e293b\">95°</text></svg>"
           }
+        },
+        {
+          "id": "jr2004-y10-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A photograph is \\(8\\text{ cm}\\) long and \\(6\\text{ cm}\\) wide. It is enlarged so that the new length is \\(10\\text{ cm}\\). The new width is:",
+          "options": [
+            "\\(8\\text{ cm}\\)",
+            "\\(8.5\\text{ cm}\\)",
+            "\\(7.5\\text{ cm}\\)",
+            "\\(13\\dfrac{1}{3}\\text{ cm}\\)"
+          ],
+          "answer": 2,
+          "hint": "Find the enlargement scale factor \\(k = \\dfrac{10}{8} = 1.25\\), then multiply the original width by \\(k\\).",
+          "keyPoints": [
+            {
+              "text": "enlarged",
+              "note": "Multiply both dimensions by the same scale factor \\(k = \\dfrac{10}{8}\\), rather than adding \\(2\\text{ cm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the enlargement scale factor \\(k\\) from the old and new lengths.",
+              "work": "\\(k = \\dfrac{10}{8} = \\dfrac{5}{4} = 1.25\\)"
+            },
+            {
+              "explain": "Multiply the original width (\\(6\\text{ cm}\\)) by the scale factor.",
+              "work": "\\(\\text{New width} = 6 \\times 1.25 = 7.5\\text{ cm}\\)"
+            },
+            {
+              "explain": "State the new width.",
+              "work": "\\(7.5\\text{ cm}\\)"
+            }
+          ]
         }
       ]
     },
@@ -3114,6 +3186,85 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 208\" width=\"100%\" style=\"max-width:370px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><text x=\"268\" y=\"34\" font-size=\"12\" font-weight=\"700\" fill=\"#64748b\">Not to scale</text><polygon points=\"174,26 60,178 292,172\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"112\" y1=\"108\" x2=\"256\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><text x=\"174\" y=\"19\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">A</text><text x=\"98\" y=\"108\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"48\" y=\"190\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"262\" y=\"126\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"298\" y=\"182\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"108\" y=\"64\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">24 cm</text><text x=\"52\" y=\"142\" font-size=\"12\" fill=\"#1e293b\">21 cm</text><text x=\"220\" y=\"72\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">30 cm</text><text x=\"278\" y=\"152\" font-size=\"12\" fill=\"#1e293b\">6 cm</text><text x=\"176\" y=\"194\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">63 cm</text></svg>"
+          }
+        },
+        {
+          "id": "jr2004-y10-q34ci",
+          "type": "review",
+          "manual": true,
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "In the diagram, \\(AB \\parallel DC\\), \\(AD < BC\\) and \\(DC : AB = k : 1\\), where \\(k > 1\\). Prove that \\(\\triangle ABE \\sim \\triangle DEC\\).",
+          "answer": "In \\(\\triangle ABE\\) and \\(\\triangle DEC\\): \\(\\angle BAE = \\angle DCE\\) (alternate angles, \\(AB \\parallel DC\\)); \\(\\angle ABE = \\angle CDE\\) (alternate angles, \\(AB \\parallel DC\\)); \\(\\angle AEB = \\angle DEC\\) (vertically opposite angles). Therefore \\(\\triangle ABE \\sim \\triangle DEC\\) (AAA / equiangular).",
+          "hint": "Use the parallel lines \\(AB \\parallel DC\\) with diagonals \\(AC\\) and \\(BD\\) as transversals to find equal alternate angles.",
+          "keyPoints": [
+            {
+              "text": "Prove that \\(\\triangle ABE \\sim \\triangle DEC\\)",
+              "note": "State the parallel-line reason for each pair of equal angles and conclude by AAA."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compare \\(\\triangle ABE\\) (shaded blue) and \\(\\triangle DEC\\) (shaded green). Since \\(AB \\parallel DC\\), alternate angles on transversal \\(AC\\) (red) are equal.",
+              "work": "\\(\\angle BAE = \\angle DCE \\quad (\\text{alternate angles, } AB \\parallel DC)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 222\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><polygon points=\"88,36 204,36 152.6,87.4\" fill=\"#2563eb\" fill-opacity=\"0.14\"/><polygon points=\"56,184 274,184 152.6,87.4\" fill=\"#16a34a\" fill-opacity=\"0.12\"/><polygon points=\"88,36 204,36 274,184 56,184\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"88\" y1=\"36\" x2=\"274\" y2=\"184\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"204\" y1=\"36\" x2=\"56\" y2=\"184\" stroke=\"#2563eb\" stroke-width=\"2\"/><polyline points=\"142,31 150,36 142,41\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"160,179 168,184 160,189\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"74\" y=\"36\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"210\" y=\"36\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"280\" y=\"190\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"42\" y=\"190\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"166\" y=\"88\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"146\" y=\"26\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2563eb\">AB = 1</text><text x=\"165\" y=\"200\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#16a34a\">DC = k</text><text x=\"276\" y=\"212\" font-size=\"11\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#64748b\">Diagram Not To Scale</text></svg>"
+              }
+            },
+            {
+              "explain": "Similarly, alternate angles on transversal \\(BD\\) (blue) are equal.",
+              "work": "\\(\\angle ABE = \\angle CDE \\quad (\\text{alternate angles, } AB \\parallel DC)\\)"
+            },
+            {
+              "explain": "Also \\(\\angle AEB = \\angle DEC\\) (vertically opposite angles), so all three pairs of corresponding angles are equal.",
+              "work": "\\(\\therefore \\triangle ABE \\sim \\triangle DEC \\quad (\\text{AAA})\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 222\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><polygon points=\"88,36 204,36 274,184 56,184\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"88\" y1=\"36\" x2=\"274\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"204\" y1=\"36\" x2=\"56\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"142,31 150,36 142,41\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"160,179 168,184 160,189\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"74\" y=\"36\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"210\" y=\"36\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"280\" y=\"190\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"42\" y=\"190\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"166\" y=\"88\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"276\" y=\"212\" font-size=\"11\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#64748b\">Diagram Not To Scale</text></svg>"
+          }
+        },
+        {
+          "id": "jr2004-y10-q34cii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In the same trapezium (\\(AB \\parallel DC\\), \\(DC : AB = k : 1\\), and \\(\\triangle ABE \\sim \\triangle DEC\\)), find the ratio of \\(AE : EC\\), in terms of \\(k\\).",
+          "options": [
+            "\\(k : 1\\)",
+            "\\(1 : k^2\\)",
+            "\\(1 : k\\)",
+            "\\(1 : (k + 1)\\)"
+          ],
+          "answer": 2,
+          "hint": "Corresponding sides of similar triangles \\(\\triangle ABE\\) and \\(\\triangle DEC\\) are in the same ratio as \\(AB : DC\\).",
+          "keyPoints": [
+            {
+              "text": "ratio of \\(AE : EC\\)",
+              "note": "Match corresponding sides: \\(AE\\) is in \\(\\triangle ABE\\) and \\(EC\\) is in \\(\\triangle DEC\\), so \\(AE : EC = AB : DC = 1 : k\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since \\(\\triangle ABE \\sim \\triangle DEC\\), corresponding sides are in proportion.",
+              "work": "\\(\\dfrac{AE}{EC} = \\dfrac{AB}{DC}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 222\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><polygon points=\"88,36 204,36 152.6,87.4\" fill=\"#2563eb\" fill-opacity=\"0.14\"/><polygon points=\"56,184 274,184 152.6,87.4\" fill=\"#16a34a\" fill-opacity=\"0.12\"/><polygon points=\"88,36 204,36 274,184 56,184\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"88\" y1=\"36\" x2=\"274\" y2=\"184\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"204\" y1=\"36\" x2=\"56\" y2=\"184\" stroke=\"#2563eb\" stroke-width=\"2\"/><polyline points=\"142,31 150,36 142,41\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"160,179 168,184 160,189\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"74\" y=\"36\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"210\" y=\"36\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"280\" y=\"190\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"42\" y=\"190\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"166\" y=\"88\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"146\" y=\"26\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2563eb\">AB = 1</text><text x=\"165\" y=\"200\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#16a34a\">DC = k</text><text x=\"276\" y=\"212\" font-size=\"11\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#64748b\">Diagram Not To Scale</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(DC : AB = k : 1\\), which means \\(AB : DC = 1 : k\\).",
+              "work": "\\(\\dfrac{AE}{EC} = \\dfrac{1}{k}\\)"
+            },
+            {
+              "explain": "Express as a ratio.",
+              "work": "\\(AE : EC = 1 : k\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 222\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><polygon points=\"88,36 204,36 274,184 56,184\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"88\" y1=\"36\" x2=\"274\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"204\" y1=\"36\" x2=\"56\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"142,31 150,36 142,41\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"160,179 168,184 160,189\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"74\" y=\"36\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"210\" y=\"36\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"280\" y=\"190\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"42\" y=\"190\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"166\" y=\"88\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"276\" y=\"212\" font-size=\"11\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#64748b\">Diagram Not To Scale</text></svg>"
           }
         }
       ]

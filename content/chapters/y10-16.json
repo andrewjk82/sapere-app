@@ -3497,6 +3497,42 @@
               "work": "\\(15\\)"
             }
           ]
+        },
+        {
+          "id": "jr2004-y10-q31g",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "If it takes \\(10\\) men \\(3\\) hours to tile a floor of area \\(A\\) square metres, how many men are needed to tile the same floor area in \\(2\\) hours?",
+          "options": [
+            "\\(12\\)",
+            "\\(20\\)",
+            "\\(15\\)",
+            "\\(6\\)"
+          ],
+          "answer": 2,
+          "hint": "Number of men and time are inversely proportional: the total work is \\(10 \\times 3 = 30\\) man-hours.",
+          "keyPoints": [
+            {
+              "text": "same floor area",
+              "note": "Inverse proportion: \\(N_1 T_1 = N_2 T_2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total man-hours needed to tile the floor.",
+              "work": "\\(10 \\times 3 = 30\\text{ man-hours}\\)"
+            },
+            {
+              "explain": "Divide the total man-hours by the new time (\\(2\\) hours).",
+              "work": "\\(N = \\dfrac{30}{2} = 15\\)"
+            },
+            {
+              "explain": "State the number of men required.",
+              "work": "\\(15\\text{ men}\\)"
+            }
+          ]
         }
       ]
     },

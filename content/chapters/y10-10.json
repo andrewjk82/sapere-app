@@ -134,6 +134,150 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jr2004-y10-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "What is the time \\(8\\) hours and \\(43\\) minutes after \\(10\\text{:}28\\text{ am}\\)?",
+          "options": [
+            "\\(7\\text{:}11\\text{ pm}\\)",
+            "\\(8\\text{:}11\\text{ pm}\\)",
+            "\\(6\\text{:}11\\text{ pm}\\)",
+            "\\(7\\text{:}15\\text{ pm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Add \\(8\\) hours to \\(10\\text{:}28\\text{ am}\\) first (reaching \\(6\\text{:}28\\text{ pm}\\)), then add \\(43\\) minutes.",
+          "keyPoints": [
+            {
+              "text": "\\(8\\) hours and \\(43\\) minutes",
+              "note": "Remember \\(28 + 43 = 71\\text{ minutes} = 1\\text{ hour } 11\\text{ minutes}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add \\(8\\) hours to \\(10\\text{:}28\\text{ am}\\).",
+              "work": "\\(10\\text{:}28\\text{ am} + 8\\text{ h} = 6\\text{:}28\\text{ pm}\\)"
+            },
+            {
+              "explain": "Add \\(43\\) minutes to \\(28\\) minutes: \\(28 + 43 = 71\\text{ min} = 1\\text{ h } 11\\text{ min}\\).",
+              "work": "\\(6\\text{:}28\\text{ pm} + 43\\text{ min} = 7\\text{:}11\\text{ pm}\\)"
+            },
+            {
+              "explain": "State the final time.",
+              "work": "\\(7\\text{:}11\\text{ pm}\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2004-y10-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In the numeral \\(9.731\\) the digit \"9\" has:",
+          "options": [
+            "\\(30\\) times the value of the \"3\"",
+            "\\(9\\) times the value of the \"1\"",
+            "\\(3\\) times the value of the \"3\"",
+            "\\(300\\) times the value of the \"3\""
+          ],
+          "answer": 3,
+          "hint": "Write the place value of \"9\" (\\(9\\)) and \"3\" (\\(0.03\\)), then divide \\(9 \\div 0.03\\).",
+          "keyPoints": [
+            {
+              "text": "\\(9.731\\)",
+              "note": "The digit \"9\" has value \\(9\\) and the digit \"3\" has value \\(0.03 = \\dfrac{3}{100}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the place value of each digit: \"9\" is \\(9\\) units and \"3\" is \\(3\\) hundredths (\\(0.03\\)).",
+              "work": "\\(\\text{Value of } 9 = 9, \\quad \\text{Value of } 3 = 0.03\\)"
+            },
+            {
+              "explain": "Divide \\(9\\) by \\(0.03\\) to find the ratio.",
+              "work": "\\(\\dfrac{9}{0.03} = \\dfrac{900}{3} = 300\\)"
+            },
+            {
+              "explain": "Conclude that the \"9\" has \\(300\\) times the value of the \"3\".",
+              "work": "\\(300\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2004-y10-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "If \\(a\\) and \\(b\\) are both even, which of the following expressions can give an odd result?",
+          "options": [
+            "\\((a + b) \\div 2\\)",
+            "\\(ab\\)",
+            "\\(a + b\\)",
+            "\\((ab) \\div 2\\)"
+          ],
+          "answer": 0,
+          "hint": "Test a simple pair of even integers such as \\(a = 2\\) and \\(b = 4\\) in each expression.",
+          "keyPoints": [
+            {
+              "text": "\\(a\\) and \\(b\\) are both even",
+              "note": "Write \\(a = 2m, b = 2n\\): \\(ab = 4mn\\), \\(ab \\div 2 = 2mn\\), \\(a + b = 2(m+n)\\) are always even, while \\((a+b)\\div 2 = m+n\\) can be odd."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(a = 2m\\) and \\(b = 2n\\) for integers \\(m, n\\). Check \\(ab = 4mn\\), \\(a + b = 2(m + n)\\), and \\((ab) \\div 2 = 2mn\\): all three have a factor of \\(2\\), so they are ALWAYS even.",
+              "work": "\\(ab = 4mn, \\quad a + b = 2(m + n), \\quad \\dfrac{ab}{2} = 2mn\\)"
+            },
+            {
+              "explain": "Check \\((a + b) \\div 2 = m + n\\): if \\(a = 2\\) (\\(m = 1\\)) and \\(b = 4\\) (\\(n = 2\\)), then \\((2 + 4) \\div 2 = 3\\), which is odd.",
+              "work": "\\(\\dfrac{2 + 4}{2} = 3 \\quad (\\text{odd})\\)"
+            },
+            {
+              "explain": "Therefore \\((a + b) \\div 2\\) is the only expression that can give an odd result.",
+              "work": "\\((a + b) \\div 2\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2004-y10-q12",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Express \\(27\\,225\\) as a product of its prime factors.",
+          "options": [
+            "\\(3^2 \\times 5 \\times 11^2\\)",
+            "\\(3^3 \\times 5^2 \\times 11^2\\)",
+            "\\(3^2 \\times 5^2 \\times 11\\)",
+            "\\(3^2 \\times 5^2 \\times 11^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Divide \\(27\\,225\\) by \\(25 = 5^2\\) first (since it ends in \\(25\\)), then factor the remaining quotient.",
+          "keyPoints": [
+            {
+              "text": "prime factors",
+              "note": "Divide repeatedly by small primes: \\(27\\,225 \\div 25 = 1089\\), and \\(1089 = 9 \\times 121\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since \\(27\\,225\\) ends in \\(25\\), divide by \\(25 = 5^2\\).",
+              "work": "\\(27\\,225 = 25 \\times 1089 = 5^2 \\times 1089\\)"
+            },
+            {
+              "explain": "Divide \\(1089\\) by \\(9 = 3^2\\) (sum of digits \\(1 + 0 + 8 + 9 = 18\\) is divisible by \\(9\\)).",
+              "work": "\\(1089 = 9 \\times 121 = 3^2 \\times 11^2\\)"
+            },
+            {
+              "explain": "Combine all prime factors in ascending order.",
+              "work": "\\(27\\,225 = 3^2 \\times 5^2 \\times 11^2\\)"
+            }
+          ]
         }
       ]
     },
@@ -337,6 +481,42 @@
             "school": "Abbotsleigh",
             "sourceFile": "/Users/andrewkim/Desktop/Paperdone/ Done/Y9/MG_Task4_yr10Maths_Band1.pdf"
           }
+        },
+        {
+          "id": "jr2004-y10-q32b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "If a car travels one kilometre at \\(30\\) km/hour and then another kilometre at \\(40\\) km/hour, what is its average speed for the \\(2\\) kilometres?",
+          "options": [
+            "\\(35\\) km/hour",
+            "\\(34\\dfrac{2}{7}\\) km/hour",
+            "\\(34\\dfrac{1}{2}\\) km/hour",
+            "\\(33\\dfrac{1}{3}\\) km/hour"
+          ],
+          "answer": 1,
+          "hint": "Average speed is ALWAYS \\(\\dfrac{\\text{Total Distance}}{\\text{Total Time}}\\), NOT the average of \\(30\\) and \\(40\\)!",
+          "keyPoints": [
+            {
+              "text": "average speed",
+              "note": "Find each leg's time \\(T_1 = \\dfrac{1}{30}\\text{ h}\\) and \\(T_2 = \\dfrac{1}{40}\\text{ h}\\), then divide \\(2\\text{ km}\\) by \\(T_1 + T_2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the time taken for each \\(1\\text{ km}\\) leg using \\(T = \\dfrac{D}{S}\\).",
+              "work": "\\(T_1 = \\dfrac{1}{30}\\text{ h}, \\quad T_2 = \\dfrac{1}{40}\\text{ h}\\)"
+            },
+            {
+              "explain": "Add the two times over a common denominator of \\(120\\).",
+              "work": "\\(T_{\\text{total}} = \\dfrac{1}{30} + \\dfrac{1}{40} = \\dfrac{4 + 3}{120} = \\dfrac{7}{120}\\text{ h}\\)"
+            },
+            {
+              "explain": "Divide the total distance (\\(2\\text{ km}\\)) by the total time.",
+              "work": "\\(\\text{Average speed} = 2 \\div \\dfrac{7}{120} = \\dfrac{240}{7} = 34\\dfrac{2}{7}\\)"
+            }
+          ]
         }
       ]
     }

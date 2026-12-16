@@ -27723,6 +27723,46 @@
               "work": "\\(499.20\\text{ dollars}\\)"
             }
           ]
+        },
+        {
+          "id": "jr2004-y10-q22",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Joe buys a \\(\\$4500\\) T.V. on terms with \\(10\\%\\) deposit and \\(24\\) equal monthly instalments of \\(\\$200\\). What is the simple interest rate per annum, correct to \\(1\\) decimal place?",
+          "options": [
+            "\\(9.9\\)",
+            "\\(9.3\\)",
+            "\\(8.8\\)",
+            "\\(9.4\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the balance owed after the \\(10\\%\\) deposit (\\(P = \\$4050\\)), find the total interest paid over \\(2\\) years (\\(I = 24 \\times 200 - 4050\\)), then solve \\(I = PRN\\) for \\(R\\).",
+          "keyPoints": [
+            {
+              "text": "simple interest rate per annum",
+              "note": "Calculate interest on the financed balance \\(P = \\$4050\\) over \\(N = 2\\text{ years}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the \\(10\\%\\) deposit and subtract it from \\(\\$4500\\) to find the principal borrowed.",
+              "work": "\\(\\text{Deposit} = 0.10 \\times 4500 = \\$450, \\quad P = 4500 - 450 = \\$4050\\)"
+            },
+            {
+              "explain": "Calculate the total paid in instalments and subtract \\(P\\) to find the interest \\(I\\).",
+              "work": "\\(\\text{Instalments} = 24 \\times 200 = \\$4800 \\implies I = 4800 - 4050 = \\$750\\)"
+            },
+            {
+              "explain": "Substitute \\(I = 750\\), \\(P = 4050\\), and \\(N = 2\\text{ years}\\) into \\(I = PRN\\).",
+              "work": "\\(750 = 4050 \\times R \\times 2 \\implies R = \\dfrac{750}{8100} \\approx 0.09259\\)"
+            },
+            {
+              "explain": "Convert to a percentage and round to \\(1\\) decimal place (note: original paper printed option A as \\(8.3\\) instead of \\(9.3\\)).",
+              "work": "\\(R \\approx 9.26\\% \\approx 9.3\\%\\)"
+            }
+          ]
         }
       ]
     },
@@ -37524,6 +37564,42 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jr2004-y10-q31f",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Sam buys a computer system for \\(\\$1550\\). If the computer system depreciates at a rate of \\(15\\%\\) per annum, calculate its value after \\(3\\) years, to the nearest \\(10\\) cents.",
+          "options": [
+            "\\(\\$852.50\\)",
+            "\\(\\$951.90\\)",
+            "\\(\\$1085.00\\)",
+            "\\(\\$952.00\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the declining-balance depreciation formula \\(S = V_0(1 - r)^n\\) with \\(V_0 = 1550\\), \\(r = 0.15\\), and \\(n = 3\\).",
+          "keyPoints": [
+            {
+              "text": "depreciates at a rate of \\(15\\%\\) per annum",
+              "note": "Multiply by \\(1 - 0.15 = 0.85\\) three times."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the compound depreciation formula \\(S = V_0(1 - r)^n\\).",
+              "work": "\\(S = 1550(1 - 0.15)^3 = 1550(0.85)^3\\)"
+            },
+            {
+              "explain": "Evaluate \\(0.85^3 = 0.614125\\) and multiply by \\(1550\\).",
+              "work": "\\(S = 1550 \\times 0.614125 = 951.89375\\)"
+            },
+            {
+              "explain": "Round to the nearest \\(10\\) cents.",
+              "work": "\\(\\$951.90\\)"
+            }
+          ]
         }
       ]
     },
