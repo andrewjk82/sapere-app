@@ -63,5 +63,7 @@ const pr = buildPaperResult(mk.paper.qs, { b: 3, '~11c': 0 }, { paperTotal: 12, 
 assert.deepEqual(pr, { marks: { b: 3, '~11c': 0 }, right: 2, count: 4, score: 6, total: 12, reviewed: ['b'], markedAt: 'n' });
 assert.deepEqual(weakTopics(mk.paper, pr.marks).map((t) => [t.id, t.lost, t.count]), [['t1', 2, 6]]);
 assert.deepEqual(papersToReview([lesson('A', '2026-12-08', { paperMarks: { a: pr } })]), []);   // b reviewed, ~11c not in the bank
-for (const [id, t] of Object.entries(JSON.parse(fs.readFileSync('tools/content/paper-marks.json', 'utf8')))) assert.ok([70, 100].includes(Object.values(t).reduce((n, m) => n + m, 0)), id);
+// Totals printed on the cover. Anything that is not out of 70 or 100 is listed here.
+const COVER = { 'cranbrook2020e1': 25, 'hornsbygirls2020-e1': 47, 'glenwood2020-pre': 51, 'blacktown2020-y11e1': 55, 'gosford2020-pre': 56, 'fortst2020p': 60, 'caringbah2020-y11e1': 65, 'hurlstone2020-y11a': 72, 'hornsby2020-y11a': 75, 'abbotsleigh2024-y11a': 80, 'barker2021-y11a': 80 };
+for (const [id, t] of Object.entries(JSON.parse(fs.readFileSync('tools/content/paper-marks.json', 'utf8')))) assert.ok((COVER[id] ? [COVER[id]] : [70, 100]).includes(Object.values(t).reduce((n, m) => n + m, 0)), id);
 console.log('past papers: ok');
