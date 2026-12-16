@@ -1,5 +1,5 @@
 import { CURRICULUM_DATA } from '../constants/curriculumData.js';
-import { gotMarks, lessonPapers } from './pastPapers.js';
+import { gotMarks, lessonPapers, limitPaper } from './pastPapers.js';
 
 /**
  * One student's weak points, from everything they have answered: past papers, textbook homework, Daily Practice and
@@ -52,7 +52,7 @@ export const markedPaperIds = (sessions) => [...new Set((sessions || []).flatMap
 
 const paperRows = (sessions, papers) => (sessions || []).flatMap((s) => lessonPapers(s).flatMap((p) => {
   const result = s.paperMarks?.[p.id];
-  const data = papers?.[p.id];
+  const data = limitPaper(papers?.[p.id], p);
   if (!result || !data) return [];
   const by = new Map();
   data.qs.forEach(([id, label, token, topicId, max]) => {
@@ -200,4 +200,32 @@ export const weaknessByChapter = (topics) => {
     map.get(t.chapterId).topics.push(t);
   });
   return [...map.values()];
+};
+
+const closed = (s) => ['submitted', 'checked', 'excused', 'deleted'].includes(s.homeworkStatus) || s.isHomeworkCompleted === true;
+const LAST_LESSON_DAYS = 14;
+const OPEN_HOMEWORK_DAYS = 56;      // the student's own homework list drops it after this (utils/homework)
+
+/**
+ * The lessons new homework can go on, best first: the latest lesson up to today while its homework is still open (so it is
+ * due next time), then the next two lessons. [{ session, due }], due = the lesson after it, '' when none is booked.
+ */
+export const homeworkLessons = (sessions, today = new Date().toLocaleDateString('en-CA')) => {
+  const list = (sessions || []).filter((s) => s?.id && s.date && s.attendance !== 'cancelled')
+    .sort((a, b) => a.date.localeCompare(b.date) || String(a.startTime || '').localeCompare(String(b.startTime || '')));
+  const oldest = new Date(new Date(`${today}T12:00:00`).getTime() - LAST_LESSON_DAYS * DAY).toLocaleDateString('en-CA');
+  const last = list.filter((s) => s.date <= today).at(-1);
+  return [...(last && last.date >= oldest && !closed(last) ? [last] : []), ...list.filter((s) => s.date > today).slice(0, 2)]
+    .map((session) => ({ session, due: list.find((s) => s.date > session.date)?.date || '' }));
+};
+
+/** Topics with homework set and not handed in yet: topicId → date of the lesson it was set on. */
+export const topicsSet = (sessions, today = new Date().toLocaleDateString('en-CA')) => {
+  const oldest = new Date(new Date(`${today}T12:00:00`).getTime() - OPEN_HOMEWORK_DAYS * DAY).toLocaleDateString('en-CA');
+  const out = new Map();
+  (sessions || []).filter((s) => s.date >= oldest && String(s.homework || '').trim() && !closed(s)).forEach((s) => {
+    [...(s.learnedTopics || []).map((t) => t?.id), ...lessonPapers(s).filter((p) => p.only && !s.paperMarks?.[p.id]).map((p) => p.topicId)].filter(Boolean)
+      .forEach((id) => { if (!out.has(id) || out.get(id) < s.date) out.set(id, s.date); });
+  });
+  return out;
 };

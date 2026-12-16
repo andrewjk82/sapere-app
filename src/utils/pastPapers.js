@@ -12,6 +12,18 @@ export const lessonPapers = (session) => {
   return (Array.isArray(session?.homeworkPapers) ? session.homeworkPapers : []).filter((p) => p?.id && p.title && lines.has(paperLine(p)));
 };
 
+/**
+ * A homework paper can be only some of its questions: `only` lists their ids (and `topicId` what they are on). Its title
+ * names them, so the homework text does too. Everything that marks or counts the paper then sees just those questions.
+ */
+export const paperPart = (paper, qs, topicId) => ({ id: paper.id, title: `${paperTitle(paper)} · Q${qs.map((q) => q[1]).join(', Q')} only`, only: qs.map((q) => q[0]), topicId });
+export const limitPaper = (data, paper) => {
+  if (!data || !Array.isArray(paper?.only)) return data;
+  const want = new Set(paper.only);
+  const qs = data.qs.filter(([id]) => want.has(id));
+  return { ...data, title: paper.title, qs, ...(data.total ? { total: qs.reduce((n, q) => n + (q[4] || 0), 0) } : {}) };
+};
+
 /** Extra note without the papers' own lines, and back again. */
 export const withoutPaperLines = (text, papers) => {
   const lines = new Set(papers.map(paperLine));
@@ -24,7 +36,7 @@ export const papersGiven = (sessions, { excludeIds = [] } = {}) => {
   const out = {};
   (sessions || []).forEach((s) => {
     if (excludeIds.includes(s.id)) return;
-    lessonPapers(s).forEach((p) => { if (!out[p.id] || out[p.id] < (s.date || '')) out[p.id] = s.date || ''; });
+    lessonPapers(s).filter((p) => !p.only).forEach((p) => { if (!out[p.id] || out[p.id] < (s.date || '')) out[p.id] = s.date || ''; });
   });
   return out;
 };

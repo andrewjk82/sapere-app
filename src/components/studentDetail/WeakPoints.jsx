@@ -1,11 +1,14 @@
 import { useEffect, useMemo, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { arrayUnion, doc, getDoc, updateDoc } from 'firebase/firestore';
 import { db } from '../../firebase/config';
 import { getPastPaper } from '../../services/contentLoader';
 import { sectionName } from '../../utils/pastPapers';
-import { kindInfo, markedPaperIds, MIN_QUESTIONS, SOURCE_LABEL, SOURCES, studentWeakness, weaknessByChapter } from '../../utils/studentWeakness';
+import { getAssignedCurriculumTopics } from '../../utils/curriculumTopicOptions';
+import { homeworkLessons, kindInfo, markedPaperIds, MIN_QUESTIONS, SOURCE_LABEL, SOURCES, studentWeakness, topicsSet, weaknessByChapter } from '../../utils/studentWeakness';
 import { useToast } from '../../context/ToastContext';
 import { ReviewPage } from '../class/ExamMistakes';
+import ClassHomeworkModal from '../ClassHomeworkModal';
 
 // Teacher only: one student's weak points from past papers, homework, Daily Practice and Exam Prep together.
 // Lessons and practice results are already loaded by the page; opening this tab adds one Firestore read (Exam Prep).
@@ -42,7 +45,39 @@ function Evidence({ topic, onSolve, onOpenHomework }) {
   );
 }
 
-export default function WeakPoints({ accountUid, sessions, practice, calculation, onGoTab }) {
+// "Set homework" on a weak topic: the Class page's own homework window, with the topic ready and a choice of lesson.
+function SetHomework({ topic, student, sessions, onClose }) {
+  const [lessons] = useState(() => homeworkLessons(sessions));       // fixed while open, so a live update cannot move the choice
+  const [id, setId] = useState(lessons[0]?.session.id || '');
+  const lesson = lessons.find((l) => l.session.id === id)?.session;
+  const option = useMemo(() => getAssignedCurriculumTopics(student || {}).find((t) => t.id === topic.topicId)
+    || { id: topic.topicId, code: topic.code, title: topic.title, label: [topic.code, topic.title].filter(Boolean).join(' · '), chapterId: topic.chapterId, chapterTitle: topic.chapterTitle }, [student, topic]);
+  if (!lesson) return null;
+  return createPortal(
+    <ClassHomeworkModal
+      key={id}
+      unit={{ sessions: [lesson] }}
+      student={student}
+      sessions={sessions}
+      focus={{ topic: option, kind: topic.kind }}
+      soloNote={lesson.groupId ? 'For this student only, not the whole group. If you save homework for the group later, it replaces this.' : ''}
+      lessonPicker={(
+        <div className="cls-pp-courses cls-hw-lessons" role="group" aria-label="Lesson this homework is set on">
+          {lessons.map(({ session, due }) => (
+            <button key={session.id} type="button" aria-pressed={session.id === id} onClick={() => setId(session.id)}>
+              {shortDate(session.date)} lesson{due ? ` · due ${shortDate(due)}` : ''}
+            </button>
+          ))}
+        </div>
+      )}
+      onSaved={() => {}}
+      onClose={onClose}
+    />,
+    document.body,
+  );
+}
+
+export default function WeakPoints({ student, accountUid, sessions, practice, calculation, onGoTab }) {
   const { showToast } = useToast();
   const [papers, setPapers] = useState({});
   const [paperProblem, setPaperProblem] = useState(false);
@@ -50,6 +85,7 @@ export default function WeakPoints({ accountUid, sessions, practice, calculation
   const [filter, setFilter] = useState('attention');
   const [open, setOpen] = useState('');
   const [review, setReview] = useState(null);
+  const [setting, setSetting] = useState(null);
 
   const paperKey = markedPaperIds(sessions).join('|');
   useEffect(() => {
@@ -77,6 +113,9 @@ export default function WeakPoints({ accountUid, sessions, practice, calculation
   }), [sessions, papers, practice, calculation, examPrep, accountUid]);
   const chapters = useMemo(() => weaknessByChapter(filter === 'all' ? view.topics : view.topics.filter((t) => t.level === 'weak' || t.level === 'watch')), [view, filter]);
 
+  const already = useMemo(() => topicsSet(sessions), [sessions]);
+  const canSet = useMemo(() => homeworkLessons(sessions).length > 0, [sessions]);
+
   if (!sessions) return <p className="sd-muted">Loading…</p>;
   if (!view.topics.length) return <section className="sd-tile"><h3 className="sd-h">Weak points</h3><p className="sd-muted" style={{ margin: 0 }}>Nothing to go on yet. This fills in once homework or a past paper is marked, or the student does Daily Practice.</p></section>;
 
@@ -100,6 +139,11 @@ export default function WeakPoints({ accountUid, sessions, practice, calculation
     setTimeout(() => document.getElementById(`wp-${id}`)?.scrollIntoView({ block: 'center' }), 0);
   };
 
+  const setButton = (t) => (
+    <button type="button" className="sd-btn sd-btn--soft sd-wp-set" disabled={!canSet} title={canSet ? undefined : 'Add a lesson first: homework is set on a lesson.'} onClick={() => setSetting(t)}>Set homework</button>
+  );
+  const setTag = (t) => already.has(t.topicId) && <small className="sd-wp-already">Homework set {shortDate(already.get(t.topicId))}</small>;
+
   return (
     <div className="sd-overview">
       {(paperProblem || examPrep.failed) && <p className="sd-error" role="alert">{[paperProblem && 'A past paper', examPrep.failed && 'Exam Prep'].filter(Boolean).join(' and ')} could not be loaded, so it is not counted here. Reload the page to try again.</p>}
@@ -115,7 +159,8 @@ export default function WeakPoints({ accountUid, sessions, practice, calculation
                 <small>{t.year} · {t.chapterTitle}</small>
                 <p>{t.reason}</p>
                 <p className="sd-wp-next">{kindInfo(t.kind)?.next}</p>
-                <button type="button" className="sd-hw-toggle" onClick={() => show(t.topicId)}>See why</button>
+                {setTag(t)}
+                <span className="sd-wp-acts">{setButton(t)}<button type="button" className="sd-hw-toggle" onClick={() => show(t.topicId)}>See why</button></span>
               </li>
             ))}
           </ol>
@@ -148,6 +193,7 @@ export default function WeakPoints({ accountUid, sessions, practice, calculation
                   <>
                     {t.kind && <p className="sd-wp-why"><b>{kindInfo(t.kind).label}.</b> {t.reason} {kindInfo(t.kind).next}</p>}
                     {t.level === 'few' && <p className="sd-wp-why">{t.n === 0 ? 'No question' : `Only ${t.n} ${t.n === 1 ? 'question' : 'questions'}`} counted so far; {MIN_QUESTIONS} are needed to judge.</p>}
+                    <p className="sd-wp-acts sd-wp-acts--row">{setButton(t)}{setTag(t)}</p>
                     <Evidence topic={t} onSolve={solve} onOpenHomework={() => onGoTab('homework')} />
                   </>
                 )}
@@ -157,6 +203,7 @@ export default function WeakPoints({ accountUid, sessions, practice, calculation
         ))}
         <p className="sd-muted sd-wp-foot">The % weighs past papers double and recent work more. Under 60% is weak, under 80% is to watch. Daily Practice covers the last 60 results; extra rounds are not included.</p>
       </section>
+      {setting && <SetHomework topic={setting} student={student} sessions={sessions} onClose={() => setSetting(null)} />}
       {review && <ReviewPage items={review.items} onDone={solved} onClose={() => setReview(null)} />}
     </div>
   );

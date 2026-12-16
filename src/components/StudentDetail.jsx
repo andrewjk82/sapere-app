@@ -1847,6 +1847,7 @@ const StudentDetail = ({ studentId, onBack }) => {
       case "weak":
         return (
           <WeakPoints
+            student={student}
             accountUid={challengeResultsUid}
             sessions={progressSessions}
             practice={dailyPracticeStats}

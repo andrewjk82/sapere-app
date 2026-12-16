@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
-import { markedPaperIds, studentWeakness, weaknessByChapter } from '../src/utils/studentWeakness.js';
+import { limitPaper, paperPart, papersGiven } from '../src/utils/pastPapers.js';
+import { homeworkLessons, markedPaperIds, studentWeakness, topicsSet, weaknessByChapter } from '../src/utils/studentWeakness.js';
 
 const today = '2026-12-16';
 const T = 'y8-1a'; const U = 'y7-8a'; const V = 'y7-7a';
@@ -61,3 +62,20 @@ assert.equal(only({ practice: [stat('2026-12-10', T, 7, 10)] }).kind, 'shaky');
 assert.equal(weaknessByChapter(run({ practice: [stat('2026-12-10', U, 1, 5), stat('2026-12-10', V, 1, 5)] }).topics).length, 2);
 assert.equal(run({ sessions: null }).topics.length, 0);
 console.log('student weakness ok');
+
+// Setting homework: which lesson, and what is already set
+const L = (id, date, x = {}) => ({ id, date, ...x });
+const lessons = [L('a', '2026-12-01'), L('b', '2026-12-15'), L('c', '2026-12-22'), L('d', '2026-12-29', { attendance: 'cancelled' }), L('e', '2027-01-05')];
+assert.deepEqual(homeworkLessons(lessons, today).map((l) => [l.session.id, l.due]), [['b', '2026-12-22'], ['c', '2027-01-05'], ['e', '']]);
+assert.deepEqual(homeworkLessons([L('b', '2026-12-15', { homeworkStatus: 'checked' }), L('c', '2026-12-22')], today).map((l) => l.session.id), ['c']);
+assert.deepEqual(homeworkLessons([L('a', '2026-10-01')], today), []);
+const part = paperPart(P, [paper.qs[0]], T);
+assert.deepEqual(part, { id: 'p1', title: 'Knox 2021 · Q1 only', only: ['a'], topicId: T });
+const partLesson = { id: 's3', date: '2026-12-14', homework: `Past paper: ${part.title}`, homeworkPapers: [part] };
+assert.deepEqual([...topicsSet([partLesson, L('b', '2026-12-15', { homework: 'x', learnedTopics: [{ id: U }] }), L('c', '2026-12-13', { homework: 'x', homeworkStatus: 'checked', learnedTopics: [{ id: V }] })], today)], [[T, '2026-12-14'], [U, '2026-12-15']]);
+// Only the set questions are marked and counted; the paper still counts as not set whole
+assert.deepEqual([limitPaper(paper, part).total, limitPaper(paper, part).qs.length, limitPaper(paper, P)], [4, 1, paper]);
+t = only({ sessions: [{ ...partLesson, paperMarks: { p1: { marks: { a: 3 } } } }], papers: { p1: paper } });
+assert.deepEqual([t.topicId, t.sources.paper.got, t.sources.paper.total], [T, 3, 4]);
+assert.deepEqual(papersGiven([partLesson]), {});
+console.log('weak point homework ok');

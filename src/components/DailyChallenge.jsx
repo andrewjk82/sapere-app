@@ -1851,6 +1851,8 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
         // (topicId, topicCode, topicTitle, correct) so the main stat doc stays small.
         const insightResults = slimAnswerResults.map(r => r ? {
           correct: r.correct,
+          // Which bank question it was, for finding the weak kind of question inside a topic (Daily Calculation's are generated).
+          ...(challengeType !== 'calc' && r.questionId ? { questionId: String(r.questionId) } : {}),
           topicId: r.topicId || '',
           topicCode: r.topicCode || '',
           topicTitle: r.topicTitle || '',

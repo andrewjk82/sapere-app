@@ -6,9 +6,11 @@ import { getAssignedCurriculumTopics, getStudentDisplayYear } from '../utils/cur
 import { findPreviousCoveredSession, findNextTopic, splitHomeworkExtra, composeHomework } from '../utils/lessonTopics';
 import { toHistoryRow, topicHomeworkStates } from '../utils/homeworkTopicHistory';
 import PastPaperPicker from './class/PastPaperPicker';
+import TopicExamQuestions from './class/TopicExamQuestions';
 import { lessonPapers, papersGiven, withPaperLines, withoutPaperLines } from '../utils/pastPapers';
 import { useToast } from '../context/ToastContext';
 import { notifyHomework } from '../utils/notifyHomework';
+import './class-page.css';
 
 // "Assign homework" from the Class page: the same "Today covered" topic picker the Schedule lesson editor uses.
 // The picked topics are the lesson's learnedTopics AND the homework (worksheet PDFs); the optional extra note is
@@ -16,20 +18,31 @@ import { notifyHomework } from '../utils/notifyHomework';
 // homework text, and does not count as a covered topic. One batched write to the lesson's session doc(s) — one per student in a group — and
 // the same "New homework assigned" notice the Schedule sends.
 
+//
+// From a student's Weak points it opens with `focus` = { topic, kind }: the topic is already picked, or, for a topic that
+// is weak in exams, exam questions on it are offered first. `lessonPicker` chooses the lesson; `soloNote` warns for a group.
+
 const esc = (v = '') => String(v).replace(/[<>&]/g, (c) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;' }[c]));
 const todayKey = () => new Date().toLocaleDateString('en-CA');
 const nextLessonDate = (sessions, studentId, after) => (sessions || [])
   .filter((s) => s.studentId === studentId && (s.date || '') > (after || ''))
   .map((s) => s.date).sort()[0] || '';
 
-export default function ClassHomeworkModal({ unit, student, sessions, onSaved, onClose }) {
+export default function ClassHomeworkModal({ unit, student, sessions, onSaved, onClose, focus = null, lessonPicker = null, soloNote = '' }) {
   const { showToast } = useToast();
   const lesson = unit.sessions[0];
   const studentId = lesson.studentId || lesson.groupStudents?.[0]?.studentId || '';
-  const [selected, setSelected] = useState(() => (Array.isArray(lesson.learnedTopics) ? lesson.learnedTopics : []));
+  const examFocus = focus?.kind === 'exam';
+  const [selected, setSelected] = useState(() => {
+    const had = Array.isArray(lesson.learnedTopics) ? lesson.learnedTopics : [];
+    return !focus || examFocus || had.some((t) => t?.id === focus.topic.id) ? had : [...had, focus.topic];
+  });
   const [papers, setPapers] = useState(() => lessonPapers(lesson));
-  const [tab, setTab] = useState('topics');
-  const [extra, setExtra] = useState(() => withoutPaperLines(splitHomeworkExtra(lesson.homework, Array.isArray(lesson.learnedTopics) ? lesson.learnedTopics : []), lessonPapers(lesson)));
+  const [tab, setTab] = useState(examFocus ? 'papers' : 'topics');
+  const [extra, setExtra] = useState(() => {
+    const note = withoutPaperLines(splitHomeworkExtra(lesson.homework, Array.isArray(lesson.learnedTopics) ? lesson.learnedTopics : []), lessonPapers(lesson));
+    return focus?.kind === 'forgotten' ? [note, `${focus.topic.code || focus.topic.title}: a short review, about 10 questions`].filter(Boolean).join('\n') : note;
+  });
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
 
@@ -107,6 +120,8 @@ export default function ClassHomeworkModal({ unit, student, sessions, onSaved, o
         <p className="cls-muted cls-modal-for">
           {unit.sessions.length > 1 ? `Group · ${unit.sessions.length} students` : (lesson.studentName || student?.name || 'Student')} · {lesson.date} {lesson.startTime}
         </p>
+        {lessonPicker}
+        {soloNote && <p className="cls-muted cls-modal-for">{soloNote}</p>}
         <div className="cls-hw-tabs" role="tablist" aria-label="Homework type">
           <button type="button" role="tab" aria-selected={tab === 'topics'} onClick={() => setTab('topics')}>Topics{selected.length ? ` (${selected.length})` : ''}</button>
           <button type="button" role="tab" aria-selected={tab === 'papers'} onClick={() => setTab('papers')}>Past papers{papers.length ? ` (${papers.length})` : ''}</button>
@@ -125,7 +140,10 @@ export default function ClassHomeworkModal({ unit, student, sessions, onSaved, o
             />
           </>
         ) : (
+          <>
+          {focus && <TopicExamQuestions topic={focus.topic} selected={papers} onToggle={togglePaper} sessions={(sessions || []).filter((s) => s.studentId === studentId)} currentId={lesson.id} />}
           <PastPaperPicker selected={papers} onToggle={togglePaper} given={given} studentYears={studentYears} />
+          </>
         )}
         <p className="cls-modal-label">Extra note (optional)</p>
         <textarea className="cls-modal-text" rows={2} value={extra} onChange={(e) => setExtra(e.target.value)} placeholder="e.g. Exercise 5C Q1–10" />

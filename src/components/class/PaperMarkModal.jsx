@@ -3,7 +3,7 @@ import { createPortal } from 'react-dom';
 import { doc, updateDoc } from 'firebase/firestore';
 import { db } from '../../firebase/config';
 import { getPastPaper } from '../../services/contentLoader';
-import { buildPaperResult, gotMarks, inBank, nextGot, nextMark, paperScoreProblem, papersFinishHomework, sectionName, weakTopics } from '../../utils/pastPapers';
+import { buildPaperResult, gotMarks, inBank, limitPaper, nextGot, nextMark, paperScoreProblem, papersFinishHomework, sectionName, weakTopics } from '../../utils/pastPapers';
 import { useToast } from '../../context/ToastContext';
 
 // Marks one student's past paper: every question starts as right, tap a number for wrong, again for half, again for right.
@@ -24,10 +24,10 @@ export default function PaperMarkModal({ session, paper, result, onSaved, onClos
   useEffect(() => {
     let cancelled = false;
     getPastPaper(paper.id)
-      .then((p) => { if (!cancelled) { setData(p); setProblem(p ? '' : 'This paper is no longer in the list.'); } })
+      .then((p) => { if (!cancelled) { setData(limitPaper(p, paper)); setProblem(p ? '' : 'This paper is no longer in the list.'); } })
       .catch(() => { if (!cancelled) setProblem('Could not load the paper.'); });
     return () => { cancelled = true; };
-  }, [paper.id, attempt]);
+  }, [paper, attempt]);
 
   const sections = useMemo(() => {
     const map = new Map();

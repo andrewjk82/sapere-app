@@ -315,7 +315,12 @@ button.sd-t { cursor: pointer; min-height: 32px; }
 .sd-wp-first small, .sd-wp-name small, .sd-wp-what small { color: #7a6a64; font-weight: 700; font-size: 0.8rem; overflow-wrap: anywhere; }
 .sd-wp-first p { margin: 4px 0 0; font-weight: 700; font-size: 0.9rem; line-height: 1.45; }
 .sd-wp-first p.sd-wp-next { margin-bottom: 6px; color: #6d4fc4; }
-.sd-wp-first .sd-hw-toggle { margin-top: auto; min-height: 32px; }
+.sd-wp-acts { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: auto; padding-top: 6px; }
+.sd-wp-acts--row { margin: 0 4px 10px; padding: 0; }
+.sd-wp-acts .sd-hw-toggle { min-height: 40px; }
+.sd-wp-set { min-height: 40px; padding: 0 16px; font-size: 0.85rem; }
+.sd-wp-set:disabled { background: #f3ebdf; color: #7a6a64; cursor: default; }
+.sd-wp-first .sd-wp-already, .sd-wp-already { color: #1f6b43; font-weight: 800; font-size: 0.8rem; }
 .sd-wp-calc { margin: 14px 0 0; font-weight: 700; color: #4a2f2a; }
 .sd-wp-filter { display: flex; flex-wrap: wrap; gap: 6px; }
 .sd-wp-ch { text-transform: none; letter-spacing: 0; font-size: 0.85rem; }

@@ -21,6 +21,7 @@
  *                                                                  context. Parts are never independently listed elsewhere (allIds, ids,
  *                                                                  hscTypes) — a part is only ever reachable as .parts[] of its parent.
  *                                 ├─ papers.<hash>.json            the past-paper list (tools/content/papers.mjs), no question numbers
+ *                                 ├─ paper-topics.<hash>.json      { topicId: [[paperId, questions on it]] }
  *                                 └─ papers/<paper>.<hash>.json    one paper: { id, title, …, topics: {id: title}, qs: [[questionId, label, section, topicId, marks?]], total? }
  *
  * Rules:
@@ -132,6 +133,16 @@ const paperList = papers.map(({ qs, ...p }) => {
 });
 const [papersName] = side('papers', paperList);
 manifest.papers = papersName;
+// topicId → [[paperId, questions on it]], most questions first: "exam questions on this topic" when setting homework.
+const paperTopics = {};
+papers.forEach((p) => {
+  const n = new Map();
+  p.qs.forEach(([, , , topicId]) => { if (topicId) n.set(topicId, (n.get(topicId) || 0) + 1); });
+  n.forEach((count, id) => { (paperTopics[id] = paperTopics[id] || []).push([p.id, count]); });
+});
+Object.values(paperTopics).forEach((list) => list.sort((a, b) => b[1] - a[1] || natural(a[0], b[0])));
+const [paperTopicsName] = side('paper-topics', paperTopics);
+manifest.paperTopics = paperTopicsName;
 manifest.ids = idsName; manifest.extra = extraName; manifest.hscTypes = hscName; manifest.allIds = allIdsName; manifest.admin = adminName; manifest.parts = partsName; manifest.sourceRefs = sourceRefsName;
 manifest.contentHash = sha(Object.values(manifest.chapters).flatMap((c) => Object.values(c).map((v) => v[0])).join(''));
 fs.writeFileSync(path.join(OUT, 'manifest.json'), JSON.stringify(manifest, null, 1));
