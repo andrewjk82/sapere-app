@@ -3197,6 +3197,90 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 285 178\" width=\"285\" height=\"178\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"165,26 225,26 225,146 65,146 65,86 165,86\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Right-angle marks matching original -->\n    <rect x=\"65\" y=\"86\" width=\"9\" height=\"9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <rect x=\"65\" y=\"137\" width=\"9\" height=\"9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <rect x=\"216\" y=\"137\" width=\"9\" height=\"9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <rect x=\"156\" y=\"77\" width=\"9\" height=\"9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    \n    <text x=\"195\" y=\"19\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x cm</text>\n    <text x=\"156\" y=\"60\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\">3 cm</text>\n    <text x=\"115\" y=\"79\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">2x cm</text>\n    <text x=\"56\" y=\"120\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\">3 cm</text>\n    \n  </svg>"
           }
+        },
+        {
+          "id": "khs09-y8-t4-nc-b",
+          "type": "mc",
+          "stem": "If the base of a triangle is \\(6\\text{ cm}\\) and its height is \\(5\\text{ cm}\\), find its area.",
+          "options": [
+            "\\(30\\text{ cm}^2\\)",
+            "\\(15\\text{ cm}^2\\)",
+            "\\(11\\text{ cm}^2\\)",
+            "\\(22\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the triangle area formula \\(A = \\dfrac{1}{2}bh\\) — remember to divide by \\(2\\)!",
+          "keyPoints": [
+            {
+              "text": "base of a triangle is \\(6\\text{ cm}\\)",
+              "note": "Use A = (1/2) × base × height."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the area formula for a triangle.",
+              "work": "A = \\frac{1}{2}bh"
+            },
+            {
+              "explain": "Substitute \\(b = 6\\) and \\(h = 5\\).",
+              "work": "A = \\frac{1}{2} \\times 6 \\times 5"
+            },
+            {
+              "explain": "Calculate \\(\\dfrac{1}{2} \\times 6 = 3\\), then multiply by \\(5\\).",
+              "work": "A = 3 \\times 5 = 15"
+            },
+            {
+              "explain": "Include square centimetre units.",
+              "work": "15\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s2-q12",
+          "type": "mc",
+          "stem": "Two squares \\(ABCD\\) and \\(MNPQ\\) are shown below, where \\(A, B, C, D\\) are the midpoints of the sides of \\(MNPQ\\). The area of \\(ABCD\\) is:",
+          "options": [
+            "twice the area of \\(MNPQ\\).",
+            "half the area of \\(MNPQ\\).",
+            "quarter the area of \\(MNPQ\\).",
+            "four times the area of \\(MNPQ\\)."
+          ],
+          "answer": 1,
+          "hint": "Draw the horizontal and vertical midlines \\(DB\\) and \\(AC\\) to split \\(MNPQ\\) into \\(8\\) identical right-angled triangles — count how many lie inside \\(ABCD\\).",
+          "keyPoints": [
+            {
+              "text": "midpoints of the sides",
+              "note": "Splitting along AC and BD creates 8 congruent right triangles: 4 inside ABCD and 4 outside."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw the dashed diagonals \\(AC\\) and \\(BD\\) of the inner square \\(ABCD\\) (shown in red).",
+              "work": "8\\text{ congruent triangles}",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 210 155\" width=\"210\" height=\"155\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <rect x=\"52\" y=\"24\" width=\"104\" height=\"104\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <polygon points=\"104,24 156,76 104,128 52,76\" fill=\"rgba(59,130,246,0.2)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <line x1=\"104\" y1=\"24\" x2=\"104\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"52\" y1=\"76\" x2=\"156\" y2=\"76\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n    <text x=\"42\" y=\"22\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">Q</text>\n    <text x=\"104\" y=\"18\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"160\" y=\"22\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">P</text>\n    <text x=\"162\" y=\"80\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"160\" y=\"142\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">N</text>\n    <text x=\"104\" y=\"144\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"40\" y=\"142\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">M</text>\n    <text x=\"38\" y=\"80\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Notice that the outer square \\(MNPQ\\) is divided into \\(4\\) smaller squares, each cut in half by a side of \\(ABCD\\).",
+              "work": "\\frac{4}{8} = \\frac{1}{2}"
+            },
+            {
+              "explain": "Exactly \\(4\\) of the \\(8\\) identical right triangles lie inside \\(ABCD\\) (shaded blue).",
+              "work": "\\frac{1}{2}"
+            },
+            {
+              "explain": "Therefore, the area of \\(ABCD\\) is half the area of \\(MNPQ\\).",
+              "work": "\\frac{1}{2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 210 155\" width=\"210\" height=\"155\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <rect x=\"52\" y=\"24\" width=\"104\" height=\"104\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <polygon points=\"104,24 156,76 104,128 52,76\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    \n    <text x=\"42\" y=\"22\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">Q</text>\n    <text x=\"104\" y=\"18\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"160\" y=\"22\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">P</text>\n    <text x=\"162\" y=\"80\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"160\" y=\"142\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">N</text>\n    <text x=\"104\" y=\"144\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"40\" y=\"142\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">M</text>\n    <text x=\"38\" y=\"80\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n  </svg>"
+          }
         }
       ]
     },
@@ -7258,6 +7342,225 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-nc-i",
+          "type": "mc",
+          "stem": "The length of an edge of a cube is \\(2\\text{ cm}\\). Find its volume.",
+          "options": [
+            "\\(8\\text{ cm}^3\\)",
+            "\\(6\\text{ cm}^3\\)",
+            "\\(24\\text{ cm}^3\\)",
+            "\\(4\\text{ cm}^3\\)"
+          ],
+          "answer": 0,
+          "hint": "Volume of a cube is \\(s^3 = 2 \\times 2 \\times 2\\).",
+          "keyPoints": [
+            {
+              "text": "edge of a cube is \\(2\\text{ cm}\\)",
+              "note": "Volume = s³ = 2³."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the volume formula for a cube.",
+              "work": "V = s^3"
+            },
+            {
+              "explain": "Substitute \\(s = 2\\text{ cm}\\).",
+              "work": "V = 2^3 = 2 \\times 2 \\times 2"
+            },
+            {
+              "explain": "Multiply to get \\(8\\).",
+              "work": "V = 8"
+            },
+            {
+              "explain": "Attach cubic centimetre units.",
+              "work": "8\\text{ cm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s1-q2c-i",
+          "type": "mc",
+          "stem": "Calculate the volume of the square prism shown below (square cross-section of side \\(15\\text{ cm}\\), length \\(21\\text{ cm}\\)).",
+          "options": [
+            "\\(315\\text{ cm}^3\\)",
+            "\\(6615\\text{ cm}^3\\)",
+            "\\(1710\\text{ cm}^3\\)",
+            "\\(4725\\text{ cm}^3\\)"
+          ],
+          "answer": 3,
+          "hint": "The front face is a \\(15\\text{ cm} \\times 15\\text{ cm}\\) square, so \\(V = 15 \\times 15 \\times 21\\).",
+          "keyPoints": [
+            {
+              "text": "square prism",
+              "note": "Cross-section is a 15 cm × 15 cm square."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area of the square cross-section (highlighted in yellow).",
+              "work": "A = 15 \\times 15 = 225",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 255 145\" width=\"255\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <rect x=\"44\" y=\"54\" width=\"60\" height=\"60\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <polygon points=\"44,54 140,24 200,24 104,54\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"104,54 200,24 200,84 104,114\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Equal ticks on square front face -->\n    <line x1=\"74\" y1=\"49\" x2=\"74\" y2=\"59\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"74\" y1=\"109\" x2=\"74\" y2=\"119\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"39\" y1=\"84\" x2=\"49\" y2=\"84\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"99\" y1=\"84\" x2=\"109\" y2=\"84\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"74\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\">15 cm</text>\n    <text x=\"166\" y=\"110\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">21 cm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Multiply by the prism length \\(21\\text{ cm}\\) (blue).",
+              "work": "V = 225 \\times 21"
+            },
+            {
+              "explain": "Evaluate the product.",
+              "work": "V = 4725"
+            },
+            {
+              "explain": "Attach cubic centimetre units.",
+              "work": "4725\\text{ cm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 255 145\" width=\"255\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <rect x=\"44\" y=\"54\" width=\"60\" height=\"60\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <polygon points=\"44,54 140,24 200,24 104,54\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"104,54 200,24 200,84 104,114\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Equal ticks on square front face -->\n    <line x1=\"74\" y1=\"49\" x2=\"74\" y2=\"59\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"74\" y1=\"109\" x2=\"74\" y2=\"119\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"39\" y1=\"84\" x2=\"49\" y2=\"84\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"99\" y1=\"84\" x2=\"109\" y2=\"84\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"74\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">15 cm</text>\n    <text x=\"166\" y=\"110\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">21 cm</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs09-y8-t4-s1-q2e-i",
+          "type": "mc",
+          "stem": "An aquarium is in the shape of a rectangular prism measuring \\(60\\text{ cm} \\times 82\\text{ cm} \\times 55\\text{ cm}\\). What is the volume of this aquarium?",
+          "options": [
+            "\\(196\\,800\\text{ cm}^3\\)",
+            "\\(27\\,060\\text{ cm}^3\\)",
+            "\\(270\\,600\\text{ cm}^3\\)",
+            "\\(25\\,460\\text{ cm}^3\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply all three dimensions: \\(V = 60 \\times 82 \\times 55\\).",
+          "keyPoints": [
+            {
+              "text": "60\\text{ cm} \\times 82\\text{ cm} \\times 55\\text{ cm}",
+              "note": "Use V = l × w × h."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the volume formula for a rectangular prism.",
+              "work": "V = l \\times w \\times h",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 285 160\" width=\"285\" height=\"160\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"44,72 152,72 152,132 44,132\" fill=\"#e0f2fe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"44,72 134,26 242,26 152,72\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"152,72 242,26 242,86 152,132\" fill=\"#bae6fd\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"98\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">60 cm</text>\n    <text x=\"208\" y=\"122\" font-size=\"12\" font-weight=\"700\" fill=\"#16a34a\">82 cm</text>\n    <text x=\"250\" y=\"60\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">55 cm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(60\\), \\(82\\), and \\(55\\).",
+              "work": "V = 60 \\times 82 \\times 55"
+            },
+            {
+              "explain": "Multiply \\(60 \\times 82 = 4920\\), then multiply by \\(55\\).",
+              "work": "4920 \\times 55 = 270600"
+            },
+            {
+              "explain": "Write the final volume with units.",
+              "work": "270600\\text{ cm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 285 160\" width=\"285\" height=\"160\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"44,72 152,72 152,132 44,132\" fill=\"#e0f2fe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"44,72 134,26 242,26 152,72\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"152,72 242,26 242,86 152,132\" fill=\"#bae6fd\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"98\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">60 cm</text>\n    <text x=\"208\" y=\"122\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">82 cm</text>\n    <text x=\"250\" y=\"60\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">55 cm</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs09-y8-t4-s1-q2e-ii",
+          "type": "mc",
+          "stem": "The \\(60\\text{ cm} \\times 82\\text{ cm} \\times 55\\text{ cm}\\) aquarium is filled with water to a height of \\(40\\text{ cm}\\). What is the amount of water in the aquarium in litres?",
+          "options": [
+            "\\(270.6\\text{ L}\\)",
+            "\\(19.68\\text{ L}\\)",
+            "\\(1968\\text{ L}\\)",
+            "\\(196.8\\text{ L}\\)"
+          ],
+          "answer": 3,
+          "hint": "Use height \\(40\\text{ cm}\\) (not \\(55\\text{ cm}\\)) to find the water volume in \\(\\text{cm}^3\\), then divide by \\(1000\\) since \\(1\\text{ L} = 1000\\text{ cm}^3\\).",
+          "keyPoints": [
+            {
+              "text": "height of \\(40\\text{ cm}\\)",
+              "note": "Water volume = 60 × 82 × 40 cm³, and 1000 cm³ = 1 L."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the volume of water using height \\(h = 40\\text{ cm}\\) (shown in red).",
+              "work": "V = 60 \\times 82 \\times 40",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 285 160\" width=\"285\" height=\"160\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"44,72 152,72 152,132 44,132\" fill=\"#e0f2fe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"44,72 134,26 242,26 152,72\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"152,72 242,26 242,86 152,132\" fill=\"#bae6fd\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"98\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">60 cm</text>\n    <text x=\"208\" y=\"122\" font-size=\"12\" font-weight=\"700\" fill=\"#16a34a\">82 cm</text>\n    <text x=\"250\" y=\"60\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">40 cm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Evaluate the product in cubic centimetres.",
+              "work": "V = 196800\\text{ cm}^3"
+            },
+            {
+              "explain": "Recall that \\(1\\text{ L} = 1000\\text{ cm}^3\\), so divide by \\(1000\\).",
+              "work": "\\frac{196800}{1000} = 196.8"
+            },
+            {
+              "explain": "Therefore, the aquarium holds \\(196.8\\text{ L}\\) of water.",
+              "work": "196.8\\text{ L}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 285 160\" width=\"285\" height=\"160\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"44,72 152,72 152,132 44,132\" fill=\"#e0f2fe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"44,72 134,26 242,26 152,72\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"152,72 242,26 242,86 152,132\" fill=\"#bae6fd\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"98\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">60 cm</text>\n    <text x=\"208\" y=\"122\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">82 cm</text>\n    <text x=\"250\" y=\"60\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">55 cm</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs09-y8-t4-s2-wm2",
+          "type": "mc",
+          "stem": "A box with internal dimensions \\(30\\text{ cm}\\), \\(20\\text{ cm}\\), and \\(15\\text{ cm}\\) is completely filled with \\(180\\) rectangular tiles. How many of these tiles could be packed in a larger box whose internal dimensions are \\(60\\text{ cm}\\), \\(40\\text{ cm}\\), and \\(30\\text{ cm}\\)?",
+          "options": [
+            "\\(1440\\)",
+            "\\(360\\)",
+            "\\(720\\)",
+            "\\(1080\\)"
+          ],
+          "answer": 0,
+          "hint": "Every dimension of the large box is DOUBLED (\\(\\times 2\\)), so its volume is \\(2 \\times 2 \\times 2 = 8\\) times as large!",
+          "keyPoints": [
+            {
+              "text": "60\\text{ cm}\\), \\(40\\text{ cm}\\), and \\(30\\text{ cm}",
+              "note": "Each dimension doubles, so 2 × 2 × 2 = 8 small boxes fit inside the large box."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compare each dimension of the large box to the small box: \\(60/30 = 2\\), \\(40/20 = 2\\), \\(30/15 = 2\\).",
+              "work": "2 \\times 2 \\times 2 = 8",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 300 130\" width=\"300\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <!-- Small box -->\n    <rect x=\"20\" y=\"64\" width=\"54\" height=\"34\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <polygon points=\"20,64 44,48 98,48 74,64\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <polygon points=\"74,64 98,48 98,82 74,98\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"47\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\">30</text>\n    <text x=\"96\" y=\"98\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\">20</text>\n    <text x=\"104\" y=\"68\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\">15</text>\n    <!-- Large box (2x each dimension) -->\n    <rect x=\"146\" y=\"44\" width=\"90\" height=\"54\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"146,44 186,18 276,18 236,44\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"236,44 276,18 276,72 236,98\" fill=\"#93c5fd\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    \n      <line x1=\"191\" y1=\"44\" x2=\"191\" y2=\"98\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n      <line x1=\"146\" y1=\"71\" x2=\"236\" y2=\"71\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n      <line x1=\"166\" y1=\"31\" x2=\"256\" y2=\"31\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n    \n    <text x=\"191\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">60</text>\n    <text x=\"262\" y=\"96\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">40</text>\n    <text x=\"282\" y=\"48\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">30</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Therefore, \\(8\\) small boxes fit exactly inside the large box.",
+              "work": "8\\text{ small boxes}"
+            },
+            {
+              "explain": "Multiply the number of tiles in one small box (\\(180\\)) by \\(8\\).",
+              "work": "8 \\times 180 = 1440"
+            },
+            {
+              "explain": "Confirm the large box holds \\(1440\\) tiles.",
+              "work": "1440"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 300 130\" width=\"300\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <!-- Small box -->\n    <rect x=\"20\" y=\"64\" width=\"54\" height=\"34\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <polygon points=\"20,64 44,48 98,48 74,64\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <polygon points=\"74,64 98,48 98,82 74,98\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"47\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\">30</text>\n    <text x=\"96\" y=\"98\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\">20</text>\n    <text x=\"104\" y=\"68\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\">15</text>\n    <!-- Large box (2x each dimension) -->\n    <rect x=\"146\" y=\"44\" width=\"90\" height=\"54\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"146,44 186,18 276,18 236,44\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"236,44 276,18 276,72 236,98\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    \n    <text x=\"191\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">60</text>\n    <text x=\"262\" y=\"96\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">40</text>\n    <text x=\"282\" y=\"48\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">30</text>\n  </svg>"
+          }
         }
       ]
     },
@@ -9358,6 +9661,51 @@
           "xp": 1,
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 265 160\" width=\"65%\" height=\"auto\" style=\"max-width:345px;display:block;margin:0 auto;\"><line x1=\"56\" y1=\"126\" x2=\"166\" y2=\"106\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"166\" y1=\"22\" x2=\"166\" y2=\"106\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"166\" y1=\"106\" x2=\"218\" y2=\"106\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><polygon points=\"56,42 108,126 218,106 166,22\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polygon points=\"56,42 56,126 108,126\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"34\" y=\"84\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">14 m</text><text x=\"82\" y=\"142\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">8 m</text><text x=\"176\" y=\"130\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\" dominant-baseline=\"middle\">22 m</text></svg>"
+          }
+        },
+        {
+          "id": "khs09-y8-t4-s1-q2b-i",
+          "type": "mc",
+          "stem": "Calculate the volume of the prism shown below (cross-sectional area \\(A = 27\\text{ m}^2\\), length \\(6\\text{ m}\\)).",
+          "options": [
+            "\\(81\\text{ m}^3\\)",
+            "\\(162\\text{ m}^3\\)",
+            "\\(33\\text{ m}^3\\)",
+            "\\(324\\text{ m}^3\\)"
+          ],
+          "answer": 1,
+          "hint": "For ANY prism, \\(V = A \\times h\\) (cross-sectional area multiplied by length).",
+          "keyPoints": [
+            {
+              "text": "A = 27\\text{ m}^2",
+              "note": "Multiply cross-sectional area A by prism length 6 m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the general volume formula for a prism.",
+              "work": "V = A \\times h",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 260 145\" width=\"260\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"44,116 74,56 102,78 124,48 152,116\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"1.8\"/>\n    <polygon points=\"124,48 202,26 230,94 152,116\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"74\" y1=\"56\" x2=\"152\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"152\" y1=\"34\" x2=\"174\" y2=\"52\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"98\" y=\"102\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#b45309\">A = 27 m²</text>\n    <text x=\"206\" y=\"116\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">6 m</text>\n    <text x=\"130\" y=\"138\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">V = A × h = 27 × 6 = 162 m³</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(A = 27\\text{ m}^2\\) (yellow) and \\(h = 6\\text{ m}\\) (blue).",
+              "work": "V = 27 \\times 6"
+            },
+            {
+              "explain": "Evaluate the product.",
+              "work": "V = 162"
+            },
+            {
+              "explain": "Write the volume with cubic metre units.",
+              "work": "162\\text{ m}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 260 145\" width=\"260\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"44,116 74,56 102,78 124,48 152,116\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <polygon points=\"124,48 202,26 230,94 152,116\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"74\" y1=\"56\" x2=\"152\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"152\" y1=\"34\" x2=\"174\" y2=\"52\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"98\" y=\"102\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">A = 27 m²</text>\n    <text x=\"206\" y=\"116\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">6 m</text>\n    \n  </svg>"
           }
         }
       ]
@@ -11735,6 +12083,51 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 280 155\" width=\"280\" height=\"155\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <!-- Ground line -->\n    <line x1=\"20\" y1=\"100\" x2=\"260\" y2=\"100\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Front semicircle (cross-section): center (116, 100), r=38 -->\n    <path d=\"M 78 100 A 38 26 0 0 0 154 100 Z\" fill=\"#e0f2fe\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <!-- Top edges going back to (134, 42) and (210, 42) -->\n    <line x1=\"78\" y1=\"100\" x2=\"134\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <line x1=\"154\" y1=\"100\" x2=\"210\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <path d=\"M 134 42 A 38 18 0 0 0 210 42\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <!-- Depth radius 2 m -->\n    <line x1=\"116\" y1=\"100\" x2=\"116\" y2=\"126\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n    <text x=\"90\" y=\"72\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">8 m</text>\n    <text x=\"166\" y=\"122\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">2 m (r)</text>\n    \n  </svg>"
           }
+        },
+        {
+          "id": "khs09-y8-t4-s1-q2b-ii",
+          "type": "mc",
+          "stem": "Calculate the volume of the cylinder shown below (diameter \\(32\\text{ m}\\), height \\(20\\text{ m}\\)), correct to the nearest \\(\\text{m}^3\\).",
+          "options": [
+            "\\(64\\,340\\text{ m}^3\\)",
+            "\\(2011\\text{ m}^3\\)",
+            "\\(16\\,085\\text{ m}^3\\)",
+            "\\(1005\\text{ m}^3\\)"
+          ],
+          "answer": 2,
+          "hint": "Halve the diameter first to get the radius \\(r = 16\\text{ m}\\), then use \\(V = \\pi r^2 h\\).",
+          "keyPoints": [
+            {
+              "text": "diameter \\(32\\text{ m}\\)",
+              "note": "Radius r = 32 ÷ 2 = 16 m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the radius by halving the diameter \\(32\\text{ m}\\) (shown in red).",
+              "work": "r = \\frac{32}{2} = 16",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 250 160\" width=\"250\" height=\"160\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <path d=\"M 64 42 L 64 114 A 56 15 0 0 0 176 114 L 176 42\" fill=\"#c7d2fe\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <ellipse cx=\"120\" cy=\"42\" rx=\"56\" ry=\"15\" fill=\"#e0e7ff\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <line x1=\"190\" y1=\"42\" x2=\"190\" y2=\"114\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n    <text x=\"198\" y=\"82\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">20 m</text>\n    <line x1=\"64\" y1=\"142\" x2=\"176\" y2=\"142\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <text x=\"120\" y=\"156\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">32 m</text>\n    <line x1=\"120\" y1=\"42\" x2=\"176\" y2=\"42\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"148\" y=\"36\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">r = 16 m</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(r = 16\\) and \\(h = 20\\) into \\(V = \\pi r^2 h\\).",
+              "work": "V = \\pi \\times 16^2 \\times 20 = 5120\\pi"
+            },
+            {
+              "explain": "Evaluate \\(5120\\pi\\) on a calculator.",
+              "work": "V \\approx 16084.954"
+            },
+            {
+              "explain": "Round to the nearest cubic metre.",
+              "work": "16085\\text{ m}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 250 160\" width=\"250\" height=\"160\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <path d=\"M 64 42 L 64 114 A 56 15 0 0 0 176 114 L 176 42\" fill=\"#c7d2fe\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <ellipse cx=\"120\" cy=\"42\" rx=\"56\" ry=\"15\" fill=\"#e0e7ff\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <line x1=\"190\" y1=\"42\" x2=\"190\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n    <text x=\"198\" y=\"82\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">20 m</text>\n    <line x1=\"64\" y1=\"142\" x2=\"176\" y2=\"142\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <text x=\"120\" y=\"156\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">32 m</text>\n    \n  </svg>"
+          }
         }
       ]
     },
@@ -13142,6 +13535,141 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s1-q2a-i",
+          "type": "mc",
+          "stem": "Find the surface area of the rectangular prism shown below (dimensions \\(0.7\\text{ m}\\), \\(0.9\\text{ m}\\), and \\(0.2\\text{ m}\\)).",
+          "options": [
+            "\\(0.126\\text{ m}^2\\)",
+            "\\(0.95\\text{ m}^2\\)",
+            "\\(1.26\\text{ m}^2\\)",
+            "\\(1.9\\text{ m}^2\\)"
+          ],
+          "answer": 3,
+          "hint": "A rectangular prism has \\(3\\) pairs of identical opposite faces: \\(\\text{SA} = 2(lw + lh + wh)\\).",
+          "keyPoints": [
+            {
+              "text": "surface area",
+              "note": "Add all 6 rectangular faces: 2(0.7×0.9) + 2(0.7×0.2) + 2(0.9×0.2)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the surface area formula for a rectangular prism.",
+              "work": "\\text{SA} = 2(lw + lh + wh)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 250 150\" width=\"250\" height=\"150\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <!-- Top face -->\n    <polygon points=\"62,48 128,22 194,48 128,74\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Left front face -->\n    <polygon points=\"62,48 128,74 128,112 62,86\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Right front face -->\n    <polygon points=\"128,74 194,48 194,86 128,112\" fill=\"#93c5fd\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"64\" y=\"110\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">0.7 m</text>\n    <text x=\"166\" y=\"114\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">0.9 m</text>\n    <text x=\"202\" y=\"72\" font-size=\"12\" font-weight=\"700\" fill=\"#16a34a\">0.2 m</text>\n    <text x=\"125\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">SA = 2(lw + lh + wh) = 1.9 m²</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Calculate the area of each pair of faces: top/bottom, left/right, front/back.",
+              "work": "0.7 \\times 0.9 = 0.63, \\quad 0.7 \\times 0.2 = 0.14, \\quad 0.9 \\times 0.2 = 0.18"
+            },
+            {
+              "explain": "Sum the three face areas and multiply by \\(2\\).",
+              "work": "2(0.63 + 0.14 + 0.18) = 2(0.95)"
+            },
+            {
+              "explain": "Evaluate to find the total surface area.",
+              "work": "1.9\\text{ m}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 250 150\" width=\"250\" height=\"150\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <!-- Top face -->\n    <polygon points=\"62,48 128,22 194,48 128,74\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Left front face -->\n    <polygon points=\"62,48 128,74 128,112 62,86\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Right front face -->\n    <polygon points=\"128,74 194,48 194,86 128,112\" fill=\"#93c5fd\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"64\" y=\"110\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">0.7 m</text>\n    <text x=\"166\" y=\"114\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">0.9 m</text>\n    <text x=\"202\" y=\"72\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">0.2 m</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs09-y8-t4-s1-q2a-ii",
+          "type": "mc",
+          "stem": "Find the surface area of the equilateral triangular prism shown below (triangle side \\(4\\text{ cm}\\), triangle height \\(3.5\\text{ cm}\\), prism length \\(6\\text{ cm}\\)).",
+          "options": [
+            "\\(86\\text{ cm}^2\\)",
+            "\\(79\\text{ cm}^2\\)",
+            "\\(42\\text{ cm}^2\\)",
+            "\\(100\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Add the \\(2\\) triangular ends (\\(2 \\times \\dfrac{1}{2} \\times 4 \\times 3.5 = 14\\)) and the \\(3\\) equal rectangular faces (\\(3 \\times 4 \\times 6 = 72\\)).",
+          "keyPoints": [
+            {
+              "text": "equilateral triangular prism",
+              "note": "2 identical triangles + 3 identical rectangles (4 cm × 6 cm)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area of the \\(2\\) triangular ends (highlighted in red) with base \\(4\\text{ cm}\\) and height \\(3.5\\text{ cm}\\).",
+              "work": "2 \\times \\left(\\frac{1}{2} \\times 4 \\times 3.5\\right) = 14",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 255 160\" width=\"255\" height=\"160\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <!-- Front triangle -->\n    <polygon points=\"56,126 124,126 90,60\" fill=\"#bfdbfe\" stroke=\"#dc2626\" stroke-width=\"2.4\"/>\n    <!-- Right slanted rect face -->\n    <polygon points=\"90,60 176,34 210,100 124,126\" fill=\"#93c5fd\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n    <!-- Hidden edges -->\n    <line x1=\"56\" y1=\"126\" x2=\"142\" y2=\"100\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"142\" y1=\"100\" x2=\"176\" y2=\"34\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"142\" y1=\"100\" x2=\"210\" y2=\"100\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/>\n    <!-- Altitude 3.5 cm -->\n    <line x1=\"90\" y1=\"60\" x2=\"90\" y2=\"126\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n    <rect x=\"82\" y=\"118\" width=\"8\" height=\"8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"64\" y=\"48\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">3.5 cm</text>\n    <text x=\"134\" y=\"38\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">6 cm</text>\n    <text x=\"90\" y=\"144\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">4 cm</text>\n    <text x=\"135\" y=\"156\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">2 triangles (14) + 3 rectangles (72) = 86 cm²</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Find the area of the \\(3\\) identical rectangular faces (highlighted in blue), each \\(4\\text{ cm} \\times 6\\text{ cm}\\).",
+              "work": "3 \\times (4 \\times 6) = 3 \\times 24 = 72"
+            },
+            {
+              "explain": "Add the triangular and rectangular areas together.",
+              "work": "14 + 72 = 86"
+            },
+            {
+              "explain": "Write the final surface area with units.",
+              "work": "86\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 255 160\" width=\"255\" height=\"160\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <!-- Front triangle -->\n    <polygon points=\"56,126 124,126 90,60\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Right slanted rect face -->\n    <polygon points=\"90,60 176,34 210,100 124,126\" fill=\"#93c5fd\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Hidden edges -->\n    <line x1=\"56\" y1=\"126\" x2=\"142\" y2=\"100\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"142\" y1=\"100\" x2=\"176\" y2=\"34\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"142\" y1=\"100\" x2=\"210\" y2=\"100\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/>\n    <!-- Altitude 3.5 cm -->\n    <line x1=\"90\" y1=\"60\" x2=\"90\" y2=\"126\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n    <rect x=\"82\" y=\"118\" width=\"8\" height=\"8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"64\" y=\"48\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">3.5 cm</text>\n    <text x=\"134\" y=\"38\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">6 cm</text>\n    <text x=\"90\" y=\"144\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">4 cm</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs09-y8-t4-s1-q2d",
+          "type": "mc",
+          "stem": "The roof of the greenhouse shown below is a square pyramid with identical triangular faces (slant height \\(6.5\\text{ m}\\)). The four side walls are rectangles (\\(12\\text{ m} \\times 2\\text{ m}\\)) and there is no floor. Calculate the total surface area of the greenhouse.",
+          "options": [
+            "\\(396\\text{ m}^2\\)",
+            "\\(252\\text{ m}^2\\)",
+            "\\(156\\text{ m}^2\\)",
+            "\\(408\\text{ m}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Add the \\(4\\) rectangular walls (\\(4 \\times 12 \\times 2\\)) and the \\(4\\) triangular roof faces (\\(4 \\times \\dfrac{1}{2} \\times 12 \\times 6.5\\)). Do NOT include a floor.",
+          "keyPoints": [
+            {
+              "text": "no floor",
+              "note": "Include only the 4 rectangular side walls and 4 triangular roof faces."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area of the \\(4\\) rectangular side walls (highlighted in blue), each \\(12\\text{ m} \\times 2\\text{ m}\\).",
+              "work": "A_1 = 4 \\times (12 \\times 2) = 4 \\times 24 = 96",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 300 175\" width=\"300\" height=\"175\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <!-- Walls -->\n    <polygon points=\"46,92 178,92 178,136 46,136\" fill=\"rgba(59,130,246,0.14)\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"178,92 238,68 238,112 178,136\" fill=\"rgba(59,130,246,0.22)\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Pyramid roof -->\n    <polygon points=\"142,26 46,92 178,92\" fill=\"rgba(220,38,38,0.12)\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"142,26 178,92 238,68\" fill=\"rgba(220,38,38,0.2)\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Slant height 6.5 m on right triangular face -->\n    <line x1=\"142\" y1=\"26\" x2=\"208\" y2=\"80\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"4,3\"/>\n    <text x=\"184\" y=\"54\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">6.5 m</text>\n    <text x=\"248\" y=\"96\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">2 m</text>\n    <text x=\"218\" y=\"138\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">12 m</text>\n    <text x=\"148\" y=\"164\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">4 walls (4×24=96) + 4 roof triangles (4×39=156) = 252 m²</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Find the area of one triangular roof face (base \\(12\\text{ m}\\), slant height \\(6.5\\text{ m}\\), in red).",
+              "work": "\\frac{1}{2} \\times 12 \\times 6.5 = 39"
+            },
+            {
+              "explain": "Multiply by \\(4\\) for all four identical roof triangles.",
+              "work": "A_2 = 4 \\times 39 = 156"
+            },
+            {
+              "explain": "Add the wall area and roof area (with no floor).",
+              "work": "\\text{SA} = 96 + 156 = 252\\text{ m}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 300 175\" width=\"300\" height=\"175\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <!-- Walls -->\n    <polygon points=\"46,92 178,92 178,136 46,136\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"178,92 238,68 238,112 178,136\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Pyramid roof -->\n    <polygon points=\"142,26 46,92 178,92\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"142,26 178,92 238,68\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Slant height 6.5 m on right triangular face -->\n    <line x1=\"142\" y1=\"26\" x2=\"208\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n    <text x=\"184\" y=\"54\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">6.5 m</text>\n    <text x=\"248\" y=\"96\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">2 m</text>\n    <text x=\"218\" y=\"138\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">12 m</text>\n    \n  </svg>"
+          }
         }
       ]
     },
@@ -15782,6 +16310,45 @@
             {
               "explain": "Write the final converted area.",
               "work": "200\\text{ mm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s1-q2c-ii",
+          "type": "mc",
+          "stem": "Convert the volume \\(4725\\text{ cm}^3\\) into \\(\\text{m}^3\\).",
+          "options": [
+            "\\(0.004725\\text{ m}^3\\)",
+            "\\(0.4725\\text{ m}^3\\)",
+            "\\(47.25\\text{ m}^3\\)",
+            "\\(0.04725\\text{ m}^3\\)"
+          ],
+          "answer": 0,
+          "hint": "Since \\(1\\text{ m} = 100\\text{ cm}\\), for VOLUME \\(1\\text{ m}^3 = 100^3 = 1\\,000\\,000\\text{ cm}^3\\). Divide by \\(1\\,000\\,000\\).",
+          "keyPoints": [
+            {
+              "text": "4725\\text{ cm}^3",
+              "note": "Divide by 100³ = 1 000 000 (shift decimal 6 places left)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the cubic conversion factor from \\(\\text{cm}^3\\) to \\(\\text{m}^3\\).",
+              "work": "1\\text{ m}^3 = 100^3\\text{ cm}^3 = 1000000\\text{ cm}^3"
+            },
+            {
+              "explain": "Divide \\(4725\\) by \\(1\\,000\\,000\\).",
+              "work": "\\frac{4725}{1000000}"
+            },
+            {
+              "explain": "Shift the decimal point \\(6\\) places to the left.",
+              "work": "0.004725"
+            },
+            {
+              "explain": "Write the converted volume in \\(\\text{m}^3\\).",
+              "work": "0.004725\\text{ m}^3"
             }
           ],
           "timeLimit": 60,

@@ -3215,6 +3215,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s1-q1c",
+          "type": "mc",
+          "stem": "A machine makes \\(720\\) bottles in \\(12\\) hours. How many bottles does it make in \\(40\\) minutes?",
+          "options": [
+            "\\(60\\text{ bottles}\\)",
+            "\\(30\\text{ bottles}\\)",
+            "\\(48\\text{ bottles}\\)",
+            "\\(40\\text{ bottles}\\)"
+          ],
+          "answer": 3,
+          "hint": "First find the number of bottles per hour (\\(720 \\div 12 = 60\\) per hour = \\(1\\) bottle per minute!), then multiply by \\(40\\) minutes.",
+          "keyPoints": [
+            {
+              "text": "720\\) bottles in \\(12\\) hours",
+              "note": "Rate = 720 ÷ 12 = 60 bottles per hour = 1 bottle per minute."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find how many bottles the machine makes in \\(1\\) hour.",
+              "work": "\\frac{720}{12} = 60\\text{ bottles/hour}"
+            },
+            {
+              "explain": "Since \\(1\\text{ hour} = 60\\text{ minutes}\\), find the rate per minute.",
+              "work": "\\frac{60}{60} = 1\\text{ bottle/min}"
+            },
+            {
+              "explain": "Multiply the per-minute rate by \\(40\\) minutes.",
+              "work": "1 \\times 40 = 40"
+            },
+            {
+              "explain": "Therefore, the machine makes \\(40\\) bottles in \\(40\\) minutes.",
+              "work": "40"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s2-wm4-i",
+          "type": "mc",
+          "stem": "Steve can do a job in \\(20\\) days. Jack is \\(25\\%\\) more efficient than Steve (meaning Jack completes \\(25\\%\\) more work per day than Steve). How many days will it take Jack to do the job?",
+          "options": [
+            "\\(12\\text{ days}\\)",
+            "\\(18\\text{ days}\\)",
+            "\\(16\\text{ days}\\)",
+            "\\(25\\text{ days}\\)"
+          ],
+          "answer": 2,
+          "hint": "Steve's daily work rate is \\(\\dfrac{1}{20}\\) of the job per day. Multiply by \\(1.25\\) to get Jack's daily rate, then take the reciprocal to find Jack's total days.",
+          "keyPoints": [
+            {
+              "text": "25\\%\\) more work per day",
+              "note": "Jack's rate = 1.25 × (1/20) = 1/16 of the job per day."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write Steve's daily work rate: he completes \\(\\dfrac{1}{20}\\) of the job per day.",
+              "work": "r_S = \\frac{1}{20}"
+            },
+            {
+              "explain": "Because Jack is \\(25\\%\\) more efficient, multiply Steve's rate by \\(1.25 = \\dfrac{5}{4}\\).",
+              "work": "r_J = \\frac{5}{4} \\times \\frac{1}{20} = \\frac{5}{80} = \\frac{1}{16}"
+            },
+            {
+              "explain": "Since Jack completes \\(\\dfrac{1}{16}\\) of the job per day, take the reciprocal to find the total number of days.",
+              "work": "T_J = 16\\text{ days}"
+            },
+            {
+              "explain": "Check: in \\(16\\) days at \\(1.25\\) times speed, Jack does \\(16 \\times 1.25 = 20\\) Steve-days of work.",
+              "work": "16"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s2-wm4-ii",
+          "type": "mc",
+          "stem": "Steve can do a job in \\(20\\) days and Jack can do the same job in \\(16\\) days. How long will it take Steve and Jack to do the job working together?",
+          "options": [
+            "\\(9\\text{ days}\\)",
+            "\\(18\\text{ days}\\)",
+            "\\(10\\text{ days}\\)",
+            "\\(8\\dfrac{8}{9}\\text{ days}\\)"
+          ],
+          "answer": 3,
+          "hint": "Add their daily work rates (\\(\\dfrac{1}{20} + \\dfrac{1}{16} = \\dfrac{9}{80}\\) of the job per day), then take the reciprocal \\(\\dfrac{80}{9}\\).",
+          "keyPoints": [
+            {
+              "text": "working together",
+              "note": "Add daily rates: 1/20 + 1/16 = 9/80 of the job per day."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write each person's daily work rate: Steve does \\(\\dfrac{1}{20}\\) per day and Jack does \\(\\dfrac{1}{16}\\) per day.",
+              "work": "r_S = \\frac{1}{20}, \\quad r_J = \\frac{1}{16}"
+            },
+            {
+              "explain": "Add their daily rates using the common denominator \\(80\\).",
+              "work": "\\frac{1}{20} + \\frac{1}{16} = \\frac{4}{80} + \\frac{5}{80} = \\frac{9}{80}"
+            },
+            {
+              "explain": "Together they complete \\(\\dfrac{9}{80}\\) of the job each day, so take the reciprocal to find the total days.",
+              "work": "T = \\frac{80}{9}"
+            },
+            {
+              "explain": "Convert \\(\\dfrac{80}{9}\\) to a mixed number.",
+              "work": "8\\frac{8}{9}\\text{ days}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7676,6 +7793,240 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 350 230\" width=\"350\" height=\"230\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <text x=\"186\" y=\"22\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">Petrol in tank against kilometres travelled</text>\n    <line x1=\"66\" y1=\"44\" x2=\"66\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><line x1=\"106\" y1=\"44\" x2=\"106\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"106\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">50</text><line x1=\"146\" y1=\"44\" x2=\"146\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"146\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">100</text><line x1=\"186\" y1=\"44\" x2=\"186\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"186\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">150</text><line x1=\"226\" y1=\"44\" x2=\"226\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"226\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">200</text><line x1=\"266\" y1=\"44\" x2=\"266\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"266\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">250</text><line x1=\"306\" y1=\"44\" x2=\"306\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"306\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">300</text><line x1=\"66\" y1=\"188\" x2=\"306\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1\"/><line x1=\"66\" y1=\"164\" x2=\"306\" y2=\"164\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"58\" y=\"168\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">10</text><line x1=\"66\" y1=\"140\" x2=\"306\" y2=\"140\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"58\" y=\"144\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">20</text><line x1=\"66\" y1=\"116\" x2=\"306\" y2=\"116\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"58\" y=\"120\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">30</text><line x1=\"66\" y1=\"92\" x2=\"306\" y2=\"92\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"58\" y=\"96\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">40</text><line x1=\"66\" y1=\"68\" x2=\"306\" y2=\"68\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"58\" y=\"72\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">50</text><line x1=\"66\" y1=\"44\" x2=\"306\" y2=\"44\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"58\" y=\"48\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">60</text>\n    <line x1=\"66\" y1=\"44\" x2=\"66\" y2=\"188\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"66\" y1=\"188\" x2=\"306\" y2=\"188\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"66\" y1=\"44\" x2=\"306\" y2=\"188\" stroke=\"#0f172a\" stroke-width=\"2.4\"/>\n    \n    <text x=\"186\" y=\"222\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\">Kilometres travelled (k)</text>\n    <text x=\"20\" y=\"116\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\" transform=\"rotate(-90 20 116)\">Petrol in tank in litres (p)</text>\n  </svg>"
           }
+        },
+        {
+          "id": "khs09-y8-t4-nc-m",
+          "type": "mc",
+          "stem": "A car travels \\(200\\text{ km}\\) at a speed of \\(50\\text{ km/h}\\). How long does the journey take?",
+          "options": [
+            "\\(4\\text{ hours}\\)",
+            "\\(3\\text{ hours}\\)",
+            "\\(5\\text{ hours}\\)",
+            "\\(0.25\\text{ hours}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(\\text{Time} = \\dfrac{\\text{Distance}}{\\text{Speed}}\\).",
+          "keyPoints": [
+            {
+              "text": "200\\text{ km}",
+              "note": "Divide distance (200 km) by speed (50 km/h)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the time formula from speed-distance-time.",
+              "work": "T = \\frac{D}{S}"
+            },
+            {
+              "explain": "Substitute \\(D = 200\\text{ km}\\) and \\(S = 50\\text{ km/h}\\).",
+              "work": "T = \\frac{200}{50}"
+            },
+            {
+              "explain": "Divide \\(200\\) by \\(50\\).",
+              "work": "T = 4"
+            },
+            {
+              "explain": "State the answer with units: \\(4\\text{ hours}\\).",
+              "work": "4\\text{ hours}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s1-q1g-i",
+          "type": "mc",
+          "stem": "Convert \\(50\\text{ m/s}\\) to \\(\\text{m/min}\\).",
+          "options": [
+            "\\(300\\text{ m/min}\\)",
+            "\\(3000\\text{ m/min}\\)",
+            "\\(1800\\text{ m/min}\\)",
+            "\\(500\\text{ m/min}\\)"
+          ],
+          "answer": 1,
+          "hint": "There are \\(60\\) seconds in \\(1\\) minute, so multiply \\(50\\) by \\(60\\).",
+          "keyPoints": [
+            {
+              "text": "50\\text{ m/s}",
+              "note": "In 1 minute (60 s), distance travelled is 60 times the 1-second distance."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that \\(1\\text{ minute} = 60\\text{ seconds}\\).",
+              "work": "1\\text{ min} = 60\\text{ s}"
+            },
+            {
+              "explain": "Multiply \\(50\\text{ m/s}\\) by \\(60\\) to find metres per minute.",
+              "work": "50 \\times 60"
+            },
+            {
+              "explain": "Compute the product.",
+              "work": "3000"
+            },
+            {
+              "explain": "Write the final rate with units.",
+              "work": "3000\\text{ m/min}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s1-q1g-ii",
+          "type": "mc",
+          "stem": "Convert \\(3000\\text{ m/min}\\) (i.e. \\(50\\text{ m/s}\\)) to \\(\\text{km/h}\\).",
+          "options": [
+            "\\(18\\text{ km/h}\\)",
+            "\\(30\\text{ km/h}\\)",
+            "\\(180\\text{ km/h}\\)",
+            "\\(50\\text{ km/h}\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply \\(3000\\text{ m/min}\\) by \\(60\\) to get \\(\\text{m/h}\\), then divide by \\(1000\\) to convert metres to kilometres.",
+          "keyPoints": [
+            {
+              "text": "3000\\text{ m/min}",
+              "note": "Multiply by 60 minutes/hour, then divide by 1000 m/km."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply \\(3000\\text{ m/min}\\) by \\(60\\) to convert to metres per hour.",
+              "work": "3000 \\times 60 = 180000\\text{ m/h}"
+            },
+            {
+              "explain": "Divide by \\(1000\\) to convert metres to kilometres.",
+              "work": "\\frac{180000}{1000} = 180"
+            },
+            {
+              "explain": "Check with the shortcut \\(50 \\times 3.6 = 180\\text{ km/h}\\).",
+              "work": "50 \\times 3.6 = 180"
+            },
+            {
+              "explain": "Write the final speed in \\(\\text{km/h}\\).",
+              "work": "180\\text{ km/h}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s1-q2e-iii1",
+          "type": "mc",
+          "stem": "Water is drained from the aquarium at the rate of \\(5\\text{ mL/s}\\). Convert \\(5\\text{ mL/s}\\) into \\(\\text{L/h}\\).",
+          "options": [
+            "\\(18\\text{ L/h}\\)",
+            "\\(0.3\\text{ L/h}\\)",
+            "\\(180\\text{ L/h}\\)",
+            "\\(1.8\\text{ L/h}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply by \\(3600\\) seconds/hour to get \\(\\text{mL/h}\\), then divide by \\(1000\\) to convert \\(\\text{mL}\\) to litres.",
+          "keyPoints": [
+            {
+              "text": "5\\text{ mL/s}",
+              "note": "1 hour = 3600 seconds and 1 L = 1000 mL."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply \\(5\\text{ mL/s}\\) by \\(3600\\) (seconds in 1 hour) to get \\(\\text{mL/h}\\).",
+              "work": "5 \\times 3600 = 18000\\text{ mL/h}"
+            },
+            {
+              "explain": "Recall that \\(1\\text{ L} = 1000\\text{ mL}\\).",
+              "work": "1\\text{ L} = 1000\\text{ mL}"
+            },
+            {
+              "explain": "Divide \\(18\\,000\\) by \\(1000\\) to convert to litres per hour.",
+              "work": "\\frac{18000}{1000} = 18"
+            },
+            {
+              "explain": "Write the final drain rate.",
+              "work": "18\\text{ L/h}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s1-q2e-iii2",
+          "type": "mc",
+          "stem": "At a drain rate of \\(18\\text{ L/h}\\) (\\(5\\text{ mL/s}\\)), how long will it take to drain \\(42\\) litres of water? Give your answer in hours and minutes.",
+          "options": [
+            "\\(2\\text{ hours } 33\\text{ minutes}\\)",
+            "\\(2\\text{ hours } 20\\text{ minutes}\\)",
+            "\\(2\\text{ hours } 15\\text{ minutes}\\)",
+            "\\(2\\text{ hours } 30\\text{ minutes}\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide \\(42\\) by \\(18\\) to get \\(2\\dfrac{1}{3}\\) hours, then convert \\(\\dfrac{1}{3}\\) hour into minutes (\\(\\dfrac{1}{3} \\times 60 = 20\\text{ min}\\)).",
+          "keyPoints": [
+            {
+              "text": "42\\) litres",
+              "note": "Time = Volume ÷ Rate = 42 ÷ 18 = 2 1/3 hours."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide the total volume (\\(42\\text{ L}\\)) by the drain rate (\\(18\\text{ L/h}\\)).",
+              "work": "T = \\frac{42}{18}"
+            },
+            {
+              "explain": "Simplify the fraction by dividing top and bottom by \\(6\\).",
+              "work": "T = \\frac{7}{3} = 2\\frac{1}{3}\\text{ hours}"
+            },
+            {
+              "explain": "Convert the fractional part \\(\\dfrac{1}{3}\\) hour into minutes by multiplying by \\(60\\).",
+              "work": "\\frac{1}{3} \\times 60 = 20\\text{ minutes}"
+            },
+            {
+              "explain": "Combine hours and minutes: \\(2\\text{ hours } 20\\text{ minutes}\\).",
+              "work": "2\\text{ h } 20\\text{ min}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s2-wm1",
+          "type": "mc",
+          "stem": "David rode \\(20\\text{ km}\\) from his house to the nearest town, which took him \\(1\\text{ hour}\\). He then spent \\(40\\text{ minutes}\\) on the return journey (the same distance). What was his average speed for the whole trip?",
+          "options": [
+            "\\(25\\text{ km/h}\\)",
+            "\\(20\\text{ km/h}\\)",
+            "\\(30\\text{ km/h}\\)",
+            "\\(24\\text{ km/h}\\)"
+          ],
+          "answer": 3,
+          "hint": "Average speed is \\(\\dfrac{\\text{Total distance}}{\\text{Total time}}\\) — NOT the average of the two speeds! Total distance is \\(40\\text{ km}\\) and total time is \\(1\\dfrac{2}{3}\\) hours.",
+          "keyPoints": [
+            {
+              "text": "average speed",
+              "note": "Average speed = Total distance ÷ Total time (never average the two speeds)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the total distance for the round trip.",
+              "work": "D = 20 + 20 = 40\\text{ km}"
+            },
+            {
+              "explain": "Calculate the total time in hours: \\(1\\text{ h } 40\\text{ min} = 1 + \\dfrac{40}{60} = 1\\dfrac{2}{3} = \\dfrac{5}{3}\\) hours.",
+              "work": "T = 1 + \\frac{2}{3} = \\frac{5}{3}\\text{ hours}"
+            },
+            {
+              "explain": "Divide total distance by total time.",
+              "work": "S = 40 \\div \\frac{5}{3} = 40 \\times \\frac{3}{5}"
+            },
+            {
+              "explain": "Evaluate to find the average speed.",
+              "work": "S = 8 \\times 3 = 24\\text{ km/h}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -12589,6 +12940,162 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-nc-h",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(3 : 21\\).",
+          "options": [
+            "\\(7 : 1\\)",
+            "\\(1 : 6\\)",
+            "\\(3 : 7\\)",
+            "\\(1 : 7\\)"
+          ],
+          "answer": 3,
+          "hint": "Divide both numbers in the ratio by their highest common factor, \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "3 : 21",
+              "note": "Both 3 and 21 are divisible by 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of \\(3\\) and \\(21\\), which is \\(3\\).",
+              "work": "\\text{HCF}(3, 21) = 3"
+            },
+            {
+              "explain": "Divide both parts of the ratio by \\(3\\).",
+              "work": "(3 \\div 3) : (21 \\div 3)"
+            },
+            {
+              "explain": "Evaluate each division.",
+              "work": "1 : 7"
+            },
+            {
+              "explain": "Confirm \\(1 : 7\\) is in simplest form.",
+              "work": "1 : 7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s1-q1a-i",
+          "type": "mc",
+          "stem": "Write the ratio \\(12 : 40\\) in simplest terms.",
+          "options": [
+            "\\(3 : 10\\)",
+            "\\(6 : 20\\)",
+            "\\(3 : 8\\)",
+            "\\(4 : 10\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide both \\(12\\) and \\(40\\) by their highest common factor, \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "12 : 40",
+              "note": "HCF(12, 40) = 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of \\(12\\) and \\(40\\), which is \\(4\\).",
+              "work": "\\text{HCF}(12, 40) = 4"
+            },
+            {
+              "explain": "Divide both sides by \\(4\\).",
+              "work": "(12 \\div 4) : (40 \\div 4)"
+            },
+            {
+              "explain": "Evaluate each division.",
+              "work": "3 : 10"
+            },
+            {
+              "explain": "Confirm \\(3\\) and \\(10\\) share no common factor greater than \\(1\\).",
+              "work": "3 : 10"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s1-q1a-ii",
+          "type": "mc",
+          "stem": "Write the ratio \\(\\dfrac{2}{3} : \\dfrac{4}{5}\\) in simplest terms.",
+          "options": [
+            "\\(10 : 12\\)",
+            "\\(5 : 6\\)",
+            "\\(2 : 4\\)",
+            "\\(6 : 5\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply both sides by the common denominator \\(15\\) to get \\(10 : 12\\), then divide by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{2}{3} : \\dfrac{4}{5}",
+              "note": "Clear fractions by multiplying by LCM(3, 5) = 15, then simplify."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides of the ratio by \\(\\text{LCM}(3, 5) = 15\\).",
+              "work": "\\left(\\frac{2}{3} \\times 15\\right) : \\left(\\frac{4}{5} \\times 15\\right)"
+            },
+            {
+              "explain": "Simplify each side to whole numbers.",
+              "work": "10 : 12"
+            },
+            {
+              "explain": "Divide both sides by their HCF of \\(2\\).",
+              "work": "(10 \\div 2) : (12 \\div 2) = 5 : 6"
+            },
+            {
+              "explain": "Write the final simplified ratio.",
+              "work": "5 : 6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s1-q1b",
+          "type": "mc",
+          "stem": "A \\(250\\text{ mL}\\) packet of milk contains \\(8\\text{ g}\\) of protein and \\(12.5\\text{ g}\\) of carbohydrate. Give the ratio of protein to carbohydrate in simplest form.",
+          "options": [
+            "\\(8 : 12.5\\)",
+            "\\(4 : 5\\)",
+            "\\(16 : 25\\)",
+            "\\(25 : 16\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply both numbers in \\(8 : 12.5\\) by \\(2\\) to eliminate the \\(.5\\) decimal.",
+          "keyPoints": [
+            {
+              "text": "8\\text{ g}\\) of protein and \\(12.5\\text{ g}\\) of carbohydrate",
+              "note": "Multiply both sides of 8 : 12.5 by 2 to get whole numbers."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the ratio of protein to carbohydrate in order.",
+              "work": "8 : 12.5"
+            },
+            {
+              "explain": "Multiply both sides by \\(2\\) to remove the decimal \\(.5\\).",
+              "work": "(8 \\times 2) : (12.5 \\times 2)"
+            },
+            {
+              "explain": "Evaluate each product.",
+              "work": "16 : 25"
+            },
+            {
+              "explain": "Check that \\(16\\) and \\(25\\) have no common factor greater than \\(1\\).",
+              "work": "16 : 25"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -17194,6 +17701,244 @@
             {
               "explain": "Therefore, Charles had \\(\\$274\\,500\\) altogether.",
               "work": "274500"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s1-q1d",
+          "type": "mc",
+          "stem": "The angles of a triangle are in the ratio \\(6 : 5 : 7\\). What is the size of the largest angle?",
+          "options": [
+            "\\(70^\\circ\\)",
+            "\\(60^\\circ\\)",
+            "\\(50^\\circ\\)",
+            "\\(140^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "The interior angles of a triangle add to \\(180^\\circ\\). Divide \\(180^\\circ\\) by the total parts (\\(6 + 5 + 7 = 18\\)), then multiply by the largest share (\\(7\\)).",
+          "keyPoints": [
+            {
+              "text": "6 : 5 : 7",
+              "note": "Total parts = 6 + 5 + 7 = 18; triangle angle sum = 180°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the ratio parts to find the total number of equal parts.",
+              "work": "6 + 5 + 7 = 18"
+            },
+            {
+              "explain": "Divide the triangle angle sum (\\(180^\\circ\\)) by \\(18\\) to find \\(1\\) part.",
+              "work": "\\frac{180^\\circ}{18} = 10^\\circ"
+            },
+            {
+              "explain": "Multiply \\(10^\\circ\\) by the largest ratio number (\\(7\\)).",
+              "work": "7 \\times 10^\\circ = 70^\\circ"
+            },
+            {
+              "explain": "Check: \\(60^\\circ + 50^\\circ + 70^\\circ = 180^\\circ\\).",
+              "work": "70^\\circ"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s1-q1e-i",
+          "type": "mc",
+          "stem": "Students in a school choose one of three sports: Tennis, Basketball, and Swimming, in the ratio \\(4 : 2 : 3\\). Given that \\(120\\) pupils choose tennis, find the total number of pupils in the school.",
+          "options": [
+            "\\(240\\)",
+            "\\(270\\)",
+            "\\(300\\)",
+            "\\(360\\)"
+          ],
+          "answer": 1,
+          "hint": "Tennis is \\(4\\) parts out of \\(4 + 2 + 3 = 9\\) total parts. Divide \\(120\\) by \\(4\\) to find \\(1\\) part, then multiply by \\(9\\).",
+          "keyPoints": [
+            {
+              "text": "120\\) pupils choose tennis",
+              "note": "4 parts = 120, so 1 part = 30."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of ratio parts.",
+              "work": "4 + 2 + 3 = 9"
+            },
+            {
+              "explain": "Since \\(4\\) parts correspond to \\(120\\) tennis pupils, divide by \\(4\\) to find \\(1\\) part.",
+              "work": "\\frac{120}{4} = 30"
+            },
+            {
+              "explain": "Multiply \\(1\\) part by the total \\(9\\) parts.",
+              "work": "30 \\times 9 = 270"
+            },
+            {
+              "explain": "Therefore, there are \\(270\\) pupils in the school.",
+              "work": "270"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s1-q1e-ii",
+          "type": "mc",
+          "stem": "Students choose Tennis, Basketball, and Swimming in the ratio \\(4 : 2 : 3\\), and \\(120\\) choose tennis. How many students choose swimming?",
+          "options": [
+            "\\(60\\)",
+            "\\(80\\)",
+            "\\(90\\)",
+            "\\(100\\)"
+          ],
+          "answer": 2,
+          "hint": "Since \\(4\\) parts \\(= 120\\), \\(1\\) part \\(= 30\\). Swimming is \\(3\\) parts.",
+          "keyPoints": [
+            {
+              "text": "4 : 2 : 3",
+              "note": "Swimming is 3 parts, and 1 part = 120 ÷ 4 = 30."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the tennis share (\\(4\\) parts \\(= 120\\)) to find \\(1\\) part.",
+              "work": "\\frac{120}{4} = 30"
+            },
+            {
+              "explain": "Swimming corresponds to \\(3\\) parts in the ratio.",
+              "work": "3 \\times 30 = 90"
+            },
+            {
+              "explain": "Check all three sports: Tennis \\(120\\), Basketball \\(60\\), Swimming \\(90\\) (ratio \\(4 : 2 : 3\\)).",
+              "work": "120 : 60 : 90 = 4 : 2 : 3"
+            },
+            {
+              "explain": "Therefore, \\(90\\) students choose swimming.",
+              "work": "90"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s1-q1f-i",
+          "type": "mc",
+          "stem": "A plan uses a \\(1 : 200\\) scale. Convert a length of \\(4\\text{ cm}\\) on the plan to its real length in metres.",
+          "options": [
+            "\\(80\\text{ m}\\)",
+            "\\(0.8\\text{ m}\\)",
+            "\\(800\\text{ m}\\)",
+            "\\(8\\text{ m}\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply \\(4\\text{ cm}\\) by \\(200\\) to get centimetres in real life, then divide by \\(100\\) to convert to metres.",
+          "keyPoints": [
+            {
+              "text": "1 : 200",
+              "note": "1 cm on the plan represents 200 cm = 2 m in real life."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the plan length by the scale factor \\(200\\).",
+              "work": "4 \\times 200 = 800\\text{ cm}"
+            },
+            {
+              "explain": "Recall that \\(1\\text{ m} = 100\\text{ cm}\\).",
+              "work": "1\\text{ m} = 100\\text{ cm}"
+            },
+            {
+              "explain": "Divide \\(800\\text{ cm}\\) by \\(100\\) to convert to metres.",
+              "work": "\\frac{800}{100} = 8"
+            },
+            {
+              "explain": "Write the real length in metres.",
+              "work": "8\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s1-q1f-ii",
+          "type": "mc",
+          "stem": "A plan uses a \\(1 : 200\\) scale. Convert a real length of \\(18\\text{ m}\\) to its length on the plan (in \\(\\text{cm}\\)).",
+          "options": [
+            "\\(9\\text{ cm}\\)",
+            "\\(36\\text{ cm}\\)",
+            "\\(0.09\\text{ cm}\\)",
+            "\\(90\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert \\(18\\text{ m}\\) to \\(1800\\text{ cm}\\) first, then divide by \\(200\\).",
+          "keyPoints": [
+            {
+              "text": "18\\text{ m}",
+              "note": "Convert 18 m to 1800 cm before dividing by 200."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(18\\text{ m}\\) into centimetres by multiplying by \\(100\\).",
+              "work": "18 \\times 100 = 1800\\text{ cm}"
+            },
+            {
+              "explain": "Divide the real length in centimetres by the scale factor \\(200\\).",
+              "work": "\\frac{1800}{200}"
+            },
+            {
+              "explain": "Evaluate the division.",
+              "work": "9"
+            },
+            {
+              "explain": "Therefore, the length on the plan is \\(9\\text{ cm}\\).",
+              "work": "9\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s2-wm3",
+          "type": "mc",
+          "stem": "A bottle contains \\(1\\text{ L}\\) of juice with orange concentrate to water in the ratio \\(1 : 5\\). Another bottle contains \\(0.5\\text{ L}\\) of juice with orange concentrate to water in the ratio \\(1 : 4\\). Both bottles are tipped into a third container. What is the ratio of orange concentrate to water in the third container?",
+          "options": [
+            "\\(2 : 9\\)",
+            "\\(8 : 37\\)",
+            "\\(1 : 5\\)",
+            "\\(11 : 49\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert to \\(\\text{mL}\\) (\\(1000\\text{ mL}\\) and \\(500\\text{ mL}\\)), find the exact concentrate and water in each bottle, add them together, and simplify the final ratio.",
+          "keyPoints": [
+            {
+              "text": "1\\text{ L}\\) of juice with orange concentrate to water in the ratio \\(1 : 5",
+              "note": "1/6 of 1000 mL is concentrate and 5/6 is water."
+            },
+            {
+              "text": "0.5\\text{ L}\\) of juice with orange concentrate to water in the ratio \\(1 : 4",
+              "note": "1/5 of 500 mL = 100 mL is concentrate and 400 mL is water."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In Bottle 1 (\\(1000\\text{ mL}\\), ratio \\(1 : 5\\), total \\(6\\) parts): find concentrate and water.",
+              "work": "C_1 = \\frac{1000}{6} = 166\\frac{2}{3}, \\quad W_1 = \\frac{5000}{6} = 833\\frac{1}{3}"
+            },
+            {
+              "explain": "In Bottle 2 (\\(500\\text{ mL}\\), ratio \\(1 : 4\\), total \\(5\\) parts): find concentrate and water.",
+              "work": "C_2 = \\frac{500}{5} = 100, \\quad W_2 = 400"
+            },
+            {
+              "explain": "Add the concentrates together and the waters together in the third container.",
+              "work": "C = 266\\frac{2}{3} = \\frac{800}{3}, \\quad W = 1233\\frac{1}{3} = \\frac{3700}{3}"
+            },
+            {
+              "explain": "Form the ratio \\(C : W\\), multiply by \\(3\\), and divide by \\(100\\).",
+              "work": "\\frac{800}{3} : \\frac{3700}{3} = 800 : 3700 = 8 : 37"
             }
           ],
           "timeLimit": 60,

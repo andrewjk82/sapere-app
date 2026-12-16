@@ -10963,6 +10963,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-nc-p",
+          "type": "mc",
+          "stem": "Factorise \\(2a + 4\\).",
+          "options": [
+            "\\(2(a + 4)\\)",
+            "\\(4(a + 1)\\)",
+            "\\(2a(1 + 2)\\)",
+            "\\(2(a + 2)\\)"
+          ],
+          "answer": 3,
+          "hint": "Take out the HCF of \\(2\\) and \\(4\\) (which is \\(2\\)), dividing BOTH terms by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "2a + 4",
+              "note": "HCF(2, 4) = 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(2a\\) and \\(4\\): it is \\(2\\).",
+              "work": "\\text{HCF}(2, 4) = 2"
+            },
+            {
+              "explain": "Divide each term by \\(2\\).",
+              "work": "\\frac{2a}{2} = a, \\quad \\frac{4}{2} = 2"
+            },
+            {
+              "explain": "Write the factorised expression.",
+              "work": "2(a + 2)"
+            },
+            {
+              "explain": "Check by expanding: \\(2(a + 2) = 2a + 4\\).",
+              "work": "2(a + 2)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

@@ -1695,6 +1695,90 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-nc-q",
+          "type": "mc",
+          "stem": "What is the complement of \\(27^\\circ\\)?",
+          "options": [
+            "\\(63^\\circ\\)",
+            "\\(153^\\circ\\)",
+            "\\(73^\\circ\\)",
+            "\\(53^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Complementary angles add up to \\(90^\\circ\\), so subtract \\(27^\\circ\\) from \\(90^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "complement",
+              "note": "Complementary angles sum to 90°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that two complementary angles add to \\(90^\\circ\\).",
+              "work": "x + 27^\\circ = 90^\\circ"
+            },
+            {
+              "explain": "Subtract \\(27^\\circ\\) from \\(90^\\circ\\).",
+              "work": "x = 90^\\circ - 27^\\circ"
+            },
+            {
+              "explain": "Calculate \\(90 - 20 = 70\\), then \\(70 - 7 = 63\\).",
+              "work": "63^\\circ"
+            },
+            {
+              "explain": "Check: \\(63^\\circ + 27^\\circ = 90^\\circ\\).",
+              "work": "63^\\circ"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-nc-t",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) from the straight-line diagram below.",
+          "options": [
+            "\\(50\\)",
+            "\\(40\\)",
+            "\\(130\\)",
+            "\\(140\\)"
+          ],
+          "answer": 3,
+          "hint": "Angles on a straight line add up to \\(180^\\circ\\), so \\(x + 40 = 180\\).",
+          "keyPoints": [
+            {
+              "text": "straight-line diagram",
+              "note": "Adjacent angles on a straight line sum to 180°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise that \\(x^\\circ\\) and \\(40^\\circ\\) form a straight line (supplementary angles).",
+              "work": "x + 40 = 180",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 250 110\" width=\"250\" height=\"110\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"28\" y1=\"80\" x2=\"222\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"120\" y1=\"80\" x2=\"216\" y2=\"26\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n    <text x=\"92\" y=\"72\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x = 140°</text>\n    <text x=\"158\" y=\"72\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\">40°</text>\n    <text x=\"125\" y=\"102\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">Angles on a straight line: x + 40 = 180</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Subtract \\(40\\) from both sides.",
+              "work": "x = 180 - 40"
+            },
+            {
+              "explain": "Evaluate the subtraction.",
+              "work": "x = 140"
+            },
+            {
+              "explain": "Check: \\(140^\\circ + 40^\\circ = 180^\\circ\\).",
+              "work": "140"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 250 110\" width=\"250\" height=\"110\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"28\" y1=\"80\" x2=\"222\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"120\" y1=\"80\" x2=\"216\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"92\" y=\"72\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x°</text>\n    <text x=\"158\" y=\"72\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\">40°</text>\n    \n  </svg>"
+          }
         }
       ]
     },
@@ -4969,6 +5053,100 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 152\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"152\" fill=\"#ffffff\"/><polygon points=\"34,134 196,134 194,22\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><text x=\"76.0\" y=\"127.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">(2x + 4)°</text><text x=\"170.0\" y=\"59.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">(3x + 2)°</text><text x=\"164.0\" y=\"125.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">(5x + 4)°</text></svg>"
           }
+        },
+        {
+          "id": "khs09-y8-t4-s1-q3b",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) in the diagram below (where \\(\\angle CBD = 123^\\circ\\) is an exterior angle of \\(\\triangle ABD\\) and \\(\\angle A = 75^\\circ\\)).",
+          "options": [
+            "\\(57\\)",
+            "\\(198\\)",
+            "\\(38\\)",
+            "\\(48\\)"
+          ],
+          "answer": 3,
+          "hint": "The exterior angle of a triangle equals the sum of the two opposite interior angles: \\(x + 75 = 123\\).",
+          "keyPoints": [
+            {
+              "text": "exterior angle",
+              "note": "Exterior angle (123°) = sum of the two opposite interior angles (75° + x°)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the exterior angle theorem for \\(\\triangle ABD\\): the red exterior angle \\(123^\\circ\\) equals the sum of the two blue interior opposite angles.",
+              "work": "x + 75 = 123",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 265 145\" width=\"265\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"36\" y1=\"120\" x2=\"148\" y2=\"28\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"148\" y1=\"28\" x2=\"220\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"76\" y1=\"88\" x2=\"220\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"148\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"64\" y=\"84\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"22\" y=\"124\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"228\" y=\"122\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"146\" y=\"48\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"600\" fill=\"#2563eb\">75°</text>\n    <text x=\"72\" y=\"106\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">123°</text>\n    <text x=\"192\" y=\"106\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#2563eb\">x=48°</text>\n    <text x=\"132\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">Exterior angle: x + 75 = 123 → x = 48</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Subtract \\(75\\) from both sides.",
+              "work": "x = 123 - 75"
+            },
+            {
+              "explain": "Evaluate the subtraction.",
+              "work": "x = 48"
+            },
+            {
+              "explain": "Check via interior angle \\(\\angle ABD = 180 - 123 = 57^\\circ\\): \\(57 + 75 + 48 = 180^\\circ\\).",
+              "work": "x = 48"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 265 145\" width=\"265\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"36\" y1=\"120\" x2=\"148\" y2=\"28\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"148\" y1=\"28\" x2=\"220\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"76\" y1=\"88\" x2=\"220\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"148\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"64\" y=\"84\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"22\" y=\"124\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"228\" y=\"122\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"146\" y=\"48\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\">75°</text>\n    <text x=\"72\" y=\"106\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">123°</text>\n    <text x=\"192\" y=\"106\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x°</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs09-y8-t4-s1-q3c",
+          "type": "mc",
+          "stem": "In the figure below, \\(BD\\) bisects \\(\\angle ABC\\), \\(DC\\) is perpendicular to \\(BC\\), \\(\\angle BAC = 40^\\circ\\), \\(\\angle ACD = 68^\\circ\\), and \\(\\angle BDC = x^\\circ\\). Calculate the value of \\(x\\).",
+          "options": [
+            "\\(31\\)",
+            "\\(22\\)",
+            "\\(59\\)",
+            "\\(41\\)"
+          ],
+          "answer": 0,
+          "hint": "Find \\(\\angle ACB = 90^\\circ - 68^\\circ = 22^\\circ\\) first, then find \\(\\angle ABC\\) in \\(\\triangle ABC\\), halve it to get \\(\\angle DBC\\), and finish in right triangle \\(BDC\\).",
+          "keyPoints": [
+            {
+              "text": "DC\\) is perpendicular to \\(BC",
+              "note": "∠BCD = 90°, so ∠ACB = 90° − 68° = 22°."
+            },
+            {
+              "text": "BD\\) bisects \\(\\angle ABC",
+              "note": "∠DBC = (1/2)∠ABC."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since \\(DC \\perp BC\\), \\(\\angle BCD = 90^\\circ\\). Subtract \\(\\angle ACD = 68^\\circ\\) to find \\(\\angle ACB\\) (shown in blue).",
+              "work": "\\angle ACB = 90^\\circ - 68^\\circ = 22^\\circ",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 285 175\" width=\"285\" height=\"175\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"36\" y1=\"146\" x2=\"256\" y2=\"146\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"36\" y1=\"146\" x2=\"112\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"112\" y1=\"34\" x2=\"220\" y2=\"146\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"220\" y1=\"146\" x2=\"220\" y2=\"44\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n    <line x1=\"36\" y1=\"146\" x2=\"220\" y2=\"44\" stroke=\"#dc2626\" stroke-width=\"2.4\"/>\n    <rect x=\"220\" y=\"134\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <!-- Bisector dots at B -->\n    <circle cx=\"62\" cy=\"122\" r=\"3\" fill=\"#1e293b\"/>\n    <circle cx=\"72\" cy=\"136\" r=\"3\" fill=\"#1e293b\"/>\n    <text x=\"112\" y=\"26\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"22\" y=\"152\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"216\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"224\" y=\"38\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"112\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">40°</text>\n    <text x=\"200\" y=\"122\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">68°</text>\n    <text x=\"198\" y=\"66\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x=31°</text>\n    <text x=\"174\" y=\"140\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">22°</text><text x=\"86\" y=\"140\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">59°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Use the angle sum of \\(\\triangle ABC\\) to find \\(\\angle ABC\\).",
+              "work": "\\angle ABC = 180^\\circ - (40^\\circ + 22^\\circ) = 118^\\circ"
+            },
+            {
+              "explain": "Since \\(BD\\) bisects \\(\\angle ABC\\), halve \\(118^\\circ\\) to get \\(\\angle DBC\\) (in red).",
+              "work": "\\angle DBC = \\frac{118^\\circ}{2} = 59^\\circ"
+            },
+            {
+              "explain": "In right-angled \\(\\triangle BDC\\) (\\(\\angle BCD = 90^\\circ\\)), find \\(x\\).",
+              "work": "x = 180 - (90 + 59) = 31"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 285 175\" width=\"285\" height=\"175\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"36\" y1=\"146\" x2=\"256\" y2=\"146\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"36\" y1=\"146\" x2=\"112\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"112\" y1=\"34\" x2=\"220\" y2=\"146\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"220\" y1=\"146\" x2=\"220\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"36\" y1=\"146\" x2=\"220\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <rect x=\"220\" y=\"134\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <!-- Bisector dots at B -->\n    <circle cx=\"62\" cy=\"122\" r=\"3\" fill=\"#1e293b\"/>\n    <circle cx=\"72\" cy=\"136\" r=\"3\" fill=\"#1e293b\"/>\n    <text x=\"112\" y=\"26\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"22\" y=\"152\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"216\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"224\" y=\"38\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"112\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">40°</text>\n    <text x=\"200\" y=\"122\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">68°</text>\n    <text x=\"198\" y=\"66\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x°</text>\n    \n  </svg>"
+          }
         }
       ]
     },
@@ -5821,6 +5999,51 @@
           "xp": 1,
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 205 178\" width=\"65%\" height=\"auto\" style=\"max-width:267px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"205\" height=\"178\" fill=\"#ffffff\"/><polygon points=\"56,158 84,52 176,18 148,122\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"56\" y1=\"158\" x2=\"176\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"84\" y1=\"52\" x2=\"148\" y2=\"122\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"65.2\" y1=\"105.6\" x2=\"73.9\" y2=\"107.9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"66.1\" y1=\"102.1\" x2=\"74.8\" y2=\"104.4\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"126.8\" y1=\"31.4\" x2=\"129.9\" y2=\"39.8\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"130.1\" y1=\"30.2\" x2=\"133.2\" y2=\"38.6\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"46\" y=\"171\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">A</text><text x=\"70\" y=\"54\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">B</text><text x=\"180\" y=\"16\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">C</text><text x=\"154\" y=\"130\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">D</text><text x=\"114\" y=\"104\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-style=\"italic\" fill=\"#1e293b\">X</text><text x=\"44.0\" y=\"127.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">16°</text><text x=\"94.0\" y=\"95.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">92°</text><text x=\"146.0\" y=\"105.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">37°</text><text x=\"100.0\" y=\"59.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">α</text></svg>"
+          }
+        },
+        {
+          "id": "khs09-y8-t4-nc-n",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) in the isosceles triangle shown below.",
+          "options": [
+            "\\(155\\)",
+            "\\(130\\)",
+            "\\(65\\)",
+            "\\(120\\)"
+          ],
+          "answer": 1,
+          "hint": "The two equal sides mean both base angles are \\(25^\\circ\\). Subtract \\(25^\\circ + 25^\\circ = 50^\\circ\\) from \\(180^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "isosceles triangle",
+              "note": "Angles opposite equal sides are equal, so both base angles are 25°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Because the two slanted sides have equal tick marks, both base angles equal \\(25^\\circ\\) (highlighted in blue).",
+              "work": "25^\\circ, \\; 25^\\circ",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 230 145\" width=\"230\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"115,24 44,122 186,122\" fill=\"rgba(59,130,246,0.1)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"74\" y1=\"68\" x2=\"86\" y2=\"76\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <line x1=\"156\" y1=\"68\" x2=\"144\" y2=\"76\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <text x=\"115\" y=\"54\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x = 130°</text>\n    <text x=\"64\" y=\"114\" font-size=\"12.5\" font-weight=\"600\" fill=\"#2563eb\">25°</text>\n    <text x=\"148\" y=\"114\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">25°</text><text x=\"115\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">Equal base angles: 25° + 25° + x° = 180°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Use the angle sum of a triangle (\\(180^\\circ\\)).",
+              "work": "x + 25 + 25 = 180"
+            },
+            {
+              "explain": "Simplify \\(25 + 25 = 50\\).",
+              "work": "x + 50 = 180"
+            },
+            {
+              "explain": "Subtract \\(50\\) from \\(180\\) to find \\(x\\).",
+              "work": "x = 180 - 50 = 130"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 230 145\" width=\"230\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"115,24 44,122 186,122\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"74\" y1=\"68\" x2=\"86\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"156\" y1=\"68\" x2=\"144\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"115\" y=\"54\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x°</text>\n    <text x=\"64\" y=\"114\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\">25°</text>\n    \n  </svg>"
           }
         }
       ]
@@ -8034,6 +8257,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s1-q3d",
+          "type": "mc",
+          "stem": "The non-convex quadrilateral shown below has interior angles \\(n^\\circ\\), \\((2n + 7)^\\circ\\), \\(46^\\circ\\), and \\((5n - 13)^\\circ\\). Solve for \\(n\\).",
+          "options": [
+            "\\(45\\)",
+            "\\(40\\)",
+            "\\(35\\)",
+            "\\(50\\)"
+          ],
+          "answer": 1,
+          "hint": "Even for a non-convex (arrowhead) quadrilateral, all four interior angles still sum to \\(360^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "non-convex quadrilateral",
+              "note": "The interior angle sum of any quadrilateral (convex or non-convex) is 360°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set the sum of all four interior angles equal to \\(360^\\circ\\).",
+              "work": "n + (2n + 7) + 46 + (5n - 13) = 360",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 265 175\" width=\"265\" height=\"175\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"154,20 42,102 184,148 134,82\" fill=\"rgba(59,130,246,0.1)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <path d=\"M 140 72 A 14 14 0 1 0 142 92\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.5\"/>\n    <text x=\"138\" y=\"42\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#2563eb\">n°</text>\n    <text x=\"58\" y=\"102\" font-size=\"11.5\" font-weight=\"600\" fill=\"#2563eb\">(2n + 7)°</text>\n    <text x=\"148\" y=\"136\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">46°</text>\n    <text x=\"80\" y=\"80\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">(5n − 13)°</text>\n    <text x=\"132\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">8n + 40 = 360 → n = 40</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Collect like terms: \\(n + 2n + 5n = 8n\\) and \\(7 + 46 - 13 = 40\\).",
+              "work": "8n + 40 = 360"
+            },
+            {
+              "explain": "Subtract \\(40\\) from both sides.",
+              "work": "8n = 360 - 40 = 320"
+            },
+            {
+              "explain": "Divide both sides by \\(8\\) to solve for \\(n\\).",
+              "work": "n = \\frac{320}{8} = 40"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 265 175\" width=\"265\" height=\"175\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"154,20 42,102 184,148 134,82\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <path d=\"M 140 72 A 14 14 0 1 0 142 92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"138\" y=\"42\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">n°</text>\n    <text x=\"58\" y=\"102\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">(2n + 7)°</text>\n    <text x=\"148\" y=\"136\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">46°</text>\n    <text x=\"80\" y=\"80\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">(5n − 13)°</text>\n    \n  </svg>"
+          }
         }
       ]
     },

@@ -745,6 +745,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-nc-l",
+          "type": "mc",
+          "stem": "Evaluate \\(60 - (35 - [2 + 19])\\).",
+          "options": [
+            "\\(4\\)",
+            "\\(42\\)",
+            "\\(74\\)",
+            "\\(46\\)"
+          ],
+          "answer": 3,
+          "hint": "Work from the INNERMOST brackets outwards: first \\([2 + 19]\\), then \\(35 - 21\\), and finally \\(60 - 14\\).",
+          "keyPoints": [
+            {
+              "text": "[2 + 19]",
+              "note": "Always evaluate the innermost grouping symbols first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the innermost square brackets first: \\(2 + 19 = 21\\).",
+              "work": "60 - (35 - 21)"
+            },
+            {
+              "explain": "Evaluate inside the round brackets: \\(35 - 21 = 14\\).",
+              "work": "60 - 14"
+            },
+            {
+              "explain": "Subtract \\(14\\) from \\(60\\).",
+              "work": "60 - 14 = 46"
+            },
+            {
+              "explain": "Confirm the final answer is \\(46\\).",
+              "work": "46"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

@@ -6727,6 +6727,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s2-q2",
+          "type": "mc",
+          "stem": "Which one of the following expressions is equivalent to \\(2(5m + 1)\\)?",
+          "options": [
+            "\\(7m + 1\\)",
+            "\\(10m + 1\\)",
+            "\\(12m\\)",
+            "\\(10m + 2\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply \\(2\\) by BOTH terms inside the bracket: \\(5m\\) and \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "2(5m + 1)",
+              "note": "Distribute 2 to both 5m and 1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply \\(2\\) by the first term \\(5m\\).",
+              "work": "2 \\times 5m = 10m"
+            },
+            {
+              "explain": "Multiply \\(2\\) by the second term \\(1\\).",
+              "work": "2 \\times 1 = 2"
+            },
+            {
+              "explain": "Combine the expanded terms.",
+              "work": "10m + 2"
+            },
+            {
+              "explain": "Since \\(10m\\) and \\(2\\) are unlike terms, do not add them together.",
+              "work": "10m + 2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s2-q8",
+          "type": "mc",
+          "stem": "What term replaces \\(?\\) to make the equation \\(2(2x - 3) + 2 + ? = 7x - 4\\) true for all values of \\(x\\)?",
+          "options": [
+            "\\(5x\\)",
+            "\\(3x\\)",
+            "\\(3x - 4\\)",
+            "\\(3x + 4\\)"
+          ],
+          "answer": 1,
+          "hint": "Expand and simplify the left-hand side \\(2(2x - 3) + 2\\) first, then compare with \\(7x - 4\\).",
+          "keyPoints": [
+            {
+              "text": "2(2x - 3) + 2",
+              "note": "Expand 2(2x − 3) = 4x − 6, then add 2 to get 4x − 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the bracket \\(2(2x - 3)\\).",
+              "work": "2(2x - 3) = 4x - 6"
+            },
+            {
+              "explain": "Add \\(2\\) to simplify the known part of the left-hand side.",
+              "work": "4x - 6 + 2 = 4x - 4"
+            },
+            {
+              "explain": "Rewrite the equation: \\(4x - 4 + ? = 7x - 4\\).",
+              "work": "4x - 4 + ? = 7x - 4"
+            },
+            {
+              "explain": "Subtract \\(4x - 4\\) from \\(7x - 4\\) to find the missing term.",
+              "work": "(7x - 4) - (4x - 4) = 3x"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

@@ -5690,6 +5690,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s2-q14",
+          "type": "mc",
+          "stem": "The three right-triangle diagrams below are not drawn to scale (I: legs \\(5\\) and \\(5\\); II: legs \\(4\\) and \\(6\\); III: legs \\(7\\) and \\(3\\)). In which diagram are the points \\(R\\) and \\(S\\) closest to each other?",
+          "options": [
+            "diagram II",
+            "diagram III",
+            "all distances are equal",
+            "diagram I"
+          ],
+          "answer": 3,
+          "hint": "Even though \\(5+5 = 4+6 = 7+3 = 10\\), compare \\(RS^2 = x^2 + y^2\\) for each diagram!",
+          "keyPoints": [
+            {
+              "text": "closest to each other",
+              "note": "Compare RS² = a² + b²; the smallest sum of squares gives the shortest distance."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate \\(RS^2\\) for Diagram I (legs \\(5\\) and \\(5\\)).",
+              "work": "5^2 + 5^2 = 25 + 25 = 50",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 310 134\" width=\"310\" height=\"134\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    \n    <line x1=\"16\" y1=\"108\" x2=\"94\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <line x1=\"28\" y1=\"118\" x2=\"28\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <line x1=\"28\" y1=\"58\" x2=\"73\" y2=\"108\" stroke=\"#dc2626\" stroke-width=\"2.8\"/>\n    <text x=\"20\" y=\"62\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">5</text>\n    <text x=\"73\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">5</text>\n    <text x=\"42\" y=\"96\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">I</text>\n    <text x=\"64\" y=\"65\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">√50</text>\n  \n    \n    <line x1=\"114\" y1=\"108\" x2=\"192\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <line x1=\"126\" y1=\"118\" x2=\"126\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <line x1=\"126\" y1=\"68\" x2=\"180\" y2=\"108\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <text x=\"118\" y=\"72\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">4</text>\n    <text x=\"180\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">6</text>\n    <text x=\"140\" y=\"96\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">II</text>\n    <text x=\"162\" y=\"70\" font-size=\"10.5\" font-weight=\"700\" fill=\"#475569\">√52</text>\n  \n    \n    <line x1=\"214\" y1=\"108\" x2=\"292\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <line x1=\"226\" y1=\"118\" x2=\"226\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <line x1=\"226\" y1=\"38\" x2=\"253\" y2=\"108\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <text x=\"218\" y=\"42\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">7</text>\n    <text x=\"253\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">3</text>\n    <text x=\"240\" y=\"96\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">III</text>\n    <text x=\"262\" y=\"55\" font-size=\"10.5\" font-weight=\"700\" fill=\"#475569\">√58</text>\n  \n  </svg>"
+              }
+            },
+            {
+              "explain": "Calculate \\(RS^2\\) for Diagram II (legs \\(4\\) and \\(6\\)).",
+              "work": "4^2 + 6^2 = 16 + 36 = 52"
+            },
+            {
+              "explain": "Calculate \\(RS^2\\) for Diagram III (legs \\(7\\) and \\(3\\)).",
+              "work": "7^2 + 3^2 = 49 + 9 = 58"
+            },
+            {
+              "explain": "Since \\(\\sqrt{50} < \\sqrt{52} < \\sqrt{58}\\), points \\(R\\) and \\(S\\) are closest in diagram I.",
+              "work": "\\sqrt{50} < \\sqrt{52} < \\sqrt{58}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 310 134\" width=\"310\" height=\"134\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    \n    <line x1=\"16\" y1=\"108\" x2=\"94\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <line x1=\"28\" y1=\"118\" x2=\"28\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <line x1=\"28\" y1=\"58\" x2=\"73\" y2=\"108\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <text x=\"20\" y=\"62\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">5</text>\n    <text x=\"73\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">5</text>\n    <text x=\"42\" y=\"96\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">I</text>\n    \n  \n    \n    <line x1=\"114\" y1=\"108\" x2=\"192\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <line x1=\"126\" y1=\"118\" x2=\"126\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <line x1=\"126\" y1=\"68\" x2=\"180\" y2=\"108\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <text x=\"118\" y=\"72\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">4</text>\n    <text x=\"180\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">6</text>\n    <text x=\"140\" y=\"96\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">II</text>\n    \n  \n    \n    <line x1=\"214\" y1=\"108\" x2=\"292\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <line x1=\"226\" y1=\"118\" x2=\"226\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <line x1=\"226\" y1=\"38\" x2=\"253\" y2=\"108\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <text x=\"218\" y=\"42\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">7</text>\n    <text x=\"253\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">3</text>\n    <text x=\"240\" y=\"96\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">III</text>\n    \n  \n  </svg>"
+          }
         }
       ]
     },
@@ -8287,6 +8332,51 @@
           "xp": 1,
           "figure": {
             "svg": "<svg viewBox=\"0 0 290 155\" width=\"290\" height=\"155\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"118,36 232,36 232,118 46,118\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <rect x=\"220\" y=\"106\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    \n    <text x=\"114\" y=\"28\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"234\" y=\"28\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"236\" y=\"132\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"34\" y=\"132\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"64\" y=\"72\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">10 cm</text>\n    <text x=\"175\" y=\"28\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">8 cm</text>\n    <text x=\"139\" y=\"136\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">15 cm</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs09-y8-t4-s2-q13",
+          "type": "mc",
+          "stem": "A rectangular television screen has a diagonal of \\(34\\text{ cm}\\) and a width of \\(27\\text{ cm}\\). Calculate the height \\(h\\) of this television screen, to the nearest centimetre.",
+          "options": [
+            "\\(7\\text{ cm}\\)",
+            "\\(14\\text{ cm}\\)",
+            "\\(21\\text{ cm}\\)",
+            "\\(43\\text{ cm}\\)"
+          ],
+          "answer": 2,
+          "hint": "The diagonal (\\(34\\text{ cm}\\)) is the hypotenuse of the right triangle, so \\(h = \\sqrt{34^2 - 27^2}\\).",
+          "keyPoints": [
+            {
+              "text": "diagonal of \\(34\\text{ cm}\\)",
+              "note": "Hypotenuse c = 34, shorter side a = 27, so h² = 34² − 27²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the hypotenuse (\\(34\\text{ cm}\\)) and known leg (\\(27\\text{ cm}\\)) in blue, and unknown height \\(h\\) in red.",
+              "work": "h^2 = 34^2 - 27^2",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 250 145\" width=\"250\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <rect x=\"42\" y=\"22\" width=\"166\" height=\"100\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"3\"/>\n    <line x1=\"42\" y1=\"122\" x2=\"208\" y2=\"22\" stroke=\"#2563eb\" stroke-width=\"2.6\"/>\n    <line x1=\"208\" y1=\"22\" x2=\"208\" y2=\"122\" stroke=\"#dc2626\" stroke-width=\"2.8\"/>\n    <rect x=\"196\" y=\"110\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"108\" y=\"64\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">34 cm</text>\n    <text x=\"125\" y=\"114\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">27 cm</text>\n    <text x=\"198\" y=\"76\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">h ≈ 21 cm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Square both numbers and subtract.",
+              "work": "h^2 = 1156 - 729 = 427"
+            },
+            {
+              "explain": "Take the square root of \\(427\\).",
+              "work": "h = \\sqrt{427} \\approx 20.664"
+            },
+            {
+              "explain": "Round to the nearest centimetre.",
+              "work": "21\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 250 145\" width=\"250\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <rect x=\"42\" y=\"22\" width=\"166\" height=\"100\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"3\"/>\n    <line x1=\"42\" y1=\"122\" x2=\"208\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <line x1=\"208\" y1=\"22\" x2=\"208\" y2=\"122\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <rect x=\"196\" y=\"110\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"108\" y=\"64\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">34 cm</text>\n    <text x=\"125\" y=\"114\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">27 cm</text>\n    <text x=\"198\" y=\"76\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">h cm</text>\n  </svg>"
           }
         }
       ]

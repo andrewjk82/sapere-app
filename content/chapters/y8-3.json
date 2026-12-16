@@ -2002,6 +2002,45 @@
             "school": "Year 8 End of Year Assessment Revision"
           },
           "keyPoints": []
+        },
+        {
+          "id": "khs09-y8-t4-nc-s",
+          "type": "mc",
+          "stem": "Find the highest common factor of \\(18\\) and \\(24\\).",
+          "options": [
+            "\\(3\\)",
+            "\\(12\\)",
+            "\\(6\\)",
+            "\\(72\\)"
+          ],
+          "answer": 2,
+          "hint": "List the factors of \\(18\\) and \\(24\\) and choose the largest factor that appears in BOTH lists.",
+          "keyPoints": [
+            {
+              "text": "highest common factor",
+              "note": "Largest whole number that divides both 18 and 24 with no remainder."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List all factors of \\(18\\).",
+              "work": "1, 2, 3, 6, 9, 18"
+            },
+            {
+              "explain": "List all factors of \\(24\\).",
+              "work": "1, 2, 3, 4, 6, 8, 12, 24"
+            },
+            {
+              "explain": "Identify the common factors: \\(1, 2, 3, 6\\).",
+              "work": "1, 2, 3, 6"
+            },
+            {
+              "explain": "Select the highest common factor.",
+              "work": "6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8471,6 +8510,84 @@
             {
               "explain": "Multiply to get the final answer.",
               "work": "24.5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-nc-c",
+          "type": "mc",
+          "stem": "Find the value of \\(4^3\\).",
+          "options": [
+            "\\(12\\)",
+            "\\(16\\)",
+            "\\(64\\)",
+            "\\(81\\)"
+          ],
+          "answer": 2,
+          "hint": "\\(4^3\\) means \\(4 \\times 4 \\times 4\\) (not \\(4 \\times 3\\)).",
+          "keyPoints": [
+            {
+              "text": "4^3",
+              "note": "Multiply 4 by itself three times."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(4^3\\) in expanded multiplication form.",
+              "work": "4^3 = 4 \\times 4 \\times 4"
+            },
+            {
+              "explain": "Multiply the first two factors: \\(4 \\times 4 = 16\\).",
+              "work": "16 \\times 4"
+            },
+            {
+              "explain": "Multiply \\(16 \\times 4\\).",
+              "work": "64"
+            },
+            {
+              "explain": "Confirm the final answer is \\(64\\).",
+              "work": "64"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-nc-g",
+          "type": "mc",
+          "stem": "Simplify \\((x^2)^3\\).",
+          "options": [
+            "\\(x^5\\)",
+            "\\(x^8\\)",
+            "\\(x^6\\)",
+            "\\(3x^2\\)"
+          ],
+          "answer": 2,
+          "hint": "When raising a power to another power, MULTIPLY the indices: \\((a^m)^n = a^{mn}\\).",
+          "keyPoints": [
+            {
+              "text": "(x^2)^3",
+              "note": "Power of a power rule: multiply the exponents 2 × 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the power-of-a-power index law.",
+              "work": "(a^m)^n = a^{m \\times n}"
+            },
+            {
+              "explain": "Apply the law to \\((x^2)^3\\) by multiplying the indices \\(2\\) and \\(3\\).",
+              "work": "x^{2 \\times 3}"
+            },
+            {
+              "explain": "Evaluate \\(2 \\times 3 = 6\\).",
+              "work": "x^6"
+            },
+            {
+              "explain": "Check by expanding: \\(x^2 \\times x^2 \\times x^2 = x^{2+2+2} = x^6\\).",
+              "work": "x^6"
             }
           ],
           "timeLimit": 60,

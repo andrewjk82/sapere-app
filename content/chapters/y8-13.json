@@ -6128,6 +6128,45 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 305 188\" width=\"305\" height=\"188\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    \n    \n    <!-- Rhombus outline -->\n    <polygon points=\"88,30 228,30 194,158 54,158\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Diagonals KM and LN -->\n    <line x1=\"88\" y1=\"30\" x2=\"194\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"228\" y1=\"30\" x2=\"54\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <!-- Extra line from L to NM -->\n    <line x1=\"228\" y1=\"30\" x2=\"112\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <!-- Right angle at O when highlighting e -->\n    \n    <!-- Single tick marks on all 4 sides -->\n    <line x1=\"158\" y1=\"24\" x2=\"158\" y2=\"36\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"130\" y1=\"152\" x2=\"130\" y2=\"164\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"65\" y1=\"92\" x2=\"77\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"205\" y1=\"92\" x2=\"217\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <!-- Vertex labels -->\n    <text x=\"74\" y=\"28\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">K</text>\n    <text x=\"234\" y=\"28\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">L</text>\n    <text x=\"198\" y=\"172\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">M</text>\n    <text x=\"38\" y=\"172\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">N</text>\n    <!-- Angles -->\n    <text x=\"74\" y=\"152\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">e°</text>\n    <text x=\"158\" y=\"152\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\">47°</text>\n    <text x=\"198\" y=\"74\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">g°</text>\n    <!-- Curved pointer to 20° -->\n    <path d=\"M 262 56 Q 238 56 208 49\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <polygon points=\"204,48 212,45 211,53\" fill=\"#1e293b\"/>\n    <text x=\"266\" y=\"60\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">20°</text>\n  </svg>"
           }
+        },
+        {
+          "id": "khs09-y8-t4-s1-q3a",
+          "type": "mc",
+          "stem": "Which set of four statements lists four properties that are ALWAYS true for every parallelogram?",
+          "options": [
+            "All four sides are equal; all four angles are \\(90^\\circ\\); diagonals are equal; diagonals meet at \\(90^\\circ\\).",
+            "Opposite sides are parallel; diagonals are equal; diagonals bisect the vertex angles; all sides are equal.",
+            "Opposite sides are equal; opposite sides are parallel; opposite angles are equal; diagonals bisect each other.",
+            "Only one pair of sides is parallel; opposite angles are supplementary; diagonals are equal; all angles are acute."
+          ],
+          "answer": 2,
+          "hint": "Make sure none of the four properties apply ONLY to special parallelograms like rectangles (\\(90^\\circ\\) angles, equal diagonals) or rhombuses (all sides equal, perpendicular diagonals).",
+          "keyPoints": [
+            {
+              "text": "every parallelogram",
+              "note": "Exclude properties that only hold for rectangles or rhombuses."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check the side properties of any parallelogram: opposite sides are both parallel and equal in length.",
+              "work": "AB \\parallel DC, \\; AB = DC"
+            },
+            {
+              "explain": "Check the angle property: opposite interior angles are equal (and co-interior angles sum to \\(180^\\circ\\)).",
+              "work": "\\angle A = \\angle C, \\; \\angle B = \\angle D"
+            },
+            {
+              "explain": "Check the diagonal property: the diagonals always bisect each other (though they are not generally equal or perpendicular).",
+              "work": "AO = OC, \\; BO = OD"
+            },
+            {
+              "explain": "Confirm the first option lists all four universal parallelogram properties.",
+              "work": "4\\text{ properties}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

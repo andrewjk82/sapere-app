@@ -6046,6 +6046,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-nc-o",
+          "type": "mc",
+          "stem": "Find \\(15\\%\\) of \\(\\$20\\).",
+          "options": [
+            "\\(\\$1.50\\)",
+            "\\(\\$4\\)",
+            "\\(\\$3\\)",
+            "\\(\\$3.50\\)"
+          ],
+          "answer": 2,
+          "hint": "\\(10\\%\\) of \\(\\$20\\) is \\(\\$2\\) and \\(5\\%\\) is \\(\\$1\\), so \\(15\\%\\) is \\(\\$2 + \\$1\\).",
+          "keyPoints": [
+            {
+              "text": "15\\%\\) of \\(\\$20",
+              "note": "Calculate (15/100) × 20."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(15\\%\\) as a fraction over \\(100\\) and multiply by \\(20\\).",
+              "work": "\\frac{15}{100} \\times 20"
+            },
+            {
+              "explain": "Simplify \\(\\dfrac{20}{100} = \\dfrac{1}{5}\\).",
+              "work": "\\frac{15}{5}"
+            },
+            {
+              "explain": "Divide \\(15\\) by \\(5\\).",
+              "work": "3"
+            },
+            {
+              "explain": "Write the final answer in dollars: \\(\\$3\\).",
+              "work": "3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-s2-q16",
+          "type": "mc",
+          "stem": "Ann recorded the colour of \\(50\\) cars: \\(25\\) White, \\(4\\) Blue, \\(5\\) Yellow, and the rest Red. What percentage of the cars are red?",
+          "options": [
+            "\\(16\\%\\)",
+            "\\(32\\%\\)",
+            "\\(34\\%\\)",
+            "\\(68\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "First subtract \\(25 + 4 + 5 = 34\\) from \\(50\\) to find the number of red cars (\\(16\\)), then convert \\(\\dfrac{16}{50}\\) to a percentage.",
+          "keyPoints": [
+            {
+              "text": "50\\) cars",
+              "note": "Red cars = 50 − (25 + 4 + 5) = 16; then (16/50) × 100%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the numbers of White, Blue, and Yellow cars.",
+              "work": "25 + 4 + 5 = 34"
+            },
+            {
+              "explain": "Subtract from the total of \\(50\\) cars to find the number of Red cars.",
+              "work": "50 - 34 = 16"
+            },
+            {
+              "explain": "Convert \\(\\dfrac{16}{50}\\) to a percentage by multiplying by \\(100\\%\\).",
+              "work": "\\frac{16}{50} \\times 100\\% = 16 \\times 2\\%"
+            },
+            {
+              "explain": "Evaluate to find the percentage of red cars.",
+              "work": "32\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
