@@ -12405,6 +12405,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pc-q5",
+          "type": "mc",
+          "stem": "From the spelling-test frequency histogram below (scores \\(2, 3, 4, 5, 6, 7\\) with frequencies \\(3, 1, 6, 0, 4, 2\\)), calculate the mean score correct to 2 decimal places.",
+          "options": [
+            "\\(4.44\\)",
+            "\\(4.50\\)",
+            "\\(4.00\\)",
+            "\\(4.19\\)"
+          ],
+          "answer": 0,
+          "hint": "Calculate \\(\\sum f = 16\\) and \\(\\sum fx = 2(3)+3(1)+4(6)+5(0)+6(4)+7(2) = 71\\), then divide \\(71 \\div 16\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 160\" width=\"230\" height=\"160\" style=\"max-width:100%;height:auto\">\n  <line x1=\"40\" y1=\"15\" x2=\"40\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"40\" y1=\"130\" x2=\"218\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <rect x=\"44\" y=\"76\" width=\"26\" height=\"54\" fill=\"#64748b\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"57\" y=\"145\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">2</text><rect x=\"72\" y=\"112\" width=\"26\" height=\"18\" fill=\"#64748b\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"85\" y=\"145\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">3</text><rect x=\"100\" y=\"22\" width=\"26\" height=\"108\" fill=\"#64748b\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"113\" y=\"145\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">4</text><text x=\"141\" y=\"145\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">5</text><rect x=\"156\" y=\"58\" width=\"26\" height=\"72\" fill=\"#64748b\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"169\" y=\"145\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">6</text><rect x=\"184\" y=\"94\" width=\"26\" height=\"36\" fill=\"#64748b\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"197\" y=\"145\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">7</text>\n  <text x=\"34\" y=\"133\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">0</text>\n  <text x=\"34\" y=\"97\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">2</text>\n  <text x=\"34\" y=\"61\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">4</text>\n  <text x=\"34\" y=\"25\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">6</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "mean score",
+              "note": "Σf = 16, Σfx = 71 → Mean = 71 ÷ 16 = 4.4375 ≈ 4.44."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the frequencies from each bar (red numbers) and sum to find \\(\\sum f\\).",
+              "work": "\\sum f = 3 + 1 + 6 + 0 + 4 + 2 = 16",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 160\" width=\"230\" height=\"160\" style=\"max-width:100%;height:auto\">\n  <line x1=\"40\" y1=\"15\" x2=\"40\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"40\" y1=\"130\" x2=\"218\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <rect x=\"44\" y=\"76\" width=\"26\" height=\"54\" fill=\"#93c5fd\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"57\" y=\"145\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">2</text><text x=\"57\" y=\"72\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#dc2626\">3</text><rect x=\"72\" y=\"112\" width=\"26\" height=\"18\" fill=\"#93c5fd\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"85\" y=\"145\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">3</text><text x=\"85\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#dc2626\">1</text><rect x=\"100\" y=\"22\" width=\"26\" height=\"108\" fill=\"#93c5fd\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"113\" y=\"145\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">4</text><text x=\"113\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#dc2626\">6</text><text x=\"141\" y=\"145\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">5</text><rect x=\"156\" y=\"58\" width=\"26\" height=\"72\" fill=\"#93c5fd\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"169\" y=\"145\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">6</text><text x=\"169\" y=\"54\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#dc2626\">4</text><rect x=\"184\" y=\"94\" width=\"26\" height=\"36\" fill=\"#93c5fd\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"197\" y=\"145\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">7</text><text x=\"197\" y=\"90\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#dc2626\">2</text>\n  <text x=\"34\" y=\"133\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">0</text>\n  <text x=\"34\" y=\"97\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">2</text>\n  <text x=\"34\" y=\"61\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">4</text>\n  <text x=\"34\" y=\"25\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">6</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Calculate \\(fx\\) for each score: \\(6, 3, 24, 0, 24, 14\\).",
+              "work": "\\sum fx = 6 + 3 + 24 + 0 + 24 + 14 = 71"
+            },
+            {
+              "explain": "Divide \\(\\sum fx\\) by \\(\\sum f\\).",
+              "work": "\\bar{x} = \\frac{71}{16} = 4.4375"
+            },
+            {
+              "explain": "Round to 2 decimal places.",
+              "work": "4.44"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

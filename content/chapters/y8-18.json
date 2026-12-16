@@ -7150,6 +7150,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pb-q11",
+          "type": "mc",
+          "stem": "Using the same motorist travel graph below (the city is \\(100\\text{ km}\\) from home), how far from the city was he at 10 am?",
+          "options": [
+            "\\(60\\text{ km}\\)",
+            "\\(40\\text{ km}\\)",
+            "\\(50\\text{ km}\\)",
+            "\\(80\\text{ km}\\)"
+          ],
+          "answer": 1,
+          "hint": "Read carefully! At 10 am he is \\(60\\text{ km}\\) from HOME, so his distance from the CITY (at \\(100\\text{ km}\\)) is \\(100 - 60 = 40\\text{ km}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 255 165\" width=\"255\" height=\"165\" style=\"max-width:100%;height:auto\">\n  <line x1=\"45\" y1=\"15\" x2=\"45\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"45\" y1=\"135\" x2=\"230\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"45\" y1=\"115\" x2=\"225\" y2=\"115\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"45\" y1=\"95\" x2=\"225\" y2=\"95\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"45\" y1=\"75\" x2=\"225\" y2=\"75\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"45\" y1=\"55\" x2=\"225\" y2=\"55\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"45\" y1=\"35\" x2=\"225\" y2=\"35\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"75\" y1=\"15\" x2=\"75\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"105\" y1=\"15\" x2=\"105\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"135\" y1=\"15\" x2=\"135\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"165\" y1=\"15\" x2=\"165\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"195\" y1=\"15\" x2=\"195\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"225\" y1=\"15\" x2=\"225\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <polyline points=\"45,135 75,95 105,95 135,75 165,35 225,135\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n  \n  \n  \n  <text x=\"38\" y=\"138\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">0</text>\n  <text x=\"38\" y=\"118\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">20</text>\n  <text x=\"38\" y=\"98\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">40</text>\n  <text x=\"38\" y=\"78\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">60</text>\n  <text x=\"38\" y=\"58\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">80</text>\n  <text x=\"38\" y=\"38\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">100</text>\n  <text x=\"45\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">7am</text>\n  <text x=\"75\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">8</text>\n  <text x=\"105\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">9</text>\n  <text x=\"135\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">10</text>\n  <text x=\"165\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">11</text>\n  <text x=\"195\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">12</text>\n  <text x=\"225\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">1pm</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "from the city",
+              "note": "At 10 am he is at 60 km from home, leaving 100 − 60 = 40 km to the city."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find 10 am on the horizontal axis and read up to the red dot on the graph.",
+              "work": "\\text{Distance from home} = 60\\text{ km}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 255 165\" width=\"255\" height=\"165\" style=\"max-width:100%;height:auto\">\n  <line x1=\"45\" y1=\"15\" x2=\"45\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"45\" y1=\"135\" x2=\"230\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"45\" y1=\"115\" x2=\"225\" y2=\"115\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"45\" y1=\"95\" x2=\"225\" y2=\"95\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"45\" y1=\"75\" x2=\"225\" y2=\"75\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"45\" y1=\"55\" x2=\"225\" y2=\"55\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"45\" y1=\"35\" x2=\"225\" y2=\"35\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"75\" y1=\"15\" x2=\"75\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"105\" y1=\"15\" x2=\"105\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"135\" y1=\"15\" x2=\"135\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"165\" y1=\"15\" x2=\"165\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"195\" y1=\"15\" x2=\"195\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"225\" y1=\"15\" x2=\"225\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <polyline points=\"45,135 75,95 105,95 135,75 165,35 225,135\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n  \n  \n  <circle cx=\"135\" cy=\"75\" r=\"5\" fill=\"#dc2626\"/><line x1=\"135\" y1=\"75\" x2=\"135\" y2=\"35\" stroke=\"#dc2626\" stroke-width=\"2.5\" stroke-dasharray=\"3,2\"/>\n  <text x=\"38\" y=\"138\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">0</text>\n  <text x=\"38\" y=\"118\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">20</text>\n  <text x=\"38\" y=\"98\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">40</text>\n  <text x=\"38\" y=\"78\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">60</text>\n  <text x=\"38\" y=\"58\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">80</text>\n  <text x=\"38\" y=\"38\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">100</text>\n  <text x=\"45\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">7am</text>\n  <text x=\"75\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">8</text>\n  <text x=\"105\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">9</text>\n  <text x=\"135\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">10</text>\n  <text x=\"165\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">11</text>\n  <text x=\"195\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">12</text>\n  <text x=\"225\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">1pm</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Note the city is at the peak distance of \\(100\\text{ km}\\) from home.",
+              "work": "\\text{City} = 100\\text{ km}"
+            },
+            {
+              "explain": "Subtract \\(60\\text{ km}\\) from \\(100\\text{ km}\\) (red dashed gap).",
+              "work": "100 - 60 = 40"
+            },
+            {
+              "explain": "State the distance remaining to the city.",
+              "work": "40\\text{ km}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

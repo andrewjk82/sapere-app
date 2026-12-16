@@ -12544,6 +12544,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pa-q17",
+          "type": "mc",
+          "stem": "Solve \\(7(y - 3) = 126\\).",
+          "options": [
+            "\\(y = 21\\)",
+            "\\(y = 15\\)",
+            "\\(y = 18\\)",
+            "\\(y = 24\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide both sides by \\(7\\) first (\\(y - 3 = 18\\)), then add \\(3\\) to both sides.",
+          "keyPoints": [
+            {
+              "text": "7(y - 3) = 126",
+              "note": "126 ÷ 7 = 18, so y − 3 = 18 → y = 21."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide both sides by \\(7\\) to remove the bracket.",
+              "work": "y - 3 = \\frac{126}{7} = 18"
+            },
+            {
+              "explain": "Add \\(3\\) to both sides.",
+              "work": "y = 18 + 3"
+            },
+            {
+              "explain": "Evaluate to find \\(y\\).",
+              "work": "y = 21"
+            },
+            {
+              "explain": "Check: \\(7(21 - 3) = 7(18) = 126\\).",
+              "work": "y = 21"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pc-q1a",
+          "type": "mc",
+          "stem": "Solve \\(3(x - 5) = 2x - 3(x + 4)\\).",
+          "options": [
+            "\\(x = -\\dfrac{3}{4}\\)",
+            "\\(x = \\dfrac{27}{4}\\)",
+            "\\(x = 3\\)",
+            "\\(x = \\dfrac{3}{4}\\)"
+          ],
+          "answer": 3,
+          "hint": "Expand both sides carefully (\\(3x - 15 = 2x - 3x - 12 = -x - 12\\)), then add \\(x\\) and \\(15\\) to both sides to get \\(4x = 3\\).",
+          "keyPoints": [
+            {
+              "text": "3(x - 5) = 2x - 3(x + 4)",
+              "note": "3x − 15 = −x − 12 → 4x = 3 → x = 3/4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the brackets on both sides.",
+              "work": "3x - 15 = 2x - 3x - 12"
+            },
+            {
+              "explain": "Collect like terms on the right-hand side: \\(2x - 3x = -x\\).",
+              "work": "3x - 15 = -x - 12"
+            },
+            {
+              "explain": "Add \\(x\\) to both sides and add \\(15\\) to both sides.",
+              "work": "4x = 15 - 12 = 3"
+            },
+            {
+              "explain": "Divide both sides by \\(4\\).",
+              "work": "x = \\frac{3}{4}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pc-q1b",
+          "type": "mc",
+          "stem": "Solve \\(\\dfrac{2m}{3} + \\dfrac{m}{4} = 11\\).",
+          "options": [
+            "\\(m = 12\\)",
+            "\\(m = 11\\)",
+            "\\(m = 4\\)",
+            "\\(m = 36\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply every term by \\(\\text{LCM}(3, 4) = 12\\) to clear fractions: \\(8m + 3m = 132\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{2m}{3} + \\dfrac{m}{4} = 11",
+              "note": "Multiply by 12: 8m + 3m = 132 → 11m = 132 → m = 12."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term by \\(12\\) (the LCD of \\(3\\) and \\(4\\)).",
+              "work": "12 \\cdot \\frac{2m}{3} + 12 \\cdot \\frac{m}{4} = 12(11)"
+            },
+            {
+              "explain": "Simplify each term.",
+              "work": "8m + 3m = 132"
+            },
+            {
+              "explain": "Combine like terms on the left.",
+              "work": "11m = 132"
+            },
+            {
+              "explain": "Divide both sides by \\(11\\).",
+              "work": "m = \\frac{132}{11} = 12"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -15997,6 +16114,51 @@
             {
               "explain": "State the simplified product.",
               "work": "12pq"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pc-q9",
+          "type": "mc",
+          "stem": "Write an algebraic equation for the shaded area \\(A\\) of the figure shown below (outer rectangle \\(5x\\) by \\(3x\\) with two identical \\(x\\) by \\(x\\) squares removed), in simplest form.",
+          "options": [
+            "\\(A = 13x^2\\)",
+            "\\(A = 15x^2\\)",
+            "\\(A = 14x^2\\)",
+            "\\(A = 13x\\)"
+          ],
+          "answer": 0,
+          "hint": "Outer rectangle area = \\(5x \\times 3x = 15x^2\\). Subtract the two \\(x^2\\) squares (\\(2x^2\\)).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 125\" width=\"210\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <rect x=\"30\" y=\"25\" width=\"140\" height=\"80\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <rect x=\"52\" y=\"47\" width=\"32\" height=\"32\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <rect x=\"112\" y=\"47\" width=\"32\" height=\"32\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <text x=\"100\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#1e293b\">5x</text>\n  <text x=\"186\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#1e293b\">3x</text>\n  <text x=\"68\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" font-style=\"italic\" fill=\"#1e293b\">x</text>\n  <text x=\"128\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" font-style=\"italic\" fill=\"#1e293b\">x</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "shaded area \\(A\\)",
+              "note": "A = (5x)(3x) − 2(x²) = 15x² − 2x² = 13x²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area of the outer rectangle (blue): \\(5x \\times 3x\\).",
+              "work": "A_1 = 5x \\times 3x = 15x^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 125\" width=\"210\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <rect x=\"30\" y=\"25\" width=\"140\" height=\"80\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <rect x=\"52\" y=\"47\" width=\"32\" height=\"32\" fill=\"#f8fafc\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n  <rect x=\"112\" y=\"47\" width=\"32\" height=\"32\" fill=\"#f8fafc\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n  <text x=\"100\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#2563eb\">5x</text>\n  <text x=\"186\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#2563eb\">3x</text>\n  <text x=\"68\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" font-style=\"italic\" fill=\"#dc2626\">x</text>\n  <text x=\"128\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" font-style=\"italic\" fill=\"#dc2626\">x</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Find the area of the two unshaded \\(x \\times x\\) squares (red).",
+              "work": "A_2 = 2 \\times x^2 = 2x^2"
+            },
+            {
+              "explain": "Subtract the unshaded squares from the outer rectangle.",
+              "work": "A = 15x^2 - 2x^2"
+            },
+            {
+              "explain": "Collect like terms to simplify.",
+              "work": "A = 13x^2"
             }
           ],
           "timeLimit": 60,

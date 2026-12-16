@@ -3813,6 +3813,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pb-q3",
+          "type": "mc",
+          "stem": "A rectangular garden \\(11\\text{ m} \\times 8\\text{ m}\\) is surrounded by a path \\(1\\text{ m}\\) wide on all sides. What are the outside dimensions of the garden-path area?",
+          "options": [
+            "\\(12\\text{ m} \\times 9\\text{ m}\\)",
+            "\\(13\\text{ m} \\times 10\\text{ m}\\)",
+            "\\(10\\text{ m} \\times 7\\text{ m}\\)",
+            "\\(9\\text{ m} \\times 6\\text{ m}\\)"
+          ],
+          "answer": 1,
+          "hint": "A \\(1\\text{ m}\\) path on BOTH ends adds \\(2\\text{ m}\\) to the length (\\(11 + 2 = 13\\text{ m}\\)) and \\(2\\text{ m}\\) to the width (\\(8 + 2 = 10\\text{ m}\\))!",
+          "keyPoints": [
+            {
+              "text": "path \\(1\\text{ m}\\) wide",
+              "note": "Add 1 m on BOTH sides: 11 + 2 = 13 m and 8 + 2 = 10 m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Note the \\(1\\text{ m}\\) path adds \\(1\\text{ m}\\) to the left AND \\(1\\text{ m}\\) to the right.",
+              "work": "11 + 1 + 1 = 13\\text{ m}"
+            },
+            {
+              "explain": "Similarly, it adds \\(1\\text{ m}\\) to the top AND \\(1\\text{ m}\\) to the bottom.",
+              "work": "8 + 1 + 1 = 10\\text{ m}"
+            },
+            {
+              "explain": "Combine the outside length and width.",
+              "work": "13\\text{ m} \\times 10\\text{ m}"
+            },
+            {
+              "explain": "Avoid the common mistake of adding \\(1\\text{ m}\\) only once.",
+              "work": "13\\text{ m} \\times 10\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pb-q4",
+          "type": "mc",
+          "stem": "A rectangular garden \\(11\\text{ m} \\times 8\\text{ m}\\) is surrounded by a \\(1\\text{ m}\\) wide path (outside dimensions \\(13\\text{ m} \\times 10\\text{ m}\\)). What is the area of the path?",
+          "options": [
+            "\\(22\\text{ m}^2\\)",
+            "\\(60\\text{ m}^2\\)",
+            "\\(42\\text{ m}^2\\)",
+            "\\(76\\text{ m}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Subtract the inner garden area (\\(11 \\times 8 = 88\\text{ m}^2\\)) from the outer area (\\(13 \\times 10 = 130\\text{ m}^2\\)).",
+          "keyPoints": [
+            {
+              "text": "area of the path",
+              "note": "Outer area (130 m²) − inner garden (88 m²) = 42 m²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the total outer area (garden plus path).",
+              "work": "13 \\times 10 = 130\\text{ m}^2"
+            },
+            {
+              "explain": "Calculate the inner garden area.",
+              "work": "11 \\times 8 = 88\\text{ m}^2"
+            },
+            {
+              "explain": "Subtract the inner area from the outer area.",
+              "work": "130 - 88 = 42"
+            },
+            {
+              "explain": "State the path area in square metres.",
+              "work": "42\\text{ m}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pb-q17",
+          "type": "mc",
+          "stem": "It costs \\(\\$30\\) per square metre to tile a floor. Find the total cost of tiling a square floor of side \\(12\\text{ m}\\) and a rectangular floor \\(8\\text{ m}\\) by \\(6\\text{ m}\\).",
+          "options": [
+            "\\(\\$4320\\)",
+            "\\(\\$1440\\)",
+            "\\(\\$1800\\)",
+            "\\(\\$5760\\)"
+          ],
+          "answer": 3,
+          "hint": "Find both areas (\\(12^2 = 144\\text{ m}^2\\) and \\(8 \\times 6 = 48\\text{ m}^2\\)), add them (\\(192\\text{ m}^2\\)), then multiply by \\(\\$30\\).",
+          "keyPoints": [
+            {
+              "text": "total cost of tiling",
+              "note": "Total area = 144 + 48 = 192 m²; Cost = 192 × 30 = 5760."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the area of the square floor.",
+              "work": "12 \\times 12 = 144\\text{ m}^2"
+            },
+            {
+              "explain": "Calculate the area of the rectangular floor.",
+              "work": "8 \\times 6 = 48\\text{ m}^2"
+            },
+            {
+              "explain": "Add both areas together.",
+              "work": "144 + 48 = 192\\text{ m}^2"
+            },
+            {
+              "explain": "Multiply the total area by \\(30\\) per square metre.",
+              "work": "192 \\times 30 = 5760"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6986,6 +7103,51 @@
             {
               "explain": "Include square centimetre units.",
               "work": "10\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pa-q9",
+          "type": "mc",
+          "stem": "Calculate the area of the trapezium shown below (parallel sides \\(12.2\\text{ cm}\\) and \\(14.6\\text{ cm}\\), perpendicular height \\(10.9\\text{ cm}\\)) to 1 decimal place.",
+          "options": [
+            "\\(146.1\\text{ cm}^2\\)",
+            "\\(292.1\\text{ cm}^2\\)",
+            "\\(146.0\\text{ cm}^2\\)",
+            "\\(134.0\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(A = \\dfrac{1}{2}(12.2 + 14.6) \\times 10.9 = 13.4 \\times 10.9 = 146.06\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 120\" width=\"230\" height=\"120\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"48,26 150,26 184,96 48,96\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"48,84 60,84 60,96\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <text x=\"99\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">12.2 cm</text>\n  <text x=\"116\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">14.6 cm</text>\n  <text x=\"23\" y=\"65\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">10.9 cm</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "trapezium",
+              "note": "A = ½(12.2 + 14.6) × 10.9 = 146.06 ≈ 146.1 cm²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the parallel sides \\(12.2\\text{ cm}\\) and \\(14.6\\text{ cm}\\) (blue) and height \\(10.9\\text{ cm}\\) (red).",
+              "work": "A = \\frac{1}{2}(12.2 + 14.6) \\times 10.9",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 120\" width=\"230\" height=\"120\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"48,26 150,26 184,96 48,96\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"48,84 60,84 60,96\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.5\"/>\n  <text x=\"99\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">12.2 cm</text>\n  <text x=\"116\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">14.6 cm</text>\n  <text x=\"23\" y=\"65\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">10.9 cm</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Add the parallel sides: \\(12.2 + 14.6 = 26.8\\), and halve it to get \\(13.4\\).",
+              "work": "A = 13.4 \\times 10.9"
+            },
+            {
+              "explain": "Multiply \\(13.4 \\times 10.9 = 146.06\\).",
+              "work": "A = 146.06"
+            },
+            {
+              "explain": "Round to 1 decimal place.",
+              "work": "146.1\\text{ cm}^2"
             }
           ],
           "timeLimit": 60,
@@ -13266,6 +13428,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pc-q8",
+          "type": "mc",
+          "stem": "Calculate the total volume of the two-tier cylindrical solid shown below (top cylinder: diameter \\(16\\text{ cm}\\), height \\(10\\text{ cm}\\); bottom cylinder: diameter \\(22\\text{ cm}\\), height \\(5\\text{ cm}\\)) to the nearest \\(\\text{cm}^3\\).",
+          "options": [
+            "\\(15\\,645\\text{ cm}^3\\)",
+            "\\(2011\\text{ cm}^3\\)",
+            "\\(1901\\text{ cm}^3\\)",
+            "\\(3911\\text{ cm}^3\\)"
+          ],
+          "answer": 3,
+          "hint": "Halve both diameters to get \\(r_1 = 8\\text{ cm}\\) and \\(r_2 = 11\\text{ cm}\\), then add \\(\\pi(8^2)(10) + \\pi(11^2)(5) = 1245\\pi\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 145\" width=\"210\" height=\"145\" style=\"max-width:100%;height:auto\">\n  <ellipse cx=\"105\" cy=\"90\" rx=\"64\" ry=\"16\" fill=\"none\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"41\" y1=\"90\" x2=\"41\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"169\" y1=\"90\" x2=\"169\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <path d=\"M41,114 A64,16 0 0,0 169,114\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <ellipse cx=\"105\" cy=\"30\" rx=\"44\" ry=\"11\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"61\" y1=\"30\" x2=\"61\" y2=\"85\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"149\" y1=\"30\" x2=\"149\" y2=\"85\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <path d=\"M61,85 A44,11 0 0,0 149,85\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <text x=\"105\" y=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">16 cm</text>\n  <text x=\"45\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">10 cm</text>\n  <text x=\"188\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">5 cm</text>\n  <text x=\"105\" y=\"140\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">22 cm</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "two-tier cylindrical solid",
+              "note": "Top r = 8 (V = 640π), bottom r = 11 (V = 605π) → Total = 1245π ≈ 3911 cm³."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the top cylinder volume (blue) using radius \\(r_1 = 16 \\div 2 = 8\\text{ cm}\\) and \\(h_1 = 10\\text{ cm}\\).",
+              "work": "V_1 = \\pi \\times 8^2 \\times 10 = 640\\pi",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 145\" width=\"210\" height=\"145\" style=\"max-width:100%;height:auto\">\n  <ellipse cx=\"105\" cy=\"90\" rx=\"64\" ry=\"16\" fill=\"#dcfce7\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"41\" y1=\"90\" x2=\"41\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"169\" y1=\"90\" x2=\"169\" y2=\"114\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <path d=\"M41,114 A64,16 0 0,0 169,114\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <ellipse cx=\"105\" cy=\"30\" rx=\"44\" ry=\"11\" fill=\"#dbeafe\" fill-opacity=\"0.5\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"61\" y1=\"30\" x2=\"61\" y2=\"85\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"149\" y1=\"30\" x2=\"149\" y2=\"85\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <path d=\"M61,85 A44,11 0 0,0 149,85\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <text x=\"105\" y=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">16 cm</text>\n  <text x=\"45\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">10 cm</text>\n  <text x=\"188\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">5 cm</text>\n  <text x=\"105\" y=\"140\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">22 cm</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Calculate the bottom cylinder volume (green) using radius \\(r_2 = 22 \\div 2 = 11\\text{ cm}\\) and \\(h_2 = 5\\text{ cm}\\).",
+              "work": "V_2 = \\pi \\times 11^2 \\times 5 = 605\\pi"
+            },
+            {
+              "explain": "Add both volumes together.",
+              "work": "V = 640\\pi + 605\\pi = 1245\\pi \\approx 3911.28"
+            },
+            {
+              "explain": "Round to the nearest cubic centimetre.",
+              "work": "3911\\text{ cm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -18411,6 +18618,45 @@
             {
               "explain": "State the final volume.",
               "work": "30\\,000\\text{ m}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pb-q20",
+          "type": "mc",
+          "stem": "A builder constructs a column of bricks \\(3\\text{ m}\\) high. Each layer uses \\(8\\) bricks and the thickness of one layer of bricks and mortar is \\(10\\text{ cm}\\). How many bricks will be required?",
+          "options": [
+            "\\(80\\)",
+            "\\(160\\)",
+            "\\(240\\)",
+            "\\(480\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert \\(3\\text{ m} = 300\\text{ cm}\\), divide by \\(10\\text{ cm}\\) to get \\(30\\) layers, then multiply \\(30 \\times 8\\) bricks per layer.",
+          "keyPoints": [
+            {
+              "text": "3\\text{ m}\\) high",
+              "note": "300 cm ÷ 10 cm = 30 layers; 30 × 8 = 240 bricks."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the total column height from metres to centimetres.",
+              "work": "3\\text{ m} = 300\\text{ cm}"
+            },
+            {
+              "explain": "Find the number of layers by dividing \\(300\\text{ cm}\\) by \\(10\\text{ cm}\\).",
+              "work": "300 \\div 10 = 30\\text{ layers}"
+            },
+            {
+              "explain": "Multiply \\(30\\) layers by \\(8\\) bricks per layer.",
+              "work": "30 \\times 8 = 240"
+            },
+            {
+              "explain": "State the total number of bricks required.",
+              "work": "240"
             }
           ],
           "timeLimit": 60,

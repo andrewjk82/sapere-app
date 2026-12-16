@@ -3536,6 +3536,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pa-q5",
+          "type": "mc",
+          "stem": "If \\(s = ut + \\dfrac{1}{2}at^2\\), find \\(s\\) when \\(u = 3\\), \\(t = -5\\), and \\(a = 6\\).",
+          "options": [
+            "\\(60\\)",
+            "\\(-90\\)",
+            "\\(90\\)",
+            "\\(-60\\)"
+          ],
+          "answer": 0,
+          "hint": "Be careful with \\((-5)^2 = +25\\)! So \\(s = 3(-5) + \\dfrac{1}{2}(6)(25) = -15 + 75 = 60\\).",
+          "keyPoints": [
+            {
+              "text": "t = -5",
+              "note": "(−5)² = +25, so s = −15 + 75 = 60."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(u = 3\\), \\(t = -5\\), and \\(a = 6\\) into the formula.",
+              "work": "s = 3(-5) + \\frac{1}{2}(6)(-5)^2"
+            },
+            {
+              "explain": "Evaluate \\(3(-5) = -15\\) and \\((-5)^2 = +25\\).",
+              "work": "s = -15 + 3(25)"
+            },
+            {
+              "explain": "Multiply \\(3 \\times 25 = 75\\).",
+              "work": "s = -15 + 75"
+            },
+            {
+              "explain": "Add \\(-15 + 75 = 60\\).",
+              "work": "s = 60"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pc-q1c",
+          "type": "mc",
+          "stem": "Change the subject of the formula \\(V = \\dfrac{1}{3}\\pi r^2 h\\) to \\(h\\).",
+          "options": [
+            "\\(h = \\dfrac{V}{3\\pi r^2}\\)",
+            "\\(h = \\dfrac{3V}{\\pi r^2}\\)",
+            "\\(h = 3V - \\pi r^2\\)",
+            "\\(h = \\dfrac{3\\pi r^2}{V}\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply both sides by \\(3\\) to clear the fraction (\\(3V = \\pi r^2 h\\)), then divide both sides by \\(\\pi r^2\\).",
+          "keyPoints": [
+            {
+              "text": "V = \\dfrac{1}{3}\\pi r^2 h",
+              "note": "Multiply by 3, then divide by πr² → h = 3V/(πr²)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the cone volume formula.",
+              "work": "V = \\frac{1}{3}\\pi r^2 h"
+            },
+            {
+              "explain": "Multiply both sides by \\(3\\) to clear \\(\\frac{1}{3}\\).",
+              "work": "3V = \\pi r^2 h"
+            },
+            {
+              "explain": "Divide both sides by \\(\\pi r^2\\) to isolate \\(h\\).",
+              "work": "\\frac{3V}{\\pi r^2} = h"
+            },
+            {
+              "explain": "Write with \\(h\\) as the subject on the left.",
+              "work": "h = \\frac{3V}{\\pi r^2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

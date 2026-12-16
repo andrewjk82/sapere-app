@@ -3605,6 +3605,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pb-q18",
+          "type": "mc",
+          "stem": "My aunt paid \\(\\$25\\) for \\(2\\text{ kg}\\) of fish. Find the cost of \\(\\dfrac{3}{5}\\text{ kg}\\) of fish.",
+          "options": [
+            "\\(\\$7.50\\)",
+            "\\(\\$12.50\\)",
+            "\\(\\$10.00\\)",
+            "\\(\\$2.50\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the cost of \\(1\\text{ kg}\\) first (\\(\\$25 \\div 2 = \\$12.50\\)), then multiply by \\(\\dfrac{3}{5} = 0.6\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{3}{5}\\text{ kg}",
+              "note": "1 kg = 12.50; (3/5) × 12.50 = 7.50."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the price per kilogram by dividing \\(25\\) by \\(2\\).",
+              "work": "25 \\div 2 = 12.50\\text{ per kg}"
+            },
+            {
+              "explain": "Multiply the price per kg by \\(\\frac{3}{5}\\).",
+              "work": "\\frac{3}{5} \\times 12.50"
+            },
+            {
+              "explain": "Divide \\(12.50 \\div 5 = 2.50\\), then multiply by \\(3\\).",
+              "work": "3 \\times 2.50 = 7.50"
+            },
+            {
+              "explain": "State the cost in dollars and cents.",
+              "work": "7.50"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8653,6 +8692,96 @@
             {
               "explain": "Round to the nearest metre.",
               "work": "8643\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pb-q9",
+          "type": "mc",
+          "stem": "The travel graph below shows the journey of a motorist from home to the city and back. At what average speed did the motorist travel during the first hour (7 am to 8 am)?",
+          "options": [
+            "\\(20\\text{ km/h}\\)",
+            "\\(30\\text{ km/h}\\)",
+            "\\(50\\text{ km/h}\\)",
+            "\\(40\\text{ km/h}\\)"
+          ],
+          "answer": 3,
+          "hint": "Look at the red segment from 7 am to 8 am: the distance increases from \\(0\\text{ km}\\) to \\(40\\text{ km}\\) in \\(1\\text{ hour}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 255 165\" width=\"255\" height=\"165\" style=\"max-width:100%;height:auto\">\n  <line x1=\"45\" y1=\"15\" x2=\"45\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"45\" y1=\"135\" x2=\"230\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"45\" y1=\"115\" x2=\"225\" y2=\"115\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"45\" y1=\"95\" x2=\"225\" y2=\"95\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"45\" y1=\"75\" x2=\"225\" y2=\"75\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"45\" y1=\"55\" x2=\"225\" y2=\"55\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"45\" y1=\"35\" x2=\"225\" y2=\"35\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"75\" y1=\"15\" x2=\"75\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"105\" y1=\"15\" x2=\"105\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"135\" y1=\"15\" x2=\"135\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"165\" y1=\"15\" x2=\"165\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"195\" y1=\"15\" x2=\"195\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"225\" y1=\"15\" x2=\"225\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <polyline points=\"45,135 75,95 105,95 135,75 165,35 225,135\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n  \n  \n  \n  <text x=\"38\" y=\"138\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">0</text>\n  <text x=\"38\" y=\"118\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">20</text>\n  <text x=\"38\" y=\"98\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">40</text>\n  <text x=\"38\" y=\"78\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">60</text>\n  <text x=\"38\" y=\"58\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">80</text>\n  <text x=\"38\" y=\"38\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">100</text>\n  <text x=\"45\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">7am</text>\n  <text x=\"75\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">8</text>\n  <text x=\"105\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">9</text>\n  <text x=\"135\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">10</text>\n  <text x=\"165\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">11</text>\n  <text x=\"195\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">12</text>\n  <text x=\"225\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">1pm</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "first hour",
+              "note": "From 7 am to 8 am, distance goes 0 → 40 km in 1 hr = 40 km/h."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate the first hour (7 am to 8 am, red segment) on the travel graph.",
+              "work": "t = 1\\text{ hr}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 255 165\" width=\"255\" height=\"165\" style=\"max-width:100%;height:auto\">\n  <line x1=\"45\" y1=\"15\" x2=\"45\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"45\" y1=\"135\" x2=\"230\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"45\" y1=\"115\" x2=\"225\" y2=\"115\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"45\" y1=\"95\" x2=\"225\" y2=\"95\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"45\" y1=\"75\" x2=\"225\" y2=\"75\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"45\" y1=\"55\" x2=\"225\" y2=\"55\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"45\" y1=\"35\" x2=\"225\" y2=\"35\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"75\" y1=\"15\" x2=\"75\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"105\" y1=\"15\" x2=\"105\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"135\" y1=\"15\" x2=\"135\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"165\" y1=\"15\" x2=\"165\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"195\" y1=\"15\" x2=\"195\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"225\" y1=\"15\" x2=\"225\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <polyline points=\"45,135 75,95 105,95 135,75 165,35 225,135\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n  <line x1=\"45\" y1=\"135\" x2=\"75\" y2=\"95\" stroke=\"#dc2626\" stroke-width=\"3.5\"/>\n  \n  \n  <text x=\"38\" y=\"138\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">0</text>\n  <text x=\"38\" y=\"118\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">20</text>\n  <text x=\"38\" y=\"98\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">40</text>\n  <text x=\"38\" y=\"78\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">60</text>\n  <text x=\"38\" y=\"58\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">80</text>\n  <text x=\"38\" y=\"38\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">100</text>\n  <text x=\"45\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">7am</text>\n  <text x=\"75\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">8</text>\n  <text x=\"105\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">9</text>\n  <text x=\"135\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">10</text>\n  <text x=\"165\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">11</text>\n  <text x=\"195\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">12</text>\n  <text x=\"225\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">1pm</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Read the distance travelled: from \\(0\\text{ km}\\) to \\(40\\text{ km}\\).",
+              "work": "d = 40\\text{ km}"
+            },
+            {
+              "explain": "Divide distance by time: \\(40 \\div 1\\).",
+              "work": "S = \\frac{40}{1} = 40"
+            },
+            {
+              "explain": "State the average speed.",
+              "work": "40\\text{ km/h}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pb-q10",
+          "type": "mc",
+          "stem": "Using the same motorist travel graph below, what was his average speed for the return journey (11 am to 1 pm)?",
+          "options": [
+            "\\(50\\text{ km/h}\\)",
+            "\\(40\\text{ km/h}\\)",
+            "\\(45\\text{ km/h}\\)",
+            "\\(55\\text{ km/h}\\)"
+          ],
+          "answer": 0,
+          "hint": "On the return leg (red), he travels \\(100\\text{ km}\\) back to home in \\(2\\text{ hours}\\) (11 am to 1 pm).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 255 165\" width=\"255\" height=\"165\" style=\"max-width:100%;height:auto\">\n  <line x1=\"45\" y1=\"15\" x2=\"45\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"45\" y1=\"135\" x2=\"230\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"45\" y1=\"115\" x2=\"225\" y2=\"115\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"45\" y1=\"95\" x2=\"225\" y2=\"95\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"45\" y1=\"75\" x2=\"225\" y2=\"75\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"45\" y1=\"55\" x2=\"225\" y2=\"55\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"45\" y1=\"35\" x2=\"225\" y2=\"35\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"75\" y1=\"15\" x2=\"75\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"105\" y1=\"15\" x2=\"105\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"135\" y1=\"15\" x2=\"135\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"165\" y1=\"15\" x2=\"165\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"195\" y1=\"15\" x2=\"195\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"225\" y1=\"15\" x2=\"225\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <polyline points=\"45,135 75,95 105,95 135,75 165,35 225,135\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n  \n  \n  \n  <text x=\"38\" y=\"138\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">0</text>\n  <text x=\"38\" y=\"118\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">20</text>\n  <text x=\"38\" y=\"98\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">40</text>\n  <text x=\"38\" y=\"78\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">60</text>\n  <text x=\"38\" y=\"58\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">80</text>\n  <text x=\"38\" y=\"38\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">100</text>\n  <text x=\"45\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">7am</text>\n  <text x=\"75\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">8</text>\n  <text x=\"105\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">9</text>\n  <text x=\"135\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">10</text>\n  <text x=\"165\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">11</text>\n  <text x=\"195\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">12</text>\n  <text x=\"225\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">1pm</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "return journey",
+              "note": "100 km in 2 hours (11 am–1 pm) → 100 ÷ 2 = 50 km/h."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the return journey segment (red) from 11 am (\\(100\\text{ km}\\)) to 1 pm (\\(0\\text{ km}\\)).",
+              "work": "d = 100\\text{ km}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 255 165\" width=\"255\" height=\"165\" style=\"max-width:100%;height:auto\">\n  <line x1=\"45\" y1=\"15\" x2=\"45\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"45\" y1=\"135\" x2=\"230\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"45\" y1=\"115\" x2=\"225\" y2=\"115\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"45\" y1=\"95\" x2=\"225\" y2=\"95\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"45\" y1=\"75\" x2=\"225\" y2=\"75\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"45\" y1=\"55\" x2=\"225\" y2=\"55\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"45\" y1=\"35\" x2=\"225\" y2=\"35\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"75\" y1=\"15\" x2=\"75\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"105\" y1=\"15\" x2=\"105\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"135\" y1=\"15\" x2=\"135\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"165\" y1=\"15\" x2=\"165\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"195\" y1=\"15\" x2=\"195\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"225\" y1=\"15\" x2=\"225\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <polyline points=\"45,135 75,95 105,95 135,75 165,35 225,135\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n  \n  <line x1=\"165\" y1=\"35\" x2=\"225\" y2=\"135\" stroke=\"#dc2626\" stroke-width=\"3.5\"/>\n  \n  <text x=\"38\" y=\"138\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">0</text>\n  <text x=\"38\" y=\"118\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">20</text>\n  <text x=\"38\" y=\"98\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">40</text>\n  <text x=\"38\" y=\"78\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">60</text>\n  <text x=\"38\" y=\"58\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">80</text>\n  <text x=\"38\" y=\"38\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">100</text>\n  <text x=\"45\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">7am</text>\n  <text x=\"75\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">8</text>\n  <text x=\"105\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">9</text>\n  <text x=\"135\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">10</text>\n  <text x=\"165\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">11</text>\n  <text x=\"195\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">12</text>\n  <text x=\"225\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">1pm</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Find the time taken for the return trip: 11 am to 1 pm is \\(2\\text{ hours}\\).",
+              "work": "t = 2\\text{ hours}"
+            },
+            {
+              "explain": "Apply \\(\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}\\).",
+              "work": "S = \\frac{100}{2} = 50"
+            },
+            {
+              "explain": "State the return speed.",
+              "work": "50\\text{ km/h}"
             }
           ],
           "timeLimit": 60,
@@ -14791,6 +14920,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pa-q10",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(40 : 25 : 15\\).",
+          "options": [
+            "\\(8 : 5 : 5\\)",
+            "\\(8 : 5 : 3\\)",
+            "\\(4 : 5 : 3\\)",
+            "\\(16 : 10 : 6\\)"
+          ],
+          "answer": 1,
+          "hint": "All three numbers end in \\(0\\) or \\(5\\), so divide every term by \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "40 : 25 : 15",
+              "note": "Divide all three terms by 5 → 8 : 5 : 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(40, 25, 15\\), which is \\(5\\).",
+              "work": "\\text{HCF}(40, 25, 15) = 5"
+            },
+            {
+              "explain": "Divide each term by \\(5\\).",
+              "work": "40 \\div 5 : 25 \\div 5 : 15 \\div 5"
+            },
+            {
+              "explain": "Evaluate each division.",
+              "work": "8 : 5 : 3"
+            },
+            {
+              "explain": "Confirm no common factor greater than \\(1\\) remains.",
+              "work": "8 : 5 : 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -20453,6 +20621,84 @@
             {
               "explain": "State the actual distance in metres.",
               "work": "100\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pa-q13",
+          "type": "mc",
+          "stem": "In a scale drawing, if the scale is \\(1 : 100\\), what real length is shown by a scale length of \\(4.5\\text{ cm}\\)?",
+          "options": [
+            "\\(450\\text{ cm}\\) (or \\(4.5\\text{ m}\\))",
+            "\\(45\\text{ cm}\\)",
+            "\\(4500\\text{ cm}\\)",
+            "\\(0.045\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the drawing length \\(4.5\\text{ cm}\\) by \\(100\\).",
+          "keyPoints": [
+            {
+              "text": "1 : 100",
+              "note": "4.5 cm × 100 = 450 cm = 4.5 m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Interpret \\(1 : 100\\): every \\(1\\text{ cm}\\) on the drawing represents \\(100\\text{ cm}\\) in real life.",
+              "work": "1\\text{ cm} \\to 100\\text{ cm}"
+            },
+            {
+              "explain": "Multiply \\(4.5\\text{ cm}\\) by \\(100\\).",
+              "work": "4.5 \\times 100 = 450\\text{ cm}"
+            },
+            {
+              "explain": "Optionally convert \\(450\\text{ cm}\\) to metres (\\(4.5\\text{ m}\\)).",
+              "work": "450\\text{ cm} = 4.5\\text{ m}"
+            },
+            {
+              "explain": "State the real length.",
+              "work": "450\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pa-q15",
+          "type": "mc",
+          "stem": "Divide \\(\\$91\\) in the ratio \\(4 : 2 : 1\\).",
+          "options": [
+            "\\(\\$48\\), \\(\\$28\\), \\(\\$15\\)",
+            "\\(\\$56\\), \\(\\$24\\), \\(\\$11\\)",
+            "\\(\\$52\\), \\(\\$26\\), \\(\\$13\\)",
+            "\\(\\$40\\), \\(\\$30\\), \\(\\$21\\)"
+          ],
+          "answer": 2,
+          "hint": "Total parts = \\(4 + 2 + 1 = 7\\). Divide \\(\\$91 \\div 7 = \\$13\\) per part, then multiply by \\(4, 2, 1\\).",
+          "keyPoints": [
+            {
+              "text": "4 : 2 : 1",
+              "note": "7 parts total; 91 ÷ 7 = 13 per part → 52, 26, 13."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the ratio parts to get the total parts.",
+              "work": "4 + 2 + 1 = 7\\text{ parts}"
+            },
+            {
+              "explain": "Divide \\(91\\) by \\(7\\) to find \\(1\\) part.",
+              "work": "91 \\div 7 = 13"
+            },
+            {
+              "explain": "Multiply \\(13\\) by \\(4\\), \\(2\\), and \\(1\\).",
+              "work": "4(13) = 52, \\; 2(13) = 26, \\; 1(13) = 13"
+            },
+            {
+              "explain": "Check the shares sum to \\(91\\): \\(52 + 26 + 13 = 91\\).",
+              "work": "52, \\; 26, \\; 13"
             }
           ],
           "timeLimit": 60,

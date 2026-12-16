@@ -1486,6 +1486,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pb-q6",
+          "type": "mc",
+          "stem": "A business earns \\(\\$9471\\) in a year before expenses of \\(\\$4182\\). The remainder is shared equally between three partners. How much does each partner receive?",
+          "options": [
+            "\\(\\$1763\\)",
+            "\\(\\$3157\\)",
+            "\\(\\$1394\\)",
+            "\\(\\$4551\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract expenses first (\\(9471 - 4182 = 5289\\)), then divide \\(5289\\) by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "remainder is shared equally between three partners",
+              "note": "(9471 − 4182) ÷ 3 = 5289 ÷ 3 = 1763."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract the expenses from the yearly earnings to find the profit.",
+              "work": "9471 - 4182 = 5289"
+            },
+            {
+              "explain": "Divide the remainder equally among the \\(3\\) partners.",
+              "work": "5289 \\div 3"
+            },
+            {
+              "explain": "Evaluate \\(5289 \\div 3 = 1763\\).",
+              "work": "1763"
+            },
+            {
+              "explain": "Check: \\(1763 \\times 3 + 4182 = 5289 + 4182 = 9471\\).",
+              "work": "1763"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pb-q13",
+          "type": "mc",
+          "stem": "A flat is to be paid off by \\(100\\) monthly instalments of \\(\\$1200\\). How much will still have to be paid after \\(4\\text{ years}\\)?",
+          "options": [
+            "\\(\\$57\\,600\\)",
+            "\\(\\$177\\,600\\)",
+            "\\(\\$120\\,000\\)",
+            "\\(\\$62\\,400\\)"
+          ],
+          "answer": 3,
+          "hint": "\\(4\\text{ years} = 4 \\times 12 = 48\\text{ months}\\), leaving \\(100 - 48 = 52\\) monthly instalments still to pay. Multiply \\(52 \\times \\$1200\\).",
+          "keyPoints": [
+            {
+              "text": "still have to be paid after \\(4\\text{ years}\\)",
+              "note": "4 years = 48 months paid; 52 months left × 1200 = 62 400."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(4\\text{ years}\\) into months.",
+              "work": "4 \\times 12 = 48\\text{ months paid}"
+            },
+            {
+              "explain": "Subtract \\(48\\) from \\(100\\) to find the remaining instalments.",
+              "work": "100 - 48 = 52\\text{ instalments left}"
+            },
+            {
+              "explain": "Multiply \\(52\\) remaining instalments by \\(1200\\) each.",
+              "work": "52 \\times 1200 = 62\\,400"
+            },
+            {
+              "explain": "State the remaining amount owed.",
+              "work": "62\\,400"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -1625,6 +1703,45 @@
             {
               "explain": "Confirm the final answer is \\(-12\\).",
               "work": "-12"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pa-q1",
+          "type": "mc",
+          "stem": "Evaluate \\(-0.7 \\times 4.6 \\times (-3.9)\\).",
+          "options": [
+            "\\(12.558\\)",
+            "\\(-12.558\\)",
+            "\\(12.58\\)",
+            "\\(1.2558\\)"
+          ],
+          "answer": 0,
+          "hint": "Two negative factors multiply to a POSITIVE result: \\(0.7 \\times 4.6 \\times 3.9\\).",
+          "keyPoints": [
+            {
+              "text": "-0.7 \\times 4.6 \\times (-3.9)",
+              "note": "Negative × positive × negative = positive (+12.558)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Determine the sign first: two negative factors give a positive product.",
+              "work": "(-) \\times (+) \\times (-) = (+)"
+            },
+            {
+              "explain": "Multiply the first two magnitudes: \\(0.7 \\times 4.6 = 3.22\\).",
+              "work": "0.7 \\times 4.6 = 3.22"
+            },
+            {
+              "explain": "Multiply \\(3.22 \\times 3.9\\).",
+              "work": "3.22 \\times 3.9 = 12.558"
+            },
+            {
+              "explain": "Confirm the sign is positive.",
+              "work": "12.558"
             }
           ],
           "timeLimit": 60,
