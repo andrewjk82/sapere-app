@@ -3764,6 +3764,46 @@
               "work": "240"
             }
           ]
+        },
+        {
+          "id": "khs20-y8-t4b-rp-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Justin wants to buy \\(10\\) packets of noodles. He has three options: Option A: \\(1\\) pack is \\(\\$1.10\\); Option B: \\(5\\) pack costs \\(\\$4.50\\); Option C: \\(10\\) pack costs \\(\\$8.50\\). Which option is the best value for money?",
+          "options": [
+            "Option C (\\(\\$8.50\\) for \\(10\\) packs, or \\(\\$0.85\\) per pack)",
+            "Option A (\\(\\$11.00\\) for \\(10\\) packs, or \\(\\$1.10\\) per pack)",
+            "Option B (\\(\\$9.00\\) for \\(10\\) packs, or \\(\\$0.90\\) per pack)",
+            "Options B and C are equal value"
+          ],
+          "answer": 0,
+          "hint": "Compare the total cost of buying 10 packs under each option (or divide to find the cost per 1 pack).",
+          "keyPoints": [
+            {
+              "text": "best value for money",
+              "note": "Option A = 11.00, Option B = 9.00, Option C = 8.50 for 10 packs."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the cost of 10 packs using Option A (10 × 1.10).",
+              "work": "10 \\times 1.10 = 11.00"
+            },
+            {
+              "explain": "Calculate the cost of 10 packs using Option B (2 × 4.50).",
+              "work": "2 \\times 4.50 = 9.00"
+            },
+            {
+              "explain": "Compare with Option C, which costs 8.50 for 10 packs (0.85 per pack).",
+              "work": "8.50 < 9.00 < 11.00"
+            },
+            {
+              "explain": "Conclude that Option C is the cheapest and best value for money.",
+              "work": "\\text{Option C}"
+            }
+          ]
         }
       ]
     },

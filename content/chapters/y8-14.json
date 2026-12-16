@@ -1728,6 +1728,52 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 110\" width=\"340\" height=\"110\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <!-- A: diameter + radius -->\n    <text x=\"42\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">(A)</text>\n    <circle cx=\"42\" cy=\"60\" r=\"34\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"42\" y1=\"26\" x2=\"42\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"42\" y1=\"60\" x2=\"76\" y2=\"60\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- B: diameter + tangent-like? chord + radius -->\n    <text x=\"126\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">(B)</text>\n    <circle cx=\"126\" cy=\"60\" r=\"34\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"126\" y1=\"26\" x2=\"126\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"92\" y1=\"60\" x2=\"126\" y2=\"60\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- C: diameter + tangent -->\n    <text x=\"210\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">(C)</text>\n    <circle cx=\"210\" cy=\"60\" r=\"34\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"210\" y1=\"26\" x2=\"210\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"176\" y1=\"26\" x2=\"244\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- D: diameter + chord -->\n    <text x=\"294\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">(D)</text>\n    <circle cx=\"294\" cy=\"60\" r=\"34\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"260\" y1=\"60\" x2=\"328\" y2=\"60\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"265\" y1=\"43\" x2=\"318\" y2=\"36\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  </svg>"
           }
+        },
+        {
+          "id": "khs20-y8-t4b-f-q13",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Name the part of the circle indicated by the green arrow.",
+          "options": [
+            "Arc",
+            "Chord",
+            "Radius",
+            "Diameter"
+          ],
+          "answer": 0,
+          "hint": "The arrow points to a curved section of the circle's circumference between two marked points.",
+          "keyPoints": [
+            {
+              "text": "part of the circle",
+              "note": "A curved portion of the circumference of a circle is called an arc."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Observe that the green arrow points to a curved portion along the outer boundary (circumference).",
+              "work": "\\text{Curved part of circumference}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 150\" width=\"190\" height=\"150\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"75\" cy=\"75\" r=\"48\" fill=\"#f8fafc\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n    <circle cx=\"75\" cy=\"75\" r=\"3\" fill=\"#1e293b\"/>\n    <path d=\"M 102.5,35.7 A 48,48 0 0,1 121.4,87.4\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"5\"/>\n    <!-- tick marks on the arc endpoints -->\n    <line x1=\"99\" y1=\"41\" x2=\"106\" y2=\"31\" stroke=\"#1e293b\" stroke-width=\"2.4\"/>\n    <line x1=\"115\" y1=\"86\" x2=\"127\" y2=\"89\" stroke=\"#1e293b\" stroke-width=\"2.4\"/>\n    <!-- green arrow pointing to the arc -->\n    <line x1=\"168\" y1=\"62\" x2=\"126\" y2=\"56\" stroke=\"#16a34a\" stroke-width=\"2.4\"/>\n    <polygon points=\"134,51 122,55 132,62\" fill=\"#16a34a\"/>\n    <text x=\"148\" y=\"86\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#16a34a\">Arc</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Note that chords, radii, and diameters are all straight line segments.",
+              "work": "\\text{Not a straight segment}"
+            },
+            {
+              "explain": "Recall that a curved section of a circle's circumference is called an arc (minor arc).",
+              "work": "\\text{Arc}"
+            },
+            {
+              "explain": "Select Arc as the indicated part of the circle.",
+              "work": "\\text{Arc}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 150\" width=\"190\" height=\"150\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"75\" cy=\"75\" r=\"48\" fill=\"#f8fafc\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n    <circle cx=\"75\" cy=\"75\" r=\"3\" fill=\"#1e293b\"/>\n    <path d=\"M 102.5,35.7 A 48,48 0 0,1 121.4,87.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/>\n    <!-- tick marks on the arc endpoints -->\n    <line x1=\"99\" y1=\"41\" x2=\"106\" y2=\"31\" stroke=\"#1e293b\" stroke-width=\"2.4\"/>\n    <line x1=\"115\" y1=\"86\" x2=\"127\" y2=\"89\" stroke=\"#1e293b\" stroke-width=\"2.4\"/>\n    <!-- green arrow pointing to the arc -->\n    <line x1=\"168\" y1=\"62\" x2=\"126\" y2=\"56\" stroke=\"#16a34a\" stroke-width=\"2.4\"/>\n    <polygon points=\"134,51 122,55 132,62\" fill=\"#16a34a\"/>\n    \n  </svg>"
+          }
         }
       ]
     },
@@ -4009,6 +4055,52 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 155\" width=\"180\" height=\"155\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"90\" cy=\"78\" r=\"56\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/>\n    <line x1=\"90\" y1=\"78\" x2=\"132\" y2=\"41\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <circle cx=\"90\" cy=\"78\" r=\"4\" fill=\"#1e293b\"/>\n    <circle cx=\"132\" cy=\"41\" r=\"4.5\" fill=\"#dc2626\"/>\n    <text x=\"94\" y=\"58\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">12 m</text>\n  </svg>"
           }
+        },
+        {
+          "id": "khs20-y8-t4b-rp-q5a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The circle shown has a radius of \\(7\\text{ cm}\\). What is the circumference of this circle correct to \\(2\\) decimal places (\\(C = 2\\pi r\\))?",
+          "options": [
+            "\\(21.99\\text{ cm}\\)",
+            "\\(153.94\\text{ cm}\\)",
+            "\\(43.98\\text{ cm}\\)",
+            "\\(44.00\\text{ cm}\\)"
+          ],
+          "answer": 2,
+          "hint": "Substitute r = 7 into C = 2 × pi × r and round the calculator result to 2 decimal places.",
+          "keyPoints": [
+            {
+              "text": "\\(C = 2\\pi r\\)",
+              "note": "C = 2 × pi × 7 = 14 pi."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the radius r = 7 cm (highlighted in red) from the diagram.",
+              "work": "r = 7\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 150\" width=\"180\" height=\"150\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"90\" cy=\"75\" r=\"52\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n    <line x1=\"90\" y1=\"75\" x2=\"142\" y2=\"75\" stroke=\"#dc2626\" stroke-width=\"3.5\"/>\n    <circle cx=\"90\" cy=\"75\" r=\"3\" fill=\"#1e293b\"/>\n    <text x=\"102\" y=\"68\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">7 cm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Substitute r = 7 into the circumference formula.",
+              "work": "C = 2 \\times \\pi \\times 7 = 14\\pi"
+            },
+            {
+              "explain": "Evaluate 14 pi on a calculator.",
+              "work": "C \\approx 43.9823"
+            },
+            {
+              "explain": "Round to 2 decimal places with units.",
+              "work": "43.98\\text{ cm}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 150\" width=\"180\" height=\"150\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"90\" cy=\"75\" r=\"52\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"90\" y1=\"75\" x2=\"142\" y2=\"75\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <circle cx=\"90\" cy=\"75\" r=\"3\" fill=\"#1e293b\"/>\n    <text x=\"102\" y=\"68\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >7 cm</text>\n  </svg>"
+          }
         }
       ]
     },
@@ -6013,6 +6105,52 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 145\" width=\"170\" height=\"145\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"85\" cy=\"72\" r=\"52\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"33\" y1=\"72\" x2=\"137\" y2=\"72\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    \n    <circle cx=\"85\" cy=\"72\" r=\"3\" fill=\"#1e293b\"/>\n    <text x=\"68\" y=\"65\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >10 cm</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs20-y8-t4b-rp-q5b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The circle shown has a radius of \\(7\\text{ cm}\\). What is the area of this circle in exact form (\\(A = \\pi r^2\\))?",
+          "options": [
+            "\\(14\\pi\\text{ cm}^2\\)",
+            "\\(7\\pi\\text{ cm}^2\\)",
+            "\\(196\\pi\\text{ cm}^2\\)",
+            "\\(49\\pi\\text{ cm}^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Exact form means leave pi in your answer: square 7 to get 49 and multiply by pi.",
+          "keyPoints": [
+            {
+              "text": "exact form",
+              "note": "Do not round pi to a decimal; keep pi in the answer."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the radius r = 7 cm (highlighted in red) from the diagram.",
+              "work": "r = 7\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 150\" width=\"180\" height=\"150\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"90\" cy=\"75\" r=\"52\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n    <line x1=\"90\" y1=\"75\" x2=\"142\" y2=\"75\" stroke=\"#dc2626\" stroke-width=\"3.5\"/>\n    <circle cx=\"90\" cy=\"75\" r=\"3\" fill=\"#1e293b\"/>\n    <text x=\"102\" y=\"68\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">7 cm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Substitute r = 7 into the circle area formula.",
+              "work": "A = \\pi \\times 7^2"
+            },
+            {
+              "explain": "Square 7 to get 49 and keep pi exact.",
+              "work": "A = 49\\pi"
+            },
+            {
+              "explain": "State the exact area with square centimetre units.",
+              "work": "49\\pi\\text{ cm}^2"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 150\" width=\"180\" height=\"150\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"90\" cy=\"75\" r=\"52\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"90\" y1=\"75\" x2=\"142\" y2=\"75\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <circle cx=\"90\" cy=\"75\" r=\"3\" fill=\"#1e293b\"/>\n    <text x=\"102\" y=\"68\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >7 cm</text>\n  </svg>"
           }
         }
       ]
@@ -8662,6 +8800,52 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 175 145\" width=\"175\" height=\"145\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"85\" cy=\"72\" r=\"52\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <path d=\"M 85,72 L 133.9,54.2 A 52,52 0 0,1 133.9,89.8 Z\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <circle cx=\"85\" cy=\"72\" r=\"2.8\" fill=\"#1e293b\"/>\n    <text x=\"72\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">C</text>\n    <text x=\"102\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">40°</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs20-y8-t4b-ex-q3",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find an exact simplified expression for the perimeter of the composite shape shown (formed by a large semicircle of radius \\(x\\text{ cm}\\), a smaller semicircle of diameter \\(x\\text{ cm}\\), and a straight edge of length \\(x\\text{ cm}\\)).",
+          "options": [
+            "\\(\\left(x + 2\\pi x\\right)\\text{ cm}\\)",
+            "\\(\\left(2x + \\frac{3\\pi x}{2}\\right)\\text{ cm}\\)",
+            "\\(\\left(x + \\pi x\\right)\\text{ cm}\\)",
+            "\\(\\left(x + \\frac{3\\pi x}{2}\\right)\\text{ cm}\\)"
+          ],
+          "answer": 3,
+          "hint": "Add the three outer boundary pieces: the straight segment (x), the large semicircle arc (pi × x), and the small semicircle arc (1/2 × pi × x).",
+          "keyPoints": [
+            {
+              "text": "perimeter of the composite shape",
+              "note": "Large semicircle arc = pi x; small semicircle arc = (1/2) pi x; straight edge = x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the straight top-left edge (green) of length x cm.",
+              "work": "L_1 = x",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 155\" width=\"220\" height=\"155\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <path d=\"M 50,75 L 110,75 A 30,30 0 0,1 170,75 A 60,60 0 0,1 50,75 Z\" fill=\"#bae6fd\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"110\" y1=\"75\" x2=\"170\" y2=\"75\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n    <circle cx=\"110\" cy=\"75\" r=\"3.2\" fill=\"#dc2626\"/>\n    <circle cx=\"140\" cy=\"75\" r=\"3.2\" fill=\"#dc2626\"/>\n    <line x1=\"50\" y1=\"75\" x2=\"110\" y2=\"75\" stroke=\"#16a34a\" stroke-width=\"3.6\"/>\n            <path d=\"M 110,75 A 30,30 0 0,1 170,75\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.6\"/>\n            <path d=\"M 170,75 A 60,60 0 0,1 50,75\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3.6\"/>\n    <line x1=\"50\" y1=\"58\" x2=\"110\" y2=\"58\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"80\" y=\"50\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" fill=\"#16a34a\">x cm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Calculate the curved arc of the large bottom semicircle (red, radius x).",
+              "work": "L_2 = \\frac{1}{2}(2\\pi x) = \\pi x"
+            },
+            {
+              "explain": "Calculate the curved arc of the small top-right semicircle (blue, diameter x).",
+              "work": "L_3 = \\frac{1}{2}(\\pi x) = \\frac{\\pi x}{2}"
+            },
+            {
+              "explain": "Add all three boundary pieces and combine the pi terms.",
+              "work": "P = x + \\pi x + \\frac{\\pi x}{2} = x + \\frac{3\\pi x}{2}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 155\" width=\"220\" height=\"155\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <path d=\"M 50,75 L 110,75 A 30,30 0 0,1 170,75 A 60,60 0 0,1 50,75 Z\" fill=\"#bae6fd\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"110\" y1=\"75\" x2=\"170\" y2=\"75\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n    <circle cx=\"110\" cy=\"75\" r=\"3.2\" fill=\"#dc2626\"/>\n    <circle cx=\"140\" cy=\"75\" r=\"3.2\" fill=\"#dc2626\"/>\n    \n    <line x1=\"50\" y1=\"58\" x2=\"110\" y2=\"58\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"80\" y=\"50\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">x cm</text>\n  </svg>"
           }
         }
       ]

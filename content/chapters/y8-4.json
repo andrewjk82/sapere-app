@@ -1809,6 +1809,46 @@
               "work": "47\\text{ dollars}"
             }
           ]
+        },
+        {
+          "id": "khs20-y8-t4b-f-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Evaluate \\(8 + 4 \\times 2\\).",
+          "options": [
+            "\\(24\\)",
+            "\\(16\\)",
+            "\\(14\\)",
+            "\\(20\\)"
+          ],
+          "answer": 1,
+          "hint": "Follow BODMAS by performing multiplication before addition.",
+          "keyPoints": [
+            {
+              "text": "\\(8 + 4 \\times 2\\)",
+              "note": "Multiply 4 by 2 first, then add 8."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the order of operations (BODMAS): multiplication comes before addition.",
+              "work": "8 + (4 \\times 2)"
+            },
+            {
+              "explain": "Multiply 4 by 2.",
+              "work": "4 \\times 2 = 8"
+            },
+            {
+              "explain": "Add 8 to the product.",
+              "work": "8 + 8 = 16"
+            },
+            {
+              "explain": "State the final evaluated value.",
+              "work": "16"
+            }
+          ]
         }
       ]
     },

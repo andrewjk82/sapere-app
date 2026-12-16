@@ -12139,6 +12139,46 @@
               "work": "2x + 6"
             }
           ]
+        },
+        {
+          "id": "khs20-y8-t4b-rp-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Expand and simplify \\(3(x - 4) + 2x\\).",
+          "options": [
+            "\\(5x - 4\\)",
+            "\\(x - 12\\)",
+            "\\(5x - 12\\)",
+            "\\(6x - 12\\)"
+          ],
+          "answer": 2,
+          "hint": "Expand 3(x - 4) first to get 3x - 12, then collect the like x terms (3x + 2x).",
+          "keyPoints": [
+            {
+              "text": "\\(3(x - 4) + 2x\\)",
+              "note": "Distribute 3 across both x and -4 before adding 2x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the brackets by multiplying 3 by x and 3 by -4.",
+              "work": "3(x - 4) = 3x - 12"
+            },
+            {
+              "explain": "Rewrite the full expression with +2x.",
+              "work": "3x - 12 + 2x"
+            },
+            {
+              "explain": "Collect the like x terms (3x + 2x).",
+              "work": "(3x + 2x) - 12 = 5x - 12"
+            },
+            {
+              "explain": "State the simplified expression.",
+              "work": "5x - 12"
+            }
+          ]
         }
       ]
     },

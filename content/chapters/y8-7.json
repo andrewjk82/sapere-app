@@ -6978,6 +6978,46 @@
               "work": "596\\text{ dollars}"
             }
           ]
+        },
+        {
+          "id": "khs20-y8-t4b-rp-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The cost of a bar fridge is \\(\\$395\\) not including GST. What is the value of the GST? (\\(10\\%\\) GST applies on all sales.)",
+          "options": [
+            "\\(\\$434.50\\)",
+            "\\(\\$35.91\\)",
+            "\\(\\$39.50\\)",
+            "\\(\\$3.95\\)"
+          ],
+          "answer": 2,
+          "hint": "To find 10% of any number, simply divide by 10 (move the decimal point one place left).",
+          "keyPoints": [
+            {
+              "text": "value of the GST",
+              "note": "Find 10% of 395 (GST only, not the total price)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the calculation for 10% GST on 395 dollars.",
+              "work": "10\\% \\times 395"
+            },
+            {
+              "explain": "Convert 10% to 0.10 (or divide by 10).",
+              "work": "395 \\div 10 = 39.5"
+            },
+            {
+              "explain": "Write the currency amount to 2 decimal places.",
+              "work": "39.50"
+            },
+            {
+              "explain": "State the GST value in dollars.",
+              "work": "39.50\\text{ dollars}"
+            }
+          ]
         }
       ]
     },
@@ -9967,6 +10007,46 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 90\" width=\"320\" height=\"90\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"20\" y=\"22\" width=\"98\" height=\"48\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <rect x=\"118\" y=\"22\" width=\"112\" height=\"48\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <rect x=\"230\" y=\"22\" width=\"42\" height=\"48\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <rect x=\"272\" y=\"22\" width=\"28\" height=\"48\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"34\" y1=\"22\" x2=\"34\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"22\" x2=\"48\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"62\" y1=\"22\" x2=\"62\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"76\" y1=\"22\" x2=\"76\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"90\" y1=\"22\" x2=\"90\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"104\" y1=\"22\" x2=\"104\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"118\" y1=\"22\" x2=\"118\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"132\" y1=\"22\" x2=\"132\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"146\" y1=\"22\" x2=\"146\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"160\" y1=\"22\" x2=\"160\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"174\" y1=\"22\" x2=\"174\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"188\" y1=\"22\" x2=\"188\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"202\" y1=\"22\" x2=\"202\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"216\" y1=\"22\" x2=\"216\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"230\" y1=\"22\" x2=\"230\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"244\" y1=\"22\" x2=\"244\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"258\" y1=\"22\" x2=\"258\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"272\" y1=\"22\" x2=\"272\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"286\" y1=\"22\" x2=\"286\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"69\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\">chocolate</text>\n    <text x=\"174\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\">fudge</text>\n    <text x=\"251\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">sultanas</text>\n    <text x=\"286\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">nuts</text>\n  </svg>"
           }
+        },
+        {
+          "id": "khs20-y8-t4b-f-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Express \\(\\$45\\) out of \\(\\$90\\) as a percentage.",
+          "options": [
+            "\\(50\\%\\)",
+            "\\(45\\%\\)",
+            "\\(20\\%\\)",
+            "\\(200\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Write 45/90 as a simplified fraction (1/2), then multiply by 100%.",
+          "keyPoints": [
+            {
+              "text": "\\(\\$45\\) out of \\(\\$90\\)",
+              "note": "45 is exactly half of 90."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write 45 out of 90 as a fraction.",
+              "work": "\\frac{45}{90}"
+            },
+            {
+              "explain": "Simplify the fraction by dividing numerator and denominator by 45.",
+              "work": "\\frac{45}{90} = \\frac{1}{2}"
+            },
+            {
+              "explain": "Multiply by 100% to convert to a percentage.",
+              "work": "\\frac{1}{2} \\times 100\\% = 50\\%"
+            },
+            {
+              "explain": "State the final percentage.",
+              "work": "50\\%"
+            }
+          ]
         }
       ]
     },
@@ -13008,6 +13088,46 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs20-y8-t4b-rp-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A shirt is advertised at \\(\\$40\\). Fred buys this at a \\(15\\%\\) discount. What did he pay for the shirt?",
+          "options": [
+            "\\(\\$6\\)",
+            "\\(\\$34\\)",
+            "\\(\\$36\\)",
+            "\\(\\$25\\)"
+          ],
+          "answer": 1,
+          "hint": "Find 15% of 40 dollars (6 dollars) and subtract this discount from 40 dollars.",
+          "keyPoints": [
+            {
+              "text": "\\(15\\%\\) discount",
+              "note": "Discount = 15% of 40 = 6; subtract 6 from 40."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the 15% discount on 40 dollars.",
+              "work": "\\frac{15}{100} \\times 40 = 6"
+            },
+            {
+              "explain": "Subtract the 6-dollar discount from the advertised price of 40 dollars.",
+              "work": "40 - 6 = 34"
+            },
+            {
+              "explain": "Check by finding 85% of 40: 0.85 × 40 = 34.",
+              "work": "0.85 \\times 40 = 34"
+            },
+            {
+              "explain": "State the sale price in dollars.",
+              "work": "34\\text{ dollars}"
+            }
+          ]
         }
       ]
     },
@@ -16040,6 +16160,46 @@
               "work": "\\frac{1}{5} \\times 100\\% = 20\\%"
             }
           ]
+        },
+        {
+          "id": "khs20-y8-t4b-rp-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Jack buys an old watch for \\(\\$30\\) and sells it making a profit of \\(60\\%\\). How much does he sell it for?",
+          "options": [
+            "\\(\\$18\\)",
+            "\\(\\$48\\)",
+            "\\(\\$42\\)",
+            "\\(\\$50\\)"
+          ],
+          "answer": 1,
+          "hint": "Calculate the 60% profit on 30 dollars (18 dollars), then add it to the 30-dollar cost price.",
+          "keyPoints": [
+            {
+              "text": "profit of \\(60\\%\\)",
+              "note": "Selling price = 160% of 30 = 30 + 18."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the profit amount: 60% of 30 dollars.",
+              "work": "\\frac{60}{100} \\times 30 = 18"
+            },
+            {
+              "explain": "Add the profit to the original cost price of 30 dollars.",
+              "work": "30 + 18 = 48"
+            },
+            {
+              "explain": "Check using the multiplier method: 30 × 1.60 = 48.",
+              "work": "30 \\times 1.60 = 48"
+            },
+            {
+              "explain": "State the selling price in dollars.",
+              "work": "48\\text{ dollars}"
+            }
+          ]
         }
       ]
     },
@@ -18391,6 +18551,46 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs20-y8-t4b-ap-q3",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A plumber's quote for installing an oven is \\(\\$364\\) including \\(10\\%\\) GST. Calculate the pre-GST price for installing the oven (to the nearest cent).",
+          "options": [
+            "\\(\\$327.60\\)",
+            "\\(\\$354.00\\)",
+            "\\(\\$330.91\\)",
+            "\\(\\$400.40\\)"
+          ],
+          "answer": 2,
+          "hint": "The GST-inclusive price represents 110% of the pre-GST price, so divide 364 by 1.1 (do NOT subtract 10% of 364).",
+          "keyPoints": [
+            {
+              "text": "including \\(10\\%\\) GST",
+              "note": "110% = 364, so divide 364 by 1.1 to find 100%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise that the GST-inclusive quote of 364 represents 100% + 10% = 110% of the pre-GST price.",
+              "work": "110\\% = 364"
+            },
+            {
+              "explain": "Divide 364 by 1.1 (or 110 then multiply by 100) to find 100%.",
+              "work": "\\frac{364}{1.1} \\approx 330.9091"
+            },
+            {
+              "explain": "Round 330.9091 to the nearest cent (2 decimal places).",
+              "work": "330.91"
+            },
+            {
+              "explain": "State the pre-GST price in dollars.",
+              "work": "330.91\\text{ dollars}"
+            }
+          ]
         }
       ]
     },

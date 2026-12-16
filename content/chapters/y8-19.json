@@ -12934,6 +12934,246 @@
               "work": "6.4"
             }
           ]
+        },
+        {
+          "id": "khs20-y8-t4b-f-q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "What is the range for the following numbers: \\(1, 2, 2, 3, 4, 6, 7, 8, 8, 9, 9\\) and \\(14\\)?",
+          "options": [
+            "\\(14\\)",
+            "\\(13\\)",
+            "\\(12\\)",
+            "\\(15\\)"
+          ],
+          "answer": 1,
+          "hint": "Range equals the largest number minus the smallest number.",
+          "keyPoints": [
+            {
+              "text": "range",
+              "note": "Subtract the minimum (1) from the maximum (14)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the largest number in the ordered list.",
+              "work": "\\text{Maximum} = 14"
+            },
+            {
+              "explain": "Identify the smallest number in the ordered list.",
+              "work": "\\text{Minimum} = 1"
+            },
+            {
+              "explain": "Subtract the minimum from the maximum.",
+              "work": "\\text{Range} = 14 - 1 = 13"
+            },
+            {
+              "explain": "State the range.",
+              "work": "13"
+            }
+          ]
+        },
+        {
+          "id": "khs20-y8-t4b-f-q14",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "What is the best description of the mode in a set of test scores?",
+          "options": [
+            "The average of the scores",
+            "The score with the highest frequency",
+            "The score in the middle",
+            "The lowest score"
+          ],
+          "answer": 1,
+          "hint": "Remember: Mean = average, Median = middle, Mode = most frequent.",
+          "keyPoints": [
+            {
+              "text": "mode",
+              "note": "Mode means the most frequently occurring value."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the three measures of central tendency: mean, median, and mode.",
+              "work": "\\text{Mean = average, Median = middle}"
+            },
+            {
+              "explain": "Identify the definition of mode: the score that occurs most often.",
+              "work": "\\text{Mode = highest frequency}"
+            },
+            {
+              "explain": "Eliminate \"average\" (mean), \"middle\" (median), and \"lowest\" (minimum).",
+              "work": "\\text{The score with the highest frequency}"
+            },
+            {
+              "explain": "Select the matching description.",
+              "work": "\\text{The score with the highest frequency}"
+            }
+          ]
+        },
+        {
+          "id": "khs20-y8-t4b-ap-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Which statement best describes the difference between a sample and a census?",
+          "options": [
+            "A census collects data from the entire population, whereas a sample collects data from only a selected part of the population.",
+            "A sample collects data from the entire population, whereas a census collects data from only a small group.",
+            "A census only uses numerical data, whereas a sample only uses categorical data.",
+            "There is no difference; both terms mean surveying everyone."
+          ],
+          "answer": 0,
+          "hint": "Think of the national Census which counts every person in the country, versus a small survey sample.",
+          "keyPoints": [
+            {
+              "text": "sample and a census",
+              "note": "Census = whole population; sample = subset of the population."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Define a census: collecting information from every single member of the target population.",
+              "work": "\\text{Census} = \\text{entire population}"
+            },
+            {
+              "explain": "Define a sample: collecting information from a smaller representative subset of the population.",
+              "work": "\\text{Sample} = \\text{part of population}"
+            },
+            {
+              "explain": "Compare both definitions against the four options.",
+              "work": "\\text{Census = all, Sample = subset}"
+            },
+            {
+              "explain": "Select the matching description.",
+              "work": "\\text{Census: entire population; Sample: selected part}"
+            }
+          ]
+        },
+        {
+          "id": "khs20-y8-t4b-ap-q2",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Tom has an average of \\(70\\%\\) for the first four mathematics tests. What percentage must he obtain in the fifth test to obtain an overall average of \\(74\\%\\)?",
+          "options": [
+            "\\(78\\%\\)",
+            "\\(90\\%\\)",
+            "\\(84\\%\\)",
+            "\\(88\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the total of his first 4 tests (4 × 70 = 280) and the required total for 5 tests (5 × 74 = 370), then subtract.",
+          "keyPoints": [
+            {
+              "text": "overall average of \\(74\\%\\)",
+              "note": "5th test score = (5 × 74) - (4 × 70)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the total percentage marks from the first 4 tests.",
+              "work": "4 \\times 70 = 280"
+            },
+            {
+              "explain": "Calculate the total marks needed across all 5 tests for a 74% average.",
+              "work": "5 \\times 74 = 370"
+            },
+            {
+              "explain": "Subtract the first 4 tests' total from the 5-test target total.",
+              "work": "370 - 280 = 90"
+            },
+            {
+              "explain": "State the required fifth test percentage.",
+              "work": "90\\%"
+            }
+          ]
+        },
+        {
+          "id": "khs20-y8-t4b-ap-q4b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The scores of \\(14\\) students at a Ten Pin bowling game are: \\(130, 131, 131, 132, 130, 134, 133, 132, 135, 136, 135, 136, 136, 136\\). Determine the mean (correct to \\(2\\) decimal places).",
+          "options": [
+            "\\(133.00\\)",
+            "\\(133.50\\)",
+            "\\(134.14\\)",
+            "\\(133.36\\)"
+          ],
+          "answer": 3,
+          "hint": "Sum all 14 bowling scores (1867) and divide by 14.",
+          "keyPoints": [
+            {
+              "text": "mean",
+              "note": "Mean = sum of all 14 scores divided by 14."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List frequencies: 130(2), 131(2), 132(2), 133(1), 134(1), 135(2), 136(4).",
+              "work": "2 + 2 + 2 + 1 + 1 + 2 + 4 = 14"
+            },
+            {
+              "explain": "Compute the sum of all 14 scores: 260 + 262 + 264 + 133 + 134 + 270 + 544.",
+              "work": "\\sum fx = 1867"
+            },
+            {
+              "explain": "Divide the total sum by 14 students.",
+              "work": "\\frac{1867}{14} \\approx 133.3571"
+            },
+            {
+              "explain": "Round to 2 decimal places.",
+              "work": "133.36"
+            }
+          ]
+        },
+        {
+          "id": "khs20-y8-t4b-ap-q4c",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The scores of \\(14\\) students at a Ten Pin bowling game are: \\(130, 131, 131, 132, 130, 134, 133, 132, 135, 136, 135, 136, 136, 136\\). What is the mode?",
+          "options": [
+            "\\(136\\)",
+            "\\(131\\)",
+            "\\(133\\)",
+            "\\(135\\)"
+          ],
+          "answer": 0,
+          "hint": "Count how many times each score appears and select the most frequent score.",
+          "keyPoints": [
+            {
+              "text": "mode",
+              "note": "Score 136 appears 4 times, more than any other score."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count the frequency of scores 130 to 133.",
+              "work": "130\\text{ (2)}, \\; 131\\text{ (2)}, \\; 132\\text{ (2)}, \\; 133\\text{ (1)}"
+            },
+            {
+              "explain": "Count the frequency of scores 134 to 136.",
+              "work": "134\\text{ (1)}, \\; 135\\text{ (2)}, \\; 136\\text{ (4)}"
+            },
+            {
+              "explain": "Identify the score with the highest frequency (4 occurrences).",
+              "work": "\\text{Mode} = 136"
+            },
+            {
+              "explain": "State the mode.",
+              "work": "136"
+            }
+          ]
         }
       ]
     },
