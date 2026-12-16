@@ -12037,6 +12037,318 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q24",
+          "type": "mc",
+          "stem": "Solve \\(m - 27 = 31\\).",
+          "options": [
+            "\\(m = 4\\)",
+            "\\(m = -4\\)",
+            "\\(m = 48\\)",
+            "\\(m = 58\\)"
+          ],
+          "answer": 3,
+          "hint": "Add \\(27\\) to both sides to isolate \\(m\\).",
+          "keyPoints": [
+            {
+              "text": "m - 27 = 31",
+              "note": "Add 27 to both sides: m = 31 + 27 = 58."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the given equation.",
+              "work": "m - 27 = 31"
+            },
+            {
+              "explain": "Add \\(27\\) to both sides to undo subtracting \\(27\\).",
+              "work": "m = 31 + 27"
+            },
+            {
+              "explain": "Evaluate \\(31 + 27 = 58\\).",
+              "work": "m = 58"
+            },
+            {
+              "explain": "Check: \\(58 - 27 = 31\\).",
+              "work": "m = 58"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-paq10",
+          "type": "mc",
+          "stem": "Solve \\(4m = 27\\).",
+          "options": [
+            "\\(m = 23\\)",
+            "\\(m = 6.25\\)",
+            "\\(m = 108\\)",
+            "\\(m = 6.75\\)"
+          ],
+          "answer": 3,
+          "hint": "Divide both sides by \\(4\\): \\(27 \\div 4 = 6\\dfrac{3}{4} = 6.75\\).",
+          "keyPoints": [
+            {
+              "text": "4m = 27",
+              "note": "Divide both sides by 4: 27/4 = 6.75."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the given equation.",
+              "work": "4m = 27"
+            },
+            {
+              "explain": "Divide both sides by \\(4\\).",
+              "work": "m = \\frac{27}{4}"
+            },
+            {
+              "explain": "Write as a mixed numeral: \\(6\\frac{3}{4}\\).",
+              "work": "m = 6\\frac{3}{4}"
+            },
+            {
+              "explain": "Convert to an exact decimal.",
+              "work": "m = 6.75"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-paq11",
+          "type": "mc",
+          "stem": "Solve \\(3d + 7 = 43\\).",
+          "options": [
+            "\\(d = 12\\)",
+            "\\(d = 16\\frac{2}{3}\\)",
+            "\\(d = 15\\)",
+            "\\(d = 33\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract \\(7\\) from both sides first (\\(3d = 36\\)), then divide by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "3d + 7 = 43",
+              "note": "3d = 36, so d = 12."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the two-step equation.",
+              "work": "3d + 7 = 43"
+            },
+            {
+              "explain": "Subtract \\(7\\) from both sides.",
+              "work": "3d = 43 - 7 = 36"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\).",
+              "work": "d = \\frac{36}{3} = 12"
+            },
+            {
+              "explain": "Check: \\(3(12) + 7 = 36 + 7 = 43\\).",
+              "work": "d = 12"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-pbq1a",
+          "type": "mc",
+          "stem": "Solve \\(x + 7 = -3\\).",
+          "options": [
+            "\\(x = 4\\)",
+            "\\(x = -10\\)",
+            "\\(x = -4\\)",
+            "\\(x = 10\\)"
+          ],
+          "answer": 1,
+          "hint": "Subtract \\(7\\) from both sides: \\(-3 - 7 = -10\\).",
+          "keyPoints": [
+            {
+              "text": "x + 7 = -3",
+              "note": "Subtract 7 from −3 to get −10."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the given equation.",
+              "work": "x + 7 = -3"
+            },
+            {
+              "explain": "Subtract \\(7\\) from both sides.",
+              "work": "x = -3 - 7"
+            },
+            {
+              "explain": "Evaluate \\(-3 - 7 = -10\\).",
+              "work": "x = -10"
+            },
+            {
+              "explain": "Check: \\(-10 + 7 = -3\\).",
+              "work": "x = -10"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-pbq1b",
+          "type": "mc",
+          "stem": "Solve \\(3m = 10\\).",
+          "options": [
+            "\\(m = 7\\)",
+            "\\(m = 30\\)",
+            "\\(m = 3\\dfrac{1}{3}\\)",
+            "\\(m = \\dfrac{3}{10}\\)"
+          ],
+          "answer": 2,
+          "hint": "Divide both sides by \\(3\\): \\(\\dfrac{10}{3} = 3\\dfrac{1}{3}\\).",
+          "keyPoints": [
+            {
+              "text": "3m = 10",
+              "note": "Divide by 3: m = 10/3 = 3⅓."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the given equation.",
+              "work": "3m = 10"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\).",
+              "work": "m = \\frac{10}{3}"
+            },
+            {
+              "explain": "Convert the improper fraction \\(\\frac{10}{3}\\) to a mixed numeral.",
+              "work": "m = 3\\frac{1}{3}"
+            },
+            {
+              "explain": "Check: \\(3 \\times \\frac{10}{3} = 10\\).",
+              "work": "m = 3\\frac{1}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-pbq2",
+          "type": "mc",
+          "stem": "Solve \\(3(m - 2) = 9\\).",
+          "options": [
+            "\\(m = 1\\)",
+            "\\(m = 3\\)",
+            "\\(m = \\dfrac{11}{3}\\)",
+            "\\(m = 5\\)"
+          ],
+          "answer": 3,
+          "hint": "Divide both sides by \\(3\\) first to get \\(m - 2 = 3\\), then add \\(2\\) to both sides!",
+          "keyPoints": [
+            {
+              "text": "3(m - 2) = 9",
+              "note": "Divide by 3 → m − 2 = 3 → m = 5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide both sides by \\(3\\) to remove the bracket immediately.",
+              "work": "m - 2 = \\frac{9}{3} = 3"
+            },
+            {
+              "explain": "Add \\(2\\) to both sides.",
+              "work": "m = 3 + 2"
+            },
+            {
+              "explain": "Evaluate to find \\(m\\).",
+              "work": "m = 5"
+            },
+            {
+              "explain": "Check: \\(3(5 - 2) = 3(3) = 9\\).",
+              "work": "m = 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-pbq3",
+          "type": "mc",
+          "stem": "Solve \\(\\dfrac{x}{3} + 2 = \\dfrac{x}{4}\\).",
+          "options": [
+            "\\(x = -24\\)",
+            "\\(x = 24\\)",
+            "\\(x = -2\\)",
+            "\\(x = -12\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply every term by \\(\\text{LCM}(3, 4) = 12\\) to clear fractions: \\(4x + 24 = 3x\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{x}{3} + 2 = \\dfrac{x}{4}",
+              "note": "Multiply by 12: 4x + 24 = 3x → x = −24."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term by \\(12\\) (the LCD of \\(3\\) and \\(4\\)).",
+              "work": "12 \\cdot \\frac{x}{3} + 12(2) = 12 \\cdot \\frac{x}{4}"
+            },
+            {
+              "explain": "Simplify each term.",
+              "work": "4x + 24 = 3x"
+            },
+            {
+              "explain": "Subtract \\(3x\\) from both sides.",
+              "work": "x + 24 = 0"
+            },
+            {
+              "explain": "Subtract \\(24\\) from both sides.",
+              "work": "x = -24"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-pdq4",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\dfrac{3}{4}(x - 3) - \\dfrac{1}{2}(2 - x) = 1\\).",
+          "options": [
+            "\\(x = 2.2\\)",
+            "\\(x = 13\\)",
+            "\\(x = 1.8\\)",
+            "\\(x = 3.4\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply every term by \\(4\\) first to clear fractions: \\(3(x - 3) - 2(2 - x) = 4\\), then expand carefully (watch \\(-2(-x) = +2x\\)).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{3}{4}(x - 3) - \\dfrac{1}{2}(2 - x) = 1",
+              "note": "Multiply by 4 → 3(x − 3) − 2(2 − x) = 4 → 5x = 17 → x = 3.4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term by \\(4\\) to eliminate both fractions.",
+              "work": "3(x - 3) - 2(2 - x) = 4"
+            },
+            {
+              "explain": "Expand both brackets, noting \\(-2 \\times (-x) = +2x\\).",
+              "work": "3x - 9 - 4 + 2x = 4"
+            },
+            {
+              "explain": "Collect like terms on the left: \\(5x - 13 = 4\\).",
+              "work": "5x = 4 + 13 = 17"
+            },
+            {
+              "explain": "Divide both sides by \\(5\\).",
+              "work": "x = \\frac{17}{5} = 3.4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -15217,6 +15529,84 @@
             {
               "explain": "Combine the coefficient and variables.",
               "work": "-12pq"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q16",
+          "type": "mc",
+          "stem": "Simplify \\(a + a + a + a + a\\).",
+          "options": [
+            "\\(a^5\\)",
+            "\\(4a\\)",
+            "\\(5 + a\\)",
+            "\\(5a\\)"
+          ],
+          "answer": 3,
+          "hint": "Adding \\(a\\) five times is \\(5a\\) (not \\(a^5\\), which is multiplying \\(a\\) five times!).",
+          "keyPoints": [
+            {
+              "text": "a + a + a + a + a",
+              "note": "Repeated addition gives 5a, whereas repeated multiplication gives a⁵."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count how many like \\(a\\) terms are being added.",
+              "work": "1a + 1a + 1a + 1a + 1a"
+            },
+            {
+              "explain": "Add the coefficients: \\(1 + 1 + 1 + 1 + 1 = 5\\).",
+              "work": "5a"
+            },
+            {
+              "explain": "Distinguish from multiplication (\\(a \\times a \\times a \\times a \\times a = a^5\\)).",
+              "work": "5a \\ne a^5"
+            },
+            {
+              "explain": "State the simplified expression.",
+              "work": "5a"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q36",
+          "type": "mc",
+          "stem": "Simplify \\(9x + 6y + 4x + y\\).",
+          "options": [
+            "\\(13x + 6y\\)",
+            "\\(13x^2 + 7y^2\\)",
+            "\\(13x^2 + 6y^2\\)",
+            "\\(13x + 7y\\)"
+          ],
+          "answer": 3,
+          "hint": "Remember \\(+y\\) means \\(+1y\\)! Combine \\(9x + 4x = 13x\\) and \\(6y + 1y = 7y\\).",
+          "keyPoints": [
+            {
+              "text": "9x + 6y + 4x + y",
+              "note": "y has an invisible coefficient of 1, so 6y + 1y = 7y."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group like \\(x\\)-terms and like \\(y\\)-terms together.",
+              "work": "(9x + 4x) + (6y + 1y)"
+            },
+            {
+              "explain": "Add the \\(x\\)-coefficients: \\(9 + 4 = 13\\).",
+              "work": "13x"
+            },
+            {
+              "explain": "Add the \\(y\\)-coefficients: \\(6 + 1 = 7\\).",
+              "work": "7y"
+            },
+            {
+              "explain": "Combine the two simplified terms.",
+              "work": "13x + 7y"
             }
           ],
           "timeLimit": 60,
@@ -22812,6 +23202,162 @@
             {
               "explain": "Combine the like terms in the numerator.",
               "work": "\\frac{13b}{14}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q18",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{n}{3} + \\dfrac{n}{4}\\).",
+          "options": [
+            "\\(\\dfrac{2n}{7}\\)",
+            "\\(\\dfrac{7n}{12}\\)",
+            "\\(\\dfrac{n}{12}\\)",
+            "\\(\\dfrac{7n}{7}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use common denominator \\(12\\): \\(\\dfrac{4n}{12} + \\dfrac{3n}{12} = \\dfrac{7n}{12}\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{n}{3} + \\dfrac{n}{4}",
+              "note": "LCD is 12: 4n/12 + 3n/12 = 7n/12."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator of \\(3\\) and \\(4\\).",
+              "work": "\\text{LCD}(3, 4) = 12"
+            },
+            {
+              "explain": "Rewrite each fraction with denominator \\(12\\).",
+              "work": "\\frac{4n}{12} + \\frac{3n}{12}"
+            },
+            {
+              "explain": "Add the numerators over the common denominator.",
+              "work": "\\frac{4n + 3n}{12}"
+            },
+            {
+              "explain": "Collect like terms in the numerator.",
+              "work": "\\frac{7n}{12}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q19",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{3p}{4} \\times \\dfrac{8q}{2p}\\).",
+          "options": [
+            "\\(3pq\\)",
+            "\\(\\dfrac{3q}{2}\\)",
+            "\\(3q\\)",
+            "\\(6q\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply across to get \\(\\dfrac{24pq}{8p}\\), then cancel \\(p\\) and divide \\(24 \\div 8 = 3\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{3p}{4} \\times \\dfrac{8q}{2p}",
+              "note": "Cancel p with p and 8/(4×2) = 1, leaving 3q."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the numerators and denominators.",
+              "work": "\\frac{3p \\times 8q}{4 \\times 2p} = \\frac{24pq}{8p}"
+            },
+            {
+              "explain": "Divide the numerical coefficients: \\(24 \\div 8 = 3\\).",
+              "work": "\\frac{3pq}{p}"
+            },
+            {
+              "explain": "Cancel the common factor \\(p\\) from numerator and denominator.",
+              "work": "3q"
+            },
+            {
+              "explain": "Confirm no further simplification is possible.",
+              "work": "3q"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q20",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{6s^2}{5t} \\div \\dfrac{3st}{10}\\).",
+          "options": [
+            "\\(\\dfrac{4s}{t}\\)",
+            "\\(4st\\)",
+            "\\(\\dfrac{9s^3}{50}\\)",
+            "\\(\\dfrac{4s}{t^2}\\)"
+          ],
+          "answer": 3,
+          "hint": "Keep-Change-Flip: multiply by \\(\\dfrac{10}{3st}\\) to get \\(\\dfrac{60s^2}{15st^2}\\), then simplify numbers and cancel one \\(s\\).",
+          "keyPoints": [
+            {
+              "text": "\\div \\dfrac{3st}{10}",
+              "note": "Multiply by reciprocal 10/(3st), giving 60s²/(15st²) = 4s/t²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Invert the second fraction and change division to multiplication.",
+              "work": "\\frac{6s^2}{5t} \\times \\frac{10}{3st}"
+            },
+            {
+              "explain": "Multiply numerators and denominators.",
+              "work": "\\frac{60s^2}{15st^2}"
+            },
+            {
+              "explain": "Divide coefficients: \\(60 \\div 15 = 4\\).",
+              "work": "\\frac{4s^2}{st^2}"
+            },
+            {
+              "explain": "Cancel one factor of \\(s\\) from top and bottom.",
+              "work": "\\frac{4s}{t^2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q32",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{4a}{10a}\\).",
+          "options": [
+            "\\(\\dfrac{2a}{5}\\)",
+            "\\(\\dfrac{4}{10}\\)",
+            "\\(\\dfrac{2}{5a}\\)",
+            "\\(\\dfrac{2}{5}\\)"
+          ],
+          "answer": 3,
+          "hint": "Cancel the common factor \\(a\\) from numerator and denominator, and divide both \\(4\\) and \\(10\\) by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{4a}{10a}",
+              "note": "Cancel a completely and simplify 4/10 to 2/5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Cancel the common variable factor \\(a\\) (for \\(a \\ne 0\\)).",
+              "work": "\\frac{4a}{10a} = \\frac{4}{10}"
+            },
+            {
+              "explain": "Find the highest common factor of \\(4\\) and \\(10\\), which is \\(2\\).",
+              "work": "\\text{HCF}(4, 10) = 2"
+            },
+            {
+              "explain": "Divide top and bottom by \\(2\\).",
+              "work": "\\frac{4 \\div 2}{10 \\div 2} = \\frac{2}{5}"
+            },
+            {
+              "explain": "State the simplified fraction.",
+              "work": "\\frac{2}{5}"
             }
           ],
           "timeLimit": 60,

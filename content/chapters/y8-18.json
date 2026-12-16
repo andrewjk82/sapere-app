@@ -7072,6 +7072,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q28",
+          "type": "mc",
+          "stem": "What are the next three numbers in the sequence \\(-20, -14, -8, -2, \\dots\\)?",
+          "options": [
+            "\\(2, 8, 14\\)",
+            "\\(4, 8, 12\\)",
+            "\\(-4, -10, -16\\)",
+            "\\(4, 10, 16\\)"
+          ],
+          "answer": 3,
+          "hint": "Each term increases by \\(+6\\) (since \\(-20 + 6 = -14\\), \\(-14 + 6 = -8\\)). Add \\(6\\) starting from \\(-2\\)!",
+          "keyPoints": [
+            {
+              "text": "-20, -14, -8, -2",
+              "note": "Constant step is +6: −2 + 6 = 4, then 10, then 16."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the constant difference between consecutive terms.",
+              "work": "-14 - (-20) = +6"
+            },
+            {
+              "explain": "Add \\(6\\) to \\(-2\\) to find the next term.",
+              "work": "-2 + 6 = 4"
+            },
+            {
+              "explain": "Add \\(6\\) again to find the following two terms.",
+              "work": "4 + 6 = 10, \\quad 10 + 6 = 16"
+            },
+            {
+              "explain": "List the next three numbers in order.",
+              "work": "4, 10, 16"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

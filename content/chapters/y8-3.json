@@ -8826,6 +8826,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q17",
+          "type": "mc",
+          "stem": "Simplify \\(4m^2 \\times 2m^4\\).",
+          "options": [
+            "\\(8m^6\\)",
+            "\\(8m^8\\)",
+            "\\(6m^6\\)",
+            "\\(6m^8\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the coefficients (\\(4 \\times 2 = 8\\)) and ADD the indices (\\(2 + 4 = 6\\)).",
+          "keyPoints": [
+            {
+              "text": "4m^2 \\times 2m^4",
+              "note": "Multiply numbers (4 × 2 = 8) and add powers (2 + 4 = 6)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the numerical coefficients \\(4\\) and \\(2\\).",
+              "work": "4 \\times 2 = 8"
+            },
+            {
+              "explain": "Apply the index multiplication law \\(m^a \\times m^b = m^{a+b}\\).",
+              "work": "m^2 \\times m^4 = m^{2+4}"
+            },
+            {
+              "explain": "Add the exponents: \\(2 + 4 = 6\\).",
+              "work": "m^6"
+            },
+            {
+              "explain": "Combine the coefficient and power.",
+              "work": "8m^6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q29",
+          "type": "mc",
+          "stem": "Simplify \\(m^2 \\times m^2 \\times m^2\\).",
+          "options": [
+            "\\(m^6\\)",
+            "\\(m^8\\)",
+            "\\(3m^2\\)",
+            "\\(6m\\)"
+          ],
+          "answer": 0,
+          "hint": "When multiplying powers with the same base \\(m\\), ADD the indices: \\(2 + 2 + 2 = 6\\).",
+          "keyPoints": [
+            {
+              "text": "m^2 \\times m^2 \\times m^2",
+              "note": "Same base m: add indices 2 + 2 + 2 = 6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the index multiplication law: keep the base and add the powers.",
+              "work": "m^a \\times m^b \\times m^c = m^{a+b+c}"
+            },
+            {
+              "explain": "Add the three exponents: \\(2 + 2 + 2\\).",
+              "work": "m^{2+2+2}"
+            },
+            {
+              "explain": "Evaluate the sum of the exponents.",
+              "work": "m^6"
+            },
+            {
+              "explain": "Do not confuse with \\(2 \\times 2 \\times 2 = 8\\).",
+              "work": "m^6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q30",
+          "type": "mc",
+          "stem": "Simplify \\(\\sqrt{100p^2q^4}\\) (assuming \\(p, q \\ge 0\\)).",
+          "options": [
+            "\\(50pq^2\\)",
+            "\\(10pq^2\\)",
+            "\\(10p^2q^2\\)",
+            "\\(10pq\\)"
+          ],
+          "answer": 1,
+          "hint": "Take the square root of \\(100\\) (\\(10\\)) and halve each exponent (\\(2 \\div 2 = 1\\), \\(4 \\div 2 = 2\\)).",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{100p^2q^4}",
+              "note": "Square root of 100 is 10; halve exponents of p² and q⁴."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split the square root across each factor.",
+              "work": "\\sqrt{100} \\times \\sqrt{p^2} \\times \\sqrt{q^4}"
+            },
+            {
+              "explain": "Take the square root of \\(100\\).",
+              "work": "\\sqrt{100} = 10"
+            },
+            {
+              "explain": "Halve each variable exponent: \\(\\sqrt{p^2} = p\\) and \\(\\sqrt{q^4} = q^2\\).",
+              "work": "p \\times q^2"
+            },
+            {
+              "explain": "Multiply all simplified factors together.",
+              "work": "10pq^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

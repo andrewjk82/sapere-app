@@ -3408,6 +3408,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-pdq3b",
+          "type": "mc",
+          "stem": "A student has to pedal twice for each revolution of his bicycle wheel (radius \\(42\\text{ cm}\\)). He counts \\(148\\) pedals to the internet cafe. How far is that, to the nearest metre?",
+          "options": [
+            "\\(391\\text{ m}\\)",
+            "\\(98\\text{ m}\\)",
+            "\\(195\\text{ m}\\)",
+            "\\(185\\text{ m}\\)"
+          ],
+          "answer": 2,
+          "hint": "\\(148\\) pedals = \\(148 \\div 2 = 74\\) wheel revolutions! Multiply \\(74\\) by the circumference \\(2\\pi(0.42\\text{ m})\\).",
+          "keyPoints": [
+            {
+              "text": "pedal twice for each revolution",
+              "note": "148 pedals = 74 revolutions; Distance = 74 × 2π(0.42 m) ≈ 195 m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the number of full wheel revolutions from \\(148\\) pedals (2 pedals per revolution).",
+              "work": "148 \\div 2 = 74\\text{ revolutions}"
+            },
+            {
+              "explain": "Find the circumference of the wheel (radius \\(42\\text{ cm} = 0.42\\text{ m}\\)).",
+              "work": "C = 2\\pi(0.42) \\approx 2.6389\\text{ m}"
+            },
+            {
+              "explain": "Multiply \\(74\\) revolutions by the circumference.",
+              "work": "D = 74 \\times 2.6389 \\approx 195.28\\text{ m}"
+            },
+            {
+              "explain": "Round to the nearest metre.",
+              "work": "195\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5104,6 +5143,90 @@
             {
               "explain": "Round to 2 decimal places.",
               "work": "615.75\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-paq9a",
+          "type": "mc",
+          "stem": "Which of the following is the formula for the area of a circle of radius \\(r\\)?",
+          "options": [
+            "\\(A = 2\\pi r\\)",
+            "\\(A = \\pi r^2\\)",
+            "\\(A = \\pi d\\)",
+            "\\(A = \\pi r\\)"
+          ],
+          "answer": 1,
+          "hint": "Area involves square units, so radius must be squared (\\(r^2\\)), unlike circumference \\(C = 2\\pi r\\).",
+          "keyPoints": [
+            {
+              "text": "area of a circle",
+              "note": "Area = πr² (circumference is 2πr)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that area has square units, so the radius \\(r\\) is squared.",
+              "work": "r^2"
+            },
+            {
+              "explain": "Multiply \\(r^2\\) by \\(\\pi\\) to obtain the area of a circle.",
+              "work": "A = \\pi r^2"
+            },
+            {
+              "explain": "Distinguish from circumference formulas \\(C = 2\\pi r\\) and \\(C = \\pi d\\).",
+              "work": "A = \\pi r^2"
+            },
+            {
+              "explain": "Select \\(A = \\pi r^2\\).",
+              "work": "A = \\pi r^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-paq9b",
+          "type": "mc",
+          "stem": "What is the area of the circle shown below (radius \\(1.6\\)), correct to 2 decimal places?",
+          "options": [
+            "\\(10.05\\text{ units}^2\\)",
+            "\\(5.03\\text{ units}^2\\)",
+            "\\(8.04\\text{ units}^2\\)",
+            "\\(2.56\\text{ units}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Substitute \\(r = 1.6\\) into \\(A = \\pi r^2 = \\pi \\times 1.6^2 = 2.56\\pi\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 130\" width=\"170\" height=\"130\" style=\"max-width:100%;height:auto\">\n  <circle cx=\"85\" cy=\"65\" r=\"48\" fill=\"none\" fill-opacity=\"0.4\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <circle cx=\"85\" cy=\"65\" r=\"3\" fill=\"#1e293b\"/>\n  <line x1=\"85\" y1=\"65\" x2=\"133\" y2=\"65\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <text x=\"109\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">1.6</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "radius \\(1.6\\)",
+              "note": "A = π × 1.6² = 2.56π ≈ 8.04."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the radius \\(r = 1.6\\) (red) from the centre to the circumference.",
+              "work": "r = 1.6",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 130\" width=\"170\" height=\"130\" style=\"max-width:100%;height:auto\">\n  <circle cx=\"85\" cy=\"65\" r=\"48\" fill=\"#dbeafe\" fill-opacity=\"0.4\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <circle cx=\"85\" cy=\"65\" r=\"3\" fill=\"#1e293b\"/>\n  <line x1=\"85\" y1=\"65\" x2=\"133\" y2=\"65\" stroke=\"#dc2626\" stroke-width=\"2.8\"/>\n  <text x=\"109\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">1.6</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Square the radius: \\(1.6^2 = 2.56\\).",
+              "work": "r^2 = 2.56"
+            },
+            {
+              "explain": "Multiply by \\(\\pi\\): \\(2.56\\pi \\approx 8.04247\\).",
+              "work": "A = 2.56\\pi \\approx 8.0425"
+            },
+            {
+              "explain": "Round to 2 decimal places.",
+              "work": "8.04\\text{ units}^2"
             }
           ],
           "timeLimit": 60,

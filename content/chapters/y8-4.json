@@ -823,6 +823,396 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q1",
+          "type": "mc",
+          "stem": "Add \\(747\\) to \\(353\\).",
+          "options": [
+            "\\(1100\\)",
+            "\\(1000\\)",
+            "\\(1090\\)",
+            "\\(1110\\)"
+          ],
+          "answer": 0,
+          "hint": "Pair the units (\\(7 + 3 = 10\\)) and tens (\\(40 + 50 = 90\\)), which combine to \\(100\\), then add \\(700 + 300 = 1000\\).",
+          "keyPoints": [
+            {
+              "text": "747\\) to \\(353",
+              "note": "47 + 53 = 100, and 700 + 300 = 1000, so total is 1100."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the units digits: \\(7 + 3 = 10\\).",
+              "work": "7 + 3 = 10"
+            },
+            {
+              "explain": "Add the tens digits: \\(40 + 50 = 90\\), plus \\(10\\) carried gives \\(100\\).",
+              "work": "47 + 53 = 100"
+            },
+            {
+              "explain": "Add the hundreds digits: \\(700 + 300 = 1000\\).",
+              "work": "700 + 300 = 1000"
+            },
+            {
+              "explain": "Combine \\(1000 + 100\\) for the final sum.",
+              "work": "1000 + 100 = 1100"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q2",
+          "type": "mc",
+          "stem": "Evaluate \\(31 + 99 + 69\\).",
+          "options": [
+            "\\(189\\)",
+            "\\(199\\)",
+            "\\(200\\)",
+            "\\(209\\)"
+          ],
+          "answer": 1,
+          "hint": "Group \\(31 + 69 = 100\\) first, then add \\(99\\)!",
+          "keyPoints": [
+            {
+              "text": "31 + 99 + 69",
+              "note": "31 + 69 = 100; then 100 + 99 = 199."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Reorder the addition to pair friendly numbers \\(31\\) and \\(69\\).",
+              "work": "(31 + 69) + 99"
+            },
+            {
+              "explain": "Add \\(31 + 69 = 100\\).",
+              "work": "100 + 99"
+            },
+            {
+              "explain": "Add \\(100\\) and \\(99\\).",
+              "work": "199"
+            },
+            {
+              "explain": "Verify: \\(31 + 99 = 130\\), and \\(130 + 69 = 199\\).",
+              "work": "199"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q3",
+          "type": "mc",
+          "stem": "Evaluate \\(6 \\times 3 + 4 \\times 3\\).",
+          "options": [
+            "\\(66\\)",
+            "\\(24\\)",
+            "\\(30\\)",
+            "\\(36\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply first (\\(18 + 12\\)) or factor out \\(3\\): \\((6 + 4) \\times 3 = 10 \\times 3\\).",
+          "keyPoints": [
+            {
+              "text": "6 \\times 3 + 4 \\times 3",
+              "note": "Factor out 3: (6 + 4) × 3 = 10 × 3 = 30."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the distributive law in reverse by factoring out the common \\(3\\).",
+              "work": "(6 + 4) \\times 3"
+            },
+            {
+              "explain": "Add inside the brackets: \\(6 + 4 = 10\\).",
+              "work": "10 \\times 3"
+            },
+            {
+              "explain": "Multiply \\(10 \\times 3 = 30\\).",
+              "work": "30"
+            },
+            {
+              "explain": "Check directly: \\(18 + 12 = 30\\).",
+              "work": "30"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q4",
+          "type": "mc",
+          "stem": "Evaluate \\(1760 \\times 0\\).",
+          "options": [
+            "\\(1760\\)",
+            "\\(1\\)",
+            "\\(176\\)",
+            "\\(0\\)"
+          ],
+          "answer": 3,
+          "hint": "Any number multiplied by zero is always equal to zero.",
+          "keyPoints": [
+            {
+              "text": "1760 \\times 0",
+              "note": "Zero property of multiplication: a × 0 = 0."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the zero property of multiplication.",
+              "work": "a \\times 0 = 0"
+            },
+            {
+              "explain": "Apply it with \\(a = 1760\\).",
+              "work": "1760 \\times 0 = 0"
+            },
+            {
+              "explain": "Note that multiplying by \\(0\\) gives \\(0\\) regardless of how large the number is.",
+              "work": "0"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "0"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q5",
+          "type": "mc",
+          "stem": "Evaluate \\(33 \\times 12 - 33 \\times 2\\).",
+          "options": [
+            "\\(330\\)",
+            "\\(396\\)",
+            "\\(332\\)",
+            "\\(660\\)"
+          ],
+          "answer": 0,
+          "hint": "Factor out \\(33\\): \\(33 \\times (12 - 2) = 33 \\times 10\\)!",
+          "keyPoints": [
+            {
+              "text": "33 \\times 12 - 33 \\times 2",
+              "note": "Factor out 33: 33 × (12 − 2) = 33 × 10 = 330."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Notice both products share the factor \\(33\\), so factor it out.",
+              "work": "33 \\times (12 - 2)"
+            },
+            {
+              "explain": "Subtract inside the brackets: \\(12 - 2 = 10\\).",
+              "work": "33 \\times 10"
+            },
+            {
+              "explain": "Multiply \\(33\\) by \\(10\\).",
+              "work": "330"
+            },
+            {
+              "explain": "Check directly: \\(396 - 66 = 330\\).",
+              "work": "330"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q6",
+          "type": "mc",
+          "stem": "Evaluate \\(460 + 0 + 40\\).",
+          "options": [
+            "\\(464\\)",
+            "\\(500\\)",
+            "\\(420\\)",
+            "\\(0\\)"
+          ],
+          "answer": 1,
+          "hint": "Adding \\(0\\) leaves a number unchanged, so simply add \\(460 + 40\\).",
+          "keyPoints": [
+            {
+              "text": "460 + 0 + 40",
+              "note": "Adding 0 does not change the sum: 460 + 40 = 500."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the additive identity: adding \\(0\\) does not change the value.",
+              "work": "460 + 0 = 460"
+            },
+            {
+              "explain": "Add \\(40\\) to \\(460\\).",
+              "work": "460 + 40"
+            },
+            {
+              "explain": "Notice \\(60 + 40 = 100\\), so \\(400 + 100 = 500\\).",
+              "work": "500"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "500"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q8",
+          "type": "mc",
+          "stem": "Evaluate \\(-15 + 15\\).",
+          "options": [
+            "\\(-30\\)",
+            "\\(30\\)",
+            "\\(-1\\)",
+            "\\(0\\)"
+          ],
+          "answer": 3,
+          "hint": "\\(-15\\) and \\(+15\\) are additive inverses (opposites), so their sum is \\(0\\).",
+          "keyPoints": [
+            {
+              "text": "-15 + 15",
+              "note": "Adding a number and its opposite always gives 0."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start at \\(-15\\) on the number line.",
+              "work": "-15"
+            },
+            {
+              "explain": "Move \\(15\\) units to the right.",
+              "work": "-15 + 15"
+            },
+            {
+              "explain": "Landing at the origin gives \\(0\\).",
+              "work": "0"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "0"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q10",
+          "type": "mc",
+          "stem": "Evaluate \\(6109 \\times 4\\).",
+          "options": [
+            "\\(24\\,406\\)",
+            "\\(24\\,436\\)",
+            "\\(24\\,360\\)",
+            "\\(24\\,036\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply by place value: \\(6000 \\times 4 = 24\\,000\\), \\(100 \\times 4 = 400\\), and \\(9 \\times 4 = 36\\).",
+          "keyPoints": [
+            {
+              "text": "6109 \\times 4",
+              "note": "24 000 + 400 + 36 = 24 436."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand \\(6109\\) into place values: \\(6000 + 100 + 9\\).",
+              "work": "(6000 + 100 + 9) \\times 4"
+            },
+            {
+              "explain": "Multiply each part by \\(4\\).",
+              "work": "24\\,000 + 400 + 36"
+            },
+            {
+              "explain": "Add the partial products together.",
+              "work": "24\\,436"
+            },
+            {
+              "explain": "Check the units digit: \\(9 \\times 4 = 36\\) ends in \\(6\\).",
+              "work": "24\\,436"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q31",
+          "type": "mc",
+          "stem": "How many degrees difference are there between a minimum of \\(-3^\\circ\\text{C}\\) and a maximum of \\(15^\\circ\\text{C}\\)?",
+          "options": [
+            "\\(12^\\circ\\text{C}\\)",
+            "\\(-18^\\circ\\text{C}\\)",
+            "\\(18^\\circ\\text{C}\\)",
+            "\\(15^\\circ\\text{C}\\)"
+          ],
+          "answer": 2,
+          "hint": "Subtract the minimum from the maximum: \\(15 - (-3) = 15 + 3 = 18\\).",
+          "keyPoints": [
+            {
+              "text": "-3^\\circ\\text{C}\\) and a maximum of \\(15^\\circ\\text{C}",
+              "note": "15 − (−3) = 15 + 3 = 18°C."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Difference is calculated as maximum minus minimum.",
+              "work": "15 - (-3)"
+            },
+            {
+              "explain": "Subtracting a negative is the same as adding a positive.",
+              "work": "15 + 3"
+            },
+            {
+              "explain": "Add \\(15 + 3 = 18\\).",
+              "work": "18"
+            },
+            {
+              "explain": "State the temperature difference with units.",
+              "work": "18^\\circ\\text{C}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-paq1",
+          "type": "mc",
+          "stem": "Simplify \\(6 \\times 56 + 4 \\times 56\\).",
+          "options": [
+            "\\(500\\)",
+            "\\(560\\)",
+            "\\(1120\\)",
+            "\\(336\\)"
+          ],
+          "answer": 1,
+          "hint": "Factor out \\(56\\): \\((6 + 4) \\times 56 = 10 \\times 56\\).",
+          "keyPoints": [
+            {
+              "text": "6 \\times 56 + 4 \\times 56",
+              "note": "(6 + 4) × 56 = 10 × 56 = 560."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out the common factor \\(56\\).",
+              "work": "(6 + 4) \\times 56"
+            },
+            {
+              "explain": "Add inside the brackets: \\(6 + 4 = 10\\).",
+              "work": "10 \\times 56"
+            },
+            {
+              "explain": "Multiply \\(10 \\times 56\\).",
+              "work": "560"
+            },
+            {
+              "explain": "Check directly: \\(336 + 224 = 560\\).",
+              "work": "560"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

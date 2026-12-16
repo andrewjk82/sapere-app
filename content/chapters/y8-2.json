@@ -1608,6 +1608,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-paq3",
+          "type": "mc",
+          "stem": "Write \\(\\dfrac{56}{200}\\) in its simplest form.",
+          "options": [
+            "\\(\\dfrac{14}{50}\\)",
+            "\\(\\dfrac{28}{100}\\)",
+            "\\(\\dfrac{7}{50}\\)",
+            "\\(\\dfrac{7}{25}\\)"
+          ],
+          "answer": 3,
+          "hint": "Divide numerator and denominator by their highest common factor \\(8\\): \\(56 \\div 8 = 7\\) and \\(200 \\div 8 = 25\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{56}{200}",
+              "note": "HCF(56, 200) = 8 → 7/25."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(56\\) and \\(200\\).",
+              "work": "\\text{HCF}(56, 200) = 8"
+            },
+            {
+              "explain": "Divide the numerator by \\(8\\).",
+              "work": "56 \\div 8 = 7"
+            },
+            {
+              "explain": "Divide the denominator by \\(8\\).",
+              "work": "200 \\div 8 = 25"
+            },
+            {
+              "explain": "Since \\(7\\) is prime and does not divide \\(25\\), \\(\\frac{7}{25}\\) is simplest.",
+              "work": "\\frac{7}{25}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3956,6 +3995,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q35",
+          "type": "mc",
+          "stem": "Evaluate \\(3\\dfrac{3}{4} + 5\\dfrac{3}{4}\\).",
+          "options": [
+            "\\(8\\dfrac{1}{2}\\)",
+            "\\(-2\\)",
+            "\\(9\\dfrac{1}{2}\\)",
+            "\\(8\\dfrac{6}{8}\\)"
+          ],
+          "answer": 2,
+          "hint": "Add the whole numbers (\\(3 + 5 = 8\\)) and add the fractions (\\(\\dfrac{3}{4} + \\dfrac{3}{4} = \\dfrac{6}{4} = 1\\dfrac{1}{2}\\)), then combine!",
+          "keyPoints": [
+            {
+              "text": "3\\dfrac{3}{4} + 5\\dfrac{3}{4}",
+              "note": "8 + 6/4 = 8 + 1½ = 9½."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the whole number parts: \\(3 + 5 = 8\\).",
+              "work": "3 + 5 = 8"
+            },
+            {
+              "explain": "Add the fraction parts with common denominator \\(4\\).",
+              "work": "\\frac{3}{4} + \\frac{3}{4} = \\frac{6}{4}"
+            },
+            {
+              "explain": "Convert \\(\\frac{6}{4}\\) to a simplified mixed numeral.",
+              "work": "\\frac{6}{4} = 1\\frac{2}{4} = 1\\frac{1}{2}"
+            },
+            {
+              "explain": "Combine \\(8 + 1\\frac{1}{2}\\).",
+              "work": "9\\frac{1}{2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6132,6 +6210,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q7",
+          "type": "mc",
+          "stem": "Evaluate \\(\\dfrac{2}{3} \\times \\dfrac{3}{2}\\).",
+          "options": [
+            "\\(\\dfrac{4}{9}\\)",
+            "\\(\\dfrac{5}{5}\\)",
+            "\\(1\\)",
+            "\\(0\\)"
+          ],
+          "answer": 2,
+          "hint": "These two fractions are reciprocals of each other: multiplying across gives \\(\\dfrac{6}{6} = 1\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{2}{3} \\times \\dfrac{3}{2}",
+              "note": "A fraction multiplied by its reciprocal always equals 1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply numerators together and denominators together.",
+              "work": "\\frac{2 \\times 3}{3 \\times 2}"
+            },
+            {
+              "explain": "Evaluate top and bottom.",
+              "work": "\\frac{6}{6}"
+            },
+            {
+              "explain": "Any non-zero number divided by itself equals \\(1\\).",
+              "work": "1"
+            },
+            {
+              "explain": "Confirm: a fraction times its reciprocal is always \\(1\\).",
+              "work": "1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7458,6 +7575,123 @@
             {
               "explain": "Confirm \\(\\dfrac{4}{5}\\) is in simplest form.",
               "work": "\\frac{4}{5}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q14",
+          "type": "mc",
+          "stem": "Express \\(0.\\dot{6}\\) as a fraction in simplest form.",
+          "options": [
+            "\\(\\dfrac{3}{5}\\)",
+            "\\(\\dfrac{2}{3}\\)",
+            "\\(\\dfrac{6}{10}\\)",
+            "\\(\\dfrac{1}{6}\\)"
+          ],
+          "answer": 1,
+          "hint": "Remember \\(0.\\dot{6} = 0.6666\\ldots = \\dfrac{6}{9}\\), which simplifies by dividing by \\(3\\) to \\(\\dfrac{2}{3}\\).",
+          "keyPoints": [
+            {
+              "text": "0.\\dot{6}",
+              "note": "A single recurring digit 6 means 6/9 = 2/3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(x = 0.6666\\ldots\\) and multiply both sides by \\(10\\).",
+              "work": "10x = 6.6666\\ldots"
+            },
+            {
+              "explain": "Subtract the original equation \\(x = 0.6666\\ldots\\) to eliminate the recurring tail.",
+              "work": "9x = 6"
+            },
+            {
+              "explain": "Divide both sides by \\(9\\).",
+              "work": "x = \\frac{6}{9}"
+            },
+            {
+              "explain": "Simplify by dividing numerator and denominator by \\(3\\).",
+              "work": "x = \\frac{2}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-paq2",
+          "type": "mc",
+          "stem": "Evaluate \\(\\sqrt{\\dfrac{5 + 3 \\times 1.4}{12 - 4.6}}\\) correct to 2 decimal places.",
+          "options": [
+            "\\(1.24\\)",
+            "\\(1.11\\)",
+            "\\(1.12\\)",
+            "\\(1.06\\)"
+          ],
+          "answer": 2,
+          "hint": "Evaluate the numerator (\\(5 + 4.2 = 9.2\\)) and denominator (\\(12 - 4.6 = 7.4\\)) first, divide, then take the square root.",
+          "keyPoints": [
+            {
+              "text": "correct to 2 decimal places",
+              "note": "Numerator = 9.2, denominator = 7.4; \\(\\sqrt{9.2/7.4} \\approx 1.115 \\approx 1.12\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the numerator using BODMAS (multiply before adding).",
+              "work": "5 + 3 \\times 1.4 = 5 + 4.2 = 9.2"
+            },
+            {
+              "explain": "Evaluate the denominator.",
+              "work": "12 - 4.6 = 7.4"
+            },
+            {
+              "explain": "Divide numerator by denominator inside the square root.",
+              "work": "\\frac{9.2}{7.4} \\approx 1.24324"
+            },
+            {
+              "explain": "Take the square root and round to 2 decimal places.",
+              "work": "\\sqrt{1.24324} \\approx 1.1150 \\approx 1.12"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-paq4",
+          "type": "mc",
+          "stem": "Evaluate \\(15.3^3\\) correct to 1 decimal place.",
+          "options": [
+            "\\(3581.6\\)",
+            "\\(3581.5\\)",
+            "\\(234.1\\)",
+            "\\(45.9\\)"
+          ],
+          "answer": 0,
+          "hint": "Calculate \\(15.3 \\times 15.3 \\times 15.3 = 3581.577\\), then round to 1 decimal place (the second decimal digit is \\(7 \\ge 5\\)).",
+          "keyPoints": [
+            {
+              "text": "15.3^3",
+              "note": "15.3³ = 3581.577, which rounds up to 3581.6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(15.3^3\\) as repeated multiplication.",
+              "work": "15.3 \\times 15.3 \\times 15.3"
+            },
+            {
+              "explain": "Evaluate \\(15.3^2 = 234.09\\).",
+              "work": "234.09 \\times 15.3"
+            },
+            {
+              "explain": "Multiply by \\(15.3\\) to obtain the exact value.",
+              "work": "3581.577"
+            },
+            {
+              "explain": "Round to 1 decimal place (\\(7 \\ge 5\\), so round \\(5\\) up to \\(6\\)).",
+              "work": "3581.6"
             }
           ],
           "timeLimit": 60,

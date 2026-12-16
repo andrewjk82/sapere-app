@@ -12081,6 +12081,168 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-pbq10a",
+          "type": "mc",
+          "stem": "For the scores \\(0, 1, 1, 2, 2, 2, 3, 3, 4, 7\\), what is the range?",
+          "options": [
+            "\\(6\\)",
+            "\\(7\\)",
+            "\\(2\\)",
+            "\\(10\\)"
+          ],
+          "answer": 1,
+          "hint": "Range = highest score minus lowest score (\\(7 - 0\\)).",
+          "keyPoints": [
+            {
+              "text": "range",
+              "note": "Max = 7, Min = 0, so Range = 7 − 0 = 7."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the maximum score in the ordered list.",
+              "work": "\\max = 7"
+            },
+            {
+              "explain": "Identify the minimum score in the ordered list.",
+              "work": "\\min = 0"
+            },
+            {
+              "explain": "Subtract minimum from maximum.",
+              "work": "7 - 0 = 7"
+            },
+            {
+              "explain": "State the range.",
+              "work": "7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-pbq10b",
+          "type": "mc",
+          "stem": "For the scores \\(0, 1, 1, 2, 2, 2, 3, 3, 4, 7\\), what is the median?",
+          "options": [
+            "\\(2.5\\)",
+            "\\(3\\)",
+            "\\(2\\)",
+            "\\(1.5\\)"
+          ],
+          "answer": 2,
+          "hint": "There are \\(10\\) scores already in order, so average the \\(5\\)th and \\(6\\)th scores (both are \\(2\\)).",
+          "keyPoints": [
+            {
+              "text": "median",
+              "note": "10 scores: 5th and 6th scores are both 2, so median = 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count the total number of scores (already ordered).",
+              "work": "n = 10"
+            },
+            {
+              "explain": "Find the two middle positions: \\(5\\)th and \\(6\\)th scores.",
+              "work": "x_5 = 2, \\quad x_6 = 2"
+            },
+            {
+              "explain": "Average the two middle scores.",
+              "work": "\\frac{2 + 2}{2} = 2"
+            },
+            {
+              "explain": "State the median.",
+              "work": "2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-pbq10c",
+          "type": "mc",
+          "stem": "For the scores \\(0, 1, 1, 2, 2, 2, 3, 3, 4, 7\\), what is the mode?",
+          "options": [
+            "\\(3\\)",
+            "\\(1\\)",
+            "\\(7\\)",
+            "\\(2\\)"
+          ],
+          "answer": 3,
+          "hint": "Count which score appears the most times: \\(2\\) appears three times!",
+          "keyPoints": [
+            {
+              "text": "mode",
+              "note": "Score 2 occurs 3 times, more than any other score."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count the frequency of each distinct score.",
+              "work": "0(1), 1(2), 2(3), 3(2), 4(1), 7(1)"
+            },
+            {
+              "explain": "Identify the highest frequency: \\(3\\).",
+              "work": "\\max(f) = 3"
+            },
+            {
+              "explain": "Match the highest frequency back to its score.",
+              "work": "\\text{Mode} = 2"
+            },
+            {
+              "explain": "State the mode.",
+              "work": "2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-pbq12",
+          "type": "mc",
+          "stem": "The frequency table below shows the daily internet hours of \\(50\\) Year 8 students (hours \\(0\\) to \\(7\\) with frequencies \\(3, 7, 8, 8, 10, 8, 4, 2\\)). Calculate the mean number of hours.",
+          "options": [
+            "\\(3.3\\text{ hours}\\)",
+            "\\(3.5\\text{ hours}\\)",
+            "\\(4.0\\text{ hours}\\)",
+            "\\(3.1\\text{ hours}\\)"
+          ],
+          "answer": 0,
+          "hint": "Compute \\(\\sum fx = 0(3)+1(7)+2(8)+3(8)+4(10)+5(8)+6(4)+7(2) = 165\\), then divide by \\(50\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 206\" width=\"240\" height=\"206\" style=\"max-width:100%;height:auto\">\n  <rect x=\"10\" y=\"10\" width=\"220\" height=\"188\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"10\" y1=\"29\" x2=\"230\" y2=\"29\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"82\" y1=\"10\" x2=\"82\" y2=\"198\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <line x1=\"156\" y1=\"10\" x2=\"156\" y2=\"198\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <text x=\"45\" y=\"23\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Hours (x)</text>\n  <text x=\"120\" y=\"23\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Freq (f)</text>\n  <text x=\"192\" y=\"23\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">f × x</text>\n  <line x1=\"10\" y1=\"48\" x2=\"230\" y2=\"48\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"45\" y=\"44\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">0</text><text x=\"120\" y=\"44\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">3</text><text x=\"192\" y=\"44\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\"></text><line x1=\"10\" y1=\"66\" x2=\"230\" y2=\"66\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"45\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">1</text><text x=\"120\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">7</text><text x=\"192\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\"></text><line x1=\"10\" y1=\"84\" x2=\"230\" y2=\"84\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"45\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">2</text><text x=\"120\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">8</text><text x=\"192\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\"></text><line x1=\"10\" y1=\"102\" x2=\"230\" y2=\"102\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"45\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">3</text><text x=\"120\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">8</text><text x=\"192\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\"></text><line x1=\"10\" y1=\"120\" x2=\"230\" y2=\"120\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"45\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">4</text><text x=\"120\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">10</text><text x=\"192\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\"></text><line x1=\"10\" y1=\"138\" x2=\"230\" y2=\"138\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"45\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">5</text><text x=\"120\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">8</text><text x=\"192\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\"></text><line x1=\"10\" y1=\"156\" x2=\"230\" y2=\"156\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"45\" y=\"152\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">6</text><text x=\"120\" y=\"152\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">4</text><text x=\"192\" y=\"152\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\"></text><line x1=\"10\" y1=\"174\" x2=\"230\" y2=\"174\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"45\" y=\"170\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">7</text><text x=\"120\" y=\"170\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">2</text><text x=\"192\" y=\"170\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\"></text>\n  <text x=\"45\" y=\"191\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">TOTAL</text>\n  <text x=\"120\" y=\"191\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\"></text>\n  <text x=\"192\" y=\"191\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\"></text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "mean number of hours",
+              "note": "Σfx = 165 and Σf = 50, so Mean = 165 ÷ 50 = 3.3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Verify the total frequency \\(\\sum f\\) (red).",
+              "work": "3 + 7 + 8 + 8 + 10 + 8 + 4 + 2 = 50",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 206\" width=\"240\" height=\"206\" style=\"max-width:100%;height:auto\">\n  <rect x=\"10\" y=\"10\" width=\"220\" height=\"188\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"10\" y1=\"29\" x2=\"230\" y2=\"29\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"82\" y1=\"10\" x2=\"82\" y2=\"198\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <line x1=\"156\" y1=\"10\" x2=\"156\" y2=\"198\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <text x=\"45\" y=\"23\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Hours (x)</text>\n  <text x=\"120\" y=\"23\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Freq (f)</text>\n  <text x=\"192\" y=\"23\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">f × x</text>\n  <line x1=\"10\" y1=\"48\" x2=\"230\" y2=\"48\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"45\" y=\"44\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">0</text><text x=\"120\" y=\"44\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">3</text><text x=\"192\" y=\"44\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">0</text><line x1=\"10\" y1=\"66\" x2=\"230\" y2=\"66\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"45\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">1</text><text x=\"120\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">7</text><text x=\"192\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">7</text><line x1=\"10\" y1=\"84\" x2=\"230\" y2=\"84\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"45\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">2</text><text x=\"120\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">8</text><text x=\"192\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">16</text><line x1=\"10\" y1=\"102\" x2=\"230\" y2=\"102\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"45\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">3</text><text x=\"120\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">8</text><text x=\"192\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">24</text><line x1=\"10\" y1=\"120\" x2=\"230\" y2=\"120\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"45\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">4</text><text x=\"120\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">10</text><text x=\"192\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">40</text><line x1=\"10\" y1=\"138\" x2=\"230\" y2=\"138\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"45\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">5</text><text x=\"120\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">8</text><text x=\"192\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">40</text><line x1=\"10\" y1=\"156\" x2=\"230\" y2=\"156\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"45\" y=\"152\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">6</text><text x=\"120\" y=\"152\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">4</text><text x=\"192\" y=\"152\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">24</text><line x1=\"10\" y1=\"174\" x2=\"230\" y2=\"174\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"45\" y=\"170\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">7</text><text x=\"120\" y=\"170\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">2</text><text x=\"192\" y=\"170\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">14</text>\n  <text x=\"45\" y=\"191\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">TOTAL</text>\n  <text x=\"120\" y=\"191\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">50</text>\n  <text x=\"192\" y=\"191\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#16a34a\">165</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Calculate \\(f \\times x\\) for each row (blue).",
+              "work": "0, 7, 16, 24, 40, 40, 24, 14"
+            },
+            {
+              "explain": "Sum the \\(f \\times x\\) column (green).",
+              "work": "\\sum fx = 165"
+            },
+            {
+              "explain": "Divide \\(165\\) by \\(50\\) to obtain the mean.",
+              "work": "\\bar{x} = \\frac{165}{50} = 3.3\\text{ hours}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

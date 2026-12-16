@@ -6163,6 +6163,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q11",
+          "type": "mc",
+          "stem": "Calculate \\(20\\%\\) of \\(150\\).",
+          "options": [
+            "\\(15\\)",
+            "\\(20\\)",
+            "\\(30\\)",
+            "\\(75\\)"
+          ],
+          "answer": 2,
+          "hint": "Find \\(10\\%\\) of \\(150\\) (which is \\(15\\)), then double it for \\(20\\%\\).",
+          "keyPoints": [
+            {
+              "text": "20\\%\\) of \\(150",
+              "note": "10% of 150 = 15, so 20% = 2 × 15 = 30."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(10\\%\\) of \\(150\\) by dividing by \\(10\\).",
+              "work": "10\\% \\text{ of } 150 = 15"
+            },
+            {
+              "explain": "Double \\(10\\%\\) to get \\(20\\%\\).",
+              "work": "2 \\times 15 = 30"
+            },
+            {
+              "explain": "Check using fractions: \\(20\\% = \\frac{1}{5}\\) and \\(150 \\div 5 = 30\\).",
+              "work": "\\frac{1}{5} \\times 150 = 30"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "30"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q25",
+          "type": "mc",
+          "stem": "How much is a \\(10\\%\\) deposit on a \\(\\$27\\,500\\) car?",
+          "options": [
+            "\\(\\$2750\\)",
+            "\\(\\$275\\)",
+            "\\(\\$24\\,750\\)",
+            "\\(\\$5500\\)"
+          ],
+          "answer": 0,
+          "hint": "Finding \\(10\\%\\) of any amount simply means dividing by \\(10\\) (drop one trailing zero).",
+          "keyPoints": [
+            {
+              "text": "10\\%\\) deposit",
+              "note": "10% of \\(\\$27\\,500 = \\$27\\,500 \\div 10 = \\$2750\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(10\\%\\) to the fraction \\(\\frac{1}{10}\\).",
+              "work": "10\\% = \\frac{1}{10}"
+            },
+            {
+              "explain": "Divide \\(27\\,500\\) by \\(10\\).",
+              "work": "27\\,500 \\div 10"
+            },
+            {
+              "explain": "Remove one trailing zero to get \\(2750\\).",
+              "work": "2750"
+            },
+            {
+              "explain": "State the deposit amount in dollars.",
+              "work": "2750"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8865,6 +8943,84 @@
             {
               "explain": "Write the final percentage.",
               "work": "15\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q12",
+          "type": "mc",
+          "stem": "Express \\(75\\%\\) as a fraction in simplest form.",
+          "options": [
+            "\\(\\dfrac{3}{5}\\)",
+            "\\(\\dfrac{7}{10}\\)",
+            "\\(\\dfrac{75}{10}\\)",
+            "\\(\\dfrac{3}{4}\\)"
+          ],
+          "answer": 3,
+          "hint": "Write \\(75\\%\\) as \\(\\dfrac{75}{100}\\), then divide numerator and denominator by \\(25\\).",
+          "keyPoints": [
+            {
+              "text": "75\\%",
+              "note": "75/100 ÷ 25/25 = 3/4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the percentage as a fraction over \\(100\\).",
+              "work": "75\\% = \\frac{75}{100}"
+            },
+            {
+              "explain": "Find the highest common factor of \\(75\\) and \\(100\\), which is \\(25\\).",
+              "work": "\\text{HCF}(75, 100) = 25"
+            },
+            {
+              "explain": "Divide numerator and denominator by \\(25\\).",
+              "work": "\\frac{75 \\div 25}{100 \\div 25} = \\frac{3}{4}"
+            },
+            {
+              "explain": "State the simplified fraction.",
+              "work": "\\frac{3}{4}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q13",
+          "type": "mc",
+          "stem": "Express \\(140\\%\\) as a decimal.",
+          "options": [
+            "\\(1.4\\)",
+            "\\(0.14\\)",
+            "\\(14.0\\)",
+            "\\(0.014\\)"
+          ],
+          "answer": 0,
+          "hint": "To convert a percentage to a decimal, divide by \\(100\\) (move the decimal point two places left).",
+          "keyPoints": [
+            {
+              "text": "140\\%",
+              "note": "140 ÷ 100 = 1.4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(140\\%\\) as a division by \\(100\\).",
+              "work": "140\\% = \\frac{140}{100}"
+            },
+            {
+              "explain": "Shift the decimal point two places to the left.",
+              "work": "140.0 \\div 100 = 1.40"
+            },
+            {
+              "explain": "Drop the trailing zero after the decimal.",
+              "work": "1.4"
+            },
+            {
+              "explain": "Check: \\(140\\% > 100\\%\\), so the decimal must be greater than \\(1\\).",
+              "work": "1.4"
             }
           ],
           "timeLimit": 60,
@@ -11709,6 +11865,84 @@
             {
               "explain": "Check: \\(15\\%\\) of \\(\\$160\\) is \\(\\$24\\), and \\(\\$160 - \\$24 = \\$136\\). The original price was \\(\\$160\\).",
               "work": "160"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-paq5",
+          "type": "mc",
+          "stem": "Calculate a \\(25\\%\\) discount on \\(\\$56\\).",
+          "options": [
+            "\\(\\$42\\)",
+            "\\(\\$14\\)",
+            "\\(\\$12\\)",
+            "\\(\\$28\\)"
+          ],
+          "answer": 1,
+          "hint": "\\(25\\% = \\dfrac{1}{4}\\), so divide \\(\\$56\\) by \\(4\\) to find the discount amount (not the sale price).",
+          "keyPoints": [
+            {
+              "text": "25\\%\\) discount",
+              "note": "Discount = \\(\\frac{1}{4}\\) of \\(\\$56 = \\$14\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(25\\%\\) to the fraction \\(\\frac{1}{4}\\).",
+              "work": "25\\% = \\frac{1}{4}"
+            },
+            {
+              "explain": "Multiply \\(\\frac{1}{4}\\) by \\(56\\).",
+              "work": "\\frac{1}{4} \\times 56 = 56 \\div 4"
+            },
+            {
+              "explain": "Evaluate \\(56 \\div 4 = 14\\).",
+              "work": "14"
+            },
+            {
+              "explain": "Confirm the question asks for the discount itself (\\(14\\)), not the sale price.",
+              "work": "14"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-paq6",
+          "type": "mc",
+          "stem": "What is the sale price of a car marked at \\(\\$22\\,000\\), if \\(15\\%\\) is taken off the price?",
+          "options": [
+            "\\(\\$3300\\)",
+            "\\(\\$19\\,800\\)",
+            "\\(\\$18\\,700\\)",
+            "\\(\\$25\\,300\\)"
+          ],
+          "answer": 2,
+          "hint": "Find \\(15\\%\\) of \\(\\$22\\,000\\) (\\(\\$3300\\)) and subtract it from \\(\\$22\\,000\\), OR directly multiply \\(\\$22\\,000 \\times 0.85\\).",
+          "keyPoints": [
+            {
+              "text": "sale price",
+              "note": "15% off means paying 85%: \\(0.85 \\times \\$22\\,000 = \\$18\\,700\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the \\(15\\%\\) discount: \\(10\\%\\) is \\(2200\\), \\(5\\%\\) is \\(1100\\).",
+              "work": "15\\% \\text{ of } 22\\,000 = 2200 + 1100 = 3300"
+            },
+            {
+              "explain": "Subtract the discount from the marked price.",
+              "work": "22\\,000 - 3300"
+            },
+            {
+              "explain": "Evaluate the subtraction.",
+              "work": "18\\,700"
+            },
+            {
+              "explain": "Check via multiplier: \\(22\\,000 \\times 0.85 = 18\\,700\\).",
+              "work": "18\\,700"
             }
           ],
           "timeLimit": 60,

@@ -11158,6 +11158,201 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-pdq2a",
+          "type": "mc",
+          "stem": "Remove parentheses and simplify \\(6(p - 2q)\\).",
+          "options": [
+            "\\(6p - 12q\\)",
+            "\\(6p - 2q\\)",
+            "\\(6p + 12q\\)",
+            "\\(6p - 8q\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply \\(6\\) by BOTH \\(p\\) and \\(-2q\\).",
+          "keyPoints": [
+            {
+              "text": "6(p - 2q)",
+              "note": "6 × p − 6 × 2q = 6p − 12q."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the distributive law across the bracket.",
+              "work": "6(p) - 6(2q)"
+            },
+            {
+              "explain": "Multiply the first term.",
+              "work": "6p"
+            },
+            {
+              "explain": "Multiply the second term: \\(6 \\times (-2q) = -12q\\).",
+              "work": "-12q"
+            },
+            {
+              "explain": "Combine both terms.",
+              "work": "6p - 12q"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-pdq2b",
+          "type": "mc",
+          "stem": "Remove parentheses and simplify \\(-5(2b + c)\\).",
+          "options": [
+            "\\(-10b + 5c\\)",
+            "\\(-10b - 5c\\)",
+            "\\(-10b + c\\)",
+            "\\(10b - 5c\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply \\(-5\\) by BOTH \\(2b\\) and \\(+c\\); a negative times a positive is negative.",
+          "keyPoints": [
+            {
+              "text": "-5(2b + c)",
+              "note": "Both terms become negative: −10b − 5c."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(-5\\) to both terms inside the bracket.",
+              "work": "(-5)(2b) + (-5)(c)"
+            },
+            {
+              "explain": "Evaluate the first product.",
+              "work": "-10b"
+            },
+            {
+              "explain": "Evaluate the second product.",
+              "work": "-5c"
+            },
+            {
+              "explain": "Combine both terms.",
+              "work": "-10b - 5c"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-pdq2c",
+          "type": "mc",
+          "stem": "Remove parentheses and simplify \\(3m(6 - 2m)\\).",
+          "options": [
+            "\\(18m - 6m\\)",
+            "\\(9m - 6m^2\\)",
+            "\\(18m - 6m^2\\)",
+            "\\(18m + 6m^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Remember \\(3m \\times (-2m) = -6m^2\\) (not \\(-6m\\)!).",
+          "keyPoints": [
+            {
+              "text": "3m(6 - 2m)",
+              "note": "3m × 6 = 18m and 3m × (−2m) = −6m²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(3m\\) to both terms inside the bracket.",
+              "work": "(3m)(6) + (3m)(-2m)"
+            },
+            {
+              "explain": "Multiply \\(3m \\times 6 = 18m\\).",
+              "work": "18m"
+            },
+            {
+              "explain": "Multiply \\(3m \\times (-2m) = -6m^2\\).",
+              "work": "-6m^2"
+            },
+            {
+              "explain": "Combine both terms.",
+              "work": "18m - 6m^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-pdq2d",
+          "type": "mc",
+          "stem": "Remove parentheses and simplify \\((m - n)(m + n)\\).",
+          "options": [
+            "\\(m^2 + n^2\\)",
+            "\\(m^2 - 2mn + n^2\\)",
+            "\\(m^2 + 2mn - n^2\\)",
+            "\\(m^2 - n^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Expand using FOIL: \\(m^2 + mn - mn - n^2\\). Notice the middle \\(+mn\\) and \\(-mn\\) cancel out!",
+          "keyPoints": [
+            {
+              "text": "(m - n)(m + n)",
+              "note": "Difference of two squares: m² + mn − mn − n² = m² − n²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply each term in the first bracket by each term in the second bracket.",
+              "work": "m(m + n) - n(m + n)"
+            },
+            {
+              "explain": "Expand both products.",
+              "work": "m^2 + mn - mn - n^2"
+            },
+            {
+              "explain": "Cancel the opposite middle terms \\(+mn - mn = 0\\).",
+              "work": "m^2 - n^2"
+            },
+            {
+              "explain": "State the difference of two squares.",
+              "work": "m^2 - n^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-pdq2e",
+          "type": "mc",
+          "stem": "Remove parentheses and simplify \\(3a(b + c) - 2b(2a - c)\\).",
+          "options": [
+            "\\(3ac - ab + 2bc\\)",
+            "\\(3ac + 7ab + 2bc\\)",
+            "\\(3ac - ab - 2bc\\)",
+            "\\(3ac + ab + 2bc\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand both brackets carefully (watch \\(-2b \\times (-c) = +2bc\\)): \\(3ab + 3ac - 4ab + 2bc\\), then combine \\(3ab - 4ab = -ab\\).",
+          "keyPoints": [
+            {
+              "text": "- 2b(2a - c)",
+              "note": "−2b × (−c) = +2bc; combine 3ab − 4ab = −ab."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the first bracket \\(3a(b + c)\\).",
+              "work": "3ab + 3ac"
+            },
+            {
+              "explain": "Expand the second bracket \\(-2b(2a - c)\\), noting negative times negative is positive.",
+              "work": "-4ab + 2bc"
+            },
+            {
+              "explain": "Write all four expanded terms together.",
+              "work": "3ab + 3ac - 4ab + 2bc"
+            },
+            {
+              "explain": "Collect the like \\(ab\\)-terms: \\(3ab - 4ab = -ab\\).",
+              "work": "3ac - ab + 2bc"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

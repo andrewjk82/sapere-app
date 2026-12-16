@@ -8642,6 +8642,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q15",
+          "type": "mc",
+          "stem": "Find \\(a\\) in the right-angled triangle shown below (hypotenuse \\(13\\), other leg \\(5\\)).",
+          "options": [
+            "\\(8\\)",
+            "\\(14\\)",
+            "\\(12\\)",
+            "\\(18\\)"
+          ],
+          "answer": 2,
+          "hint": "Since \\(13\\) is opposite the right angle, subtract squares: \\(a^2 = 13^2 - 5^2 = 169 - 25 = 144\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 115\" width=\"230\" height=\"115\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"35,92 145,28 190,92\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"136,34 142,43 151,37\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"35\" y1=\"92\" x2=\"190\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <text x=\"82\" y=\"52\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" font-style=\"italic\" fill=\"#1e293b\">a</text>\n  <text x=\"178\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">5</text>\n  <text x=\"112\" y=\"109\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">13</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "Find \\(a\\)",
+              "note": "5–12–13 is a classic Pythagorean triad: a² = 13² − 5² = 144."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the hypotenuse \\(13\\) (red) opposite the right angle and leg \\(5\\) (green).",
+              "work": "a^2 + 5^2 = 13^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 115\" width=\"230\" height=\"115\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"35,92 145,28 190,92\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"136,34 142,43 151,37\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <line x1=\"35\" y1=\"92\" x2=\"190\" y2=\"92\" stroke=\"#dc2626\" stroke-width=\"2.8\"/>\n  <text x=\"82\" y=\"52\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" font-style=\"italic\" fill=\"#2563eb\">a</text>\n  <text x=\"178\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#16a34a\">5</text>\n  <text x=\"112\" y=\"109\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">13</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Rearrange Pythagoras theorem to isolate \\(a^2\\).",
+              "work": "a^2 = 13^2 - 5^2"
+            },
+            {
+              "explain": "Evaluate \\(169 - 25 = 144\\).",
+              "work": "a^2 = 169 - 25 = 144"
+            },
+            {
+              "explain": "Take the positive square root of \\(144\\).",
+              "work": "a = \\sqrt{144} = 12"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
