@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { buildPapers, paperOf, splitLabel } from '../tools/content/papers.mjs';
-import { lessonPapers, papersGiven, searchPapers, withPaperLines, withoutPaperLines } from '../src/utils/pastPapers.js';
+import { buildPaperResult, nextMark, paperAssignments, paperScoreProblem, papersFinishHomework, resultText, sectionName, weakTopics, lessonPapers, papersGiven, searchPapers, withPaperLines, withoutPaperLines } from '../src/utils/pastPapers.js';
 
 // Ids → papers
 assert.equal(paperOf('khs02-y8-t4-pa-q7').paper.title, undefined);
@@ -28,4 +28,20 @@ assert.deepEqual(papersGiven([{ id: '1', date: '2026-12-01', homework: text, hom
 const L = [{ id: '1', grade: 12, title: 'Knox Grammar School 2021 Trial', course: 'Extension 2' }, { id: '2', grade: 8, title: 'North Sydney Boys High School 2019 Yearly' }, { id: '3', grade: 12, title: "The King's School 2022 Trial", course: 'Advanced' }];
 const s = (q) => searchPapers(L, q).map((p) => p.id).join('');
 assert.equal(s('knox ext2'), '1'); assert.equal(s('nsb 2019'), '2'); assert.equal(s('y8'), '2'); assert.equal(s('kings'), '3'); assert.equal(s('trial 12'), '13'); assert.equal(s('zzz'), ''); assert.equal(s(''), '123');
+// Marking
+assert.deepEqual([nextMark(), nextMark('x'), nextMark('h')], ['x', 'h', '']);
+const Q = [['q1', '1', '', 't1'], ['q2', '2', '', 't1'], ['q3', '3', '', 't2'], ['q4', '4', '', 't2']];
+const res = buildPaperResult(Q, { q1: 'x', q3: 'h', q4: '', gone: 'x' }, { markedAt: 'now' });
+assert.deepEqual(res, { marks: { q1: 'x', q3: 'h' }, right: 2.5, count: 4, markedAt: 'now' });
+assert.equal(resultText(res), '2.5/4');
+assert.equal(resultText(buildPaperResult(Q, {}, { score: '0', total: '50', markedAt: 'now' })), '0/50');
+assert.equal(paperScoreProblem('', ''), ''); assert.equal(paperScoreProblem('41.5', '50'), '');
+assert.ok(paperScoreProblem('5', '')); assert.ok(paperScoreProblem('51', '50'));
+assert.deepEqual(weakTopics({ qs: Q, topics: { t1: 'Surds' } }, { q1: 'x', q3: 'h' }).map((t) => [t.title, t.lost, t.count]), [['Surds', 1, 2], ['t2', 0.5, 2]]);
+assert.equal(papersFinishHomework({ homework: text, homeworkPapers: P }, { a: res }), false);   // extra note left
+assert.equal(papersFinishHomework({ homework: withPaperLines('', P), homeworkPapers: P }, { a: res }), true);
+assert.equal(papersFinishHomework({ homework: withPaperLines('', P), homeworkPapers: P }, {}), false);
+const lesson = (id, date, more) => ({ id, date, homework: text, homeworkPapers: P, ...more });
+assert.deepEqual(paperAssignments([lesson('new', '2026-12-08', { paperMarks: { a: res } }), lesson('old', '2026-12-01'), lesson('ex', '2026-12-02', { homeworkStatus: 'excused' })]).map((x) => x.session.id), ['old', 'new']);
+assert.deepEqual(['s1', 'pb', 's2-p4', 'nc', 'a', 'alg'].map(sectionName), ['Section 1', 'Part B', 'Section 2 · Part 4', 'Non-calculator', 'Section A', 'Algebra']);
 console.log('past papers: ok');

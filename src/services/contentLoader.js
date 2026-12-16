@@ -82,6 +82,12 @@ export const getPastPapers = () => {
   return papersCache;
 };
 
+/** One paper with its questions: { id, title, …, topics: { id: title }, qs: [[questionId, label, section, topicId]] }, or null. */
+export const getPastPaper = async (id) => {
+  const entry = (await getPastPapers()).find((p) => p.id === id);
+  return entry ? fetchJson(`/content/${entry.file}`) : null;
+};
+
 // ---------- legacy shape adapter (shared with api/content.js) ----------------------------------
 import { toLegacy } from '../../content/legacy.js';
 export { toLegacy };

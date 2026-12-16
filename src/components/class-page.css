@@ -279,7 +279,7 @@
 .cls-modal-for { margin: 2px 0 12px !important; }
 .cls-modal .cls-link { color: #7a5fd0; font-weight: 800; }
 .cls-modal .cls-edit input, .cls-modal .cls-edit select { border: 0; border-radius: 16px; background: #fff; box-shadow: inset 0 2px 5px rgba(90,60,40,0.14); font-family: 'Nunito', var(--font-sans); font-weight: 600; color: #4a2f2a; }
-.cls-modal .cls-save {
+.cls-modal .cls-save { white-space: nowrap;
   background: #8a70d4; color: #fff; border-radius: 999px; font-weight: 800; padding: 10px 22px;
   box-shadow: inset 0 3px 4px rgba(255,255,255,0.35), inset 0 -5px 8px rgba(60,30,120,0.25), 0 8px 14px rgba(110,80,190,0.3);
 }
@@ -444,3 +444,25 @@
 .cls-pp-picked { display: flex; flex-wrap: wrap; gap: 6px; }
 .cls-pp-picked button { display: inline-flex; align-items: center; gap: 8px; border: 0; border-radius: 999px; background: #8a70d4; color: #fff; padding: 8px 14px; cursor: pointer; text-align: left; font: 800 0.82rem 'Nunito', var(--font-sans); }
 .cls-pp button:focus-visible, .cls-hw-tabs button:focus-visible { outline: 3px solid #c9b8f4; outline-offset: 2px; }
+
+/* Marking a past paper by question number */
+.cls-modal .cls-pm-list li, .cls-pm-list li { display: flex; flex-wrap: wrap; }
+.cls-pm-list .cls-hw-text { flex: 1; min-width: 140px; }
+.cls-pm-help { margin: 0 0 12px; font-weight: 600; color: #6b5549; }
+.cls-pm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(62px, 1fr)); gap: 8px; }
+.cls-pm-q {
+  position: relative; min-height: 48px; padding: 0 4px; border: 2px solid transparent; border-radius: 14px; background: #fff; color: #4a2f2a; cursor: pointer; touch-action: manipulation;
+  font: 800 0.95rem 'Nunito', var(--font-sans); box-shadow: 0 2px 5px rgba(90,60,40,0.10);
+}
+.cls-pm-q.is-x { background: #fde4e1; border-color: #d64545; color: #a32020; }
+.cls-pm-q.is-h { background: #fff3d6; border-color: #d99a1c; color: #7a5200; }
+.cls-pm-q i { margin-left: 4px; font-style: normal; }
+.cls-pm-q:focus-visible { outline: 3px solid #c9b8f4; outline-offset: 2px; }
+.cls-pm-topics { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.cls-pm-topics li { display: flex; justify-content: space-between; gap: 12px; font-weight: 600; color: #4a2f2a; }
+.cls-pm-topics b { flex: none; }
+.cls-pm-score { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; color: #6b5549; font-weight: 600; }
+.cls-pm-score input { width: 84px; min-height: 44px; box-sizing: border-box; border: 0; border-radius: 14px; padding: 0 12px; background: #fff; color: #4a2f2a; font: 700 1rem 'Nunito', var(--font-sans); box-shadow: inset 0 2px 5px rgba(90,60,40,0.14); }
+.cls-pm-score small { color: #a32020; }
+.cls-pm-foot { position: sticky; bottom: -22px; display: flex; align-items: center; gap: 14px; margin: 16px -4px 0; padding: 12px 4px; background: #fffaf2; color: #4a2f2a; }
+.cls-pm-foot > span { margin-right: auto; }

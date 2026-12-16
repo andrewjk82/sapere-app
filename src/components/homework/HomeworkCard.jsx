@@ -129,7 +129,7 @@ const HomeworkCard = ({ sessions: liveSessions, profile, user }) => {
 
   // Past papers are done on paper and marked by the teacher in class: listed here, nothing to open or hand in.
   const papers = (sessions || []).filter((s) => ['todo', 'submitted'].includes(getHomeworkStatus(s)) && !isAssignedLongAgo(s.date))
-    .flatMap((s) => lessonPapers(s).map((p) => ({ ...p, key: `${s.id}:${p.id}`, date: s.date || '', due: s.homeworkDueDate || '' })))
+    .flatMap((s) => lessonPapers(s).filter((p) => !s.paperMarks?.[p.id]).map((p) => ({ ...p, key: `${s.id}:${p.id}`, date: s.date || '', due: s.homeworkDueDate || '' })))
     .sort((a, b) => b.date.localeCompare(a.date));
 
   if (items.length === 0 && papers.length === 0) return null;
