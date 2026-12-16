@@ -5909,6 +5909,180 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q2",
+          "type": "mc",
+          "stem": "In the right-angled triangle shown below, the equation \\(a^2 + b^2 = c^2\\) demonstrates which theorem?",
+          "options": [
+            "Angle sum of a triangle",
+            "Pythagoras’ theorem",
+            "Congruence theorem",
+            "Exterior angle theorem"
+          ],
+          "answer": 1,
+          "hint": "The square of the hypotenuse \\(c\\) equals the sum of the squares of the two shorter sides \\(a\\) and \\(b\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 125\" width=\"180\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"45,102 135,102 135,24\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"122,102 122,89 135,89\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"45\" y1=\"102\" x2=\"135\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <text x=\"90\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" font-style=\"italic\" fill=\"#1e293b\">a</text>\n  <text x=\"150\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" font-style=\"italic\" fill=\"#1e293b\">b</text>\n  <text x=\"76\" y=\"56\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" font-style=\"italic\" fill=\"#1e293b\">c</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "a^2 + b^2 = c^2",
+              "note": "Relates the squares of the legs (a, b) and hypotenuse (c) of a right-angled triangle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the right angle and the hypotenuse \\(c\\) (red) opposite it.",
+              "work": "c = \\text{hypotenuse}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 125\" width=\"180\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"45,102 135,102 135,24\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"122,102 122,89 135,89\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <line x1=\"45\" y1=\"102\" x2=\"135\" y2=\"24\" stroke=\"#dc2626\" stroke-width=\"2.8\"/>\n  <text x=\"90\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" font-style=\"italic\" fill=\"#2563eb\">a</text>\n  <text x=\"150\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" font-style=\"italic\" fill=\"#16a34a\">b</text>\n  <text x=\"76\" y=\"56\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" font-style=\"italic\" fill=\"#dc2626\">c</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Identify the two shorter legs \\(a\\) (blue) and \\(b\\) (green).",
+              "work": "a^2 + b^2 = c^2"
+            },
+            {
+              "explain": "Recognise this relationship as Pythagoras’ theorem.",
+              "work": "\\text{Pythagoras theorem}"
+            },
+            {
+              "explain": "Select Pythagoras’ theorem.",
+              "work": "\\text{Pythagoras theorem}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q1i",
+          "type": "mc",
+          "stem": "Evaluate \\(\\sqrt{3^2 + 4^2}\\).",
+          "options": [
+            "\\(7\\)",
+            "\\(25\\)",
+            "\\(12\\)",
+            "\\(5\\)"
+          ],
+          "answer": 3,
+          "hint": "Square first (\\(9 + 16 = 25\\)), then take \\(\\sqrt{25} = 5\\).",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{3^2 + 4^2}",
+              "note": "\\(3^2 + 4^2 = 9 + 16 = 25\\), and \\(\\sqrt{25} = 5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate each square inside the root.",
+              "work": "3^2 = 9, \\quad 4^2 = 16"
+            },
+            {
+              "explain": "Add the two squares.",
+              "work": "9 + 16 = 25"
+            },
+            {
+              "explain": "Take the positive square root of \\(25\\).",
+              "work": "\\sqrt{25} = 5"
+            },
+            {
+              "explain": "Recognise the \\(3\\text{--}4\\text{--}5\\) Pythagorean triad.",
+              "work": "5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q3d-perim",
+          "type": "mc",
+          "stem": "Find the perimeter of the composite quadrilateral shown below (outer edges \\(4\\text{ m}\\), \\(6\\text{ m}\\), \\(5\\text{ m}\\), and the unknown hypotenuse of the \\(12\\text{ m}\\)-by-\\(5\\text{ m}\\) right-angled triangle).",
+          "options": [
+            "\\(27\\text{ m}\\)",
+            "\\(32\\text{ m}\\)",
+            "\\(28\\text{ m}\\)",
+            "\\(40\\text{ m}\\)"
+          ],
+          "answer": 2,
+          "hint": "Use Pythagoras to find the bottom edge \\(\\sqrt{12^2 + 5^2} = 13\\text{ m}\\), then add the four outer edges: \\(4 + 6 + 5 + 13\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 125\" width=\"270\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"28,96 76,34 184,34 226,96\" fill=\"none\" fill-opacity=\"0.3\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"28\" y1=\"96\" x2=\"184\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"76\" y1=\"34\" x2=\"92\" y2=\"71\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"3,2\"/>\n  <polyline points=\"175,38 180,48 190,44\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <text x=\"42\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">4 m</text>\n  <text x=\"130\" y=\"25\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">6 m</text>\n  <text x=\"103\" y=\"55\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">2 m</text>\n  <text x=\"132\" y=\"79\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">12 m</text>\n  <text x=\"220\" y=\"62\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">5 m</text>\n  \n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "perimeter",
+              "note": "Bottom hypotenuse = \\(\\sqrt{12^2 + 5^2} = 13\\text{ m}\\); Perimeter = 4 + 6 + 5 + 13 = 28 m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply Pythagoras to the right triangle with legs \\(12\\text{ m}\\) (red) and \\(5\\text{ m}\\) (blue).",
+              "work": "c = \\sqrt{12^2 + 5^2} = \\sqrt{169} = 13\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 125\" width=\"270\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"28,96 76,34 184,34 226,96\" fill=\"#dbeafe\" fill-opacity=\"0.3\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"28\" y1=\"96\" x2=\"184\" y2=\"34\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n  <line x1=\"76\" y1=\"34\" x2=\"92\" y2=\"71\" stroke=\"#16a34a\" stroke-width=\"1.6\" stroke-dasharray=\"3,2\"/>\n  <polyline points=\"175,38 180,48 190,44\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.5\"/>\n  <text x=\"42\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">4 m</text>\n  <text x=\"130\" y=\"25\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">6 m</text>\n  <text x=\"103\" y=\"55\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">2 m</text>\n  <text x=\"132\" y=\"79\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">12 m</text>\n  <text x=\"220\" y=\"62\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">5 m</text>\n  <text x=\"128\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#9333ea\">13 m</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "List only the four outer boundary edges (do not include the interior \\(12\\text{ m}\\) diagonal).",
+              "work": "4, \\; 6, \\; 5, \\; 13"
+            },
+            {
+              "explain": "Add the four outer edges together.",
+              "work": "P = 4 + 6 + 5 + 13 = 28"
+            },
+            {
+              "explain": "State the perimeter in metres.",
+              "work": "28\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q12i",
+          "type": "mc",
+          "stem": "HMS Nottingham sits diagonally across the rectangular deck of MV Swan (deck width \\(30\\text{ m}\\), deck length occupied \\(125\\text{ m}\\)). Find the length of HMS Nottingham, correct to 1 decimal place.",
+          "options": [
+            "\\(121.3\\text{ m}\\)",
+            "\\(155.0\\text{ m}\\)",
+            "\\(128.5\\text{ m}\\)",
+            "\\(129.0\\text{ m}\\)"
+          ],
+          "answer": 2,
+          "hint": "The ship forms the hypotenuse of a right-angled triangle with legs \\(125\\text{ m}\\) and \\(30\\text{ m}\\): \\(n = \\sqrt{125^2 + 30^2}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 145\" width=\"240\" height=\"145\" style=\"max-width:100%;height:auto\">\n  <rect x=\"75\" y=\"18\" width=\"76\" height=\"106\" fill=\"none\" fill-opacity=\"0.3\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"75\" y1=\"124\" x2=\"151\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"139,124 139,112 151,112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <text x=\"178\" y=\"75\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">125 m</text>\n  <text x=\"113\" y=\"140\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">30 m</text>\n  <text x=\"98\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#1e293b\">n</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "diagonally across",
+              "note": "Hypotenuse \\(n = \\sqrt{125^2 + 30^2} = \\sqrt{16525} \\approx 128.5\\text{ m}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the right triangle formed by the deck length \\(125\\text{ m}\\) (blue), width \\(30\\text{ m}\\) (green), and ship length \\(n\\) (red).",
+              "work": "n^2 = 125^2 + 30^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 145\" width=\"240\" height=\"145\" style=\"max-width:100%;height:auto\">\n  <rect x=\"75\" y=\"18\" width=\"76\" height=\"106\" fill=\"#dbeafe\" fill-opacity=\"0.3\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"75\" y1=\"124\" x2=\"151\" y2=\"18\" stroke=\"#dc2626\" stroke-width=\"2.8\"/>\n  <polyline points=\"139,124 139,112 151,112\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.5\"/>\n  <text x=\"178\" y=\"75\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">125 m</text>\n  <text x=\"113\" y=\"140\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#16a34a\">30 m</text>\n  <text x=\"98\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#dc2626\">n</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Calculate the squares and add: \\(15\\,625 + 900 = 16\\,525\\).",
+              "work": "n^2 = 15\\,625 + 900 = 16\\,525"
+            },
+            {
+              "explain": "Take the square root of \\(16\\,525\\).",
+              "work": "n = \\sqrt{16\\,525} \\approx 128.549"
+            },
+            {
+              "explain": "Round to 1 decimal place.",
+              "work": "128.5\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

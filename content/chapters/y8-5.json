@@ -1914,6 +1914,96 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q7a",
+          "type": "mc",
+          "stem": "Find the value of \\(a\\) in the straight-line diagram below.",
+          "options": [
+            "\\(a = 50\\)",
+            "\\(a = 140\\)",
+            "\\(a = 220\\)",
+            "\\(a = 40\\)"
+          ],
+          "answer": 3,
+          "hint": "Angles on a straight line sum to \\(180^\\circ\\), so \\(a = 180 - 140\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 105\" width=\"200\" height=\"105\" style=\"max-width:100%;height:auto\">\n  <line x1=\"30\" y1=\"42\" x2=\"175\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"102\" y1=\"30\" x2=\"65\" y2=\"95\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <text x=\"72\" y=\"48\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#1e293b\">a°</text>\n  <text x=\"112\" y=\"46\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">140°</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "straight-line diagram",
+              "note": "Supplementary angles: a + 140 = 180 → a = 40."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify \\(a^\\circ\\) (red) and \\(140^\\circ\\) (green) as supplementary angles on a straight line (blue).",
+              "work": "a + 140 = 180",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 105\" width=\"200\" height=\"105\" style=\"max-width:100%;height:auto\">\n  <line x1=\"30\" y1=\"42\" x2=\"175\" y2=\"18\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <line x1=\"102\" y1=\"30\" x2=\"65\" y2=\"95\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <text x=\"72\" y=\"48\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#dc2626\">a°</text>\n  <text x=\"112\" y=\"46\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#16a34a\">140°</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Subtract \\(140\\) from \\(180\\).",
+              "work": "a = 180 - 140"
+            },
+            {
+              "explain": "Evaluate the subtraction.",
+              "work": "a = 40"
+            },
+            {
+              "explain": "Check: \\(40 + 140 = 180\\).",
+              "work": "a = 40"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q7b",
+          "type": "mc",
+          "stem": "Find the value of \\(b\\) in the right-angle diagram below.",
+          "options": [
+            "\\(b = 70\\)",
+            "\\(b = 160\\)",
+            "\\(b = 20\\)",
+            "\\(b = 80\\)"
+          ],
+          "answer": 0,
+          "hint": "Complementary angles in a right angle sum to \\(90^\\circ\\), so \\(b = 90 - 20\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 115\" width=\"170\" height=\"115\" style=\"max-width:100%;height:auto\">\n  <line x1=\"35\" y1=\"95\" x2=\"125\" y2=\"95\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"125\" y1=\"95\" x2=\"125\" y2=\"15\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"125\" y1=\"95\" x2=\"92\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"113,95 113,83 125,83\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <text x=\"95\" y=\"88\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#1e293b\">b°</text>\n  <text x=\"110\" y=\"62\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">20°</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "right-angle diagram",
+              "note": "Complementary angles: b + 20 = 90 → b = 70."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Note the right-angle square (green) means the two angles sum to \\(90^\\circ\\).",
+              "work": "b + 20 = 90",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 115\" width=\"170\" height=\"115\" style=\"max-width:100%;height:auto\">\n  <line x1=\"35\" y1=\"95\" x2=\"125\" y2=\"95\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"125\" y1=\"95\" x2=\"125\" y2=\"15\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"125\" y1=\"95\" x2=\"92\" y2=\"18\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <polyline points=\"113,95 113,83 125,83\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <text x=\"95\" y=\"88\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#dc2626\">b°</text>\n  <text x=\"110\" y=\"62\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">20°</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Subtract \\(20\\) from \\(90\\).",
+              "work": "b = 90 - 20"
+            },
+            {
+              "explain": "Evaluate to find \\(b\\) (red).",
+              "work": "b = 70"
+            },
+            {
+              "explain": "Check: \\(70 + 20 = 90\\).",
+              "work": "b = 70"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2818,6 +2908,141 @@
             {
               "explain": "Note that \\(100^\\circ\\) is extra information not needed for \\(f\\).",
               "work": "f = 26"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q7c",
+          "type": "mc",
+          "stem": "Find the value of \\(c\\) in the parallel-lines diagram below.",
+          "options": [
+            "\\(c = 150\\)",
+            "\\(c = 30\\)",
+            "\\(c = 60\\)",
+            "\\(c = 90\\)"
+          ],
+          "answer": 1,
+          "hint": "\\(c^\\circ\\) and \\(30^\\circ\\) form a Z-shape (alternate angles on parallel lines), so they are equal!",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 115\" width=\"200\" height=\"115\" style=\"max-width:100%;height:auto\">\n  <line x1=\"40\" y1=\"30\" x2=\"165\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"55\" y1=\"96\" x2=\"175\" y2=\"84\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"55\" y1=\"96\" x2=\"112\" y2=\"10\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polygon points=\"155,15 165,18 156,23\" fill=\"#1e293b\"/>\n  <polygon points=\"165,81 175,84 166,89\" fill=\"#1e293b\"/>\n  <text x=\"72\" y=\"42\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">30°</text>\n  <text x=\"74\" y=\"86\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#1e293b\">c°</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "parallel-lines diagram",
+              "note": "Alternate angles on parallel lines are equal: c = 30."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two parallel rays (green) cut by the red transversal.",
+              "work": "\\text{Parallel lines}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 115\" width=\"200\" height=\"115\" style=\"max-width:100%;height:auto\">\n  <line x1=\"40\" y1=\"30\" x2=\"165\" y2=\"18\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <line x1=\"55\" y1=\"96\" x2=\"175\" y2=\"84\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <line x1=\"55\" y1=\"96\" x2=\"112\" y2=\"10\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <polygon points=\"155,15 165,18 156,23\" fill=\"#1e293b\"/>\n  <polygon points=\"165,81 175,84 166,89\" fill=\"#1e293b\"/>\n  <text x=\"72\" y=\"42\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">30°</text>\n  <text x=\"74\" y=\"86\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#dc2626\">c°</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Recognise \\(c^\\circ\\) and \\(30^\\circ\\) as alternate interior angles.",
+              "work": "c^\\circ = 30^\\circ"
+            },
+            {
+              "explain": "Alternate angles between parallel lines are equal.",
+              "work": "c = 30"
+            },
+            {
+              "explain": "State the value of \\(c\\).",
+              "work": "c = 30"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q7f",
+          "type": "mc",
+          "stem": "In the diagram below, \\(AB \\parallel CD\\). Find \\(f\\) and the geometric reason.",
+          "options": [
+            "\\(f = 80\\) (corresponding angles, \\(AB \\parallel CD\\))",
+            "\\(f = 100\\) (co-interior angles, \\(AB \\parallel CD\\))",
+            "\\(f = 80\\) (alternate angles, \\(AB \\parallel CD\\))",
+            "\\(f = 100\\) (supplementary angles)"
+          ],
+          "answer": 0,
+          "hint": "Both \\(f^\\circ\\) and \\(80^\\circ\\) sit in the same matching (F-shape) position below the parallel rays \\(AB\\) and \\(CD\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 125\" width=\"190\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <line x1=\"45\" y1=\"28\" x2=\"145\" y2=\"14\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"54\" y1=\"74\" x2=\"154\" y2=\"60\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"45\" y1=\"28\" x2=\"62\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <text x=\"32\" y=\"32\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n  <text x=\"150\" y=\"18\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n  <text x=\"38\" y=\"79\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n  <text x=\"158\" y=\"65\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n  <text x=\"58\" y=\"45\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">80°</text>\n  <text x=\"66\" y=\"90\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#1e293b\">f°</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "AB \\parallel CD",
+              "note": "F-shape corresponding angles are equal: f = 80."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the parallel rays \\(AB\\) and \\(CD\\) (green) cut by the blue transversal.",
+              "work": "AB \\parallel CD",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 125\" width=\"190\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <line x1=\"45\" y1=\"28\" x2=\"145\" y2=\"14\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <line x1=\"54\" y1=\"74\" x2=\"154\" y2=\"60\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <line x1=\"45\" y1=\"28\" x2=\"62\" y2=\"114\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <text x=\"32\" y=\"32\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n  <text x=\"150\" y=\"18\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n  <text x=\"38\" y=\"79\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n  <text x=\"158\" y=\"65\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n  <text x=\"58\" y=\"45\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">80°</text>\n  <text x=\"66\" y=\"90\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#dc2626\">f°</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Notice \\(80^\\circ\\) and \\(f^\\circ\\) (red) occupy matching positions (F-shape).",
+              "work": "\\text{Corresponding angles}"
+            },
+            {
+              "explain": "Corresponding angles on parallel lines are equal.",
+              "work": "f = 80"
+            },
+            {
+              "explain": "State both value and reason.",
+              "work": "f = 80"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q7h",
+          "type": "mc",
+          "stem": "In the diagram below, \\(PQ \\parallel RS\\). Find \\(h\\) and the geometric reason.",
+          "options": [
+            "\\(h = 50\\) (alternate angles, \\(PQ \\parallel RS\\))",
+            "\\(h = 50\\) (corresponding angles, \\(PQ \\parallel RS\\))",
+            "\\(h = 130\\) (co-interior angles, \\(PQ \\parallel RS\\))",
+            "\\(h = 140\\) (co-interior angles, \\(PQ \\parallel RS\\))"
+          ],
+          "answer": 2,
+          "hint": "\\(h^\\circ\\) and \\(50^\\circ\\) lie on the same side between the parallel lines (C-shape = co-interior), so they sum to \\(180^\\circ\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 115\" width=\"200\" height=\"115\" style=\"max-width:100%;height:auto\">\n  <line x1=\"45\" y1=\"24\" x2=\"155\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"45\" y1=\"74\" x2=\"132\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"155\" y1=\"24\" x2=\"112\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <text x=\"32\" y=\"28\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">P</text>\n  <text x=\"162\" y=\"28\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Q</text>\n  <text x=\"32\" y=\"78\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">R</text>\n  <text x=\"140\" y=\"78\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">S</text>\n  <text x=\"122\" y=\"40\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">50°</text>\n  <text x=\"115\" y=\"68\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#1e293b\">h°</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "PQ \\parallel RS",
+              "note": "Co-interior angles sum to 180°: h = 180 − 50 = 130."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the parallel rays \\(PQ\\) and \\(RS\\) (green) cut by the blue transversal.",
+              "work": "PQ \\parallel RS",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 115\" width=\"200\" height=\"115\" style=\"max-width:100%;height:auto\">\n  <line x1=\"45\" y1=\"24\" x2=\"155\" y2=\"24\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <line x1=\"45\" y1=\"74\" x2=\"132\" y2=\"74\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <line x1=\"155\" y1=\"24\" x2=\"112\" y2=\"105\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <text x=\"32\" y=\"28\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">P</text>\n  <text x=\"162\" y=\"28\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Q</text>\n  <text x=\"32\" y=\"78\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">R</text>\n  <text x=\"140\" y=\"78\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">S</text>\n  <text x=\"122\" y=\"40\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">50°</text>\n  <text x=\"115\" y=\"68\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#dc2626\">h°</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Recognise \\(50^\\circ\\) and \\(h^\\circ\\) (red) as co-interior angles (C-shape).",
+              "work": "h + 50 = 180"
+            },
+            {
+              "explain": "Subtract \\(50\\) from \\(180\\).",
+              "work": "h = 130"
+            },
+            {
+              "explain": "State value and reason.",
+              "work": "h = 130"
             }
           ],
           "timeLimit": 60,
@@ -4227,6 +4452,51 @@
             {
               "explain": "Evaluate \\(g = 72\\).",
               "work": "f = 62, \\; g = 72, \\; h = 46"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q7i",
+          "type": "mc",
+          "stem": "In the diagram below, the two marked segments are parallel. Find the value of \\(i\\).",
+          "options": [
+            "\\(i = 50\\)",
+            "\\(i = 100\\)",
+            "\\(i = 80\\)",
+            "\\(i = 130\\)"
+          ],
+          "answer": 3,
+          "hint": "Corresponding angles on the parallel segments (green) copy \\(50^\\circ\\) into the lower triangle, then exterior angle \\(i = 50 + 80 = 130\\)!",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 140\" width=\"220\" height=\"140\" style=\"max-width:100%;height:auto\">\n  <line x1=\"25\" y1=\"128\" x2=\"112\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"42\" y1=\"108\" x2=\"195\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"112\" y1=\"18\" x2=\"165\" y2=\"66\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"80\" y1=\"58\" x2=\"122\" y2=\"81\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <text x=\"108\" y=\"39\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">50°</text>\n  <text x=\"102\" y=\"88\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">80°</text>\n  <text x=\"48\" y=\"122\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#1e293b\">i°</text>\n  \n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "value of \\(i\\)",
+              "note": "Corresponding angle = 50°; exterior angle i = 50 + 80 = 130."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use corresponding angles on the parallel segments (green) to copy \\(50^\\circ\\) into the smaller lower triangle.",
+              "work": "\\text{Corresponding angle} = 50^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 140\" width=\"220\" height=\"140\" style=\"max-width:100%;height:auto\">\n  <line x1=\"25\" y1=\"128\" x2=\"112\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"42\" y1=\"108\" x2=\"195\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"112\" y1=\"18\" x2=\"165\" y2=\"66\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <line x1=\"80\" y1=\"58\" x2=\"122\" y2=\"81\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <text x=\"108\" y=\"39\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">50°</text>\n  <text x=\"102\" y=\"88\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">80°</text>\n  <text x=\"48\" y=\"122\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#dc2626\">i°</text>\n  <text x=\"72\" y=\"78\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">50°</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Notice \\(i^\\circ\\) (red) is the exterior angle of the smaller triangle with opposite interior angles \\(50^\\circ\\) and \\(80^\\circ\\) (blue).",
+              "work": "i = 50 + 80"
+            },
+            {
+              "explain": "Add \\(50 + 80 = 130\\).",
+              "work": "i = 130"
+            },
+            {
+              "explain": "Check: third interior angle is \\(180 - 50 - 80 = 50^\\circ\\), and \\(180 - 50 = 130^\\circ\\).",
+              "work": "i = 130"
             }
           ],
           "timeLimit": 60,
@@ -7199,6 +7469,141 @@
             {
               "explain": "State all five values.",
               "work": "c = 56, \\; a = b = l = m = 62"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q7d",
+          "type": "mc",
+          "stem": "Find the value of \\(d\\) in the equilateral triangle shown below.",
+          "options": [
+            "\\(d = 45\\)",
+            "\\(d = 90\\)",
+            "\\(d = 60\\)",
+            "\\(d = 120\\)"
+          ],
+          "answer": 2,
+          "hint": "All three sides are marked equal, so all three angles are equal: \\(180 \\div 3 = 60\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 115\" width=\"170\" height=\"115\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"35,24 135,24 85,102\" fill=\"none\" fill-opacity=\"0.4\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"85\" y1=\"18\" x2=\"85\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"54\" y1=\"67\" x2=\"66\" y2=\"59\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"104\" y1=\"59\" x2=\"116\" y2=\"67\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <text x=\"112\" y=\"40\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#1e293b\">d°</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "equilateral triangle",
+              "note": "180° ÷ 3 = 60°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Note the three matching side marks (green), confirming an equilateral triangle.",
+              "work": "3d = 180",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 115\" width=\"170\" height=\"115\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"35,24 135,24 85,102\" fill=\"#dcfce7\" fill-opacity=\"0.4\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"85\" y1=\"18\" x2=\"85\" y2=\"30\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n  <line x1=\"54\" y1=\"67\" x2=\"66\" y2=\"59\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n  <line x1=\"104\" y1=\"59\" x2=\"116\" y2=\"67\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n  <text x=\"112\" y=\"40\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#dc2626\">d°</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Divide \\(180\\) by \\(3\\).",
+              "work": "d = \\frac{180}{3}"
+            },
+            {
+              "explain": "Evaluate \\(d\\) (red).",
+              "work": "d = 60"
+            },
+            {
+              "explain": "Check: \\(60 + 60 + 60 = 180\\).",
+              "work": "d = 60"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q7e",
+          "type": "mc",
+          "stem": "Find the value of \\(e\\) in the isosceles triangle shown below (apex angle \\(10^\\circ\\)).",
+          "options": [
+            "\\(e = 170\\)",
+            "\\(e = 80\\)",
+            "\\(e = 90\\)",
+            "\\(e = 85\\)"
+          ],
+          "answer": 3,
+          "hint": "The two base angles are both \\(e^\\circ\\), so \\(2e + 10 = 180 \\implies 2e = 170\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 100\" width=\"220\" height=\"100\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"32,20 32,80 195,50\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"112\" y1=\"29\" x2=\"110\" y2=\"41\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"117\" y1=\"30\" x2=\"115\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"112\" y1=\"59\" x2=\"110\" y2=\"71\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"117\" y1=\"58\" x2=\"115\" y2=\"70\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <text x=\"42\" y=\"38\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#1e293b\">e°</text>\n  <text x=\"148\" y=\"54\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">10°</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "isosceles triangle",
+              "note": "2e + 10 = 180 → 2e = 170 → e = 85."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two equal sides (green), so both base angles equal \\(e^\\circ\\) (red).",
+              "work": "e + e + 10 = 180",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 100\" width=\"220\" height=\"100\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"32,20 32,80 195,50\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"112\" y1=\"29\" x2=\"110\" y2=\"41\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <line x1=\"117\" y1=\"30\" x2=\"115\" y2=\"42\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <line x1=\"112\" y1=\"59\" x2=\"110\" y2=\"71\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <line x1=\"117\" y1=\"58\" x2=\"115\" y2=\"70\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <text x=\"42\" y=\"38\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#dc2626\">e°</text>\n  <text x=\"148\" y=\"54\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">10°</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Subtract \\(10\\) from \\(180\\).",
+              "work": "2e = 170"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\).",
+              "work": "e = \\frac{170}{2} = 85"
+            },
+            {
+              "explain": "Check: \\(85 + 85 + 10 = 180\\).",
+              "work": "e = 85"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q7g",
+          "type": "mc",
+          "stem": "Find the value of \\(g\\) in the right-angled isosceles triangle diagram below.",
+          "options": [
+            "\\(g = 45\\)",
+            "\\(g = 135\\)",
+            "\\(g = 120\\)",
+            "\\(g = 145\\)"
+          ],
+          "answer": 1,
+          "hint": "Each base angle of a right isosceles triangle is \\((180 - 90) \\div 2 = 45^\\circ\\). Then exterior angle \\(g = 90 + 45 = 135\\) (or \\(180 - 45 = 135\\)).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 110\" width=\"230\" height=\"110\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"40,88 85,20 175,55\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"40\" y1=\"88\" x2=\"210\" y2=\"47\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"78,30 88,34 94,24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"56\" y1=\"50\" x2=\"68\" y2=\"57\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"126\" y1=\"43\" x2=\"133\" y2=\"32\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <text x=\"180\" y=\"48\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#1e293b\">g°</text>\n  \n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "right-angled isosceles triangle",
+              "note": "Base angles are 45°; exterior angle g = 90 + 45 = 135."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the two equal base angles of the right isosceles triangle (green \\(90^\\circ\\) apex).",
+              "work": "\\frac{180 - 90}{2} = 45^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 110\" width=\"230\" height=\"110\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"40,88 85,20 175,55\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"40\" y1=\"88\" x2=\"210\" y2=\"47\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"78,30 88,34 94,24\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <line x1=\"56\" y1=\"50\" x2=\"68\" y2=\"57\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"126\" y1=\"43\" x2=\"133\" y2=\"32\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <text x=\"180\" y=\"48\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#dc2626\">g°</text>\n  <text x=\"68\" y=\"74\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">45°</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Apply the exterior angle theorem (or straight line \\(180 - 45\\)) to find \\(g\\) (red).",
+              "work": "g = 90 + 45"
+            },
+            {
+              "explain": "Evaluate \\(90 + 45 = 135\\).",
+              "work": "g = 135"
+            },
+            {
+              "explain": "Check via straight line: \\(135 + 45 = 180\\).",
+              "work": "g = 135"
             }
           ],
           "timeLimit": 60,

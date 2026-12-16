@@ -7111,6 +7111,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q11b",
+          "type": "mc",
+          "stem": "A table of values gives pairs \\((t, w) = (-2, -3), (-1, -1), (0, 1), (1, 3)\\). What is the algebraic rule connecting \\(w\\) and \\(t\\)?",
+          "options": [
+            "\\(w = 2t - 1\\)",
+            "\\(w = 2t + 1\\)",
+            "\\(w = t + 1\\)",
+            "\\(w = 3t + 1\\)"
+          ],
+          "answer": 1,
+          "hint": "As \\(t\\) increases by \\(1\\), \\(w\\) increases by \\(+2\\) (so gradient \\(m = 2\\)), and when \\(t = 0\\), \\(w = 1\\) (so \\(b = 1\\)).",
+          "keyPoints": [
+            {
+              "text": "(0, 1), (1, 3)",
+              "note": "Gradient m = +2 and intercept b = 1 → w = 2t + 1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the gradient by checking how much \\(w\\) changes when \\(t\\) increases by \\(1\\).",
+              "work": "m = 3 - 1 = 2"
+            },
+            {
+              "explain": "Read the vertical intercept where \\(t = 0\\).",
+              "work": "b = 1"
+            },
+            {
+              "explain": "Write the linear rule \\(w = mt + b\\).",
+              "work": "w = 2t + 1"
+            },
+            {
+              "explain": "Verify with \\(t = -2\\): \\(2(-2) + 1 = -3\\).",
+              "work": "w = 2t + 1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

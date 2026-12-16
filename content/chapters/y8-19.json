@@ -12243,6 +12243,168 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q20",
+          "type": "mc",
+          "stem": "Find the mean of the scores \\(2, 2, 3, 4, 4, 4, 5, 5, 6, 7\\).",
+          "options": [
+            "\\(4\\)",
+            "\\(4.2\\)",
+            "\\(4.5\\)",
+            "\\(5\\)"
+          ],
+          "answer": 1,
+          "hint": "Add all \\(10\\) scores (\\(42\\)) and divide by \\(10\\).",
+          "keyPoints": [
+            {
+              "text": "mean",
+              "note": "Sum of the 10 scores is 42; 42 ÷ 10 = 4.2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count the number of scores.",
+              "work": "n = 10"
+            },
+            {
+              "explain": "Add all \\(10\\) scores together.",
+              "work": "2+2+3+4+4+4+5+5+6+7 = 42"
+            },
+            {
+              "explain": "Divide the sum by \\(10\\).",
+              "work": "\\bar{x} = \\frac{42}{10}"
+            },
+            {
+              "explain": "Write as a decimal.",
+              "work": "4.2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q21",
+          "type": "mc",
+          "stem": "What is the range of the scores \\(62, 62, 64, 64, 64, 68, 69, 72\\)?",
+          "options": [
+            "\\(64\\)",
+            "\\(72\\)",
+            "\\(10\\)",
+            "\\(62\\)"
+          ],
+          "answer": 2,
+          "hint": "Range = highest score minus lowest score (\\(72 - 62\\)).",
+          "keyPoints": [
+            {
+              "text": "range",
+              "note": "Max = 72, Min = 62 → Range = 72 − 62 = 10."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the highest score from the ordered list.",
+              "work": "\\max = 72"
+            },
+            {
+              "explain": "Read the lowest score from the ordered list.",
+              "work": "\\min = 62"
+            },
+            {
+              "explain": "Subtract minimum from maximum.",
+              "work": "72 - 62 = 10"
+            },
+            {
+              "explain": "State the range.",
+              "work": "10"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q22",
+          "type": "mc",
+          "stem": "What is the mode of the scores \\(27, 29, 33, 34, 34, 35, 37, 40, 40, 40\\)?",
+          "options": [
+            "\\(27\\)",
+            "\\(34\\)",
+            "\\(13\\)",
+            "\\(40\\)"
+          ],
+          "answer": 3,
+          "hint": "The mode is the score that occurs most often (\\(40\\) appears three times).",
+          "keyPoints": [
+            {
+              "text": "mode",
+              "note": "40 occurs 3 times, more than 34 (twice) or any other score."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify repeated values in the ordered list: \\(34\\) appears twice, \\(40\\) appears three times.",
+              "work": "\\text{freq}(34) = 2, \\quad \\text{freq}(40) = 3"
+            },
+            {
+              "explain": "All other scores occur only once.",
+              "work": "\\max(f) = 3"
+            },
+            {
+              "explain": "Match the highest frequency to its score.",
+              "work": "\\text{Mode} = 40"
+            },
+            {
+              "explain": "State the mode.",
+              "work": "40"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q5-1",
+          "type": "mc",
+          "stem": "From the Ku-ring-gai crime graphs below (Assault rose from \\(100\\) in 1995 to \\(160\\) in 2001), what is the increase in Assault from 1995 to 2001?",
+          "options": [
+            "\\(160\\)",
+            "\\(100\\)",
+            "\\(40\\)",
+            "\\(60\\)"
+          ],
+          "answer": 3,
+          "hint": "Read both bars on the Assault graph (\\(100\\) and \\(160\\)) and subtract: \\(160 - 100\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"310\" height=\"155\" style=\"max-width:100%;height:auto\">\n  <text x=\"78\" y=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Assault (scale 0–180)</text>\n  <rect x=\"28\" y=\"24\" width=\"104\" height=\"104\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n  <line x1=\"28\" y1=\"70\" x2=\"132\" y2=\"70\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n  <line x1=\"28\" y1=\"36\" x2=\"132\" y2=\"36\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n  <rect x=\"44\" y=\"70\" width=\"26\" height=\"58\" fill=\"#334155\"/>\n  <rect x=\"90\" y=\"36\" width=\"26\" height=\"92\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <text x=\"24\" y=\"130\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">0</text>\n  <text x=\"24\" y=\"74\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#1e293b\">100</text>\n  <text x=\"24\" y=\"40\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#1e293b\">160</text>\n  <text x=\"57\" y=\"142\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">1995</text>\n  <text x=\"103\" y=\"142\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">2001</text>\n\n  <text x=\"236\" y=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Break &amp; Enter (0–1200)</text>\n  <rect x=\"182\" y=\"24\" width=\"108\" height=\"104\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n  <line x1=\"182\" y1=\"59\" x2=\"290\" y2=\"59\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n  <line x1=\"182\" y1=\"42\" x2=\"290\" y2=\"42\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n  <rect x=\"198\" y=\"59\" width=\"26\" height=\"69\" fill=\"#334155\"/>\n  <rect x=\"246\" y=\"42\" width=\"26\" height=\"86\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <text x=\"178\" y=\"130\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">0</text>\n  <text x=\"178\" y=\"63\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">800</text>\n  <text x=\"178\" y=\"46\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">1000</text>\n  <text x=\"211\" y=\"142\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">1995</text>\n  <text x=\"259\" y=\"142\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">2001</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "increase in Assault",
+              "note": "2001 bar (160) − 1995 bar (100) = 60."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the 1995 Assault bar (blue): \\(100\\).",
+              "work": "\\text{1995} = 100",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"310\" height=\"155\" style=\"max-width:100%;height:auto\">\n  <text x=\"78\" y=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Assault (scale 0–180)</text>\n  <rect x=\"28\" y=\"24\" width=\"104\" height=\"104\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n  <line x1=\"28\" y1=\"70\" x2=\"132\" y2=\"70\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n  <line x1=\"28\" y1=\"36\" x2=\"132\" y2=\"36\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n  <rect x=\"44\" y=\"70\" width=\"26\" height=\"58\" fill=\"#2563eb\"/>\n  <rect x=\"90\" y=\"36\" width=\"26\" height=\"92\" fill=\"#dc2626\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <text x=\"24\" y=\"130\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">0</text>\n  <text x=\"24\" y=\"74\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#2563eb\">100</text>\n  <text x=\"24\" y=\"40\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#dc2626\">160</text>\n  <text x=\"57\" y=\"142\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">1995</text>\n  <text x=\"103\" y=\"142\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">2001</text>\n\n  <text x=\"236\" y=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Break &amp; Enter (0–1200)</text>\n  <rect x=\"182\" y=\"24\" width=\"108\" height=\"104\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n  <line x1=\"182\" y1=\"59\" x2=\"290\" y2=\"59\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n  <line x1=\"182\" y1=\"42\" x2=\"290\" y2=\"42\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n  <rect x=\"198\" y=\"59\" width=\"26\" height=\"69\" fill=\"#334155\"/>\n  <rect x=\"246\" y=\"42\" width=\"26\" height=\"86\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <text x=\"178\" y=\"130\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">0</text>\n  <text x=\"178\" y=\"63\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">800</text>\n  <text x=\"178\" y=\"46\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">1000</text>\n  <text x=\"211\" y=\"142\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">1995</text>\n  <text x=\"259\" y=\"142\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">2001</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Read the 2001 Assault bar (red): \\(160\\).",
+              "work": "\\text{2001} = 160"
+            },
+            {
+              "explain": "Subtract the 1995 value from the 2001 value.",
+              "work": "160 - 100"
+            },
+            {
+              "explain": "State the increase.",
+              "work": "60"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -14210,6 +14372,51 @@
             {
               "explain": "Write only the units digits as the ordered leaves for stem \\(5\\) (red).",
               "work": "0, 1, 4, 5, 7, 8, 9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q5-2",
+          "type": "mc",
+          "stem": "Looking at the separate bar graphs for each Ku-ring-gai crime category (Assault scaled \\(0\\text{--}180\\), Break & Enter scaled \\(0\\text{--}1200\\), etc.), is it easily possible to read visually which category had the greatest increase?",
+          "options": [
+            "No, because each graph uses a different vertical scale",
+            "Yes, the tallest bar always shows the greatest increase",
+            "Yes, because every graph compares 1995 and 2001",
+            "No, because the bars are shaded in different colours"
+          ],
+          "answer": 0,
+          "hint": "Compare the vertical axes on the two graphs: Assault goes up to \\(180\\) while Break & Enter goes up to \\(1200\\), so bar heights cannot be compared visually!",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"310\" height=\"155\" style=\"max-width:100%;height:auto\">\n  <text x=\"78\" y=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Assault (scale 0–180)</text>\n  <rect x=\"28\" y=\"24\" width=\"104\" height=\"104\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n  <line x1=\"28\" y1=\"70\" x2=\"132\" y2=\"70\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n  <line x1=\"28\" y1=\"36\" x2=\"132\" y2=\"36\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n  <rect x=\"44\" y=\"70\" width=\"26\" height=\"58\" fill=\"#334155\"/>\n  <rect x=\"90\" y=\"36\" width=\"26\" height=\"92\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <text x=\"24\" y=\"130\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">0</text>\n  <text x=\"24\" y=\"74\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#1e293b\">100</text>\n  <text x=\"24\" y=\"40\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#1e293b\">160</text>\n  <text x=\"57\" y=\"142\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">1995</text>\n  <text x=\"103\" y=\"142\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">2001</text>\n\n  <text x=\"236\" y=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Break &amp; Enter (0–1200)</text>\n  <rect x=\"182\" y=\"24\" width=\"108\" height=\"104\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n  <line x1=\"182\" y1=\"59\" x2=\"290\" y2=\"59\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n  <line x1=\"182\" y1=\"42\" x2=\"290\" y2=\"42\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n  <rect x=\"198\" y=\"59\" width=\"26\" height=\"69\" fill=\"#334155\"/>\n  <rect x=\"246\" y=\"42\" width=\"26\" height=\"86\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <text x=\"178\" y=\"130\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">0</text>\n  <text x=\"178\" y=\"63\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">800</text>\n  <text x=\"178\" y=\"46\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">1000</text>\n  <text x=\"211\" y=\"142\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">1995</text>\n  <text x=\"259\" y=\"142\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">2001</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "greatest increase",
+              "note": "Different y-axis scales make visual comparison misleading."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Inspect the vertical axis of Assault: maximum is \\(180\\) (each step is \\(20\\)).",
+              "work": "\\text{Assault scale: } 0\\text{--}180",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"310\" height=\"155\" style=\"max-width:100%;height:auto\">\n  <text x=\"78\" y=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Assault (scale 0–180)</text>\n  <rect x=\"28\" y=\"24\" width=\"104\" height=\"104\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n  <line x1=\"28\" y1=\"70\" x2=\"132\" y2=\"70\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n  <line x1=\"28\" y1=\"36\" x2=\"132\" y2=\"36\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n  <rect x=\"44\" y=\"70\" width=\"26\" height=\"58\" fill=\"#2563eb\"/>\n  <rect x=\"90\" y=\"36\" width=\"26\" height=\"92\" fill=\"#dc2626\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <text x=\"24\" y=\"130\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">0</text>\n  <text x=\"24\" y=\"74\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#2563eb\">100</text>\n  <text x=\"24\" y=\"40\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#dc2626\">160</text>\n  <text x=\"57\" y=\"142\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">1995</text>\n  <text x=\"103\" y=\"142\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">2001</text>\n\n  <text x=\"236\" y=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Break &amp; Enter (0–1200)</text>\n  <rect x=\"182\" y=\"24\" width=\"108\" height=\"104\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n  <line x1=\"182\" y1=\"59\" x2=\"290\" y2=\"59\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n  <line x1=\"182\" y1=\"42\" x2=\"290\" y2=\"42\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n  <rect x=\"198\" y=\"59\" width=\"26\" height=\"69\" fill=\"#334155\"/>\n  <rect x=\"246\" y=\"42\" width=\"26\" height=\"86\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <text x=\"178\" y=\"130\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">0</text>\n  <text x=\"178\" y=\"63\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">800</text>\n  <text x=\"178\" y=\"46\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">1000</text>\n  <text x=\"211\" y=\"142\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">1995</text>\n  <text x=\"259\" y=\"142\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e293b\">2001</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Inspect the vertical axis of Break & Enter: maximum is \\(1200\\) (each step is \\(200\\)).",
+              "work": "\\text{Break \\& Enter scale: } 0\\text{--}1200"
+            },
+            {
+              "explain": "A shorter visual jump on the \\(0\\text{--}1200\\) graph (\\(+200\\)) is actually much larger than a taller visual jump on the \\(0\\text{--}180\\) graph (\\(+60\\)).",
+              "work": "200 > 60"
+            },
+            {
+              "explain": "Conclude it is NOT easily possible visually because the graphs have different vertical scales.",
+              "work": "\\text{No (different vertical scales)}"
             }
           ],
           "timeLimit": 60,

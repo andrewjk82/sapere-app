@@ -8943,6 +8943,162 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q3",
+          "type": "mc",
+          "stem": "Simplify \\(\\sqrt{64a^2b^4}\\) (assuming \\(a, b \\ge 0\\)).",
+          "options": [
+            "\\(32ab^2\\)",
+            "\\(8a^2b^2\\)",
+            "\\(8ab^2\\)",
+            "\\(8ab\\)"
+          ],
+          "answer": 2,
+          "hint": "Take \\(\\sqrt{64} = 8\\) and halve each power: \\(\\sqrt{a^2} = a\\), \\(\\sqrt{b^4} = b^2\\).",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{64a^2b^4}",
+              "note": "Square root of 64 is 8; halve the indices of a² and b⁴."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split the square root across each factor.",
+              "work": "\\sqrt{64} \\times \\sqrt{a^2} \\times \\sqrt{b^4}"
+            },
+            {
+              "explain": "Evaluate \\(\\sqrt{64} = 8\\).",
+              "work": "8"
+            },
+            {
+              "explain": "Halve each variable exponent.",
+              "work": "\\sqrt{a^2} = a, \\quad \\sqrt{b^4} = b^2"
+            },
+            {
+              "explain": "Combine all factors.",
+              "work": "8ab^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q1c",
+          "type": "mc",
+          "stem": "Evaluate \\(\\sqrt[3]{125}\\).",
+          "options": [
+            "\\(25\\)",
+            "\\(5\\)",
+            "\\(15\\)",
+            "\\(3\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the number whose cube equals \\(125\\): \\(5 \\times 5 \\times 5 = 125\\).",
+          "keyPoints": [
+            {
+              "text": "\\sqrt[3]{125}",
+              "note": "Cube root asks what number cubed equals 125: 5³ = 125."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the meaning of a cube root: find \\(x\\) such that \\(x^3 = 125\\).",
+              "work": "x^3 = 125"
+            },
+            {
+              "explain": "Test \\(5^3 = 5 \\times 5 \\times 5\\).",
+              "work": "25 \\times 5 = 125"
+            },
+            {
+              "explain": "Therefore the cube root of \\(125\\) is \\(5\\).",
+              "work": "\\sqrt[3]{125} = 5"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q1d",
+          "type": "mc",
+          "stem": "Evaluate \\(56^2 + 23^3\\).",
+          "options": [
+            "\\(3665\\)",
+            "\\(15\\,203\\)",
+            "\\(15\\,303\\)",
+            "\\(12\\,279\\)"
+          ],
+          "answer": 2,
+          "hint": "Compute \\(56^2 = 3136\\) and \\(23^3 = 12\\,167\\), then add them together.",
+          "keyPoints": [
+            {
+              "text": "56^2 + 23^3",
+              "note": "3136 + 12 167 = 15 303."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate \\(56^2 = 56 \\times 56\\).",
+              "work": "56^2 = 3136"
+            },
+            {
+              "explain": "Evaluate \\(23^3 = 23 \\times 23 \\times 23 = 529 \\times 23\\).",
+              "work": "23^3 = 12\\,167"
+            },
+            {
+              "explain": "Add the two values together.",
+              "work": "3136 + 12\\,167"
+            },
+            {
+              "explain": "State the final sum.",
+              "work": "15\\,303"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q2h",
+          "type": "mc",
+          "stem": "Simplify \\((5x)^5\\).",
+          "options": [
+            "\\(3125x^5\\)",
+            "\\(5x^5\\)",
+            "\\(25x^5\\)",
+            "\\(625x^5\\)"
+          ],
+          "answer": 0,
+          "hint": "Raise BOTH the coefficient \\(5\\) and the variable \\(x\\) to the power of \\(5\\): \\(5^5 = 3125\\).",
+          "keyPoints": [
+            {
+              "text": "(5x)^5",
+              "note": "(5x)⁵ = 5⁵ × x⁵ = 3125x⁵."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the power of a product rule \\((ab)^n = a^n b^n\\).",
+              "work": "5^5 \\times x^5"
+            },
+            {
+              "explain": "Calculate \\(5^5 = 5 \\times 5 \\times 5 \\times 5 \\times 5\\).",
+              "work": "25 \\times 25 \\times 5 = 625 \\times 5 = 3125"
+            },
+            {
+              "explain": "Attach \\(x^5\\).",
+              "work": "3125x^5"
+            },
+            {
+              "explain": "State the simplified expression.",
+              "work": "3125x^5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

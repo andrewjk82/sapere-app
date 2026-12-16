@@ -7206,6 +7206,135 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 210 130\" width=\"210\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"105.0,22.0 148.7,53.8 132.0,105.2 78.0,105.2 61.3,53.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    \n  </svg>"
           }
+        },
+        {
+          "id": "khs02-y8-t4-pb-q10a",
+          "type": "mc",
+          "stem": "From the four figures \\(A, B, C, D\\) shown below, state which pair is congruent and which pair is NOT congruent.",
+          "options": [
+            "\\(A \\equiv D\\) and \\(B \\not\\equiv C\\)",
+            "\\(A \\equiv B\\) and \\(C \\not\\equiv D\\)",
+            "\\(B \\equiv C\\) and \\(A \\not\\equiv D\\)",
+            "\\(B \\equiv D\\) and \\(A \\not\\equiv C\\)"
+          ],
+          "answer": 2,
+          "hint": "Triangles \\(B\\) and \\(C\\) have identical matching side lengths (just flipped vertically), whereas \\(A\\) (parallelogram) and \\(D\\) (square) have different shapes!",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 105\" width=\"310\" height=\"105\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"15,65 25,22 75,22 65,65\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <text x=\"44\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n  <polygon points=\"94,22 146,22 120,76\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <text x=\"120\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n  <polygon points=\"166,76 218,76 192,22\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <text x=\"192\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n  <rect x=\"242\" y=\"22\" width=\"52\" height=\"52\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <text x=\"268\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "congruent and which pair is NOT congruent",
+              "note": "B and C are identical triangles (B ≡ C); A is a parallelogram while D is a square (A ≢ D)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compare triangles \\(B\\) and \\(C\\) (green): all three matching sides are identical (SSS), just rotated/reflected.",
+              "work": "B \\equiv C",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 105\" width=\"310\" height=\"105\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"15,65 25,22 75,22 65,65\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <text x=\"44\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n  <polygon points=\"94,22 146,22 120,76\" fill=\"#dcfce7\" fill-opacity=\"0.5\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n  <text x=\"120\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#16a34a\">B</text>\n  <polygon points=\"166,76 218,76 192,22\" fill=\"#dcfce7\" fill-opacity=\"0.5\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n  <text x=\"192\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#16a34a\">C</text>\n  <rect x=\"242\" y=\"22\" width=\"52\" height=\"52\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <text x=\"268\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Compare quadrilaterals \\(A\\) and \\(D\\): \\(A\\) is a slanted parallelogram while \\(D\\) is a square.",
+              "work": "A \\not\\equiv D"
+            },
+            {
+              "explain": "Confirm \\(A\\) and \\(D\\) do not have identical angles or side lengths.",
+              "work": "A \\not\\equiv D"
+            },
+            {
+              "explain": "Combine both statements.",
+              "work": "B \\equiv C, \\; A \\not\\equiv D"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q10b",
+          "type": "mc",
+          "stem": "In the diagram below, \\(PQ = SU\\), \\(QR = TS\\), and \\(\\angle PQR = \\angle TSU = 90^\\circ\\). Which congruence test proves \\(\\triangle PQR \\equiv \\triangle UST\\)?",
+          "options": [
+            "RHS (hypotenuse and one side)",
+            "SSS (three equal sides)",
+            "AAS (two angles and one side)",
+            "SAS (two sides and the included right angle)"
+          ],
+          "answer": 3,
+          "hint": "Look carefully at which sides are marked equal: the two legs \\(PQ = SU\\) (blue) and \\(QR = TS\\) (green) meet at the \\(90^\\circ\\) INCLUDED angle (red) — the hypotenuse is NOT given, so it is SAS, not RHS!",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 130\" width=\"240\" height=\"130\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"28,24 106,24 106,108\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"94,24 94,36 106,36\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"67\" y1=\"18\" x2=\"67\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"100\" y1=\"62\" x2=\"112\" y2=\"62\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"100\" y1=\"67\" x2=\"112\" y2=\"67\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <text x=\"18\" y=\"28\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">P</text>\n  <text x=\"112\" y=\"24\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Q</text>\n  <text x=\"106\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">R</text>\n\n  <polygon points=\"134,24 212,24 134,108\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"146,24 146,36 134,36\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"173\" y1=\"18\" x2=\"173\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"128\" y1=\"62\" x2=\"140\" y2=\"62\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"128\" y1=\"67\" x2=\"140\" y2=\"67\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <text x=\"122\" y=\"24\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">S</text>\n  <text x=\"218\" y=\"28\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">U</text>\n  <text x=\"134\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">T</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "congruence test",
+              "note": "Two pairs of legs and the included 90° angle are equal → SAS (hypotenuses are not given)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List the first pair of equal sides (blue): \\(PQ = SU\\).",
+              "work": "PQ = SU",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 130\" width=\"240\" height=\"130\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"28,24 106,24 106,108\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"94,24 94,36 106,36\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <line x1=\"67\" y1=\"18\" x2=\"67\" y2=\"30\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <line x1=\"100\" y1=\"62\" x2=\"112\" y2=\"62\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <line x1=\"100\" y1=\"67\" x2=\"112\" y2=\"67\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <text x=\"18\" y=\"28\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">P</text>\n  <text x=\"112\" y=\"24\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Q</text>\n  <text x=\"106\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">R</text>\n\n  <polygon points=\"134,24 212,24 134,108\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"146,24 146,36 134,36\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <line x1=\"173\" y1=\"18\" x2=\"173\" y2=\"30\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <line x1=\"128\" y1=\"62\" x2=\"140\" y2=\"62\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <line x1=\"128\" y1=\"67\" x2=\"140\" y2=\"67\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <text x=\"122\" y=\"24\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">S</text>\n  <text x=\"218\" y=\"28\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">U</text>\n  <text x=\"134\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">T</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "List the equal INCLUDED angle between those sides (red): \\(\\angle PQR = \\angle UST = 90^\\circ\\).",
+              "work": "\\angle PQR = \\angle UST = 90^\\circ"
+            },
+            {
+              "explain": "List the second pair of equal sides (green): \\(QR = ST\\).",
+              "work": "QR = ST"
+            },
+            {
+              "explain": "Since two sides and the included angle match (not the hypotenuse), the test is SAS.",
+              "work": "\\triangle PQR \\equiv \\triangle UST \\text{ (SAS)}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q10c",
+          "type": "mc",
+          "stem": "What does it mean for two geometric figures to be \"congruent\"?",
+          "options": [
+            "They are identical in both shape and size (equal corresponding sides, angles, and area)",
+            "They have the same shape but different sizes",
+            "They have the same area even if their shapes differ",
+            "They have the same perimeter only"
+          ],
+          "answer": 0,
+          "hint": "Congruent figures fit exactly on top of each other after moving, rotating, or flipping.",
+          "keyPoints": [
+            {
+              "text": "congruent",
+              "note": "Congruent = exact same shape AND exact same size."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that congruence requires identical shape AND identical size.",
+              "work": "\\text{Same shape + same size}"
+            },
+            {
+              "explain": "All corresponding sides, corresponding angles, and areas must be equal.",
+              "work": "\\text{Equal sides, angles, area}"
+            },
+            {
+              "explain": "Distinguish from similarity (same shape, possibly different size).",
+              "work": "\\text{Congruent} \\ne \\text{merely similar}"
+            },
+            {
+              "explain": "Select the definition stating identical shape and size.",
+              "work": "\\text{Identical in shape and size}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

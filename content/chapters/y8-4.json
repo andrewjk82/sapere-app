@@ -1213,6 +1213,279 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q17",
+          "type": "mc",
+          "stem": "Evaluate \\(22 \\times 64 + 22 \\times 36\\).",
+          "options": [
+            "\\(484 \\times 100\\)",
+            "\\(220\\)",
+            "\\(2200\\)",
+            "\\(4400\\)"
+          ],
+          "answer": 2,
+          "hint": "Factor out \\(22\\): \\(22 \\times (64 + 36) = 22 \\times 100\\)!",
+          "keyPoints": [
+            {
+              "text": "22 \\times 64 + 22 \\times 36",
+              "note": "22 × (64 + 36) = 22 × 100 = 2200."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out the common number \\(22\\).",
+              "work": "22 \\times (64 + 36)"
+            },
+            {
+              "explain": "Add inside the brackets: \\(64 + 36 = 100\\).",
+              "work": "22 \\times 100"
+            },
+            {
+              "explain": "Multiply by \\(100\\) by appending two zeros.",
+              "work": "2200"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "2200"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q23",
+          "type": "mc",
+          "stem": "Evaluate \\(4 \\times 65 \\times 25\\).",
+          "options": [
+            "\\(6500\\)",
+            "\\(240 \\times 25\\)",
+            "\\(4625\\)",
+            "\\(26\\,500\\)"
+          ],
+          "answer": 0,
+          "hint": "Group \\(4 \\times 25 = 100\\) first, then multiply \\(100 \\times 65\\)!",
+          "keyPoints": [
+            {
+              "text": "4 \\times 65 \\times 25",
+              "note": "4 × 25 = 100, so 100 × 65 = 6500."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Reorder the multiplication to pair \\(4\\) and \\(25\\).",
+              "work": "(4 \\times 25) \\times 65"
+            },
+            {
+              "explain": "Multiply \\(4 \\times 25 = 100\\).",
+              "work": "100 \\times 65"
+            },
+            {
+              "explain": "Multiply \\(65\\) by \\(100\\).",
+              "work": "6500"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "6500"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q1a",
+          "type": "mc",
+          "stem": "Evaluate \\(63 \\times 12\\).",
+          "options": [
+            "\\(746\\)",
+            "\\(656\\)",
+            "\\(766\\)",
+            "\\(756\\)"
+          ],
+          "answer": 3,
+          "hint": "Split \\(12 = 10 + 2\\): \\(63 \\times 10 = 630\\) and \\(63 \\times 2 = 126\\), then add.",
+          "keyPoints": [
+            {
+              "text": "63 \\times 12",
+              "note": "630 + 126 = 756."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split \\(12\\) into \\(10 + 2\\).",
+              "work": "63 \\times (10 + 2)"
+            },
+            {
+              "explain": "Multiply \\(63 \\times 10 = 630\\).",
+              "work": "630"
+            },
+            {
+              "explain": "Multiply \\(63 \\times 2 = 126\\).",
+              "work": "126"
+            },
+            {
+              "explain": "Add the two partial products.",
+              "work": "630 + 126 = 756"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q1b",
+          "type": "mc",
+          "stem": "Evaluate \\(2 \\times 13 + 4 \\times 53\\).",
+          "options": [
+            "\\(238\\)",
+            "\\(1590\\)",
+            "\\(228\\)",
+            "\\(248\\)"
+          ],
+          "answer": 0,
+          "hint": "Do both multiplications first (\\(26\\) and \\(212\\)), then add them.",
+          "keyPoints": [
+            {
+              "text": "2 \\times 13 + 4 \\times 53",
+              "note": "Multiply before adding: 26 + 212 = 238."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the first multiplication.",
+              "work": "2 \\times 13 = 26"
+            },
+            {
+              "explain": "Evaluate the second multiplication.",
+              "work": "4 \\times 53 = 212"
+            },
+            {
+              "explain": "Add the two products.",
+              "work": "26 + 212"
+            },
+            {
+              "explain": "State the final sum.",
+              "work": "238"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q1f",
+          "type": "mc",
+          "stem": "Evaluate \\(64 \\times 20\\).",
+          "options": [
+            "\\(1280\\)",
+            "\\(128\\)",
+            "\\(1240\\)",
+            "\\(1480\\)"
+          ],
+          "answer": 0,
+          "hint": "Double \\(64\\) to get \\(128\\), then multiply by \\(10\\).",
+          "keyPoints": [
+            {
+              "text": "64 \\times 20",
+              "note": "64 × 2 = 128, then × 10 = 1280."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(20\\) as \\(2 \\times 10\\).",
+              "work": "64 \\times 2 \\times 10"
+            },
+            {
+              "explain": "Double \\(64\\) by multiplying \\(64 \\times 2\\).",
+              "work": "64 \\times 2 = 128"
+            },
+            {
+              "explain": "Multiply by \\(10\\).",
+              "work": "128 \\times 10 = 1280"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "1280"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q1g",
+          "type": "mc",
+          "stem": "Evaluate \\(375 \\div 25\\).",
+          "options": [
+            "\\(13\\)",
+            "\\(15\\)",
+            "\\(17\\)",
+            "\\(25\\)"
+          ],
+          "answer": 1,
+          "hint": "Every \\(100\\) contains four \\(25\\)s, so \\(300\\) has \\(12\\) and \\(75\\) has \\(3\\), giving \\(12 + 3 = 15\\).",
+          "keyPoints": [
+            {
+              "text": "375 \\div 25",
+              "note": "300 ÷ 25 = 12 and 75 ÷ 25 = 3 → 15."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split \\(375\\) into \\(300 + 75\\).",
+              "work": "(300 + 75) \\div 25"
+            },
+            {
+              "explain": "Divide \\(300 \\div 25 = 12\\).",
+              "work": "12"
+            },
+            {
+              "explain": "Divide \\(75 \\div 25 = 3\\).",
+              "work": "3"
+            },
+            {
+              "explain": "Add the two quotients.",
+              "work": "12 + 3 = 15"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q1j",
+          "type": "mc",
+          "stem": "Evaluate \\(16 \\times 88 - 12 \\times 88\\).",
+          "options": [
+            "\\(352\\)",
+            "\\(2464\\)",
+            "\\(342\\)",
+            "\\(440\\)"
+          ],
+          "answer": 0,
+          "hint": "Factor out \\(88\\): \\((16 - 12) \\times 88 = 4 \\times 88\\).",
+          "keyPoints": [
+            {
+              "text": "16 \\times 88 - 12 \\times 88",
+              "note": "(16 − 12) × 88 = 4 × 88 = 352."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out the common factor \\(88\\).",
+              "work": "(16 - 12) \\times 88"
+            },
+            {
+              "explain": "Subtract inside the brackets: \\(16 - 12 = 4\\).",
+              "work": "4 \\times 88"
+            },
+            {
+              "explain": "Multiply \\(4 \\times 80 = 320\\) and \\(4 \\times 8 = 32\\).",
+              "work": "320 + 32 = 352"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "352"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

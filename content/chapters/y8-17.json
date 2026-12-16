@@ -3419,6 +3419,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q8",
+          "type": "mc",
+          "stem": "If \\(P = 2l + 2b\\) and \\(P = 24\\), \\(l = 2\\), find \\(b\\).",
+          "options": [
+            "\\(b = 20\\)",
+            "\\(b = 10\\)",
+            "\\(b = 11\\)",
+            "\\(b = 12\\)"
+          ],
+          "answer": 1,
+          "hint": "Substitute \\(P = 24\\) and \\(l = 2\\) to get \\(24 = 4 + 2b\\), subtract \\(4\\), then divide by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "P = 2l + 2b",
+              "note": "24 = 2(2) + 2b → 20 = 2b → b = 10."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(P = 24\\) and \\(l = 2\\) into the formula.",
+              "work": "24 = 2(2) + 2b"
+            },
+            {
+              "explain": "Simplify \\(2(2) = 4\\).",
+              "work": "24 = 4 + 2b"
+            },
+            {
+              "explain": "Subtract \\(4\\) from both sides.",
+              "work": "20 = 2b"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\).",
+              "work": "b = 10"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q4di",
+          "type": "mc",
+          "stem": "Substitute \\(m = 4\\) and \\(v = 3\\) into \\(E = \\dfrac{1}{2}mv^2\\) to find \\(E\\).",
+          "options": [
+            "\\(E = 36\\)",
+            "\\(E = 18\\)",
+            "\\(E = 12\\)",
+            "\\(E = 6\\)"
+          ],
+          "answer": 1,
+          "hint": "Square \\(v = 3\\) first (\\(3^2 = 9\\)), then calculate \\(\\dfrac{1}{2} \\times 4 \\times 9\\).",
+          "keyPoints": [
+            {
+              "text": "E = \\dfrac{1}{2}mv^2",
+              "note": "Evaluate v² = 9 first: ½ × 4 × 9 = 18."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(m = 4\\) and \\(v = 3\\) into the formula.",
+              "work": "E = \\frac{1}{2} \\times 4 \\times 3^2"
+            },
+            {
+              "explain": "Evaluate the exponent first: \\(3^2 = 9\\).",
+              "work": "E = \\frac{1}{2} \\times 4 \\times 9"
+            },
+            {
+              "explain": "Multiply \\(\\frac{1}{2} \\times 4 = 2\\).",
+              "work": "E = 2 \\times 9"
+            },
+            {
+              "explain": "Multiply \\(2 \\times 9\\) to obtain \\(E\\).",
+              "work": "E = 18"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q4dii",
+          "type": "mc",
+          "stem": "In the formula \\(A = \\dfrac{1}{2}dD\\), when \\(d = 6\\) and \\(A = 36\\), find \\(D\\).",
+          "options": [
+            "\\(D = 6\\)",
+            "\\(D = 3\\)",
+            "\\(D = 12\\)",
+            "\\(D = 108\\)"
+          ],
+          "answer": 2,
+          "hint": "Substitute \\(A = 36\\) and \\(d = 6\\): \\(36 = \\dfrac{1}{2}(6)D = 3D\\), then divide by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "A = \\dfrac{1}{2}dD",
+              "note": "36 = 3D, so D = 36 ÷ 3 = 12."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(A = 36\\) and \\(d = 6\\) into \\(A = \\frac{1}{2}dD\\).",
+              "work": "36 = \\frac{1}{2} \\times 6 \\times D"
+            },
+            {
+              "explain": "Simplify \\(\\frac{1}{2} \\times 6 = 3\\).",
+              "work": "36 = 3D"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\).",
+              "work": "D = \\frac{36}{3} = 12"
+            },
+            {
+              "explain": "Check: \\(\\frac{1}{2}(6)(12) = 36\\).",
+              "work": "D = 12"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -11349,6 +11466,201 @@
             {
               "explain": "Collect the like \\(ab\\)-terms: \\(3ab - 4ab = -ab\\).",
               "work": "3ac - ab + 2bc"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q2e",
+          "type": "mc",
+          "stem": "Expand \\(3(a + b)\\).",
+          "options": [
+            "\\(3a + b\\)",
+            "\\(3a + 3b\\)",
+            "\\(3ab\\)",
+            "\\(6ab\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply \\(3\\) by BOTH \\(a\\) and \\(b\\).",
+          "keyPoints": [
+            {
+              "text": "3(a + b)",
+              "note": "Distribute 3 to both terms: 3a + 3b."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the distributive law.",
+              "work": "3(a) + 3(b)"
+            },
+            {
+              "explain": "Multiply the first term.",
+              "work": "3a"
+            },
+            {
+              "explain": "Multiply the second term.",
+              "work": "3b"
+            },
+            {
+              "explain": "Combine both terms.",
+              "work": "3a + 3b"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q2f",
+          "type": "mc",
+          "stem": "Expand \\(4m(m + 3n)\\).",
+          "options": [
+            "\\(4m^2 + 3n\\)",
+            "\\(4m + 12mn\\)",
+            "\\(4m^2 + 12mn\\)",
+            "\\(4m^2 + 7mn\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply \\(4m\\) by \\(m\\) (\\(4m^2\\)) and \\(4m\\) by \\(3n\\) (\\(12mn\\)).",
+          "keyPoints": [
+            {
+              "text": "4m(m + 3n)",
+              "note": "4m × m = 4m² and 4m × 3n = 12mn."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(4m\\) to both terms inside the bracket.",
+              "work": "(4m)(m) + (4m)(3n)"
+            },
+            {
+              "explain": "Evaluate \\(4m \\times m = 4m^2\\).",
+              "work": "4m^2"
+            },
+            {
+              "explain": "Evaluate \\(4m \\times 3n = 12mn\\).",
+              "work": "12mn"
+            },
+            {
+              "explain": "Combine both terms.",
+              "work": "4m^2 + 12mn"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q2g",
+          "type": "mc",
+          "stem": "Expand \\(-2p(p - q)\\).",
+          "options": [
+            "\\(-2p^2 - 2pq\\)",
+            "\\(-2p^2 - q\\)",
+            "\\(2p^2 - 2pq\\)",
+            "\\(-2p^2 + 2pq\\)"
+          ],
+          "answer": 3,
+          "hint": "Watch the double negative on the second term: \\(-2p \\times (-q) = +2pq\\)!",
+          "keyPoints": [
+            {
+              "text": "-2p(p - q)",
+              "note": "−2p × p = −2p² and −2p × (−q) = +2pq."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(-2p\\) to both \\(p\\) and \\(-q\\).",
+              "work": "(-2p)(p) + (-2p)(-q)"
+            },
+            {
+              "explain": "Evaluate the first product.",
+              "work": "-2p^2"
+            },
+            {
+              "explain": "Evaluate the second product: negative times negative is positive.",
+              "work": "+2pq"
+            },
+            {
+              "explain": "Combine both terms.",
+              "work": "-2p^2 + 2pq"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q4a",
+          "type": "mc",
+          "stem": "Factorise \\(3m + 6m^2\\) fully.",
+          "options": [
+            "\\(3m(2m)\\)",
+            "\\(3(m + 2m^2)\\)",
+            "\\(m(3 + 6m)\\)",
+            "\\(3m(1 + 2m)\\)"
+          ],
+          "answer": 3,
+          "hint": "The highest common factor is \\(3m\\). Remember \\(3m \\div 3m = 1\\) (do not drop the \\(1\\)!).",
+          "keyPoints": [
+            {
+              "text": "3m + 6m^2",
+              "note": "HCF is 3m, leaving (1 + 2m) inside the bracket."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of \\(3m\\) and \\(6m^2\\), which is \\(3m\\).",
+              "work": "\\text{HCF} = 3m"
+            },
+            {
+              "explain": "Divide each term by \\(3m\\): \\(\\frac{3m}{3m} = 1\\) and \\(\\frac{6m^2}{3m} = 2m\\).",
+              "work": "1 + 2m"
+            },
+            {
+              "explain": "Write the fully factorised expression.",
+              "work": "3m(1 + 2m)"
+            },
+            {
+              "explain": "Check by expanding: \\(3m(1) + 3m(2m) = 3m + 6m^2\\).",
+              "work": "3m(1 + 2m)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q4b",
+          "type": "mc",
+          "stem": "Factorise \\(12x^2y - 6xy^2\\) fully.",
+          "options": [
+            "\\(6xy(2x - y)\\)",
+            "\\(6x(2xy - y^2)\\)",
+            "\\(3xy(4x - 2y)\\)",
+            "\\(6xy(2x + y)\\)"
+          ],
+          "answer": 0,
+          "hint": "HCF of \\(12\\) and \\(6\\) is \\(6\\); common variables are \\(x\\) and \\(y\\), so factor out \\(6xy\\).",
+          "keyPoints": [
+            {
+              "text": "12x^2y - 6xy^2",
+              "note": "HCF is 6xy; dividing gives (2x − y)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the numerical HCF of \\(12\\) and \\(6\\), which is \\(6\\).",
+              "work": "\\text{HCF}(12, 6) = 6"
+            },
+            {
+              "explain": "Find the variable HCF of \\(x^2y\\) and \\(xy^2\\), which is \\(xy\\).",
+              "work": "\\text{HCF} = 6xy"
+            },
+            {
+              "explain": "Divide each term by \\(6xy\\).",
+              "work": "\\frac{12x^2y}{6xy} = 2x, \\quad \\frac{-6xy^2}{6xy} = -y"
+            },
+            {
+              "explain": "Write the fully factorised form.",
+              "work": "6xy(2x - y)"
             }
           ],
           "timeLimit": 60,

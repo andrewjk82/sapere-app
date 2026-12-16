@@ -6241,6 +6241,201 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q13",
+          "type": "mc",
+          "stem": "Calculate \\(10\\%\\) of \\(65\\text{ m}\\).",
+          "options": [
+            "\\(0.65\\text{ m}\\)",
+            "\\(650\\text{ m}\\)",
+            "\\(6.5\\text{ m}\\)",
+            "\\(5.5\\text{ m}\\)"
+          ],
+          "answer": 2,
+          "hint": "Finding \\(10\\%\\) means dividing by \\(10\\) (move the decimal point one place left).",
+          "keyPoints": [
+            {
+              "text": "10\\%\\) of \\(65\\text{ m}",
+              "note": "65 ÷ 10 = 6.5 m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(10\\%\\) to \\(\\frac{1}{10}\\).",
+              "work": "10\\% = \\frac{1}{10}"
+            },
+            {
+              "explain": "Divide \\(65\\) by \\(10\\).",
+              "work": "65 \\div 10 = 6.5"
+            },
+            {
+              "explain": "Attach the metre unit.",
+              "work": "6.5\\text{ m}"
+            },
+            {
+              "explain": "Confirm \\(6.5 \\times 10 = 65\\).",
+              "work": "6.5\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q14",
+          "type": "mc",
+          "stem": "Calculate \\(25\\%\\) of \\(1\\text{ km}\\) in metres.",
+          "options": [
+            "\\(25\\text{ m}\\)",
+            "\\(500\\text{ m}\\)",
+            "\\(2.5\\text{ m}\\)",
+            "\\(250\\text{ m}\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert \\(1\\text{ km} = 1000\\text{ m}\\) first, then find \\(\\dfrac{1}{4}\\) of \\(1000\\text{ m}\\).",
+          "keyPoints": [
+            {
+              "text": "25\\%\\) of \\(1\\text{ km}",
+              "note": "1 km = 1000 m; ¼ of 1000 m = 250 m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(1\\text{ km}\\) to metres.",
+              "work": "1\\text{ km} = 1000\\text{ m}"
+            },
+            {
+              "explain": "Convert \\(25\\%\\) to the fraction \\(\\frac{1}{4}\\).",
+              "work": "25\\% = \\frac{1}{4}"
+            },
+            {
+              "explain": "Divide \\(1000\\text{ m}\\) by \\(4\\).",
+              "work": "1000 \\div 4 = 250"
+            },
+            {
+              "explain": "State the answer in metres.",
+              "work": "250\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q15",
+          "type": "mc",
+          "stem": "Calculate \\(66\\dfrac{2}{3}\\%\\) of \\(\\$84\\).",
+          "options": [
+            "\\(\\$56\\)",
+            "\\(\\$28\\)",
+            "\\(\\$64\\)",
+            "\\(\\$42\\)"
+          ],
+          "answer": 0,
+          "hint": "Recognise \\(66\\dfrac{2}{3}\\% = \\dfrac{2}{3}\\), then divide \\(84 \\div 3 = 28\\) and multiply by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "66\\dfrac{2}{3}\\%",
+              "note": "66⅔% = 2/3, so (2/3) × 84 = 2 × 28 = 56."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(66\\frac{2}{3}\\%\\) to its exact fraction \\(\\frac{2}{3}\\).",
+              "work": "66\\frac{2}{3}\\% = \\frac{2}{3}"
+            },
+            {
+              "explain": "Divide \\(84\\) by \\(3\\).",
+              "work": "84 \\div 3 = 28"
+            },
+            {
+              "explain": "Multiply by \\(2\\).",
+              "work": "2 \\times 28 = 56"
+            },
+            {
+              "explain": "State the amount in dollars.",
+              "work": "56"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q16",
+          "type": "mc",
+          "stem": "Calculate \\(115\\%\\) of \\(30\\text{ cm}\\).",
+          "options": [
+            "\\(33.5\\text{ cm}\\)",
+            "\\(34.5\\text{ cm}\\)",
+            "\\(4.5\\text{ cm}\\)",
+            "\\(35.0\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "Split \\(115\\% = 100\\% + 10\\% + 5\\%\\): \\(30 + 3 + 1.5 = 34.5\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "115\\%\\) of \\(30\\text{ cm}",
+              "note": "100% = 30, 10% = 3, 5% = 1.5 → total 34.5 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(100\\%\\) of \\(30\\text{ cm}\\).",
+              "work": "100\\% = 30"
+            },
+            {
+              "explain": "Find \\(10\\%\\) (\\(3\\)) and \\(5\\%\\) (half of \\(10\\%\\), which is \\(1.5\\)).",
+              "work": "10\\% = 3, \\quad 5\\% = 1.5"
+            },
+            {
+              "explain": "Add all three parts: \\(30 + 3 + 1.5\\).",
+              "work": "30 + 3 + 1.5 = 34.5"
+            },
+            {
+              "explain": "Include centimetre units.",
+              "work": "34.5\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q18",
+          "type": "mc",
+          "stem": "Calculate \\(12\\dfrac{1}{2}\\%\\) of \\(\\$800\\).",
+          "options": [
+            "\\(100\\)",
+            "\\(812.5\\)",
+            "\\(\\$812.50\\)",
+            "\\(\\$100\\)"
+          ],
+          "answer": 3,
+          "hint": "Recognise \\(12\\dfrac{1}{2}\\% = \\dfrac{1}{8}\\), so \\(\\dfrac{1}{8} \\times \\$800 = \\$100\\) (remember the dollar unit!).",
+          "keyPoints": [
+            {
+              "text": "12\\dfrac{1}{2}\\%",
+              "note": "12.5% = 1/8, and 1/8 of 800 is 100 (in dollars)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(12\\frac{1}{2}\\%\\) to its exact fraction \\(\\frac{1}{8}\\).",
+              "work": "12.5\\% = \\frac{12.5}{100} = \\frac{1}{8}"
+            },
+            {
+              "explain": "Divide \\(800\\) by \\(8\\).",
+              "work": "800 \\div 8 = 100"
+            },
+            {
+              "explain": "Include the dollar unit because the original amount is in dollars.",
+              "work": "100\\text{ dollars}"
+            },
+            {
+              "explain": "Select the option with the dollar sign.",
+              "work": "100"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9021,6 +9216,45 @@
             {
               "explain": "Check: \\(140\\% > 100\\%\\), so the decimal must be greater than \\(1\\).",
               "work": "1.4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q10",
+          "type": "mc",
+          "stem": "Change \\(33\\dfrac{1}{3}\\%\\) to a fraction in simplest form.",
+          "options": [
+            "\\(\\dfrac{1}{33}\\)",
+            "\\(\\dfrac{3}{10}\\)",
+            "\\(\\dfrac{2}{3}\\)",
+            "\\(\\dfrac{1}{3}\\)"
+          ],
+          "answer": 3,
+          "hint": "Write \\(33\\dfrac{1}{3} = \\dfrac{100}{3}\\), then divide by \\(100\\): \\(\\dfrac{100}{300} = \\dfrac{1}{3}\\).",
+          "keyPoints": [
+            {
+              "text": "33\\dfrac{1}{3}\\%",
+              "note": "(100/3) ÷ 100 = 1/3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the mixed numeral \\(33\\frac{1}{3}\\) into an improper fraction.",
+              "work": "33\\frac{1}{3} = \\frac{100}{3}"
+            },
+            {
+              "explain": "Divide by \\(100\\) to remove the percentage sign.",
+              "work": "\\frac{100}{3} \\div 100 = \\frac{100}{300}"
+            },
+            {
+              "explain": "Divide numerator and denominator by \\(100\\).",
+              "work": "\\frac{1}{3}"
+            },
+            {
+              "explain": "State the simplified fraction.",
+              "work": "\\frac{1}{3}"
             }
           ],
           "timeLimit": 60,

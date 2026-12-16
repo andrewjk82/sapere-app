@@ -6249,6 +6249,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q12",
+          "type": "mc",
+          "stem": "Calculate \\(\\dfrac{3}{4}\\) of \\(28\\).",
+          "options": [
+            "\\(7\\)",
+            "\\(21\\)",
+            "\\(24\\)",
+            "\\(14\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide \\(28\\) by \\(4\\) first (\\(7\\)), then multiply by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{3}{4}\\) of \\(28",
+              "note": "28 ÷ 4 = 7, then 7 × 3 = 21."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \"of\" as multiplication.",
+              "work": "\\frac{3}{4} \\times 28"
+            },
+            {
+              "explain": "Divide \\(28\\) by the denominator \\(4\\).",
+              "work": "28 \\div 4 = 7"
+            },
+            {
+              "explain": "Multiply the result by the numerator \\(3\\).",
+              "work": "3 \\times 7 = 21"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "21"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6692,6 +6731,84 @@
             {
               "explain": "Bruce should receive \\(\\$43.55\\) in change.",
               "work": "43.55"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q9",
+          "type": "mc",
+          "stem": "Convert \\(\\dfrac{3}{4}\\) to a decimal numeral.",
+          "options": [
+            "\\(0.34\\)",
+            "\\(0.25\\)",
+            "\\(0.75\\)",
+            "\\(0.8\\)"
+          ],
+          "answer": 2,
+          "hint": "Divide \\(3\\) by \\(4\\) (or scale to hundredths: \\(\\dfrac{3 \\times 25}{4 \\times 25} = \\dfrac{75}{100}\\)).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{3}{4}",
+              "note": "3/4 = 75/100 = 0.75."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(\\frac{3}{4}\\) with denominator \\(100\\) by multiplying top and bottom by \\(25\\).",
+              "work": "\\frac{3 \\times 25}{4 \\times 25} = \\frac{75}{100}"
+            },
+            {
+              "explain": "Convert \\(\\frac{75}{100}\\) to a decimal.",
+              "work": "0.75"
+            },
+            {
+              "explain": "Check by division: \\(3.00 \\div 4 = 0.75\\).",
+              "work": "0.75"
+            },
+            {
+              "explain": "State the decimal numeral.",
+              "work": "0.75"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q11",
+          "type": "mc",
+          "stem": "Evaluate \\(6.4 + 0.32 + 5.006\\).",
+          "options": [
+            "\\(11.726\\)",
+            "\\(11.438\\)",
+            "\\(12.726\\)",
+            "\\(11.786\\)"
+          ],
+          "answer": 0,
+          "hint": "Line up the decimal points and pad with trailing zeros: \\(6.400 + 0.320 + 5.006\\).",
+          "keyPoints": [
+            {
+              "text": "6.4 + 0.32 + 5.006",
+              "note": "Align decimal points: 6.400 + 0.320 + 5.006 = 11.726."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write all three numbers with three decimal places so place values align.",
+              "work": "6.400 + 0.320 + 5.006"
+            },
+            {
+              "explain": "Add the decimal parts: \\(0.400 + 0.320 + 0.006 = 0.726\\).",
+              "work": "0.726"
+            },
+            {
+              "explain": "Add the whole number parts: \\(6 + 0 + 5 = 11\\).",
+              "work": "11"
+            },
+            {
+              "explain": "Combine whole and decimal parts.",
+              "work": "11.726"
             }
           ],
           "timeLimit": 60,
@@ -7692,6 +7809,84 @@
             {
               "explain": "Round to 1 decimal place (\\(7 \\ge 5\\), so round \\(5\\) up to \\(6\\)).",
               "work": "3581.6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q1e",
+          "type": "mc",
+          "stem": "Evaluate \\(\\sqrt{25 + 36}\\) correct to 1 decimal place.",
+          "options": [
+            "\\(11.0\\)",
+            "\\(7.7\\)",
+            "\\(8.0\\)",
+            "\\(7.8\\)"
+          ],
+          "answer": 3,
+          "hint": "Add UNDER the square root first (\\(25 + 36 = 61\\)), then take \\(\\sqrt{61} \\approx 7.81\\) — do NOT split into \\(\\sqrt{25} + \\sqrt{36}\\)!",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{25 + 36}",
+              "note": "Add first: 25 + 36 = 61, then take the square root (≈ 7.8)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the numbers inside the square root first.",
+              "work": "25 + 36 = 61"
+            },
+            {
+              "explain": "Take the square root of \\(61\\).",
+              "work": "\\sqrt{61} \\approx 7.8102"
+            },
+            {
+              "explain": "Round to 1 decimal place (second decimal digit is \\(1 < 5\\)).",
+              "work": "7.8"
+            },
+            {
+              "explain": "Note that \\(\\sqrt{25 + 36} \\ne 5 + 6\\).",
+              "work": "7.8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q1h",
+          "type": "mc",
+          "stem": "Evaluate \\(6.2 \\div 2.5\\) correct to 1 decimal place.",
+          "options": [
+            "\\(2.4\\)",
+            "\\(2.6\\)",
+            "\\(2.5\\)",
+            "\\(15.5\\)"
+          ],
+          "answer": 2,
+          "hint": "Compute \\(6.2 \\div 2.5 = 2.48\\), then round to 1 decimal place (\\(8 \\ge 5\\), so round up to \\(2.5\\)).",
+          "keyPoints": [
+            {
+              "text": "6.2 \\div 2.5",
+              "note": "6.2 ÷ 2.5 = 2.48, which rounds to 2.5 (1 d.p.)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both numbers by \\(10\\) to clear decimals.",
+              "work": "62 \\div 25"
+            },
+            {
+              "explain": "Multiply top and bottom by \\(4\\) to get hundredths.",
+              "work": "\\frac{248}{100} = 2.48"
+            },
+            {
+              "explain": "Inspect the second decimal digit (\\(8 \\ge 5\\)) to round to 1 decimal place.",
+              "work": "2.48 \\approx 2.5"
+            },
+            {
+              "explain": "State the rounded answer.",
+              "work": "2.5"
             }
           ],
           "timeLimit": 60,

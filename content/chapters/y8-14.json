@@ -1419,6 +1419,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q9a",
+          "type": "mc",
+          "stem": "What ratio is \\(\\pi\\) equal to for every circle?",
+          "options": [
+            "\\(\\text{Circumference} \\div \\text{Diameter}\\)",
+            "\\(\\text{Area} \\div \\text{Diameter}\\)",
+            "\\(\\text{Circumference} \\div \\text{Radius}\\)",
+            "\\(\\text{Diameter} \\div \\text{Circumference}\\)"
+          ],
+          "answer": 0,
+          "hint": "Rearrange \\(C = \\pi d\\) to solve for \\(\\pi\\): \\(\\pi = \\dfrac{C}{d}\\).",
+          "keyPoints": [
+            {
+              "text": "ratio is \\(\\pi\\) equal to",
+              "note": "Since C = πd, π = C ÷ d for every circle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the circumference formula in terms of diameter.",
+              "work": "C = \\pi d"
+            },
+            {
+              "explain": "Divide both sides by the diameter \\(d\\).",
+              "work": "\\pi = \\frac{C}{d}"
+            },
+            {
+              "explain": "Interpret \\(\\frac{C}{d}\\) as the ratio of circumference to diameter.",
+              "work": "\\pi = C \\div d"
+            },
+            {
+              "explain": "Select Circumference \\(\\div\\) Diameter.",
+              "work": "C \\div d"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3447,6 +3486,90 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q24",
+          "type": "mc",
+          "stem": "Using \\(\\pi = \\dfrac{22}{7}\\), what is the circumference of a circle of diameter \\(14\\text{ cm}\\)?",
+          "options": [
+            "\\(88\\text{ cm}\\)",
+            "\\(44\\text{ cm}\\)",
+            "\\(22\\text{ cm}\\)",
+            "\\(154\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use \\(C = \\pi d = \\dfrac{22}{7} \\times 14\\); cancel \\(14 \\div 7 = 2\\), then \\(22 \\times 2 = 44\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "diameter \\(14\\text{ cm}\\)",
+              "note": "C = πd = (22/7) × 14 = 44 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the circumference formula using diameter \\(d\\).",
+              "work": "C = \\pi d"
+            },
+            {
+              "explain": "Substitute \\(\\pi = \\frac{22}{7}\\) and \\(d = 14\\).",
+              "work": "C = \\frac{22}{7} \\times 14"
+            },
+            {
+              "explain": "Cancel \\(7\\) into \\(14\\) to get \\(2\\).",
+              "work": "C = 22 \\times 2 = 44"
+            },
+            {
+              "explain": "Include centimetre units.",
+              "work": "44\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q9b",
+          "type": "mc",
+          "stem": "What is the circumference of the circle shown below (diameter \\(10\\text{ cm}\\)), correct to 2 decimal places?",
+          "options": [
+            "\\(62.83\\text{ cm}\\)",
+            "\\(31.42\\text{ cm}\\)",
+            "\\(78.54\\text{ cm}\\)",
+            "\\(31.41\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use \\(C = \\pi d = 10\\pi \\approx 31.4159\\), which rounds to \\(31.42\\text{ cm}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 125\" width=\"170\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <circle cx=\"85\" cy=\"62\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"40\" y1=\"70\" x2=\"130\" y2=\"54\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <circle cx=\"85\" cy=\"62\" r=\"3\" fill=\"#1e293b\"/>\n  <text x=\"85\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">10 cm</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "diameter \\(10\\text{ cm}\\)",
+              "note": "C = π × 10 ≈ 31.4159 → 31.42 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the diameter \\(d = 10\\text{ cm}\\) (red) across the centre.",
+              "work": "d = 10\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 125\" width=\"170\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <circle cx=\"85\" cy=\"62\" r=\"46\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <line x1=\"40\" y1=\"70\" x2=\"130\" y2=\"54\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n  <circle cx=\"85\" cy=\"62\" r=\"3\" fill=\"#1e293b\"/>\n  <text x=\"85\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">10 cm</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Substitute into \\(C = \\pi d\\).",
+              "work": "C = \\pi \\times 10"
+            },
+            {
+              "explain": "Evaluate \\(10\\pi \\approx 31.4159\\).",
+              "work": "C \\approx 31.4159"
+            },
+            {
+              "explain": "Round to 2 decimal places.",
+              "work": "31.42\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5227,6 +5350,135 @@
             {
               "explain": "Round to 2 decimal places.",
               "work": "8.04\\text{ units}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q25",
+          "type": "mc",
+          "stem": "Using \\(\\pi = \\dfrac{22}{7}\\), what is the area of a circle of diameter \\(14\\text{ cm}\\)?",
+          "options": [
+            "\\(616\\text{ cm}^2\\)",
+            "\\(44\\text{ cm}^2\\)",
+            "\\(154\\text{ cm}^2\\)",
+            "\\(77\\text{ cm}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Halve the diameter first to get radius \\(r = 7\\text{ cm}\\), then use \\(A = \\dfrac{22}{7} \\times 7 \\times 7\\).",
+          "keyPoints": [
+            {
+              "text": "diameter \\(14\\text{ cm}\\)",
+              "note": "Radius r = 7 cm; A = (22/7) × 7 × 7 = 22 × 7 = 154 cm²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Halve the diameter to find the radius.",
+              "work": "r = \\frac{14}{2} = 7\\text{ cm}"
+            },
+            {
+              "explain": "Substitute \\(\\pi = \\frac{22}{7}\\) and \\(r = 7\\) into \\(A = \\pi r^2\\).",
+              "work": "A = \\frac{22}{7} \\times 7 \\times 7"
+            },
+            {
+              "explain": "Cancel one factor of \\(7\\) from numerator and denominator.",
+              "work": "A = 22 \\times 7 = 154"
+            },
+            {
+              "explain": "Include square centimetre units.",
+              "work": "154\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q9c",
+          "type": "mc",
+          "stem": "What is the area of the circle shown below (radius \\(5\\)), correct to 2 decimal places?",
+          "options": [
+            "\\(31.42\\text{ units}^2\\)",
+            "\\(19.63\\text{ units}^2\\)",
+            "\\(78.54\\text{ units}^2\\)",
+            "\\(25.00\\text{ units}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Use \\(A = \\pi r^2 = \\pi \\times 5^2 = 25\\pi \\approx 78.54\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 125\" width=\"170\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <circle cx=\"85\" cy=\"62\" r=\"46\" fill=\"none\" fill-opacity=\"0.4\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <circle cx=\"85\" cy=\"62\" r=\"3\" fill=\"#1e293b\"/>\n  <line x1=\"85\" y1=\"62\" x2=\"130\" y2=\"52\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <text x=\"110\" y=\"72\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">5</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "radius \\(5\\)",
+              "note": "A = π × 5² = 25π ≈ 78.54."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the radius \\(r = 5\\) (red) from the centre to the edge.",
+              "work": "r = 5",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 125\" width=\"170\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <circle cx=\"85\" cy=\"62\" r=\"46\" fill=\"#dbeafe\" fill-opacity=\"0.4\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <circle cx=\"85\" cy=\"62\" r=\"3\" fill=\"#1e293b\"/>\n  <line x1=\"85\" y1=\"62\" x2=\"130\" y2=\"52\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n  <text x=\"110\" y=\"72\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">5</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Substitute into \\(A = \\pi r^2\\).",
+              "work": "A = \\pi \\times 5^2 = 25\\pi"
+            },
+            {
+              "explain": "Evaluate \\(25\\pi \\approx 78.5398\\).",
+              "work": "A \\approx 78.5398"
+            },
+            {
+              "explain": "Round to 2 decimal places.",
+              "work": "78.54\\text{ units}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q9di",
+          "type": "mc",
+          "stem": "For the cylinder shown below (diameter \\(6\\text{ cm}\\), height \\(4\\text{ cm}\\)), find the area of the circular base, correct to 1 decimal place.",
+          "options": [
+            "\\(113.1\\text{ cm}^2\\)",
+            "\\(18.8\\text{ cm}^2\\)",
+            "\\(9.4\\text{ cm}^2\\)",
+            "\\(28.3\\text{ cm}^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Halve the diameter first to get radius \\(r = 3\\text{ cm}\\), then use \\(A = \\pi \\times 3^2 = 9\\pi\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 120\" width=\"210\" height=\"120\" style=\"max-width:100%;height:auto\">\n  <ellipse cx=\"92\" cy=\"28\" rx=\"48\" ry=\"11\" fill=\"none\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"44\" y1=\"28\" x2=\"44\" y2=\"82\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"140\" y1=\"28\" x2=\"140\" y2=\"82\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <path d=\"M44,82 A48,11 0 0,0 140,82\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <text x=\"166\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">4 cm</text>\n  <text x=\"92\" y=\"110\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">6 cm</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "area of the circular base",
+              "note": "Diameter = 6 cm → r = 3 cm; A = 9π ≈ 28.3 cm²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Halve the diameter \\(6\\text{ cm}\\) (red) to get the radius.",
+              "work": "r = \\frac{6}{2} = 3\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 120\" width=\"210\" height=\"120\" style=\"max-width:100%;height:auto\">\n  <ellipse cx=\"92\" cy=\"28\" rx=\"48\" ry=\"11\" fill=\"#dbeafe\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"44\" y1=\"28\" x2=\"44\" y2=\"82\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"140\" y1=\"28\" x2=\"140\" y2=\"82\" stroke=\"#2563eb\" stroke-width=\"2.6\"/>\n  <path d=\"M44,82 A48,11 0 0,0 140,82\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <text x=\"166\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">4 cm</text>\n  <text x=\"92\" y=\"110\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">6 cm</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(r = 3\\) into \\(A = \\pi r^2\\).",
+              "work": "A = \\pi \\times 3^2 = 9\\pi"
+            },
+            {
+              "explain": "Evaluate \\(9\\pi \\approx 28.274\\).",
+              "work": "A \\approx 28.274"
+            },
+            {
+              "explain": "Round to 1 decimal place.",
+              "work": "28.3\\text{ cm}^2"
             }
           ],
           "timeLimit": 60,
