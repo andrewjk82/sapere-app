@@ -43,7 +43,7 @@ export default function PaperMarkModal({ session, paper, result, onSaved, onClos
   const save = async () => {
     setSaving(true);
     const now = new Date().toISOString();
-    const paperMarks = { ...(session.paperMarks || {}), [paper.id]: buildPaperResult(data.qs, marks, { score, total, markedAt: now }) };
+    const paperMarks = { ...(session.paperMarks || {}), [paper.id]: buildPaperResult(data.qs, marks, { score, total, markedAt: now, reviewed: result?.reviewed }) };
     const finish = !session.isHomeworkCompleted && papersFinishHomework(session, paperMarks) ? { isHomeworkCompleted: true, homeworkCompletedAt: now } : {};
     try {
       await updateDoc(doc(db, 'sessions', session.id), { [`paperMarks.${paper.id}`]: paperMarks[paper.id], ...finish });

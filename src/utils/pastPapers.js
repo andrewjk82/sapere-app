@@ -53,17 +53,19 @@ export const papersByGrade = (papers) => {
 };
 
 /**
- * Marking. The session keeps `paperMarks: { [paperId]: { marks: { [questionId]: 'x' | 'h' }, right, count, score?, total?, markedAt } }`:
+ * Marking. The session keeps `paperMarks: { [paperId]: { marks: { [questionId]: 'x' | 'h' }, right, count, score?, total?, markedAt, reviewed? } }`:
  * only wrong (x) and half-right (h) questions are stored, everything else in the paper was right. `right / count` covers
- * the questions in the bank; `score / total` is the mark written on the paper, when the teacher enters one.
+ * the questions in the bank; `score / total` is the mark written on the paper, when the teacher enters one; `reviewed`
+ * lists the wrong questions already gone through together.
  */
 export const nextMark = (mark) => ({ '': 'x', x: 'h', h: '' }[mark || '']);
 
-export const buildPaperResult = (qs, marks, { score = '', total = '', markedAt }) => {
+export const buildPaperResult = (qs, marks, { score = '', total = '', markedAt, reviewed = [] }) => {
   const kept = Object.fromEntries(qs.map(([id]) => [id, marks[id]]).filter(([, m]) => m === 'x' || m === 'h'));
   const lost = Object.values(kept).reduce((n, m) => n + (m === 'x' ? 1 : 0.5), 0);
+  const stillReviewed = reviewed.filter((id) => kept[id]);
   const hasScore = String(score).trim() !== '' && Number(total) > 0;
-  return { marks: kept, right: qs.length - lost, count: qs.length, ...(hasScore ? { score: Number(score), total: Number(total) } : {}), markedAt };
+  return { marks: kept, right: qs.length - lost, count: qs.length, ...(hasScore ? { score: Number(score), total: Number(total) } : {}), ...(stillReviewed.length ? { reviewed: stillReviewed } : {}), markedAt };
 };
 
 /** '' when the typed paper mark is fine (or left empty), otherwise what is wrong with it. */
@@ -88,6 +90,32 @@ export const paperAssignments = (sessions) => (sessions || [])
   .filter((s) => s.homeworkStatus !== 'excused' && s.homeworkStatus !== 'deleted')
   .flatMap((session) => lessonPapers(session).map((paper) => ({ session, paper, result: session.paperMarks?.[paper.id] || null })))
   .sort((a, b) => Number(Boolean(a.result)) - Number(Boolean(b.result)) || (b.session.date || '').localeCompare(a.session.date || ''));
+
+/** Wrong questions not gone through yet, per paper, newest first: [{ paper, date, count, who: { [questionId]: [{ id: sessionId, name }] } }]. */
+export const papersToReview = (sessions) => {
+  const by = new Map();
+  paperAssignments(sessions).forEach(({ session, paper, result }) => {
+    const done = new Set(result?.reviewed || []);
+    Object.keys(result?.marks || {}).filter((id) => !done.has(id)).forEach((id) => {
+      const entry = by.get(paper.id) || { paper, date: '', count: 0, who: {} };
+      if (!entry.who[id]) { entry.who[id] = []; entry.count += 1; }
+      entry.who[id].push({ id: session.id, name: session.studentName || 'student' });
+      if ((session.date || '') > entry.date) entry.date = session.date;
+      by.set(paper.id, entry);
+    });
+  });
+  return [...by.values()].sort((a, b) => b.date.localeCompare(a.date));
+};
+
+/** The same as review-page items in the paper's own order: "Q11a · Section 2". Questions no longer in the paper go last. */
+export const reviewItems = (entry, data) => {
+  const known = (data?.qs || []).filter(([id]) => entry.who[id]);
+  const rest = Object.keys(entry.who).filter((id) => !known.some((q) => q[0] === id));
+  return [
+    ...known.map(([id, label, token]) => ({ id, title: [`Q${label}`, token && sectionName(token)].filter(Boolean).join(' · '), when: entry.paper.title, who: entry.who[id] })),
+    ...rest.map((id) => ({ id, title: 'Question', when: entry.paper.title, who: entry.who[id] })),
+  ];
+};
 
 /** Lost marks per topic, most first: [{ id, title, lost, count }]. */
 export const weakTopics = (paper, marks) => {

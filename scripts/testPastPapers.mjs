@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { buildPapers, paperOf, splitLabel } from '../tools/content/papers.mjs';
-import { buildPaperResult, nextMark, paperAssignments, paperScoreProblem, papersFinishHomework, resultText, sectionName, weakTopics, lessonPapers, papersGiven, searchPapers, withPaperLines, withoutPaperLines } from '../src/utils/pastPapers.js';
+import { papersToReview, reviewItems, buildPaperResult, nextMark, paperAssignments, paperScoreProblem, papersFinishHomework, resultText, sectionName, weakTopics, lessonPapers, papersGiven, searchPapers, withPaperLines, withoutPaperLines } from '../src/utils/pastPapers.js';
 
 // Ids → papers
 assert.equal(paperOf('khs02-y8-t4-pa-q7').paper.title, undefined);
@@ -44,4 +44,11 @@ assert.equal(papersFinishHomework({ homework: withPaperLines('', P), homeworkPap
 const lesson = (id, date, more) => ({ id, date, homework: text, homeworkPapers: P, ...more });
 assert.deepEqual(paperAssignments([lesson('new', '2026-12-08', { paperMarks: { a: res } }), lesson('old', '2026-12-01'), lesson('ex', '2026-12-02', { homeworkStatus: 'excused' })]).map((x) => x.session.id), ['old', 'new']);
 assert.deepEqual(['s1', 'pb', 's2-p4', 'nc', 'a', 'alg'].map(sectionName), ['Section 1', 'Part B', 'Section 2 · Part 4', 'Non-calculator', 'Section A', 'Algebra']);
+// Solve together: one entry per paper, shared misses once, reviewed ones gone, paper order kept
+const g = [lesson('A', '2026-12-08', { studentName: 'A', paperMarks: { a: { marks: { q3: 'x', q1: 'h', old: 'x' } } } }), lesson('B', '2026-12-08', { studentName: 'B', paperMarks: { a: { marks: { q3: 'x', q2: 'x' }, reviewed: ['q2'] } } })];
+const [rev, ...none] = papersToReview(g);
+assert.equal(none.length, 0); assert.equal(rev.count, 3);
+assert.deepEqual(reviewItems(rev, { qs: [['q1', '1', ''], ['q2', '2', ''], ['q3', '3a', 's2']] }).map((i) => [i.id, i.title, i.who.map((w) => w.name).join('')]), [['q1', 'Q1', 'A'], ['q3', 'Q3a · Section 2', 'AB'], ['old', 'Question', 'A']]);
+assert.deepEqual(papersToReview([lesson('A', '2026-12-08')]), []);
+assert.deepEqual(buildPaperResult(Q, { q1: 'x' }, { markedAt: 'n', reviewed: ['q1', 'q3'] }).reviewed, ['q1']);   // re-marking keeps what was reviewed
 console.log('past papers: ok');

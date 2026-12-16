@@ -15,6 +15,7 @@ import './exam-mistakes.css';
 const EXAM_NAME = { 'sch-oc': 'OC', 'sch-selective': 'Selective', 'sch-acer': 'Scholarship' };
 const weekText = (w) => new Date(`${w}T12:00:00`).toLocaleDateString('en-AU', { day: 'numeric', month: 'short' });
 
+// Items: { id: questionId, who: [{ id, name }] } plus examId + weekId (exam mistakes) or title + when (past papers).
 // Full screen: one missed question at a time, question on the left, notepad on the right.
 export function ReviewPage({ items, onDone, onClose }) {
   const { layout, canChoose, setLayoutChoice, split, setSplit } = useSplitLayout();
@@ -56,13 +57,13 @@ export function ReviewPage({ items, onDone, onClose }) {
   );
 
   return createPortal(
-    <div className="exm" role="dialog" aria-modal="true" aria-label="Exam mistakes">
+    <div className="exm" role="dialog" aria-modal="true" aria-label={item?.title ? 'Past paper mistakes' : 'Exam mistakes'}>
       <header className="exm-top">
         <button type="button" className="exm-btn" onClick={onClose}>Back</button>
         {item && (
           <div className="exm-title">
-            <b>{Math.min(index, items.length - 1) + 1} / {items.length} · {EXAM_NAME[item.examId] || item.examId}</b>
-            <span>Missed by {item.who.map((w) => w.name).join(', ')} · week of {weekText(item.weekId)}</span>
+            <b>{Math.min(index, items.length - 1) + 1} / {items.length} · {item.title || EXAM_NAME[item.examId] || item.examId}</b>
+            <span>Missed by {item.who.map((w) => w.name).join(', ')} · {item.when || `week of ${weekText(item.weekId)}`}</span>
           </div>
         )}
         {canChoose && <SplitLayoutToggle layout={layout} onChange={setLayoutChoice} />}
