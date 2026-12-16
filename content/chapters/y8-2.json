@@ -7423,6 +7423,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q2",
+          "type": "mc",
+          "stem": "Write \\(0.8\\) as a simple fraction in simplest form.",
+          "options": [
+            "\\(\\dfrac{8}{10}\\)",
+            "\\(\\dfrac{4}{5}\\)",
+            "\\(\\dfrac{4}{10}\\)",
+            "\\(\\dfrac{2}{5}\\)"
+          ],
+          "answer": 1,
+          "hint": "\\(0.8 = \\dfrac{8}{10}\\); divide top and bottom by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "0.8",
+              "note": "8 tenths = 8/10, then simplify by dividing by 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(0.8\\) as a fraction over \\(10\\).",
+              "work": "0.8 = \\frac{8}{10}"
+            },
+            {
+              "explain": "Find the HCF of \\(8\\) and \\(10\\): it is \\(2\\).",
+              "work": "\\text{HCF}(8, 10) = 2"
+            },
+            {
+              "explain": "Divide numerator and denominator by \\(2\\).",
+              "work": "\\frac{8 \\div 2}{10 \\div 2} = \\frac{4}{5}"
+            },
+            {
+              "explain": "Confirm \\(\\dfrac{4}{5}\\) is in simplest form.",
+              "work": "\\frac{4}{5}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

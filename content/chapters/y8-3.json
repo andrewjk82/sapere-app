@@ -8631,6 +8631,162 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q3",
+          "type": "mc",
+          "stem": "Evaluate \\(\\sqrt{16} + \\sqrt{9}\\).",
+          "options": [
+            "\\(5\\)",
+            "\\(25\\)",
+            "\\(7\\)",
+            "\\(12\\)"
+          ],
+          "answer": 2,
+          "hint": "Take each square root SEPARATELY first (\\(\\sqrt{16} = 4\\) and \\(\\sqrt{9} = 3\\)), then add them.",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{16} + \\sqrt{9}",
+              "note": "Evaluate each root individually before adding."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate \\(\\sqrt{16} = 4\\) since \\(4^2 = 16\\).",
+              "work": "\\sqrt{16} = 4"
+            },
+            {
+              "explain": "Evaluate \\(\\sqrt{9} = 3\\) since \\(3^2 = 9\\).",
+              "work": "\\sqrt{9} = 3"
+            },
+            {
+              "explain": "Add the two results together.",
+              "work": "4 + 3 = 7"
+            },
+            {
+              "explain": "Confirm the final answer is \\(7\\).",
+              "work": "7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q4",
+          "type": "mc",
+          "stem": "Evaluate \\(\\sqrt{16 + 9}\\).",
+          "options": [
+            "\\(7\\)",
+            "\\(25\\)",
+            "\\(12.5\\)",
+            "\\(5\\)"
+          ],
+          "answer": 3,
+          "hint": "Add INSIDE the square root first (\\(16 + 9 = 25\\)), then take the square root.",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{16 + 9}",
+              "note": "Add under the radical sign before taking the square root."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the two numbers inside the square root sign first.",
+              "work": "16 + 9 = 25"
+            },
+            {
+              "explain": "Rewrite the expression as \\(\\sqrt{25}\\).",
+              "work": "\\sqrt{25}"
+            },
+            {
+              "explain": "Take the positive square root of \\(25\\) since \\(5^2 = 25\\).",
+              "work": "5"
+            },
+            {
+              "explain": "Notice that \\(\\sqrt{16 + 9} = 5 \\neq 7 = \\sqrt{16} + \\sqrt{9}\\).",
+              "work": "5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q12",
+          "type": "mc",
+          "stem": "Evaluate \\(8^2 - 3^2\\).",
+          "options": [
+            "\\(25\\)",
+            "\\(10\\)",
+            "\\(58\\)",
+            "\\(55\\)"
+          ],
+          "answer": 3,
+          "hint": "Square each number first (\\(8^2 = 64\\), \\(3^2 = 9\\)), then subtract (do NOT do \\((8 - 3)^2 = 25\\)!).",
+          "keyPoints": [
+            {
+              "text": "8^2 - 3^2",
+              "note": "Evaluate 64 − 9."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate \\(8^2 = 8 \\times 8 = 64\\).",
+              "work": "8^2 = 64"
+            },
+            {
+              "explain": "Evaluate \\(3^2 = 3 \\times 3 = 9\\).",
+              "work": "3^2 = 9"
+            },
+            {
+              "explain": "Subtract \\(9\\) from \\(64\\).",
+              "work": "64 - 9 = 55"
+            },
+            {
+              "explain": "Confirm the result is \\(55\\).",
+              "work": "55"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q24",
+          "type": "mc",
+          "stem": "If \\(x^2 = 62\\), between which two consecutive positive whole numbers does \\(x\\) lie?",
+          "options": [
+            "\\(6\\) and \\(7\\)",
+            "\\(8\\) and \\(9\\)",
+            "\\(30\\) and \\(31\\)",
+            "\\(7\\) and \\(8\\)"
+          ],
+          "answer": 3,
+          "hint": "Compare \\(62\\) to nearby perfect squares: \\(7^2 = 49\\) and \\(8^2 = 64\\).",
+          "keyPoints": [
+            {
+              "text": "x^2 = 62",
+              "note": "49 < 62 < 64, so 7 < x < 8."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List perfect squares near \\(62\\): \\(7^2 = 49\\) and \\(8^2 = 64\\).",
+              "work": "7^2 = 49, \\quad 8^2 = 64"
+            },
+            {
+              "explain": "Notice that \\(62\\) lies strictly between \\(49\\) and \\(64\\).",
+              "work": "49 < 62 < 64"
+            },
+            {
+              "explain": "Take the positive square root of all three parts.",
+              "work": "7 < \\sqrt{62} < 8"
+            },
+            {
+              "explain": "Therefore, \\(x\\) lies between \\(7\\) and \\(8\\).",
+              "work": "7 < x < 8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

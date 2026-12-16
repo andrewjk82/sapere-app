@@ -11041,6 +11041,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q15",
+          "type": "mc",
+          "stem": "Fully factorise \\(2am - 4pm\\).",
+          "options": [
+            "\\(2(am - 2pm)\\)",
+            "\\(m(2a - 4p)\\)",
+            "\\(2m(a - 4p)\\)",
+            "\\(2m(a - 2p)\\)"
+          ],
+          "answer": 3,
+          "hint": "Take out BOTH common factors: \\(2\\) from the numbers and \\(m\\) from the pronumerals (HCF \\(= 2m\\)).",
+          "keyPoints": [
+            {
+              "text": "Fully factorise",
+              "note": "HCF of 2am and 4pm is 2m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of \\(2am\\) and \\(4pm\\): \\(2\\) divides both coefficients and \\(m\\) appears in both terms.",
+              "work": "\\text{HCF} = 2m"
+            },
+            {
+              "explain": "Divide each term by \\(2m\\).",
+              "work": "\\frac{2am}{2m} = a, \\quad \\frac{-4pm}{2m} = -2p"
+            },
+            {
+              "explain": "Write the fully factorised expression.",
+              "work": "2m(a - 2p)"
+            },
+            {
+              "explain": "Verify by expanding: \\(2m(a - 2p) = 2am - 4pm\\).",
+              "work": "2m(a - 2p)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

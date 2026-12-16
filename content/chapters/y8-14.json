@@ -1284,6 +1284,96 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 260 165\" width=\"260\" height=\"165\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <circle cx=\"115\" cy=\"80\" r=\"54\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <path d=\"M 61.2 84.7 A 54 54 0 0 1 124.4 26.8 Z\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <circle cx=\"115\" cy=\"80\" r=\"2.6\" fill=\"#0f172a\"/>\n    \n  </svg>"
           }
+        },
+        {
+          "id": "khs06-y8-t4-s1-q16",
+          "type": "mc",
+          "stem": "What fraction of a full circle is shown by the \\(120^\\circ\\) sector below?",
+          "options": [
+            "\\(\\dfrac{1}{3}\\)",
+            "\\(\\dfrac{1}{4}\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{2}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "A full circle is \\(360^\\circ\\), so simplify \\(\\dfrac{120}{360}\\).",
+          "keyPoints": [
+            {
+              "text": "120^\\circ",
+              "note": "Divide 120° by 360° and simplify."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the sector angle over a full revolution (\\(360^\\circ\\)).",
+              "work": "\\frac{120^\\circ}{360^\\circ}",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 210 125\" width=\"210\" height=\"125\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <path d=\"M 105 94 L 62 34 A 74 74 0 0 1 179 94 Z\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"112\" y=\"80\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">120°</text>\n    <text x=\"105\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">120° / 360° = 1/3 of circle</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Cancel a zero from numerator and denominator to get \\(\\dfrac{12}{36}\\).",
+              "work": "\\frac{12}{36}"
+            },
+            {
+              "explain": "Divide top and bottom by \\(12\\).",
+              "work": "\\frac{12 \\div 12}{36 \\div 12} = \\frac{1}{3}"
+            },
+            {
+              "explain": "Therefore, the sector is \\(\\dfrac{1}{3}\\) of a full circle.",
+              "work": "\\frac{1}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 210 125\" width=\"210\" height=\"125\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <path d=\"M 105 94 L 62 34 A 74 74 0 0 1 179 94 Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"112\" y=\"80\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">120°</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs06-y8-t4-s1-q17",
+          "type": "mc",
+          "stem": "Name the parts of the circle indicated by \\(17\\) (the straight line segment) and \\(18\\) (the shaded region) in the diagram below.",
+          "options": [
+            "\\(17\\): Diameter, \\; \\(18\\): Minor sector",
+            "\\(17\\): Chord, \\; \\(18\\): Minor segment",
+            "\\(17\\): Radius, \\; \\(18\\): Minor segment",
+            "\\(17\\): Chord, \\; \\(18\\): Minor sector"
+          ],
+          "answer": 1,
+          "hint": "Line \\(17\\) joins two points on the circumference without passing through the centre (a chord), and region \\(18\\) is bounded by that chord and an arc (a minor segment).",
+          "keyPoints": [
+            {
+              "text": "17\\) (the straight line segment) and \\(18\\) (the shaded region)",
+              "note": "A chord cuts off a segment (not a sector)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Inspect part \\(17\\) (highlighted in red): it is a straight line joining two points on the circle without passing through the centre — this is a chord.",
+              "work": "17: \\text{Chord}",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 240 140\" width=\"240\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <circle cx=\"96\" cy=\"70\" r=\"50\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <path d=\"M 52 94 A 50 50 0 0 0 144 82 Z\" fill=\"rgba(59,130,246,0.25)\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"52\" y1=\"94\" x2=\"144\" y2=\"82\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n    <circle cx=\"96\" cy=\"70\" r=\"2.5\" fill=\"#0f172a\"/>\n    <line x1=\"162\" y1=\"54\" x2=\"118\" y2=\"84\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <text x=\"168\" y=\"58\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">17: Chord</text>\n    <line x1=\"162\" y1=\"106\" x2=\"108\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <text x=\"168\" y=\"110\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">18: Segment</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Inspect part \\(18\\) (highlighted in blue): it is the smaller region enclosed by the chord and its arc — this is a minor segment.",
+              "work": "18: \\text{Minor segment}"
+            },
+            {
+              "explain": "Note that a sector is bounded by two radii and an arc (like a pizza slice), not a chord.",
+              "work": "\\text{Segment} \\neq \\text{Sector}"
+            },
+            {
+              "explain": "Therefore, \\(17\\) is a chord and \\(18\\) is a minor segment.",
+              "work": "\\text{Chord, Minor segment}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 240 140\" width=\"240\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <circle cx=\"96\" cy=\"70\" r=\"50\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <path d=\"M 52 94 A 50 50 0 0 0 144 82 Z\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"52\" y1=\"94\" x2=\"144\" y2=\"82\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <circle cx=\"96\" cy=\"70\" r=\"2.5\" fill=\"#0f172a\"/>\n    <line x1=\"162\" y1=\"54\" x2=\"118\" y2=\"84\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <text x=\"168\" y=\"58\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">17</text>\n    <line x1=\"162\" y1=\"106\" x2=\"108\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <text x=\"168\" y=\"110\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">18</text>\n  </svg>"
+          }
         }
       ]
     },
@@ -3099,6 +3189,96 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 230 145\" width=\"230\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <path d=\"M 60 36 L 60 112 A 54 15 0 0 0 168 112 L 168 36\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <ellipse cx=\"114\" cy=\"36\" rx=\"54\" ry=\"15\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <path d=\"M 60 64 A 54 14 0 0 0 168 64\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-dasharray=\"5,3\"/>\n    <text x=\"176\" y=\"70\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">C = 125 cm</text>\n    \n  </svg>"
           }
+        },
+        {
+          "id": "khs06-y8-t4-s1-q19",
+          "type": "mc",
+          "stem": "Using \\(\\pi = 3\\dfrac{1}{7}\\), calculate the circumference of the circle shown below (radius \\(7\\text{ cm}\\)).",
+          "options": [
+            "\\(22\\text{ cm}\\)",
+            "\\(154\\text{ cm}\\)",
+            "\\(44\\text{ cm}\\)",
+            "\\(42\\text{ cm}\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert \\(3\\dfrac{1}{7} = \\dfrac{22}{7}\\) and substitute \\(r = 7\\) into \\(C = 2\\pi r\\).",
+          "keyPoints": [
+            {
+              "text": "\\pi = 3\\dfrac{1}{7}",
+              "note": "3 1/7 = 22/7; substitute into C = 2πr with r = 7."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the mixed number \\(3\\dfrac{1}{7}\\) into an improper fraction.",
+              "work": "3\\frac{1}{7} = \\frac{22}{7}",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 210 130\" width=\"210\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <circle cx=\"105\" cy=\"64\" r=\"46\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\"/>\n    <line x1=\"105\" y1=\"64\" x2=\"151\" y2=\"64\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n    <circle cx=\"105\" cy=\"64\" r=\"2.5\" fill=\"#0f172a\"/>\n    <text x=\"128\" y=\"56\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">7 cm</text>\n    <text x=\"105\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">C = 2 × (22/7) × 7 = 44 cm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(\\pi = \\dfrac{22}{7}\\) and \\(r = 7\\) into \\(C = 2\\pi r\\).",
+              "work": "C = 2 \\times \\frac{22}{7} \\times 7"
+            },
+            {
+              "explain": "Cancel the \\(7\\) in the numerator and denominator.",
+              "work": "C = 2 \\times 22 = 44"
+            },
+            {
+              "explain": "Write the circumference with units.",
+              "work": "44\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 210 130\" width=\"210\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <circle cx=\"105\" cy=\"64\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"105\" y1=\"64\" x2=\"151\" y2=\"64\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <circle cx=\"105\" cy=\"64\" r=\"2.5\" fill=\"#0f172a\"/>\n    <text x=\"128\" y=\"56\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">7 cm</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs06-y8-t4-s1-q30",
+          "type": "mc",
+          "stem": "The diagram shows a track with two \\(80\\text{ m}\\) straight sides and semicircular ends of diameter \\(70\\text{ m}\\). The distance around the track in metres is:",
+          "options": [
+            "\\(70\\pi + 300\\)",
+            "\\(70\\pi + 160\\)",
+            "\\(140\\pi + 160\\)",
+            "\\(140\\pi + 300\\)"
+          ],
+          "answer": 1,
+          "hint": "Two identical semicircles of diameter \\(70\\text{ m}\\) combine to form ONE full circle (circumference \\(70\\pi\\)), plus the two \\(80\\text{ m}\\) straight sides (\\(160\\)).",
+          "keyPoints": [
+            {
+              "text": "semicircular ends",
+              "note": "Two semicircles = 1 full circle of circumference πd = 70π."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the two straight sides along the top and bottom (blue): \\(80 + 80 = 160\\text{ m}\\).",
+              "work": "2 \\times 80 = 160",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 275 135\" width=\"275\" height=\"135\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <path d=\"M 78 26 L 198 26 A 42 42 0 0 1 198 110 L 78 110 A 42 42 0 0 1 78 26 Z\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <line x1=\"78\" y1=\"26\" x2=\"78\" y2=\"110\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"198\" y1=\"26\" x2=\"198\" y2=\"110\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/>\n    <text x=\"138\" y=\"18\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">80 m</text>\n    <text x=\"98\" y=\"72\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">70 m</text>\n    <text x=\"138\" y=\"128\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">2(80) + π(70) = 70π + 160</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Combine the two semicircular ends (diameter \\(70\\text{ m}\\), red) into one full circle.",
+              "work": "C = \\pi d = 70\\pi"
+            },
+            {
+              "explain": "Add the curved length and straight lengths (do NOT include the dashed interior lines).",
+              "work": "70\\pi + 160"
+            },
+            {
+              "explain": "Therefore, the distance around the track is \\(70\\pi + 160\\) metres.",
+              "work": "70\\pi + 160"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 275 135\" width=\"275\" height=\"135\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <path d=\"M 78 26 L 198 26 A 42 42 0 0 1 198 110 L 78 110 A 42 42 0 0 1 78 26 Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"78\" y1=\"26\" x2=\"78\" y2=\"110\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"198\" y1=\"26\" x2=\"198\" y2=\"110\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/>\n    <text x=\"138\" y=\"18\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">80 m</text>\n    <text x=\"98\" y=\"72\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">70 m</text>\n    \n  </svg>"
+          }
         }
       ]
     },
@@ -4709,6 +4889,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s2-p1q8b",
+          "type": "mc",
+          "stem": "A circle has diameter \\(20\\text{ cm}\\). Calculate the area of the circle, correct to 1 decimal place.",
+          "options": [
+            "\\(1256.6\\text{ cm}^2\\)",
+            "\\(62.8\\text{ cm}^2\\)",
+            "\\(314.2\\text{ cm}^2\\)",
+            "\\(157.1\\text{ cm}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Halve the diameter first to get the radius \\(r = 10\\text{ cm}\\), then use \\(A = \\pi r^2\\).",
+          "keyPoints": [
+            {
+              "text": "diameter \\(20\\text{ cm}\\)",
+              "note": "Radius r = 20 ÷ 2 = 10 cm; Area = π × 10²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the radius by halving the diameter \\(20\\text{ cm}\\).",
+              "work": "r = \\frac{20}{2} = 10",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 220 125\" width=\"220\" height=\"125\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <circle cx=\"110\" cy=\"62\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"64\" y1=\"62\" x2=\"156\" y2=\"62\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n    <text x=\"110\" y=\"80\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">d = 20 cm (r = 10)</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(r = 10\\) into \\(A = \\pi r^2\\).",
+              "work": "A = \\pi \\times 10^2 = 100\\pi"
+            },
+            {
+              "explain": "Evaluate \\(100\\pi\\) on a calculator.",
+              "work": "A \\approx 314.159"
+            },
+            {
+              "explain": "Round to 1 decimal place.",
+              "work": "314.2\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 220 125\" width=\"220\" height=\"125\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <circle cx=\"110\" cy=\"62\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"64\" y1=\"62\" x2=\"156\" y2=\"62\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"110\" y=\"80\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">2(4x − y) cm</text>\n  </svg>"
+          }
         }
       ]
     },

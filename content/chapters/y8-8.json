@@ -5774,6 +5774,96 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q13a",
+          "type": "mc",
+          "stem": "In the right-angled triangle \\(LMN\\) shown below, name the hypotenuse.",
+          "options": [
+            "\\(LN\\)",
+            "\\(LM\\)",
+            "\\(MN\\)",
+            "\\(\\angle M\\)"
+          ],
+          "answer": 0,
+          "hint": "The hypotenuse is always the longest side, located directly OPPOSITE the right angle (\\(\\angle M\\)).",
+          "keyPoints": [
+            {
+              "text": "hypotenuse",
+              "note": "The side opposite the 90° angle M is LN."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate the right angle marked at vertex \\(M\\).",
+              "work": "\\angle M = 90^\\circ",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 220 120\" width=\"220\" height=\"120\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"48\" y1=\"30\" x2=\"172\" y2=\"30\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <line x1=\"172\" y1=\"30\" x2=\"172\" y2=\"96\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <line x1=\"48\" y1=\"30\" x2=\"172\" y2=\"96\" stroke=\"#dc2626\" stroke-width=\"2.8\"/>\n    <rect x=\"160\" y=\"30\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"36\" y=\"34\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">L</text>\n    <text x=\"180\" y=\"34\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">M</text>\n    <text x=\"172\" y=\"112\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">N</text>\n    <text x=\"92\" y=\"82\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">Hypotenuse LN</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Identify the two shorter sides meeting at \\(M\\): \\(LM\\) and \\(MN\\) (blue).",
+              "work": "LM, \\; MN"
+            },
+            {
+              "explain": "Look directly opposite vertex \\(M\\) to find the longest side (red): \\(LN\\).",
+              "work": "LN"
+            },
+            {
+              "explain": "Therefore, the hypotenuse is \\(LN\\).",
+              "work": "LN"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 220 120\" width=\"220\" height=\"120\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"48\" y1=\"30\" x2=\"172\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"172\" y1=\"30\" x2=\"172\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"48\" y1=\"30\" x2=\"172\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <rect x=\"160\" y=\"30\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"36\" y=\"34\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">L</text>\n    <text x=\"180\" y=\"34\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">M</text>\n    <text x=\"172\" y=\"112\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">N</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs06-y8-t4-s2-p1q1",
+          "type": "mc",
+          "stem": "Use Pythagoras' theorem to find \\(x\\) in the right-angled triangle shown below, correct to 1 decimal place.",
+          "options": [
+            "\\(14.4\\text{ cm}\\)",
+            "\\(23.0\\text{ cm}\\)",
+            "\\(17.5\\text{ cm}\\)",
+            "\\(17.4\\text{ cm}\\)"
+          ],
+          "answer": 2,
+          "hint": "\\(x\\) is opposite the right angle (the hypotenuse), so \\(x = \\sqrt{7^2 + 16^2}\\).",
+          "keyPoints": [
+            {
+              "text": "Pythagoras' theorem",
+              "note": "Hypotenuse x² = 7² + 16²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two legs (\\(7\\text{ cm}\\) and \\(16\\text{ cm}\\), blue) and the hypotenuse \\(x\\) (red).",
+              "work": "x^2 = 7^2 + 16^2",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 255 135\" width=\"255\" height=\"135\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"94\" y1=\"24\" x2=\"48\" y2=\"74\" stroke=\"#2563eb\" stroke-width=\"2.6\"/>\n    <line x1=\"94\" y1=\"24\" x2=\"210\" y2=\"116\" stroke=\"#2563eb\" stroke-width=\"2.6\"/>\n    <line x1=\"48\" y1=\"74\" x2=\"210\" y2=\"116\" stroke=\"#dc2626\" stroke-width=\"2.8\"/>\n    <polyline points=\"86,33 95,41 103,32\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"48\" y=\"48\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">7 cm</text>\n    <text x=\"166\" y=\"64\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">16 cm</text>\n    <text x=\"116\" y=\"114\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x ≈ 17.5 cm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Square both legs and add them.",
+              "work": "x^2 = 49 + 256 = 305"
+            },
+            {
+              "explain": "Take the positive square root.",
+              "work": "x = \\sqrt{305} \\approx 17.464"
+            },
+            {
+              "explain": "Round to 1 decimal place.",
+              "work": "17.5\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 255 135\" width=\"255\" height=\"135\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"94\" y1=\"24\" x2=\"48\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"94\" y1=\"24\" x2=\"210\" y2=\"116\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"48\" y1=\"74\" x2=\"210\" y2=\"116\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <polyline points=\"86,33 95,41 103,32\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"48\" y=\"48\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">7 cm</text>\n    <text x=\"166\" y=\"64\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">16 cm</text>\n    <text x=\"116\" y=\"114\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x cm</text>\n  </svg>"
+          }
         }
       ]
     },

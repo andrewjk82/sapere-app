@@ -8183,6 +8183,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s2-p3q8",
+          "type": "mc",
+          "stem": "A car travels \\(100\\text{ km}\\) in \\(1\\text{ hour } 15\\text{ minutes}\\). Express its average speed as a rate in \\(\\text{km/h}\\).",
+          "options": [
+            "\\(87\\text{ km/h}\\)",
+            "\\(75\\text{ km/h}\\)",
+            "\\(80\\text{ km/h}\\)",
+            "\\(125\\text{ km/h}\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert \\(1\\text{ hour } 15\\text{ minutes}\\) into \\(1.25\\text{ hours}\\) (NOT \\(1.15\\)!), then divide \\(100 \\div 1.25\\).",
+          "keyPoints": [
+            {
+              "text": "1\\text{ hour } 15\\text{ minutes}",
+              "note": "15 minutes = 15/60 = 0.25 hours, so time = 1.25 hours."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(1\\text{ hour } 15\\text{ minutes}\\) to decimal hours.",
+              "work": "1 + \\frac{15}{60} = 1.25\\text{ hours}"
+            },
+            {
+              "explain": "Use \\(\\text{Speed} = \\dfrac{\\text{Distance}}{\\text{Time}}\\).",
+              "work": "S = \\frac{100}{1.25}"
+            },
+            {
+              "explain": "Evaluate \\(100 \\div \\dfrac{5}{4} = 100 \\times \\dfrac{4}{5}\\).",
+              "work": "S = 80"
+            },
+            {
+              "explain": "State the average speed with units.",
+              "work": "80\\text{ km/h}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s2-p3q9",
+          "type": "mc",
+          "stem": "A cyclist rides at an average speed of \\(38\\text{ km/h}\\). If he travels \\(133\\text{ km}\\), how long will his journey take?",
+          "options": [
+            "\\(3\\text{ hours } 50\\text{ minutes}\\)",
+            "\\(3\\text{ hours } 15\\text{ minutes}\\)",
+            "\\(4\\text{ hours}\\)",
+            "\\(3.5\\text{ hours}\\) (\\(3\\text{ hours } 30\\text{ minutes}\\))"
+          ],
+          "answer": 3,
+          "hint": "Divide distance by speed: \\(133 \\div 38 = 3.5\\text{ hours}\\), and remember \\(0.5\\text{ hours} = 30\\text{ minutes}\\).",
+          "keyPoints": [
+            {
+              "text": "38\\text{ km/h}",
+              "note": "Time = 133 ÷ 38 = 3.5 hours = 3 h 30 min."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use \\(\\text{Time} = \\dfrac{\\text{Distance}}{\\text{Speed}}\\).",
+              "work": "T = \\frac{133}{38}"
+            },
+            {
+              "explain": "Divide \\(133\\) by \\(38\\).",
+              "work": "T = 3.5\\text{ hours}"
+            },
+            {
+              "explain": "Convert \\(0.5\\text{ hours}\\) to minutes: \\(0.5 \\times 60 = 30\\text{ minutes}\\).",
+              "work": "3\\text{ h } 30\\text{ min}"
+            },
+            {
+              "explain": "Check: \\(38 \\times 3.5 = 114 + 19 = 133\\text{ km}\\).",
+              "work": "3.5\\text{ hours}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -13564,6 +13642,330 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q1",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(9 : 21\\).",
+          "options": [
+            "\\(3 : 7\\)",
+            "\\(7 : 3\\)",
+            "\\(1 : 3\\)",
+            "\\(3 : 9\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide both \\(9\\) and \\(21\\) by their HCF, \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "9 : 21",
+              "note": "HCF(9, 21) = 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of \\(9\\) and \\(21\\): it is \\(3\\).",
+              "work": "\\text{HCF}(9, 21) = 3"
+            },
+            {
+              "explain": "Divide both parts of the ratio by \\(3\\).",
+              "work": "(9 \\div 3) : (21 \\div 3)"
+            },
+            {
+              "explain": "Evaluate each division.",
+              "work": "3 : 7"
+            },
+            {
+              "explain": "Confirm \\(3\\) and \\(7\\) share no common factor greater than \\(1\\).",
+              "work": "3 : 7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q6",
+          "type": "mc",
+          "stem": "Complete the equivalent ratio \\(\\dfrac{9}{3} = \\dfrac{3}{\\square}\\). What number goes in the box?",
+          "options": [
+            "\\(3\\)",
+            "\\(1\\)",
+            "\\(9\\)",
+            "\\(0\\)"
+          ],
+          "answer": 1,
+          "hint": "To go from numerator \\(9\\) to \\(3\\), divide by \\(3\\); do the same to the denominator \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{9}{3} = \\dfrac{3}{\\square}",
+              "note": "Divide both numerator and denominator by 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compare the numerators: \\(9 \\div 3 = 3\\).",
+              "work": "9 \\div 3 = 3"
+            },
+            {
+              "explain": "Divide the denominator \\(3\\) by the same number (\\(3\\)).",
+              "work": "3 \\div 3 = 1"
+            },
+            {
+              "explain": "Check the equivalent fractions: \\(\\dfrac{9}{3} = 3\\) and \\(\\dfrac{3}{1} = 3\\).",
+              "work": "\\frac{9}{3} = \\frac{3}{1}"
+            },
+            {
+              "explain": "Therefore, the missing number is \\(1\\).",
+              "work": "1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s2-p3q1a",
+          "type": "mc",
+          "stem": "Express the ratios \\(6 : 14\\) and \\(28 : 42\\) in simplest terms, respectively.",
+          "options": [
+            "\\(3 : 7\\) and \\(2 : 3\\)",
+            "\\(3 : 7\\) and \\(4 : 6\\)",
+            "\\(2 : 7\\) and \\(2 : 3\\)",
+            "\\(3 : 7\\) and \\(14 : 21\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide \\(6 : 14\\) by \\(2\\), and divide \\(28 : 42\\) by their HCF of \\(14\\).",
+          "keyPoints": [
+            {
+              "text": "28 : 42",
+              "note": "HCF(28, 42) = 14."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify \\(6 : 14\\) by dividing both sides by \\(2\\).",
+              "work": "(6 \\div 2) : (14 \\div 2) = 3 : 7"
+            },
+            {
+              "explain": "Find the HCF of \\(28\\) and \\(42\\): both are multiples of \\(14\\).",
+              "work": "\\text{HCF}(28, 42) = 14"
+            },
+            {
+              "explain": "Divide both sides of \\(28 : 42\\) by \\(14\\).",
+              "work": "(28 \\div 14) : (42 \\div 14) = 2 : 3"
+            },
+            {
+              "explain": "Combine the two simplified ratios.",
+              "work": "3 : 7, \\quad 2 : 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s2-p3q1b",
+          "type": "mc",
+          "stem": "Express the ratios \\(2 : \\dfrac{1}{4}\\) and \\(\\dfrac{2}{3} : \\dfrac{4}{5}\\) in simplest terms, respectively.",
+          "options": [
+            "\\(1 : 2\\) and \\(5 : 6\\)",
+            "\\(8 : 1\\) and \\(5 : 6\\)",
+            "\\(8 : 1\\) and \\(10 : 12\\)",
+            "\\(4 : 1\\) and \\(6 : 5\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply \\(2 : \\dfrac{1}{4}\\) by \\(4\\); multiply \\(\\dfrac{2}{3} : \\dfrac{4}{5}\\) by \\(15\\) and then divide by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "2 : \\dfrac{1}{4}",
+              "note": "Clear the fraction by multiplying both sides by 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides of \\(2 : \\dfrac{1}{4}\\) by \\(4\\).",
+              "work": "(2 \\times 4) : \\left(\\frac{1}{4} \\times 4\\right) = 8 : 1"
+            },
+            {
+              "explain": "Multiply both sides of \\(\\dfrac{2}{3} : \\dfrac{4}{5}\\) by \\(\\text{LCM}(3, 5) = 15\\).",
+              "work": "\\left(\\frac{2}{3} \\times 15\\right) : \\left(\\frac{4}{5} \\times 15\\right) = 10 : 12"
+            },
+            {
+              "explain": "Divide \\(10 : 12\\) by \\(2\\) to simplify fully.",
+              "work": "5 : 6"
+            },
+            {
+              "explain": "Combine both simplified ratios.",
+              "work": "8 : 1, \\quad 5 : 6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s2-p3q1c",
+          "type": "mc",
+          "stem": "Express the ratio \\(20\\text{ min} : 1\\text{ h}\\) in simplest terms.",
+          "options": [
+            "\\(20 : 1\\)",
+            "\\(1 : 5\\)",
+            "\\(1 : 3\\)",
+            "\\(2 : 6\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert \\(1\\text{ hour} = 60\\text{ minutes}\\) first so both sides have the same unit!",
+          "keyPoints": [
+            {
+              "text": "20\\text{ min} : 1\\text{ h}",
+              "note": "Convert 1 h to 60 min before simplifying."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(1\\text{ hour}\\) to \\(60\\text{ minutes}\\).",
+              "work": "20\\text{ min} : 60\\text{ min}"
+            },
+            {
+              "explain": "Drop the matching units to get \\(20 : 60\\).",
+              "work": "20 : 60"
+            },
+            {
+              "explain": "Divide both sides by \\(20\\).",
+              "work": "(20 \\div 20) : (60 \\div 20) = 1 : 3"
+            },
+            {
+              "explain": "Confirm \\(1 : 3\\) is in simplest form.",
+              "work": "1 : 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s2-p3q6a",
+          "type": "mc",
+          "stem": "Rectangle \\(A\\) is \\(2 \\times 4\\) and Rectangle \\(B\\) is \\(3 \\times 4\\). Find the ratio of the perimeter of \\(A\\) to the perimeter of \\(B\\) in simplest form.",
+          "options": [
+            "\\(2 : 3\\)",
+            "\\(7 : 6\\)",
+            "\\(6 : 7\\)",
+            "\\(12 : 14\\)"
+          ],
+          "answer": 2,
+          "hint": "Calculate both perimeters first (\\(P_A = 12\\), \\(P_B = 14\\)), then simplify \\(12 : 14\\).",
+          "keyPoints": [
+            {
+              "text": "perimeter of \\(A\\) to the perimeter of \\(B\\)",
+              "note": "P_A = 2(2 + 4) = 12 and P_B = 2(3 + 4) = 14."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the perimeter of Rectangle \\(A\\) (blue).",
+              "work": "P_A = 2(2 + 4) = 12",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 265 110\" width=\"265\" height=\"110\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <rect x=\"40\" y=\"38\" width=\"76\" height=\"38\" fill=\"rgba(59,130,246,0.14)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <text x=\"78\" y=\"62\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">A</text>\n    <text x=\"32\" y=\"62\" text-anchor=\"end\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">2</text>\n    <text x=\"78\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">4</text>\n    <rect x=\"164\" y=\"20\" width=\"76\" height=\"56\" fill=\"rgba(220,38,38,0.14)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <text x=\"202\" y=\"54\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">B</text>\n    <text x=\"156\" y=\"52\" text-anchor=\"end\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">3</text>\n    <text x=\"202\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">4</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Calculate the perimeter of Rectangle \\(B\\) (red).",
+              "work": "P_B = 2(3 + 4) = 14"
+            },
+            {
+              "explain": "Write the ratio \\(P_A : P_B\\).",
+              "work": "12 : 14"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\) to simplify.",
+              "work": "6 : 7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 265 110\" width=\"265\" height=\"110\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <rect x=\"40\" y=\"38\" width=\"76\" height=\"38\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <text x=\"78\" y=\"62\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">A</text>\n    <text x=\"32\" y=\"62\" text-anchor=\"end\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">2</text>\n    <text x=\"78\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">4</text>\n    <rect x=\"164\" y=\"20\" width=\"76\" height=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <text x=\"202\" y=\"54\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">B</text>\n    <text x=\"156\" y=\"52\" text-anchor=\"end\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">3</text>\n    <text x=\"202\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">4</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs06-y8-t4-s2-p3q6b",
+          "type": "mc",
+          "stem": "Rectangle \\(A\\) is \\(2 \\times 4\\) and Rectangle \\(B\\) is \\(3 \\times 4\\). Find the ratio of the area of \\(B\\) to the area of \\(A\\) in simplest form.",
+          "options": [
+            "\\(2 : 3\\)",
+            "\\(12 : 8\\)",
+            "\\(7 : 6\\)",
+            "\\(3 : 2\\)"
+          ],
+          "answer": 3,
+          "hint": "Watch the order: Area \\(B\\) comes FIRST (\\(3 \\times 4 = 12\\)) and Area \\(A\\) comes SECOND (\\(2 \\times 4 = 8\\)).",
+          "keyPoints": [
+            {
+              "text": "area of \\(B\\) to the area of \\(A\\)",
+              "note": "Order is B : A = 12 : 8."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the area of Rectangle \\(B\\) (red).",
+              "work": "A_B = 3 \\times 4 = 12",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 265 110\" width=\"265\" height=\"110\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <rect x=\"40\" y=\"38\" width=\"76\" height=\"38\" fill=\"rgba(59,130,246,0.14)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <text x=\"78\" y=\"62\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">A</text>\n    <text x=\"32\" y=\"62\" text-anchor=\"end\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">2</text>\n    <text x=\"78\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">4</text>\n    <rect x=\"164\" y=\"20\" width=\"76\" height=\"56\" fill=\"rgba(220,38,38,0.14)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <text x=\"202\" y=\"54\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">B</text>\n    <text x=\"156\" y=\"52\" text-anchor=\"end\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">3</text>\n    <text x=\"202\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">4</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Calculate the area of Rectangle \\(A\\) (blue).",
+              "work": "A_A = 2 \\times 4 = 8"
+            },
+            {
+              "explain": "Write the ratio in the requested order \\(B : A\\).",
+              "work": "12 : 8"
+            },
+            {
+              "explain": "Divide both sides by \\(4\\) to simplify.",
+              "work": "3 : 2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 265 110\" width=\"265\" height=\"110\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <rect x=\"40\" y=\"38\" width=\"76\" height=\"38\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <text x=\"78\" y=\"62\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">A</text>\n    <text x=\"32\" y=\"62\" text-anchor=\"end\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">2</text>\n    <text x=\"78\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">4</text>\n    <rect x=\"164\" y=\"20\" width=\"76\" height=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <text x=\"202\" y=\"54\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">B</text>\n    <text x=\"156\" y=\"52\" text-anchor=\"end\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">3</text>\n    <text x=\"202\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">4</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs06-y8-t4-s2-p3q7a",
+          "type": "mc",
+          "stem": "A rectangle with the Golden Ratio has \\(l : b = 1.6 : 1\\). Simplify the ratio \\(1.6 : 1\\).",
+          "options": [
+            "\\(8 : 5\\)",
+            "\\(16 : 10\\)",
+            "\\(5 : 8\\)",
+            "\\(16 : 1\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply both sides by \\(10\\) to get \\(16 : 10\\), then divide by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "1.6 : 1",
+              "note": "Multiply by 10 to clear the decimal, then divide by 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides by \\(10\\) to clear the decimal.",
+              "work": "(1.6 \\times 10) : (1 \\times 10) = 16 : 10"
+            },
+            {
+              "explain": "Find the HCF of \\(16\\) and \\(10\\): it is \\(2\\).",
+              "work": "\\text{HCF}(16, 10) = 2"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\).",
+              "work": "(16 \\div 2) : (10 \\div 2) = 8 : 5"
+            },
+            {
+              "explain": "Confirm \\(8 : 5\\) is in simplest form.",
+              "work": "8 : 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -18641,6 +19043,201 @@
             {
               "explain": "Therefore, the map distance is \\(32\\text{ cm}\\).",
               "work": "32\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q23",
+          "type": "mc",
+          "stem": "Concrete is a mix of cement, sand, and gravel in the ratio \\(1 : 2 : 4\\). What fraction of concrete is gravel?",
+          "options": [
+            "\\(\\dfrac{4}{3}\\)",
+            "\\(\\dfrac{1}{4}\\)",
+            "\\(\\dfrac{4}{7}\\)",
+            "\\(\\dfrac{2}{7}\\)"
+          ],
+          "answer": 2,
+          "hint": "Add all ratio parts (\\(1 + 2 + 4 = 7\\)) for the denominator, and put gravel's share (\\(4\\)) in the numerator.",
+          "keyPoints": [
+            {
+              "text": "1 : 2 : 4",
+              "note": "Total parts = 1 + 2 + 4 = 7; gravel is 4 parts."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the parts in the ratio to get the total number of equal parts.",
+              "work": "1 + 2 + 4 = 7"
+            },
+            {
+              "explain": "Identify gravel's share in the ratio: \\(4\\) parts.",
+              "work": "\\text{Gravel} = 4"
+            },
+            {
+              "explain": "Write gravel as a fraction of the total concrete mix.",
+              "work": "\\frac{4}{7}"
+            },
+            {
+              "explain": "Confirm \\(\\dfrac{4}{7}\\) is in simplest form.",
+              "work": "\\frac{4}{7}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s2-p3q2",
+          "type": "mc",
+          "stem": "The angles in a quadrilateral are in the ratio \\(1 : 2 : 3 : 4\\). Determine the sizes of the smallest angle and the largest angle.",
+          "options": [
+            "\\(18^\\circ\\) and \\(72^\\circ\\)",
+            "\\(36^\\circ\\) and \\(108^\\circ\\)",
+            "\\(40^\\circ\\) and \\(160^\\circ\\)",
+            "\\(36^\\circ\\) and \\(144^\\circ\\)"
+          ],
+          "answer": 3,
+          "hint": "Total parts \\(= 1 + 2 + 3 + 4 = 10\\), and quadrilateral angle sum \\(= 360^\\circ\\), so \\(1\\text{ part} = 36^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "1 : 2 : 3 : 4",
+              "note": "10 parts = 360°, so smallest = 1 × 36° and largest = 4 × 36°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the ratio parts to find the total number of parts.",
+              "work": "1 + 2 + 3 + 4 = 10"
+            },
+            {
+              "explain": "Divide the quadrilateral angle sum (\\(360^\\circ\\)) by \\(10\\).",
+              "work": "\\frac{360^\\circ}{10} = 36^\\circ"
+            },
+            {
+              "explain": "Find the smallest angle (\\(1\\) part) and largest angle (\\(4\\) parts).",
+              "work": "1 \\times 36^\\circ = 36^\\circ, \\quad 4 \\times 36^\\circ = 144^\\circ"
+            },
+            {
+              "explain": "Check: \\(36 + 72 + 108 + 144 = 360^\\circ\\).",
+              "work": "36^\\circ, \\; 144^\\circ"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s2-p3q3",
+          "type": "mc",
+          "stem": "The ratio of boys to girls in a class is \\(3 : 2\\). Today there are \\(12\\) boys in the class. Tomorrow \\(2\\) new boys will enrol. What will then be the ratio of boys to girls?",
+          "options": [
+            "\\(7 : 4\\)",
+            "\\(5 : 2\\)",
+            "\\(14 : 8\\)",
+            "\\(4 : 7\\)"
+          ],
+          "answer": 0,
+          "hint": "First find how many girls are in the class today (\\(12 \\div 3 \\times 2 = 8\\) girls), then add \\(2\\) boys to get \\(14 : 8\\) and simplify.",
+          "keyPoints": [
+            {
+              "text": "12\\) boys",
+              "note": "3 parts = 12 → 1 part = 4 → girls = 2 × 4 = 8."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(1\\) ratio part from today's \\(12\\) boys (\\(3\\) parts).",
+              "work": "\\frac{12}{3} = 4"
+            },
+            {
+              "explain": "Calculate the number of girls (\\(2\\) parts), which does not change tomorrow.",
+              "work": "2 \\times 4 = 8\\text{ girls}"
+            },
+            {
+              "explain": "Add \\(2\\) new boys to get tomorrow's boys-to-girls ratio.",
+              "work": "(12 + 2) : 8 = 14 : 8"
+            },
+            {
+              "explain": "Simplify \\(14 : 8\\) by dividing both sides by \\(2\\).",
+              "work": "7 : 4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s2-p3q5",
+          "type": "mc",
+          "stem": "Solve for \\(x\\): \\(\\dfrac{x}{36} = \\dfrac{5}{9}\\).",
+          "options": [
+            "\\(x = 15\\)",
+            "\\(x = 20\\)",
+            "\\(x = 25\\)",
+            "\\(x = 45\\)"
+          ],
+          "answer": 1,
+          "hint": "Since \\(9 \\times 4 = 36\\), multiply the numerator \\(5\\) by \\(4\\) as well.",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{x}{36} = \\dfrac{5}{9}",
+              "note": "Multiply both sides by 36 (or scale 5/9 by 4/4)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides by \\(36\\) to isolate \\(x\\).",
+              "work": "x = \\frac{5}{9} \\times 36"
+            },
+            {
+              "explain": "Simplify \\(36 \\div 9 = 4\\).",
+              "work": "x = 5 \\times 4"
+            },
+            {
+              "explain": "Evaluate the product.",
+              "work": "x = 20"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{20}{36} = \\dfrac{5}{9}\\).",
+              "work": "x = 20"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s2-p3q7b",
+          "type": "mc",
+          "stem": "If the frame of a painting has dimensions consistent with the Golden Ratio \\(l : b = 1.6 : 1\\), calculate its length \\(l\\) if its width is \\(15\\text{ cm}\\).",
+          "options": [
+            "\\(22.5\\text{ cm}\\)",
+            "\\(24\\text{ cm}\\)",
+            "\\(16.6\\text{ cm}\\)",
+            "\\(25\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply the width \\(15\\text{ cm}\\) by \\(1.6\\) (or use \\(8 : 5 = l : 15\\)).",
+          "keyPoints": [
+            {
+              "text": "width is \\(15\\text{ cm}\\)",
+              "note": "l = 1.6 × 15 = 24 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the proportion using \\(l : b = 1.6 : 1\\).",
+              "work": "\\frac{l}{15} = \\frac{1.6}{1}"
+            },
+            {
+              "explain": "Multiply both sides by \\(15\\).",
+              "work": "l = 1.6 \\times 15"
+            },
+            {
+              "explain": "Evaluate \\(1.6 \\times 15 = 15 + 9 = 24\\).",
+              "work": "l = 24"
+            },
+            {
+              "explain": "Check: \\(24 : 15 = 8 : 5 = 1.6 : 1\\).",
+              "work": "24\\text{ cm}"
             }
           ],
           "timeLimit": 60,

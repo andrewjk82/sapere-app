@@ -6124,6 +6124,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q21",
+          "type": "mc",
+          "stem": "Find \\(20\\%\\) of \\(\\$280\\).",
+          "options": [
+            "\\(\\$56\\)",
+            "\\(\\$28\\)",
+            "\\(\\$46\\)",
+            "\\(\\$60\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(10\\%\\) of \\(\\$280\\) is \\(\\$28\\), so double it to get \\(20\\%\\).",
+          "keyPoints": [
+            {
+              "text": "20\\%\\) of \\(\\$280",
+              "note": "20% = 1/5, or double 10% (28)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(10\\%\\) of \\(280\\) by dividing by \\(10\\).",
+              "work": "\\frac{280}{10} = 28"
+            },
+            {
+              "explain": "Double \\(10\\%\\) to obtain \\(20\\%\\).",
+              "work": "2 \\times 28 = 56"
+            },
+            {
+              "explain": "Check using \\(\\dfrac{1}{5} \\times 280 = 56\\).",
+              "work": "\\frac{280}{5} = 56"
+            },
+            {
+              "explain": "Write the final answer in dollars: \\(\\$56\\).",
+              "work": "56"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

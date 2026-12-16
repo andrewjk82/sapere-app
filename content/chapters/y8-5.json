@@ -5462,6 +5462,51 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 255 130\" width=\"255\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"36\" y1=\"104\" x2=\"226\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"36\" y1=\"104\" x2=\"174\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"174\" y1=\"24\" x2=\"118\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"64\" y=\"98\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">4x°</text>\n    <text x=\"142\" y=\"54\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">2x°</text>\n    <text x=\"134\" y=\"96\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">72°</text>\n    \n  </svg>"
           }
+        },
+        {
+          "id": "khs06-y8-t4-s2-p1q9",
+          "type": "mc",
+          "stem": "In the triangle diagram below, if \\(a = 20\\), find the size of \\(\\theta\\).",
+          "options": [
+            "\\(110^\\circ\\)",
+            "\\(40^\\circ\\)",
+            "\\(150^\\circ\\)",
+            "\\(70^\\circ\\)"
+          ],
+          "answer": 3,
+          "hint": "Substitute \\(a = 20\\) to find the exterior angle (\\(4(20) + 30 = 110^\\circ\\)) and interior angle (\\(2(20) = 40^\\circ\\)), then use \\(\\theta + 40^\\circ = 110^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "a = 20",
+              "note": "Exterior angle = 110°, opposite interior = 40°, so θ = 110° − 40°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(a = 20\\) into the exterior angle \\((4a + 30)^\\circ\\) (red).",
+              "work": "4(20) + 30 = 110^\\circ",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 255 130\" width=\"255\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"44\" y1=\"106\" x2=\"112\" y2=\"16\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"44\" y1=\"106\" x2=\"210\" y2=\"106\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"86\" y1=\"50\" x2=\"210\" y2=\"106\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"108\" y=\"48\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">110°</text>\n    <text x=\"58\" y=\"100\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">θ = 70°</text>\n    <text x=\"164\" y=\"100\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">40°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(a = 20\\) into the interior angle \\(2a^\\circ\\) (blue).",
+              "work": "2(20) = 40^\\circ"
+            },
+            {
+              "explain": "Apply the exterior angle theorem: \\(\\theta + 40^\\circ = 110^\\circ\\).",
+              "work": "\\theta + 40^\\circ = 110^\\circ"
+            },
+            {
+              "explain": "Subtract \\(40^\\circ\\) from \\(110^\\circ\\).",
+              "work": "\\theta = 70^\\circ"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 255 130\" width=\"255\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"44\" y1=\"106\" x2=\"112\" y2=\"16\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"44\" y1=\"106\" x2=\"210\" y2=\"106\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"86\" y1=\"50\" x2=\"210\" y2=\"106\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"108\" y=\"48\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">(4a + 30)°</text>\n    <text x=\"58\" y=\"100\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">θ</text>\n    <text x=\"164\" y=\"100\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">2a°</text>\n  </svg>"
+          }
         }
       ]
     },
@@ -6404,6 +6449,96 @@
           "xp": 1,
           "figure": {
             "svg": "<svg viewBox=\"0 0 240 130\" width=\"240\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"120,24 44,106 196,106\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"78\" y1=\"60\" x2=\"88\" y2=\"69\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"162\" y1=\"60\" x2=\"152\" y2=\"69\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"120\" y=\"50\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">96°</text>\n    <text x=\"158\" y=\"100\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">m°</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs06-y8-t4-s1-q25",
+          "type": "mc",
+          "stem": "The isosceles triangle (sides \\(6\\text{ cm}, 6\\text{ cm}, x\\text{ cm}\\)) and the equilateral triangle (side \\(5\\text{ cm}\\)) shown below have the same perimeter. What is the value of \\(x\\)?",
+          "options": [
+            "\\(3\\)",
+            "\\(4\\)",
+            "\\(5\\)",
+            "\\(9\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the perimeter of the equilateral triangle (\\(3 \\times 5 = 15\\text{ cm}\\)), then solve \\(6 + 6 + x = 15\\).",
+          "keyPoints": [
+            {
+              "text": "same perimeter",
+              "note": "Equilateral perimeter = 3 × 5 = 15 cm = 6 + 6 + x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the perimeter of the equilateral triangle (highlighted in blue): three equal sides of \\(5\\text{ cm}\\).",
+              "work": "P = 3 \\times 5 = 15",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 275 130\" width=\"275\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"74,24 44,104 104,104\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"54\" y1=\"62\" x2=\"64\" y2=\"66\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"94\" y1=\"62\" x2=\"84\" y2=\"66\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"42\" y=\"64\" text-anchor=\"end\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">6 cm</text>\n    <text x=\"74\" y=\"122\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x = 3 cm</text>\n    <polygon points=\"200,28 160,96 240,96\" fill=\"rgba(59,130,246,0.12)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"176\" y1=\"58\" x2=\"184\" y2=\"64\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"224\" y1=\"58\" x2=\"216\" y2=\"64\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"200\" y1=\"90\" x2=\"200\" y2=\"102\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"200\" y=\"116\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">5 cm (P = 15)</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Set the perimeter of the isosceles triangle equal to \\(15\\).",
+              "work": "6 + 6 + x = 15"
+            },
+            {
+              "explain": "Combine \\(6 + 6 = 12\\) and subtract from \\(15\\).",
+              "work": "x = 15 - 12 = 3"
+            },
+            {
+              "explain": "Check: \\(6 + 6 + 3 = 15\\text{ cm}\\).",
+              "work": "x = 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 275 130\" width=\"275\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"74,24 44,104 104,104\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"54\" y1=\"62\" x2=\"64\" y2=\"66\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"94\" y1=\"62\" x2=\"84\" y2=\"66\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"42\" y=\"64\" text-anchor=\"end\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">6 cm</text>\n    <text x=\"74\" y=\"122\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x cm</text>\n    <polygon points=\"200,28 160,96 240,96\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"176\" y1=\"58\" x2=\"184\" y2=\"64\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"224\" y1=\"58\" x2=\"216\" y2=\"64\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"200\" y1=\"90\" x2=\"200\" y2=\"102\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"200\" y=\"116\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">5 cm</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs06-y8-t4-s2-p4q2",
+          "type": "mc",
+          "stem": "Determine the size of \\(x\\) in the triangle diagram shown below.",
+          "options": [
+            "\\(100\\)",
+            "\\(60\\)",
+            "\\(70\\)",
+            "\\(80\\)"
+          ],
+          "answer": 2,
+          "hint": "First use the lower-left isosceles triangle (two equal tick-marked sides) to get the second \\(30^\\circ\\) base angle, then use the angle sum of the LARGE outer triangle: \\(30 + 50 + (30 + x) = 180\\).",
+          "keyPoints": [
+            {
+              "text": "size of \\(x\\)",
+              "note": "Base angles of the isosceles sub-triangle are both 30°; then sum the large triangle to 180°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Look at the lower-left isosceles triangle (double tick marks): both base angles equal \\(30^\\circ\\) (shown in blue).",
+              "work": "a = 30^\\circ",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 255 130\" width=\"255\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"36,108 214,22 174,108\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"108\" y1=\"73\" x2=\"174\" y2=\"108\" stroke=\"#dc2626\" stroke-width=\"1.7\"/>\n    <!-- Double ticks on left-bottom segment and divider -->\n    <line x1=\"70\" y1=\"86\" x2=\"76\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"75\" y1=\"84\" x2=\"81\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"138\" y1=\"84\" x2=\"132\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"143\" y1=\"86\" x2=\"137\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"64\" y=\"104\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">30°</text>\n    <text x=\"174\" y=\"56\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">50°</text>\n    <text x=\"166\" y=\"92\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x=70°</text>\n    <text x=\"148\" y=\"106\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">30°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Now use the angle sum of the entire large triangle: bottom-left is \\(30^\\circ\\), top is \\(50^\\circ\\), and bottom-right is \\((30 + x)^\\circ\\).",
+              "work": "30 + 50 + 30 + x = 180"
+            },
+            {
+              "explain": "Add the three known angles: \\(30 + 50 + 30 = 110\\).",
+              "work": "110 + x = 180"
+            },
+            {
+              "explain": "Subtract \\(110\\) from \\(180\\) to find \\(x\\).",
+              "work": "x = 180 - 110 = 70"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 255 130\" width=\"255\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"36,108 214,22 174,108\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"108\" y1=\"73\" x2=\"174\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <!-- Double ticks on left-bottom segment and divider -->\n    <line x1=\"70\" y1=\"86\" x2=\"76\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"75\" y1=\"84\" x2=\"81\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"138\" y1=\"84\" x2=\"132\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"143\" y1=\"86\" x2=\"137\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"64\" y=\"104\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">30°</text>\n    <text x=\"174\" y=\"56\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">50°</text>\n    <text x=\"166\" y=\"92\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x°</text>\n    \n  </svg>"
           }
         }
       ]

@@ -6167,6 +6167,186 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s2-p4q1a",
+          "type": "mc",
+          "stem": "\\(ABCD\\) is a parallelogram with \\(\\angle BCD = 112^\\circ\\), and \\(\\triangle ADE\\) is an isosceles triangle with \\(AD = AE\\). Find \\(\\angle ADE\\) and \\(\\angle DAE\\).",
+          "options": [
+            "\\(\\angle ADE = 68^\\circ, \\; \\angle DAE = 44^\\circ\\)",
+            "\\(\\angle ADE = 112^\\circ, \\; \\angle DAE = 34^\\circ\\)",
+            "\\(\\angle ADE = 68^\\circ, \\; \\angle DAE = 68^\\circ\\)",
+            "\\(\\angle ADE = 56^\\circ, \\; \\angle DAE = 68^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "In parallelogram \\(ABCD\\), co-interior angles \\(\\angle ADE\\) and \\(\\angle BCD\\) sum to \\(180^\\circ\\). Then use isosceles \\(\\triangle ADE\\) (\\(AD = AE\\)) to find \\(\\angle DAE\\).",
+          "keyPoints": [
+            {
+              "text": "\\angle BCD = 112^\\circ",
+              "note": "Co-interior angles in a parallelogram sum to 180°, so ∠ADE = 180° − 112° = 68°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since \\(AD \\parallel BC\\), \\(\\angle ADE\\) and \\(\\angle BCD\\) are co-interior angles summing to \\(180^\\circ\\).",
+              "work": "\\angle ADE = 180^\\circ - 112^\\circ = 68^\\circ",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 260 145\" width=\"260\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"82,30 212,30 166,112 36,112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"82\" y1=\"30\" x2=\"128\" y2=\"112\" stroke=\"#dc2626\" stroke-width=\"2.4\"/>\n    <!-- Equal ticks on AD and AE -->\n    <line x1=\"54\" y1=\"68\" x2=\"64\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"100\" y1=\"74\" x2=\"110\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"76\" y=\"24\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"216\" y=\"28\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"170\" y=\"126\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"26\" y=\"126\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"126\" y=\"126\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">E</text>\n    <text x=\"148\" y=\"104\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">112°</text>\n    <text x=\"48\" y=\"106\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">68°</text><text x=\"82\" y=\"54\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">44°</text><text x=\"182\" y=\"48\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">68°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "In isosceles \\(\\triangle ADE\\) (\\(AD = AE\\)), both base angles equal \\(68^\\circ\\): \\(\\angle AED = \\angle ADE = 68^\\circ\\).",
+              "work": "\\angle AED = 68^\\circ"
+            },
+            {
+              "explain": "Use the angle sum of \\(\\triangle ADE\\) to find \\(\\angle DAE\\).",
+              "work": "\\angle DAE = 180^\\circ - (68^\\circ + 68^\\circ) = 44^\\circ"
+            },
+            {
+              "explain": "Therefore, \\(\\angle ADE = 68^\\circ\\) and \\(\\angle DAE = 44^\\circ\\).",
+              "work": "68^\\circ, \\; 44^\\circ"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 260 145\" width=\"260\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"82,30 212,30 166,112 36,112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"82\" y1=\"30\" x2=\"128\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <!-- Equal ticks on AD and AE -->\n    <line x1=\"54\" y1=\"68\" x2=\"64\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"100\" y1=\"74\" x2=\"110\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"76\" y=\"24\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"216\" y=\"28\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"170\" y=\"126\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"26\" y=\"126\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"126\" y=\"126\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">E</text>\n    <text x=\"148\" y=\"104\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">112°</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs06-y8-t4-s2-p4q1b",
+          "type": "mc",
+          "stem": "In the same parallelogram \\(ABCD\\) (\\(\\angle BCD = 112^\\circ\\), isosceles \\(\\triangle ADE\\) with \\(\\angle ADE = 68^\\circ\\) and \\(\\angle DAE = 44^\\circ\\)), find \\(\\angle AEC\\), \\(\\angle BAE\\), and \\(\\angle ABC\\).",
+          "options": [
+            "\\(\\angle AEC = 68^\\circ, \\; \\angle BAE = 44^\\circ, \\; \\angle ABC = 112^\\circ\\)",
+            "\\(\\angle AEC = 112^\\circ, \\; \\angle BAE = 68^\\circ, \\; \\angle ABC = 68^\\circ\\)",
+            "\\(\\angle AEC = 112^\\circ, \\; \\angle BAE = 44^\\circ, \\; \\angle ABC = 68^\\circ\\)",
+            "\\(\\angle AEC = 112^\\circ, \\; \\angle BAE = 68^\\circ, \\; \\angle ABC = 112^\\circ\\)"
+          ],
+          "answer": 1,
+          "hint": "Use straight line \\(DEC\\) for \\(\\angle AEC\\), opposite angles of parallelogram \\(ABCD\\) for \\(\\angle DAB = 112^\\circ\\) (subtract \\(44^\\circ\\) to get \\(\\angle BAE\\)), and opposite angles for \\(\\angle ABC = \\angle ADE\\).",
+          "keyPoints": [
+            {
+              "text": "parallelogram \\(ABCD\\)",
+              "note": "Opposite angles are equal: ∠DAB = ∠BCD = 112° and ∠ABC = ∠ADE = 68°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since \\(DEC\\) is a straight line and \\(\\angle AED = 68^\\circ\\), find \\(\\angle AEC\\).",
+              "work": "\\angle AEC = 180^\\circ - 68^\\circ = 112^\\circ",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 260 145\" width=\"260\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"82,30 212,30 166,112 36,112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"82\" y1=\"30\" x2=\"128\" y2=\"112\" stroke=\"#dc2626\" stroke-width=\"2.4\"/>\n    <!-- Equal ticks on AD and AE -->\n    <line x1=\"54\" y1=\"68\" x2=\"64\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"100\" y1=\"74\" x2=\"110\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"76\" y=\"24\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"216\" y=\"28\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"170\" y=\"126\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"26\" y=\"126\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"126\" y=\"126\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">E</text>\n    <text x=\"148\" y=\"104\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">112°</text>\n    <text x=\"48\" y=\"106\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">68°</text><text x=\"82\" y=\"54\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">44°</text><text x=\"182\" y=\"48\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">68°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Opposite angles of a parallelogram are equal, so \\(\\angle DAB = \\angle BCD = 112^\\circ\\). Subtract \\(\\angle DAE = 44^\\circ\\) to get \\(\\angle BAE\\).",
+              "work": "\\angle BAE = 112^\\circ - 44^\\circ = 68^\\circ"
+            },
+            {
+              "explain": "Again by opposite angles of a parallelogram, \\(\\angle ABC = \\angle ADE = 68^\\circ\\).",
+              "work": "\\angle ABC = 68^\\circ"
+            },
+            {
+              "explain": "Verify \\(ABCE\\) is a parallelogram (angles \\(68^\\circ, 68^\\circ, 112^\\circ, 112^\\circ\\) — wait, isosceles trapezium with \\(68+68+112+112 = 360^\\circ\\)!).",
+              "work": "112^\\circ, \\; 68^\\circ, \\; 68^\\circ"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 260 145\" width=\"260\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"82,30 212,30 166,112 36,112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"82\" y1=\"30\" x2=\"128\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <!-- Equal ticks on AD and AE -->\n    <line x1=\"54\" y1=\"68\" x2=\"64\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"100\" y1=\"74\" x2=\"110\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"76\" y=\"24\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"216\" y=\"28\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"170\" y=\"126\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"26\" y=\"126\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"126\" y=\"126\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">E</text>\n    <text x=\"148\" y=\"104\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">112°</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs06-y8-t4-s2-p4q3a",
+          "type": "mc",
+          "stem": "Complete the properties of a rhombus: \"The diagonals \\(\\underline{\\quad(1)\\quad}\\) each other at \\(\\underline{\\quad(2)\\quad}^\\circ\\), and \\(\\underline{\\quad(3)\\quad}\\) the angles at the vertices.\"",
+          "options": [
+            "(1) equal, (2) \\(90\\), (3) bisect",
+            "(1) bisect, (2) \\(180\\), (3) double",
+            "(1) bisect, (2) \\(60\\), (3) bisect",
+            "(1) bisect, (2) \\(90\\), (3) bisect"
+          ],
+          "answer": 3,
+          "hint": "In every rhombus, the diagonals cut each other in half (bisect) at right angles (\\(90^\\circ\\)), and they also cut each vertex angle in half (bisect).",
+          "keyPoints": [
+            {
+              "text": "properties of a rhombus",
+              "note": "Diagonals bisect each other at 90° and bisect the vertex angles."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Like every parallelogram, a rhombus's diagonals bisect each other.",
+              "work": "(1): \\text{bisect}",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 245 145\" width=\"245\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"46,24 148,24 186,112 84,112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"46\" y1=\"24\" x2=\"186\" y2=\"112\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n    <line x1=\"148\" y1=\"24\" x2=\"84\" y2=\"112\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n    <text x=\"98\" y=\"106\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">50°</text>\n    <text x=\"76\" y=\"88\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">α=50°</text>\n    <path d=\"M 166 112 A 20 20 0 1 0 180 94\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n    <text x=\"196\" y=\"116\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x=280°</text>\n    <text x=\"158\" y=\"106\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">40°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Because all four sides are equal, the diagonals intersect perpendicularly at \\(90^\\circ\\).",
+              "work": "(2): 90^\\circ"
+            },
+            {
+              "explain": "By symmetry, each diagonal also bisects the interior angles at the vertices it joins.",
+              "work": "(3): \\text{bisect}"
+            },
+            {
+              "explain": "Therefore, the three blanks are: bisect, \\(90\\), bisect.",
+              "work": "\\text{bisect, } 90, \\text{ bisect}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 245 145\" width=\"245\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"46,24 148,24 186,112 84,112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"46\" y1=\"24\" x2=\"186\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"148\" y1=\"24\" x2=\"84\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"98\" y=\"106\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">50°</text>\n    <text x=\"76\" y=\"88\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">α</text>\n    <path d=\"M 166 112 A 20 20 0 1 0 180 94\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"196\" y=\"116\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x°</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs06-y8-t4-s2-p4q3b",
+          "type": "mc",
+          "stem": "In the rhombus shown below (with a \\(50^\\circ\\) half-angle at the bottom-left vertex), find the values of \\(\\alpha\\) and the reflex exterior angle \\(x^\\circ\\).",
+          "options": [
+            "\\(\\alpha = 50^\\circ, \\; x = 280\\)",
+            "\\(\\alpha = 40^\\circ, \\; x = 280\\)",
+            "\\(\\alpha = 50^\\circ, \\; x = 260\\)",
+            "\\(\\alpha = 50^\\circ, \\; x = 80\\)"
+          ],
+          "answer": 0,
+          "hint": "Since the diagonal bisects the bottom-left vertex, \\(\\alpha = 50^\\circ\\). In the bottom right-angled triangle, the half-angle at the bottom-right vertex is \\(90^\\circ - 50^\\circ = 40^\\circ\\), so the whole interior angle is \\(80^\\circ\\), and \\(x = 360 - 80\\).",
+          "keyPoints": [
+            {
+              "text": "reflex exterior angle \\(x^\\circ\\)",
+              "note": "Interior bottom-right angle = 2 × 40° = 80°, so reflex x = 360 − 80 = 280."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Because the diagonal bisects the bottom-left vertex angle, \\(\\alpha = 50^\\circ\\) (red).",
+              "work": "\\alpha = 50^\\circ",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 245 145\" width=\"245\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"46,24 148,24 186,112 84,112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"46\" y1=\"24\" x2=\"186\" y2=\"112\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n    <line x1=\"148\" y1=\"24\" x2=\"84\" y2=\"112\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n    <text x=\"98\" y=\"106\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">50°</text>\n    <text x=\"76\" y=\"88\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">α=50°</text>\n    <path d=\"M 166 112 A 20 20 0 1 0 180 94\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n    <text x=\"196\" y=\"116\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x=280°</text>\n    <text x=\"158\" y=\"106\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">40°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Because the diagonals meet at \\(90^\\circ\\), the bottom triangle has angles \\(90^\\circ\\), \\(50^\\circ\\), and \\(180^\\circ - 90^\\circ - 50^\\circ = 40^\\circ\\) (blue).",
+              "work": "180^\\circ - 90^\\circ - 50^\\circ = 40^\\circ"
+            },
+            {
+              "explain": "Since the diagonal bisects the bottom-right vertex, the full interior angle there is \\(2 \\times 40^\\circ = 80^\\circ\\).",
+              "work": "2 \\times 40^\\circ = 80^\\circ"
+            },
+            {
+              "explain": "Subtract from a full revolution (\\(360^\\circ\\)) to find the reflex angle \\(x\\).",
+              "work": "x = 360 - 80 = 280"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 245 145\" width=\"245\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"46,24 148,24 186,112 84,112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"46\" y1=\"24\" x2=\"186\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"148\" y1=\"24\" x2=\"84\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"98\" y=\"106\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">50°</text>\n    <text x=\"76\" y=\"88\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">α</text>\n    <path d=\"M 166 112 A 20 20 0 1 0 180 94\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"196\" y=\"116\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x°</text>\n    \n  </svg>"
+          }
         }
       ]
     },

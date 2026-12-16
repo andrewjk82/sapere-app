@@ -3827,6 +3827,90 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q9",
+          "type": "mc",
+          "stem": "If \\(a = -3\\), \\(b = 5\\), and \\(c = -2\\), evaluate \\(\\dfrac{abc}{10}\\).",
+          "options": [
+            "\\(3\\)",
+            "\\(-3\\)",
+            "\\(30\\)",
+            "\\(-30\\)"
+          ],
+          "answer": 0,
+          "hint": "Two negative factors in the numerator (\\(-3 \\times -2 = +6\\)) make the numerator positive \\(30\\), then divide by \\(10\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{abc}{10}",
+              "note": "(−3) × 5 × (−2) = +30 because negative × negative = positive."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(a = -3\\), \\(b = 5\\), and \\(c = -2\\) into the numerator.",
+              "work": "\\frac{(-3) \\times 5 \\times (-2)}{10}"
+            },
+            {
+              "explain": "Multiply the numerator: \\((-3) \\times (-2) = +6\\), then \\(6 \\times 5 = 30\\).",
+              "work": "\\frac{30}{10}"
+            },
+            {
+              "explain": "Divide \\(30\\) by \\(10\\).",
+              "work": "3"
+            },
+            {
+              "explain": "Confirm the final value is \\(3\\).",
+              "work": "3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s2-p1q8a",
+          "type": "mc",
+          "stem": "The circle shown below has diameter \\(2(4x - y)\\text{ cm}\\). If \\(x = 3\\) and \\(y = 2\\), find the length of the diameter in centimetres.",
+          "options": [
+            "\\(10\\text{ cm}\\)",
+            "\\(20\\text{ cm}\\)",
+            "\\(22\\text{ cm}\\)",
+            "\\(16\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "Substitute \\(x = 3\\) and \\(y = 2\\) inside the bracket first: \\(4(3) - 2 = 10\\), then multiply by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "2(4x - y)\\text{ cm}",
+              "note": "Evaluate 4(3) − 2 = 10 inside brackets, then multiply by 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = 3\\) and \\(y = 2\\) into \\(2(4x - y)\\).",
+              "work": "d = 2(4 \\times 3 - 2)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 220 125\" width=\"220\" height=\"125\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <circle cx=\"110\" cy=\"62\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"64\" y1=\"62\" x2=\"156\" y2=\"62\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n    <text x=\"110\" y=\"80\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">d = 20 cm (r = 10)</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Evaluate inside the brackets: \\(12 - 2 = 10\\).",
+              "work": "d = 2(10)"
+            },
+            {
+              "explain": "Multiply by \\(2\\).",
+              "work": "d = 20"
+            },
+            {
+              "explain": "State the diameter in centimetres.",
+              "work": "20\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 220 125\" width=\"220\" height=\"125\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <circle cx=\"110\" cy=\"62\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"64\" y1=\"62\" x2=\"156\" y2=\"62\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"110\" y=\"80\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">2(4x − y) cm</text>\n  </svg>"
+          }
         }
       ]
     },
@@ -11518,6 +11602,165 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q7",
+          "type": "mc",
+          "stem": "Given \\(x = 4y\\), find the value of \\(y\\) when \\(x = 12\\).",
+          "options": [
+            "\\(48\\)",
+            "\\(8\\)",
+            "\\(3\\)",
+            "\\(16\\)"
+          ],
+          "answer": 2,
+          "hint": "Substitute \\(x = 12\\) to get \\(12 = 4y\\), then divide both sides by \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "x = 4y",
+              "note": "Replace x with 12 and solve 4y = 12."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = 12\\) into \\(x = 4y\\).",
+              "work": "12 = 4y"
+            },
+            {
+              "explain": "Divide both sides by \\(4\\) to isolate \\(y\\).",
+              "work": "y = \\frac{12}{4}"
+            },
+            {
+              "explain": "Evaluate the division.",
+              "work": "y = 3"
+            },
+            {
+              "explain": "Check: \\(4(3) = 12\\).",
+              "work": "3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q8",
+          "type": "mc",
+          "stem": "Solve for \\(x\\): \\(x - 8 = -1\\).",
+          "options": [
+            "\\(x = -9\\)",
+            "\\(x = -7\\)",
+            "\\(x = 9\\)",
+            "\\(x = 7\\)"
+          ],
+          "answer": 3,
+          "hint": "Add \\(8\\) to both sides: \\(-1 + 8 = 7\\).",
+          "keyPoints": [
+            {
+              "text": "x - 8 = -1",
+              "note": "Undo −8 by adding 8 to both sides."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the given equation.",
+              "work": "x - 8 = -1"
+            },
+            {
+              "explain": "Add \\(8\\) to both sides.",
+              "work": "x = -1 + 8"
+            },
+            {
+              "explain": "Evaluate \\(-1 + 8 = 7\\).",
+              "work": "x = 7"
+            },
+            {
+              "explain": "Check: \\(7 - 8 = -1\\).",
+              "work": "x = 7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s2-p1q7a",
+          "type": "mc",
+          "stem": "Solve \\(8x + 7 = 4x - 2\\).",
+          "options": [
+            "\\(x = 2.25\\)",
+            "\\(x = -1.25\\)",
+            "\\(x = -2.25\\)",
+            "\\(x = -\\dfrac{5}{4}\\)"
+          ],
+          "answer": 2,
+          "hint": "Subtract \\(4x\\) from both sides, then subtract \\(7\\) from both sides, and divide by \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "8x + 7 = 4x - 2",
+              "note": "4x = −9, so x = −9/4 = −2.25."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(4x\\) from both sides.",
+              "work": "4x + 7 = -2"
+            },
+            {
+              "explain": "Subtract \\(7\\) from both sides.",
+              "work": "4x = -2 - 7 = -9"
+            },
+            {
+              "explain": "Divide both sides by \\(4\\).",
+              "work": "x = -\\frac{9}{4}"
+            },
+            {
+              "explain": "Write as a decimal: \\(-2.25\\).",
+              "work": "x = -2.25"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s2-p1q7c",
+          "type": "mc",
+          "stem": "Solve the inequality \\(\\dfrac{x}{4} + 2 < 4\\).",
+          "options": [
+            "\\(x < 8\\)",
+            "\\(x < 24\\)",
+            "\\(x > 8\\)",
+            "\\(x \\le 8\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract \\(2\\) from both sides first (\\(\\dfrac{x}{4} < 2\\)), then multiply by positive \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{x}{4} + 2 < 4",
+              "note": "Multiplying by positive 4 keeps the < sign unchanged."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the given inequality.",
+              "work": "\\frac{x}{4} + 2 < 4"
+            },
+            {
+              "explain": "Subtract \\(2\\) from both sides.",
+              "work": "\\frac{x}{4} < 2"
+            },
+            {
+              "explain": "Multiply both sides by \\(4\\) (positive, so keep \\(<\\)).",
+              "work": "x < 8"
+            },
+            {
+              "explain": "On a number line, use an OPEN circle at \\(8\\) with an arrow pointing left.",
+              "work": "x < 8",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 310 80\" width=\"310\" height=\"80\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"16\" y1=\"42\" x2=\"294\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"44\" y1=\"36\" x2=\"44\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"44\" y=\"66\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#1e293b\">4</text><line x1=\"82\" y1=\"36\" x2=\"82\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"82\" y=\"66\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#1e293b\">5</text><line x1=\"120\" y1=\"36\" x2=\"120\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#1e293b\">6</text><line x1=\"158\" y1=\"36\" x2=\"158\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"158\" y=\"66\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#1e293b\">7</text><line x1=\"196\" y1=\"36\" x2=\"196\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"196\" y=\"66\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#1e293b\">8</text><line x1=\"234\" y1=\"36\" x2=\"234\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"234\" y=\"66\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#1e293b\">9</text><line x1=\"272\" y1=\"36\" x2=\"272\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"272\" y=\"66\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#1e293b\">10</text>\n    <line x1=\"191\" y1=\"22\" x2=\"24\" y2=\"22\" stroke=\"#dc2626\" stroke-width=\"3\"/>\n    <polygon points=\"18,22 28,17 28,27\" fill=\"#dc2626\"/>\n    <circle cx=\"196\" cy=\"22\" r=\"5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n    <text x=\"196\" y=\"12\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">x &lt; 8</text>\n  </svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -14507,6 +14750,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q5",
+          "type": "mc",
+          "stem": "Simplify \\(3x + 4y - x - 5y\\).",
+          "options": [
+            "\\(2x - y\\)",
+            "\\(2x + y\\)",
+            "\\(4x - y\\)",
+            "\\(2x - 9y\\)"
+          ],
+          "answer": 0,
+          "hint": "Collect \\(x\\) terms (\\(3x - x\\)) and \\(y\\) terms (\\(4y - 5y\\)) separately.",
+          "keyPoints": [
+            {
+              "text": "3x + 4y - x - 5y",
+              "note": "3x − 1x = 2x and 4y − 5y = −1y = −y."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the \\(x\\) terms together and the \\(y\\) terms together.",
+              "work": "(3x - x) + (4y - 5y)"
+            },
+            {
+              "explain": "Combine the \\(x\\) terms: \\(3x - 1x = 2x\\).",
+              "work": "3x - x = 2x"
+            },
+            {
+              "explain": "Combine the \\(y\\) terms: \\(4y - 5y = -1y = -y\\).",
+              "work": "4y - 5y = -y"
+            },
+            {
+              "explain": "Write the simplified expression.",
+              "work": "2x - y"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q14",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{3a}{7} + \\dfrac{2a}{5}\\).",
+          "options": [
+            "\\(\\dfrac{5a}{12}\\)",
+            "\\(\\dfrac{5a}{35}\\)",
+            "\\(\\dfrac{29a}{35}\\)",
+            "\\(\\dfrac{25a}{35}\\)"
+          ],
+          "answer": 2,
+          "hint": "Find the common denominator \\(7 \\times 5 = 35\\), convert both fractions to \\(/35\\), and add the numerators.",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{3a}{7} + \\dfrac{2a}{5}",
+              "note": "Common denominator is 35: 15a/35 + 14a/35."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator of \\(7\\) and \\(5\\): \\(35\\).",
+              "work": "\\text{LCM}(7, 5) = 35"
+            },
+            {
+              "explain": "Convert each fraction to denominator \\(35\\).",
+              "work": "\\frac{3a \\times 5}{35} + \\frac{2a \\times 7}{35} = \\frac{15a}{35} + \\frac{14a}{35}"
+            },
+            {
+              "explain": "Add the like terms in the numerator.",
+              "work": "\\frac{15a + 14a}{35} = \\frac{29a}{35}"
+            },
+            {
+              "explain": "Check that \\(29\\) is prime and shares no factor with \\(35\\).",
+              "work": "\\frac{29a}{35}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -17385,6 +17706,45 @@
             {
               "explain": "Check: \\(279 - 75 = 204\\); \\(204 + 21 = 225\\); \\(225 - 57 = 168\\). Exact!",
               "work": "279"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s2-p1q7b",
+          "type": "mc",
+          "stem": "When the sum of a certain number and \\(7\\) is multiplied by \\(-2\\), the result is \\(-4\\). Find the number.",
+          "options": [
+            "\\(5\\)",
+            "\\(-9\\)",
+            "\\(9\\)",
+            "\\(-5\\)"
+          ],
+          "answer": 3,
+          "hint": "Form the equation \\(-2(x + 7) = -4\\). Divide both sides by \\(-2\\) first to get \\(x + 7 = 2\\)!",
+          "keyPoints": [
+            {
+              "text": "sum of a certain number and \\(7\\) is multiplied by \\(-2\\)",
+              "note": "Translates to −2(x + 7) = −4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the number be \\(x\\) and write the equation.",
+              "work": "-2(x + 7) = -4"
+            },
+            {
+              "explain": "Divide both sides by \\(-2\\).",
+              "work": "x + 7 = \\frac{-4}{-2} = 2"
+            },
+            {
+              "explain": "Subtract \\(7\\) from both sides.",
+              "work": "x = 2 - 7 = -5"
+            },
+            {
+              "explain": "Check: \\(-2(-5 + 7) = -2(2) = -4\\).",
+              "work": "x = -5"
             }
           ],
           "timeLimit": 60,
@@ -25916,6 +26276,45 @@
             {
               "explain": "Combine the number and pronumerals for the simplified product.",
               "work": "-15ab"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q13b",
+          "type": "mc",
+          "stem": "Write \\(\\dfrac{3a}{5b}\\) using multiplication and division signs instead of as a fraction.",
+          "options": [
+            "\\(3 \\times a \\div 5 \\times b\\)",
+            "\\(3 \\times a \\div (5 \\times b)\\)",
+            "\\(3 + a \\div 5 + b\\)",
+            "\\(5 \\times b \\div (3 \\times a)\\)"
+          ],
+          "answer": 1,
+          "hint": "Keep the entire denominator \\((5 \\times b)\\) inside brackets so you divide by BOTH \\(5\\) and \\(b\\)!",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{3a}{5b}",
+              "note": "Use brackets around (5 × b) so b stays in the denominator."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the numerator \\(3a\\) using a multiplication sign: \\(3 \\times a\\).",
+              "work": "3a = 3 \\times a"
+            },
+            {
+              "explain": "Rewrite the denominator \\(5b\\) inside brackets: \\((5 \\times b)\\).",
+              "work": "5b = (5 \\times b)"
+            },
+            {
+              "explain": "Replace the fraction bar with a division sign \\(\\div\\).",
+              "work": "3 \\times a \\div (5 \\times b)"
+            },
+            {
+              "explain": "Note that without brackets, \\(3 \\times a \\div 5 \\times b\\) would mean \\(\\dfrac{3ab}{5}\\), which is wrong.",
+              "work": "3 \\times a \\div (5 \\times b)"
             }
           ],
           "timeLimit": 60,

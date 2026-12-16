@@ -6805,6 +6805,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s1-q10",
+          "type": "mc",
+          "stem": "Expand \\(-2(x - 8)\\).",
+          "options": [
+            "\\(-2x - 16\\)",
+            "\\(-2x + 16\\)",
+            "\\(-2x - 8\\)",
+            "\\(2x - 16\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply \\(-2\\) by BOTH \\(x\\) and \\(-8\\), noting \\(-2 \\times (-8) = +16\\).",
+          "keyPoints": [
+            {
+              "text": "-2(x - 8)",
+              "note": "Negative × negative = positive: −2 × (−8) = +16."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply \\(-2\\) by \\(x\\).",
+              "work": "-2 \\times x = -2x"
+            },
+            {
+              "explain": "Multiply \\(-2\\) by \\(-8\\).",
+              "work": "-2 \\times (-8) = +16"
+            },
+            {
+              "explain": "Combine the expanded terms.",
+              "work": "-2x + 16"
+            },
+            {
+              "explain": "Confirm no further simplification is possible.",
+              "work": "-2x + 16"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

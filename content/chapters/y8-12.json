@@ -7026,6 +7026,186 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 360 175\" width=\"360\" height=\"175\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <!-- Reference triangle -->\n    <polygon points=\"175,18 140,68 210,68\" fill=\"rgba(59,130,246,0.12)\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <text x=\"148\" y=\"42\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">8 cm</text>\n    <text x=\"175\" y=\"82\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">5 cm</text>\n    <text x=\"160\" y=\"62\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">40°</text>\n    <!-- A -->\n    <polygon points=\"48,108 22,152 74,152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"14\" y=\"128\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">A</text>\n    <text x=\"34\" y=\"148\" font-size=\"9.5\" fill=\"#1e293b\">40°</text>\n    <!-- B -->\n    <polygon points=\"132,108 106,152 158,152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"98\" y=\"128\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">B</text>\n    <text x=\"116\" y=\"148\" font-size=\"9.5\" fill=\"#1e293b\">40°</text>\n    <text x=\"136\" y=\"148\" font-size=\"9.5\" fill=\"#1e293b\">85°</text>\n    <!-- C (CORRECT: SAS 8 cm, included 40°, 5 cm) -->\n    <polygon points=\"222,108 196,152 248,152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"188\" y=\"128\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">C</text>\n    <text x=\"242\" y=\"130\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">8 cm</text>\n    <text x=\"222\" y=\"164\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">5 cm</text>\n    <text x=\"226\" y=\"148\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">40°</text>\n    <!-- D (WRONG: 40° not included between 8 cm and 5 cm) -->\n    <polygon points=\"312,108 286,152 338,152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"278\" y=\"128\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">D</text>\n    <text x=\"292\" y=\"130\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#1e293b\">8 cm</text>\n    <text x=\"332\" y=\"130\" font-size=\"9.5\" fill=\"#1e293b\">5 cm</text>\n    <text x=\"298\" y=\"148\" font-size=\"9.5\" fill=\"#1e293b\">40°</text>\n  </svg>"
           }
+        },
+        {
+          "id": "khs06-y8-t4-s1-q28",
+          "type": "mc",
+          "stem": "The two triangles \\(\\triangle ABC\\) and \\(\\triangle PQR\\) shown below are congruent. Which angle in \\(\\triangle PQR\\) corresponds to \\(\\angle A\\)?",
+          "options": [
+            "\\(\\angle P\\)",
+            "\\(\\angle R\\)",
+            "\\(\\angle C\\)",
+            "\\(\\angle Q\\)"
+          ],
+          "answer": 3,
+          "hint": "Find which side \\(\\angle A\\) is opposite: \\(\\angle A\\) is opposite the double-tick side \\(BC\\). In \\(\\triangle PQR\\), which angle is opposite the double-tick side \\(PR\\)?",
+          "keyPoints": [
+            {
+              "text": "corresponds to \\(\\angle A\\)",
+              "note": "Match angles opposite matching tick-marked sides."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In \\(\\triangle ABC\\), \\(\\angle A\\) lies opposite the double-tick side \\(BC\\) (and between the single-tick side \\(AB\\) and unmarked side \\(AC\\)).",
+              "work": "\\angle A \\text{ opp. } BC",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 290 125\" width=\"290\" height=\"125\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"34,26 52,92 128,92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"37\" y1=\"58\" x2=\"49\" y2=\"55\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <line x1=\"86\" y1=\"86\" x2=\"86\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"91\" y1=\"86\" x2=\"91\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"22\" y=\"28\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">A</text>\n    <text x=\"38\" y=\"98\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"134\" y=\"98\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <polygon points=\"156,64 214,24 268,104\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"181\" y1=\"39\" x2=\"189\" y2=\"49\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <line x1=\"236\" y1=\"62\" x2=\"246\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"240\" y1=\"67\" x2=\"250\" y2=\"61\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"142\" y=\"70\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">Q</text>\n    <text x=\"214\" y=\"18\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">P</text>\n    <text x=\"272\" y=\"112\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">R</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "In \\(\\triangle PQR\\), locate the double-tick side \\(PR\\).",
+              "work": "BC = PR"
+            },
+            {
+              "explain": "The vertex directly opposite \\(PR\\) is \\(Q\\) (highlighted in red).",
+              "work": "\\angle Q \\text{ opp. } PR"
+            },
+            {
+              "explain": "Therefore, \\(\\angle Q\\) corresponds to \\(\\angle A\\).",
+              "work": "\\angle Q"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 290 125\" width=\"290\" height=\"125\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"34,26 52,92 128,92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"37\" y1=\"58\" x2=\"49\" y2=\"55\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"86\" y1=\"86\" x2=\"86\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"91\" y1=\"86\" x2=\"91\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"22\" y=\"28\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"38\" y=\"98\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"134\" y=\"98\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <polygon points=\"156,64 214,24 268,104\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"181\" y1=\"39\" x2=\"189\" y2=\"49\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"236\" y1=\"62\" x2=\"246\" y2=\"56\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"240\" y1=\"67\" x2=\"250\" y2=\"61\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"142\" y=\"70\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Q</text>\n    <text x=\"214\" y=\"18\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">P</text>\n    <text x=\"272\" y=\"112\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">R</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs06-y8-t4-s1-q32",
+          "type": "mc",
+          "stem": "Which pair of shapes in the diagram below is congruent?",
+          "options": [
+            "\\(A\\) and \\(B\\)",
+            "\\(D\\) and \\(F\\)",
+            "\\(B\\) and \\(G\\)",
+            "\\(A\\) and \\(C\\)"
+          ],
+          "answer": 3,
+          "hint": "Congruent shapes must have the EXACT same shape (same number of sides) AND the exact same size.",
+          "keyPoints": [
+            {
+              "text": "congruent",
+              "note": "Same shape AND same size (exact match if placed on top of each other)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the shapes by number of sides: \\(A, B, C, G\\) are octagons (8 sides), while \\(D, E, F\\) are hexagons (6 sides).",
+              "work": "A, B, C, G \\text{ (octagons)}"
+            },
+            {
+              "explain": "Compare the sizes of the hexagons \\(D, E, F\\): all three have different sizes, so none are congruent.",
+              "work": "E < F < D"
+            },
+            {
+              "explain": "Compare the sizes of the octagons \\(A, B, C, G\\): \\(G\\) is smallest, \\(B\\) is largest, and \\(A\\) and \\(C\\) are identical in size (highlighted in green).",
+              "work": "A \\cong C",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 310 125\" width=\"310\" height=\"125\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"60.5,43.7 49.7,54.5 34.3,54.5 23.5,43.7 23.5,28.3 34.3,17.5 49.7,17.5 60.5,28.3\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><text x=\"42\" y=\"40\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#16a34a\">A</text>\n    <polygon points=\"136.0,45.9 121.9,60.0 102.1,60.0 88.0,45.9 88.0,26.1 102.1,12.0 121.9,12.0 136.0,26.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"112\" y=\"40\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">B</text>\n    <polygon points=\"202.5,43.7 191.7,54.5 176.3,54.5 165.5,43.7 165.5,28.3 176.3,17.5 191.7,17.5 202.5,28.3\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><text x=\"184\" y=\"40\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#16a34a\">C</text>\n    <polygon points=\"287.6,52.2 262.2,71.7 232.6,59.5 228.4,27.8 253.8,8.3 283.4,20.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"258\" y=\"44\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">D</text>\n    <polygon points=\"96.3,102.4 78.9,115.8 58.5,107.4 55.7,85.6 73.1,72.2 93.5,80.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"76\" y=\"98\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">E</text>\n    <polygon points=\"178.0,103.9 157.4,119.8 133.4,109.8 130.0,84.1 150.6,68.2 174.6,78.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"154\" y=\"98\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">F</text>\n    <polygon points=\"240.9,99.4 233.4,106.9 222.6,106.9 215.1,99.4 215.1,88.6 222.6,81.1 233.4,81.1 240.9,88.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"228\" y=\"98\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">G</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Therefore, \\(A\\) and \\(C\\) form a congruent pair.",
+              "work": "A, C"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 310 125\" width=\"310\" height=\"125\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"60.5,43.7 49.7,54.5 34.3,54.5 23.5,43.7 23.5,28.3 34.3,17.5 49.7,17.5 60.5,28.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"42\" y=\"40\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">A</text>\n    <polygon points=\"136.0,45.9 121.9,60.0 102.1,60.0 88.0,45.9 88.0,26.1 102.1,12.0 121.9,12.0 136.0,26.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"112\" y=\"40\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">B</text>\n    <polygon points=\"202.5,43.7 191.7,54.5 176.3,54.5 165.5,43.7 165.5,28.3 176.3,17.5 191.7,17.5 202.5,28.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"184\" y=\"40\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">C</text>\n    <polygon points=\"287.6,52.2 262.2,71.7 232.6,59.5 228.4,27.8 253.8,8.3 283.4,20.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"258\" y=\"44\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">D</text>\n    <polygon points=\"96.3,102.4 78.9,115.8 58.5,107.4 55.7,85.6 73.1,72.2 93.5,80.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"76\" y=\"98\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">E</text>\n    <polygon points=\"178.0,103.9 157.4,119.8 133.4,109.8 130.0,84.1 150.6,68.2 174.6,78.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"154\" y=\"98\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">F</text>\n    <polygon points=\"240.9,99.4 233.4,106.9 222.6,106.9 215.1,99.4 215.1,88.6 222.6,81.1 233.4,81.1 240.9,88.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"228\" y=\"98\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">G</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs06-y8-t4-s1-q33",
+          "type": "mc",
+          "stem": "Oliver draws arcs of equal radius with centres \\(P\\) and \\(Q\\). These arcs intersect at \\(R\\) and \\(S\\) as shown. Which statement(s) must be true about line \\(RS\\)?",
+          "options": [
+            "Both: \\(RS\\) must be perpendicular to \\(PQ\\), AND \\(RS\\) must bisect \\(PQ\\).",
+            "Only that \\(RS\\) must be perpendicular to \\(PQ\\) (it does not bisect \\(PQ\\)).",
+            "Only that \\(RS\\) must bisect \\(PQ\\) (it is not perpendicular to \\(PQ\\)).",
+            "Neither statement is true."
+          ],
+          "answer": 0,
+          "hint": "Equal-radius arcs from \\(P\\) and \\(Q\\) make \\(PRQS\\) a rhombus! Remember how the diagonals of a rhombus intersect.",
+          "keyPoints": [
+            {
+              "text": "arcs of equal radius",
+              "note": "Standard perpendicular bisector construction: PR = QR = PS = QS forms a rhombus."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Because all four arcs have the same radius, \\(PR = QR = PS = QS\\), meaning quadrilateral \\(PRQS\\) is a rhombus.",
+              "work": "PR = QR = PS = QS",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 230 135\" width=\"230\" height=\"135\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"42\" y1=\"30\" x2=\"186\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <circle cx=\"42\" cy=\"30\" r=\"2.8\" fill=\"#0f172a\"/><text x=\"30\" y=\"34\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">P</text>\n    <circle cx=\"186\" cy=\"112\" r=\"2.8\" fill=\"#0f172a\"/><text x=\"192\" y=\"116\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">Q</text>\n    <text x=\"148\" y=\"26\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">R</text>\n    <text x=\"72\" y=\"122\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">S</text>\n    <line x1=\"138\" y1=\"22\" x2=\"148\" y2=\"32\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n    <line x1=\"148\" y1=\"22\" x2=\"138\" y2=\"32\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n    <line x1=\"80\" y1=\"110\" x2=\"90\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n    <line x1=\"90\" y1=\"110\" x2=\"80\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n    <line x1=\"143\" y1=\"27\" x2=\"85\" y2=\"115\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"5,3\"/><text x=\"140\" y=\"72\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">90° &amp; bisects</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "In any rhombus, the diagonals (\\(PQ\\) and \\(RS\\)) intersect at \\(90^\\circ\\), so \\(RS \\perp PQ\\).",
+              "work": "RS \\perp PQ"
+            },
+            {
+              "explain": "The diagonals of a rhombus also bisect each other, so \\(RS\\) cuts \\(PQ\\) into two equal halves.",
+              "work": "PM = MQ"
+            },
+            {
+              "explain": "Therefore, BOTH statements are true (this is the perpendicular bisector construction).",
+              "work": "RS \\perp PQ"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 230 135\" width=\"230\" height=\"135\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"42\" y1=\"30\" x2=\"186\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <circle cx=\"42\" cy=\"30\" r=\"2.8\" fill=\"#0f172a\"/><text x=\"30\" y=\"34\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">P</text>\n    <circle cx=\"186\" cy=\"112\" r=\"2.8\" fill=\"#0f172a\"/><text x=\"192\" y=\"116\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">Q</text>\n    <text x=\"148\" y=\"26\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">R</text>\n    <text x=\"72\" y=\"122\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">S</text>\n    <line x1=\"138\" y1=\"22\" x2=\"148\" y2=\"32\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n    <line x1=\"148\" y1=\"22\" x2=\"138\" y2=\"32\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n    <line x1=\"80\" y1=\"110\" x2=\"90\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n    <line x1=\"90\" y1=\"110\" x2=\"80\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs06-y8-t4-s1-q34",
+          "type": "mc",
+          "stem": "Which types of symmetry does the regular pentagon shown below have?",
+          "options": [
+            "Line symmetry only.",
+            "Line symmetry and rotational symmetry (but NOT point symmetry).",
+            "Line symmetry, rotational symmetry, and point symmetry.",
+            "Rotational symmetry and point symmetry only."
+          ],
+          "answer": 1,
+          "hint": "A regular pentagon has \\(5\\) mirror lines and order-\\(5\\) rotational symmetry, but rotating it by \\(180^\\circ\\) turns the top vertex upside down (so NO point symmetry!).",
+          "keyPoints": [
+            {
+              "text": "regular pentagon",
+              "note": "Odd-sided regular polygons have line & rotational symmetry, but NOT 180° point symmetry."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Line symmetry: a regular pentagon has \\(5\\) axes of symmetry (each from a vertex to the midpoint of the opposite side, red).",
+              "work": "5\\text{ axes}",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 210 130\" width=\"210\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"105.0,22.0 148.7,53.8 132.0,105.2 78.0,105.2 61.3,53.8\" fill=\"rgba(59,130,246,0.12)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"105\" y1=\"12\" x2=\"105\" y2=\"118\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><circle cx=\"105\" cy=\"68\" r=\"3\" fill=\"#2563eb\"/><text x=\"105\" y=\"126\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">5 lines &amp; order-5 rotation</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Rotational symmetry: rotating by \\(360^\\circ \\div 5 = 72^\\circ\\) maps the pentagon onto itself (order \\(5\\)).",
+              "work": "360^\\circ \\div 5 = 72^\\circ"
+            },
+            {
+              "explain": "Point symmetry requires matching after a \\(180^\\circ\\) half-turn: because \\(5\\) is odd, a \\(180^\\circ\\) rotation flips the top peak downward, so it does NOT have point symmetry.",
+              "work": "180^\\circ \\div 72^\\circ = 2.5"
+            },
+            {
+              "explain": "Therefore, it has line symmetry and rotational symmetry only.",
+              "work": "\\text{Line + Rotational}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 210 130\" width=\"210\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"105.0,22.0 148.7,53.8 132.0,105.2 78.0,105.2 61.3,53.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    \n  </svg>"
+          }
         }
       ]
     },
