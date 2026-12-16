@@ -69,6 +69,7 @@ import ChallengeDetailModal from "./studentDetail/ChallengeDetailModal";
 import ExtraRoundsPanel from "./challenge/ExtraRoundsPanel";
 import BasicCalculationPanel from "./studentDetail/BasicCalculationPanel";
 import DailyPracticeSettings from "./studentDetail/DailyPracticeSettings";
+import OfflineModeSettings from "./studentDetail/OfflineModeSettings";
 import ChallengeAnalyticsPanel from "./studentDetail/ChallengeAnalyticsPanel";
 import ChallengePerformanceHero from "./studentDetail/ChallengePerformanceHero";
 import CollapsibleSection from "./studentDetail/CollapsibleSection";
@@ -154,6 +155,7 @@ const curriculumSyncFields = [
   "chapterDates",
   "dailyPracticeConfig",
   "dailyQuestionCount",
+  "offlineMode",
   "calculationEnabled",
   "calcQuestionCount",
   "showHscGraph",
@@ -1910,6 +1912,7 @@ const StudentDetail = ({ studentId, onBack }) => {
         return (
           <div style={{ display: "grid", gap: "24px" }}>
             <QuickSwitches student={student} onUpdateSetting={handleUpdateCurriculumSetting} />
+            <OfflineModeSettings student={student} accountUid={challengeResultsUid} onUpdateSetting={handleUpdateCurriculumSetting} />
             {/* DAILY PRACTICE SETTINGS - Accordion Design */}
             <CollapsibleSection
               title="Daily practice settings"

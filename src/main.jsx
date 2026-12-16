@@ -10,6 +10,8 @@ import { attemptAutoReload } from './utils/crashRecovery'
 import './utils/katexGlobal'
 import './index.css'
 import App from './App.jsx'
+import OfflineNotice from './components/OfflineNotice'
+import { workerUrl } from './utils/offlineAccess'
 import ErrorBoundary from './components/ErrorBoundary'
 
 // ErrorBoundary (components/ErrorBoundary.jsx) only catches errors thrown
@@ -40,6 +42,7 @@ createRoot(document.getElementById('root')).render(
         <ToastProvider>
           <AdminFeedProvider>
             <App />
+            <OfflineNotice />
           </AdminFeedProvider>
         </ToastProvider>
         </StudyTimerProvider>
@@ -53,7 +56,7 @@ createRoot(document.getElementById('root')).render(
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
     navigator.serviceWorker
-      .register('/firebase-messaging-sw.js', { updateViaCache: 'none' })
+      .register(workerUrl(), { updateViaCache: 'none' })
       .then(registration => registration.update())
       .catch(err => {
         console.log('SW registration failed: ', err);

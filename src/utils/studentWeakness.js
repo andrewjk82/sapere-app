@@ -82,7 +82,7 @@ const homeworkRows = (sessions) => (sessions || []).flatMap((s) => {
   return [...by.values()].map((row) => (row.n >= NOT_DONE_FROM && row.wrong.every((w) => s.homeworkMarks[w.id] === 'x') && row.wrong.length === row.n ? { ...row, skipped: true } : row));
 });
 
-const statRows = (stats) => (stats || []).flatMap((stat) => Object.entries(stat.topicStats || {})
+const statRows = (stats) => (stats || []).flatMap((stat) => [...Object.entries(stat.topicStats || {}), ...Object.entries(stat.offlineTopicStats || {})]
   .filter(([, t]) => t?.total > 0)
   .map(([topicId, t]) => ({ source: 'practice', topicId, date: String(stat.date || stat.id || '').slice(0, 10), n: t.total, got: t.correct || 0, total: t.total, unit: 'questions', title: 'Daily Practice' })));
 

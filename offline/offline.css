@@ -1,0 +1,53 @@
+:root { color-scheme: light; --ink: #4a2f2a; --muted: #7a6a64; --line: #efe4d8; --purple: #6d4bc3; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f6ead8; color: var(--ink); font: 500 16px/1.5 ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", sans-serif; }
+button { font: inherit; color: inherit; cursor: pointer; }
+button:disabled { cursor: default; }
+:focus-visible { outline: 3px solid #8f74dd; outline-offset: 2px; }
+[tabindex="-1"]:focus { outline: none; }
+h1, h2, p { margin: 0; }
+img { max-width: 100%; }
+.katex, .katex-display { max-width: 100%; overflow-x: auto; overflow-y: hidden; }
+.of-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; max-width: 760px; margin: 0 auto; padding: calc(16px + env(safe-area-inset-top, 0px)) 16px 8px; }
+.of-head h1 { font-size: 1.15rem; font-weight: 800; }
+.of-offline { padding: 4px 14px; border-radius: 99px; background: var(--ink); color: #fff; font-weight: 700; font-size: 0.85rem; }
+.of-online { min-height: 44px; padding: 8px 16px; border: 0; border-radius: 99px; background: #1f7a4d; color: #fff; font-weight: 700; }
+.of-alert { max-width: 728px; margin: 8px auto; padding: 12px 16px; border-radius: 14px; background: #ffe1dc; color: #8a2413; font-weight: 700; }
+.of-main { max-width: 760px; margin: 0 auto; padding: 8px 16px calc(32px + env(safe-area-inset-bottom, 0px)); display: grid; gap: 12px; }
+.of-main > * { min-width: 0; }
+.of-card { display: grid; gap: 16px; padding: 20px; border-radius: 22px; background: #fffaf2; box-shadow: 0 6px 18px rgba(120, 84, 60, 0.1); }
+.of-card > * { min-width: 0; }
+.of-card h2 { font-size: 1.4rem; }
+.of-sets { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.of-sets li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; border: 1.5px solid var(--line); border-radius: 16px; background: #fff; }
+.of-sets li div { display: grid; }
+.of-sets li span { color: var(--muted); font-size: 0.92rem; }
+.of-sets .of-done { padding: 6px 14px; border-radius: 99px; background: #dff3e6; color: #1b6540; font-weight: 800; }
+.of-main-button { min-height: 48px; padding: 10px 22px; border: 0; border-radius: 16px; background: var(--purple); color: #fff; font-weight: 800; }
+.of-main-button:disabled { background: #cbbfe6; color: #43345f; }
+.of-small { color: var(--muted); font-size: 0.9rem; }
+.of-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.of-link { min-height: 44px; padding: 6px 4px; border: 0; background: none; color: var(--purple); font-weight: 800; }
+.of-progress { width: 100%; height: 8px; border: 0; border-radius: 99px; overflow: hidden; background: #e8d9c6; accent-color: var(--purple); appearance: none; }
+.of-progress::-webkit-progress-bar { background: #e8d9c6; }
+.of-progress::-webkit-progress-value { background: var(--purple); border-radius: 99px; }
+.of-progress::-moz-progress-bar { background: var(--purple); }
+.of-topic { color: var(--muted); font-size: 0.88rem; font-weight: 700; }
+.of-question { font-size: 1.12rem; }
+.of-options { display: grid; gap: 10px; }
+.of-option { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 56px; padding: 10px 14px; border: 2px solid var(--line); border-radius: 16px; background: #fff; text-align: left; }
+.of-letter { flex: none; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: #f3e9dd; font-weight: 800; font-size: 0.9rem; }
+.of-option-body { flex: 1; min-width: 0; }
+.of-option.picked { border-color: var(--purple); background: #f4efff; }
+.of-option.picked .of-letter { background: var(--purple); color: #fff; }
+.of-option.right { border-color: #2c8a5a; background: #e8f7ee; }
+.of-option.wrong { border-color: #c8553d; background: #fff0ec; }
+.of-option.tried { opacity: 0.55; text-decoration: line-through; }
+.of-tag { flex: none; font-size: 0.8rem; font-weight: 800; }
+.of-option.right .of-tag { color: #1b6540; }
+.of-option.wrong .of-tag { color: #8a2413; }
+.of-note { display: grid; gap: 6px; padding: 12px 16px; border-radius: 14px; }
+.of-note.hint { background: #fff3d6; color: #6b4900; }
+.of-note.good { background: #dff3e6; color: #1b6540; }
+.of-note.bad { background: #ffe9e3; color: #8a2413; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

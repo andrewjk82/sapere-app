@@ -14,7 +14,7 @@ const bytesKey = (uid, date) => `sapere:extraRounds:bytes:v1:${uid}:${date}`;
 const readBytes = (uid, date) => {
   try { return Number(localStorage.getItem(bytesKey(uid, date))) || 0; } catch { return 0; }
 };
-const writeBytes = (uid, date, bytes) => {
+export const writeBytes = (uid, date, bytes) => {
   try { localStorage.setItem(bytesKey(uid, date), String(bytes)); } catch { /* the write itself still guards the limit */ }
 };
 

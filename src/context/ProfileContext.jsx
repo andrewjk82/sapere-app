@@ -5,6 +5,7 @@ import { useAuth } from './AuthContext';
 import { recoverMissingXP } from '../services/xpRecoveryService';
 import { tryAwardSecretNoteClearBonus } from '../services/secretNoteBonusService';
 import { flushExtraRounds } from '../services/extraRoundService';
+import { getOfflineUser, stopOffline } from '../utils/offlineAccess';
 import { applyTheme } from '../utils/themeStyle';
 
 /**
@@ -58,6 +59,36 @@ export const ProfileProvider = ({ children }) => {
       window.removeEventListener('pagehide', flush);
     };
   }, [user?.uid, hasProfile]);
+
+  // Offline mode (teacher's setting): keep the sets on this device filled. Waits until the app has settled, and again
+  // after a change that matters. The code is only loaded for students who have it, or had it, on this device.
+  const offlineKey = profile && profile.role !== 'admin' ? JSON.stringify([
+    profile.offlineMode || null, profile.dailyQuestionCount, profile.dailyPracticeConfig, profile.assignedYear, profile.assignedCourse,
+  ]) : '';
+  const userId = user?.uid;
+  const hasAccountProfile = Boolean(profile);
+  useEffect(() => {
+    // Someone else has signed in on this device.
+    if (userId && hasAccountProfile && getOfflineUser() && getOfflineUser() !== userId) stopOffline();
+  }, [userId, hasAccountProfile]);
+  useEffect(() => {
+    if (!user?.uid || !offlineKey || !profileRef.current?.offlineMode) return undefined;
+    const uid = user.uid;
+    const timer = window.setTimeout(() => {
+      import('../services/offlineSetsService').then((m) => m.refreshOfflineSets(uid, profileRef.current)).catch(() => {});
+    }, 15000);
+    return () => window.clearTimeout(timer);
+  }, [user?.uid, offlineKey]);
+
+  // Answers given on the offline page are sent soon after the app opens, also when offline mode has been turned off since.
+  const hasOfflineMode = Boolean(profile?.offlineMode) && profile?.role !== 'admin';
+  useEffect(() => {
+    if (!userId || !hasOfflineMode) return undefined;
+    const timer = window.setTimeout(() => {
+      import('../services/offlineSetsService').then((m) => m.sendOfflineSets(userId)).catch(() => {});
+    }, 3000);
+    return () => window.clearTimeout(timer);
+  }, [userId, hasOfflineMode]);
 
   // Secret-Note clear bonus: local note counts + users.secretNoteClearBonus stamp.
   // Ineligible / already-claimed paths do zero network. Award = 1 txn max/day.
