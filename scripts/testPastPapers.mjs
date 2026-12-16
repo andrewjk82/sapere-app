@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import { marksProblem, unrecorded } from '../tools/content/paperMarks.mjs';
 import { applyMarks, buildPapers, paperOf, splitLabel } from '../tools/content/papers.mjs';
 import { gotMarks, nextGot, papersToReview, reviewItems, buildPaperResult, nextMark, paperAssignments, paperScoreProblem, papersFinishHomework, resultText, sectionName, weakTopics, lessonPapers, papersGiven, searchPapers, withPaperLines, withoutPaperLines } from '../src/utils/pastPapers.js';
 
@@ -63,7 +64,17 @@ const pr = buildPaperResult(mk.paper.qs, { b: 3, '~11c': 0 }, { paperTotal: 12, 
 assert.deepEqual(pr, { marks: { b: 3, '~11c': 0 }, right: 2, count: 4, score: 6, total: 12, reviewed: ['b'], markedAt: 'n' });
 assert.deepEqual(weakTopics(mk.paper, pr.marks).map((t) => [t.id, t.lost, t.count]), [['t1', 2, 6]]);
 assert.deepEqual(papersToReview([lesson('A', '2026-12-08', { paperMarks: { a: pr } })]), []);   // b reviewed, ~11c not in the bank
-// Totals printed on the cover. Anything that is not out of 70 or 100 is listed here.
-const COVER = { 'cranbrook2020e1': 25, 'hornsbygirls2020-e1': 47, 'glenwood2020-pre': 51, 'blacktown2020-y11e1': 55, 'gosford2020-pre': 56, 'fortst2020p': 60, 'caringbah2020-y11e1': 65, 'hurlstone2020-y11a': 72, 'hornsby2020-y11a': 75, 'abbotsleigh2024-y11a': 80, 'barker2021-y11a': 80 };
-for (const [id, t] of Object.entries(JSON.parse(fs.readFileSync('tools/content/paper-marks.json', 'utf8')))) assert.ok((COVER[id] ? [COVER[id]] : [70, 100]).includes(Object.values(t).reduce((n, m) => n + m, 0)), id);
+// Every saved paper adds up to the total on its cover
+const { totals, missing } = JSON.parse(fs.readFileSync('tools/content/paper-marks-status.json', 'utf8'));
+const saved = JSON.parse(fs.readFileSync('tools/content/paper-marks.json', 'utf8'));
+assert.deepEqual(Object.keys(totals).sort(), Object.keys(saved).sort());
+for (const [id, t] of Object.entries(saved)) { assert.equal(Object.values(t).reduce((n, m) => n + m, 0), totals[id], id); assert.ok(!missing[id], id); }
+const mp = { id: 'p', qs: [['a', '1', '', 't'], ['b', '2a', '', 't']] };
+assert.equal(marksProblem(mp, { 1: 1, '2a': 2, '2b': 3 }, 6), '');
+assert.match(marksProblem(mp, { 1: 1, '2a': 2 }, 6), /add up to 3/);
+assert.match(marksProblem(mp, { 1: 1, 2: 5 }, 6), /no printed marks for 2a/);
+const sec = { id: 'p', qs: [['a', '1', 'pa', 't'], ['b', '1', 'pb', 't'], ['c', '2', 'pb', 't']] };
+assert.match(marksProblem(sec, { 1: 1, 2: 1 }, 2), /no printed marks for pa:1/);   // numbers restart: the section must be named
+assert.deepEqual(applyMarks(sec, { 'pa:1': 1, 'pb:1a': 2, 'pb:1b': 1, 'pb:2': 4, 'pb:3': 2 }).paper.qs.map((q) => [q[0], q[2], q[4]]), [['a', 'pa', 1], ['b', 'pb', 3], ['c', 'pb', 4], ['~pb:3', 'pb', 2]]);
+assert.deepEqual(unrecorded([{ id: 'x' }, { id: 'y' }, { id: 'z' }], { x: {} }, { missing: { y: 'r' } }), [{ id: 'z' }]);
 console.log('past papers: ok');

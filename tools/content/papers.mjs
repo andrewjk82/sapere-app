@@ -280,14 +280,26 @@ export const applyMarks = (paper, table) => {
   if (!table) return { paper };
   const used = new Set();
   const qs = [];
+  // Papers whose numbers restart in each section name the section too: 'pa:12iii'.
+  const seen = paper.qs.map((r) => printed(r[1]));
+  const repeats = new Set(seen).size !== seen.length;
+  const find = (label, section) => {
+    const whole = section ? `${section}:${label}` : label;
+    return table[whole] ? [whole] : Object.keys(table).filter((l) => isPartOf(whole, l) && !paper.qs.some((r) => r[2] === section && (section ? `${section}:` : '') + printed(r[1]) === l));
+  };
   for (const row of paper.qs) {
     const label = printed(row[1]);
-    const parts = table[label] ? [label] : Object.keys(table).filter((l) => isPartOf(label, l) && !paper.qs.some((r) => printed(r[1]) === l));
-    if (!parts.length || parts.some((l) => used.has(l))) return { paper, problem: `${paper.id}: no printed marks for ${row[1]}` };
+    let parts = find(label, row[2]);
+    if (!parts.length && row[2] && !repeats) parts = table[label] ? [label] : Object.keys(table).filter((l) => isPartOf(label, l) && !seen.includes(l));
+    if (!parts.length || parts.some((l) => used.has(l))) return { paper, problem: `${paper.id}: no printed marks for ${row[2] ? `${row[2]}:` : ''}${row[1]}` };
     parts.forEach((l) => used.add(l));
     qs.push([...row.slice(0, 4), parts.reduce((n, l) => n + table[l], 0)]);
   }
-  for (const [label, marks] of Object.entries(table)) if (!used.has(label)) qs.push([`~${label}`, label, '', '', marks]);
+  for (const [key, marks] of Object.entries(table)) {
+    if (used.has(key)) continue;
+    const [label, section = ''] = key.split(':').reverse();
+    qs.push([`~${key}`, label, section, '', marks]);
+  }
   qs.sort((a, b) => natural(a[2], b[2]) || natural(a[1], b[1]));
   return { paper: { ...paper, qs, total: Object.values(table).reduce((n, m) => n + m, 0) } };
 };

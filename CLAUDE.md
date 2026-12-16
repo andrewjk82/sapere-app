@@ -241,6 +241,25 @@ that were not between the two segments; `wghs2015-y10`/`abbotsleigh2024` figures
   from every other shaft; then render and look. Same for side-length/angle/point labels: each label must be visibly attached to the one thing it names.
 - `width="100%"` + `style="max-width:Npx"`, text with a white halo, no label overlapping a line or another label.
 
+## New past paper → record its printed marks too (2026-12-16)
+
+When you add a past paper to the bank, its printed marks go in with it, in the same commit. Standing rule, never needs
+to be repeated; no one has to ask. (The class marking screen scores a paper from these marks.)
+
+1. `npm run content:papers` — the paper must be listed. A new id shape needs one line in `PAPERS` in `tools/content/papers.mjs`.
+2. `npm run content:paper-marks -- <paperId>` — prints the question labels that need a mark.
+   Labels shown as `pa:12` name the section; write them the same way in `--marks`.
+3. Read the marks off the paper itself (right-hand column, "(2 marks)", "[2]"). Open the page and look; do not trust text
+   extraction alone. Include every part on the paper, also parts not added to the bank.
+4. `npm run content:paper-marks -- <paperId> --total <cover total> --marks '{"1":1,"11ai":2,"11b":3}'` — saves only if every
+   bank question has a mark and the sum equals the cover total.
+5. Never guess or split a mark. If it cannot be read, or the bank splits a question the paper marks as one:
+   `npm run content:paper-marks -- <paperId> --skip "reason"`.
+6. Commit `tools/content/paper-marks.json` and `paper-marks-status.json` with the questions. `npm run content:validate` lists any
+   paper still without marks: that list must be empty before you push.
+
+Adding more questions to a paper that already has marks: run `npm run content:paper-marks` again; it reports labels with no mark.
+
 ## Test papers (시험지) — standard Secret Study format (2026-11-22)
 
 When the user asks for a test paper for any year ("Y8 시험지 만들어줘"), follow

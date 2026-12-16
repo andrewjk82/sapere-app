@@ -665,6 +665,24 @@ the defects in the student UI.
   highlighting the exact construction line, Z/F/U path, and matching angle pairs used
   in that step.
 
+### Printed marks of the paper (배점) — always, with every new paper
+When you add a past paper to the bank, its printed marks go in with it, in the same commit. Standing rule, never needs
+to be repeated; no one has to ask. (The class marking screen scores a paper from these marks.)
+
+1. `npm run content:papers` — the paper must be listed. A new id shape needs one line in `PAPERS` in `tools/content/papers.mjs`.
+2. `npm run content:paper-marks -- <paperId>` — prints the question labels that need a mark.
+   Labels shown as `pa:12` name the section; write them the same way in `--marks`.
+3. Read the marks off the paper itself (right-hand column, "(2 marks)", "[2]"). Open the page and look; do not trust text
+   extraction alone. Include every part on the paper, also parts not added to the bank.
+4. `npm run content:paper-marks -- <paperId> --total <cover total> --marks '{"1":1,"11ai":2,"11b":3}'` — saves only if every
+   bank question has a mark and the sum equals the cover total.
+5. Never guess or split a mark. If it cannot be read, or the bank splits a question the paper marks as one:
+   `npm run content:paper-marks -- <paperId> --skip "reason"`.
+6. Commit `tools/content/paper-marks.json` and `paper-marks-status.json` with the questions. `npm run content:validate` lists any
+   paper still without marks: that list must be empty before you push.
+
+Adding more questions to a paper that already has marks: run `npm run content:paper-marks` again; it reports labels with no mark.
+
 ### Final batch gate
 - Search every newly added ID and scan all of its math-bearing fields for
   missing or unbalanced delimiters; inspect nested multipart parts too.

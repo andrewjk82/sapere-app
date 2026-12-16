@@ -27,7 +27,8 @@ A topicId can appear under several chapters (exam papers tag questions with curr
 - ids like `khs02-y8-t4-pa-q7` (`<school code><yy>-y<grade>-<task>-…`, code listed in `AUTO`) appear by themselves;
 - any other id shape needs one line in `PAPERS`.
 The marks printed on a paper go in `tools/content/paper-marks.json` (`{ paperId: { '11ai': 2 } }`, every part, adding up to the
-paper's total): marking then gives the paper's own score. Never guess a mark; leave the paper out instead.
+paper's total): marking then gives the paper's own score. Save them with `npm run content:paper-marks` (steps in `CLAUDE.md`);
+`content:validate` lists papers added without marks. Never guess a mark; `--skip "reason"` instead.
 Run `npm run content:papers` to check: it prints every paper and the exam-like ids not in the register.
 
 ## Provenance
