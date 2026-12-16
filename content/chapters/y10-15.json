@@ -1835,6 +1835,52 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 155\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"35,20 185,20 110,145\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polygon points=\"72.5,82.5 147.5,82.5 110,20\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <text x=\"72\" y=\"54\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">3</text>\n    <text x=\"110\" y=\"68\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">4</text>\n    <text x=\"148\" y=\"54\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">1</text>\n    <text x=\"110\" y=\"114\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">2</text>\n  </svg>"
           }
+        },
+        {
+          "id": "hghs2021-y10-pa-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A die was repeatedly rolled and the results are shown in the table below. How many times would a number greater than \\(4\\) be expected to appear uppermost on the die?",
+          "options": [
+            "\\(180\\)",
+            "\\(181\\)",
+            "\\(261\\)",
+            "\\(270\\)"
+          ],
+          "answer": 0,
+          "hint": "First add all six frequencies to find the total number of rolls, then multiply by the theoretical probability of rolling a \\(5\\) or \\(6\\).",
+          "keyPoints": [
+            {
+              "text": "expected to appear",
+              "note": "Expected frequency equals total trials \\(\\times\\) theoretical probability, not the observed sum."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add all frequencies in the table (green) to find the total number of times the die was rolled.",
+              "work": "\\(102 + 86 + 91 + 80 + 87 + 94 = 540\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 258\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><rect x=\"40\" y=\"12\" width=\"240\" height=\"28\" fill=\"#94a3b8\" fill-opacity=\"0.18\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"160\" y1=\"12\" x2=\"160\" y2=\"228\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"100\" y=\"31\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Event</text><text x=\"220\" y=\"31\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Frequency</text><rect x=\"40\" y=\"40\" width=\"240\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"100\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">1</text><text x=\"220\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">102</text><rect x=\"40\" y=\"66\" width=\"240\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"100\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">2</text><text x=\"220\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">86</text><rect x=\"40\" y=\"92\" width=\"240\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"100\" y=\"110\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">3</text><text x=\"220\" y=\"110\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">91</text><rect x=\"40\" y=\"118\" width=\"240\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"100\" y=\"136\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">4</text><text x=\"220\" y=\"136\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">80</text><rect x=\"40\" y=\"144\" width=\"240\" height=\"26\" fill=\"#2563eb\" fill-opacity=\"0.14\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"100\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#2563eb\">5</text><text x=\"220\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#2563eb\">87</text><rect x=\"40\" y=\"170\" width=\"240\" height=\"26\" fill=\"#2563eb\" fill-opacity=\"0.14\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"100\" y=\"188\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#2563eb\">6</text><text x=\"220\" y=\"188\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#2563eb\">94</text><rect x=\"40\" y=\"196\" width=\"240\" height=\"28\" fill=\"#16a34a\" fill-opacity=\"0.15\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><text x=\"100\" y=\"215\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#16a34a\">Total</text><text x=\"220\" y=\"215\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#16a34a\">540</text><text x=\"160\" y=\"246\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#dc2626\">Greater than 4: events 5 and 6 (2 out of 6)</text></svg>"
+              }
+            },
+            {
+              "explain": "Identify the outcomes greater than \\(4\\): only \\(5\\) and \\(6\\) (\\(2\\) out of \\(6\\) equally likely faces).",
+              "work": "\\(P(\\text{number} > 4) = \\dfrac{2}{6} = \\dfrac{1}{3}\\)"
+            },
+            {
+              "explain": "Multiply the theoretical probability by the total number of trials (\\(540\\)) to find the expected frequency.",
+              "work": "\\(\\text{Expected} = \\dfrac{1}{3} \\times 540 = 180\\)"
+            },
+            {
+              "explain": "Note that \\(181\\) is the observed count (\\(87 + 94\\)), whereas the expected count is \\(180\\).",
+              "work": "\\(180\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 212\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><rect x=\"40\" y=\"12\" width=\"240\" height=\"28\" fill=\"#94a3b8\" fill-opacity=\"0.18\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"160\" y1=\"12\" x2=\"160\" y2=\"200\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"100\" y=\"31\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Event</text><text x=\"220\" y=\"31\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Frequency</text><rect x=\"40\" y=\"40\" width=\"240\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"100\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">1</text><text x=\"220\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">102</text><rect x=\"40\" y=\"66\" width=\"240\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"100\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">2</text><text x=\"220\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">86</text><rect x=\"40\" y=\"92\" width=\"240\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"100\" y=\"110\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">3</text><text x=\"220\" y=\"110\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">91</text><rect x=\"40\" y=\"118\" width=\"240\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"100\" y=\"136\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">4</text><text x=\"220\" y=\"136\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">80</text><rect x=\"40\" y=\"144\" width=\"240\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"100\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">5</text><text x=\"220\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">87</text><rect x=\"40\" y=\"170\" width=\"240\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"100\" y=\"188\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">6</text><text x=\"220\" y=\"188\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">94</text></svg>"
+          }
         }
       ]
     },
@@ -4302,6 +4348,182 @@
               "work": "\\(\\dfrac{7}{15} \\text{ and } \\dfrac{1}{15}\\)"
             }
           ]
+        },
+        {
+          "id": "hghs2021-y10-pa-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Year 10 students were surveyed on whether they played a musical instrument. This is shown in the two-way table below. What is the probability, to the nearest percentage, of selecting a student at random who is female and plays an instrument?",
+          "options": [
+            "\\(35\\%\\)",
+            "\\(45\\%\\)",
+            "\\(53\\%\\)",
+            "\\(26\\%\\)"
+          ],
+          "answer": 3,
+          "hint": "Divide the number of students who are both female and play an instrument (\\(35\\)) by the grand total of all students surveyed.",
+          "keyPoints": [
+            {
+              "text": "female and plays an instrument",
+              "note": "Divide the cell count \\(35\\) by the grand total of all four cells, then multiply by \\(100\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add all four entries in the two-way table (green) to find the total number of students surveyed.",
+              "work": "\\(43 + 27 + 35 + 31 = 136\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 366 156\" width=\"100%\" style=\"max-width:380px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><rect x=\"96\" y=\"14\" width=\"124\" height=\"44\" fill=\"#94a3b8\" fill-opacity=\"0.16\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"220\" y=\"14\" width=\"130\" height=\"44\" fill=\"#94a3b8\" fill-opacity=\"0.16\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"158\" y=\"33\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Plays a musical</text><text x=\"158\" y=\"48\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">instrument</text><text x=\"285\" y=\"33\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Does not play a</text><text x=\"285\" y=\"48\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">musical instrument</text><rect x=\"16\" y=\"58\" width=\"80\" height=\"32\" fill=\"#94a3b8\" fill-opacity=\"0.12\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"96\" y=\"58\" width=\"124\" height=\"32\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"220\" y=\"58\" width=\"130\" height=\"32\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"56\" y=\"79\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Male</text><text x=\"158\" y=\"79\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">43</text><text x=\"285\" y=\"79\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">27</text><rect x=\"16\" y=\"90\" width=\"80\" height=\"32\" fill=\"#94a3b8\" fill-opacity=\"0.12\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"96\" y=\"90\" width=\"124\" height=\"32\" fill=\"#2563eb\" fill-opacity=\"0.18\" stroke=\"#2563eb\" stroke-width=\"2\"/><rect x=\"220\" y=\"90\" width=\"130\" height=\"32\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"56\" y=\"111\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Female</text><text x=\"158\" y=\"111\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2563eb\">35</text><text x=\"285\" y=\"111\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">31</text><text x=\"183\" y=\"144\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#16a34a\">Total students = 43 + 27 + 35 + 31 = 136</text></svg>"
+              }
+            },
+            {
+              "explain": "Read the cell for students who are Female AND play a musical instrument (blue): \\(35\\).",
+              "work": "\\(n(\\text{Female} \\cap \\text{Plays}) = 35\\)"
+            },
+            {
+              "explain": "Form the probability fraction and convert to a percentage.",
+              "work": "\\(P = \\dfrac{35}{136} \\times 100\\% \\approx 25.74\\%\\)"
+            },
+            {
+              "explain": "Round to the nearest whole percentage.",
+              "work": "\\(26\\%\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 366 134\" width=\"100%\" style=\"max-width:380px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><rect x=\"96\" y=\"14\" width=\"124\" height=\"44\" fill=\"#94a3b8\" fill-opacity=\"0.16\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"220\" y=\"14\" width=\"130\" height=\"44\" fill=\"#94a3b8\" fill-opacity=\"0.16\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"158\" y=\"33\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Plays a musical</text><text x=\"158\" y=\"48\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">instrument</text><text x=\"285\" y=\"33\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Does not play a</text><text x=\"285\" y=\"48\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">musical instrument</text><rect x=\"16\" y=\"58\" width=\"80\" height=\"32\" fill=\"#94a3b8\" fill-opacity=\"0.12\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"96\" y=\"58\" width=\"124\" height=\"32\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"220\" y=\"58\" width=\"130\" height=\"32\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"56\" y=\"79\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Male</text><text x=\"158\" y=\"79\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">43</text><text x=\"285\" y=\"79\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">27</text><rect x=\"16\" y=\"90\" width=\"80\" height=\"32\" fill=\"#94a3b8\" fill-opacity=\"0.12\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"96\" y=\"90\" width=\"124\" height=\"32\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"220\" y=\"90\" width=\"130\" height=\"32\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"56\" y=\"111\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Female</text><text x=\"158\" y=\"111\" font-size=\"13\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">35</text><text x=\"285\" y=\"111\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">31</text></svg>"
+          }
+        },
+        {
+          "id": "hghs2021-y10-pa-q11",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Two dice are thrown and the numbers on their uppermost face are noted. The sum between the two numbers is calculated. What is the probability that the sum is an odd number or less than \\(6\\)?",
+          "options": [
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{3}{4}\\)",
+            "\\(\\dfrac{11}{18}\\)",
+            "\\(\\dfrac{7}{9}\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the addition rule \\(P(A \\cup B) = P(A) + P(B) - P(A \\cap B)\\) out of \\(36\\) outcomes, being careful not to double-count sums \\(3\\) and \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "odd number or less than \\(6\\)",
+              "note": "Sums \\(3\\) and \\(5\\) are BOTH odd AND less than \\(6\\), so subtract their \\(6\\) outcomes once."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count the total equally likely outcomes when throwing two dice: \\(6 \\times 6 = 36\\).",
+              "work": "\\(n(S) = 36\\)"
+            },
+            {
+              "explain": "Count outcomes with an odd sum (sums \\(3, 5, 7, 9, 11\\)): exactly half of all \\(36\\) outcomes.",
+              "work": "\\(n(\\text{odd}) = 2 + 4 + 6 + 4 + 2 = 18\\)"
+            },
+            {
+              "explain": "Count outcomes with sum less than \\(6\\) (sums \\(2, 3, 4, 5\\)): \\(1 + 2 + 3 + 4 = 10\\). The overlap (odd AND less than \\(6\\)) is sums \\(3\\) and \\(5\\): \\(2 + 4 = 6\\).",
+              "work": "\\(n(<6) = 10, \\quad n(\\text{odd} \\cap <6) = 6\\)"
+            },
+            {
+              "explain": "Apply the inclusion-exclusion formula and simplify the probability fraction.",
+              "work": "\\(P = \\dfrac{18 + 10 - 6}{36} = \\dfrac{22}{36} = \\dfrac{11}{18}\\)"
+            }
+          ]
+        },
+        {
+          "id": "hghs2021-y10-pb-q1a",
+          "type": "review",
+          "manual": true,
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "A group of \\(80\\) students was surveyed about playing a team sport. It was found that \\(20\\) played soccer, \\(22\\) played basketball and \\(18\\) played hockey. Further questioning found that \\(10\\) students both played soccer and basketball, \\(11\\) students played both soccer and hockey and \\(6\\) students played both basketball and hockey. Four students played all three sports. Complete the Venn Diagram.",
+          "answer": "Completed Venn diagram regions: All three \\(= 4\\); Soccer & Basketball only \\(= 6\\); Soccer & Hockey only \\(= 7\\); Basketball & Hockey only \\(= 2\\); Soccer only \\(= 3\\); Basketball only \\(= 10\\); Hockey only \\(= 5\\); Outside (none) \\(= 43\\).",
+          "hint": "Always fill a 3-circle Venn diagram from the innermost centre outwards: start with \\(4\\) in the middle, then subtract \\(4\\) from each pairwise intersection.",
+          "keyPoints": [
+            {
+              "text": "Complete the Venn Diagram",
+              "note": "Work from the inside out: centre (\\(4\\)) \\(\\to\\) pairwise overlaps \\(\\to\\) single sports \\(\\to\\) outside."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start at the innermost region: place \\(4\\) (red) for the students who play all three sports.",
+              "work": "\\(n(S \\cap B \\cap H) = 4\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 248\" width=\"100%\" style=\"max-width:370px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><rect x=\"14\" y=\"12\" width=\"332\" height=\"226\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"134\" cy=\"100\" r=\"66\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"226\" cy=\"100\" r=\"66\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"180\" cy=\"156\" r=\"66\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"112\" y=\"64\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">soccer</text><text x=\"248\" y=\"64\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">basketball</text><text x=\"180\" y=\"206\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">hockey</text><text x=\"180\" y=\"124\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#dc2626\">4</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract \\(4\\) from each pairwise total to find the \"two sports only\" regions (blue): Soccer & Basketball only \\(= 10 - 4 = 6\\); Soccer & Hockey only \\(= 11 - 4 = 7\\); Basketball & Hockey only \\(= 6 - 4 = 2\\).",
+              "work": "\\(6, \\; 7, \\; 2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 248\" width=\"100%\" style=\"max-width:370px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><rect x=\"14\" y=\"12\" width=\"332\" height=\"226\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"134\" cy=\"100\" r=\"66\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"226\" cy=\"100\" r=\"66\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"180\" cy=\"156\" r=\"66\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"112\" y=\"64\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">soccer</text><text x=\"248\" y=\"64\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">basketball</text><text x=\"180\" y=\"206\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">hockey</text><text x=\"180\" y=\"124\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">4</text><text x=\"180\" y=\"82\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2563eb\">6</text><text x=\"144\" y=\"142\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2563eb\">7</text><text x=\"216\" y=\"142\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2563eb\">2</text></svg>"
+              }
+            },
+            {
+              "explain": "Find each single-sport-only region (green) by subtracting the adjacent overlaps from each circle's total: Soccer only \\(= 20 - 6 - 4 - 7 = 3\\); Basketball only \\(= 22 - 6 - 4 - 2 = 10\\); Hockey only \\(= 18 - 7 - 4 - 2 = 5\\).",
+              "work": "\\(\\text{Only } S = 3, \\quad \\text{Only } B = 10, \\quad \\text{Only } H = 5\\)"
+            },
+            {
+              "explain": "Sum all seven interior regions (\\(3 + 6 + 10 + 7 + 4 + 2 + 5 = 37\\)) and subtract from \\(80\\) to find those playing no sport (\\(43\\), red outside).",
+              "work": "\\(80 - 37 = 43\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 248\" width=\"100%\" style=\"max-width:370px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><rect x=\"14\" y=\"12\" width=\"332\" height=\"226\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"134\" cy=\"100\" r=\"66\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"226\" cy=\"100\" r=\"66\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"180\" cy=\"156\" r=\"66\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"112\" y=\"64\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">soccer</text><text x=\"248\" y=\"64\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">basketball</text><text x=\"180\" y=\"206\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">hockey</text><text x=\"180\" y=\"124\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">4</text><text x=\"180\" y=\"82\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">6</text><text x=\"144\" y=\"142\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">7</text><text x=\"216\" y=\"142\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">2</text><text x=\"104\" y=\"108\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#16a34a\">3</text><text x=\"256\" y=\"108\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#16a34a\">10</text><text x=\"180\" y=\"182\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#16a34a\">5</text><text x=\"318\" y=\"226\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#dc2626\">43</text></svg>"
+              }
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 248\" width=\"100%\" style=\"max-width:370px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><rect x=\"14\" y=\"12\" width=\"332\" height=\"226\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"134\" cy=\"100\" r=\"66\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"226\" cy=\"100\" r=\"66\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"180\" cy=\"156\" r=\"66\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"112\" y=\"64\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">soccer</text><text x=\"248\" y=\"64\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">basketball</text><text x=\"180\" y=\"206\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">hockey</text></svg>"
+          }
+        },
+        {
+          "id": "hghs2021-y10-pb-q1b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A group of \\(80\\) students was surveyed: \\(20\\) played soccer, \\(22\\) played basketball, \\(18\\) played hockey; \\(10\\) played soccer and basketball, \\(11\\) played soccer and hockey, \\(6\\) played basketball and hockey, and \\(4\\) played all three sports. What is the probability of selecting a student that does not play any of the three sports?",
+          "options": [
+            "\\(\\dfrac{43}{80}\\)",
+            "\\(\\dfrac{37}{80}\\)",
+            "\\(\\dfrac{20}{80}\\)",
+            "\\(\\dfrac{47}{80}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use inclusion-exclusion (or a Venn diagram) to count how many students play at least one sport (\\(37\\)), subtract from \\(80\\), and divide by \\(80\\).",
+          "keyPoints": [
+            {
+              "text": "does not play any of the three sports",
+              "note": "Use the number outside all three circles divided by the total \\(80\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the completed Venn diagram to sum all students who play at least one sport.",
+              "work": "\\(n(S \\cup B \\cup H) = 3 + 6 + 10 + 7 + 4 + 2 + 5 = 37\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 248\" width=\"100%\" style=\"max-width:370px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><rect x=\"14\" y=\"12\" width=\"332\" height=\"226\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"134\" cy=\"100\" r=\"66\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"226\" cy=\"100\" r=\"66\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"180\" cy=\"156\" r=\"66\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"112\" y=\"64\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">soccer</text><text x=\"248\" y=\"64\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">basketball</text><text x=\"180\" y=\"206\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">hockey</text><text x=\"180\" y=\"124\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">4</text><text x=\"180\" y=\"82\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">6</text><text x=\"144\" y=\"142\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">7</text><text x=\"216\" y=\"142\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">2</text><text x=\"104\" y=\"108\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#16a34a\">3</text><text x=\"256\" y=\"108\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#16a34a\">10</text><text x=\"180\" y=\"182\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#16a34a\">5</text><text x=\"318\" y=\"226\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#dc2626\">43</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract from the \\(80\\) students surveyed to find how many play none of the three sports (red \\(43\\) outside).",
+              "work": "\\(n(\\text{none}) = 80 - 37 = 43\\)"
+            },
+            {
+              "explain": "Divide by the total number of students \\(80\\).",
+              "work": "\\(P(\\text{no sport}) = \\dfrac{43}{80}\\)"
+            },
+            {
+              "explain": "Confirm \\(\\dfrac{43}{80}\\) is in simplest form (\\(43\\) is prime).",
+              "work": "\\(\\dfrac{43}{80}\\)"
+            }
+          ]
         }
       ]
     },
@@ -5977,6 +6199,49 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hghs2021-y10-pb-q1c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In the same survey of \\(80\\) students (\\(20\\) soccer, \\(22\\) basketball, \\(18\\) hockey; \\(10\\) soccer and basketball, \\(11\\) soccer and hockey, \\(6\\) basketball and hockey; \\(4\\) all three), a student is chosen from those who like playing soccer and hockey. What is the probability that they also like to play basketball?",
+          "options": [
+            "\\(\\dfrac{4}{80}\\)",
+            "\\(\\dfrac{4}{11}\\)",
+            "\\(\\dfrac{4}{7}\\)",
+            "\\(\\dfrac{7}{11}\\)"
+          ],
+          "answer": 1,
+          "hint": "This is conditional probability: restrict the denominator to the \\(11\\) students who play both soccer and hockey.",
+          "keyPoints": [
+            {
+              "text": "chosen from those who like playing soccer and hockey",
+              "note": "The restricted sample space is \\(n(S \\cap H) = 7 + 4 = 11\\), not \\(80\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the restricted group (blue shaded intersection): students who play BOTH soccer and hockey.",
+              "work": "\\(n(S \\cap H) = 7 + 4 = 11\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 248\" width=\"100%\" style=\"max-width:370px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><rect x=\"14\" y=\"12\" width=\"332\" height=\"226\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"134\" cy=\"100\" r=\"66\" fill=\"#2563eb\" fill-opacity=\"0.07\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"226\" cy=\"100\" r=\"66\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"180\" cy=\"156\" r=\"66\" fill=\"#2563eb\" fill-opacity=\"0.07\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"112\" y=\"64\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">soccer</text><text x=\"248\" y=\"64\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">basketball</text><text x=\"180\" y=\"206\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">hockey</text><text x=\"180\" y=\"124\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#dc2626\">4</text><text x=\"180\" y=\"82\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">6</text><text x=\"144\" y=\"142\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2563eb\">7</text><text x=\"216\" y=\"142\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">2</text><text x=\"104\" y=\"108\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">3</text><text x=\"256\" y=\"108\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">10</text><text x=\"180\" y=\"182\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">5</text><text x=\"318\" y=\"226\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">43</text></svg>"
+              }
+            },
+            {
+              "explain": "Identify the favourable subset within this group (red \\(4\\)): students who ALSO play basketball (all three sports).",
+              "work": "\\(n(S \\cap H \\cap B) = 4\\)"
+            },
+            {
+              "explain": "Apply the conditional probability formula \\(P(B \\mid S \\cap H) = \\dfrac{n(S \\cap H \\cap B)}{n(S \\cap H)}\\).",
+              "work": "\\(P(B \\mid S \\cap H) = \\dfrac{4}{11}\\)"
+            },
+            {
+              "explain": "State the exact simplified probability.",
+              "work": "\\(\\dfrac{4}{11}\\)"
+            }
+          ]
         }
       ]
     },
@@ -6756,6 +7021,86 @@
           ],
           "answer": "See sub-questions.",
           "solution": "See sub-questions."
+        },
+        {
+          "id": "hghs2021-y10-pa-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A bag contains three red and four blue marbles. A second bag contains two red and three blue marbles. If a marble is chosen from each bag, what is the probability that they are both red?",
+          "options": [
+            "\\(\\dfrac{5}{12}\\)",
+            "\\(\\dfrac{3}{7}\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{6}{35}\\)"
+          ],
+          "answer": 3,
+          "hint": "The two draws are independent, so multiply the probability of drawing red from the first bag by the probability of drawing red from the second bag.",
+          "keyPoints": [
+            {
+              "text": "chosen from each bag",
+              "note": "Independent events: \\(P(R_1 \\text{ and } R_2) = P(R_1) \\times P(R_2)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the probability of selecting a red marble from the first bag (\\(3\\) red out of \\(3 + 4 = 7\\) marbles).",
+              "work": "\\(P(R_1) = \\dfrac{3}{7}\\)"
+            },
+            {
+              "explain": "Find the probability of selecting a red marble from the second bag (\\(2\\) red out of \\(2 + 3 = 5\\) marbles).",
+              "work": "\\(P(R_2) = \\dfrac{2}{5}\\)"
+            },
+            {
+              "explain": "Since the selections from separate bags are independent, multiply the two probabilities.",
+              "work": "\\(P(R_1 \\cap R_2) = \\dfrac{3}{7} \\times \\dfrac{2}{5}\\)"
+            },
+            {
+              "explain": "Multiply numerators and denominators.",
+              "work": "\\(\\dfrac{6}{35}\\)"
+            }
+          ]
+        },
+        {
+          "id": "hghs2021-y10-pa-q13",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The probability that a chicken will survive the first \\(6\\) weeks after hatching is \\(0.7\\). What is the probability that, of two chickens hatched, only one will survive?",
+          "options": [
+            "\\(0.42\\)",
+            "\\(0.09\\)",
+            "\\(0.21\\)",
+            "\\(0.91\\)"
+          ],
+          "answer": 0,
+          "hint": "There are two ways for only one chicken to survive: (first survives, second does not) OR (first does not, second survives).",
+          "keyPoints": [
+            {
+              "text": "only one will survive",
+              "note": "Remember both orders: \\(P(SD) + P(DS)\\), not just \\(0.7 \\times 0.3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the complementary probability that a chicken does not survive (\\(D\\)).",
+              "work": "\\(P(S) = 0.7, \\quad P(D) = 1 - 0.7 = 0.3\\)"
+            },
+            {
+              "explain": "Find the probability that the first survives and the second does not.",
+              "work": "\\(P(SD) = 0.7 \\times 0.3 = 0.21\\)"
+            },
+            {
+              "explain": "Find the probability that the first does not survive and the second does.",
+              "work": "\\(P(DS) = 0.3 \\times 0.7 = 0.21\\)"
+            },
+            {
+              "explain": "Add the two mutually exclusive cases together.",
+              "work": "\\(P(\\text{only one survives}) = 0.21 + 0.21 = 0.42\\)"
+            }
+          ]
         }
       ]
     },
@@ -9014,6 +9359,46 @@
             {
               "explain": "State the simplified probability.",
               "work": "\\(\\dfrac{97}{990}\\)"
+            }
+          ]
+        },
+        {
+          "id": "hghs2021-y10-pa-q19",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A total of \\(100\\) tickets are sold in a raffle which has three prizes. There are \\(25\\) red, \\(25\\) green and \\(50\\) blue tickets. At the drawing of the raffle, winning tickets are NOT replaced before the next draw. What is the probability that at least one of the winning tickets is not red?",
+          "options": [
+            "\\(\\dfrac{23}{1617}\\)",
+            "\\(\\dfrac{4931}{5000}\\)",
+            "\\(\\dfrac{1594}{1617}\\)",
+            "\\(\\dfrac{3221}{3267}\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the complement: the opposite of \"at least one is not red\" is \"all three winning tickets are red\".",
+          "keyPoints": [
+            {
+              "text": "at least one of the winning tickets is not red",
+              "note": "\\(P(\\text{at least one not red}) = 1 - P(\\text{all 3 red})\\), drawn WITHOUT replacement."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the complementary event: all three winning tickets are red (\\(RRR\\)).",
+              "work": "\\(P(\\text{at least one not red}) = 1 - P(RRR)\\)"
+            },
+            {
+              "explain": "Calculate \\(P(RRR)\\) without replacement (the number of red tickets and total tickets each decrease by \\(1\\) after each draw).",
+              "work": "\\(P(RRR) = \\dfrac{25}{100} \\times \\dfrac{24}{99} \\times \\dfrac{23}{98}\\)"
+            },
+            {
+              "explain": "Simplify the product by cancelling common factors (\\(\\dfrac{25}{100} = \\dfrac{1}{4}\\), \\(\\dfrac{24}{4} = 6\\), \\(\\dfrac{6}{99} = \\dfrac{2}{33}\\), \\(\\dfrac{2}{98} = \\dfrac{1}{49}\\)).",
+              "work": "\\(P(RRR) = \\dfrac{1}{33} \\times \\dfrac{23}{49} = \\dfrac{23}{1617}\\)"
+            },
+            {
+              "explain": "Subtract from \\(1\\) to get the required probability.",
+              "work": "\\(1 - \\dfrac{23}{1617} = \\dfrac{1594}{1617}\\)"
             }
           ]
         }

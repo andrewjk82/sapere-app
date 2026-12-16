@@ -2537,6 +2537,92 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hghs2021-y10-pa-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Corresponding sides of two similar triangles are \\(2\\text{ cm}\\) and \\(6\\text{ cm}\\) respectively. The area of the larger triangle is \\(72\\text{ cm}^2\\). What is the area of the smaller triangle?",
+          "options": [
+            "\\(12\\text{ cm}^2\\)",
+            "\\(8\\text{ cm}^2\\)",
+            "\\(24\\text{ cm}^2\\)",
+            "\\(36\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the linear scale factor \\(k\\) from the side lengths, then square it to get the area ratio \\(k^2\\).",
+          "keyPoints": [
+            {
+              "text": "similar triangles",
+              "note": "When sides are in the ratio \\(1 : k\\), areas are in the ratio \\(1 : k^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the ratio of corresponding side lengths (smaller to larger).",
+              "work": "\\(2 : 6 = 1 : 3\\)"
+            },
+            {
+              "explain": "Square the linear scale factor to obtain the ratio of areas.",
+              "work": "\\(1^2 : 3^2 = 1 : 9\\)"
+            },
+            {
+              "explain": "Set up the proportion using the larger area \\(72\\text{ cm}^2\\) and solve for the smaller area \\(A_s\\).",
+              "work": "\\(\\dfrac{A_s}{72} = \\dfrac{1}{9}\\)"
+            },
+            {
+              "explain": "Divide \\(72\\) by \\(9\\).",
+              "work": "\\(A_s = \\dfrac{72}{9} = 8\\text{ cm}^2\\)"
+            }
+          ]
+        },
+        {
+          "id": "hghs2021-y10-pa-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Which of the following pairs of triangles are **not** similar? (Note: Diagrams not to scale.)",
+          "options": [
+            "Pair A",
+            "Pair C",
+            "Pair B",
+            "Pair D"
+          ],
+          "answer": 1,
+          "hint": "Test each pair using AAA, SSS, or SAS similarity; check whether all three pairs of corresponding sides in Pair C share the same scale factor.",
+          "keyPoints": [
+            {
+              "text": "**not** similar",
+              "note": "Check corresponding side ratios carefully: all pairs of corresponding sides must have the exact same ratio."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check Pair A: the third angle of the first triangle is \\(180^\\circ - 50^\\circ - 70^\\circ = 60^\\circ\\), so both triangles have angles \\(50^\\circ, 60^\\circ, 70^\\circ\\) (similar by AAA).",
+              "work": "\\(\\text{Pair A: } 50^\\circ, 60^\\circ, 70^\\circ \\; (\\text{AAA})\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 395 396\" width=\"100%\" style=\"max-width:400px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><text x=\"16\" y=\"54\" font-size=\"14\" font-weight=\"700\" fill=\"#16a34a\">A.</text><polygon points=\"105,16 58,92 178,86\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><text x=\"98\" y=\"38\" font-size=\"11\" fill=\"#16a34a\">50°</text><text x=\"72\" y=\"84\" font-size=\"11\" fill=\"#16a34a\">70°</text><polygon points=\"222,42 276,22 292,76\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><text x=\"236\" y=\"47\" font-size=\"11\" fill=\"#16a34a\">60°</text><text x=\"272\" y=\"68\" font-size=\"11\" fill=\"#16a34a\">50°</text><text x=\"310\" y=\"56\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">AAA ✓</text><text x=\"16\" y=\"152\" font-size=\"14\" font-weight=\"700\" fill=\"#16a34a\">B.</text><polygon points=\"94,146 138,116 150,182\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><text x=\"106\" y=\"128\" font-size=\"11\" fill=\"#16a34a\">8</text><text x=\"148\" y=\"148\" font-size=\"11\" fill=\"#16a34a\">12</text><text x=\"108\" y=\"176\" font-size=\"11\" fill=\"#16a34a\">10</text><polygon points=\"212,114 294,148 186,192\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><text x=\"252\" y=\"124\" font-size=\"11\" fill=\"#16a34a\">12</text><text x=\"184\" y=\"152\" font-size=\"11\" fill=\"#16a34a\">15</text><text x=\"246\" y=\"184\" font-size=\"11\" fill=\"#16a34a\">18</text><text x=\"306\" y=\"154\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">SSS (×1.5) ✓</text><rect x=\"8\" y=\"206\" width=\"376\" height=\"96\" rx=\"6\" fill=\"#dc2626\" fill-opacity=\"0.08\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"5,3\"/><text x=\"16\" y=\"256\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\">C.</text><polygon points=\"72,216 72,288 176,288\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><polyline points=\"72,278 82,278 82,288\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.3\"/><text x=\"58\" y=\"256\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">6</text><text x=\"120\" y=\"301\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">8</text><text x=\"128\" y=\"246\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">10</text><polygon points=\"212,236 212,284 282,284\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><polyline points=\"212,275 221,275 221,284\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.3\"/><text x=\"199\" y=\"264\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">2</text><text x=\"244\" y=\"297\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">3</text><text x=\"252\" y=\"254\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">5</text><text x=\"294\" y=\"262\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">6/2 ≠ 8/3 ✗</text><text x=\"16\" y=\"352\" font-size=\"14\" font-weight=\"700\" fill=\"#16a34a\">D.</text><polygon points=\"68,322 154,328 168,386\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><text x=\"110\" y=\"319\" font-size=\"11\" fill=\"#16a34a\">12</text><text x=\"165\" y=\"356\" font-size=\"11\" fill=\"#16a34a\">6</text><text x=\"132\" y=\"342\" font-size=\"11\" fill=\"#16a34a\">95°</text><polygon points=\"208,354 268,376 286,336\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><text x=\"228\" y=\"376\" font-size=\"11\" fill=\"#16a34a\">8</text><text x=\"282\" y=\"362\" font-size=\"11\" fill=\"#16a34a\">4</text><text x=\"254\" y=\"366\" font-size=\"11\" fill=\"#16a34a\">95°</text><text x=\"304\" y=\"356\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">SAS (×1.5) ✓</text></svg>"
+              }
+            },
+            {
+              "explain": "Check Pair B: sort sides from shortest to longest and compare ratios: \\(\\dfrac{12}{8} = \\dfrac{15}{10} = \\dfrac{18}{12} = 1.5\\) (similar by SSS).",
+              "work": "\\(\\text{Pair B: } \\dfrac{12}{8} = \\dfrac{15}{10} = \\dfrac{18}{12} = 1.5 \\; (\\text{SSS})\\)"
+            },
+            {
+              "explain": "Check Pair D: the included angle is \\(95^\\circ\\) in both, and the enclosing sides have equal ratio \\(\\dfrac{12}{8} = \\dfrac{6}{4} = 1.5\\) (similar by SAS).",
+              "work": "\\(\\text{Pair D: } \\dfrac{12}{8} = \\dfrac{6}{4} = 1.5, \\; 95^\\circ \\; (\\text{SAS})\\)"
+            },
+            {
+              "explain": "Check Pair C (highlighted red): the ratios of corresponding sides are \\(\\dfrac{6}{2} = 3\\), \\(\\dfrac{8}{3} \\approx 2.67\\), and \\(\\dfrac{10}{5} = 2\\), which are NOT equal, so Pair C is not similar.",
+              "work": "\\(\\dfrac{6}{2} \\ne \\dfrac{8}{3} \\ne \\dfrac{10}{5} \\implies \\text{Pair C}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 395 396\" width=\"100%\" style=\"max-width:400px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><text x=\"16\" y=\"54\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\">A.</text><polygon points=\"105,16 58,92 178,86\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"98\" y=\"38\" font-size=\"11\" fill=\"#1e293b\">50°</text><text x=\"72\" y=\"84\" font-size=\"11\" fill=\"#1e293b\">70°</text><polygon points=\"222,42 276,22 292,76\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"236\" y=\"47\" font-size=\"11\" fill=\"#1e293b\">60°</text><text x=\"272\" y=\"68\" font-size=\"11\" fill=\"#1e293b\">50°</text><text x=\"16\" y=\"152\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\">B.</text><polygon points=\"94,146 138,116 150,182\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"106\" y=\"128\" font-size=\"11\" fill=\"#1e293b\">8</text><text x=\"148\" y=\"148\" font-size=\"11\" fill=\"#1e293b\">12</text><text x=\"108\" y=\"176\" font-size=\"11\" fill=\"#1e293b\">10</text><polygon points=\"212,114 294,148 186,192\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"252\" y=\"124\" font-size=\"11\" fill=\"#1e293b\">12</text><text x=\"184\" y=\"152\" font-size=\"11\" fill=\"#1e293b\">15</text><text x=\"246\" y=\"184\" font-size=\"11\" fill=\"#1e293b\">18</text><text x=\"16\" y=\"256\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\">C.</text><polygon points=\"72,216 72,288 176,288\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"72,278 82,278 82,288\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"58\" y=\"256\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">6</text><text x=\"120\" y=\"301\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">8</text><text x=\"128\" y=\"246\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">10</text><polygon points=\"212,236 212,284 282,284\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"212,275 221,275 221,284\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"199\" y=\"264\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">2</text><text x=\"244\" y=\"297\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">3</text><text x=\"252\" y=\"254\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">5</text><text x=\"16\" y=\"352\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\">D.</text><polygon points=\"68,322 154,328 168,386\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"110\" y=\"319\" font-size=\"11\" fill=\"#1e293b\">12</text><text x=\"165\" y=\"356\" font-size=\"11\" fill=\"#1e293b\">6</text><text x=\"132\" y=\"342\" font-size=\"11\" fill=\"#1e293b\">95°</text><polygon points=\"208,354 268,376 286,336\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"228\" y=\"376\" font-size=\"11\" fill=\"#1e293b\">8</text><text x=\"282\" y=\"362\" font-size=\"11\" fill=\"#1e293b\">4</text><text x=\"254\" y=\"366\" font-size=\"11\" fill=\"#1e293b\">95°</text></svg>"
+          }
         }
       ]
     },
@@ -2895,6 +2981,139 @@
             "school": "Abbotsleigh",
             "grade": "10",
             "origin": "teacher"
+          }
+        },
+        {
+          "id": "hghs2021-y10-pa-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In the diagram above, \\(AB = 10\\text{ cm}\\), \\(BC = 15\\text{ cm}\\) and \\(DE = 24\\text{ cm}\\). Given that \\(\\triangle ABC\\) and \\(\\triangle ADE\\) are similar, what is the length of the interval \\(BD\\)?",
+          "options": [
+            "\\(4\\text{ cm}\\)",
+            "\\(6\\text{ cm}\\)",
+            "\\(8\\text{ cm}\\)",
+            "\\(10\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the ratio of corresponding sides \\(\\dfrac{AD}{AB} = \\dfrac{DE}{BC}\\) to find the full length \\(AD\\), then subtract \\(AB\\) to get \\(BD\\).",
+          "keyPoints": [
+            {
+              "text": "length of the interval \\(BD\\)",
+              "note": "The similarity ratio gives the full side \\(AD\\); do not forget to subtract \\(AB = 10\\text{ cm}\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match corresponding sides of similar triangles \\(\\triangle ABC\\) (blue) and \\(\\triangle ADE\\) (green): \\(AD\\) corresponds to \\(AB\\), and \\(DE\\) corresponds to \\(BC\\).",
+              "work": "\\(\\dfrac{AD}{AB} = \\dfrac{DE}{BC}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 212\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><text x=\"278\" y=\"34\" font-size=\"12\" font-weight=\"700\" fill=\"#64748b\">Not to scale</text><polygon points=\"175,26 62,188 270,160\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\"/><line x1=\"118\" y1=\"108\" x2=\"222\" y2=\"94\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"175\" y1=\"26\" x2=\"118\" y2=\"108\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"118\" y1=\"108\" x2=\"62\" y2=\"188\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><text x=\"175\" y=\"19\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">A</text><text x=\"104\" y=\"112\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"228\" y=\"96\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"46\" y=\"196\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"276\" y=\"164\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"116\" y=\"64\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">10 cm</text><text x=\"172\" y=\"96\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2563eb\">15 cm</text><text x=\"174\" y=\"192\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#16a34a\">24 cm</text><text x=\"66\" y=\"152\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">BD = ?</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(AB = 10\\), \\(BC = 15\\), and \\(DE = 24\\).",
+              "work": "\\(\\dfrac{AD}{10} = \\dfrac{24}{15} = \\dfrac{8}{5}\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(10\\) to find the full side \\(AD\\).",
+              "work": "\\(AD = 10 \\times \\dfrac{8}{5} = 16\\text{ cm}\\)"
+            },
+            {
+              "explain": "Subtract \\(AB = 10\\text{ cm}\\) from \\(AD = 16\\text{ cm}\\) to find interval \\(BD\\) (red).",
+              "work": "\\(BD = 16 - 10 = 6\\text{ cm}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 212\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><text x=\"278\" y=\"34\" font-size=\"12\" font-weight=\"700\" fill=\"#64748b\">Not to scale</text><polygon points=\"175,26 62,188 270,160\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"118\" y1=\"108\" x2=\"222\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><text x=\"175\" y=\"19\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">A</text><text x=\"104\" y=\"112\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"228\" y=\"96\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"46\" y=\"196\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"276\" y=\"164\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"116\" y=\"64\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">10 cm</text><text x=\"172\" y=\"96\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">15 cm</text><text x=\"174\" y=\"192\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">24 cm</text></svg>"
+          }
+        },
+        {
+          "id": "hghs2021-y10-pb-q2a",
+          "type": "review",
+          "manual": true,
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "In the diagram, \\(AD = 24\\text{ cm}\\), \\(DB = 21\\text{ cm}\\), \\(AE = 30\\text{ cm}\\), \\(EC = 6\\text{ cm}\\) and \\(BC = 63\\text{ cm}\\). Prove that triangles \\(ADE\\) and \\(ACB\\) are similar.",
+          "answer": "In \\(\\triangle ADE\\) and \\(\\triangle ACB\\): \\(\\angle DAE = \\angle CAB\\) (common angle); \\(\\dfrac{AD}{AC} = \\dfrac{24}{30 + 6} = \\dfrac{24}{36} = \\dfrac{2}{3}\\); and \\(\\dfrac{AE}{AB} = \\dfrac{30}{24 + 21} = \\dfrac{30}{45} = \\dfrac{2}{3}\\). Since two pairs of corresponding sides are in proportion and the included angles are equal (SAS), \\(\\triangle ADE \\sim \\triangle ACB\\).",
+          "hint": "Find the full lengths \\(AB = 24 + 21\\) and \\(AC = 30 + 6\\), then compare the ratios \\(\\dfrac{AD}{AC}\\) and \\(\\dfrac{AE}{AB}\\) around the common angle \\(\\angle A\\).",
+          "keyPoints": [
+            {
+              "text": "triangles \\(ADE\\) and \\(ACB\\)",
+              "note": "Watch the vertex order! \\(D\\) corresponds to \\(C\\) and \\(E\\) corresponds to \\(B\\), so compare \\(\\dfrac{AD}{AC}\\) with \\(\\dfrac{AE}{AB}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the full side lengths of \\(\\triangle ACB\\): \\(AB = AD + DB\\) and \\(AC = AE + EC\\).",
+              "work": "\\(AB = 24 + 21 = 45\\text{ cm}, \\quad AC = 30 + 6 = 36\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 208\" width=\"100%\" style=\"max-width:370px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><text x=\"268\" y=\"34\" font-size=\"12\" font-weight=\"700\" fill=\"#64748b\">Not to scale</text><polygon points=\"174,26 60,178 292,172\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"112\" y1=\"108\" x2=\"256\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 157,49 A 28,28 0 0,0 192,48\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"174\" y1=\"26\" x2=\"112\" y2=\"108\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"174\" y1=\"26\" x2=\"292\" y2=\"172\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-dasharray=\"5,3\"/><line x1=\"174\" y1=\"26\" x2=\"256\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><text x=\"174\" y=\"19\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">A</text><text x=\"98\" y=\"108\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"48\" y=\"190\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"262\" y=\"126\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"298\" y=\"182\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"108\" y=\"64\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">24 cm</text><text x=\"52\" y=\"142\" font-size=\"12\" fill=\"#1e293b\">21 cm</text><text x=\"220\" y=\"72\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">30 cm</text><text x=\"278\" y=\"152\" font-size=\"12\" fill=\"#1e293b\">6 cm</text><text x=\"176\" y=\"194\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">63 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Note the common included angle at vertex \\(A\\) (green).",
+              "work": "\\(\\angle DAE = \\angle CAB \\quad (\\text{common angle})\\)"
+            },
+            {
+              "explain": "Compute the ratios of corresponding sides in order \\(A\\text{-}D\\text{-}E\\) to \\(A\\text{-}C\\text{-}B\\): compare \\(AD\\) to \\(AC\\) (blue) and \\(AE\\) to \\(AB\\) (red).",
+              "work": "\\(\\dfrac{AD}{AC} = \\dfrac{24}{36} = \\dfrac{2}{3}, \\quad \\dfrac{AE}{AB} = \\dfrac{30}{45} = \\dfrac{2}{3}\\)"
+            },
+            {
+              "explain": "Conclude similarity by SAS (two pairs of corresponding sides in the same ratio and the included angles equal).",
+              "work": "\\(\\therefore \\triangle ADE \\sim \\triangle ACB \\quad (\\text{SAS})\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 208\" width=\"100%\" style=\"max-width:370px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><text x=\"268\" y=\"34\" font-size=\"12\" font-weight=\"700\" fill=\"#64748b\">Not to scale</text><polygon points=\"174,26 60,178 292,172\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"112\" y1=\"108\" x2=\"256\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><text x=\"174\" y=\"19\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">A</text><text x=\"98\" y=\"108\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"48\" y=\"190\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"262\" y=\"126\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"298\" y=\"182\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"108\" y=\"64\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">24 cm</text><text x=\"52\" y=\"142\" font-size=\"12\" fill=\"#1e293b\">21 cm</text><text x=\"220\" y=\"72\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">30 cm</text><text x=\"278\" y=\"152\" font-size=\"12\" fill=\"#1e293b\">6 cm</text><text x=\"176\" y=\"194\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">63 cm</text></svg>"
+          }
+        },
+        {
+          "id": "hghs2021-y10-pb-q2b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In the diagram, \\(AD = 24\\text{ cm}\\), \\(DB = 21\\text{ cm}\\), \\(AE = 30\\text{ cm}\\), \\(EC = 6\\text{ cm}\\), \\(BC = 63\\text{ cm}\\), and \\(\\triangle ADE \\sim \\triangle ACB\\). Hence, find the length of \\(DE\\).",
+          "options": [
+            "\\(31.5\\text{ cm}\\)",
+            "\\(36\\text{ cm}\\)",
+            "\\(42\\text{ cm}\\)",
+            "\\(50.4\\text{ cm}\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the scale factor \\(\\dfrac{2}{3}\\) between \\(\\triangle ADE\\) and \\(\\triangle ACB\\) to scale corresponding side \\(CB = 63\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "Hence, find the length of \\(DE\\)",
+              "note": "Corresponding sides of similar triangles are in proportion: \\(\\dfrac{DE}{CB} = \\dfrac{AD}{AC} = \\dfrac{2}{3}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since \\(\\triangle ADE \\sim \\triangle ACB\\), corresponding sides \\(DE\\) (red) and \\(CB\\) (blue) share the same scale factor \\(\\dfrac{2}{3}\\).",
+              "work": "\\(\\dfrac{DE}{CB} = \\dfrac{AD}{AC}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 208\" width=\"100%\" style=\"max-width:370px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><text x=\"268\" y=\"34\" font-size=\"12\" font-weight=\"700\" fill=\"#64748b\">Not to scale</text><polygon points=\"174,26 60,178 292,172\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"112\" y1=\"108\" x2=\"256\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"60\" y1=\"178\" x2=\"292\" y2=\"172\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><text x=\"184\" y=\"112\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#dc2626\">DE = ?</text><text x=\"174\" y=\"19\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">A</text><text x=\"98\" y=\"108\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"48\" y=\"190\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"262\" y=\"126\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"298\" y=\"182\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"108\" y=\"64\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">24 cm</text><text x=\"52\" y=\"142\" font-size=\"12\" fill=\"#1e293b\">21 cm</text><text x=\"220\" y=\"72\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">30 cm</text><text x=\"278\" y=\"152\" font-size=\"12\" fill=\"#1e293b\">6 cm</text><text x=\"176\" y=\"194\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#2563eb\">63 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(CB = 63\\text{ cm}\\) and \\(\\dfrac{AD}{AC} = \\dfrac{24}{36} = \\dfrac{2}{3}\\).",
+              "work": "\\(\\dfrac{DE}{63} = \\dfrac{2}{3}\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(63\\).",
+              "work": "\\(DE = \\dfrac{2}{3} \\times 63 = 2 \\times 21 = 42\\text{ cm}\\)"
+            },
+            {
+              "explain": "State the final length of \\(DE\\).",
+              "work": "\\(DE = 42\\text{ cm}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 208\" width=\"100%\" style=\"max-width:370px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><text x=\"268\" y=\"34\" font-size=\"12\" font-weight=\"700\" fill=\"#64748b\">Not to scale</text><polygon points=\"174,26 60,178 292,172\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"112\" y1=\"108\" x2=\"256\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><text x=\"174\" y=\"19\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">A</text><text x=\"98\" y=\"108\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"48\" y=\"190\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"262\" y=\"126\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"298\" y=\"182\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"108\" y=\"64\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">24 cm</text><text x=\"52\" y=\"142\" font-size=\"12\" fill=\"#1e293b\">21 cm</text><text x=\"220\" y=\"72\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">30 cm</text><text x=\"278\" y=\"152\" font-size=\"12\" fill=\"#1e293b\">6 cm</text><text x=\"176\" y=\"194\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">63 cm</text></svg>"
           }
         }
       ]

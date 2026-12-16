@@ -144,6 +144,7 @@ export const PAPERS = [
   ['fortst2020-y10-t2', 'Fort Street High School', 2020, 10, 'Task 2'],
   ['fortst2023y10', 'Fort Street High School', 2023, 10, 'Task 2'],
   ['girr2019-y10', 'Girraween High School', 2019, 10, 'Yearly'],
+  ['hghs2021-y10', 'Hornsby Girls High School', 2021, 10, 'Term 4 Assessment'],
   ['jr2012', 'James Ruse Agricultural High School', 2012, 10, 'Yearly'],
   ['jr2013', 'James Ruse Agricultural High School', 2013, 10, 'Yearly'],
   ['jrhy2008', 'James Ruse Agricultural High School', 2008, 10, 'Half-Yearly'],
