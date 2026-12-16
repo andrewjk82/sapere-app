@@ -3327,6 +3327,42 @@
               "work": "\\(9x^2 - 6x + 1\\)"
             }
           ]
+        },
+        {
+          "id": "manly2017-y10-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(4x(2x - 3) - 3(x^2 - 5x + 2) - (x^2 - 7)\\).",
+          "options": [
+            "\\(4x^2 - 27x + 1\\)",
+            "\\(4x^2 + 3x + 1\\)",
+            "\\(4x^2 + 3x - 13\\)",
+            "\\(6x^2 + 3x + 1\\)"
+          ],
+          "answer": 1,
+          "hint": "Expand each bracket carefully — paying close attention to the negative signs before \\(-3(\\,\\cdot\\,)\\) and \\(-(\\,\\cdot\\,)\\) — then collect like terms.",
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Double negatives: \\(-3(-5x) = +15x\\) and \\(-(-7) = +7\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand each of the three brackets separately.",
+              "work": "\\((8x^2 - 12x) - (3x^2 - 15x + 6) - (x^2 - 7)\\)"
+            },
+            {
+              "explain": "Distribute the negative signs across the second and third brackets.",
+              "work": "\\(= 8x^2 - 12x - 3x^2 + 15x - 6 - x^2 + 7\\)"
+            },
+            {
+              "explain": "Collect \\(x^2\\), \\(x\\), and constant terms.",
+              "work": "\\(= (8 - 3 - 1)x^2 + (-12 + 15)x + (-6 + 7) = 4x^2 + 3x + 1\\)"
+            }
+          ]
         }
       ]
     },
@@ -6084,6 +6120,78 @@
             {
               "explain": "Divide both sides by \\(5\\) and express as a mixed numeral.",
               "work": "\\(x = -\\dfrac{26}{5} = -5\\dfrac{1}{5}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Write \\(x\\) in the form \\(a \\le x \\le c\\) from \\(-4 \\le 2x - 1 \\le 5\\).",
+          "options": [
+            "\\(-\\dfrac{5}{2} \\le x \\le 2\\)",
+            "\\(-3 \\le x \\le 6\\)",
+            "\\(-\\dfrac{3}{2} \\le x \\le 3\\)",
+            "\\(-\\dfrac{3}{2} < x < 3\\)"
+          ],
+          "answer": 2,
+          "hint": "Add \\(1\\) to all three parts of the compound inequality, then divide all three parts by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(-4 \\le 2x - 1 \\le 5\\)",
+              "note": "Perform the exact same operation on all three sides simultaneously."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add \\(1\\) to all three parts of the inequality.",
+              "work": "\\(-4 + 1 \\le 2x \\le 5 + 1 \\implies -3 \\le 2x \\le 6\\)"
+            },
+            {
+              "explain": "Divide all three parts by \\(2\\) (positive, so inequality signs stay the same).",
+              "work": "\\(-\\dfrac{3}{2} \\le x \\le 3\\)"
+            },
+            {
+              "explain": "State the final compound inequality.",
+              "work": "\\(-\\dfrac{3}{2} \\le x \\le 3\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve the simultaneous inequations: \\(2x - 3 > 5\\) and \\(3x + 1 \\ge 7\\).",
+          "options": [
+            "\\(x \\ge 2\\)",
+            "\\(2 \\le x < 4\\)",
+            "\\(x > 2\\)",
+            "\\(x > 4\\)"
+          ],
+          "answer": 3,
+          "hint": "Solve each inequality separately, then find the overlap (intersection) that satisfies BOTH conditions at the same time.",
+          "keyPoints": [
+            {
+              "text": "simultaneous inequations",
+              "note": "\"and\" means take the intersection: every value must satisfy BOTH \\(x > 4\\) and \\(x \\ge 2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Solve the first inequality: add \\(3\\) and divide by \\(2\\).",
+              "work": "\\(2x > 8 \\implies x > 4\\)"
+            },
+            {
+              "explain": "Solve the second inequality: subtract \\(1\\) and divide by \\(3\\).",
+              "work": "\\(3x \\ge 6 \\implies x \\ge 2\\)"
+            },
+            {
+              "explain": "Take the intersection of \\(x > 4\\) and \\(x \\ge 2\\): all numbers strictly greater than \\(4\\) also satisfy \\(x \\ge 2\\).",
+              "work": "\\(x > 4\\)"
             }
           ]
         }
@@ -8979,6 +9087,42 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "manly2017-y10-q8a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve for \\(x\\): \\(\\dfrac{2x - 3}{4} - \\dfrac{x - 1}{3} = 1\\).",
+          "options": [
+            "\\(x = \\dfrac{17}{2}\\)",
+            "\\(x = \\dfrac{19}{2}\\)",
+            "\\(x = \\dfrac{7}{2}\\)",
+            "\\(x = 17\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply every term by the lowest common denominator \\(12\\), and be careful with the negative sign in front of \\((x - 1)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{2x - 3}{4} - \\dfrac{x - 1}{3} = 1\\)",
+              "note": "Multiply by \\(12\\): \\(3(2x - 3) - 4(x - 1) = 12\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides by the LCD \\(12\\).",
+              "work": "\\(3(2x - 3) - 4(x - 1) = 12\\)"
+            },
+            {
+              "explain": "Expand both brackets (note \\(-4(-1) = +4\\)).",
+              "work": "\\(6x - 9 - 4x + 4 = 12\\)"
+            },
+            {
+              "explain": "Collect like terms and solve for \\(x\\).",
+              "work": "\\(2x - 5 = 12 \\implies 2x = 17 \\implies x = \\dfrac{17}{2}\\)"
+            }
+          ]
         }
       ]
     },
@@ -11596,6 +11740,42 @@
             {
               "explain": "Divide by \\(20\\) and round to one decimal place.",
               "work": "\\(d \\approx -0.4598 \\approx -0.5\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q3a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Make \\(x\\) the subject of the formula \\(y = \\dfrac{x + 2}{x - y}\\).",
+          "options": [
+            "\\(x = \\dfrac{y^2 - 2}{y - 1}\\)",
+            "\\(x = \\dfrac{y^2 + 2}{y + 1}\\)",
+            "\\(x = \\dfrac{2 - y^2}{y - 1}\\)",
+            "\\(x = \\dfrac{y^2 + 2}{y - 1}\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply both sides by \\((x - y)\\), expand, collect all terms containing \\(x\\) on one side, and factor out \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "Make \\(x\\) the subject",
+              "note": "Clear the denominator \\((x - y)\\) first, then group all \\(x\\)-terms together."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides by \\((x - y)\\) to clear the fraction.",
+              "work": "\\(y(x - y) = x + 2 \\implies xy - y^2 = x + 2\\)"
+            },
+            {
+              "explain": "Move \\(x\\) to the left-hand side and \\(-y^2\\) to the right-hand side.",
+              "work": "\\(xy - x = y^2 + 2\\)"
+            },
+            {
+              "explain": "Factor out \\(x\\) and divide by \\((y - 1)\\).",
+              "work": "\\(x(y - 1) = y^2 + 2 \\implies x = \\dfrac{y^2 + 2}{y - 1}\\)"
             }
           ]
         }
@@ -17521,6 +17701,78 @@
             {
               "explain": "Factor out the common binomial \\((a - b)\\).",
               "work": "\\(= (a - b)(a^2 + ab + b^2 + 8)\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q1a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Factorise \\(a^3 + 64\\).",
+          "options": [
+            "\\((a + 4)(a^2 - 4a + 16)\\)",
+            "\\((a + 4)(a^2 + 4a + 16)\\)",
+            "\\((a - 4)(a^2 + 4a + 16)\\)",
+            "\\((a + 4)^3\\)"
+          ],
+          "answer": 0,
+          "hint": "Recognise \\(a^3 + 4^3\\) as a sum of two cubes and apply \\(A^3 + B^3 = (A + B)(A^2 - AB + B^2)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(a^3 + 64\\)",
+              "note": "Sum of two cubes: \\(a^3 + 4^3 = (a + 4)(a^2 - 4a + 16)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(64\\) as \\(4^3\\) so the expression is a sum of two cubes.",
+              "work": "\\(a^3 + 4^3\\)"
+            },
+            {
+              "explain": "Apply the sum of two cubes formula \\(A^3 + B^3 = (A + B)(A^2 - AB + B^2)\\) with \\(A = a, B = 4\\).",
+              "work": "\\(= (a + 4)(a^2 - 4a + 4^2)\\)"
+            },
+            {
+              "explain": "Simplify \\(4^2 = 16\\).",
+              "work": "\\(= (a + 4)(a^2 - 4a + 16)\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q1b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Factorise \\(3x^{-4} - 5x^{-2} + 4x^{-2}\\).",
+          "options": [
+            "\\(x^{-4}(3 + x^2)\\)",
+            "\\(x^{-4}(3 - x^2)\\)",
+            "\\(x^{-2}(3 - x^2)\\)",
+            "\\(x^{-4}(3 - 9x^2)\\)"
+          ],
+          "answer": 1,
+          "hint": "First combine the like terms \\(-5x^{-2} + 4x^{-2} = -x^{-2}\\), then factor out the lowest power \\(x^{-4}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(3x^{-4} - 5x^{-2} + 4x^{-2}\\)",
+              "note": "Combine \\(-5x^{-2} + 4x^{-2} = -x^{-2}\\), then factor out \\(x^{-4}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Combine the two like \\(x^{-2}\\) terms.",
+              "work": "\\(3x^{-4} + (-5 + 4)x^{-2} = 3x^{-4} - x^{-2}\\)"
+            },
+            {
+              "explain": "Factor out the lowest power \\(x^{-4}\\) (note \\(x^{-2} = x^{-4} \\cdot x^2\\)).",
+              "work": "\\(= x^{-4}(3 - x^2)\\)"
+            },
+            {
+              "explain": "Equivalently, \\(\\dfrac{3 - x^2}{x^4}\\).",
+              "work": "\\(x^{-4}(3 - x^2)\\)"
             }
           ]
         }

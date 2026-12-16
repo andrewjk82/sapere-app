@@ -5285,6 +5285,52 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 292 192\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><circle cx=\"146\" cy=\"96\" r=\"68\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"146\" cy=\"96\" r=\"2.5\" fill=\"#1e293b\"/><text x=\"144\" y=\"84\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">O</text><line x1=\"146\" y1=\"96\" x2=\"90\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"146\" y1=\"96\" x2=\"182\" y2=\"154\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"90\" y1=\"134\" x2=\"211\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"211\" y1=\"76\" x2=\"182\" y2=\"154\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"128\" y=\"114\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">x°</text><text x=\"166\" y=\"124\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">100°</text><text x=\"174\" y=\"144\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">60°</text><text x=\"146\" y=\"182\" font-size=\"11\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#64748b\">Diagram Not To Scale</text></svg>"
           }
+        },
+        {
+          "id": "manly2017-y10-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In the diagram below, \\(O\\) is the centrepoint of the circle. Find the value of the marked angle \\(\\angle AOC\\).",
+          "options": [
+            "\\(150^\\circ\\)",
+            "\\(105^\\circ\\)",
+            "\\(210^\\circ\\)",
+            "\\(120^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Join \\(CB\\) to form cyclic quadrilateral \\(CDEB\\), find \\(\\angle CBE = 180^\\circ - 105^\\circ = 75^\\circ\\), add \\(30^\\circ\\) to get \\(\\angle CBA\\), then use the angle at the centre theorem.",
+          "keyPoints": [
+            {
+              "text": "centrepoint of the circle",
+              "note": "Opposite angles in cyclic quadrilateral \\(CDEB\\) sum to \\(180^\\circ\\); then reflex \\(\\angle AOC = 2\\angle CBA\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Join chord \\(CB\\) (blue dashed) to form cyclic quadrilateral \\(CDEB\\). Opposite angles sum to \\(180^\\circ\\).",
+              "work": "\\(\\angle CBE = 180^\\circ - 105^\\circ = 75^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 206\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><circle cx=\"156\" cy=\"104\" r=\"76\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"82,126 100,50 216,58 166,180 226,134\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"82\" y1=\"126\" x2=\"156\" y2=\"104\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"156\" y1=\"104\" x2=\"226\" y2=\"134\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"82\" y1=\"126\" x2=\"166\" y2=\"180\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><text x=\"148\" y=\"166\" font-size=\"10\" font-weight=\"700\" fill=\"#2563eb\">75°</text><text x=\"156\" y=\"132\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#dc2626\">150°</text><path d=\"M 118,52 A 18,18 0 0,1 96,68\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"112\" y=\"76\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">105°</text><path d=\"M 176,156 A 24,24 0 0,1 186,164\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><text x=\"186\" y=\"156\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">30°</text><path d=\"M 136,110 A 21,21 0 0,0 175,112\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><circle cx=\"156\" cy=\"104\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"156\" y=\"96\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">O</text><text x=\"68\" y=\"132\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"86\" y=\"48\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"222\" y=\"56\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"234\" y=\"140\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"166\" y=\"196\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">B</text></svg>"
+              }
+            },
+            {
+              "explain": "Add \\(\\angle EBA = 30^\\circ\\) (green) to find the full angle \\(\\angle CBA\\) at the circumference.",
+              "work": "\\(\\angle CBA = 75^\\circ + 30^\\circ = 105^\\circ\\)"
+            },
+            {
+              "explain": "By the angle at the centre theorem, reflex \\(\\angle AOC\\) is twice \\(\\angle CBA\\).",
+              "work": "\\(\\text{Reflex } \\angle AOC = 2 \\times 105^\\circ = 210^\\circ\\)"
+            },
+            {
+              "explain": "Subtract from \\(360^\\circ\\) to obtain the marked obtuse angle \\(\\angle AOC\\) (red).",
+              "work": "\\(\\angle AOC = 360^\\circ - 210^\\circ = 150^\\circ\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 206\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><circle cx=\"156\" cy=\"104\" r=\"76\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"82,126 100,50 216,58 166,180 226,134\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"82\" y1=\"126\" x2=\"156\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"156\" y1=\"104\" x2=\"226\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 118,52 A 18,18 0 0,1 96,68\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"112\" y=\"76\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">105°</text><path d=\"M 176,156 A 24,24 0 0,1 186,164\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"186\" y=\"156\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">30°</text><path d=\"M 136,110 A 21,21 0 0,0 175,112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"156\" cy=\"104\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"156\" y=\"96\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">O</text><text x=\"68\" y=\"132\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"86\" y=\"48\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"222\" y=\"56\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"234\" y=\"140\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"166\" y=\"196\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">B</text></svg>"
+          }
         }
       ]
     },

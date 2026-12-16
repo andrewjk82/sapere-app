@@ -569,6 +569,42 @@
               "work": "\\(\\text{(II) and (III) only}\\)"
             }
           ]
+        },
+        {
+          "id": "manly2017-y10-q28",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The graph of a quartic function features exactly \\(3\\) \\(x\\)-intercepts: a turning point that bounces directly off the origin, a cross-through intercept at \\(x = -3\\), and a cross-through intercept at \\(x = 2\\). Additionally, the graph passes through the coordinate \\((-1, 4)\\). Determine the exact algebraic equation of \\(P(x)\\) in its fully expanded standard form \\(P(x) = ax^4 + bx^3 + cx^2 + dx + e\\).",
+          "options": [
+            "\\(P(x) = -\\dfrac{2}{3}x^4 - \\dfrac{2}{3}x^3 + 4x^2\\)",
+            "\\(P(x) = \\dfrac{2}{3}x^4 + \\dfrac{2}{3}x^3 - 4x^2\\)",
+            "\\(P(x) = -\\dfrac{2}{3}x^4 + \\dfrac{2}{3}x^3 + 4x^2\\)",
+            "\\(P(x) = -2x^4 - 2x^3 + 12x^2\\)"
+          ],
+          "answer": 0,
+          "hint": "A bounce at the origin gives a double root \\(x^2\\), so write \\(P(x) = ax^2(x + 3)(x - 2)\\), substitute \\((-1, 4)\\) to find \\(a\\), then expand.",
+          "keyPoints": [
+            {
+              "text": "bounces directly off the origin",
+              "note": "A turning point on the \\(x\\)-axis at \\(0\\) means \\(x^2\\) is a factor."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the double root at \\(x = 0\\) and single roots at \\(x = -3\\) and \\(x = 2\\) to write factored form.",
+              "work": "\\(P(x) = ax^2(x + 3)(x - 2)\\)"
+            },
+            {
+              "explain": "Substitute \\((-1, 4)\\) to solve for the leading coefficient \\(a\\).",
+              "work": "\\(4 = a(-1)^2(-1 + 3)(-1 - 2) = a(1)(2)(-3) = -6a \\implies a = -\\dfrac{2}{3}\\)"
+            },
+            {
+              "explain": "Expand \\((x + 3)(x - 2) = x^2 + x - 6\\), then multiply by \\(-\\dfrac{2}{3}x^2\\).",
+              "work": "\\(P(x) = -\\dfrac{2}{3}x^2(x^2 + x - 6) = -\\dfrac{2}{3}x^4 - \\dfrac{2}{3}x^3 + 4x^2\\)"
+            }
+          ]
         }
       ]
     },

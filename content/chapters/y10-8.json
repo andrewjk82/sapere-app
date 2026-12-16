@@ -1777,6 +1777,224 @@
           "type": "review",
           "answer": "Opposite angles of a rhombus are equal, so \\(\\angle BCD=\\angle DAB=108^\\circ\\). Since (CD) is extended, \\(\\angle BCE=180^\\circ-108^\\circ=72^\\circ\\) (linear pair).",
           "solution": "Opposite angles of a rhombus are equal, so \\(\\angle BCD=\\angle DAB=108^\\circ\\). Since (CD) is extended, \\(\\angle BCE=180^\\circ-108^\\circ=72^\\circ\\) (linear pair)."
+        },
+        {
+          "id": "manly2017-y10-q12a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find the size of \\(x\\) in the kite \\(ABCD\\) shown.",
+          "options": [
+            "\\(50\\)",
+            "\\(65\\)",
+            "\\(60\\)",
+            "\\(70\\)"
+          ],
+          "answer": 2,
+          "hint": "In a kite, the two opposite angles between the unequal sides are equal (\\(\\angle B = \\angle D\\)), and all four interior angles sum to \\(360^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "kite \\(ABCD\\)",
+              "note": "\\(80^\\circ + 20^\\circ + \\angle B + \\angle D = 360^\\circ\\) and \\(\\angle B = \\angle D = 130^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the angle sum of quadrilateral \\(ABCD\\) (\\(360^\\circ\\)) and symmetry of the kite (\\(\\angle B = \\angle D\\)).",
+              "work": "\\(80^\\circ + 20^\\circ + 2\\angle B = 360^\\circ \\implies 2\\angle B = 260^\\circ \\implies \\angle B = 130^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 188\" width=\"100%\" style=\"max-width:350px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><polygon points=\"44,96 134,30 296,96 134,162\" fill=\"#dc2626\" fill-opacity=\"0.14\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><line x1=\"44\" y1=\"96\" x2=\"296\" y2=\"96\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"134\" y1=\"30\" x2=\"134\" y2=\"162\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"86\" y1=\"58\" x2=\"92\" y2=\"68\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"55\" x2=\"96\" y2=\"65\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><line x1=\"86\" y1=\"134\" x2=\"92\" y2=\"124\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"137\" x2=\"96\" y2=\"127\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><line x1=\"212\" y1=\"58\" x2=\"218\" y2=\"68\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><line x1=\"212\" y1=\"134\" x2=\"218\" y2=\"124\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"28\" y=\"100\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"134\" y=\"22\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">B</text><text x=\"304\" y=\"100\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"134\" y=\"178\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">D</text><text x=\"142\" y=\"88\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">O</text><text x=\"72\" y=\"100\" font-size=\"12\" fill=\"#1e293b\">80°</text><text x=\"252\" y=\"100\" font-size=\"12\" fill=\"#1e293b\">20°</text><text x=\"134\" y=\"58\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2563eb\">2x + 10</text><text x=\"118\" y=\"138\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#16a34a\">x</text><text x=\"158\" y=\"146\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#16a34a\">x + 10</text></svg>"
+              }
+            },
+            {
+              "explain": "Equate the expression at \\(B\\) (blue) to \\(130^\\circ\\) and solve for \\(x\\).",
+              "work": "\\(2x + 10 = 130 \\implies 2x = 120 \\implies x = 60\\)"
+            },
+            {
+              "explain": "Verify at \\(D\\) (green): \\(x + (x + 10) = 60 + 70 = 130^\\circ\\).",
+              "work": "\\(x = 60\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 188\" width=\"100%\" style=\"max-width:350px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><polygon points=\"44,96 134,30 296,96 134,162\" fill=\"#dc2626\" fill-opacity=\"0.14\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><line x1=\"44\" y1=\"96\" x2=\"296\" y2=\"96\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"134\" y1=\"30\" x2=\"134\" y2=\"162\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"86\" y1=\"58\" x2=\"92\" y2=\"68\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"55\" x2=\"96\" y2=\"65\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><line x1=\"86\" y1=\"134\" x2=\"92\" y2=\"124\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"137\" x2=\"96\" y2=\"127\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><line x1=\"212\" y1=\"58\" x2=\"218\" y2=\"68\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><line x1=\"212\" y1=\"134\" x2=\"218\" y2=\"124\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"28\" y=\"100\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"134\" y=\"22\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">B</text><text x=\"304\" y=\"100\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"134\" y=\"178\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">D</text><text x=\"142\" y=\"88\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">O</text><text x=\"72\" y=\"100\" font-size=\"12\" fill=\"#1e293b\">80°</text><text x=\"252\" y=\"100\" font-size=\"12\" fill=\"#1e293b\">20°</text><text x=\"134\" y=\"58\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">2x + 10</text><text x=\"118\" y=\"138\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x</text><text x=\"158\" y=\"146\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">x + 10</text></svg>"
+          }
+        },
+        {
+          "id": "manly2017-y10-q12b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find the size of \\(x\\) in the quadrilateral diagram shown.",
+          "options": [
+            "\\(73^\\circ\\)",
+            "\\(145^\\circ\\)",
+            "\\(117^\\circ\\)",
+            "\\(107^\\circ\\)"
+          ],
+          "answer": 3,
+          "hint": "Find the exterior angle adjacent to \\(71^\\circ\\) (\\(180^\\circ - 71^\\circ = 109^\\circ\\)), then use the fact that exterior angles of any polygon sum to \\(360^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "size of \\(x\\)",
+              "note": "Exterior angles of a convex polygon sum to \\(360^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the exterior angle at the bottom-left vertex (green) supplementary to \\(71^\\circ\\).",
+              "work": "\\(180^\\circ - 71^\\circ = 109^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 214\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><polygon points=\"120,48 202,88 218,158 114,186\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"120\" y1=\"48\" x2=\"86\" y2=\"31\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"202\" y1=\"88\" x2=\"232\" y2=\"103\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"218\" y1=\"158\" x2=\"225\" y2=\"190\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"104\" y=\"64\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">x</text><text x=\"222\" y=\"116\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">68°</text><text x=\"192\" y=\"186\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">76°</text><text x=\"128\" y=\"166\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">71°</text><text x=\"160\" y=\"206\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#16a34a\">Exterior at 71° = 109° → x = 360° − 253° = 107°</text></svg>"
+              }
+            },
+            {
+              "explain": "Set the sum of all four exterior angles equal to \\(360^\\circ\\).",
+              "work": "\\(x + 68^\\circ + 76^\\circ + 109^\\circ = 360^\\circ\\)"
+            },
+            {
+              "explain": "Combine the known angles (\\(253^\\circ\\)) and subtract from \\(360^\\circ\\).",
+              "work": "\\(x = 360^\\circ - 253^\\circ = 107^\\circ\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 214\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><polygon points=\"120,48 202,88 218,158 114,186\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"120\" y1=\"48\" x2=\"86\" y2=\"31\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"202\" y1=\"88\" x2=\"232\" y2=\"103\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"218\" y1=\"158\" x2=\"225\" y2=\"190\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"104\" y=\"64\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">x</text><text x=\"222\" y=\"116\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">68°</text><text x=\"192\" y=\"186\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">76°</text><text x=\"128\" y=\"166\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">71°</text></svg>"
+          }
+        },
+        {
+          "id": "manly2017-y10-q12c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find the size of \\(x\\) (the shaded red angle at \\(B\\)) in the diagram shown.",
+          "options": [
+            "\\(19^\\circ\\)",
+            "\\(21^\\circ\\)",
+            "\\(29^\\circ\\)",
+            "\\(59^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Work step by step from the top triangle \\(\\triangle HGF\\) down to \\(\\triangle FDC\\) and finally \\(\\triangle ACB\\) using angles on a straight line and triangle angle sums.",
+          "keyPoints": [
+            {
+              "text": "shaded red angle at \\(B\\)",
+              "note": "Chase angles systematically: \\(\\triangle HGF \\to \\triangle FDC \\to \\triangle ACB\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "On top straight line \\(IHGJ\\), find interior angles of \\(\\triangle HGF\\): \\(\\angle GHF = 180^\\circ - 135^\\circ = 45^\\circ\\) and \\(\\angle HGF = 180^\\circ - 105^\\circ = 75^\\circ\\).",
+              "work": "\\(\\angle HFG = 180^\\circ - 45^\\circ - 75^\\circ = 60^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 222\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><line x1=\"74\" y1=\"36\" x2=\"256\" y2=\"66\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"56\" y1=\"184\" x2=\"272\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"120\" y1=\"44\" x2=\"194\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"204\" y1=\"58\" x2=\"128\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"158\" y1=\"116\" x2=\"62\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"174\" y1=\"146\" x2=\"264\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 236,184 A 28,28 0 0,1 238,173 L 264,184 Z\" fill=\"#dc2626\" fill-opacity=\"0.75\"/><text x=\"72\" y=\"30\" font-size=\"11\" fill=\"#1e293b\">I</text><text x=\"118\" y=\"38\" font-size=\"11\" fill=\"#1e293b\">H</text><text x=\"206\" y=\"52\" font-size=\"11\" fill=\"#1e293b\">G</text><text x=\"260\" y=\"64\" font-size=\"11\" fill=\"#1e293b\">J</text><text x=\"145\" y=\"118\" font-size=\"11\" fill=\"#1e293b\">F</text><text x=\"180\" y=\"144\" font-size=\"11\" fill=\"#1e293b\">A</text><text x=\"58\" y=\"198\" font-size=\"11\" fill=\"#1e293b\">E</text><text x=\"124\" y=\"198\" font-size=\"11\" fill=\"#1e293b\">D</text><text x=\"192\" y=\"198\" font-size=\"11\" fill=\"#1e293b\">C</text><text x=\"262\" y=\"198\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">B (x)</text><text x=\"96\" y=\"58\" font-size=\"10\" fill=\"#2563eb\">135°</text><text x=\"206\" y=\"74\" font-size=\"10\" fill=\"#2563eb\">105°</text><text x=\"102\" y=\"178\" font-size=\"10\" fill=\"#16a34a\">119°</text><text x=\"184\" y=\"166\" font-size=\"10\" fill=\"#dc2626\">40°</text><text x=\"164\" y=\"214\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#dc2626\">∠HFG=60° → ∠FCD=59° → ∠ACB=121° → x=19°</text></svg>"
+              }
+            },
+            {
+              "explain": "By vertically opposite angles, \\(\\angle DFC = 60^\\circ\\). On bottom line \\(EDCB\\), \\(\\angle FDC = 180^\\circ - 119^\\circ = 61^\\circ\\), so in \\(\\triangle FDC\\):",
+              "work": "\\(\\angle FCD = 180^\\circ - 60^\\circ - 61^\\circ = 59^\\circ\\)"
+            },
+            {
+              "explain": "On straight line \\(DCB\\), \\(\\angle ACB = 180^\\circ - 59^\\circ = 121^\\circ\\). Use the angle sum of \\(\\triangle ACB\\) with \\(\\angle CAB = 40^\\circ\\).",
+              "work": "\\(x = 180^\\circ - 121^\\circ - 40^\\circ = 19^\\circ\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 222\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><line x1=\"74\" y1=\"36\" x2=\"256\" y2=\"66\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"56\" y1=\"184\" x2=\"272\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"120\" y1=\"44\" x2=\"194\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"204\" y1=\"58\" x2=\"128\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"158\" y1=\"116\" x2=\"62\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"174\" y1=\"146\" x2=\"264\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 236,184 A 28,28 0 0,1 238,173 L 264,184 Z\" fill=\"#dc2626\" fill-opacity=\"0.75\"/><text x=\"72\" y=\"30\" font-size=\"11\" fill=\"#1e293b\">I</text><text x=\"118\" y=\"38\" font-size=\"11\" fill=\"#1e293b\">H</text><text x=\"206\" y=\"52\" font-size=\"11\" fill=\"#1e293b\">G</text><text x=\"260\" y=\"64\" font-size=\"11\" fill=\"#1e293b\">J</text><text x=\"145\" y=\"118\" font-size=\"11\" fill=\"#1e293b\">F</text><text x=\"180\" y=\"144\" font-size=\"11\" fill=\"#1e293b\">A</text><text x=\"58\" y=\"198\" font-size=\"11\" fill=\"#1e293b\">E</text><text x=\"124\" y=\"198\" font-size=\"11\" fill=\"#1e293b\">D</text><text x=\"192\" y=\"198\" font-size=\"11\" fill=\"#1e293b\">C</text><text x=\"262\" y=\"198\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">B (x)</text><text x=\"96\" y=\"58\" font-size=\"10\" fill=\"#1e293b\">135°</text><text x=\"206\" y=\"74\" font-size=\"10\" fill=\"#1e293b\">105°</text><text x=\"102\" y=\"178\" font-size=\"10\" fill=\"#1e293b\">119°</text><text x=\"184\" y=\"166\" font-size=\"10\" fill=\"#1e293b\">40°</text></svg>"
+          }
+        },
+        {
+          "id": "manly2017-y10-q12d",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find the size of \\(x\\) in the isosceles triangle diagram shown (apex angle \\(20^\\circ\\), base angles split by \\(60^\\circ\\) and \\(50^\\circ\\)).",
+          "options": [
+            "\\(30\\)",
+            "\\(50\\)",
+            "\\(40\\)",
+            "\\(70\\)"
+          ],
+          "answer": 1,
+          "hint": "Construct an auxiliary point \\(F\\) on the right side so \\(\\angle FBC = 20^\\circ\\): this creates an isosceles triangle \\(\\triangle BCF\\), an equilateral triangle \\(\\triangle BDF\\), and an isosceles triangle \\(\\triangle DFE\\)!",
+          "keyPoints": [
+            {
+              "text": "isosceles triangle",
+              "note": "Classic \\(80^\\circ\\text{-}80^\\circ\\text{-}20^\\circ\\) geometry puzzle: \\(\\angle BDE = 130^\\circ\\), so supplementary \\(x = \\angle ADE = 50^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Label the vertices \\(A\\) (top \\(20^\\circ\\)), \\(B\\) (bottom-left), \\(C\\) (bottom-right), \\(D\\) on \\(AB\\), and \\(E\\) on \\(AC\\). Since \\(AB = AC\\), \\(\\angle ABC = \\angle ACB = 80^\\circ\\).",
+              "work": "\\(\\angle BDC = 180^\\circ - 80^\\circ - 50^\\circ = 50^\\circ \\implies BD = BC\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><polygon points=\"160,18 106,226 214,226\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"106\" y1=\"226\" x2=\"190\" y2=\"132\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"214\" y1=\"226\" x2=\"125\" y2=\"152\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><line x1=\"125\" y1=\"152\" x2=\"190\" y2=\"132\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"124\" y1=\"114\" x2=\"138\" y2=\"118\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"182\" y1=\"118\" x2=\"196\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"160\" y=\"56\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">20°</text><text x=\"130\" y=\"216\" font-size=\"11\" fill=\"#2563eb\">60°</text><text x=\"184\" y=\"216\" font-size=\"11\" fill=\"#16a34a\">50°</text><path d=\"M 131,132 A 20,20 0 0,1 144,146\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><text x=\"148\" y=\"132\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x = 50°</text></svg>"
+              }
+            },
+            {
+              "explain": "Draw point \\(F\\) on \\(AC\\) with \\(\\angle FBC = 20^\\circ\\). Then \\(\\angle BFC = 180^\\circ - 20^\\circ - 80^\\circ = 80^\\circ \\implies BF = BC = BD\\). Since \\(\\angle DBF = 80^\\circ - 20^\\circ = 60^\\circ\\), \\(\\triangle BDF\\) is equilateral (\\(DF = BF\\)).",
+              "work": "\\(\\angle BDF = 60^\\circ, \\quad DF = BF\\)"
+            },
+            {
+              "explain": "In \\(\\triangle EBF\\), \\(\\angle EBF = 60^\\circ - 20^\\circ = 40^\\circ\\) and \\(\\angle BEF = 180^\\circ - 60^\\circ - 80^\\circ = 40^\\circ\\), so \\(EF = BF = DF\\). In isosceles \\(\\triangle DFE\\), \\(\\angle DFE = 180^\\circ - 60^\\circ - 80^\\circ = 40^\\circ\\).",
+              "work": "\\(\\angle FDE = \\dfrac{180^\\circ - 40^\\circ}{2} = 70^\\circ\\)"
+            },
+            {
+              "explain": "Add \\(\\angle BDF + \\angle FDE = 60^\\circ + 70^\\circ = 130^\\circ = \\angle BDE\\). Since \\(A, D, B\\) is a straight line, subtract from \\(180^\\circ\\) to get \\(x = \\angle ADE\\) (red).",
+              "work": "\\(x = 180^\\circ - 130^\\circ = 50\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><polygon points=\"160,18 106,226 214,226\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"106\" y1=\"226\" x2=\"190\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"214\" y1=\"226\" x2=\"125\" y2=\"152\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"125\" y1=\"152\" x2=\"190\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"124\" y1=\"114\" x2=\"138\" y2=\"118\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"182\" y1=\"118\" x2=\"196\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"160\" y=\"56\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">20°</text><text x=\"130\" y=\"216\" font-size=\"11\" fill=\"#1e293b\">60°</text><text x=\"184\" y=\"216\" font-size=\"11\" fill=\"#1e293b\">50°</text><path d=\"M 131,132 A 20,20 0 0,1 144,146\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"148\" y=\"132\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x°</text></svg>"
+          }
+        },
+        {
+          "id": "manly2017-y10-q13",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find the values of all the variables \\(a, b, c, d, e, f\\) in the diagram below.",
+          "options": [
+            "\\(a = 78^\\circ, \\; b = 102^\\circ, \\; c = 58^\\circ, \\; d = 122^\\circ, \\; e = 26^\\circ, \\; f = 58^\\circ\\)",
+            "\\(a = 102^\\circ, \\; b = 78^\\circ, \\; c = 64^\\circ, \\; d = 116^\\circ, \\; e = 26^\\circ, \\; f = 58^\\circ\\)",
+            "\\(a = 102^\\circ, \\; b = 78^\\circ, \\; c = 58^\\circ, \\; d = 122^\\circ, \\; e = 26^\\circ, \\; f = 58^\\circ\\)",
+            "\\(a = 102^\\circ, \\; b = 78^\\circ, \\; c = 58^\\circ, \\; d = 122^\\circ, \\; e = 32^\\circ, \\; f = 58^\\circ\\)"
+          ],
+          "answer": 2,
+          "hint": "Use co-interior/corresponding angles on the two double-arrowed parallel lines for \\(a, b, c, d\\), angles on a straight line for \\(f\\), and \\(64^\\circ + e + 90^\\circ = 180^\\circ\\) for \\(e\\).",
+          "keyPoints": [
+            {
+              "text": "all the variables",
+              "note": "Only the top and bottom lines (marked with double arrows) are parallel!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Using the parallel lines (blue): \\(a\\) and \\(78^\\circ\\) are co-interior, so \\(a = 180^\\circ - 78^\\circ = 102^\\circ\\); \\(b\\) corresponds to \\(78^\\circ\\), so \\(b = 78^\\circ\\).",
+              "work": "\\(a = 102^\\circ, \\quad b = 78^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 248\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><line x1=\"54\" y1=\"84\" x2=\"258\" y2=\"36\" stroke=\"#2563eb\" stroke-width=\"1.7\"/><line x1=\"72\" y1=\"158\" x2=\"272\" y2=\"102\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"86\" y1=\"210\" x2=\"286\" y2=\"162\" stroke=\"#2563eb\" stroke-width=\"1.7\"/><line x1=\"126\" y1=\"18\" x2=\"148\" y2=\"242\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"34\" x2=\"278\" y2=\"186\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"172\" y1=\"56\" x2=\"202\" y2=\"122\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><polyline points=\"198,113 207,110 211,119\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><polyline points=\"72,74 82,78 75,85\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><polyline points=\"78,73 88,77 81,84\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><polyline points=\"104,200 114,204 107,211\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><polyline points=\"110,199 120,203 113,210\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"108\" y=\"42\" font-size=\"11\" fill=\"#1e293b\">44°</text><text x=\"106\" y=\"84\" font-size=\"11\" fill=\"#1e293b\">78°</text><text x=\"150\" y=\"76\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#16a34a\">f</text><text x=\"180\" y=\"100\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">e</text><text x=\"164\" y=\"128\" font-size=\"11\" fill=\"#1e293b\">64°</text><text x=\"132\" y=\"190\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#2563eb\">a</text><text x=\"132\" y=\"216\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#2563eb\">b</text><text x=\"256\" y=\"160\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#16a34a\">d</text><text x=\"272\" y=\"182\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#16a34a\">c</text></svg>"
+              }
+            },
+            {
+              "explain": "At the top intersection, vertically opposite to \\(44^\\circ\\) gives \\(44^\\circ\\) between the two transversals. Along the straight top line: \\(78^\\circ + 44^\\circ + f = 180^\\circ\\).",
+              "work": "\\(f = 180^\\circ - 78^\\circ - 44^\\circ = 58^\\circ\\)"
+            },
+            {
+              "explain": "By corresponding angles on the parallel lines, \\(c = f = 58^\\circ\\) (green), and supplementary \\(d = 180^\\circ - 58^\\circ = 122^\\circ\\).",
+              "work": "\\(c = 58^\\circ, \\quad d = 122^\\circ\\)"
+            },
+            {
+              "explain": "Along the straight middle line at the right-angle junction (red): \\(64^\\circ + e + 90^\\circ = 180^\\circ\\).",
+              "work": "\\(e = 180^\\circ - 90^\\circ - 64^\\circ = 26^\\circ\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 248\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><line x1=\"54\" y1=\"84\" x2=\"258\" y2=\"36\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"72\" y1=\"158\" x2=\"272\" y2=\"102\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"86\" y1=\"210\" x2=\"286\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"126\" y1=\"18\" x2=\"148\" y2=\"242\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"34\" x2=\"278\" y2=\"186\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"172\" y1=\"56\" x2=\"202\" y2=\"122\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"198,113 207,110 211,119\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><polyline points=\"72,74 82,78 75,85\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"78,73 88,77 81,84\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"104,200 114,204 107,211\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"110,199 120,203 113,210\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"108\" y=\"42\" font-size=\"11\" fill=\"#1e293b\">44°</text><text x=\"106\" y=\"84\" font-size=\"11\" fill=\"#1e293b\">78°</text><text x=\"150\" y=\"76\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">f</text><text x=\"180\" y=\"100\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">e</text><text x=\"164\" y=\"128\" font-size=\"11\" fill=\"#1e293b\">64°</text><text x=\"132\" y=\"190\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">a</text><text x=\"132\" y=\"216\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">b</text><text x=\"256\" y=\"160\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">d</text><text x=\"272\" y=\"182\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">c</text></svg>"
+          }
         }
       ]
     },
@@ -2204,6 +2422,127 @@
             {
               "explain": "Note that equal diagonals require a rectangle, while perpendicular or angle-bisecting diagonals require a rhombus.",
               "work": "\\(\\text{bisect each other}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q11a",
+          "type": "review",
+          "manual": true,
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "The diagram shows a right-angled triangle \\(ABC\\) with \\(\\angle ABC = 90^\\circ\\). The point \\(M\\) is the midpoint of \\(AC\\), and \\(Y\\) is the point where the perpendicular to \\(AC\\) at \\(M\\) meets \\(BC\\). Prove that \\(\\triangle AYM \\equiv \\triangle CYM\\).",
+          "answer": "In \\(\\triangle AYM\\) and \\(\\triangle CYM\\): (1) \\(AM = CM\\) (given, \\(M\\) is the midpoint of \\(AC\\)); (2) \\(\\angle AMY = \\angle CMY = 90^\\circ\\) (given, \\(YM \\perp AC\\)); (3) \\(YM = YM\\) (common side). Therefore \\(\\triangle AYM \\equiv \\triangle CYM\\) (SAS).",
+          "hint": "Look at the two triangles sharing side \\(YM\\): you are given equal segments \\(AM = CM\\) and right angles at \\(M\\). Which congruence test uses two sides and the included angle?",
+          "keyPoints": [
+            {
+              "text": "Prove that \\(\\triangle AYM \\equiv \\triangle CYM\\)",
+              "note": "Use SAS: \\(AM = CM\\), included \\(\\angle AMY = \\angle CMY = 90^\\circ\\), and common side \\(YM\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compare \\(\\triangle AYM\\) (shaded blue) and \\(\\triangle CYM\\) (shaded green). First, since \\(M\\) is the midpoint of \\(AC\\), \\(AM = CM\\).",
+              "work": "\\(AM = CM \\quad (\\text{given midpoint})\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 192\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><text x=\"250\" y=\"64\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\">NOT TO</text><text x=\"250\" y=\"78\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\">SCALE</text><polygon points=\"56,34 162,99 122,164\" fill=\"#2563eb\" fill-opacity=\"0.12\"/><polygon points=\"268,164 162,99 122,164\" fill=\"#16a34a\" fill-opacity=\"0.12\"/><polygon points=\"56,34 56,164 268,164\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"56\" y1=\"34\" x2=\"122\" y2=\"164\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"162\" y1=\"99\" x2=\"122\" y2=\"164\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><polyline points=\"56,152 68,152 68,164\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polyline points=\"155,110 166,117 173,106\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><line x1=\"106\" y1=\"62\" x2=\"112\" y2=\"71\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"110\" y1=\"64\" x2=\"116\" y2=\"73\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"210\" y1=\"126\" x2=\"216\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"214\" y1=\"128\" x2=\"220\" y2=\"137\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"44\" y=\"34\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"42\" y=\"172\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"122\" y=\"180\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Y</text><text x=\"274\" y=\"170\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"166\" y=\"92\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">M</text></svg>"
+              }
+            },
+            {
+              "explain": "Second, since \\(YM \\perp AC\\) (red), both included angles at \\(M\\) are right angles.",
+              "work": "\\(\\angle AMY = \\angle CMY = 90^\\circ \\quad (\\text{given } YM \\perp AC)\\)"
+            },
+            {
+              "explain": "Third, side \\(YM\\) is shared by both triangles.",
+              "work": "\\(YM = YM \\quad (\\text{common side})\\)"
+            },
+            {
+              "explain": "Conclude congruence by SAS.",
+              "work": "\\(\\therefore \\triangle AYM \\equiv \\triangle CYM \\quad (\\text{SAS})\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 192\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><text x=\"250\" y=\"64\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\">NOT TO</text><text x=\"250\" y=\"78\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\">SCALE</text><polygon points=\"56,34 56,164 268,164\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"56\" y1=\"34\" x2=\"122\" y2=\"164\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"162\" y1=\"99\" x2=\"122\" y2=\"164\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"56,152 68,152 68,164\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polyline points=\"155,110 166,117 173,106\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"106\" y1=\"62\" x2=\"112\" y2=\"71\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"110\" y1=\"64\" x2=\"116\" y2=\"73\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"210\" y1=\"126\" x2=\"216\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"214\" y1=\"128\" x2=\"220\" y2=\"137\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"44\" y=\"34\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"42\" y=\"172\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"122\" y=\"180\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Y</text><text x=\"274\" y=\"170\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"166\" y=\"92\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">M</text></svg>"
+          }
+        },
+        {
+          "id": "manly2017-y10-q11b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In the same right-angled triangle \\(ABC\\) (\\(\\angle ABC = 90^\\circ\\), \\(M\\) midpoint of \\(AC\\), \\(MY \\perp AC\\), and \\(\\triangle AYM \\equiv \\triangle CYM\\)), suppose that it is also given that \\(AY\\) bisects \\(\\angle BAC\\). Find the size of \\(\\angle YCM\\) and hence find the ratio of \\(MY : AC\\).",
+          "options": [
+            "\\(\\angle YCM = 30^\\circ\\), \\(MY : AC = 1 : \\sqrt{3}\\)",
+            "\\(\\angle YCM = 30^\\circ\\), \\(MY : AC = 1 : 2\\sqrt{3}\\)",
+            "\\(\\angle YCM = 45^\\circ\\), \\(MY : AC = 1 : 2\\)",
+            "\\(\\angle YCM = 30^\\circ\\), \\(MY : AC = 1 : 4\\)"
+          ],
+          "answer": 1,
+          "hint": "Let \\(\\angle YCM = \\theta\\). Congruence gives \\(\\angle YAM = \\theta\\), angle bisection gives \\(\\angle BAY = \\theta\\), so in right \\(\\triangle ABC\\), \\(3\\theta = 90^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "\\(AY\\) bisects \\(\\angle BAC\\)",
+              "note": "\\(\\angle BAY = \\angle YAM = \\angle YCM = 30^\\circ\\), then use \\(\\tan 30^\\circ = \\dfrac{MY}{MC}\\) and \\(AC = 2MC\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(\\angle YCM = \\theta\\). Since \\(\\triangle AYM \\equiv \\triangle CYM\\), \\(\\angle YAM = \\theta\\). Since \\(AY\\) bisects \\(\\angle BAC\\), \\(\\angle BAY = \\theta\\), so \\(\\angle BAC = 2\\theta\\).",
+              "work": "\\(\\angle BAC + \\angle YCM = 2\\theta + \\theta = 90^\\circ \\implies \\theta = 30^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 192\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><text x=\"250\" y=\"64\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\">NOT TO</text><text x=\"250\" y=\"78\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\">SCALE</text><polygon points=\"56,34 162,99 122,164\" fill=\"#2563eb\" fill-opacity=\"0.12\"/><polygon points=\"268,164 162,99 122,164\" fill=\"#16a34a\" fill-opacity=\"0.12\"/><polygon points=\"56,34 56,164 268,164\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"56\" y1=\"34\" x2=\"122\" y2=\"164\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"162\" y1=\"99\" x2=\"122\" y2=\"164\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><polyline points=\"56,152 68,152 68,164\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polyline points=\"155,110 166,117 173,106\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><line x1=\"106\" y1=\"62\" x2=\"112\" y2=\"71\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"110\" y1=\"64\" x2=\"116\" y2=\"73\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"210\" y1=\"126\" x2=\"216\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"214\" y1=\"128\" x2=\"220\" y2=\"137\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"44\" y=\"34\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"42\" y=\"172\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"122\" y=\"180\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Y</text><text x=\"274\" y=\"170\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"166\" y=\"92\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">M</text></svg>"
+              }
+            },
+            {
+              "explain": "In right \\(\\triangle MYC\\), use \\(\\tan 30^\\circ = \\dfrac{1}{\\sqrt{3}}\\) to relate \\(MY\\) and \\(MC\\).",
+              "work": "\\(\\tan 30^\\circ = \\dfrac{MY}{MC} = \\dfrac{1}{\\sqrt{3}} \\implies MY = \\dfrac{MC}{\\sqrt{3}}\\)"
+            },
+            {
+              "explain": "Since \\(M\\) is the midpoint of \\(AC\\), \\(AC = 2MC\\). Form the ratio \\(MY : AC\\).",
+              "work": "\\(\\dfrac{MY}{AC} = \\dfrac{MC}{\\sqrt{3}} \\div (2MC) = \\dfrac{1}{2\\sqrt{3}} \\implies MY : AC = 1 : 2\\sqrt{3}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 192\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><text x=\"250\" y=\"64\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\">NOT TO</text><text x=\"250\" y=\"78\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\">SCALE</text><polygon points=\"56,34 56,164 268,164\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"56\" y1=\"34\" x2=\"122\" y2=\"164\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"162\" y1=\"99\" x2=\"122\" y2=\"164\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"56,152 68,152 68,164\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polyline points=\"155,110 166,117 173,106\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"106\" y1=\"62\" x2=\"112\" y2=\"71\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"110\" y1=\"64\" x2=\"116\" y2=\"73\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"210\" y1=\"126\" x2=\"216\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"214\" y1=\"128\" x2=\"220\" y2=\"137\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"44\" y=\"34\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"42\" y=\"172\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"122\" y=\"180\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Y</text><text x=\"274\" y=\"170\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"166\" y=\"92\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">M</text></svg>"
+          }
+        },
+        {
+          "id": "manly2017-y10-q29c",
+          "type": "review",
+          "manual": true,
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "Let \\(ABC\\) be an isosceles triangle with \\(AB = AC\\). Point \\(D\\) lies on \\(BC\\) and \\(AD \\perp BC\\). Prove that \\(AD\\) is also the angle bisector of \\(\\angle BAC\\). You may not assume any theorem concerning the properties of isosceles triangles.",
+          "answer": "In \\(\\triangle ABD\\) and \\(\\triangle ACD\\): (1) \\(\\angle ADB = \\angle ADC = 90^\\circ\\) (given \\(AD \\perp BC\\)); (2) \\(AB = AC\\) (given, hypotenuses); (3) \\(AD = AD\\) (common side). Therefore \\(\\triangle ABD \\equiv \\triangle ACD\\) (RHS). Hence \\(\\angle BAD = \\angle CAD\\) (matching angles of congruent triangles), which proves \\(AD\\) bisects \\(\\angle BAC\\).",
+          "hint": "Prove \\(\\triangle ABD \\equiv \\triangle ACD\\) directly using the RHS congruence test — do NOT assume base angles are equal!",
+          "keyPoints": [
+            {
+              "text": "may not assume any theorem",
+              "note": "Use RHS congruence directly on \\(\\triangle ABD\\) and \\(\\triangle ACD\\) using only \\(AB = AC\\), \\(AD \\perp BC\\), and common side \\(AD\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw \\(\\triangle ABC\\) with \\(AB = AC\\) (blue ticks) and altitude \\(AD \\perp BC\\) (red). Compare \\(\\triangle ABD\\) and \\(\\triangle ACD\\).",
+              "work": "\\(\\angle ADB = \\angle ADC = 90^\\circ \\quad (\\text{given } AD \\perp BC)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 218\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><polygon points=\"160,24 68,176 252,176\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"160\" y1=\"24\" x2=\"160\" y2=\"176\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><polyline points=\"160,164 172,164 172,176\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><polyline points=\"160,164 148,164 148,176\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><line x1=\"108\" y1=\"98\" x2=\"120\" y2=\"104\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"212\" y1=\"98\" x2=\"200\" y2=\"104\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"160\" y=\"17\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">A</text><text x=\"56\" y=\"182\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"258\" y=\"182\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"160\" y=\"192\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">D</text><text x=\"160\" y=\"210\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2563eb\">△ABD ≡ △ACD (RHS) ⇒ ∠BAD = ∠CAD</text></svg>"
+              }
+            },
+            {
+              "explain": "State the equal hypotenuses and common side.",
+              "work": "\\(AB = AC \\; (\\text{given}), \\quad AD = AD \\; (\\text{common side})\\)"
+            },
+            {
+              "explain": "Conclude congruence by RHS (Right angle, Hypotenuse, Side).",
+              "work": "\\(\\therefore \\triangle ABD \\equiv \\triangle ACD \\quad (\\text{RHS})\\)"
+            },
+            {
+              "explain": "Therefore matching angles at \\(A\\) are equal, proving \\(AD\\) is the angle bisector of \\(\\angle BAC\\).",
+              "work": "\\(\\angle BAD = \\angle CAD\\)"
             }
           ]
         }

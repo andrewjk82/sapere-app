@@ -894,6 +894,114 @@
               }
             }
           ]
+        },
+        {
+          "id": "manly2017-y10-q25",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Consider the function \\(f(x) = \\sqrt{2x - 10}\\). Determine the domain of \\(f(x)\\). Express your answer in interval notation.",
+          "options": [
+            "\\((5, \\infty)\\)",
+            "\\([5, \\infty)\\)",
+            "\\((-\\infty, 5]\\)",
+            "\\([10, \\infty)\\)"
+          ],
+          "answer": 1,
+          "hint": "Set the expression inside the square root greater than or equal to zero: \\(2x - 10 \\ge 0\\).",
+          "keyPoints": [
+            {
+              "text": "interval notation",
+              "note": "Use a square bracket \\([\\) at \\(5\\) because \\(x = 5\\) is included (\\(\\sqrt{0} = 0\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Require the expression under the square root to be non-negative.",
+              "work": "\\(2x - 10 \\ge 0\\)"
+            },
+            {
+              "explain": "Solve the linear inequality for \\(x\\).",
+              "work": "\\(2x \\ge 10 \\implies x \\ge 5\\)"
+            },
+            {
+              "explain": "Write \\(x \\ge 5\\) in interval notation.",
+              "work": "\\([5, \\infty)\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q26",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Let \\(f(x) = 3x - 1\\), and \\(g(x) = x^2 + 4\\). Find an expression for the composite function \\((g \\circ f)(x)\\), expanding and simplifying your final answer.",
+          "options": [
+            "\\(3x^2 + 11\\)",
+            "\\(9x^2 + 5\\)",
+            "\\(9x^2 - 6x + 5\\)",
+            "\\(9x^2 - 6x + 3\\)"
+          ],
+          "answer": 2,
+          "hint": "Recall \\((g \\circ f)(x) = g(f(x))\\): substitute \\(3x - 1\\) in place of \\(x\\) inside \\(g(x) = x^2 + 4\\).",
+          "keyPoints": [
+            {
+              "text": "\\((g \\circ f)(x)\\)",
+              "note": "Evaluate \\(g(f(x)) = (3x - 1)^2 + 4\\), NOT \\(f(g(x))\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(f(x) = 3x - 1\\) into \\(g(x) = x^2 + 4\\).",
+              "work": "\\((g \\circ f)(x) = g(3x - 1) = (3x - 1)^2 + 4\\)"
+            },
+            {
+              "explain": "Expand the perfect square \\((3x - 1)^2 = 9x^2 - 6x + 1\\).",
+              "work": "\\(= (9x^2 - 6x + 1) + 4\\)"
+            },
+            {
+              "explain": "Combine the constant terms.",
+              "work": "\\(= 9x^2 - 6x + 5\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q27",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The function \\(h(x) = \\dfrac{4x + 1}{3}\\) is one-to-one. Find an expression for its inverse function \\(h^{-1}(x)\\).",
+          "options": [
+            "\\(h^{-1}(x) = \\dfrac{3x + 1}{4}\\)",
+            "\\(h^{-1}(x) = \\dfrac{3}{4x + 1}\\)",
+            "\\(h^{-1}(x) = \\dfrac{4x - 1}{3}\\)",
+            "\\(h^{-1}(x) = \\dfrac{3x - 1}{4}\\)"
+          ],
+          "answer": 3,
+          "hint": "Write \\(y = \\dfrac{4x + 1}{3}\\), swap \\(x\\) and \\(y\\), and rearrange to make \\(y\\) the subject.",
+          "keyPoints": [
+            {
+              "text": "inverse function",
+              "note": "Swap \\(x\\) and \\(y\\), then solve for \\(y\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Replace \\(h(x)\\) with \\(y\\) and interchange \\(x\\) and \\(y\\).",
+              "work": "\\(x = \\dfrac{4y + 1}{3}\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(3\\), then subtract \\(1\\).",
+              "work": "\\(3x = 4y + 1 \\implies 4y = 3x - 1\\)"
+            },
+            {
+              "explain": "Divide by \\(4\\) to write \\(h^{-1}(x)\\).",
+              "work": "\\(h^{-1}(x) = \\dfrac{3x - 1}{4}\\)"
+            }
+          ]
         }
       ]
     }

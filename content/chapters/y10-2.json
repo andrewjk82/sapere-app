@@ -6358,6 +6358,42 @@
               "work": "\\((3 - 2)\\sqrt{5} = \\sqrt{5}\\)"
             }
           ]
+        },
+        {
+          "id": "manly2017-y10-q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify the expression: \\(\\sqrt{8x + 24} + \\sqrt{18x + 54}\\), where \\(x \\ge -3\\).",
+          "options": [
+            "\\(\\sqrt{26x + 78}\\)",
+            "\\(5\\sqrt{x + 3}\\)",
+            "\\(5\\sqrt{2x + 6}\\)",
+            "\\(6\\sqrt{2x + 6}\\)"
+          ],
+          "answer": 2,
+          "hint": "Factor out the largest perfect square inside each square root: \\(4\\) from \\(8x + 24\\) and \\(9\\) from \\(18x + 54\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\sqrt{8x + 24} + \\sqrt{18x + 54}\\)",
+              "note": "Both radicands share the factor \\((2x + 6)\\): \\(8x + 24 = 4(2x + 6)\\) and \\(18x + 54 = 9(2x + 6)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out \\(4\\) from the first radicand and \\(9\\) from the second radicand.",
+              "work": "\\(\\sqrt{4(2x + 6)} + \\sqrt{9(2x + 6)}\\)"
+            },
+            {
+              "explain": "Take the square roots of \\(4\\) and \\(9\\) outside the radical signs (valid since \\(x \\ge -3 \\implies 2x + 6 \\ge 0\\)).",
+              "work": "\\(= 2\\sqrt{2x + 6} + 3\\sqrt{2x + 6}\\)"
+            },
+            {
+              "explain": "Add the coefficients of the like surds.",
+              "work": "\\(= 5\\sqrt{2x + 6}\\)"
+            }
+          ]
         }
       ]
     },
@@ -19044,6 +19080,82 @@
             {
               "explain": "Equate rational and \\(\\sqrt{5}\\) coefficients with \\(x + y\\sqrt{5}\\).",
               "work": "\\(x = -2, \\quad y = 2\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q18a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(\\dfrac{\\sqrt{27} + \\sqrt{45}}{\\sqrt{5} + \\sqrt{1}}\\), rationalising the denominator.",
+          "options": [
+            "\\(\\dfrac{3\\sqrt{15} + 3\\sqrt{3} + 3\\sqrt{5} + 15}{4}\\)",
+            "\\(\\dfrac{3\\sqrt{15} - 3\\sqrt{3} - 3\\sqrt{5} + 15}{4}\\)",
+            "\\(\\dfrac{3\\sqrt{15} - 3\\sqrt{3} - 3\\sqrt{5} + 15}{6}\\)",
+            "\\(3\\sqrt{3} + 3\\)"
+          ],
+          "answer": 1,
+          "hint": "Simplify \\(\\sqrt{27} = 3\\sqrt{3}\\), \\(\\sqrt{45} = 3\\sqrt{5}\\), and \\(\\sqrt{1} = 1\\) first, then multiply top and bottom by \\(\\sqrt{5} - 1\\).",
+          "keyPoints": [
+            {
+              "text": "rationalising the denominator",
+              "note": "Multiply numerator and denominator by the conjugate \\(\\sqrt{5} - 1\\); denominator becomes \\(5 - 1 = 4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify each surd in the numerator and denominator.",
+              "work": "\\(\\dfrac{3\\sqrt{3} + 3\\sqrt{5}}{\\sqrt{5} + 1}\\)"
+            },
+            {
+              "explain": "Multiply numerator and denominator by the conjugate \\(\\sqrt{5} - 1\\).",
+              "work": "\\(= \\dfrac{(3\\sqrt{3} + 3\\sqrt{5})(\\sqrt{5} - 1)}{(\\sqrt{5} + 1)(\\sqrt{5} - 1)}\\)"
+            },
+            {
+              "explain": "Expand the numerator and simplify the denominator \\(5 - 1 = 4\\).",
+              "work": "\\(= \\dfrac{3\\sqrt{15} - 3\\sqrt{3} + 15 - 3\\sqrt{5}}{4}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q19",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify the following expression: \\(\\dfrac{\\sqrt{11 + 6\\sqrt{2}} - \\sqrt{11 - 6\\sqrt{2}}}{\\sqrt{6 - 4\\sqrt{2}}} + \\sqrt{27 - 10\\sqrt{2}}\\).",
+          "options": [
+            "\\(7 + \\sqrt{2}\\)",
+            "\\(7 - \\sqrt{2}\\)",
+            "\\(5 + \\sqrt{2}\\)",
+            "\\(3 + 2\\sqrt{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Denest each nested square root by writing each radicand as a perfect square: \\(11 \\pm 6\\sqrt{2} = (3 \\pm \\sqrt{2})^2\\), \\(6 - 4\\sqrt{2} = (2 - \\sqrt{2})^2\\), and \\(27 - 10\\sqrt{2} = (5 - \\sqrt{2})^2\\).",
+          "keyPoints": [
+            {
+              "text": "Simplify the following expression",
+              "note": "Write each nested radical as \\(\\sqrt{(a \\pm b\\sqrt{2})^2} = a \\pm b\\sqrt{2}\\) (ensuring the result is positive!)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Denest the numerator radicals: \\(11 \\pm 6\\sqrt{2} = 9 + 2 \\pm 2(3)(\\sqrt{2}) = (3 \\pm \\sqrt{2})^2\\).",
+              "work": "\\(\\sqrt{11 + 6\\sqrt{2}} - \\sqrt{11 - 6\\sqrt{2}} = (3 + \\sqrt{2}) - (3 - \\sqrt{2}) = 2\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Denest the denominator radical: \\(6 - 4\\sqrt{2} = 4 + 2 - 2(2)(\\sqrt{2}) = (2 - \\sqrt{2})^2\\) (note \\(2 > \\sqrt{2}\\)).",
+              "work": "\\(\\sqrt{6 - 4\\sqrt{2}} = 2 - \\sqrt{2}\\)"
+            },
+            {
+              "explain": "Rationalise the fraction \\(\\dfrac{2\\sqrt{2}}{2 - \\sqrt{2}}\\) using conjugate \\(2 + \\sqrt{2}\\).",
+              "work": "\\(\\dfrac{2\\sqrt{2}(2 + \\sqrt{2})}{4 - 2} = \\dfrac{4\\sqrt{2} + 4}{2} = 2 + 2\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Denest \\(\\sqrt{27 - 10\\sqrt{2}} = \\sqrt{(5 - \\sqrt{2})^2} = 5 - \\sqrt{2}\\) and add both parts.",
+              "work": "\\((2 + 2\\sqrt{2}) + (5 - \\sqrt{2}) = 7 + \\sqrt{2}\\)"
             }
           ]
         }

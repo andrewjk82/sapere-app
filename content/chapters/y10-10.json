@@ -517,6 +517,111 @@
               "work": "\\(\\text{Average speed} = 2 \\div \\dfrac{7}{120} = \\dfrac{240}{7} = 34\\dfrac{2}{7}\\)"
             }
           ]
+        },
+        {
+          "id": "manly2017-y10-q29a",
+          "type": "review",
+          "manual": true,
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "Prove that for every integer \\(n\\), \\(n^3 - n\\) is divisible by \\(6\\).",
+          "answer": "Factorise \\(n^3 - n = n(n^2 - 1) = (n - 1)n(n + 1)\\), which is the product of three consecutive integers. Among any three consecutive integers, at least one is even (divisible by \\(2\\)) and exactly one is a multiple of \\(3\\). Since \\(\\gcd(2, 3) = 1\\), their product is divisible by \\(2 \\times 3 = 6\\).",
+          "hint": "Factorise \\(n^3 - n\\) completely into three linear factors and think about divisibility by \\(2\\) and \\(3\\) among consecutive integers.",
+          "keyPoints": [
+            {
+              "text": "divisible by \\(6\\)",
+              "note": "Factorise \\(n^3 - n = (n - 1)n(n + 1)\\) — three consecutive integers!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out \\(n\\), then factorise the difference of two squares \\(n^2 - 1\\).",
+              "work": "\\(n^3 - n = n(n^2 - 1) = (n - 1)n(n + 1)\\)"
+            },
+            {
+              "explain": "Observe that \\((n - 1), n, (n + 1)\\) are three consecutive integers. At least one must be divisible by \\(2\\).",
+              "work": "\\(2 \\mid (n - 1)n(n + 1)\\)"
+            },
+            {
+              "explain": "Exactly one of any three consecutive integers is divisible by \\(3\\).",
+              "work": "\\(3 \\mid (n - 1)n(n + 1)\\)"
+            },
+            {
+              "explain": "Since \\(2\\) and \\(3\\) are coprime, the product is divisible by \\(2 \\times 3 = 6\\) for every integer \\(n\\).",
+              "work": "\\(6 \\mid (n^3 - n)\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q29b",
+          "type": "review",
+          "manual": true,
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "Let \\(x, y, z\\) be real numbers such that \\(x + y + z = 0\\). Prove that \\(x^3 + y^3 + z^3 = 3xyz\\).",
+          "answer": "Since \\(x + y + z = 0\\), we have \\(z = -(x + y)\\). Substituting gives \\(x^3 + y^3 + z^3 = x^3 + y^3 - (x + y)^3 = x^3 + y^3 - (x^3 + 3x^2 y + 3xy^2 + y^3) = -3x^2 y - 3xy^2 = -3xy(x + y) = -3xy(-z) = 3xyz\\).",
+          "hint": "Substitute \\(z = -(x + y)\\) into \\(x^3 + y^3 + z^3\\), expand \\((x + y)^3\\), and factor the remaining terms.",
+          "keyPoints": [
+            {
+              "text": "\\(x + y + z = 0\\)",
+              "note": "Write \\(z = -(x + y)\\), expand \\(-(x + y)^3\\), then substitute \\(x + y = -z\\) back in."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rearrange \\(x + y + z = 0\\) to express \\(z\\) in terms of \\(x\\) and \\(y\\).",
+              "work": "\\(z = -(x + y)\\)"
+            },
+            {
+              "explain": "Substitute \\(z = -(x + y)\\) into the left-hand side and expand \\((x + y)^3\\).",
+              "work": "\\(x^3 + y^3 + z^3 = x^3 + y^3 - (x + y)^3 = x^3 + y^3 - (x^3 + 3x^2 y + 3xy^2 + y^3)\\)"
+            },
+            {
+              "explain": "Cancel \\(x^3\\) and \\(y^3\\), then factor out \\(-3xy\\).",
+              "work": "\\(= -3x^2 y - 3xy^2 = -3xy(x + y)\\)"
+            },
+            {
+              "explain": "Replace \\((x + y)\\) with \\(-z\\) to reach the right-hand side.",
+              "work": "\\(= -3xy(-z) = 3xyz\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q30",
+          "type": "review",
+          "manual": true,
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "Let \\(a\\) and \\(b\\) be positive integers such that \\(ab + 1\\) divides \\(a^2 + b^2\\). Prove that \\(\\dfrac{a^2 + b^2}{ab + 1}\\) must be a perfect square.",
+          "answer": "Suppose for contradiction that \\(k = \\dfrac{a^2 + b^2}{ab + 1}\\) is a positive integer that is NOT a perfect square. Among all positive integer pairs \\((a, b)\\) giving this value \\(k\\), choose one minimising \\(a + b\\), with \\(a \\ge b\\) by symmetry. Rewrite as a quadratic in \\(x\\): \\(x^2 - (kb)x + (b^2 - k) = 0\\), which has root \\(x_1 = a\\). By Vieta's formulas, the second root is \\(x_2 = kb - a = \\dfrac{b^2 - k}{a}\\), which is an integer. Since \\(k\\) is not a perfect square, \\(x_2 \\ne 0\\) (otherwise \\(b^2 = k\\)). If \\(x_2 < 0\\), then \\(x_2^2 - kbx_2 + b^2 = k \\implies k \\ge 1 + kb + b^2 > k\\), a contradiction. Thus \\(x_2 > 0\\), so \\((x_2, b)\\) is another positive integer solution. Moreover, \\(x_2 = \\dfrac{b^2 - k}{a} < \\dfrac{b^2}{a} \\le b \\le a\\), so \\(x_2 + b < a + b\\), contradicting the minimality of \\(a + b\\). Therefore \\(k\\) must be a perfect square.",
+          "hint": "Use Vieta Jumping (proof by contradiction + minimal positive solution): fix \\(k = \\dfrac{a^2 + b^2}{ab + 1}\\), choose the solution \\((a, b)\\) with smallest \\(a + b\\), and examine the other root of \\(x^2 - (kb)x + (b^2 - k) = 0\\).",
+          "keyPoints": [
+            {
+              "text": "perfect square",
+              "note": "Vieta Jumping: treat \\(x^2 - (kb)x + (b^2 - k) = 0\\) as a quadratic in \\(x\\) and show its second root \\(a'\\) yields a strictly smaller positive solution."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set \\(k = \\dfrac{a^2 + b^2}{ab + 1} \\in \\mathbb{Z}^+\\) and suppose for contradiction that \\(k\\) is NOT a perfect square. Choose a positive integer solution \\((a, b)\\) minimising \\(a + b\\), with \\(a \\ge b\\).",
+              "work": "\\(a^2 - kba + (b^2 - k) = 0\\)"
+            },
+            {
+              "explain": "Consider the quadratic \\(x^2 - (kb)x + (b^2 - k) = 0\\) with one root \\(x_1 = a\\). By Vieta's formulas, the second root \\(x_2\\) satisfies both equations below, so \\(x_2\\) is an integer.",
+              "work": "\\(x_2 = kb - a = \\dfrac{b^2 - k}{a} \\in \\mathbb{Z}\\)"
+            },
+            {
+              "explain": "Rule out \\(x_2 \\le 0\\): if \\(x_2 = 0\\) then \\(k = b^2\\) (a square, contradiction); if \\(x_2 \\le -1\\) then \\(x_2^2 - kbx_2 + b^2 = k \\ge 1 + kb + b^2 > k\\) (contradiction). Hence \\(x_2 > 0\\).",
+              "work": "\\(x_2 \\in \\mathbb{Z}^+\\)"
+            },
+            {
+              "explain": "Bound \\(x_2\\) using \\(k > 0\\) and \\(a \\ge b\\): \\(x_2 = \\dfrac{b^2 - k}{a} < \\dfrac{b^2}{a} \\le b \\le a\\), so \\(x_2 + b < a + b\\), contradicting minimality. Hence \\(k\\) must be a perfect square.",
+              "work": "\\(x_2 + b < a + b \\implies \\text{contradiction} \\implies k \\text{ is a square}\\)"
+            }
+          ]
         }
       ]
     }

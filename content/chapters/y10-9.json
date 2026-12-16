@@ -4053,6 +4053,78 @@
               "work": "\\(3^7\\)"
             }
           ]
+        },
+        {
+          "id": "manly2017-y10-q18b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(\\dfrac{3x^3 y^2 + z^{-2}}{11x^9 + yz^4}\\) using positive indices.",
+          "options": [
+            "\\(\\dfrac{3x^3 y^2 + 1}{z^2(11x^9 + yz^4)}\\)",
+            "\\(\\dfrac{3y + 1}{11x^6 z^6}\\)",
+            "\\(\\dfrac{3x^3 y^2 z^2 + 1}{z^2(11x^9 + yz^4)}\\)",
+            "\\(\\dfrac{3x^3 y^2}{11x^9 + yz^6}\\)"
+          ],
+          "answer": 2,
+          "hint": "Since there is a plus sign in both numerator and denominator, you cannot cancel terms individually; multiply top and bottom by \\(z^2\\) to eliminate \\(z^{-2}\\).",
+          "keyPoints": [
+            {
+              "text": "positive indices",
+              "note": "Multiply the ENTIRE numerator and denominator by \\(z^2\\) so \\(z^{-2} \\cdot z^2 = 1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Notice the expression has addition in both numerator and denominator, so we clear the negative index \\(z^{-2} = \\dfrac{1}{z^2}\\) by multiplying top and bottom by \\(z^2\\).",
+              "work": "\\(\\dfrac{(3x^3 y^2 + z^{-2}) \\cdot z^2}{(11x^9 + yz^4) \\cdot z^2}\\)"
+            },
+            {
+              "explain": "Distribute \\(z^2\\) across the numerator using \\(z^{-2} \\cdot z^2 = z^0 = 1\\).",
+              "work": "\\(= \\dfrac{3x^3 y^2 z^2 + 1}{z^2(11x^9 + yz^4)}\\)"
+            },
+            {
+              "explain": "Confirm all indices are positive and no further common factors exist.",
+              "work": "\\(\\dfrac{3x^3 y^2 z^2 + 1}{z^2(11x^9 + yz^4)}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q18c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(\\left(\\dfrac{2x^{-3}y^7 z^2 w^{-5}}{4x^{-1}y^3 z^{-4}w^2}\\right)^{-2} \\times \\left(\\dfrac{4x^{-1}y^3 z^{-4}w^2}{2x^{-3}y^7 z^2 w^{-5}}\\right)^{-2}\\).",
+          "options": [
+            "\\(0\\)",
+            "\\(\\dfrac{1}{4}\\)",
+            "\\(\\left(\\dfrac{y^4 z^6}{2x^2 w^7}\\right)^{-4}\\)",
+            "\\(1\\)"
+          ],
+          "answer": 3,
+          "hint": "Look closely at the two fractions inside the brackets: the second fraction is the exact reciprocal of the first!",
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Use \\(A^{-2} \\times (A^{-1})^{-2} = A^{-2} \\times A^2 = A^0 = 1\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(A = \\dfrac{2x^{-3}y^7 z^2 w^{-5}}{4x^{-1}y^3 z^{-4}w^2}\\). Notice the second bracket is the exact reciprocal \\(\\dfrac{1}{A} = A^{-1}\\).",
+              "work": "\\(A^{-2} \\times \\left(\\dfrac{1}{A}\\right)^{-2}\\)"
+            },
+            {
+              "explain": "Apply the index law \\((A^{-1})^{-2} = A^{(-1)(-2)} = A^2\\).",
+              "work": "\\(= A^{-2} \\times A^2\\)"
+            },
+            {
+              "explain": "Add the exponents: \\(-2 + 2 = 0\\), and any non-zero expression to the power \\(0\\) equals \\(1\\).",
+              "work": "\\(= A^0 = 1\\)"
+            }
+          ]
         }
       ]
     },
@@ -6045,6 +6117,82 @@
             {
               "explain": "Divide both sides by \\(3\\).",
               "work": "\\(x = \\dfrac{2}{3}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q8b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve for \\(x\\): \\(4^{x+1} = 8^{x-1}\\).",
+          "options": [
+            "\\(x = 3\\)",
+            "\\(x = 5\\)",
+            "\\(x = -5\\)",
+            "\\(x = 1\\)"
+          ],
+          "answer": 1,
+          "hint": "Rewrite both \\(4\\) and \\(8\\) as powers of base \\(2\\) (\\(4 = 2^2\\) and \\(8 = 2^3\\)), then equate the exponents.",
+          "keyPoints": [
+            {
+              "text": "\\(4^{x+1} = 8^{x-1}\\)",
+              "note": "Convert both sides to base \\(2\\): \\((2^2)^{x+1} = (2^3)^{x-1}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express both bases as powers of \\(2\\).",
+              "work": "\\((2^2)^{x+1} = (2^3)^{x-1}\\)"
+            },
+            {
+              "explain": "Multiply the exponents on each side.",
+              "work": "\\(2^{2x+2} = 2^{3x-3}\\)"
+            },
+            {
+              "explain": "Equate the exponents and solve for \\(x\\).",
+              "work": "\\(2x + 2 = 3x - 3 \\implies x = 5\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q21",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Determine the exact value of \\(P\\), given \\(x\\) and \\(y\\) are the unique positive integer solutions to \\(8^{x-1} \\times 16^{y+1} = 2^{18}\\) and \\(27^{2x} \\div 9^{3y-1} = 3^8\\), where \\(P = \\sqrt{x^2 + y^2 + 12} + \\mu(17 - 12\\sqrt{2})\\) and \\(\\mu = \\dfrac{3 + 2\\sqrt{2}}{3 - 2\\sqrt{2}}\\).",
+          "options": [
+            "\\(5\\)",
+            "\\(7\\)",
+            "\\(6\\)",
+            "\\(18\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert the first equation to base \\(2\\) and the second to base \\(3\\) to get a simple linear system for \\(x\\) and \\(y\\), then rationalise \\(\\mu\\) and notice \\(\\mu(17 - 12\\sqrt{2}) = 1\\)!",
+          "keyPoints": [
+            {
+              "text": "exact value of \\(P\\)",
+              "note": "Base \\(2\\) gives \\(3x + 4y = 17\\), base \\(3\\) gives \\(x - y = 1\\), and \\(\\mu = 17 + 12\\sqrt{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(8^{x-1} \\times 16^{y+1} = 2^{18}\\) to base \\(2\\) and equate exponents.",
+              "work": "\\(3(x - 1) + 4(y + 1) = 18 \\implies 3x + 4y = 17\\)"
+            },
+            {
+              "explain": "Convert \\(27^{2x} \\div 9^{3y-1} = 3^8\\) to base \\(3\\) and equate exponents.",
+              "work": "\\(6x - 2(3y - 1) = 8 \\implies 6x - 6y = 6 \\implies x - y = 1\\)"
+            },
+            {
+              "explain": "Substitute \\(x = y + 1\\) into \\(3x + 4y = 17\\) to find \\(x = 3\\) and \\(y = 2\\).",
+              "work": "\\(3(y + 1) + 4y = 17 \\implies 7y = 14 \\implies y = 2, \\; x = 3\\)"
+            },
+            {
+              "explain": "Rationalise \\(\\mu = \\dfrac{(3 + 2\\sqrt{2})^2}{9 - 8} = 17 + 12\\sqrt{2}\\), then evaluate \\(P\\) (noting \\((17 + 12\\sqrt{2})(17 - 12\\sqrt{2}) = 289 - 288 = 1\\)).",
+              "work": "\\(P = \\sqrt{3^2 + 2^2 + 12} + (17 + 12\\sqrt{2})(17 - 12\\sqrt{2}) = \\sqrt{25} + 1 = 6\\)"
             }
           ]
         }

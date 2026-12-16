@@ -3587,6 +3587,46 @@
               "work": "\\(x = -\\dfrac{1}{8}\\)"
             }
           ]
+        },
+        {
+          "id": "manly2017-y10-q20",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(\\log_2(x + 5) + \\log_2(x - 2) = \\log_2(9x - 1)\\).",
+          "options": [
+            "\\(x = 3 \\pm 3\\sqrt{2}\\)",
+            "\\(x = 3 + 3\\sqrt{2}\\)",
+            "\\(x = 3 - 3\\sqrt{2}\\)",
+            "\\(x = 6\\)"
+          ],
+          "answer": 1,
+          "hint": "Combine the left-hand side using \\(\\log_2 A + \\log_2 B = \\log_2(AB)\\), equate the arguments, solve the quadratic, and check the domain \\(x > 2\\).",
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Remember logarithm arguments must be strictly positive (\\(x > 2\\)), so reject the negative root!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Combine the logarithms on the left-hand side using the product law.",
+              "work": "\\(\\log_2\\{(x + 5)(x - 2)\\} = \\log_2(9x - 1)\\)"
+            },
+            {
+              "explain": "Equate the arguments and expand to form a quadratic equation.",
+              "work": "\\((x + 5)(x - 2) = 9x - 1 \\implies x^2 + 3x - 10 = 9x - 1 \\implies x^2 - 6x - 9 = 0\\)"
+            },
+            {
+              "explain": "Solve using the quadratic formula.",
+              "work": "\\(x = \\dfrac{6 \\pm \\sqrt{36 + 36}}{2} = \\dfrac{6 \\pm 6\\sqrt{2}}{2} = 3 \\pm 3\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Check the domain \\(x - 2 > 0 \\implies x > 2\\): reject \\(3 - 3\\sqrt{2} \\approx -1.24\\), leaving \\(x = 3 + 3\\sqrt{2}\\).",
+              "work": "\\(x = 3 + 3\\sqrt{2}\\)"
+            }
+          ]
         }
       ]
     },
