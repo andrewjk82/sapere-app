@@ -20,6 +20,7 @@ import {
   LayoutGrid,
   Settings as SettingsIcon,
   Route,
+  Crosshair,
 } from "lucide-react";
 import { db, auth } from "../firebase/config";
 import {
@@ -72,6 +73,7 @@ import ChallengeAnalyticsPanel from "./studentDetail/ChallengeAnalyticsPanel";
 import ChallengePerformanceHero from "./studentDetail/ChallengePerformanceHero";
 import CollapsibleSection from "./studentDetail/CollapsibleSection";
 import LearningOverview from "./studentDetail/LearningOverview";
+import WeakPoints from "./studentDetail/WeakPoints";
 import TermResultsCard from "./studentDetail/TermResultsCard";
 import QuickSwitches from "./studentDetail/QuickSwitches";
 import HomeworkTab from "./studentDetail/HomeworkTab";
@@ -1842,6 +1844,16 @@ const StudentDetail = ({ studentId, onBack }) => {
 
           </div>
         );
+      case "weak":
+        return (
+          <WeakPoints
+            accountUid={challengeResultsUid}
+            sessions={progressSessions}
+            practice={dailyPracticeStats}
+            calculation={calculationStats}
+            onGoTab={setActiveTab}
+          />
+        );
       case "curriculum":
         return (
           <ProgressTab
@@ -2125,6 +2137,7 @@ const StudentDetail = ({ studentId, onBack }) => {
       <nav className="sd-tabs" aria-label="Student sections">
         {[
           ["overview", LayoutGrid, "Overview"],
+          ["weak", Crosshair, "Weak points"],
           ["curriculum", BookOpen, "Progress"],
           ["path", Route, "Learning path"],
           ["challenge", Trophy, "Practice"],

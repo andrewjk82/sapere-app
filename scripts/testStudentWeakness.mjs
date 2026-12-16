@@ -1,0 +1,63 @@
+import assert from 'node:assert/strict';
+import { markedPaperIds, studentWeakness, weaknessByChapter } from '../src/utils/studentWeakness.js';
+
+const today = '2026-12-16';
+const T = 'y8-1a'; const U = 'y7-8a'; const V = 'y7-7a';
+const stat = (date, topicId, correct, total) => ({ id: date, topicStats: { [topicId]: { correct, total } } });
+const run = (x) => studentWeakness({ today, ...x });
+const only = (x) => { const v = run(x); assert.equal(v.topics.length, 1); return v.topics[0]; };
+assert.ok(run({ practice: [stat('2026-12-10', T, 1, 5), stat('2026-12-10', U, 1, 5), stat('2026-12-10', V, 1, 5)] }).topics.length === 3, 'topic ids exist');
+
+// Too little to judge
+assert.equal(only({ practice: [stat('2026-12-10', T, 0, 4)] }).level, 'few');
+assert.equal(run({ practice: [stat('2026-12-10', T, 0, 4)] }).fixFirst.length, 0);
+// Concept gap, good, unknown topic ids ignored
+assert.equal(only({ practice: [stat('2026-12-10', T, 2, 10)] }).kind, 'concept');
+assert.equal(only({ practice: [stat('2026-12-10', T, 10, 10)] }).level, 'good');
+assert.equal(run({ practice: [stat('2026-12-10', 'undefined', 0, 10)] }).topics.length, 0);
+
+// A paper: printed marks; right everywhere else → weak in exams
+const P = { id: 'p1', title: 'Knox 2021' };
+const paper = { id: 'p1', total: 10, qs: [['a', '1', '', T, 4], ['b', '2', '', T, 4], ['c', '3', '', U, 2], ['~4', '4', '', '', 0]] };
+const marked = { id: 's1', date: '2026-12-12', homework: 'Past paper: Knox 2021', homeworkPapers: [P], paperMarks: { p1: { marks: { a: 0, b: 1 } } } };
+assert.deepEqual(markedPaperIds([marked, { ...marked, id: 's2', paperMarks: {} }]), ['p1']);
+let v = run({ sessions: [marked], papers: { p1: paper }, practice: [stat('2026-12-10', T, 18, 20)] });
+let t = v.topics.find((x) => x.topicId === T);
+assert.deepEqual([t.kind, t.level, t.sources.paper.got, t.sources.paper.total, t.reason], ['exam', 'weak', 1, 8, 'Lost 7 of 8 marks in past papers, but 90% right elsewhere.']);
+assert.deepEqual(t.evidence[0].wrong.map((w) => w.label), ['1', '2']);
+assert.equal(v.topics.find((x) => x.topicId === U).sources.paper.pct, 100);
+assert.equal(v.fixFirst[0].topicId, T);
+// Paper without printed marks: wrong / half questions; paper file missing: not counted
+const plain = { ...paper, total: 0, qs: paper.qs.map((q) => q.slice(0, 4)) };
+t = run({ sessions: [{ ...marked, paperMarks: { p1: { marks: { a: 'x', b: 'h' } } } }], papers: { p1: plain } }).topics.find((x) => x.topicId === T);
+assert.deepEqual([t.sources.paper.got, t.sources.paper.total], [0.5, 2]);
+assert.equal(run({ sessions: [marked] }).topics.length, 0);
+
+// Homework ✓ ½ ✗; lessons in the future do not count
+const hw = (date, marks) => ({ id: date, date, homeworkMarks: Object.fromEntries(Object.entries(marks).map(([k, m]) => [`${T}|1A|${k}`, m])) });
+t = only({ sessions: [hw('2026-12-01', { 1: 'c', 2: 'h', 3: 'x', 4: 'x', 5: 'x' })] });
+assert.deepEqual([t.sources.homework.got, t.sources.homework.total, t.level, t.evidence[0].wrong.length], [1.5, 5, 'weak', 4]);
+// A whole topic marked ✗ looks not done: shown, not counted. One new answer does not overturn twenty old ones.
+const allWrong = Object.fromEntries(Array.from({ length: 12 }, (_, i) => [i + 1, 'x']));
+t = only({ sessions: [hw('2026-12-01', allWrong)] });
+assert.deepEqual([t.level, t.n, t.evidence[0].skipped], ['few', 0, true]);
+assert.equal(only({ sessions: [hw('2026-12-01', { ...allWrong, 1: 'h' })] }).level, 'weak');
+t = only({ practice: [stat('2026-12-14', T, 0, 1), stat('2026-06-01', T, 21, 21)] });
+assert.ok(t.mastery > 80, String(t.mastery));
+assert.match(only({ practice: [stat('2026-06-01', T, 1, 8)] }).reason, /Last tried in June/);
+assert.equal(run({ sessions: [hw('2027-01-01', { 1: 'x' })] }).topics.length, 0);
+
+// Used to be good, now wrong → forgotten; used to be wrong, now right → no longer weak
+assert.equal(only({ practice: [stat('2026-09-01', T, 10, 10), stat('2026-12-10', T, 3, 8)] }).kind, 'forgotten');
+t = only({ practice: [stat('2026-07-01', T, 1, 10), stat('2026-12-10', T, 10, 10)] });
+assert.ok(t.level === 'good' && t.change === 90, `${t.level} ${t.change}`);
+
+// Exam Prep totals count, but never as a trend; weak Daily Calculation explains a topic to watch
+t = only({ examPrep: { stats: { byTopic: { [T]: { attempted: 10, correct: 3 } } }, progress: { byId: { q: { topicId: T, lastAt: Date.parse('2026-12-01') } } } } });
+assert.deepEqual([t.kind, t.change, t.evidence[0].date], ['concept', null, '2026-12-01']);
+v = run({ practice: [stat('2026-12-10', T, 7, 10)], calculation: [{ score: 12, total: 20 }] });
+assert.deepEqual([v.topics[0].kind, v.calculation.pct], ['calculation', 60]);
+assert.equal(only({ practice: [stat('2026-12-10', T, 7, 10)] }).kind, 'shaky');
+assert.equal(weaknessByChapter(run({ practice: [stat('2026-12-10', U, 1, 5), stat('2026-12-10', V, 1, 5)] }).topics).length, 2);
+assert.equal(run({ sessions: null }).topics.length, 0);
+console.log('student weakness ok');
