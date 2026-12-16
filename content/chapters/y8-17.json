@@ -11899,6 +11899,166 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pa-q25",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Expand \\(5(a + 2)\\).",
+          "options": [
+            "\\(5a + 10\\)",
+            "\\(5a + 2\\)",
+            "\\(5a + 7\\)",
+            "\\(10a\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply 5 by every term inside the brackets.",
+          "keyPoints": [
+            {
+              "text": "\\(5(a + 2)\\)",
+              "note": "Use the distributive law: 5 times a, plus 5 times 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the distributive law to multiply 5 by both terms inside the brackets.",
+              "work": "5 \\times a + 5 \\times 2"
+            },
+            {
+              "explain": "Compute the first term.",
+              "work": "5 \\times a = 5a"
+            },
+            {
+              "explain": "Compute the second term.",
+              "work": "5 \\times 2 = 10"
+            },
+            {
+              "explain": "Combine the two terms for the expanded form.",
+              "work": "5a + 10"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pa-q26",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Factorise \\(16w + 8\\).",
+          "options": [
+            "\\(4(4w + 2)\\)",
+            "\\(8(2w + 1)\\)",
+            "\\(8(2w + 8)\\)",
+            "\\(16(w + 2)\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the highest common factor of 16w and 8, and place it outside the brackets.",
+          "keyPoints": [
+            {
+              "text": "\\(16w + 8\\)",
+              "note": "The HCF of 16 and 8 is 8; remember 8 divided by 8 is 1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of 16w and 8.",
+              "work": "\\text{HCF}(16w, 8) = 8"
+            },
+            {
+              "explain": "Divide each term by the common factor 8.",
+              "work": "\\frac{16w}{8} = 2w, \\quad \\frac{8}{8} = 1"
+            },
+            {
+              "explain": "Write 8 outside the brackets with the quotients inside.",
+              "work": "8(2w + 1)"
+            },
+            {
+              "explain": "Check by mentally expanding: 8(2w + 1) = 16w + 8.",
+              "work": "8(2w + 1)"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pa-q34",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Expand \\(-2(3y - 5)\\).",
+          "options": [
+            "\\(-6y - 10\\)",
+            "\\(-6y + 10\\)",
+            "\\(-6y - 5\\)",
+            "\\(6y + 10\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply -2 by both 3y and -5, being careful that negative times negative is positive.",
+          "keyPoints": [
+            {
+              "text": "\\(-2(3y - 5)\\)",
+              "note": "Watch the sign: (-2) times (-5) gives +10."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute -2 to each term inside the brackets.",
+              "work": "(-2)(3y) + (-2)(-5)"
+            },
+            {
+              "explain": "Multiply -2 by 3y.",
+              "work": "(-2)(3y) = -6y"
+            },
+            {
+              "explain": "Multiply -2 by -5 (negative times negative gives positive).",
+              "work": "(-2)(-5) = +10"
+            },
+            {
+              "explain": "Combine the two terms.",
+              "work": "-6y + 10"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pa-q35",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Factorise \\(15ab - 5a\\).",
+          "options": [
+            "\\(5a(3b - 5)\\)",
+            "\\(5(3ab - a)\\)",
+            "\\(5a(3b - 1)\\)",
+            "\\(5a(3b)\\)"
+          ],
+          "answer": 2,
+          "hint": "Take out the highest common factor of both terms, including both the number 5 and the letter a.",
+          "keyPoints": [
+            {
+              "text": "\\(15ab - 5a\\)",
+              "note": "The HCF is 5a; dividing -5a by 5a leaves -1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of 15ab and 5a.",
+              "work": "\\text{HCF}(15ab, 5a) = 5a"
+            },
+            {
+              "explain": "Divide the first term by 5a.",
+              "work": "\\frac{15ab}{5a} = 3b"
+            },
+            {
+              "explain": "Divide the second term by 5a.",
+              "work": "\\frac{-5a}{5a} = -1"
+            },
+            {
+              "explain": "Write the fully factorised expression.",
+              "work": "5a(3b - 1)"
+            }
+          ]
         }
       ]
     },

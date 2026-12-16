@@ -1603,6 +1603,86 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pa-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Evaluate \\(11 - (-7)\\).",
+          "options": [
+            "\\(4\\)",
+            "\\(18\\)",
+            "\\(-18\\)",
+            "\\(-4\\)"
+          ],
+          "answer": 1,
+          "hint": "Subtracting a negative number is the same as adding its positive opposite.",
+          "keyPoints": [
+            {
+              "text": "\\(11 - (-7)\\)",
+              "note": "Two adjacent minus signs combine into a plus sign."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the original integer subtraction expression.",
+              "work": "11 - (-7)"
+            },
+            {
+              "explain": "Replace subtracting negative 7 with adding positive 7.",
+              "work": "11 + 7"
+            },
+            {
+              "explain": "Add the two positive integers together.",
+              "work": "11 + 7 = 18"
+            },
+            {
+              "explain": "Confirm the final answer is positive 18.",
+              "work": "18"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pa-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Evaluate \\(8 + (3 \\times 4)\\).",
+          "options": [
+            "\\(44\\)",
+            "\\(15\\)",
+            "\\(20\\)",
+            "\\(36\\)"
+          ],
+          "answer": 2,
+          "hint": "Follow the order of operations (BODMAS) by evaluating the brackets first.",
+          "keyPoints": [
+            {
+              "text": "\\(8 + (3 \\times 4)\\)",
+              "note": "Calculate the product inside the brackets before adding 8."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the operation inside the brackets using BODMAS.",
+              "work": "8 + (3 \\times 4)"
+            },
+            {
+              "explain": "Multiply 3 by 4 inside the brackets.",
+              "work": "3 \\times 4 = 12"
+            },
+            {
+              "explain": "Add 8 to the result from the brackets.",
+              "work": "8 + 12 = 20"
+            },
+            {
+              "explain": "State the final evaluated value.",
+              "work": "20"
+            }
+          ]
         }
       ]
     },
@@ -1785,6 +1865,46 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pa-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Evaluate \\(-4 \\times 3\\).",
+          "options": [
+            "\\(-12\\)",
+            "\\(12\\)",
+            "\\(-1\\)",
+            "\\(-7\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the absolute values first, then apply the sign rule for a negative times a positive.",
+          "keyPoints": [
+            {
+              "text": "\\(-4 \\times 3\\)",
+              "note": "A negative number multiplied by a positive number gives a negative result."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the signs of both factors in the product.",
+              "work": "-4 \\text{ (negative)}, \\quad 3 \\text{ (positive)}"
+            },
+            {
+              "explain": "Multiply the magnitudes of the two numbers.",
+              "work": "4 \\times 3 = 12"
+            },
+            {
+              "explain": "Apply the sign rule: negative times positive equals negative.",
+              "work": "-4 \\times 3 = -12"
+            },
+            {
+              "explain": "State the final evaluated result clearly.",
+              "work": "-12"
+            }
+          ]
         }
       ]
     },

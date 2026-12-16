@@ -12817,6 +12817,166 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pb-q10a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(x - 15 = 17\\).",
+          "options": [
+            "\\(x = 2\\)",
+            "\\(x = -2\\)",
+            "\\(x = 32\\)",
+            "\\(x = 22\\)"
+          ],
+          "answer": 2,
+          "hint": "Add 15 to both sides of the equation to isolate x.",
+          "keyPoints": [
+            {
+              "text": "\\(x - 15 = 17\\)",
+              "note": "Use the inverse operation of subtracting 15, which is adding 15."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the given linear equation.",
+              "work": "x - 15 = 17"
+            },
+            {
+              "explain": "Add 15 to both sides of the equation.",
+              "work": "x - 15 + 15 = 17 + 15"
+            },
+            {
+              "explain": "Simplify both sides.",
+              "work": "x = 32"
+            },
+            {
+              "explain": "Check by substituting back: 32 - 15 = 17.",
+              "work": "x = 32"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q10b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(3x + 4 = 16\\).",
+          "options": [
+            "\\(x = 6\\)",
+            "\\(x = 12\\)",
+            "\\(x = 3\\)",
+            "\\(x = 4\\)"
+          ],
+          "answer": 3,
+          "hint": "Subtract 4 from both sides first, then divide both sides by 3.",
+          "keyPoints": [
+            {
+              "text": "\\(3x + 4 = 16\\)",
+              "note": "Undo addition first, then undo multiplication."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract 4 from both sides of the equation.",
+              "work": "3x + 4 - 4 = 16 - 4"
+            },
+            {
+              "explain": "Simplify the right-hand side.",
+              "work": "3x = 12"
+            },
+            {
+              "explain": "Divide both sides by 3 to solve for x.",
+              "work": "x = \\frac{12}{3} = 4"
+            },
+            {
+              "explain": "Verify: 3(4) + 4 = 12 + 4 = 16.",
+              "work": "x = 4"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q10c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(5(x - 7) = 20\\).",
+          "options": [
+            "\\(x = 11\\)",
+            "\\(x = 3\\)",
+            "\\(x = 9\\)",
+            "\\(x = 14\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide both sides by 5 first (or expand the brackets), then add 7.",
+          "keyPoints": [
+            {
+              "text": "\\(5(x - 7) = 20\\)",
+              "note": "Dividing both sides by 5 gives x - 7 = 4 immediately."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide both sides of the equation by 5.",
+              "work": "\\frac{5(x - 7)}{5} = \\frac{20}{5}"
+            },
+            {
+              "explain": "Simplify both sides.",
+              "work": "x - 7 = 4"
+            },
+            {
+              "explain": "Add 7 to both sides to isolate x.",
+              "work": "x = 4 + 7 = 11"
+            },
+            {
+              "explain": "Verify: 5(11 - 7) = 5(4) = 20.",
+              "work": "x = 11"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q10d",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(\\frac{5m}{2} + \\frac{m}{3} = 85\\).",
+          "options": [
+            "\\(m = 15\\)",
+            "\\(m = 30\\)",
+            "\\(m = 45\\)",
+            "\\(m = 25\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply every term by the lowest common denominator of 2 and 3, which is 6, to clear the fractions.",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{5m}{2} + \\frac{m}{3} = 85\\)",
+              "note": "Multiplying through by 6 gives 15m + 2m = 510."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator of 2 and 3, which is 6, and multiply every term by 6.",
+              "work": "6 \\times \\frac{5m}{2} + 6 \\times \\frac{m}{3} = 6 \\times 85"
+            },
+            {
+              "explain": "Simplify each term to clear the fractions.",
+              "work": "15m + 2m = 510"
+            },
+            {
+              "explain": "Combine the like terms on the left-hand side.",
+              "work": "17m = 510"
+            },
+            {
+              "explain": "Divide both sides by 17 to find m.",
+              "work": "m = \\frac{510}{17} = 30"
+            }
+          ]
         }
       ]
     },
@@ -16442,6 +16602,86 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pa-q22",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(3a + 2b - a\\).",
+          "options": [
+            "\\(4a + 2b\\)",
+            "\\(2a + 2b\\)",
+            "\\(4ab\\)",
+            "\\(3a + b\\)"
+          ],
+          "answer": 1,
+          "hint": "Collect the like terms containing a, while keeping the b term separate.",
+          "keyPoints": [
+            {
+              "text": "\\(3a + 2b - a\\)",
+              "note": "Remember that -a means -1a."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the like terms together.",
+              "work": "(3a - a) + 2b"
+            },
+            {
+              "explain": "Subtract the coefficients of the a terms (3 minus 1).",
+              "work": "3a - 1a = 2a"
+            },
+            {
+              "explain": "Keep the unlike term 2b unchanged.",
+              "work": "2a + 2b"
+            },
+            {
+              "explain": "State the simplified algebraic expression.",
+              "work": "2a + 2b"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pa-q23",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(4d \\times 6c\\).",
+          "options": [
+            "\\(10cd\\)",
+            "\\(24c + d\\)",
+            "\\(24cd\\)",
+            "\\(24c^2d\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply the numerical coefficients together, then write the pronumerals in alphabetical order.",
+          "keyPoints": [
+            {
+              "text": "\\(4d \\times 6c\\)",
+              "note": "Multiply 4 by 6 and combine the variables c and d."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Separate the numerical coefficients from the variables.",
+              "work": "(4 \\times 6) \\times (c \\times d)"
+            },
+            {
+              "explain": "Multiply the numerical coefficients.",
+              "work": "4 \\times 6 = 24"
+            },
+            {
+              "explain": "Write the variables in alphabetical order without multiplication signs.",
+              "work": "24cd"
+            },
+            {
+              "explain": "Confirm the final simplified product.",
+              "work": "24cd"
+            }
+          ]
         }
       ]
     },
@@ -19441,6 +19681,86 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pb-q13b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Divide \\(\\$160\\) between Sue, Jane, and Peter so that Sue has \\(\\$20\\) more than Jane and \\(\\$30\\) more than Peter. How much does each receive?",
+          "options": [
+            "Sue \\(\\$80\\), Jane \\(\\$60\\), Peter \\(\\$20\\)",
+            "Sue \\(\\$70\\), Jane \\(\\$50\\), Peter \\(\\$40\\)",
+            "Sue \\(\\$75\\), Jane \\(\\$55\\), Peter \\(\\$30\\)",
+            "Sue \\(\\$65\\), Jane \\(\\$45\\), Peter \\(\\$50\\)"
+          ],
+          "answer": 1,
+          "hint": "Let Sue's share be s. Then Jane has s - 20 and Peter has s - 30, and all three add up to 160.",
+          "keyPoints": [
+            {
+              "text": "\\(\\$160\\)",
+              "note": "Set up s + (s - 20) + (s - 30) = 160 and solve for s."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let Sue's amount be s. Express Jane's and Peter's shares in terms of s.",
+              "work": "\\text{Sue} = s, \\quad \\text{Jane} = s - 20, \\quad \\text{Peter} = s - 30"
+            },
+            {
+              "explain": "Set the sum of all three shares equal to 160.",
+              "work": "s + (s - 20) + (s - 30) = 160"
+            },
+            {
+              "explain": "Combine like terms and solve for s.",
+              "work": "3s - 50 = 160 \\Rightarrow 3s = 210 \\Rightarrow s = 70"
+            },
+            {
+              "explain": "Find Jane's and Peter's shares: 70 - 20 = 50 and 70 - 30 = 40.",
+              "work": "\\text{Sue } 70, \\; \\text{Jane } 50, \\; \\text{Peter } 40"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q17d",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Jennifer is \\(35\\) years older than her daughter Amanda, but \\(3\\) years younger than her husband Peter. If the sum of their three ages is \\(94\\), how old is Jennifer?",
+          "options": [
+            "\\(45\\text{ years}\\)",
+            "\\(39\\text{ years}\\)",
+            "\\(40\\text{ years}\\)",
+            "\\(42\\text{ years}\\)"
+          ],
+          "answer": 3,
+          "hint": "Let Jennifer's age be J. Then Amanda is J - 35 and Peter is J + 3, and all three ages sum to 94.",
+          "keyPoints": [
+            {
+              "text": "sum of their three ages is \\(94\\)",
+              "note": "Solve J + (J - 35) + (J + 3) = 94."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let Jennifer's age be J, then express Amanda's and Peter's ages in terms of J.",
+              "work": "\\text{Jennifer} = J, \\quad \\text{Amanda} = J - 35, \\quad \\text{Peter} = J + 3"
+            },
+            {
+              "explain": "Form an equation using the sum of their three ages (94).",
+              "work": "J + (J - 35) + (J + 3) = 94"
+            },
+            {
+              "explain": "Collect like terms on the left-hand side.",
+              "work": "3J - 32 = 94 \\Rightarrow 3J = 126"
+            },
+            {
+              "explain": "Divide both sides by 3 to find Jennifer's age.",
+              "work": "J = \\frac{126}{3} = 42\\text{ years}"
+            }
+          ]
         }
       ]
     },
@@ -24388,6 +24708,46 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pa-q24",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(12xy \\div 3y\\).",
+          "options": [
+            "\\(4xy\\)",
+            "\\(9x\\)",
+            "\\(4y\\)",
+            "\\(4x\\)"
+          ],
+          "answer": 3,
+          "hint": "Divide the numbers 12 by 3 and cancel the common variable y.",
+          "keyPoints": [
+            {
+              "text": "\\(12xy \\div 3y\\)",
+              "note": "Write as a fraction and cancel common factors in numerator and denominator."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the division as an algebraic fraction.",
+              "work": "\\frac{12xy}{3y}"
+            },
+            {
+              "explain": "Divide the numerical coefficients: 12 divided by 3 equals 4.",
+              "work": "\\frac{12}{3} = 4"
+            },
+            {
+              "explain": "Cancel the common factor y from the numerator and denominator.",
+              "work": "\\frac{4xy}{y} = 4x"
+            },
+            {
+              "explain": "State the final simplified expression.",
+              "work": "4x"
+            }
+          ]
         }
       ]
     },

@@ -6772,6 +6772,172 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pa-q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Write \\(0.13\\) as a percentage.",
+          "options": [
+            "\\(1.3\\%\\)",
+            "\\(13\\%\\)",
+            "\\(130\\%\\)",
+            "\\(0.13\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply a decimal by 100% (move the decimal point two places to the right) to get a percentage.",
+          "keyPoints": [
+            {
+              "text": "\\(0.13\\)",
+              "note": "Multiply by 100 and attach the percent symbol."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "To convert a decimal to a percentage, multiply by 100%.",
+              "work": "0.13 \\times 100\\%"
+            },
+            {
+              "explain": "Shift the decimal point two places to the right.",
+              "work": "0.13 \\rightarrow 13"
+            },
+            {
+              "explain": "Attach the percentage symbol.",
+              "work": "13\\%"
+            },
+            {
+              "explain": "Confirm the final answer.",
+              "work": "13\\%"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q1a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "What percentage of this \\(10 \\times 10\\) grid is shaded?",
+          "options": [
+            "\\(15\\%\\)",
+            "\\(10\\%\\)",
+            "\\(20\\%\\)",
+            "\\(85\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Count how many small squares are shaded out of the 100 squares in total.",
+          "keyPoints": [
+            {
+              "text": "\\(10 \\times 10\\) grid",
+              "note": "There are 100 equal squares in total, so each shaded square is 1%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of small squares in the grid.",
+              "work": "10 \\times 10 = 100",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 210\" width=\"220\" height=\"210\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\"><rect x=\"20\" y=\"15\" width=\"18\" height=\"18\" fill=\"#60a5fa\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"38\" y=\"15\" width=\"18\" height=\"18\" fill=\"#60a5fa\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"56\" y=\"15\" width=\"18\" height=\"18\" fill=\"#60a5fa\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"74\" y=\"15\" width=\"18\" height=\"18\" fill=\"#60a5fa\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"92\" y=\"15\" width=\"18\" height=\"18\" fill=\"#60a5fa\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"110\" y=\"15\" width=\"18\" height=\"18\" fill=\"#60a5fa\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"15\" width=\"18\" height=\"18\" fill=\"#60a5fa\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"146\" y=\"15\" width=\"18\" height=\"18\" fill=\"#60a5fa\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"164\" y=\"15\" width=\"18\" height=\"18\" fill=\"#60a5fa\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"182\" y=\"15\" width=\"18\" height=\"18\" fill=\"#60a5fa\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"20\" y=\"33\" width=\"18\" height=\"18\" fill=\"#60a5fa\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"38\" y=\"33\" width=\"18\" height=\"18\" fill=\"#60a5fa\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"56\" y=\"33\" width=\"18\" height=\"18\" fill=\"#60a5fa\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"74\" y=\"33\" width=\"18\" height=\"18\" fill=\"#60a5fa\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"92\" y=\"33\" width=\"18\" height=\"18\" fill=\"#60a5fa\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"110\" y=\"33\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"33\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"146\" y=\"33\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"164\" y=\"33\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"182\" y=\"33\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"20\" y=\"51\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"38\" y=\"51\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"56\" y=\"51\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"74\" y=\"51\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"92\" y=\"51\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"110\" y=\"51\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"51\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"146\" y=\"51\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"164\" y=\"51\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"182\" y=\"51\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"20\" y=\"69\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"38\" y=\"69\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"56\" y=\"69\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"74\" y=\"69\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"92\" y=\"69\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"110\" y=\"69\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"69\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"146\" y=\"69\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"164\" y=\"69\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"182\" y=\"69\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"20\" y=\"87\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"38\" y=\"87\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"56\" y=\"87\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"74\" y=\"87\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"92\" y=\"87\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"110\" y=\"87\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"87\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"146\" y=\"87\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"164\" y=\"87\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"182\" y=\"87\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"20\" y=\"105\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"38\" y=\"105\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"56\" y=\"105\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"74\" y=\"105\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"92\" y=\"105\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"110\" y=\"105\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"105\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"146\" y=\"105\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"164\" y=\"105\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"182\" y=\"105\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"20\" y=\"123\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"38\" y=\"123\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"56\" y=\"123\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"74\" y=\"123\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"92\" y=\"123\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"110\" y=\"123\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"123\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"146\" y=\"123\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"164\" y=\"123\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"182\" y=\"123\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"20\" y=\"141\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"38\" y=\"141\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"56\" y=\"141\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"74\" y=\"141\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"92\" y=\"141\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"110\" y=\"141\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"141\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"146\" y=\"141\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"164\" y=\"141\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"182\" y=\"141\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"20\" y=\"159\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"38\" y=\"159\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"56\" y=\"159\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"74\" y=\"159\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"92\" y=\"159\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"110\" y=\"159\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"159\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"146\" y=\"159\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"164\" y=\"159\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"182\" y=\"159\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"20\" y=\"177\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"38\" y=\"177\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"56\" y=\"177\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"74\" y=\"177\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"92\" y=\"177\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"110\" y=\"177\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"177\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"146\" y=\"177\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"164\" y=\"177\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"182\" y=\"177\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/></svg>"
+              }
+            },
+            {
+              "explain": "Count the shaded squares: 10 in the top row plus 5 in the second row.",
+              "work": "10 + 5 = 15"
+            },
+            {
+              "explain": "Write the shaded portion as a fraction out of 100.",
+              "work": "\\frac{15}{100}"
+            },
+            {
+              "explain": "Convert directly to a percentage.",
+              "work": "15\\%"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 210\" width=\"220\" height=\"210\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\"><rect x=\"20\" y=\"15\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"38\" y=\"15\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"56\" y=\"15\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"74\" y=\"15\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"92\" y=\"15\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"110\" y=\"15\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"15\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"146\" y=\"15\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"164\" y=\"15\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"182\" y=\"15\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"20\" y=\"33\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"38\" y=\"33\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"56\" y=\"33\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"74\" y=\"33\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"92\" y=\"33\" width=\"18\" height=\"18\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"110\" y=\"33\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"33\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"146\" y=\"33\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"164\" y=\"33\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"182\" y=\"33\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"20\" y=\"51\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"38\" y=\"51\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"56\" y=\"51\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"74\" y=\"51\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"92\" y=\"51\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"110\" y=\"51\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"51\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"146\" y=\"51\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"164\" y=\"51\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"182\" y=\"51\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"20\" y=\"69\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"38\" y=\"69\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"56\" y=\"69\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"74\" y=\"69\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"92\" y=\"69\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"110\" y=\"69\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"69\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"146\" y=\"69\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"164\" y=\"69\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"182\" y=\"69\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"20\" y=\"87\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"38\" y=\"87\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"56\" y=\"87\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"74\" y=\"87\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"92\" y=\"87\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"110\" y=\"87\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"87\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"146\" y=\"87\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"164\" y=\"87\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"182\" y=\"87\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"20\" y=\"105\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"38\" y=\"105\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"56\" y=\"105\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"74\" y=\"105\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"92\" y=\"105\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"110\" y=\"105\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"105\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"146\" y=\"105\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"164\" y=\"105\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"182\" y=\"105\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"20\" y=\"123\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"38\" y=\"123\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"56\" y=\"123\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"74\" y=\"123\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"92\" y=\"123\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"110\" y=\"123\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"123\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"146\" y=\"123\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"164\" y=\"123\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"182\" y=\"123\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"20\" y=\"141\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"38\" y=\"141\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"56\" y=\"141\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"74\" y=\"141\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"92\" y=\"141\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"110\" y=\"141\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"141\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"146\" y=\"141\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"164\" y=\"141\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"182\" y=\"141\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"20\" y=\"159\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"38\" y=\"159\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"56\" y=\"159\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"74\" y=\"159\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"92\" y=\"159\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"110\" y=\"159\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"159\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"146\" y=\"159\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"164\" y=\"159\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"182\" y=\"159\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"20\" y=\"177\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"38\" y=\"177\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"56\" y=\"177\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"74\" y=\"177\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"92\" y=\"177\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"110\" y=\"177\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"177\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"146\" y=\"177\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"164\" y=\"177\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"182\" y=\"177\" width=\"18\" height=\"18\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/></svg>"
+          }
+        },
+        {
+          "id": "khs97-y8-t4-pb-q1d",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find \\(22\\%\\) of \\(\\$350\\).",
+          "options": [
+            "\\(\\$70\\)",
+            "\\(\\$88\\)",
+            "\\(\\$66\\)",
+            "\\(\\$77\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert 22% to 0.22 (or 22/100) and multiply by 350.",
+          "keyPoints": [
+            {
+              "text": "\\(22\\%\\) of \\(\\$350\\)",
+              "note": "Multiply 22/100 by 350."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write 22% as a fraction out of 100.",
+              "work": "22\\% = \\frac{22}{100}"
+            },
+            {
+              "explain": "Multiply this fraction by 350.",
+              "work": "\\frac{22}{100} \\times 350"
+            },
+            {
+              "explain": "Simplify the product: 22 times 350 is 7700, then divide by 100.",
+              "work": "\\frac{7700}{100} = 77"
+            },
+            {
+              "explain": "Include the dollar unit in the final answer.",
+              "work": "77\\text{ dollars}"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q17b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Burnside High School has \\(800\\) students. \\(72\\%\\) of students travel to school by bus, \\(11\\%\\) ride bikes, and the rest walk. How many students walk?",
+          "options": [
+            "\\(136\\)",
+            "\\(664\\)",
+            "\\(120\\)",
+            "\\(144\\)"
+          ],
+          "answer": 0,
+          "hint": "First find the percentage of students who walk by subtracting 72% and 11% from 100%, then find that percentage of 800.",
+          "keyPoints": [
+            {
+              "text": "the rest walk",
+              "note": "Walking percentage = 100% - 72% - 11% = 17%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the percentages of students who take the bus or ride bikes.",
+              "work": "72\\% + 11\\% = 83\\%"
+            },
+            {
+              "explain": "Subtract from 100% to find the percentage who walk.",
+              "work": "100\\% - 83\\% = 17\\%"
+            },
+            {
+              "explain": "Calculate 17% of 800 students.",
+              "work": "\\frac{17}{100} \\times 800 = 17 \\times 8 = 136"
+            },
+            {
+              "explain": "State the number of students who walk.",
+              "work": "136"
+            }
+          ]
         }
       ]
     },
@@ -9595,6 +9761,86 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pa-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Write \\(67\\%\\) as a fraction.",
+          "options": [
+            "\\(\\frac{67}{10}\\)",
+            "\\(\\frac{6.7}{100}\\)",
+            "\\(\\frac{33}{100}\\)",
+            "\\(\\frac{67}{100}\\)"
+          ],
+          "answer": 3,
+          "hint": "Per cent means out of 100, so place 67 over 100 and check if it simplifies.",
+          "keyPoints": [
+            {
+              "text": "\\(67\\%\\)",
+              "note": "A percentage can be written directly as a fraction with denominator 100."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that percent means per hundred (out of 100).",
+              "work": "67\\% = \\frac{67}{100}"
+            },
+            {
+              "explain": "Check whether 67 and 100 share any common factor greater than 1.",
+              "work": "\\text{67 is a prime number}"
+            },
+            {
+              "explain": "Since 67 does not divide 100, the fraction is already in simplest form.",
+              "work": "\\text{HCF}(67, 100) = 1"
+            },
+            {
+              "explain": "State the final fraction.",
+              "work": "\\frac{67}{100}"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pa-q9",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Change \\(\\frac{16}{20}\\) to a percentage.",
+          "options": [
+            "\\(80\\%\\)",
+            "\\(16\\%\\)",
+            "\\(64\\%\\)",
+            "\\(75\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the fraction by 100% or convert the denominator to 100.",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{16}{20}\\)",
+              "note": "Multiply numerator and denominator by 5 to get a denominator of 100."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the fraction to be converted to a percentage.",
+              "work": "\\frac{16}{20}"
+            },
+            {
+              "explain": "Multiply both numerator and denominator by 5 so the denominator becomes 100.",
+              "work": "\\frac{16 \\times 5}{20 \\times 5} = \\frac{80}{100}"
+            },
+            {
+              "explain": "Convert the fraction out of 100 directly to a percentage.",
+              "work": "\\frac{80}{100} = 80\\%"
+            },
+            {
+              "explain": "State the final percentage.",
+              "work": "80\\%"
+            }
+          ]
         }
       ]
     },
@@ -11266,6 +11512,86 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pb-q17c1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "James invests \\(\\$300\\) at \\(12\\%\\) p.a. simple interest. How much interest does he earn in \\(1\\) year?",
+          "options": [
+            "\\(\\$336\\)",
+            "\\(\\$36\\)",
+            "\\(\\$24\\)",
+            "\\(\\$42\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the simple interest formula I = P × R × T with P = 300, R = 0.12, and T = 1.",
+          "keyPoints": [
+            {
+              "text": "\\(\\$300\\) at \\(12\\%\\) p.a.",
+              "note": "Calculate 12% of \\(\\$300\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the simple interest formula.",
+              "work": "I = P \\times R \\times T"
+            },
+            {
+              "explain": "Substitute P = 300, R = 12/100, and T = 1.",
+              "work": "I = 300 \\times \\frac{12}{100} \\times 1"
+            },
+            {
+              "explain": "Evaluate the product.",
+              "work": "I = 3 \\times 12 = 36"
+            },
+            {
+              "explain": "State the interest earned in 1 year in dollars.",
+              "work": "36\\text{ dollars}"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q17c2",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "James invests \\(\\$300\\) at \\(12\\%\\) p.a. simple interest. How many whole years will it take for his money to double in value?",
+          "options": [
+            "\\(8\\text{ years}\\)",
+            "\\(10\\text{ years}\\)",
+            "\\(9\\text{ years}\\)",
+            "\\(6\\text{ years}\\)"
+          ],
+          "answer": 2,
+          "hint": "To double 300 dollars, he needs to earn at least 300 dollars in interest at 36 dollars per year; divide 300 by 36 and round up to whole years.",
+          "keyPoints": [
+            {
+              "text": "double in value",
+              "note": "He needs \\(\\$300\\) interest; 300 / 36 = 8.33 years, so 9 full years are needed."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "To double 300 dollars to 600 dollars, James must earn 300 dollars in simple interest.",
+              "work": "I = 300"
+            },
+            {
+              "explain": "Recall he earns 36 dollars in interest each year.",
+              "work": "36 \\times T = 300"
+            },
+            {
+              "explain": "Divide 300 by 36 to find the exact time in years.",
+              "work": "T = \\frac{300}{36} = 8\\frac{1}{3}\\text{ years}"
+            },
+            {
+              "explain": "Since 8 years only earns 288 dollars (not yet doubled), round up to 9 whole years.",
+              "work": "9\\text{ years}"
+            }
+          ]
         }
       ]
     },
@@ -15508,6 +15834,86 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pb-q1e1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The cost price of a TV set is \\(\\$750\\) and the selling price is \\(\\$900\\). What is the increase in price?",
+          "options": [
+            "\\(\\$150\\)",
+            "\\(\\$250\\)",
+            "\\(\\$100\\)",
+            "\\(\\$200\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract the cost price from the selling price to find the dollar increase.",
+          "keyPoints": [
+            {
+              "text": "increase in price",
+              "note": "Increase = selling price minus cost price."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the cost price and the selling price.",
+              "work": "\\text{Cost} = 750, \\quad \\text{Selling} = 900"
+            },
+            {
+              "explain": "Subtract the cost price from the selling price.",
+              "work": "900 - 750"
+            },
+            {
+              "explain": "Calculate the difference.",
+              "work": "900 - 750 = 150"
+            },
+            {
+              "explain": "State the increase in dollars.",
+              "work": "150\\text{ dollars}"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q1e2",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The cost price of a TV set is \\(\\$750\\) and the selling price is \\(\\$900\\). Express the increase in price as a percentage of the cost price.",
+          "options": [
+            "\\(16.7\\%\\)",
+            "\\(20\\%\\)",
+            "\\(15\\%\\)",
+            "\\(25\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide the dollar increase (150 dollars) by the original cost price (750 dollars) and multiply by 100%.",
+          "keyPoints": [
+            {
+              "text": "percentage of the cost price",
+              "note": "Use (increase / cost price) times 100%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the dollar increase in price.",
+              "work": "900 - 750 = 150"
+            },
+            {
+              "explain": "Write the increase as a fraction of the cost price.",
+              "work": "\\frac{150}{750}"
+            },
+            {
+              "explain": "Simplify the fraction by dividing numerator and denominator by 150.",
+              "work": "\\frac{150}{750} = \\frac{1}{5}"
+            },
+            {
+              "explain": "Multiply by 100% to convert to a percentage.",
+              "work": "\\frac{1}{5} \\times 100\\% = 20\\%"
+            }
+          ]
         }
       ]
     },

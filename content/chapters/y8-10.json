@@ -3644,6 +3644,86 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pa-q38",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify the rate \\(\\$30 / 3\\text{ hrs}\\).",
+          "options": [
+            "\\(\\$90 / \\text{hr}\\)",
+            "\\(\\$10 / \\text{hr}\\)",
+            "\\(\\$15 / \\text{hr}\\)",
+            "\\(\\$3 / \\text{hr}\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide the dollar amount by the number of hours to find the rate for 1 hour.",
+          "keyPoints": [
+            {
+              "text": "\\(\\$30 / 3\\text{ hrs}\\)",
+              "note": "Divide 30 by 3 to get the hourly rate."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "To simplify a rate, find the amount per 1 unit of time (1 hour).",
+              "work": "\\frac{30}{3}"
+            },
+            {
+              "explain": "Divide 30 by 3.",
+              "work": "30 \\div 3 = 10"
+            },
+            {
+              "explain": "Attach the unit rate label in dollars per hour.",
+              "work": "10\\text{ dollars/hr}"
+            },
+            {
+              "explain": "State the simplified rate.",
+              "work": "10\\text{ dollars/hr}"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q11a3",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Write the rate \\(\\$6 / 3\\text{ kg}\\) of apples in simplest form.",
+          "options": [
+            "\\(\\$2 / \\text{kg}\\)",
+            "\\(\\$3 / \\text{kg}\\)",
+            "\\(\\$18 / \\text{kg}\\)",
+            "\\(\\$0.50 / \\text{kg}\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide the total cost (6 dollars) by the mass (3 kg) to find the price per 1 kg.",
+          "keyPoints": [
+            {
+              "text": "\\(\\$6 / 3\\text{ kg}\\)",
+              "note": "Divide 6 by 3 to get the cost for 1 kg."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the division to find the unit rate per kilogram.",
+              "work": "\\frac{6}{3}"
+            },
+            {
+              "explain": "Divide the cost of 6 dollars by the mass of 3 kg.",
+              "work": "6 \\div 3 = 2"
+            },
+            {
+              "explain": "Attach the rate units in dollars per kilogram.",
+              "work": "2\\text{ dollars/kg}"
+            },
+            {
+              "explain": "State the simplified rate.",
+              "work": "2\\text{ dollars/kg}"
+            }
+          ]
         }
       ]
     },
@@ -8864,6 +8944,86 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pb-q13a1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A car travels \\(600\\text{ km}\\) in \\(8\\text{ hours}\\). What is its average speed?",
+          "options": [
+            "\\(60\\text{ km/h}\\)",
+            "\\(80\\text{ km/h}\\)",
+            "\\(70\\text{ km/h}\\)",
+            "\\(75\\text{ km/h}\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the speed formula: Speed = Distance ÷ Time.",
+          "keyPoints": [
+            {
+              "text": "\\(600\\text{ km}\\) in \\(8\\text{ hours}\\)",
+              "note": "Divide 600 by 8."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the average speed formula.",
+              "work": "S = \\frac{D}{T}"
+            },
+            {
+              "explain": "Substitute D = 600 km and T = 8 hours.",
+              "work": "S = \\frac{600}{8}"
+            },
+            {
+              "explain": "Divide 600 by 8.",
+              "work": "600 \\div 8 = 75"
+            },
+            {
+              "explain": "State the average speed with units.",
+              "work": "75\\text{ km/h}"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q13a2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A car travels \\(600\\text{ km}\\) in \\(8\\text{ hours}\\). At this same average speed, how far would it travel in \\(10\\text{ hours}\\)?",
+          "options": [
+            "\\(750\\text{ km}\\)",
+            "\\(680\\text{ km}\\)",
+            "\\(800\\text{ km}\\)",
+            "\\(720\\text{ km}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the average speed (75 km/h) by the new time (10 hours).",
+          "keyPoints": [
+            {
+              "text": "\\(10\\text{ hours}\\)",
+              "note": "Distance = Speed × Time = 75 × 10."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the average speed found from 600 km in 8 hours.",
+              "work": "S = \\frac{600}{8} = 75\\text{ km/h}"
+            },
+            {
+              "explain": "Write the distance formula.",
+              "work": "D = S \\times T"
+            },
+            {
+              "explain": "Substitute S = 75 and T = 10.",
+              "work": "D = 75 \\times 10 = 750"
+            },
+            {
+              "explain": "State the total distance in kilometres.",
+              "work": "750\\text{ km}"
+            }
+          ]
         }
       ]
     },
@@ -15115,6 +15275,166 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pa-q37",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify the ratio \\(10 : 2\\).",
+          "options": [
+            "\\(5 : 1\\)",
+            "\\(1 : 5\\)",
+            "\\(2 : 1\\)",
+            "\\(8 : 1\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide both parts of the ratio by their highest common factor, 2.",
+          "keyPoints": [
+            {
+              "text": "\\(10 : 2\\)",
+              "note": "Divide both numbers by 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the highest common factor of 10 and 2.",
+              "work": "\\text{HCF}(10, 2) = 2"
+            },
+            {
+              "explain": "Divide the first term by 2.",
+              "work": "10 \\div 2 = 5"
+            },
+            {
+              "explain": "Divide the second term by 2.",
+              "work": "2 \\div 2 = 1"
+            },
+            {
+              "explain": "Write the simplified ratio in order.",
+              "work": "5 : 1"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pa-q39",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify the ratio \\(16 : 12 : 8\\).",
+          "options": [
+            "\\(8 : 6 : 4\\)",
+            "\\(4 : 3 : 1\\)",
+            "\\(4 : 3 : 2\\)",
+            "\\(2 : 3 : 4\\)"
+          ],
+          "answer": 2,
+          "hint": "Divide all three numbers in the ratio by their highest common factor, 4.",
+          "keyPoints": [
+            {
+              "text": "\\(16 : 12 : 8\\)",
+              "note": "The HCF of 16, 12, and 8 is 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of 16, 12, and 8.",
+              "work": "\\text{HCF}(16, 12, 8) = 4"
+            },
+            {
+              "explain": "Divide each part of the ratio by 4.",
+              "work": "16 \\div 4 = 4, \\quad 12 \\div 4 = 3, \\quad 8 \\div 4 = 2"
+            },
+            {
+              "explain": "Check that 4, 3, and 2 have no common factor other than 1.",
+              "work": "\\text{HCF}(4, 3, 2) = 1"
+            },
+            {
+              "explain": "Write the simplified ratio.",
+              "work": "4 : 3 : 2"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q11a1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Write the ratio \\(50\\text{ mm} : 2\\text{ cm}\\) in simplest form.",
+          "options": [
+            "\\(25 : 1\\)",
+            "\\(5 : 1\\)",
+            "\\(5 : 2\\)",
+            "\\(2 : 5\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert both quantities to the same unit (millimetres) before simplifying.",
+          "keyPoints": [
+            {
+              "text": "\\(50\\text{ mm} : 2\\text{ cm}\\)",
+              "note": "Convert 2 cm to 20 mm first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert 2 cm into millimetres using 1 cm = 10 mm.",
+              "work": "2\\text{ cm} = 20\\text{ mm}"
+            },
+            {
+              "explain": "Rewrite the ratio with matching units.",
+              "work": "50 : 20"
+            },
+            {
+              "explain": "Divide both parts by their highest common factor, 10.",
+              "work": "50 \\div 10 : 20 \\div 10 = 5 : 2"
+            },
+            {
+              "explain": "State the simplified ratio.",
+              "work": "5 : 2"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q11a2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Write the ratio \\(2\\text{ hours} : 1\\text{ day}\\) in simplest form.",
+          "options": [
+            "\\(2 : 1\\)",
+            "\\(1 : 6\\)",
+            "\\(1 : 24\\)",
+            "\\(1 : 12\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert 1 day to 24 hours so both quantities are in hours, then divide by 2.",
+          "keyPoints": [
+            {
+              "text": "\\(2\\text{ hours} : 1\\text{ day}\\)",
+              "note": "Use 1 day = 24 hours."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert 1 day into hours.",
+              "work": "1\\text{ day} = 24\\text{ hours}"
+            },
+            {
+              "explain": "Rewrite the ratio in hours.",
+              "work": "2 : 24"
+            },
+            {
+              "explain": "Divide both parts by their highest common factor, 2.",
+              "work": "2 \\div 2 : 24 \\div 2 = 1 : 12"
+            },
+            {
+              "explain": "State the simplified ratio.",
+              "work": "1 : 12"
+            }
+          ]
         }
       ]
     },
@@ -20937,6 +21257,264 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pb-q11b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Divide \\(\\$143\\) in the ratio \\(5 : 6\\).",
+          "options": [
+            "\\(\\$55\\) and \\(\\$88\\)",
+            "\\(\\$65\\) and \\(\\$78\\)",
+            "\\(\\$60\\) and \\(\\$83\\)",
+            "\\(\\$70\\) and \\(\\$73\\)"
+          ],
+          "answer": 1,
+          "hint": "Add the ratio parts (5 + 6 = 11), find the value of 1 part, then multiply by 5 and by 6.",
+          "keyPoints": [
+            {
+              "text": "ratio \\(5 : 6\\)",
+              "note": "Total parts = 11, so 1 part = 143 / 11 = 13."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of equal parts in the ratio.",
+              "work": "5 + 6 = 11\\text{ parts}"
+            },
+            {
+              "explain": "Divide 143 by 11 to find the value of 1 part.",
+              "work": "1\\text{ part} = \\frac{143}{11} = 13"
+            },
+            {
+              "explain": "Calculate the two shares by multiplying by 5 and by 6.",
+              "work": "5 \\times 13 = 65, \\quad 6 \\times 13 = 78"
+            },
+            {
+              "explain": "Check that the shares sum to 143: 65 + 78 = 143.",
+              "work": "65 \\text{ and } 78"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q11c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In a small town the ratio of children to adults is \\(3 : 4\\). There are \\(84\\) children. How many adults are there?",
+          "options": [
+            "\\(63\\)",
+            "\\(108\\)",
+            "\\(112\\)",
+            "\\(120\\)"
+          ],
+          "answer": 2,
+          "hint": "Since 3 parts correspond to 84 children, divide 84 by 3 to find 1 part, then multiply by 4.",
+          "keyPoints": [
+            {
+              "text": "\\(3 : 4\\)",
+              "note": "3 parts = 84 children, so 1 part = 28."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match the children part of the ratio (3 parts) to 84 children.",
+              "work": "3\\text{ parts} = 84"
+            },
+            {
+              "explain": "Divide 84 by 3 to find the value of 1 part.",
+              "work": "1\\text{ part} = \\frac{84}{3} = 28"
+            },
+            {
+              "explain": "Multiply 1 part by 4 to find the number of adults.",
+              "work": "4 \\times 28 = 112"
+            },
+            {
+              "explain": "State the number of adults.",
+              "work": "112"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q11d",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Three men invest \\(\\$5400\\) in the ratio \\(3 : 2 : 1\\). They make a profit of \\(10\\%\\) on the investment and divide it between them in the ratio of their investments. How much profit will each receive?",
+          "options": [
+            "\\(\\$2700, \\$1800, \\$900\\)",
+            "\\(\\$300, \\$150, \\$90\\)",
+            "\\(\\$240, \\$180, \\$120\\)",
+            "\\(\\$270, \\$180, \\$90\\)"
+          ],
+          "answer": 3,
+          "hint": "First calculate the total profit (10% of 5400 = 540 dollars), then divide 540 in the ratio 3 : 2 : 1.",
+          "keyPoints": [
+            {
+              "text": "profit of \\(10\\%\\)",
+              "note": "Total profit is 10% of \\(\\$5400\\) = \\(\\$540\\), shared across 3 + 2 + 1 = 6 parts."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the total profit: 10% of 5400 dollars.",
+              "work": "0.10 \\times 5400 = 540"
+            },
+            {
+              "explain": "Add the parts of the ratio 3 : 2 : 1.",
+              "work": "3 + 2 + 1 = 6\\text{ parts}"
+            },
+            {
+              "explain": "Divide the total profit by 6 to find 1 part.",
+              "work": "1\\text{ part} = \\frac{540}{6} = 90"
+            },
+            {
+              "explain": "Multiply 1 part by 3, 2, and 1 to get each man's profit in dollars.",
+              "work": "270, \\; 180, \\; 90"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q12a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A rectangular field is drawn to scale so that a drawn length of \\(6\\text{ cm}\\) represents an actual length of \\(6\\text{ m}\\). What scale has been used (with units of measurement)?",
+          "options": [
+            "\\(1\\text{ cm} : 1\\text{ m}\\)",
+            "\\(1\\text{ cm} : 6\\text{ m}\\)",
+            "\\(6\\text{ cm} : 1\\text{ m}\\)",
+            "\\(1\\text{ m} : 1\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Write the drawn length to actual length as a ratio and divide both sides by 6.",
+          "keyPoints": [
+            {
+              "text": "\\(6\\text{ cm}\\) represents an actual length of \\(6\\text{ m}\\)",
+              "note": "Simplify 6 cm : 6 m by dividing both sides by 6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the scale directly from the diagram: drawn length to actual length.",
+              "work": "6\\text{ cm} : 6\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 130\" width=\"260\" height=\"130\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"55\" y=\"32\" width=\"160\" height=\"67\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"122\" y=\"22\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\">6 m</text>\n    <text x=\"106\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\" fill=\"#475569\">(drawn: 6 cm)</text>\n    <text x=\"34\" y=\"70\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">w</text>\n    <text x=\"5\" y=\"88\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">(2.5 cm)</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Divide both numbers by 6 to express the scale per 1 cm.",
+              "work": "\\frac{6}{6}\\text{ cm} : \\frac{6}{6}\\text{ m}"
+            },
+            {
+              "explain": "Simplify both sides keeping their units.",
+              "work": "1\\text{ cm} : 1\\text{ m}"
+            },
+            {
+              "explain": "State the scale with units.",
+              "work": "1\\text{ cm} : 1\\text{ m}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 130\" width=\"260\" height=\"130\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"55\" y=\"32\" width=\"160\" height=\"67\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"122\" y=\"22\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >6 m</text>\n    <text x=\"106\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\" fill=\"#475569\">(drawn: 6 cm)</text>\n    <text x=\"34\" y=\"70\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >w</text>\n    <text x=\"5\" y=\"88\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">(2.5 cm)</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs97-y8-t4-pb-q12b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify the scale \\(1\\text{ cm} : 1\\text{ m}\\) to a unitless ratio.",
+          "options": [
+            "\\(1 : 10\\)",
+            "\\(1 : 100\\)",
+            "\\(1 : 1000\\)",
+            "\\(1 : 600\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert 1 metre into centimetres (100 cm) so both sides have the same unit.",
+          "keyPoints": [
+            {
+              "text": "\\(1\\text{ cm} : 1\\text{ m}\\)",
+              "note": "1 m = 100 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that 1 metre equals 100 centimetres.",
+              "work": "1\\text{ m} = 100\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 130\" width=\"260\" height=\"130\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"55\" y=\"32\" width=\"160\" height=\"67\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"122\" y=\"22\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\">6 m</text>\n    <text x=\"106\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\" fill=\"#475569\">(drawn: 6 cm)</text>\n    <text x=\"34\" y=\"70\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">w</text>\n    <text x=\"5\" y=\"88\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">(2.5 cm)</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Replace 1 m with 100 cm in the scale.",
+              "work": "1\\text{ cm} : 100\\text{ cm}"
+            },
+            {
+              "explain": "Drop the matching units to write a pure ratio.",
+              "work": "1 : 100"
+            },
+            {
+              "explain": "State the simplified scale ratio.",
+              "work": "1 : 100"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 130\" width=\"260\" height=\"130\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"55\" y=\"32\" width=\"160\" height=\"67\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"122\" y=\"22\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >6 m</text>\n    <text x=\"106\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\" fill=\"#475569\">(drawn: 6 cm)</text>\n    <text x=\"34\" y=\"70\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >w</text>\n    <text x=\"5\" y=\"88\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">(2.5 cm)</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs97-y8-t4-pb-q12c",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Using the scale \\(1\\text{ cm} : 1\\text{ m}\\), if the width \\(w\\) measures \\(2.5\\text{ cm}\\) on the scale drawing, what is the actual width of the field in metres?",
+          "options": [
+            "\\(25\\text{ m}\\)",
+            "\\(5\\text{ m}\\)",
+            "\\(2.5\\text{ m}\\)",
+            "\\(1.5\\text{ m}\\)"
+          ],
+          "answer": 2,
+          "hint": "Since every 1 cm on the drawing represents 1 m in reality, multiply 2.5 by 1 m.",
+          "keyPoints": [
+            {
+              "text": "\\(2.5\\text{ cm}\\)",
+              "note": "At a scale of 1 cm : 1 m, 2.5 cm represents 2.5 m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the scale: 1 cm on the drawing equals 1 m in real life.",
+              "work": "1\\text{ cm} \\rightarrow 1\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 130\" width=\"260\" height=\"130\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"55\" y=\"32\" width=\"160\" height=\"67\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"122\" y=\"22\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\">6 m</text>\n    <text x=\"106\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\" fill=\"#475569\">(drawn: 6 cm)</text>\n    <text x=\"34\" y=\"70\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">w</text>\n    <text x=\"5\" y=\"88\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">(2.5 cm)</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Identify the drawn width of the field on the scale diagram.",
+              "work": "w_1 = 2.5\\text{ cm}"
+            },
+            {
+              "explain": "Multiply by the scale factor (1 m per cm).",
+              "work": "w = 2.5 \\times 1 = 2.5\\text{ m}"
+            },
+            {
+              "explain": "State the actual width in metres.",
+              "work": "2.5\\text{ m}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 130\" width=\"260\" height=\"130\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"55\" y=\"32\" width=\"160\" height=\"67\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"122\" y=\"22\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >6 m</text>\n    <text x=\"106\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\" fill=\"#475569\">(drawn: 6 cm)</text>\n    <text x=\"34\" y=\"70\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >w</text>\n    <text x=\"5\" y=\"88\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">(2.5 cm)</text>\n  </svg>"
+          }
         }
       ]
     },

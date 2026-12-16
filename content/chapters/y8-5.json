@@ -2172,6 +2172,144 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pa-q27",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Write the value of \\(x^\\circ\\) in the diagram.",
+          "options": [
+            "\\(35^\\circ\\)",
+            "\\(115^\\circ\\)",
+            "\\(25^\\circ\\)",
+            "\\(65^\\circ\\)"
+          ],
+          "answer": 2,
+          "hint": "The two angles together form a right angle (90 degrees), so they are complementary.",
+          "keyPoints": [
+            {
+              "text": "value of \\(x^\\circ\\)",
+              "note": "Complementary angles sum to 90 degrees."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the right-angle symbol showing the total angle is 90 degrees.",
+              "work": "65^\\circ + x^\\circ = 90^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 145\" width=\"220\" height=\"145\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"45\" y1=\"25\" x2=\"45\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"45\" y1=\"120\" x2=\"195\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"45\" y1=\"120\" x2=\"175\" y2=\"59\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n    <polyline points=\"45,106 59,106 59,120\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <text x=\"56\" y=\"86\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">65°</text>\n    <text x=\"106\" y=\"113\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#16a34a\">x°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Subtract 65 degrees from 90 degrees to isolate x.",
+              "work": "x = 90 - 65"
+            },
+            {
+              "explain": "Perform the subtraction.",
+              "work": "x = 25"
+            },
+            {
+              "explain": "State the angle size with the degree symbol.",
+              "work": "25^\\circ"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 145\" width=\"220\" height=\"145\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"45\" y1=\"25\" x2=\"45\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"45\" y1=\"120\" x2=\"195\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"45\" y1=\"120\" x2=\"175\" y2=\"59\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polyline points=\"45,106 59,106 59,120\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <text x=\"56\" y=\"86\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >65°</text>\n    <text x=\"106\" y=\"113\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >x°</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs97-y8-t4-pb-q16a1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Calculate the value of \\(a\\) in the diagram and state the geometric reason.",
+          "options": [
+            "\\(a = 44^\\circ\\) (angles on a straight line)",
+            "\\(a = 54^\\circ\\) (angles on a straight line)",
+            "\\(a = 46^\\circ\\) (angle sum of a triangle)",
+            "\\(a = 136^\\circ\\) (vertically opposite angles)"
+          ],
+          "answer": 0,
+          "hint": "Angles a and 136 degrees lie together on a straight line, so they sum to 180 degrees.",
+          "keyPoints": [
+            {
+              "text": "value of \\(a\\)",
+              "note": "Adjacent angles on a straight line are supplementary (sum to 180 degrees)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Observe that angle a (red) and 136 degrees (blue) form a straight line.",
+              "work": "a + 136^\\circ = 180^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 140\" width=\"250\" height=\"140\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"40,118 95,28 175,118\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"175\" y1=\"118\" x2=\"235\" y2=\"118\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n    <!-- right angle symbol at top vertex (95,28) -->\n    <polyline points=\"87,40 99,48 107,36\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"55\" y=\"112\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >b</text>\n    <text x=\"146\" y=\"112\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">a</text>\n    <text x=\"182\" y=\"108\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\">136°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Subtract 136 from 180 to solve for a.",
+              "work": "a = 180 - 136 = 44"
+            },
+            {
+              "explain": "State the geometric reason: angles on a straight line sum to 180 degrees.",
+              "work": "\\text{Reason: angles on a straight line}"
+            },
+            {
+              "explain": "Combine the angle value and reason.",
+              "work": "a = 44^\\circ"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 140\" width=\"250\" height=\"140\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"40,118 95,28 175,118\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"175\" y1=\"118\" x2=\"235\" y2=\"118\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <!-- right angle symbol at top vertex (95,28) -->\n    <polyline points=\"87,40 99,48 107,36\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"55\" y=\"112\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >b</text>\n    <text x=\"146\" y=\"112\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >a</text>\n    <text x=\"182\" y=\"108\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >136°</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs97-y8-t4-pb-q16c2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In the square \\(ABCD\\) shown, given that \\(e = 57^\\circ\\), calculate the value of \\(f\\).",
+          "options": [
+            "\\(f = 57^\\circ\\)",
+            "\\(f = 33^\\circ\\)",
+            "\\(f = 123^\\circ\\)",
+            "\\(f = 43^\\circ\\)"
+          ],
+          "answer": 1,
+          "hint": "Corner D of the square is a 90-degree right angle split into e and f.",
+          "keyPoints": [
+            {
+              "text": "\\(e = 57^\\circ\\)",
+              "note": "Angles e and f are complementary (sum to 90 degrees)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Note that corner D of square ABCD is a 90-degree angle (highlighted in red).",
+              "work": "e + f = 90^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 175\" width=\"210\" height=\"175\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"45\" y=\"25\" width=\"115\" height=\"115\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"90\" y1=\"25\" x2=\"160\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"45\" y1=\"140\" x2=\"160\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    \n    <polyline points=\"45,122 63,122 63,140\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\"/>\n    <text x=\"30\" y=\"24\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >A</text>\n    <text x=\"166\" y=\"24\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >B</text>\n    <text x=\"166\" y=\"146\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >C</text>\n    <text x=\"30\" y=\"146\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"68\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">135°</text>\n    <text x=\"128\" y=\"102\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">78°</text>\n    <text x=\"50\" y=\"126\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >e</text>\n    <text x=\"82\" y=\"136\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">f</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Substitute e = 57 into the equation.",
+              "work": "57 + f = 90"
+            },
+            {
+              "explain": "Subtract 57 from 90 to find f.",
+              "work": "f = 90 - 57 = 33"
+            },
+            {
+              "explain": "State the value of f.",
+              "work": "f = 33^\\circ"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 175\" width=\"210\" height=\"175\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"45\" y=\"25\" width=\"115\" height=\"115\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"90\" y1=\"25\" x2=\"160\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"45\" y1=\"140\" x2=\"160\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    \n    \n    <text x=\"30\" y=\"24\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >A</text>\n    <text x=\"166\" y=\"24\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >B</text>\n    <text x=\"166\" y=\"146\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >C</text>\n    <text x=\"30\" y=\"146\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"68\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">135°</text>\n    <text x=\"128\" y=\"102\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">78°</text>\n    <text x=\"50\" y=\"126\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >e</text>\n    <text x=\"82\" y=\"136\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >f</text>\n  </svg>"
+          }
         }
       ]
     },
@@ -3344,6 +3482,144 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pa-q40",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Write the value of \\(y^\\circ\\) in the parallel lines diagram.",
+          "options": [
+            "\\(52^\\circ\\)",
+            "\\(38^\\circ\\)",
+            "\\(138^\\circ\\)",
+            "\\(128^\\circ\\)"
+          ],
+          "answer": 3,
+          "hint": "The angles y and 52 degrees are co-interior angles between parallel lines, so they add to 180 degrees.",
+          "keyPoints": [
+            {
+              "text": "parallel lines diagram",
+              "note": "Co-interior angles on parallel lines are supplementary (sum to 180 degrees)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the arrows showing the two horizontal lines are parallel.",
+              "work": "\\text{Parallel lines cut by a transversal}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 145\" width=\"250\" height=\"145\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"25\" y1=\"45\" x2=\"225\" y2=\"45\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"25\" y1=\"105\" x2=\"225\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polygon points=\"75,40 85,45 75,50\" fill=\"#1e293b\"/>\n    <polygon points=\"75,100 85,105 75,110\" fill=\"#1e293b\"/>\n    <line x1=\"88\" y1=\"18\" x2=\"188\" y2=\"132\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n    <path d=\"M 112,45 L 135,45 L 154,105 L 130,105\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\" stroke-dasharray=\"4,3\"/>\n    <text x=\"106\" y=\"65\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">y°</text>\n    <text x=\"136\" y=\"98\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\">52°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Recognise that y and 52 degrees lie on the same side of the transversal between the parallel lines (co-interior angles).",
+              "work": "y + 52 = 180"
+            },
+            {
+              "explain": "Subtract 52 from 180 to solve for y.",
+              "work": "y = 180 - 52 = 128"
+            },
+            {
+              "explain": "State the angle size with the degree symbol.",
+              "work": "128^\\circ"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 145\" width=\"250\" height=\"145\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"25\" y1=\"45\" x2=\"225\" y2=\"45\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"25\" y1=\"105\" x2=\"225\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polygon points=\"75,40 85,45 75,50\" fill=\"#1e293b\"/>\n    <polygon points=\"75,100 85,105 75,110\" fill=\"#1e293b\"/>\n    <line x1=\"88\" y1=\"18\" x2=\"188\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    \n    <text x=\"106\" y=\"65\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >y°</text>\n    <text x=\"136\" y=\"98\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >52°</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs97-y8-t4-pb-q16b1",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Calculate the value of \\(c\\) and state the geometric reason.",
+          "options": [
+            "\\(c = 82^\\circ\\) (alternate angles on parallel lines)",
+            "\\(c = 98^\\circ\\) (corresponding angles on parallel lines)",
+            "\\(c = 98^\\circ\\) (co-interior angles on parallel lines)",
+            "\\(c = 108^\\circ\\) (co-interior angles on parallel lines)"
+          ],
+          "answer": 2,
+          "hint": "Angles c and 82 degrees lie between the parallel lines on the same side of the left transversal.",
+          "keyPoints": [
+            {
+              "text": "value of \\(c\\)",
+              "note": "Co-interior angles on parallel lines are supplementary (sum to 180 degrees)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Focus on the left transversal (red) cutting the two parallel lines.",
+              "work": "\\text{Co-interior angles: } c \\text{ and } 82^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 145\" width=\"280\" height=\"145\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"25\" y1=\"42\" x2=\"255\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"25\" y1=\"108\" x2=\"255\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polygon points=\"135,37 145,42 135,47\" fill=\"#1e293b\"/>\n    <polygon points=\"135,103 145,108 135,113\" fill=\"#1e293b\"/>\n    <!-- Left transversal -->\n    <line x1=\"105\" y1=\"18\" x2=\"48\" y2=\"130\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n    <!-- Right transversal -->\n    <line x1=\"190\" y1=\"18\" x2=\"225\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"99\" y=\"60\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">c</text>\n    <text x=\"68\" y=\"100\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\">82°</text>\n    <text x=\"206\" y=\"59\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >68°</text>\n    <text x=\"199\" y=\"100\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >d</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Co-interior angles between parallel lines sum to 180 degrees.",
+              "work": "c + 82 = 180"
+            },
+            {
+              "explain": "Subtract 82 from 180 to find c.",
+              "work": "c = 180 - 82 = 98"
+            },
+            {
+              "explain": "State the value and geometric reason.",
+              "work": "c = 98^\\circ \\text{ (co-interior angles, parallel lines)}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 145\" width=\"280\" height=\"145\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"25\" y1=\"42\" x2=\"255\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"25\" y1=\"108\" x2=\"255\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polygon points=\"135,37 145,42 135,47\" fill=\"#1e293b\"/>\n    <polygon points=\"135,103 145,108 135,113\" fill=\"#1e293b\"/>\n    <!-- Left transversal -->\n    <line x1=\"105\" y1=\"18\" x2=\"48\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <!-- Right transversal -->\n    <line x1=\"190\" y1=\"18\" x2=\"225\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"99\" y=\"60\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >c</text>\n    <text x=\"68\" y=\"100\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >82°</text>\n    <text x=\"206\" y=\"59\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >68°</text>\n    <text x=\"199\" y=\"100\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >d</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs97-y8-t4-pb-q16b2",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Calculate the value of \\(d\\) and state the geometric reason.",
+          "options": [
+            "\\(d = 112^\\circ\\) (co-interior angles on parallel lines)",
+            "\\(d = 68^\\circ\\) (vertically opposite angles)",
+            "\\(d = 82^\\circ\\) (corresponding angles on parallel lines)",
+            "\\(d = 68^\\circ\\) (alternate angles on parallel lines)"
+          ],
+          "answer": 3,
+          "hint": "Angles d and 68 degrees lie on opposite sides of the right transversal between the parallel lines (forming a Z-shape).",
+          "keyPoints": [
+            {
+              "text": "value of \\(d\\)",
+              "note": "Alternate angles on parallel lines are equal."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Focus on the right transversal (red) cutting the two parallel lines.",
+              "work": "\\text{Alternate angles: } d \\text{ and } 68^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 145\" width=\"280\" height=\"145\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"25\" y1=\"42\" x2=\"255\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"25\" y1=\"108\" x2=\"255\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polygon points=\"135,37 145,42 135,47\" fill=\"#1e293b\"/>\n    <polygon points=\"135,103 145,108 135,113\" fill=\"#1e293b\"/>\n    <!-- Left transversal -->\n    <line x1=\"105\" y1=\"18\" x2=\"48\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <!-- Right transversal -->\n    <line x1=\"190\" y1=\"18\" x2=\"225\" y2=\"130\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n    <text x=\"99\" y=\"60\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >c</text>\n    <text x=\"68\" y=\"100\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >82°</text>\n    <text x=\"206\" y=\"59\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\">68°</text>\n    <text x=\"199\" y=\"100\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">d</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Recognise the Z-shape formed by the parallel lines and transversal.",
+              "work": "\\text{Alternate angles are equal}"
+            },
+            {
+              "explain": "Set d equal to 68 degrees.",
+              "work": "d = 68^\\circ"
+            },
+            {
+              "explain": "State the value and geometric reason.",
+              "work": "d = 68^\\circ \\text{ (alternate angles, parallel lines)}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 145\" width=\"280\" height=\"145\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"25\" y1=\"42\" x2=\"255\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"25\" y1=\"108\" x2=\"255\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polygon points=\"135,37 145,42 135,47\" fill=\"#1e293b\"/>\n    <polygon points=\"135,103 145,108 135,113\" fill=\"#1e293b\"/>\n    <!-- Left transversal -->\n    <line x1=\"105\" y1=\"18\" x2=\"48\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <!-- Right transversal -->\n    <line x1=\"190\" y1=\"18\" x2=\"225\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"99\" y=\"60\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >c</text>\n    <text x=\"68\" y=\"100\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >82°</text>\n    <text x=\"206\" y=\"59\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >68°</text>\n    <text x=\"199\" y=\"100\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >d</text>\n  </svg>"
+          }
         }
       ]
     },
@@ -6614,6 +6890,98 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pa-q15",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find the value of \\(x\\) in the right-angled triangle shown.",
+          "options": [
+            "\\(36\\)",
+            "\\(116\\)",
+            "\\(26\\)",
+            "\\(64\\)"
+          ],
+          "answer": 2,
+          "hint": "The three interior angles of any triangle add up to 180 degrees, and one angle is 90 degrees.",
+          "keyPoints": [
+            {
+              "text": "right-angled triangle",
+              "note": "The right angle is 90 degrees, so x + 64 = 90."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the three angles in the triangle: 90 degrees, 64 degrees, and x degrees.",
+              "work": "90^\\circ + 64^\\circ + x^\\circ = 180^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 145\" width=\"230\" height=\"145\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"45,25 45,120 190,120\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polyline points=\"45,106 59,106 59,120\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <path d=\"M 45,50 A 25,25 0 0,0 66,39\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <path d=\"M 162,120 A 28,28 0 0,1 167,105\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n    <text x=\"53\" y=\"66\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">64°</text>\n    <text x=\"143\" y=\"113\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#16a34a\">x°</text>\n    <text x=\"64\" y=\"114\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">90°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Add the two known angles together.",
+              "work": "90 + 64 = 154"
+            },
+            {
+              "explain": "Subtract 154 from 180 to solve for x.",
+              "work": "x = 180 - 154 = 26"
+            },
+            {
+              "explain": "State the value of x.",
+              "work": "x = 26"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 145\" width=\"230\" height=\"145\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"45,25 45,120 190,120\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polyline points=\"45,106 59,106 59,120\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <path d=\"M 45,50 A 25,25 0 0,0 66,39\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <path d=\"M 162,120 A 28,28 0 0,1 167,105\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <text x=\"53\" y=\"66\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >64°</text>\n    <text x=\"143\" y=\"113\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >x°</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs97-y8-t4-pb-q16a2",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Calculate the value of \\(b\\) in the right-angled triangle shown.",
+          "options": [
+            "\\(b = 44^\\circ\\)",
+            "\\(b = 46^\\circ\\)",
+            "\\(b = 54^\\circ\\)",
+            "\\(b = 36^\\circ\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the right angle (90 degrees) and a = 44 degrees with the angle sum of a triangle (180 degrees), or use the exterior angle theorem (b + 90 = 136).",
+          "keyPoints": [
+            {
+              "text": "value of \\(b\\)",
+              "note": "In the triangle, b + 90 + 44 = 180."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "First note that a = 180 - 136 = 44 degrees and the top angle is 90 degrees.",
+              "work": "a = 44^\\circ, \\quad \\text{top angle} = 90^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 140\" width=\"250\" height=\"140\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"40,118 95,28 175,118\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"175\" y1=\"118\" x2=\"235\" y2=\"118\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <!-- right angle symbol at top vertex (95,28) -->\n    <polyline points=\"87,40 99,48 107,36\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <text x=\"55\" y=\"112\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">b</text>\n    <text x=\"146\" y=\"112\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\">a</text>\n    <text x=\"182\" y=\"108\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >136°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Use the angle sum of a triangle (180 degrees).",
+              "work": "b + 90 + 44 = 180"
+            },
+            {
+              "explain": "Add 90 and 44, then subtract from 180.",
+              "work": "b = 180 - 134 = 46"
+            },
+            {
+              "explain": "State the final value of b.",
+              "work": "b = 46^\\circ"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 140\" width=\"250\" height=\"140\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"40,118 95,28 175,118\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"175\" y1=\"118\" x2=\"235\" y2=\"118\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <!-- right angle symbol at top vertex (95,28) -->\n    <polyline points=\"87,40 99,48 107,36\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"55\" y=\"112\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >b</text>\n    <text x=\"146\" y=\"112\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >a</text>\n    <text x=\"182\" y=\"108\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >136°</text>\n  </svg>"
+          }
         }
       ]
     },
@@ -8085,6 +8453,52 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pb-q16d",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Calculate the value of \\(h\\) in the diagram showing parallel lines and an isosceles triangle \\(ABC\\) with \\(AB = CB\\).",
+          "options": [
+            "\\(h = 58^\\circ\\)",
+            "\\(h = 64^\\circ\\)",
+            "\\(h = 61^\\circ\\)",
+            "\\(h = 122^\\circ\\)"
+          ],
+          "answer": 2,
+          "hint": "First use alternate angles on parallel lines to find angle ABC = 58 degrees, then use the equal base angles of the isosceles triangle.",
+          "keyPoints": [
+            {
+              "text": "isosceles triangle \\(ABC\\)",
+              "note": "Since AB = CB, angles h and BAC are equal base angles."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use alternate angles on the parallel lines to find angle ABC (highlighted in blue).",
+              "work": "\\angle ABC = 58^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 265 145\" width=\"265\" height=\"145\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"30\" y1=\"30\" x2=\"240\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"30\" y1=\"115\" x2=\"240\" y2=\"115\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polygon points=\"185,25 195,30 185,35\" fill=\"#1e293b\"/>\n    <polygon points=\"185,110 195,115 185,120\" fill=\"#1e293b\"/>\n    <polygon points=\"100,30 60,115 185,115\" fill=\"#fef3c7\" fill-opacity=\"0.6\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <!-- Equal tick marks on AB and CB -->\n    <line x1=\"138\" y1=\"77\" x2=\"148\" y2=\"68\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n    <line x1=\"122\" y1=\"109\" x2=\"122\" y2=\"121\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n    <text x=\"96\" y=\"22\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >A</text>\n    <text x=\"186\" y=\"132\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >B</text>\n    <text x=\"52\" y=\"132\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >C</text>\n    <text x=\"118\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\">58°</text>\n    <text x=\"73\" y=\"108\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">h</text>\n    <text x=\"146\" y=\"108\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">58°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Since AB = CB (red tick marks), triangle ABC is isosceles with equal base angles at A and C.",
+              "work": "\\angle BAC = \\angle BCA = h"
+            },
+            {
+              "explain": "Use the angle sum of triangle ABC (180 degrees).",
+              "work": "2h + 58 = 180 \\Rightarrow 2h = 122"
+            },
+            {
+              "explain": "Divide 122 by 2 to find h.",
+              "work": "h = \\frac{122}{2} = 61^\\circ"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 265 145\" width=\"265\" height=\"145\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"30\" y1=\"30\" x2=\"240\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"30\" y1=\"115\" x2=\"240\" y2=\"115\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polygon points=\"185,25 195,30 185,35\" fill=\"#1e293b\"/>\n    <polygon points=\"185,110 195,115 185,120\" fill=\"#1e293b\"/>\n    <polygon points=\"100,30 60,115 185,115\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <!-- Equal tick marks on AB and CB -->\n    <line x1=\"138\" y1=\"77\" x2=\"148\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"122\" y1=\"109\" x2=\"122\" y2=\"121\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"96\" y=\"22\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >A</text>\n    <text x=\"186\" y=\"132\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >B</text>\n    <text x=\"52\" y=\"132\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >C</text>\n    <text x=\"118\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >58°</text>\n    <text x=\"73\" y=\"108\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >h</text>\n    \n  </svg>"
+          }
         }
       ]
     },
@@ -10741,6 +11155,98 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pa-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Name this shape.",
+          "options": [
+            "Square",
+            "Rectangle",
+            "Parallelogram",
+            "Rhombus"
+          ],
+          "answer": 1,
+          "hint": "Look at the tick marks on opposite sides and the right-angle symbol in the corner.",
+          "keyPoints": [
+            {
+              "text": "Name this shape",
+              "note": "Opposite sides are equal in pairs and the angles are 90 degrees."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Observe the single tick marks on the left and right sides showing they are equal.",
+              "work": "\\text{Left side} = \\text{Right side}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 110\" width=\"220\" height=\"110\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"45\" y=\"25\" width=\"130\" height=\"60\" fill=\"#fee2e2\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polyline points=\"163,85 163,73 175,73\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <!-- single ticks on left & right -->\n    <line x1=\"39\" y1=\"55\" x2=\"51\" y2=\"55\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n    <line x1=\"169\" y1=\"55\" x2=\"181\" y2=\"55\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n    <!-- double ticks on top & bottom -->\n    <line x1=\"107\" y1=\"19\" x2=\"107\" y2=\"31\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n    <line x1=\"113\" y1=\"19\" x2=\"113\" y2=\"31\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n    <line x1=\"107\" y1=\"79\" x2=\"107\" y2=\"91\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n    <line x1=\"113\" y1=\"79\" x2=\"113\" y2=\"91\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Observe the double tick marks on the top and bottom sides showing they are equal to each other.",
+              "work": "\\text{Top side} = \\text{Bottom side}"
+            },
+            {
+              "explain": "Note the right-angle symbol showing the interior corners are 90 degrees.",
+              "work": "\\text{Interior angle} = 90^\\circ"
+            },
+            {
+              "explain": "A quadrilateral with equal opposite sides and right angles is a rectangle.",
+              "work": "\\text{Rectangle}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 110\" width=\"220\" height=\"110\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"45\" y=\"25\" width=\"130\" height=\"60\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polyline points=\"163,85 163,73 175,73\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- single ticks on left & right -->\n    <line x1=\"39\" y1=\"55\" x2=\"51\" y2=\"55\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"169\" y1=\"55\" x2=\"181\" y2=\"55\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <!-- double ticks on top & bottom -->\n    <line x1=\"107\" y1=\"19\" x2=\"107\" y2=\"31\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"113\" y1=\"19\" x2=\"113\" y2=\"31\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"107\" y1=\"79\" x2=\"107\" y2=\"91\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"113\" y1=\"79\" x2=\"113\" y2=\"91\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs97-y8-t4-pb-q16c1",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In the square \\(ABCD\\) shown, calculate the value of \\(e\\).",
+          "options": [
+            "\\(e = 57^\\circ\\)",
+            "\\(e = 33^\\circ\\)",
+            "\\(e = 67^\\circ\\)",
+            "\\(e = 47^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "The four angles 90 degrees (at corner A), 135 degrees, 78 degrees, and e form a quadrilateral whose interior angles sum to 360 degrees.",
+          "keyPoints": [
+            {
+              "text": "square \\(ABCD\\)",
+              "note": "Corner A of the square is 90 degrees, and a quadrilateral has an angle sum of 360 degrees."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the shaded 4-sided quadrilateral inside the square containing angles 90, 135, 78, and e.",
+              "work": "90 + 135 + 78 + e = 360",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 175\" width=\"210\" height=\"175\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"45\" y=\"25\" width=\"115\" height=\"115\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"90\" y1=\"25\" x2=\"160\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"45\" y1=\"140\" x2=\"160\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polygon points=\"45,25 90,25 160,105 45,140\" fill=\"#dbeafe\" fill-opacity=\"0.55\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    \n    <text x=\"30\" y=\"24\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >A</text>\n    <text x=\"166\" y=\"24\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >B</text>\n    <text x=\"166\" y=\"146\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >C</text>\n    <text x=\"30\" y=\"146\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"68\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">135°</text>\n    <text x=\"128\" y=\"102\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">78°</text>\n    <text x=\"50\" y=\"126\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">e</text>\n    <text x=\"82\" y=\"136\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >f</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Add the three known interior angles together.",
+              "work": "90 + 135 + 78 = 303"
+            },
+            {
+              "explain": "Subtract 303 from 360 to solve for e.",
+              "work": "e = 360 - 303 = 57"
+            },
+            {
+              "explain": "State the value of e.",
+              "work": "e = 57^\\circ"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 175\" width=\"210\" height=\"175\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"45\" y=\"25\" width=\"115\" height=\"115\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"90\" y1=\"25\" x2=\"160\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"45\" y1=\"140\" x2=\"160\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    \n    \n    <text x=\"30\" y=\"24\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >A</text>\n    <text x=\"166\" y=\"24\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >B</text>\n    <text x=\"166\" y=\"146\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >C</text>\n    <text x=\"30\" y=\"146\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"68\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">135°</text>\n    <text x=\"128\" y=\"102\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">78°</text>\n    <text x=\"50\" y=\"126\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >e</text>\n    <text x=\"82\" y=\"136\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >f</text>\n  </svg>"
+          }
         }
       ]
     },

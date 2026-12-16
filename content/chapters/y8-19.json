@@ -12528,6 +12528,206 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pb-q2a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "20 Year 8 students received the following marks in a Maths quiz: \\(4, 9, 7, 6, 6, 5, 8, 7, 10, 5, 9, 6, 3, 8, 10, 7, 5, 9, 6, 4\\). Which was the lowest score?",
+          "options": [
+            "\\(4\\)",
+            "\\(2\\)",
+            "\\(3\\)",
+            "\\(5\\)"
+          ],
+          "answer": 2,
+          "hint": "Scan all 20 scores carefully to locate the smallest number in the list.",
+          "keyPoints": [
+            {
+              "text": "lowest score",
+              "note": "Check both rows of data for the minimum value."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Scan the first row of 10 scores: 4, 9, 7, 6, 6, 5, 8, 7, 10, 5.",
+              "work": "\\text{Row 1 minimum} = 4"
+            },
+            {
+              "explain": "Scan the second row of 10 scores: 9, 6, 3, 8, 10, 7, 5, 9, 6, 4.",
+              "work": "\\text{Row 2 minimum} = 3"
+            },
+            {
+              "explain": "Compare the two row minimums to find the overall lowest score.",
+              "work": "\\min(4, 3) = 3"
+            },
+            {
+              "explain": "State the lowest score.",
+              "work": "3"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q2b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "20 Year 8 students received the following marks in a Maths quiz: \\(4, 9, 7, 6, 6, 5, 8, 7, 10, 5, 9, 6, 3, 8, 10, 7, 5, 9, 6, 4\\). Which was the highest score?",
+          "options": [
+            "\\(9\\)",
+            "\\(8\\)",
+            "\\(11\\)",
+            "\\(10\\)"
+          ],
+          "answer": 3,
+          "hint": "Scan all 20 scores to locate the largest number in the dataset.",
+          "keyPoints": [
+            {
+              "text": "highest score",
+              "note": "Look for the maximum value across all 20 quiz marks."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Scan the first row of scores: 4, 9, 7, 6, 6, 5, 8, 7, 10, 5.",
+              "work": "\\text{Row 1 maximum} = 10"
+            },
+            {
+              "explain": "Scan the second row of scores: 9, 6, 3, 8, 10, 7, 5, 9, 6, 4.",
+              "work": "\\text{Row 2 maximum} = 10"
+            },
+            {
+              "explain": "Confirm no score is greater than 10.",
+              "work": "\\max = 10"
+            },
+            {
+              "explain": "State the highest score.",
+              "work": "10"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q2d",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "20 Year 8 students received the following marks in a Maths quiz: \\(4, 9, 7, 6, 6, 5, 8, 7, 10, 5, 9, 6, 3, 8, 10, 7, 5, 9, 6, 4\\). What is the range?",
+          "options": [
+            "\\(7\\)",
+            "\\(6\\)",
+            "\\(10\\)",
+            "\\(13\\)"
+          ],
+          "answer": 0,
+          "hint": "Range equals the highest score minus the lowest score.",
+          "keyPoints": [
+            {
+              "text": "range",
+              "note": "Subtract the smallest score (3) from the largest score (10)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the highest score in the dataset.",
+              "work": "\\text{Highest} = 10"
+            },
+            {
+              "explain": "Identify the lowest score in the dataset.",
+              "work": "\\text{Lowest} = 3"
+            },
+            {
+              "explain": "Subtract the lowest score from the highest score.",
+              "work": "\\text{Range} = 10 - 3 = 7"
+            },
+            {
+              "explain": "State the final range.",
+              "work": "7"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q2e",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "20 Year 8 students received the following marks in a Maths quiz: \\(4, 9, 7, 6, 6, 5, 8, 7, 10, 5, 9, 6, 3, 8, 10, 7, 5, 9, 6, 4\\). What is the mode?",
+          "options": [
+            "\\(7\\)",
+            "\\(6\\)",
+            "\\(5\\)",
+            "\\(9\\)"
+          ],
+          "answer": 1,
+          "hint": "Count how many times each score appears; the mode is the score with the highest frequency.",
+          "keyPoints": [
+            {
+              "text": "mode",
+              "note": "The mode is the most frequently occurring score."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count the frequency of each score from 3 to 6.",
+              "work": "3\\text{ (1)}, \\; 4\\text{ (2)}, \\; 5\\text{ (3)}, \\; 6\\text{ (4)}"
+            },
+            {
+              "explain": "Count the frequency of each score from 7 to 10.",
+              "work": "7\\text{ (3)}, \\; 8\\text{ (2)}, \\; 9\\text{ (3)}, \\; 10\\text{ (2)}"
+            },
+            {
+              "explain": "Identify the score with the highest frequency (4 times).",
+              "work": "\\text{Highest frequency} = 4 \\text{ for score } 6"
+            },
+            {
+              "explain": "State the mode.",
+              "work": "6"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q2f",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "20 Year 8 students received the following marks in a Maths quiz: \\(4, 9, 7, 6, 6, 5, 8, 7, 10, 5, 9, 6, 3, 8, 10, 7, 5, 9, 6, 4\\). Calculate the mean (answer to \\(1\\) decimal place).",
+          "options": [
+            "\\(6.5\\)",
+            "\\(6.8\\)",
+            "\\(6.7\\)",
+            "\\(7.0\\)"
+          ],
+          "answer": 2,
+          "hint": "Add all 20 scores together (or sum fx from a frequency table) and divide by 20.",
+          "keyPoints": [
+            {
+              "text": "mean",
+              "note": "Mean = sum of all scores divided by 20."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply each score by its frequency: 3(1), 4(2), 5(3), 6(4), 7(3), 8(2), 9(3), 10(2).",
+              "work": "3 + 8 + 15 + 24 + 21 + 16 + 27 + 20"
+            },
+            {
+              "explain": "Add all the fx values to find the total sum of scores.",
+              "work": "\\sum fx = 134"
+            },
+            {
+              "explain": "Divide the total sum by the number of students (20).",
+              "work": "\\text{Mean} = \\frac{134}{20} = 6.7"
+            },
+            {
+              "explain": "State the mean to 1 decimal place.",
+              "work": "6.7"
+            }
+          ]
         }
       ]
     },
@@ -14544,6 +14744,282 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pb-q14a1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "This graph shows the population of Australia between 1880 and 1980. What type of graph is this?",
+          "options": [
+            "Column graph",
+            "Pie graph",
+            "Line graph",
+            "Scatter diagram"
+          ],
+          "answer": 2,
+          "hint": "Look at how the data points over time are connected by a continuous line.",
+          "keyPoints": [
+            {
+              "text": "type of graph",
+              "note": "Connected data points showing change over time form a line graph."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Observe that the horizontal axis represents time (years from 1880 to 1980).",
+              "work": "\\text{Horizontal axis} = \\text{Year}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325 232\" width=\"325\" height=\"232\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <text x=\"175\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">AUSTRALIAN POPULATION</text>\n    <line x1=\"55\" y1=\"27\" x2=\"55\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"55\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1880</text><line x1=\"79\" y1=\"27\" x2=\"79\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"103\" y1=\"27\" x2=\"103\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"103\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1900</text><line x1=\"127\" y1=\"27\" x2=\"127\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"151\" y1=\"27\" x2=\"151\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"151\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1920</text><line x1=\"175\" y1=\"27\" x2=\"175\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"199\" y1=\"27\" x2=\"199\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"199\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1940</text><line x1=\"223\" y1=\"27\" x2=\"223\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"247\" y1=\"27\" x2=\"247\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"247\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1960</text><line x1=\"271\" y1=\"27\" x2=\"271\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"295\" y1=\"27\" x2=\"295\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"295\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1980</text><line x1=\"55\" y1=\"171\" x2=\"295\" y2=\"171\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"175\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">2</text><line x1=\"55\" y1=\"147\" x2=\"295\" y2=\"147\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"151\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">4</text><line x1=\"55\" y1=\"123\" x2=\"295\" y2=\"123\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"127\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">6</text><line x1=\"55\" y1=\"99\" x2=\"295\" y2=\"99\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"103\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">8</text><line x1=\"55\" y1=\"75\" x2=\"295\" y2=\"75\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"79\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">10</text><line x1=\"55\" y1=\"51\" x2=\"295\" y2=\"51\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"55\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">12</text><line x1=\"55\" y1=\"27\" x2=\"295\" y2=\"27\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"31\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">14</text>\n    <line x1=\"55\" y1=\"27\" x2=\"55\" y2=\"195\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"55\" y1=\"195\" x2=\"295\" y2=\"195\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <polyline points=\"55.0,168.6 79.0,157.8 103.0,150.6 127.0,142.2 151.0,130.2 175.0,117.0 199.0,109.8 223.0,95.4 247.0,69.0 271.0,43.8 295.0,27.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n    <polyline points=\"55.0,168.6 79.0,157.8 103.0,150.6 127.0,142.2 151.0,130.2 175.0,117.0 199.0,109.8 223.0,95.4 247.0,69.0 271.0,43.8 295.0,27.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.5\"/>\n    <text x=\"16\" y=\"115\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" transform=\"rotate(-90 16 115)\" text-anchor=\"middle\">POPULATION (million)</text>\n    <text x=\"175\" y=\"226\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">YEAR</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Observe that population values are plotted and joined by straight line segments.",
+              "work": "\\text{Continuous line showing trend}"
+            },
+            {
+              "explain": "Identify this graph type as a line graph.",
+              "work": "\\text{Line graph}"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\text{Line graph}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325 232\" width=\"325\" height=\"232\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <text x=\"175\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">AUSTRALIAN POPULATION</text>\n    <line x1=\"55\" y1=\"27\" x2=\"55\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"55\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1880</text><line x1=\"79\" y1=\"27\" x2=\"79\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"103\" y1=\"27\" x2=\"103\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"103\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1900</text><line x1=\"127\" y1=\"27\" x2=\"127\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"151\" y1=\"27\" x2=\"151\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"151\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1920</text><line x1=\"175\" y1=\"27\" x2=\"175\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"199\" y1=\"27\" x2=\"199\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"199\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1940</text><line x1=\"223\" y1=\"27\" x2=\"223\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"247\" y1=\"27\" x2=\"247\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"247\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1960</text><line x1=\"271\" y1=\"27\" x2=\"271\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"295\" y1=\"27\" x2=\"295\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"295\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1980</text><line x1=\"55\" y1=\"171\" x2=\"295\" y2=\"171\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"175\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">2</text><line x1=\"55\" y1=\"147\" x2=\"295\" y2=\"147\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"151\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">4</text><line x1=\"55\" y1=\"123\" x2=\"295\" y2=\"123\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"127\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">6</text><line x1=\"55\" y1=\"99\" x2=\"295\" y2=\"99\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"103\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">8</text><line x1=\"55\" y1=\"75\" x2=\"295\" y2=\"75\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"79\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">10</text><line x1=\"55\" y1=\"51\" x2=\"295\" y2=\"51\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"55\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">12</text><line x1=\"55\" y1=\"27\" x2=\"295\" y2=\"27\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"31\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">14</text>\n    <line x1=\"55\" y1=\"27\" x2=\"55\" y2=\"195\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"55\" y1=\"195\" x2=\"295\" y2=\"195\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <polyline points=\"55.0,168.6 79.0,157.8 103.0,150.6 127.0,142.2 151.0,130.2 175.0,117.0 199.0,109.8 223.0,95.4 247.0,69.0 271.0,43.8 295.0,27.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n    \n    <text x=\"16\" y=\"115\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" transform=\"rotate(-90 16 115)\" text-anchor=\"middle\">POPULATION (million)</text>\n    <text x=\"175\" y=\"226\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">YEAR</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs97-y8-t4-pb-q14a2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "On the Australian Population graph, which axis shows the population?",
+          "options": [
+            "Horizontal axis",
+            "Both axes",
+            "Neither axis",
+            "Vertical axis"
+          ],
+          "answer": 3,
+          "hint": "Read the axis label running up the left-hand side of the graph.",
+          "keyPoints": [
+            {
+              "text": "shows the population",
+              "note": "The vertical (y) axis is labelled POPULATION (million)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check the label along the vertical axis (highlighted in red).",
+              "work": "\\text{Vertical axis} = \\text{POPULATION (million)}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325 232\" width=\"325\" height=\"232\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <text x=\"175\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">AUSTRALIAN POPULATION</text>\n    <line x1=\"55\" y1=\"27\" x2=\"55\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"55\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1880</text><line x1=\"79\" y1=\"27\" x2=\"79\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"103\" y1=\"27\" x2=\"103\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"103\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1900</text><line x1=\"127\" y1=\"27\" x2=\"127\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"151\" y1=\"27\" x2=\"151\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"151\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1920</text><line x1=\"175\" y1=\"27\" x2=\"175\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"199\" y1=\"27\" x2=\"199\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"199\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1940</text><line x1=\"223\" y1=\"27\" x2=\"223\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"247\" y1=\"27\" x2=\"247\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"247\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1960</text><line x1=\"271\" y1=\"27\" x2=\"271\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"295\" y1=\"27\" x2=\"295\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"295\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1980</text><line x1=\"55\" y1=\"171\" x2=\"295\" y2=\"171\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"175\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">2</text><line x1=\"55\" y1=\"147\" x2=\"295\" y2=\"147\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"151\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">4</text><line x1=\"55\" y1=\"123\" x2=\"295\" y2=\"123\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"127\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">6</text><line x1=\"55\" y1=\"99\" x2=\"295\" y2=\"99\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"103\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">8</text><line x1=\"55\" y1=\"75\" x2=\"295\" y2=\"75\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"79\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">10</text><line x1=\"55\" y1=\"51\" x2=\"295\" y2=\"51\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"55\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">12</text><line x1=\"55\" y1=\"27\" x2=\"295\" y2=\"27\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"31\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">14</text>\n    <line x1=\"55\" y1=\"27\" x2=\"55\" y2=\"195\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"55\" y1=\"195\" x2=\"295\" y2=\"195\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <polyline points=\"55.0,168.6 79.0,157.8 103.0,150.6 127.0,142.2 151.0,130.2 175.0,117.0 199.0,109.8 223.0,95.4 247.0,69.0 271.0,43.8 295.0,27.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n    <line x1=\"55\" y1=\"27\" x2=\"55\" y2=\"195\" stroke=\"#dc2626\" stroke-width=\"3.5\"/>\n    <text x=\"16\" y=\"115\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" transform=\"rotate(-90 16 115)\" text-anchor=\"middle\">POPULATION (million)</text>\n    <text x=\"175\" y=\"226\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">YEAR</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Check the label along the horizontal axis.",
+              "work": "\\text{Horizontal axis} = \\text{YEAR}"
+            },
+            {
+              "explain": "Confirm that population is plotted along the vertical axis.",
+              "work": "\\text{Vertical axis}"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\text{Vertical axis}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325 232\" width=\"325\" height=\"232\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <text x=\"175\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">AUSTRALIAN POPULATION</text>\n    <line x1=\"55\" y1=\"27\" x2=\"55\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"55\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1880</text><line x1=\"79\" y1=\"27\" x2=\"79\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"103\" y1=\"27\" x2=\"103\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"103\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1900</text><line x1=\"127\" y1=\"27\" x2=\"127\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"151\" y1=\"27\" x2=\"151\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"151\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1920</text><line x1=\"175\" y1=\"27\" x2=\"175\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"199\" y1=\"27\" x2=\"199\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"199\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1940</text><line x1=\"223\" y1=\"27\" x2=\"223\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"247\" y1=\"27\" x2=\"247\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"247\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1960</text><line x1=\"271\" y1=\"27\" x2=\"271\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"295\" y1=\"27\" x2=\"295\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"295\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1980</text><line x1=\"55\" y1=\"171\" x2=\"295\" y2=\"171\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"175\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">2</text><line x1=\"55\" y1=\"147\" x2=\"295\" y2=\"147\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"151\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">4</text><line x1=\"55\" y1=\"123\" x2=\"295\" y2=\"123\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"127\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">6</text><line x1=\"55\" y1=\"99\" x2=\"295\" y2=\"99\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"103\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">8</text><line x1=\"55\" y1=\"75\" x2=\"295\" y2=\"75\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"79\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">10</text><line x1=\"55\" y1=\"51\" x2=\"295\" y2=\"51\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"55\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">12</text><line x1=\"55\" y1=\"27\" x2=\"295\" y2=\"27\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"31\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">14</text>\n    <line x1=\"55\" y1=\"27\" x2=\"55\" y2=\"195\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"55\" y1=\"195\" x2=\"295\" y2=\"195\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <polyline points=\"55.0,168.6 79.0,157.8 103.0,150.6 127.0,142.2 151.0,130.2 175.0,117.0 199.0,109.8 223.0,95.4 247.0,69.0 271.0,43.8 295.0,27.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n    \n    <text x=\"16\" y=\"115\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" transform=\"rotate(-90 16 115)\" text-anchor=\"middle\">POPULATION (million)</text>\n    <text x=\"175\" y=\"226\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">YEAR</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs97-y8-t4-pb-q14a3",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "From the graph, what was the population of Australia in \\(1880\\)?",
+          "options": [
+            "\\(2.2\\text{ million}\\)",
+            "\\(4.0\\text{ million}\\)",
+            "\\(1.0\\text{ million}\\)",
+            "\\(3.5\\text{ million}\\)"
+          ],
+          "answer": 0,
+          "hint": "Locate 1880 on the horizontal axis and read the height of the graph on the vertical axis.",
+          "keyPoints": [
+            {
+              "text": "\\(1880\\)",
+              "note": "At 1880, the line begins just above the 2 million gridline."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate the year 1880 at the left end of the horizontal axis.",
+              "work": "\\text{Year} = 1880",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325 232\" width=\"325\" height=\"232\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <text x=\"175\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">AUSTRALIAN POPULATION</text>\n    <line x1=\"55\" y1=\"27\" x2=\"55\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"55\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1880</text><line x1=\"79\" y1=\"27\" x2=\"79\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"103\" y1=\"27\" x2=\"103\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"103\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1900</text><line x1=\"127\" y1=\"27\" x2=\"127\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"151\" y1=\"27\" x2=\"151\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"151\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1920</text><line x1=\"175\" y1=\"27\" x2=\"175\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"199\" y1=\"27\" x2=\"199\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"199\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1940</text><line x1=\"223\" y1=\"27\" x2=\"223\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"247\" y1=\"27\" x2=\"247\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"247\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1960</text><line x1=\"271\" y1=\"27\" x2=\"271\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"295\" y1=\"27\" x2=\"295\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"295\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1980</text><line x1=\"55\" y1=\"171\" x2=\"295\" y2=\"171\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"175\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">2</text><line x1=\"55\" y1=\"147\" x2=\"295\" y2=\"147\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"151\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">4</text><line x1=\"55\" y1=\"123\" x2=\"295\" y2=\"123\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"127\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">6</text><line x1=\"55\" y1=\"99\" x2=\"295\" y2=\"99\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"103\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">8</text><line x1=\"55\" y1=\"75\" x2=\"295\" y2=\"75\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"79\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">10</text><line x1=\"55\" y1=\"51\" x2=\"295\" y2=\"51\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"55\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">12</text><line x1=\"55\" y1=\"27\" x2=\"295\" y2=\"27\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"31\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">14</text>\n    <line x1=\"55\" y1=\"27\" x2=\"55\" y2=\"195\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"55\" y1=\"195\" x2=\"295\" y2=\"195\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <polyline points=\"55.0,168.6 79.0,157.8 103.0,150.6 127.0,142.2 151.0,130.2 175.0,117.0 199.0,109.8 223.0,95.4 247.0,69.0 271.0,43.8 295.0,27.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n    <circle cx=\"55\" cy=\"168.6\" r=\"5\" fill=\"#dc2626\"/>\n             <line x1=\"55\" y1=\"168.6\" x2=\"95\" y2=\"168.6\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"3,2\"/>\n    <text x=\"16\" y=\"115\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" transform=\"rotate(-90 16 115)\" text-anchor=\"middle\">POPULATION (million)</text>\n    <text x=\"175\" y=\"226\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">YEAR</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Find the red dot where the graph meets 1880.",
+              "work": "\\text{Just above } 2\\text{ million}"
+            },
+            {
+              "explain": "Read the vertical scale: each grid step is 2 million, and the dot sits about one-tenth above 2.",
+              "work": "2.2\\text{ million}"
+            },
+            {
+              "explain": "State the population in 1880.",
+              "work": "2.2\\text{ million}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325 232\" width=\"325\" height=\"232\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <text x=\"175\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">AUSTRALIAN POPULATION</text>\n    <line x1=\"55\" y1=\"27\" x2=\"55\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"55\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1880</text><line x1=\"79\" y1=\"27\" x2=\"79\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"103\" y1=\"27\" x2=\"103\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"103\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1900</text><line x1=\"127\" y1=\"27\" x2=\"127\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"151\" y1=\"27\" x2=\"151\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"151\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1920</text><line x1=\"175\" y1=\"27\" x2=\"175\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"199\" y1=\"27\" x2=\"199\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"199\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1940</text><line x1=\"223\" y1=\"27\" x2=\"223\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"247\" y1=\"27\" x2=\"247\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"247\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1960</text><line x1=\"271\" y1=\"27\" x2=\"271\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"295\" y1=\"27\" x2=\"295\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"295\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1980</text><line x1=\"55\" y1=\"171\" x2=\"295\" y2=\"171\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"175\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">2</text><line x1=\"55\" y1=\"147\" x2=\"295\" y2=\"147\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"151\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">4</text><line x1=\"55\" y1=\"123\" x2=\"295\" y2=\"123\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"127\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">6</text><line x1=\"55\" y1=\"99\" x2=\"295\" y2=\"99\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"103\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">8</text><line x1=\"55\" y1=\"75\" x2=\"295\" y2=\"75\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"79\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">10</text><line x1=\"55\" y1=\"51\" x2=\"295\" y2=\"51\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"55\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">12</text><line x1=\"55\" y1=\"27\" x2=\"295\" y2=\"27\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"31\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">14</text>\n    <line x1=\"55\" y1=\"27\" x2=\"55\" y2=\"195\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"55\" y1=\"195\" x2=\"295\" y2=\"195\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <polyline points=\"55.0,168.6 79.0,157.8 103.0,150.6 127.0,142.2 151.0,130.2 175.0,117.0 199.0,109.8 223.0,95.4 247.0,69.0 271.0,43.8 295.0,27.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n    \n    <text x=\"16\" y=\"115\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" transform=\"rotate(-90 16 115)\" text-anchor=\"middle\">POPULATION (million)</text>\n    <text x=\"175\" y=\"226\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">YEAR</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs97-y8-t4-pb-q14a4",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "From the graph, by approximately how much did the population increase between \\(1900\\) and \\(1960\\)?",
+          "options": [
+            "\\(3.7\\text{ million}\\)",
+            "\\(6.8\\text{ million}\\)",
+            "\\(10.5\\text{ million}\\)",
+            "\\(4.2\\text{ million}\\)"
+          ],
+          "answer": 1,
+          "hint": "Read the population in 1900 and in 1960 from the graph, then subtract the smaller value from the larger.",
+          "keyPoints": [
+            {
+              "text": "between \\(1900\\) and \\(1960\\)",
+              "note": "Subtract the 1900 population (approx. 3.7 million) from the 1960 population (approx. 10.5 million)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the population in 1900 from the blue dashed guide lines.",
+              "work": "\\text{1900 population} \\approx 3.7\\text{ million}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325 232\" width=\"325\" height=\"232\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <text x=\"175\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">AUSTRALIAN POPULATION</text>\n    <line x1=\"55\" y1=\"27\" x2=\"55\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"55\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1880</text><line x1=\"79\" y1=\"27\" x2=\"79\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"103\" y1=\"27\" x2=\"103\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"103\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1900</text><line x1=\"127\" y1=\"27\" x2=\"127\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"151\" y1=\"27\" x2=\"151\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"151\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1920</text><line x1=\"175\" y1=\"27\" x2=\"175\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"199\" y1=\"27\" x2=\"199\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"199\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1940</text><line x1=\"223\" y1=\"27\" x2=\"223\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"247\" y1=\"27\" x2=\"247\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"247\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1960</text><line x1=\"271\" y1=\"27\" x2=\"271\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"295\" y1=\"27\" x2=\"295\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"295\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1980</text><line x1=\"55\" y1=\"171\" x2=\"295\" y2=\"171\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"175\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">2</text><line x1=\"55\" y1=\"147\" x2=\"295\" y2=\"147\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"151\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">4</text><line x1=\"55\" y1=\"123\" x2=\"295\" y2=\"123\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"127\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">6</text><line x1=\"55\" y1=\"99\" x2=\"295\" y2=\"99\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"103\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">8</text><line x1=\"55\" y1=\"75\" x2=\"295\" y2=\"75\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"79\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">10</text><line x1=\"55\" y1=\"51\" x2=\"295\" y2=\"51\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"55\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">12</text><line x1=\"55\" y1=\"27\" x2=\"295\" y2=\"27\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"31\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">14</text>\n    <line x1=\"55\" y1=\"27\" x2=\"55\" y2=\"195\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"55\" y1=\"195\" x2=\"295\" y2=\"195\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <polyline points=\"55.0,168.6 79.0,157.8 103.0,150.6 127.0,142.2 151.0,130.2 175.0,117.0 199.0,109.8 223.0,95.4 247.0,69.0 271.0,43.8 295.0,27.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n    <circle cx=\"103\" cy=\"150.6\" r=\"4.5\" fill=\"#2563eb\"/>\n             <circle cx=\"247\" cy=\"69\" r=\"4.5\" fill=\"#dc2626\"/>\n             <line x1=\"103\" y1=\"195\" x2=\"103\" y2=\"150.6\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/>\n             <line x1=\"55\" y1=\"150.6\" x2=\"103\" y2=\"150.6\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/>\n             <line x1=\"247\" y1=\"195\" x2=\"247\" y2=\"69\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/>\n             <line x1=\"55\" y1=\"69\" x2=\"247\" y2=\"69\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/>\n    <text x=\"16\" y=\"115\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" transform=\"rotate(-90 16 115)\" text-anchor=\"middle\">POPULATION (million)</text>\n    <text x=\"175\" y=\"226\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">YEAR</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Read the population in 1960 from the red dashed guide lines.",
+              "work": "\\text{1960 population} \\approx 10.5\\text{ million}"
+            },
+            {
+              "explain": "Subtract the 1900 population from the 1960 population.",
+              "work": "10.5 - 3.7 = 6.8"
+            },
+            {
+              "explain": "State the approximate increase.",
+              "work": "6.8\\text{ million}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325 232\" width=\"325\" height=\"232\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <text x=\"175\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">AUSTRALIAN POPULATION</text>\n    <line x1=\"55\" y1=\"27\" x2=\"55\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"55\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1880</text><line x1=\"79\" y1=\"27\" x2=\"79\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"103\" y1=\"27\" x2=\"103\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"103\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1900</text><line x1=\"127\" y1=\"27\" x2=\"127\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"151\" y1=\"27\" x2=\"151\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"151\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1920</text><line x1=\"175\" y1=\"27\" x2=\"175\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"199\" y1=\"27\" x2=\"199\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"199\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1940</text><line x1=\"223\" y1=\"27\" x2=\"223\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"247\" y1=\"27\" x2=\"247\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"247\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1960</text><line x1=\"271\" y1=\"27\" x2=\"271\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"295\" y1=\"27\" x2=\"295\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"295\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1980</text><line x1=\"55\" y1=\"171\" x2=\"295\" y2=\"171\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"175\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">2</text><line x1=\"55\" y1=\"147\" x2=\"295\" y2=\"147\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"151\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">4</text><line x1=\"55\" y1=\"123\" x2=\"295\" y2=\"123\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"127\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">6</text><line x1=\"55\" y1=\"99\" x2=\"295\" y2=\"99\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"103\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">8</text><line x1=\"55\" y1=\"75\" x2=\"295\" y2=\"75\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"79\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">10</text><line x1=\"55\" y1=\"51\" x2=\"295\" y2=\"51\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"55\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">12</text><line x1=\"55\" y1=\"27\" x2=\"295\" y2=\"27\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"31\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">14</text>\n    <line x1=\"55\" y1=\"27\" x2=\"55\" y2=\"195\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"55\" y1=\"195\" x2=\"295\" y2=\"195\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <polyline points=\"55.0,168.6 79.0,157.8 103.0,150.6 127.0,142.2 151.0,130.2 175.0,117.0 199.0,109.8 223.0,95.4 247.0,69.0 271.0,43.8 295.0,27.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n    \n    <text x=\"16\" y=\"115\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" transform=\"rotate(-90 16 115)\" text-anchor=\"middle\">POPULATION (million)</text>\n    <text x=\"175\" y=\"226\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">YEAR</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs97-y8-t4-pb-q14b1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "This scatter diagram shows the relationship between \\(2\\) variables. What are the \\(2\\) variables?",
+          "options": [
+            "Olive and Paul",
+            "Age and height",
+            "Life span and cigarettes smoked per day",
+            "Population and year"
+          ],
+          "answer": 2,
+          "hint": "Read the two axis labels printed on the vertical and horizontal axes of the scatter diagram.",
+          "keyPoints": [
+            {
+              "text": "\\(2\\) variables",
+              "note": "The two variables are named directly on the vertical and horizontal axes."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the label on the vertical axis.",
+              "work": "\\text{Vertical axis} = \\text{Life span}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 175\" width=\"250\" height=\"175\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"50\" y1=\"22\" x2=\"50\" y2=\"142\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"50\" y1=\"142\" x2=\"220\" y2=\"142\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <circle cx=\"68\" cy=\"42\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"78\" cy=\"52\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"84\" cy=\"58\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"92\" cy=\"65\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"96\" cy=\"54\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"104\" cy=\"72\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"112\" cy=\"68\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"118\" cy=\"79\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"126\" cy=\"86\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"132\" cy=\"78\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"140\" cy=\"92\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"148\" cy=\"99\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"156\" cy=\"108\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"164\" cy=\"114\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"174\" cy=\"122\" r=\"2.6\" fill=\"#334155\"/>\n    <circle cx=\"68\" cy=\"42\" r=\"4\" fill=\"#2563eb\"/>\n    <text x=\"76\" y=\"38\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#2563eb\">Olive</text>\n    <circle cx=\"174\" cy=\"122\" r=\"4\" fill=\"#dc2626\"/>\n    <text x=\"182\" y=\"124\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#dc2626\">Paul</text>\n    <line x1=\"62\" y1=\"38\" x2=\"188\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"5,4\"/>\n    <text x=\"20\" y=\"85\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" transform=\"rotate(-90 20 85)\" text-anchor=\"middle\">LIFE SPAN</text>\n    <text x=\"135\" y=\"162\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">CIGARETTES SMOKED PER DAY</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Read the label on the horizontal axis.",
+              "work": "\\text{Horizontal axis} = \\text{Cigarettes smoked per day}"
+            },
+            {
+              "explain": "Note that Olive and Paul are individual data points, not the variables.",
+              "work": "\\text{Variables: Life span, Cigarettes smoked per day}"
+            },
+            {
+              "explain": "State the two variables clearly.",
+              "work": "\\text{Life span and cigarettes smoked per day}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 175\" width=\"250\" height=\"175\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"50\" y1=\"22\" x2=\"50\" y2=\"142\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"50\" y1=\"142\" x2=\"220\" y2=\"142\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <circle cx=\"68\" cy=\"42\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"78\" cy=\"52\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"84\" cy=\"58\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"92\" cy=\"65\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"96\" cy=\"54\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"104\" cy=\"72\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"112\" cy=\"68\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"118\" cy=\"79\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"126\" cy=\"86\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"132\" cy=\"78\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"140\" cy=\"92\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"148\" cy=\"99\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"156\" cy=\"108\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"164\" cy=\"114\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"174\" cy=\"122\" r=\"2.6\" fill=\"#334155\"/>\n    <circle cx=\"68\" cy=\"42\" r=\"4\" fill=\"#2563eb\"/>\n    <text x=\"76\" y=\"38\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#2563eb\">Olive</text>\n    <circle cx=\"174\" cy=\"122\" r=\"4\" fill=\"#dc2626\"/>\n    <text x=\"182\" y=\"124\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#dc2626\">Paul</text>\n    \n    <text x=\"20\" y=\"85\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" transform=\"rotate(-90 20 85)\" text-anchor=\"middle\">LIFE SPAN</text>\n    <text x=\"135\" y=\"162\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">CIGARETTES SMOKED PER DAY</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs97-y8-t4-pb-q14b2",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Comment on the relationship between the \\(2\\) variables shown in the scatter diagram.",
+          "options": [
+            "The greater the number of cigarettes smoked per day, the longer the life span (positive relationship).",
+            "There is no relationship between cigarettes smoked per day and life span.",
+            "Everyone has the exact same life span regardless of cigarettes smoked.",
+            "The greater the number of cigarettes smoked per day, the shorter the life span (negative relationship)."
+          ],
+          "answer": 3,
+          "hint": "Follow the trend of the dots from left to right: as cigarettes smoked per day increases, does life span go up or down?",
+          "keyPoints": [
+            {
+              "text": "relationship",
+              "note": "The plotted dots slope downwards from left to right."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Observe the overall downward trend line (red dashed line) from Olive to Paul.",
+              "work": "\\text{Downward slope from left to right}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 175\" width=\"250\" height=\"175\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"50\" y1=\"22\" x2=\"50\" y2=\"142\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"50\" y1=\"142\" x2=\"220\" y2=\"142\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <circle cx=\"68\" cy=\"42\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"78\" cy=\"52\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"84\" cy=\"58\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"92\" cy=\"65\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"96\" cy=\"54\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"104\" cy=\"72\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"112\" cy=\"68\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"118\" cy=\"79\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"126\" cy=\"86\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"132\" cy=\"78\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"140\" cy=\"92\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"148\" cy=\"99\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"156\" cy=\"108\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"164\" cy=\"114\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"174\" cy=\"122\" r=\"2.6\" fill=\"#334155\"/>\n    <circle cx=\"68\" cy=\"42\" r=\"4\" fill=\"#2563eb\"/>\n    <text x=\"76\" y=\"38\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#2563eb\">Olive</text>\n    <circle cx=\"174\" cy=\"122\" r=\"4\" fill=\"#dc2626\"/>\n    <text x=\"182\" y=\"124\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#dc2626\">Paul</text>\n    <line x1=\"62\" y1=\"38\" x2=\"188\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"5,4\"/>\n    <text x=\"20\" y=\"85\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" transform=\"rotate(-90 20 85)\" text-anchor=\"middle\">LIFE SPAN</text>\n    <text x=\"135\" y=\"162\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">CIGARETTES SMOKED PER DAY</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "As cigarettes smoked per day increases along the horizontal axis, life span decreases along the vertical axis.",
+              "work": "\\text{Cigarettes } \\uparrow \\; \\Rightarrow \\; \\text{Life span } \\downarrow"
+            },
+            {
+              "explain": "This indicates a negative linear relationship between the two variables.",
+              "work": "\\text{Negative relationship}"
+            },
+            {
+              "explain": "Select the matching description.",
+              "work": "\\text{Greater cigarettes smoked} \\rightarrow \\text{shorter life span}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 175\" width=\"250\" height=\"175\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"50\" y1=\"22\" x2=\"50\" y2=\"142\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"50\" y1=\"142\" x2=\"220\" y2=\"142\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <circle cx=\"68\" cy=\"42\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"78\" cy=\"52\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"84\" cy=\"58\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"92\" cy=\"65\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"96\" cy=\"54\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"104\" cy=\"72\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"112\" cy=\"68\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"118\" cy=\"79\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"126\" cy=\"86\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"132\" cy=\"78\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"140\" cy=\"92\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"148\" cy=\"99\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"156\" cy=\"108\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"164\" cy=\"114\" r=\"2.6\" fill=\"#334155\"/><circle cx=\"174\" cy=\"122\" r=\"2.6\" fill=\"#334155\"/>\n    <circle cx=\"68\" cy=\"42\" r=\"4\" fill=\"#2563eb\"/>\n    <text x=\"76\" y=\"38\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#2563eb\">Olive</text>\n    <circle cx=\"174\" cy=\"122\" r=\"4\" fill=\"#dc2626\"/>\n    <text x=\"182\" y=\"124\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#dc2626\">Paul</text>\n    \n    <text x=\"20\" y=\"85\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" transform=\"rotate(-90 20 85)\" text-anchor=\"middle\">LIFE SPAN</text>\n    <text x=\"135\" y=\"162\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">CIGARETTES SMOKED PER DAY</text>\n  </svg>"
+          }
         }
       ]
     }
