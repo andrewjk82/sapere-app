@@ -1682,6 +1682,52 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 155\" width=\"180\" height=\"155\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"90\" cy=\"78\" r=\"54\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"36\" y1=\"78\" x2=\"144\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    \n    <circle cx=\"90\" cy=\"78\" r=\"3.5\" fill=\"#1e293b\"/>\n    <text x=\"76\" y=\"98\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >9 cm</text>\n    \n  </svg>"
           }
+        },
+        {
+          "id": "khs94-y8-t4-pa-q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Which diagram illustrates a chord and a diameter?",
+          "options": [
+            "Diagram (A)",
+            "Diagram (D)",
+            "Diagram (B)",
+            "Diagram (C)"
+          ],
+          "answer": 1,
+          "hint": "A diameter passes through the centre connecting two edge points, while a chord connects any two edge points.",
+          "keyPoints": [
+            {
+              "text": "a chord and a diameter",
+              "note": "Look for a circle containing a full line through the centre AND another segment joining two points on the circumference."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check (A) and (B): both show a diameter and a radius (stops at the centre).",
+              "work": "\\text{(A), (B): diameter + radius}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 110\" width=\"340\" height=\"110\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <!-- A: diameter + radius -->\n    <text x=\"42\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">(A)</text>\n    <circle cx=\"42\" cy=\"60\" r=\"34\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"42\" y1=\"26\" x2=\"42\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"42\" y1=\"60\" x2=\"76\" y2=\"60\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- B: diameter + tangent-like? chord + radius -->\n    <text x=\"126\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">(B)</text>\n    <circle cx=\"126\" cy=\"60\" r=\"34\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"126\" y1=\"26\" x2=\"126\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"92\" y1=\"60\" x2=\"126\" y2=\"60\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- C: diameter + tangent -->\n    <text x=\"210\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">(C)</text>\n    <circle cx=\"210\" cy=\"60\" r=\"34\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"210\" y1=\"26\" x2=\"210\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"176\" y1=\"26\" x2=\"244\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- D: diameter + chord -->\n    <text x=\"294\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\" fill=\"#dc2626\">(D)</text>\n    <circle cx=\"294\" cy=\"60\" r=\"34\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n    <line x1=\"260\" y1=\"60\" x2=\"328\" y2=\"60\" stroke=\"#2563eb\" stroke-width=\"2.8\"/>\n    <line x1=\"265\" y1=\"43\" x2=\"318\" y2=\"36\" stroke=\"#dc2626\" stroke-width=\"2.8\"/>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Check (C): shows a diameter and a tangent (touches outside).",
+              "work": "\\text{(C): diameter + tangent}"
+            },
+            {
+              "explain": "Check (D): shows a diameter (blue) through the centre and a chord (red) joining two points on the circumference.",
+              "work": "\\text{(D): diameter + chord}"
+            },
+            {
+              "explain": "Select Diagram (D).",
+              "work": "\\text{Diagram (D)}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 110\" width=\"340\" height=\"110\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <!-- A: diameter + radius -->\n    <text x=\"42\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">(A)</text>\n    <circle cx=\"42\" cy=\"60\" r=\"34\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"42\" y1=\"26\" x2=\"42\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"42\" y1=\"60\" x2=\"76\" y2=\"60\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- B: diameter + tangent-like? chord + radius -->\n    <text x=\"126\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">(B)</text>\n    <circle cx=\"126\" cy=\"60\" r=\"34\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"126\" y1=\"26\" x2=\"126\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"92\" y1=\"60\" x2=\"126\" y2=\"60\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- C: diameter + tangent -->\n    <text x=\"210\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">(C)</text>\n    <circle cx=\"210\" cy=\"60\" r=\"34\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"210\" y1=\"26\" x2=\"210\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"176\" y1=\"26\" x2=\"244\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- D: diameter + chord -->\n    <text x=\"294\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">(D)</text>\n    <circle cx=\"294\" cy=\"60\" r=\"34\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"260\" y1=\"60\" x2=\"328\" y2=\"60\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"265\" y1=\"43\" x2=\"318\" y2=\"36\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  </svg>"
+          }
         }
       ]
     },
@@ -3917,6 +3963,52 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs94-y8-t4-pa-q22",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The model plane travels once around the circle of radius \\(12\\text{ m}\\). How far in metres does it travel?",
+          "options": [
+            "\\(\\pi \\times 12^2\\)",
+            "\\(\\pi \\times 24\\)",
+            "\\(\\pi \\times 24^2\\)",
+            "\\(\\pi \\times 12\\)"
+          ],
+          "answer": 1,
+          "hint": "Once around the circle is the circumference: C = pi × diameter, where diameter = 2 × 12 = 24 m.",
+          "keyPoints": [
+            {
+              "text": "once around the circle",
+              "note": "Circumference = pi × d = pi × 2r = pi × 24."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the 12 m string (blue) as the radius of the circular path (red).",
+              "work": "r = 12\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 155\" width=\"180\" height=\"155\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"90\" cy=\"78\" r=\"56\" fill=\"#f8fafc\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"6,4\"/>\n    <line x1=\"90\" y1=\"78\" x2=\"132\" y2=\"41\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n    <circle cx=\"90\" cy=\"78\" r=\"4\" fill=\"#1e293b\"/>\n    <circle cx=\"132\" cy=\"41\" r=\"4.5\" fill=\"#dc2626\"/>\n    <text x=\"94\" y=\"58\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">12 m</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Double the radius to find the diameter of the circle.",
+              "work": "d = 2 \\times 12 = 24\\text{ m}"
+            },
+            {
+              "explain": "Apply the circumference formula C = pi × d.",
+              "work": "C = \\pi \\times 24"
+            },
+            {
+              "explain": "Select the matching expression.",
+              "work": "\\pi \\times 24"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 155\" width=\"180\" height=\"155\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"90\" cy=\"78\" r=\"56\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/>\n    <line x1=\"90\" y1=\"78\" x2=\"132\" y2=\"41\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <circle cx=\"90\" cy=\"78\" r=\"4\" fill=\"#1e293b\"/>\n    <circle cx=\"132\" cy=\"41\" r=\"4.5\" fill=\"#dc2626\"/>\n    <text x=\"94\" y=\"58\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">12 m</text>\n  </svg>"
+          }
         }
       ]
     },
@@ -5875,6 +5967,52 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 155\" width=\"180\" height=\"155\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"90\" cy=\"78\" r=\"54\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"36\" y1=\"78\" x2=\"144\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    \n    <circle cx=\"90\" cy=\"78\" r=\"3.5\" fill=\"#1e293b\"/>\n    <text x=\"76\" y=\"98\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >9 cm</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs94-y8-t4-pa-q14",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The diameter of this circle is \\(10\\text{ cm}\\). The area in square centimetres is given by:",
+          "options": [
+            "\\(2 \\times \\pi \\times 5\\)",
+            "\\(\\pi \\times 5 \\times 5\\)",
+            "\\(\\pi \\times 10 \\times 10\\)",
+            "\\(2 \\times \\pi \\times 10\\)"
+          ],
+          "answer": 1,
+          "hint": "Halve the diameter (10 cm) to get the radius (5 cm), then substitute into A = pi × r × r.",
+          "keyPoints": [
+            {
+              "text": "diameter of this circle is \\(10\\text{ cm}\\)",
+              "note": "Radius r = 10 / 2 = 5 cm, and area = pi × r squared."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the radius (highlighted in red) by dividing the 10 cm diameter by 2.",
+              "work": "r = \\frac{10}{2} = 5\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 145\" width=\"170\" height=\"145\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"85\" cy=\"72\" r=\"52\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"33\" y1=\"72\" x2=\"137\" y2=\"72\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"85\" y1=\"72\" x2=\"137\" y2=\"72\" stroke=\"#dc2626\" stroke-width=\"3.5\"/>\n    <circle cx=\"85\" cy=\"72\" r=\"3\" fill=\"#1e293b\"/>\n    <text x=\"68\" y=\"65\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >10 cm</text>\n    <text x=\"96\" y=\"92\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"12\">r = 5</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Write the area formula for a circle.",
+              "work": "A = \\pi r^2 = \\pi \\times r \\times r"
+            },
+            {
+              "explain": "Substitute r = 5 into the area formula.",
+              "work": "A = \\pi \\times 5 \\times 5"
+            },
+            {
+              "explain": "Select the matching expression.",
+              "work": "\\pi \\times 5 \\times 5"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 145\" width=\"170\" height=\"145\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"85\" cy=\"72\" r=\"52\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"33\" y1=\"72\" x2=\"137\" y2=\"72\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    \n    <circle cx=\"85\" cy=\"72\" r=\"3\" fill=\"#1e293b\"/>\n    <text x=\"68\" y=\"65\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >10 cm</text>\n    \n  </svg>"
           }
         }
       ]
@@ -8478,6 +8616,52 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 180\" width=\"190\" height=\"180\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <path d=\"M 65,100 L 84.4,27.6 A 75,75 0 0,1 118.0,153.0 Z\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    \n    <text x=\"82\" y=\"102\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >120°</text>\n    <text x=\"55\" y=\"146\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >5 cm</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs94-y8-t4-pb-q14",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "If \\(C\\) is the centre of this circle, what fraction of the circle is shaded?",
+          "options": [
+            "\\(\\frac{1}{4}\\)",
+            "\\(\\frac{1}{8}\\)",
+            "\\(\\frac{1}{9}\\)",
+            "\\(\\frac{4}{9}\\)"
+          ],
+          "answer": 2,
+          "hint": "A full circle is 360 degrees, so write 40/360 and simplify the fraction.",
+          "keyPoints": [
+            {
+              "text": "fraction of the circle",
+              "note": "Simplify 40/360 by dividing top and bottom by 40."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the shaded sector angle (40 degrees) out of a full circle (360 degrees).",
+              "work": "\\frac{40}{360}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 175 145\" width=\"175\" height=\"145\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"85\" cy=\"72\" r=\"52\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <path d=\"M 85,72 L 133.9,54.2 A 52,52 0 0,1 133.9,89.8 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <circle cx=\"85\" cy=\"72\" r=\"2.8\" fill=\"#1e293b\"/>\n    <text x=\"72\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">C</text>\n    <text x=\"102\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"11\">40°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Cancel a factor of 10 from numerator and denominator.",
+              "work": "\\frac{4}{36}"
+            },
+            {
+              "explain": "Divide numerator and denominator by 4 to simplify fully.",
+              "work": "\\frac{4 \\div 4}{36 \\div 4} = \\frac{1}{9}"
+            },
+            {
+              "explain": "State the shaded fraction.",
+              "work": "\\frac{1}{9}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 175 145\" width=\"175\" height=\"145\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"85\" cy=\"72\" r=\"52\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <path d=\"M 85,72 L 133.9,54.2 A 52,52 0 0,1 133.9,89.8 Z\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <circle cx=\"85\" cy=\"72\" r=\"2.8\" fill=\"#1e293b\"/>\n    <text x=\"72\" y=\"74\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">C</text>\n    <text x=\"102\" y=\"76\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">40°</text>\n  </svg>"
           }
         }
       ]

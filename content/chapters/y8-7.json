@@ -6938,6 +6938,46 @@
               "work": "136"
             }
           ]
+        },
+        {
+          "id": "khs94-y8-t4-pa-q18",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A compact disc player is bought on the following terms: Deposit \\(\\$80\\), Instalments \\(\\$43\\) per month for \\(12\\) months. Calculate the total price paid.",
+          "options": [
+            "\\(\\$123\\)",
+            "\\(\\$596\\)",
+            "\\(\\$516\\)",
+            "\\(\\$1476\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply the monthly instalment (43) by 12 months, then add the deposit (80).",
+          "keyPoints": [
+            {
+              "text": "total price paid",
+              "note": "Total price = deposit + (12 × monthly instalment)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the total of the 12 monthly instalments.",
+              "work": "12 \\times 43 = 516"
+            },
+            {
+              "explain": "Add the deposit of 80 dollars to the total instalments.",
+              "work": "516 + 80"
+            },
+            {
+              "explain": "Perform the addition.",
+              "work": "516 + 80 = 596"
+            },
+            {
+              "explain": "State the total price paid in dollars.",
+              "work": "596\\text{ dollars}"
+            }
+          ]
         }
       ]
     },
@@ -9841,6 +9881,92 @@
               "work": "80\\%"
             }
           ]
+        },
+        {
+          "id": "khs94-y8-t4-pa-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "At roll call, there were \\(4\\) students absent and \\(21\\) students present. What percentage of the whole class was absent?",
+          "options": [
+            "\\(19\\%\\)",
+            "\\(25\\%\\)",
+            "\\(84\\%\\)",
+            "\\(16\\%\\)"
+          ],
+          "answer": 3,
+          "hint": "First find the total number of students in the class (4 + 21 = 25), then convert 4/25 to a percentage.",
+          "keyPoints": [
+            {
+              "text": "whole class",
+              "note": "Total class size is 4 + 21 = 25 students."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add absent and present students to find the total class size.",
+              "work": "4 + 21 = 25\\text{ students}"
+            },
+            {
+              "explain": "Write the absent students as a fraction of the whole class.",
+              "work": "\\frac{4}{25}"
+            },
+            {
+              "explain": "Multiply the fraction by 100% to convert to a percentage.",
+              "work": "\\frac{4}{25} \\times 100\\% = 4 \\times 4\\% = 16\\%"
+            },
+            {
+              "explain": "State the percentage of students absent.",
+              "work": "16\\%"
+            }
+          ]
+        },
+        {
+          "id": "khs94-y8-t4-pa-q19",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The divided bar graph shows the ingredients in a CHOCLOG (divided into \\(20\\) equal parts). What percentage of a CHOCLOG is sultanas?",
+          "options": [
+            "\\(3\\%\\)",
+            "\\(25\\%\\)",
+            "\\(15\\%\\)",
+            "\\(30\\%\\)"
+          ],
+          "answer": 2,
+          "hint": "Count how many of the 20 equal tick intervals belong to sultanas (3), then convert 3/20 to a percentage.",
+          "keyPoints": [
+            {
+              "text": "sultanas",
+              "note": "Sultanas occupy 3 out of 20 equal intervals, and 3/20 × 100% = 15%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count the total number of equal intervals across the entire bar.",
+              "work": "7 + 8 + 3 + 2 = 20\\text{ parts}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 90\" width=\"320\" height=\"90\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"20\" y=\"22\" width=\"98\" height=\"48\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <rect x=\"118\" y=\"22\" width=\"112\" height=\"48\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <rect x=\"230\" y=\"22\" width=\"42\" height=\"48\" fill=\"#fde047\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <rect x=\"272\" y=\"22\" width=\"28\" height=\"48\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"34\" y1=\"22\" x2=\"34\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"22\" x2=\"48\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"62\" y1=\"22\" x2=\"62\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"76\" y1=\"22\" x2=\"76\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"90\" y1=\"22\" x2=\"90\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"104\" y1=\"22\" x2=\"104\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"118\" y1=\"22\" x2=\"118\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"132\" y1=\"22\" x2=\"132\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"146\" y1=\"22\" x2=\"146\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"160\" y1=\"22\" x2=\"160\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"174\" y1=\"22\" x2=\"174\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"188\" y1=\"22\" x2=\"188\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"202\" y1=\"22\" x2=\"202\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"216\" y1=\"22\" x2=\"216\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"230\" y1=\"22\" x2=\"230\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"244\" y1=\"22\" x2=\"244\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"258\" y1=\"22\" x2=\"258\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"272\" y1=\"22\" x2=\"272\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"286\" y1=\"22\" x2=\"286\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"69\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\">chocolate</text>\n    <text x=\"174\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\">fudge</text>\n    <text x=\"251\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">sultanas</text>\n    <text x=\"286\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">nuts</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Count the intervals in the yellow highlighted sultanas section.",
+              "work": "\\text{Sultanas} = 3\\text{ parts}"
+            },
+            {
+              "explain": "Convert the fraction 3/20 to a percentage by multiplying by 100%.",
+              "work": "\\frac{3}{20} \\times 100\\% = 3 \\times 5\\% = 15\\%"
+            },
+            {
+              "explain": "State the final percentage.",
+              "work": "15\\%"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 90\" width=\"320\" height=\"90\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"20\" y=\"22\" width=\"98\" height=\"48\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <rect x=\"118\" y=\"22\" width=\"112\" height=\"48\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <rect x=\"230\" y=\"22\" width=\"42\" height=\"48\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <rect x=\"272\" y=\"22\" width=\"28\" height=\"48\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"34\" y1=\"22\" x2=\"34\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"22\" x2=\"48\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"62\" y1=\"22\" x2=\"62\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"76\" y1=\"22\" x2=\"76\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"90\" y1=\"22\" x2=\"90\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"104\" y1=\"22\" x2=\"104\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"118\" y1=\"22\" x2=\"118\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"132\" y1=\"22\" x2=\"132\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"146\" y1=\"22\" x2=\"146\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"160\" y1=\"22\" x2=\"160\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"174\" y1=\"22\" x2=\"174\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"188\" y1=\"22\" x2=\"188\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"202\" y1=\"22\" x2=\"202\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"216\" y1=\"22\" x2=\"216\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"230\" y1=\"22\" x2=\"230\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"244\" y1=\"22\" x2=\"244\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"258\" y1=\"22\" x2=\"258\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"272\" y1=\"22\" x2=\"272\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"286\" y1=\"22\" x2=\"286\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"69\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\">chocolate</text>\n    <text x=\"174\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\">fudge</text>\n    <text x=\"251\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">sultanas</text>\n    <text x=\"286\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">nuts</text>\n  </svg>"
+          }
         }
       ]
     },

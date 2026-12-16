@@ -9378,6 +9378,46 @@
               "work": "27w^6"
             }
           ]
+        },
+        {
+          "id": "khs94-y8-t4-pb-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(16a^2b^3 \\times 3ab^2 \\div 12b\\).",
+          "options": [
+            "\\(4a^3b^4\\)",
+            "\\(4a^2b^4\\)",
+            "\\(4a^3b^5\\)",
+            "\\(12a^3b^4\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the first two terms (adding exponents of like bases), then divide by 12b (subtracting 1 from the exponent of b).",
+          "keyPoints": [
+            {
+              "text": "\\(16a^2b^3 \\times 3ab^2 \\div 12b\\)",
+              "note": "16 × 3 = 48, then 48 / 12 = 4; combine powers of a and b using index laws."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the first two terms: 16 × 3 = 48, add indices on a (2 + 1) and b (3 + 2).",
+              "work": "16a^2b^3 \\times 3ab^2 = 48a^3b^5"
+            },
+            {
+              "explain": "Divide the numerical coefficient 48 by 12.",
+              "work": "\\frac{48}{12} = 4"
+            },
+            {
+              "explain": "Apply the division index law to b (5 minus 1 equals 4).",
+              "work": "\\frac{b^5}{b^1} = b^4"
+            },
+            {
+              "explain": "Combine the coefficient and variable powers.",
+              "work": "4a^3b^4"
+            }
+          ]
         }
       ]
     },

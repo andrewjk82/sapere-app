@@ -1683,6 +1683,132 @@
               "work": "20"
             }
           ]
+        },
+        {
+          "id": "khs94-y8-t4-pa-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Michael delivers sand using a truck that holds a load of \\(4\\text{ tonnes}\\). Sand is taken from a \\(200\\text{ tonne}\\) stockpile. How much sand remains after removing \\(16\\) loads?",
+          "options": [
+            "\\(46\\text{ tonnes}\\)",
+            "\\(64\\text{ tonnes}\\)",
+            "\\(184\\text{ tonnes}\\)",
+            "\\(136\\text{ tonnes}\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply 16 loads by 4 tonnes per load to find how much sand was removed, then subtract from 200 tonnes.",
+          "keyPoints": [
+            {
+              "text": "after removing \\(16\\) loads",
+              "note": "Total removed = 16 × 4 = 64 tonnes; subtract from 200."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the total mass of sand removed in 16 loads.",
+              "work": "16 \\times 4 = 64\\text{ tonnes}"
+            },
+            {
+              "explain": "Subtract the removed sand from the original 200-tonne stockpile.",
+              "work": "200 - 64"
+            },
+            {
+              "explain": "Perform the subtraction carefully.",
+              "work": "200 - 64 = 136"
+            },
+            {
+              "explain": "State the remaining mass with units.",
+              "work": "136\\text{ tonnes}"
+            }
+          ]
+        },
+        {
+          "id": "khs94-y8-t4-pa-q13",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "This signpost is on the Princes Highway. How far is it from Morwell to Orbost along the Princes Highway?",
+          "options": [
+            "\\(227\\text{ km}\\)",
+            "\\(101\\text{ km}\\)",
+            "\\(312\\text{ km}\\)",
+            "\\(438\\text{ km}\\)"
+          ],
+          "answer": 0,
+          "hint": "Notice the arrows point in opposite directions: Morwell is 63 km left and Orbost is 164 km right, so add the two distances.",
+          "keyPoints": [
+            {
+              "text": "Morwell to Orbost",
+              "note": "Morwell and Orbost are in opposite directions from the signpost, so add 63 + 164."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the distance to Morwell (left arrow, highlighted in blue).",
+              "work": "\\text{Signpost to Morwell} = 63\\text{ km}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 150\" width=\"280\" height=\"150\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"135\" y=\"25\" width=\"10\" height=\"115\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Left sign: MELBOURNE 211 km -->\n    <polygon points=\"135,34 45,34 25,50 45,66 135,66\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"86\" y=\"48\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">MELBOURNE</text>\n    <text x=\"86\" y=\"61\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">211 km</text>\n    <!-- Left sign: MORWELL 63 km -->\n    <polygon points=\"135,76 45,76 25,92 45,108 135,108\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <text x=\"86\" y=\"90\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">MORWELL</text>\n    <text x=\"86\" y=\"103\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\" fill=\"#2563eb\">63 km</text>\n    <!-- Right sign: ORBOST 164 km -->\n    <polygon points=\"145,34 235,34 255,50 235,66 145,66\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"194\" y=\"48\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">ORBOST</text>\n    <text x=\"194\" y=\"61\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\" fill=\"#dc2626\">164 km</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Read the distance to Orbost (right arrow, highlighted in red).",
+              "work": "\\text{Signpost to Orbost} = 164\\text{ km}"
+            },
+            {
+              "explain": "Since they lie in opposite directions, add the two distances.",
+              "work": "63 + 164 = 227"
+            },
+            {
+              "explain": "State the total distance in kilometres.",
+              "work": "227\\text{ km}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 150\" width=\"280\" height=\"150\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"135\" y=\"25\" width=\"10\" height=\"115\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Left sign: MELBOURNE 211 km -->\n    <polygon points=\"135,34 45,34 25,50 45,66 135,66\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"86\" y=\"48\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">MELBOURNE</text>\n    <text x=\"86\" y=\"61\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">211 km</text>\n    <!-- Left sign: MORWELL 63 km -->\n    <polygon points=\"135,76 45,76 25,92 45,108 135,108\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <text x=\"86\" y=\"90\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">MORWELL</text>\n    <text x=\"86\" y=\"103\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">63 km</text>\n    <!-- Right sign: ORBOST 164 km -->\n    <polygon points=\"145,34 235,34 255,50 235,66 145,66\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <text x=\"194\" y=\"48\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">ORBOST</text>\n    <text x=\"194\" y=\"61\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">164 km</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs94-y8-t4-pa-q33",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "At Fred's Furniture, a chair costs \\(\\$159\\) and a lounge costs \\(\\$379\\). A suite of \\(1\\) lounge and \\(2\\) chairs costs \\(\\$650\\). How much would you save by buying the suite instead of buying the lounge and chairs separately?",
+          "options": [
+            "\\(\\$47\\)",
+            "\\(\\$112\\)",
+            "\\(\\$538\\)",
+            "\\(\\$697\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the separate cost of 1 lounge + 2 chairs first (379 + 2 × 159), then subtract 650.",
+          "keyPoints": [
+            {
+              "text": "How much would you save",
+              "note": "Separate cost = 379 + 2(159) = 697; subtract 650."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the cost of 2 chairs at 159 dollars each.",
+              "work": "2 \\times 159 = 318"
+            },
+            {
+              "explain": "Add the cost of 1 lounge (379 dollars) to find the total separate price.",
+              "work": "379 + 318 = 697"
+            },
+            {
+              "explain": "Subtract the suite price (650 dollars) from the separate price.",
+              "work": "697 - 650 = 47"
+            },
+            {
+              "explain": "State the total savings in dollars.",
+              "work": "47\\text{ dollars}"
+            }
+          ]
         }
       ]
     },

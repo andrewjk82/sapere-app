@@ -6497,6 +6497,46 @@
               "work": "\\frac{44}{5} = 8\\frac{4}{5}"
             }
           ]
+        },
+        {
+          "id": "khs94-y8-t4-pa-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find \\(\\frac{4}{5}\\) of \\(120\\).",
+          "options": [
+            "\\(96\\)",
+            "\\(24\\)",
+            "\\(48\\)",
+            "\\(150\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide 120 by 5 first to find one-fifth, then multiply that result by 4.",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{4}{5}\\) of \\(120\\)",
+              "note": "Multiply 4/5 by 120."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \"of\" as multiplication.",
+              "work": "\\frac{4}{5} \\times 120"
+            },
+            {
+              "explain": "Divide 120 by 5 first.",
+              "work": "120 \\div 5 = 24"
+            },
+            {
+              "explain": "Multiply the result by 4.",
+              "work": "4 \\times 24 = 96"
+            },
+            {
+              "explain": "State the final value.",
+              "work": "96"
+            }
+          ]
         }
       ]
     },
@@ -8381,6 +8421,166 @@
             {
               "explain": "State the rounded value to 1 decimal place.",
               "work": "6.4"
+            }
+          ]
+        },
+        {
+          "id": "khs94-y8-t4-pa-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "\\(0.01728\\) correct to \\(2\\) decimal places is:",
+          "options": [
+            "\\(0.02\\)",
+            "\\(0.017\\)",
+            "\\(0.018\\)",
+            "\\(0.01\\)"
+          ],
+          "answer": 0,
+          "hint": "Look at the third decimal digit (the thousandths digit, 7) to decide whether to round the second decimal digit up.",
+          "keyPoints": [
+            {
+              "text": "\\(0.01728\\)",
+              "note": "The second decimal digit is 1 and the next digit is 7, so round up."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the second decimal place (hundredths digit) in 0.01728.",
+              "work": "\\text{Hundredths digit} = 1"
+            },
+            {
+              "explain": "Check the digit immediately to its right (thousandths digit).",
+              "work": "\\text{Thousandths digit} = 7"
+            },
+            {
+              "explain": "Since 7 is 5 or greater, round the hundredths digit up from 1 to 2.",
+              "work": "0.01728 \\approx 0.02"
+            },
+            {
+              "explain": "State the rounded value to 2 decimal places.",
+              "work": "0.02"
+            }
+          ]
+        },
+        {
+          "id": "khs94-y8-t4-pa-q28",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The value of \\(\\frac{1}{4 \\times \\sqrt{0.17}}\\) correct to \\(2\\) decimal places is:",
+          "options": [
+            "\\(0.04\\)",
+            "\\(0.10\\)",
+            "\\(0.41\\)",
+            "\\(0.61\\)"
+          ],
+          "answer": 3,
+          "hint": "Evaluate the denominator 4 × square root of 0.17 first, then divide 1 by that result.",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{1}{4 \\times \\sqrt{0.17}}\\)",
+              "note": "Make sure to put brackets around the whole denominator on your calculator."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the square root of 0.17.",
+              "work": "\\sqrt{0.17} \\approx 0.41231"
+            },
+            {
+              "explain": "Multiply by 4 to find the full denominator.",
+              "work": "4 \\times 0.41231 \\approx 1.64924"
+            },
+            {
+              "explain": "Divide 1 by the denominator.",
+              "work": "\\frac{1}{1.64924} \\approx 0.60634"
+            },
+            {
+              "explain": "Round to 2 decimal places.",
+              "work": "0.61"
+            }
+          ]
+        },
+        {
+          "id": "khs94-y8-t4-pb-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "What is \\(\\frac{12.64}{9.3^2}\\) correct to \\(2\\) decimal places?",
+          "options": [
+            "\\(0.15\\)",
+            "\\(0.14\\)",
+            "\\(1.36\\)",
+            "\\(0.68\\)"
+          ],
+          "answer": 0,
+          "hint": "Square 9.3 first (86.49), then divide 12.64 by 86.49 and round to 2 decimal places.",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{12.64}{9.3^2}\\)",
+              "note": "Evaluate 9.3 squared = 86.49 before dividing."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the denominator 9.3 squared.",
+              "work": "9.3^2 = 86.49"
+            },
+            {
+              "explain": "Divide 12.64 by 86.49.",
+              "work": "\\frac{12.64}{86.49} \\approx 0.14614"
+            },
+            {
+              "explain": "Look at the third decimal digit (6): since it is 5 or more, round up.",
+              "work": "0.14614 \\approx 0.15"
+            },
+            {
+              "explain": "State the result to 2 decimal places.",
+              "work": "0.15"
+            }
+          ]
+        },
+        {
+          "id": "khs94-y8-t4-pb-q13",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Write \\(0.45\\) as a fraction in its simplest form.",
+          "options": [
+            "\\(\\frac{45}{100}\\)",
+            "\\(\\frac{9}{20}\\)",
+            "\\(\\frac{4}{5}\\)",
+            "\\(\\frac{9}{10}\\)"
+          ],
+          "answer": 1,
+          "hint": "Write 0.45 as 45/100, then divide numerator and denominator by their highest common factor, 5.",
+          "keyPoints": [
+            {
+              "text": "\\(0.45\\)",
+              "note": "45/100 simplifies when divided by 5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express 0.45 as a fraction over 100.",
+              "work": "0.45 = \\frac{45}{100}"
+            },
+            {
+              "explain": "Find the highest common factor of 45 and 100, which is 5.",
+              "work": "\\text{HCF}(45, 100) = 5"
+            },
+            {
+              "explain": "Divide both numerator and denominator by 5.",
+              "work": "\\frac{45 \\div 5}{100 \\div 5} = \\frac{9}{20}"
+            },
+            {
+              "explain": "State the fraction in simplest form.",
+              "work": "\\frac{9}{20}"
             }
           ]
         }

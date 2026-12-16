@@ -4106,6 +4106,86 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs94-y8-t4-pa-q25",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "If \\(S = 6F\\), find \\(F\\) when \\(S = 12\\).",
+          "options": [
+            "\\(2\\)",
+            "\\(6\\)",
+            "\\(18\\)",
+            "\\(72\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute S = 12 into S = 6F, then divide both sides by 6.",
+          "keyPoints": [
+            {
+              "text": "\\(S = 6F\\)",
+              "note": "12 = 6F gives F = 12 / 6 = 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute S = 12 into the formula S = 6F.",
+              "work": "12 = 6F"
+            },
+            {
+              "explain": "Divide both sides by 6 to isolate F.",
+              "work": "F = \\frac{12}{6}"
+            },
+            {
+              "explain": "Perform the division.",
+              "work": "F = 2"
+            },
+            {
+              "explain": "Check by substituting back: 6 × 2 = 12.",
+              "work": "2"
+            }
+          ]
+        },
+        {
+          "id": "khs94-y8-t4-pb-q15",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find the value of \\(2a^2\\) when \\(a = -3\\).",
+          "options": [
+            "\\(-18\\)",
+            "\\(36\\)",
+            "\\(-12\\)",
+            "\\(18\\)"
+          ],
+          "answer": 3,
+          "hint": "Square a = -3 first to get +9, then multiply by 2 (indices before multiplication).",
+          "keyPoints": [
+            {
+              "text": "\\(2a^2\\) when \\(a = -3\\)",
+              "note": "Evaluate (-3) squared = +9 before multiplying by 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute a = -3 using brackets around the negative number.",
+              "work": "2(-3)^2"
+            },
+            {
+              "explain": "Evaluate the square first: negative 3 times negative 3 equals positive 9.",
+              "work": "(-3)^2 = 9"
+            },
+            {
+              "explain": "Multiply 2 by 9.",
+              "work": "2 \\times 9 = 18"
+            },
+            {
+              "explain": "State the final value.",
+              "work": "18"
+            }
+          ]
         }
       ]
     },
@@ -12977,6 +13057,126 @@
               "work": "m = \\frac{510}{17} = 30"
             }
           ]
+        },
+        {
+          "id": "khs94-y8-t4-pa-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "If \\(\\frac{m}{3} = 6\\), find the value of \\(m\\).",
+          "options": [
+            "\\(2\\)",
+            "\\(3\\)",
+            "\\(18\\)",
+            "\\(9\\)"
+          ],
+          "answer": 2,
+          "hint": "Undo division by 3 by multiplying both sides of the equation by 3.",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{m}{3} = 6\\)",
+              "note": "Multiply both sides by 3 to isolate m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the given one-step equation.",
+              "work": "\\frac{m}{3} = 6"
+            },
+            {
+              "explain": "Multiply both sides by 3 to cancel the denominator.",
+              "work": "m = 6 \\times 3"
+            },
+            {
+              "explain": "Evaluate the product.",
+              "work": "m = 18"
+            },
+            {
+              "explain": "Check by substituting back: 18 / 3 = 6.",
+              "work": "18"
+            }
+          ]
+        },
+        {
+          "id": "khs94-y8-t4-pa-q17",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(4x + 10 = 54\\).",
+          "options": [
+            "\\(x = 11\\)",
+            "\\(x = 4\\)",
+            "\\(x = 16\\)",
+            "\\(x = 44\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract 10 from both sides first, then divide both sides by 4.",
+          "keyPoints": [
+            {
+              "text": "\\(4x + 10 = 54\\)",
+              "note": "4x = 54 - 10 = 44, then divide by 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract 10 from both sides of the equation.",
+              "work": "4x = 54 - 10"
+            },
+            {
+              "explain": "Simplify the right-hand side.",
+              "work": "4x = 44"
+            },
+            {
+              "explain": "Divide both sides by 4 to find x.",
+              "work": "x = \\frac{44}{4} = 11"
+            },
+            {
+              "explain": "Verify: 4(11) + 10 = 44 + 10 = 54.",
+              "work": "x = 11"
+            }
+          ]
+        },
+        {
+          "id": "khs94-y8-t4-pc-q4a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(4(m - 3) - 2(m + 5) = 14\\).",
+          "options": [
+            "\\(m = 18\\)",
+            "\\(m = 8\\)",
+            "\\(m = 13\\)",
+            "\\(m = 12\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand both brackets carefully (remember -2 × +5 = -10), collect like terms, then solve for m.",
+          "keyPoints": [
+            {
+              "text": "\\(4(m - 3) - 2(m + 5) = 14\\)",
+              "note": "Watch the sign: -2(m + 5) expands to -2m - 10."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand both sets of brackets carefully.",
+              "work": "4m - 12 - 2m - 10 = 14"
+            },
+            {
+              "explain": "Collect like terms on the left-hand side.",
+              "work": "2m - 22 = 14"
+            },
+            {
+              "explain": "Add 22 to both sides of the equation.",
+              "work": "2m = 36"
+            },
+            {
+              "explain": "Divide both sides by 2 to solve for m.",
+              "work": "m = 18"
+            }
+          ]
         }
       ]
     },
@@ -16682,6 +16882,86 @@
               "work": "24cd"
             }
           ]
+        },
+        {
+          "id": "khs94-y8-t4-pa-q27",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(2a^2 + 3a^2\\).",
+          "options": [
+            "\\(5a^4\\)",
+            "\\(6a^2\\)",
+            "\\(5a^2\\)",
+            "\\(6a^4\\)"
+          ],
+          "answer": 2,
+          "hint": "When adding like terms, add the coefficients (2 + 3) and keep the variable part (a squared) unchanged.",
+          "keyPoints": [
+            {
+              "text": "\\(2a^2 + 3a^2\\)",
+              "note": "Do not add the exponents when adding like terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Confirm both terms are like terms (both contain a squared).",
+              "work": "2a^2 + 3a^2"
+            },
+            {
+              "explain": "Add the numerical coefficients 2 and 3.",
+              "work": "(2 + 3)a^2"
+            },
+            {
+              "explain": "Keep the power a squared unchanged.",
+              "work": "5a^2"
+            },
+            {
+              "explain": "State the simplified expression.",
+              "work": "5a^2"
+            }
+          ]
+        },
+        {
+          "id": "khs94-y8-t4-pa-q30",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(5a + 8 - 2a + 3\\).",
+          "options": [
+            "\\(7a + 5\\)",
+            "\\(3a + 11\\)",
+            "\\(7a + 11\\)",
+            "\\(3a + 5\\)"
+          ],
+          "answer": 1,
+          "hint": "Group the a terms together (5a - 2a) and the constant numbers together (8 + 3).",
+          "keyPoints": [
+            {
+              "text": "\\(5a + 8 - 2a + 3\\)",
+              "note": "Collect like terms: (5a - 2a) + (8 + 3)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the like terms with their signs.",
+              "work": "(5a - 2a) + (8 + 3)"
+            },
+            {
+              "explain": "Subtract the coefficients of a.",
+              "work": "5a - 2a = 3a"
+            },
+            {
+              "explain": "Add the constant numbers.",
+              "work": "8 + 3 = 11"
+            },
+            {
+              "explain": "Combine both simplified parts.",
+              "work": "3a + 11"
+            }
+          ]
         }
       ]
     },
@@ -19761,6 +20041,52 @@
               "work": "J = \\frac{126}{3} = 42\\text{ years}"
             }
           ]
+        },
+        {
+          "id": "khs94-y8-t4-pb-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Write an algebraic expression for the length \\(a\\) of the shaded section shown.",
+          "options": [
+            "\\(a = x + y\\)",
+            "\\(a = x - y\\)",
+            "\\(a = \\frac{y}{x}\\)",
+            "\\(a = y - x\\)"
+          ],
+          "answer": 3,
+          "hint": "The whole bar has length y, made of the unshaded part x plus the shaded part a.",
+          "keyPoints": [
+            {
+              "text": "length \\(a\\)",
+              "note": "Since x + a = y, subtract x from y to get a."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Observe from the diagram that the unshaded part x and shaded part a together make total length y.",
+              "work": "x + a = y",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 110\" width=\"260\" height=\"110\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"25\" y=\"42\" width=\"135\" height=\"24\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <rect x=\"160\" y=\"42\" width=\"75\" height=\"24\" fill=\"#93c5fd\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <!-- Top bracket y -->\n    <line x1=\"25\" y1=\"28\" x2=\"235\" y2=\"28\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"130\" y=\"22\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">y</text>\n    <!-- Bottom brackets x and a -->\n    <line x1=\"25\" y1=\"80\" x2=\"158\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"92\" y=\"96\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">x</text>\n    <line x1=\"162\" y1=\"80\" x2=\"235\" y2=\"80\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n    <text x=\"198\" y=\"96\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" fill=\"#dc2626\">a</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Subtract x from both sides to isolate a.",
+              "work": "a = y - x"
+            },
+            {
+              "explain": "Check that a is shorter than y because y is the full length.",
+              "work": "y - x"
+            },
+            {
+              "explain": "State the algebraic expression for a.",
+              "work": "a = y - x"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 110\" width=\"260\" height=\"110\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"25\" y=\"42\" width=\"135\" height=\"24\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <rect x=\"160\" y=\"42\" width=\"75\" height=\"24\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- Top bracket y -->\n    <line x1=\"25\" y1=\"28\" x2=\"235\" y2=\"28\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"130\" y=\"22\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">y</text>\n    <!-- Bottom brackets x and a -->\n    <line x1=\"25\" y1=\"80\" x2=\"158\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"92\" y=\"96\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">x</text>\n    <line x1=\"162\" y1=\"80\" x2=\"235\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"198\" y=\"96\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">a</text>\n  </svg>"
+          }
         }
       ]
     },

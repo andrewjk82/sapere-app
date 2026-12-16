@@ -4375,6 +4375,310 @@
               "work": "30\\text{ cm}"
             }
           ]
+        },
+        {
+          "id": "khs94-y8-t4-pa-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find the area of the sail shown.",
+          "options": [
+            "\\(5.06\\text{ m}^2\\)",
+            "\\(2.53\\text{ m}^2\\)",
+            "\\(6.8\\text{ m}^2\\)",
+            "\\(10.12\\text{ m}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the triangle area formula A = 1/2 × base × perpendicular height with 4.6 m and 2.2 m.",
+          "keyPoints": [
+            {
+              "text": "area of the sail",
+              "note": "Base = 4.6 m and perpendicular height = 2.2 m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the base (blue: 4.6 m) and perpendicular height (red: 2.2 m) of the triangular sail.",
+              "work": "b = 4.6\\text{ m}, \\quad h = 2.2\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 175\" width=\"200\" height=\"175\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"80,22 80,152 156,125\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"80\" y1=\"125\" x2=\"156\" y2=\"125\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/>\n    <polyline points=\"80,115 90,115 90,125\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"80\" y1=\"22\" x2=\"80\" y2=\"152\" stroke=\"#2563eb\" stroke-width=\"3.5\"/>\n    <text x=\"24\" y=\"92\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\">4.6 m</text>\n    <text x=\"100\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"12\">2.2 m</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Write the area formula for a triangle.",
+              "work": "A = \\frac{1}{2}bh"
+            },
+            {
+              "explain": "Substitute b = 4.6 and h = 2.2 into the formula.",
+              "work": "A = \\frac{1}{2} \\times 4.6 \\times 2.2 = 2.3 \\times 2.2"
+            },
+            {
+              "explain": "Multiply to get the final area.",
+              "work": "A = 5.06\\text{ m}^2"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 175\" width=\"200\" height=\"175\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"80,22 80,152 156,125\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"80\" y1=\"125\" x2=\"156\" y2=\"125\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/>\n    <polyline points=\"80,115 90,115 90,125\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    \n    <text x=\"24\" y=\"92\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >4.6 m</text>\n    <text x=\"100\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">2.2 m</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs94-y8-t4-pa-q15",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "What is the area of the bricks around the pool?",
+          "options": [
+            "\\(60\\text{ m}^2\\)",
+            "\\(240\\text{ m}^2\\)",
+            "\\(360\\text{ m}^2\\)",
+            "\\(600\\text{ m}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Subtract the area of the inner pool (24 m × 10 m) from the total outer rectangle (30 m × 20 m).",
+          "keyPoints": [
+            {
+              "text": "bricks around the pool",
+              "note": "Brick area = outer area (30 × 20) minus pool area (24 × 10)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the area of the full outer rectangle (30 m by 20 m).",
+              "work": "A_1 = 30 \\times 20 = 600\\text{ m}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 155\" width=\"260\" height=\"155\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"55\" y=\"25\" width=\"165\" height=\"110\" fill=\"#93c5fd\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <rect x=\"72\" y=\"52\" width=\"131\" height=\"56\" fill=\"#f8fafc\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"138\" y=\"18\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">30 m</text>\n    <text x=\"14\" y=\"84\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >20 m</text>\n    <text x=\"138\" y=\"70\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">24 m</text>\n    <text x=\"77\" y=\"84\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">10 m</text>\n    <text x=\"138\" y=\"92\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\" fill=\"#475569\">POOL</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Calculate the area of the inner rectangular pool (24 m by 10 m).",
+              "work": "A_2 = 24 \\times 10 = 240\\text{ m}^2"
+            },
+            {
+              "explain": "Subtract the pool area from the outer area.",
+              "work": "A = 600 - 240 = 360"
+            },
+            {
+              "explain": "State the brick area with units.",
+              "work": "360\\text{ m}^2"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 155\" width=\"260\" height=\"155\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"55\" y=\"25\" width=\"165\" height=\"110\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <rect x=\"72\" y=\"52\" width=\"131\" height=\"56\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <text x=\"138\" y=\"18\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">30 m</text>\n    <text x=\"14\" y=\"84\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >20 m</text>\n    <text x=\"138\" y=\"70\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">24 m</text>\n    <text x=\"77\" y=\"84\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">10 m</text>\n    <text x=\"138\" y=\"92\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\" fill=\"#475569\">POOL</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs94-y8-t4-pa-q26",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The dimensions of the L-shaped figure are in metres. Its perimeter is:",
+          "options": [
+            "\\(20\\text{ m}\\)",
+            "\\(40\\text{ m}\\)",
+            "\\(29\\text{ m}\\)",
+            "\\(31\\text{ m}\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the two unlabelled outer sides first: left side = 6 + 3 = 9 m, bottom side = 3 + 8 = 11 m, then add all 6 sides.",
+          "keyPoints": [
+            {
+              "text": "perimeter",
+              "note": "Left side = 9 m and bottom side = 11 m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the full left vertical side (red) by adding the two right vertical edges.",
+              "work": "6 + 3 = 9\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 165\" width=\"230\" height=\"165\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"45,25 85,25 85,100 185,100 185,138 45,138\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polyline points=\"45,35 55,35 55,25\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <polyline points=\"45,128 55,128 55,138\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"62\" y=\"18\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >3</text>\n    <text x=\"92\" y=\"68\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >6</text>\n    <text x=\"132\" y=\"93\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >8</text>\n    <text x=\"193\" y=\"123\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >3</text>\n    <line x1=\"45\" y1=\"25\" x2=\"45\" y2=\"138\" stroke=\"#dc2626\" stroke-width=\"3.2\"/>\n            <line x1=\"45\" y1=\"138\" x2=\"185\" y2=\"138\" stroke=\"#2563eb\" stroke-width=\"3.2\"/>\n            <text x=\"18\" y=\"86\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">9</text>\n            <text x=\"110\" y=\"156\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\">11</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Find the full bottom horizontal side (blue) by adding the two top horizontal edges.",
+              "work": "3 + 8 = 11\\text{ m}"
+            },
+            {
+              "explain": "Add all 6 boundary edges around the shape.",
+              "work": "P = 9 + 3 + 6 + 8 + 3 + 11"
+            },
+            {
+              "explain": "Calculate the total perimeter.",
+              "work": "P = 40\\text{ m}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 165\" width=\"230\" height=\"165\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"45,25 85,25 85,100 185,100 185,138 45,138\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polyline points=\"45,35 55,35 55,25\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <polyline points=\"45,128 55,128 55,138\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"62\" y=\"18\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >3</text>\n    <text x=\"92\" y=\"68\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >6</text>\n    <text x=\"132\" y=\"93\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >8</text>\n    <text x=\"193\" y=\"123\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >3</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs94-y8-t4-pa-q29",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The shape represents the \"keyhole\" on a basketball court. The shape is made up of:",
+          "options": [
+            "a semicircle and a trapezium",
+            "a circle and a parallelogram",
+            "a circle and a trapezium",
+            "a semicircle and a parallelogram"
+          ],
+          "answer": 0,
+          "hint": "Look at the two parts separated by the horizontal line: half a circle on top, and a quadrilateral with one pair of parallel sides below.",
+          "keyPoints": [
+            {
+              "text": "made up of",
+              "note": "Top = half a circle (semicircle); bottom = one pair of parallel sides (trapezium)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the top blue curved region: it is half of a circle, called a semicircle.",
+              "work": "\\text{Top} = \\text{semicircle}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 175\" width=\"190\" height=\"175\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <path d=\"M 60,58 A 35,35 0 0,1 130,58 Z\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n    <polygon points=\"60,58 130,58 155,155 35,155\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.2\"/>\n    <text x=\"95\" y=\"48\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1d4ed8\">Semicircle</text>\n    <text x=\"95\" y=\"114\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\" fill=\"#b45309\">Trapezium</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Identify the bottom yellow 4-sided region: its top and bottom edges are parallel while the left and right sides slant.",
+              "work": "\\text{Bottom} = \\text{trapezium}"
+            },
+            {
+              "explain": "Combine both shape names.",
+              "work": "\\text{a semicircle and a trapezium}"
+            },
+            {
+              "explain": "Select the matching option.",
+              "work": "\\text{a semicircle and a trapezium}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 175\" width=\"190\" height=\"175\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <path d=\"M 60,58 A 35,35 0 0,1 130,58 Z\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polygon points=\"60,58 130,58 155,155 35,155\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    \n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs94-y8-t4-pb-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The perimeter of a square is \\(24\\text{ metres}\\). What is the area of the square?",
+          "options": [
+            "\\(16\\text{ m}^2\\)",
+            "\\(48\\text{ m}^2\\)",
+            "\\(24\\text{ m}^2\\)",
+            "\\(36\\text{ m}^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Divide the perimeter by 4 to find one side length, then square that side length to get the area.",
+          "keyPoints": [
+            {
+              "text": "perimeter of a square is \\(24\\text{ metres}\\)",
+              "note": "Side = 24 / 4 = 6 m, so area = 6 × 6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide the perimeter of 24 m by 4 equal sides to find one side length.",
+              "work": "s = \\frac{24}{4} = 6\\text{ m}"
+            },
+            {
+              "explain": "Write the area formula for a square.",
+              "work": "A = s^2"
+            },
+            {
+              "explain": "Substitute s = 6 into the area formula.",
+              "work": "A = 6^2 = 36"
+            },
+            {
+              "explain": "State the area in square metres.",
+              "work": "36\\text{ m}^2"
+            }
+          ]
+        },
+        {
+          "id": "khs94-y8-t4-pb-q19a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A floor tiler needs \\(100\\) tiles per square metre to tile a kitchen floor. How many tiles will he need to tile a kitchen floor measuring \\(3\\text{ m}\\) by \\(4\\text{ m}\\)?",
+          "options": [
+            "\\(700\\text{ tiles}\\)",
+            "\\(120\\text{ tiles}\\)",
+            "\\(1200\\text{ tiles}\\)",
+            "\\(1400\\text{ tiles}\\)"
+          ],
+          "answer": 2,
+          "hint": "First find the area of the rectangular floor (3 × 4 = 12 square metres), then multiply by 100 tiles per square metre.",
+          "keyPoints": [
+            {
+              "text": "\\(3\\text{ m}\\) by \\(4\\text{ m}\\)",
+              "note": "Area = 12 square metres; multiply by 100 tiles."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the area of the rectangular kitchen floor.",
+              "work": "A = 3 \\times 4 = 12\\text{ m}^2"
+            },
+            {
+              "explain": "Multiply the area by 100 tiles per square metre.",
+              "work": "12 \\times 100"
+            },
+            {
+              "explain": "Evaluate the product.",
+              "work": "12 \\times 100 = 1200"
+            },
+            {
+              "explain": "State the total number of tiles needed.",
+              "work": "1200\\text{ tiles}"
+            }
+          ]
+        },
+        {
+          "id": "khs94-y8-t4-pb-q19b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "It costs \\(\\$15\\) per square metre to tile a kitchen floor measuring \\(3\\text{ m}\\) by \\(4\\text{ m}\\). How much will it cost to tile this floor?",
+          "options": [
+            "\\(\\$105\\)",
+            "\\(\\$210\\)",
+            "\\(\\$150\\)",
+            "\\(\\$180\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply the area of the floor (12 square metres) by the cost per square metre (15 dollars).",
+          "keyPoints": [
+            {
+              "text": "\\(\\$15\\) per square metre",
+              "note": "Cost = 12 × 15."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the area of the kitchen floor.",
+              "work": "A = 3 \\times 4 = 12\\text{ m}^2"
+            },
+            {
+              "explain": "Multiply the area by 15 dollars per square metre.",
+              "work": "12 \\times 15"
+            },
+            {
+              "explain": "Compute the product: 10 × 15 + 2 × 15 = 150 + 30.",
+              "work": "12 \\times 15 = 180"
+            },
+            {
+              "explain": "State the total cost in dollars.",
+              "work": "180\\text{ dollars}"
+            }
+          ]
         }
       ]
     },
@@ -9225,6 +9529,92 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 150\" width=\"230\" height=\"150\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"45\" y=\"55\" width=\"110\" height=\"65\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polygon points=\"45,55 80,25 190,25 155,55\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polygon points=\"155,55 190,25 190,90 155,120\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"84\" y=\"138\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >10 cm</text>\n    <text x=\"5\" y=\"92\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >7 cm</text>\n    <text x=\"176\" y=\"114\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >8 cm</text>\n  </svg>"
           }
+        },
+        {
+          "id": "khs94-y8-t4-pb-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The prism represented below is made out of cubes, each \\(1\\text{ cm}^3\\). What is the volume of the prism?",
+          "options": [
+            "\\(6\\text{ cm}^3\\)",
+            "\\(8\\text{ cm}^3\\)",
+            "\\(10\\text{ cm}^3\\)",
+            "\\(12\\text{ cm}^3\\)"
+          ],
+          "answer": 1,
+          "hint": "Count the cubes layer by layer: 6 cubes in the bottom layer plus 2 cubes in the top layer.",
+          "keyPoints": [
+            {
+              "text": "volume of the prism",
+              "note": "Count the bottom layer (2 × 3 = 6) and the top layer (2) separately."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count the cubes in the bottom layer (highlighted in blue): 2 wide by 3 deep.",
+              "work": "\\text{Bottom layer} = 2 \\times 3 = 6\\text{ cubes}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 155\" width=\"220\" height=\"155\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    \n    <polygon points=\"80,58 102,47 124,58 102,69\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"80,58 102,69 102,91 80,80\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"102,69 124,58 124,80 102,91\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  \n    \n    <polygon points=\"102,69 124,58 146,69 124,80\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"102,69 124,80 124,102 102,91\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"124,80 146,69 146,91 124,102\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  \n    \n    <polygon points=\"124,80 146,69 168,80 146,91\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"124,80 146,91 146,113 124,102\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"146,91 168,80 168,102 146,113\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  \n    \n    <polygon points=\"58,69 80,58 102,69 80,80\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"58,69 80,80 80,102 58,91\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"80,80 102,69 102,91 80,102\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  \n    \n    <polygon points=\"80,80 102,69 124,80 102,91\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"80,80 102,91 102,113 80,102\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"102,91 124,80 124,102 102,113\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  \n    \n    <polygon points=\"102,91 124,80 146,91 124,102\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"102,91 124,102 124,124 102,113\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"124,102 146,91 146,113 124,124\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  \n    \n    <polygon points=\"80,36 102,25 124,36 102,47\" fill=\"#fef08a\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"80,36 102,47 102,69 80,58\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"102,47 124,36 124,58 102,69\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  \n    \n    <polygon points=\"58,47 80,36 102,47 80,58\" fill=\"#fef08a\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"58,47 80,58 80,80 58,69\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"80,58 102,47 102,69 80,80\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  \n    <text x=\"110\" y=\"146\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\" fill=\"#dc2626\">Bottom: 6 + Top: 2 = 8 cubes</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Count the cubes sitting on the top layer (highlighted in yellow).",
+              "work": "\\text{Top layer} = 2\\text{ cubes}"
+            },
+            {
+              "explain": "Add both layers to get the total number of unit cubes.",
+              "work": "6 + 2 = 8\\text{ cubes}"
+            },
+            {
+              "explain": "Since each cube is 1 cubic centimetre, state the volume.",
+              "work": "8\\text{ cm}^3"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 155\" width=\"220\" height=\"155\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    \n    <polygon points=\"80,58 102,47 124,58 102,69\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"80,58 102,69 102,91 80,80\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"102,69 124,58 124,80 102,91\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  \n    \n    <polygon points=\"102,69 124,58 146,69 124,80\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"102,69 124,80 124,102 102,91\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"124,80 146,69 146,91 124,102\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  \n    \n    <polygon points=\"124,80 146,69 168,80 146,91\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"124,80 146,91 146,113 124,102\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"146,91 168,80 168,102 146,113\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  \n    \n    <polygon points=\"58,69 80,58 102,69 80,80\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"58,69 80,80 80,102 58,91\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"80,80 102,69 102,91 80,102\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  \n    \n    <polygon points=\"80,80 102,69 124,80 102,91\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"80,80 102,91 102,113 80,102\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"102,91 124,80 124,102 102,113\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  \n    \n    <polygon points=\"102,91 124,80 146,91 124,102\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"102,91 124,102 124,124 102,113\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"124,102 146,91 146,113 124,124\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  \n    \n    <polygon points=\"80,36 102,25 124,36 102,47\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"80,36 102,47 102,69 80,58\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"102,47 124,36 124,58 102,69\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  \n    \n    <polygon points=\"58,47 80,36 102,47 80,58\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"58,47 80,58 80,80 58,69\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"80,58 102,47 102,69 80,80\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  \n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs94-y8-t4-pb-q11",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find the volume of a cube with side \\(8.5\\text{ cm}\\) long.",
+          "options": [
+            "\\(72.25\\text{ cm}^3\\)",
+            "\\(25.5\\text{ cm}^3\\)",
+            "\\(433.5\\text{ cm}^3\\)",
+            "\\(614.125\\text{ cm}^3\\)"
+          ],
+          "answer": 3,
+          "hint": "Cube the side length using V = s × s × s.",
+          "keyPoints": [
+            {
+              "text": "side \\(8.5\\text{ cm}\\)",
+              "note": "Calculate 8.5 cubed."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the volume formula for a cube.",
+              "work": "V = s^3"
+            },
+            {
+              "explain": "Substitute s = 8.5 cm into the formula.",
+              "work": "V = 8.5 \\times 8.5 \\times 8.5"
+            },
+            {
+              "explain": "Evaluate 8.5 squared first (72.25), then multiply by 8.5.",
+              "work": "72.25 \\times 8.5 = 614.125"
+            },
+            {
+              "explain": "State the volume with units.",
+              "work": "614.125\\text{ cm}^3"
+            }
+          ]
         }
       ]
     },
@@ -14419,6 +14809,98 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 195 165\" width=\"195\" height=\"165\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <ellipse cx=\"85\" cy=\"34\" rx=\"44\" ry=\"14\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"41\" y1=\"34\" x2=\"41\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"129\" y1=\"34\" x2=\"129\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <path d=\"M 41,132 A 44,14 0 0,0 129,132\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <path d=\"M 41,132 A 44,14 0 0,1 129,132\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"85\" y1=\"34\" x2=\"129\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <circle cx=\"85\" cy=\"34\" r=\"2.8\" fill=\"#1e293b\"/>\n    <text x=\"94\" y=\"28\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >5 m</text>\n    <text x=\"138\" y=\"88\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >14 m</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs94-y8-t4-pc-q2a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The diagram represents a cylindrical water storage tank (diameter \\(14\\text{ m}\\), height \\(10\\text{ m}\\)) for a small country town. Find the volume of the tank in cubic metres (to \\(1\\) decimal place).",
+          "options": [
+            "\\(1539.4\\text{ m}^3\\)",
+            "\\(6157.5\\text{ m}^3\\)",
+            "\\(439.8\\text{ m}^3\\)",
+            "\\(769.7\\text{ m}^3\\)"
+          ],
+          "answer": 0,
+          "hint": "Halve the 14 m diameter to get radius r = 7 m, then use V = pi × r squared × h.",
+          "keyPoints": [
+            {
+              "text": "volume of the tank",
+              "note": "Use r = 7 m and h = 10 m in V = pi × r squared × h."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Halve the 14 m diameter to find the radius (highlighted in blue).",
+              "work": "r = \\frac{14}{2} = 7\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 150\" width=\"210\" height=\"150\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <ellipse cx=\"110\" cy=\"36\" rx=\"58\" ry=\"16\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"52\" y1=\"36\" x2=\"52\" y2=\"116\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n    <line x1=\"168\" y1=\"36\" x2=\"168\" y2=\"116\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <path d=\"M 52,116 A 58,16 0 0,0 168,116\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <path d=\"M 52,116 A 58,16 0 0,1 168,116\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"52\" y1=\"36\" x2=\"168\" y2=\"36\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <text x=\"110\" y=\"31\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" fill=\"#2563eb\">14 m</text>\n    <text x=\"12\" y=\"80\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">10 m</text>\n    <text x=\"134\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"11\">r = 7 m</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Write the volume formula for a cylinder.",
+              "work": "V = \\pi r^2 h"
+            },
+            {
+              "explain": "Substitute r = 7 and h = 10 into the formula.",
+              "work": "V = \\pi \\times 7^2 \\times 10 = 490\\pi \\approx 1539.38"
+            },
+            {
+              "explain": "Round to 1 decimal place with units.",
+              "work": "1539.4\\text{ m}^3"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 150\" width=\"210\" height=\"150\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <ellipse cx=\"110\" cy=\"36\" rx=\"58\" ry=\"16\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"52\" y1=\"36\" x2=\"52\" y2=\"116\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"168\" y1=\"36\" x2=\"168\" y2=\"116\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <path d=\"M 52,116 A 58,16 0 0,0 168,116\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <path d=\"M 52,116 A 58,16 0 0,1 168,116\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"52\" y1=\"36\" x2=\"168\" y2=\"36\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"110\" y=\"31\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">14 m</text>\n    <text x=\"12\" y=\"80\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >10 m</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs94-y8-t4-pc-q2b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A cylindrical water tank holds \\(1539.4\\text{ m}^3\\) (where \\(1\\text{ m}^3 = 1\\text{ kilolitre}\\)). The average daily water consumption for the town is \\(55\\text{ kilolitres}\\). To the nearest whole day, how many days supply does the tank hold when full?",
+          "options": [
+            "\\(25\\text{ days}\\)",
+            "\\(28\\text{ days}\\)",
+            "\\(30\\text{ days}\\)",
+            "\\(32\\text{ days}\\)"
+          ],
+          "answer": 1,
+          "hint": "Since 1 cubic metre = 1 kilolitre, divide the capacity (1539.4 kL) by 55 kL per day.",
+          "keyPoints": [
+            {
+              "text": "\\(55\\text{ kilolitres}\\)",
+              "note": "Divide 1539.4 by 55 and round to the nearest whole day."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the tank volume directly into kilolitres using 1 cubic metre = 1 kilolitre.",
+              "work": "1539.4\\text{ m}^3 = 1539.4\\text{ kL}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 150\" width=\"210\" height=\"150\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <ellipse cx=\"110\" cy=\"36\" rx=\"58\" ry=\"16\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"52\" y1=\"36\" x2=\"52\" y2=\"116\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n    <line x1=\"168\" y1=\"36\" x2=\"168\" y2=\"116\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <path d=\"M 52,116 A 58,16 0 0,0 168,116\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <path d=\"M 52,116 A 58,16 0 0,1 168,116\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"52\" y1=\"36\" x2=\"168\" y2=\"36\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <text x=\"110\" y=\"31\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" fill=\"#2563eb\">14 m</text>\n    <text x=\"12\" y=\"80\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">10 m</text>\n    <text x=\"134\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"11\">r = 7 m</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Divide the total capacity by the daily consumption of 55 kL.",
+              "work": "\\frac{1539.4}{55} \\approx 27.989"
+            },
+            {
+              "explain": "Round 27.989 to the nearest whole number of days.",
+              "work": "28\\text{ days}"
+            },
+            {
+              "explain": "State the final number of days.",
+              "work": "28\\text{ days}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 150\" width=\"210\" height=\"150\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <ellipse cx=\"110\" cy=\"36\" rx=\"58\" ry=\"16\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"52\" y1=\"36\" x2=\"52\" y2=\"116\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"168\" y1=\"36\" x2=\"168\" y2=\"116\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <path d=\"M 52,116 A 58,16 0 0,0 168,116\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <path d=\"M 52,116 A 58,16 0 0,1 168,116\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"52\" y1=\"36\" x2=\"168\" y2=\"36\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"110\" y=\"31\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">14 m</text>\n    <text x=\"12\" y=\"80\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >10 m</text>\n    \n  </svg>"
           }
         }
       ]
@@ -19731,6 +20213,46 @@
             {
               "explain": "Write the converted distance with units.",
               "work": "5000\\text{ m}"
+            }
+          ]
+        },
+        {
+          "id": "khs94-y8-t4-pa-q23",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Which statement is correct?",
+          "options": [
+            "There are \\(100\\text{ mm}\\) in \\(1\\text{ cm}\\)",
+            "There are \\(10\\text{ cm}\\) in \\(1\\text{ mm}\\)",
+            "There are \\(10\\text{ mm}\\) in \\(1\\text{ cm}\\)",
+            "There are \\(100\\text{ cm}\\) in \\(1\\text{ mm}\\)"
+          ],
+          "answer": 2,
+          "hint": "Recall the metric length rule: 1 centimetre is larger than 1 millimetre and equals 10 millimetres.",
+          "keyPoints": [
+            {
+              "text": "Which statement is correct",
+              "note": "1 cm = 10 mm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the metric ruler divisions: each centimetre is split into 10 millimetres.",
+              "work": "1\\text{ cm} = 10\\text{ mm}"
+            },
+            {
+              "explain": "Check the first option: 10 mm in 1 cm is true.",
+              "work": "10\\text{ mm} = 1\\text{ cm}"
+            },
+            {
+              "explain": "Eliminate the other options which reverse the units or use 100 instead of 10.",
+              "work": "\\text{Others are incorrect}"
+            },
+            {
+              "explain": "Select \"There are 10 mm in 1 cm\".",
+              "work": "10\\text{ mm} = 1\\text{ cm}"
             }
           ]
         }

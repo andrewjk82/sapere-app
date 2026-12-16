@@ -3692,6 +3692,46 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs94-y8-t4-pb-q12",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "If \\(C = \\frac{5}{9}(F - 32)\\), find \\(C\\) when \\(F = 86\\).",
+          "options": [
+            "\\(30\\)",
+            "\\(54\\)",
+            "\\(27\\)",
+            "\\(35\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute F = 86 inside the brackets first (86 - 32 = 54), then multiply by 5/9.",
+          "keyPoints": [
+            {
+              "text": "\\(F = 86\\)",
+              "note": "Evaluate 86 - 32 = 54 inside the brackets first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute F = 86 into the temperature conversion formula.",
+              "work": "C = \\frac{5}{9}(86 - 32)"
+            },
+            {
+              "explain": "Subtract inside the brackets first.",
+              "work": "86 - 32 = 54"
+            },
+            {
+              "explain": "Divide 54 by 9, then multiply by 5.",
+              "work": "C = \\frac{5}{9} \\times 54 = 5 \\times 6 = 30"
+            },
+            {
+              "explain": "State the value of C.",
+              "work": "30"
+            }
+          ]
         }
       ]
     },
@@ -12057,6 +12097,46 @@
             {
               "explain": "Write the fully factorised expression.",
               "work": "5a(3b - 1)"
+            }
+          ]
+        },
+        {
+          "id": "khs94-y8-t4-pa-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(2(x + 5) - 4\\).",
+          "options": [
+            "\\(8x\\)",
+            "\\(2x + 6\\)",
+            "\\(2x + 1\\)",
+            "\\(2x + 3\\)"
+          ],
+          "answer": 1,
+          "hint": "Expand the brackets first by multiplying 2 by both x and 5, then subtract 4.",
+          "keyPoints": [
+            {
+              "text": "\\(2(x + 5) - 4\\)",
+              "note": "Expand 2(x + 5) = 2x + 10 before subtracting 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the brackets using the distributive law.",
+              "work": "2(x + 5) = 2x + 10"
+            },
+            {
+              "explain": "Rewrite the full expression with the expanded form.",
+              "work": "2x + 10 - 4"
+            },
+            {
+              "explain": "Collect the constant like terms (10 minus 4).",
+              "work": "10 - 4 = 6"
+            },
+            {
+              "explain": "State the simplified expression.",
+              "work": "2x + 6"
             }
           ]
         }
