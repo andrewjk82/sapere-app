@@ -21,7 +21,7 @@
  *                                                                  context. Parts are never independently listed elsewhere (allIds, ids,
  *                                                                  hscTypes) — a part is only ever reachable as .parts[] of its parent.
  *                                 ├─ papers.<hash>.json            the past-paper list (tools/content/papers.mjs), no question numbers
- *                                 └─ papers/<paper>.<hash>.json    one paper: { id, title, …, topics: {id: title}, qs: [[questionId, label, section, topicId]] }
+ *                                 └─ papers/<paper>.<hash>.json    one paper: { id, title, …, topics: {id: title}, qs: [[questionId, label, section, topicId, marks?]], total? }
  *
  * Rules:
  *   - inactive questions are NOT published (they stay in git)
@@ -36,7 +36,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { mergeSourceReferenceIndex } from './sourceReferences.mjs';
-import { buildPapers } from './papers.mjs';
+import { applyMarks, buildPapers } from './papers.mjs';
 
 const SRC = 'content/chapters';
 const FIG = 'content/figures';
@@ -118,9 +118,14 @@ const [partsName] = side('parts', partIndex);
 for (const refs of Object.values(sourceRefs)) refs.sort((a, b) => a.questionId.localeCompare(b.questionId));
 const [sourceRefsName] = side('source-refs', sourceRefs);
 fs.mkdirSync(path.join(OUT, 'papers'), { recursive: true });
-const { papers } = buildPapers(paperEntries);
+const printedMarks = JSON.parse(fs.readFileSync('tools/content/paper-marks.json', 'utf8'));
+const papers = buildPapers(paperEntries).papers.map((p) => {
+  const { paper, problem } = applyMarks(p, printedMarks[p.id]);
+  if (problem) console.warn(`past paper marks not used — ${problem}`);
+  return paper;
+});
 const paperList = papers.map(({ qs, ...p }) => {
-  const body = JSON.stringify({ ...p, topics: Object.fromEntries([...new Set(qs.map((x) => x[3]))].map((id) => [id, topicTitles[id] || ''])), qs });
+  const body = JSON.stringify({ ...p, topics: Object.fromEntries([...new Set(qs.map((x) => x[3]).filter(Boolean))].map((id) => [id, topicTitles[id] || ''])), qs });
   const file = `papers/${fileSafe(p.id)}.${sha(body)}.json`;
   fs.writeFileSync(path.join(OUT, file), body);
   return { ...p, file };
@@ -134,5 +139,5 @@ fs.writeFileSync(path.join(OUT, 'manifest.json'), JSON.stringify(manifest, null,
 const mSize = fs.statSync(path.join(OUT, 'manifest.json')).size;
 const nFiles = Object.values(manifest.chapters).reduce((a, c) => a + Object.keys(c).length, 0);
 console.log(`published ${nQ} questions (${nInactive} inactive skipped) → ${nFiles} (chapter,topic) files, ${Object.keys(manifest.topics).length} distinct topicIds, ${(bytes / 1048576).toFixed(1)}MB raw`);
-console.log(`past papers: ${paperList.length} (${paperList.reduce((n, p) => n + p.count, 0)} questions)`);
+console.log(`past papers: ${paperList.length} (${paperList.reduce((n, p) => n + p.count, 0)} questions), ${paperList.filter((p) => p.total).length} with printed marks`);
 console.log(`manifest ${(mSize / 1024).toFixed(0)}KB, ids map ${(idsLen / 1024).toFixed(0)}KB (${Object.keys(idToTopic).length} ids), extra chapters ${Object.keys(extra).length}, hscTypes ${Object.keys(hscTypes).length}, contentHash ${manifest.contentHash}`);

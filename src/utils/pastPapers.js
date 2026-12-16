@@ -60,7 +60,29 @@ export const papersByGrade = (papers) => {
  */
 export const nextMark = (mark) => ({ '': 'x', x: 'h', h: '' }[mark || '']);
 
-export const buildPaperResult = (qs, marks, { score = '', total = '', markedAt, reviewed = [] }) => {
+/**
+ * Papers whose printed marks are known (`data.total`; each question's marks are its fifth value) store the marks the
+ * student got for a question instead: 0, 1, … below full. Tapping goes full → 0 → 1 → … → full. The score is then the
+ * paper's own, added up from the questions. A row whose id starts with '~' is on the paper but not in the bank.
+ */
+export const gotMarks = (mark, max) => (mark === undefined || mark === '' || mark === null ? max : mark === 'x' ? 0 : mark === 'h' ? max / 2 : Math.min(Number(mark), max));
+export const nextGot = (mark, max) => {
+  const got = gotMarks(mark, max);
+  if (got >= max) return 0;
+  const up = Math.floor(got) + 1;
+  return up >= max ? '' : up;
+};
+export const inBank = (id) => !String(id).startsWith('~');
+const lostOf = (mark, max) => (max ? max - gotMarks(mark, max) : mark === 'x' ? 1 : mark === 'h' ? 0.5 : 0);
+
+export const buildPaperResult = (qs, marks, { score = '', total = '', paperTotal = 0, markedAt, reviewed = [] }) => {
+  if (paperTotal) {
+    const wrong = qs.filter(([id, , , , max]) => lostOf(marks[id], max) > 0);
+    const keep = Object.fromEntries(wrong.map(([id, , , , max]) => [id, gotMarks(marks[id], max)]));
+    const still = reviewed.filter((id) => id in keep);
+    const lostMarks = wrong.reduce((n, [id, , , , max]) => n + lostOf(marks[id], max), 0);
+    return { marks: keep, right: qs.length - wrong.length, count: qs.length, score: paperTotal - lostMarks, total: paperTotal, ...(still.length ? { reviewed: still } : {}), markedAt };
+  }
   const kept = Object.fromEntries(qs.map(([id]) => [id, marks[id]]).filter(([, m]) => m === 'x' || m === 'h'));
   const lost = Object.values(kept).reduce((n, m) => n + (m === 'x' ? 1 : 0.5), 0);
   const stillReviewed = reviewed.filter((id) => kept[id]);
@@ -96,7 +118,7 @@ export const papersToReview = (sessions) => {
   const by = new Map();
   paperAssignments(sessions).forEach(({ session, paper, result }) => {
     const done = new Set(result?.reviewed || []);
-    Object.keys(result?.marks || {}).filter((id) => !done.has(id)).forEach((id) => {
+    Object.keys(result?.marks || {}).filter((id) => inBank(id) && !done.has(id)).forEach((id) => {
       const entry = by.get(paper.id) || { paper, date: '', count: 0, who: {} };
       if (!entry.who[id]) { entry.who[id] = []; entry.count += 1; }
       entry.who[id].push({ id: session.id, name: session.studentName || 'student' });
@@ -117,13 +139,14 @@ export const reviewItems = (entry, data) => {
   ];
 };
 
-/** Lost marks per topic, most first: [{ id, title, lost, count }]. */
+/** Lost marks per topic, most first: [{ id, title, lost, count }]; counted in questions when the printed marks are not known. */
 export const weakTopics = (paper, marks) => {
   const by = new Map();
-  paper.qs.forEach(([id, , , topicId]) => {
+  paper.qs.forEach(([id, , , topicId, max]) => {
+    if (!topicId) return;
     const t = by.get(topicId) || { id: topicId, title: paper.topics?.[topicId] || topicId, lost: 0, count: 0 };
-    t.count += 1;
-    t.lost += marks[id] === 'x' ? 1 : marks[id] === 'h' ? 0.5 : 0;
+    t.count += max || 1;
+    t.lost += lostOf(marks[id], max);
     by.set(topicId, t);
   });
   return [...by.values()].filter((t) => t.lost > 0).sort((a, b) => b.lost - a.lost || b.lost / b.count - a.lost / a.count);

@@ -466,3 +466,5 @@
 .cls-pm-score small { color: #a32020; }
 .cls-pm-foot { position: sticky; bottom: -22px; display: flex; align-items: center; gap: 14px; margin: 16px -4px 0; padding: 12px 4px; background: #fffaf2; color: #4a2f2a; }
 .cls-pm-foot > span { margin-right: auto; }
+.cls-pm-q--marks { display: grid; align-content: center; justify-items: center; min-height: 54px; }
+.cls-pm-q--marks small { font-weight: 700; font-size: 0.78rem; opacity: 0.8; }

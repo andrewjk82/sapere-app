@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
-import { buildPapers, paperOf, splitLabel } from '../tools/content/papers.mjs';
-import { papersToReview, reviewItems, buildPaperResult, nextMark, paperAssignments, paperScoreProblem, papersFinishHomework, resultText, sectionName, weakTopics, lessonPapers, papersGiven, searchPapers, withPaperLines, withoutPaperLines } from '../src/utils/pastPapers.js';
+import fs from 'node:fs';
+import { applyMarks, buildPapers, paperOf, splitLabel } from '../tools/content/papers.mjs';
+import { gotMarks, nextGot, papersToReview, reviewItems, buildPaperResult, nextMark, paperAssignments, paperScoreProblem, papersFinishHomework, resultText, sectionName, weakTopics, lessonPapers, papersGiven, searchPapers, withPaperLines, withoutPaperLines } from '../src/utils/pastPapers.js';
 
 // Ids → papers
 assert.equal(paperOf('khs02-y8-t4-pa-q7').paper.title, undefined);
@@ -51,4 +52,16 @@ assert.equal(none.length, 0); assert.equal(rev.count, 3);
 assert.deepEqual(reviewItems(rev, { qs: [['q1', '1', ''], ['q2', '2', ''], ['q3', '3a', 's2']] }).map((i) => [i.id, i.title, i.who.map((w) => w.name).join('')]), [['q1', 'Q1', 'A'], ['q3', 'Q3a · Section 2', 'AB'], ['old', 'Question', 'A']]);
 assert.deepEqual(papersToReview([lesson('A', '2026-12-08')]), []);
 assert.deepEqual(buildPaperResult(Q, { q1: 'x' }, { markedAt: 'n', reviewed: ['q1', 'q3'] }).reviewed, ['q1']);   // re-marking keeps what was reviewed
+// Printed marks
+const mk = applyMarks({ id: 'p', qs: [['a', '1', '', 't1'], ['b', '11a', '', 't1'], ['c', '11b1', '', 't2']] }, { 1: 1, '11ai': 2, '11aii': 3, '11bi': 2, '11c': 4 });
+assert.equal(mk.problem, undefined); assert.equal(mk.paper.total, 12);
+assert.deepEqual(mk.paper.qs.map((q) => [q[0], q[4]]), [['a', 1], ['b', 5], ['c', 2], ['~11c', 4]]);
+assert.ok(applyMarks({ id: 'p', qs: [['a', '24a', '', 't'], ['b', '24b', '', 't']] }, { 24: 5 }).problem);   // the split is not printed: never guessed
+assert.deepEqual([nextGot(undefined, 1), nextGot(0, 1), nextGot(undefined, 3), nextGot(0, 3), nextGot(1, 3), nextGot(2, 3), nextGot('h', 3)], [0, '', 0, 1, 2, '', 2]);
+assert.equal(gotMarks('x', 3), 0);
+const pr = buildPaperResult(mk.paper.qs, { b: 3, '~11c': 0 }, { paperTotal: 12, markedAt: 'n', reviewed: ['b', 'c'] });
+assert.deepEqual(pr, { marks: { b: 3, '~11c': 0 }, right: 2, count: 4, score: 6, total: 12, reviewed: ['b'], markedAt: 'n' });
+assert.deepEqual(weakTopics(mk.paper, pr.marks).map((t) => [t.id, t.lost, t.count]), [['t1', 2, 6]]);
+assert.deepEqual(papersToReview([lesson('A', '2026-12-08', { paperMarks: { a: pr } })]), []);   // b reviewed, ~11c not in the bank
+for (const [id, t] of Object.entries(JSON.parse(fs.readFileSync('tools/content/paper-marks.json', 'utf8')))) assert.ok([70, 100].includes(Object.values(t).reduce((n, m) => n + m, 0)), id);
 console.log('past papers: ok');

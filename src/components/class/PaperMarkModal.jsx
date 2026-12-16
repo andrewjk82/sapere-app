@@ -3,10 +3,11 @@ import { createPortal } from 'react-dom';
 import { doc, updateDoc } from 'firebase/firestore';
 import { db } from '../../firebase/config';
 import { getPastPaper } from '../../services/contentLoader';
-import { buildPaperResult, nextMark, paperScoreProblem, papersFinishHomework, sectionName, weakTopics } from '../../utils/pastPapers';
+import { buildPaperResult, gotMarks, inBank, nextGot, nextMark, paperScoreProblem, papersFinishHomework, sectionName, weakTopics } from '../../utils/pastPapers';
 import { useToast } from '../../context/ToastContext';
 
 // Marks one student's past paper: every question starts as right, tap a number for wrong, again for half, again for right.
+// When the paper's printed marks are known, tapping gives 0, 1, 2 … marks and the paper's score adds up by itself.
 const WORD = { '': 'right', x: 'wrong', h: 'half right' };
 
 export default function PaperMarkModal({ session, paper, result, onSaved, onClose }) {
@@ -33,17 +34,18 @@ export default function PaperMarkModal({ session, paper, result, onSaved, onClos
     (data?.qs || []).forEach((q) => { if (!map.has(q[2])) map.set(q[2], []); map.get(q[2]).push(q); });
     return [...map.entries()];
   }, [data]);
-  const summary = data && buildPaperResult(data.qs, marks, {});
+  const paperTotal = data?.total || 0;
+  const summary = data && buildPaperResult(data.qs, marks, { paperTotal });
   const topics = data ? weakTopics(data, marks) : [];
-  const scoreProblem = paperScoreProblem(score, total);
+  const scoreProblem = paperTotal ? '' : paperScoreProblem(score, total);
 
-  const tap = (id) => { setDirty(true); setMarks((cur) => ({ ...cur, [id]: nextMark(cur[id]) })); };
+  const tap = (id, max) => { setDirty(true); setMarks((cur) => ({ ...cur, [id]: max ? nextGot(cur[id], max) : nextMark(cur[id]) })); };
   const close = () => { if (!dirty || window.confirm('Close without saving the marks?')) onClose(); };
 
   const save = async () => {
     setSaving(true);
     const now = new Date().toISOString();
-    const paperMarks = { ...(session.paperMarks || {}), [paper.id]: buildPaperResult(data.qs, marks, { score, total, markedAt: now, reviewed: result?.reviewed }) };
+    const paperMarks = { ...(session.paperMarks || {}), [paper.id]: buildPaperResult(data.qs, marks, { score, total, paperTotal, markedAt: now, reviewed: result?.reviewed }) };
     const finish = !session.isHomeworkCompleted && papersFinishHomework(session, paperMarks) ? { isHomeworkCompleted: true, homeworkCompletedAt: now } : {};
     try {
       await updateDoc(doc(db, 'sessions', session.id), { [`paperMarks.${paper.id}`]: paperMarks[paper.id], ...finish });
@@ -69,12 +71,19 @@ export default function PaperMarkModal({ session, paper, result, onSaved, onClos
         {!data && !problem && <p className="cls-muted">Loading…</p>}
         {data && (
           <>
-            <p className="cls-pm-help">Tap once for wrong ✗, twice for half ½. The rest count as right.</p>
+            <p className="cls-pm-help">{paperTotal
+              ? 'Every question starts with full marks. Tap for 0, tap again to add a mark.'
+              : 'Tap once for wrong ✗, twice for half ½. The rest count as right.'}</p>
             {sections.map(([token, qs]) => (
               <div key={token || 'main'}>
                 {token && <p className="cls-modal-label">{sectionName(token)}</p>}
                 <div className="cls-pm-grid">
-                  {qs.map(([id, label, , topicId]) => (
+                  {qs.map(([id, label, , topicId, max]) => max ? (
+                    <button key={id} type="button" className={`cls-pm-q cls-pm-q--marks${gotMarks(marks[id], max) >= max ? '' : gotMarks(marks[id], max) > 0 ? ' is-h' : ' is-x'}`}
+                      title={inBank(id) ? data.topics[topicId] : 'Not in the question bank'} aria-label={`Question ${label}, ${gotMarks(marks[id], max)} of ${max} marks`} onClick={() => tap(id, max)}>
+                      {label}<small>{gotMarks(marks[id], max)}/{max}</small>
+                    </button>
+                  ) : (
                     <button key={id} type="button" className={`cls-pm-q${marks[id] ? ` is-${marks[id]}` : ''}`} title={data.topics[topicId]}
                       aria-label={`Question ${label}, ${WORD[marks[id] || '']}`} onClick={() => tap(id)}>
                       {label}{marks[id] && <i aria-hidden="true">{marks[id] === 'x' ? '✗' : '½'}</i>}
@@ -85,21 +94,23 @@ export default function PaperMarkModal({ session, paper, result, onSaved, onClos
             ))}
             {topics.length > 0 && (
               <>
-                <p className="cls-modal-label">Wrong by topic</p>
+                <p className="cls-modal-label">{paperTotal ? 'Marks lost by topic' : 'Wrong by topic'}</p>
                 <ul className="cls-pm-topics">
                   {topics.map((t) => <li key={t.id}><span>{t.title}</span><b>{t.lost} of {t.count}</b></li>)}
                 </ul>
               </>
             )}
-            <p className="cls-modal-label">Mark on the paper (optional)</p>
-            <div className="cls-pm-score">
+            {!paperTotal && <p className="cls-modal-label">Mark on the paper (optional)</p>}
+            {!paperTotal && <div className="cls-pm-score">
               <input type="number" inputMode="decimal" min="0" step="0.5" value={score} aria-label="Mark" onChange={(e) => { setScore(e.target.value); setDirty(true); }} />
               <span>out of</span>
               <input type="number" inputMode="decimal" min="0" value={total} aria-label="Total marks" onChange={(e) => { setTotal(e.target.value); setDirty(true); }} />
               {scoreProblem && <small role="alert">{scoreProblem}</small>}
-            </div>
+            </div>}
             <div className="cls-pm-foot">
-              <span aria-live="polite"><b>{summary.right}</b> / {summary.count} questions right</span>
+              <span aria-live="polite">{paperTotal
+                ? <><b>{summary.score}</b> / {paperTotal} marks ({Math.round((summary.score / paperTotal) * 100)}%)</>
+                : <><b>{summary.right}</b> / {summary.count} questions right</>}</span>
               <button type="button" className="cls-link" onClick={close}>Cancel</button>
               <button type="button" className="cls-save" disabled={saving || Boolean(scoreProblem)} onClick={save}>{saving ? 'Saving…' : 'Save marks'}</button>
             </div>

@@ -265,3 +265,29 @@ export const buildPapers = (entries) => {
   out.sort((a, b) => a.grade - b.grade || natural(a.school, b.school) || (b.year || 0) - (a.year || 0) || natural(a.title, b.title));
   return { papers: out };
 };
+
+const ROMAN = ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x'];
+// Some imports number sub-parts 11c1, 11c2 where the paper prints (c)(i), (c)(ii).
+const printed = (label) => label.replace(/^(\d+[a-z])(\d+)$/, (all, a, n) => (ROMAN[n - 1] ? a + ROMAN[n - 1] : all));
+const isPartOf = (whole, part) => part !== whole && part.startsWith(whole) && !/\d/.test(part[whole.length]);
+
+/**
+ * Marks exactly as printed on the paper (tools/content/paper-marks.json: { paperId: { '11ai': 2, … } }), put on the questions as a
+ * fifth value, plus `total`. A part the bank does not have becomes a row with the id '~<label>' so the total stays the
+ * paper's own. When a bank question cannot be given its printed marks the paper is returned unchanged with the reason.
+ */
+export const applyMarks = (paper, table) => {
+  if (!table) return { paper };
+  const used = new Set();
+  const qs = [];
+  for (const row of paper.qs) {
+    const label = printed(row[1]);
+    const parts = table[label] ? [label] : Object.keys(table).filter((l) => isPartOf(label, l) && !paper.qs.some((r) => printed(r[1]) === l));
+    if (!parts.length || parts.some((l) => used.has(l))) return { paper, problem: `${paper.id}: no printed marks for ${row[1]}` };
+    parts.forEach((l) => used.add(l));
+    qs.push([...row.slice(0, 4), parts.reduce((n, l) => n + table[l], 0)]);
+  }
+  for (const [label, marks] of Object.entries(table)) if (!used.has(label)) qs.push([`~${label}`, label, '', '', marks]);
+  qs.sort((a, b) => natural(a[2], b[2]) || natural(a[1], b[1]));
+  return { paper: { ...paper, qs, total: Object.values(table).reduce((n, m) => n + m, 0) } };
+};
