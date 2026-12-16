@@ -21,6 +21,13 @@ A topicId can appear under several chapters (exam papers tag questions with curr
 `manifest.topics[topicId]` lists every file that carries it.
 `npm run content:validate:report` writes `_export/validate-report.json` with every error/warning.
 
+## Past papers
+`tools/content/papers.mjs` says which question ids belong to which exam paper; the build publishes the list that
+"Assign homework › Past papers" shows. It only reads the chapters. When you add a paper:
+- ids like `khs02-y8-t4-pa-q7` (`<school code><yy>-y<grade>-<task>-…`, code listed in `AUTO`) appear by themselves;
+- any other id shape needs one line in `PAPERS`.
+Run `npm run content:papers` to check: it prints every paper and the exam-like ids not in the register.
+
 ## Provenance
 Built once by `tools/content/normalize.mjs` from the Firestore export + `src/constants/seed*.js`
 using field-level merge rules (see `_export/P0-REPORT.md`). **Do not re-run normalize after hand

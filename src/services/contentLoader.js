@@ -73,6 +73,15 @@ export const getHomeworkQuestionIndex = async () => {
   return homeworkQuestionIndexCache;
 };
 
+/** The past-paper list: [{ id, title, school, year, grade, exam, course?, count, file }] (tools/content/papers.mjs). */
+let papersCache = null;
+export const getPastPapers = () => {
+  if (!papersCache) papersCache = getManifest()
+    .then((m) => (m.papers ? fetchJson(`/content/${m.papers}`) : []))
+    .catch((e) => { papersCache = null; throw e; });
+  return papersCache;
+};
+
 // ---------- legacy shape adapter (shared with api/content.js) ----------------------------------
 import { toLegacy } from '../../content/legacy.js';
 export { toLegacy };
