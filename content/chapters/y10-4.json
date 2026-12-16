@@ -745,6 +745,42 @@
               "work": "\\((-1, -2)\\)"
             }
           ]
+        },
+        {
+          "id": "hurlstone2019-y10-q32",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The interval \\(AB\\) has endpoints \\(A(-3, 1)\\) and \\(B(7, 5)\\). Find the distance of \\(AB\\).",
+          "options": [
+            "\\(2\\sqrt{14}\\)",
+            "\\(4\\sqrt{29}\\)",
+            "\\(\\sqrt{52}\\)",
+            "\\(2\\sqrt{29}\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the distance formula \\(d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\\) and simplify the surd.",
+          "keyPoints": [
+            {
+              "text": "distance of \\(AB\\)",
+              "note": "Watch the double negative in \\(7 - (-3) = 10\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(A(-3, 1)\\) and \\(B(7, 5)\\) into the distance formula.",
+              "work": "\\(AB = \\sqrt{(7 - (-3))^2 + (5 - 1)^2}\\)"
+            },
+            {
+              "explain": "Evaluate the differences inside the brackets and square them.",
+              "work": "\\(AB = \\sqrt{10^2 + 4^2} = \\sqrt{100 + 16} = \\sqrt{116}\\)"
+            },
+            {
+              "explain": "Simplify the surd by factoring out \\(4\\).",
+              "work": "\\(AB = \\sqrt{4 \\times 29} = 2\\sqrt{29}\\)"
+            }
+          ]
         }
       ]
     },
@@ -1409,6 +1445,78 @@
             {
               "explain": "Simplify to find the gradient.",
               "work": "\\(1\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "What is the gradient of the line with equation \\(4x + 2y - 7 = 0\\)?",
+          "options": [
+            "\\(-\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(-2\\)",
+            "\\(2\\)"
+          ],
+          "answer": 2,
+          "hint": "Rearrange the equation into gradient-intercept form \\(y = mx + c\\) and read off the coefficient \\(m\\).",
+          "keyPoints": [
+            {
+              "text": "gradient of the line",
+              "note": "Isolate \\(y\\) first so the coefficient of \\(x\\) gives the gradient \\(m\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Move \\(4x\\) and \\(-7\\) to the right-hand side of the equation.",
+              "work": "\\(2y = -4x + 7\\)"
+            },
+            {
+              "explain": "Divide every term by \\(2\\) to write in the form \\(y = mx + c\\).",
+              "work": "\\(y = -2x + \\dfrac{7}{2}\\)"
+            },
+            {
+              "explain": "Read off the gradient \\(m\\) as the coefficient of \\(x\\).",
+              "work": "\\(m = -2\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q34",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "What is the angle of inclination to the positive \\(x\\)-axis of a line with gradient \\(-1\\)?",
+          "options": [
+            "\\(45^\\circ\\)",
+            "\\(135^\\circ\\)",
+            "\\(-45^\\circ\\)",
+            "\\(120^\\circ\\)"
+          ],
+          "answer": 1,
+          "hint": "Use \\(\\tan\\theta = m = -1\\) with \\(0^\\circ \\le \\theta < 180^\\circ\\); a negative gradient gives an obtuse angle.",
+          "keyPoints": [
+            {
+              "text": "angle of inclination",
+              "note": "For negative gradient \\(m = -1\\), \\(\\theta = 180^\\circ - 45^\\circ = 135^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Relate gradient \\(m\\) to the angle of inclination \\(\\theta\\) using \\(\\tan\\theta = m\\).",
+              "work": "\\(\\tan\\theta = -1\\)"
+            },
+            {
+              "explain": "Find the acute reference angle where \\(\\tan\\alpha = 1\\): \\(\\alpha = 45^\\circ\\).",
+              "work": "\\(\\alpha = 45^\\circ\\)"
+            },
+            {
+              "explain": "Since \\(m < 0\\), the angle of inclination is obtuse (\\(90^\\circ < \\theta < 180^\\circ\\)), so subtract from \\(180^\\circ\\).",
+              "work": "\\(\\theta = 180^\\circ - 45^\\circ = 135^\\circ\\)"
             }
           ]
         }
@@ -3454,6 +3562,46 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hurlstone2019-y10-q35",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Line \\(1\\) has a gradient of \\(2\\). Line \\(2\\) is perpendicular to Line \\(1\\) and passes through the midpoint of \\((-6, -2)\\) and \\((-4, 20)\\). Find the equation in gradient-intercept form of Line \\(2\\).",
+          "options": [
+            "\\(y = -\\dfrac{1}{2}x + \\dfrac{23}{2}\\)",
+            "\\(y = 2x + 19\\)",
+            "\\(y = -\\dfrac{1}{2}x + \\dfrac{13}{2}\\)",
+            "\\(y = -\\dfrac{1}{2}x + 4\\)"
+          ],
+          "answer": 2,
+          "hint": "Use \\(m_1 m_2 = -1\\) for the perpendicular gradient, find the midpoint of the two given points, then apply \\(y - y_1 = m(x - x_1)\\).",
+          "keyPoints": [
+            {
+              "text": "perpendicular to Line \\(1\\)",
+              "note": "Perpendicular gradient is the negative reciprocal: \\(m_2 = -\\dfrac{1}{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the perpendicular gradient \\(m_2\\) using \\(m_1 m_2 = -1\\).",
+              "work": "\\(m_2 = -\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Find the midpoint \\(M\\) of \\((-6, -2)\\) and \\((-4, 20)\\).",
+              "work": "\\(M = \\left(\\dfrac{-6 + (-4)}{2}, \\; \\dfrac{-2 + 20}{2}\\right) = (-5, 9)\\)"
+            },
+            {
+              "explain": "Substitute \\(m_2 = -\\dfrac{1}{2}\\) and \\((-5, 9)\\) into the point-gradient formula.",
+              "work": "\\(y - 9 = -\\dfrac{1}{2}(x - (-5)) = -\\dfrac{1}{2}x - \\dfrac{5}{2}\\)"
+            },
+            {
+              "explain": "Add \\(9 = \\dfrac{18}{2}\\) to both sides to write in gradient-intercept form.",
+              "work": "\\(y = -\\dfrac{1}{2}x + \\dfrac{13}{2}\\)"
+            }
+          ]
         }
       ]
     },
@@ -5046,6 +5194,46 @@
             {
               "explain": "Multiply s = 6 by 6 to find John's current age.",
               "work": "\\text{John} = 6 \\times 6 = 36\\text{ years}"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q38",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The sum of the digits of a two-digit number is \\(11\\). If we interchange the digits then the new number formed is \\(45\\) less than the original number. Find the original number.",
+          "options": [
+            "\\(38\\)",
+            "\\(83\\)",
+            "\\(74\\)",
+            "\\(92\\)"
+          ],
+          "answer": 1,
+          "hint": "Let the tens digit be \\(t\\) and units digit be \\(u\\), so the number is \\(10t + u\\) and the interchanged number is \\(10u + t\\).",
+          "keyPoints": [
+            {
+              "text": "interchange the digits",
+              "note": "A two-digit number with tens digit \\(t\\) and units digit \\(u\\) has value \\(10t + u\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(t\\) be the tens digit and \\(u\\) be the units digit. The first condition gives \\(t + u = 11\\).",
+              "work": "\\(t + u = 11\\)"
+            },
+            {
+              "explain": "Write the second condition using place value: the interchanged number \\(10u + t\\) is \\(45\\) less than \\(10t + u\\).",
+              "work": "\\(10u + t = (10t + u) - 45 \\implies 9t - 9u = 45 \\implies t - u = 5\\)"
+            },
+            {
+              "explain": "Add the two simultaneous equations \\(t + u = 11\\) and \\(t - u = 5\\) to eliminate \\(u\\).",
+              "work": "\\(2t = 16 \\implies t = 8\\)"
+            },
+            {
+              "explain": "Substitute \\(t = 8\\) into \\(t + u = 11\\) to get \\(u = 3\\), giving the original number \\(83\\) (check: \\(83 - 38 = 45\\)).",
+              "work": "\\(u = 3 \\implies 83\\)"
             }
           ]
         }

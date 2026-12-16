@@ -3651,6 +3651,114 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 205\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"55,68 88,28 148,74 134,185\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"55\" y1=\"68\" x2=\"148\" y2=\"74\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/>\n    <polyline points=\"81,36 89,43 96,34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polyline points=\"136,74 135,86 147,87\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"38\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"84\" y=\"20\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"156\" y=\"78\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"130\" y=\"200\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"56\" y=\"44\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">6</text>\n    <text x=\"122\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">8</text>\n    \n  </svg>"
           }
+        },
+        {
+          "id": "hurlstone2019-y10-q17",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Which of the following represents the solutions to the equation \\((2x - 8)(x + 3) = 0\\)?",
+          "options": [
+            "\\(x = 4, \\; x = -3\\)",
+            "\\(x = -8, \\; x = 3\\)",
+            "\\(x = 4, \\; x = 3\\)",
+            "\\(x = 8, \\; x = -3\\)"
+          ],
+          "answer": 0,
+          "hint": "Apply the Null Factor Law: set each factor equal to \\(0\\) and solve both linear equations.",
+          "keyPoints": [
+            {
+              "text": "\\((2x - 8)(x + 3) = 0\\)",
+              "note": "Set \\(2x - 8 = 0\\) and \\(x + 3 = 0\\) separately."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the Null Factor Law so that at least one factor equals zero.",
+              "work": "\\(2x - 8 = 0 \\quad \\text{or} \\quad x + 3 = 0\\)"
+            },
+            {
+              "explain": "Solve the first linear equation for \\(x\\).",
+              "work": "\\(2x = 8 \\implies x = 4\\)"
+            },
+            {
+              "explain": "Solve the second linear equation for \\(x\\).",
+              "work": "\\(x = -3\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q49",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve the equation \\(x^2 = 9x\\).",
+          "options": [
+            "\\(x = 0\\) or \\(x = 9\\)",
+            "\\(x = 9\\)",
+            "\\(x = \\pm 3\\)",
+            "\\(x = 0\\) or \\(x = -9\\)"
+          ],
+          "answer": 0,
+          "hint": "Move \\(9x\\) to the left-hand side and factor out \\(x\\) — never divide both sides by \\(x\\) or you will lose the solution \\(x = 0\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 = 9x\\)",
+              "note": "Always rearrange to \\(= 0\\) and factorise: \\(x(x - 9) = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(9x\\) from both sides so the right-hand side is zero.",
+              "work": "\\(x^2 - 9x = 0\\)"
+            },
+            {
+              "explain": "Factor out the common factor \\(x\\).",
+              "work": "\\(x(x - 9) = 0\\)"
+            },
+            {
+              "explain": "Apply the Null Factor Law to obtain both solutions.",
+              "work": "\\(x = 0 \\quad \\text{or} \\quad x = 9\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q53a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(4x^2 - 20x + 25 = 0\\), giving your answer(s) in simplest exact form.",
+          "options": [
+            "\\(x = \\dfrac{5}{2}\\)",
+            "\\(x = -\\dfrac{5}{2}\\)",
+            "\\(x = \\pm\\dfrac{5}{2}\\)",
+            "\\(x = \\dfrac{5}{4}\\)"
+          ],
+          "answer": 0,
+          "hint": "Recognise \\(4x^2 - 20x + 25\\) as a perfect square \\((2x - 5)^2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(4x^2 - 20x + 25 = 0\\)",
+              "note": "\\((2x)^2 - 2(2x)(5) + 5^2 = (2x - 5)^2 = 0\\), giving one repeated root."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise the left-hand side as a perfect square trinomial: \\((2x)^2 - 2(2x)(5) + 5^2\\).",
+              "work": "\\((2x - 5)^2 = 0\\)"
+            },
+            {
+              "explain": "Set the repeated factor equal to zero.",
+              "work": "\\(2x - 5 = 0\\)"
+            },
+            {
+              "explain": "Solve for \\(x\\) in simplest exact form.",
+              "work": "\\(2x = 5 \\implies x = \\dfrac{5}{2}\\)"
+            }
+          ]
         }
       ]
     },
@@ -4090,6 +4198,46 @@
             {
               "explain": "Round to \\(2\\) decimal places.",
               "work": "\\(x = -1.44\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q53b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find the values of \\(x\\) that would solve the equation \\(x^4 - 13x^2 + 36 = 0\\) by substituting \\(u\\) for \\(x^2\\).",
+          "options": [
+            "\\(x = 2, \\; 3\\)",
+            "\\(x = \\pm 2, \\; \\pm 3\\)",
+            "\\(x = 4, \\; 9\\)",
+            "\\(x = \\pm 4, \\; \\pm 9\\)"
+          ],
+          "answer": 1,
+          "hint": "Let \\(u = x^2\\) to solve \\(u^2 - 13u + 36 = 0\\) first, then take both positive and negative square roots of each value of \\(u\\).",
+          "keyPoints": [
+            {
+              "text": "substituting \\(u\\) for \\(x^2\\)",
+              "note": "Once you find \\(u = 4\\) and \\(u = 9\\), remember \\(x^2 = u\\) gives \\(\\pm\\) solutions!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(u = x^2\\) (so \\(x^4 = u^2\\)) to form a quadratic equation in \\(u\\).",
+              "work": "\\(u^2 - 13u + 36 = 0\\)"
+            },
+            {
+              "explain": "Factorise the quadratic in \\(u\\) (two numbers multiplying to \\(36\\) and adding to \\(-13\\) are \\(-4\\) and \\(-9\\)).",
+              "work": "\\((u - 4)(u - 9) = 0 \\implies u = 4 \\text{ or } u = 9\\)"
+            },
+            {
+              "explain": "Substitute \\(x^2\\) back for \\(u\\) and solve both equations.",
+              "work": "\\(x^2 = 4 \\implies x = \\pm 2, \\quad x^2 = 9 \\implies x = \\pm 3\\)"
+            },
+            {
+              "explain": "List all four real solutions.",
+              "work": "\\(x = -3, \\; -2, \\; 2, \\; 3\\)"
             }
           ]
         }
@@ -4576,6 +4724,77 @@
             {
               "explain": "Subtract \\(\\dfrac{7}{2}\\) from both sides.",
               "work": "\\(x = \\dfrac{-7 \\pm \\sqrt{61}}{2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q19",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Which of the following represents the solution to the equation \\((x + 5)^2 = 3\\)?",
+          "options": [
+            "\\(x = 5 + \\sqrt{3}\\)",
+            "\\(x = -5 \\pm 3\\)",
+            "\\(x = -5 \\pm \\sqrt{3}\\)",
+            "\\(x = 5 \\pm \\sqrt{3}\\)"
+          ],
+          "answer": 2,
+          "hint": "Take the positive and negative square root of both sides first, then subtract \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "\\((x + 5)^2 = 3\\)",
+              "note": "Remember the \\(\\pm\\) sign when taking the square root of \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Take the square root of both sides, including both positive and negative roots.",
+              "work": "\\(x + 5 = \\pm\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Subtract \\(5\\) from both sides to isolate \\(x\\).",
+              "work": "\\(x = -5 \\pm \\sqrt{3}\\)"
+            },
+            {
+              "explain": "State the exact solutions.",
+              "work": "\\(x = -5 \\pm \\sqrt{3}\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q54",
+          "type": "review",
+          "manual": true,
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "Mary factorised the quadratic equation \\(x^2 - 4x - 7 = 0\\) by completing the square, but there are at least two mistakes in her solution: Line 1: \\(x^2 - 4x - 7 = 0\\); Line 2: \\(x^2 - 4x = 7\\); Line 3: \\(x^2 - 4x + 4 = 7 + 4\\); Line 4: \\((x - 4)^2 = 11\\); Line 5: \\(x - 4 = \\sqrt{11}\\); Line 6: \\(x = -4 + \\sqrt{11}\\). Identify the lines with mistakes, then write the correct solution.",
+          "answer": "Mistakes occur on Line 4 (\\(x^2 - 4x + 4 = (x - 2)^2\\), not \\((x - 4)^2\\)), Line 5 (missing \\(\\pm\\) when taking the square root), and Line 6 (adding \\(2\\), not subtracting \\(4\\)). Correct solution: \\(x^2 - 4x + 4 = 11 \\implies (x - 2)^2 = 11 \\implies x - 2 = \\pm\\sqrt{11} \\implies x = 2 \\pm \\sqrt{11}\\).",
+          "hint": "Check each line from Line 4 onwards: how does \\(x^2 - 4x + 4\\) factorise, what symbol is needed when taking a square root, and what happens when moving \\(-2\\) to the right-hand side?",
+          "keyPoints": [
+            {
+              "text": "completing the square",
+              "note": "Check Line 4 (\\((x - 2)^2\\)), Line 5 (\\(\\pm\\sqrt{11}\\)), and Line 6 (\\(x = 2 \\pm \\sqrt{11}\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Verify Lines 1–3: moving \\(-7\\) to the right and adding \\(\\left(\\dfrac{-4}{2}\\right)^2 = 4\\) to both sides is correct.",
+              "work": "\\(x^2 - 4x + 4 = 7 + 4 = 11\\)"
+            },
+            {
+              "explain": "Spot Mistake 1 (Line 4): \\(x^2 - 4x + 4\\) factorises to \\((x - 2)^2\\), NOT \\((x - 4)^2\\).",
+              "work": "\\((x - 2)^2 = 11\\)"
+            },
+            {
+              "explain": "Spot Mistake 2 (Line 5): taking the square root requires BOTH positive and negative roots (\\(\\pm\\)).",
+              "work": "\\(x - 2 = \\pm\\sqrt{11}\\)"
+            },
+            {
+              "explain": "Spot Mistake 3 (Line 6): add \\(2\\) to both sides (Mary subtracted \\(4\\) instead of adding).",
+              "work": "\\(x = 2 \\pm \\sqrt{11}\\)"
             }
           ]
         }
@@ -5266,6 +5485,42 @@
             {
               "explain": "Compute both decimal solutions to \\(2\\) decimal places.",
               "work": "\\(x \\approx 0.68 \\text{ or } x \\approx -0.88\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q20",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The quadratic formula gives the solutions to equations of the form \\(ax^2 + bx + c = 0\\). In order to solve \\(3 - x + 2x^2 = 0\\) using the quadratic formula, which of the following represent the respective values for \\(a, b\\) and \\(c\\)?",
+          "options": [
+            "\\(3, \\; -1\\) and \\(2\\)",
+            "\\(2, \\; 1\\) and \\(3\\)",
+            "\\(2, \\; -x\\) and \\(3\\)",
+            "\\(2, \\; -1\\) and \\(3\\)"
+          ],
+          "answer": 3,
+          "hint": "Reorder the terms in descending powers of \\(x\\) first: \\(ax^2 + bx + c = 0\\).",
+          "keyPoints": [
+            {
+              "text": "\\(3 - x + 2x^2 = 0\\)",
+              "note": "\\(a\\) is always the coefficient of \\(x^2\\), \\(b\\) of \\(x\\), and \\(c\\) is the constant."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the equation in standard descending order \\(ax^2 + bx + c = 0\\).",
+              "work": "\\(2x^2 - x + 3 = 0\\)"
+            },
+            {
+              "explain": "Match the coefficients term by term: \\(2x^2 + (-1)x + 3 = 0\\).",
+              "work": "\\(a = 2, \\quad b = -1, \\quad c = 3\\)"
+            },
+            {
+              "explain": "State the values of \\(a, b\\) and \\(c\\) in order.",
+              "work": "\\(2, \\; -1, \\; 3\\)"
             }
           ]
         }

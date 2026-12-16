@@ -3945,6 +3945,78 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hurlstone2019-y10-q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(\\dfrac{28u^5 y^2}{8u^2 y^2}\\).",
+          "options": [
+            "\\(7u^3\\)",
+            "\\(\\dfrac{7u^3}{2}\\)",
+            "\\(\\dfrac{7u^3 y}{2}\\)",
+            "\\(7u^3 y\\)"
+          ],
+          "answer": 1,
+          "hint": "Simplify the numerical fraction \\(\\dfrac{28}{8}\\) by dividing by \\(4\\), and subtract indices of matching bases.",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{28u^5 y^2}{8u^2 y^2}\\)",
+              "note": "Cancel \\(y^2\\) completely (\\(y^{2-2} = y^0 = 1\\)) and simplify \\(\\dfrac{28}{8} = \\dfrac{7}{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify the numerical coefficients by dividing numerator and denominator by \\(4\\).",
+              "work": "\\(\\dfrac{28}{8} = \\dfrac{7}{2}\\)"
+            },
+            {
+              "explain": "Apply the quotient index law \\(\\dfrac{a^m}{a^n} = a^{m-n}\\) to both \\(u\\) and \\(y\\).",
+              "work": "\\(\\dfrac{u^5}{u^2} = u^{5-2} = u^3, \\quad \\dfrac{y^2}{y^2} = y^0 = 1\\)"
+            },
+            {
+              "explain": "Combine the simplified parts.",
+              "work": "\\(\\dfrac{7u^3}{2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q30",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Write \\(10w^{-4}\\) using a positive power.",
+          "options": [
+            "\\(\\dfrac{1}{10w^4}\\)",
+            "\\(\\dfrac{10}{w^4}\\)",
+            "\\(-10w^4\\)",
+            "\\(\\dfrac{w^4}{10}\\)"
+          ],
+          "answer": 1,
+          "hint": "The negative exponent \\(-4\\) applies ONLY to \\(w\\), not to the coefficient \\(10\\).",
+          "keyPoints": [
+            {
+              "text": "\\(10w^{-4}\\)",
+              "note": "Keep \\(10\\) in the numerator and move \\(w^{-4}\\) to the denominator as \\(w^4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Notice that the exponent \\(-4\\) acts only on \\(w\\), while \\(10\\) has an exponent of \\(1\\).",
+              "work": "\\(10w^{-4} = 10 \\times w^{-4}\\)"
+            },
+            {
+              "explain": "Apply the negative index law \\(a^{-n} = \\dfrac{1}{a^n}\\) to \\(w^{-4}\\).",
+              "work": "\\(= 10 \\times \\dfrac{1}{w^4}\\)"
+            },
+            {
+              "explain": "Write as a single fraction with a positive power.",
+              "work": "\\(= \\dfrac{10}{w^4}\\)"
+            }
+          ]
         }
       ]
     },
@@ -4255,6 +4327,42 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hurlstone2019-y10-q33",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Evaluate \\((2.7 \\times 10^5) - (5 \\times 10^3)\\), giving your answer in scientific notation.",
+          "options": [
+            "\\(2.65 \\times 10^5\\)",
+            "\\(2.2 \\times 10^5\\)",
+            "\\(2.65 \\times 10^3\\)",
+            "\\(-2.3 \\times 10^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert both terms to ordinary numbers (or to the same power of \\(10\\)), subtract, and write back in scientific notation.",
+          "keyPoints": [
+            {
+              "text": "scientific notation",
+              "note": "Rewrite \\(5 \\times 10^3 = 0.05 \\times 10^5\\) so both terms have the same power of \\(10\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert both numbers to ordinary form.",
+              "work": "\\(2.7 \\times 10^5 = 270\\,000, \\quad 5 \\times 10^3 = 5000\\)"
+            },
+            {
+              "explain": "Subtract the two numbers.",
+              "work": "\\(270\\,000 - 5000 = 265\\,000\\)"
+            },
+            {
+              "explain": "Convert \\(265\\,000\\) back into scientific notation.",
+              "work": "\\(2.65 \\times 10^5\\)"
+            }
+          ]
         }
       ]
     },
@@ -4633,6 +4741,42 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hurlstone2019-y10-q37",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(\\left(\\dfrac{8a^{-6}}{b^{18}}\\right)^{\\frac{2}{3}}\\), expressing your answer with positive indices.",
+          "options": [
+            "\\(\\dfrac{4}{a^4 b^{12}}\\)",
+            "\\(\\dfrac{4a^4}{b^{12}}\\)",
+            "\\(\\dfrac{16}{a^4 b^{12}}\\)",
+            "\\(\\dfrac{4}{a^9 b^{27}}\\)"
+          ],
+          "answer": 0,
+          "hint": "Raise each factor inside the brackets to the power \\(\\dfrac{2}{3}\\) (note \\(8^{\\frac{2}{3}} = (\\sqrt[3]{8})^2 = 4\\)), then move any negative power to the denominator.",
+          "keyPoints": [
+            {
+              "text": "positive indices",
+              "note": "Multiply each exponent by \\(\\dfrac{2}{3}\\), and evaluate \\(8^{\\frac{2}{3}} = 4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the power \\(\\dfrac{2}{3}\\) to every factor in the numerator and denominator.",
+              "work": "\\(\\dfrac{8^{\\frac{2}{3}} \\cdot a^{-6 \\times \\frac{2}{3}}}{b^{18 \\times \\frac{2}{3}}}\\)"
+            },
+            {
+              "explain": "Evaluate \\(8^{\\frac{2}{3}} = (\\sqrt[3]{8})^2 = 2^2 = 4\\) and simplify the exponents.",
+              "work": "\\(= \\dfrac{4a^{-4}}{b^{12}}\\)"
+            },
+            {
+              "explain": "Move \\(a^{-4}\\) to the denominator so all indices are positive.",
+              "work": "\\(= \\dfrac{4}{a^4 b^{12}}\\)"
+            }
+          ]
         }
       ]
     },

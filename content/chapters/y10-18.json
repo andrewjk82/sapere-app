@@ -2732,6 +2732,129 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 152\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"40\" y=\"8\" width=\"180\" height=\"24\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"85\" y=\"25\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">Score</text>\n    <text x=\"175\" y=\"25\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">Frequency</text>\n  \n      <rect x=\"40\" y=\"32\" width=\"90\" height=\"22\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n      <rect x=\"130\" y=\"32\" width=\"90\" height=\"22\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n      <text x=\"85\" y=\"48\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">11</text>\n      <text x=\"175\" y=\"48\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">5</text>\n    \n      <rect x=\"40\" y=\"54\" width=\"90\" height=\"22\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n      <rect x=\"130\" y=\"54\" width=\"90\" height=\"22\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n      <text x=\"85\" y=\"70\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">12</text>\n      <text x=\"175\" y=\"70\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">4</text>\n    \n      <rect x=\"40\" y=\"76\" width=\"90\" height=\"22\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n      <rect x=\"130\" y=\"76\" width=\"90\" height=\"22\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n      <text x=\"85\" y=\"92\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">13</text>\n      <text x=\"175\" y=\"92\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">1</text>\n    \n      <rect x=\"40\" y=\"98\" width=\"90\" height=\"22\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n      <rect x=\"130\" y=\"98\" width=\"90\" height=\"22\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n      <text x=\"85\" y=\"114\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">14</text>\n      <text x=\"175\" y=\"114\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">6</text>\n    \n      <rect x=\"40\" y=\"120\" width=\"90\" height=\"22\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n      <rect x=\"130\" y=\"120\" width=\"90\" height=\"22\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n      <text x=\"85\" y=\"136\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">15</text>\n      <text x=\"175\" y=\"136\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">4</text>\n    </svg>"
           }
+        },
+        {
+          "id": "hurlstone2019-y10-q42",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The integers \\(8, 8, p, 10, q, 12, 12, 13, 14, 29\\) are in ascending order. The mean is \\(12.5\\) and the median is \\(11.5\\). Find the value of \\(p\\).",
+          "options": [
+            "\\(9\\)",
+            "\\(8\\)",
+            "\\(10\\)",
+            "\\(11\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the median (average of the 5th and 6th scores, \\(q\\) and \\(12\\)) to find \\(q\\) first, then use the total sum \\(10 \\times 12.5 = 125\\) to find \\(p\\).",
+          "keyPoints": [
+            {
+              "text": "median is \\(11.5\\)",
+              "note": "With \\(10\\) scores, median \\(= \\dfrac{q + 12}{2} = 11.5\\), giving \\(q = 11\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since there are \\(10\\) scores in ascending order, the median is the average of the 5th score (\\(q\\)) and 6th score (\\(12\\)).",
+              "work": "\\(\\dfrac{q + 12}{2} = 11.5 \\implies q + 12 = 23 \\implies q = 11\\)"
+            },
+            {
+              "explain": "Use the mean \\(12.5\\) across \\(10\\) scores to find the total sum of all scores.",
+              "work": "\\(\\text{Sum} = 10 \\times 12.5 = 125\\)"
+            },
+            {
+              "explain": "Add the nine known scores (including \\(q = 11\\)) and subtract from \\(125\\) to find \\(p\\).",
+              "work": "\\(8 + 8 + 10 + 11 + 12 + 12 + 13 + 14 + 29 = 117 \\implies p = 125 - 117 = 8\\)"
+            },
+            {
+              "explain": "Confirm \\(p = 8\\) satisfies ascending order (\\(8 \\le p \\le 10\\)).",
+              "work": "\\(p = 8\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q46a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Consider the two sets of data shown in the dot plots. Given the range of Set \\(A\\) is \\(7\\) and the inter-quartile range is \\(4\\), find the range and inter-quartile range for Set \\(B\\).",
+          "options": [
+            "Range \\(= 4\\), IQR \\(= 2\\)",
+            "Range \\(= 5\\), IQR \\(= 3\\)",
+            "Range \\(= 4\\), IQR \\(= 3\\)",
+            "Range \\(= 3\\), IQR \\(= 2\\)"
+          ],
+          "answer": 2,
+          "hint": "List all \\(10\\) values of Set \\(B\\) in ascending order (\\(3, 3, 3, 3, 4, 5, 5, 6, 6, 7\\)), then find \\(\\max - \\min\\) and \\(Q_3 - Q_1\\).",
+          "keyPoints": [
+            {
+              "text": "range and inter-quartile range for Set \\(B\\)",
+              "note": "Split the \\(10\\) ordered scores into two halves of \\(5\\) scores to find \\(Q_1\\) and \\(Q_3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read all \\(10\\) scores of Set \\(B\\) from the dot plot in ascending order.",
+              "work": "\\(3, 3, 3, 3, 4, \\; 5, 5, 6, 6, 7\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 146\" width=\"100%\" style=\"max-width:400px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><text x=\"20\" y=\"20\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Set A:</text><line x1=\"20\" y1=\"104\" x2=\"164\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"96\" x2=\"20\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"20\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">1</text><line x1=\"38\" y1=\"96\" x2=\"38\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"38\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">2</text><circle cx=\"38\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"38\" cy=\"74\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"56\" y1=\"96\" x2=\"56\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"56\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">3</text><circle cx=\"56\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"74\" y1=\"96\" x2=\"74\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"74\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">4</text><circle cx=\"74\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"92\" y1=\"96\" x2=\"92\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"92\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">5</text><circle cx=\"92\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"92\" cy=\"74\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"92\" cy=\"60\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"110\" y1=\"96\" x2=\"110\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"110\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">6</text><line x1=\"128\" y1=\"96\" x2=\"128\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"128\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">7</text><circle cx=\"128\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"146\" y1=\"96\" x2=\"146\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"146\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">8</text><circle cx=\"146\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"164\" y1=\"96\" x2=\"164\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"164\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">9</text><circle cx=\"164\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"210\" y=\"20\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">Set B:</text><line x1=\"210\" y1=\"104\" x2=\"354\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"210\" y1=\"96\" x2=\"210\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"210\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">1</text><line x1=\"228\" y1=\"96\" x2=\"228\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"228\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">2</text><line x1=\"246\" y1=\"96\" x2=\"246\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"246\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">3</text><circle cx=\"246\" cy=\"88\" r=\"3.2\" fill=\"#dc2626\"/><circle cx=\"246\" cy=\"74\" r=\"3.2\" fill=\"#dc2626\"/><circle cx=\"246\" cy=\"60\" r=\"3.2\" fill=\"#dc2626\"/><circle cx=\"246\" cy=\"46\" r=\"3.2\" fill=\"#dc2626\"/><line x1=\"264\" y1=\"96\" x2=\"264\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"264\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">4</text><circle cx=\"264\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"282\" y1=\"96\" x2=\"282\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"282\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">5</text><circle cx=\"282\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"282\" cy=\"74\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"300\" y1=\"96\" x2=\"300\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"300\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">6</text><circle cx=\"300\" cy=\"88\" r=\"3.2\" fill=\"#2563eb\"/><circle cx=\"300\" cy=\"74\" r=\"3.2\" fill=\"#2563eb\"/><line x1=\"318\" y1=\"96\" x2=\"318\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"318\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">7</text><circle cx=\"318\" cy=\"88\" r=\"3.2\" fill=\"#dc2626\"/><line x1=\"336\" y1=\"96\" x2=\"336\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"336\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">8</text><line x1=\"354\" y1=\"96\" x2=\"354\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"354\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">9</text><text x=\"282\" y=\"136\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2563eb\">Range = 7 − 3 = 4, IQR = 6 − 3 = 3</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the range using the maximum (\\(7\\)) and minimum (\\(3\\)) highlighted in red.",
+              "work": "\\(\\text{Range} = 7 - 3 = 4\\)"
+            },
+            {
+              "explain": "Find \\(Q_1\\) (middle of lower half \\(3, 3, \\mathbf{3}, 3, 4\\)) and \\(Q_3\\) (middle of upper half \\(5, 5, \\mathbf{6}, 6, 7\\)).",
+              "work": "\\(Q_1 = 3, \\quad Q_3 = 6\\)"
+            },
+            {
+              "explain": "Subtract \\(Q_1\\) from \\(Q_3\\) to find the inter-quartile range.",
+              "work": "\\(\\text{IQR} = 6 - 3 = 3\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 128\" width=\"100%\" style=\"max-width:400px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><text x=\"20\" y=\"20\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Set A:</text><line x1=\"20\" y1=\"104\" x2=\"164\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"96\" x2=\"20\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"20\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">1</text><line x1=\"38\" y1=\"96\" x2=\"38\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"38\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">2</text><circle cx=\"38\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"38\" cy=\"74\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"56\" y1=\"96\" x2=\"56\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"56\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">3</text><circle cx=\"56\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"74\" y1=\"96\" x2=\"74\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"74\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">4</text><circle cx=\"74\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"92\" y1=\"96\" x2=\"92\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"92\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">5</text><circle cx=\"92\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"92\" cy=\"74\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"92\" cy=\"60\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"110\" y1=\"96\" x2=\"110\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"110\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">6</text><line x1=\"128\" y1=\"96\" x2=\"128\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"128\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">7</text><circle cx=\"128\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"146\" y1=\"96\" x2=\"146\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"146\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">8</text><circle cx=\"146\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"164\" y1=\"96\" x2=\"164\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"164\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">9</text><circle cx=\"164\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"210\" y=\"20\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Set B:</text><line x1=\"210\" y1=\"104\" x2=\"354\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"210\" y1=\"96\" x2=\"210\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"210\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">1</text><line x1=\"228\" y1=\"96\" x2=\"228\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"228\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">2</text><line x1=\"246\" y1=\"96\" x2=\"246\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"246\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">3</text><circle cx=\"246\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"246\" cy=\"74\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"246\" cy=\"60\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"246\" cy=\"46\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"264\" y1=\"96\" x2=\"264\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"264\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">4</text><circle cx=\"264\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"282\" y1=\"96\" x2=\"282\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"282\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">5</text><circle cx=\"282\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"282\" cy=\"74\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"300\" y1=\"96\" x2=\"300\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"300\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">6</text><circle cx=\"300\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"300\" cy=\"74\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"318\" y1=\"96\" x2=\"318\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"318\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">7</text><circle cx=\"318\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"336\" y1=\"96\" x2=\"336\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"336\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">8</text><line x1=\"354\" y1=\"96\" x2=\"354\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"354\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">9</text></svg>"
+          }
+        },
+        {
+          "id": "hurlstone2019-y10-q46b",
+          "type": "review",
+          "manual": true,
+          "difficulty": "easy",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "Consider Set \\(A\\) (Range \\(= 7\\), IQR \\(= 4\\)) and Set \\(B\\) (Range \\(= 4\\), IQR \\(= 3\\)) shown in the dot plots. Which one is less dispersed? Justify your answer.",
+          "answer": "Set \\(B\\) is less dispersed because both its range (\\(4 < 7\\)) and its inter-quartile range (\\(3 < 4\\)) are smaller than those of Set \\(A\\), meaning its values are more closely clustered together.",
+          "hint": "Compare the measures of spread (range and IQR) of Set \\(A\\) and Set \\(B\\): smaller spread means less dispersed.",
+          "keyPoints": [
+            {
+              "text": "less dispersed",
+              "note": "Cite both numerical measures of spread (range and IQR) in your justification."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compare the ranges of the two sets.",
+              "work": "\\(\\text{Range}_B = 4 < \\text{Range}_A = 7\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 146\" width=\"100%\" style=\"max-width:400px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><text x=\"20\" y=\"20\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Set A:</text><line x1=\"20\" y1=\"104\" x2=\"164\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"96\" x2=\"20\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"20\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">1</text><line x1=\"38\" y1=\"96\" x2=\"38\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"38\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">2</text><circle cx=\"38\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"38\" cy=\"74\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"56\" y1=\"96\" x2=\"56\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"56\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">3</text><circle cx=\"56\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"74\" y1=\"96\" x2=\"74\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"74\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">4</text><circle cx=\"74\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"92\" y1=\"96\" x2=\"92\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"92\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">5</text><circle cx=\"92\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"92\" cy=\"74\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"92\" cy=\"60\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"110\" y1=\"96\" x2=\"110\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"110\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">6</text><line x1=\"128\" y1=\"96\" x2=\"128\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"128\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">7</text><circle cx=\"128\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"146\" y1=\"96\" x2=\"146\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"146\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">8</text><circle cx=\"146\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"164\" y1=\"96\" x2=\"164\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"164\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">9</text><circle cx=\"164\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"210\" y=\"20\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">Set B:</text><line x1=\"210\" y1=\"104\" x2=\"354\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"210\" y1=\"96\" x2=\"210\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"210\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">1</text><line x1=\"228\" y1=\"96\" x2=\"228\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"228\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">2</text><line x1=\"246\" y1=\"96\" x2=\"246\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"246\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">3</text><circle cx=\"246\" cy=\"88\" r=\"3.2\" fill=\"#dc2626\"/><circle cx=\"246\" cy=\"74\" r=\"3.2\" fill=\"#dc2626\"/><circle cx=\"246\" cy=\"60\" r=\"3.2\" fill=\"#dc2626\"/><circle cx=\"246\" cy=\"46\" r=\"3.2\" fill=\"#dc2626\"/><line x1=\"264\" y1=\"96\" x2=\"264\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"264\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">4</text><circle cx=\"264\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"282\" y1=\"96\" x2=\"282\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"282\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">5</text><circle cx=\"282\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"282\" cy=\"74\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"300\" y1=\"96\" x2=\"300\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"300\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">6</text><circle cx=\"300\" cy=\"88\" r=\"3.2\" fill=\"#2563eb\"/><circle cx=\"300\" cy=\"74\" r=\"3.2\" fill=\"#2563eb\"/><line x1=\"318\" y1=\"96\" x2=\"318\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"318\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">7</text><circle cx=\"318\" cy=\"88\" r=\"3.2\" fill=\"#dc2626\"/><line x1=\"336\" y1=\"96\" x2=\"336\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"336\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">8</text><line x1=\"354\" y1=\"96\" x2=\"354\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"354\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">9</text><text x=\"282\" y=\"136\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2563eb\">Range = 7 − 3 = 4, IQR = 6 − 3 = 3</text></svg>"
+              }
+            },
+            {
+              "explain": "Compare the inter-quartile ranges of the two sets.",
+              "work": "\\(\\text{IQR}_B = 3 < \\text{IQR}_A = 4\\)"
+            },
+            {
+              "explain": "Conclude that Set \\(B\\) is less dispersed because both its range and IQR are smaller than Set \\(A\\)'s.",
+              "work": "\\(\\text{Set } B \\text{ is less dispersed}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 128\" width=\"100%\" style=\"max-width:400px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><text x=\"20\" y=\"20\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Set A:</text><line x1=\"20\" y1=\"104\" x2=\"164\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"96\" x2=\"20\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"20\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">1</text><line x1=\"38\" y1=\"96\" x2=\"38\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"38\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">2</text><circle cx=\"38\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"38\" cy=\"74\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"56\" y1=\"96\" x2=\"56\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"56\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">3</text><circle cx=\"56\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"74\" y1=\"96\" x2=\"74\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"74\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">4</text><circle cx=\"74\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"92\" y1=\"96\" x2=\"92\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"92\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">5</text><circle cx=\"92\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"92\" cy=\"74\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"92\" cy=\"60\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"110\" y1=\"96\" x2=\"110\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"110\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">6</text><line x1=\"128\" y1=\"96\" x2=\"128\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"128\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">7</text><circle cx=\"128\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"146\" y1=\"96\" x2=\"146\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"146\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">8</text><circle cx=\"146\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"164\" y1=\"96\" x2=\"164\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"164\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">9</text><circle cx=\"164\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"210\" y=\"20\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Set B:</text><line x1=\"210\" y1=\"104\" x2=\"354\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"210\" y1=\"96\" x2=\"210\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"210\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">1</text><line x1=\"228\" y1=\"96\" x2=\"228\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"228\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">2</text><line x1=\"246\" y1=\"96\" x2=\"246\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"246\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">3</text><circle cx=\"246\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"246\" cy=\"74\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"246\" cy=\"60\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"246\" cy=\"46\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"264\" y1=\"96\" x2=\"264\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"264\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">4</text><circle cx=\"264\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"282\" y1=\"96\" x2=\"282\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"282\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">5</text><circle cx=\"282\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"282\" cy=\"74\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"300\" y1=\"96\" x2=\"300\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"300\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">6</text><circle cx=\"300\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"300\" cy=\"74\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"318\" y1=\"96\" x2=\"318\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"318\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">7</text><circle cx=\"318\" cy=\"88\" r=\"3.2\" fill=\"#1e293b\"/><line x1=\"336\" y1=\"96\" x2=\"336\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"336\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">8</text><line x1=\"354\" y1=\"96\" x2=\"354\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"354\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">9</text></svg>"
+          }
         }
       ]
     },
@@ -5811,6 +5934,43 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hurlstone2019-y10-q47",
+          "type": "review",
+          "manual": true,
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "The histogram below shows the distribution of the weights (in kg) of \\(130\\) children in a primary school. Describe the shape of distribution of the above histogram, commenting on two features.",
+          "answer": "The distribution is positively skewed (skewed to the right, with a long tail stretching towards higher weights) and bimodal (it has two distinct peaks at \\(23\\text{ kg}\\) and \\(33\\text{ kg}\\), both with frequency \\(30\\)).",
+          "hint": "Look at the symmetry/tail direction (skewness) and the number of prominent peaks (modality).",
+          "keyPoints": [
+            {
+              "text": "two features",
+              "note": "Comment on both skewness (positively skewed / right-skewed) and modality (bimodal — two peaks at \\(23\\text{ kg}\\) and \\(33\\text{ kg}\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Examine the peaks (highlighted in red): there are two equal highest bars at \\(23\\text{ kg}\\) and \\(33\\text{ kg}\\) (frequency \\(30\\)), so the distribution is bimodal.",
+              "work": "\\(\\text{Feature 1: Bimodal (peaks at } 23\\text{ kg and } 33\\text{ kg)}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 214\" width=\"100%\" style=\"max-width:390px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><text x=\"195\" y=\"18\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Weights of 130 children</text><line x1=\"56\" y1=\"28\" x2=\"56\" y2=\"176\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"56\" y1=\"176\" x2=\"362\" y2=\"176\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"51\" y1=\"176\" x2=\"56\" y2=\"176\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"47\" y=\"180\" font-size=\"10\" text-anchor=\"end\" fill=\"#1e293b\">0</text><line x1=\"51\" y1=\"131\" x2=\"56\" y2=\"131\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"47\" y=\"135\" font-size=\"10\" text-anchor=\"end\" fill=\"#1e293b\">10</text><line x1=\"51\" y1=\"86\" x2=\"56\" y2=\"86\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"47\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#1e293b\">20</text><line x1=\"51\" y1=\"41\" x2=\"56\" y2=\"41\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"47\" y=\"45\" font-size=\"10\" text-anchor=\"end\" fill=\"#1e293b\">30</text><text x=\"18\" y=\"106\" font-size=\"11\" transform=\"rotate(-90 18 106)\" text-anchor=\"middle\" fill=\"#1e293b\">frequency</text><rect x=\"78\" y=\"126.5\" width=\"26\" height=\"49.5\" fill=\"#2563eb\" fill-opacity=\"0.22\" stroke=\"#2563eb\" stroke-width=\"1.1\"/><text x=\"91\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">13</text><rect x=\"104\" y=\"95\" width=\"26\" height=\"81\" fill=\"#2563eb\" fill-opacity=\"0.22\" stroke=\"#2563eb\" stroke-width=\"1.1\"/><text x=\"117\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">18</text><rect x=\"130\" y=\"41\" width=\"26\" height=\"135\" fill=\"#dc2626\" fill-opacity=\"0.32\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><text x=\"143\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">23</text><rect x=\"156\" y=\"77\" width=\"26\" height=\"99\" fill=\"#2563eb\" fill-opacity=\"0.22\" stroke=\"#2563eb\" stroke-width=\"1.1\"/><text x=\"169\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">28</text><rect x=\"182\" y=\"41\" width=\"26\" height=\"135\" fill=\"#dc2626\" fill-opacity=\"0.32\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><text x=\"195\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">33</text><rect x=\"208\" y=\"126.5\" width=\"26\" height=\"49.5\" fill=\"#2563eb\" fill-opacity=\"0.22\" stroke=\"#2563eb\" stroke-width=\"1.1\"/><text x=\"221\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">38</text><rect x=\"234\" y=\"149\" width=\"26\" height=\"27\" fill=\"#16a34a\" fill-opacity=\"0.22\" stroke=\"#16a34a\" stroke-width=\"1.1\"/><text x=\"247\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">43</text><rect x=\"260\" y=\"162.5\" width=\"26\" height=\"13.5\" fill=\"#16a34a\" fill-opacity=\"0.22\" stroke=\"#16a34a\" stroke-width=\"1.1\"/><text x=\"273\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">48</text><rect x=\"286\" y=\"167\" width=\"26\" height=\"9\" fill=\"#16a34a\" fill-opacity=\"0.22\" stroke=\"#16a34a\" stroke-width=\"1.1\"/><text x=\"299\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">53</text><rect x=\"312\" y=\"171.5\" width=\"26\" height=\"4.5\" fill=\"#16a34a\" fill-opacity=\"0.22\" stroke=\"#16a34a\" stroke-width=\"1.1\"/><text x=\"208\" y=\"206\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">Weights (kg)</text><text x=\"170\" y=\"34\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#dc2626\">Bimodal (2 peaks)</text><text x=\"296\" y=\"114\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#16a34a\">Right tail (positively skewed)</text></svg>"
+              }
+            },
+            {
+              "explain": "Examine the tail (highlighted in green): the data stretches much further to the right (up to \\(58\\text{ kg}\\)), so the distribution is positively skewed (right-skewed).",
+              "work": "\\(\\text{Feature 2: Positively skewed (right tail)}\\)"
+            },
+            {
+              "explain": "Combine both features into a clear description.",
+              "work": "\\(\\text{Bimodal and positively skewed}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 214\" width=\"100%\" style=\"max-width:390px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><text x=\"195\" y=\"18\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Weights of 130 children</text><line x1=\"56\" y1=\"28\" x2=\"56\" y2=\"176\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"56\" y1=\"176\" x2=\"362\" y2=\"176\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"51\" y1=\"176\" x2=\"56\" y2=\"176\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"47\" y=\"180\" font-size=\"10\" text-anchor=\"end\" fill=\"#1e293b\">0</text><line x1=\"51\" y1=\"131\" x2=\"56\" y2=\"131\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"47\" y=\"135\" font-size=\"10\" text-anchor=\"end\" fill=\"#1e293b\">10</text><line x1=\"51\" y1=\"86\" x2=\"56\" y2=\"86\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"47\" y=\"90\" font-size=\"10\" text-anchor=\"end\" fill=\"#1e293b\">20</text><line x1=\"51\" y1=\"41\" x2=\"56\" y2=\"41\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"47\" y=\"45\" font-size=\"10\" text-anchor=\"end\" fill=\"#1e293b\">30</text><text x=\"18\" y=\"106\" font-size=\"11\" transform=\"rotate(-90 18 106)\" text-anchor=\"middle\" fill=\"#1e293b\">frequency</text><rect x=\"78\" y=\"126.5\" width=\"26\" height=\"49.5\" fill=\"#2563eb\" fill-opacity=\"0.22\" stroke=\"#2563eb\" stroke-width=\"1.1\"/><text x=\"91\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">13</text><rect x=\"104\" y=\"95\" width=\"26\" height=\"81\" fill=\"#2563eb\" fill-opacity=\"0.22\" stroke=\"#2563eb\" stroke-width=\"1.1\"/><text x=\"117\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">18</text><rect x=\"130\" y=\"41\" width=\"26\" height=\"135\" fill=\"#2563eb\" fill-opacity=\"0.22\" stroke=\"#2563eb\" stroke-width=\"1.1\"/><text x=\"143\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">23</text><rect x=\"156\" y=\"77\" width=\"26\" height=\"99\" fill=\"#2563eb\" fill-opacity=\"0.22\" stroke=\"#2563eb\" stroke-width=\"1.1\"/><text x=\"169\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">28</text><rect x=\"182\" y=\"41\" width=\"26\" height=\"135\" fill=\"#2563eb\" fill-opacity=\"0.22\" stroke=\"#2563eb\" stroke-width=\"1.1\"/><text x=\"195\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">33</text><rect x=\"208\" y=\"126.5\" width=\"26\" height=\"49.5\" fill=\"#2563eb\" fill-opacity=\"0.22\" stroke=\"#2563eb\" stroke-width=\"1.1\"/><text x=\"221\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">38</text><rect x=\"234\" y=\"149\" width=\"26\" height=\"27\" fill=\"#2563eb\" fill-opacity=\"0.22\" stroke=\"#2563eb\" stroke-width=\"1.1\"/><text x=\"247\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">43</text><rect x=\"260\" y=\"162.5\" width=\"26\" height=\"13.5\" fill=\"#2563eb\" fill-opacity=\"0.22\" stroke=\"#2563eb\" stroke-width=\"1.1\"/><text x=\"273\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">48</text><rect x=\"286\" y=\"167\" width=\"26\" height=\"9\" fill=\"#2563eb\" fill-opacity=\"0.22\" stroke=\"#2563eb\" stroke-width=\"1.1\"/><text x=\"299\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">53</text><rect x=\"312\" y=\"171.5\" width=\"26\" height=\"4.5\" fill=\"#2563eb\" fill-opacity=\"0.22\" stroke=\"#2563eb\" stroke-width=\"1.1\"/><text x=\"208\" y=\"206\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">Weights (kg)</text></svg>"
+          }
         }
       ]
     },
@@ -7168,6 +7328,52 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 92\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"30\" y=\"10\" width=\"180\" height=\"24\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <rect x=\"30\" y=\"34\" width=\"180\" height=\"24\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <rect x=\"30\" y=\"58\" width=\"180\" height=\"24\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"120\" y1=\"10\" x2=\"120\" y2=\"82\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"75\" y=\"27\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">Score</text>\n    <text x=\"165\" y=\"27\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">Frequency</text>\n    <text x=\"75\" y=\"51\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">x</text>\n    <text x=\"165\" y=\"51\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">10</text>\n    <text x=\"75\" y=\"75\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">y</text>\n    <text x=\"165\" y=\"75\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">5</text>\n  </svg>"
           }
+        },
+        {
+          "id": "hurlstone2019-y10-q15",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The stem-and-leaf diagram below shows the heights (in cm) of \\(10\\) trees. What is the standard deviation of the heights?",
+          "options": [
+            "\\(2.5\\text{ cm}\\)",
+            "\\(12.8\\text{ cm}\\)",
+            "\\(10.1\\text{ cm}\\)",
+            "\\(25.3\\text{ cm}\\)"
+          ],
+          "answer": 2,
+          "hint": "Read all \\(10\\) heights from the stem-and-leaf plot (\\(401, 401, 402, \\ldots, 427\\)), find the mean \\(414.8\\), and compute the population standard deviation \\(\\sigma\\).",
+          "keyPoints": [
+            {
+              "text": "standard deviation of the heights",
+              "note": "The \\(10\\) heights are \\(401, 401, 402, 412, 413, 418, 423, 424, 427, 427\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List all \\(10\\) tree heights from the stem-and-leaf diagram (blue stems represent tens of cm).",
+              "work": "\\(401, 401, 402, 412, 413, 418, 423, 424, 427, 427\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 158\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><line x1=\"140\" y1=\"12\" x2=\"140\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"38\" x2=\"294\" y2=\"38\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"84\" y=\"30\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Stem (10 cm)</text><text x=\"216\" y=\"30\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Leaf (1 cm)</text><text x=\"122\" y=\"62\" font-size=\"13\" font-weight=\"700\" text-anchor=\"end\" fill=\"#2563eb\">40</text><text x=\"164\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">1</text><text x=\"188\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">1</text><text x=\"212\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">2</text><text x=\"122\" y=\"88\" font-size=\"13\" font-weight=\"700\" text-anchor=\"end\" fill=\"#2563eb\">41</text><text x=\"164\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">2</text><text x=\"188\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">3</text><text x=\"212\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">8</text><text x=\"122\" y=\"114\" font-size=\"13\" font-weight=\"700\" text-anchor=\"end\" fill=\"#2563eb\">42</text><text x=\"164\" y=\"114\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">3</text><text x=\"188\" y=\"114\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">4</text><text x=\"212\" y=\"114\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">7</text><text x=\"236\" y=\"114\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">7</text><text x=\"160\" y=\"146\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#16a34a\">n = 10, mean = 414.8 cm, σ ≈ 10.1 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the mean height \\(\\bar{x}\\).",
+              "work": "\\(\\bar{x} = \\dfrac{4148}{10} = 414.8\\text{ cm}\\)"
+            },
+            {
+              "explain": "Sum the squared deviations \\(\\sum(x_i - 414.8)^2\\) and divide by \\(n = 10\\) to find the variance.",
+              "work": "\\(\\sigma^2 = \\dfrac{1015.6}{10} = 101.56\\)"
+            },
+            {
+              "explain": "Take the square root and round to one decimal place.",
+              "work": "\\(\\sigma = \\sqrt{101.56} \\approx 10.08 \\approx 10.1\\text{ cm}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 136\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><line x1=\"140\" y1=\"12\" x2=\"140\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"38\" x2=\"294\" y2=\"38\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"84\" y=\"30\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Stem (10 cm)</text><text x=\"216\" y=\"30\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Leaf (1 cm)</text><text x=\"122\" y=\"62\" font-size=\"13\" font-weight=\"400\" text-anchor=\"end\" fill=\"#1e293b\">40</text><text x=\"164\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">1</text><text x=\"188\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">1</text><text x=\"212\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">2</text><text x=\"122\" y=\"88\" font-size=\"13\" font-weight=\"400\" text-anchor=\"end\" fill=\"#1e293b\">41</text><text x=\"164\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">2</text><text x=\"188\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">3</text><text x=\"212\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">8</text><text x=\"122\" y=\"114\" font-size=\"13\" font-weight=\"400\" text-anchor=\"end\" fill=\"#1e293b\">42</text><text x=\"164\" y=\"114\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">3</text><text x=\"188\" y=\"114\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">4</text><text x=\"212\" y=\"114\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">7</text><text x=\"236\" y=\"114\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e293b\">7</text></svg>"
+          }
         }
       ]
     },
@@ -7934,6 +8140,42 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 175\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:0 auto;\">\n    <line x1=\"45\" y1=\"148\" x2=\"280\" y2=\"148\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"45\" y1=\"148\" x2=\"45\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <polyline points=\"45.0,147.3 49.6,146.8 54.2,145.8 58.8,144.3 63.4,141.8 68.0,138.2 72.6,133.1 77.2,126.2 81.8,117.4 86.4,106.7 91.0,94.5 95.6,81.3 100.2,68.1 104.8,56.1 109.4,46.5 114.0,40.2 118.6,38.0 123.2,40.2 127.8,46.5 132.4,56.1 137.0,68.1 141.6,81.3 146.2,94.5 150.8,106.7 155.4,117.4 160.0,126.2 164.6,133.1 169.2,138.2 173.8,141.8 178.4,144.3 183.0,145.8 187.6,146.8 192.2,147.3 196.8,147.7 201.4,147.8 206.0,147.9 210.6,148.0 215.2,148.0 219.8,148.0 224.4,148.0 229.0,148.0 233.6,148.0 238.2,148.0 242.8,148.0 247.4,148.0 252.0,148.0 256.6,148.0 261.2,148.0 265.8,148.0 270.4,148.0 275.0,148.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/>\n    <polyline points=\"45.0,146.8 49.6,146.4 54.2,145.9 58.8,145.3 63.4,144.5 68.0,143.6 72.6,142.5 77.2,141.2 81.8,139.6 86.4,137.8 91.0,135.7 95.6,133.4 100.2,130.8 104.8,127.9 109.4,124.7 114.0,121.4 118.6,117.8 123.2,114.1 127.8,110.4 132.4,106.6 137.0,103.0 141.6,99.5 146.2,96.2 150.8,93.3 155.4,90.8 160.0,88.7 164.6,87.2 169.2,86.3 173.8,86.0 178.4,86.3 183.0,87.2 187.6,88.7 192.2,90.8 196.8,93.3 201.4,96.2 206.0,99.5 210.6,103.0 215.2,106.6 219.8,110.4 224.4,114.1 229.0,117.8 233.6,121.4 238.2,124.7 242.8,127.9 247.4,130.8 252.0,133.4 256.6,135.7 261.2,137.8 265.8,139.6 270.4,141.2 275.0,142.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/>\n    \n    <text x=\"128\" y=\"36\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text>\n    <text x=\"204\" y=\"84\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text>\n    <text x=\"36\" y=\"160\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">0</text>\n    <text x=\"264\" y=\"162\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">100</text>\n    <text x=\"160\" y=\"170\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\">Score</text>\n    <text x=\"16\" y=\"85\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" transform=\"rotate(-90 16 85)\" text-anchor=\"middle\">Frequency</text>\n  </svg>"
           }
+        },
+        {
+          "id": "hurlstone2019-y10-q13",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The mean and the standard deviation of a group of \\(10\\) numbers are \\(15\\) and \\(4\\) respectively. When two numbers, each of which are \\(15\\), are added, what should be the new mean and the new standard deviation?",
+          "options": [
+            "mean \\(= 15\\), standard deviation \\(< 4\\)",
+            "mean \\(= 15\\), standard deviation \\(> 4\\)",
+            "mean \\(> 15\\), standard deviation \\(> 4\\)",
+            "mean \\(< 15\\), standard deviation \\(< 4\\)"
+          ],
+          "answer": 0,
+          "hint": "Adding scores equal to the mean does not change the mean, and because those scores have zero deviation from the mean, the average spread decreases.",
+          "keyPoints": [
+            {
+              "text": "each of which are \\(15\\)",
+              "note": "Adding values equal to the mean leaves the mean unchanged and reduces the standard deviation."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the new mean: original sum is \\(10 \\times 15 = 150\\); adding two \\(15\\)s gives \\(180\\) across \\(12\\) numbers.",
+              "work": "\\(\\text{New mean} = \\dfrac{150 + 15 + 15}{12} = \\dfrac{180}{12} = 15\\)"
+            },
+            {
+              "explain": "Check the effect on standard deviation: each new score \\(15\\) has deviation \\(15 - 15 = 0\\) from the mean, so the sum of squared deviations is unchanged.",
+              "work": "\\(\\sum (x_i - 15)^2 \\text{ is unchanged}\\)"
+            },
+            {
+              "explain": "Dividing the same sum of squared deviations by a larger count (\\(12\\) instead of \\(10\\)) makes the standard deviation smaller.",
+              "work": "\\(\\text{New SD} < 4\\)"
+            }
+          ]
         }
       ]
     },

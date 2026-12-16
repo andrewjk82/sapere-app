@@ -3255,6 +3255,78 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hurlstone2019-y10-q16",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Which of the following is the expansion of \\((3x + 2)(x - 5)\\)?",
+          "options": [
+            "\\(3x^2 + 13x - 10\\)",
+            "\\(3x^2 - 13x + 10\\)",
+            "\\(3x^2 + 13x + 10\\)",
+            "\\(3x^2 - 13x - 10\\)"
+          ],
+          "answer": 3,
+          "hint": "Expand using FOIL: multiply First, Outer, Inner, and Last terms, then collect the \\(x\\)-terms carefully.",
+          "keyPoints": [
+            {
+              "text": "\\((3x + 2)(x - 5)\\)",
+              "note": "Outer \\(-15x\\) plus Inner \\(+2x\\) gives \\(-13x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply each term in the first bracket by each term in the second bracket.",
+              "work": "\\(3x(x) + 3x(-5) + 2(x) + 2(-5)\\)"
+            },
+            {
+              "explain": "Compute each product.",
+              "work": "\\(= 3x^2 - 15x + 2x - 10\\)"
+            },
+            {
+              "explain": "Collect the like \\(x\\)-terms (\\(-15x + 2x = -13x\\)).",
+              "work": "\\(= 3x^2 - 13x - 10\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q48",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Expand \\((3x - 1)^2\\).",
+          "options": [
+            "\\(9x^2 - 1\\)",
+            "\\(9x^2 + 1\\)",
+            "\\(9x^2 - 3x + 1\\)",
+            "\\(9x^2 - 6x + 1\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the perfect square identity \\((a - b)^2 = a^2 - 2ab + b^2\\) with \\(a = 3x\\) and \\(b = 1\\).",
+          "keyPoints": [
+            {
+              "text": "\\((3x - 1)^2\\)",
+              "note": "Do not forget the middle term \\(-2(3x)(1) = -6x\\) and the positive \\(+1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply \\((a - b)^2 = a^2 - 2ab + b^2\\) with \\(a = 3x\\) and \\(b = 1\\).",
+              "work": "\\((3x - 1)^2 = (3x)^2 - 2(3x)(1) + 1^2\\)"
+            },
+            {
+              "explain": "Simplify each term.",
+              "work": "\\(= 9x^2 - 6x + 1\\)"
+            },
+            {
+              "explain": "State the expanded expression.",
+              "work": "\\(9x^2 - 6x + 1\\)"
+            }
+          ]
         }
       ]
     },
@@ -5900,6 +5972,82 @@
             {
               "explain": "For any integer n: if n < 0, n squared > 0 > n; if n >= 1, n squared >= n. Thus n squared >= n is always true.",
               "work": "n^2 \\ge n"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Alan is five times the age of his son, Tom. In \\(6\\) years, he will be three times the age of Tom. How old is Tom now?",
+          "options": [
+            "\\(8\\text{ years}\\)",
+            "\\(6\\text{ years}\\)",
+            "\\(11\\text{ years}\\)",
+            "\\(12\\text{ years}\\)"
+          ],
+          "answer": 1,
+          "hint": "Let Tom's current age be \\(t\\), so Alan is \\(5t\\). Add \\(6\\) to both ages and form an equation.",
+          "keyPoints": [
+            {
+              "text": "In \\(6\\) years",
+              "note": "Both Alan (\\(5t + 6\\)) and Tom (\\(t + 6\\)) get \\(6\\) years older."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let Tom's current age be \\(t\\). Then Alan's current age is \\(5t\\).",
+              "work": "\\(\\text{Tom} = t, \\quad \\text{Alan} = 5t\\)"
+            },
+            {
+              "explain": "In \\(6\\) years, Tom will be \\(t + 6\\) and Alan will be \\(5t + 6\\). Set Alan's future age equal to \\(3\\) times Tom's future age.",
+              "work": "\\(5t + 6 = 3(t + 6)\\)"
+            },
+            {
+              "explain": "Expand the right-hand side and solve for \\(t\\).",
+              "work": "\\(5t + 6 = 3t + 18 \\implies 2t = 12 \\implies t = 6\\)"
+            },
+            {
+              "explain": "Check: Now \\(6\\) and \\(30\\); in \\(6\\) years \\(12\\) and \\(36\\), and \\(36 = 3 \\times 12\\).",
+              "work": "\\(6\\text{ years}\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q31",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(22 - 9a > 30\\).",
+          "options": [
+            "\\(a > -\\dfrac{8}{9}\\)",
+            "\\(a < \\dfrac{8}{9}\\)",
+            "\\(a < -\\dfrac{8}{9}\\)",
+            "\\(a > -\\dfrac{52}{9}\\)"
+          ],
+          "answer": 2,
+          "hint": "Subtract \\(22\\) from both sides, then divide by \\(-9\\) — remember to reverse the inequality sign when dividing by a negative number!",
+          "keyPoints": [
+            {
+              "text": "\\(22 - 9a > 30\\)",
+              "note": "Dividing by \\(-9\\) flips \\(>\\) to \\(<\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(22\\) from both sides.",
+              "work": "\\(-9a > 30 - 22 \\implies -9a > 8\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(-9\\) and reverse the inequality sign.",
+              "work": "\\(a < -\\dfrac{8}{9}\\)"
+            },
+            {
+              "explain": "State the solution.",
+              "work": "\\(a < -\\dfrac{8}{9}\\)"
             }
           ]
         }
@@ -14081,6 +14229,42 @@
               "work": "\\(5(2m + 1)\\)"
             }
           ]
+        },
+        {
+          "id": "hurlstone2019-y10-q18",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Which of the following represents the simplest factorised form of the equation \\(9x^2 - 4\\)?",
+          "options": [
+            "\\((9x - 4)(9x + 4)\\)",
+            "\\((3x + 2)(3x - 2)\\)",
+            "\\((3x - 2)^2\\)",
+            "\\((3x + 2)^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Recognise \\(9x^2 - 4\\) as a difference of two squares \\((3x)^2 - 2^2\\) and apply \\(a^2 - b^2 = (a + b)(a - b)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(9x^2 - 4\\)",
+              "note": "Difference of two squares: \\((3x)^2 - 2^2 = (3x + 2)(3x - 2)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite each term as a perfect square.",
+              "work": "\\(9x^2 - 4 = (3x)^2 - 2^2\\)"
+            },
+            {
+              "explain": "Apply the difference of two squares identity \\(a^2 - b^2 = (a + b)(a - b)\\).",
+              "work": "\\(= (3x + 2)(3x - 2)\\)"
+            },
+            {
+              "explain": "Verify by expanding: \\(9x^2 - 6x + 6x - 4 = 9x^2 - 4\\).",
+              "work": "\\((3x + 2)(3x - 2)\\)"
+            }
+          ]
         }
       ]
     },
@@ -17047,6 +17231,114 @@
               "work": "\\((c - 3)(c + 3)(c^2 + 1)\\)"
             }
           ]
+        },
+        {
+          "id": "hurlstone2019-y10-q50",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Factorise \\(9b - 27 + ab - 3a\\).",
+          "options": [
+            "\\((b + 3)(9 - a)\\)",
+            "\\((b - 3)(9 + a)\\)",
+            "\\((b - 3)(9 - a)\\)",
+            "\\((b - 9)(3 + a)\\)"
+          ],
+          "answer": 1,
+          "hint": "Factorise by grouping in pairs: factor \\(9\\) from the first two terms and \\(a\\) from the last two terms.",
+          "keyPoints": [
+            {
+              "text": "\\(9b - 27 + ab - 3a\\)",
+              "note": "Group into \\(9(b - 3) + a(b - 3)\\), then factor out the common binomial \\((b - 3)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the first two terms and the last two terms, factoring out each pair's HCF.",
+              "work": "\\(9(b - 3) + a(b - 3)\\)"
+            },
+            {
+              "explain": "Factor out the common binomial \\((b - 3)\\).",
+              "work": "\\(= (b - 3)(9 + a)\\)"
+            },
+            {
+              "explain": "Verify by expanding: \\(9b + ab - 27 - 3a\\).",
+              "work": "\\((b - 3)(9 + a)\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q51",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "What is the first thing you would do to fully factorise the quadratic expression \\(16x^2 - 96x + 128\\)?",
+          "options": [
+            "Apply the quadratic formula to find the roots.",
+            "Split the middle term \\(-96x\\) immediately.",
+            "Factor out the highest common factor, \\(16\\).",
+            "Complete the square on \\(16x^2 - 96x\\)."
+          ],
+          "answer": 2,
+          "hint": "Check if all three coefficients (\\(16, -96, 128\\)) share a common numerical factor before factorising the quadratic.",
+          "keyPoints": [
+            {
+              "text": "first thing you would do",
+              "note": "Always check for a highest common factor first: \\(16(x^2 - 6x + 8)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check whether \\(16\\) divides every coefficient: \\(16 = 16 \\times 1\\), \\(96 = 16 \\times 6\\), \\(128 = 16 \\times 8\\).",
+              "work": "\\(\\text{HCF}(16, 96, 128) = 16\\)"
+            },
+            {
+              "explain": "Factor out the HCF of \\(16\\) first to reduce the expression to a simple monic quadratic.",
+              "work": "\\(16(x^2 - 6x + 8)\\)"
+            },
+            {
+              "explain": "From there it factorises easily to \\(16(x - 2)(x - 4)\\).",
+              "work": "\\(\\text{Factor out the HCF } 16\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q52",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Factorise \\(x^2 + 5x + 6\\).",
+          "options": [
+            "\\((x + 1)(x + 6)\\)",
+            "\\((x - 2)(x - 3)\\)",
+            "\\((x + 2)(x - 3)\\)",
+            "\\((x + 2)(x + 3)\\)"
+          ],
+          "answer": 3,
+          "hint": "Find two numbers that multiply to \\(+6\\) and add to \\(+5\\).",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 + 5x + 6\\)",
+              "note": "\\(2 \\times 3 = 6\\) and \\(2 + 3 = 5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Look for two integers whose product is \\(6\\) and whose sum is \\(5\\).",
+              "work": "\\(2 \\times 3 = 6, \\quad 2 + 3 = 5\\)"
+            },
+            {
+              "explain": "Write the monic quadratic as the product of two binomials.",
+              "work": "\\(x^2 + 5x + 6 = (x + 2)(x + 3)\\)"
+            },
+            {
+              "explain": "Verify by expanding: \\(x^2 + 3x + 2x + 6 = x^2 + 5x + 6\\).",
+              "work": "\\((x + 2)(x + 3)\\)"
+            }
+          ]
         }
       ]
     },
@@ -17836,6 +18128,46 @@
             {
               "explain": "State the simplified algebraic fraction.",
               "work": "\\(\\dfrac{3}{x - 2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q55",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(\\dfrac{4}{x^2 + x} - \\dfrac{3}{x^2 - 1}\\) completely.",
+          "options": [
+            "\\(\\dfrac{x + 4}{x(x - 1)(x + 1)}\\)",
+            "\\(\\dfrac{7x - 4}{x(x - 1)(x + 1)}\\)",
+            "\\(\\dfrac{x - 4}{x(x - 1)(x + 1)}\\)",
+            "\\(\\dfrac{1}{x(x - 1)(x + 1)}\\)"
+          ],
+          "answer": 2,
+          "hint": "Factorise both denominators first (\\(x(x + 1)\\) and \\((x - 1)(x + 1)\\)), then combine over the lowest common denominator \\(x(x - 1)(x + 1)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{4}{x^2 + x} - \\dfrac{3}{x^2 - 1}\\)",
+              "note": "Factorise both denominators to find the LCD \\(x(x - 1)(x + 1)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise both denominators: take out \\(x\\) from \\(x^2 + x\\) and apply difference of two squares to \\(x^2 - 1\\).",
+              "work": "\\(\\dfrac{4}{x(x + 1)} - \\dfrac{3}{(x - 1)(x + 1)}\\)"
+            },
+            {
+              "explain": "Write both fractions over the lowest common denominator \\(x(x - 1)(x + 1)\\).",
+              "work": "\\(= \\dfrac{4(x - 1) - 3x}{x(x - 1)(x + 1)}\\)"
+            },
+            {
+              "explain": "Expand the numerator and collect like terms.",
+              "work": "\\(= \\dfrac{4x - 4 - 3x}{x(x - 1)(x + 1)} = \\dfrac{x - 4}{x(x - 1)(x + 1)}\\)"
+            },
+            {
+              "explain": "Check that \\(x - 4\\) shares no factors with the denominator, so the expression is completely simplified.",
+              "work": "\\(\\dfrac{x - 4}{x(x - 1)(x + 1)}\\)"
             }
           ]
         }

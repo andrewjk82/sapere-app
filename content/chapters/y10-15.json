@@ -1881,6 +1881,193 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 212\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><rect x=\"40\" y=\"12\" width=\"240\" height=\"28\" fill=\"#94a3b8\" fill-opacity=\"0.18\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"160\" y1=\"12\" x2=\"160\" y2=\"200\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"100\" y=\"31\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Event</text><text x=\"220\" y=\"31\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Frequency</text><rect x=\"40\" y=\"40\" width=\"240\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"100\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">1</text><text x=\"220\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">102</text><rect x=\"40\" y=\"66\" width=\"240\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"100\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">2</text><text x=\"220\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">86</text><rect x=\"40\" y=\"92\" width=\"240\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"100\" y=\"110\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">3</text><text x=\"220\" y=\"110\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">91</text><rect x=\"40\" y=\"118\" width=\"240\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"100\" y=\"136\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">4</text><text x=\"220\" y=\"136\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">80</text><rect x=\"40\" y=\"144\" width=\"240\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"100\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">5</text><text x=\"220\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">87</text><rect x=\"40\" y=\"170\" width=\"240\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"100\" y=\"188\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">6</text><text x=\"220\" y=\"188\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1e293b\">94</text></svg>"
           }
+        },
+        {
+          "id": "hurlstone2019-y10-q14",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The experimental probability of getting a head when a certain coin is tossed is \\(0.6\\). The coin was tossed \\(200\\) times. If \\(55\\) heads showed up in the first \\(80\\) tosses, how many heads showed up in the remaining \\(120\\) tosses?",
+          "options": [
+            "\\(55\\)",
+            "\\(65\\)",
+            "\\(60\\)",
+            "\\(70\\)"
+          ],
+          "answer": 1,
+          "hint": "First find the total number of heads in all \\(200\\) tosses using \\(0.6 \\times 200\\), then subtract the \\(55\\) heads from the first \\(80\\) tosses.",
+          "keyPoints": [
+            {
+              "text": "remaining \\(120\\) tosses",
+              "note": "Total heads \\(= 0.6 \\times 200 = 120\\), then subtract \\(55\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the total number of heads recorded across all \\(200\\) tosses.",
+              "work": "\\(\\text{Total heads} = 0.6 \\times 200 = 120\\)"
+            },
+            {
+              "explain": "Subtract the \\(55\\) heads obtained in the first \\(80\\) tosses.",
+              "work": "\\(\\text{Remaining heads} = 120 - 55 = 65\\)"
+            },
+            {
+              "explain": "State the number of heads in the remaining \\(120\\) tosses.",
+              "work": "\\(65\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q40",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "For a loaded, \\(6\\)-sided die, the probabilities of getting \\(3\\) and \\(6\\) are \\(\\dfrac{2}{9}\\) and \\(\\dfrac{1}{3}\\) respectively. All the remaining numbers are equally likely to occur. The dice is thrown twice. It is known that the number obtained at the first throw is \\(3\\); what is the probability that the total score is \\(5\\) or \\(6\\)?",
+          "options": [
+            "\\(\\dfrac{2}{9}\\)",
+            "\\(\\dfrac{4}{9}\\)",
+            "\\(\\dfrac{5}{9}\\)",
+            "\\(\\dfrac{1}{3}\\)"
+          ],
+          "answer": 3,
+          "hint": "First find the probability of each of the remaining four faces \\(\\{1, 2, 4, 5\\}\\), then find \\(P(\\text{second throw is } 2 \\text{ or } 3)\\).",
+          "keyPoints": [
+            {
+              "text": "first throw is \\(3\\)",
+              "note": "To get a total of \\(5\\) or \\(6\\), the second throw must be \\(2\\) or \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(P(3) = \\dfrac{2}{9}\\) and \\(P(6) = \\dfrac{1}{3} = \\dfrac{3}{9}\\) from \\(1\\) to find the remaining probability.",
+              "work": "\\(1 - \\dfrac{2}{9} - \\dfrac{3}{9} = \\dfrac{4}{9}\\)"
+            },
+            {
+              "explain": "Divide \\(\\dfrac{4}{9}\\) equally among the \\(4\\) remaining numbers \\(\\{1, 2, 4, 5\\}\\).",
+              "work": "\\(P(1) = P(2) = P(4) = P(5) = \\dfrac{4}{9} \\div 4 = \\dfrac{1}{9}\\)"
+            },
+            {
+              "explain": "Given the first throw is \\(3\\), a total score of \\(5\\) or \\(6\\) requires the second throw to be \\(2\\) or \\(3\\).",
+              "work": "\\(P(2 \\text{ or } 3) = P(2) + P(3) = \\dfrac{1}{9} + \\dfrac{2}{9} = \\dfrac{3}{9} = \\dfrac{1}{3}\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q41",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A die is rolled \\(120\\) times and the results are recorded in the table. Calculate the value of \\(x\\) correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(58.33\\)",
+            "\\(41.67\\)",
+            "\\(58.30\\)",
+            "\\(70.00\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide the frequency of Not \\(6\\) (\\(70\\)) by the total rolls (\\(120\\)) and multiply by \\(100\\).",
+          "keyPoints": [
+            {
+              "text": "value of \\(x\\)",
+              "note": "Relative frequency percentage \\(= \\dfrac{70}{120} \\times 100\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the frequency of \\(6'\\) (Not \\(6\\)) from the table (blue): \\(70\\) out of \\(120\\) total rolls.",
+              "work": "\\(\\text{Relative frequency} = \\dfrac{70}{120}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 116\" width=\"100%\" style=\"max-width:350px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><rect x=\"24\" y=\"12\" width=\"96\" height=\"36\" fill=\"#94a3b8\" fill-opacity=\"0.16\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"120\" y=\"12\" width=\"92\" height=\"36\" fill=\"#94a3b8\" fill-opacity=\"0.16\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"212\" y=\"12\" width=\"104\" height=\"36\" fill=\"#94a3b8\" fill-opacity=\"0.16\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"72\" y=\"34\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Outcome</text><text x=\"166\" y=\"34\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Frequency</text><text x=\"264\" y=\"28\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Relative</text><text x=\"264\" y=\"42\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">frequency</text><rect x=\"24\" y=\"48\" width=\"96\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"120\" y=\"48\" width=\"92\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"212\" y=\"48\" width=\"104\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"72\" y=\"67\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1e293b\">6</text><text x=\"166\" y=\"67\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1e293b\">50</text><text x=\"264\" y=\"67\" font-size=\"12\" text-anchor=\"middle\" fill=\"#64748b\">-----</text><rect x=\"24\" y=\"76\" width=\"96\" height=\"28\" fill=\"#2563eb\" fill-opacity=\"0.14\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><rect x=\"120\" y=\"76\" width=\"92\" height=\"28\" fill=\"#2563eb\" fill-opacity=\"0.14\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><rect x=\"212\" y=\"76\" width=\"104\" height=\"28\" fill=\"#dc2626\" fill-opacity=\"0.14\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><text x=\"72\" y=\"95\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2563eb\">6' (Not 6)</text><text x=\"166\" y=\"95\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2563eb\">70</text><text x=\"264\" y=\"95\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#dc2626\">58.33 %</text></svg>"
+              }
+            },
+            {
+              "explain": "Convert the fraction to a percentage by multiplying by \\(100\\).",
+              "work": "\\(x = \\dfrac{70}{120} \\times 100 = \\dfrac{700}{12} = 58.333\\ldots\\)"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places (red).",
+              "work": "\\(x = 58.33\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 116\" width=\"100%\" style=\"max-width:350px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><rect x=\"24\" y=\"12\" width=\"96\" height=\"36\" fill=\"#94a3b8\" fill-opacity=\"0.16\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"120\" y=\"12\" width=\"92\" height=\"36\" fill=\"#94a3b8\" fill-opacity=\"0.16\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"212\" y=\"12\" width=\"104\" height=\"36\" fill=\"#94a3b8\" fill-opacity=\"0.16\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"72\" y=\"34\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Outcome</text><text x=\"166\" y=\"34\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Frequency</text><text x=\"264\" y=\"28\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Relative</text><text x=\"264\" y=\"42\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">frequency</text><rect x=\"24\" y=\"48\" width=\"96\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"120\" y=\"48\" width=\"92\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"212\" y=\"48\" width=\"104\" height=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"72\" y=\"67\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1e293b\">6</text><text x=\"166\" y=\"67\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1e293b\">50</text><text x=\"264\" y=\"67\" font-size=\"12\" text-anchor=\"middle\" fill=\"#64748b\">-----</text><rect x=\"24\" y=\"76\" width=\"96\" height=\"28\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"120\" y=\"76\" width=\"92\" height=\"28\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"212\" y=\"76\" width=\"104\" height=\"28\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"72\" y=\"95\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">6' (Not 6)</text><text x=\"166\" y=\"95\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">70</text><text x=\"264\" y=\"95\" font-size=\"12\" font-style=\"italic\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">x %</text></svg>"
+          }
+        },
+        {
+          "id": "hurlstone2019-y10-q44a",
+          "type": "review",
+          "manual": true,
+          "difficulty": "easy",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "A bag contains \\(15\\) marbles. The marbles are either white or black. When one marble is chosen at random from the bag, the probability that it is white is \\(\\dfrac{2}{3}\\). On the diagram, colour the circles in the bag to show how many marbles are black.",
+          "answer": "Colour \\(5\\) of the \\(15\\) circles black (since \\(P(\\text{black}) = 1 - \\dfrac{2}{3} = \\dfrac{1}{3}\\), and \\(\\dfrac{1}{3} \\times 15 = 5\\) black marbles).",
+          "hint": "Find \\(P(\\text{black}) = 1 - \\dfrac{2}{3} = \\dfrac{1}{3}\\), then multiply by \\(15\\) to find how many circles to colour.",
+          "keyPoints": [
+            {
+              "text": "colour the circles in the bag",
+              "note": "\\(\\dfrac{1}{3}\\) of \\(15\\) marbles are black, so shade \\(5\\) circles."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the probability of choosing a black marble using the complement.",
+              "work": "\\(P(\\text{black}) = 1 - \\dfrac{2}{3} = \\dfrac{1}{3}\\)"
+            },
+            {
+              "explain": "Multiply by the total number of marbles (\\(15\\)) to find the number of black marbles.",
+              "work": "\\(\\text{Black marbles} = \\dfrac{1}{3} \\times 15 = 5\\)"
+            },
+            {
+              "explain": "Shade any \\(5\\) of the \\(15\\) circles in the bag black, leaving \\(10\\) white.",
+              "work": "\\(5\\text{ black}, \\; 10\\text{ white}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 232 192\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><path d=\"M 78,22 L 154,22 L 150,42 L 176,144 Q 178,162 160,164 L 72,164 Q 54,162 56,144 L 82,42 Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"82\" y1=\"42\" x2=\"150\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"76\" cy=\"96\" r=\"8\" fill=\"#1e293b\" fill-opacity=\"0.85\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><circle cx=\"96\" cy=\"96\" r=\"8\" fill=\"#1e293b\" fill-opacity=\"0.85\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><circle cx=\"116\" cy=\"96\" r=\"8\" fill=\"#1e293b\" fill-opacity=\"0.85\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><circle cx=\"136\" cy=\"96\" r=\"8\" fill=\"#1e293b\" fill-opacity=\"0.85\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><circle cx=\"156\" cy=\"96\" r=\"8\" fill=\"#1e293b\" fill-opacity=\"0.85\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><circle cx=\"78\" cy=\"118\" r=\"8\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"98\" cy=\"118\" r=\"8\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"118\" cy=\"118\" r=\"8\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"138\" cy=\"118\" r=\"8\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"158\" cy=\"118\" r=\"8\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"76\" cy=\"140\" r=\"8\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"96\" cy=\"140\" r=\"8\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"116\" cy=\"140\" r=\"8\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"136\" cy=\"140\" r=\"8\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"156\" cy=\"140\" r=\"8\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"116\" y=\"182\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2563eb\">5 black marbles, 10 white marbles</text></svg>"
+              }
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 232 174\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><path d=\"M 78,22 L 154,22 L 150,42 L 176,144 Q 178,162 160,164 L 72,164 Q 54,162 56,144 L 82,42 Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"82\" y1=\"42\" x2=\"150\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"76\" cy=\"96\" r=\"8\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"96\" cy=\"96\" r=\"8\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"116\" cy=\"96\" r=\"8\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"136\" cy=\"96\" r=\"8\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"156\" cy=\"96\" r=\"8\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"78\" cy=\"118\" r=\"8\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"98\" cy=\"118\" r=\"8\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"118\" cy=\"118\" r=\"8\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"138\" cy=\"118\" r=\"8\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"158\" cy=\"118\" r=\"8\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"76\" cy=\"140\" r=\"8\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"96\" cy=\"140\" r=\"8\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"116\" cy=\"140\" r=\"8\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"136\" cy=\"140\" r=\"8\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"156\" cy=\"140\" r=\"8\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/></svg>"
+          }
+        },
+        {
+          "id": "hurlstone2019-y10-q44b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A bag contains \\(15\\) marbles (white or black). Some red marbles are added to the bag so that the probability of choosing a red marble will be \\(\\dfrac{1}{6}\\). How many red marbles are added to the bag?",
+          "options": [
+            "\\(2\\)",
+            "\\(5\\)",
+            "\\(6\\)",
+            "\\(3\\)"
+          ],
+          "answer": 3,
+          "hint": "Let \\(r\\) be the number of red marbles added. Remember that adding \\(r\\) marbles increases BOTH the numerator and the total denominator: \\(\\dfrac{r}{15 + r} = \\dfrac{1}{6}\\).",
+          "keyPoints": [
+            {
+              "text": "added to the bag",
+              "note": "The new total number of marbles is \\(15 + r\\), not \\(15\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(r\\) be the number of red marbles added. The new total in the bag is \\(15 + r\\).",
+              "work": "\\(P(\\text{red}) = \\dfrac{r}{15 + r} = \\dfrac{1}{6}\\)"
+            },
+            {
+              "explain": "Cross-multiply to clear the fractions.",
+              "work": "\\(6r = 15 + r\\)"
+            },
+            {
+              "explain": "Subtract \\(r\\) from both sides and divide by \\(5\\).",
+              "work": "\\(5r = 15 \\implies r = 3\\)"
+            }
+          ]
         }
       ]
     },
@@ -4524,6 +4711,48 @@
               "work": "\\(\\dfrac{43}{80}\\)"
             }
           ]
+        },
+        {
+          "id": "hurlstone2019-y10-q43",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The two-way table below shows the marital status of the employees in a certain company. An employee is chosen at random. Find the probability that this person is either a married woman or a single man.",
+          "options": [
+            "\\(\\dfrac{8}{33}\\)",
+            "\\(\\dfrac{7}{33}\\)",
+            "\\(\\dfrac{5}{11}\\)",
+            "\\(\\dfrac{1}{2}\\)"
+          ],
+          "answer": 2,
+          "hint": "Add the two mutually exclusive cell counts (married female \\(= 8\\) and single male \\(= 7\\)) and divide by the total \\(33\\).",
+          "keyPoints": [
+            {
+              "text": "married woman or a single man",
+              "note": "These two events cannot overlap, so simply add \\(8 + 7 = 15\\) out of \\(33\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the count of married women (blue: \\(8\\)), single men (red: \\(7\\)), and total employees (green: \\(33\\)) from the table.",
+              "work": "\\(n(\\text{Married F}) = 8, \\quad n(\\text{Single M}) = 7, \\quad n(\\text{Total}) = 33\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 156\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><rect x=\"96\" y=\"12\" width=\"64\" height=\"28\" fill=\"#94a3b8\" fill-opacity=\"0.16\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"128\" y=\"31\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Male</text><rect x=\"160\" y=\"12\" width=\"64\" height=\"28\" fill=\"#94a3b8\" fill-opacity=\"0.16\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"192\" y=\"31\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Female</text><rect x=\"224\" y=\"12\" width=\"64\" height=\"28\" fill=\"#94a3b8\" fill-opacity=\"0.16\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"256\" y=\"31\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Total</text><rect x=\"20\" y=\"40\" width=\"76\" height=\"26\" fill=\"#94a3b8\" fill-opacity=\"0.10\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"58\" y=\"58\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">Married</text><rect x=\"96\" y=\"40\" width=\"64\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"128\" y=\"58\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">14</text><rect x=\"160\" y=\"40\" width=\"64\" height=\"26\" fill=\"#2563eb\" fill-opacity=\"0.18\" stroke=\"#2563eb\" stroke-width=\"1.9\"/><text x=\"192\" y=\"58\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2563eb\">8</text><rect x=\"224\" y=\"40\" width=\"64\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"256\" y=\"58\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">22</text><rect x=\"20\" y=\"66\" width=\"76\" height=\"26\" fill=\"#94a3b8\" fill-opacity=\"0.10\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"58\" y=\"84\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">Single</text><rect x=\"96\" y=\"66\" width=\"64\" height=\"26\" fill=\"#dc2626\" fill-opacity=\"0.18\" stroke=\"#dc2626\" stroke-width=\"1.9\"/><text x=\"128\" y=\"84\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#dc2626\">7</text><rect x=\"160\" y=\"66\" width=\"64\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"192\" y=\"84\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">3</text><rect x=\"224\" y=\"66\" width=\"64\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"256\" y=\"84\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">10</text><rect x=\"20\" y=\"92\" width=\"76\" height=\"26\" fill=\"#94a3b8\" fill-opacity=\"0.10\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"58\" y=\"110\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">Divorced</text><rect x=\"96\" y=\"92\" width=\"64\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"128\" y=\"110\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">1</text><rect x=\"160\" y=\"92\" width=\"64\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"192\" y=\"110\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">0</text><rect x=\"224\" y=\"92\" width=\"64\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"256\" y=\"110\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">1</text><rect x=\"20\" y=\"118\" width=\"76\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"58\" y=\"136\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\"></text><rect x=\"96\" y=\"118\" width=\"64\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"128\" y=\"136\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">22</text><rect x=\"160\" y=\"118\" width=\"64\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"192\" y=\"136\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">11</text><rect x=\"224\" y=\"118\" width=\"64\" height=\"26\" fill=\"#16a34a\" fill-opacity=\"0.18\" stroke=\"#16a34a\" stroke-width=\"1.9\"/><text x=\"256\" y=\"136\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#16a34a\">33</text></svg>"
+              }
+            },
+            {
+              "explain": "Since the two categories are mutually exclusive, add them together.",
+              "work": "\\(8 + 7 = 15\\)"
+            },
+            {
+              "explain": "Divide by \\(33\\) and simplify the fraction by dividing numerator and denominator by \\(3\\).",
+              "work": "\\(P = \\dfrac{15}{33} = \\dfrac{5}{11}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 156\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><rect x=\"96\" y=\"12\" width=\"64\" height=\"28\" fill=\"#94a3b8\" fill-opacity=\"0.16\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"128\" y=\"31\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Male</text><rect x=\"160\" y=\"12\" width=\"64\" height=\"28\" fill=\"#94a3b8\" fill-opacity=\"0.16\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"192\" y=\"31\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Female</text><rect x=\"224\" y=\"12\" width=\"64\" height=\"28\" fill=\"#94a3b8\" fill-opacity=\"0.16\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"256\" y=\"31\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Total</text><rect x=\"20\" y=\"40\" width=\"76\" height=\"26\" fill=\"#94a3b8\" fill-opacity=\"0.10\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"58\" y=\"58\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">Married</text><rect x=\"96\" y=\"40\" width=\"64\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"128\" y=\"58\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">14</text><rect x=\"160\" y=\"40\" width=\"64\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"192\" y=\"58\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">8</text><rect x=\"224\" y=\"40\" width=\"64\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"256\" y=\"58\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">22</text><rect x=\"20\" y=\"66\" width=\"76\" height=\"26\" fill=\"#94a3b8\" fill-opacity=\"0.10\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"58\" y=\"84\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">Single</text><rect x=\"96\" y=\"66\" width=\"64\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"128\" y=\"84\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">7</text><rect x=\"160\" y=\"66\" width=\"64\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"192\" y=\"84\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">3</text><rect x=\"224\" y=\"66\" width=\"64\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"256\" y=\"84\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">10</text><rect x=\"20\" y=\"92\" width=\"76\" height=\"26\" fill=\"#94a3b8\" fill-opacity=\"0.10\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"58\" y=\"110\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">Divorced</text><rect x=\"96\" y=\"92\" width=\"64\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"128\" y=\"110\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">1</text><rect x=\"160\" y=\"92\" width=\"64\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"192\" y=\"110\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">0</text><rect x=\"224\" y=\"92\" width=\"64\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"256\" y=\"110\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">1</text><rect x=\"20\" y=\"118\" width=\"76\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"58\" y=\"136\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\"></text><rect x=\"96\" y=\"118\" width=\"64\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"128\" y=\"136\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">22</text><rect x=\"160\" y=\"118\" width=\"64\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"192\" y=\"136\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">11</text><rect x=\"224\" y=\"118\" width=\"64\" height=\"26\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"256\" y=\"136\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">33</text></svg>"
+          }
         }
       ]
     },
@@ -6242,6 +6471,42 @@
               "work": "\\(\\dfrac{4}{11}\\)"
             }
           ]
+        },
+        {
+          "id": "hurlstone2019-y10-q12",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "If a fair dice is thrown, what is the probability that the number is a prime number given that an odd number shows up?",
+          "options": [
+            "\\(\\dfrac{1}{6}\\)",
+            "\\(\\dfrac{1}{3}\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{2}{3}\\)"
+          ],
+          "answer": 3,
+          "hint": "Restrict the sample space to the odd numbers \\(\\{1, 3, 5\\}\\), and remember that \\(1\\) is NOT a prime number.",
+          "keyPoints": [
+            {
+              "text": "given that an odd number shows up",
+              "note": "The odd numbers are \\(\\{1, 3, 5\\}\\); of these, only \\(3\\) and \\(5\\) are prime."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List the reduced sample space given that an odd number shows up.",
+              "work": "\\(\\text{Odd outcomes} = \\{1, 3, 5\\} \\quad (3\\text{ outcomes})\\)"
+            },
+            {
+              "explain": "Identify which of those odd numbers are prime (remember \\(1\\) is not prime).",
+              "work": "\\(\\text{Odd and prime} = \\{3, 5\\} \\quad (2\\text{ outcomes})\\)"
+            },
+            {
+              "explain": "Form the conditional probability.",
+              "work": "\\(P(\\text{prime} \\mid \\text{odd}) = \\dfrac{2}{3}\\)"
+            }
+          ]
         }
       ]
     },
@@ -7101,6 +7366,126 @@
               "work": "\\(P(\\text{only one survives}) = 0.21 + 0.21 = 0.42\\)"
             }
           ]
+        },
+        {
+          "id": "hurlstone2019-y10-q39",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Mr. Richard has two sons. Find the probability that they were both born on a Sunday.",
+          "options": [
+            "\\(\\dfrac{1}{7}\\)",
+            "\\(\\dfrac{2}{7}\\)",
+            "\\(\\dfrac{1}{49}\\)",
+            "\\(\\dfrac{1}{14}\\)"
+          ],
+          "answer": 2,
+          "hint": "Each son has a \\(\\dfrac{1}{7}\\) chance of being born on a Sunday, and the two births are independent.",
+          "keyPoints": [
+            {
+              "text": "both born on a Sunday",
+              "note": "Independent events: multiply \\(\\dfrac{1}{7} \\times \\dfrac{1}{7}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "The probability that one son is born on a Sunday is \\(\\dfrac{1}{7}\\).",
+              "work": "\\(P(\\text{Sunday}) = \\dfrac{1}{7}\\)"
+            },
+            {
+              "explain": "Since the birth days of the two sons are independent, multiply the probabilities.",
+              "work": "\\(P(\\text{both Sunday}) = \\dfrac{1}{7} \\times \\dfrac{1}{7} = \\dfrac{1}{49}\\)"
+            },
+            {
+              "explain": "State the exact probability.",
+              "work": "\\(\\dfrac{1}{49}\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q45a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Refer to the diagram below, where \\(A, B\\) and \\(C\\) are the three junctions in a railway system. At each junction, the train \\(T\\) may either go straight ahead or turn right. The probability of the train going straight ahead is \\(\\dfrac{2}{3}\\). Find the probability that the train \\(T\\) crashes into the parked train.",
+          "options": [
+            "\\(\\dfrac{4}{27}\\)",
+            "\\(\\dfrac{2}{27}\\)",
+            "\\(\\dfrac{8}{27}\\)",
+            "\\(\\dfrac{2}{9}\\)"
+          ],
+          "answer": 0,
+          "hint": "Trace the unique route to the Parked Train: turn right at \\(A\\) (\\(\\dfrac{1}{3}\\)), go straight at \\(B\\) (\\(\\dfrac{2}{3}\\)), and go straight at \\(C\\) (\\(\\dfrac{2}{3}\\)).",
+          "keyPoints": [
+            {
+              "text": "crashes into the parked train",
+              "note": "Since \\(P(\\text{straight}) = \\dfrac{2}{3}\\), \\(P(\\text{right}) = 1 - \\dfrac{2}{3} = \\dfrac{1}{3}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the probability of turning right at any junction.",
+              "work": "\\(P(\\text{right}) = 1 - \\dfrac{2}{3} = \\dfrac{1}{3}\\)"
+            },
+            {
+              "explain": "Trace the red path to the Parked Train: turn right at \\(A\\), go straight at \\(B\\), then go straight at \\(C\\).",
+              "work": "\\(\\text{Route: } R_A \\to S_B \\to S_C\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 396 152\" width=\"100%\" style=\"max-width:410px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><line x1=\"20\" y1=\"34\" x2=\"356\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-dasharray=\"10,6\"/><line x1=\"20\" y1=\"34\" x2=\"356\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M 106,34 Q 124,74 146,74 L 356,74\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M 172,74 Q 190,132 212,132 L 328,132\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><path d=\"M 224,74 Q 242,112 264,112 L 328,112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><rect x=\"26\" y=\"16\" width=\"64\" height=\"16\" rx=\"3\" fill=\"#16a34a\" fill-opacity=\"0.25\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"58\" y=\"48\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Train T</text><rect x=\"268\" y=\"56\" width=\"68\" height=\"16\" rx=\"3\" fill=\"#dc2626\" fill-opacity=\"0.22\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"364\" y=\"64\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#dc2626\">Parked</text><text x=\"364\" y=\"78\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#dc2626\">Train</text><rect x=\"294\" y=\"96\" width=\"52\" height=\"44\" rx=\"3\" fill=\"#94a3b8\" fill-opacity=\"0.25\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"320\" y=\"122\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Depot</text><circle cx=\"106\" cy=\"34\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"98\" y=\"50\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><circle cx=\"172\" cy=\"74\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"162\" y=\"92\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><circle cx=\"224\" cy=\"74\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"214\" y=\"92\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"132\" y=\"64\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">1/3</text><text x=\"196\" y=\"66\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">2/3</text><text x=\"246\" y=\"66\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">2/3</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply the independent probabilities along this path.",
+              "work": "\\(P(\\text{crash}) = \\dfrac{1}{3} \\times \\dfrac{2}{3} \\times \\dfrac{2}{3} = \\dfrac{4}{27}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 396 152\" width=\"100%\" style=\"max-width:410px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><line x1=\"20\" y1=\"34\" x2=\"356\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-dasharray=\"10,6\"/><line x1=\"20\" y1=\"34\" x2=\"356\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M 106,34 Q 124,74 146,74 L 356,74\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><path d=\"M 172,74 Q 190,132 212,132 L 328,132\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><path d=\"M 224,74 Q 242,112 264,112 L 328,112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><rect x=\"26\" y=\"16\" width=\"64\" height=\"16\" rx=\"3\" fill=\"#16a34a\" fill-opacity=\"0.25\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"58\" y=\"48\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Train T</text><rect x=\"268\" y=\"56\" width=\"68\" height=\"16\" rx=\"3\" fill=\"#dc2626\" fill-opacity=\"0.22\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"364\" y=\"64\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Parked</text><text x=\"364\" y=\"78\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Train</text><rect x=\"294\" y=\"96\" width=\"52\" height=\"44\" rx=\"3\" fill=\"#94a3b8\" fill-opacity=\"0.25\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"320\" y=\"122\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Depot</text><circle cx=\"106\" cy=\"34\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"98\" y=\"50\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><circle cx=\"172\" cy=\"74\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"162\" y=\"92\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><circle cx=\"224\" cy=\"74\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"214\" y=\"92\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text></svg>"
+          }
+        },
+        {
+          "id": "hurlstone2019-y10-q45b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In the same railway system (where \\(P(\\text{straight}) = \\dfrac{2}{3}\\) and \\(P(\\text{right}) = \\dfrac{1}{3}\\) at each junction \\(A, B, C\\)), find the probability that the train \\(T\\) enters the depot.",
+          "options": [
+            "\\(\\dfrac{1}{9}\\)",
+            "\\(\\dfrac{5}{27}\\)",
+            "\\(\\dfrac{2}{27}\\)",
+            "\\(\\dfrac{1}{3}\\)"
+          ],
+          "answer": 1,
+          "hint": "There are TWO separate routes into the Depot: (right at \\(A\\), right at \\(B\\)) OR (right at \\(A\\), straight at \\(B\\), right at \\(C\\)). Add their probabilities.",
+          "keyPoints": [
+            {
+              "text": "enters the depot",
+              "note": "Add both mutually exclusive routes: \\(P(R_A R_B) + P(R_A S_B R_C)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Trace Route 1 (blue): turn right at \\(A\\) and turn right at \\(B\\) directly into the Depot.",
+              "work": "\\(P(R_A R_B) = \\dfrac{1}{3} \\times \\dfrac{1}{3} = \\dfrac{1}{9} = \\dfrac{3}{27}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 396 152\" width=\"100%\" style=\"max-width:410px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><line x1=\"20\" y1=\"34\" x2=\"356\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-dasharray=\"10,6\"/><line x1=\"20\" y1=\"34\" x2=\"356\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M 106,34 Q 124,74 146,74 L 356,74\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><path d=\"M 172,74 Q 190,132 212,132 L 328,132\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M 224,74 Q 242,112 264,112 L 328,112\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"3\"/><rect x=\"26\" y=\"16\" width=\"64\" height=\"16\" rx=\"3\" fill=\"#16a34a\" fill-opacity=\"0.25\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"58\" y=\"48\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Train T</text><rect x=\"268\" y=\"56\" width=\"68\" height=\"16\" rx=\"3\" fill=\"#dc2626\" fill-opacity=\"0.22\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"364\" y=\"64\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Parked</text><text x=\"364\" y=\"78\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Train</text><rect x=\"294\" y=\"96\" width=\"52\" height=\"44\" rx=\"3\" fill=\"#94a3b8\" fill-opacity=\"0.25\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"320\" y=\"122\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2563eb\">Depot</text><circle cx=\"106\" cy=\"34\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"98\" y=\"50\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><circle cx=\"172\" cy=\"74\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"162\" y=\"92\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><circle cx=\"224\" cy=\"74\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"214\" y=\"92\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"128\" y=\"62\" font-size=\"10\" font-weight=\"700\" fill=\"#2563eb\">1/3</text><text x=\"172\" y=\"114\" font-size=\"10\" font-weight=\"700\" fill=\"#2563eb\">1/3</text><text x=\"196\" y=\"66\" font-size=\"10\" font-weight=\"700\" fill=\"#16a34a\">2/3</text><text x=\"234\" y=\"104\" font-size=\"10\" font-weight=\"700\" fill=\"#16a34a\">1/3</text></svg>"
+              }
+            },
+            {
+              "explain": "Trace Route 2 (green): turn right at \\(A\\), go straight at \\(B\\), and turn right at \\(C\\) into the Depot.",
+              "work": "\\(P(R_A S_B R_C) = \\dfrac{1}{3} \\times \\dfrac{2}{3} \\times \\dfrac{1}{3} = \\dfrac{2}{27}\\)"
+            },
+            {
+              "explain": "Add the two mutually exclusive probabilities together.",
+              "work": "\\(P(\\text{Depot}) = \\dfrac{3}{27} + \\dfrac{2}{27} = \\dfrac{5}{27}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 396 152\" width=\"100%\" style=\"max-width:410px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><line x1=\"20\" y1=\"34\" x2=\"356\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-dasharray=\"10,6\"/><line x1=\"20\" y1=\"34\" x2=\"356\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M 106,34 Q 124,74 146,74 L 356,74\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><path d=\"M 172,74 Q 190,132 212,132 L 328,132\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><path d=\"M 224,74 Q 242,112 264,112 L 328,112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><rect x=\"26\" y=\"16\" width=\"64\" height=\"16\" rx=\"3\" fill=\"#16a34a\" fill-opacity=\"0.25\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"58\" y=\"48\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Train T</text><rect x=\"268\" y=\"56\" width=\"68\" height=\"16\" rx=\"3\" fill=\"#dc2626\" fill-opacity=\"0.22\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"364\" y=\"64\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Parked</text><text x=\"364\" y=\"78\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Train</text><rect x=\"294\" y=\"96\" width=\"52\" height=\"44\" rx=\"3\" fill=\"#94a3b8\" fill-opacity=\"0.25\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"320\" y=\"122\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Depot</text><circle cx=\"106\" cy=\"34\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"98\" y=\"50\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><circle cx=\"172\" cy=\"74\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"162\" y=\"92\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><circle cx=\"224\" cy=\"74\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"214\" y=\"92\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text></svg>"
+          }
         }
       ]
     },
@@ -9399,6 +9784,42 @@
             {
               "explain": "Subtract from \\(1\\) to get the required probability.",
               "work": "\\(1 - \\dfrac{23}{1617} = \\dfrac{1594}{1617}\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q11",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A box contains \\(5\\) balls. Two of them are red and the rest are green. If \\(2\\) balls are chosen at random without replacement, what is the probability that at least one of them is red?",
+          "options": [
+            "\\(\\dfrac{3}{10}\\)",
+            "\\(\\dfrac{2}{5}\\)",
+            "\\(\\dfrac{7}{10}\\)",
+            "\\(\\dfrac{9}{10}\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the complement: find the probability that neither ball is red (both are green) and subtract from \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "at least one of them is red",
+              "note": "\\(P(\\text{at least one red}) = 1 - P(\\text{both green})\\), drawn without replacement."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the counts: \\(2\\) red balls and \\(5 - 2 = 3\\) green balls out of \\(5\\).",
+              "work": "\\(n(R) = 2, \\quad n(G) = 3\\)"
+            },
+            {
+              "explain": "Calculate the probability of choosing two green balls without replacement.",
+              "work": "\\(P(GG) = \\dfrac{3}{5} \\times \\dfrac{2}{4} = \\dfrac{6}{20} = \\dfrac{3}{10}\\)"
+            },
+            {
+              "explain": "Subtract \\(P(GG)\\) from \\(1\\) to find the probability of at least one red ball.",
+              "work": "\\(P(\\text{at least one red}) = 1 - \\dfrac{3}{10} = \\dfrac{7}{10}\\)"
             }
           ]
         }

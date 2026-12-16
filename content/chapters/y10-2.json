@@ -6322,6 +6322,42 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hurlstone2019-y10-q9",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(\\sqrt{45} - 2\\sqrt{5}\\).",
+          "options": [
+            "\\(\\sqrt{5}\\)",
+            "\\(\\sqrt{35}\\)",
+            "\\(7\\sqrt{5}\\)",
+            "\\(4\\sqrt{10}\\)"
+          ],
+          "answer": 0,
+          "hint": "Simplify \\(\\sqrt{45}\\) by factoring out the largest square factor (\\(9\\)) so both terms have \\(\\sqrt{5}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\sqrt{45} - 2\\sqrt{5}\\)",
+              "note": "\\(\\sqrt{45} = \\sqrt{9 \\times 5} = 3\\sqrt{5}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(45\\) as \\(9 \\times 5\\) and simplify \\(\\sqrt{45}\\).",
+              "work": "\\(\\sqrt{45} = \\sqrt{9 \\times 5} = 3\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Substitute \\(3\\sqrt{5}\\) back into the expression.",
+              "work": "\\(3\\sqrt{5} - 2\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Subtract the coefficients of the like surds.",
+              "work": "\\((3 - 2)\\sqrt{5} = \\sqrt{5}\\)"
+            }
+          ]
         }
       ]
     },
@@ -15467,6 +15503,42 @@
               "work": "\\(6 - 2\\sqrt{5}\\)"
             }
           ]
+        },
+        {
+          "id": "hurlstone2019-y10-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Which of the following is the expansion of \\((4 + \\sqrt{10})^2\\)?",
+          "options": [
+            "\\(26\\)",
+            "\\(26 + 4\\sqrt{10}\\)",
+            "\\(116 + 4\\sqrt{10}\\)",
+            "\\(26 + 8\\sqrt{10}\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the perfect square identity \\((a + b)^2 = a^2 + 2ab + b^2\\) — do not forget the middle term \\(2ab\\)!",
+          "keyPoints": [
+            {
+              "text": "expansion of \\((4 + \\sqrt{10})^2\\)",
+              "note": "\\((a + b)^2 = a^2 + 2ab + b^2\\) with \\(a = 4\\) and \\(b = \\sqrt{10}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply \\((a + b)^2 = a^2 + 2ab + b^2\\) with \\(a = 4\\) and \\(b = \\sqrt{10}\\).",
+              "work": "\\((4 + \\sqrt{10})^2 = 4^2 + 2(4)(\\sqrt{10}) + (\\sqrt{10})^2\\)"
+            },
+            {
+              "explain": "Evaluate each term: \\(4^2 = 16\\), \\(2(4)\\sqrt{10} = 8\\sqrt{10}\\), and \\((\\sqrt{10})^2 = 10\\).",
+              "work": "\\(= 16 + 8\\sqrt{10} + 10\\)"
+            },
+            {
+              "explain": "Combine the rational terms \\(16 + 10 = 26\\).",
+              "work": "\\(= 26 + 8\\sqrt{10}\\)"
+            }
+          ]
         }
       ]
     },
@@ -18866,6 +18938,42 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hurlstone2019-y10-q36",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Rationalise the denominator of \\(\\dfrac{\\sqrt{3}}{\\sqrt{3} - 2}\\).",
+          "options": [
+            "\\(3 + 2\\sqrt{3}\\)",
+            "\\(-3 + 2\\sqrt{3}\\)",
+            "\\(\\dfrac{3 + 2\\sqrt{3}}{7}\\)",
+            "\\(-3 - 2\\sqrt{3}\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply numerator and denominator by the conjugate \\(\\sqrt{3} + 2\\), and watch the negative denominator \\(3 - 4 = -1\\).",
+          "keyPoints": [
+            {
+              "text": "Rationalise the denominator",
+              "note": "Multiply top and bottom by \\(\\sqrt{3} + 2\\); the denominator becomes \\((\\sqrt{3})^2 - 2^2 = -1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply numerator and denominator by the conjugate of \\(\\sqrt{3} - 2\\), which is \\(\\sqrt{3} + 2\\).",
+              "work": "\\(\\dfrac{\\sqrt{3}}{\\sqrt{3} - 2} \\times \\dfrac{\\sqrt{3} + 2}{\\sqrt{3} + 2}\\)"
+            },
+            {
+              "explain": "Expand the numerator and apply difference of two squares to the denominator.",
+              "work": "\\(= \\dfrac{3 + 2\\sqrt{3}}{(\\sqrt{3})^2 - 2^2} = \\dfrac{3 + 2\\sqrt{3}}{3 - 4}\\)"
+            },
+            {
+              "explain": "Divide both terms in the numerator by \\(-1\\).",
+              "work": "\\(= \\dfrac{3 + 2\\sqrt{3}}{-1} = -3 - 2\\sqrt{3}\\)"
+            }
+          ]
         }
       ]
     },
