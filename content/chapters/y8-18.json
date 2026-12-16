@@ -6913,6 +6913,165 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 205 160\" width=\"205\" height=\"160\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"20\" y1=\"132\" x2=\"180\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"72\" y1=\"148\" x2=\"72\" y2=\"16\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"32\" y1=\"132\" x2=\"132\" y2=\"32\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <line x1=\"62\" y1=\"152\" x2=\"128\" y2=\"20\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n    <text x=\"134\" y=\"36\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">y = x + 2</text>\n    <text x=\"130\" y=\"18\" font-size=\"10.5\" font-weight=\"700\" fill=\"#16a34a\">y = 2x</text>\n    \n  </svg>"
           }
+        },
+        {
+          "id": "khs05-y8-t4-s1-q4",
+          "type": "mc",
+          "stem": "Find the two missing numbers in the pattern \\(7, 10, \\_\\_\\_, 16, 19, \\_\\_\\_\\).",
+          "options": [
+            "\\(12\\) and \\(21\\)",
+            "\\(13\\) and \\(21\\)",
+            "\\(14\\) and \\(22\\)",
+            "\\(13\\) and \\(22\\)"
+          ],
+          "answer": 3,
+          "hint": "Find the constant difference between consecutive terms: \\(10 - 7 = 3\\) and \\(19 - 16 = 3\\), so add \\(3\\) each time.",
+          "keyPoints": [
+            {
+              "text": "7, 10,",
+              "note": "Each term increases by +3 from the previous term."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the common difference between consecutive given terms.",
+              "work": "10 - 7 = 3, \\quad 19 - 16 = 3"
+            },
+            {
+              "explain": "Add \\(3\\) to \\(10\\) to find the first missing number.",
+              "work": "10 + 3 = 13"
+            },
+            {
+              "explain": "Check that adding \\(3\\) to \\(13\\) gives the next term \\(16\\).",
+              "work": "13 + 3 = 16"
+            },
+            {
+              "explain": "Add \\(3\\) to \\(19\\) to find the second missing number.",
+              "work": "19 + 3 = 22"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s1-q17",
+          "type": "mc",
+          "stem": "Complete the table of values for the equation \\(y = 2x + 1\\) using \\(x = -2, -1, 0, 1, 2\\). What are the corresponding \\(y\\)-values in order?",
+          "options": [
+            "\\(-5, -3, -1, 1, 3\\)",
+            "\\(-3, 0, 1, 3, 5\\)",
+            "\\(-1, 0, 1, 2, 3\\)",
+            "\\(-3, -1, 1, 3, 5\\)"
+          ],
+          "answer": 3,
+          "hint": "Substitute each \\(x\\)-value into \\(y = 2x + 1\\); notice the \\(y\\)-values increase by \\(+2\\) each step.",
+          "keyPoints": [
+            {
+              "text": "y = 2x + 1",
+              "note": "For x = −2: 2(−2) + 1 = −3; each +1 step in x adds +2 to y."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = -2\\) and \\(x = -1\\) into \\(y = 2x + 1\\).",
+              "work": "y(-2) = -4 + 1 = -3, \\quad y(-1) = -2 + 1 = -1"
+            },
+            {
+              "explain": "Substitute \\(x = 0\\) to find the \\(y\\)-intercept.",
+              "work": "y(0) = 2(0) + 1 = 1"
+            },
+            {
+              "explain": "Substitute \\(x = 1\\) and \\(x = 2\\).",
+              "work": "y(1) = 3, \\quad y(2) = 5"
+            },
+            {
+              "explain": "List all five \\(y\\)-values in order.",
+              "work": "-3, -1, 1, 3, 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s1-q22",
+          "type": "mc",
+          "stem": "Use an algebraic rule to describe the number pattern \\(3, 7, 11, 15, \\dots\\) where \\(x\\) is the position number of the term and \\(y\\) is the value of the term.",
+          "options": [
+            "\\(y = 4x - 1\\)",
+            "\\(y = 4x + 3\\)",
+            "\\(y = 3x + 4\\)",
+            "\\(y = 4x + 1\\)"
+          ],
+          "answer": 0,
+          "hint": "The pattern increases by \\(+4\\) each step, so the rule starts with \\(4x\\). Test \\(x = 1\\): \\(4(1) = 4\\), which needs \\(-1\\) to get \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "3, 7, 11, 15",
+              "note": "Common difference is +4, so y = 4x + b; at x = 1, 4(1) − 1 = 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the constant difference between consecutive terms.",
+              "work": "7 - 3 = 4, \\quad 11 - 7 = 4"
+            },
+            {
+              "explain": "Because the step is \\(+4\\), the rule has the form \\(y = 4x + b\\).",
+              "work": "y = 4x + b"
+            },
+            {
+              "explain": "Substitute the first term (\\(x = 1, y = 3\\)) to find \\(b\\).",
+              "work": "3 = 4(1) + b \\implies b = -1"
+            },
+            {
+              "explain": "Write the rule and verify with \\(x = 4\\): \\(4(4) - 1 = 15\\).",
+              "work": "y = 4x - 1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-paq13",
+          "type": "mc",
+          "stem": "Complete the table of values for \\(y = x + 3\\) at \\(x = -3, -1, 0, 1, 2\\). What are the corresponding \\(y\\)-values?",
+          "options": [
+            "\\(-6, -4, -3, -2, -1\\)",
+            "\\(0, 1, 3, 4, 5\\)",
+            "\\(6, 4, 3, 2, 1\\)",
+            "\\(0, 2, 3, 4, 5\\)"
+          ],
+          "answer": 3,
+          "hint": "Add \\(3\\) to each \\(x\\)-value: \\(-3 + 3 = 0\\), \\(-1 + 3 = 2\\), and so on.",
+          "keyPoints": [
+            {
+              "text": "y = x + 3",
+              "note": "Add 3 to every x-value; the line crosses the y-axis at (0, 3) and x-axis at (−3, 0)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = -3\\) and \\(x = -1\\) into \\(y = x + 3\\).",
+              "work": "y(-3) = 0, \\quad y(-1) = 2"
+            },
+            {
+              "explain": "Substitute \\(x = 0\\) to find the \\(y\\)-intercept.",
+              "work": "y(0) = 3"
+            },
+            {
+              "explain": "Substitute \\(x = 1\\) and \\(x = 2\\).",
+              "work": "y(1) = 4, \\quad y(2) = 5"
+            },
+            {
+              "explain": "Plot the five collinear points on the number plane to verify the straight line \\(y = x + 3\\).",
+              "work": "0, 2, 3, 4, 5",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 165\" width=\"210\" height=\"165\" style=\"max-width:100%;height:auto\">\n  <line x1=\"20\" y1=\"125\" x2=\"195\" y2=\"125\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"100\" y1=\"150\" x2=\"100\" y2=\"15\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"34\" y1=\"133\" x2=\"152\" y2=\"25\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n  <circle cx=\"46\" cy=\"125\" r=\"3.5\" fill=\"#dc2626\"/>\n  <circle cx=\"82\" cy=\"89\" r=\"3.5\" fill=\"#dc2626\"/>\n  <circle cx=\"100\" cy=\"71\" r=\"3.5\" fill=\"#dc2626\"/>\n  <circle cx=\"118\" cy=\"53\" r=\"3.5\" fill=\"#dc2626\"/>\n  <circle cx=\"136\" cy=\"35\" r=\"3.5\" fill=\"#dc2626\"/>\n  <text x=\"190\" y=\"140\" font-family=\"sans-serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">x</text>\n  <text x=\"108\" y=\"22\" font-family=\"sans-serif\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">y</text>\n  <text x=\"46\" y=\"141\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">-3</text>\n  <text x=\"89\" y=\"75\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">3</text>\n  <text x=\"155\" y=\"42\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">y = x + 3</text>\n</svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -13038,6 +13197,45 @@
             {
               "explain": "Add the \\(\\$4\\) flag fall to get \\(\\$154\\).",
               "work": "4 + 150 = 154"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s1-q18",
+          "type": "mc",
+          "stem": "What do the straight line graphs \\(y = 2x + 5\\) and \\(y = 2x - 1\\) have in common?",
+          "options": [
+            "They have the same gradient (\\(m = 2\\)), so they are parallel",
+            "They have the same \\(y\\)-intercept",
+            "They are perpendicular to each other",
+            "They pass through the origin"
+          ],
+          "answer": 0,
+          "hint": "Compare both equations to \\(y = mx + b\\): both have \\(m = 2\\) (same slope) but different \\(b\\)-values.",
+          "keyPoints": [
+            {
+              "text": "y = 2x + 5\\) and \\(y = 2x - 1",
+              "note": "Both have coefficient 2 in front of x, meaning equal gradient (parallel lines)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the gradient-intercept form of a straight line.",
+              "work": "y = mx + b"
+            },
+            {
+              "explain": "Identify the gradient \\(m\\) and \\(y\\)-intercept \\(b\\) of \\(y = 2x + 5\\).",
+              "work": "m_1 = 2, \\quad b_1 = 5"
+            },
+            {
+              "explain": "Identify the gradient \\(m\\) and \\(y\\)-intercept \\(b\\) of \\(y = 2x - 1\\).",
+              "work": "m_2 = 2, \\quad b_2 = -1"
+            },
+            {
+              "explain": "Since \\(m_1 = m_2 = 2\\), both lines have the same gradient and are parallel.",
+              "work": "m_1 = m_2 = 2"
             }
           ],
           "timeLimit": 60,

@@ -784,6 +784,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s1-q1",
+          "type": "mc",
+          "stem": "Evaluate \\(3 + 4 \\times 5\\).",
+          "options": [
+            "\\(23\\)",
+            "\\(35\\)",
+            "\\(19\\)",
+            "\\(27\\)"
+          ],
+          "answer": 0,
+          "hint": "Follow order of operations (BODMAS): multiply \\(4 \\times 5\\) first, then add \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "3 + 4 \\times 5",
+              "note": "Multiplication is performed before addition."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two operations: addition and multiplication.",
+              "work": "3 + 4 \\times 5"
+            },
+            {
+              "explain": "Perform the multiplication first according to BODMAS.",
+              "work": "4 \\times 5 = 20"
+            },
+            {
+              "explain": "Substitute \\(20\\) back into the expression.",
+              "work": "3 + 20"
+            },
+            {
+              "explain": "Add the remaining terms to get the final answer.",
+              "work": "23"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

@@ -3459,6 +3459,96 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 255 135\" width=\"255\" height=\"135\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <rect x=\"48\" y=\"64\" width=\"90\" height=\"36\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"48,64 114,26 204,26 138,64\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"138,64 204,26 204,62 138,100\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Tape along 55 cm depth and height h -->\n    <line x1=\"93\" y1=\"100\" x2=\"93\" y2=\"64\" stroke=\"#0f172a\" stroke-width=\"4\"/>\n    <line x1=\"93\" y1=\"64\" x2=\"159\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"4\"/>\n    <text x=\"93\" y=\"118\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">35 cm</text>\n    <text x=\"184\" y=\"94\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">55 cm</text>\n    \n  </svg>"
           }
+        },
+        {
+          "id": "khs05-y8-t4-s1-q9a",
+          "type": "mc",
+          "stem": "Find the perimeter of the rectangle shown below (length \\(17\\text{ cm}\\), width \\(13\\text{ cm}\\)).",
+          "options": [
+            "\\(60\\text{ cm}\\)",
+            "\\(30\\text{ cm}\\)",
+            "\\(221\\text{ cm}\\)",
+            "\\(47\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Add all four sides of the rectangle: \\(P = 2(l + w) = 2(17 + 13)\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 125\" width=\"230\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <rect x=\"35\" y=\"28\" width=\"135\" height=\"80\" fill=\"none\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <text x=\"102\" y=\"20\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">17 cm</text>\n  <text x=\"197\" y=\"72\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">13 cm</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "perimeter",
+              "note": "A rectangle has two lengths of 17 cm and two widths of 13 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the length (\\(17\\text{ cm}\\), red) and width (\\(13\\text{ cm}\\), green) on the diagram.",
+              "work": "l = 17, \\quad w = 13",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 125\" width=\"230\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <rect x=\"35\" y=\"28\" width=\"135\" height=\"80\" fill=\"#dbeafe\" fill-opacity=\"0.45\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n  <text x=\"102\" y=\"20\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">17 cm</text>\n  <text x=\"197\" y=\"72\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#16a34a\">13 cm</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Write the perimeter formula for a rectangle.",
+              "work": "P = 2(l + w)"
+            },
+            {
+              "explain": "Add length and width inside the bracket: \\(17 + 13 = 30\\).",
+              "work": "P = 2(30)"
+            },
+            {
+              "explain": "Multiply by \\(2\\) to include all four sides.",
+              "work": "60\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s1-q9b",
+          "type": "mc",
+          "stem": "Find the area of the rectangle shown below (length \\(17\\text{ cm}\\), width \\(13\\text{ cm}\\)).",
+          "options": [
+            "\\(60\\text{ cm}^2\\)",
+            "\\(221\\text{ cm}^2\\)",
+            "\\(211\\text{ cm}^2\\)",
+            "\\(191\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply length by width: \\(A = 17 \\times 13 = 17 \\times 10 + 17 \\times 3\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 125\" width=\"230\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <rect x=\"35\" y=\"28\" width=\"135\" height=\"80\" fill=\"none\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <text x=\"102\" y=\"20\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">17 cm</text>\n  <text x=\"197\" y=\"72\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">13 cm</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "area",
+              "note": "Area of rectangle = length × width = 17 × 13."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the length (\\(17\\text{ cm}\\), red) and width (\\(13\\text{ cm}\\), green) from the rectangle.",
+              "work": "A = l \\times w = 17 \\times 13",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 125\" width=\"230\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <rect x=\"35\" y=\"28\" width=\"135\" height=\"80\" fill=\"#dbeafe\" fill-opacity=\"0.45\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n  <text x=\"102\" y=\"20\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">17 cm</text>\n  <text x=\"197\" y=\"72\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#16a34a\">13 cm</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Split \\(13\\) into \\(10 + 3\\) to multiply mentally.",
+              "work": "17 \\times (10 + 3) = 170 + 51"
+            },
+            {
+              "explain": "Add the partial products.",
+              "work": "170 + 51 = 221"
+            },
+            {
+              "explain": "Include square centimetre units.",
+              "work": "221\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7784,6 +7874,45 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 235 130\" width=\"235\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <rect x=\"48\" y=\"54\" width=\"96\" height=\"44\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"48,54 88,24 184,24 144,54\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polygon points=\"144,54 184,24 184,68 144,98\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"40\" y=\"80\" text-anchor=\"end\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x cm</text>\n    <text x=\"96\" y=\"116\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">4x cm</text>\n    <text x=\"172\" y=\"96\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">3 cm</text>\n  </svg>"
           }
+        },
+        {
+          "id": "khs05-y8-t4-s2-pbq3",
+          "type": "mc",
+          "stem": "A rectangular prism has a volume of \\(400\\text{ cm}^3\\). Which of the following is a valid set of dimensions (Length \\(\\times\\) Width \\(\\times\\) Height) for this prism?",
+          "options": [
+            "\\(10\\text{ cm} \\times 8\\text{ cm} \\times 4\\text{ cm}\\)",
+            "\\(20\\text{ cm} \\times 10\\text{ cm} \\times 4\\text{ cm}\\)",
+            "\\(10\\text{ cm} \\times 5\\text{ cm} \\times 4\\text{ cm}\\)",
+            "\\(10\\text{ cm} \\times 8\\text{ cm} \\times 5\\text{ cm}\\)"
+          ],
+          "answer": 3,
+          "hint": "For a rectangular prism, \\(V = l \\times w \\times h\\). Multiply each set of three dimensions to see which equals \\(400\\).",
+          "keyPoints": [
+            {
+              "text": "400\\text{ cm}^3",
+              "note": "Check l × w × h = 400: 10 × 8 × 5 = 400."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the volume formula for a rectangular prism.",
+              "work": "V = l \\times w \\times h"
+            },
+            {
+              "explain": "Test \\(10 \\times 8 \\times 5\\): first multiply \\(10 \\times 8 = 80\\).",
+              "work": "10 \\times 8 = 80"
+            },
+            {
+              "explain": "Multiply \\(80 \\times 5 = 400\\).",
+              "work": "80 \\times 5 = 400\\text{ cm}^3"
+            },
+            {
+              "explain": "Check the other options give \\(320\\), \\(800\\), and \\(200\\), so only \\(10 \\times 8 \\times 5\\) is valid.",
+              "work": "10 \\times 8 \\times 5 = 400"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9930,6 +10059,51 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 260 145\" width=\"260\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"44,116 74,56 102,78 124,48 152,116\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <polygon points=\"124,48 202,26 230,94 152,116\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"74\" y1=\"56\" x2=\"152\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"152\" y1=\"34\" x2=\"174\" y2=\"52\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"98\" y=\"102\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">A = 27 m²</text>\n    <text x=\"206\" y=\"116\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">6 m</text>\n    \n  </svg>"
           }
+        },
+        {
+          "id": "khs05-y8-t4-s2-pbq5",
+          "type": "mc",
+          "stem": "Calculate the volume of the composite prism shown below.",
+          "options": [
+            "\\(40\\,000\\text{ cm}^3\\)",
+            "\\(64\\,000\\text{ cm}^3\\)",
+            "\\(56\\,500\\text{ cm}^3\\)",
+            "\\(2260\\text{ cm}^3\\)"
+          ],
+          "answer": 2,
+          "hint": "Split the front face vertically into a \\(50 \\times 32\\) rectangle (\\(1600\\text{ cm}^2\\)) and a right-hand trapezium of height \\(50 - 30 = 20\\text{ cm}\\), parallel sides \\(23\\text{ cm}\\) and \\(75 - 32 = 43\\text{ cm}\\), then multiply total area by depth \\(25\\text{ cm}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 155\" width=\"270\" height=\"155\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"48,32 106,32 106,86 146,86 184,122 48,122\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polygon points=\"48,32 76,18 134,18 106,32\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <polygon points=\"106,32 134,18 134,72 106,86\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <polygon points=\"106,86 134,72 174,72 146,86\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <polygon points=\"146,86 174,72 212,108 184,122\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  \n  <text x=\"24\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">50 cm</text>\n  <text x=\"105\" y=\"13\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">32 cm</text>\n  <text x=\"155\" y=\"54\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">30 cm</text>\n  <text x=\"166\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">23 cm</text>\n  <text x=\"116\" y=\"140\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">75 cm</text>\n  <text x=\"218\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">25 cm</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "composite prism",
+              "note": "Front face = (50 × 32) rectangle + trapezium ½(23 + 43)(20); multiply by depth 25 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split the front cross-section along the red dashed line into a left rectangle (\\(50 \\times 32\\)) and a right trapezium.",
+              "work": "A_1 = 50 \\times 32 = 1600\\text{ cm}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 155\" width=\"270\" height=\"155\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"48,32 106,32 106,86 146,86 184,122 48,122\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polygon points=\"48,32 76,18 134,18 106,32\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <polygon points=\"106,32 134,18 134,72 106,86\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <polygon points=\"106,86 134,72 174,72 146,86\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <polygon points=\"146,86 174,72 212,108 184,122\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"106\" y1=\"86\" x2=\"106\" y2=\"122\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/>\n  <text x=\"24\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">50 cm</text>\n  <text x=\"105\" y=\"13\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">32 cm</text>\n  <text x=\"155\" y=\"54\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">30 cm</text>\n  <text x=\"166\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">23 cm</text>\n  <text x=\"116\" y=\"140\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">75 cm</text>\n  <text x=\"218\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#9333ea\">25 cm</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Find the trapezium dimensions: height \\(50 - 30 = 20\\text{ cm}\\), top \\(23\\text{ cm}\\), bottom \\(75 - 32 = 43\\text{ cm}\\).",
+              "work": "A_2 = \\frac{1}{2}(23 + 43) \\times 20 = 66 \\times 10 = 660\\text{ cm}^2"
+            },
+            {
+              "explain": "Add both parts to get the total cross-sectional area.",
+              "work": "A = 1600 + 660 = 2260\\text{ cm}^2"
+            },
+            {
+              "explain": "Multiply by the prism depth \\(25\\text{ cm}\\) (purple).",
+              "work": "V = 2260 \\times 25 = 56\\,500\\text{ cm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -12396,6 +12570,51 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 220 145\" width=\"220\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <path d=\"M 56 38 L 56 102 A 48 13 0 0 0 152 102 L 152 38\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <ellipse cx=\"104\" cy=\"38\" rx=\"48\" ry=\"13\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <text x=\"164\" y=\"74\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">5 cm</text>\n    <line x1=\"56\" y1=\"126\" x2=\"152\" y2=\"126\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <text x=\"104\" y=\"140\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">10 cm</text>\n    \n  </svg>"
           }
+        },
+        {
+          "id": "khs05-y8-t4-s2-paq8",
+          "type": "mc",
+          "stem": "Calculate the volume of the semi-cylindrical hollow arch shown below (outer diameter \\(16\\text{ cm}\\), inner diameter \\(10\\text{ cm}\\), length \\(40\\text{ cm}\\)), correct to 1 decimal place.",
+          "options": [
+            "\\(2450.4\\text{ cm}^3\\)",
+            "\\(4900.9\\text{ cm}^3\\)",
+            "\\(9801.8\\text{ cm}^3\\)",
+            "\\(1560.0\\text{ cm}^3\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the outer radius (\\(8\\text{ cm}\\)) and inner radius (\\(5\\text{ cm}\\)). Because it is a HALF-cylinder, the cross-sectional area is \\(\\dfrac{1}{2}\\pi(8^2 - 5^2)\\), then multiply by \\(40\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 130\" width=\"290\" height=\"130\" style=\"max-width:100%;height:auto\">\n  <path d=\"M25,85 A55,45 0 0,1 135,85 L117,85 A37,29 0 0,0 43,85 Z\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <path d=\"M25,85 A55,45 0 0,1 80,40 L205,22 A55,45 0 0,1 260,67 L135,85\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"25\" y1=\"85\" x2=\"43\" y2=\"85\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"117\" y1=\"85\" x2=\"135\" y2=\"85\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"135\" y1=\"85\" x2=\"260\" y2=\"67\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"43\" y1=\"85\" x2=\"117\" y2=\"85\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"3,2\"/>\n  <text x=\"80\" y=\"79\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">10 cm</text>\n  <line x1=\"25\" y1=\"102\" x2=\"135\" y2=\"102\" stroke=\"#334155\" stroke-width=\"1.4\"/>\n  <text x=\"80\" y=\"117\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">16 cm</text>\n  <text x=\"208\" y=\"93\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">40 cm</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "semi-cylindrical hollow arch",
+              "note": "Outer r = 8 cm, inner r = 5 cm; take HALF of the annulus area before multiplying by 40 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Halve the outer diameter (\\(16\\text{ cm}\\), red) and inner diameter (\\(10\\text{ cm}\\), green) to get the radii.",
+              "work": "R = 8\\text{ cm}, \\quad r = 5\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 130\" width=\"290\" height=\"130\" style=\"max-width:100%;height:auto\">\n  <path d=\"M25,85 A55,45 0 0,1 135,85 L117,85 A37,29 0 0,0 43,85 Z\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <path d=\"M25,85 A55,45 0 0,1 80,40 L205,22 A55,45 0 0,1 260,67 L135,85\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"25\" y1=\"85\" x2=\"43\" y2=\"85\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"117\" y1=\"85\" x2=\"135\" y2=\"85\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"135\" y1=\"85\" x2=\"260\" y2=\"67\" stroke=\"#2563eb\" stroke-width=\"2.6\"/>\n  <line x1=\"43\" y1=\"85\" x2=\"117\" y2=\"85\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-dasharray=\"3,2\"/>\n  <text x=\"80\" y=\"79\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">10 cm</text>\n  <line x1=\"25\" y1=\"102\" x2=\"135\" y2=\"102\" stroke=\"#dc2626\" stroke-width=\"1.4\"/>\n  <text x=\"80\" y=\"117\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">16 cm</text>\n  <text x=\"208\" y=\"93\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">40 cm</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Find the shaded semi-annular cross-sectional area (half of a full ring).",
+              "work": "A = \\frac{1}{2}\\pi(8^2 - 5^2) = \\frac{1}{2}\\pi(64 - 25) = 19.5\\pi"
+            },
+            {
+              "explain": "Multiply the cross-sectional area by the prism length \\(40\\text{ cm}\\) (blue).",
+              "work": "V = 19.5\\pi \\times 40 = 780\\pi \\approx 2450.44"
+            },
+            {
+              "explain": "Round to 1 decimal place.",
+              "work": "2450.4\\text{ cm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -14022,6 +14241,225 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 255 135\" width=\"255\" height=\"135\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"54,96 54,48 134,96\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <polygon points=\"54,48 124,22 204,70 134,96\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <rect x=\"54\" y=\"86\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <text x=\"44\" y=\"76\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">3 cm</text>\n    <text x=\"94\" y=\"114\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">4 cm</text>\n    <text x=\"180\" y=\"98\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">10 cm</text>\n    \n  </svg>"
           }
+        },
+        {
+          "id": "khs05-y8-t4-s1-q19",
+          "type": "mc",
+          "stem": "The equilateral triangular prism below has triangular ends of side \\(5\\) and prism length \\(10\\). Which net correctly represents this prism?",
+          "options": [
+            "\\(2\\) rectangles (each \\(10 \\times 5\\)) and \\(3\\) equilateral triangles (side \\(5\\))",
+            "\\(3\\) rectangles (each \\(10 \\times 5\\)) and \\(2\\) equilateral triangles (side \\(5\\))",
+            "\\(4\\) rectangles (each \\(10 \\times 5\\)) and \\(2\\) squares (side \\(5\\))",
+            "\\(3\\) squares (each \\(5 \\times 5\\)) and \\(2\\) equilateral triangles (side \\(10\\))"
+          ],
+          "answer": 1,
+          "hint": "Count the faces of a triangular prism: \\(2\\) identical triangular bases (red) and \\(3\\) rectangular lateral faces (blue).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 115\" width=\"250\" height=\"115\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"40,85 88,85 64,45\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polygon points=\"88,85 188,65 164,25 64,45\" fill=\"none\" fill-opacity=\"0.4\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"40\" y1=\"85\" x2=\"140\" y2=\"65\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n  <line x1=\"140\" y1=\"65\" x2=\"188\" y2=\"65\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n  <line x1=\"140\" y1=\"65\" x2=\"164\" y2=\"25\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n  <line x1=\"49\" y1=\"63\" x2=\"56\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <line x1=\"74\" y1=\"68\" x2=\"80\" y2=\"63\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <line x1=\"64\" y1=\"81\" x2=\"64\" y2=\"89\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <text x=\"64\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">5</text>\n  <text x=\"148\" y=\"90\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">10</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "triangular prism",
+              "note": "A triangular prism has 2 triangular ends and 3 rectangular side faces."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the \\(2\\) congruent equilateral triangular ends (red), each with all three sides equal to \\(5\\).",
+              "work": "2 \\text{ triangles of side } 5",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 115\" width=\"250\" height=\"115\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"40,85 88,85 64,45\" fill=\"#fecaca\" fill-opacity=\"0.5\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <polygon points=\"88,85 188,65 164,25 64,45\" fill=\"#dbeafe\" fill-opacity=\"0.4\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <line x1=\"40\" y1=\"85\" x2=\"140\" y2=\"65\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n  <line x1=\"140\" y1=\"65\" x2=\"188\" y2=\"65\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n  <line x1=\"140\" y1=\"65\" x2=\"164\" y2=\"25\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n  <line x1=\"49\" y1=\"63\" x2=\"56\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <line x1=\"74\" y1=\"68\" x2=\"80\" y2=\"63\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <line x1=\"64\" y1=\"81\" x2=\"64\" y2=\"89\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <text x=\"64\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">5</text>\n  <text x=\"148\" y=\"90\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">10</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Each of the \\(3\\) triangle edges extends along the length \\(10\\) to form a rectangle (blue).",
+              "work": "3 \\text{ rectangles of } 10 \\times 5"
+            },
+            {
+              "explain": "Check the total number of faces in the net: \\(2 + 3 = 5\\) faces.",
+              "work": "2 + 3 = 5"
+            },
+            {
+              "explain": "Select the matching net description.",
+              "work": "3 \\text{ rectangles } (10 \\times 5) + 2 \\text{ triangles } (5)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-pbq2a",
+          "type": "mc",
+          "stem": "Calculate the total surface area of the solid shown by its net below (\\(6\\) identical rectangles each \\(20\\text{ cm} \\times 5\\text{ cm}\\), plus \\(2\\) hexagonal ends each of area \\(43\\text{ cm}^2\\)).",
+          "options": [
+            "\\(643\\text{ cm}^2\\)",
+            "\\(686\\text{ cm}^2\\)",
+            "\\(600\\text{ cm}^2\\)",
+            "\\(586\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Add the \\(6\\) rectangular faces (\\(6 \\times 5 \\times 20 = 600\\text{ cm}^2\\)) and the \\(2\\) hexagonal bases (\\(2 \\times 43 = 86\\text{ cm}^2\\)).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 165\" width=\"260\" height=\"165\" style=\"max-width:100%;height:auto\">\n  <rect x=\"75\" y=\"15\" width=\"110\" height=\"20\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"75\" y=\"35\" width=\"110\" height=\"20\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"75\" y=\"55\" width=\"110\" height=\"20\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"75\" y=\"75\" width=\"110\" height=\"20\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"75\" y=\"95\" width=\"110\" height=\"20\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"75\" y=\"115\" width=\"110\" height=\"20\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <polygon points=\"75,55 60,45 45,55 45,75 60,85 75,75\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <polygon points=\"185,55 200,45 215,55 215,75 200,85 185,75\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <text x=\"60\" y=\"69\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#1e293b\">43cm²</text>\n  <text x=\"200\" y=\"69\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#1e293b\">43cm²</text>\n  <text x=\"130\" y=\"154\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">20 cm</text>\n  <text x=\"208\" y=\"130\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">5 cm</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "total surface area",
+              "note": "SA = (6 × 5 × 20) + (2 × 43) = 600 + 86 = 686 cm²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area of one rectangular face (blue): \\(20\\text{ cm} \\times 5\\text{ cm}\\).",
+              "work": "20 \\times 5 = 100\\text{ cm}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 165\" width=\"260\" height=\"165\" style=\"max-width:100%;height:auto\">\n  <rect x=\"75\" y=\"15\" width=\"110\" height=\"20\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><rect x=\"75\" y=\"35\" width=\"110\" height=\"20\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><rect x=\"75\" y=\"55\" width=\"110\" height=\"20\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><rect x=\"75\" y=\"75\" width=\"110\" height=\"20\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><rect x=\"75\" y=\"95\" width=\"110\" height=\"20\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><rect x=\"75\" y=\"115\" width=\"110\" height=\"20\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <polygon points=\"75,55 60,45 45,55 45,75 60,85 75,75\" fill=\"#fecaca\" fill-opacity=\"0.5\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <polygon points=\"185,55 200,45 215,55 215,75 200,85 185,75\" fill=\"#fecaca\" fill-opacity=\"0.5\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <text x=\"60\" y=\"69\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#dc2626\">43cm²</text>\n  <text x=\"200\" y=\"69\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#dc2626\">43cm²</text>\n  <text x=\"130\" y=\"154\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">20 cm</text>\n  <text x=\"208\" y=\"130\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#16a34a\">5 cm</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Multiply by \\(6\\) for all six rectangular lateral faces.",
+              "work": "6 \\times 100 = 600\\text{ cm}^2"
+            },
+            {
+              "explain": "Find the combined area of the two hexagonal bases (red).",
+              "work": "2 \\times 43 = 86\\text{ cm}^2"
+            },
+            {
+              "explain": "Add the lateral area and the two base areas.",
+              "work": "600 + 86 = 686\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-pbq2b",
+          "type": "mc",
+          "stem": "Name the 3D solid formed by folding the net shown below.",
+          "options": [
+            "Pentagonal prism",
+            "Hexagonal pyramid",
+            "Hexagonal prism",
+            "Octagonal prism"
+          ],
+          "answer": 2,
+          "hint": "Count the sides on each end polygon (6 sides = hexagon) and note there are two congruent parallel bases connected by rectangles.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 165\" width=\"260\" height=\"165\" style=\"max-width:100%;height:auto\">\n  <rect x=\"75\" y=\"15\" width=\"110\" height=\"20\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"75\" y=\"35\" width=\"110\" height=\"20\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"75\" y=\"55\" width=\"110\" height=\"20\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"75\" y=\"75\" width=\"110\" height=\"20\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"75\" y=\"95\" width=\"110\" height=\"20\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"75\" y=\"115\" width=\"110\" height=\"20\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <polygon points=\"75,55 60,45 45,55 45,75 60,85 75,75\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <polygon points=\"185,55 200,45 215,55 215,75 200,85 185,75\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <text x=\"60\" y=\"69\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#1e293b\">43cm²</text>\n  <text x=\"200\" y=\"69\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#1e293b\">43cm²</text>\n  <text x=\"130\" y=\"154\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">20 cm</text>\n  <text x=\"208\" y=\"130\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">5 cm</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "3D solid",
+              "note": "Two hexagonal ends + 6 rectangular faces = Hexagonal prism."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count the edges of each end polygon (red): there are \\(6\\) sides, so it is a hexagon.",
+              "work": "\\text{Base} = \\text{Hexagon}"
+            },
+            {
+              "explain": "Count the lateral faces (blue): there are \\(6\\) rectangles connecting the two bases.",
+              "work": "6 \\text{ rectangular faces}"
+            },
+            {
+              "explain": "A solid with two parallel congruent polygon bases and rectangular side faces is a prism.",
+              "work": "\\text{Prism}"
+            },
+            {
+              "explain": "Name the solid after its hexagonal base.",
+              "work": "\\text{Hexagonal prism}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 165\" width=\"260\" height=\"165\" style=\"max-width:100%;height:auto\">\n  <rect x=\"75\" y=\"15\" width=\"110\" height=\"20\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><rect x=\"75\" y=\"35\" width=\"110\" height=\"20\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><rect x=\"75\" y=\"55\" width=\"110\" height=\"20\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><rect x=\"75\" y=\"75\" width=\"110\" height=\"20\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><rect x=\"75\" y=\"95\" width=\"110\" height=\"20\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><rect x=\"75\" y=\"115\" width=\"110\" height=\"20\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <polygon points=\"75,55 60,45 45,55 45,75 60,85 75,75\" fill=\"#fecaca\" fill-opacity=\"0.5\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <polygon points=\"185,55 200,45 215,55 215,75 200,85 185,75\" fill=\"#fecaca\" fill-opacity=\"0.5\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <text x=\"60\" y=\"69\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#dc2626\">43cm²</text>\n  <text x=\"200\" y=\"69\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#dc2626\">43cm²</text>\n  <text x=\"130\" y=\"154\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">20 cm</text>\n  <text x=\"208\" y=\"130\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#16a34a\">5 cm</text>\n</svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-pbq4i",
+          "type": "mc",
+          "stem": "A secret gift is placed inside the rectangular prism box shown below (\\(50\\text{ cm} \\times 75\\text{ cm} \\times 1.2\\text{ m}\\)). Calculate the total surface area of this box in \\(\\text{m}^2\\).",
+          "options": [
+            "\\(3.75\\text{ m}^2\\)",
+            "\\(1.875\\text{ m}^2\\)",
+            "\\(4.5\\text{ m}^2\\)",
+            "\\(37.5\\text{ m}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert all dimensions to metres first: \\(50\\text{ cm} = 0.5\\text{ m}\\) and \\(75\\text{ cm} = 0.75\\text{ m}\\). Then use \\(SA = 2(lw + lh + wh)\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 125\" width=\"260\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <rect x=\"48\" y=\"45\" width=\"58\" height=\"45\" fill=\"none\" fill-opacity=\"0.4\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polygon points=\"48,45 148,20 206,20 106,45\" fill=\"none\" fill-opacity=\"0.4\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polygon points=\"106,45 206,20 206,65 106,90\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <text x=\"25\" y=\"72\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">50 cm</text>\n  <text x=\"77\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">75 cm</text>\n  <text x=\"172\" y=\"94\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">1.2 m</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "50\\text{ cm} \\times 75\\text{ cm} \\times 1.2\\text{ m}",
+              "note": "Convert to metres first: 0.5 m, 0.75 m, 1.2 m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert all three edge lengths to metres so units match.",
+              "work": "0.5\\text{ m}, \\; 0.75\\text{ m}, \\; 1.2\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 125\" width=\"260\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <rect x=\"48\" y=\"45\" width=\"58\" height=\"45\" fill=\"#dbeafe\" fill-opacity=\"0.4\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polygon points=\"48,45 148,20 206,20 106,45\" fill=\"#dcfce7\" fill-opacity=\"0.4\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polygon points=\"106,45 206,20 206,65 106,90\" fill=\"#fecaca\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <text x=\"25\" y=\"72\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">50 cm</text>\n  <text x=\"77\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">75 cm</text>\n  <text x=\"172\" y=\"94\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">1.2 m</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Calculate the areas of the three distinct faces (blue, green, red).",
+              "work": "0.5 \\times 0.75 = 0.375, \\; 0.5 \\times 1.2 = 0.6, \\; 0.75 \\times 1.2 = 0.9"
+            },
+            {
+              "explain": "Sum the three face areas.",
+              "work": "0.375 + 0.6 + 0.9 = 1.875"
+            },
+            {
+              "explain": "Double the sum to account for all \\(6\\) faces.",
+              "work": "SA = 2 \\times 1.875 = 3.75\\text{ m}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-pbq4ii",
+          "type": "mc",
+          "stem": "The gift box has a total surface area of \\(3.75\\text{ m}^2\\). If wrapping paper costs \\(\\$2.95/\\text{m}^2\\) and comes in whole \\(1\\text{ m}^2\\) sheets, what is the minimum cost to wrap the present?",
+          "options": [
+            "\\(\\$11.06\\)",
+            "\\(\\$11.80\\)",
+            "\\(\\$8.85\\)",
+            "\\(\\$14.75\\)"
+          ],
+          "answer": 1,
+          "hint": "Because sheets are sold in whole \\(1\\text{ m}^2\\) units, you must round \\(3.75\\text{ m}^2\\) UP to \\(4\\) sheets, then multiply \\(4 \\times \\$2.95\\).",
+          "keyPoints": [
+            {
+              "text": "1\\text{ m}^2\\) sheets",
+              "note": "3.75 m² requires buying 4 whole sheets (not 3.75)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Note the required surface area is \\(3.75\\text{ m}^2\\).",
+              "work": "SA = 3.75\\text{ m}^2"
+            },
+            {
+              "explain": "Since paper is only sold in whole \\(1\\text{ m}^2\\) sheets, round up to \\(4\\) sheets.",
+              "work": "\\lceil 3.75 \\rceil = 4\\text{ sheets}"
+            },
+            {
+              "explain": "Multiply \\(4\\) sheets by \\(2.95\\) per sheet.",
+              "work": "4 \\times 2.95 = 11.80"
+            },
+            {
+              "explain": "State the minimum total cost.",
+              "work": "11.80"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -16779,6 +17217,129 @@
             {
               "explain": "Confirm \\(0.5\\text{ L}\\) occupies \\(500\\text{ cm}^3\\).",
               "work": "500\\text{ cm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s1-q20",
+          "type": "mc",
+          "stem": "Convert \\(65.2\\text{ cm}^2\\) to \\(\\text{mm}^2\\).",
+          "options": [
+            "\\(652\\text{ mm}^2\\)",
+            "\\(65\\,200\\text{ mm}^2\\)",
+            "\\(6520\\text{ mm}^2\\)",
+            "\\(0.652\\text{ mm}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Since \\(1\\text{ cm} = 10\\text{ mm}\\), for area \\(1\\text{ cm}^2 = 10^2 = 100\\text{ mm}^2\\). Multiply by \\(100\\).",
+          "keyPoints": [
+            {
+              "text": "65.2\\text{ cm}^2",
+              "note": "Area conversion squares the factor: 1 cm² = 10² = 100 mm²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the linear conversion between centimetres and millimetres.",
+              "work": "1\\text{ cm} = 10\\text{ mm}"
+            },
+            {
+              "explain": "Square both sides to get the area conversion factor.",
+              "work": "1\\text{ cm}^2 = 10^2\\text{ mm}^2 = 100\\text{ mm}^2"
+            },
+            {
+              "explain": "Multiply \\(65.2\\) by \\(100\\) (move decimal point two places right).",
+              "work": "65.2 \\times 100 = 6520"
+            },
+            {
+              "explain": "Write the answer with units.",
+              "work": "6520\\text{ mm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s1-q21",
+          "type": "mc",
+          "stem": "Convert \\(546\\,000\\text{ mm}^3\\) to \\(\\text{cm}^3\\).",
+          "options": [
+            "\\(54.6\\text{ cm}^3\\)",
+            "\\(5460\\text{ cm}^3\\)",
+            "\\(54\\,600\\text{ cm}^3\\)",
+            "\\(546\\text{ cm}^3\\)"
+          ],
+          "answer": 3,
+          "hint": "Since \\(1\\text{ cm} = 10\\text{ mm}\\), for volume \\(1\\text{ cm}^3 = 10^3 = 1000\\text{ mm}^3\\). Divide by \\(1000\\).",
+          "keyPoints": [
+            {
+              "text": "546\\,000\\text{ mm}^3",
+              "note": "Volume conversion cubes the factor: 1 cm³ = 10³ = 1000 mm³."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the linear conversion \\(1\\text{ cm} = 10\\text{ mm}\\).",
+              "work": "1\\text{ cm} = 10\\text{ mm}"
+            },
+            {
+              "explain": "Cube both sides for volume conversion.",
+              "work": "1\\text{ cm}^3 = 10^3\\text{ mm}^3 = 1000\\text{ mm}^3"
+            },
+            {
+              "explain": "Divide \\(546\\,000\\) by \\(1000\\) (remove three zeros).",
+              "work": "546\\,000 \\div 1000 = 546"
+            },
+            {
+              "explain": "State the answer in cubic centimetres.",
+              "work": "546\\text{ cm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-pbq6",
+          "type": "mc",
+          "stem": "Find the capacity of the swimming pool in the shape of a trapezoidal prism shown below (length \\(30\\text{ m}\\), width \\(18\\text{ m}\\), deep end \\(3.2\\text{ m}\\), shallow end \\(0.9\\text{ m}\\)). Give your answer in kilolitres.",
+          "options": [
+            "\\(2214\\text{ kL}\\)",
+            "\\(61.5\\text{ kL}\\)",
+            "\\(110.7\\text{ kL}\\)",
+            "\\(1107\\text{ kL}\\)"
+          ],
+          "answer": 3,
+          "hint": "Find the trapezoidal side cross-section \\(\\dfrac{1}{2}(3.2 + 0.9) \\times 30 = 61.5\\text{ m}^2\\), multiply by the width \\(18\\text{ m}\\), and recall \\(1\\text{ m}^3 = 1\\text{ kL}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 140\" width=\"280\" height=\"140\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"45,45 195,45 195,72 45,118\" fill=\"none\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polygon points=\"45,45 85,22 235,22 195,45\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <polygon points=\"195,45 235,22 235,49 195,72\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"85\" y1=\"22\" x2=\"85\" y2=\"95\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/>\n  <line x1=\"45\" y1=\"118\" x2=\"85\" y2=\"95\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/>\n  <line x1=\"85\" y1=\"95\" x2=\"235\" y2=\"49\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/>\n  <text x=\"160\" y=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">30 m</text>\n  <text x=\"54\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">18 m</text>\n  <text x=\"23\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">3.2 m</text>\n  <text x=\"255\" y=\"42\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">0.9 m</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "kilolitres",
+              "note": "1 m³ = 1 kL (1000 L), so volume in m³ equals capacity in kL."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the trapezoidal side face (blue) with parallel vertical ends \\(3.2\\text{ m}\\) and \\(0.9\\text{ m}\\) (red) and perpendicular length \\(30\\text{ m}\\).",
+              "work": "A = \\frac{1}{2}(3.2 + 0.9) \\times 30",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 140\" width=\"280\" height=\"140\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"45,45 195,45 195,72 45,118\" fill=\"#dbeafe\" fill-opacity=\"0.45\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <polygon points=\"45,45 85,22 235,22 195,45\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <polygon points=\"195,45 235,22 235,49 195,72\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"85\" y1=\"22\" x2=\"85\" y2=\"95\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/>\n  <line x1=\"45\" y1=\"118\" x2=\"85\" y2=\"95\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/>\n  <line x1=\"85\" y1=\"95\" x2=\"235\" y2=\"49\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/>\n  <text x=\"160\" y=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">30 m</text>\n  <text x=\"54\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#16a34a\">18 m</text>\n  <text x=\"23\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">3.2 m</text>\n  <text x=\"255\" y=\"42\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">0.9 m</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Evaluate the cross-sectional area: \\(4.1 \\times 15 = 61.5\\text{ m}^2\\).",
+              "work": "A = 4.1 \\times 15 = 61.5\\text{ m}^2"
+            },
+            {
+              "explain": "Multiply by the width of the pool \\(18\\text{ m}\\) (green) to find the volume.",
+              "work": "V = 61.5 \\times 18 = 1107\\text{ m}^3"
+            },
+            {
+              "explain": "Convert to kilolitres using \\(1\\text{ m}^3 = 1\\text{ kL}\\).",
+              "work": "1107\\text{ kL}"
             }
           ],
           "timeLimit": 60,

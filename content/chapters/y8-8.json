@@ -5864,6 +5864,51 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 255 135\" width=\"255\" height=\"135\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <line x1=\"94\" y1=\"24\" x2=\"48\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"94\" y1=\"24\" x2=\"210\" y2=\"116\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"48\" y1=\"74\" x2=\"210\" y2=\"116\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <polyline points=\"86,33 95,41 103,32\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"48\" y=\"48\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">7 cm</text>\n    <text x=\"166\" y=\"64\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">16 cm</text>\n    <text x=\"116\" y=\"114\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x cm</text>\n  </svg>"
           }
+        },
+        {
+          "id": "khs05-y8-t4-s2-paq2",
+          "type": "mc",
+          "stem": "An explorer travels \\(80\\text{ km}\\) north, then turns east and travels \\(45\\text{ km}\\), and finally turns due south and travels a further \\(15\\text{ km}\\). Calculate how far the explorer is from his starting point, to the nearest \\(\\text{km}\\).",
+          "options": [
+            "\\(105\\text{ km}\\)",
+            "\\(92\\text{ km}\\)",
+            "\\(140\\text{ km}\\)",
+            "\\(79\\text{ km}\\)"
+          ],
+          "answer": 3,
+          "hint": "Find the net north displacement first (\\(80 - 15 = 65\\text{ km}\\)), then use Pythagoras with \\(65\\text{ km}\\) north and \\(45\\text{ km}\\) east.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 175\" width=\"240\" height=\"175\" style=\"max-width:100%;height:auto\">\n  <line x1=\"65\" y1=\"150\" x2=\"65\" y2=\"25\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"65\" y1=\"25\" x2=\"155\" y2=\"25\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"155\" y1=\"25\" x2=\"155\" y2=\"52\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"65\" y1=\"52\" x2=\"155\" y2=\"52\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5,3\"/>\n  <line x1=\"65\" y1=\"150\" x2=\"155\" y2=\"52\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/>\n  <polyline points=\"65,64 77,64 77,52\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.5\"/>\n  <circle cx=\"65\" cy=\"150\" r=\"3.5\" fill=\"#1e293b\"/>\n  <circle cx=\"155\" cy=\"52\" r=\"3.5\" fill=\"#dc2626\"/>\n  <text x=\"40\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">80 km</text>\n  <text x=\"110\" y=\"17\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">45 km E</text>\n  <text x=\"184\" y=\"42\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">15 km S</text>\n  <text x=\"65\" y=\"167\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Start</text>\n  <text x=\"176\" y=\"64\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">End</text>\n  \n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "80\\text{ km}\\) north",
+              "note": "Net north = 80 − 15 = 65 km; east = 45 km."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the net north-south displacement (green): \\(80\\text{ km}\\) north minus \\(15\\text{ km}\\) south.",
+              "work": "80 - 15 = 65\\text{ km}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 175\" width=\"240\" height=\"175\" style=\"max-width:100%;height:auto\">\n  <line x1=\"65\" y1=\"150\" x2=\"65\" y2=\"25\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"65\" y1=\"25\" x2=\"155\" y2=\"25\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"155\" y1=\"25\" x2=\"155\" y2=\"52\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <line x1=\"65\" y1=\"52\" x2=\"155\" y2=\"52\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-dasharray=\"5,3\"/>\n  <line x1=\"65\" y1=\"150\" x2=\"155\" y2=\"52\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-dasharray=\"none\"/>\n  <polyline points=\"65,64 77,64 77,52\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <circle cx=\"65\" cy=\"150\" r=\"3.5\" fill=\"#1e293b\"/>\n  <circle cx=\"155\" cy=\"52\" r=\"3.5\" fill=\"#dc2626\"/>\n  <text x=\"40\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#16a34a\">65 km</text>\n  <text x=\"110\" y=\"17\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">45 km E</text>\n  <text x=\"184\" y=\"42\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">15 km S</text>\n  <text x=\"65\" y=\"167\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Start</text>\n  <text x=\"176\" y=\"64\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">End</text>\n  <text x=\"128\" y=\"114\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">d = ?</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Form a right-angled triangle with legs \\(65\\text{ km}\\) (north) and \\(45\\text{ km}\\) (east, blue).",
+              "work": "d^2 = 65^2 + 45^2"
+            },
+            {
+              "explain": "Calculate the squares and add: \\(4225 + 2025 = 6250\\).",
+              "work": "d^2 = 4225 + 2025 = 6250"
+            },
+            {
+              "explain": "Take the square root and round to the nearest kilometre.",
+              "work": "d = \\sqrt{6250} \\approx 79.06 \\approx 79\\text{ km}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8552,6 +8597,51 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 220 165\" width=\"220\" height=\"165\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"74,24 148,74 148,136 74,136\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <rect x=\"74\" y=\"124\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <rect x=\"136\" y=\"124\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    \n    <text x=\"64\" y=\"96\" text-anchor=\"end\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">16 m</text>\n    <text x=\"120\" y=\"44\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">10 m</text>\n    <text x=\"156\" y=\"110\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">10 m</text>\n    <text x=\"111\" y=\"154\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">X m</text>\n  </svg>"
           }
+        },
+        {
+          "id": "khs05-y8-t4-s2-paq1",
+          "type": "mc",
+          "stem": "Find the value of \\(a\\) in the right-angled triangle shown below.",
+          "options": [
+            "\\(22.7\\text{ cm}\\)",
+            "\\(64\\text{ cm}\\)",
+            "\\(8\\text{ cm}\\)",
+            "\\(2\\text{ cm}\\)"
+          ],
+          "answer": 2,
+          "hint": "Since \\(17\\text{ cm}\\) is the hypotenuse (opposite the right angle), subtract squares: \\(a^2 = 17^2 - 15^2\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 125\" width=\"250\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"45,25 45,98 205,98\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"45,84 59,84 59,98\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"45\" y1=\"25\" x2=\"205\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <text x=\"30\" y=\"66\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" font-style=\"italic\" fill=\"#1e293b\">a</text>\n  <text x=\"125\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">15 cm</text>\n  <text x=\"142\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">17 cm</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "value of \\(a\\)",
+              "note": "Finding a shorter side: a² = 17² − 15² = 289 − 225 = 64."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the hypotenuse \\(17\\text{ cm}\\) (red) opposite the right angle, and the known leg \\(15\\text{ cm}\\) (green).",
+              "work": "a^2 + 15^2 = 17^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 125\" width=\"250\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"45,25 45,98 205,98\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"45,84 59,84 59,98\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n  <line x1=\"45\" y1=\"25\" x2=\"205\" y2=\"98\" stroke=\"#dc2626\" stroke-width=\"2.8\"/>\n  <text x=\"30\" y=\"66\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" font-style=\"italic\" fill=\"#2563eb\">a</text>\n  <text x=\"125\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#16a34a\">15 cm</text>\n  <text x=\"142\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">17 cm</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Rearrange Pythagoras theorem to solve for \\(a^2\\).",
+              "work": "a^2 = 17^2 - 15^2"
+            },
+            {
+              "explain": "Evaluate the squares and subtract: \\(289 - 225 = 64\\).",
+              "work": "a^2 = 289 - 225 = 64"
+            },
+            {
+              "explain": "Take the positive square root of \\(64\\).",
+              "work": "a = \\sqrt{64} = 8\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

@@ -3410,6 +3410,162 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s1-q10",
+          "type": "mc",
+          "stem": "Kevin bought \\(100\\text{ metres}\\) of rope for \\(\\$27.00\\). What would be the price for \\(50\\text{ metres}\\) of this rope?",
+          "options": [
+            "\\(\\$13.00\\)",
+            "\\(\\$14.50\\)",
+            "\\(\\$13.50\\)",
+            "\\(\\$54.00\\)"
+          ],
+          "answer": 2,
+          "hint": "\\(50\\text{ metres}\\) is exactly half of \\(100\\text{ metres}\\), so halve \\(\\$27.00\\).",
+          "keyPoints": [
+            {
+              "text": "50\\text{ metres}",
+              "note": "50 m is half of 100 m, so divide the price by 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compare the required length (\\(50\\text{ m}\\)) to the given length (\\(100\\text{ m}\\)).",
+              "work": "\\frac{50}{100} = \\frac{1}{2}"
+            },
+            {
+              "explain": "Since the rope length is halved, halve the cost of \\(27.00\\).",
+              "work": "27.00 \\div 2"
+            },
+            {
+              "explain": "Split \\(27 = 26 + 1\\): half of \\(26\\) is \\(13\\) and half of \\(1\\) is \\(0.50\\).",
+              "work": "13 + 0.50 = 13.50"
+            },
+            {
+              "explain": "Write the final price in dollars and cents.",
+              "work": "13.50"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s1-q24",
+          "type": "mc",
+          "stem": "One litre of paint covers \\(7.5\\text{ m}^2\\). Find the area covered by \\(4\\text{ litres}\\) of paint.",
+          "options": [
+            "\\(28.5\\text{ m}^2\\)",
+            "\\(15\\text{ m}^2\\)",
+            "\\(30\\text{ m}^2\\)",
+            "\\(32\\text{ m}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply \\(7.5 \\times 4\\). Double \\(7.5\\) to get \\(15\\), then double again to get \\(30\\)!",
+          "keyPoints": [
+            {
+              "text": "7.5\\text{ m}^2",
+              "note": "4 litres covers 4 × 7.5 m² = 30 m²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the coverage per litre (\\(7.5\\text{ m}^2\\)) by \\(4\\text{ litres}\\).",
+              "work": "7.5 \\times 4"
+            },
+            {
+              "explain": "Double \\(7.5\\) once (for \\(2\\text{ litres}\\)).",
+              "work": "7.5 \\times 2 = 15"
+            },
+            {
+              "explain": "Double \\(15\\) again (for \\(4\\text{ litres}\\)).",
+              "work": "15 \\times 2 = 30"
+            },
+            {
+              "explain": "State the area with square metre units.",
+              "work": "30\\text{ m}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-pcq5a",
+          "type": "mc",
+          "stem": "A water reservoir holds \\(50\\,000\\,000\\text{ litres}\\). It is leaking at a rate of \\(200\\text{ mL/minute}\\). How much water is lost in \\(24\\text{ hours}\\)?",
+          "options": [
+            "\\(288\\text{ L}\\)",
+            "\\(28.8\\text{ L}\\)",
+            "\\(4800\\text{ L}\\)",
+            "\\(12\\text{ L}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply \\(200\\text{ mL/min} \\times 60\\text{ min/hr} \\times 24\\text{ hr} = 288\\,000\\text{ mL}\\), then divide by \\(1000\\) to convert to litres.",
+          "keyPoints": [
+            {
+              "text": "200\\text{ mL/minute}",
+              "note": "1 hour = 60 min → 12 000 mL = 12 L/hr; in 24 hrs = 288 L."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the volume lost in \\(1\\text{ hour}\\) (\\(60\\text{ minutes}\\)).",
+              "work": "200 \\times 60 = 12\\,000\\text{ mL} = 12\\text{ L/hr}"
+            },
+            {
+              "explain": "Multiply the hourly loss by \\(24\\text{ hours}\\).",
+              "work": "12 \\times 24"
+            },
+            {
+              "explain": "Evaluate \\(12 \\times 24 = 288\\).",
+              "work": "288\\text{ L}"
+            },
+            {
+              "explain": "Note that \\(288\\text{ L} = 288\\,000\\text{ mL}\\).",
+              "work": "288\\text{ L}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-pcq5b",
+          "type": "mc",
+          "stem": "A reservoir is leaking at \\(200\\text{ mL/minute}\\) (\\(12\\text{ L/hour}\\)). How long will it take to lose \\(50\\,000\\text{ litres}\\)? Give your answer to the nearest hour.",
+          "options": [
+            "\\(250\\text{ hours}\\)",
+            "\\(4167\\text{ hours}\\)",
+            "\\(416\\text{ hours}\\)",
+            "\\(250\\,000\\text{ hours}\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide the total volume lost (\\(50\\,000\\text{ L}\\)) by the hourly leak rate (\\(12\\text{ L/hr}\\)).",
+          "keyPoints": [
+            {
+              "text": "50\\,000\\text{ litres}",
+              "note": "Time = 50 000 ÷ 12 ≈ 4166.67 hours."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Confirm the leak rate in litres per hour: \\(200\\text{ mL/min} \\times 60 = 12\\text{ L/hr}\\).",
+              "work": "\\text{Rate} = 12\\text{ L/hr}"
+            },
+            {
+              "explain": "Divide the target volume \\(50\\,000\\text{ L}\\) by \\(12\\text{ L/hr}\\).",
+              "work": "t = \\frac{50\\,000}{12}"
+            },
+            {
+              "explain": "Evaluate the division.",
+              "work": "t = 4166.666\\ldots\\text{ hours}"
+            },
+            {
+              "explain": "Round to the nearest whole hour.",
+              "work": "4167\\text{ hours}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8257,6 +8413,84 @@
             {
               "explain": "Check: \\(38 \\times 3.5 = 114 + 19 = 133\\text{ km}\\).",
               "work": "3.5\\text{ hours}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-pcq4a",
+          "type": "mc",
+          "stem": "A car is travelling at a speed of \\(90\\text{ km/hr}\\). Convert this speed to \\(\\text{m/s}\\).",
+          "options": [
+            "\\(324\\text{ m/s}\\)",
+            "\\(15\\text{ m/s}\\)",
+            "\\(25\\text{ m/s}\\)",
+            "\\(1500\\text{ m/s}\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert \\(90\\text{ km}\\) to \\(90\\,000\\text{ m}\\) and \\(1\\text{ hr}\\) to \\(3600\\text{ s}\\), then divide (or simply divide \\(90\\) by \\(3.6\\)).",
+          "keyPoints": [
+            {
+              "text": "90\\text{ km/hr}",
+              "note": "Divide km/h by 3.6 (or 90000 m ÷ 3600 s) to get m/s."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(90\\text{ km}\\) to metres by multiplying by \\(1000\\).",
+              "work": "90\\text{ km} = 90\\,000\\text{ m}"
+            },
+            {
+              "explain": "Convert \\(1\\text{ hour}\\) to seconds: \\(60 \\times 60 = 3600\\text{ s}\\).",
+              "work": "1\\text{ hr} = 3600\\text{ s}"
+            },
+            {
+              "explain": "Divide distance in metres by time in seconds.",
+              "work": "\\frac{90\\,000}{3600} = \\frac{900}{36}"
+            },
+            {
+              "explain": "Simplify to obtain the speed in \\(\\text{m/s}\\).",
+              "work": "25\\text{ m/s}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-pcq4b",
+          "type": "mc",
+          "stem": "A car travels at a speed of \\(90\\text{ km/hr}\\) (\\(25\\text{ m/s}\\)). What distance is travelled in \\(3\\text{ minutes}\\)?",
+          "options": [
+            "\\(270\\text{ m}\\)",
+            "\\(75\\text{ m}\\)",
+            "\\(3000\\text{ m}\\) (or \\(3.0\\text{ km}\\))",
+            "\\(4500\\text{ m}\\) (or \\(4.5\\text{ km}\\))"
+          ],
+          "answer": 3,
+          "hint": "Convert \\(3\\text{ minutes}\\) to \\(180\\text{ seconds}\\), then multiply by \\(25\\text{ m/s}\\) (or use \\(90 \\times \\dfrac{3}{60}\\text{ km}\\)).",
+          "keyPoints": [
+            {
+              "text": "3\\text{ minutes}",
+              "note": "3 minutes = 180 seconds; Distance = 25 × 180 = 4500 m = 4.5 km."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(3\\text{ minutes}\\) into seconds.",
+              "work": "3 \\times 60 = 180\\text{ s}"
+            },
+            {
+              "explain": "Use the formula \\(\\text{Distance} = \\text{Speed} \\times \\text{Time}\\).",
+              "work": "D = 25 \\times 180"
+            },
+            {
+              "explain": "Evaluate the product in metres.",
+              "work": "D = 4500\\text{ m}"
+            },
+            {
+              "explain": "Express equivalently in kilometres by dividing by \\(1000\\).",
+              "work": "4500\\text{ m} = 4.5\\text{ km}"
             }
           ],
           "timeLimit": 60,
@@ -13966,6 +14200,162 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s1-q23",
+          "type": "mc",
+          "stem": "Express \\(25 : 55\\) in the simplest ratio.",
+          "options": [
+            "\\(5 : 15\\)",
+            "\\(5 : 11\\)",
+            "\\(1 : 2\\)",
+            "\\(25 : 11\\)"
+          ],
+          "answer": 1,
+          "hint": "Both \\(25\\) and \\(55\\) end in \\(5\\), so divide both parts of the ratio by \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "25 : 55",
+              "note": "Divide both sides by HCF(25, 55) = 5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(25\\) and \\(55\\).",
+              "work": "\\text{HCF}(25, 55) = 5"
+            },
+            {
+              "explain": "Divide the first term by \\(5\\).",
+              "work": "25 \\div 5 = 5"
+            },
+            {
+              "explain": "Divide the second term by \\(5\\).",
+              "work": "55 \\div 5 = 11"
+            },
+            {
+              "explain": "Write the simplified ratio (\\(5\\) and \\(11\\) are both prime).",
+              "work": "5 : 11"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-pcq1a",
+          "type": "mc",
+          "stem": "Express the ratio \\(360 : 864\\) in its simplest form.",
+          "options": [
+            "\\(5 : 12\\)",
+            "\\(10 : 24\\)",
+            "\\(5 : 14\\)",
+            "\\(3 : 8\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide both numbers by common factors step by step (or by their HCF \\(72\\)): \\(360 \\div 72 = 5\\) and \\(864 \\div 72 = 12\\).",
+          "keyPoints": [
+            {
+              "text": "360 : 864",
+              "note": "HCF(360, 864) = 72; 360 ÷ 72 = 5 and 864 ÷ 72 = 12."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide both parts by \\(12\\) first to make the numbers smaller.",
+              "work": "360 \\div 12 : 864 \\div 12 = 30 : 72"
+            },
+            {
+              "explain": "Divide both parts of \\(30 : 72\\) by \\(6\\).",
+              "work": "30 \\div 6 : 72 \\div 6 = 5 : 12"
+            },
+            {
+              "explain": "Check if \\(5\\) and \\(12\\) share any common factor greater than \\(1\\) (they do not).",
+              "work": "\\text{HCF}(5, 12) = 1"
+            },
+            {
+              "explain": "State the simplest ratio.",
+              "work": "5 : 12"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-pcq1b",
+          "type": "mc",
+          "stem": "Express the ratio \\(2\\dfrac{5}{7} : \\dfrac{11}{14}\\) in its simplest form.",
+          "options": [
+            "\\(19 : 11\\)",
+            "\\(38 : 11\\)",
+            "\\(34 : 11\\)",
+            "\\(19 : 22\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert \\(2\\dfrac{5}{7}\\) to an improper fraction (\\(\\dfrac{19}{7}\\)), then multiply both sides by \\(14\\) to clear denominators.",
+          "keyPoints": [
+            {
+              "text": "2\\dfrac{5}{7} : \\dfrac{11}{14}",
+              "note": "2 5/7 = 19/7 = 38/14, so ratio is 38 : 11."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the mixed numeral \\(2\\frac{5}{7}\\) into an improper fraction.",
+              "work": "2\\frac{5}{7} = \\frac{2 \\times 7 + 5}{7} = \\frac{19}{7}"
+            },
+            {
+              "explain": "Write the ratio with a common denominator of \\(14\\).",
+              "work": "\\frac{38}{14} : \\frac{11}{14}"
+            },
+            {
+              "explain": "Multiply both sides by \\(14\\) to remove the denominators.",
+              "work": "38 : 11"
+            },
+            {
+              "explain": "Verify \\(11\\) is prime and does not divide \\(38\\), so \\(38 : 11\\) is simplest.",
+              "work": "38 : 11"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-pcq1c",
+          "type": "mc",
+          "stem": "Express the ratio \\(15\\text{ hrs } 30\\text{ mins} : 1\\text{ day}\\) in its simplest form.",
+          "options": [
+            "\\(15 : 24\\)",
+            "\\(31 : 24\\)",
+            "\\(31 : 48\\)",
+            "\\(15.5 : 24\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert both quantities to hours (\\(15.5\\text{ hrs} : 24\\text{ hrs}\\)) or half-hours, then double both to get whole numbers.",
+          "keyPoints": [
+            {
+              "text": "15\\text{ hrs } 30\\text{ mins} : 1\\text{ day}",
+              "note": "1 day = 24 hours; 15.5 : 24 = 31 : 48."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert both times into hours: \\(15\\text{ hrs } 30\\text{ mins} = 15.5\\text{ hrs}\\) and \\(1\\text{ day} = 24\\text{ hrs}\\).",
+              "work": "15.5 : 24"
+            },
+            {
+              "explain": "Multiply both parts by \\(2\\) to eliminate the decimal.",
+              "work": "31 : 48"
+            },
+            {
+              "explain": "Check if \\(31\\) and \\(48\\) share any common factor (\\(31\\) is prime and does not divide \\(48\\)).",
+              "work": "\\text{HCF}(31, 48) = 1"
+            },
+            {
+              "explain": "State the simplest form.",
+              "work": "31 : 48"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -19238,6 +19628,201 @@
             {
               "explain": "Check: \\(24 : 15 = 8 : 5 = 1.6 : 1\\).",
               "work": "24\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-pcq2",
+          "type": "mc",
+          "stem": "Divide \\(\\$330\\) into two parts in the ratio \\(6 : 5\\).",
+          "options": [
+            "\\(\\$190\\) and \\(\\$140\\)",
+            "\\(\\$200\\) and \\(\\$130\\)",
+            "\\(\\$165\\) and \\(\\$165\\)",
+            "\\(\\$180\\) and \\(\\$150\\)"
+          ],
+          "answer": 3,
+          "hint": "Add the ratio parts (\\(6 + 5 = 11\\)), divide \\(\\$330 \\div 11 = \\$30\\) per part, then multiply by \\(6\\) and by \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "ratio \\(6 : 5\\)",
+              "note": "Total parts = 11; 1 part = \\(\\$330 \\div 11 = \\$30\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of ratio parts.",
+              "work": "6 + 5 = 11\\text{ parts}"
+            },
+            {
+              "explain": "Find the value of \\(1\\) part by dividing \\(330\\) by \\(11\\).",
+              "work": "330 \\div 11 = 30"
+            },
+            {
+              "explain": "Multiply by \\(6\\) and by \\(5\\) to find the two shares.",
+              "work": "6 \\times 30 = 180, \\quad 5 \\times 30 = 150"
+            },
+            {
+              "explain": "Check the shares sum to \\(330\\): \\(180 + 150 = 330\\).",
+              "work": "180, \\; 150"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-pcq3a",
+          "type": "mc",
+          "stem": "A clothing manufacturer sells a dress to a wholesaler with a profit margin of \\(30\\%\\) on cost price. Find the ratio of cost price : selling price in simplest form.",
+          "options": [
+            "\\(10 : 13\\)",
+            "\\(10 : 3\\)",
+            "\\(7 : 10\\)",
+            "\\(13 : 10\\)"
+          ],
+          "answer": 0,
+          "hint": "Let cost price = \\(100\\). Adding \\(30\\%\\) profit gives selling price = \\(130\\). Simplify \\(100 : 130\\).",
+          "keyPoints": [
+            {
+              "text": "cost price : selling price",
+              "note": "Cost = 100%, Selling = 130%, so 100 : 130 = 10 : 13."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the cost price be \\(100\\) units.",
+              "work": "\\text{Cost} = 100"
+            },
+            {
+              "explain": "Add \\(30\\%\\) profit to get the selling price.",
+              "work": "\\text{Selling} = 100 + 30 = 130"
+            },
+            {
+              "explain": "Write the ratio of cost price to selling price.",
+              "work": "100 : 130"
+            },
+            {
+              "explain": "Divide both parts by \\(10\\) to simplify.",
+              "work": "10 : 13"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-pcq3b",
+          "type": "mc",
+          "stem": "A clothing manufacturer sells a dress with a profit margin of \\(30\\%\\) on cost price. Find the ratio of profit : selling price in simplest form.",
+          "options": [
+            "\\(3 : 10\\)",
+            "\\(3 : 13\\)",
+            "\\(10 : 13\\)",
+            "\\(13 : 3\\)"
+          ],
+          "answer": 1,
+          "hint": "If cost price = \\(100\\), then profit = \\(30\\) and selling price = \\(130\\). Simplify \\(30 : 130\\).",
+          "keyPoints": [
+            {
+              "text": "profit : selling price",
+              "note": "Profit = 30, Selling = 130, so 30 : 130 = 3 : 13."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Using cost price = \\(100\\), state the profit (\\(30\\)) and selling price (\\(130\\)).",
+              "work": "\\text{Profit} = 30, \\quad \\text{Selling} = 130"
+            },
+            {
+              "explain": "Form the ratio profit : selling price.",
+              "work": "30 : 130"
+            },
+            {
+              "explain": "Divide both sides by \\(10\\).",
+              "work": "3 : 13"
+            },
+            {
+              "explain": "Confirm \\(3\\) and \\(13\\) are coprime.",
+              "work": "3 : 13"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-pcq6a",
+          "type": "mc",
+          "stem": "Using a scale of \\(1\\text{ cm}\\) to \\(250\\text{ km}\\), what length interval represents an actual distance of \\(2375\\text{ km}\\)?",
+          "options": [
+            "\\(8.5\\text{ cm}\\)",
+            "\\(9.25\\text{ cm}\\)",
+            "\\(9.5\\text{ cm}\\)",
+            "\\(10.5\\text{ cm}\\)"
+          ],
+          "answer": 2,
+          "hint": "Divide the actual distance \\(2375\\text{ km}\\) by \\(250\\text{ km/cm}\\).",
+          "keyPoints": [
+            {
+              "text": "1\\text{ cm}\\) to \\(250\\text{ km}",
+              "note": "Drawing length = 2375 ÷ 250 = 9.5 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the scale ratio: every \\(1\\text{ cm}\\) represents \\(250\\text{ km}\\).",
+              "work": "1\\text{ cm} = 250\\text{ km}"
+            },
+            {
+              "explain": "Divide the actual distance \\(2375\\text{ km}\\) by \\(250\\).",
+              "work": "\\frac{2375}{250}"
+            },
+            {
+              "explain": "Simplify: \\(250 \\times 9 = 2250\\), leaving \\(125\\), and \\(125 \\div 250 = 0.5\\).",
+              "work": "9 + 0.5 = 9.5"
+            },
+            {
+              "explain": "State the interval length in centimetres.",
+              "work": "9.5\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-pcq7",
+          "type": "mc",
+          "stem": "The ratio of students at Kuringo High to Turramunna High is \\(2 : 3\\), while the ratio of Turramunna High to Killarata High is \\(4 : 5\\). If the total number of students at all \\(3\\) schools is \\(4900\\), how many students are at Kuringo, Turramunna, and Killarata respectively?",
+          "options": [
+            "\\(980, 1470, 2450\\)",
+            "\\(1200, 1800, 1900\\)",
+            "\\(1400, 1680, 1820\\)",
+            "\\(1120, 1680, 2100\\)"
+          ],
+          "answer": 3,
+          "hint": "Match the middle term (Turramunna) using \\(\\text{LCM}(3, 4) = 12\\): \\(2:3 = 8:12\\) and \\(4:5 = 12:15\\), giving \\(8:12:15\\) (total \\(35\\) parts).",
+          "keyPoints": [
+            {
+              "text": "2 : 3\\), while the ratio of Turramunna High to Killarata High is \\(4 : 5",
+              "note": "Combine via LCM(3, 4) = 12 to get 8 : 12 : 15 (35 parts)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Scale both ratios so Turramunna has the same number of parts (\\(\\text{LCM}(3, 4) = 12\\)).",
+              "work": "2:3 = 8:12, \\quad 4:5 = 12:15"
+            },
+            {
+              "explain": "Combine into a single three-part ratio and sum the parts.",
+              "work": "8 : 12 : 15, \\quad 8 + 12 + 15 = 35\\text{ parts}"
+            },
+            {
+              "explain": "Divide \\(4900\\) by \\(35\\) to find \\(1\\) part.",
+              "work": "4900 \\div 35 = 140"
+            },
+            {
+              "explain": "Multiply \\(140\\) by \\(8\\), \\(12\\), and \\(15\\) for each school.",
+              "work": "8(140)=1120, \\; 12(140)=1680, \\; 15(140)=2100"
             }
           ],
           "timeLimit": 60,

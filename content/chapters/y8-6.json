@@ -3911,6 +3911,123 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 220 125\" width=\"220\" height=\"125\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <circle cx=\"110\" cy=\"62\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"64\" y1=\"62\" x2=\"156\" y2=\"62\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"110\" y=\"80\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">2(4x − y) cm</text>\n  </svg>"
           }
+        },
+        {
+          "id": "khs05-y8-t4-s1-q3",
+          "type": "mc",
+          "stem": "If \\(x = 5\\) and \\(y = 3\\), what does \\(4xy\\) equal?",
+          "options": [
+            "\\(453\\)",
+            "\\(32\\)",
+            "\\(60\\)",
+            "\\(12\\)"
+          ],
+          "answer": 2,
+          "hint": "Remember \\(4xy\\) means \\(4 \\times x \\times y\\), so substitute \\(x = 5\\) and \\(y = 3\\) and multiply.",
+          "keyPoints": [
+            {
+              "text": "4xy",
+              "note": "In algebra, 4xy means 4 × x × y."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(4xy\\) in expanded multiplication form.",
+              "work": "4 \\times x \\times y"
+            },
+            {
+              "explain": "Substitute \\(x = 5\\) and \\(y = 3\\).",
+              "work": "4 \\times 5 \\times 3"
+            },
+            {
+              "explain": "Multiply \\(4 \\times 5 = 20\\).",
+              "work": "20 \\times 3"
+            },
+            {
+              "explain": "Multiply \\(20 \\times 3\\) to obtain the final answer.",
+              "work": "60"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s1-q13a",
+          "type": "mc",
+          "stem": "If \\(x = 5\\), \\(y = -3\\) and \\(w = 10\\), find the value of \\(4x - 3y + 2w\\).",
+          "options": [
+            "\\(31\\)",
+            "\\(49\\)",
+            "\\(29\\)",
+            "\\(51\\)"
+          ],
+          "answer": 1,
+          "hint": "Watch the double negative! \\(-3y = -3(-3) = +9\\), so add \\(20 + 9 + 20\\).",
+          "keyPoints": [
+            {
+              "text": "- 3y",
+              "note": "Subtracting 3 × (−3) becomes +9."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = 5\\), \\(y = -3\\), and \\(w = 10\\) into the expression.",
+              "work": "4(5) - 3(-3) + 2(10)"
+            },
+            {
+              "explain": "Evaluate each product carefully, noting \\(-3 \\times (-3) = +9\\).",
+              "work": "20 + 9 + 20"
+            },
+            {
+              "explain": "Add the first two numbers: \\(20 + 9 = 29\\).",
+              "work": "29 + 20"
+            },
+            {
+              "explain": "Add \\(20\\) to obtain the final answer.",
+              "work": "49"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s1-q13b",
+          "type": "mc",
+          "stem": "If \\(x = 5\\), \\(y = -3\\) and \\(w = 10\\), find the value of \\(wxy\\).",
+          "options": [
+            "\\(150\\)",
+            "\\(-15\\)",
+            "\\(-150\\)",
+            "\\(12\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply all three numbers: \\(10 \\times 5 \\times (-3)\\). One negative factor makes the product negative.",
+          "keyPoints": [
+            {
+              "text": "wxy",
+              "note": "w × x × y = 10 × 5 × (−3)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(wxy\\) as a product of all three variables.",
+              "work": "w \\times x \\times y"
+            },
+            {
+              "explain": "Substitute \\(w = 10\\), \\(x = 5\\), and \\(y = -3\\).",
+              "work": "10 \\times 5 \\times (-3)"
+            },
+            {
+              "explain": "Multiply \\(10 \\times 5 = 50\\).",
+              "work": "50 \\times (-3)"
+            },
+            {
+              "explain": "Multiply a positive by a negative to get \\(-150\\).",
+              "work": "-150"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -11761,6 +11878,165 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s1-q12",
+          "type": "mc",
+          "stem": "Solve \\(y - 7 = 10\\).",
+          "options": [
+            "\\(y = 17\\)",
+            "\\(y = 3\\)",
+            "\\(y = -3\\)",
+            "\\(y = 70\\)"
+          ],
+          "answer": 0,
+          "hint": "Undo subtracting \\(7\\) by adding \\(7\\) to both sides of the equation.",
+          "keyPoints": [
+            {
+              "text": "y - 7 = 10",
+              "note": "Add 7 to both sides to isolate y."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the given one-step equation.",
+              "work": "y - 7 = 10"
+            },
+            {
+              "explain": "Add \\(7\\) to both sides to cancel \\(-7\\).",
+              "work": "y - 7 + 7 = 10 + 7"
+            },
+            {
+              "explain": "Simplify both sides.",
+              "work": "y = 17"
+            },
+            {
+              "explain": "Check by substituting \\(17\\) back: \\(17 - 7 = 10\\).",
+              "work": "y = 17"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s1-q14",
+          "type": "mc",
+          "stem": "Solve \\(\\dfrac{P}{4} > 20\\).",
+          "options": [
+            "\\(P > 5\\)",
+            "\\(P < 80\\)",
+            "\\(P > 24\\)",
+            "\\(P > 80\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply both sides by positive \\(4\\) to undo dividing by \\(4\\); the inequality sign stays the same.",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{P}{4} > 20",
+              "note": "Multiply both sides by +4; keep the > direction."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the given inequality.",
+              "work": "\\frac{P}{4} > 20"
+            },
+            {
+              "explain": "Multiply both sides by positive \\(4\\).",
+              "work": "\\frac{P}{4} \\times 4 > 20 \\times 4"
+            },
+            {
+              "explain": "Since we multiplied by a positive number, the \\(>\\) sign does not reverse.",
+              "work": "P > 80"
+            },
+            {
+              "explain": "State the final solution.",
+              "work": "P > 80"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-paq11",
+          "type": "mc",
+          "stem": "Solve \\(11a - 7 = 8a + 17\\).",
+          "options": [
+            "\\(a = \\dfrac{10}{3}\\)",
+            "\\(a = 8\\)",
+            "\\(a = 6\\)",
+            "\\(a = 12\\)"
+          ],
+          "answer": 1,
+          "hint": "Subtract \\(8a\\) from both sides, then add \\(7\\) to both sides, and divide by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "11a - 7 = 8a + 17",
+              "note": "3a = 24, so a = 8."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(8a\\) from both sides to collect the \\(a\\)-terms on the left.",
+              "work": "11a - 8a - 7 = 17 \\implies 3a - 7 = 17"
+            },
+            {
+              "explain": "Add \\(7\\) to both sides.",
+              "work": "3a = 17 + 7 = 24"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\).",
+              "work": "a = \\frac{24}{3} = 8"
+            },
+            {
+              "explain": "Check: \\(11(8) - 7 = 81\\) and \\(8(8) + 17 = 81\\).",
+              "work": "a = 8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-paq12",
+          "type": "mc",
+          "stem": "Solve the inequality \\(7x + 1 \\le 43\\).",
+          "options": [
+            "\\(x < 6\\)",
+            "\\(x \\ge 6\\)",
+            "\\(x \\le 6\\)",
+            "\\(x \\le 7\\)"
+          ],
+          "answer": 2,
+          "hint": "Subtract \\(1\\) from both sides (\\(7x \\le 42\\)), then divide by positive \\(7\\). On a number line, use a CLOSED circle at \\(6\\) pointing left.",
+          "keyPoints": [
+            {
+              "text": "7x + 1 \\le 43",
+              "note": "7x ≤ 42 gives x ≤ 6 (closed circle at 6 pointing left)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the given inequality.",
+              "work": "7x + 1 \\le 43"
+            },
+            {
+              "explain": "Subtract \\(1\\) from both sides.",
+              "work": "7x \\le 42"
+            },
+            {
+              "explain": "Divide both sides by positive \\(7\\) (direction stays \\(\\le\\)).",
+              "work": "x \\le 6"
+            },
+            {
+              "explain": "On a number line, represent \\(x \\le 6\\) with a closed circle at \\(6\\) and an arrow to the left.",
+              "work": "x \\le 6",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 62\" width=\"260\" height=\"62\" style=\"max-width:100%;height:auto\">\n  <line x1=\"20\" y1=\"30\" x2=\"240\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <polygon points=\"18,30 26,25 26,35\" fill=\"#dc2626\"/>\n  <line x1=\"24\" y1=\"30\" x2=\"195\" y2=\"30\" stroke=\"#dc2626\" stroke-width=\"3.5\"/>\n  <circle cx=\"195\" cy=\"30\" r=\"5\" fill=\"#dc2626\"/>\n  <text x=\"70\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">2</text>\n  <text x=\"132\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">4</text>\n  <text x=\"195\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">6</text>\n</svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -14824,6 +15100,123 @@
             {
               "explain": "Check that \\(29\\) is prime and shares no factor with \\(35\\).",
               "work": "\\frac{29a}{35}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-paq3i",
+          "type": "mc",
+          "stem": "Simplify \\(12b + 7b\\).",
+          "options": [
+            "\\(19b\\)",
+            "\\(19b^2\\)",
+            "\\(5b\\)",
+            "\\(84b\\)"
+          ],
+          "answer": 0,
+          "hint": "Both terms are like terms in \\(b\\), so add the coefficients \\(12 + 7\\) and keep \\(b\\).",
+          "keyPoints": [
+            {
+              "text": "12b + 7b",
+              "note": "Add coefficients of like terms: (12 + 7)b = 19b."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Verify both terms have the exact same variable part \\(b\\).",
+              "work": "12b + 7b"
+            },
+            {
+              "explain": "Add the numerical coefficients \\(12\\) and \\(7\\).",
+              "work": "(12 + 7)b"
+            },
+            {
+              "explain": "Evaluate \\(12 + 7 = 19\\).",
+              "work": "19b"
+            },
+            {
+              "explain": "Note that adding like terms never changes the power of \\(b\\).",
+              "work": "19b"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-paq3ii",
+          "type": "mc",
+          "stem": "Simplify \\(4m - 5 + 2m\\).",
+          "options": [
+            "\\(m\\)",
+            "\\(6m - 5\\)",
+            "\\(6m + 5\\)",
+            "\\(2m - 5\\)"
+          ],
+          "answer": 1,
+          "hint": "Group the like \\(m\\)-terms together (\\(4m + 2m = 6m\\)); the constant \\(-5\\) cannot combine with \\(m\\).",
+          "keyPoints": [
+            {
+              "text": "4m - 5 + 2m",
+              "note": "Combine 4m + 2m = 6m; keep −5 separate."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rearrange the terms to place the like \\(m\\)-terms next to each other.",
+              "work": "4m + 2m - 5"
+            },
+            {
+              "explain": "Add the coefficients of \\(m\\): \\(4 + 2 = 6\\).",
+              "work": "6m - 5"
+            },
+            {
+              "explain": "Check whether \\(6m\\) and \\(-5\\) are like terms (they are not).",
+              "work": "6m - 5"
+            },
+            {
+              "explain": "State the simplified expression.",
+              "work": "6m - 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-paq3iii",
+          "type": "mc",
+          "stem": "Simplify \\(4p \\times (-3q)\\).",
+          "options": [
+            "\\(12pq\\)",
+            "\\(pq\\)",
+            "\\(-12pq\\)",
+            "\\(-7pq\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply the numbers (\\(4 \\times (-3) = -12\\)) and multiply the variables (\\(p \\times q = pq\\)).",
+          "keyPoints": [
+            {
+              "text": "4p \\times (-3q)",
+              "note": "Multiply coefficients (4 × −3 = −12) and variables (pq)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Separate the numerical coefficients and the pronumerals.",
+              "work": "(4 \\times (-3)) \\times (p \\times q)"
+            },
+            {
+              "explain": "Multiply the numbers: positive times negative is negative.",
+              "work": "4 \\times (-3) = -12"
+            },
+            {
+              "explain": "Write the variable product in alphabetical order.",
+              "work": "p \\times q = pq"
+            },
+            {
+              "explain": "Combine the coefficient and variables.",
+              "work": "-12pq"
             }
           ],
           "timeLimit": 60,
@@ -22341,6 +22734,84 @@
             {
               "explain": "Confirm no further simplification is possible.",
               "work": "\\frac{a}{2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s1-q5",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{7x}{12} + \\dfrac{4x}{12}\\).",
+          "options": [
+            "\\(\\dfrac{11x}{12}\\)",
+            "\\(\\dfrac{11x}{24}\\)",
+            "\\(\\dfrac{3x}{12}\\)",
+            "\\(\\dfrac{28x}{12}\\)"
+          ],
+          "answer": 0,
+          "hint": "The denominators are already identical (\\(12\\)), so add the numerators \\(7x + 4x\\) and keep the denominator \\(12\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{7x}{12} + \\dfrac{4x}{12}",
+              "note": "Same denominator 12: add numerators 7x + 4x = 11x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check that both fractions share the common denominator \\(12\\).",
+              "work": "\\frac{7x}{12} + \\frac{4x}{12}"
+            },
+            {
+              "explain": "Combine the numerators over the single denominator \\(12\\).",
+              "work": "\\frac{7x + 4x}{12}"
+            },
+            {
+              "explain": "Collect like terms in the numerator: \\(7x + 4x = 11x\\).",
+              "work": "\\frac{11x}{12}"
+            },
+            {
+              "explain": "Check if \\(11\\) and \\(12\\) share any common factor greater than \\(1\\); they do not, so it is simplified.",
+              "work": "\\frac{11x}{12}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-paq3iv",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{3b}{14} + \\dfrac{5b}{7}\\).",
+          "options": [
+            "\\(\\dfrac{8b}{21}\\)",
+            "\\(\\dfrac{8b}{14}\\)",
+            "\\(\\dfrac{13b}{7}\\)",
+            "\\(\\dfrac{13b}{14}\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert \\(\\dfrac{5b}{7}\\) to denominator \\(14\\) by multiplying top and bottom by \\(2\\) to get \\(\\dfrac{10b}{14}\\), then add.",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{3b}{14} + \\dfrac{5b}{7}",
+              "note": "LCD is 14: 5b/7 = 10b/14, so 3b/14 + 10b/14 = 13b/14."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator of \\(14\\) and \\(7\\), which is \\(14\\).",
+              "work": "\\text{LCD} = 14"
+            },
+            {
+              "explain": "Convert \\(\\frac{5b}{7}\\) by multiplying numerator and denominator by \\(2\\).",
+              "work": "\\frac{5b \\times 2}{7 \\times 2} = \\frac{10b}{14}"
+            },
+            {
+              "explain": "Add the two fractions with the common denominator \\(14\\).",
+              "work": "\\frac{3b}{14} + \\frac{10b}{14} = \\frac{3b + 10b}{14}"
+            },
+            {
+              "explain": "Combine the like terms in the numerator.",
+              "work": "\\frac{13b}{14}"
             }
           ],
           "timeLimit": 60,

@@ -11080,6 +11080,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-paq4",
+          "type": "mc",
+          "stem": "Expand \\(-5x(y - 2)\\).",
+          "options": [
+            "\\(-5xy + 10x\\)",
+            "\\(-5xy - 10x\\)",
+            "\\(-5xy - 2\\)",
+            "\\(5xy - 10x\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply \\(-5x\\) by BOTH terms inside the bracket, and remember negative times negative gives positive (\\(-5x \\times (-2) = +10x\\)).",
+          "keyPoints": [
+            {
+              "text": "-5x(y - 2)",
+              "note": "Distribute −5x to both y and −2; watch the double negative!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the distributive law to multiply \\(-5x\\) by each term inside the brackets.",
+              "work": "(-5x)(y) + (-5x)(-2)"
+            },
+            {
+              "explain": "Evaluate the first product.",
+              "work": "-5xy"
+            },
+            {
+              "explain": "Evaluate the second product: negative times negative is positive.",
+              "work": "(-5x)(-2) = +10x"
+            },
+            {
+              "explain": "Combine both terms for the expanded expression.",
+              "work": "-5xy + 10x"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s2-paq5",
+          "type": "mc",
+          "stem": "Factorise fully \\(5xy - 12wy\\).",
+          "options": [
+            "\\(xy(5 - 12w)\\)",
+            "\\(y(5x - 12w)\\)",
+            "\\(5y(x - 12w)\\)",
+            "\\(y(5x + 12w)\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the highest common factor of \\(5xy\\) and \\(12wy\\): \\(5\\) and \\(12\\) have no common factor, and only \\(y\\) appears in both terms.",
+          "keyPoints": [
+            {
+              "text": "5xy - 12wy",
+              "note": "HCF of 5xy and 12wy is y."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check the numbers \\(5\\) and \\(12\\): their HCF is \\(1\\).",
+              "work": "\\text{HCF}(5, 12) = 1"
+            },
+            {
+              "explain": "Check the variables \\(xy\\) and \\(wy\\): the common variable factor is \\(y\\).",
+              "work": "\\text{HCF} = y"
+            },
+            {
+              "explain": "Divide each term by \\(y\\) to find what stays inside the bracket.",
+              "work": "\\frac{5xy}{y} = 5x, \\quad \\frac{-12wy}{y} = -12w"
+            },
+            {
+              "explain": "Write the factorised form and check by expanding.",
+              "work": "y(5x - 12w)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

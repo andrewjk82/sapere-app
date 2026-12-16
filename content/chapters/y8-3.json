@@ -8787,6 +8787,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s1-q2",
+          "type": "mc",
+          "stem": "Find the value of \\(\\sqrt{16} + \\sqrt{9}\\).",
+          "options": [
+            "\\(5\\)",
+            "\\(7\\)",
+            "\\(25\\)",
+            "\\(12\\)"
+          ],
+          "answer": 1,
+          "hint": "Evaluate each square root separately (\\(\\sqrt{16} = 4\\) and \\(\\sqrt{9} = 3\\)) before adding.",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{16} + \\sqrt{9}",
+              "note": "Evaluate each root first; do not add 16 and 9 under one root."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the positive square root of \\(16\\) since \\(4^2 = 16\\).",
+              "work": "\\sqrt{16} = 4"
+            },
+            {
+              "explain": "Find the positive square root of \\(9\\) since \\(3^2 = 9\\).",
+              "work": "\\sqrt{9} = 3"
+            },
+            {
+              "explain": "Add the two square root values together.",
+              "work": "4 + 3"
+            },
+            {
+              "explain": "State the final numerical value.",
+              "work": "7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
