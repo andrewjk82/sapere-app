@@ -7690,6 +7690,173 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "manly2027-a1-q5b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "(b) Hence find \\(\\dfrac{d}{dx}\\log_e(\\operatorname{cosec}x)\\).",
+          "options": [
+            "\\(\\cot x\\)",
+            "\\(-\\operatorname{cosec}x\\cot x\\)",
+            "\\(-\\operatorname{cosec}^2x\\)",
+            "\\(-\\cot x\\)"
+          ],
+          "answer": 3,
+          "hint": "\"Hence\" means use part (a). For a logarithm of a function, \\(\\dfrac{d}{dx}\\ln u=\\dfrac{u'}{u}\\), with \\(u=\\operatorname{cosec}x\\) and \\(u'\\) taken from part (a).",
+          "steps": [
+            {
+              "explain": "Identify the inside function <span style=\"color:#dc2626;font-weight:700\">\\(u=\\operatorname{cosec}x\\)</span> and use the log rule <span style=\"color:#2563eb;font-weight:700\">\\(\\dfrac{d}{dx}\\ln u=\\dfrac{u'}{u}\\)</span>.",
+              "work": "\\[\\begin{aligned}\\dfrac{d}{dx}\\log_e(\\operatorname{cosec}x)&=\\dfrac{u'}{u}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Use the result of part (a) for <span style=\"color:#dc2626;font-weight:700\">\\(u'\\)</span>.",
+              "work": "\\[\\begin{aligned}u'&=-\\operatorname{cosec}x\\cot x\\end{aligned}\\]"
+            },
+            {
+              "explain": "Substitute and cancel the common factor <span style=\"color:#047857;font-weight:700\">\\(\\operatorname{cosec}x\\)</span> from top and bottom.",
+              "work": "\\[\\begin{aligned}\\dfrac{d}{dx}\\log_e(\\operatorname{cosec}x)&=\\dfrac{-\\operatorname{cosec}x\\cot x}{\\operatorname{cosec}x}\\\\ &=-\\cot x\\end{aligned}\\]"
+            },
+            {
+              "explain": "Check another way: \\(\\log_e(\\operatorname{cosec}x)=\\log_e\\!\\left(\\dfrac{1}{\\sin x}\\right)=-\\log_e(\\sin x)\\), so the derivative is \\(-\\dfrac{\\cos x}{\\sin x}=-\\cot x\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others? \\(\\cot x\\) has lost the minus sign. \\(-\\operatorname{cosec}x\\cot x\\) is the derivative of \\(\\operatorname{cosec}x\\) itself, with no division by \\(u\\). \\(-\\operatorname{cosec}^2x\\) is the derivative of \\(\\cot x\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence",
+              "note": "Use the answer of part (a): \\(\\dfrac{d}{dx}\\operatorname{cosec}x=-\\operatorname{cosec}x\\cot x\\)."
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 1,
+          "meta": {
+            "source": "Manly 2027 Year 12 Mathematics Advanced Assessment 1",
+            "school": "Manly",
+            "grade": "12",
+            "question": 5,
+            "marks": 2,
+            "origin": "teacher",
+            "part": "b"
+          }
+        },
+        {
+          "id": "manly2027-a1-q8b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Find the derivative of the following. Simplify where necessary.<br>(b) \\(\\dfrac{\\ln x}{x^2-1}\\)",
+          "options": [
+            "\\(\\dfrac{x^2-1-2x^2\\ln x}{(x^2-1)^2}\\)",
+            "\\(\\dfrac{x^2-1+2x^2\\ln x}{x(x^2-1)^2}\\)",
+            "\\(\\dfrac{x^2-1-2x^2\\ln x}{x(x^2-1)^2}\\)",
+            "\\(\\dfrac{1}{x(x^2-1)}\\)"
+          ],
+          "answer": 2,
+          "hint": "A fraction of two functions: use the quotient rule \\(\\dfrac{u'v-uv'}{v^2}\\), then multiply top and bottom by \\(x\\) to clear the small fraction.",
+          "steps": [
+            {
+              "explain": "Name the numerator <span style=\"color:#dc2626;font-weight:700\">\\(u\\)</span> and the denominator <span style=\"color:#2563eb;font-weight:700\">\\(v\\)</span> and differentiate each.",
+              "work": "\\[\\begin{aligned}u&=\\ln x&u'&=\\dfrac{1}{x}\\\\ v&=x^2-1&v'&=2x\\end{aligned}\\]"
+            },
+            {
+              "explain": "Apply the quotient rule <span style=\"color:#dc2626;font-weight:700\">\\(\\dfrac{d}{dx}\\dfrac{u}{v}=\\dfrac{u'v-uv'}{v^2}\\)</span>.",
+              "work": "\\[\\begin{aligned}\\dfrac{d}{dx}\\dfrac{\\ln x}{x^2-1}&=\\dfrac{\\dfrac{1}{x}(x^2-1)-\\ln x\\cdot2x}{(x^2-1)^2}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Clear the fraction inside the numerator by multiplying top and bottom by <span style=\"color:#047857;font-weight:700\">\\(x\\)</span>.",
+              "work": "\\[\\begin{aligned}&=\\dfrac{(x^2-1)-2x^2\\ln x}{x(x^2-1)^2}\\end{aligned}\\]"
+            },
+            {
+              "explain": "State the simplified answer.",
+              "work": "\\[\\begin{aligned}&=\\dfrac{x^2-1-2x^2\\ln x}{x(x^2-1)^2}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Why not the others? A is missing the \\(x\\) in the denominator (the numerator was multiplied by \\(x\\) but the denominator was not). B has a plus sign: the quotient rule is \\(u'v-uv'\\), so the \\(2x^2\\ln x\\) term is subtracted. D differentiated the numerator and denominator separately.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "x^2-1",
+              "note": "The denominator \\(x^2-1\\) makes this a quotient, so use the quotient rule."
+            }
+          ],
+          "timeLimit": 150,
+          "xp": 2,
+          "meta": {
+            "source": "Manly 2027 Year 12 Mathematics Advanced Assessment 1",
+            "school": "Manly",
+            "grade": "12",
+            "question": 8,
+            "marks": 2,
+            "origin": "teacher",
+            "part": "b"
+          }
+        },
+        {
+          "id": "manly2027-a1-q8d",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the derivative of the following. Simplify where necessary.<br>(d) \\(e^{\\log_e(2x+3)}\\)",
+          "options": [
+            "\\(2x+3\\)",
+            "\\(2\\)",
+            "\\(\\dfrac{2}{2x+3}\\)",
+            "\\(2(2x+3)\\)"
+          ],
+          "answer": 1,
+          "hint": "\\(e^x\\) and \\(\\log_e x\\) are inverse functions, so \\(e^{\\log_e(\\text{something})}\\) simplifies before you differentiate.",
+          "steps": [
+            {
+              "explain": "Use the inverse property <span style=\"color:#dc2626;font-weight:700\">\\(e^{\\log_e u}=u\\)</span> (for \\(u>0\\)). The exponential and the logarithm cancel.",
+              "work": "\\[\\begin{aligned}e^{\\log_e(2x+3)}&=2x+3\\end{aligned}\\]"
+            },
+            {
+              "explain": "Now differentiate the simple linear function.",
+              "work": "\\[\\begin{aligned}\\dfrac{d}{dx}(2x+3)&=2\\end{aligned}\\]"
+            },
+            {
+              "explain": "Check by the chain rule without simplifying: \\(\\dfrac{d}{dx}e^{w}=e^{w}w'\\) with \\(w=\\log_e(2x+3)\\), \\(w'=\\dfrac{2}{2x+3}\\), so the derivative is \\((2x+3)\\times\\dfrac{2}{2x+3}=2\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others? A is the simplified function itself, not its derivative. C is only \\(w'\\), the derivative of \\(\\log_e(2x+3)\\). D keeps the factor \\(e^{w}=2x+3\\) but forgets to cancel it with the \\(\\dfrac{1}{2x+3}\\) from \\(w'\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "e^{\\log_e",
+              "note": "An exponential and a logarithm of the same base undo each other."
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 1,
+          "meta": {
+            "source": "Manly 2027 Year 12 Mathematics Advanced Assessment 1",
+            "school": "Manly",
+            "grade": "12",
+            "question": 8,
+            "marks": 2,
+            "origin": "teacher",
+            "part": "d"
+          }
         }
       ]
     },
@@ -19082,6 +19249,55 @@
             "source": "Y12 Advanced Topic by topic 002",
             "page": "126-127",
             "course": "Advanced"
+          }
+        },
+        {
+          "id": "manly2027-a1-q8a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the derivative of the following. Simplify where necessary.<br>(a) \\(\\log_7(7x+3)\\)",
+          "options": [
+            "\\(\\dfrac{1}{(7x+3)\\ln 7}\\)",
+            "\\(\\dfrac{7}{(7x+3)\\ln 7}\\)",
+            "\\(\\dfrac{7}{7x+3}\\)",
+            "\\(\\dfrac{7\\ln 7}{7x+3}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use \\(\\dfrac{d}{dx}\\log_a u=\\dfrac{u'}{u\\ln a}\\), or first change the base to \\(\\ln\\).",
+          "steps": [
+            {
+              "explain": "Change the base: <span style=\"color:#2563eb;font-weight:700\">\\(\\log_7 u=\\dfrac{\\ln u}{\\ln 7}\\)</span>, and \\(\\ln 7\\) is just a constant.",
+              "work": "\\[\\begin{aligned}\\log_7(7x+3)&=\\dfrac{\\ln(7x+3)}{\\ln 7}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Differentiate \\(\\ln u\\) as \\(\\dfrac{u'}{u}\\) with <span style=\"color:#dc2626;font-weight:700\">\\(u=7x+3\\)</span> and <span style=\"color:#dc2626;font-weight:700\">\\(u'=7\\)</span>.",
+              "work": "\\[\\begin{aligned}\\dfrac{d}{dx}\\log_7(7x+3)&=\\dfrac{1}{\\ln 7}\\times\\dfrac{7}{7x+3}\\\\ &=\\dfrac{7}{(7x+3)\\ln 7}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Why not the others? A forgot the \\(7\\) from the chain rule. C has no \\(\\ln 7\\) (that is the derivative of \\(\\ln(7x+3)\\)). D multiplies by \\(\\ln 7\\) instead of dividing.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "log_7",
+              "note": "The base is 7, not e, so the derivative has \\(\\ln 7\\) in the denominator."
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 1,
+          "meta": {
+            "source": "Manly 2027 Year 12 Mathematics Advanced Assessment 1",
+            "school": "Manly",
+            "grade": "12",
+            "question": 8,
+            "marks": 1,
+            "origin": "teacher",
+            "part": "a"
           }
         }
       ]

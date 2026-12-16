@@ -5356,6 +5356,66 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "manly2027-a1-q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is the y-intercept of the tangent line to the curve \\(y=x^3-5x\\) at \\(x=3\\)?",
+          "options": [
+            "\\(-54\\)",
+            "\\(-50\\)",
+            "\\(38\\)",
+            "\\(42\\)"
+          ],
+          "answer": 0,
+          "hint": "A tangent line needs a point and a gradient. Find the point on the curve at \\(x=3\\), find the gradient with the derivative, write the line, then put \\(x=0\\).",
+          "steps": [
+            {
+              "explain": "Find the <span style=\"color:#dc2626;font-weight:700\">point of tangency</span> by putting \\(x=3\\) into the curve.",
+              "work": "\\[\\begin{aligned}y&=3^3-5(3)\\\\ &=27-15=12\\end{aligned}\\]"
+            },
+            {
+              "explain": "Differentiate to get the <span style=\"color:#2563eb;font-weight:700\">gradient function</span>.",
+              "work": "\\[\\begin{aligned}y&=x^3-5x\\\\ \\dfrac{dy}{dx}&=3x^2-5\\end{aligned}\\]"
+            },
+            {
+              "explain": "Substitute \\(x=3\\) to find the <span style=\"color:#2563eb;font-weight:700\">gradient of the tangent</span> at that point.",
+              "work": "\\[\\begin{aligned}m&=3(3)^2-5\\\\ &=27-5=22\\end{aligned}\\]"
+            },
+            {
+              "explain": "Write the tangent line with point \\((3,12)\\) and gradient \\(22\\).",
+              "work": "\\[\\begin{aligned}y-12&=22(x-3)\\\\ y&=22x-66+12\\\\ y&=22x-54\\end{aligned}\\]"
+            },
+            {
+              "explain": "The y-intercept is where \\(x=0\\). In \\(y=mx+c\\) form it is the constant <span style=\"color:#047857;font-weight:700\">\\(c\\)</span>.",
+              "work": "\\[\\begin{aligned}y&=22(0)-54=-54\\end{aligned}\\]"
+            },
+            {
+              "explain": "Why not the others? Ask which value of \\(c\\) in \\(y=22x+c\\) passes through \\((3,12)\\): \\(22(3)+c=12\\) gives \\(c=-54\\) only. For \\(c=-50\\): \\(66-50=16\\ne12\\). For \\(c=38\\): \\(66+38=104\\ne12\\). For \\(c=42\\): \\(66+42=108\\ne12\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "tangent line",
+              "note": "A tangent needs both a point on the curve and the gradient there (the derivative)."
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 1,
+          "meta": {
+            "source": "Manly 2027 Year 12 Mathematics Advanced Assessment 1",
+            "school": "Manly",
+            "grade": "12",
+            "question": 2,
+            "marks": 1,
+            "origin": "teacher"
+          }
         }
       ]
     },
