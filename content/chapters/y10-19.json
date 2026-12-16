@@ -246,6 +246,46 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "ebhs06-y10-t4-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Which of the following is NOT equal to \\(\\sin 78^\\circ\\)?",
+          "options": [
+            "\\(\\sin 102^\\circ\\)",
+            "\\(\\sin 258^\\circ\\)",
+            "\\(\\cos 12^\\circ\\)",
+            "\\(-\\cos 168^\\circ\\)"
+          ],
+          "answer": 1,
+          "hint": "Check the sign in each quadrant: 258° is in Quadrant 3 where sine is negative, whereas sin 78° is positive.",
+          "keyPoints": [
+            {
+              "text": "NOT equal to \\(\\sin 78^\\circ\\)",
+              "note": "In Quadrant 3 (180° to 270°), sin is negative."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check sin 102°: in Quadrant 2, sin(180° - 78°) = +sin 78° (equal).",
+              "work": "\\sin 102^\\circ = \\sin 78^\\circ"
+            },
+            {
+              "explain": "Check cos 12°: complementary angles give cos(90° - 78°) = sin 78° (equal).",
+              "work": "\\cos 12^\\circ = \\sin 78^\\circ"
+            },
+            {
+              "explain": "Check -cos 168°: cos 168° = -cos 12°, so -cos 168° = +cos 12° = sin 78° (equal).",
+              "work": "-\\cos 168^\\circ = \\cos 12^\\circ = \\sin 78^\\circ"
+            },
+            {
+              "explain": "Check sin 258°: 258° = 180° + 78° is in Quadrant 3, so sin 258° = -sin 78° (NOT equal).",
+              "work": "\\sin 258^\\circ = -\\sin 78^\\circ"
+            }
+          ]
         }
       ]
     },

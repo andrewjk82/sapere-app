@@ -457,6 +457,46 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "ebhs06-y10-t4-q05",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "If \\(\\sqrt{x^2 - 25}\\) is a real number, then \\(x\\) cannot be:",
+          "options": [
+            "\\(4\\)",
+            "\\(36\\)",
+            "\\(-7\\)",
+            "\\(-5\\)"
+          ],
+          "answer": 0,
+          "hint": "For a square root to be real, the expression inside the root must be greater than or equal to 0 (x squared >= 25).",
+          "keyPoints": [
+            {
+              "text": "\\(\\sqrt{x^2 - 25}\\)",
+              "note": "Requires x squared - 25 >= 0, so |x| >= 5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set the radicand greater than or equal to zero for a real square root.",
+              "work": "x^2 - 25 \\ge 0 \\Rightarrow x^2 \\ge 25"
+            },
+            {
+              "explain": "Test each option: 36 squared = 1296 >= 25, (-7) squared = 49 >= 25, (-5) squared = 25 >= 25.",
+              "work": "36^2, (-7)^2, (-5)^2 \\ge 25"
+            },
+            {
+              "explain": "Test x = 4: 4 squared - 25 = 16 - 25 = -9 < 0, which has no real square root.",
+              "work": "4^2 - 25 = -9 < 0"
+            },
+            {
+              "explain": "Therefore x cannot be 4.",
+              "work": "4"
+            }
+          ]
         }
       ]
     }

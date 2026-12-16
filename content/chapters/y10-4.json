@@ -4095,6 +4095,46 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "ebhs06-y10-t4-q07",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve the simultaneous equations \\(2x - 5y = 30\\) and \\(14x + 15y = -20\\).",
+          "options": [
+            "\\(x = 4, \\; y = -4\\frac{2}{5}\\)",
+            "\\(x = 3\\frac{1}{2}, \\; y = 4\\frac{3}{5}\\)",
+            "\\(x = 3\\frac{1}{2}, \\; y = -4\\frac{3}{5}\\)",
+            "\\(x = 2\\frac{1}{2}, \\; y = -5\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply the first equation by 3 to get 6x - 15y = 90, then add it to the second equation to eliminate y.",
+          "keyPoints": [
+            {
+              "text": "simultaneous equations",
+              "note": "Multiplying equation (1) by 3 gives -15y, which cancels +15y in equation (2)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply equation (1) by 3 so the y-coefficients become -15 and +15.",
+              "work": "6x - 15y = 90"
+            },
+            {
+              "explain": "Add this new equation to equation (2) (14x + 15y = -20) to eliminate y.",
+              "work": "20x = 70 \\Rightarrow x = \\frac{70}{20} = 3\\frac{1}{2}"
+            },
+            {
+              "explain": "Substitute x = 7/2 back into equation (1) to solve for y.",
+              "work": "2\\left(\\frac{7}{2}\\right) - 5y = 30 \\Rightarrow 7 - 5y = 30"
+            },
+            {
+              "explain": "Isolate y and express as a mixed numeral.",
+              "work": "-5y = 23 \\Rightarrow y = -\\frac{23}{5} = -4\\frac{3}{5}"
+            }
+          ]
         }
       ]
     },
@@ -4808,6 +4848,46 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "ebhs06-y10-t4-q08",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "John is six times as old as his son. In \\(24\\) years time, John will be double his son's age. How old is John now?",
+          "options": [
+            "\\(42\\text{ years}\\)",
+            "\\(30\\text{ years}\\)",
+            "\\(48\\text{ years}\\)",
+            "\\(36\\text{ years}\\)"
+          ],
+          "answer": 3,
+          "hint": "Let the son's current age be s, so John is 6s. In 24 years, 6s + 24 = 2(s + 24).",
+          "keyPoints": [
+            {
+              "text": "six times as old as his son",
+              "note": "Let son = s and John = 6s, then solve 6s + 24 = 2(s + 24)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the son's present age be s, so John's present age is 6s.",
+              "work": "\\text{Son} = s, \\quad \\text{John} = 6s"
+            },
+            {
+              "explain": "Write the equation for their ages in 24 years time.",
+              "work": "6s + 24 = 2(s + 24)"
+            },
+            {
+              "explain": "Expand the right-hand side and solve for s.",
+              "work": "6s + 24 = 2s + 48 \\Rightarrow 4s = 24 \\Rightarrow s = 6"
+            },
+            {
+              "explain": "Multiply s = 6 by 6 to find John's current age.",
+              "work": "\\text{John} = 6 \\times 6 = 36\\text{ years}"
+            }
+          ]
         }
       ]
     },

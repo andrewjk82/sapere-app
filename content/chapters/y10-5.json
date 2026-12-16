@@ -3485,6 +3485,86 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "ebhs06-y10-t4-q06b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\((x - 5)(x + 2) = 0\\) for \\(x\\).",
+          "options": [
+            "\\(x = -5\\) or \\(x = 2\\)",
+            "\\(x = 5\\) or \\(x = 2\\)",
+            "\\(x = 5\\) or \\(x = -2\\)",
+            "\\(x = -5\\) or \\(x = -2\\)"
+          ],
+          "answer": 2,
+          "hint": "Apply the Null Factor Law: set each factor equal to 0 and solve separately.",
+          "keyPoints": [
+            {
+              "text": "\\((x - 5)(x + 2) = 0\\)",
+              "note": "Either x - 5 = 0 or x + 2 = 0."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the Null Factor Law since the product of the two factors is zero.",
+              "work": "x - 5 = 0 \\quad \\text{or} \\quad x + 2 = 0"
+            },
+            {
+              "explain": "Solve the first linear equation by adding 5 to both sides.",
+              "work": "x = 5"
+            },
+            {
+              "explain": "Solve the second linear equation by subtracting 2 from both sides.",
+              "work": "x = -2"
+            },
+            {
+              "explain": "State both solutions together.",
+              "work": "x = 5 \\text{ or } x = -2"
+            }
+          ]
+        },
+        {
+          "id": "ebhs06-y10-t4-q06c",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(x^2 - 7x + 12 = 0\\) for \\(x\\).",
+          "options": [
+            "\\(x = -3\\) or \\(x = -4\\)",
+            "\\(x = 2\\) or \\(x = 6\\)",
+            "\\(x = -3\\) or \\(x = 4\\)",
+            "\\(x = 3\\) or \\(x = 4\\)"
+          ],
+          "answer": 3,
+          "hint": "Find two numbers that multiply to +12 and add to -7 (namely -3 and -4), then factorise.",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 - 7x + 12 = 0\\)",
+              "note": "Factorise into (x - 3)(x - 4) = 0."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find two numbers whose product is +12 and whose sum is -7: -3 and -4.",
+              "work": "(-3)(-4) = 12, \\quad -3 + (-4) = -7"
+            },
+            {
+              "explain": "Write the quadratic in factorised form.",
+              "work": "(x - 3)(x - 4) = 0"
+            },
+            {
+              "explain": "Apply the Null Factor Law to each factor.",
+              "work": "x - 3 = 0 \\text{ or } x - 4 = 0"
+            },
+            {
+              "explain": "State both solutions.",
+              "work": "x = 3 \\text{ or } x = 4"
+            }
+          ]
         }
       ]
     },
@@ -3806,6 +3886,46 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "ebhs06-y10-t4-q06e",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(x + 1 = \\frac{6}{x}\\) for \\(x\\).",
+          "options": [
+            "\\(x = -2\\) or \\(x = 3\\)",
+            "\\(x = 2\\) or \\(x = -3\\)",
+            "\\(x = 6\\) or \\(x = -1\\)",
+            "\\(x = 2\\) or \\(x = 3\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply both sides by x to clear the fraction, rearrange into standard quadratic form, and factorise.",
+          "keyPoints": [
+            {
+              "text": "\\(x + 1 = \\frac{6}{x}\\)",
+              "note": "Multiplying by x gives x squared + x - 6 = 0."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term by x (noting x cannot be 0) to eliminate the denominator.",
+              "work": "x^2 + x = 6"
+            },
+            {
+              "explain": "Subtract 6 from both sides to write in standard quadratic form.",
+              "work": "x^2 + x - 6 = 0"
+            },
+            {
+              "explain": "Factorise the quadratic: 3 × (-2) = -6 and 3 + (-2) = +1.",
+              "work": "(x + 3)(x - 2) = 0"
+            },
+            {
+              "explain": "Apply the Null Factor Law to solve for x.",
+              "work": "x = 2 \\text{ or } x = -3"
+            }
+          ]
         }
       ]
     },
@@ -4172,6 +4292,46 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "ebhs06-y10-t4-q06a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\((x - 7)^2 = 8\\) for \\(x\\) (leave your answer in simplest surd form).",
+          "options": [
+            "\\(x = 7 \\pm 4\\sqrt{2}\\)",
+            "\\(x = 7 \\pm 2\\sqrt{2}\\)",
+            "\\(x = -7 \\pm 2\\sqrt{2}\\)",
+            "\\(x = 7 + 2\\sqrt{2}\\) only"
+          ],
+          "answer": 1,
+          "hint": "Take the positive and negative square roots of both sides first, simplify root 8 = 2 root 2, then add 7.",
+          "keyPoints": [
+            {
+              "text": "\\((x - 7)^2 = 8\\)",
+              "note": "Remember both plus and minus roots, and simplify \\(\\sqrt{8} = 2\\sqrt{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Take the positive and negative square roots of both sides.",
+              "work": "x - 7 = \\pm\\sqrt{8}"
+            },
+            {
+              "explain": "Simplify the surd root 8 = root(4 × 2) = 2 root 2.",
+              "work": "\\sqrt{8} = \\sqrt{4 \\times 2} = 2\\sqrt{2}"
+            },
+            {
+              "explain": "Add 7 to both sides to isolate x.",
+              "work": "x = 7 \\pm 2\\sqrt{2}"
+            },
+            {
+              "explain": "State the exact solutions in simplest surd form.",
+              "work": "x = 7 \\pm 2\\sqrt{2}"
+            }
+          ]
         }
       ]
     },
@@ -4662,6 +4822,46 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "ebhs06-y10-t4-q06d",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(3x^2 - 7x - 8 = 0\\) for \\(x\\) (leave your answer in surd form).",
+          "options": [
+            "\\(x = \\frac{7 \\pm \\sqrt{145}}{6}\\)",
+            "\\(x = \\frac{-7 \\pm \\sqrt{145}}{6}\\)",
+            "\\(x = \\frac{7 \\pm \\sqrt{47}}{6}\\)",
+            "\\(x = \\frac{7 \\pm \\sqrt{145}}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the quadratic formula with a = 3, b = -7, and c = -8.",
+          "keyPoints": [
+            {
+              "text": "\\(3x^2 - 7x - 8 = 0\\)",
+              "note": "Discriminant = (-7) squared - 4(3)(-8) = 49 + 96 = 145."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the quadratic coefficients: a = 3, b = -7, and c = -8.",
+              "work": "a = 3, \\quad b = -7, \\quad c = -8"
+            },
+            {
+              "explain": "Substitute into the quadratic formula x = (-b ± sqrt(b squared - 4ac)) / (2a).",
+              "work": "x = \\frac{-(-7) \\pm \\sqrt{(-7)^2 - 4(3)(-8)}}{2(3)}"
+            },
+            {
+              "explain": "Evaluate the discriminant: 49 + 96 = 145.",
+              "work": "x = \\frac{7 \\pm \\sqrt{49 + 96}}{6}"
+            },
+            {
+              "explain": "Simplify to the final exact surd form.",
+              "work": "x = \\frac{7 \\pm \\sqrt{145}}{6}"
+            }
+          ]
         }
       ]
     },

@@ -3304,6 +3304,46 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "ebhs06-y10-t4-q12",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In a right-angled triangle, \\(\\tan \\theta =\\)",
+          "options": [
+            "\\(\\frac{\\text{adj}}{\\text{opp}}\\)",
+            "\\(\\frac{\\text{adj}}{\\text{hyp}}\\)",
+            "\\(\\frac{\\text{opp}}{\\text{hyp}}\\)",
+            "\\(\\frac{\\text{opp}}{\\text{adj}}\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the SOH-CAH-TOA mnemonic: Tangent = Opposite over Adjacent.",
+          "keyPoints": [
+            {
+              "text": "\\(\\tan \\theta =\\)",
+              "note": "TOA stands for Tan = Opposite / Adjacent."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the trigonometric ratio mnemonic SOH-CAH-TOA.",
+              "work": "\\text{SOH - CAH - TOA}"
+            },
+            {
+              "explain": "Match TOA to tangent: Opposite (O) divided by Adjacent (A).",
+              "work": "\\tan\\theta = \\frac{O}{A}"
+            },
+            {
+              "explain": "Note that O/H is sine and A/H is cosine, while O/A is tangent.",
+              "work": "\\sin\\theta = \\frac{O}{H}, \\quad \\cos\\theta = \\frac{A}{H}"
+            },
+            {
+              "explain": "Select opposite over adjacent as the ratio for tangent.",
+              "work": "\\frac{O}{A}"
+            }
+          ]
         }
       ]
     },
@@ -11423,6 +11463,178 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "ebhs06-y10-t4-q09",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In \\(\\triangle ABC\\), \\(\\angle A = 59^\\circ\\), \\(\\angle B = 30^\\circ\\), and \\(BC = 12\\text{ cm}\\). The length of \\(AC\\) in \\(\\text{cm}\\), correct to \\(3\\) decimal places, is:",
+          "options": [
+            "\\(7.000\\)",
+            "\\(3.051\\)",
+            "\\(10.286\\)",
+            "\\(11.800\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the Sine Rule: AC / sin B = BC / sin A.",
+          "keyPoints": [
+            {
+              "text": "length of \\(AC\\)",
+              "note": "Side AC is opposite angle B (30°), and side BC (12 cm) is opposite angle A (59°)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the Sine Rule relating side AC (opposite angle B) and side BC (opposite angle A).",
+              "work": "\\frac{AC}{\\sin 30^\\circ} = \\frac{12}{\\sin 59^\\circ}"
+            },
+            {
+              "explain": "Multiply both sides by sin 30 degrees (which equals 0.5).",
+              "work": "AC = \\frac{12 \\sin 30^\\circ}{\\sin 59^\\circ} = \\frac{6}{\\sin 59^\\circ}"
+            },
+            {
+              "explain": "Evaluate on a calculator using sin 59° ≈ 0.85717.",
+              "work": "AC \\approx \\frac{6}{0.85717} \\approx 6.9998"
+            },
+            {
+              "explain": "Round to 3 decimal places.",
+              "work": "7.000"
+            }
+          ]
+        },
+        {
+          "id": "ebhs06-y10-t4-q13",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Which of the following sets of data gives rise to an ambiguous case in \\(\\triangle ABC\\)?",
+          "options": [
+            "\\(a = 20\\text{ cm}, \\; b = 13\\text{ cm}, \\; \\angle B = 29^\\circ\\)",
+            "\\(c = 4\\text{ cm}, \\; b = 3\\text{ cm}, \\; a = 6\\text{ cm}\\)",
+            "\\(a = 12\\text{ cm}, \\; \\angle A = 40^\\circ, \\; \\angle B = 60^\\circ\\)",
+            "\\(b = 7\\text{ cm}, \\; c = 5\\text{ cm}, \\; \\angle A = 45^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "The ambiguous case of the Sine Rule occurs in SSA (two sides and a non-included acute angle) when the side opposite the acute angle is shorter than the other given side (and longer than a sin B).",
+          "keyPoints": [
+            {
+              "text": "ambiguous case",
+              "note": "Requires SSA with acute angle B and a sin B < b < a."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Eliminate SSS (three sides), AAS (two angles and one side), and SAS (included angle) — all uniquely determine a triangle.",
+              "work": "\\text{Only SSA can be ambiguous}"
+            },
+            {
+              "explain": "Check the SSA option: a = 20, b = 13, acute angle B = 29°.",
+              "work": "a\\sin B = 20\\sin 29^\\circ \\approx 9.70\\text{ cm}"
+            },
+            {
+              "explain": "Verify the ambiguity condition a sin B < b < a: 9.70 < 13 < 20 holds.",
+              "work": "9.70 < 13 < 20"
+            },
+            {
+              "explain": "Therefore two distinct triangles exist (angle A can be acute or obtuse).",
+              "work": "a = 20\\text{ cm}, \\; b = 13\\text{ cm}, \\; \\angle B = 29^\\circ"
+            }
+          ]
+        },
+        {
+          "id": "ebhs06-y10-t4-q14a",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In \\(\\triangle ABC\\), \\(\\angle C = 18^\\circ\\), \\(a = 4\\text{ cm}\\), and \\(c = (\\sqrt{5} - 1)\\text{ cm}\\). Find the magnitude of \\(\\angle A\\).",
+          "options": [
+            "\\(72^\\circ\\)",
+            "\\(90^\\circ\\)",
+            "\\(60^\\circ\\)",
+            "\\(45^\\circ\\)"
+          ],
+          "answer": 1,
+          "hint": "Apply the Sine Rule: sin A / 4 = sin 18° / (sqrt(5) - 1), and evaluate sin A on your calculator.",
+          "keyPoints": [
+            {
+              "text": "magnitude of \\(\\angle A\\)",
+              "note": "Use the Sine Rule: sin A = 4 sin 18° / (\\(\\sqrt{5} - 1\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the Sine Rule to triangle ABC.",
+              "work": "\\frac{\\sin A}{4} = \\frac{\\sin 18^\\circ}{\\sqrt{5} - 1}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 145\" width=\"250\" height=\"145\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"35,115 195,115 195,35\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polyline points=\"183,115 183,103 195,103\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"20\" y=\"122\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"202\" y=\"122\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">A</text> <text x=\"202\" y=\"34\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text>\n    <text x=\"58\" y=\"108\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">18°</text>\n    <text x=\"98\" y=\"66\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">a = 4 cm</text>\n    <text x=\"202\" y=\"80\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">c</text>\n    <text x=\"102\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#16a34a\" font-size=\"11\">CA ≈ 3.804 cm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Multiply both sides by 4 to solve for sin A.",
+              "work": "\\sin A = \\frac{4\\sin 18^\\circ}{\\sqrt{5} - 1}"
+            },
+            {
+              "explain": "Evaluate using sin 18° ≈ 0.309017 and root 5 - 1 ≈ 1.236068 (exact value: sin 18° = (root 5 - 1)/4).",
+              "work": "\\sin A = \\frac{1.236068}{1.236068} = 1"
+            },
+            {
+              "explain": "Take the inverse sine of 1 to find angle A.",
+              "work": "A = \\sin^{-1}(1) = 90^\\circ"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 145\" width=\"250\" height=\"145\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"35,115 195,115 195,35\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    \n    <text x=\"20\" y=\"122\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"202\" y=\"122\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"202\" y=\"34\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text>\n    <text x=\"58\" y=\"108\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">18°</text>\n    <text x=\"98\" y=\"66\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">a = 4 cm</text>\n    <text x=\"202\" y=\"80\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">c</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "ebhs06-y10-t4-q16b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Town \\(A\\) is \\(12\\text{ km}\\) north-east of Town \\(B\\), and Town \\(C\\) is \\(15\\text{ km}\\) from Town \\(B\\) on a bearing of \\(120^\\circ\\) (so \\(AC \\approx 16.608\\text{ km}\\)). Find the true bearing of Town \\(C\\) from Town \\(A\\) to the nearest degree.",
+          "options": [
+            "\\(154^\\circ\\)",
+            "\\(196^\\circ\\)",
+            "\\(164^\\circ\\)",
+            "\\(106^\\circ\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the Sine Rule to find angle BAC ≈ 60.74°, then note that south from A makes 45° with AB, leaving 60.74° - 45° = 15.74° east of south.",
+          "keyPoints": [
+            {
+              "text": "true bearing of Town \\(C\\) from Town \\(A\\)",
+              "note": "South is 180°; subtract (angle BAC - 45°) from 180°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the Sine Rule in triangle ABC to find angle BAC.",
+              "work": "\\frac{\\sin\\angle BAC}{15} = \\frac{\\sin 75^\\circ}{16.608}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 180\" width=\"270\" height=\"180\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <!-- North arrow at B -->\n    <line x1=\"70\" y1=\"95\" x2=\"70\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n    <text x=\"66\" y=\"15\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">N</text>\n    <!-- North arrow at A -->\n    <line x1=\"130\" y1=\"35\" x2=\"130\" y2=\"10\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"3,2\"/>\n    <line x1=\"130\" y1=\"35\" x2=\"130\" y2=\"115\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/>\n    <polygon points=\"70,95 130,35 168,142\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    \n    <line x1=\"130\" y1=\"35\" x2=\"168\" y2=\"142\" stroke=\"#dc2626\" stroke-width=\"3.2\"/>\n                       <text x=\"134\" y=\"78\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"12\">16°</text>\n                       <text x=\"104\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"11\">61°</text>\n    <text x=\"54\" y=\"102\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"136\" y=\"36\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"175\" y=\"148\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text>\n    <text x=\"76\" y=\"56\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">12 km</text>\n    <text x=\"96\" y=\"136\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">15 km</text>\n    <text x=\"74\" y=\"42\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"10\" fill=\"#475569\">45°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Solve for angle BAC.",
+              "work": "\\angle BAC = \\sin^{-1}\\left(\\frac{15\\sin 75^\\circ}{16.608}\\right) \\approx 60.74^\\circ"
+            },
+            {
+              "explain": "Since B is SW of A, angle BAS (between AB and South) = 45°; thus angle SAC = 60.74° - 45° ≈ 15.74° east of south.",
+              "work": "\\angle SAC \\approx 60.74^\\circ - 45^\\circ = 15.74^\\circ"
+            },
+            {
+              "explain": "Convert S 16° E to a true bearing: 180° - 16° = 164°.",
+              "work": "180^\\circ - 16^\\circ = 164^\\circ"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 180\" width=\"270\" height=\"180\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <!-- North arrow at B -->\n    <line x1=\"70\" y1=\"95\" x2=\"70\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n    <text x=\"66\" y=\"15\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">N</text>\n    <!-- North arrow at A -->\n    <line x1=\"130\" y1=\"35\" x2=\"130\" y2=\"10\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"3,2\"/>\n    <line x1=\"130\" y1=\"35\" x2=\"130\" y2=\"115\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/>\n    <polygon points=\"70,95 130,35 168,142\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    \n    \n    <text x=\"54\" y=\"102\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"136\" y=\"36\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"175\" y=\"148\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text>\n    <text x=\"76\" y=\"56\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">12 km</text>\n    <text x=\"96\" y=\"136\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">15 km</text>\n    <text x=\"74\" y=\"42\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"10\" fill=\"#475569\">45°</text>\n  </svg>"
+          }
         }
       ]
     },
@@ -14848,6 +15060,92 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "ebhs06-y10-t4-q11",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Which of the following is the correct cosine rule?",
+          "options": [
+            "\\(a^2 = b^2 + c^2 + 2bc\\cos A\\)",
+            "\\(\\cos B = \\frac{b^2 + c^2 - a^2}{2bc}\\)",
+            "\\(a^2 = b^2 + c^2 - 2bc\\cos A\\)",
+            "\\(\\cos C = \\frac{a^2 + b^2 - c^2}{2bc}\\)"
+          ],
+          "answer": 2,
+          "hint": "In the cosine rule, the subtracted term is always minus 2bc cos A, and in the angle form the denominator uses the two sides adjacent to the angle.",
+          "keyPoints": [
+            {
+              "text": "cosine rule",
+              "note": "The cosine rule has a minus sign before 2bc cos A."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the standard side-form of the cosine rule for side a.",
+              "work": "a^2 = b^2 + c^2 - 2bc\\cos A"
+            },
+            {
+              "explain": "Check the sign: it must be minus 2bc cos A, eliminating the plus-sign option.",
+              "work": "-2bc\\cos A"
+            },
+            {
+              "explain": "Check the angle-form distractors: cos B must subtract b squared, and cos C must have 2ab in the denominator.",
+              "work": "\\cos B = \\frac{a^2 + c^2 - b^2}{2ac}"
+            },
+            {
+              "explain": "Select a squared = b squared + c squared - 2bc cos A.",
+              "work": "a^2 = b^2 + c^2 - 2bc\\cos A"
+            }
+          ]
+        },
+        {
+          "id": "ebhs06-y10-t4-q16a",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Town \\(A\\) is \\(12\\text{ km}\\) north-east of Town \\(B\\), and Town \\(C\\) is \\(15\\text{ km}\\) from Town \\(B\\) on a bearing of \\(120^\\circ\\). Find the distance between Towns \\(A\\) and \\(C\\) correct to \\(3\\) decimal places.",
+          "options": [
+            "\\(19.209\\text{ km}\\)",
+            "\\(16.608\\text{ km}\\)",
+            "\\(14.325\\text{ km}\\)",
+            "\\(21.482\\text{ km}\\)"
+          ],
+          "answer": 1,
+          "hint": "North-east is bearing 045°, so angle ABC = 120° - 45° = 75°. Use the Cosine Rule to find AC.",
+          "keyPoints": [
+            {
+              "text": "distance between Towns \\(A\\) and \\(C\\)",
+              "note": "Angle ABC = 120° - 45° = 75°, with sides 12 km and 15 km."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the included angle ABC from the two bearings at B: 120° minus 45° (NE).",
+              "work": "\\angle ABC = 120^\\circ - 45^\\circ = 75^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 180\" width=\"270\" height=\"180\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <!-- North arrow at B -->\n    <line x1=\"70\" y1=\"95\" x2=\"70\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n    <text x=\"66\" y=\"15\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">N</text>\n    <!-- North arrow at A -->\n    <line x1=\"130\" y1=\"35\" x2=\"130\" y2=\"10\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"3,2\"/>\n    <line x1=\"130\" y1=\"35\" x2=\"130\" y2=\"115\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/>\n    <polygon points=\"70,95 130,35 168,142\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"130\" y1=\"35\" x2=\"168\" y2=\"142\" stroke=\"#dc2626\" stroke-width=\"3.5\"/>\n                       <text x=\"86\" y=\"98\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">75°</text>\n    \n    <text x=\"54\" y=\"102\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"136\" y=\"36\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"175\" y=\"148\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text>\n    <text x=\"76\" y=\"56\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">12 km</text>\n    <text x=\"96\" y=\"136\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">15 km</text>\n    <text x=\"74\" y=\"42\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"10\" fill=\"#475569\">45°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Apply the Cosine Rule to find AC squared.",
+              "work": "AC^2 = 12^2 + 15^2 - 2(12)(15)\\cos 75^\\circ"
+            },
+            {
+              "explain": "Evaluate: 144 + 225 - 360 cos 75° ≈ 369 - 93.1749 = 275.8251.",
+              "work": "AC^2 \\approx 275.8251"
+            },
+            {
+              "explain": "Take the square root and round to 3 decimal places.",
+              "work": "AC \\approx \\sqrt{275.8251} \\approx 16.608\\text{ km}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 180\" width=\"270\" height=\"180\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <!-- North arrow at B -->\n    <line x1=\"70\" y1=\"95\" x2=\"70\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n    <text x=\"66\" y=\"15\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">N</text>\n    <!-- North arrow at A -->\n    <line x1=\"130\" y1=\"35\" x2=\"130\" y2=\"10\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"3,2\"/>\n    <line x1=\"130\" y1=\"35\" x2=\"130\" y2=\"115\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/>\n    <polygon points=\"70,95 130,35 168,142\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    \n    \n    <text x=\"54\" y=\"102\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"136\" y=\"36\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"175\" y=\"148\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text>\n    <text x=\"76\" y=\"56\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">12 km</text>\n    <text x=\"96\" y=\"136\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">15 km</text>\n    <text x=\"74\" y=\"42\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"10\" fill=\"#475569\">45°</text>\n  </svg>"
+          }
         }
       ]
     },
@@ -15741,6 +16039,52 @@
           "meta": {
             "source": "Canberra Grammar 2024 Year 10 Maths Yearly & Solutions",
             "sourceYear": 2024
+          }
+        },
+        {
+          "id": "ebhs06-y10-t4-q15a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In \\(\\triangle ABC\\), \\(a = 23\\text{ cm}\\), \\(b = 11\\text{ cm}\\), and \\(c = \\sqrt{903}\\text{ cm}\\). Find the magnitude of \\(\\angle C\\).",
+          "options": [
+            "\\(60^\\circ\\)",
+            "\\(135^\\circ\\)",
+            "\\(150^\\circ\\)",
+            "\\(120^\\circ\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the Cosine Rule for angle C: cos C = (a squared + b squared - c squared) / (2ab).",
+          "keyPoints": [
+            {
+              "text": "magnitude of \\(\\angle C\\)",
+              "note": "Substitute a = 23, b = 11, and c squared = 903 into the cosine rule."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the angle form of the Cosine Rule for angle C.",
+              "work": "\\cos C = \\frac{a^2 + b^2 - c^2}{2ab}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 140\" width=\"260\" height=\"140\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"35,110 115,35 225,110\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <path d=\"M 97,52 A 24,24 0 0,0 135,49\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/>\n    <text x=\"20\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"112\" y=\"24\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">C</text> <text x=\"232\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text>\n    <text x=\"46\" y=\"68\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">a = 23</text>\n    <text x=\"166\" y=\"66\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">b = 11</text>\n    <text x=\"106\" y=\"130\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">c = √903</text>\n    <text x=\"102\" y=\"68\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"12\">120°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Substitute a = 23, b = 11, and c squared = 903.",
+              "work": "\\cos C = \\frac{23^2 + 11^2 - 903}{2 \\times 23 \\times 11} = \\frac{529 + 121 - 903}{506}"
+            },
+            {
+              "explain": "Simplify the numerator and fraction.",
+              "work": "\\cos C = \\frac{-253}{506} = -\\frac{1}{2}"
+            },
+            {
+              "explain": "Take the inverse cosine of -1/2 to get the obtuse angle C.",
+              "work": "\\angle C = \\cos^{-1}\\left(-\\frac{1}{2}\\right) = 120^\\circ"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 140\" width=\"260\" height=\"140\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"35,110 115,35 225,110\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    \n    <text x=\"20\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"112\" y=\"24\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"232\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text>\n    <text x=\"46\" y=\"68\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">a = 23</text>\n    <text x=\"166\" y=\"66\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">b = 11</text>\n    <text x=\"106\" y=\"130\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">c = √903</text>\n    \n  </svg>"
           }
         }
       ]
@@ -19586,6 +19930,98 @@
             "school": "Abbotsleigh",
             "grade": "10",
             "origin": "teacher"
+          }
+        },
+        {
+          "id": "ebhs06-y10-t4-q14b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In \\(\\triangle ABC\\), \\(\\angle C = 18^\\circ\\), \\(a = 4\\text{ cm}\\), and \\(c = (\\sqrt{5} - 1)\\text{ cm}\\). Find the area of \\(\\triangle ABC\\) correct to \\(3\\) decimal places.",
+          "options": [
+            "\\(4.702\\text{ cm}^2\\)",
+            "\\(1.528\\text{ cm}^2\\)",
+            "\\(2.351\\text{ cm}^2\\)",
+            "\\(3.804\\text{ cm}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Since angle A = 90°, find the third side CA using Pythagoras (or b = 4 cos 18°), then compute Area = 1/2 × c × CA.",
+          "keyPoints": [
+            {
+              "text": "area of \\(\\triangle ABC\\)",
+              "note": "With right angle at A, Area = 1/2 × c × CA (or 1/2 × a × c × sin 72°)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "From the Sine Rule, angle A = 90°, so triangle ABC is right-angled at A with hypotenuse a = 4 cm.",
+              "work": "\\angle A = 90^\\circ, \\quad \\angle B = 72^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 145\" width=\"250\" height=\"145\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"35,115 195,115 195,35\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polyline points=\"183,115 183,103 195,103\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"20\" y=\"122\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"202\" y=\"122\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">A</text> <text x=\"202\" y=\"34\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text>\n    <text x=\"58\" y=\"108\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">18°</text>\n    <text x=\"98\" y=\"66\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">a = 4 cm</text>\n    <text x=\"202\" y=\"80\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">c</text>\n    <text x=\"102\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#16a34a\" font-size=\"11\">CA ≈ 3.804 cm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Find side CA using Pythagoras' Theorem (highlighted in green).",
+              "work": "CA = \\sqrt{4^2 - (\\sqrt{5} - 1)^2} = \\sqrt{10 + 2\\sqrt{5}} \\approx 3.8042\\text{ cm}"
+            },
+            {
+              "explain": "Calculate the area of the right-angled triangle: 1/2 × base × height.",
+              "work": "\\text{Area} = \\frac{1}{2}(\\sqrt{5} - 1)(\\sqrt{10 + 2\\sqrt{5}}) \\approx 2.3511"
+            },
+            {
+              "explain": "Round to 3 decimal places with units.",
+              "work": "2.351\\text{ cm}^2"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 145\" width=\"250\" height=\"145\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"35,115 195,115 195,35\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    \n    <text x=\"20\" y=\"122\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"202\" y=\"122\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"202\" y=\"34\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text>\n    <text x=\"58\" y=\"108\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">18°</text>\n    <text x=\"98\" y=\"66\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">a = 4 cm</text>\n    <text x=\"202\" y=\"80\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">c</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "ebhs06-y10-t4-q15b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In \\(\\triangle ABC\\), \\(a = 23\\text{ cm}\\), \\(b = 11\\text{ cm}\\), and \\(c = \\sqrt{903}\\text{ cm}\\). Find the area of \\(\\triangle ABC\\) correct to \\(3\\) decimal places.",
+          "options": [
+            "\\(109.552\\text{ cm}^2\\)",
+            "\\(126.500\\text{ cm}^2\\)",
+            "\\(219.104\\text{ cm}^2\\)",
+            "\\(63.250\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Using angle C = 120°, apply the triangle area formula Area = 1/2 × a × b × sin C.",
+          "keyPoints": [
+            {
+              "text": "area of \\(\\triangle ABC\\)",
+              "note": "Area = 1/2 × 23 × 11 × sin 120°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the included angle C = 120° (red) between sides a = 23 cm and b = 11 cm (blue).",
+              "work": "a = 23, \\quad b = 11, \\quad C = 120^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 140\" width=\"260\" height=\"140\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"35,110 115,35 225,110\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <path d=\"M 97,52 A 24,24 0 0,0 135,49\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/>\n    <text x=\"20\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"112\" y=\"24\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">C</text> <text x=\"232\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text>\n    <text x=\"46\" y=\"68\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">a = 23</text>\n    <text x=\"166\" y=\"66\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">b = 11</text>\n    <text x=\"106\" y=\"130\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">c = √903</text>\n    <text x=\"102\" y=\"68\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"12\">120°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Write the sine area formula for a triangle.",
+              "work": "\\text{Area} = \\frac{1}{2}ab\\sin C"
+            },
+            {
+              "explain": "Substitute the values and use sin 120° = (root 3) / 2.",
+              "work": "\\text{Area} = \\frac{1}{2}(23)(11)\\sin 120^\\circ = \\frac{253\\sqrt{3}}{4}"
+            },
+            {
+              "explain": "Evaluate to 3 decimal places with units.",
+              "work": "109.552\\text{ cm}^2"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 140\" width=\"260\" height=\"140\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"35,110 115,35 225,110\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    \n    <text x=\"20\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"112\" y=\"24\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"232\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text>\n    <text x=\"46\" y=\"68\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">a = 23</text>\n    <text x=\"166\" y=\"66\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">b = 11</text>\n    <text x=\"106\" y=\"130\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">c = √903</text>\n    \n  </svg>"
           }
         }
       ]
