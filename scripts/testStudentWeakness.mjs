@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { limitPaper, paperPart, papersGiven } from '../src/utils/pastPapers.js';
-import { baselineOf, homeworkLessons, markedPaperIds, studentWeakness, topicsSet, weaknessByChapter } from '../src/utils/studentWeakness.js';
+import { baselineOf, examsSoon, scopeOf, homeworkLessons, markedPaperIds, studentWeakness, topicsSet, weaknessByChapter } from '../src/utils/studentWeakness.js';
 
 const today = '2026-12-16';
 const T = 'y8-1a'; const U = 'y7-8a'; const V = 'y7-7a';
@@ -103,3 +103,16 @@ assert.equal(note({ sessions: [set(ok9, { homeworkFocus: exam })] }), 'Homework 
 v = run({ sessions: [marked], papers: { p1: paper }, practice: [stat('2026-12-10', T, 18, 20)] });
 assert.equal(baselineOf(v.topics.find((x) => x.topicId === T)), 13);
 console.log('weak point follow-up ok');
+
+// Exam scope: weak topics in a near exam's chapters come first
+const chapterOf = (id) => run({ practice: [stat('2026-12-10', id, 0, 5)] }).topics[0].chapterId;
+const pupil = { term4ExamDate: '2026-12-28', term1ExamDate: '2027-03-01', term3ExamDate: '2026-12-01', examScope: { term4: { date: '2026-12-26', chapters: [chapterOf(U)] } } };
+const exams = examsSoon(pupil, today);
+assert.deepEqual(exams, [{ key: 'term4', label: 'Term 4 exam', days: 12, chapters: [chapterOf(U)] }]);
+const weakTwo = { practice: [stat('2026-12-10', T, 0, 20), stat('2026-12-10', U, 4, 8)] };
+assert.equal(run(weakTwo).fixFirst[0].topicId, T);
+assert.deepEqual(run({ ...weakTwo, exams }).fixFirst.map((x) => [x.topicId, x.exam?.days]), [[U, 12], [T, undefined]]);
+assert.deepEqual(scopeOf({ ...pupil, term4ExamDate: '2027-11-20' }, 'term4'), []);               // next year's exam starts empty
+assert.deepEqual(examsSoon({ ext1term2ExamDate: today }, today), [{ key: 'ext1term2', label: 'Ext 1 Term 2 exam', days: 0, chapters: [] }]);
+assert.deepEqual(examsSoon(null, today), []);
+console.log('weak point exam scope ok');

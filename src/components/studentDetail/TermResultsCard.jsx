@@ -1,9 +1,38 @@
+import { useState } from "react";
 import { X } from "lucide-react";
+import { getStudentCurriculumChapters } from "../../utils/curriculumTopicOptions";
+import { scopeOf } from "../../utils/studentWeakness";
 
 // Term results & reports (moved from the dashboard card to the Results tab). Same fields as before:
 // {prefix}term{n}ExamDate / Result / Link. The exam date also drives D-day here, the student's exam countdown,
 // exam reminders and Exam prep switching itself off after the exams.
 const daysUntil = (date) => (date ? Math.ceil((new Date(date) - new Date(new Date().toDateString())) / 86400000) : null);
+
+// The chapters an exam covers. Saved as they are tapped; Weak points puts the weak topics in them first before the exam.
+function ExamScope({ student, examKey, date, onUpdateCurriculumSetting }) {
+  const [picked, setPicked] = useState(() => scopeOf(student, examKey));
+  const chapters = getStudentCurriculumChapters(student);
+  const several = new Set(chapters.map((c) => c.meta.groupKey)).size > 1;
+  const toggle = (id) => {
+    const next = picked.includes(id) ? picked.filter((x) => x !== id) : [...picked, id];
+    setPicked(next);
+    onUpdateCurriculumSetting("examScope", { ...(student?.examScope || {}), [examKey]: { date, chapters: next } });
+  };
+  return (
+    <div className="sd-scope" role="group" aria-label="Chapters in this exam">
+      <span>Chapters in this exam{picked.length ? ` (${picked.length})` : ""}</span>
+      {chapters.length ? (
+        <div className="sd-scope-list">
+          {chapters.map(({ chapter, meta }) => (
+            <button key={chapter.id} type="button" className={`sd-ch-pill${picked.includes(chapter.id) ? " is-active" : ""}`} aria-pressed={picked.includes(chapter.id)} onClick={() => toggle(chapter.id)}>
+              {several ? `${meta.groupShort} · ` : ""}{chapter.title}
+            </button>
+          ))}
+        </div>
+      ) : <small className="sd-muted">Assign a year to this student first.</small>}
+    </div>
+  );
+}
 
 function TermRow({ label, prefix, student, editingTerm, setEditingTerm, showToast, onUpdateCurriculumSetting }) {
   return (
@@ -29,6 +58,9 @@ function TermRow({ label, prefix, student, editingTerm, setEditingTerm, showToas
                   <button type="button" className="sd-icon-btn" aria-label="Close" onClick={() => setEditingTerm(null)}><X size={16} /></button>
                 </div>
                 <label>Exam date<input type="date" value={examDate || ""} onChange={(e) => onUpdateCurriculumSetting(dateKey, e.target.value)} /></label>
+                {examDate
+                  ? <ExamScope student={student} examKey={`${prefix}term${term}`} date={examDate} onUpdateCurriculumSetting={onUpdateCurriculumSetting} />
+                  : <small className="sd-muted">Set the date to choose the chapters in this exam.</small>}
                 <label>Score (optional)<input type="text" placeholder="e.g. 85%" value={score || ""} onChange={(e) => onUpdateCurriculumSetting(scoreKey, e.target.value)} /></label>
                 <label>Report link<input type="url" placeholder="e.g. Google Drive link" value={link || ""} onChange={(e) => onUpdateCurriculumSetting(linkKey, e.target.value)} /></label>
                 <button type="button" className="sd-btn sd-btn--primary" onClick={() => setEditingTerm(null)}>Done</button>

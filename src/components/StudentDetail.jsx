@@ -170,6 +170,7 @@ const curriculumSyncFields = [
   "term2ExamDate",
   "term3ExamDate",
   "term4ExamDate",
+  "examScope",
   "pathDeadlines",
   "pathStarts",
   "pathStages",

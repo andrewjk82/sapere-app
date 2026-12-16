@@ -35,7 +35,8 @@ const topicInfo = () => {
     const courses = Array.isArray(data) ? [['', data]] : Object.entries(data || {}).filter(([, v]) => Array.isArray(v));
     courses.forEach(([course, chapters]) => chapters.forEach((ch) => (ch.topics || []).forEach((t) => {
       order += 1;
-      if (t?.id && !lookup.has(t.id)) lookup.set(t.id, { code: t.code || '', title: t.title || t.id, chapterId: ch.id, chapterTitle: ch.title || ch.id, year: [year, course].filter(Boolean).join(' '), order });
+      if (t?.id && lookup.has(t.id)) lookup.get(t.id).inChapters.push(ch.id);
+      else if (t?.id) lookup.set(t.id, { inChapters: [ch.id], code: t.code || '', title: t.title || t.id, chapterId: ch.id, chapterTitle: ch.title || ch.id, year: [year, course].filter(Boolean).join(' '), order });
     })));
   });
   return lookup;
@@ -164,6 +165,25 @@ const topicView = (topicId, everyRow, info, today, calcWeak) => {
   };
 };
 
+export const EXAM_SOON_DAYS = 30;
+const SCOPE_MOVED_DAYS = 60;
+const dayGap = (from, to) => Math.round((new Date(`${to}T12:00:00`) - new Date(`${from}T12:00:00`)) / DAY);
+
+/**
+ * What each term exam covers: the student keeps `examScope: { term4: { date, chapters: [chapterId] } }`. The date is the
+ * exam's when the chapters were chosen, so next year's Term 4 exam does not inherit this year's chapters.
+ */
+export const scopeOf = (student, key) => {
+  const date = student?.[`${key}ExamDate`]; const scope = student?.examScope?.[key];
+  return date && scope?.date && Math.abs(dayGap(scope.date, date)) <= SCOPE_MOVED_DAYS && Array.isArray(scope.chapters) ? scope.chapters : [];
+};
+/** Term exams in the next 30 days, nearest first: [{ key, label, days, chapters }]; chapters is empty until they are chosen. */
+export const examsSoon = (student, today = new Date().toLocaleDateString('en-CA')) => ['', 'ext1'].flatMap((p) => [1, 2, 3, 4].map((t) => `${p}term${t}`))
+  .filter((key) => /^\d{4}-\d\d-\d\d$/.test(student?.[`${key}ExamDate`] || ''))
+  .map((key) => ({ key, label: `${key.startsWith('ext1') ? 'Ext 1 ' : ''}Term ${key.slice(-1)} exam`, days: dayGap(today, student[`${key}ExamDate`]), chapters: scopeOf(student, key) }))
+  .filter((e) => e.days >= 0 && e.days <= EXAM_SOON_DAYS)
+  .sort((a, b) => a.days - b.days);
+
 /** The % a follow-up starts from: a topic weak in exams is measured in papers only, the rest by the overall mastery. */
 export const baselineOf = (topic) => (topic.kind === 'exam' ? topic.sources.paper.pct : topic.mastery);
 
@@ -201,9 +221,10 @@ const followUpsOf = (sessions, byTopic, info, today) => {
 /**
  * @param sessions the student's lessons · papers { paperId: paper file } · practice daily_stats documents ·
  *        calculation calc_stats documents · examPrep users/{uid}/examPrep/state
+ *        exams examsSoon(student): weak topics in their chapters come first in fixFirst
  * @returns {{ topics, followUps, fixFirst, calculation: { pct, n } | null, counts }}
  */
-export const studentWeakness = ({ sessions = [], papers = {}, practice = [], calculation = [], examPrep = null, today = new Date().toLocaleDateString('en-CA') }) => {
+export const studentWeakness = ({ sessions = [], papers = {}, practice = [], calculation = [], examPrep = null, exams = [], today = new Date().toLocaleDateString('en-CA') }) => {
   const info = topicInfo();
   const past = (sessions || []).filter((s) => !s.date || s.date <= today);
   const byTopic = new Map();
@@ -216,6 +237,7 @@ export const studentWeakness = ({ sessions = [], papers = {}, practice = [], cal
   const calcPct = calc.n >= 20 ? round(pct(calc.got, calc.n)) : null;
   const topics = [...byTopic.entries()]
     .map(([id, rows]) => topicView(id, rows, info.get(id), today, calcPct !== null && calcPct < WATCH_BELOW ? calcPct : 0))
+    .map((t) => ({ ...t, exam: exams.find((e) => e.chapters.some((id) => t.inChapters.includes(id))) || null }))
     .sort((a, b) => a.order - b.order);
   const followUps = followUpsOf(past.concat((sessions || []).filter((s) => s.date > today)), byTopic, info, today);
   const fixed = new Set(followUps.filter((f) => f.status === 'fixed').map((f) => f.topicId));
@@ -223,7 +245,7 @@ export const studentWeakness = ({ sessions = [], papers = {}, practice = [], cal
   return {
     topics,
     followUps,
-    fixFirst: topics.filter((t) => t.level === 'weak' && !fixed.has(t.topicId)).sort((a, b) => b.priority - a.priority).slice(0, 3),
+    fixFirst: topics.filter((t) => t.level === 'weak' && !fixed.has(t.topicId)).sort((a, b) => Number(Boolean(b.exam)) - Number(Boolean(a.exam)) || b.priority - a.priority).slice(0, 3),
     calculation: calcPct === null ? null : { pct: calcPct, n: calc.n },
     counts: { weak: count('weak'), watch: count('watch'), good: count('good'), few: count('few') },
   };

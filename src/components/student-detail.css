@@ -321,6 +321,13 @@ button.sd-t { cursor: pointer; min-height: 32px; }
 .sd-wp-set { min-height: 40px; padding: 0 16px; font-size: 0.85rem; }
 .sd-wp-set:disabled { background: #f3ebdf; color: #7a6a64; cursor: default; }
 .sd-wp-first .sd-wp-already, .sd-wp-already { color: #1f6b43; font-weight: 800; font-size: 0.8rem; }
+.sd-wp-exam { margin: 0 0 12px; padding: 10px 14px; border-radius: 14px; background: #fff3d6; color: #7a5300; font-weight: 700; font-size: 0.9rem; }
+.sd-wp-first small.sd-wp-inexam { color: #7a5300; font-weight: 800; }
+.sd-scope { display: grid; gap: 6px; font-size: 0.75rem; font-weight: 800; color: #7a6a64; }
+.sd-scope-list { display: flex; flex-wrap: wrap; gap: 6px; max-height: 220px; overflow-y: auto; padding: 3px; }
+.sd-scope, .sd-scope-list { min-width: 0; }
+.sd-scope-list .sd-ch-pill { flex: 0 1 auto; max-width: 100%; min-height: 36px; padding: 6px 12px; text-align: left; white-space: normal; }
+.sd-scope-list .sd-ch-pill:focus-visible { outline: 3px solid #b9a6f0; outline-offset: 1px; }
 .sd-wp-calc { margin: 14px 0 0; font-weight: 700; color: #4a2f2a; }
 .sd-wp-filter { display: flex; flex-wrap: wrap; gap: 6px; }
 .sd-wp-ch { text-transform: none; letter-spacing: 0; font-size: 0.85rem; }

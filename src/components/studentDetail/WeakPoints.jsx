@@ -5,7 +5,7 @@ import { db } from '../../firebase/config';
 import { getPastPaper } from '../../services/contentLoader';
 import { sectionName } from '../../utils/pastPapers';
 import { getAssignedCurriculumTopics } from '../../utils/curriculumTopicOptions';
-import { baselineOf, homeworkLessons, kindInfo, markedPaperIds, MIN_QUESTIONS, SOURCE_LABEL, SOURCES, studentWeakness, topicsSet, weaknessByChapter } from '../../utils/studentWeakness';
+import { baselineOf, examsSoon, homeworkLessons, kindInfo, markedPaperIds, MIN_QUESTIONS, SOURCE_LABEL, SOURCES, studentWeakness, topicsSet, weaknessByChapter } from '../../utils/studentWeakness';
 import { useToast } from '../../context/ToastContext';
 import { ReviewPage } from '../class/ExamMistakes';
 import ClassHomeworkModal from '../ClassHomeworkModal';
@@ -20,6 +20,7 @@ const FILTERS = [['attention', 'Weak and watch'], ['all', 'All topics']];
 const shortDate = (k) => (k ? new Date(`${k}T12:00:00`).toLocaleDateString('en-AU', { day: 'numeric', month: 'short' }) : '');
 const num = (n) => (Number.isInteger(n) ? n : n.toFixed(1));
 const name = (t) => [t.code, t.title].filter(Boolean).join(' ');
+const inDays = (n) => (n === 0 ? 'today' : n === 1 ? 'tomorrow' : `in ${n} days`);
 const EVIDENCE_SHOWN = 8;
 
 function Evidence({ topic, onSolve, onOpenHomework }) {
@@ -110,9 +111,10 @@ export default function WeakPoints({ student, accountUid, sessions, practice, ca
     return () => { cancelled = true; };
   }, [accountUid]);
 
+  const exams = useMemo(() => examsSoon(student), [student]);
   const view = useMemo(() => studentWeakness({
-    sessions, papers, practice, calculation, examPrep: examPrep.uid === accountUid ? examPrep.state : null,
-  }), [sessions, papers, practice, calculation, examPrep, accountUid]);
+    exams, sessions, papers, practice, calculation, examPrep: examPrep.uid === accountUid ? examPrep.state : null,
+  }), [exams, sessions, papers, practice, calculation, examPrep, accountUid]);
   const chapters = useMemo(() => weaknessByChapter(filter === 'all' ? view.topics : view.topics.filter((t) => t.level === 'weak' || t.level === 'watch')), [view, filter]);
 
   const already = useMemo(() => topicsSet(sessions), [sessions]);
@@ -154,6 +156,11 @@ export default function WeakPoints({ student, accountUid, sessions, practice, ca
 
       <section className="sd-tile">
         <h3 className="sd-h">Fix first <small>{view.counts.weak} weak · {view.counts.watch} to watch · {view.counts.good} good</small></h3>
+        {exams.map((e) => (
+          <p key={e.key} className="sd-wp-exam">
+            <b>{e.label} {inDays(e.days)}.</b> {e.chapters.length ? 'Weak topics in its chapters come first.' : <>Its chapters are not chosen yet. <button type="button" className="sd-hw-toggle" onClick={() => onGoTab('hsc')}>Choose in Results</button></>}
+          </p>
+        ))}
         {view.fixFirst.length ? (
           <ol className="sd-wp-first">
             {view.fixFirst.map((t) => (
@@ -161,6 +168,7 @@ export default function WeakPoints({ student, accountUid, sessions, practice, ca
                 <span className="sd-tag sd-tag--r">{kindInfo(t.kind)?.label || 'Weak'}</span>
                 <b>{name(t)}</b>
                 <small>{t.year} · {t.chapterTitle}</small>
+                {t.exam && <small className="sd-wp-inexam">In the {t.exam.label} {inDays(t.exam.days)}</small>}
                 <p>{t.reason}</p>
                 <p className="sd-wp-next">{kindInfo(t.kind)?.next}</p>
                 {setTag(t)}
@@ -206,7 +214,7 @@ export default function WeakPoints({ student, accountUid, sessions, practice, ca
                   <span className={`sd-tag sd-tag--${TONE[t.level]}`}>{LEVEL[t.level]}</span>
                   <span className="sd-wp-name">
                     <b>{name(t)}</b>
-                    <small>{SOURCES.filter((s) => t.sources[s]).map((s) => `${SOURCE_LABEL[s]} ${t.sources[s].pct}%`).join(' · ')}</small>
+                    <small>{SOURCES.filter((s) => t.sources[s]).map((s) => `${SOURCE_LABEL[s]} ${t.sources[s].pct}%`).join(' · ')}{t.exam ? ` · in the ${t.exam.label}` : ''}</small>
                   </span>
                   {t.change !== null && Math.abs(t.change) >= 10 && <span className={`sd-wp-change ${t.change > 0 ? 'sd-up' : 'sd-down'}`} title="Last 30 days compared with before">{t.change > 0 ? '▲' : '▼'} {Math.abs(t.change)}</span>}
                   <span className="sd-wp-mastery">{t.level === 'few' ? '—' : `${t.mastery}%`}</span>
