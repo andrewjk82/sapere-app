@@ -23742,7 +23742,7 @@
           "id": "y9-11i-q6a",
           "type": "mc",
           "difficulty": "hard",
-          "stem": "In the rhombus \\(ABCD\\), \\(A\\) has coordinates \\(1, 1\\) and \\(B\\) has coordinates \\(b, 4\\). The gradient of \\(AB\\) is \\(\\frac{3}{4}\\). Answer the following sub-questions.\nFind the value of \\(b\\).",
+          "stem": "In the rhombus \\(ABCD\\), \\(A\\) is \\((1, 1)\\) and \\(B\\) is \\((b, 4)\\). The gradient of \\(AB\\) is \\(\\dfrac{3}{4}\\).\nFind the value of \\(b\\).",
           "options": [
             "\\(b = 3\\)",
             "\\(b = 2\\)",
@@ -23753,7 +23753,7 @@
           "solution": "The correct answer is \\(b = 5\\).",
           "steps": [
             {
-              "explain": "The gradient of \\(AB\\) is given as \\(\\frac{3}{4}\\). Use the gradient formula with \\(A(1, 1)\\) and \\(B(b, 4)\\).",
+              "explain": "The gradient of \\(AB\\) is given as \\(\\dfrac{3}{4}\\). Use the gradient formula with \\(A(1, 1)\\) and \\(B(b, 4)\\).",
               "work": "\\(m_{AB} = \\dfrac{y_2 - y_1}{x_2 - x_1} = \\dfrac{4 - 1}{b - 1} = \\dfrac{3}{b - 1}\\)",
               "figure": {
                 "html": "\n<div style=\"display:flex;justify-content:center;align-items:center;margin:10px 0;\">\n<svg width=\"260\" height=\"260\" viewBox=\"-4 -10 12 12\" xmlns=\"http://www.w3.org/2000/svg\">\n  <g stroke=\"#e2e8f0\" stroke-width=\"0.05\">\n    <line x1=\"-4\" y1=\"-10\" x2=\"-4\" y2=\"2\"/><line x1=\"-3\" y1=\"-10\" x2=\"-3\" y2=\"2\"/><line x1=\"-2\" y1=\"-10\" x2=\"-2\" y2=\"2\"/><line x1=\"-1\" y1=\"-10\" x2=\"-1\" y2=\"2\"/><line x1=\"0\" y1=\"-10\" x2=\"0\" y2=\"2\"/><line x1=\"1\" y1=\"-10\" x2=\"1\" y2=\"2\"/><line x1=\"2\" y1=\"-10\" x2=\"2\" y2=\"2\"/><line x1=\"3\" y1=\"-10\" x2=\"3\" y2=\"2\"/><line x1=\"4\" y1=\"-10\" x2=\"4\" y2=\"2\"/><line x1=\"5\" y1=\"-10\" x2=\"5\" y2=\"2\"/><line x1=\"6\" y1=\"-10\" x2=\"6\" y2=\"2\"/><line x1=\"7\" y1=\"-10\" x2=\"7\" y2=\"2\"/>\n    <line x1=\"-4\" y1=\"-10\" x2=\"8\" y2=\"-10\"/><line x1=\"-4\" y1=\"-9\" x2=\"8\" y2=\"-9\"/><line x1=\"-4\" y1=\"-8\" x2=\"8\" y2=\"-8\"/><line x1=\"-4\" y1=\"-7\" x2=\"8\" y2=\"-7\"/><line x1=\"-4\" y1=\"-6\" x2=\"8\" y2=\"-6\"/><line x1=\"-4\" y1=\"-5\" x2=\"8\" y2=\"-5\"/><line x1=\"-4\" y1=\"-4\" x2=\"8\" y2=\"-4\"/><line x1=\"-4\" y1=\"-3\" x2=\"8\" y2=\"-3\"/><line x1=\"-4\" y1=\"-2\" x2=\"8\" y2=\"-2\"/><line x1=\"-4\" y1=\"-1\" x2=\"8\" y2=\"-1\"/><line x1=\"-4\" y1=\"0\" x2=\"8\" y2=\"0\"/><line x1=\"-4\" y1=\"1\" x2=\"8\" y2=\"1\"/><line x1=\"-4\" y1=\"2\" x2=\"8\" y2=\"2\"/>\n  </g>\n  <!-- axes -->\n  <line x1=\"-4\" y1=\"0\" x2=\"8\" y2=\"0\" stroke=\"#94a3b8\" stroke-width=\"0.12\"/>\n  <line x1=\"0\" y1=\"-10\" x2=\"0\" y2=\"2\" stroke=\"#94a3b8\" stroke-width=\"0.12\"/>\n  <!-- sides -->\n  <line x1=\"1\" y1=\"-1\" x2=\"5\" y2=\"-4\" stroke=\"#6366f1\" stroke-width=\"0.12\"/>\n  <line x1=\"5\" y1=\"-4\" x2=\"2\" y2=\"-8\" stroke=\"#6366f1\" stroke-width=\"0.12\"/>\n  <line x1=\"2\" y1=\"-8\" x2=\"-2\" y2=\"-5\" stroke=\"#6366f1\" stroke-width=\"0.12\"/>\n  <line x1=\"-2\" y1=\"-5\" x2=\"1\" y2=\"-1\" stroke=\"#6366f1\" stroke-width=\"0.12\"/>\n  <!-- vertices -->\n  <circle cx=\"1\" cy=\"-1\" r=\"0.2\" fill=\"#4f46e5\"/>\n  <circle cx=\"5\" cy=\"-4\" r=\"0.2\" fill=\"#4f46e5\"/>\n  <circle cx=\"2\" cy=\"-8\" r=\"0.2\" fill=\"#4f46e5\"/>\n  <circle cx=\"-2\" cy=\"-5\" r=\"0.2\" fill=\"#4f46e5\"/>\n  <!-- labels -->\n  <text x=\"1.2\" y=\"-0.5\" font-size=\"0.6\" font-family=\"sans-serif\" fill=\"#4f46e5\">A(1, 1)</text>\n  <text x=\"5.2\" y=\"-4.2\" font-size=\"0.6\" font-family=\"sans-serif\" fill=\"#4f46e5\">B(5, 4)</text>\n  <text x=\"2.2\" y=\"-8.2\" font-size=\"0.6\" font-family=\"sans-serif\" fill=\"#4f46e5\">C(2, 8)</text>\n  <text x=\"-4.5\" y=\"-5.2\" font-size=\"0.6\" font-family=\"sans-serif\" fill=\"#4f46e5\">D(−2, 5)</text>\n</svg>\n</div>"
@@ -23773,7 +23773,7 @@
           "id": "y9-11i-q6b",
           "type": "mc",
           "difficulty": "hard",
-          "stem": "In the rhombus \\(ABCD\\), \\(A\\) has coordinates \\(1, 1\\) and \\(B\\) has coordinates \\(b, 4\\). The gradient of \\(AB\\) is \\(\\frac{3}{4}\\). Answer the following sub-questions.\nFind the length of \\(AB\\).",
+          "stem": "In the rhombus \\(ABCD\\), \\(A\\) is \\((1, 1)\\) and \\(B\\) is \\((b, 4)\\). The gradient of \\(AB\\) is \\(\\dfrac{3}{4}\\).\nFind the length of \\(AB\\).",
           "options": [
             "\\(4\\)",
             "\\(5\\)",
@@ -23804,7 +23804,7 @@
           "id": "y9-11i-q6c",
           "type": "mc",
           "difficulty": "hard",
-          "stem": "In the rhombus \\(ABCD\\), \\(A\\) has coordinates \\(1, 1\\) and \\(B\\) has coordinates \\(b, 4\\). The gradient of \\(AB\\) is \\(\\frac{3}{4}\\). Answer the following sub-questions.\nThe point \\(C\\) has coordinates \\((2, c)\\), where \\(c\\) is a positive integer. Find the value of \\(c\\).",
+          "stem": "In the rhombus \\(ABCD\\), \\(A\\) is \\((1, 1)\\) and \\(B\\) is \\((b, 4)\\). The gradient of \\(AB\\) is \\(\\dfrac{3}{4}\\).\nThe point \\(C\\) has coordinates \\((2, c)\\), where \\(c\\) is a positive integer. Find the value of \\(c\\).",
           "options": [
             "\\(c = 6\\)",
             "\\(c = 4\\)",
@@ -23839,7 +23839,7 @@
           "id": "y9-11i-q6d",
           "type": "mc",
           "difficulty": "hard",
-          "stem": "In the rhombus \\(ABCD\\), \\(A\\) has coordinates \\(1, 1\\) and \\(B\\) has coordinates \\(b, 4\\). The gradient of \\(AB\\) is \\(\\frac{3}{4}\\).\nGiven from the previous question that \\(C\\) is \\((2, 8)\\), find the gradient of \\(BC\\).",
+          "stem": "In the rhombus \\(ABCD\\), \\(A\\) is \\((1, 1)\\) and \\(B\\) is \\((b, 4)\\). The gradient of \\(AB\\) is \\(\\dfrac{3}{4}\\). The point \\(C\\) is \\((2, 8)\\).\nFind the gradient of \\(BC\\).",
           "options": [
             "\\(\\dfrac{3}{4}\\)",
             "\\(-\\dfrac{3}{4}\\)",
@@ -23850,6 +23850,10 @@
           "solution": "The correct answer is \\(-\\dfrac{4}{3}\\).",
           "steps": [
             {
+              "explain": "The coordinates of \\(B\\) are not complete, so find \\(b\\) first. Use the gradient of \\(AB\\) with \\(A(1, 1)\\) and \\(B(b, 4)\\).",
+              "work": "\\(\\dfrac{4 - 1}{b - 1} = \\dfrac{3}{4} \\implies \\dfrac{3}{b - 1} = \\dfrac{3}{4}\\)\n\\(b - 1 = 4 \\implies b = 5,\\ \\text{so } B = (5, 4)\\)"
+            },
+            {
               "explain": "Use the gradient formula with \\(B(5, 4)\\) and \\(C(2, 8)\\).",
               "work": "\\(m_{BC} = \\dfrac{8 - 4}{2 - 5} = \\dfrac{4}{-3} = -\\dfrac{4}{3}\\)",
               "figure": {
@@ -23857,8 +23861,8 @@
               }
             },
             {
-              "explain": "Notice that \\(m_{AB} \\times m_{BC} = \\dfrac{3}{4} \\times \\left(-\\dfrac{4}{3}\\right) = -1\\). This confirms that \\(AB \\perp BC\\), which is expected — adjacent sides of a rhombus are perpendicular when it is a square, but more importantly this validates our gradient calculation.",
-              "work": "\\(m_{AB} \\times m_{BC} = \\dfrac{3}{4} \\times \\left(-\\dfrac{4}{3}\\right) = -1\\)"
+              "explain": "Check: all sides of a rhombus are equal, so \\(BC\\) should be as long as \\(AB = 5\\). Why not the others? \\(\\dfrac{3}{4}\\) is the gradient of \\(AB\\) (and \\(CD\\)), not \\(BC\\), and \\(\\dfrac{4}{3}\\) loses the negative sign from \\(2 - 5\\).",
+              "work": "\\(BC = \\sqrt{(2 - 5)^2 + (8 - 4)^2} = \\sqrt{9 + 16} = 5\\ \\checkmark\\)"
             }
           ],
           "meta": {
@@ -23870,7 +23874,7 @@
           "id": "y9-11i-q6e",
           "type": "mc",
           "difficulty": "hard",
-          "stem": "In the rhombus \\(ABCD\\), \\(A\\) has coordinates \\(1, 1\\) and \\(B\\) has coordinates \\(b, 4\\). The gradient of \\(AB\\) is \\(\\frac{3}{4}\\).\nGiven that \\(C\\) is \\((2, 8)\\), state the gradient of \\(CD\\) and \\(AD\\).",
+          "stem": "In the rhombus \\(ABCD\\), \\(A\\) is \\((1, 1)\\), \\(B\\) is \\((5, 4)\\) and \\(C\\) is \\((2, 8)\\). Using these coordinates, state the gradient of \\(CD\\) and \\(AD\\).",
           "options": [
             "\\(m_{CD} = -\\dfrac{4}{3},\\ m_{AD} = \\dfrac{3}{4}\\)",
             "\\(m_{CD} = \\dfrac{3}{4},\\ m_{AD} = -\\dfrac{4}{3}\\)",
@@ -23901,7 +23905,7 @@
           "id": "y9-11i-q6f",
           "type": "mc",
           "difficulty": "hard",
-          "stem": "In the rhombus \\(ABCD\\), \\(A\\) has coordinates \\(1, 1\\) and \\(B\\) has coordinates \\(b, 4\\). The gradient of \\(AB\\) is \\(\\frac{3}{4}\\).\nGiven that \\(C\\) is \\((2, 8)\\), find the coordinates of \\(D\\).",
+          "stem": "In the rhombus \\(ABCD\\), \\(A\\) is \\((1, 1)\\), \\(B\\) is \\((5, 4)\\) and \\(C\\) is \\((2, 8)\\). Using these coordinates, find the coordinates of \\(D\\).",
           "options": [
             "\\((0, 5)\\)",
             "\\((-1, 4)\\)",
@@ -23912,7 +23916,7 @@
           "solution": "The correct answer is \\((-2, 5)\\).",
           "steps": [
             {
-              "explain": "To find \\(D\\), we use the fact that \\(D\\) lies on two lines: line \\(CD\\) (through \\(C(2,8)\\) with gradient \\(\\frac{3}{4}\\)) and line \\(AD\\) (through \\(A(1,1)\\) with gradient \\(-\\frac{4}{3}\\)). Let's find the equation of each line.",
+              "explain": "To find \\(D\\), we use the fact that \\(D\\) lies on two lines: line \\(CD\\) (through \\(C(2,8)\\) with gradient \\(\\dfrac{3}{4}\\)) and line \\(AD\\) (through \\(A(1,1)\\) with gradient \\(-\\dfrac{4}{3}\\)). Let's find the equation of each line.",
               "figure": {
                 "html": "\n<div style=\"display:flex;justify-content:center;align-items:center;margin:10px 0;\">\n<svg width=\"260\" height=\"260\" viewBox=\"-4 -10 12 12\" xmlns=\"http://www.w3.org/2000/svg\">\n  <g stroke=\"#e2e8f0\" stroke-width=\"0.05\">\n    <line x1=\"-4\" y1=\"-10\" x2=\"-4\" y2=\"2\"/><line x1=\"-3\" y1=\"-10\" x2=\"-3\" y2=\"2\"/><line x1=\"-2\" y1=\"-10\" x2=\"-2\" y2=\"2\"/><line x1=\"-1\" y1=\"-10\" x2=\"-1\" y2=\"2\"/><line x1=\"0\" y1=\"-10\" x2=\"0\" y2=\"2\"/><line x1=\"1\" y1=\"-10\" x2=\"1\" y2=\"2\"/><line x1=\"2\" y1=\"-10\" x2=\"2\" y2=\"2\"/><line x1=\"3\" y1=\"-10\" x2=\"3\" y2=\"2\"/><line x1=\"4\" y1=\"-10\" x2=\"4\" y2=\"2\"/><line x1=\"5\" y1=\"-10\" x2=\"5\" y2=\"2\"/><line x1=\"6\" y1=\"-10\" x2=\"6\" y2=\"2\"/><line x1=\"7\" y1=\"-10\" x2=\"7\" y2=\"2\"/>\n    <line x1=\"-4\" y1=\"-10\" x2=\"8\" y2=\"-10\"/><line x1=\"-4\" y1=\"-9\" x2=\"8\" y2=\"-9\"/><line x1=\"-4\" y1=\"-8\" x2=\"8\" y2=\"-8\"/><line x1=\"-4\" y1=\"-7\" x2=\"8\" y2=\"-7\"/><line x1=\"-4\" y1=\"-6\" x2=\"8\" y2=\"-6\"/><line x1=\"-4\" y1=\"-5\" x2=\"8\" y2=\"-5\"/><line x1=\"-4\" y1=\"-4\" x2=\"8\" y2=\"-4\"/><line x1=\"-4\" y1=\"-3\" x2=\"8\" y2=\"-3\"/><line x1=\"-4\" y1=\"-2\" x2=\"8\" y2=\"-2\"/><line x1=\"-4\" y1=\"-1\" x2=\"8\" y2=\"-1\"/><line x1=\"-4\" y1=\"0\" x2=\"8\" y2=\"0\"/><line x1=\"-4\" y1=\"1\" x2=\"8\" y2=\"1\"/><line x1=\"-4\" y1=\"2\" x2=\"8\" y2=\"2\"/>\n  </g>\n  <!-- axes -->\n  <line x1=\"-4\" y1=\"0\" x2=\"8\" y2=\"0\" stroke=\"#94a3b8\" stroke-width=\"0.12\"/>\n  <line x1=\"0\" y1=\"-10\" x2=\"0\" y2=\"2\" stroke=\"#94a3b8\" stroke-width=\"0.12\"/>\n  <!-- sides -->\n  <line x1=\"1\" y1=\"-1\" x2=\"5\" y2=\"-4\" stroke=\"#6366f1\" stroke-width=\"0.12\"/>\n  <line x1=\"5\" y1=\"-4\" x2=\"2\" y2=\"-8\" stroke=\"#6366f1\" stroke-width=\"0.12\"/>\n  <line x1=\"2\" y1=\"-8\" x2=\"-2\" y2=\"-5\" stroke=\"#6366f1\" stroke-width=\"0.12\"/>\n  <line x1=\"-2\" y1=\"-5\" x2=\"1\" y2=\"-1\" stroke=\"#ef4444\" stroke-width=\"0.12\"/>\n  <!-- vertices -->\n  <circle cx=\"1\" cy=\"-1\" r=\"0.2\" fill=\"#4f46e5\"/>\n  <circle cx=\"5\" cy=\"-4\" r=\"0.2\" fill=\"#4f46e5\"/>\n  <circle cx=\"2\" cy=\"-8\" r=\"0.2\" fill=\"#4f46e5\"/>\n  <circle cx=\"-2\" cy=\"-5\" r=\"0.2\" fill=\"#ef4444\"/>\n  <!-- labels -->\n  <text x=\"1.2\" y=\"-0.5\" font-size=\"0.6\" font-family=\"sans-serif\" fill=\"#4f46e5\">A(1, 1)</text>\n  <text x=\"5.2\" y=\"-4.2\" font-size=\"0.6\" font-family=\"sans-serif\" fill=\"#4f46e5\">B(5, 4)</text>\n  <text x=\"2.2\" y=\"-8.2\" font-size=\"0.6\" font-family=\"sans-serif\" fill=\"#4f46e5\">C(2, 8)</text>\n  <text x=\"-4.5\" y=\"-5.2\" font-size=\"0.6\" font-family=\"sans-serif\" fill=\"#ef4444\">D(−2, 5)</text>\n</svg>\n</div>"
               }
@@ -24519,11 +24523,19 @@
               "answer": 2,
               "steps": [
                 {
+                  "explain": "The coordinates of \\(B\\) are not complete, so find \\(b\\) first. Use the gradient of \\(AB\\) with \\(A(1, 1)\\) and \\(B(b, 4)\\).",
+                  "work": "\\(\\dfrac{4 - 1}{b - 1} = \\dfrac{3}{4} \\implies \\dfrac{3}{b - 1} = \\dfrac{3}{4}\\)\n\\(b - 1 = 4 \\implies b = 5,\\ \\text{so } B = (5, 4)\\)"
+                },
+                {
                   "explain": "Use the gradient formula with \\(B(5, 4)\\) and \\(C(2, 8)\\).",
                   "work": "\\(m_{BC} = \\dfrac{8 - 4}{2 - 5} = \\dfrac{4}{-3} = -\\dfrac{4}{3}\\)",
                   "figure": {
                     "html": "\n<div style=\"display:flex;justify-content:center;align-items:center;margin:10px 0;\">\n<svg width=\"260\" height=\"260\" viewBox=\"-4 -10 12 12\" xmlns=\"http://www.w3.org/2000/svg\">\n  <g stroke=\"#e2e8f0\" stroke-width=\"0.05\">\n    <line x1=\"-4\" y1=\"-10\" x2=\"-4\" y2=\"2\"/><line x1=\"-3\" y1=\"-10\" x2=\"-3\" y2=\"2\"/><line x1=\"-2\" y1=\"-10\" x2=\"-2\" y2=\"2\"/><line x1=\"-1\" y1=\"-10\" x2=\"-1\" y2=\"2\"/><line x1=\"0\" y1=\"-10\" x2=\"0\" y2=\"2\"/><line x1=\"1\" y1=\"-10\" x2=\"1\" y2=\"2\"/><line x1=\"2\" y1=\"-10\" x2=\"2\" y2=\"2\"/><line x1=\"3\" y1=\"-10\" x2=\"3\" y2=\"2\"/><line x1=\"4\" y1=\"-10\" x2=\"4\" y2=\"2\"/><line x1=\"5\" y1=\"-10\" x2=\"5\" y2=\"2\"/><line x1=\"6\" y1=\"-10\" x2=\"6\" y2=\"2\"/><line x1=\"7\" y1=\"-10\" x2=\"7\" y2=\"2\"/>\n    <line x1=\"-4\" y1=\"-10\" x2=\"8\" y2=\"-10\"/><line x1=\"-4\" y1=\"-9\" x2=\"8\" y2=\"-9\"/><line x1=\"-4\" y1=\"-8\" x2=\"8\" y2=\"-8\"/><line x1=\"-4\" y1=\"-7\" x2=\"8\" y2=\"-7\"/><line x1=\"-4\" y1=\"-6\" x2=\"8\" y2=\"-6\"/><line x1=\"-4\" y1=\"-5\" x2=\"8\" y2=\"-5\"/><line x1=\"-4\" y1=\"-4\" x2=\"8\" y2=\"-4\"/><line x1=\"-4\" y1=\"-3\" x2=\"8\" y2=\"-3\"/><line x1=\"-4\" y1=\"-2\" x2=\"8\" y2=\"-2\"/><line x1=\"-4\" y1=\"-1\" x2=\"8\" y2=\"-1\"/><line x1=\"-4\" y1=\"0\" x2=\"8\" y2=\"0\"/><line x1=\"-4\" y1=\"1\" x2=\"8\" y2=\"1\"/><line x1=\"-4\" y1=\"2\" x2=\"8\" y2=\"2\"/>\n  </g>\n  <line x1=\"-4\" y1=\"0\" x2=\"8\" y2=\"0\" stroke=\"#94a3b8\" stroke-width=\"0.12\"/>\n  <line x1=\"0\" y1=\"-10\" x2=\"0\" y2=\"2\" stroke=\"#94a3b8\" stroke-width=\"0.12\"/>\n  <line x1=\"1\" y1=\"-1\" x2=\"5\" y2=\"-4\" stroke=\"#cbd5e1\" stroke-width=\"0.14\"/>\n  <line x1=\"5\" y1=\"-4\" x2=\"2\" y2=\"-8\" stroke=\"#ef4444\" stroke-width=\"0.14\"/>\n  <line x1=\"2\" y1=\"-8\" x2=\"-2\" y2=\"-5\" stroke=\"#cbd5e1\" stroke-width=\"0.14\"/>\n  <line x1=\"-2\" y1=\"-5\" x2=\"1\" y2=\"-1\" stroke=\"#cbd5e1\" stroke-width=\"0.14\"/>\n  <circle cx=\"1\" cy=\"-1\" r=\"0.2\" fill=\"#4f46e5\"/>\n  <circle cx=\"5\" cy=\"-4\" r=\"0.2\" fill=\"#4f46e5\"/>\n  <circle cx=\"2\" cy=\"-8\" r=\"0.2\" fill=\"#4f46e5\"/>\n  <circle cx=\"-2\" cy=\"-5\" r=\"0.2\" fill=\"#4f46e5\"/>\n  <text x=\"1.2\" y=\"-0.7\" font-size=\"0.6\" font-family=\"sans-serif\" fill=\"#4f46e5\">A(1, 1)</text>\n  <text x=\"5.2\" y=\"-4.2\" font-size=\"0.6\" font-family=\"sans-serif\" fill=\"#4f46e5\">B(b, 4)</text>\n  <text x=\"2.2\" y=\"-8.2\" font-size=\"0.6\" font-family=\"sans-serif\" fill=\"#4f46e5\">C(2, c)</text>\n  <text x=\"-4.2\" y=\"-5.2\" font-size=\"0.6\" font-family=\"sans-serif\" fill=\"#4f46e5\">D</text>\n</svg>\n</div>"
                   }
+                },
+                {
+                  "explain": "Check: all sides of a rhombus are equal, so \\(BC\\) should be as long as \\(AB = 5\\). Why not the others? \\(\\dfrac{3}{4}\\) is the gradient of \\(AB\\) (and \\(CD\\)), not \\(BC\\), and \\(\\dfrac{4}{3}\\) loses the negative sign from \\(2 - 5\\).",
+                  "work": "\\(BC = \\sqrt{(2 - 5)^2 + (8 - 4)^2} = \\sqrt{9 + 16} = 5\\ \\checkmark\\)"
                 }
               ],
               "xp": 2
