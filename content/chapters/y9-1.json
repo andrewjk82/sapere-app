@@ -19175,25 +19175,24 @@
             "\\(3x-2\\)",
             "\\(3x-6\\)"
           ],
-          "answer": 0,
+          "answer": 2,
           "hint": "Divide the leading term by the outer term, and divide the constant term by the outer constant term to find the missing parts.",
-          "solution": "0",
           "steps": [
             {
-              "explain": "Represent the missing binomial using unknowns.",
-              "work": "\\(Let the missing term be ax + b.\\)"
-            },
-            {
-              "explain": "Formulate the quadratic expression by expanding.",
+              "explain": "Write the missing binomial as \\(ax + b\\) and expand.",
               "work": "\\((x+3)(ax+b) = ax^2 + (b+3a)x + 3b\\)"
             },
             {
-              "explain": "Solve for the unknowns by comparing coefficients.",
-              "work": "\\(Compare coefficients: ax^2 = 3x^2 \\implies a = 3.\\)"
+              "explain": "Compare the \\(x^2\\) terms.",
+              "work": "\\(a = 3\\)"
             },
             {
-              "explain": "State the completed missing brackets.",
-              "work": "\\(Compare constants: 3b = -6 \\implies b = -2.\\)"
+              "explain": "Compare the constant terms.",
+              "work": "\\(3b = -6 \\implies b = -2\\)"
+            },
+            {
+              "explain": "Check the \\(x\\) term: \\(b + 3a = -2 + 9 = 7\\). ✓",
+              "work": "\\((x+3)(3x-2) = 3x^2 + 7x - 6\\)"
             }
           ],
           "timeLimit": 90,
