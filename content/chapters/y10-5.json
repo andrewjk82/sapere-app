@@ -4062,6 +4062,34 @@
               "work": "\\(u = -8 \\quad \\text{or} \\quad u = 7\\)"
             }
           ]
+        },
+        {
+          "id": "sgs2015-y10-q1d",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Solve \\((2x + 1)(x - 3) = 0\\).",
+          "options": [
+            "\\(x = -\\dfrac{1}{2}\\) or \\(x = 3\\)",
+            "\\(x = \\dfrac{1}{2}\\) or \\(x = -3\\)",
+            "\\(x = -1\\) or \\(x = 3\\)",
+            "\\(x = -2\\) or \\(x = 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Apply the Null Factor Law: set each bracket equal to zero.",
+          "keyPoints": [
+            {
+              "text": "\\((2x + 1)(x - 3) = 0\\)",
+              "note": "Set \\(2x + 1 = 0\\) and \\(x - 3 = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the Null Factor Law.",
+              "work": "\\(2x + 1 = 0 \\implies x = -\\dfrac{1}{2},\\qquad x - 3 = 0 \\implies x = 3\\)"
+            }
+          ]
         }
       ]
     },
@@ -6521,6 +6549,34 @@
             {
               "explain": "Evaluate both roots and round to 1 decimal place.",
               "work": "\\(x \\approx \\dfrac{-6 + 11.1355}{4} \\approx 1.3,\\qquad x \\approx \\dfrac{-6 - 11.1355}{4} \\approx -4.3\\)"
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q3b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Solve \\(x^2 - 3x - 2 = 0\\) by the quadratic formula.",
+          "options": [
+            "\\(x = \\dfrac{3 \\pm \\sqrt{17}}{2}\\)",
+            "\\(x = \\dfrac{-3 \\pm \\sqrt{17}}{2}\\)",
+            "\\(x = \\dfrac{3 \\pm \\sqrt{1}}{2}\\)",
+            "\\(x = \\dfrac{3 \\pm \\sqrt{13}}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(a = 1, b = -3, c = -2\\) into \\(x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 - 3x - 2 = 0\\)",
+              "note": "Here \\(a = 1, b = -3, c = -2\\) so \\(\\Delta = (-3)^2 - 4(1)(-2) = 17\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute into the quadratic formula and simplify.",
+              "work": "\\(x = \\dfrac{-(-3) \\pm \\sqrt{(-3)^2 - 4(1)(-2)}}{2(1)} = \\dfrac{3 \\pm \\sqrt{9 + 8}}{2} = \\dfrac{3 \\pm \\sqrt{17}}{2}\\)"
             }
           ]
         }

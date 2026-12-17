@@ -2239,6 +2239,34 @@
               "work": "\\(m_{AB} = \\dfrac{3}{4}\\)"
             }
           ]
+        },
+        {
+          "id": "sgs2015-y10-q1a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "What is the gradient of the line \\(y = -2x + 5\\)?",
+          "options": [
+            "\\(-2\\)",
+            "\\(2\\)",
+            "\\(5\\)",
+            "\\(-5\\)"
+          ],
+          "answer": 0,
+          "hint": "In \\(y = mx + b\\), the gradient is the coefficient \\(m\\) of \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "\\(y = -2x + 5\\)",
+              "note": "Read \\(m = -2\\) directly from \\(y = mx + b\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compare with \\(y = mx + b\\).",
+              "work": "\\(m = -2\\)"
+            }
+          ]
         }
       ]
     },
@@ -5244,6 +5272,38 @@
             {
               "explain": "Multiply by \\(2\\) and move all terms to the left-hand side.",
               "work": "\\(2y = -7x - 16 \\implies 7x + 2y + 16 = 0\\)"
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q3a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Find the equation of the line parallel with \\(y = 2x + 3\\) which passes through \\((1, -1)\\). Give your answer in the form \\(y = mx + b\\).",
+          "options": [
+            "\\(y = 2x - 3\\)",
+            "\\(y = 2x + 1\\)",
+            "\\(y = -2x + 1\\)",
+            "\\(y = \\dfrac{1}{2}x - \\dfrac{3}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Parallel lines have the same gradient \\(m = 2\\). Substitute \\((1, -1)\\) into \\(y = 2x + b\\) to find \\(b\\).",
+          "keyPoints": [
+            {
+              "text": "parallel with \\(y = 2x + 3\\)",
+              "note": "Same gradient \\(m = 2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use \\(m = 2\\) and substitute \\((1, -1)\\) into \\(y = 2x + b\\).",
+              "work": "\\(-1 = 2(1) + b \\implies b = -3\\)"
+            },
+            {
+              "explain": "Write the equation in gradient-intercept form.",
+              "work": "\\(y = 2x - 3\\)"
             }
           ]
         }

@@ -2734,6 +2734,34 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 168\" width=\"100%\" height=\"auto\" style=\"max-width:320px;display:block;margin:0 auto\">\n    <rect x=\"20\" y=\"10\" width=\"240\" height=\"148\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.5\"/>\n    <rect x=\"20\" y=\"10\" width=\"240\" height=\"36\" fill=\"#e2e8f0\" fill-opacity=\"0.45\"/>\n    <line x1=\"160\" y1=\"10\" x2=\"160\" y2=\"158\" stroke=\"#334155\" stroke-width=\"1.3\"/>\n    <text x=\"90\" y=\"33\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Number of heads</text>\n    <text x=\"210\" y=\"33\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">f</text>\n  <line x1=\"20\" y1=\"46\" x2=\"260\" y2=\"46\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"90\" y=\"65\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><text x=\"210\" y=\"65\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">30</text><line x1=\"20\" y1=\"74\" x2=\"260\" y2=\"74\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"90\" y=\"93\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"210\" y=\"93\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">118</text><line x1=\"20\" y1=\"102\" x2=\"260\" y2=\"102\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"90\" y=\"121\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"210\" y=\"121\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">120</text><line x1=\"20\" y1=\"130\" x2=\"260\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"90\" y=\"149\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"210\" y=\"149\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">32</text></svg>"
           }
+        },
+        {
+          "id": "sgs2015-y10-q1f",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "A card is drawn at random from a deck of cards. What is the probability it is a heart?",
+          "options": [
+            "\\(\\dfrac{1}{4}\\)",
+            "\\(\\dfrac{1}{13}\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{1}{52}\\)"
+          ],
+          "answer": 0,
+          "hint": "A standard 52-card deck has 13 hearts (1 of the 4 equal suits).",
+          "keyPoints": [
+            {
+              "text": "probability it is a heart",
+              "note": "There are 13 hearts out of 52 cards."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide the number of hearts by the total number of cards.",
+              "work": "\\(P(\\text{heart}) = \\dfrac{13}{52} = \\dfrac{1}{4}\\)"
+            }
+          ]
         }
       ]
     },
@@ -5716,6 +5744,46 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 225\" width=\"100%\" height=\"auto\" style=\"max-width:350px;display:block;margin:0 auto\">\n    <defs>\n      <clipPath id=\"clipC\"><circle cx=\"116\" cy=\"140\" r=\"56\"/></clipPath>\n    </defs>\n    <rect x=\"20\" y=\"12\" width=\"260\" height=\"202\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    \n    <circle cx=\"150\" cy=\"82\" r=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <circle cx=\"116\" cy=\"140\" r=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <circle cx=\"184\" cy=\"140\" r=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"150\" y=\"48\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">T</text>\n    <text x=\"84\" y=\"168\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">C</text>\n    <text x=\"216\" y=\"168\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">H</text>\n  </svg>"
           }
+        },
+        {
+          "id": "sgs2015-y10-q5b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "In a group of patients, 14 had caught influenza in the last year, 17 had caught a cold and 22 had suffered either one or both. A patient is chosen at random from this group. Using a Venn diagram or otherwise, determine the probability that the patient had caught only one disease.",
+          "options": [
+            "\\(\\dfrac{13}{22}\\)",
+            "\\(\\dfrac{9}{22}\\)",
+            "\\(\\dfrac{14}{22}\\)",
+            "\\(\\dfrac{5}{22}\\)"
+          ],
+          "answer": 0,
+          "hint": "First find how many caught BOTH diseases: \\(14 + 17 - 22 = 9\\), then subtract \\(9\\) from each circle to find those with ONLY one disease.",
+          "keyPoints": [
+            {
+              "text": "14 had caught influenza in the last year, 17 had caught a cold and 22 had suffered either one or both",
+              "note": "Overlap \\(= 14 + 17 - 22 = 9\\)."
+            },
+            {
+              "text": "only one disease",
+              "note": "Exclude the 9 patients who caught both diseases: \\(22 - 9 = 13\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the number of patients who caught BOTH influenza and a cold.",
+              "work": "\\(n(I \\cap C) = 14 + 17 - 22 = 9\\)"
+            },
+            {
+              "explain": "Find the number who caught ONLY one disease (influenza only \\(= 14 - 9 = 5\\), cold only \\(= 17 - 9 = 8\\)).",
+              "work": "\\(n(\\text{only one}) = 5 + 8 = 13\\text{ (or } 22 - 9 = 13\\text{)}\\)"
+            },
+            {
+              "explain": "Divide by the total of \\(22\\) patients.",
+              "work": "\\(P(\\text{only one}) = \\dfrac{13}{22}\\)"
+            }
+          ]
         }
       ]
     },
@@ -7620,6 +7688,38 @@
             "school": "Penrith Selective High School",
             "year": 10
           }
+        },
+        {
+          "id": "sgs2015-y10-q7biii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "A bag contains 6 blue discs and 4 red discs. Two discs are taken at random without replacement. The experiment is performed by someone else and you do not know the outcome. What is the probability that both discs are red given that the person tells you that at least one disc is red?",
+          "options": [
+            "\\(\\dfrac{1}{5}\\)",
+            "\\(\\dfrac{2}{15}\\)",
+            "\\(\\dfrac{1}{3}\\)",
+            "\\(\\dfrac{2}{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use conditional probability: \\(P(RR \\mid \\text{at least one } R) = \\dfrac{P(RR)}{P(\\text{at least one } R)}\\), where \\(P(\\text{at least one } R) = 1 - P(BB)\\).",
+          "keyPoints": [
+            {
+              "text": "given that the person tells you that at least one disc is red",
+              "note": "Conditional probability: \\(\\dfrac{P(RR)}{1 - P(BB)}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(P(\\text{at least one red}) = 1 - P(BB)\\).",
+              "work": "\\(P(BB) = \\dfrac{6}{10} \\times \\dfrac{5}{9} = \\dfrac{30}{90} = \\dfrac{1}{3} \\implies P(\\text{at least one } R) = 1 - \\dfrac{1}{3} = \\dfrac{2}{3}\\)"
+            },
+            {
+              "explain": "Divide \\(P(RR) = \\dfrac{2}{15}\\) by \\(P(\\text{at least one } R) = \\dfrac{2}{3}\\).",
+              "work": "\\(P(RR \\mid \\text{at least one } R) = \\dfrac{\\dfrac{2}{15}}{\\dfrac{2}{3}} = \\dfrac{2}{15} \\times \\dfrac{3}{2} = \\dfrac{1}{5}\\)"
+            }
+          ]
         }
       ]
     },
@@ -8915,6 +9015,59 @@
             {
               "explain": "Subtract from \\(1\\).",
               "work": "\\(P(\\text{at least one white}) = 1 - \\dfrac{9}{49} = \\dfrac{40}{49}\\)"
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q2di",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "A coin is tossed twice. Draw a tree diagram showing the various possible outcomes.",
+          "answer": "Two-stage tree diagram with branches H, T at stage 1 and H, T from each at stage 2, giving the 4 equally likely outcomes: HH, HT, TH, TT.",
+          "hint": "Draw 2 branches (H and T) for the first toss, then 2 branches (H and T) from each for the second toss.",
+          "keyPoints": [
+            {
+              "text": "coin is tossed twice",
+              "note": "4 equally likely outcomes: HH, HT, TH, TT."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw the 2-stage tree diagram and list all 4 outcomes.",
+              "work": "\\(\\text{Outcomes: } HH,\\ HT,\\ TH,\\ TT\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 155\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\">\n  <text x=\"90\" y=\"18\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\">1st toss</text>\n  <text x=\"195\" y=\"18\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\">2nd toss</text>\n  <text x=\"280\" y=\"18\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">Outcome</text>\n  <line x1=\"25\" y1=\"84\" x2=\"80\" y2=\"52\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"90\" y=\"56\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">H</text>\n  <line x1=\"25\" y1=\"84\" x2=\"80\" y2=\"116\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"90\" y=\"120\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">T</text>\n  <line x1=\"100\" y1=\"52\" x2=\"185\" y2=\"38\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"195\" y=\"42\" text-anchor=\"middle\" font-size=\"12\">H</text><text x=\"280\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">HH</text>\n  <line x1=\"100\" y1=\"52\" x2=\"185\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"195\" y=\"72\" text-anchor=\"middle\" font-size=\"12\">T</text><text x=\"280\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">HT</text>\n  <line x1=\"100\" y1=\"116\" x2=\"185\" y2=\"100\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"195\" y=\"104\" text-anchor=\"middle\" font-size=\"12\">H</text><text x=\"280\" y=\"104\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">TH</text>\n  <line x1=\"100\" y1=\"116\" x2=\"185\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"195\" y=\"136\" text-anchor=\"middle\" font-size=\"12\">T</text><text x=\"280\" y=\"136\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">TT</text>\n</svg>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q2dii",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "A coin is tossed twice. Determine the probability that there are more heads than tails.",
+          "options": [
+            "\\(\\dfrac{1}{4}\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{3}{4}\\)",
+            "\\(\\dfrac{1}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "From the 4 outcomes (HH, HT, TH, TT), which outcome(s) have strictly more heads than tails?",
+          "keyPoints": [
+            {
+              "text": "more heads than tails",
+              "note": "Only HH has more heads than tails (HT and TH have equal numbers)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Out of the 4 equally likely outcomes (HH, HT, TH, TT), only HH has more heads than tails.",
+              "work": "\\(P(\\text{more heads than tails}) = \\dfrac{1}{4}\\)"
             }
           ]
         }
@@ -11894,6 +12047,59 @@
             {
               "explain": "Every outcome uses the digits 4, 5, and 6, whose sum is \\(4 + 5 + 6 = 15\\) (a multiple of 3). Hence all 6 numbers are divisible by 3.",
               "work": "\\(P(\\text{divisible by } 3) = \\dfrac{6}{6} = 1\\)"
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q7bi",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "On a bench is a bag which contains 6 blue discs and 4 red discs. A disc is taken at random from the bag. The colour is noted and it is then placed on the bench beside the bag. This process is then carried out again. Draw a probability tree diagram for this experiment.",
+          "answer": "Two-stage tree diagram without replacement: Stage 1 has \\(B\\ (\\dfrac{6}{10})\\) and \\(R\\ (\\dfrac{4}{10})\\); Stage 2 from \\(B\\) has \\(B\\ (\\dfrac{5}{9}),\\ R\\ (\\dfrac{4}{9})\\) and from \\(R\\) has \\(B\\ (\\dfrac{6}{9}),\\ R\\ (\\dfrac{3}{9})\\).",
+          "hint": "Because the first disc is placed on the bench (NOT replaced), the second-stage denominators drop from \\(10\\) to \\(9\\).",
+          "keyPoints": [
+            {
+              "text": "placed on the bench beside the bag",
+              "note": "Without replacement: second-stage probabilities have denominator \\(9\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw the 2-stage probability tree diagram without replacement.",
+              "work": "\\(P(BB)=\\dfrac{30}{90},\\ P(BR)=\\dfrac{24}{90},\\ P(RB)=\\dfrac{24}{90},\\ P(RR)=\\dfrac{12}{90}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 165\" width=\"100%\" style=\"max-width:360px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\">\n  <text x=\"95\" y=\"18\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\">1st disc</text>\n  <text x=\"210\" y=\"18\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\">2nd disc</text>\n  <text x=\"300\" y=\"18\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">Prob.</text>\n  <line x1=\"25\" y1=\"88\" x2=\"85\" y2=\"54\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"50\" y=\"62\" font-size=\"10.5\" fill=\"#2563eb\">6/10</text><text x=\"95\" y=\"58\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">B</text>\n  <line x1=\"25\" y1=\"88\" x2=\"85\" y2=\"122\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"50\" y=\"122\" font-size=\"10.5\" fill=\"#dc2626\">4/10</text><text x=\"95\" y=\"126\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">R</text>\n  <line x1=\"106\" y1=\"54\" x2=\"198\" y2=\"38\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"150\" y=\"41\" font-size=\"10\">5/9</text><text x=\"210\" y=\"42\" text-anchor=\"middle\" font-size=\"12\">B</text><text x=\"300\" y=\"42\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#2563eb\">BB: 30/90</text>\n  <line x1=\"106\" y1=\"54\" x2=\"198\" y2=\"70\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"150\" y=\"72\" font-size=\"10\">4/9</text><text x=\"210\" y=\"74\" text-anchor=\"middle\" font-size=\"12\">R</text><text x=\"300\" y=\"74\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#1e293b\">BR: 24/90</text>\n  <line x1=\"106\" y1=\"122\" x2=\"198\" y2=\"106\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"150\" y=\"108\" font-size=\"10\">6/9</text><text x=\"210\" y=\"110\" text-anchor=\"middle\" font-size=\"12\">B</text><text x=\"300\" y=\"110\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#1e293b\">RB: 24/90</text>\n  <line x1=\"106\" y1=\"122\" x2=\"198\" y2=\"138\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"150\" y=\"142\" font-size=\"10\">3/9</text><text x=\"210\" y=\"142\" text-anchor=\"middle\" font-size=\"12\">R</text><text x=\"300\" y=\"142\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">RR: 12/90</text>\n</svg>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q7bii",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "A bag contains 6 blue discs and 4 red discs. Two discs are taken at random one after the other without replacement. What is the probability of choosing two red discs?",
+          "options": [
+            "\\(\\dfrac{2}{15}\\)",
+            "\\(\\dfrac{4}{25}\\)",
+            "\\(\\dfrac{1}{5}\\)",
+            "\\(\\dfrac{1}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply along the \\(R \\to R\\) branch: \\(\\dfrac{4}{10} \\times \\dfrac{3}{9}\\).",
+          "keyPoints": [
+            {
+              "text": "choosing two red discs",
+              "note": "Without replacement: \\(P(RR) = \\dfrac{4}{10} \\times \\dfrac{3}{9}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the probabilities along the \\(R, R\\) path and simplify.",
+              "work": "\\(P(RR) = \\dfrac{4}{10} \\times \\dfrac{3}{9} = \\dfrac{12}{90} = \\dfrac{2}{15}\\)"
             }
           ]
         }

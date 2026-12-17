@@ -6067,6 +6067,59 @@
               }
             }
           ]
+        },
+        {
+          "id": "sgs2015-y10-q2fi",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Complete the table of values for \\(y = 2^{-x}\\) at \\(x = -2, -1, 0, 1, 2\\).",
+          "options": [
+            "\\(4,\\ 2,\\ 1,\\ \\dfrac{1}{2},\\ \\dfrac{1}{4}\\)",
+            "\\(\\dfrac{1}{4},\\ \\dfrac{1}{2},\\ 1,\\ 2,\\ 4\\)",
+            "\\(-4,\\ -2,\\ 0,\\ 2,\\ 4\\)",
+            "\\(4,\\ 2,\\ 0,\\ \\dfrac{1}{2},\\ \\dfrac{1}{4}\\)"
+          ],
+          "answer": 0,
+          "hint": "Remember \\(2^{-(-2)} = 2^2 = 4\\), \\(2^0 = 1\\), and \\(2^{-1} = \\dfrac{1}{2}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(y = 2^{-x}\\)",
+              "note": "Use \\(2^{-x} = \\left(\\dfrac{1}{2}\\right)^x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate \\(y = 2^{-x}\\) for each integer \\(x\\) from \\(-2\\) to \\(2\\).",
+              "work": "\\(x = -2: 4,\\quad x = -1: 2,\\quad x = 0: 1,\\quad x = 1: \\dfrac{1}{2},\\quad x = 2: \\dfrac{1}{4}\\)"
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q2fii",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "Hence sketch the graph of \\(y = 2^{-x}\\).",
+          "answer": "Decreasing exponential curve with horizontal asymptote \\(y = 0\\), \\(y\\)-intercept \\((0, 1)\\), passing through \\((-2, 4)\\), \\((-1, 2)\\), \\((1, \\dfrac{1}{2})\\), and \\((2, \\dfrac{1}{4})\\).",
+          "hint": "Plot the 5 points from the table and draw a smooth decreasing curve approaching the positive \\(x\\)-axis asymptotically.",
+          "keyPoints": [
+            {
+              "text": "sketch the graph of \\(y = 2^{-x}\\)",
+              "note": "Exponential decay passing through \\((0, 1)\\) with horizontal asymptote \\(y = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Plot \\((-2, 4), (-1, 2), (0, 1), (1, \\dfrac{1}{2})\\) and draw the smooth decaying curve above \\(y = 0\\).",
+              "work": "\\(y = 2^{-x} > 0,\\quad \\text{asymptote } y = 0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 195\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"25\" y1=\"165\" x2=\"295\" y2=\"165\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"160\" y1=\"188\" x2=\"160\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"302\" y=\"169\" font-size=\"12\" font-style=\"italic\">x</text><text x=\"160\" y=\"12\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\">y</text><polyline points=\"61.0,22.3 65.4,31.9 69.8,40.8 74.2,49.1 78.6,56.8 83.0,64.1 87.4,70.8 91.8,77.2 96.2,83.0 100.6,88.5 105.0,93.6 109.4,98.4 113.8,102.9 118.2,107.0 122.6,110.9 127.0,114.5 131.4,117.9 135.8,121.1 140.2,124.0 144.6,126.8 149.0,129.3 153.4,131.7 157.8,133.9 162.2,136.0 166.6,138.0 171.0,139.8 175.4,141.5 179.8,143.0 184.2,144.5 188.6,145.9 193.0,147.2 197.4,148.4 201.8,149.5 206.2,150.5 210.6,151.5 215.0,152.4 219.4,153.2 223.8,154.0 228.2,154.8 232.6,155.4 237.0,156.1 241.4,156.7 245.8,157.2 250.2,157.8 254.6,158.2 259.0,158.7 263.4,159.1 267.8,159.5 272.2,159.9 276.6,160.2 281.0,160.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"72\" cy=\"45\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"80\" y=\"49\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">(−2, 4)</text><circle cx=\"160\" cy=\"135\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"168\" y=\"131\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">(0, 1)</text><circle cx=\"204\" cy=\"150\" r=\"3.5\" fill=\"#16a34a\"/><text x=\"210\" y=\"144\" font-size=\"10.5\" font-weight=\"700\" fill=\"#16a34a\">(1, ½)</text></svg>"
+              }
+            }
+          ]
         }
       ]
     },

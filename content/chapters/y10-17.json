@@ -701,6 +701,59 @@
               "work": "\\(\\deg(5x^4 - x^3 + 7) = 4\\)"
             }
           ]
+        },
+        {
+          "id": "sgs2015-y10-q8bi",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 150,
+          "xp": 10,
+          "stem": "Let \\(F(x) = x^2(x + 1)(x - 2)^3\\). Sketch the graph of \\(y = F(x)\\), clearly showing the intercepts with the axes.",
+          "answer": "Degree-6 polynomial with positive leading coefficient (both ends rise to \\(+\\infty\\)): crosses cleanly at \\(x = -1\\), touches/bounces below the axis at \\(x = 0\\) (double root), and crosses with a horizontal point of inflection at \\(x = 2\\) (triple root). \\(y\\)-intercept is \\((0, 0)\\).",
+          "hint": "Check the degree (\\(2 + 1 + 3 = 6\\), even, positive → both ends go up) and the multiplicity of each root: single at \\(-1\\) (crosses), double at \\(0\\) (touches), triple at \\(2\\) (inflects).",
+          "keyPoints": [
+            {
+              "text": "\\(F(x) = x^2(x + 1)(x - 2)^3\\)",
+              "note": "Single root at \\(-1\\), double root (bounce) at \\(0\\), triple root (inflection) at \\(2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Mark \\(x\\)-intercepts \\(-1\\) (cross), \\(0\\) (bounce below axis), and \\(2\\) (inflection cross), with both ends rising.",
+              "work": "\\(\\deg F = 6\\text{ (even, }+\\text{)},\\quad x\\text{-int: } -1,\\ 0,\\ 2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"25\" y1=\"100\" x2=\"315\" y2=\"100\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"145\" y1=\"190\" x2=\"145\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"322\" y=\"104\" font-size=\"12\" font-style=\"italic\">x</text><text x=\"145\" y=\"12\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\">y</text><polyline points=\"82.1,22.8 84.0,39.1 86.0,53.1 87.9,65.1 89.8,75.2 91.7,83.7 93.6,90.7 95.6,96.5 97.5,101.0 99.4,104.6 101.3,107.3 103.2,109.3 105.2,110.6 107.1,111.4 109.0,111.7 110.9,111.6 112.8,111.3 114.8,110.7 116.7,109.9 118.6,109.0 120.5,108.1 122.4,107.1 124.4,106.0 126.3,105.1 128.2,104.1 130.1,103.3 132.0,102.5 134.0,101.8 135.9,101.2 137.8,100.8 139.7,100.4 141.6,100.2 143.6,100.0 145.5,100.0 147.4,100.1 149.3,100.2 151.2,100.5 153.2,100.8 155.1,101.2 157.0,101.7 158.9,102.2 160.8,102.7 162.8,103.2 164.7,103.8 166.6,104.4 168.5,104.9 170.4,105.5 172.4,106.0 174.3,106.4 176.2,106.9 178.1,107.2 180.0,107.6 182.0,107.8 183.9,108.0 185.8,108.1 187.7,108.2 189.6,108.2 191.6,108.1 193.5,108.0 195.4,107.8 197.3,107.5 199.2,107.2 201.2,106.8 203.1,106.4 205.0,105.9 206.9,105.5 208.8,105.0 210.8,104.4 212.7,103.9 214.6,103.4 216.5,102.9 218.4,102.5 220.4,102.0 222.3,101.6 224.2,101.2 226.1,100.9 228.0,100.6 230.0,100.4 231.9,100.3 233.8,100.1 235.7,100.1 237.6,100.0 239.6,100.0 241.5,100.0 243.4,100.0 245.3,100.0 247.2,99.9 249.2,99.7 251.1,99.4 253.0,99.0 254.9,98.3 256.8,97.4 258.8,96.2 260.7,94.5 262.6,92.5 264.5,89.8 266.4,86.5 268.4,82.5 270.3,77.7 272.2,71.8 274.1,64.9 276.0,56.7 278.0,47.2 279.9,36.0 281.8,23.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"97\" cy=\"100\" r=\"3.6\" fill=\"#dc2626\"/><text x=\"91\" y=\"116\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">−1</text><circle cx=\"145\" cy=\"100\" r=\"3.6\" fill=\"#16a34a\"/><text x=\"145\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#16a34a\">0 (touch)</text><circle cx=\"241\" cy=\"100\" r=\"3.6\" fill=\"#dc2626\"/><text x=\"249\" y=\"116\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">2 (inflect)</text></svg>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q8bii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Let \\(F(x) = x^2(x + 1)(x - 2)^3\\). Hence solve \\(x^2(x + 1)(x - 2)^3 > 0\\).",
+          "options": [
+            "\\(x < -1\\) or \\(x > 2\\)",
+            "\\(-1 < x < 2\\)",
+            "\\(x < -1\\) or \\(0 < x < 2\\)",
+            "\\(x \\le -1\\) or \\(x \\ge 2\\)"
+          ],
+          "answer": 0,
+          "hint": "Read from the sketch where the curve lies STRICTLY ABOVE the \\(x\\)-axis (remember \\(F(0) = 0\\) is NOT \\(> 0\\)!).",
+          "keyPoints": [
+            {
+              "text": "\\(x^2(x + 1)(x - 2)^3 > 0\\)",
+              "note": "Find the intervals where the graph is strictly above the \\(x\\)-axis."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "From the graph, \\(F(x) > 0\\) for \\(x < -1\\) and for \\(x > 2\\) (between \\(-1\\) and \\(2\\), \\(F(x) \\le 0\\)).",
+              "work": "\\(x < -1 \\quad \\text{or} \\quad x > 2\\)"
+            }
+          ]
         }
       ]
     },
@@ -1749,6 +1802,156 @@
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"25\" y1=\"80\" x2=\"315\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"155\" y1=\"205\" x2=\"155\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"322\" y=\"84\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"155\" y=\"12\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">y</text><polyline points=\"44.0,102.0 46.4,98.4 48.8,95.0 51.2,92.0 53.6,89.3 56.0,86.8 58.4,84.7 60.8,82.7 63.2,81.1 65.6,79.7 68.0,78.5 70.4,77.6 72.8,76.9 75.2,76.4 77.6,76.2 80.0,76.1 82.4,76.2 84.8,76.6 87.2,77.1 89.6,77.8 92.0,78.7 94.4,79.7 96.8,80.9 99.2,82.2 101.6,83.7 104.0,85.3 106.4,87.1 108.8,88.9 111.2,90.9 113.6,93.0 116.0,95.1 118.4,97.4 120.8,99.7 123.2,102.1 125.6,104.6 128.0,107.2 130.4,109.8 132.8,112.4 135.2,115.1 137.6,117.8 140.0,120.5 142.4,123.2 144.8,126.0 147.2,128.7 149.6,131.5 152.0,134.2 154.4,136.9 156.8,139.6 159.2,142.3 161.6,144.9 164.0,147.4 166.4,149.9 168.8,152.3 171.2,154.7 173.6,156.9 176.0,159.1 178.4,161.2 180.8,163.2 183.2,165.1 185.6,166.8 188.0,168.5 190.4,170.0 192.8,171.3 195.2,172.5 197.6,173.6 200.0,174.5 202.4,175.2 204.8,175.8 207.2,176.2 209.6,176.3 212.0,176.3 214.4,176.1 216.8,175.7 219.2,175.0 221.6,174.1 224.0,173.0 226.4,171.6 228.8,170.0 231.2,168.1 233.6,166.0 236.0,163.6 238.4,160.9 240.8,157.9 243.2,154.7 245.6,151.1 248.0,147.2 250.4,143.0 252.8,138.5 255.2,133.6 257.6,128.4 260.0,122.9 262.4,117.0 264.8,110.8 267.2,104.1 269.6,97.1 272.0,89.8 274.4,82.0 276.8,73.8 279.2,65.3 281.6,56.3 284.0,46.9 286.4,37.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"65\" cy=\"80\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"59\" y=\"72\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">−3</text><circle cx=\"95\" cy=\"80\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"99\" y=\"72\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">−2</text><circle cx=\"275\" cy=\"80\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"281\" y=\"96\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">4</text><circle cx=\"155\" cy=\"137.6\" r=\"3.5\" fill=\"#16a34a\"/><text x=\"148\" y=\"141.6\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">−24</text></svg>"
               }
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q8ai",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "Let \\(G(x) = x^3 - 13x - 12\\). Use the factor theorem to show that \\((x - 4)\\) is a factor of \\(G(x)\\).",
+          "answer": "\\(G(4) = 4^3 - 13(4) - 12 = 64 - 52 - 12 = 0\\). By the Factor Theorem, since \\(G(4) = 0\\), \\((x - 4)\\) is a factor of \\(G(x)\\).",
+          "hint": "Evaluate \\(G(4)\\) and show it equals \\(0\\).",
+          "keyPoints": [
+            {
+              "text": "factor theorem",
+              "note": "Show \\(G(4) = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = 4\\) into \\(G(x)\\).",
+              "work": "\\(G(4) = 4^3 - 13(4) - 12 = 64 - 52 - 12 = 0 \\implies (x - 4) \\text{ is a factor}\\)"
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q8aii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Let \\(G(x) = x^3 - 13x - 12\\). Use long division to determine the quotient when \\(G(x)\\) is divided by \\((x - 4)\\).",
+          "options": [
+            "\\(x^2 + 4x + 3\\)",
+            "\\(x^2 - 4x + 3\\)",
+            "\\(x^2 + 4x - 3\\)",
+            "\\(x^2 - 4x - 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Include the placeholder \\(0x^2\\) term when dividing \\(x^3 + 0x^2 - 13x - 12\\) by \\((x - 4)\\).",
+          "keyPoints": [
+            {
+              "text": "long division",
+              "note": "Write \\(G(x) = x^3 + 0x^2 - 13x - 12\\) before dividing by \\((x - 4)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide \\(x^3\\) by \\(x\\) to get \\(x^2\\), multiply \\(x^2(x - 4) = x^3 - 4x^2\\), and subtract.",
+              "work": "\\((x^3 + 0x^2) - (x^3 - 4x^2) = 4x^2\\)"
+            },
+            {
+              "explain": "Bring down \\(-13x\\), divide \\(4x^2\\) by \\(x\\) to get \\(+4x\\), multiply and subtract.",
+              "work": "\\((4x^2 - 13x) - (4x^2 - 16x) = 3x\\)"
+            },
+            {
+              "explain": "Bring down \\(-12\\), divide \\(3x\\) by \\(x\\) to get \\(+3\\), leaving remainder \\(0\\).",
+              "work": "\\(Q(x) = x^2 + 4x + 3\\)"
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q8aiii",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Hence, or otherwise, solve \\(x^3 - 13x - 12 = 0\\).",
+          "options": [
+            "\\(x = -3,\\ -1,\\ 4\\)",
+            "\\(x = 3,\\ 1,\\ -4\\)",
+            "\\(x = -3,\\ 1,\\ 4\\)",
+            "\\(x = -4,\\ -1,\\ 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise the quadratic quotient \\(x^2 + 4x + 3 = (x + 1)(x + 3)\\) and apply the Null Factor Law.",
+          "keyPoints": [
+            {
+              "text": "solve \\(x^3 - 13x - 12 = 0\\)",
+              "note": "Factorise \\((x - 4)(x^2 + 4x + 3) = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise \\(x^2 + 4x + 3 = (x + 1)(x + 3)\\) and solve.",
+              "work": "\\((x - 4)(x + 1)(x + 3) = 0 \\implies x = -3,\\ -1,\\ 4\\)"
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q8ci",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Let \\(P(x) = x^3 - 2x^2 - 2x + 2\\) and let the zeroes of the polynomial be at \\(x = \\alpha, \\beta\\) and \\(\\gamma\\). Do NOT attempt to find \\(\\alpha, \\beta\\) or \\(\\gamma\\). Write \\(P(x)\\) as a product of its factors in terms of its zeroes \\(\\alpha, \\beta\\) and \\(\\gamma\\).",
+          "options": [
+            "\\((x - \\alpha)(x - \\beta)(x - \\gamma)\\)",
+            "\\((x + \\alpha)(x + \\beta)(x + \\gamma)\\)",
+            "\\(2(x - \\alpha)(x - \\beta)(x - \\gamma)\\)",
+            "\\((x - \\alpha)(x - \\beta)(x - \\gamma) + 2\\)"
+          ],
+          "answer": 0,
+          "hint": "Since \\(P(x)\\) is a monic cubic (leading coefficient \\(1\\)) with roots \\(\\alpha, \\beta, \\gamma\\), write the product of its three linear factors.",
+          "keyPoints": [
+            {
+              "text": "product of its factors in terms of its zeroes \\(\\alpha, \\beta\\) and \\(\\gamma\\)",
+              "note": "Monic cubic with roots \\(\\alpha, \\beta, \\gamma\\) factors as \\((x - \\alpha)(x - \\beta)(x - \\gamma)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since \\(P(x)\\) is monic with zeroes \\(\\alpha, \\beta, \\gamma\\):",
+              "work": "\\(P(x) = (x - \\alpha)(x - \\beta)(x - \\gamma)\\)"
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q8cii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "Let \\(P(x) = x^3 - 2x^2 - 2x + 2 = (x - \\alpha)(x - \\beta)(x - \\gamma)\\). Hence evaluate \\((2 + \\alpha)(2 + \\beta)(2 + \\gamma)\\).",
+          "options": [
+            "\\(10\\)",
+            "\\(-10\\)",
+            "\\(-2\\)",
+            "\\(2\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(x = -2\\) into \\(P(x) = (x - \\alpha)(x - \\beta)(x - \\gamma)\\) and factor out \\((-1)^3 = -1\\)!",
+          "keyPoints": [
+            {
+              "text": "evaluate \\((2 + \\alpha)(2 + \\beta)(2 + \\gamma)\\)",
+              "note": "Evaluate \\(P(-2) = (-2 - \\alpha)(-2 - \\beta)(-2 - \\gamma) = -(2 + \\alpha)(2 + \\beta)(2 + \\gamma)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = -2\\) into the factored form of \\(P(x)\\).",
+              "work": "\\(P(-2) = (-2 - \\alpha)(-2 - \\beta)(-2 - \\gamma) = -(2 + \\alpha)(2 + \\beta)(2 + \\gamma)\\)"
+            },
+            {
+              "explain": "Evaluate \\(P(-2)\\) using \\(P(x) = x^3 - 2x^2 - 2x + 2\\).",
+              "work": "\\(P(-2) = (-2)^3 - 2(-2)^2 - 2(-2) + 2 = -8 - 8 + 4 + 2 = -10\\)"
+            },
+            {
+              "explain": "Negate both sides to find \\((2 + \\alpha)(2 + \\beta)(2 + \\gamma)\\).",
+              "work": "\\((2 + \\alpha)(2 + \\beta)(2 + \\gamma) = -P(-2) = 10\\)"
             }
           ]
         }

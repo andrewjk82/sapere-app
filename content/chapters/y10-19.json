@@ -546,6 +546,136 @@
               "work": "\\(\\sin 300^\\circ = -\\dfrac{\\sqrt{3}}{2}\\)"
             }
           ]
+        },
+        {
+          "id": "sgs2015-y10-q1g",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The angle \\(\\theta\\) is shown above. State whether \\(\\sin\\theta\\) is positive or negative.",
+          "options": [
+            "Negative",
+            "Positive",
+            "Zero",
+            "Undefined"
+          ],
+          "answer": 0,
+          "hint": "Identify which quadrant the terminal ray lies in (ASTC rule: in Quadrant 3, only tangent is positive).",
+          "keyPoints": [
+            {
+              "text": "\\(\\sin\\theta\\) is positive or negative",
+              "note": "The ray ends in Quadrant 3 where \\(y < 0\\), so \\(\\sin\\theta < 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "The angle \\(\\theta\\) terminates in Quadrant 3, where the \\(y\\)-coordinate (and therefore \\(\\sin\\theta\\)) is negative.",
+              "work": "\\(\\theta \\in \\text{Q3} \\implies \\sin\\theta < 0\\text{ (Negative)}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"65\" y1=\"95\" x2=\"255\" y2=\"95\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><line x1=\"160\" y1=\"175\" x2=\"160\" y2=\"20\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><text x=\"262\" y=\"99\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"150\" y=\"24\" text-anchor=\"end\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">y</text><line x1=\"160\" y1=\"95\" x2=\"88\" y2=\"152\" stroke=\"#dc2626\" stroke-width=\"2.6\" marker-end=\"url(#arr)\"/><path d=\"M 192 95 A 32 32 0 1 0 136 115\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" marker-end=\"url(#arr)\"/><text x=\"76\" y=\"164\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">θ</text><text x=\"220\" y=\"150\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">Quadrant 3 (y &lt; 0 ⇒ sin θ &lt; 0)</text></svg>"
+              }
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"65\" y1=\"95\" x2=\"255\" y2=\"95\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><line x1=\"160\" y1=\"175\" x2=\"160\" y2=\"20\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><text x=\"262\" y=\"99\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"150\" y=\"24\" text-anchor=\"end\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">y</text><line x1=\"160\" y1=\"95\" x2=\"88\" y2=\"152\" stroke=\"#1e293b\" stroke-width=\"1.8\" marker-end=\"url(#arr)\"/><path d=\"M 192 95 A 32 32 0 1 0 136 115\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><text x=\"76\" y=\"164\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">θ</text></svg>"
+          }
+        },
+        {
+          "id": "sgs2015-y10-q3f",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "What is the acute related angle for \\(500^\\circ\\)?",
+          "options": [
+            "\\(40^\\circ\\)",
+            "\\(50^\\circ\\)",
+            "\\(140^\\circ\\)",
+            "\\(20^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract \\(360^\\circ\\) to find the coterminal angle in \\([0^\\circ, 360^\\circ)\\), then find its acute angle to the \\(x\\)-axis.",
+          "keyPoints": [
+            {
+              "text": "acute related angle for \\(500^\\circ\\)",
+              "note": "\\(500^\\circ - 360^\\circ = 140^\\circ\\) (Quadrant 2); angle to \\(180^\\circ\\) is \\(40^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract one full revolution (\\(360^\\circ\\)).",
+              "work": "\\(500^\\circ - 360^\\circ = 140^\\circ\\text{ (Quadrant 2)}\\)"
+            },
+            {
+              "explain": "Find the acute angle between \\(140^\\circ\\) and the horizontal axis (\\(180^\\circ\\)).",
+              "work": "\\(180^\\circ - 140^\\circ = 40^\\circ\\)"
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q6c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "It is known that \\(\\sin\\theta = \\dfrac{8}{17}\\) and that \\(\\tan\\theta < 0\\). Find the exact value of \\(\\cos\\theta\\).",
+          "options": [
+            "\\(-\\dfrac{15}{17}\\)",
+            "\\(\\dfrac{15}{17}\\)",
+            "\\(-\\dfrac{8}{15}\\)",
+            "\\(-\\dfrac{9}{17}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(\\sin\\theta > 0\\) and \\(\\tan\\theta < 0\\) places \\(\\theta\\) in Quadrant 2 (where \\(\\cos\\theta < 0\\)). Use an \\(8\\text{–}15\\text{–}17\\) right triangle!",
+          "keyPoints": [
+            {
+              "text": "\\(\\sin\\theta = \\dfrac{8}{17}\\) and that \\(\\tan\\theta < 0\\)",
+              "note": "Quadrant 2 (\\(\\cos\\theta < 0\\)) with adjacent side \\(\\sqrt{17^2 - 8^2} = 15\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Determine the quadrant: \\(\\sin\\theta > 0\\) and \\(\\tan\\theta < 0 \\implies \\theta\\) is in Quadrant 2, so \\(\\cos\\theta < 0\\).",
+              "work": "\\(\\theta \\in \\text{Q2} \\implies \\cos\\theta < 0\\)"
+            },
+            {
+              "explain": "Use Pythagoras’ theorem to find the adjacent side.",
+              "work": "\\(\\text{Adj} = \\sqrt{17^2 - 8^2} = \\sqrt{289 - 64} = \\sqrt{225} = 15\\)"
+            },
+            {
+              "explain": "Write \\(\\cos\\theta\\) with the Quadrant 2 negative sign.",
+              "work": "\\(\\cos\\theta = -\\dfrac{15}{17}\\)"
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q7a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Find the exact value of \\(\\cos 225^\\circ\\).",
+          "options": [
+            "\\(-\\dfrac{1}{\\sqrt{2}}\\)",
+            "\\(\\dfrac{1}{\\sqrt{2}}\\)",
+            "\\(-\\dfrac{\\sqrt{3}}{2}\\)",
+            "\\(-\\dfrac{1}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(225^\\circ = 180^\\circ + 45^\\circ\\) lies in Quadrant 3, where cosine is negative.",
+          "keyPoints": [
+            {
+              "text": "\\(\\cos 225^\\circ\\)",
+              "note": "Quadrant 3 with reference angle \\(45^\\circ\\): \\(\\cos 225^\\circ = -\\cos 45^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate \\(225^\\circ\\) in Quadrant 3 (cosine negative) with reference angle \\(225^\\circ - 180^\\circ = 45^\\circ\\).",
+              "work": "\\(\\cos 225^\\circ = -\\cos 45^\\circ = -\\dfrac{1}{\\sqrt{2}}\\)"
+            }
+          ]
         }
       ]
     },
@@ -877,6 +1007,31 @@
             "school": "North Sydney Boys High School",
             "year": 10
           }
+        },
+        {
+          "id": "sgs2015-y10-q4ci",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "Sketch the graph of \\(y = \\sin\\theta\\) for \\(0^\\circ \\le \\theta \\le 360^\\circ\\).",
+          "answer": "Smooth sine wave starting at \\((0^\\circ, 0)\\), peaking at \\((90^\\circ, 1)\\), crossing \\((180^\\circ, 0)\\), troughing at \\((270^\\circ, -1)\\), and ending at \\((360^\\circ, 0)\\).",
+          "hint": "Mark the five key points at \\(0^\\circ, 90^\\circ, 180^\\circ, 270^\\circ, 360^\\circ\\) with amplitude \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "\\(y = \\sin\\theta\\) for \\(0^\\circ \\le \\theta \\le 360^\\circ\\)",
+              "note": "Key points: \\((0^\\circ, 0), (90^\\circ, 1), (180^\\circ, 0), (270^\\circ, -1), (360^\\circ, 0)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Plot the five key points and sketch one complete sine wave.",
+              "work": "\\(\\text{Amplitude} = 1,\\qquad \\text{Period} = 360^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 175\" width=\"100%\" style=\"max-width:360px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"35\" y1=\"90\" x2=\"342\" y2=\"90\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><line x1=\"45\" y1=\"162\" x2=\"45\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"348\" y=\"94\" font-size=\"12\" font-style=\"italic\">θ</text><text x=\"45\" y=\"12\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\">y</text><polyline points=\"45.0,90.0 48.9,85.2 52.8,80.4 56.7,75.8 60.6,71.2 64.4,66.8 68.3,62.5 72.2,58.5 76.1,54.6 80.0,51.1 83.9,47.9 87.8,44.9 91.7,42.4 95.6,40.2 99.4,38.3 103.3,36.9 107.2,35.8 111.1,35.2 115.0,35.0 118.9,35.2 122.8,35.8 126.7,36.9 130.6,38.3 134.4,40.2 138.3,42.4 142.2,44.9 146.1,47.9 150.0,51.1 153.9,54.6 157.8,58.5 161.7,62.5 165.6,66.8 169.4,71.2 173.3,75.8 177.2,80.4 181.1,85.2 185.0,90.0 188.9,94.8 192.8,99.6 196.7,104.2 200.6,108.8 204.4,113.2 208.3,117.5 212.2,121.5 216.1,125.4 220.0,128.9 223.9,132.1 227.8,135.1 231.7,137.6 235.6,139.8 239.4,141.7 243.3,143.1 247.2,144.2 251.1,144.8 255.0,145.0 258.9,144.8 262.8,144.2 266.7,143.1 270.6,141.7 274.4,139.8 278.3,137.6 282.2,135.1 286.1,132.1 290.0,128.9 293.9,125.4 297.8,121.5 301.7,117.5 305.6,113.2 309.4,108.8 313.3,104.2 317.2,99.6 321.1,94.8 325.0,90.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"115\" y1=\"86\" x2=\"115\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"115\" y=\"108\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">90°</text><line x1=\"185\" y1=\"86\" x2=\"185\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"185\" y=\"108\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">180°</text><line x1=\"255\" y1=\"86\" x2=\"255\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"255\" y=\"108\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">270°</text><line x1=\"325\" y1=\"86\" x2=\"325\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"325\" y=\"108\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">360°</text><text x=\"36\" y=\"39\" text-anchor=\"end\" font-size=\"10.5\">1</text><text x=\"36\" y=\"149\" text-anchor=\"end\" font-size=\"10.5\">−1</text><circle cx=\"45\" cy=\"90\" r=\"3.6\" fill=\"#dc2626\"/><circle cx=\"185\" cy=\"90\" r=\"3.6\" fill=\"#dc2626\"/><circle cx=\"325\" cy=\"90\" r=\"3.6\" fill=\"#dc2626\"/></svg>"
+              }
+            }
+          ]
         }
       ]
     },
@@ -1329,6 +1484,66 @@
             {
               "explain": "Cosine is positive in Quadrants 1 and 4, giving two solutions in \\(0^\\circ \\le \\theta \\le 360^\\circ\\).",
               "work": "\\(\\theta = 45^\\circ \\quad \\text{and} \\quad \\theta = 360^\\circ - 45^\\circ = 315^\\circ\\)"
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q4cii",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Hence solve \\(\\sin\\theta = 0\\) for \\(0^\\circ \\le \\theta \\le 360^\\circ\\).",
+          "options": [
+            "\\(\\theta = 0^\\circ,\\ 180^\\circ,\\ 360^\\circ\\)",
+            "\\(\\theta = 90^\\circ,\\ 270^\\circ\\)",
+            "\\(\\theta = 0^\\circ,\\ 180^\\circ\\)",
+            "\\(\\theta = 180^\\circ,\\ 360^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Read every \\(\\theta\\)-intercept of \\(y = \\sin\\theta\\) in the closed interval \\([0^\\circ, 360^\\circ]\\) — include both endpoints!",
+          "keyPoints": [
+            {
+              "text": "\\(0^\\circ \\le \\theta \\le 360^\\circ\\)",
+              "note": "Both endpoints \\(0^\\circ\\) and \\(360^\\circ\\) are included."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the three points where \\(y = \\sin\\theta\\) crosses the horizontal axis.",
+              "work": "\\(\\theta = 0^\\circ,\\ 180^\\circ,\\ 360^\\circ\\)"
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q7d",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Solve \\(2\\tan\\theta - 4 = 1\\), correct to the nearest degree, for \\(0^\\circ \\le \\theta \\le 360^\\circ\\).",
+          "options": [
+            "\\(\\theta = 68^\\circ,\\ 248^\\circ\\)",
+            "\\(\\theta = 68^\\circ,\\ 112^\\circ\\)",
+            "\\(\\theta = 68^\\circ,\\ 292^\\circ\\)",
+            "\\(\\theta = 68^\\circ\\) only"
+          ],
+          "answer": 0,
+          "hint": "Isolate \\(\\tan\\theta = 2.5\\); tangent is positive in Quadrants 1 and 3, so find \\(\\alpha\\) and \\(180^\\circ + \\alpha\\).",
+          "keyPoints": [
+            {
+              "text": "\\(2\\tan\\theta - 4 = 1\\)",
+              "note": "Gives \\(\\tan\\theta = 2.5 > 0\\), so solutions lie in Quadrants 1 and 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Solve for \\(\\tan\\theta\\).",
+              "work": "\\(2\\tan\\theta = 5 \\implies \\tan\\theta = 2.5\\)"
+            },
+            {
+              "explain": "Find the Quadrant 1 acute angle and the Quadrant 3 angle.",
+              "work": "\\(\\theta \\approx \\tan^{-1}(2.5) \\approx 68^\\circ,\\qquad \\theta \\approx 180^\\circ + 68^\\circ = 248^\\circ\\)"
             }
           ]
         }

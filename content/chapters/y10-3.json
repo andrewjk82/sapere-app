@@ -3571,6 +3571,34 @@
               "work": "\\(3y^2 + 11y - 4\\)"
             }
           ]
+        },
+        {
+          "id": "sgs2015-y10-q1b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Expand \\((x + 2)(x + 5)\\).",
+          "options": [
+            "\\(x^2 + 7x + 10\\)",
+            "\\(x^2 + 10x + 7\\)",
+            "\\(x^2 + 7x + 7\\)",
+            "\\(x^2 + 3x + 10\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand all four terms and collect \\(5x + 2x\\).",
+          "keyPoints": [
+            {
+              "text": "\\((x + 2)(x + 5)\\)",
+              "note": "Add \\(2 + 5 = 7\\) for the middle term and multiply \\(2 \\times 5 = 10\\) for the constant."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand and collect like terms.",
+              "work": "\\(x^2 + 5x + 2x + 10 = x^2 + 7x + 10\\)"
+            }
+          ]
         }
       ]
     },
@@ -15473,6 +15501,34 @@
             "school": "North Sydney Girls High School",
             "year": 10
           }
+        },
+        {
+          "id": "sgs2015-y10-q1c",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Factorise \\(x^2 - 25\\).",
+          "options": [
+            "\\((x - 5)(x + 5)\\)",
+            "\\((x - 5)^2\\)",
+            "\\((x + 5)^2\\)",
+            "\\((x - 25)(x + 1)\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the difference of two squares identity \\(a^2 - b^2 = (a - b)(a + b)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 - 25\\)",
+              "note": "Write \\(25 = 5^2\\) and apply \\(a^2 - b^2 = (a - b)(a + b)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise as a difference of two squares.",
+              "work": "\\(x^2 - 5^2 = (x - 5)(x + 5)\\)"
+            }
+          ]
         }
       ]
     },
@@ -19772,6 +19828,38 @@
             {
               "explain": "Cancel the common factor \\(4a\\).",
               "work": "\\(\\dfrac{b - 4}{2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q4b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Simplify \\(\\dfrac{2x^2 - x - 1}{x^2 - 5x + 4}\\).",
+          "options": [
+            "\\(\\dfrac{2x + 1}{x - 4}\\)",
+            "\\(\\dfrac{2x - 1}{x - 4}\\)",
+            "\\(\\dfrac{2x + 1}{x + 4}\\)",
+            "\\(\\dfrac{x + 1}{x - 4}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise both numerator and denominator completely, then cancel the common factor \\((x - 1)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{2x^2 - x - 1}{x^2 - 5x + 4}\\)",
+              "note": "Factorise both quadratics and cancel \\((x - 1)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise numerator and denominator.",
+              "work": "\\(\\dfrac{(2x + 1)(x - 1)}{(x - 4)(x - 1)}\\)"
+            },
+            {
+              "explain": "Cancel the common factor \\((x - 1)\\) (for \\(x \\neq 1\\)).",
+              "work": "\\(\\dfrac{2x + 1}{x - 4}\\)"
             }
           ]
         }
