@@ -1001,103 +1001,99 @@
           "id": "y12a-8a-q6aii",
           "type": "mc",
           "difficulty": "easy",
-          "stem": "Solve the following problems relating to geometric progressions:\na) ii) Find the common ratio of the sequence.",
+          "stem": "Consider the geometric sequence \\(200, 204, 208.08, \\dots\\).\nFind the common ratio.",
           "options": [
-            "\\(-1.02\\)",
-            "\\(0.02\\)",
+            "\\(4\\)",
             "\\(1.02\\)",
-            "\\(2.02\\)"
+            "\\(0.98\\)",
+            "\\(0.02\\)"
           ],
-          "answer": 2,
-          "solution": "The correct answer is \\(1.02\\).",
+          "answer": 1,
           "steps": [
             {
-              "explain": "Given: read the full stem carefully and list the known quantities, the unknown, and any constraints (domain, positive length, exact form required). Strategy for Applications of APs and GPs: translate the request into a standard calculus or finance procedure before calculating, so every later step has a clear purpose.",
+              "explain": "The common ratio is any term divided by the term before it.",
+              "work": "\\(r = \\dfrac{204}{200}\\)"
+            },
+            {
+              "explain": "Divide.",
               "work": "\\(r = 1.02\\)"
             },
             {
-              "explain": "What rule or formula applies? Identify the relevant differentiation/integration/series/finance formula for this stem. Why apply it now? It converts the worded task into an equation or antiderivative you can evaluate. A common mistake is using the wrong standard form (for example confusing d/dx sin x with cos of a composite without the chain factor, or mixing simple and compound interest).",
-              "work": "Apply the appropriate standard form"
-            },
-            {
-              "explain": "Carry out the algebra carefully: expand, differentiate or integrate term by term, substitute limits or parameters, and simplify. Check signs, chain-rule factors, and whether +C is required for indefinite integrals. This intermediate expression feeds the final simplified answer.",
-              "work": "\\(1.02\\)"
-            },
-            {
-              "explain": "Final answer: 1.02. Interpret it in context (gradient, area, amount of money, exact value) and confirm it matches one option exactly. If two roots appeared, discard any that violate the domain or problem conditions.",
-              "work": "\\(1.02\\)"
+              "explain": "Check with the next pair: \\(\\dfrac{208.08}{204} = 1.02\\). Why not the others? \\(4\\) is the common difference (arithmetic), \\(0.98\\) is the ratio upside down, and \\(0.02\\) is only the rate of increase.",
+              "work": "\\(r = 1.02\\)"
             }
           ],
           "timeLimit": 90,
-          "xp": 2
+          "xp": 2,
+          "hint": "In a geometric sequence \\(r = \\dfrac{T_{n+1}}{T_n}\\): divide any term by the one before it."
         },
         {
           "id": "y12a-8a-q6aiiii",
           "type": "mc",
           "difficulty": "easy",
-          "stem": "Solve the following problems relating to geometric progressions:\na) iii) Find the 15th term, correct to two decimal places.",
+          "stem": "Consider the geometric sequence \\(200, 204, 208.08, \\dots\\).\nFind the 15th term, correct to two decimal places.",
           "options": [
-            "\\(-263.9\\)",
-            "\\(262.9\\)",
+            "\\(269.17\\)",
+            "\\(258.72\\)",
             "\\(263.90\\)",
-            "\\(264.9\\)"
+            "\\(264.00\\)"
           ],
           "answer": 2,
-          "solution": "The correct answer is \\(263.90\\).",
           "steps": [
             {
-              "explain": "Given: read the full stem carefully and list the known quantities, the unknown, and any constraints (domain, positive length, exact form required). Strategy for Applications of APs and GPs: translate the request into a standard calculus or finance procedure before calculating, so every later step has a clear purpose.",
+              "explain": "The first term is \\(a = 200\\) and the common ratio is \\(r = \\dfrac{204}{200} = 1.02\\).",
+              "work": "\\(T_n = ar^{n-1}\\)"
+            },
+            {
+              "explain": "Substitute \\(n = 15\\). The power is \\(n - 1 = 14\\).",
               "work": "\\(T_{15} = 200 \\times 1.02^{14}\\)"
             },
             {
-              "explain": "What rule or formula applies? Identify the relevant differentiation/integration/series/finance formula for this stem. Why apply it now? It converts the worded task into an equation or antiderivative you can evaluate. A common mistake is using the wrong standard form (for example confusing d/dx sin x with cos of a composite without the chain factor, or mixing simple and compound interest).",
-              "work": "\\(T_{15} \\approx 200 \\times 1.31947879 = 263.8957 \\approx 263.90\\)"
+              "explain": "Evaluate and round to two decimal places.",
+              "work": "\\(T_{15} = 200 \\times 1.31948\\ldots = 263.8957\\ldots \\approx 263.90\\)"
             },
             {
-              "explain": "Carry out the algebra carefully: expand, differentiate or integrate term by term, substitute limits or parameters, and simplify. Check signs, chain-rule factors, and whether +C is required for indefinite integrals. This intermediate expression feeds the final simplified answer.",
-              "work": "\\(263.90\\)"
-            },
-            {
-              "explain": "Final answer: 263.90. Interpret it in context (gradient, area, amount of money, exact value) and confirm it matches one option exactly. If two roots appeared, discard any that violate the domain or problem conditions.",
-              "work": "\\(263.90\\)"
+              "explain": "Why not the others? \\(269.17\\) uses \\(1.02^{15}\\) (power \\(n\\) instead of \\(n-1\\)), and \\(258.72\\) uses \\(1.02^{13}\\).",
+              "work": "\\(T_{15} \\approx 263.90\\)"
             }
           ],
           "timeLimit": 90,
-          "xp": 2
+          "xp": 2,
+          "hint": "Use \\(T_n = ar^{n-1}\\) with \\(a = 200\\) and \\(r = 1.02\\)."
         },
         {
           "id": "y12a-8a-q6aiv",
           "type": "mc",
           "difficulty": "easy",
-          "stem": "Solve the following problems relating to geometric progressions:\na) iv) Find the sum of the first 15 terms, correct to two decimal places.",
+          "stem": "Consider the geometric sequence \\(200, 204, 208.08, \\dots\\).\nFind the sum of the first 15 terms, correct to two decimal places.",
           "options": [
-            "\\(-3458.69\\)",
-            "\\(3457.69\\)",
-            "\\(3458.69\\)",
-            "\\(3459.69\\)"
+            "\\(3194.79\\)",
+            "\\(3727.86\\)",
+            "\\(69.17\\)",
+            "\\(3458.68\\)"
           ],
-          "answer": 2,
-          "solution": "The correct answer is \\(3458.69\\).",
+          "answer": 3,
           "steps": [
             {
-              "explain": "Given: read the full stem carefully and list the known quantities, the unknown, and any constraints (domain, positive length, exact form required). Strategy for Applications of APs and GPs: translate the request into a standard calculus or finance procedure before calculating, so every later step has a clear purpose.",
-              "work": "\\(S_{15} = \\frac{200(1.02^{15} - 1)}{1.02 - 1}\\)"
+              "explain": "Use the sum formula for \\(r > 1\\): \\(S_n = \\dfrac{a(r^n - 1)}{r - 1}\\), with \\(a = 200\\), \\(r = 1.02\\), \\(n = 15\\).",
+              "work": "\\(S_{15} = \\dfrac{200(1.02^{15} - 1)}{1.02 - 1}\\)"
             },
             {
-              "explain": "What rule or formula applies? Identify the relevant differentiation/integration/series/finance formula for this stem. Why apply it now? It converts the worded task into an equation or antiderivative you can evaluate. A common mistake is using the wrong standard form (for example confusing d/dx sin x with cos of a composite without the chain factor, or mixing simple and compound interest).",
-              "work": "\\(S_{15} = \\frac{200(1.34586897 - 1)}{0.02} = 10000 \\times 0.34586897 = 3458.6897\\)"
+              "explain": "Evaluate the power and the brackets.",
+              "work": "\\(S_{15} = \\dfrac{200 \\times 0.345868\\ldots}{0.02}\\)"
             },
             {
-              "explain": "Carry out the algebra carefully: expand, differentiate or integrate term by term, substitute limits or parameters, and simplify. Check signs, chain-rule factors, and whether +C is required for indefinite integrals. This intermediate expression feeds the final simplified answer.",
-              "work": "\\(3458.69\\)"
+              "explain": "Divide and round to two decimal places.",
+              "work": "\\(S_{15} = 3458.683\\ldots \\approx 3458.68\\)"
             },
             {
-              "explain": "Final answer: 3458.69. Interpret it in context (gradient, area, amount of money, exact value) and confirm it matches one option exactly. If two roots appeared, discard any that violate the domain or problem conditions.",
-              "work": "\\(3458.69\\)"
+              "explain": "Why not the others? \\(3194.79\\) is \\(S_{14}\\), \\(3727.86\\) is \\(S_{16}\\), and \\(69.17\\) forgets to divide by \\(r - 1\\).",
+              "work": "\\(S_{15} \\approx 3458.68\\)"
             }
           ],
           "timeLimit": 90,
-          "xp": 2
+          "xp": 2,
+          "hint": "Use \\(S_n = \\dfrac{a(r^n - 1)}{r - 1}\\) with \\(a = 200\\), \\(r = 1.02\\), \\(n = 15\\)."
         },
         {
           "id": "y12a-8a-q6bi",
@@ -1133,69 +1129,65 @@
           "id": "y12a-8a-q6bii",
           "type": "mc",
           "difficulty": "easy",
-          "stem": "Solve the following problems relating to geometric progressions:\nb) ii) Find the common ratio.",
+          "stem": "Consider the geometric series \\(1000 + 1200 + 1440 + \\dots\\).\nFind the common ratio.",
           "options": [
-            "\\(-1.2\\)",
-            "\\(0.2\\)",
+            "\\(200\\)",
+            "\\(\\dfrac{5}{6}\\)",
             "\\(1.2\\)",
-            "\\(2.2\\)"
+            "\\(1.44\\)"
           ],
           "answer": 2,
-          "solution": "The correct answer is \\(1.2\\).",
           "steps": [
             {
-              "explain": "Given: read the full stem carefully and list the known quantities, the unknown, and any constraints (domain, positive length, exact form required). Strategy for Applications of APs and GPs: translate the request into a standard calculus or finance procedure before calculating, so every later step has a clear purpose.",
+              "explain": "The common ratio is any term divided by the term before it.",
+              "work": "\\(r = \\dfrac{1200}{1000}\\)"
+            },
+            {
+              "explain": "Divide.",
               "work": "\\(r = 1.2\\)"
             },
             {
-              "explain": "What rule or formula applies? Identify the relevant differentiation/integration/series/finance formula for this stem. Why apply it now? It converts the worded task into an equation or antiderivative you can evaluate. A common mistake is using the wrong standard form (for example confusing d/dx sin x with cos of a composite without the chain factor, or mixing simple and compound interest).",
-              "work": "Apply the appropriate standard form"
-            },
-            {
-              "explain": "Carry out the algebra carefully: expand, differentiate or integrate term by term, substitute limits or parameters, and simplify. Check signs, chain-rule factors, and whether +C is required for indefinite integrals. This intermediate expression feeds the final simplified answer.",
-              "work": "\\(1.2\\)"
-            },
-            {
-              "explain": "Final answer: 1.2. Interpret it in context (gradient, area, amount of money, exact value) and confirm it matches one option exactly. If two roots appeared, discard any that violate the domain or problem conditions.",
-              "work": "\\(1.2\\)"
+              "explain": "Check with the next pair: \\(\\dfrac{1440}{1200} = 1.2\\). Why not the others? \\(200\\) is the common difference, \\(\\dfrac{5}{6}\\) is the ratio upside down, and \\(1.44\\) is \\(\\dfrac{1440}{1000} = r^2\\).",
+              "work": "\\(r = 1.2\\)"
             }
           ],
           "timeLimit": 90,
-          "xp": 2
+          "xp": 2,
+          "hint": "Divide any term by the term before it."
         },
         {
           "id": "y12a-8a-q6biii",
           "type": "mc",
           "difficulty": "easy",
-          "stem": "Solve the following problems relating to geometric progressions:\nb) iii) What is the sum of the first five terms?",
+          "stem": "Consider the geometric series \\(1000 + 1200 + 1440 + \\dots\\).\nWhat is the sum of the first five terms?",
           "options": [
-            "\\(-7441.6\\)",
-            "\\(7440.6\\)",
+            "\\(1488.32\\)",
+            "\\(9929.92\\)",
             "\\(7441.6\\)",
-            "\\(7442.6\\)"
+            "\\(5368\\)"
           ],
           "answer": 2,
-          "solution": "The correct answer is \\(7441.6\\).",
           "steps": [
             {
-              "explain": "Given: read the full stem carefully and list the known quantities, the unknown, and any constraints (domain, positive length, exact form required). Strategy for Applications of APs and GPs: translate the request into a standard calculus or finance procedure before calculating, so every later step has a clear purpose.",
-              "work": "\\(S_5 = \\frac{1000(1.2^5 - 1)}{1.2 - 1}\\)"
+              "explain": "Here \\(a = 1000\\) and \\(r = \\dfrac{1200}{1000} = 1.2\\). Use \\(S_n = \\dfrac{a(r^n - 1)}{r - 1}\\) because \\(r > 1\\).",
+              "work": "\\(S_5 = \\dfrac{1000(1.2^5 - 1)}{1.2 - 1}\\)"
             },
             {
-              "explain": "What rule or formula applies? Identify the relevant differentiation/integration/series/finance formula for this stem. Why apply it now? It converts the worded task into an equation or antiderivative you can evaluate. A common mistake is using the wrong standard form (for example confusing d/dx sin x with cos of a composite without the chain factor, or mixing simple and compound interest).",
-              "work": "\\(S_5 = \\frac{1000(2.48832 - 1)}{0.2} = 5000 \\times 1.48832 = 7441.6\\)"
+              "explain": "Evaluate \\(1.2^5 = 2.48832\\).",
+              "work": "\\(S_5 = \\dfrac{1000 \\times 1.48832}{0.2}\\)"
             },
             {
-              "explain": "Carry out the algebra carefully: expand, differentiate or integrate term by term, substitute limits or parameters, and simplify. Check signs, chain-rule factors, and whether +C is required for indefinite integrals. This intermediate expression feeds the final simplified answer.",
-              "work": "\\(7441.6\\)"
+              "explain": "Divide.",
+              "work": "\\(S_5 = 7441.6\\)"
             },
             {
-              "explain": "Final answer: 7441.6. Interpret it in context (gradient, area, amount of money, exact value) and confirm it matches one option exactly. If two roots appeared, discard any that violate the domain or problem conditions.",
-              "work": "\\(7441.6\\)"
+              "explain": "Why not the others? \\(1488.32\\) forgets to divide by \\(r - 1\\), \\(9929.92\\) is \\(S_6\\), and \\(5368\\) is \\(S_4\\).",
+              "work": "\\(S_5 = 7441.6\\)"
             }
           ],
           "timeLimit": 90,
-          "xp": 2
+          "xp": 2,
+          "hint": "Use \\(S_n = \\dfrac{a(r^n - 1)}{r - 1}\\) with \\(a = 1000\\), \\(r = 1.2\\), \\(n = 5\\)."
         },
         {
           "id": "y12a-8a-q6biv",
@@ -1261,35 +1253,31 @@
           "id": "y12a-8a-q6cii",
           "type": "mc",
           "difficulty": "easy",
-          "stem": "Solve the following problems relating to geometric progressions:\nc) ii) Find the common ratio.",
+          "stem": "Consider the geometric series \\(36 + 12 + 4 + \\dots\\).\nFind the common ratio.",
           "options": [
-            "\\(-0.3333333333333333\\)",
-            "\\(-0.6666666666666667\\)",
-            "\\(1/3\\)",
-            "\\(1.3333333333333333\\)"
+            "\\(3\\)",
+            "\\(-24\\)",
+            "\\(\\dfrac{2}{3}\\)",
+            "\\(\\dfrac{1}{3}\\)"
           ],
-          "answer": 2,
-          "solution": "The correct answer is \\(1/3\\).",
+          "answer": 3,
           "steps": [
             {
-              "explain": "Given: read the full stem carefully and list the known quantities, the unknown, and any constraints (domain, positive length, exact form required). Strategy for Applications of APs and GPs: translate the request into a standard calculus or finance procedure before calculating, so every later step has a clear purpose.",
-              "work": "\\(r = \\frac{1}{3}\\)"
+              "explain": "The common ratio is any term divided by the term before it.",
+              "work": "\\(r = \\dfrac{12}{36}\\)"
             },
             {
-              "explain": "What rule or formula applies? Identify the relevant differentiation/integration/series/finance formula for this stem. Why apply it now? It converts the worded task into an equation or antiderivative you can evaluate. A common mistake is using the wrong standard form (for example confusing d/dx sin x with cos of a composite without the chain factor, or mixing simple and compound interest).",
-              "work": "Apply the appropriate standard form"
+              "explain": "Simplify.",
+              "work": "\\(r = \\dfrac{1}{3}\\)"
             },
             {
-              "explain": "Carry out the algebra carefully: expand, differentiate or integrate term by term, substitute limits or parameters, and simplify. Check signs, chain-rule factors, and whether +C is required for indefinite integrals. This intermediate expression feeds the final simplified answer.",
-              "work": "\\(1/3\\)"
-            },
-            {
-              "explain": "Final answer: 1/3. Interpret it in context (gradient, area, amount of money, exact value) and confirm it matches one option exactly. If two roots appeared, discard any that violate the domain or problem conditions.",
-              "work": "\\(1/3\\)"
+              "explain": "Check: \\(\\dfrac{4}{12} = \\dfrac{1}{3}\\). Why not the others? \\(3\\) is the ratio upside down, \\(-24\\) is the common difference, and \\(\\dfrac{2}{3}\\) is \\(1 - r\\).",
+              "work": "\\(r = \\dfrac{1}{3}\\)"
             }
           ],
           "timeLimit": 90,
-          "xp": 2
+          "xp": 2,
+          "hint": "Divide any term by the term before it."
         },
         {
           "id": "y12a-8a-q6ciii",
@@ -1325,35 +1313,35 @@
           "id": "y12a-8a-q6civ",
           "type": "mc",
           "difficulty": "easy",
-          "stem": "Solve the following problems relating to geometric progressions:\nc) iv) Find the sum of the first ten terms, correct to three decimal places.",
+          "stem": "Consider the geometric series \\(36 + 12 + 4 + \\dots\\).\nFind the sum of the first ten terms, correct to three decimal places.",
           "options": [
-            "\\(-53.999\\)",
-            "\\(52.999\\)",
-            "\\(53.999\\)",
-            "\\(54.999\\)"
+            "\\(54.000\\)",
+            "\\(53.997\\)",
+            "\\(35.999\\)",
+            "\\(53.999\\)"
           ],
-          "answer": 2,
-          "solution": "The correct answer is \\(53.999\\).",
+          "answer": 3,
           "steps": [
             {
-              "explain": "Given: read the full stem carefully and list the known quantities, the unknown, and any constraints (domain, positive length, exact form required). Strategy for Applications of APs and GPs: translate the request into a standard calculus or finance procedure before calculating, so every later step has a clear purpose.",
-              "work": "\\(S_{10} = \\frac{36(1 - (1/3)^{10})}{1 - 1/3}\\)"
+              "explain": "Here \\(a = 36\\) and \\(r = \\dfrac{1}{3}\\). Because \\(r < 1\\), use \\(S_n = \\dfrac{a(1 - r^n)}{1 - r}\\).",
+              "work": "\\(S_{10} = \\dfrac{36\\left(1 - \\left(\\dfrac{1}{3}\\right)^{10}\\right)}{1 - \\dfrac{1}{3}}\\)"
             },
             {
-              "explain": "What rule or formula applies? Identify the relevant differentiation/integration/series/finance formula for this stem. Why apply it now? It converts the worded task into an equation or antiderivative you can evaluate. A common mistake is using the wrong standard form (for example confusing d/dx sin x with cos of a composite without the chain factor, or mixing simple and compound interest).",
-              "work": "\\(S_{10} = 54 \\left(1 - \\frac{1}{59049}\\right) = 54 - \\frac{54}{59049} \\approx 53.99908\\)"
+              "explain": "Simplify the denominator: \\(1 - \\dfrac{1}{3} = \\dfrac{2}{3}\\), so dividing by it multiplies by \\(\\dfrac{3}{2}\\).",
+              "work": "\\(S_{10} = 54\\left(1 - \\dfrac{1}{59049}\\right)\\)"
             },
             {
-              "explain": "Carry out the algebra carefully: expand, differentiate or integrate term by term, substitute limits or parameters, and simplify. Check signs, chain-rule factors, and whether +C is required for indefinite integrals. This intermediate expression feeds the final simplified answer.",
-              "work": "\\(53.999\\)"
+              "explain": "Evaluate and round to three decimal places.",
+              "work": "\\(S_{10} = 53.99908\\ldots \\approx 53.999\\)"
             },
             {
-              "explain": "Final answer: 53.999. Interpret it in context (gradient, area, amount of money, exact value) and confirm it matches one option exactly. If two roots appeared, discard any that violate the domain or problem conditions.",
-              "work": "\\(53.999\\)"
+              "explain": "Why not the others? \\(54.000\\) is the limiting sum, \\(53.997\\) is \\(S_9\\), and \\(35.999\\) forgets to divide by \\(1 - r\\).",
+              "work": "\\(S_{10} \\approx 53.999\\)"
             }
           ],
           "timeLimit": 90,
-          "xp": 2
+          "xp": 2,
+          "hint": "Use \\(S_n = \\dfrac{a(1 - r^n)}{1 - r}\\) because \\(|r| < 1\\), with \\(a = 36\\), \\(r = \\dfrac{1}{3}\\), \\(n = 10\\)."
         },
         {
           "id": "y12a-8a-q6cv",
@@ -17170,7 +17158,7 @@
           "id": "y12a-8e-q4ai",
           "type": "mc",
           "difficulty": "easy",
-          "stem": "Aria signed a mortgage agreement for \\( \\$120000 \\) with a bank for 15 years at an interest rate of 4.8% pa, compounded monthly (0.4% per month). Let \\( M \\) be the size of each repayment and \\( A_{180} \\) be the owing balance after 180 months.\nWhat does the initial loan amount to after 180 months? Write as a formula, e.g. 120000*1.004^180.",
+          "stem": "Aria signed a mortgage agreement for \\( \\$120000 \\) with a bank for 15 years at an interest rate of 4.8% pa, compounded monthly (0.4% per month). Let \\( M \\) be the size of each repayment and \\( A_{180} \\) be the owing balance after 180 months.\nWhat does the initial loan amount to after 180 months? Write your answer as a formula.",
           "options": [
             "\\( 120000 \\times 1.004^{180} \\)",
             "\\( 120000 \\times 1.004^{179} \\)",
@@ -17196,7 +17184,7 @@
           "id": "y12a-8e-q4aii",
           "type": "mc",
           "difficulty": "easy",
-          "stem": "Aria signed a mortgage agreement for \\( \\$120000 \\) with a bank for 15 years at an interest rate of 4.8% pa, compounded monthly (0.4% per month). Let \\( M \\) be the size of each repayment and \\( A_{180} \\) be the owing balance after 180 months.\nWrite the amount that the first repayment grows to by the end of the 180th month. (Write as a formula, e.g. M*1.004^179)",
+          "stem": "Aria signed a mortgage agreement for \\( \\$120000 \\) with a bank for 15 years at an interest rate of 4.8% pa, compounded monthly (0.4% per month). Let \\( M \\) be the size of each repayment and \\( A_{180} \\) be the owing balance after 180 months.\nWrite the amount that the first repayment grows to by the end of the 180th month. (Write your answer as a formula.)",
           "options": [
             "\\( M \\times 1.004^{180} \\)",
             "\\( M \\times 1.004^{179} \\)",
@@ -17222,7 +17210,7 @@
           "id": "y12a-8e-q4aiii1",
           "type": "mc",
           "difficulty": "easy",
-          "stem": "Aria signed a mortgage agreement for \\( \\$120000 \\) with a bank for 15 years at an interest rate of 4.8% pa, compounded monthly (0.4% per month). Let \\( M \\) be the size of each repayment and \\( A_{180} \\) be the owing balance after 180 months.\nWrite the amount that the second repayment grows to by the end of the 180th month. (Write as a formula, e.g. M*1.004^178)",
+          "stem": "Aria signed a mortgage agreement for \\( \\$120000 \\) with a bank for 15 years at an interest rate of 4.8% pa, compounded monthly (0.4% per month). Let \\( M \\) be the size of each repayment and \\( A_{180} \\) be the owing balance after 180 months.\nWrite the amount that the second repayment grows to by the end of the 180th month. (Write your answer as a formula.)",
           "options": [
             "\\( M \\times 1.004^{177} \\)",
             "\\( M \\times 1.004^{180} \\)",
@@ -17248,12 +17236,12 @@
           "id": "y12a-8e-q4aiii2",
           "type": "mc",
           "difficulty": "easy",
-          "stem": "Aria signed a mortgage agreement for \\( \\$120000 \\) with a bank for 15 years at an interest rate of 4.8% pa, compounded monthly (0.4% per month). Let \\( M \\) be the size of each repayment and \\( A_{180} \\) be the owing balance after 180 months.\nWrite the amount that the last repayment grows to by the end of the 180th month. (Write as a formula, e.g. M)",
+          "stem": "Aria signed a mortgage agreement for \\( \\$120000 \\) with a bank for 15 years at an interest rate of 4.8% pa, compounded monthly (0.4% per month). Let \\( M \\) be the size of each repayment and \\( A_{180} \\) be the owing balance after 180 months.\nWrite the amount that the last repayment grows to by the end of the 180th month. (Write your answer as a formula.)",
           "options": [
             "\\( M \\)",
-            "\\( M(1 + r) \\)",
-            "\\( M(1 - r) \\)",
-            "\\( \\frac{M}{r} \\)"
+            "\\( M \\times 1.004 \\)",
+            "\\( M \\times 0.996 \\)",
+            "\\( \\dfrac{M}{0.004} \\)"
           ],
           "answer": 0,
           "solution": "The correct answer is \\(M\\).",
@@ -17272,25 +17260,37 @@
         },
         {
           "id": "y12a-8e-q4aiv",
-          "type": "review",
+          "type": "mc",
           "difficulty": "easy",
-          "stem": "Aria signed a mortgage agreement for \\( \\$120000 \\) with a bank for 15 years at an interest rate of 4.8% pa, compounded monthly (0.4% per month). Let \\( M \\) be the size of each repayment and \\( A_{180} \\) be the owing balance after 180 months.\n\nFor Aria's loan in Q4.\n\na) iv) Hence write down a series expression for \\( A_{180} \\).",
-          "answer": "\\( A_{180} = 120000 \\times 1.004^{180} - M(1 + 1.004 + \\dots + 1.004^{179}) \\).",
-          "hint": "Write a full structured solution for the teacher to mark.",
-          "solution": "\\( A_{180} = 120000 \\times 1.004^{180} - M(1 + 1.004 + \\dots + 1.004^{179}) \\).",
+          "stem": "Aria signed a mortgage agreement for \\( \\$120000 \\) with a bank for 15 years at an interest rate of 4.8% pa, compounded monthly (0.4% per month). Let \\( M \\) be the size of each repayment and \\( A_{180} \\) be the owing balance after 180 months.\nEach repayment \\( M \\) is paid at the end of a month, for 180 months. The loan grows to \\( 120000 \\times 1.004^{180} \\). The first repayment grows to \\( M \\times 1.004^{179} \\), the second to \\( M \\times 1.004^{178} \\), and so on, down to the last repayment, which is just \\( M \\). The balance owing is the grown loan minus all the grown repayments.\nWhich expression is \\( A_{180} \\), written as a series?",
+          "answer": 1,
+          "hint": "Balance owing = (loan grown for 180 months) \\(-\\) (sum of all repayments, each grown to the end of month 180).",
           "steps": [
             {
-              "explain": "Apply the relevant financial mathematics formula, substituting the given values for principal (P), interest rate (R), number of periods (n), and repayment amount (M) as appropriate.",
-              "work": "\\( A_{180} = 120000 \\times 1.004^{180} - M(1 + 1.004 + \\dots + 1.004^{179}) \\)."
+              "explain": "The loan grows by \\(0.4\\%\\) a month for 180 months.",
+              "work": "\\(\\text{loan} \\to 120000 \\times 1.004^{180}\\)"
             },
             {
-              "explain": "Final answer: \\( A_{180} = 120000 \\times 1.004^{180} - M(1 + 1.004 + \\dots + 1.004^{179}) \\)..",
-              "work": "\\( A_{180} = 120000 \\times 1.004^{180} - M(1 + 1.004 + \\dots + 1.004^{179}) \\)."
+              "explain": "Each repayment also grows until the end of month 180: the first by 179 months, the second by 178, \\(\\dots\\), the last by 0. Write them from the smallest power up.",
+              "work": "\\(M + M \\times 1.004 + \\dots + M \\times 1.004^{179} = M(1 + 1.004 + \\dots + 1.004^{179})\\)"
+            },
+            {
+              "explain": "The repayments reduce the debt, so subtract their total from the grown loan.",
+              "work": "\\(A_{180} = 120000 \\times 1.004^{180} - M(1 + 1.004 + \\dots + 1.004^{179})\\)"
+            },
+            {
+              "explain": "Why not the others? Adding the repayments increases the debt, the series stops at \\(1.004^{179}\\) (180 terms, not 181), and the loan must be grown too.",
+              "work": "\\(A_{180} = 120000 \\times 1.004^{180} - M(1 + 1.004 + \\dots + 1.004^{179})\\)"
             }
           ],
-          "manual": true,
           "timeLimit": 240,
-          "xp": 1
+          "xp": 1,
+          "options": [
+            "\\( A_{180} = 120000 \\times 1.004^{180} + M(1 + 1.004 + \\dots + 1.004^{179}) \\)",
+            "\\( A_{180} = 120000 \\times 1.004^{180} - M(1 + 1.004 + \\dots + 1.004^{179}) \\)",
+            "\\( A_{180} = 120000 \\times 1.004^{180} - M(1 + 1.004 + \\dots + 1.004^{180}) \\)",
+            "\\( A_{180} = 120000 - M(1 + 1.004 + \\dots + 1.004^{179}) \\)"
+          ]
         },
         {
           "id": "y12a-8e-q4b",
