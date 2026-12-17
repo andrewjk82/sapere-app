@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useBodyScrollLock } from '../../utils/useBodyScrollLock';
 import { createPortal } from 'react-dom';
 import { ArrowLeft, ExternalLink, Send, FileText, PenLine, Loader2 } from 'lucide-react';
 import WorkingOutCanvas from '../WorkingOutCanvas';
@@ -27,6 +28,7 @@ const SUBMIT_ERRORS = {
 };
 
 const HomeworkWorkspace = ({ session, profile, user, status, onClose, onSubmitted }) => {
+  useBodyScrollLock();
   const canvasRef = useRef(null);
   const draftLoadedRef = useRef(false);
   const saveTimerRef = useRef(0);
