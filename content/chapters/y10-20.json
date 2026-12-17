@@ -1682,6 +1682,216 @@
               }
             }
           ]
+        },
+        {
+          "id": "fortst2021-y10-t2-c3a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "State the domain and range of the relation \\(x^2 + y^2 = 25\\) and whether it is a function.",
+          "options": [
+            "Domain: \\(-5 \\le x \\le 5\\), Range: \\(-5 \\le y \\le 5\\), NOT a function",
+            "Domain: \\(-5 \\le x \\le 5\\), Range: \\(-5 \\le y \\le 5\\), YES a function",
+            "Domain: \\(-25 \\le x \\le 25\\), Range: \\(-25 \\le y \\le 25\\), NOT a function",
+            "Domain: all real \\(x\\), Range: \\(y \\ge 0\\), NOT a function"
+          ],
+          "answer": 0,
+          "hint": "\\(x^2 + y^2 = 25\\) is a circle centred at \\((0, 0)\\) with radius \\(r = \\sqrt{25} = 5\\). Does it pass the vertical line test?",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 + y^2 = 25\\)",
+              "note": "Circle of radius \\(5\\): fails the vertical line test, so it is NOT a function."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the circle centred at \\((0, 0)\\) with radius \\(r = 5\\), giving \\(-5 \\le x \\le 5\\) and \\(-5 \\le y \\le 5\\).",
+              "work": "\\(\\text{Domain: } [-5, 5], \\qquad \\text{Range: } [-5, 5]\\)"
+            },
+            {
+              "explain": "Apply the vertical line test: e.g. \\(x = 0\\) gives two values \\(y = 5\\) and \\(y = -5\\).",
+              "work": "\\(\\text{Not a function (fails the vertical line test).}\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-c3b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "State the domain and range of the relation \\(y = \\dfrac{2}{x + 3}\\) and whether it is a function.",
+          "options": [
+            "Domain: \\(x \\ne -3\\), Range: \\(y \\ne 0\\), YES a function",
+            "Domain: \\(x \\ne 3\\), Range: \\(y \\ne 0\\), YES a function",
+            "Domain: \\(x \\ne -3\\), Range: \\(y \\ne 2\\), YES a function",
+            "Domain: \\(x \\ne -3\\), Range: \\(y \\ne 0\\), NOT a function"
+          ],
+          "answer": 0,
+          "hint": "The denominator cannot be zero (\\(x + 3 \\ne 0\\)), and a fraction with non-zero numerator \\(2\\) can never equal \\(0\\). Each valid \\(x\\) gives exactly one \\(y\\).",
+          "keyPoints": [
+            {
+              "text": "\\(y = \\dfrac{2}{x + 3}\\)",
+              "note": "Denominator \\(x + 3 \\ne 0 \\implies x \\ne -3\\); output \\(y\\) can never be \\(0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Exclude the value that makes the denominator zero (vertical asymptote \\(x = -3\\)) and the horizontal asymptote \\(y = 0\\).",
+              "work": "\\(\\text{Domain: } x \\in \\mathbb{R},\\ x \\ne -3; \\qquad \\text{Range: } y \\in \\mathbb{R},\\ y \\ne 0\\)"
+            },
+            {
+              "explain": "Each \\(x\\) in the domain produces a unique \\(y\\)-value (passes the vertical line test).",
+              "work": "\\(\\text{Yes, it is a function.}\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-c5a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Given the functions \\(f(x) = x^2 + 8x\\) and \\(g(x) = x + 1\\), evaluate \\(f(2) + f(-6)\\).",
+          "options": [
+            "\\(8\\)",
+            "\\(32\\)",
+            "\\(104\\)",
+            "\\(-8\\)"
+          ],
+          "answer": 0,
+          "hint": "Evaluate \\(f(2)\\) and \\(f(-6)\\) separately (remember \\((-6)^2 = +36\\)), then add the two results.",
+          "keyPoints": [
+            {
+              "text": "\\(f(2) + f(-6)\\)",
+              "note": "Compute \\(f(2) = 20\\) and \\(f(-6) = -12\\), then add."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate \\(f(2)\\) and \\(f(-6)\\) carefully.",
+              "work": "\\(f(2) = 2^2 + 8(2) = 4 + 16 = 20, \\qquad f(-6) = (-6)^2 + 8(-6) = 36 - 48 = -12\\)"
+            },
+            {
+              "explain": "Add the two values.",
+              "work": "\\(f(2) + f(-6) = 20 + (-12) = 8\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-c5b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Given the functions \\(f(x) = x^2 + 8x\\) and \\(g(x) = x + 1\\), evaluate \\(f(g(2))\\).",
+          "options": [
+            "\\(33\\)",
+            "\\(21\\)",
+            "\\(27\\)",
+            "\\(15\\)"
+          ],
+          "answer": 0,
+          "hint": "Work from the inside out: first find \\(g(2)\\), then substitute that result into \\(f(x)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(f(g(2))\\)",
+              "note": "Evaluate inner \\(g(2) = 3\\) first, then compute \\(f(3)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the inner function \\(g(2)\\).",
+              "work": "\\(g(2) = 2 + 1 = 3\\)"
+            },
+            {
+              "explain": "Substitute \\(3\\) into \\(f(x) = x^2 + 8x\\).",
+              "work": "\\(f(g(2)) = f(3) = 3^2 + 8(3) = 9 + 24 = 33\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-d4a",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "Draw a neat graph of \\(f(x) = x^2 - 4\\) for \\(x \\le 0\\), showing any intercepts.",
+          "answer": "Left half of the parabola \\(y = x^2 - 4\\) starting at the closed endpoint \\((0, -4)\\) and rising to the left through the \\(x\\)-intercept \\((-2, 0)\\).",
+          "hint": "Draw ONLY the left branch (\\(x \\le 0\\)) of \\(y = x^2 - 4\\), starting at \\((0, -4)\\) and passing through \\((-2, 0)\\).",
+          "keyPoints": [
+            {
+              "text": "for \\(x \\le 0\\)",
+              "note": "Restrict to the left half only: \\(x\\)-intercept \\((-2, 0)\\) and endpoint/\\(y\\)-intercept \\((0, -4)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Plot the endpoint \\((0, -4)\\) and \\(x\\)-intercept \\((-2, 0)\\), drawing the parabola only for \\(x \\le 0\\).",
+              "work": "\\(f(0) = -4,\\quad f(-2) = 0,\\quad x \\le 0\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 310 220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"30\" y1=\"105\" x2=\"290\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"165\" y1=\"212\" x2=\"165\" y2=\"14\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"64.19999999999999\" y1=\"205.8\" x2=\"256.2\" y2=\"13.800000000000011\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><polyline points=\"96.6,6.1 98.5,16.9 100.4,27.3 102.4,37.5 104.3,47.4 106.2,56.9 108.1,66.2 110.0,75.1 112.0,83.8 113.9,92.1 115.8,100.1 117.7,107.9 119.6,115.3 121.6,122.4 123.5,129.2 125.4,135.7 127.3,141.8 129.2,147.7 131.2,153.3 133.1,158.5 135.0,163.5 136.9,168.1 138.8,172.5 140.8,176.5 142.7,180.2 144.6,183.7 146.5,186.8 148.4,189.6 150.4,192.1 152.3,194.3 154.2,196.1 156.1,197.7 158.0,199.0 160.0,199.9 161.9,200.6 163.8,200.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><polyline points=\"69.0,105.0 71.4,112.6 73.8,115.7 76.2,118.1 78.6,120.2 81.0,122.0 83.4,123.6 85.8,125.1 88.2,126.5 90.6,127.8 93.0,129.0 95.4,130.2 97.8,131.3 100.2,132.4 102.6,133.4 105.0,134.4 107.4,135.4 109.8,136.3 112.2,137.2 114.6,138.1 117.0,138.9 119.4,139.8 121.8,140.6 124.2,141.4 126.6,142.2 129.0,142.9 131.4,143.7 133.8,144.4 136.2,145.2 138.6,145.9 141.0,146.6 143.4,147.3 145.8,147.9 148.2,148.6 150.6,149.3 153.0,149.9 155.4,150.5 157.8,151.2 160.2,151.8 162.6,152.4 165.0,153.0 167.4,153.6 169.8,154.2 172.2,154.8 174.6,155.3 177.0,155.9 179.4,156.5 181.8,157.0 184.2,157.6 186.6,158.1 189.0,158.7 191.4,159.2 193.8,159.7 196.2,160.3 198.6,160.8 201.0,161.3 203.4,161.8 205.8,162.3 208.2,162.8 210.6,163.3 213.0,163.8 215.4,164.3 217.8,164.8 220.2,165.2 222.6,165.7 225.0,166.2 227.4,166.7 229.8,167.1 232.2,167.6 234.6,168.0 237.0,168.5 239.4,168.9 241.8,169.4 244.2,169.8 246.6,170.3 249.0,170.7 251.4,171.2 253.8,171.6 256.2,172.0 258.6,172.5 261.0,172.9 263.4,173.3 265.8,173.7 268.2,174.1 270.6,174.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><circle cx=\"117\" cy=\"105\" r=\"3.4\" fill=\"#2563eb\"/><text x=\"121\" y=\"96\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">−2</text><circle cx=\"165\" cy=\"201\" r=\"3.4\" fill=\"#2563eb\"/><text x=\"174\" y=\"205\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">−4</text><circle cx=\"69\" cy=\"105\" r=\"3.4\" fill=\"#dc2626\"/><text x=\"69\" y=\"96\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">−4</text><circle cx=\"165\" cy=\"153\" r=\"3.4\" fill=\"#dc2626\"/><text x=\"174\" y=\"149\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">−2</text><text x=\"102.6\" y=\"28\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">y = f(x)</text><text x=\"222.6\" y=\"179.4\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">y = f⁻¹(x)</text></svg>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-d4b",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 7,
+          "stem": "On the same axes as \\(f(x) = x^2 - 4\\) for \\(x \\le 0\\), sketch the graph of the inverse function \\(f^{-1}(x)\\), showing any intercepts.",
+          "answer": "Reflection of \\(y = f(x)\\) in the line \\(y = x\\): starts at the endpoint \\((-4, 0)\\) (\\(x\\)-intercept) and curves downward to the right through the \\(y\\)-intercept \\((0, -2)\\) (remaining in \\(y \\le 0\\)).",
+          "hint": "Reflect key points across \\(y = x\\) by swapping coordinates: \\((0, -4) \\to (-4, 0)\\) and \\((-2, 0) \\to (0, -2)\\).",
+          "keyPoints": [
+            {
+              "text": "inverse function \\(f^{-1}(x)\\)",
+              "note": "Swap coordinates: endpoint \\((-4, 0)\\) and \\(y\\)-intercept \\((0, -2)\\), below the \\(x\\)-axis."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Reflect \\(y = f(x)\\) in the line \\(y = x\\), mapping \\((0, -4) \\to (-4, 0)\\) and \\((-2, 0) \\to (0, -2)\\).",
+              "work": "\\(x\\text{-int: } (-4, 0),\\qquad y\\text{-int: } (0, -2)\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 310 220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"30\" y1=\"105\" x2=\"290\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"165\" y1=\"212\" x2=\"165\" y2=\"14\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"64.19999999999999\" y1=\"205.8\" x2=\"256.2\" y2=\"13.800000000000011\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><polyline points=\"96.6,6.1 98.5,16.9 100.4,27.3 102.4,37.5 104.3,47.4 106.2,56.9 108.1,66.2 110.0,75.1 112.0,83.8 113.9,92.1 115.8,100.1 117.7,107.9 119.6,115.3 121.6,122.4 123.5,129.2 125.4,135.7 127.3,141.8 129.2,147.7 131.2,153.3 133.1,158.5 135.0,163.5 136.9,168.1 138.8,172.5 140.8,176.5 142.7,180.2 144.6,183.7 146.5,186.8 148.4,189.6 150.4,192.1 152.3,194.3 154.2,196.1 156.1,197.7 158.0,199.0 160.0,199.9 161.9,200.6 163.8,200.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><polyline points=\"69.0,105.0 71.4,112.6 73.8,115.7 76.2,118.1 78.6,120.2 81.0,122.0 83.4,123.6 85.8,125.1 88.2,126.5 90.6,127.8 93.0,129.0 95.4,130.2 97.8,131.3 100.2,132.4 102.6,133.4 105.0,134.4 107.4,135.4 109.8,136.3 112.2,137.2 114.6,138.1 117.0,138.9 119.4,139.8 121.8,140.6 124.2,141.4 126.6,142.2 129.0,142.9 131.4,143.7 133.8,144.4 136.2,145.2 138.6,145.9 141.0,146.6 143.4,147.3 145.8,147.9 148.2,148.6 150.6,149.3 153.0,149.9 155.4,150.5 157.8,151.2 160.2,151.8 162.6,152.4 165.0,153.0 167.4,153.6 169.8,154.2 172.2,154.8 174.6,155.3 177.0,155.9 179.4,156.5 181.8,157.0 184.2,157.6 186.6,158.1 189.0,158.7 191.4,159.2 193.8,159.7 196.2,160.3 198.6,160.8 201.0,161.3 203.4,161.8 205.8,162.3 208.2,162.8 210.6,163.3 213.0,163.8 215.4,164.3 217.8,164.8 220.2,165.2 222.6,165.7 225.0,166.2 227.4,166.7 229.8,167.1 232.2,167.6 234.6,168.0 237.0,168.5 239.4,168.9 241.8,169.4 244.2,169.8 246.6,170.3 249.0,170.7 251.4,171.2 253.8,171.6 256.2,172.0 258.6,172.5 261.0,172.9 263.4,173.3 265.8,173.7 268.2,174.1 270.6,174.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><circle cx=\"117\" cy=\"105\" r=\"3.4\" fill=\"#2563eb\"/><text x=\"121\" y=\"96\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">−2</text><circle cx=\"165\" cy=\"201\" r=\"3.4\" fill=\"#2563eb\"/><text x=\"174\" y=\"205\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">−4</text><circle cx=\"69\" cy=\"105\" r=\"3.4\" fill=\"#dc2626\"/><text x=\"69\" y=\"96\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">−4</text><circle cx=\"165\" cy=\"153\" r=\"3.4\" fill=\"#dc2626\"/><text x=\"174\" y=\"149\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">−2</text><text x=\"102.6\" y=\"28\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">y = f(x)</text><text x=\"222.6\" y=\"179.4\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">y = f⁻¹(x)</text></svg>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-d4c",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "For \\(f(x) = x^2 - 4\\) with domain \\(x \\le 0\\), find the equation of the inverse function \\(f^{-1}(x)\\).",
+          "options": [
+            "\\(f^{-1}(x) = -\\sqrt{x + 4}\\)",
+            "\\(f^{-1}(x) = \\sqrt{x + 4}\\)",
+            "\\(f^{-1}(x) = \\pm\\sqrt{x + 4}\\)",
+            "\\(f^{-1}(x) = -\\sqrt{x - 4}\\)"
+          ],
+          "answer": 0,
+          "hint": "Swap \\(x\\) and \\(y\\) to get \\(x = y^2 - 4\\) with \\(y \\le 0\\). Because \\(y \\le 0\\), choose the NEGATIVE square root!",
+          "keyPoints": [
+            {
+              "text": "domain \\(x \\le 0\\)",
+              "note": "The domain \\(x \\le 0\\) of \\(f\\) becomes the range \\(y \\le 0\\) of \\(f^{-1}\\), selecting the negative square root."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Swap \\(x\\) and \\(y\\) in \\(y = x^2 - 4\\) (\\(x \\le 0\\)).",
+              "work": "\\(x = y^2 - 4 \\quad (y \\le 0)\\)"
+            },
+            {
+              "explain": "Solve for \\(y\\) and choose the negative branch since \\(y \\le 0\\).",
+              "work": "\\(y^2 = x + 4 \\implies y = -\\sqrt{x + 4} \\implies f^{-1}(x) = -\\sqrt{x + 4}\\ (x \\ge -4)\\)"
+            }
+          ]
         }
       ]
     }

@@ -15665,6 +15665,66 @@
               "work": "\\(x^2 - 5^2 = (x - 5)(x + 5)\\)"
             }
           ]
+        },
+        {
+          "id": "fortst2021-y10-t2-a1a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Factorise fully: \\(ap^2 - apq\\)",
+          "options": [
+            "\\(ap(p - q)\\)",
+            "\\(a(p^2 - pq)\\)",
+            "\\(p(ap - aq)\\)",
+            "\\(ap(p + q)\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the highest common factor (HCF) of both terms: both contain \\(a\\) and \\(p\\).",
+          "keyPoints": [
+            {
+              "text": "\\(ap^2 - apq\\)",
+              "note": "Factor out the HCF \\(ap\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Take out the highest common factor \\(ap\\) from both terms.",
+              "work": "\\(ap^2 - apq = ap(p - q)\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-a1d",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Factorise fully: \\((y + 3)^2 - 4\\)",
+          "options": [
+            "\\((y + 1)(y + 5)\\)",
+            "\\((y - 1)(y + 7)\\)",
+            "\\((y + 1)(y - 5)\\)",
+            "\\((y - 1)(y + 5)\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(4 = 2^2\\) and apply the difference of two squares \\(A^2 - B^2 = (A - B)(A + B)\\) with \\(A = y + 3\\) and \\(B = 2\\).",
+          "keyPoints": [
+            {
+              "text": "\\((y + 3)^2 - 4\\)",
+              "note": "Difference of two squares: \\((y + 3 - 2)(y + 3 + 2)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(4\\) as \\(2^2\\) and apply \\(A^2 - B^2 = (A - B)(A + B)\\).",
+              "work": "\\((y + 3)^2 - 2^2 = ((y + 3) - 2)((y + 3) + 2)\\)"
+            },
+            {
+              "explain": "Simplify inside each bracket.",
+              "work": "\\((y + 1)(y + 5)\\)"
+            }
+          ]
         }
       ]
     },
@@ -18907,6 +18967,66 @@
               "work": "\\((y - 1)(y + 1)(y - 1) = (y - 1)^2(y + 1)\\)"
             }
           ]
+        },
+        {
+          "id": "fortst2021-y10-t2-a1b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Factorise fully: \\(4x^2 - 28x + 9x - 63\\)",
+          "options": [
+            "\\((4x + 9)(x - 7)\\)",
+            "\\((4x - 9)(x + 7)\\)",
+            "\\((4x + 9)(x + 7)\\)",
+            "\\((4x - 7)(x + 9)\\)"
+          ],
+          "answer": 0,
+          "hint": "Group the four terms into two pairs: \\((4x^2 - 28x) + (9x - 63)\\) and factorise each pair.",
+          "keyPoints": [
+            {
+              "text": "\\(4x^2 - 28x + 9x - 63\\)",
+              "note": "Factorise by grouping in pairs to reveal the common bracket \\((x - 7)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out \\(4x\\) from the first pair and \\(9\\) from the second pair.",
+              "work": "\\(4x(x - 7) + 9(x - 7)\\)"
+            },
+            {
+              "explain": "Factor out the common binomial \\((x - 7)\\).",
+              "work": "\\((4x + 9)(x - 7)\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-a1c",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Factorise fully: \\(x^2 - 12x + 36\\)",
+          "options": [
+            "\\((x - 6)^2\\)",
+            "\\((x + 6)^2\\)",
+            "\\((x - 6)(x + 6)\\)",
+            "\\((x - 9)(x - 4)\\)"
+          ],
+          "answer": 0,
+          "hint": "Look for two numbers that multiply to \\(+36\\) and add to \\(-12\\) — notice it is a perfect square!",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 - 12x + 36\\)",
+              "note": "Perfect square pattern \\(a^2 - 2ab + b^2 = (a - b)^2\\) with \\(b = 6\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise the perfect square trinomial with \\((-6) + (-6) = -12\\) and \\((-6)(-6) = 36\\).",
+              "work": "\\(x^2 - 12x + 36 = (x - 6)^2\\)"
+            }
+          ]
         }
       ]
     },
@@ -20028,6 +20148,42 @@
             {
               "explain": "Subtract the numerators over the common denominator.",
               "work": "\\(\\dfrac{8x - 15x}{20} = -\\dfrac{7x}{20}\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-a2",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Simplify the expression \\(\\dfrac{4x}{3x^2 + x - 2} \\div \\dfrac{4x^2 + 12x}{3x - 2}\\).",
+          "options": [
+            "\\(\\dfrac{1}{(x + 1)(x + 3)}\\)",
+            "\\(\\dfrac{1}{(x - 1)(x + 3)}\\)",
+            "\\(\\dfrac{4x}{(x + 1)(x + 3)}\\)",
+            "\\(\\dfrac{x + 3}{x + 1}\\)"
+          ],
+          "answer": 0,
+          "hint": "Flip the second fraction to multiply, factorise \\(3x^2 + x - 2 = (3x - 2)(x + 1)\\) and \\(4x^2 + 12x = 4x(x + 3)\\), then cancel common factors.",
+          "keyPoints": [
+            {
+              "text": "Simplify the expression",
+              "note": "Convert \\(\\div\\) to \\(\\times\\) reciprocal, factorise every polynomial, then cancel."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite division as multiplication by the reciprocal.",
+              "work": "\\(\\dfrac{4x}{3x^2 + x - 2} \\times \\dfrac{3x - 2}{4x^2 + 12x}\\)"
+            },
+            {
+              "explain": "Factorise the quadratic denominator and the second numerator/denominator.",
+              "work": "\\(\\dfrac{4x}{(3x - 2)(x + 1)} \\times \\dfrac{3x - 2}{4x(x + 3)}\\)"
+            },
+            {
+              "explain": "Cancel the common factors \\(4x\\) and \\((3x - 2)\\).",
+              "work": "\\(\\dfrac{1}{(x + 1)(x + 3)}\\)"
             }
           ]
         }

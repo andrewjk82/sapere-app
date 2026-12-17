@@ -811,6 +811,31 @@
               }
             }
           ]
+        },
+        {
+          "id": "fortst2021-y10-t2-c4c",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 7,
+          "stem": "Sketch the graph of \\(y = (x - 2)^3 + 1\\), showing intercepts with axes and key features.",
+          "answer": "Increasing cubic with point of inflexion at \\((2, 1)\\), \\(x\\)-intercept at \\((1, 0)\\), and \\(y\\)-intercept at \\((0, -7)\\).",
+          "hint": "Shift \\(y = x^3\\) right 2 and up 1 to place the horizontal point of inflexion at \\((2, 1)\\), then find the \\(x\\)- and \\(y\\)-intercepts.",
+          "keyPoints": [
+            {
+              "text": "\\(y = (x - 2)^3 + 1\\)",
+              "note": "Point of inflexion \\((2, 1)\\), \\(x\\)-int \\((1, 0)\\), \\(y\\)-int \\((0, -7)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the point of inflexion \\((2, 1)\\) and both axis intercepts.",
+              "work": "\\(x = 0 \\implies y = (-2)^3 + 1 = -7; \\quad y = 0 \\implies (x - 2)^3 = -1 \\implies x = 1\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 300 200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:290px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"30\" y1=\"108\" x2=\"275\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"115\" y1=\"192\" x2=\"115\" y2=\"14\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><polyline points=\"114.4,180.4 116.9,171.0 119.5,162.3 122.0,154.4 124.6,147.1 127.2,140.5 129.7,134.5 132.3,129.1 134.8,124.3 137.4,120.0 140.0,116.2 142.5,112.8 145.1,109.9 147.6,107.4 150.2,105.3 152.8,103.5 155.3,102.1 157.9,100.9 160.4,100.0 163.0,99.3 165.6,98.7 168.1,98.4 170.7,98.2 173.2,98.1 175.8,98.0 178.4,98.0 180.9,98.0 183.5,98.0 186.0,97.9 188.6,97.7 191.2,97.5 193.7,97.0 196.3,96.4 198.8,95.6 201.4,94.6 204.0,93.3 206.5,91.6 209.1,89.7 211.6,87.4 214.2,84.7 216.8,81.6 219.3,78.0 221.9,73.9 224.4,69.4 227.0,64.2 229.6,58.6 232.1,52.3 234.7,45.3 237.2,37.7 239.8,29.4 242.4,20.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.3\"/><circle cx=\"179\" cy=\"98\" r=\"3.4\" fill=\"#dc2626\"/><text x=\"187\" y=\"94\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">(2, 1)</text><circle cx=\"147\" cy=\"108\" r=\"3.4\" fill=\"#16a34a\"/><text x=\"139\" y=\"100\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"700\" fill=\"#16a34a\">(1, 0)</text><circle cx=\"115\" cy=\"178\" r=\"3.4\" fill=\"#16a34a\"/><text x=\"108\" y=\"182\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"700\" fill=\"#16a34a\">(0, −7)</text></svg>"
+              }
+            }
+          ]
         }
       ]
     },

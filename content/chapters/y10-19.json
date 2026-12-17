@@ -708,6 +708,62 @@
               "work": "\\(\\tan\\theta = \\dfrac{3}{\\sqrt{7}} = \\dfrac{3\\sqrt{7}}{7}\\)"
             }
           ]
+        },
+        {
+          "id": "fortst2021-y10-t2-b3a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Find the exact value of the trigonometric ratio: \\(\\cos 330^\\circ\\)",
+          "options": [
+            "\\(\\dfrac{\\sqrt{3}}{2}\\)",
+            "\\(-\\dfrac{\\sqrt{3}}{2}\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(-\\dfrac{1}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(330^\\circ\\) is in Quadrant 4 (where cosine is POSITIVE) with related acute angle \\(360^\\circ - 330^\\circ = 30^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\cos 330^\\circ\\)",
+              "note": "Quadrant 4: \\(\\cos\\) is positive, reference angle is \\(30^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Reduce to the Quadrant 4 reference angle \\(360^\\circ - 330^\\circ = 30^\\circ\\).",
+              "work": "\\(\\cos 330^\\circ = +\\cos 30^\\circ = \\dfrac{\\sqrt{3}}{2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-b3b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Find the exact value of the trigonometric ratio: \\(\\sin 225^\\circ\\)",
+          "options": [
+            "\\(-\\dfrac{\\sqrt{2}}{2}\\)",
+            "\\(\\dfrac{\\sqrt{2}}{2}\\)",
+            "\\(-\\dfrac{1}{2}\\)",
+            "\\(-\\dfrac{\\sqrt{3}}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(225^\\circ\\) is in Quadrant 3 (where sine is NEGATIVE) with related acute angle \\(225^\\circ - 180^\\circ = 45^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\sin 225^\\circ\\)",
+              "note": "Quadrant 3: \\(\\sin\\) is negative, reference angle is \\(45^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Reduce to the Quadrant 3 reference angle \\(225^\\circ - 180^\\circ = 45^\\circ\\).",
+              "work": "\\(\\sin 225^\\circ = -\\sin 45^\\circ = -\\dfrac{1}{\\sqrt{2}} = -\\dfrac{\\sqrt{2}}{2}\\)"
+            }
+          ]
         }
       ]
     },
@@ -1062,6 +1118,38 @@
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 175\" width=\"100%\" style=\"max-width:360px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"35\" y1=\"90\" x2=\"342\" y2=\"90\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><line x1=\"45\" y1=\"162\" x2=\"45\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"348\" y=\"94\" font-size=\"12\" font-style=\"italic\">θ</text><text x=\"45\" y=\"12\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\">y</text><polyline points=\"45.0,90.0 48.9,85.2 52.8,80.4 56.7,75.8 60.6,71.2 64.4,66.8 68.3,62.5 72.2,58.5 76.1,54.6 80.0,51.1 83.9,47.9 87.8,44.9 91.7,42.4 95.6,40.2 99.4,38.3 103.3,36.9 107.2,35.8 111.1,35.2 115.0,35.0 118.9,35.2 122.8,35.8 126.7,36.9 130.6,38.3 134.4,40.2 138.3,42.4 142.2,44.9 146.1,47.9 150.0,51.1 153.9,54.6 157.8,58.5 161.7,62.5 165.6,66.8 169.4,71.2 173.3,75.8 177.2,80.4 181.1,85.2 185.0,90.0 188.9,94.8 192.8,99.6 196.7,104.2 200.6,108.8 204.4,113.2 208.3,117.5 212.2,121.5 216.1,125.4 220.0,128.9 223.9,132.1 227.8,135.1 231.7,137.6 235.6,139.8 239.4,141.7 243.3,143.1 247.2,144.2 251.1,144.8 255.0,145.0 258.9,144.8 262.8,144.2 266.7,143.1 270.6,141.7 274.4,139.8 278.3,137.6 282.2,135.1 286.1,132.1 290.0,128.9 293.9,125.4 297.8,121.5 301.7,117.5 305.6,113.2 309.4,108.8 313.3,104.2 317.2,99.6 321.1,94.8 325.0,90.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"115\" y1=\"86\" x2=\"115\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"115\" y=\"108\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">90°</text><line x1=\"185\" y1=\"86\" x2=\"185\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"185\" y=\"108\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">180°</text><line x1=\"255\" y1=\"86\" x2=\"255\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"255\" y=\"108\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">270°</text><line x1=\"325\" y1=\"86\" x2=\"325\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"325\" y=\"108\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">360°</text><text x=\"36\" y=\"39\" text-anchor=\"end\" font-size=\"10.5\">1</text><text x=\"36\" y=\"149\" text-anchor=\"end\" font-size=\"10.5\">−1</text><circle cx=\"45\" cy=\"90\" r=\"3.6\" fill=\"#dc2626\"/><circle cx=\"185\" cy=\"90\" r=\"3.6\" fill=\"#dc2626\"/><circle cx=\"325\" cy=\"90\" r=\"3.6\" fill=\"#dc2626\"/></svg>"
               }
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-b8",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Simplify the expression \\(\\dfrac{\\sin(180^\\circ + \\theta)}{\\cos(360^\\circ - \\theta)}\\).",
+          "options": [
+            "\\(-\\tan\\theta\\)",
+            "\\(\\tan\\theta\\)",
+            "\\(-\\cot\\theta\\)",
+            "\\(-1\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(180^\\circ + \\theta\\) is in Quadrant 3 (where \\(\\sin\\) is negative) and \\(360^\\circ - \\theta\\) is in Quadrant 4 (where \\(\\cos\\) is positive).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{\\sin(180^\\circ + \\theta)}{\\cos(360^\\circ - \\theta)}\\)",
+              "note": "\\(\\sin(180^\\circ + \\theta) = -\\sin\\theta\\) and \\(\\cos(360^\\circ - \\theta) = \\cos\\theta\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the Quadrant 3 and Quadrant 4 reduction identities.",
+              "work": "\\(\\sin(180^\\circ + \\theta) = -\\sin\\theta, \\qquad \\cos(360^\\circ - \\theta) = \\cos\\theta\\)"
+            },
+            {
+              "explain": "Divide to express in terms of \\(\\tan\\theta\\).",
+              "work": "\\(\\dfrac{-\\sin\\theta}{\\cos\\theta} = -\\tan\\theta\\)"
             }
           ]
         }
@@ -1608,6 +1696,70 @@
             {
               "explain": "Find the Quadrant 1 and Quadrant 4 solutions.",
               "work": "\\(\\alpha = 60^\\circ \\quad \\text{or} \\quad \\alpha = 360^\\circ - 60^\\circ = 300^\\circ\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-b4a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Find the value of \\(\\theta\\) in the equation \\(\\cos\\theta = -0.4\\), where \\(0^\\circ \\le \\theta \\le 360^\\circ\\). Answer to the nearest degree.",
+          "options": [
+            "\\(114^\\circ,\\ 246^\\circ\\)",
+            "\\(66^\\circ,\\ 294^\\circ\\)",
+            "\\(114^\\circ,\\ 294^\\circ\\)",
+            "\\(114^\\circ\\text{ only}\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the related acute angle \\(\\alpha = \\cos^{-1}(0.4) \\approx 66^\\circ\\). Since \\(\\cos\\theta < 0\\), place \\(\\theta\\) in Quadrants 2 and 3: \\(180^\\circ - \\alpha\\) and \\(180^\\circ + \\alpha\\).",
+          "keyPoints": [
+            {
+              "text": "\\(0^\\circ \\le \\theta \\le 360^\\circ\\)",
+              "note": "Cosine is negative in Q2 (\\(180^\\circ - \\alpha\\)) and Q3 (\\(180^\\circ + \\alpha\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the related acute angle \\(\\alpha\\) using the positive value \\(0.4\\).",
+              "work": "\\(\\alpha = \\cos^{-1}(0.4) \\approx 66.42^\\circ\\)"
+            },
+            {
+              "explain": "Since \\(\\cos\\theta < 0\\), find the Quadrant 2 and Quadrant 3 solutions and round to the nearest degree.",
+              "work": "\\(\\theta = 180^\\circ - 66.42^\\circ \\approx 114^\\circ, \\qquad \\theta = 180^\\circ + 66.42^\\circ \\approx 246^\\circ\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-b4b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Find the value of \\(\\theta\\) in the equation \\(1 + \\sqrt{3}\\tan\\theta = 0\\), where \\(0^\\circ \\le \\theta \\le 360^\\circ\\). Answer to the nearest degree.",
+          "options": [
+            "\\(150^\\circ,\\ 330^\\circ\\)",
+            "\\(120^\\circ,\\ 300^\\circ\\)",
+            "\\(30^\\circ,\\ 210^\\circ\\)",
+            "\\(150^\\circ,\\ 210^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Isolate \\(\\tan\\theta = -\\dfrac{1}{\\sqrt{3}}\\). Reference angle is \\(30^\\circ\\), and tangent is negative in Quadrants 2 and 4.",
+          "keyPoints": [
+            {
+              "text": "\\(1 + \\sqrt{3}\\tan\\theta = 0\\)",
+              "note": "Rearrange to \\(\\tan\\theta = -\\dfrac{1}{\\sqrt{3}}\\) and solve in Q2 and Q4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Isolate \\(\\tan\\theta\\).",
+              "work": "\\(\\sqrt{3}\\tan\\theta = -1 \\implies \\tan\\theta = -\\dfrac{1}{\\sqrt{3}}\\)"
+            },
+            {
+              "explain": "Use reference angle \\(30^\\circ\\) in Quadrants 2 and 4 (where \\(\\tan\\theta < 0\\)).",
+              "work": "\\(\\theta = 180^\\circ - 30^\\circ = 150^\\circ, \\qquad \\theta = 360^\\circ - 30^\\circ = 330^\\circ\\)"
             }
           ]
         }

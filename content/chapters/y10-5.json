@@ -4122,6 +4122,102 @@
               "work": "\\(3x = -2 \\implies x = -\\dfrac{2}{3}; \\qquad 5x = 4 \\implies x = \\dfrac{4}{5}\\)"
             }
           ]
+        },
+        {
+          "id": "fortst2021-y10-t2-a3a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Solve the following equation by factorising: \\(x^2 - 5x - 14 = 0\\)",
+          "options": [
+            "\\(x = 7\\text{ or }x = -2\\)",
+            "\\(x = -7\\text{ or }x = 2\\)",
+            "\\(x = 7\\text{ or }x = 2\\)",
+            "\\(x = 14\\text{ or }x = -1\\)"
+          ],
+          "answer": 0,
+          "hint": "Find two numbers that multiply to \\(-14\\) and add to \\(-5\\), then apply the Null Factor Law.",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 - 5x - 14 = 0\\)",
+              "note": "\\((-7)(2) = -14\\) and \\(-7 + 2 = -5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the monic quadratic.",
+              "work": "\\((x - 7)(x + 2) = 0\\)"
+            },
+            {
+              "explain": "Apply the Null Factor Law.",
+              "work": "\\(x - 7 = 0 \\implies x = 7 \\quad \\text{or} \\quad x + 2 = 0 \\implies x = -2\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-a3b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Solve the following equation by factorising: \\(6x^2 + 11x - 10 = 0\\)",
+          "options": [
+            "\\(x = \\dfrac{2}{3}\\text{ or }x = -\\dfrac{5}{2}\\)",
+            "\\(x = -\\dfrac{2}{3}\\text{ or }x = \\dfrac{5}{2}\\)",
+            "\\(x = \\dfrac{5}{3}\\text{ or }x = -1\\)",
+            "\\(x = \\dfrac{3}{2}\\text{ or }x = -\\dfrac{2}{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Find two numbers that multiply to \\(6 \\times (-10) = -60\\) and add to \\(11\\): \\(+15\\) and \\(-4\\). Split the middle term and group.",
+          "keyPoints": [
+            {
+              "text": "\\(6x^2 + 11x - 10 = 0\\)",
+              "note": "Split \\(11x = 15x - 4x\\) and factorise by grouping."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split the middle term using \\(15\\) and \\(-4\\) and group in pairs.",
+              "work": "\\(6x^2 + 15x - 4x - 10 = 0 \\implies 3x(2x + 5) - 2(2x + 5) = 0\\)"
+            },
+            {
+              "explain": "Factor out \\((2x + 5)\\) and solve each factor.",
+              "work": "\\((3x - 2)(2x + 5) = 0 \\implies x = \\dfrac{2}{3}\\text{ or }x = -\\dfrac{5}{2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-a3c",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Solve the following equation by factorising: \\(3y^2 = -15y\\)",
+          "options": [
+            "\\(y = 0\\text{ or }y = -5\\)",
+            "\\(y = -5\\text{ only}\\)",
+            "\\(y = 0\\text{ or }y = 5\\)",
+            "\\(y = 3\\text{ or }y = -5\\)"
+          ],
+          "answer": 0,
+          "hint": "NEVER divide both sides by \\(y\\) (you would lose \\(y = 0\\))! Move \\(-15y\\) to the left side and factor out \\(3y\\).",
+          "keyPoints": [
+            {
+              "text": "\\(3y^2 = -15y\\)",
+              "note": "Move all terms to one side first so \\(y = 0\\) is not lost."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add \\(15y\\) to both sides so the right-hand side is zero.",
+              "work": "\\(3y^2 + 15y = 0\\)"
+            },
+            {
+              "explain": "Factor out \\(3y\\) and apply the Null Factor Law.",
+              "work": "\\(3y(y + 5) = 0 \\implies y = 0\\text{ or }y = -5\\)"
+            }
+          ]
         }
       ]
     },
@@ -4944,6 +5040,32 @@
               "work": "\\(k = 15 \\quad \\text{or} \\quad k = -4\\)"
             }
           ]
+        },
+        {
+          "id": "fortst2021-y10-t2-d2a",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 7,
+          "stem": "A gift box is made from a rectangular piece of cardboard that is three times as long as it is wide. From each corner of the cardboard, 5 cm squares are cut and the ends are then folded up to make the box. Letting the original width be \\(x\\text{ cm}\\), show the volume of the box is given by the formula \\(V = 15x^2 - 200x + 500\\).",
+          "answer": "Original cardboard is \\(x\\) by \\(3x\\). Cutting \\(5\\text{ cm}\\) squares from each corner gives box height \\(5\\), width \\(x - 10\\), and length \\(3x - 10\\). Thus \\(V = 5(3x - 10)(x - 10) = 5(3x^2 - 40x + 100) = 15x^2 - 200x + 500\\).",
+          "hint": "Cutting a \\(5\\text{ cm}\\) square from BOTH ends reduces each dimension by \\(2 \\times 5 = 10\\text{ cm}\\), and the height is \\(5\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(V = 15x^2 - 200x + 500\\)",
+              "note": "Multiply height \\(5\\) by \\((3x - 10)(x - 10)\\) and expand."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the three dimensions of the folded box in terms of \\(x\\).",
+              "work": "\\(\\text{Height} = 5,\\quad \\text{Width} = x - 10,\\quad \\text{Length} = 3x - 10\\)"
+            },
+            {
+              "explain": "Multiply the three dimensions and expand.",
+              "work": "\\(V = 5(3x - 10)(x - 10) = 5(3x^2 - 40x + 100) = 15x^2 - 200x + 500\\)"
+            }
+          ]
         }
       ]
     },
@@ -5671,6 +5793,42 @@
             {
               "explain": "Take the square root of both sides and subtract \\(2\\).",
               "work": "\\(x + 2 = \\pm\\sqrt{10} \\implies x = -2 \\pm \\sqrt{10}\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-a4",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Solve the equation \\(x^2 - 6x + 3 = 0\\) by completing the square. Leave your answer in surd form.",
+          "options": [
+            "\\(x = 3 \\pm \\sqrt{6}\\)",
+            "\\(x = -3 \\pm \\sqrt{6}\\)",
+            "\\(x = 3 \\pm \\sqrt{12}\\)",
+            "\\(x = 6 \\pm \\sqrt{6}\\)"
+          ],
+          "answer": 0,
+          "hint": "Move \\(+3\\) to the right-hand side, then add \\((-6 \\div 2)^2 = 9\\) to both sides.",
+          "keyPoints": [
+            {
+              "text": "by completing the square",
+              "note": "Add \\((-3)^2 = 9\\) to both sides of \\(x^2 - 6x = -3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(3\\) from both sides.",
+              "work": "\\(x^2 - 6x = -3\\)"
+            },
+            {
+              "explain": "Add \\(\\left(\\dfrac{-6}{2}\\right)^2 = 9\\) to both sides and write the left side as a perfect square.",
+              "work": "\\(x^2 - 6x + 9 = -3 + 9 \\implies (x - 3)^2 = 6\\)"
+            },
+            {
+              "explain": "Take \\(\\pm\\sqrt{6}\\) and add \\(3\\).",
+              "work": "\\(x - 3 = \\pm\\sqrt{6} \\implies x = 3 \\pm \\sqrt{6}\\)"
             }
           ]
         }
@@ -6645,6 +6803,124 @@
             {
               "explain": "Substitute into the quadratic formula and simplify.",
               "work": "\\(x = \\dfrac{-(-3) \\pm \\sqrt{(-3)^2 - 4(1)(-2)}}{2(1)} = \\dfrac{3 \\pm \\sqrt{9 + 8}}{2} = \\dfrac{3 \\pm \\sqrt{17}}{2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-a5",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Solve the equation \\(2x^2 + 4x - 5 = 0\\) by using the quadratic formula. Leave your answer in simplest exact form.",
+          "options": [
+            "\\(x = \\dfrac{-2 \\pm \\sqrt{14}}{2}\\)",
+            "\\(x = \\dfrac{-4 \\pm \\sqrt{56}}{2}\\)",
+            "\\(x = \\dfrac{2 \\pm \\sqrt{14}}{2}\\)",
+            "\\(x = -2 \\pm \\sqrt{14}\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(a = 2, b = 4, c = -5\\) into \\(x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\\), simplify \\(\\sqrt{56} = 2\\sqrt{14}\\), and divide top and bottom by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "simplest exact form",
+              "note": "Simplify \\(\\sqrt{56} = 2\\sqrt{14}\\) and cancel the common factor \\(2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(a = 2, b = 4, c = -5\\) into the quadratic formula.",
+              "work": "\\(x = \\dfrac{-4 \\pm \\sqrt{4^2 - 4(2)(-5)}}{2(2)} = \\dfrac{-4 \\pm \\sqrt{16 + 40}}{4} = \\dfrac{-4 \\pm \\sqrt{56}}{4}\\)"
+            },
+            {
+              "explain": "Simplify \\(\\sqrt{56} = \\sqrt{4 \\times 14} = 2\\sqrt{14}\\) and divide numerator and denominator by \\(2\\).",
+              "work": "\\(x = \\dfrac{-4 \\pm 2\\sqrt{14}}{4} = \\dfrac{-2 \\pm \\sqrt{14}}{2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-a6a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Find the discriminant of the quadratic expression \\(3x^2 - 6x + 2\\).",
+          "options": [
+            "\\(12\\)",
+            "\\(60\\)",
+            "\\(-12\\)",
+            "\\(36\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(\\Delta = b^2 - 4ac\\) with \\(a = 3, b = -6, c = 2\\).",
+          "keyPoints": [
+            {
+              "text": "discriminant",
+              "note": "\\(\\Delta = b^2 - 4ac\\) with \\(a = 3, b = -6, c = 2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(a = 3, b = -6, c = 2\\) into \\(\\Delta = b^2 - 4ac\\).",
+              "work": "\\(\\Delta = (-6)^2 - 4(3)(2) = 36 - 24 = 12\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-a6b",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "Given that the discriminant of \\(3x^2 - 6x + 2\\) is \\(\\Delta = 12\\), explain what this tells you about the graph of \\(y = 3x^2 - 6x + 2\\).",
+          "answer": "Since \\(\\Delta = 12 > 0\\), the parabola cuts the \\(x\\)-axis at two distinct points (it has two distinct real \\(x\\)-intercepts, which are irrational since \\(12\\) is not a perfect square).",
+          "hint": "Connect the sign of \\(\\Delta\\) (positive, zero, or negative) to the number of \\(x\\)-intercepts of the parabola.",
+          "keyPoints": [
+            {
+              "text": "graph of \\(y = 3x^2 - 6x + 2\\)",
+              "note": "\\(\\Delta > 0\\) means 2 distinct \\(x\\)-intercepts; \\(\\Delta = 0\\) means 1 (touches); \\(\\Delta < 0\\) means none."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Interpret \\(\\Delta = 12 > 0\\) geometrically.",
+              "work": "\\(\\Delta = 12 > 0 \\implies \\text{the parabola crosses the } x\\text{-axis at two distinct (irrational) points.}\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-d2b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "A gift box is made from a rectangular piece of cardboard of width \\(x\\text{ cm}\\) and length \\(3x\\text{ cm}\\) by cutting 5 cm squares from each corner, giving volume \\(V = 15x^2 - 200x + 500\\). Find the length and width of the box if its volume is \\(4340\\text{ cm}^3\\).",
+          "options": [
+            "Length \\(= 62\\text{ cm}\\), width \\(= 14\\text{ cm}\\)",
+            "Length \\(= 72\\text{ cm}\\), width \\(= 24\\text{ cm}\\)",
+            "Length \\(= 52\\text{ cm}\\), width \\(= 14\\text{ cm}\\)",
+            "Length \\(= 62\\text{ cm}\\), width \\(= 24\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Solve \\(15x^2 - 200x + 500 = 4340\\) for \\(x > 10\\), then remember the box dimensions are \\(3x - 10\\) and \\(x - 10\\) (NOT \\(3x\\) and \\(x\\))!",
+          "keyPoints": [
+            {
+              "text": "length and width of the box",
+              "note": "After finding \\(x = 24\\), subtract \\(10\\text{ cm}\\) from \\(3x\\) and \\(x\\) to get the folded box dimensions."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set \\(V = 4340\\), rearrange to zero, and divide by \\(5\\).",
+              "work": "\\(15x^2 - 200x + 500 = 4340 \\implies 15x^2 - 200x - 3840 = 0 \\implies 3x^2 - 40x - 768 = 0\\)"
+            },
+            {
+              "explain": "Apply the quadratic formula and reject the negative root (\\(x > 10\\)).",
+              "work": "\\(x = \\dfrac{40 \\pm \\sqrt{1600 + 9216}}{6} = \\dfrac{40 \\pm 104}{6} \\implies x = 24\\text{ (reject } -\\dfrac{32}{3}\\text{)}\\)"
+            },
+            {
+              "explain": "Calculate the length and width of the folded box.",
+              "work": "\\(\\text{Length} = 3(24) - 10 = 62\\text{ cm}, \\qquad \\text{Width} = 24 - 10 = 14\\text{ cm}\\)"
             }
           ]
         }
