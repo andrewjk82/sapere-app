@@ -75,3 +75,15 @@ assert.equal(as({ completed: true, offlineSets: ['s1'] }), 'sent');
 const s = summarise(trio, p);
 assert.deepEqual([s.score, s.total, s.wrong.map((x) => x.id)], [sessionScore(p.results), 3, ['b', 'c']]);
 console.log('offline sending ok');
+
+// Tablet layout
+const { viewportContent } = await import('../src/utils/tabletViewport.js');
+const v = (screenWidth, screenHeight, landscape, touchPoints = 5) => viewportContent({ screenWidth, screenHeight, landscape, touchPoints });
+assert.equal(v(390, 844, false), null);                                   // phone
+assert.equal(v(844, 390, true), null);                                    // phone on its side
+assert.equal(v(1440, 900, true, 0), null);                                // computer
+assert.equal(v(1180, 820, true), null);                                   // iPad Air on its side is wide enough
+assert.match(v(820, 1180, false), /width=1100, initial-scale=0\.7455/);   // iPad Air upright
+assert.match(v(744, 1133, false), /initial-scale=0\.6764/);               // iPad mini upright
+assert.match(v(1024, 768, true), /initial-scale=0\.9309/);                // older iPad on its side
+console.log('tablet layout ok');

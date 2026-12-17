@@ -1,4 +1,5 @@
 import './utils/polyfills'
+import { applyTabletViewport } from './utils/tabletViewport'
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { AuthProvider } from './context/AuthContext'
@@ -31,6 +32,7 @@ window.addEventListener('unhandledrejection', (event) => {
   attemptAutoReload(event?.reason?.message || event?.reason);
 });
 
+applyTabletViewport()
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     {/* Last resort: a crash outside the page boundaries (sidebar, pop-ups, providers) showed a blank white screen;
