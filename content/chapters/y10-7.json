@@ -7692,6 +7692,87 @@
               "work": "\\(A_{\\max} = -\\dfrac{3}{2}(39)^2 + 117(39) = -2281.5 + 4563 = 2281.5\\text{ m}^2\\)"
             }
           ]
+        },
+        {
+          "id": "jr2005-y10-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "For the quadratic equation \\(2y - 1 = 3x^2 - 5x\\), the axis of symmetry has equation:",
+          "options": [
+            "\\(x = -\\dfrac{5}{6}\\)",
+            "\\(x = \\dfrac{5}{3}\\)",
+            "\\(x = \\dfrac{5}{6}\\)",
+            "\\(x = \\dfrac{5}{12}\\)"
+          ],
+          "answer": 2,
+          "hint": "Make \\(y\\) the subject first: \\(y = \\dfrac{3}{2}x^2 - \\dfrac{5}{2}x + \\dfrac{1}{2}\\), then use \\(x = -\\dfrac{b}{2a}\\).",
+          "keyPoints": [
+            {
+              "text": "axis of symmetry",
+              "note": "Use \\(x = -\\dfrac{b}{2a}\\) with \\(a = \\dfrac{3}{2}, b = -\\dfrac{5}{2}\\) (same ratio as \\(a = 3, b = -5\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply \\(x = -\\dfrac{b}{2a}\\) to \\(y = \\dfrac{3}{2}x^2 - \\dfrac{5}{2}x + \\dfrac{1}{2}\\).",
+              "work": "\\(x = -\\dfrac{-5/2}{2(3/2)} = \\dfrac{5/2}{3} = \\dfrac{5}{6}\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q31fi",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Express \\(4y = x^2 - 2x + 5\\) in the form \\((x - h)^2 = 4(y - k)\\).",
+          "options": [
+            "\\((x - 1)^2 = 4(y - 1)\\)",
+            "\\((x - 1)^2 = 4(y + 1)\\)",
+            "\\((x + 1)^2 = 4(y - 1)\\)",
+            "\\((x - 2)^2 = 4(y - 1)\\)"
+          ],
+          "answer": 0,
+          "hint": "Split \\(5 = 1 + 4\\) so \\(x^2 - 2x + 1 = (x - 1)^2\\), then subtract \\(4\\) from both sides.",
+          "keyPoints": [
+            {
+              "text": "\\((x - h)^2 = 4(y - k)\\)",
+              "note": "Complete the square: \\(4y = (x - 1)^2 + 4 \\implies (x - 1)^2 = 4(y - 1)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Complete the square on the right-hand side and rearrange.",
+              "work": "\\(4y = (x^2 - 2x + 1) + 4 = (x - 1)^2 + 4 \\implies (x - 1)^2 = 4(y - 1)\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q31fii",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "Sketch the curve \\(4y = x^2 - 2x + 5\\), showing the vertex and \\(y\\)-intercept.",
+          "answer": "Concave-up parabola with vertex \\((1, 1)\\), axis of symmetry \\(x = 1\\), \\(y\\)-intercept \\(\\left(0, \\dfrac{5}{4}\\right)\\), and no \\(x\\)-intercepts.",
+          "hint": "Use \\((x - 1)^2 = 4(y - 1)\\) to plot vertex \\((1, 1)\\) and \\(y\\)-intercept \\((0, 1.25)\\), opening upwards.",
+          "keyPoints": [
+            {
+              "text": "Sketch the curve",
+              "note": "Vertex \\((1, 1)\\), concave up, \\(y\\)-intercept \\(1.25\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Plot vertex \\((1, 1)\\) and \\(y\\)-intercept \\((0, 1.25)\\), and sketch the upward-opening parabola.",
+              "work": "\\(\\text{Vertex } (1, 1),\\ y\\text{-int } (0, 1.25)\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 290 185\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:280px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"30\" y1=\"152\" x2=\"265\" y2=\"152\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><line x1=\"115\" y1=\"176\" x2=\"115\" y2=\"14\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><polyline points=\"53.8,81.0 56.5,83.6 59.2,86.2 62.0,88.7 64.7,91.1 67.4,93.4 70.1,95.7 72.8,97.9 75.6,100.0 78.3,102.0 81.0,104.0 83.7,105.9 86.4,107.7 89.2,109.4 91.9,111.1 94.6,112.6 97.3,114.1 100.0,115.6 102.8,116.9 105.5,118.2 108.2,119.4 110.9,120.5 113.6,121.5 116.4,122.5 119.1,123.4 121.8,124.2 124.5,124.9 127.2,125.5 130.0,126.1 132.7,126.6 135.4,127.0 138.1,127.4 140.8,127.7 143.6,127.8 146.3,128.0 149.0,128.0 151.7,128.0 154.4,127.8 157.2,127.7 159.9,127.4 162.6,127.0 165.3,126.6 168.0,126.1 170.8,125.5 173.5,124.9 176.2,124.2 178.9,123.4 181.6,122.5 184.4,121.5 187.1,120.5 189.8,119.4 192.5,118.2 195.2,116.9 198.0,115.6 200.7,114.1 203.4,112.6 206.1,111.1 208.8,109.4 211.6,107.7 214.3,105.9 217.0,104.0 219.7,102.0 222.4,100.0 225.2,97.9 227.9,95.7 230.6,93.4 233.3,91.1 236.0,88.7 238.8,86.2 241.5,83.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.3\"/><circle cx=\"149\" cy=\"128\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"157\" y=\"140\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">V(1, 1)</text><circle cx=\"115\" cy=\"122\" r=\"3.3\" fill=\"#16a34a\"/><text x=\"108\" y=\"126\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">1.25</text></svg>"
+              }
+            }
+          ]
         }
       ]
     },
@@ -7899,6 +7980,34 @@
             {
               "explain": "State the permissible domain.",
               "work": "\\(0 \\le x \\le 200\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q17",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "For \\(3x - x^2 < 0\\), the solutions of \\(x\\) are:",
+          "options": [
+            "\\(0 < x < 3\\)",
+            "\\(x < 0\\text{ or }x > 3\\)",
+            "\\(0 < x \\le 3\\)",
+            "\\(x < 0\\text{ or }x \\ge 3\\)"
+          ],
+          "answer": 1,
+          "hint": "Factorise \\(x(3 - x) < 0\\). Because \\(y = 3x - x^2\\) is a CONCAVE-DOWN parabola with roots \\(0\\) and \\(3\\), it is below the \\(x\\)-axis OUTSIDE the roots!",
+          "keyPoints": [
+            {
+              "text": "\\(3x - x^2 < 0\\)",
+              "note": "Concave-down parabola is negative outside its roots \\(0\\) and \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise \\(x(3 - x) < 0\\) (concave down, roots 0 and 3) so \\(y < 0\\) outside the roots.",
+              "work": "\\(x < 0\\text{ or }x > 3\\)"
             }
           ]
         }

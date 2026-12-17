@@ -9650,6 +9650,34 @@
               "work": "\\(I = \\$5312.50\\)"
             }
           ]
+        },
+        {
+          "id": "jr2005-y10-q25",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Using the 2005 tax bracket where taxable income from $21601 to $58000 is taxed at $2652 + 30 cents for each $1 over $21600, how much tax is payable on a taxable income of $25 682?",
+          "options": [
+            "\\(\\$2652\\)",
+            "\\(\\$3876.60\\)",
+            "\\(\\$12347.40\\)",
+            "\\(\\$13572\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the excess over \\(\\$21600\\) (\\(25682 - 21600 = 4082\\)), multiply by \\(0.30\\), and add \\(\\$2652\\).",
+          "keyPoints": [
+            {
+              "text": "taxable income of $25 682",
+              "note": "\\(2652 + 0.30(25682 - 21600)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the base tax plus 30% of the excess over $21600.",
+              "work": "\\(\\text{Tax} = 2652 + 0.30(25682 - 21600) = 2652 + 1224.60 = \\$3876.60\\)"
+            }
+          ]
         }
       ]
     },
@@ -15173,6 +15201,34 @@
           ],
           "answer": 0,
           "solution": "The correct answer is \\(0.012\\%\\)."
+        },
+        {
+          "id": "jr2005-y10-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Decreasing 250 by 30% gives:",
+          "options": [
+            "\\(75\\)",
+            "\\(175\\)",
+            "\\(249.70\\)",
+            "\\(325\\)"
+          ],
+          "answer": 1,
+          "hint": "Decreasing by 30% leaves 70% of 250: multiply \\(250 \\times 0.70\\).",
+          "keyPoints": [
+            {
+              "text": "Decreasing 250 by 30%",
+              "note": "\\(250 \\times (1 - 0.30) = 250 \\times 0.70\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply by \\(0.70\\) (or subtract \\(30\\%\\) of \\(250 = 75\\)).",
+              "work": "\\(250 \\times 0.70 = 175\\)"
+            }
+          ]
         }
       ]
     },

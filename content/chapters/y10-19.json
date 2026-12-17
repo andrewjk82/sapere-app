@@ -1180,6 +1180,151 @@
               "work": "\\(\\dfrac{-\\sin\\theta}{\\cos\\theta} = -\\tan\\theta\\)"
             }
           ]
+        },
+        {
+          "id": "jr2005-y10-q28",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "Given that \\(\\cos 2A = \\cos^2 A - \\sin^2 A\\), find the value of \\(\\cos 4A\\), given that \\(\\cos A = 0.6\\).",
+          "options": [
+            "\\(-0.8432\\)",
+            "\\(-0.995\\)",
+            "\\(0.8432\\)",
+            "\\(0.995\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(\\sin^2 A = 1 - \\cos^2 A\\) to write \\(\\cos 2A = 2\\cos^2 A - 1\\), find \\(\\cos 2A\\), then apply the SAME formula again: \\(\\cos 4A = 2\\cos^2(2A) - 1\\)!",
+          "keyPoints": [
+            {
+              "text": "value of \\(\\cos 4A\\)",
+              "note": "First find \\(\\cos 2A = 2(0.6)^2 - 1 = -0.28\\), then \\(\\cos 4A = 2(-0.28)^2 - 1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(\\cos 2A = 2\\cos^2 A - 1\\) and substitute \\(\\cos A = 0.6\\).",
+              "work": "\\(\\cos 2A = 2(0.6)^2 - 1 = 2(0.36) - 1 = -0.28\\)"
+            },
+            {
+              "explain": "Apply the double-angle formula a second time for \\(\\cos 4A\\).",
+              "work": "\\(\\cos 4A = 2\\cos^2(2A) - 1 = 2(-0.28)^2 - 1 = 2(0.0784) - 1 = -0.8432\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q31b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Simplify \\(\\dfrac{\\tan x - 1}{\\sec x}\\).",
+          "options": [
+            "\\(\\sin x - \\cos x\\)",
+            "\\(\\cos x - \\sin x\\)",
+            "\\(\\sin x + \\cos x\\)",
+            "\\(\\tan x\\cos x\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite \\(\\tan x = \\dfrac{\\sin x}{\\cos x}\\) and \\(\\sec x = \\dfrac{1}{\\cos x}\\), then multiply numerator and denominator by \\(\\cos x\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{\\tan x - 1}{\\sec x}\\)",
+              "note": "Dividing by \\(\\sec x = \\dfrac{1}{\\cos x}\\) is the same as multiplying by \\(\\cos x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply by \\(\\cos x\\) (since \\(\\dfrac{1}{\\sec x} = \\cos x\\)).",
+              "work": "\\((\\tan x - 1)\\cos x = \\left(\\dfrac{\\sin x}{\\cos x} - 1\\right)\\cos x = \\sin x - \\cos x\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q33ai",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "State the period of \\(y = 1 + \\cos 2x\\).",
+          "options": [
+            "\\(180^\\circ\\)",
+            "\\(360^\\circ\\)",
+            "\\(90^\\circ\\)",
+            "\\(720^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "For \\(y = c + a\\cos(nx)\\), the period is \\(\\dfrac{360^\\circ}{n}\\) with \\(n = 2\\).",
+          "keyPoints": [
+            {
+              "text": "period of \\(y = 1 + \\cos 2x\\)",
+              "note": "\\(\\text{Period} = \\dfrac{360^\\circ}{2} = 180^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide \\(360^\\circ\\) by the coefficient of \\(x\\).",
+              "work": "\\(\\text{Period} = \\dfrac{360^\\circ}{2} = 180^\\circ\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q33aii",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 7,
+          "stem": "Sketch the graph of \\(y = 1 + \\cos 2x\\) for \\(0^\\circ \\le x \\le 360^\\circ\\).",
+          "answer": "Two full cosine cycles between \\(0^\\circ\\) and \\(360^\\circ\\), oscillating between \\(y = 0\\) and \\(y = 2\\) with centre line \\(y = 1\\): maxima at \\((0^\\circ, 2), (180^\\circ, 2), (360^\\circ, 2)\\) and minima (touching the \\(x\\)-axis) at \\((90^\\circ, 0)\\) and \\((270^\\circ, 0)\\).",
+          "hint": "Shift \\(y = \\cos 2x\\) up by 1 unit so it oscillates between 0 and 2, completing two full periods in \\([0^\\circ, 360^\\circ]\\).",
+          "keyPoints": [
+            {
+              "text": "\\(0^\\circ \\le x \\le 360^\\circ\\)",
+              "note": "Two cycles; range \\([0, 2]\\); touches \\(x\\)-axis at \\(90^\\circ\\) and \\(270^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Plot maxima at \\(0^\\circ, 180^\\circ, 360^\\circ\\) (\\(y = 2\\)) and minima at \\(90^\\circ, 270^\\circ\\) (\\(y = 0\\)).",
+              "work": "\\(\\text{Amplitude } 1,\\ \\text{centre } y = 1,\\ \\text{period } 180^\\circ\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 320 170\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:310px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"30\" y1=\"136\" x2=\"302\" y2=\"136\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><line x1=\"42\" y1=\"154\" x2=\"42\" y2=\"16\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><polyline points=\"42.0,40.0 44.7,40.5 47.4,41.9 50.2,44.1 52.9,47.3 55.6,51.2 58.3,55.9 61.0,61.2 63.8,67.0 66.5,73.2 69.2,79.7 71.9,86.3 74.6,93.0 77.4,99.6 80.1,106.0 82.8,112.0 85.5,117.6 88.2,122.5 91.0,126.8 93.7,130.4 96.4,133.1 99.1,135.0 101.8,135.9 104.6,135.9 107.3,135.0 110.0,133.1 112.7,130.4 115.4,126.8 118.2,122.5 120.9,117.6 123.6,112.0 126.3,106.0 129.0,99.6 131.8,93.0 134.5,86.3 137.2,79.7 139.9,73.2 142.6,67.0 145.4,61.2 148.1,55.9 150.8,51.2 153.5,47.3 156.2,44.1 159.0,41.9 161.7,40.5 164.4,40.0 167.1,40.5 169.8,41.9 172.6,44.1 175.3,47.3 178.0,51.2 180.7,55.9 183.4,61.2 186.2,67.0 188.9,73.2 191.6,79.7 194.3,86.3 197.0,93.0 199.8,99.6 202.5,106.0 205.2,112.0 207.9,117.6 210.6,122.5 213.4,126.8 216.1,130.4 218.8,133.1 221.5,135.0 224.2,135.9 227.0,135.9 229.7,135.0 232.4,133.1 235.1,130.4 237.8,126.8 240.6,122.5 243.3,117.6 246.0,112.0 248.7,106.0 251.4,99.6 254.2,93.0 256.9,86.3 259.6,79.7 262.3,73.2 265.0,67.0 267.8,61.2 270.5,55.9 273.2,51.2 275.9,47.3 278.6,44.1 281.4,41.9 284.1,40.5 286.8,40.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"103.2\" y1=\"132\" x2=\"103.2\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"103.2\" y=\"154\" text-anchor=\"middle\" font-size=\"10.5\">90°</text><line x1=\"164.4\" y1=\"132\" x2=\"164.4\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"164.4\" y=\"154\" text-anchor=\"middle\" font-size=\"10.5\">180°</text><line x1=\"225.60000000000002\" y1=\"132\" x2=\"225.60000000000002\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"225.60000000000002\" y=\"154\" text-anchor=\"middle\" font-size=\"10.5\">270°</text><line x1=\"286.8\" y1=\"132\" x2=\"286.8\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"286.8\" y=\"154\" text-anchor=\"middle\" font-size=\"10.5\">360°</text><text x=\"34\" y=\"44\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"700\">2</text><text x=\"34\" y=\"92\" text-anchor=\"end\" font-size=\"10.5\">1</text></svg>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q34ciii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "Given \\(S = \\dfrac{k}{\\sin\\alpha}(\\sin\\theta + \\sin(\\theta + \\alpha))\\), find the expression for \\(S\\), in simplified form, when \\(\\theta = 90^\\circ - \\dfrac{\\alpha}{2}\\).",
+          "options": [
+            "\\(\\dfrac{2k\\cos(\\alpha/2)}{\\sin\\alpha}\\)",
+            "\\(\\dfrac{2k\\sin(\\alpha/2)}{\\sin\\alpha}\\)",
+            "\\(\\dfrac{k\\cos(\\alpha/2)}{\\sin\\alpha}\\)",
+            "\\(\\dfrac{2k}{\\sin\\alpha}\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(\\theta = 90^\\circ - \\dfrac{\\alpha}{2}\\) so \\(\\theta + \\alpha = 90^\\circ + \\dfrac{\\alpha}{2}\\), and note both \\(\\sin\\left(90^\\circ - \\dfrac{\\alpha}{2}\\right)\\) and \\(\\sin\\left(90^\\circ + \\dfrac{\\alpha}{2}\\right)\\) equal \\(\\cos\\left(\\dfrac{\\alpha}{2}\\right)\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(\\theta = 90^\\circ - \\dfrac{\\alpha}{2}\\)",
+              "note": "Both \\(\\sin(90^\\circ - \\alpha/2)\\) and \\(\\sin(90^\\circ + \\alpha/2)\\) equal \\(\\cos(\\alpha/2)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(\\theta = 90^\\circ - \\dfrac{\\alpha}{2}\\) into \\(S\\).",
+              "work": "\\(S = \\dfrac{k}{\\sin\\alpha}\\left[\\sin\\left(90^\\circ - \\dfrac{\\alpha}{2}\\right) + \\sin\\left(90^\\circ + \\dfrac{\\alpha}{2}\\right)\\right]\\)"
+            },
+            {
+              "explain": "Use \\(\\sin(90^\\circ \\pm x) = \\cos x\\) to combine the two equal terms.",
+              "work": "\\(S = \\dfrac{k}{\\sin\\alpha}\\left[\\cos\\dfrac{\\alpha}{2} + \\cos\\dfrac{\\alpha}{2}\\right] = \\dfrac{2k\\cos(\\alpha/2)}{\\sin\\alpha}\\)"
+            }
+          ]
         }
       ]
     },
@@ -1816,6 +1961,38 @@
             {
               "explain": "Use reference angle \\(45^\\circ\\) in Quadrants 2 and 4.",
               "work": "\\(\\theta = 180^\\circ - 45^\\circ = 135^\\circ, \\qquad \\theta = 360^\\circ - 45^\\circ = 315^\\circ\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q31e",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Solve \\(3\\tan^2\\theta - 1 = 0\\) for \\(0^\\circ \\le \\theta \\le 360^\\circ\\).",
+          "options": [
+            "\\(30^\\circ,\\ 150^\\circ,\\ 210^\\circ,\\ 330^\\circ\\)",
+            "\\(30^\\circ,\\ 210^\\circ\\)",
+            "\\(60^\\circ,\\ 120^\\circ,\\ 240^\\circ,\\ 300^\\circ\\)",
+            "\\(30^\\circ,\\ 150^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Take BOTH positive and negative square roots: \\(\\tan\\theta = \\pm\\dfrac{1}{\\sqrt{3}}\\), which gives a solution in ALL FOUR quadrants!",
+          "keyPoints": [
+            {
+              "text": "\\(3\\tan^2\\theta - 1 = 0\\)",
+              "note": "\\(\\tan\\theta = \\pm\\dfrac{1}{\\sqrt{3}}\\) has 4 solutions (ref angle \\(30^\\circ\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Isolate \\(\\tan^2\\theta\\) and take \\(\\pm\\) square root.",
+              "work": "\\(\\tan^2\\theta = \\dfrac{1}{3} \\implies \\tan\\theta = \\pm\\dfrac{1}{\\sqrt{3}}\\)"
+            },
+            {
+              "explain": "List the solution with reference angle \\(30^\\circ\\) in all four quadrants.",
+              "work": "\\(\\theta = 30^\\circ,\\ 150^\\circ,\\ 210^\\circ,\\ 330^\\circ\\)"
             }
           ]
         }

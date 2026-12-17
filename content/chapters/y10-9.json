@@ -5505,6 +5505,38 @@
             "school": "Northern Beaches Christian School",
             "year": 10
           }
+        },
+        {
+          "id": "jr2005-y10-q32aii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "Simplify \\(\\dfrac{(3^{-2})^3 \\times 12^{\\frac{1}{4}}}{9\\sqrt{2}}\\).",
+          "options": [
+            "\\(3^{-\\frac{31}{4}}\\)",
+            "\\(3^{-\\frac{29}{4}}\\)",
+            "\\(3^{-\\frac{23}{4}}\\)",
+            "\\(3^{-\\frac{31}{4}} \\times 2^{\\frac{1}{4}}\\)"
+          ],
+          "answer": 0,
+          "hint": "Write every number in prime bases 2 and 3: \\(12^{1/4} = (2^2 \\times 3)^{1/4} = 2^{1/2} \\times 3^{1/4}\\), \\(9 = 3^2\\), and \\(\\sqrt{2} = 2^{1/2}\\) — notice the \\(2^{1/2}\\) factors cancel!",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{(3^{-2})^3 \\times 12^{\\frac{1}{4}}}{9\\sqrt{2}}\\)",
+              "note": "\\(12^{1/4} = 2^{1/2} \\cdot 3^{1/4}\\), so \\(2^{1/2}\\) cancels \\(\\sqrt{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite every factor in prime bases 2 and 3.",
+              "work": "\\(\\dfrac{3^{-6} \\times (2^2 \\times 3)^{\\frac{1}{4}}}{3^2 \\times 2^{\\frac{1}{2}}} = \\dfrac{3^{-6} \\times 2^{\\frac{1}{2}} \\times 3^{\\frac{1}{4}}}{3^2 \\times 2^{\\frac{1}{2}}}\\)"
+            },
+            {
+              "explain": "Cancel \\(2^{\\frac{1}{2}}\\) and combine the powers of 3.",
+              "work": "\\(3^{-6 + \\frac{1}{4} - 2} = 3^{-7\\frac{3}{4}} = 3^{-\\frac{31}{4}}\\)"
+            }
+          ]
         }
       ]
     },
@@ -7457,6 +7489,62 @@
             {
               "explain": "Express both sides with base \\(11\\) and equate exponents.",
               "work": "\\(11^{x - 5} = 11^{-2} \\implies x - 5 = -2 \\implies x = 3\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q21",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "If \\(4^{x + y} = 8\\), then \\(x + y\\) equals:",
+          "options": [
+            "\\(\\dfrac{3}{2}\\)",
+            "\\(2\\)",
+            "\\(3\\)",
+            "\\(4\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite both 4 and 8 as powers of 2: \\((2^2)^{x + y} = 2^3\\).",
+          "keyPoints": [
+            {
+              "text": "\\(4^{x + y} = 8\\)",
+              "note": "Convert to base 2: \\(2^{2(x + y)} = 2^3 \\implies 2(x + y) = 3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express both sides with base 2 and equate exponents.",
+              "work": "\\(2^{2(x + y)} = 2^3 \\implies 2(x + y) = 3 \\implies x + y = \\dfrac{3}{2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q32ai",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Solve for \\(x\\): \\(16^x = \\dfrac{1}{128}\\).",
+          "options": [
+            "\\(x = -\\dfrac{7}{4}\\)",
+            "\\(x = \\dfrac{7}{4}\\)",
+            "\\(x = -\\dfrac{4}{7}\\)",
+            "\\(x = -8\\)"
+          ],
+          "answer": 0,
+          "hint": "Express both 16 and \\(\\dfrac{1}{128}\\) as powers of 2: \\(16 = 2^4\\) and \\(128 = 2^7\\).",
+          "keyPoints": [
+            {
+              "text": "\\(16^x = \\dfrac{1}{128}\\)",
+              "note": "\\(2^{4x} = 2^{-7} \\implies 4x = -7\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite with base 2 and equate exponents.",
+              "work": "\\((2^4)^x = 2^{-7} \\implies 4x = -7 \\implies x = -\\dfrac{7}{4}\\)"
             }
           ]
         }

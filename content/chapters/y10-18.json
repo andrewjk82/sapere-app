@@ -3164,6 +3164,34 @@
               "work": "\\(\\text{IQR} = Q_3 - Q_1 = 3.7 - 2.6 = 1.1\\)"
             }
           ]
+        },
+        {
+          "id": "jr2005-y10-q23",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The inter-quartile range of a set of scores is calculated as:",
+          "options": [
+            "The upper quartile (\\(Q_3\\)) \\(-\\) the median (\\(Q_2\\)).",
+            "The lower quartile (\\(Q_1\\)) \\(-\\) the median (\\(Q_2\\)).",
+            "The upper quartile (\\(Q_3\\)) \\(-\\) the lower quartile (\\(Q_1\\)).",
+            "The highest score \\(-\\) the lowest score."
+          ],
+          "answer": 2,
+          "hint": "IQR measures the spread of the middle 50% of data: \\(Q_3 - Q_1\\).",
+          "keyPoints": [
+            {
+              "text": "inter-quartile range",
+              "note": "\\(\\text{IQR} = Q_3 - Q_1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the definition of interquartile range.",
+              "work": "\\(\\text{IQR} = Q_3 - Q_1\\)"
+            }
+          ]
         }
       ]
     },
@@ -4330,6 +4358,38 @@
             "school": "Penrith Selective High School",
             "year": 10
           }
+        },
+        {
+          "id": "jr2005-y10-q31d",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "The scores of two tests (out of 20) are:\nTest A: 9, 11, 12, 12, 13, 13, 14, 15, 15, 16\nTest B: 5, 7, 9, 10, 12, 13, 13, 15, 17, 19\nUsing \\(z\\)-scores, for a score of 15 in Test A, what is the equivalent score in Test B (to the nearest whole number)?",
+          "options": [
+            "\\(16\\)",
+            "\\(15\\)",
+            "\\(17\\)",
+            "\\(14\\)"
+          ],
+          "answer": 0,
+          "hint": "Compute the mean and population SD of Test A (\\(\\bar{x}_A = 13,\\ \\sigma_A = 2\\)) to find \\(z = \\dfrac{15 - 13}{2} = +1\\), then apply \\(x_B = \\bar{x}_B + z\\sigma_B\\).",
+          "keyPoints": [
+            {
+              "text": "equivalent score in Test B",
+              "note": "Match \\(z\\)-scores: \\(z_A = \\dfrac{15 - 13}{2} = 1 \\implies x_B = 12 + 1(4.15) \\approx 16\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate mean and population SD for Test A, and find the \\(z\\)-score of 15.",
+              "work": "\\(\\bar{x}_A = 13,\\ \\sigma_A = 2 \\implies z = \\dfrac{15 - 13}{2} = +1\\)"
+            },
+            {
+              "explain": "Calculate mean and population SD for Test B, then find the score with \\(z = +1\\).",
+              "work": "\\(\\bar{x}_B = 12,\\ \\sigma_B = \\sqrt{17.2} \\approx 4.15 \\implies x_B = 12 + 1(4.15) = 16.15 \\approx 16\\)"
+            }
+          ]
         }
       ]
     },
@@ -8834,6 +8894,34 @@
             {
               "explain": "Compute the population variance and take the square root.",
               "work": "\\(\\sigma = \\sqrt{\\dfrac{2(-2)^2 + 5(-1)^2 + 7(0)^2 + 4(1)^2 + 2(2)^2}{20}} = \\sqrt{\\dfrac{25}{20}} = \\sqrt{1.25} \\approx 1.12\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q9",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The mean of the set of scores from 0 to 20 inclusive is:",
+          "options": [
+            "\\(1\\)",
+            "\\(10\\)",
+            "\\(\\dfrac{200}{21}\\)",
+            "\\(10.5\\)"
+          ],
+          "answer": 1,
+          "hint": "There are 21 scores (including 0!), and they are symmetrically spaced from 0 to 20 — the mean is the midpoint \\(\\dfrac{0 + 20}{2}\\).",
+          "keyPoints": [
+            {
+              "text": "0 to 20 inclusive",
+              "note": "Sum \\(= 210\\), count \\(= 21\\) (including 0!), so mean \\(= \\dfrac{210}{21} = 10\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Sum the integers from 0 to 20 and divide by 21 (since 0 is included).",
+              "work": "\\(\\text{Mean} = \\dfrac{0 + 1 + \\cdots + 20}{21} = \\dfrac{210}{21} = 10\\)"
             }
           ]
         }

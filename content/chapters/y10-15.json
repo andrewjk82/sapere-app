@@ -2910,6 +2910,62 @@
               "work": "\\(P(\\text{Peach Melba}) = \\dfrac{9}{18} = \\dfrac{1}{2}\\)"
             }
           ]
+        },
+        {
+          "id": "jr2005-y10-q33bia",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Two identical cubes each have faces numbered from 0 to 5. The cubes are rolled and the score is determined as the product of the two digits on the uppermost faces. If the cubes are rolled once, what is the probability that the score is 0?",
+          "options": [
+            "\\(\\dfrac{11}{36}\\)",
+            "\\(\\dfrac{1}{3}\\)",
+            "\\(\\dfrac{1}{6}\\)",
+            "\\(\\dfrac{12}{36}\\)"
+          ],
+          "answer": 0,
+          "hint": "The product is 0 whenever AT LEAST ONE cube shows 0. Use the complement: \\(1 - P(\\text{neither is } 0) = 1 - \\dfrac{5}{6} \\times \\dfrac{5}{6}\\).",
+          "keyPoints": [
+            {
+              "text": "score is 0",
+              "note": "Complement method: \\(1 - \\dfrac{25}{36} = \\dfrac{11}{36}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the complement: 25 of the 36 outcomes have no 0, so 11 outcomes give a product of 0.",
+              "work": "\\(P(\\text{product} = 0) = 1 - \\dfrac{5 \\times 5}{36} = \\dfrac{11}{36}\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q33bib",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Two identical cubes each have faces numbered from 0 to 5, and the score is the product of the two uppermost digits. If the cubes are rolled once, what is the probability that the score is at least 16?",
+          "options": [
+            "\\(\\dfrac{1}{9}\\)",
+            "\\(\\dfrac{1}{12}\\)",
+            "\\(\\dfrac{5}{36}\\)",
+            "\\(\\dfrac{1}{6}\\)"
+          ],
+          "answer": 0,
+          "hint": "List every ordered pair from \\(\\{0,1,2,3,4,5\\}\\) whose product is \\(\\ge 16\\): \\((4,4), (4,5), (5,4), (5,5)\\).",
+          "keyPoints": [
+            {
+              "text": "at least 16",
+              "note": "Favourable pairs: \\((4,4), (4,5), (5,4), (5,5)\\) out of 36."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count the 4 pairs with product \\(\\ge 16\\) out of 36.",
+              "work": "\\(P(\\text{score} \\ge 16) = \\dfrac{4}{36} = \\dfrac{1}{9}\\)"
+            }
+          ]
         }
       ]
     },
@@ -9250,6 +9306,38 @@
               "work": "\\(P(\\text{more heads than tails}) = \\dfrac{1}{4}\\)"
             }
           ]
+        },
+        {
+          "id": "jr2005-y10-q33bii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "Two identical cubes each have faces numbered from 0 to 5, and the score on a roll is the product of the two digits. If the cubes are rolled twice and the scores for each roll are added, what is the probability of getting a total score of 41 or more?",
+          "options": [
+            "\\(\\dfrac{7}{1296}\\)",
+            "\\(\\dfrac{5}{1296}\\)",
+            "\\(\\dfrac{9}{1296}\\)",
+            "\\(\\dfrac{4}{1296}\\)"
+          ],
+          "answer": 0,
+          "hint": "The highest possible single-roll scores are 25 (1 way), 20 (2 ways), and 16 (1 way). List every ordered pair of roll scores summing to \\(\\ge 41\\): \\((25, 25), (25, 20), (20, 25), (25, 16), (16, 25)\\)!",
+          "keyPoints": [
+            {
+              "text": "total score of 41 or more",
+              "note": "Single-roll counts: \\(25\\) (1 way), \\(20\\) (2 ways), \\(16\\) (1 way). Sum products of ways over \\(36^2 = 1296\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the single-roll scores large enough to sum to \\(\\ge 41\\): \\(25\\) (1 way: \\(5\\times 5\\)), \\(20\\) (2 ways: \\(4\\times 5, 5\\times 4\\)), and \\(16\\) (1 way: \\(4\\times 4\\)).",
+              "work": "\\(\\text{Valid pairs: } (25,25),\\ (25,20),\\ (20,25),\\ (25,16),\\ (16,25)\\)"
+            },
+            {
+              "explain": "Sum the number of ways for each pair and divide by \\(36^2 = 1296\\).",
+              "work": "\\(\\text{Ways} = 1(1) + 1(2) + 2(1) + 1(1) + 1(1) = 7 \\implies P = \\dfrac{7}{1296}\\)"
+            }
+          ]
         }
       ]
     },
@@ -12368,6 +12456,34 @@
             {
               "explain": "No matter which sock is drawn first, 3 socks remain and exactly 1 matches it.",
               "work": "\\(P(\\text{matching pair}) = \\dfrac{1}{3}\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q15",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Sam holds 40 cards of which 10 are red, 10 are blue, 10 are green and 10 are yellow. Find the probability that Sam picks two cards of the same colour, if 2 cards are drawn at random.",
+          "options": [
+            "\\(\\dfrac{1}{20}\\)",
+            "\\(\\dfrac{1}{4}\\)",
+            "\\(\\dfrac{9}{156}\\)",
+            "\\(\\dfrac{9}{39}\\)"
+          ],
+          "answer": 3,
+          "hint": "Whichever card is drawn first, 39 cards remain and 9 of them have the SAME colour as the first card!",
+          "keyPoints": [
+            {
+              "text": "two cards of the same colour",
+              "note": "After the 1st card, 9 of the remaining 39 cards match its colour: \\(\\dfrac{9}{39}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate \\(4 \\times \\dfrac{10}{40} \\times \\dfrac{9}{39}\\) (or directly: 9 matching cards left out of 39).",
+              "work": "\\(P(\\text{same colour}) = 4 \\times \\dfrac{10}{40} \\times \\dfrac{9}{39} = \\dfrac{9}{39}\\)"
             }
           ]
         }

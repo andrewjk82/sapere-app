@@ -14099,6 +14099,35 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 320 164\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:310px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"58\" y1=\"132\" x2=\"58\" y2=\"34\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"58\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">N</text><line x1=\"58\" y1=\"132\" x2=\"276\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"58\" y1=\"132\" x2=\"148\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"148\" cy=\"92\" r=\"3\" fill=\"#1e293b\"/><text x=\"50\" y=\"148\" text-anchor=\"end\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">P</text><text x=\"284\" y=\"148\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">Q</text><text x=\"154\" y=\"84\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">R</text><text x=\"72\" y=\"92\" font-size=\"11.5\" font-weight=\"600\">70°</text><text x=\"114\" y=\"118\" font-size=\"11.5\" font-weight=\"600\">12 km</text><text x=\"167\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\">30 km</text></svg>"
           }
+        },
+        {
+          "id": "jr2005-y10-q34cii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 150,
+          "xp": 10,
+          "stem": "In the diagram, \\(AB = k\\), \\(\\angle ACB = \\alpha^\\circ\\), and \\(\\angle ABC = \\theta^\\circ\\). If \\(S\\) is the sum of the lengths of the chords \\(AC\\) and \\(BC\\), show that \\(S\\) is given by \\(S = \\dfrac{k}{\\sin\\alpha}(\\sin\\theta^\\circ + \\sin(\\theta + \\alpha)^\\circ)\\).",
+          "answer": "By the Sine Rule, \\(AC = \\dfrac{k\\sin\\theta}{\\sin\\alpha}\\) and \\(BC = \\dfrac{k\\sin\\angle CAB}{\\sin\\alpha}\\). Since \\(\\angle CAB = 180^\\circ - (\\theta + \\alpha)\\) and \\(\\sin(180^\\circ - (\\theta + \\alpha)) = \\sin(\\theta + \\alpha)\\), \\(BC = \\dfrac{k\\sin(\\theta + \\alpha)}{\\sin\\alpha}\\). Adding gives \\(S = AC + BC = \\dfrac{k}{\\sin\\alpha}(\\sin\\theta^\\circ + \\sin(\\theta + \\alpha)^\\circ)\\).",
+          "hint": "Express both \\(AC\\) and \\(BC\\) using the Sine Rule with \\(\\dfrac{k}{\\sin\\alpha}\\), and use \\(\\sin(180^\\circ - (\\theta + \\alpha)) = \\sin(\\theta + \\alpha)\\).",
+          "keyPoints": [
+            {
+              "text": "sum of the lengths of the chords \\(AC\\) and \\(BC\\)",
+              "note": "Use the Sine Rule for \\(AC\\) and \\(BC\\), and \\(\\angle CAB = 180^\\circ - (\\theta + \\alpha)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the Sine Rule to express \\(AC\\) and \\(BC\\) in terms of \\(k, \\alpha, \\theta\\).",
+              "work": "\\(AC = \\dfrac{k\\sin\\theta}{\\sin\\alpha}, \\qquad BC = \\dfrac{k\\sin(180^\\circ - (\\theta + \\alpha))}{\\sin\\alpha} = \\dfrac{k\\sin(\\theta + \\alpha)}{\\sin\\alpha}\\)"
+            },
+            {
+              "explain": "Add \\(AC\\) and \\(BC\\) and factor out \\(\\dfrac{k}{\\sin\\alpha}\\).",
+              "work": "\\(S = \\dfrac{k}{\\sin\\alpha}(\\sin\\theta^\\circ + \\sin(\\theta + \\alpha)^\\circ)\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 270 200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:260px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <circle cx=\"135\" cy=\"100\" r=\"76\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <polygon points=\"122,25 65,128 192,150\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n  <text x=\"116\" y=\"18\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"700\">C</text>\n  <text x=\"54\" y=\"136\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"700\">A</text>\n  <text x=\"200\" y=\"164\" font-size=\"12.5\" font-weight=\"700\">B</text>\n  <text x=\"126\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\">α°</text>\n  <text x=\"172\" y=\"142\" text-anchor=\"end\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\">θ°</text>\n  <text x=\"122\" y=\"156\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">k</text>\n</svg>"
+          }
         }
       ]
     },
@@ -15747,6 +15776,34 @@
             {
               "explain": "Since \\(\\cos\\theta < 0\\), \\(\\theta\\) lies in Quadrant 2 (obtuse).",
               "work": "\\(\\theta = 180^\\circ - 60^\\circ = 120^\\circ\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q11",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Given \\(\\cos\\theta = -\\dfrac{1}{\\sqrt{2}}\\), where \\(0^\\circ \\le \\theta \\le 180^\\circ\\), then the value of \\(\\theta\\) is:",
+          "options": [
+            "\\(30^\\circ\\)",
+            "\\(45^\\circ\\)",
+            "\\(60^\\circ\\)",
+            "\\(135^\\circ\\)"
+          ],
+          "answer": 3,
+          "hint": "Cosine is negative in Quadrant 2 (obtuse), with related acute angle \\(\\cos^{-1}\\left(\\dfrac{1}{\\sqrt{2}}\\right) = 45^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\cos\\theta = -\\dfrac{1}{\\sqrt{2}}\\)",
+              "note": "Quadrant 2 obtuse angle: \\(180^\\circ - 45^\\circ = 135^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the Quadrant 2 angle with reference angle \\(45^\\circ\\).",
+              "work": "\\(\\theta = 180^\\circ - 45^\\circ = 135^\\circ\\)"
             }
           ]
         }
@@ -18500,6 +18557,41 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 320 164\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:310px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"58\" y1=\"132\" x2=\"58\" y2=\"34\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"58\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">N</text><line x1=\"58\" y1=\"132\" x2=\"276\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"58\" y1=\"132\" x2=\"148\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"148\" cy=\"92\" r=\"3\" fill=\"#1e293b\"/><text x=\"50\" y=\"148\" text-anchor=\"end\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">P</text><text x=\"284\" y=\"148\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">Q</text><text x=\"154\" y=\"84\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">R</text><text x=\"72\" y=\"92\" font-size=\"11.5\" font-weight=\"600\">70°</text><text x=\"114\" y=\"118\" font-size=\"11.5\" font-weight=\"600\">12 km</text><text x=\"167\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\">30 km</text></svg>"
           }
+        },
+        {
+          "id": "jr2005-y10-q33di",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "A lighthouse is 10 km North-West of a ship travelling due West at 16 km/hour. How far is the ship from the lighthouse 45 minutes later? Answer correct to 2 decimal places.",
+          "options": [
+            "\\(8.62\\text{ km}\\)",
+            "\\(15.62\\text{ km}\\)",
+            "\\(7.43\\text{ km}\\)",
+            "\\(9.12\\text{ km}\\)"
+          ],
+          "answer": 0,
+          "hint": "In 45 minutes (\\(\\dfrac{3}{4}\\) hour), the ship travels \\(16 \\times \\dfrac{3}{4} = 12\\text{ km}\\) due West. The angle between NW and due West is \\(45^\\circ\\) — apply the Cosine Rule!",
+          "keyPoints": [
+            {
+              "text": "45 minutes later",
+              "note": "Distance travelled \\(= 16 \\times 0.75 = 12\\text{ km}\\); included angle \\(= 45^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the distance travelled by the ship in 45 minutes.",
+              "work": "\\(SS' = 16 \\times \\dfrac{45}{60} = 12\\text{ km}\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 310 180\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs>\n  <!-- S=(235,148), S'=(65,148), L=(135,48) -->\n  <line x1=\"235\" y1=\"148\" x2=\"235\" y2=\"68\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\" marker-end=\"url(#arr)\"/>\n  <line x1=\"65\" y1=\"148\" x2=\"65\" y2=\"68\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\" marker-end=\"url(#arr)\"/>\n  <text x=\"235\" y=\"60\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">N</text>\n  <text x=\"65\" y=\"60\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">N</text>\n  <polygon points=\"235,148 65,148 135,48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n  <line x1=\"65\" y1=\"148\" x2=\"135\" y2=\"48\" stroke=\"#dc2626\" stroke-width=\"2.5\"/>\n  <text x=\"135\" y=\"38\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\">L</text>\n  <text x=\"245\" y=\"156\" font-size=\"12.5\" font-weight=\"700\">S</text>\n  <text x=\"54\" y=\"156\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"700\">S′</text>\n  <text x=\"150\" y=\"166\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\">12 km</text>\n  <text x=\"196\" y=\"92\" font-size=\"11.5\" font-weight=\"600\">10 km</text>\n  <text x=\"206\" y=\"140\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">45°</text>\n  <text x=\"108\" y=\"108\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">8.62 km</text>\n  <text x=\"72\" y=\"102\" font-size=\"10.5\" font-weight=\"700\" fill=\"#16a34a\">35°</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Apply the Cosine Rule with sides \\(10\\text{ km}\\), \\(12\\text{ km}\\), and included angle \\(45^\\circ\\).",
+              "work": "\\(x^2 = 10^2 + 12^2 - 2(10)(12)\\cos 45^\\circ \\approx 74.294 \\implies x \\approx 8.62\\text{ km}\\)"
+            }
+          ]
         }
       ]
     },
@@ -19753,6 +19845,41 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 290 174\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:280px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"65,142 235,142 155,34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"100\" y=\"80\" text-anchor=\"end\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">8</text><text x=\"150\" y=\"160\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">9</text><text x=\"205\" y=\"80\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">10</text><text x=\"98\" y=\"134\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">θ</text></svg>"
           }
+        },
+        {
+          "id": "jr2005-y10-q33dii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "A lighthouse \\(L\\) is 10 km North-West of a ship’s starting point \\(S\\). After the ship travels 12 km due West to \\(S'\\), it is \\(8.62\\text{ km}\\) from the lighthouse. What is the true bearing of the lighthouse from the ship then (to the nearest degree)?",
+          "options": [
+            "\\(035^\\circ\\text{T}\\)",
+            "\\(055^\\circ\\text{T}\\)",
+            "\\(325^\\circ\\text{T}\\)",
+            "\\(125^\\circ\\text{T}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the Cosine Rule in \\(\\triangle LSS'\\) to find \\(\\angle LS'S \\approx 55^\\circ\\). Since \\(S\\) is due East (\\(090^\\circ\\)) of \\(S'\\) and \\(L\\) is north of \\(S'S\\), subtract \\(55^\\circ\\) from \\(90^\\circ\\)!",
+          "keyPoints": [
+            {
+              "text": "true bearing of the lighthouse from the ship",
+              "note": "\\(\\angle LS'S \\approx 55^\\circ\\); bearing from North is \\(90^\\circ - 55^\\circ = 035^\\circ\\text{T}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(\\angle LS'S\\) using the Cosine Rule in \\(\\triangle LSS'\\).",
+              "work": "\\(\\cos\\angle LS'S = \\dfrac{8.619^2 + 12^2 - 10^2}{2(8.619)(12)} \\approx 0.5718 \\implies \\angle LS'S \\approx 55.1^\\circ\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 310 180\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs>\n  <!-- S=(235,148), S'=(65,148), L=(135,48) -->\n  <line x1=\"235\" y1=\"148\" x2=\"235\" y2=\"68\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\" marker-end=\"url(#arr)\"/>\n  <line x1=\"65\" y1=\"148\" x2=\"65\" y2=\"68\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\" marker-end=\"url(#arr)\"/>\n  <text x=\"235\" y=\"60\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">N</text>\n  <text x=\"65\" y=\"60\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">N</text>\n  <polygon points=\"235,148 65,148 135,48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n  <line x1=\"65\" y1=\"148\" x2=\"135\" y2=\"48\" stroke=\"#dc2626\" stroke-width=\"2.5\"/>\n  <text x=\"135\" y=\"38\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\">L</text>\n  <text x=\"245\" y=\"156\" font-size=\"12.5\" font-weight=\"700\">S</text>\n  <text x=\"54\" y=\"156\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"700\">S′</text>\n  <text x=\"150\" y=\"166\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\">12 km</text>\n  <text x=\"196\" y=\"92\" font-size=\"11.5\" font-weight=\"600\">10 km</text>\n  <text x=\"206\" y=\"140\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">45°</text>\n  <text x=\"108\" y=\"108\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">8.62 km</text>\n  <text x=\"72\" y=\"102\" font-size=\"10.5\" font-weight=\"700\" fill=\"#16a34a\">35°</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Since \\(S'S\\) points due East (\\(090^\\circ\\)), subtract \\(55.1^\\circ\\) from \\(90^\\circ\\) to get the true bearing from North.",
+              "work": "\\(\\text{Bearing} = 90^\\circ - 55.1^\\circ = 34.9^\\circ \\approx 035^\\circ\\text{T}\\text{ (N }35^\\circ\\text{ E)}\\)"
+            }
+          ]
         }
       ]
     },
@@ -24259,6 +24386,34 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 310 172\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"62,140 258,140 112,32\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"118\" y=\"64\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">60°</text><text x=\"76\" y=\"84\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">8 cm</text><text x=\"196\" y=\"76\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x cm</text><text x=\"160\" y=\"158\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">y cm</text></svg>"
           }
+        },
+        {
+          "id": "jr2005-y10-q22",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The area of a triangle \\(ABC\\), where \\(AB = 5\\text{ cm}\\), \\(BC = 4\\text{ cm}\\) and \\(\\angle ABC = 30^\\circ\\), is:",
+          "options": [
+            "\\(5\\text{ cm}^2\\)",
+            "\\(10\\text{ cm}^2\\)",
+            "\\(10\\sqrt{3}\\text{ cm}^2\\)",
+            "\\(\\dfrac{10}{\\sqrt{3}}\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(A = \\dfrac{1}{2}ab\\sin C\\) with \\(\\sin 30^\\circ = \\dfrac{1}{2}\\).",
+          "keyPoints": [
+            {
+              "text": "area of a triangle \\(ABC\\)",
+              "note": "\\(A = \\dfrac{1}{2}(5)(4)\\sin 30^\\circ = 10 \\times \\dfrac{1}{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the sine area formula.",
+              "work": "\\(A = \\dfrac{1}{2}(5)(4)\\sin 30^\\circ = 10 \\times \\dfrac{1}{2} = 5\\text{ cm}^2\\)"
+            }
+          ]
         }
       ]
     },

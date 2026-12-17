@@ -6955,6 +6955,34 @@
               "work": "\\(\\text{Length} = 3(24) - 10 = 62\\text{ cm}, \\qquad \\text{Width} = 24 - 10 = 14\\text{ cm}\\)"
             }
           ]
+        },
+        {
+          "id": "jr2005-y10-q26",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The quadratic formula is given by \\(x = \\dfrac{-b \\pm \\sqrt{\\Delta}}{2a}\\), where \\(\\Delta = b^2 - 4ac\\) (with rational coefficients \\(a, b, c\\)). What type of roots occur when \\(\\Delta = 0\\)?",
+          "options": [
+            "Equal and rational roots",
+            "Unequal and rational roots",
+            "Equal and irrational roots",
+            "Unequal and irrational roots"
+          ],
+          "answer": 0,
+          "hint": "When \\(\\Delta = 0\\), \\(\\pm\\sqrt{0} = 0\\), leaving a single repeated root \\(x = -\\dfrac{b}{2a}\\).",
+          "keyPoints": [
+            {
+              "text": "when \\(\\Delta = 0\\)",
+              "note": "\\(\\Delta = 0 \\implies x = -\\dfrac{b}{2a}\\) (two equal rational roots)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(\\Delta = 0\\) into the quadratic formula.",
+              "work": "\\(x = \\dfrac{-b \\pm 0}{2a} = -\\dfrac{b}{2a} \\implies \\text{equal and rational roots}\\)"
+            }
+          ]
         }
       ]
     },

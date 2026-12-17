@@ -398,6 +398,34 @@
               "work": "\\(\\dfrac{6.2}{7.8} = 0.79487\\ldots \\approx 0.8\\)"
             }
           ]
+        },
+        {
+          "id": "jr2005-y10-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Evaluate \\(3.1 - 0.1 \\times 10\\).",
+          "options": [
+            "\\(0.21\\)",
+            "\\(2.1\\)",
+            "\\(21\\)",
+            "\\(30\\)"
+          ],
+          "answer": 1,
+          "hint": "Follow order of operations (BODMAS): multiply \\(0.1 \\times 10\\) BEFORE subtracting.",
+          "keyPoints": [
+            {
+              "text": "\\(3.1 - 0.1 \\times 10\\)",
+              "note": "Multiply first: \\(0.1 \\times 10 = 1\\), then subtract from \\(3.1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply first, then subtract.",
+              "work": "\\(3.1 - (0.1 \\times 10) = 3.1 - 1 = 2.1\\)"
+            }
+          ]
         }
       ]
     },
@@ -833,6 +861,38 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 220 160\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:210px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <ellipse cx=\"110\" cy=\"28\" rx=\"44\" ry=\"11\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <path d=\"M 66 28 Q 66 56 96 64 L 96 106 Q 66 114 66 140\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <path d=\"M 154 28 Q 154 56 124 64 L 124 106 Q 154 114 154 140\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <ellipse cx=\"110\" cy=\"140\" rx=\"44\" ry=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n</svg>"
           }
+        },
+        {
+          "id": "jr2005-y10-q30",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "The length of the side of the smallest square which will enclose three non-overlapping discs, each of radius 1 unit, is:",
+          "options": [
+            "\\(4\\)",
+            "\\(2 + \\sqrt{3}\\)",
+            "\\(\\dfrac{4 + \\sqrt{2} + \\sqrt{6}}{2}\\)",
+            "\\(3 + \\sqrt{2}\\)"
+          ],
+          "answer": 2,
+          "hint": "Place the three centres in an equilateral triangle of side 2 rotated by \\(15^\\circ\\) relative to the square’s sides: the side length is \\(2 + 2\\cos 15^\\circ = 2 + \\dfrac{\\sqrt{6} + \\sqrt{2}}{2}\\).",
+          "keyPoints": [
+            {
+              "text": "smallest square which will enclose three non-overlapping discs",
+              "note": "Tilted equilateral triangle of centres gives side \\(s = 2 + 2\\cos 15^\\circ = \\dfrac{4 + \\sqrt{2} + \\sqrt{6}}{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "By symmetry, the three unit-disc centres form an equilateral triangle of side 2 whose sides make \\(15^\\circ\\) with the square’s edges. The horizontal span of the centres is \\(2\\cos 15^\\circ\\).",
+              "work": "\\(s = 1 + 2\\cos 15^\\circ + 1 = 2 + 2\\cos 15^\\circ\\)"
+            },
+            {
+              "explain": "Substitute exact \\(\\cos 15^\\circ = \\dfrac{\\sqrt{6} + \\sqrt{2}}{4}\\) and combine into a single fraction.",
+              "work": "\\(s = 2 + \\dfrac{\\sqrt{6} + \\sqrt{2}}{2} = \\dfrac{4 + \\sqrt{2} + \\sqrt{6}}{2}\\)"
+            }
+          ]
         }
       ]
     }

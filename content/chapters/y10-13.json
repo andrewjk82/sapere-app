@@ -6132,6 +6132,152 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 280 174\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:270px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><circle cx=\"175\" cy=\"86\" r=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"65\" y1=\"142\" x2=\"175\" y2=\"142\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"65\" y1=\"142\" x2=\"227\" y2=\"66\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"175\" y1=\"142\" x2=\"227\" y2=\"66\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"128\" y1=\"116\" x2=\"175\" y2=\"142\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"120\" y1=\"136\" x2=\"120\" y2=\"148\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"196\" y1=\"101\" x2=\"206\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"54\" y=\"148\" text-anchor=\"end\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"118\" y=\"110\" text-anchor=\"end\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"236\" y=\"68\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">C</text><text x=\"175\" y=\"160\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">T</text><text x=\"208\" y=\"90\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\">25°</text><text x=\"128\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x</text></svg>"
           }
+        },
+        {
+          "id": "jr2005-y10-q19",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "A circle with centre \\(O\\) is drawn below. Which of the following properties gives the correct relationship between \\(x\\) and \\(y\\)?",
+          "options": [
+            "\\(2x = y\\) [The angle at the circumference is twice the angle at the centre standing on the same arc.]",
+            "\\(2x = y\\) [The angle at the centre is twice the angle at the circumference standing on the same arc.]",
+            "\\(x = y\\) [The angle at the circumference is equal to the angle at the centre standing on the same arc.]",
+            "\\(x = 2y\\) [The exterior angle of a triangle is equal to the sum of the opposite two interior angles.]"
+          ],
+          "answer": 1,
+          "hint": "Angle \\(y\\) is at the CENTRE \\(O\\) and angle \\(x\\) is at the CIRCUMFERENCE standing on the same arc: the angle at the centre is twice the angle at the circumference (\\(y = 2x\\)).",
+          "keyPoints": [
+            {
+              "text": "relationship between \\(x\\) and \\(y\\)",
+              "note": "Central angle \\(y\\) is twice circumference angle \\(x\\): \\(2x = y\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "By the angle at the centre theorem, the central angle \\(y\\) equals twice the angle at the circumference \\(x\\).",
+              "work": "\\(y = 2x\\text{ (angle at centre is twice angle at circumference standing on the same arc)}\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 280 178\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:260px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><circle cx=\"140\" cy=\"94\" r=\"66\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\"/><line x1=\"135\" y1=\"28\" x2=\"145\" y2=\"160\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"135\" y1=\"28\" x2=\"196\" y2=\"128\" stroke=\"#2563eb\" stroke-width=\"2.3\"/><line x1=\"140\" y1=\"94\" x2=\"196\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"2.3\"/><circle cx=\"140\" cy=\"94\" r=\"2.8\" fill=\"#dc2626\"/><text x=\"128\" y=\"98\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"700\">O</text><text x=\"148\" y=\"66\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#2563eb\">x</text><text x=\"150\" y=\"118\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">y</text></svg>"
+              }
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 280 178\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:260px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><circle cx=\"140\" cy=\"94\" r=\"66\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\"/><line x1=\"135\" y1=\"28\" x2=\"145\" y2=\"160\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"135\" y1=\"28\" x2=\"196\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"140\" y1=\"94\" x2=\"196\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"140\" cy=\"94\" r=\"2.8\" fill=\"#dc2626\"/><text x=\"128\" y=\"98\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"700\">O</text><text x=\"148\" y=\"66\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x</text><text x=\"150\" y=\"118\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">y</text></svg>"
+          }
+        },
+        {
+          "id": "jr2005-y10-q34ci",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "In the diagram below, points \\(A, B\\) and \\(C\\) lie on a circle. The length of the chord \\(AB\\) is a constant, \\(k\\). Let \\(\\angle ACB = \\alpha^\\circ\\) and \\(\\angle ABC = \\theta^\\circ\\). Explain why \\(\\alpha^\\circ\\) is a constant.",
+          "answer": "Because the chord \\(AB\\) has constant length \\(k\\) on a fixed circle, all angles subtended by the same chord (arc) \\(AB\\) at the circumference in the same segment are equal; therefore \\(\\alpha^\\circ\\) is constant.",
+          "hint": "Recall the circle geometry theorem about angles subtended by a fixed chord at the circumference in the same segment.",
+          "keyPoints": [
+            {
+              "text": "Explain why \\(\\alpha^\\circ\\) is a constant",
+              "note": "Angles at the circumference standing on the same chord/arc in the same segment are equal."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "State the angles-in-the-same-segment theorem.",
+              "work": "\\(\\text{Angles subtended by fixed chord } AB \\text{ at the circumference in the same segment are equal} \\implies \\alpha^\\circ \\text{ is constant.}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 270 200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:260px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <circle cx=\"135\" cy=\"100\" r=\"76\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <polygon points=\"122,25 65,128 192,150\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n  <text x=\"116\" y=\"18\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"700\">C</text>\n  <text x=\"54\" y=\"136\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"700\">A</text>\n  <text x=\"200\" y=\"164\" font-size=\"12.5\" font-weight=\"700\">B</text>\n  <text x=\"126\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\">α°</text>\n  <text x=\"172\" y=\"142\" text-anchor=\"end\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\">θ°</text>\n  <text x=\"122\" y=\"156\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">k</text>\n</svg>"
+          }
+        },
+        {
+          "id": "jr2005-y10-q34di",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "In the diagram below, \\(AC\\) is the diameter of the circle \\(AECFG\\) with centre \\(O\\) and \\(BD\\) is a tangent to the circle at \\(C\\). State why \\(\\angle FEC = \\angle FCD\\).",
+          "answer": "Angle between a tangent (\\(CD\\)) and a chord (\\(CF\\)) at the point of contact equals the angle in the alternate segment (\\(\\angle FEC\\)).",
+          "hint": "Look at tangent \\(CD\\) and chord \\(CF\\) — which circle geometry theorem relates \\(\\angle FCD\\) to \\(\\angle FEC\\)?",
+          "keyPoints": [
+            {
+              "text": "\\(\\angle FEC = \\angle FCD\\)",
+              "note": "Alternate segment theorem between tangent \\(CD\\) and chord \\(CF\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the alternate segment theorem to tangent \\(CD\\) and chord \\(CF\\).",
+              "work": "\\(\\angle FEC = \\angle FCD\\text{ (angle between tangent and chord equals angle in alternate segment)}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 330 210\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:320px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <!-- O=(118,104), r=68. A=(118,36), C=(118,172), D=(34,172), B=(272,172) -->\n  <!-- F on AD & circle: AD slope = 136/84 -> t=0.69 gives F=(60,136). E on AB & circle: E=(184,108). G=(56,68), H=(96,136) -->\n  <circle cx=\"118\" cy=\"104\" r=\"68\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.9\"/>\n  <line x1=\"34\" y1=\"172\" x2=\"272\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"118\" y1=\"36\" x2=\"118\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n  <line x1=\"118\" y1=\"36\" x2=\"34\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"118\" y1=\"36\" x2=\"272\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"56\" y1=\"68\" x2=\"272\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"56\" y1=\"68\" x2=\"118\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"96\" y1=\"136\" x2=\"272\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <circle cx=\"118\" cy=\"104\" r=\"2.6\" fill=\"#dc2626\"/>\n  <text x=\"118\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">A</text>\n  <text x=\"118\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">C</text>\n  <text x=\"26\" y=\"176\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\">D</text>\n  <text x=\"280\" y=\"176\" font-size=\"12\" font-weight=\"700\">B</text>\n  <text x=\"46\" y=\"66\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\">G</text>\n  <text x=\"54\" y=\"138\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\">F</text>\n  <text x=\"192\" y=\"106\" font-size=\"12\" font-weight=\"700\">E</text>\n  <text x=\"110\" y=\"102\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\">O</text>\n  <text x=\"88\" y=\"142\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\">H</text>\n  <text x=\"184\" y=\"134\" font-size=\"11.5\" font-weight=\"700\">I</text>\n</svg>"
+          }
+        },
+        {
+          "id": "jr2005-y10-q34dii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 150,
+          "xp": 10,
+          "stem": "In the diagram, \\(AC\\) is the diameter of circle \\(AECFG\\) with centre \\(O\\), \\(BD\\) is tangent at \\(C\\), and \\(\\angle FEC = \\angle FCD\\). Hence prove that \\(DFEB\\) is a cyclic quadrilateral.",
+          "answer": "Join \\(FC, FE, EC\\). Since \\(AC\\) is a diameter, \\(\\angle AFC = 90^\\circ\\) and \\(\\angle AEC = 90^\\circ\\) (angle in a semicircle). Thus \\(\\angle DFC = 90^\\circ\\), so in \\(\\triangle FCD\\), \\(\\angle FDC = 90^\\circ - \\angle FCD\\). Also \\(\\angle AEF = \\angle AEC - \\angle FEC = 90^\\circ - \\angle FEC\\). Since \\(\\angle FCD = \\angle FEC\\), we get \\(\\angle FDC = \\angle AEF\\). Because exterior angle \\(\\angle AEF\\) equals interior opposite angle \\(\\angle FDB\\), \\(DFEB\\) is cyclic.",
+          "hint": "Use \\(\\angle AFC = \\angle AEC = 90^\\circ\\) (angles in a semicircle) to show exterior angle \\(\\angle AEF = 90^\\circ - \\angle FEC\\) equals interior opposite angle \\(\\angle FDC = 90^\\circ - \\angle FCD\\).",
+          "keyPoints": [
+            {
+              "text": "prove that \\(DFEB\\) is a cyclic quadrilateral",
+              "note": "Show exterior angle \\(\\angle AEF\\) equals interior opposite angle \\(\\angle FDB\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since \\(AC\\) is a diameter, \\(\\angle AFC = \\angle AEC = 90^\\circ\\) (angle in a semicircle).",
+              "work": "\\(\\angle FDC = 90^\\circ - \\angle FCD\\text{ (in right }\\triangle FCD\\text{)}, \\qquad \\angle AEF = 90^\\circ - \\angle FEC\\)"
+            },
+            {
+              "explain": "Use \\(\\angle FCD = \\angle FEC\\) from part (i) to conclude \\(\\angle FDC = \\angle AEF\\).",
+              "work": "\\(\\angle FDB = \\angle AEF \\implies DFEB \\text{ is cyclic (exterior angle equals interior opposite angle)}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 330 210\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:320px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <!-- O=(118,104), r=68. A=(118,36), C=(118,172), D=(34,172), B=(272,172) -->\n  <!-- F on AD & circle: AD slope = 136/84 -> t=0.69 gives F=(60,136). E on AB & circle: E=(184,108). G=(56,68), H=(96,136) -->\n  <circle cx=\"118\" cy=\"104\" r=\"68\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.9\"/>\n  <line x1=\"34\" y1=\"172\" x2=\"272\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"118\" y1=\"36\" x2=\"118\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n  <line x1=\"118\" y1=\"36\" x2=\"34\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"118\" y1=\"36\" x2=\"272\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"56\" y1=\"68\" x2=\"272\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"56\" y1=\"68\" x2=\"118\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"96\" y1=\"136\" x2=\"272\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <circle cx=\"118\" cy=\"104\" r=\"2.6\" fill=\"#dc2626\"/>\n  <text x=\"118\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">A</text>\n  <text x=\"118\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">C</text>\n  <text x=\"26\" y=\"176\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\">D</text>\n  <text x=\"280\" y=\"176\" font-size=\"12\" font-weight=\"700\">B</text>\n  <text x=\"46\" y=\"66\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\">G</text>\n  <text x=\"54\" y=\"138\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\">F</text>\n  <text x=\"192\" y=\"106\" font-size=\"12\" font-weight=\"700\">E</text>\n  <text x=\"110\" y=\"102\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\">O</text>\n  <text x=\"88\" y=\"142\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\">H</text>\n  <text x=\"184\" y=\"134\" font-size=\"11.5\" font-weight=\"700\">I</text>\n</svg>"
+          }
+        },
+        {
+          "id": "jr2005-y10-q34diii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 150,
+          "xp": 10,
+          "stem": "In the same diagram (\\(AC\\) is diameter with centre \\(O\\), \\(BD\\) tangent at \\(C\\), \\(G, O, I, B\\) collinear, \\(H\\) on \\(GC\\)), if \\(\\angle BHC = 45^\\circ\\), prove that \\(\\angle HBG = \\angle HBC\\).",
+          "answer": "In \\(\\triangle HBG\\), exterior angle \\(\\angle BHC = 45^\\circ = \\angle BGC + \\angle HBG\\). Since \\(OC \\perp CB\\) (radius \\(\\perp\\) tangent) and \\(G, H\\) lie on the \\(D\\)-side of \\(AC\\), \\(\\angle HCB = 90^\\circ + \\angle ACG\\). By the angle sum of \\(\\triangle HBC\\), \\((90^\\circ + \\angle ACG) + \\angle HBC + 45^\\circ = 180^\\circ \\implies \\angle HBC + \\angle ACG = 45^\\circ\\). Since \\(OG = OC\\) (radii), \\(\\angle ACG = \\angle OGC = \\angle BGC\\). Therefore \\(\\angle BGC + \\angle HBG = 45^\\circ = \\angle HBC + \\angle BGC \\implies \\angle HBG = \\angle HBC\\).",
+          "hint": "Express \\(45^\\circ\\) in two ways: first as exterior angle \\(\\angle BHC = \\angle BGC + \\angle HBG\\) in \\(\\triangle HBG\\), and second from \\(\\triangle HBC\\) using \\(\\angle HCB = 90^\\circ + \\angle ACG\\) and isosceles \\(\\triangle OGC\\) (\\(OG = OC\\)).",
+          "keyPoints": [
+            {
+              "text": "prove that \\(\\angle HBG = \\angle HBC\\)",
+              "note": "Use exterior angle \\(\\angle BHC = \\angle BGC + \\angle HBG = 45^\\circ\\) and \\(\\triangle HBC\\) with \\(OG = OC\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In \\(\\triangle HBG\\), apply the exterior angle theorem to \\(\\angle BHC = 45^\\circ\\).",
+              "work": "\\(\\angle BGC + \\angle HBG = 45^\\circ\\)"
+            },
+            {
+              "explain": "Since \\(OC \\perp CB\\) (radius \\(\\perp\\) tangent) and \\(G, H\\) lie on the \\(D\\)-side of \\(AC\\), \\(\\angle HCB = 90^\\circ + \\angle ACG\\). Apply the \\(180^\\circ\\) angle sum in \\(\\triangle HBC\\).",
+              "work": "\\((90^\\circ + \\angle ACG) + \\angle HBC + 45^\\circ = 180^\\circ \\implies \\angle HBC + \\angle ACG = 45^\\circ\\)"
+            },
+            {
+              "explain": "Since \\(OG = OC\\) (radii), \\(\\angle ACG = \\angle BGC\\). Equate the two sums of \\(45^\\circ\\).",
+              "work": "\\(\\angle BGC + \\angle HBG = \\angle HBC + \\angle BGC \\implies \\angle HBG = \\angle HBC\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 330 210\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:320px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <!-- O=(118,104), r=68. A=(118,36), C=(118,172), D=(34,172), B=(272,172) -->\n  <!-- F on AD & circle: AD slope = 136/84 -> t=0.69 gives F=(60,136). E on AB & circle: E=(184,108). G=(56,68), H=(96,136) -->\n  <circle cx=\"118\" cy=\"104\" r=\"68\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.9\"/>\n  <line x1=\"34\" y1=\"172\" x2=\"272\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"118\" y1=\"36\" x2=\"118\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n  <line x1=\"118\" y1=\"36\" x2=\"34\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"118\" y1=\"36\" x2=\"272\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"56\" y1=\"68\" x2=\"272\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"56\" y1=\"68\" x2=\"118\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"96\" y1=\"136\" x2=\"272\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <circle cx=\"118\" cy=\"104\" r=\"2.6\" fill=\"#dc2626\"/>\n  <text x=\"118\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">A</text>\n  <text x=\"118\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">C</text>\n  <text x=\"26\" y=\"176\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\">D</text>\n  <text x=\"280\" y=\"176\" font-size=\"12\" font-weight=\"700\">B</text>\n  <text x=\"46\" y=\"66\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\">G</text>\n  <text x=\"54\" y=\"138\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\">F</text>\n  <text x=\"192\" y=\"106\" font-size=\"12\" font-weight=\"700\">E</text>\n  <text x=\"110\" y=\"102\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\">O</text>\n  <text x=\"88\" y=\"142\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\">H</text>\n  <text x=\"184\" y=\"134\" font-size=\"11.5\" font-weight=\"700\">I</text>\n</svg>"
+          }
         }
       ]
     },

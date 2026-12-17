@@ -3663,6 +3663,62 @@
               "work": "\\((9ab)^2 = 81a^2b^2 \\ne 18a^2b^2\\)"
             }
           ]
+        },
+        {
+          "id": "jr2005-y10-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "\\(2x - (x - 3)\\) can be simplified to:",
+          "options": [
+            "\\(x - 3\\)",
+            "\\(x + 3\\)",
+            "\\(2x + 3\\)",
+            "\\(2x - 3\\)"
+          ],
+          "answer": 1,
+          "hint": "Distribute the minus sign to BOTH terms inside the bracket: \\(-(x - 3) = -x + 3\\).",
+          "keyPoints": [
+            {
+              "text": "\\(2x - (x - 3)\\)",
+              "note": "Subtracting \\(-3\\) becomes \\(+3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the bracket and collect like terms.",
+              "work": "\\(2x - x + 3 = x + 3\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q29",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "An equivalent form of \\(\\alpha^2 + \\beta^2 + \\gamma^2\\) is given by:",
+          "options": [
+            "\\((\\alpha + \\beta + \\gamma)^2 - 2(\\alpha\\beta + \\alpha\\gamma + \\beta\\gamma)\\)",
+            "\\((\\alpha + \\beta + \\gamma)^2 + 2(\\alpha\\beta + \\alpha\\gamma + \\beta\\gamma)\\)",
+            "\\((\\alpha + \\beta + \\gamma)^2 - 2(\\alpha\\beta - \\alpha\\gamma - \\beta\\gamma)\\)",
+            "\\((\\alpha + \\beta + \\gamma)^2 + 2(\\alpha\\beta - \\alpha\\gamma - \\beta\\gamma)\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand \\((\\alpha + \\beta + \\gamma)^2 = \\alpha^2 + \\beta^2 + \\gamma^2 + 2(\\alpha\\beta + \\alpha\\gamma + \\beta\\gamma)\\) and rearrange.",
+          "keyPoints": [
+            {
+              "text": "\\(\\alpha^2 + \\beta^2 + \\gamma^2\\)",
+              "note": "Subtract the cross-product terms \\(2(\\alpha\\beta + \\alpha\\gamma + \\beta\\gamma)\\) from \\((\\alpha + \\beta + \\gamma)^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand \\((\\alpha + \\beta + \\gamma)^2\\) and isolate \\(\\alpha^2 + \\beta^2 + \\gamma^2\\).",
+              "work": "\\(\\alpha^2 + \\beta^2 + \\gamma^2 = (\\alpha + \\beta + \\gamma)^2 - 2(\\alpha\\beta + \\alpha\\gamma + \\beta\\gamma)\\)"
+            }
+          ]
         }
       ]
     },
@@ -12812,6 +12868,38 @@
             {
               "explain": "Multiply by \\(n\\) and subtract \\(a\\).",
               "work": "\\(a + b = m^2n \\implies b = m^2n - a\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "If \\(\\dfrac{m}{m + 2n} = -3\\), then the value of \\(\\dfrac{m}{n}\\) is:",
+          "options": [
+            "\\(-\\dfrac{3}{2}\\)",
+            "\\(\\dfrac{3}{2}\\)",
+            "\\(\\dfrac{2}{3}\\)",
+            "\\(-\\dfrac{2}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply both sides by \\((m + 2n)\\), collect \\(m\\) terms on one side and \\(n\\) terms on the other, then form \\(\\dfrac{m}{n}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{m}{m + 2n} = -3\\)",
+              "note": "Cross-multiply to get \\(m = -3m - 6n \\implies 4m = -6n\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides by \\(m + 2n\\) and collect \\(m\\) terms.",
+              "work": "\\(m = -3(m + 2n) = -3m - 6n \\implies 4m = -6n\\)"
+            },
+            {
+              "explain": "Divide by \\(4n\\) to find \\(\\dfrac{m}{n}\\).",
+              "work": "\\(\\dfrac{m}{n} = -\\dfrac{6}{4} = -\\dfrac{3}{2}\\)"
             }
           ]
         }

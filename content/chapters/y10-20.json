@@ -1948,6 +1948,38 @@
               "work": "\\(\\text{Domain: } x \\in \\mathbb{R}, \\qquad \\text{Range: } y \\le 4\\)"
             }
           ]
+        },
+        {
+          "id": "jr2005-y10-q31c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Find the domain and range for the function \\(f(x) = \\dfrac{1}{\\sqrt{4 - x^2}}\\).",
+          "options": [
+            "Domain: \\(-2 < x < 2\\), Range: \\(y \\ge \\dfrac{1}{2}\\)",
+            "Domain: \\(-2 \\le x \\le 2\\), Range: \\(y \\ge \\dfrac{1}{2}\\)",
+            "Domain: \\(-2 < x < 2\\), Range: \\(y > 0\\)",
+            "Domain: \\(x \\ne \\pm 2\\), Range: \\(y \\ge \\dfrac{1}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "The expression inside the square root in the denominator must be STRICTLY POSITIVE: \\(4 - x^2 > 0\\). For the range, the maximum of \\(\\sqrt{4 - x^2}\\) is \\(2\\) (at \\(x = 0\\)), giving the minimum of \\(f(x)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(f(x) = \\dfrac{1}{\\sqrt{4 - x^2}}\\)",
+              "note": "Require \\(4 - x^2 > 0 \\implies -2 < x < 2\\); since \\(0 < \\sqrt{4 - x^2} \\le 2\\), \\(y \\ge \\dfrac{1}{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Require \\(4 - x^2 > 0\\) (strictly positive since it is in the denominator under a square root).",
+              "work": "\\(4 - x^2 > 0 \\implies -2 < x < 2\\)"
+            },
+            {
+              "explain": "Since \\(0 < \\sqrt{4 - x^2} \\le 2\\), taking the reciprocal gives \\(y \\ge \\dfrac{1}{2}\\).",
+              "work": "\\(\\text{Domain: } -2 < x < 2, \\qquad \\text{Range: } y \\ge \\dfrac{1}{2}\\)"
+            }
+          ]
         }
       ]
     }

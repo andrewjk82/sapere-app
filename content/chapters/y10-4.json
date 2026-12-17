@@ -1274,6 +1274,118 @@
               "work": "\\(M = \\left(\\dfrac{7 + (-5)}{2},\\ \\dfrac{12 + 3}{2}\\right) = \\left(1,\\ 7.5\\right)\\)"
             }
           ]
+        },
+        {
+          "id": "jr2005-y10-q32bi",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "\\(AB\\) is the interval joining the points \\(A(-1, 2)\\) and \\(B(4, -1)\\). Show that the distance from \\(A\\) to \\(B\\) is \\(\\sqrt{34}\\) units.",
+          "answer": "\\(AB = \\sqrt{(4 - (-1))^2 + (-1 - 2)^2} = \\sqrt{5^2 + (-3)^2} = \\sqrt{25 + 9} = \\sqrt{34}\\) units.",
+          "hint": "Substitute \\(A(-1, 2)\\) and \\(B(4, -1)\\) into the distance formula.",
+          "keyPoints": [
+            {
+              "text": "distance from \\(A\\) to \\(B\\) is \\(\\sqrt{34}\\)",
+              "note": "\\(\\sqrt{(4 + 1)^2 + (-1 - 2)^2} = \\sqrt{25 + 9}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the distance formula to \\(A(-1, 2)\\) and \\(B(4, -1)\\).",
+              "work": "\\(AB = \\sqrt{(4 - (-1))^2 + (-1 - 2)^2} = \\sqrt{25 + 9} = \\sqrt{34}\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 310 194\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"30\" y1=\"94\" x2=\"285\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><line x1=\"125\" y1=\"184\" x2=\"125\" y2=\"16\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"118\" y=\"106\" text-anchor=\"end\" font-size=\"10.5\">O</text><line x1=\"97\" y1=\"58\" x2=\"237\" y2=\"112\" stroke=\"#2563eb\" stroke-width=\"2.3\"/><line x1=\"69\" y1=\"166\" x2=\"150.48\" y2=\"78.7\" stroke=\"#dc2626\" stroke-width=\"2.3\"/><text x=\"179\" y=\"71\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">AB = √34</text><text x=\"123.74\" y=\"130.35\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">CP = 33/√34</text><circle cx=\"97\" cy=\"58\" r=\"3\" fill=\"#dc2626\"/><text x=\"91\" y=\"52\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\">A(−1, 2)</text><circle cx=\"237\" cy=\"112\" r=\"3\" fill=\"#dc2626\"/><text x=\"243\" y=\"124\" font-size=\"11\" font-weight=\"700\">B(4, −1)</text><circle cx=\"69\" cy=\"166\" r=\"3\" fill=\"#dc2626\"/><text x=\"77\" y=\"176\" font-size=\"11\" font-weight=\"700\">C(−2, −4)</text><text x=\"156.48\" y=\"70.7\" font-size=\"11.5\" font-weight=\"700\">P</text></svg>"
+              }
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 310 194\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"30\" y1=\"94\" x2=\"285\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><line x1=\"125\" y1=\"184\" x2=\"125\" y2=\"16\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"118\" y=\"106\" text-anchor=\"end\" font-size=\"10.5\">O</text><line x1=\"97\" y1=\"58\" x2=\"237\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"69\" y1=\"166\" x2=\"150.48\" y2=\"78.7\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"97\" cy=\"58\" r=\"3\" fill=\"#dc2626\"/><text x=\"91\" y=\"52\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\">A(−1, 2)</text><circle cx=\"237\" cy=\"112\" r=\"3\" fill=\"#dc2626\"/><text x=\"243\" y=\"124\" font-size=\"11\" font-weight=\"700\">B(4, −1)</text><circle cx=\"69\" cy=\"166\" r=\"3\" fill=\"#dc2626\"/><text x=\"77\" y=\"176\" font-size=\"11\" font-weight=\"700\">C(−2, −4)</text><text x=\"156.48\" y=\"70.7\" font-size=\"11.5\" font-weight=\"700\">P</text></svg>"
+          }
+        },
+        {
+          "id": "jr2005-y10-q32biv",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Given \\(A(-1, 2)\\), \\(B(4, -1)\\), and \\(C(-2, -4)\\), find the coordinates of the point \\(D\\) such that \\(ABCD\\) is a parallelogram.",
+          "options": [
+            "\\((-7, -1)\\)",
+            "\\((3, -7)\\)",
+            "\\((5, 5)\\)",
+            "\\((-3, -1)\\)"
+          ],
+          "answer": 0,
+          "hint": "In parallelogram \\(ABCD\\), the step from \\(B\\) to \\(A\\) equals the step from \\(C\\) to \\(D\\): \\(D = C + (A - B)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(ABCD\\) is a parallelogram",
+              "note": "\\(D = A + C - B = (-1 - 2 - 4,\\ 2 - 4 - (-1))\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use vector equality \\(\\vec{CD} = \\vec{BA}\\) (or equal diagonal midpoints \\(M_{AC} = M_{BD}\\)).",
+              "work": "\\(D = (-2 + (-1 - 4),\\ -4 + (2 - (-1))) = (-7, -1)\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q32bv",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "For parallelogram \\(ABCD\\) with base \\(AB = \\sqrt{34}\\) and perpendicular height \\(CP = \\dfrac{33}{\\sqrt{34}}\\), find the area of the parallelogram \\(ABCD\\).",
+          "options": [
+            "\\(33\\text{ units}^2\\)",
+            "\\(16.5\\text{ units}^2\\)",
+            "\\(33\\sqrt{34}\\text{ units}^2\\)",
+            "\\(66\\text{ units}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Area of a parallelogram = base × perpendicular height = \\(AB \\times CP\\) — watch \\(\\sqrt{34}\\) cancel cleanly!",
+          "keyPoints": [
+            {
+              "text": "area of the parallelogram \\(ABCD\\)",
+              "note": "\\(\\text{Area} = AB \\times CP = \\sqrt{34} \\times \\dfrac{33}{\\sqrt{34}}\\)"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply base \\(AB\\) by perpendicular height \\(CP\\).",
+              "work": "\\(\\text{Area} = \\sqrt{34} \\times \\dfrac{33}{\\sqrt{34}} = 33\\text{ units}^2\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q34ai",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "The point \\(P(x, y)\\) divides the interval joining the points \\(A(-1, 3)\\) and \\(B(2, 8)\\) internally in the ratio \\(k : 1\\). Find the coordinates of \\(P\\) in terms of \\(k\\).",
+          "options": [
+            "\\(\\left(\\dfrac{2k - 1}{k + 1},\\ \\dfrac{8k + 3}{k + 1}\\right)\\)",
+            "\\(\\left(\\dfrac{-k + 2}{k + 1},\\ \\dfrac{3k + 8}{k + 1}\\right)\\)",
+            "\\(\\left(\\dfrac{2k + 1}{k + 1},\\ \\dfrac{8k - 3}{k + 1}\\right)\\)",
+            "\\(\\left(\\dfrac{2k - 1}{k - 1},\\ \\dfrac{8k + 3}{k - 1}\\right)\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the internal division formula \\(P = \\left(\\dfrac{k x_2 + 1 x_1}{k + 1},\\ \\dfrac{k y_2 + 1 y_1}{k + 1}\\right)\\).",
+          "keyPoints": [
+            {
+              "text": "internally in the ratio \\(k : 1\\)",
+              "note": "Cross-multiply ratio weights: \\(k\\) multiplies \\(B(2, 8)\\), and \\(1\\) multiplies \\(A(-1, 3)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the internal division formula with \\(m = k, n = 1\\).",
+              "work": "\\(x = \\dfrac{k(2) + 1(-1)}{k + 1} = \\dfrac{2k - 1}{k + 1}, \\qquad y = \\dfrac{k(8) + 1(3)}{k + 1} = \\dfrac{8k + 3}{k + 1}\\)"
+            }
+          ]
         }
       ]
     },
@@ -2555,6 +2667,62 @@
             {
               "explain": "Rewrite in gradient-intercept form and equate gradients.",
               "work": "\\(y = -\\dfrac{b}{2}x + \\dfrac{7}{2} \\implies -\\dfrac{b}{2} = 4 \\implies b = -8\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q13",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Which of the following gives the gradient of the line joining the point \\(A(-3, -2)\\) to point \\(B(5, -7)\\)?",
+          "options": [
+            "\\(-\\dfrac{8}{5}\\)",
+            "\\(\\dfrac{8}{5}\\)",
+            "\\(-\\dfrac{5}{8}\\)",
+            "\\(\\dfrac{5}{8}\\)"
+          ],
+          "answer": 2,
+          "hint": "Use \\(m = \\dfrac{y_2 - y_1}{x_2 - x_1}\\) carefully with the negative coordinates.",
+          "keyPoints": [
+            {
+              "text": "gradient of the line",
+              "note": "\\(m = \\dfrac{-7 - (-2)}{5 - (-3)} = \\dfrac{-5}{8}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\((-3, -2)\\) and \\((5, -7)\\) into the gradient formula.",
+              "work": "\\(m = \\dfrac{-7 - (-2)}{5 - (-3)} = \\dfrac{-5}{8} = -\\dfrac{5}{8}\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q20",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "The acute angle between the line \\(2x + 3y - 4 = 0\\) and the positive \\(x\\)-axis is closest to:",
+          "options": [
+            "\\(-33^\\circ\\)",
+            "\\(-34^\\circ\\)",
+            "\\(33^\\circ\\)",
+            "\\(34^\\circ\\)"
+          ],
+          "answer": 3,
+          "hint": "Rearrange to \\(y = -\\dfrac{2}{3}x + \\dfrac{4}{3}\\) to get gradient \\(m = -\\dfrac{2}{3}\\). The acute angle satisfies \\(\\tan\\theta = |m| = \\dfrac{2}{3}\\).",
+          "keyPoints": [
+            {
+              "text": "acute angle",
+              "note": "Use positive \\(\\tan\\theta = \\left|-\\dfrac{2}{3}\\right| = \\dfrac{2}{3}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the gradient \\(m = -\\dfrac{2}{3}\\) and take \\(\\tan^{-1}(2/3)\\) for the acute angle.",
+              "work": "\\(\\theta = \\tan^{-1}\\!\\left(\\dfrac{2}{3}\\right) \\approx 33.69^\\circ \\approx 34^\\circ\\)"
             }
           ]
         }
@@ -4704,6 +4872,34 @@
               }
             }
           ]
+        },
+        {
+          "id": "jr2005-y10-q12",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The equation of the straight line with a \\(y\\)-intercept of 4 and parallel to the straight line \\(3x - 2y = 8\\) is:",
+          "options": [
+            "\\(3x - 2y = -8\\)",
+            "\\(3x + 2y = -8\\)",
+            "\\(3x + 2y = 8\\)",
+            "\\(2x + 3y = 12\\)"
+          ],
+          "answer": 0,
+          "hint": "Parallel to \\(3x - 2y = 8\\) means the equation has the form \\(3x - 2y = c\\). Substitute \\((0, 4)\\) to find \\(c\\).",
+          "keyPoints": [
+            {
+              "text": "parallel to the straight line \\(3x - 2y = 8\\)",
+              "note": "Same left-hand side \\(3x - 2y = c\\); sub \\((0, 4)\\) to get \\(c = -8\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\((0, 4)\\) into \\(3x - 2y = c\\).",
+              "work": "\\(3(0) - 2(4) = -8 \\implies 3x - 2y = -8\\)"
+            }
+          ]
         }
       ]
     },
@@ -5596,6 +5792,69 @@
               "work": "\\(y = 2x - 3\\)"
             }
           ]
+        },
+        {
+          "id": "jr2005-y10-q32bii",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "\\(AB\\) is the interval joining \\(A(-1, 2)\\) and \\(B(4, -1)\\). Show that the equation of the line \\(AB\\) is \\(3x + 5y - 7 = 0\\).",
+          "answer": "Gradient \\(m_{AB} = \\dfrac{-1 - 2}{4 - (-1)} = -\\dfrac{3}{5}\\). Using point-gradient form at \\((-1, 2)\\): \\(y - 2 = -\\dfrac{3}{5}(x + 1) \\implies 5y - 10 = -3x - 3 \\implies 3x + 5y - 7 = 0\\).",
+          "hint": "Find \\(m_{AB} = -\\dfrac{3}{5}\\), use \\(y - y_1 = m(x - x_1)\\), and rearrange to general form.",
+          "keyPoints": [
+            {
+              "text": "\\(3x + 5y - 7 = 0\\)",
+              "note": "Gradient \\(-\\dfrac{3}{5}\\), point \\((-1, 2)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the gradient of \\(AB\\).",
+              "work": "\\(m = \\dfrac{-1 - 2}{4 - (-1)} = -\\dfrac{3}{5}\\)"
+            },
+            {
+              "explain": "Use point-gradient form and rearrange to general form.",
+              "work": "\\(y - 2 = -\\dfrac{3}{5}(x + 1) \\implies 5y - 10 = -3x - 3 \\implies 3x + 5y - 7 = 0\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 310 194\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"30\" y1=\"94\" x2=\"285\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><line x1=\"125\" y1=\"184\" x2=\"125\" y2=\"16\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"118\" y=\"106\" text-anchor=\"end\" font-size=\"10.5\">O</text><line x1=\"97\" y1=\"58\" x2=\"237\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"69\" y1=\"166\" x2=\"150.48\" y2=\"78.7\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"97\" cy=\"58\" r=\"3\" fill=\"#dc2626\"/><text x=\"91\" y=\"52\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\">A(−1, 2)</text><circle cx=\"237\" cy=\"112\" r=\"3\" fill=\"#dc2626\"/><text x=\"243\" y=\"124\" font-size=\"11\" font-weight=\"700\">B(4, −1)</text><circle cx=\"69\" cy=\"166\" r=\"3\" fill=\"#dc2626\"/><text x=\"77\" y=\"176\" font-size=\"11\" font-weight=\"700\">C(−2, −4)</text><text x=\"156.48\" y=\"70.7\" font-size=\"11.5\" font-weight=\"700\">P</text></svg>"
+          }
+        },
+        {
+          "id": "jr2005-y10-q32biii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "The line \\(AB\\) has equation \\(3x + 5y - 7 = 0\\), and \\(P\\) is the foot of the perpendicular drawn from \\(C(-2, -4)\\) to \\(AB\\). Find the length of \\(CP\\).",
+          "options": [
+            "\\(\\dfrac{33}{\\sqrt{34}}\\)",
+            "\\(\\dfrac{19}{\\sqrt{34}}\\)",
+            "\\(\\dfrac{33}{34}\\)",
+            "\\(\\dfrac{27}{\\sqrt{34}}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the perpendicular distance formula \\(d = \\dfrac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}\\) with \\(3x + 5y - 7 = 0\\) and \\(C(-2, -4)\\).",
+          "keyPoints": [
+            {
+              "text": "length of \\(CP\\)",
+              "note": "\\(CP = \\dfrac{|3(-2) + 5(-4) - 7|}{\\sqrt{3^2 + 5^2}}\\)"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the perpendicular distance formula from \\(C(-2, -4)\\) to \\(3x + 5y - 7 = 0\\).",
+              "work": "\\(CP = \\dfrac{|3(-2) + 5(-4) - 7|}{\\sqrt{3^2 + 5^2}} = \\dfrac{|-6 - 20 - 7|}{\\sqrt{34}} = \\dfrac{33}{\\sqrt{34}}\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 310 194\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"30\" y1=\"94\" x2=\"285\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><line x1=\"125\" y1=\"184\" x2=\"125\" y2=\"16\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"118\" y=\"106\" text-anchor=\"end\" font-size=\"10.5\">O</text><line x1=\"97\" y1=\"58\" x2=\"237\" y2=\"112\" stroke=\"#2563eb\" stroke-width=\"2.3\"/><line x1=\"69\" y1=\"166\" x2=\"150.48\" y2=\"78.7\" stroke=\"#dc2626\" stroke-width=\"2.3\"/><text x=\"179\" y=\"71\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">AB = √34</text><text x=\"123.74\" y=\"130.35\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">CP = 33/√34</text><circle cx=\"97\" cy=\"58\" r=\"3\" fill=\"#dc2626\"/><text x=\"91\" y=\"52\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\">A(−1, 2)</text><circle cx=\"237\" cy=\"112\" r=\"3\" fill=\"#dc2626\"/><text x=\"243\" y=\"124\" font-size=\"11\" font-weight=\"700\">B(4, −1)</text><circle cx=\"69\" cy=\"166\" r=\"3\" fill=\"#dc2626\"/><text x=\"77\" y=\"176\" font-size=\"11\" font-weight=\"700\">C(−2, −4)</text><text x=\"156.48\" y=\"70.7\" font-size=\"11.5\" font-weight=\"700\">P</text></svg>"
+              }
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 310 194\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"30\" y1=\"94\" x2=\"285\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><line x1=\"125\" y1=\"184\" x2=\"125\" y2=\"16\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"118\" y=\"106\" text-anchor=\"end\" font-size=\"10.5\">O</text><line x1=\"97\" y1=\"58\" x2=\"237\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"69\" y1=\"166\" x2=\"150.48\" y2=\"78.7\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"97\" cy=\"58\" r=\"3\" fill=\"#dc2626\"/><text x=\"91\" y=\"52\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\">A(−1, 2)</text><circle cx=\"237\" cy=\"112\" r=\"3\" fill=\"#dc2626\"/><text x=\"243\" y=\"124\" font-size=\"11\" font-weight=\"700\">B(4, −1)</text><circle cx=\"69\" cy=\"166\" r=\"3\" fill=\"#dc2626\"/><text x=\"77\" y=\"176\" font-size=\"11\" font-weight=\"700\">C(−2, −4)</text><text x=\"156.48\" y=\"70.7\" font-size=\"11.5\" font-weight=\"700\">P</text></svg>"
+          }
         }
       ]
     },
@@ -6694,6 +6953,38 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 280 175\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:260px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs>\n  <line x1=\"35\" y1=\"108\" x2=\"245\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/>\n  <line x1=\"150\" y1=\"166\" x2=\"150\" y2=\"16\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/>\n  <text x=\"252\" y=\"112\" font-size=\"11.5\" font-style=\"italic\">x</text><text x=\"140\" y=\"22\" font-size=\"11.5\" font-style=\"italic\">y</text><text x=\"142\" y=\"122\" text-anchor=\"end\" font-size=\"11\">O</text>\n  <line x1=\"55\" y1=\"146\" x2=\"210\" y2=\"28\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <line x1=\"55\" y1=\"44\" x2=\"225\" y2=\"152\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n  <circle cx=\"118\" cy=\"84\" r=\"3.4\" fill=\"#1e293b\"/>\n  <text x=\"118\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">P</text>\n  <text x=\"214\" y=\"34\" font-size=\"11\" font-style=\"italic\" fill=\"#2563eb\">x − y = −7</text>\n  <text x=\"228\" y=\"148\" font-size=\"11\" font-style=\"italic\" fill=\"#dc2626\">x + y = 1</text>\n</svg>"
           }
+        },
+        {
+          "id": "jr2005-y10-q34aii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "Given \\(A(-1, 3)\\) and \\(B(2, 8)\\), find the ratio in which the line \\(5x + 2y - 10 = 0\\) divides the interval \\(AB\\).",
+          "options": [
+            "\\(9 : 16\\)",
+            "\\(16 : 9\\)",
+            "\\(3 : 4\\)",
+            "\\(2 : 5\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(P\\left(\\dfrac{2k - 1}{k + 1},\\ \\dfrac{8k + 3}{k + 1}\\right)\\) directly into \\(5x + 2y - 10 = 0\\), multiply through by \\((k + 1)\\), and solve for \\(k\\)!",
+          "keyPoints": [
+            {
+              "text": "ratio in which the line \\(5x + 2y - 10 = 0\\) divides the interval \\(AB\\)",
+              "note": "Substitute \\(P(k)\\) into \\(5x + 2y - 10 = 0\\) and solve for \\(k\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = \\dfrac{2k - 1}{k + 1}\\) and \\(y = \\dfrac{8k + 3}{k + 1}\\) into \\(5x + 2y - 10 = 0\\) and multiply by \\((k + 1)\\).",
+              "work": "\\(5(2k - 1) + 2(8k + 3) - 10(k + 1) = 0\\)"
+            },
+            {
+              "explain": "Expand, collect like terms, and solve for \\(k\\).",
+              "work": "\\(10k - 5 + 16k + 6 - 10k - 10 = 0 \\implies 16k - 9 = 0 \\implies k = \\dfrac{9}{16} \\implies 9 : 16\\)"
+            }
+          ]
         }
       ]
     },
