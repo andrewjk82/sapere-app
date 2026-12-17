@@ -3107,6 +3107,76 @@
               "work": "\\(h = \\sqrt{(3\\sqrt{2})^2 - (\\sqrt{2})^2} = \\sqrt{18 - 2} = \\sqrt{16} = 4\\text{ cm}\\)"
             }
           ]
+        },
+        {
+          "id": "bhhs2011-y10-q3d",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "\\(AC = 10\\text{ cm}\\). Area of the rhombus \\(ABCD\\) is \\(80\\text{ cm}^2\\). Find the length of \\(AB\\) to two significant figures.",
+          "options": [
+            "\\(9.4\\text{ cm}\\)",
+            "\\(6.4\\text{ cm}\\)",
+            "\\(16\\text{ cm}\\)",
+            "\\(8.9\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(\\text{Area} = \\dfrac{1}{2} \\times AC \\times BD\\) to find diagonal \\(BD = 16\\text{ cm}\\), then halve BOTH diagonals (\\(5\\text{ cm}\\) and \\(8\\text{ cm}\\)) and apply Pythagoras’ theorem!",
+          "keyPoints": [
+            {
+              "text": "Area of the rhombus \\(ABCD\\) is \\(80\\text{ cm}^2\\)",
+              "note": "Diagonals of a rhombus bisect each other at \\(90^\\circ\\): half-diagonals are \\(5\\text{ cm}\\) and \\(8\\text{ cm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the other diagonal \\(BD\\) from \\(A = \\dfrac{1}{2} \\times AC \\times BD\\).",
+              "work": "\\(80 = \\dfrac{1}{2} \\times 10 \\times BD \\implies BD = 16\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"75,152 215,152 255,42 115,42\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><line x1=\"75\" y1=\"152\" x2=\"255\" y2=\"42\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"115\" y1=\"42\" x2=\"215\" y2=\"152\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"5,3\"/><text x=\"122\" y=\"138\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">5 cm</text><text x=\"202\" y=\"124\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">8 cm</text><text x=\"64\" y=\"164\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"220\" y=\"168\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"266\" y=\"42\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">C</text><text x=\"104\" y=\"38\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">D</text><text x=\"140\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">10 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Halve both diagonals (\\(5\\text{ cm}\\) and \\(8\\text{ cm}\\)) and apply Pythagoras’ theorem in one of the four right triangles.",
+              "work": "\\(AB = \\sqrt{5^2 + 8^2} = \\sqrt{25 + 64} = \\sqrt{89} \\approx 9.43 \\approx 9.4\\text{ cm}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"75,152 215,152 255,42 115,42\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><line x1=\"75\" y1=\"152\" x2=\"255\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><text x=\"64\" y=\"164\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"220\" y=\"168\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"266\" y=\"42\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">C</text><text x=\"104\" y=\"38\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">D</text><text x=\"140\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">10 cm</text></svg>"
+          }
+        },
+        {
+          "id": "bhhs2011-y10-q5d",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "A rectangular swimming pool, with a flat floor, is 25 m by 15 m and is filled from pipes which deliver 500 L of water per minute. How long will it take for the water to rise 10 cm?",
+          "options": [
+            "75 minutes (1 hour 15 minutes)",
+            "7.5 minutes",
+            "750 minutes",
+            "37.5 minutes"
+          ],
+          "answer": 0,
+          "hint": "Convert \\(10\\text{ cm} = 0.1\\text{ m}\\), calculate the volume in \\(\\text{m}^3\\), convert to litres (\\(1\\text{ m}^3 = 1000\\text{ L}\\)), and divide by \\(500\\) L/min.",
+          "keyPoints": [
+            {
+              "text": "rise 10 cm",
+              "note": "Convert \\(10\\text{ cm} = 0.1\\text{ m}\\), and remember \\(1\\text{ m}^3 = 1000\\text{ L}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the volume of water needed in cubic metres and convert to litres.",
+              "work": "\\(V = 25 \\times 15 \\times 0.1 = 37.5\\text{ m}^3 = 37\\,500\\text{ L}\\)"
+            },
+            {
+              "explain": "Divide by the flow rate of \\(500\\) L per minute.",
+              "work": "\\(t = \\dfrac{37\\,500}{500} = 75\\text{ minutes (1 hour 15 minutes)}\\)"
+            }
+          ]
         }
       ]
     },
@@ -4673,6 +4743,38 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 130\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\">\n  <!-- Small prism -->\n  <polygon points=\"35,62 95,78 95,114 35,98\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <polygon points=\"35,62 65,48 125,64 95,78\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <polygon points=\"95,78 125,64 125,100 95,114\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <!-- Large prism -->\n  <polygon points=\"160,36 258,62 258,118 160,92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n  <polygon points=\"160,36 208,14 306,40 258,62\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n  <polygon points=\"258,62 306,40 306,96 258,118\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n</svg>"
           }
+        },
+        {
+          "id": "bhhs2011-y10-q4e",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Two similar statues were to be made at Jeya’s studio. The smaller one was \\(1.6\\text{ m}\\) tall, had a volume of \\(0.384\\text{ m}^3\\) and needed \\(400\\text{ mL}\\) of paint to complete the required two coats. If the height of the larger statue is \\(2.0\\text{ m}\\) how much paint will be required to give the larger statue two coats?",
+          "options": [
+            "\\(625\\text{ mL}\\)",
+            "\\(500\\text{ mL}\\)",
+            "\\(781.25\\text{ mL}\\)",
+            "\\(1250\\text{ mL}\\)"
+          ],
+          "answer": 0,
+          "hint": "Paint covers SURFACE AREA (the volume \\(0.384\\text{ m}^3\\) is extra distractor information!). Multiply \\(400\\text{ mL}\\) by \\(k^2 = \\left(\\dfrac{2.0}{1.6}\\right)^2\\).",
+          "keyPoints": [
+            {
+              "text": "two coats",
+              "note": "Paint scales with surface area by \\(k^2 = \\left(\\dfrac{2.0}{1.6}\\right)^2 = \\left(\\dfrac{5}{4}\\right)^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the linear scale factor \\(k\\) and area scale factor \\(k^2\\).",
+              "work": "\\(k = \\dfrac{2.0}{1.6} = \\dfrac{5}{4} \\implies k^2 = \\dfrac{25}{16}\\)"
+            },
+            {
+              "explain": "Multiply \\(400\\text{ mL}\\) by \\(k^2\\).",
+              "work": "\\(\\text{Paint} = 400 \\times \\dfrac{25}{16} = 25 \\times 25 = 625\\text{ mL}\\)"
+            }
+          ]
         }
       ]
     },

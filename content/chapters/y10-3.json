@@ -3599,6 +3599,38 @@
               "work": "\\(x^2 + 5x + 2x + 10 = x^2 + 7x + 10\\)"
             }
           ]
+        },
+        {
+          "id": "bhhs2011-y10-q4d",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "If \\((x - 2)(x + p) = x^2 + qx + 10\\), find the values of \\(p\\) and \\(q\\).",
+          "options": [
+            "\\(p = -5,\\ q = -7\\)",
+            "\\(p = 5,\\ q = 3\\)",
+            "\\(p = -5,\\ q = 7\\)",
+            "\\(p = -5,\\ q = -3\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand the left-hand side to \\(x^2 + (p - 2)x - 2p\\) and equate coefficients with \\(x^2 + qx + 10\\).",
+          "keyPoints": [
+            {
+              "text": "\\((x - 2)(x + p) = x^2 + qx + 10\\)",
+              "note": "Equate constant terms (\\(-2p = 10\\)) and \\(x\\)-coefficients (\\(p - 2 = q\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the left-hand side.",
+              "work": "\\(x^2 + (p - 2)x - 2p = x^2 + qx + 10\\)"
+            },
+            {
+              "explain": "Equate constant terms and \\(x\\)-coefficients.",
+              "work": "\\(-2p = 10 \\implies p = -5;\\qquad q = p - 2 = -5 - 2 = -7\\)"
+            }
+          ]
         }
       ]
     },
@@ -6692,6 +6724,38 @@
             {
               "explain": "Divide both sides by \\(3\\).",
               "work": "\\(x = \\dfrac{11}{3}\\)"
+            }
+          ]
+        },
+        {
+          "id": "bhhs2011-y10-q2c",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Solve for \\(t\\): \\(7 - 4t < 12\\)",
+          "options": [
+            "\\(t > -\\dfrac{5}{4}\\)",
+            "\\(t < -\\dfrac{5}{4}\\)",
+            "\\(t > \\dfrac{5}{4}\\)",
+            "\\(t < -\\dfrac{19}{4}\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract \\(7\\) from both sides, then divide by \\(-4\\) — remember to REVERSE the inequality sign when dividing by a negative number!",
+          "keyPoints": [
+            {
+              "text": "\\(7 - 4t < 12\\)",
+              "note": "Dividing by \\(-4\\) flips \\(<\\) to \\(>\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(7\\) from both sides.",
+              "work": "\\(-4t < 5\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(-4\\) and reverse the inequality sign.",
+              "work": "\\(t > -\\dfrac{5}{4}\\)"
             }
           ]
         }

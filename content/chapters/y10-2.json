@@ -15782,6 +15782,38 @@
             "school": "Northern Beaches Christian School",
             "year": 10
           }
+        },
+        {
+          "id": "bhhs2011-y10-q1d",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Find integers \\(a\\) and \\(b\\) such that \\((5 + \\sqrt{3})^2 = a + b\\sqrt{3}\\).",
+          "options": [
+            "\\(a = 28,\\ b = 10\\)",
+            "\\(a = 28,\\ b = 5\\)",
+            "\\(a = 25,\\ b = 3\\)",
+            "\\(a = 22,\\ b = 10\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand using \\((x + y)^2 = x^2 + 2xy + y^2\\) and equate rational and surd parts.",
+          "keyPoints": [
+            {
+              "text": "\\((5 + \\sqrt{3})^2 = a + b\\sqrt{3}\\)",
+              "note": "Expand \\(5^2 + 2(5)\\sqrt{3} + (\\sqrt{3})^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the perfect square.",
+              "work": "\\((5 + \\sqrt{3})^2 = 25 + 10\\sqrt{3} + 3 = 28 + 10\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Equate rational and irrational parts.",
+              "work": "\\(a = 28,\\qquad b = 10\\)"
+            }
+          ]
         }
       ]
     },

@@ -1126,6 +1126,66 @@
               "work": "\\(L = (6, -7)\\)"
             }
           ]
+        },
+        {
+          "id": "bhhs2011-y10-q2ai",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "Draw a number plane and plot \\(P(-2, 1)\\), \\(Q(1, 6)\\) and \\(R(6, 3)\\). Show that the mid-point, \\(M\\), of \\(PR\\) is \\((2, 2)\\).",
+          "answer": "Using the midpoint formula on \\(P(-2, 1)\\) and \\(R(6, 3)\\): \\(M = \\left(\\dfrac{-2 + 6}{2},\\ \\dfrac{1 + 3}{2}\\right) = \\left(\\dfrac{4}{2},\\ \\dfrac{4}{2}\\right) = (2, 2)\\).",
+          "hint": "Apply \\(M = \\left(\\dfrac{x_1 + x_2}{2},\\ \\dfrac{y_1 + y_2}{2}\\right)\\) to \\(P(-2, 1)\\) and \\(R(6, 3)\\).",
+          "keyPoints": [
+            {
+              "text": "mid-point, \\(M\\), of \\(PR\\) is \\((2, 2)\\)",
+              "note": "Average the \\(x\\)-coordinates and \\(y\\)-coordinates of \\(P\\) and \\(R\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the midpoint formula to \\(P(-2, 1)\\) and \\(R(6, 3)\\).",
+              "work": "\\(M = \\left(\\dfrac{-2 + 6}{2},\\ \\dfrac{1 + 3}{2}\\right) = (2, 2)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 210\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"25\" y1=\"140\" x2=\"315\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"115\" y1=\"196\" x2=\"115\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"322\" y=\"144\" font-size=\"11.5\" font-style=\"italic\">x</text><text x=\"115\" y=\"12\" text-anchor=\"middle\" font-size=\"11.5\" font-style=\"italic\">y</text><polygon points=\"59,121 143,26 283,83 199,178\" fill=\"#dbeafe\" fill-opacity=\"0.3\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"59\" y1=\"121\" x2=\"283\" y2=\"83\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"143\" y1=\"26\" x2=\"199\" y2=\"178\" stroke=\"#dc2626\" stroke-width=\"2\"/><circle cx=\"171\" cy=\"102\" r=\"4\" fill=\"#16a34a\"/><text x=\"53\" y=\"117\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"700\">P(−2, 1)</text><text x=\"149\" y=\"22\" font-size=\"10.5\" font-weight=\"700\">Q(1, 6)</text><text x=\"289\" y=\"87\" font-size=\"10.5\" font-weight=\"700\">R(6, 3)</text><text x=\"205\" y=\"186\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">S(3, −2)</text><text x=\"179\" y=\"96\" font-size=\"10.5\" font-weight=\"700\" fill=\"#16a34a\">M(2, 2)</text></svg>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bhhs2011-y10-q2aiii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Given \\(P(-2, 1)\\), \\(Q(1, 6)\\), \\(R(6, 3)\\) and midpoint \\(M(2, 2)\\) of \\(PR\\): if \\(M\\) is also the mid-point of \\(QS\\), find the coordinates of \\(S\\).",
+          "options": [
+            "\\((3, -2)\\)",
+            "\\((3, 2)\\)",
+            "\\((1.5, 4)\\)",
+            "\\((4, -2)\\)"
+          ],
+          "answer": 0,
+          "hint": "Let \\(S = (a, b)\\) and solve \\(\\dfrac{1 + a}{2} = 2\\) and \\(\\dfrac{6 + b}{2} = 2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(M\\) is also the mid-point of \\(QS\\)",
+              "note": "Set \\(\\dfrac{1 + a}{2} = 2\\) and \\(\\dfrac{6 + b}{2} = 2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Solve the midpoint equations for \\(S(a, b)\\) using \\(Q(1, 6)\\) and \\(M(2, 2)\\).",
+              "work": "\\(\\dfrac{1 + a}{2} = 2 \\implies a = 3,\\qquad \\dfrac{6 + b}{2} = 2 \\implies b = -2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 210\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"25\" y1=\"140\" x2=\"315\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"115\" y1=\"196\" x2=\"115\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"322\" y=\"144\" font-size=\"11.5\" font-style=\"italic\">x</text><text x=\"115\" y=\"12\" text-anchor=\"middle\" font-size=\"11.5\" font-style=\"italic\">y</text><polygon points=\"59,121 143,26 283,83 199,178\" fill=\"#dbeafe\" fill-opacity=\"0.3\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"59\" y1=\"121\" x2=\"283\" y2=\"83\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"143\" y1=\"26\" x2=\"199\" y2=\"178\" stroke=\"#dc2626\" stroke-width=\"2\"/><circle cx=\"171\" cy=\"102\" r=\"4\" fill=\"#16a34a\"/><text x=\"53\" y=\"117\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"700\">P(−2, 1)</text><text x=\"149\" y=\"22\" font-size=\"10.5\" font-weight=\"700\">Q(1, 6)</text><text x=\"289\" y=\"87\" font-size=\"10.5\" font-weight=\"700\">R(6, 3)</text><text x=\"205\" y=\"186\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">S(3, −2)</text><text x=\"179\" y=\"96\" font-size=\"10.5\" font-weight=\"700\" fill=\"#16a34a\">M(2, 2)</text></svg>"
+              }
+            },
+            {
+              "explain": "State the coordinates of \\(S\\).",
+              "work": "\\(S = (3, -2)\\)"
+            }
+          ]
         }
       ]
     },
@@ -2265,6 +2325,60 @@
             {
               "explain": "Compare with \\(y = mx + b\\).",
               "work": "\\(m = -2\\)"
+            }
+          ]
+        },
+        {
+          "id": "bhhs2011-y10-q2aii",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Given \\(P(-2, 1)\\), \\(Q(1, 6)\\) and \\(R(6, 3)\\), find the gradient of \\(PR\\).",
+          "options": [
+            "\\(\\dfrac{1}{4}\\)",
+            "\\(4\\)",
+            "\\(-\\dfrac{1}{4}\\)",
+            "\\(\\dfrac{1}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(m_{PR} = \\dfrac{y_2 - y_1}{x_2 - x_1}\\) with \\(P(-2, 1)\\) and \\(R(6, 3)\\).",
+          "keyPoints": [
+            {
+              "text": "gradient of \\(PR\\)",
+              "note": "Substitute \\((-2, 1)\\) and \\((6, 3)\\) into \\(\\dfrac{y_2 - y_1}{x_2 - x_1}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the gradient of \\(PR\\).",
+              "work": "\\(m_{PR} = \\dfrac{3 - 1}{6 - (-2)} = \\dfrac{2}{8} = \\dfrac{1}{4}\\)"
+            }
+          ]
+        },
+        {
+          "id": "bhhs2011-y10-q2aiv",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "Given \\(P(-2, 1)\\), \\(Q(1, 6)\\), \\(R(6, 3)\\) and \\(M(2, 2)\\) (with \\(m_{PR} = \\dfrac{1}{4}\\)), show that \\(QM\\) is perpendicular to \\(PR\\).",
+          "answer": "\\(m_{QM} = \\dfrac{2 - 6}{2 - 1} = -4\\). Since \\(m_{QM} \\times m_{PR} = (-4) \\times \\dfrac{1}{4} = -1\\), \\(QM \\perp PR\\).",
+          "hint": "Find the gradient of \\(QM\\) and multiply it by \\(m_{PR} = \\dfrac{1}{4}\\) to show their product is \\(-1\\).",
+          "keyPoints": [
+            {
+              "text": "show that \\(QM\\) is perpendicular to \\(PR\\)",
+              "note": "Show \\(m_{QM} \\times m_{PR} = -1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the gradient of \\(QM\\) using \\(Q(1, 6)\\) and \\(M(2, 2)\\).",
+              "work": "\\(m_{QM} = \\dfrac{2 - 6}{2 - 1} = -4\\)"
+            },
+            {
+              "explain": "Multiply by \\(m_{PR} = \\dfrac{1}{4}\\) to confirm perpendicularity.",
+              "work": "\\(m_{QM} \\times m_{PR} = -4 \\times \\dfrac{1}{4} = -1 \\implies QM \\perp PR\\)"
             }
           ]
         }

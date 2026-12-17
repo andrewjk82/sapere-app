@@ -13621,6 +13621,44 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"65,148 112,34 268,148\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"118\" y=\"64\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">72°</text><text x=\"228\" y=\"140\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">36°</text><text x=\"76\" y=\"88\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x</text><text x=\"166\" y=\"168\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">8</text></svg>"
           }
+        },
+        {
+          "id": "bhhs2011-y10-q3e",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Find the length of \\(RQ\\) correct to ONE decimal place.",
+          "options": [
+            "\\(54.0\\)",
+            "\\(23.9\\)",
+            "\\(66.9\\)",
+            "\\(53.9\\)"
+          ],
+          "answer": 0,
+          "hint": "First find \\(\\angle P = 180^\\circ - 24^\\circ - 43^\\circ = 113^\\circ\\), then apply the Sine Rule pairing \\(RQ\\) with \\(113^\\circ\\) and \\(40\\) with \\(43^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "length of \\(RQ\\) correct to ONE decimal place",
+              "note": "Find \\(\\angle P = 113^\\circ\\) first, then use the Sine Rule."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(\\angle P\\) using the \\(180^\\circ\\) angle sum of \\(\\triangle PQR\\).",
+              "work": "\\(\\angle P = 180^\\circ - 24^\\circ - 43^\\circ = 113^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 174\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"160,34 55,152 265,152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"55\" y1=\"152\" x2=\"265\" y2=\"152\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><line x1=\"55\" y1=\"152\" x2=\"160\" y2=\"34\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><text x=\"160\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">113°</text><text x=\"160\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">P</text><text x=\"42\" y=\"158\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">Q</text><text x=\"278\" y=\"158\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">R</text><text x=\"96\" y=\"88\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">40</text><text x=\"86\" y=\"144\" font-size=\"12\">24°</text><text x=\"234\" y=\"144\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">43°</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply the Sine Rule and round to 1 decimal place.",
+              "work": "\\(\\dfrac{RQ}{\\sin 113^\\circ} = \\dfrac{40}{\\sin 43^\\circ} \\implies RQ = \\dfrac{40\\sin 113^\\circ}{\\sin 43^\\circ} \\approx 53.988 \\approx 54.0\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 174\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"160,34 55,152 265,152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"160\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">P</text><text x=\"42\" y=\"158\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">Q</text><text x=\"278\" y=\"158\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">R</text><text x=\"96\" y=\"88\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">40</text><text x=\"86\" y=\"144\" font-size=\"12\">24°</text><text x=\"234\" y=\"144\" text-anchor=\"end\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">43°</text></svg>"
+          }
         }
       ]
     },
@@ -17706,6 +17744,70 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 168\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"80,34 115,152 260,52\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"172\" y=\"34\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">c</text><text x=\"86\" y=\"102\" text-anchor=\"end\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">7</text><text x=\"200\" y=\"114\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">9</text><text x=\"128\" y=\"130\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">65°</text></svg>"
           }
+        },
+        {
+          "id": "bhhs2011-y10-q5bi",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "An airplane takes off from an airport and travels in a direction \\(140^\\circ\\text{T}\\) at 600 km/h for 1.5 hours and then in a direction \\(280^\\circ\\text{T}\\) for 2 hours at 800 km/h. Draw a neat diagram to represent the above information.",
+          "answer": "Diagram showing North lines at \\(A\\) (airport) and \\(B\\), leg \\(AB = 600 \\times 1.5 = 900\\text{ km}\\) on bearing \\(140^\\circ\\text{T}\\), leg \\(BC = 800 \\times 2 = 1600\\text{ km}\\) on bearing \\(280^\\circ\\text{T}\\), giving interior angle \\(\\angle ABC = 40^\\circ\\), and \\(AC\\) joined.",
+          "hint": "Calculate both distances first (\\(900\\text{ km}\\) and \\(1600\\text{ km}\\)), draw North arrows at \\(A\\) and \\(B\\), and mark bearings \\(140^\\circ\\text{T}\\) and \\(280^\\circ\\text{T}\\).",
+          "keyPoints": [
+            {
+              "text": "600 km/h for 1.5 hours",
+              "note": "\\(AB = 600 \\times 1.5 = 900\\text{ km}\\); \\(BC = 800 \\times 2 = 1600\\text{ km}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compute \\(AB = 900\\text{ km}\\) and \\(BC = 1600\\text{ km}\\), and draw the bearing diagram.",
+              "work": "\\(AB = 900\\text{ km (}140^\\circ\\text{T)},\\qquad BC = 1600\\text{ km (}280^\\circ\\text{T)},\\qquad \\angle ABC = 40^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" width=\"100%\" style=\"max-width:360px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs>\n  <!-- A=(168,78), B=(265,175), C=(65,148) -->\n  <line x1=\"168\" y1=\"78\" x2=\"168\" y2=\"20\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/>\n  <text x=\"168\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">N</text>\n  <line x1=\"265\" y1=\"175\" x2=\"265\" y2=\"112\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/>\n  <text x=\"265\" y=\"104\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">N</text>\n  <polygon points=\"168,78 265,175 65,148\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n  <path d=\"M 168 52 A 26 26 0 0 1 186 96\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <text x=\"200\" y=\"68\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">140°</text>\n  <text x=\"234\" y=\"164\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">40°</text>\n  <text x=\"160\" y=\"74\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"700\">A</text>\n  <text x=\"276\" y=\"182\" font-size=\"12.5\" font-weight=\"700\">B</text>\n  <text x=\"52\" y=\"152\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"700\">C</text>\n  <text x=\"218\" y=\"142\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\">900 km</text>\n  <text x=\"166\" y=\"178\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\">1600 km</text>\n  <text x=\"102\" y=\"106\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">AC ≈ 1079 km</text>\n  <text x=\"166\" y=\"114\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#16a34a\">∠BAC ≈ 107°35′</text>\n</svg>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bhhs2011-y10-q5bii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "An airplane takes off from an airport \\(A\\) and travels \\(900\\text{ km}\\) on a bearing of \\(140^\\circ\\text{T}\\) to \\(B\\), then \\(1600\\text{ km}\\) on a bearing of \\(280^\\circ\\text{T}\\) to \\(C\\). Find the distance, correct to nearest km, and bearing of the airplane from the airport after this time.",
+          "options": [
+            "\\(1079\\text{ km}\\), bearing \\(248^\\circ\\text{T}\\) (\\(247^\\circ 35'\\text{T}\\))",
+            "\\(1079\\text{ km}\\), bearing \\(212^\\circ\\text{T}\\) (\\(212^\\circ 24'\\text{T}\\))",
+            "\\(1836\\text{ km}\\), bearing \\(248^\\circ\\text{T}\\)",
+            "\\(1079\\text{ km}\\), bearing \\(260^\\circ\\text{T}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the Cosine Rule in \\(\\triangle ABC\\) with \\(\\angle ABC = 40^\\circ\\) to find \\(AC\\). Watch out when finding \\(\\angle BAC\\): since \\(BC = 1600\\) is the longest side and \\(900^2 + 1079^2 < 1600^2\\), \\(\\angle BAC\\) is OBTUSE!",
+          "keyPoints": [
+            {
+              "text": "distance, correct to nearest km, and bearing of the airplane from the airport",
+              "note": "Use the Cosine Rule for \\(AC\\), and check that \\(\\angle BAC\\) is obtuse before adding to \\(140^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(\\angle ABC\\): back bearing of \\(A\\) from \\(B\\) is \\(140^\\circ + 180^\\circ = 320^\\circ\\), so \\(\\angle ABC = 320^\\circ - 280^\\circ = 40^\\circ\\). Apply the Cosine Rule for \\(AC\\).",
+              "work": "\\(AC^2 = 900^2 + 1600^2 - 2(900)(1600)\\cos 40^\\circ \\approx 1163788 \\implies AC \\approx 1079\\text{ km}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" width=\"100%\" style=\"max-width:360px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs>\n  <!-- A=(168,78), B=(265,175), C=(65,148) -->\n  <line x1=\"168\" y1=\"78\" x2=\"168\" y2=\"20\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/>\n  <text x=\"168\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">N</text>\n  <line x1=\"265\" y1=\"175\" x2=\"265\" y2=\"112\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/>\n  <text x=\"265\" y=\"104\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">N</text>\n  <polygon points=\"168,78 265,175 65,148\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n  <path d=\"M 168 52 A 26 26 0 0 1 186 96\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <text x=\"200\" y=\"68\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">140°</text>\n  <text x=\"234\" y=\"164\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">40°</text>\n  <text x=\"160\" y=\"74\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"700\">A</text>\n  <text x=\"276\" y=\"182\" font-size=\"12.5\" font-weight=\"700\">B</text>\n  <text x=\"52\" y=\"152\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"700\">C</text>\n  <text x=\"218\" y=\"142\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\">900 km</text>\n  <text x=\"166\" y=\"178\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\">1600 km</text>\n  <text x=\"102\" y=\"106\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">AC ≈ 1079 km</text>\n  <text x=\"166\" y=\"114\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#16a34a\">∠BAC ≈ 107°35′</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Use the Cosine Rule (to avoid the ambiguous case!) to find \\(\\angle BAC\\).",
+              "work": "\\(\\cos(\\angle BAC) = \\dfrac{900^2 + 1078.79^2 - 1600^2}{2(900)(1078.79)} \\approx -0.3021 \\implies \\angle BAC \\approx 107^\\circ 35'\\)"
+            },
+            {
+              "explain": "Add \\(\\angle BAC\\) clockwise to \\(140^\\circ\\) to get the bearing of \\(C\\) from \\(A\\).",
+              "work": "\\(\\text{Bearing} = 140^\\circ + 107^\\circ 35' = 247^\\circ 35'\\text{T} \\approx 248^\\circ\\text{T}\\)"
+            }
+          ]
         }
       ]
     },

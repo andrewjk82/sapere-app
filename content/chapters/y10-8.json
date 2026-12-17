@@ -2684,6 +2684,70 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 202\" width=\"100%\" style=\"max-width:330px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"85,175 215,175 250,105 120,105\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><line x1=\"120\" y1=\"105\" x2=\"155\" y2=\"35\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"215\" y1=\"175\" x2=\"155\" y2=\"35\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"152\" y1=\"99\" x2=\"152\" y2=\"111\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"218\" y1=\"99\" x2=\"218\" y2=\"111\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><polyline points=\"134,101 141,105 134,109\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"146,171 153,175 146,179\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"99,144 103,137 107,144\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><polyline points=\"229,144 233,137 237,144\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"74\" y=\"182\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"222\" y=\"190\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"108\" y=\"109\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"260\" y=\"109\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"191\" y=\"98\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">P</text><text x=\"155\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">Q</text></svg>"
           }
+        },
+        {
+          "id": "bhhs2011-y10-q7ci",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 7,
+          "stem": "\\(ABCD\\) is a square with \\(AP = BQ = CR\\) as marked. Prove that \\(\\triangle PBQ \\equiv \\triangle QCR\\).",
+          "answer": "In \\(\\triangle PBQ\\) and \\(\\triangle QCR\\): \\(BQ = CR\\) (given); \\(\\angle PBQ = \\angle QCR = 90^\\circ\\) (angles of a square); since \\(AB = BC\\) (sides of a square) and \\(AP = BQ\\), subtracting gives \\(BP = AB - AP = BC - BQ = QC\\). Therefore \\(\\triangle PBQ \\equiv \\triangle QCR\\) (SAS).",
+          "hint": "Use \\(BQ = CR\\) (given), the \\(90^\\circ\\) corners of the square, and subtract equal segments \\(AP = BQ\\) from equal square sides \\(AB = BC\\) to get \\(BP = QC\\).",
+          "keyPoints": [
+            {
+              "text": "Prove that \\(\\triangle PBQ \\equiv \\triangle QCR\\)",
+              "note": "Use SAS: \\(BQ = CR\\), \\(\\angle B = \\angle C = 90^\\circ\\), and \\(BP = QC\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "State the given equal sides and \\(90^\\circ\\) square corners.",
+              "work": "\\(BQ = CR\\text{ (given)},\\qquad \\angle PBQ = \\angle QCR = 90^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 186\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><rect x=\"95\" y=\"35\" width=\"130\" height=\"130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"95\" y1=\"135\" x2=\"125\" y2=\"35\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"125\" y1=\"35\" x2=\"225\" y2=\"65\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"95,135 95,35 125,35\" fill=\"#bfdbfe\" fill-opacity=\"0.5\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><polygon points=\"125,35 225,35 225,65\" fill=\"#bbf7d0\" fill-opacity=\"0.5\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"89\" y1=\"150\" x2=\"101\" y2=\"150\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"29\" x2=\"110\" y2=\"41\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"219\" y1=\"50\" x2=\"231\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"84\" y=\"34\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"234\" y=\"34\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">C</text><text x=\"234\" y=\"172\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">D</text><text x=\"84\" y=\"172\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"84\" y=\"138\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">P</text><text x=\"128\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">Q</text><text x=\"236\" y=\"70\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">R</text></svg>"
+              }
+            },
+            {
+              "explain": "Show \\(BP = QC\\) by subtracting equal lengths from equal sides of square \\(ABCD\\), then conclude by SAS.",
+              "work": "\\(BP = AB - AP = BC - BQ = QC \\implies \\triangle PBQ \\equiv \\triangle QCR\\text{ (SAS)}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 186\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><rect x=\"95\" y=\"35\" width=\"130\" height=\"130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"95\" y1=\"135\" x2=\"125\" y2=\"35\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"125\" y1=\"35\" x2=\"225\" y2=\"65\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"89\" y1=\"150\" x2=\"101\" y2=\"150\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"29\" x2=\"110\" y2=\"41\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"219\" y1=\"50\" x2=\"231\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"84\" y=\"34\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"234\" y=\"34\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">C</text><text x=\"234\" y=\"172\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">D</text><text x=\"84\" y=\"172\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"84\" y=\"138\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">P</text><text x=\"128\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">Q</text><text x=\"236\" y=\"70\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">R</text></svg>"
+          }
+        },
+        {
+          "id": "bhhs2011-y10-q7cii",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 7,
+          "stem": "\\(ABCD\\) is a square with \\(\\triangle PBQ \\equiv \\triangle QCR\\). Prove that \\(\\angle PQR = 90^\\circ\\).",
+          "answer": "Let \\(\\angle BPQ = \\alpha\\). In right-angled \\(\\triangle PBQ\\), \\(\\angle PQB = 90^\\circ - \\alpha\\). Since \\(\\triangle PBQ \\equiv \\triangle QCR\\), matching angles are equal: \\(\\angle CQR = \\angle BPQ = \\alpha\\). On straight line \\(BQC\\), \\((90^\\circ - \\alpha) + \\angle PQR + \\alpha = 180^\\circ \\implies \\angle PQR = 90^\\circ\\).",
+          "hint": "Let \\(\\angle BPQ = \\alpha\\), express \\(\\angle PQB = 90^\\circ - \\alpha\\) and \\(\\angle CQR = \\alpha\\) (matching angles), then use the straight line \\(BQC\\).",
+          "keyPoints": [
+            {
+              "text": "Prove that \\(\\angle PQR = 90^\\circ\\)",
+              "note": "Use straight angle \\(\\angle PQB + \\angle PQR + \\angle CQR = 180^\\circ\\) with \\(\\angle CQR = \\angle BPQ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(\\angle BPQ = \\alpha\\). Then in right \\(\\triangle PBQ\\), \\(\\angle PQB = 90^\\circ - \\alpha\\), and by congruence \\(\\angle CQR = \\angle BPQ = \\alpha\\).",
+              "work": "\\(\\angle PQB = 90^\\circ - \\alpha,\\qquad \\angle CQR = \\alpha\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 186\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><rect x=\"95\" y=\"35\" width=\"130\" height=\"130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"95\" y1=\"135\" x2=\"125\" y2=\"35\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"125\" y1=\"35\" x2=\"225\" y2=\"65\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"95,135 95,35 125,35\" fill=\"#bfdbfe\" fill-opacity=\"0.5\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><polygon points=\"125,35 225,35 225,65\" fill=\"#bbf7d0\" fill-opacity=\"0.5\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"89\" y1=\"150\" x2=\"101\" y2=\"150\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"29\" x2=\"110\" y2=\"41\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"219\" y1=\"50\" x2=\"231\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"84\" y=\"34\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"234\" y=\"34\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">C</text><text x=\"234\" y=\"172\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">D</text><text x=\"84\" y=\"172\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"84\" y=\"138\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">P</text><text x=\"128\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">Q</text><text x=\"236\" y=\"70\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">R</text></svg>"
+              }
+            },
+            {
+              "explain": "Sum the angles on straight line \\(BQC\\).",
+              "work": "\\((90^\\circ - \\alpha) + \\angle PQR + \\alpha = 180^\\circ \\implies \\angle PQR = 90^\\circ\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 186\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><rect x=\"95\" y=\"35\" width=\"130\" height=\"130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"95\" y1=\"135\" x2=\"125\" y2=\"35\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"125\" y1=\"35\" x2=\"225\" y2=\"65\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"89\" y1=\"150\" x2=\"101\" y2=\"150\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"29\" x2=\"110\" y2=\"41\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"219\" y1=\"50\" x2=\"231\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"84\" y=\"34\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"234\" y=\"34\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">C</text><text x=\"234\" y=\"172\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">D</text><text x=\"84\" y=\"172\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"84\" y=\"138\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">P</text><text x=\"128\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">Q</text><text x=\"236\" y=\"70\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">R</text></svg>"
+          }
         }
       ]
     },
@@ -3419,6 +3483,42 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 188\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"145,28 42,162 296,162\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><polygon points=\"106,79 108,162 186,64\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><text x=\"145\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"30\" y=\"168\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"308\" y=\"168\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"108\" y=\"178\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"196\" y=\"60\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"94\" y=\"76\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">F</text></svg>"
           }
+        },
+        {
+          "id": "bhhs2011-y10-q7d",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 150,
+          "xp": 10,
+          "stem": "In the diagram above, \\(AE \\parallel BD\\), \\(\\angle EBA = \\angle EDB = \\angle DCB\\), \\(AE = 27\\), \\(EB = q\\), \\(BD = p\\), and \\(DC = 8\\). Show that \\(pq = 216\\).",
+          "answer": "First, \\(\\angle AEB = \\angle EBD\\) (alternate angles, \\(AE \\parallel BD\\)) and \\(\\angle EBA = \\angle EDB\\) (given), so \\(\\triangle AEB \\sim \\triangle EBD\\) (equiangular), giving \\(\\dfrac{27}{q} = \\dfrac{q}{p}\\). Second, \\(\\angle EAB = \\angle DBC\\) (corresponding angles, \\(AE \\parallel BD\\)) and \\(\\angle EBA = \\angle DCB\\) (given), so \\(\\angle BDC = \\angle AEB = \\angle EBD\\); with \\(\\angle EDB = \\angle DCB\\), \\(\\triangle EBD \\sim \\triangle BDC\\) (equiangular), giving \\(\\dfrac{q}{p} = \\dfrac{p}{8}\\). Combining \\(\\dfrac{27}{q} = \\dfrac{q}{p} = \\dfrac{p}{8}\\) yields \\(\\dfrac{27}{q} = \\dfrac{p}{8} \\implies pq = 27 \\times 8 = 216\\).",
+          "hint": "Prove BOTH \\(\\triangle AEB \\sim \\triangle EBD\\) and \\(\\triangle EBD \\sim \\triangle BDC\\) (equiangular using \\(AE \\parallel BD\\) and the marked equal angles), then equate their matching ratios!",
+          "keyPoints": [
+            {
+              "text": "Show that \\(pq = 216\\)",
+              "note": "Chain \\(\\dfrac{27}{q} = \\dfrac{q}{p} = \\dfrac{p}{8}\\) from two pairs of similar triangles."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Show \\(\\triangle AEB \\sim \\triangle EBD\\): \\(\\angle AEB = \\angle EBD\\) (alt. angles, \\(AE \\parallel BD\\)) and \\(\\angle EBA = \\angle EDB\\) (given).",
+              "work": "\\(\\triangle AEB \\sim \\triangle EBD \\implies \\dfrac{AE}{EB} = \\dfrac{EB}{BD} \\implies \\dfrac{27}{q} = \\dfrac{q}{p}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><line x1=\"48\" y1=\"162\" x2=\"262\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"48\" y1=\"162\" x2=\"132\" y2=\"34\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><line x1=\"132\" y1=\"34\" x2=\"152\" y2=\"162\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><line x1=\"152\" y1=\"162\" x2=\"224\" y2=\"78\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><line x1=\"132\" y1=\"34\" x2=\"224\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"224\" y1=\"78\" x2=\"262\" y2=\"162\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><polyline points=\"86,98 94,92 94,102\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"184,119 192,114 191,124\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 134 162 A 18 18 0 0 1 149 144\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.7\"/><path d=\"M 206 70 A 18 18 0 0 0 212 92\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.7\"/><path d=\"M 244 162 A 18 18 0 0 1 254 145\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.7\"/><text x=\"38\" y=\"172\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"152\" y=\"178\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"272\" y=\"172\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">C</text><text x=\"234\" y=\"76\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">D</text><text x=\"132\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">E</text><text x=\"78\" y=\"92\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">27</text><text x=\"134\" y=\"106\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">q</text><text x=\"182\" y=\"112\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#2563eb\">p</text><text x=\"252\" y=\"116\" font-size=\"12.5\" font-weight=\"700\" fill=\"#16a34a\">8</text></svg>"
+              }
+            },
+            {
+              "explain": "Show \\(\\triangle EBD \\sim \\triangle BDC\\): \\(\\angle EDB = \\angle DCB\\) (given) and \\(\\angle BDC = 180^\\circ - \\angle DBC - \\angle DCB = 180^\\circ - \\angle A - \\angle EBA = \\angle AEB = \\angle EBD\\).",
+              "work": "\\(\\triangle EBD \\sim \\triangle BDC \\implies \\dfrac{EB}{BD} = \\dfrac{BD}{DC} \\implies \\dfrac{q}{p} = \\dfrac{p}{8}\\)"
+            },
+            {
+              "explain": "Equate the first and last ratios and cross-multiply.",
+              "work": "\\(\\dfrac{27}{q} = \\dfrac{p}{8} \\implies pq = 27 \\times 8 = 216\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><line x1=\"48\" y1=\"162\" x2=\"262\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"48\" y1=\"162\" x2=\"132\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"132\" y1=\"34\" x2=\"152\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"152\" y1=\"162\" x2=\"224\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"132\" y1=\"34\" x2=\"224\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"224\" y1=\"78\" x2=\"262\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polyline points=\"86,98 94,92 94,102\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"184,119 192,114 191,124\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 134 162 A 18 18 0 0 1 149 144\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 206 70 A 18 18 0 0 0 212 92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 244 162 A 18 18 0 0 1 254 145\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><text x=\"38\" y=\"172\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"152\" y=\"178\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"272\" y=\"172\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">C</text><text x=\"234\" y=\"76\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">D</text><text x=\"132\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">E</text><text x=\"78\" y=\"92\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">27</text><text x=\"134\" y=\"106\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">q</text><text x=\"182\" y=\"112\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">p</text><text x=\"252\" y=\"116\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">8</text></svg>"
+          }
         }
       ]
     },
@@ -4115,6 +4215,48 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 178\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"290,70 60,32 98,162\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><line x1=\"123\" y1=\"42\" x2=\"150\" y2=\"137\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><polyline points=\"72,88 78,80 84,88\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"130,88 136,80 142,88\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"66\" y=\"106\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x</text><text x=\"128\" y=\"102\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">16</text><text x=\"128\" y=\"164\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#1e293b\">9</text><text x=\"232\" y=\"122\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">24</text></svg>"
+          }
+        },
+        {
+          "id": "bhhs2011-y10-q3b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Find the value of \\(x\\) in the following (no reasons required).",
+          "options": [
+            "\\(x = 1\\)",
+            "\\(x = 4\\)",
+            "\\(x = 2\\)",
+            "\\(x = 3\\)"
+          ],
+          "answer": 0,
+          "hint": "The parallel arrows make the top and bottom triangles similar (equiangular). Set up \\(\\dfrac{x + 2}{x + 5} = \\dfrac{x}{2}\\) and solve the quadratic for \\(x > 0\\).",
+          "keyPoints": [
+            {
+              "text": "value of \\(x\\)",
+              "note": "Similar triangles give \\(\\dfrac{x + 2}{x + 5} = \\dfrac{x}{2}\\); reject negative \\(x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Equate ratios of corresponding sides in the two similar triangles.",
+              "work": "\\(\\dfrac{x + 2}{x + 5} = \\dfrac{x}{2}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 198\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"70,38 245,38 95,168 165,168\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><line x1=\"70\" y1=\"38\" x2=\"245\" y2=\"38\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"95\" y1=\"168\" x2=\"165\" y2=\"168\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><polyline points=\"150,34 157,38 150,42\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"124,164 131,168 124,172\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"158\" y=\"28\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#2563eb\">x + 5</text><text x=\"130\" y=\"186\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x + 2</text><text x=\"200\" y=\"96\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">2</text><text x=\"106\" y=\"144\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x</text></svg>"
+              }
+            },
+            {
+              "explain": "Cross-multiply, rearrange, and factorise.",
+              "work": "\\(2x + 4 = x^2 + 5x \\implies x^2 + 3x - 4 = 0 \\implies (x + 4)(x - 1) = 0\\)"
+            },
+            {
+              "explain": "Since \\(x\\) is a length (\\(x > 0\\)), reject \\(x = -4\\).",
+              "work": "\\(x = 1\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 198\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"70,38 245,38 95,168 165,168\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><polyline points=\"150,34 157,38 150,42\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"124,164 131,168 124,172\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"158\" y=\"28\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x + 5</text><text x=\"130\" y=\"186\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x + 2</text><text x=\"200\" y=\"96\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">2</text><text x=\"106\" y=\"144\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x</text></svg>"
           }
         }
       ]

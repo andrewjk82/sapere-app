@@ -676,6 +676,38 @@
               "work": "\\(\\cos 225^\\circ = -\\cos 45^\\circ = -\\dfrac{1}{\\sqrt{2}}\\)"
             }
           ]
+        },
+        {
+          "id": "bhhs2011-y10-q3c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "\\(\\sin\\theta = -\\dfrac{3}{4}\\) and \\(180^\\circ < \\theta < 270^\\circ\\). Find the exact value of \\(\\tan\\theta\\).",
+          "options": [
+            "\\(\\dfrac{3}{\\sqrt{7}}\\)",
+            "\\(-\\dfrac{3}{\\sqrt{7}}\\)",
+            "\\(\\dfrac{\\sqrt{7}}{3}\\)",
+            "\\(\\dfrac{3}{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(180^\\circ < \\theta < 270^\\circ\\) is Quadrant 3 where tangent is POSITIVE. Find the adjacent side using Pythagoras’ theorem: \\(\\sqrt{4^2 - 3^2} = \\sqrt{7}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(180^\\circ < \\theta < 270^\\circ\\)",
+              "note": "Quadrant 3: \\(\\tan\\theta > 0\\), adjacent side \\(= \\sqrt{4^2 - 3^2} = \\sqrt{7}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the adjacent side using Pythagoras’ theorem (Opp \\(= 3\\), Hyp \\(= 4\\)).",
+              "work": "\\(\\text{Adj} = \\sqrt{4^2 - 3^2} = \\sqrt{16 - 9} = \\sqrt{7}\\)"
+            },
+            {
+              "explain": "Since \\(\\theta\\) is in Quadrant 3, \\(\\tan\\theta\\) is positive.",
+              "work": "\\(\\tan\\theta = \\dfrac{3}{\\sqrt{7}} = \\dfrac{3\\sqrt{7}}{7}\\)"
+            }
+          ]
         }
       ]
     },
@@ -1544,6 +1576,38 @@
             {
               "explain": "Find the Quadrant 1 acute angle and the Quadrant 3 angle.",
               "work": "\\(\\theta \\approx \\tan^{-1}(2.5) \\approx 68^\\circ,\\qquad \\theta \\approx 180^\\circ + 68^\\circ = 248^\\circ\\)"
+            }
+          ]
+        },
+        {
+          "id": "bhhs2011-y10-q1f",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Solve \\(2\\cos\\alpha - 1 = 0\\) for \\(0^\\circ \\le \\alpha \\le 360^\\circ\\).",
+          "options": [
+            "\\(\\alpha = 60^\\circ,\\ 300^\\circ\\)",
+            "\\(\\alpha = 60^\\circ,\\ 120^\\circ\\)",
+            "\\(\\alpha = 30^\\circ,\\ 330^\\circ\\)",
+            "\\(\\alpha = 60^\\circ,\\ 240^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Isolate \\(\\cos\\alpha = \\dfrac{1}{2}\\); cosine is positive in Quadrants 1 and 4.",
+          "keyPoints": [
+            {
+              "text": "\\(2\\cos\\alpha - 1 = 0\\)",
+              "note": "\\(\\cos\\alpha = \\dfrac{1}{2} > 0\\) gives solutions in Quadrants 1 and 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Solve for \\(\\cos\\alpha\\).",
+              "work": "\\(\\cos\\alpha = \\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Find the Quadrant 1 and Quadrant 4 solutions.",
+              "work": "\\(\\alpha = 60^\\circ \\quad \\text{or} \\quad \\alpha = 360^\\circ - 60^\\circ = 300^\\circ\\)"
             }
           ]
         }

@@ -4724,6 +4724,34 @@
               "work": "\\(\\text{Vertex} = (1, -3)\\)"
             }
           ]
+        },
+        {
+          "id": "bhhs2011-y10-q5c",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Find the coordinates of the vertex of \\(y = x^2 + 4x + 2\\).",
+          "options": [
+            "\\((-2, -2)\\)",
+            "\\((2, -2)\\)",
+            "\\((-2, 2)\\)",
+            "\\((-4, 2)\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(x = -\\dfrac{b}{2a} = -\\dfrac{4}{2} = -2\\) and substitute into \\(y = x^2 + 4x + 2\\).",
+          "keyPoints": [
+            {
+              "text": "vertex of \\(y = x^2 + 4x + 2\\)",
+              "note": "Complete the square: \\((x + 2)^2 - 2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Complete the square (or use \\(x = -\\dfrac{b}{2a}\\)).",
+              "work": "\\(y = (x + 2)^2 - 2 \\implies \\text{Vertex} = (-2, -2)\\)"
+            }
+          ]
         }
       ]
     },

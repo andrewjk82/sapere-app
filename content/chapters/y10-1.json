@@ -38028,6 +38028,34 @@
               "work": "\\(S = 19310.40\\)"
             }
           ]
+        },
+        {
+          "id": "bhhs2011-y10-q2b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "If I buy a car for $54000 now and keep it for three years, what will its value be at the end of this period if it has depreciated at 20% p.a.?",
+          "options": [
+            "$27648",
+            "$21600",
+            "$34560",
+            "$26352"
+          ],
+          "answer": 0,
+          "hint": "Use compound depreciation \\(S = V_0(1 - r)^n\\) with \\(V_0 = 54000\\), \\(r = 0.20\\), and \\(n = 3\\).",
+          "keyPoints": [
+            {
+              "text": "depreciated at 20% p.a.",
+              "note": "Each year the car retains \\(80\\% = 0.8\\) of its value: \\(54000 \\times 0.8^3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the declining-balance depreciation formula.",
+              "work": "\\(S = 54000(1 - 0.20)^3 = 54000 \\times 0.512 = \\$27648\\)"
+            }
+          ]
         }
       ]
     },

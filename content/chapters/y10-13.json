@@ -5944,6 +5944,38 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 194\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><circle cx=\"160\" cy=\"96\" r=\"70\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"114,44 206,44 160,166\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><line x1=\"100\" y1=\"166\" x2=\"265\" y2=\"166\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"132\" y1=\"104\" x2=\"142\" y2=\"100\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"134\" y1=\"109\" x2=\"144\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"188\" y1=\"104\" x2=\"178\" y2=\"100\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"186\" y1=\"109\" x2=\"176\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"106\" y=\"38\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"214\" y=\"38\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"160\" y=\"182\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">C</text><text x=\"265\" y=\"182\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">T</text><text x=\"128\" y=\"64\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">θ</text></svg>"
           }
+        },
+        {
+          "id": "bhhs2011-y10-q4c",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 7,
+          "stem": "\\(AB\\) is the diameter of a circle with centre \\(O\\). \\(AC\\) and \\(BD\\) are any two chords. Copy the diagram into your answer sheet. Show that \\(\\angle BDO = \\angle ACD\\).",
+          "answer": "Since \\(OD = OB\\) (radii of the same circle), \\(\\triangle OBD\\) is isosceles, so \\(\\angle BDO = \\angle OBD\\). Also \\(\\angle OBD = \\angle ABD = \\angle ACD\\) (angles at the circumference standing on the same arc \\(AD\\)). Therefore \\(\\angle BDO = \\angle ACD\\).",
+          "hint": "Use equal radii \\(OD = OB\\) in \\(\\triangle OBD\\), then relate \\(\\angle ABD\\) to \\(\\angle ACD\\) using angles on the same arc \\(AD\\).",
+          "keyPoints": [
+            {
+              "text": "Show that \\(\\angle BDO = \\angle ACD\\)",
+              "note": "Chain \\(\\angle BDO = \\angle OBD\\) (radii) and \\(\\angle ABD = \\angle ACD\\) (same arc \\(AD\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since \\(OD = OB\\) (radii), base angles of isosceles \\(\\triangle OBD\\) are equal.",
+              "work": "\\(\\angle BDO = \\angle OBD\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 202\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><circle cx=\"160\" cy=\"104\" r=\"70\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"90\" y1=\"104\" x2=\"230\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"90\" y1=\"104\" x2=\"225\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"120\" y1=\"46\" x2=\"230\" y2=\"104\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"120\" y1=\"46\" x2=\"225\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"120\" y1=\"46\" x2=\"160\" y2=\"104\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><circle cx=\"160\" cy=\"104\" r=\"2.8\" fill=\"#1e293b\"/><text x=\"78\" y=\"108\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"240\" y=\"108\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"234\" y=\"76\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">C</text><text x=\"112\" y=\"38\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">D</text><text x=\"160\" y=\"120\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">O</text><text x=\"160\" y=\"192\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">∠BDO = ∠OBD (radii OD=OB) = ∠ACD (arc AD)</text></svg>"
+              }
+            },
+            {
+              "explain": "Angles at the circumference standing on the same arc \\(AD\\) are equal.",
+              "work": "\\(\\angle ABD = \\angle ACD \\implies \\angle BDO = \\angle ACD\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 186\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><circle cx=\"160\" cy=\"104\" r=\"70\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"90\" y1=\"104\" x2=\"230\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"90\" y1=\"104\" x2=\"225\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"120\" y1=\"46\" x2=\"230\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"120\" y1=\"46\" x2=\"225\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"120\" y1=\"46\" x2=\"160\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"104\" r=\"2.8\" fill=\"#1e293b\"/><text x=\"78\" y=\"108\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"240\" y=\"108\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"234\" y=\"76\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">C</text><text x=\"112\" y=\"38\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">D</text><text x=\"160\" y=\"120\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">O</text></svg>"
+          }
         }
       ]
     },
@@ -6464,6 +6496,40 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 186\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><circle cx=\"160\" cy=\"100\" r=\"74\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"105\" y1=\"150\" x2=\"172\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"112\" y1=\"44\" x2=\"214\" y2=\"151\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><text x=\"95\" y=\"160\" text-anchor=\"end\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"176\" y=\"21\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"102\" y=\"40\" text-anchor=\"end\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">Q</text><text x=\"222\" y=\"162\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">P</text><text x=\"155\" y=\"82\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\">M</text><text x=\"152\" y=\"54\" text-anchor=\"end\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">3</text><text x=\"132\" y=\"122\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">4</text><text x=\"122\" y=\"68\" text-anchor=\"end\" font-size=\"12\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x</text><text x=\"184\" y=\"116\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">8 − x</text></svg>"
+          }
+        },
+        {
+          "id": "bhhs2011-y10-q5a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Find \\(x\\).",
+          "options": [
+            "\\(x = 2\\sqrt{15} \\approx 7.75\\)",
+            "\\(x = 2\\sqrt{6} \\approx 4.90\\)",
+            "\\(x = 10\\)",
+            "\\(x = 4\\sqrt{6} \\approx 9.80\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the tangent-secant theorem: \\(CT^2 = CB \\times CA\\) where the FULL secant length is \\(CA = 6 + 4 = 10\\).",
+          "keyPoints": [
+            {
+              "text": "Find \\(x\\)",
+              "note": "Tangent-secant theorem: \\(x^2 = 6(6 + 4) = 60\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the tangent-secant theorem: \\(CT^2 = CB \\cdot CA\\).",
+              "work": "\\(x^2 = 6(6 + 4) = 60 \\implies x = \\sqrt{60} = 2\\sqrt{15} \\approx 7.75\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 210\" width=\"100%\" style=\"max-width:330px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><circle cx=\"122\" cy=\"100\" r=\"66\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"100\" y1=\"38\" x2=\"296\" y2=\"112\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><line x1=\"142\" y1=\"163\" x2=\"296\" y2=\"112\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"92\" y=\"34\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"186\" y=\"60\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"306\" y=\"116\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">C</text><text x=\"142\" y=\"182\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">T</text><text x=\"138\" y=\"66\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">4</text><text x=\"242\" y=\"82\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">6</text><text x=\"228\" y=\"152\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x</text><text x=\"168\" y=\"198\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\">x² = 6(6 + 4) = 60 ⇒ x = 2√15 ≈ 7.75</text></svg>"
+              }
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 190\" width=\"100%\" style=\"max-width:330px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><circle cx=\"122\" cy=\"100\" r=\"66\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"100\" y1=\"38\" x2=\"296\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"142\" y1=\"163\" x2=\"296\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"92\" y=\"34\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"186\" y=\"60\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"306\" y=\"116\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">C</text><text x=\"142\" y=\"182\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">T</text><text x=\"138\" y=\"66\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">4</text><text x=\"242\" y=\"82\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">6</text><text x=\"228\" y=\"152\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x</text></svg>"
           }
         }
       ]

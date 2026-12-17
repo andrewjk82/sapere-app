@@ -12102,6 +12102,66 @@
               "work": "\\(P(RR) = \\dfrac{4}{10} \\times \\dfrac{3}{9} = \\dfrac{12}{90} = \\dfrac{2}{15}\\)"
             }
           ]
+        },
+        {
+          "id": "bhhs2011-y10-q7ai",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Three green and two yellow cards are in a basket. Two are drawn at random one after the other without replacement. What is the probability that both cards are yellow?",
+          "options": [
+            "\\(\\dfrac{1}{10}\\)",
+            "\\(\\dfrac{4}{25}\\)",
+            "\\(\\dfrac{1}{5}\\)",
+            "\\(\\dfrac{2}{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Without replacement: \\(P(Y, Y) = \\dfrac{2}{5} \\times \\dfrac{1}{4}\\).",
+          "keyPoints": [
+            {
+              "text": "without replacement",
+              "note": "After 1 yellow is drawn, 1 yellow remains out of 4 cards."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the probabilities of drawing yellow then yellow without replacement.",
+              "work": "\\(P(YY) = \\dfrac{2}{5} \\times \\dfrac{1}{4} = \\dfrac{2}{20} = \\dfrac{1}{10}\\)"
+            }
+          ]
+        },
+        {
+          "id": "bhhs2011-y10-q7aii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Three green and two yellow cards are in a basket. Two are drawn at random one after the other without replacement. What is the probability that both are the same colour?",
+          "options": [
+            "\\(\\dfrac{2}{5}\\)",
+            "\\(\\dfrac{17}{50}\\)",
+            "\\(\\dfrac{13}{25}\\)",
+            "\\(\\dfrac{3}{10}\\)"
+          ],
+          "answer": 0,
+          "hint": "Add \\(P(YY) + P(GG)\\), remembering BOTH are drawn WITHOUT replacement!",
+          "keyPoints": [
+            {
+              "text": "both are the same colour",
+              "note": "Compute \\(P(YY) + P(GG)\\) without replacement: \\(\\dfrac{2}{5}\\cdot\\dfrac{1}{4} + \\dfrac{3}{5}\\cdot\\dfrac{2}{4}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate \\(P(YY)\\) and \\(P(GG)\\) without replacement.",
+              "work": "\\(P(YY) = \\dfrac{2}{5} \\times \\dfrac{1}{4} = \\dfrac{1}{10},\\qquad P(GG) = \\dfrac{3}{5} \\times \\dfrac{2}{4} = \\dfrac{3}{10}\\)"
+            },
+            {
+              "explain": "Add both mutually exclusive probabilities.",
+              "work": "\\(P(\\text{same colour}) = \\dfrac{1}{10} + \\dfrac{3}{10} = \\dfrac{4}{10} = \\dfrac{2}{5}\\)"
+            }
+          ]
         }
       ]
     }
