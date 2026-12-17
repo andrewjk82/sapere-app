@@ -59,6 +59,11 @@ const NEAR_MARGIN = IS_IOS ? '500px 0px' : '900px 0px';
 const POSITION_MS = 3 * 60 * 60 * 1000;
 const positionKey = (storageKey) => `sapere:pdf-pos:${storageKey}`;
 
+// The page the pen last wrote on is the only one that keeps a full-size live-stroke canvas; the others give theirs back.
+// Every nearby page used to hold one (up to 20 MB each) all the time, and once an iPad ran out of canvas memory Safari
+// quietly stopped drawing: the pen did nothing until the app was reloaded (2026-12).
+let livePen = null;   // { page, release }
+
 let renderQueue = Promise.resolve();   // page rasterisation, one at a time (see PdfPage)
 
 // Device-pixel ratio for a page drawn `cssWidth` wide with height/width = `ratio`, within the pixel budget.
@@ -298,10 +303,10 @@ const PdfPage = memo(({ pdf, pageNumber, width, renderWidth, initialRatio, scrol
     // (up to 28 MB each) for good, on or off screen, written on or not — the memory that made iPads stutter and
     // reload. The ink canvas now exists for nearby pages that have writing, the live one for nearby pages while
     // the pen is on; both are given back when the page scrolls away and redrawn (same resolution) when it returns.
-    const wantLive = near && hl.on && hl.mode === 'pen';
+    const wantLive = near && hl.on && hl.mode === 'pen' && livePen?.page === pageNumber;
     if (live) {
       if (wantLive) { if (live.width !== inkW || live.height !== inkH) { live.width = inkW; live.height = inkH; } }
-      else if (live.width > 1) { live.width = 1; live.height = 1; }
+      else if (live.width > 1 && !gestureRef.current) { live.width = 1; live.height = 1; }
     }
     if (!near || penStrokes.length === 0) {
       if (ink.width > 1) { ink.width = 1; ink.height = 1; }
@@ -309,7 +314,9 @@ const PdfPage = memo(({ pdf, pageNumber, width, renderWidth, initialRatio, scrol
       drawn.size = '';
       return;
     }
-    const ctx = ink.getContext('2d');
+    let ctx = null;
+    try { ctx = ink.getContext('2d'); } catch { /* out of canvas memory: drawn again at the next render */ }
+    if (!ctx) { drawn.size = ''; drawn.ids = new Set(); return; }
     if (drawn.size !== size || removed) {
       if (ink.width !== inkW || ink.height !== inkH) { ink.width = inkW; ink.height = inkH; } else ctx.clearRect(0, 0, inkW, inkH);
       drawn.ids = new Set();
@@ -322,17 +329,39 @@ const PdfPage = memo(({ pdf, pageNumber, width, renderWidth, initialRatio, scrol
     });
   });
 
+  // The live canvas, at full size, for the page being written on. If the browser has let go of it (out of canvas memory)
+  // it is made again; null when that did not work either.
+  const liveContext = () => {
+    const live = liveRef.current;
+    if (!live) return null;
+    const open = () => {
+      if (live.width !== inkW || live.height !== inkH) { live.width = inkW; live.height = inkH; }
+      try { return live.getContext('2d'); } catch { return null; }
+    };
+    let ctx = open();
+    if (!ctx) { live.width = 1; live.height = 1; ctx = open(); }
+    return ctx;
+  };
+
   const paintLive = () => {
     const live = liveRef.current;
     const g = gestureRef.current;
     if (!live) return;
-    const ctx = live.getContext('2d');
-    ctx.clearRect(0, 0, live.width, live.height);
-    if (!g || g.kind !== 'draw' || !g.pen) return;
-    const pts = penPointsInPx({ pts: g.points }, width);
-    const predicted = (g.predicted || []).map(([x, y]) => [x * width, y * width]);
-    drawPenSegments(ctx, pts, 1, g.color, inkDpr, false);
-    drawTip(ctx, { points: pts, color: g.color }, inkDpr, predicted);
+    try {
+      if (!g || g.kind !== 'draw' || !g.pen) {
+        if (live.width > 1) live.getContext('2d')?.clearRect(0, 0, live.width, live.height);
+        return;
+      }
+      const ctx = liveContext();
+      if (!ctx) return;            // the stroke is still saved when the pen lifts; drawing must never stop the pen
+      ctx.clearRect(0, 0, live.width, live.height);
+      const pts = penPointsInPx({ pts: g.points }, width);
+      const predicted = (g.predicted || []).map(([x, y]) => [x * width, y * width]);
+      drawPenSegments(ctx, pts, 1, g.color, inkDpr, false);
+      drawTip(ctx, { points: pts, color: g.color }, inkDpr, predicted);
+    } catch (err) {
+      console.warn('Live pen stroke not drawn:', err?.message || err);
+    }
   };
 
   // Paint the stroke in progress now (null = clear it): the pen on the live canvas, the highlighter on its path.
@@ -369,8 +398,10 @@ const PdfPage = memo(({ pdf, pageNumber, width, renderWidth, initialRatio, scrol
     };
     if (g.pen && inkRef.current) {
       // Onto the ink canvas right away, so there is no blank frame between the live stroke and the saved one.
-      drawPenStroke(inkRef.current.getContext('2d'), stroke);
-      inkDrawnRef.current.ids.add(stroke.id);
+      try {
+        drawPenStroke(inkRef.current.getContext('2d'), stroke);
+        inkDrawnRef.current.ids.add(stroke.id);
+      } catch { /* the saved stroke is drawn again by the next render */ }
     }
     onAddStroke(pageNumber, stroke);
   };
@@ -398,6 +429,14 @@ const PdfPage = memo(({ pdf, pageNumber, width, renderWidth, initialRatio, scrol
     }
     if (!isPencil && pinchingRef.current) return;
     try { event.currentTarget.setPointerCapture(event.pointerId); } catch { /* may already be captured */ }
+    if (hl.mode === 'pen' && hl.tool !== 'erase' && !(isTouch && !hl.finger)) {
+      if (livePen && livePen.page !== pageNumber) livePen.release();
+      livePen = {
+        page: pageNumber,
+        release: () => { const l = liveRef.current; if (l && l.width > 1 && !gestureRef.current) { l.width = 1; l.height = 1; } },
+      };
+      liveContext();
+    }
     if (isTouch && !hl.finger) {
       // Pen-only mode: a finger scrolls. Touch-action is none here (so the pen is not hijacked), so pan by hand.
       gestureRef.current = { id: event.pointerId, kind: 'pan', x: event.clientX, y: event.clientY };
