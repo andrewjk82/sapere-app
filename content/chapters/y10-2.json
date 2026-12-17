@@ -3878,6 +3878,37 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nbcs2019-y10-q31",
+          "type": "review",
+          "manual": true,
+          "stem": "Define rational numbers and give an example.",
+          "answer": "A rational number is any number that can be written as a fraction \\(\\dfrac{a}{b}\\) where \\(a\\) and \\(b\\) are integers and \\(b \\neq 0\\). Examples include \\(\\dfrac{3}{4}\\), \\(-5\\), \\(0.25\\), or \\(0.\\dot{3}\\).",
+          "steps": [
+            {
+              "explain": "State the precise mathematical definition of a rational number.",
+              "work": "\\(\\text{A rational number is any number that can be expressed as } \\dfrac{a}{b},\\ \\text{where } a, b \\in \\mathbb{Z} \\text{ and } b \\neq 0.\\)"
+            },
+            {
+              "explain": "Give a clear valid example (any integer, fraction of integers, terminating decimal, or recurring decimal is acceptable).",
+              "work": "\\(\\text{Example: } \\dfrac{3}{4} \\text{ (or } 5 = \\dfrac{5}{1},\\ 0.5 = \\dfrac{1}{2},\\ -2 = \\dfrac{-2}{1}\\text{)}\\)"
+            }
+          ],
+          "hint": "Think about how a rational number can be written using integers in a fraction, and provide one concrete example.",
+          "keyPoints": [
+            {
+              "text": "Define rational numbers",
+              "note": "A rational number can be written as \\(\\dfrac{a}{b}\\) with integers \\(a, b\\) and \\(b \\neq 0\\) (e.g. \\(\\dfrac{3}{4}\\))."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
         }
       ]
     },
@@ -6394,6 +6425,42 @@
               "work": "\\(= 5\\sqrt{2x + 6}\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2019-y10-q38",
+          "type": "mc",
+          "stem": "Simplify fully: \\(\\sqrt{45} + \\sqrt{80} - \\sqrt{125}\\).",
+          "options": [
+            "\\(12\\sqrt{5}\\)",
+            "\\(2\\sqrt{5}\\)",
+            "\\(\\sqrt{0}\\)",
+            "\\(4\\sqrt{5}\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Simplify each surd by extracting the largest perfect square factor from each radicand.",
+              "work": "\\(\\sqrt{45} = \\sqrt{9 \\times 5} = 3\\sqrt{5}\\)\n\n\\(\\sqrt{80} = \\sqrt{16 \\times 5} = 4\\sqrt{5}\\)\n\n\\(\\sqrt{125} = \\sqrt{25 \\times 5} = 5\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Combine the like surds by adding and subtracting their coefficients.",
+              "work": "\\(3\\sqrt{5} + 4\\sqrt{5} - 5\\sqrt{5} = (3 + 4 - 5)\\sqrt{5} = 2\\sqrt{5}\\)"
+            }
+          ],
+          "hint": "Factor out the largest square number (\\(9\\), \\(16\\), and \\(25\\)) from each square root so they all become multiples of \\(\\sqrt{5}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\sqrt{45} + \\sqrt{80} - \\sqrt{125}\\)",
+              "note": "Simplify each surd into a multiple of \\(\\sqrt{5}\\) first; never add or subtract numbers inside separate roots."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
         }
       ]
     },
@@ -15611,6 +15678,42 @@
               "work": "\\(= 57 - 12\\sqrt{15}\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2019-y10-q39",
+          "type": "mc",
+          "stem": "Simplify fully: \\((3 - \\sqrt{7})(3 + \\sqrt{7})\\).",
+          "options": [
+            "\\(16\\)",
+            "\\(9 - 7\\sqrt{7}\\)",
+            "\\(2\\)",
+            "\\(9 - 49\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Recognise the difference of two squares pattern \\((a - b)(a + b) = a^2 - b^2\\) with \\(a = 3\\) and \\(b = \\sqrt{7}\\).",
+              "work": "\\((3 - \\sqrt{7})(3 + \\sqrt{7}) = 3^2 - (\\sqrt{7})^2\\)"
+            },
+            {
+              "explain": "Evaluate \\(3^2 = 9\\) and \\((\\sqrt{7})^2 = 7\\), then subtract.",
+              "work": "\\(= 9 - 7 = 2\\)"
+            }
+          ],
+          "hint": "Use the difference of two squares identity \\((a - b)(a + b) = a^2 - b^2\\).",
+          "keyPoints": [
+            {
+              "text": "\\((3 - \\sqrt{7})(3 + \\sqrt{7})\\)",
+              "note": "Conjugate surds follow \\((a - b)(a + b) = a^2 - b^2\\), and \\((\\sqrt{7})^2 = 7\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
         }
       ]
     },
@@ -19158,6 +19261,42 @@
               "work": "\\((2 + 2\\sqrt{2}) + (5 - \\sqrt{2}) = 7 + \\sqrt{2}\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2019-y10-q40",
+          "type": "mc",
+          "stem": "Rewrite this fraction with a rational denominator: \\(\\dfrac{3\\sqrt{7}}{\\sqrt{2}}\\).",
+          "options": [
+            "\\(\\dfrac{3\\sqrt{7}}{2}\\)",
+            "\\(\\dfrac{6\\sqrt{7}}{2}\\)",
+            "\\(\\dfrac{3\\sqrt{14}}{4}\\)",
+            "\\(\\dfrac{3\\sqrt{14}}{2}\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Multiply both the numerator and the denominator by \\(\\sqrt{2}\\) so the denominator becomes a rational integer without changing the fraction's value.",
+              "work": "\\(\\dfrac{3\\sqrt{7}}{\\sqrt{2}} \\times \\dfrac{\\sqrt{2}}{\\sqrt{2}} = \\dfrac{3\\sqrt{7 \\times 2}}{(\\sqrt{2})^2}\\)"
+            },
+            {
+              "explain": "Simplify the numerator using \\(\\sqrt{7} \\times \\sqrt{2} = \\sqrt{14}\\) and the denominator using \\((\\sqrt{2})^2 = 2\\).",
+              "work": "\\(= \\dfrac{3\\sqrt{14}}{2}\\)"
+            }
+          ],
+          "hint": "Multiply top and bottom by \\(\\sqrt{2}\\), using \\(\\sqrt{a} \\times \\sqrt{b} = \\sqrt{ab}\\) and \\((\\sqrt{2})^2 = 2\\).",
+          "keyPoints": [
+            {
+              "text": "rational denominator",
+              "note": "Multiply numerator and denominator by \\(\\sqrt{2}\\) so the denominator becomes \\(2\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
         }
       ]
     },

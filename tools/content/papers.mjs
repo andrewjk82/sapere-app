@@ -153,6 +153,7 @@ export const PAPERS = [
   ['killara2023-y10-t4a', 'Killara High School', 2023, 10, 'Task 4A'],
   ['manly2017-y10', 'NBSC Manly Campus', 2017, 10, 'Yearly'],
   ['merewether2022-y10', 'Merewether High School', 2022, 10, 'Semester 2 Examination'],
+  ['nbcs2019-y10', 'Northern Beaches Christian School', 2019, 10, 'Yearly'],
   ['nbsc2021y10', 'NBSC Manly Campus', 2021, 10, 'Task 4'],
   ['sbh2019-y10', 'Sydney Boys High School', 2019, 10, 'Half-Yearly'],
   ['sghs2011', 'Sydney Girls High School', 2011, 10, 'Yearly'],

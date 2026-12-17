@@ -4125,6 +4125,158 @@
               "work": "\\(= A^0 = 1\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2019-y10-q27",
+          "type": "mc",
+          "stem": "Evaluate \\(3^2 \\times (4 + 1^0) + 1\\).",
+          "options": [
+            "\\(37\\)",
+            "\\(54\\)",
+            "\\(45\\)",
+            "\\(46\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Follow the order of operations (BODMAS/PEMDAS). First evaluate the powers: \\(3^2 = 9\\) and \\(1^0 = 1\\) (any non-zero number to the power of \\(0\\) is \\(1\\)).",
+              "work": "\\(3^2 \\times (4 + 1^0) + 1 = 9 \\times (4 + 1) + 1\\)"
+            },
+            {
+              "explain": "Simplify inside the brackets.",
+              "work": "\\(= 9 \\times 5 + 1\\)"
+            },
+            {
+              "explain": "Multiply first, then add \\(1\\).",
+              "work": "\\(= 45 + 1 = 46\\)"
+            }
+          ],
+          "hint": "Remember that \\(1^0 = 1\\) (not \\(0\\)), evaluate inside the brackets, then multiply before adding \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "\\(3^2 \\times (4 + 1^0) + 1\\)",
+              "note": "Zero index law gives \\(1^0 = 1\\); evaluate brackets first, then multiply before adding \\(1\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q32",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{(2a^3b^2)^2 \\times 16a^7b}{(2a^2b)^5}\\).",
+          "options": [
+            "\\(2a^3\\)",
+            "\\(2a^3b\\)",
+            "\\(\\dfrac{2a^3}{b}\\)",
+            "\\(4a^3\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Expand the powers of products in the numerator and denominator using \\((xy)^n = x^n y^n\\) and \\((a^m)^n = a^{mn}\\).",
+              "work": "\\((2a^3b^2)^2 = 2^2 a^{3 \\times 2} b^{2 \\times 2} = 4a^6b^4\\)\n\n\\((2a^2b)^5 = 2^5 a^{2 \\times 5} b^5 = 32a^{10}b^5\\)"
+            },
+            {
+              "explain": "Multiply the terms in the numerator by multiplying coefficients and adding indices of like bases.",
+              "work": "\\(4a^6b^4 \\times 16a^7b = 64 a^{6 + 7} b^{4 + 1} = 64a^{13}b^5\\)"
+            },
+            {
+              "explain": "Divide the numerator by the denominator: divide coefficients and subtract indices of like bases.",
+              "work": "\\(\\dfrac{64a^{13}b^5}{32a^{10}b^5} = \\dfrac{64}{32} a^{13 - 10} b^{5 - 5} = 2a^3 b^0 = 2a^3\\)"
+            }
+          ],
+          "hint": "First apply the power-of-a-power rule to both brackets, then combine the numerator before dividing by the denominator.",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{(2a^3b^2)^2 \\times 16a^7b}{(2a^2b)^5}\\)",
+              "note": "Raise the coefficients inside brackets too (\\(2^2 = 4\\), \\(2^5 = 32\\)), then add indices when multiplying and subtract when dividing."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q53",
+          "type": "mc",
+          "stem": "Expand \\(\\left(\\dfrac{a^3}{3b}\\right)^4\\).",
+          "options": [
+            "\\(\\dfrac{a^{12}}{12b^4}\\)",
+            "\\(\\dfrac{a^7}{81b^4}\\)",
+            "\\(\\dfrac{a^{12}}{3b^4}\\)",
+            "\\(\\dfrac{a^{12}}{81b^4}\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Raise every factor in the numerator and denominator to the power of \\(4\\) using \\(\\left(\\dfrac{x}{y}\\right)^n = \\dfrac{x^n}{y^n}\\) and \\((a^m)^n = a^{mn}\\).",
+              "work": "\\(\\left(\\dfrac{a^3}{3b}\\right)^4 = \\dfrac{(a^3)^4}{3^4 b^4}\\)"
+            },
+            {
+              "explain": "Evaluate \\((a^3)^4 = a^{3 \\times 4} = a^{12}\\) and \\(3^4 = 3 \\times 3 \\times 3 \\times 3 = 81\\).",
+              "work": "\\(= \\dfrac{a^{12}}{81b^4}\\)"
+            }
+          ],
+          "hint": "Apply the outer power \\(4\\) to \\(a^3\\), \\(3\\), and \\(b\\), multiplying the index of \\(a\\) and evaluating \\(3^4\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\left(\\dfrac{a^3}{3b}\\right)^4\\)",
+              "note": "Raise every factor to the 4th power: \\(3^4 = 81\\) (not \\(12\\)) and \\((a^3)^4 = a^{12}\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q54",
+          "type": "mc",
+          "stem": "Write as a fraction without a negative index: \\((3a^4)^{-2}\\).",
+          "options": [
+            "\\(\\dfrac{1}{9a^8}\\)",
+            "\\(\\dfrac{3}{a^8}\\)",
+            "\\(-\\dfrac{1}{9a^8}\\)",
+            "\\(\\dfrac{1}{6a^8}\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Use the negative index law \\(x^{-n} = \\dfrac{1}{x^n}\\) on the entire bracketed base \\(3a^4\\).",
+              "work": "\\((3a^4)^{-2} = \\dfrac{1}{(3a^4)^2}\\)"
+            },
+            {
+              "explain": "Square both factors in the denominator: \\(3^2 = 9\\) and \\((a^4)^2 = a^8\\).",
+              "work": "\\(= \\dfrac{1}{9a^8}\\)"
+            }
+          ],
+          "hint": "Move the entire bracket to the denominator with a positive power of \\(2\\), then square both \\(3\\) and \\(a^4\\).",
+          "keyPoints": [
+            {
+              "text": "\\((3a^4)^{-2}\\)",
+              "note": "A negative index gives a reciprocal, not a negative sign; because \\(3\\) is inside the brackets, \\(3^2 = 9\\) goes in the denominator."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
         }
       ]
     },
@@ -4957,6 +5109,42 @@
               "work": "\\(\\dfrac{9}{4} \\times \\dfrac{1}{3} = \\dfrac{9}{12} = \\dfrac{3}{4}\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2019-y10-q55",
+          "type": "mc",
+          "stem": "Rewrite this expression, using surds instead of fractional indices: \\(3x^{\\frac{3}{2}}\\).",
+          "options": [
+            "\\(\\sqrt{(3x)^3}\\)",
+            "\\(3\\sqrt{x^3}\\)",
+            "\\(3\\sqrt[3]{x^2}\\)",
+            "\\(\\sqrt[3]{3x^2}\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Note that the fractional index \\(\\dfrac{3}{2}\\) applies only to \\(x\\), not to the coefficient \\(3\\).",
+              "work": "\\(3x^{\\frac{3}{2}} = 3 \\times x^{\\frac{3}{2}}\\)"
+            },
+            {
+              "explain": "Use the fractional index law \\(x^{\\frac{m}{n}} = \\sqrt[n]{x^m}\\): the denominator \\(2\\) gives a square root and the numerator \\(3\\) gives the power \\(x^3\\).",
+              "work": "\\(3x^{\\frac{3}{2}} = 3\\sqrt{x^3}\\)"
+            }
+          ],
+          "hint": "Use \\(x^{\\frac{m}{n}} = \\sqrt[n]{x^m}\\), keeping the coefficient \\(3\\) outside the square root.",
+          "keyPoints": [
+            {
+              "text": "\\(3x^{\\frac{3}{2}}\\)",
+              "note": "The index applies only to \\(x\\), so \\(3\\) stays outside the square root: \\(3\\sqrt{x^3}\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
         }
       ]
     },
@@ -5351,6 +5539,116 @@
               }
             }
           ]
+        },
+        {
+          "id": "nbcs2019-y10-q12",
+          "type": "mc",
+          "stem": "The graph given by \\(y = 2^{x - 2} + 1\\) would be:",
+          "options": [
+            "a circle",
+            "a hyperbola",
+            "an exponential",
+            "a parabola"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Identify where the variable \\(x\\) appears in the equation \\(y = 2^{x - 2} + 1\\).",
+              "work": "\\(y = 2^{x - 2} + 1 \\text{ has the variable } x \\text{ in the exponent (power).}\\)"
+            },
+            {
+              "explain": "Compare with standard graph families: a circle has \\(x^2 + y^2 = r^2\\), a hyperbola has \\(x\\) in the denominator (\\(y = \\dfrac{k}{x}\\)), a parabola has \\(x^2\\), and an exponential has \\(x\\) in the index.",
+              "work": "\\(y = a^{x - h} + k \\text{ is an exponential graph.}\\)"
+            }
+          ],
+          "hint": "Look at where the variable \\(x\\) is located in \\(y = 2^{x - 2} + 1\\).",
+          "keyPoints": [
+            {
+              "text": "\\(y = 2^{x - 2} + 1\\)",
+              "note": "Because the variable \\(x\\) sits in the exponent (index), this is an exponential function."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 45,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q46",
+          "type": "mc",
+          "stem": "Write down the new equation for the function \\(y = 2^x\\) when it is translated down \\(3\\) units.",
+          "options": [
+            "\\(y = 2^{x - 3}\\)",
+            "\\(y = 2^x - 3\\)",
+            "\\(y = 2^x + 3\\)",
+            "\\(y = 2^{x + 3}\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "A vertical translation down by \\(k\\) units subtracts \\(k\\) from the output \\(y\\) (outside the exponent).",
+              "work": "\\(y = f(x) - k\\)"
+            },
+            {
+              "explain": "Substitute \\(f(x) = 2^x\\) and \\(k = 3\\).",
+              "work": "\\(y = 2^x - 3\\)"
+            }
+          ],
+          "hint": "Translating a graph vertically down subtracts \\(3\\) from the whole function \\(2^x\\), not from \\(x\\) inside the exponent.",
+          "keyPoints": [
+            {
+              "text": "translated down \\(3\\) units",
+              "note": "Subtract \\(3\\) outside the exponent (\\(y = 2^x - 3\\)); subtracting inside the exponent shifts right instead."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 45,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q60",
+          "type": "review",
+          "manual": true,
+          "stem": "For the function \\(f(x) = 3^x\\), state what happens as \\(x\\) approaches \\(\\infty\\) and \\(-\\infty\\). Explain why the function is always greater than zero.",
+          "answer": "As \\(x \\to \\infty\\), \\(f(x) \\to \\infty\\). As \\(x \\to -\\infty\\), \\(f(x) \\to 0\\) (from above, approaching the horizontal asymptote \\(y = 0\\)). The function is always greater than zero because raising the positive base \\(3\\) to any real power (positive, zero, or negative) always yields a strictly positive number — negative exponents produce positive fractions \\(3^{-n} = \\dfrac{1}{3^n} > 0\\), never zero or a negative value.",
+          "steps": [
+            {
+              "explain": "Examine the behaviour as \\(x \\to \\infty\\): multiplying \\(3\\) by itself more and more times makes \\(3^x\\) grow without bound.",
+              "work": "\\(\\text{As } x \\to \\infty,\\ f(x) = 3^x \\to \\infty\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 355 235\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\">\n    <defs>\n      <marker id=\"ar60\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/>\n      </marker>\n    </defs>\n    <!-- Horizontal asymptote y = 0 -->\n    <line x1=\"28\" y1=\"195\" x2=\"325\" y2=\"195\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n    <line x1=\"180\" y1=\"222\" x2=\"180\" y2=\"18\" stroke=\"#475569\" stroke-width=\"1.4\" marker-start=\"url(#ar60)\" marker-end=\"url(#ar60)\"/>\n    <text x=\"333\" y=\"199\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">x</text>\n    <text x=\"180\" y=\"12\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">y</text>\n    <path d=\"M 40.5 194.4 L 43.9 194.4 L 47.3 194.3 L 50.6 194.3 L 54.0 194.2 L 57.4 194.1 L 60.8 194.1 L 64.1 194.0 L 67.5 193.9 L 70.9 193.8 L 74.3 193.7 L 77.6 193.6 L 81.0 193.5 L 84.4 193.4 L 87.8 193.2 L 91.1 193.1 L 94.5 192.9 L 97.9 192.7 L 101.3 192.5 L 104.6 192.3 L 108.0 192.1 L 111.4 191.8 L 114.7 191.5 L 118.1 191.2 L 121.5 190.9 L 124.9 190.6 L 128.3 190.2 L 131.6 189.8 L 135.0 189.3 L 138.4 188.8 L 141.8 188.3 L 145.1 187.7 L 148.5 187.1 L 151.9 186.4 L 155.3 185.7 L 158.6 184.9 L 162.0 184.0 L 165.4 183.1 L 168.8 182.1 L 172.1 181.0 L 175.5 179.8 L 178.9 178.5 L 182.3 177.0 L 185.6 175.5 L 189.0 173.8 L 192.4 172.0 L 195.8 170.0 L 199.1 167.9 L 202.5 165.6 L 205.9 163.0 L 209.3 160.3 L 212.6 157.3 L 216.0 154.1 L 219.4 150.5 L 222.8 146.7 L 226.1 142.6 L 229.5 138.1 L 232.9 133.2 L 236.2 127.9 L 239.6 122.1 L 243.0 115.9 L 246.4 109.1 L 249.8 101.7 L 253.1 93.7 L 256.5 85.0 L 259.9 75.5 L 263.3 65.2 L 266.6 54.1 L 270.0 42.0 L 273.4 28.9 L 276.8 14.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n    <circle cx=\"180\" cy=\"178\" r=\"4.5\" fill=\"#2563eb\"/>\n    <text x=\"172\" y=\"170\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\" text-anchor=\"end\">(0, 1)</text>\n    <circle cx=\"225\" cy=\"144\" r=\"4\" fill=\"#2563eb\"/>\n    <text x=\"233\" y=\"148\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1d4ed8\">(1, 3)</text>\n    <text x=\"85\" y=\"182\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">x → −∞, f(x) → 0⁺</text>\n    <text x=\"85\" y=\"212\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10.5\" fill=\"#dc2626\" text-anchor=\"middle\">Asymptote y = 0</text>\n    <text x=\"278\" y=\"42\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">x → ∞, f(x) → ∞</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Examine the behaviour as \\(x \\to -\\infty\\): negative exponents give reciprocals \\(3^{-k} = \\dfrac{1}{3^k}\\). As \\(k\\) becomes very large, \\(\\dfrac{1}{3^k}\\) gets closer and closer to \\(0\\) from above (horizontal asymptote \\(y = 0\\)).",
+              "work": "\\(\\text{As } x \\to -\\infty,\\ f(x) = 3^x = \\dfrac{1}{3^{|x|}} \\to 0^+\\)"
+            },
+            {
+              "explain": "Explain why \\(3^x > 0\\) for all real \\(x\\): for \\(x > 0\\), \\(3^x > 1 > 0\\); for \\(x = 0\\), \\(3^0 = 1 > 0\\); for \\(x < 0\\), \\(3^x = \\dfrac{1}{3^{|x|}} > 0\\) because a positive number divided by a positive number is always strictly positive and never \\(0\\).",
+              "work": "\\(3^x > 0 \\text{ for all } x \\in \\mathbb{R} \\quad \\text{(range: } (0, \\infty)\\text{)}\\)"
+            }
+          ],
+          "hint": "Check what happens to \\(3^x\\) for very large positive \\(x\\) and very large negative \\(x\\) (using \\(3^{-n} = \\dfrac{1}{3^n}\\)), and explain why a positive base raised to any real power can never be \\(0\\) or negative.",
+          "keyPoints": [
+            {
+              "text": "always greater than zero",
+              "note": "A negative exponent gives a positive reciprocal \\(3^{-n} = \\dfrac{1}{3^n} > 0\\), so \\(3^x\\) approaches \\(0\\) as \\(x \\to -\\infty\\) without ever reaching \\(0\\) or becoming negative."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
         }
       ]
     },

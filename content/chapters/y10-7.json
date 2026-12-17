@@ -3219,6 +3219,82 @@
               "work": "\\(-14\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2019-y10-q11",
+          "type": "mc",
+          "stem": "The coordinates of the points where \\(y = x^2 - 9\\) cuts the \\(x\\)-axis are:",
+          "options": [
+            "\\((0, -3)\\) and \\((0, 3)\\)",
+            "\\((-3, 0)\\) and \\((3, 0)\\)",
+            "\\((-9, 0)\\) and \\((9, 0)\\)",
+            "\\((0, -9)\\) and \\((0, 9)\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "A graph cuts the \\(x\\)-axis where \\(y = 0\\). Set \\(y = 0\\) in the equation.",
+              "work": "\\(x^2 - 9 = 0\\)"
+            },
+            {
+              "explain": "Factorise using the difference of two squares and apply the null factor law.",
+              "work": "\\((x - 3)(x + 3) = 0\\)\n\n\\(x = 3 \\quad \\text{or} \\quad x = -3\\)"
+            },
+            {
+              "explain": "Write both \\(x\\)-intercepts as coordinate pairs \\((x, 0)\\).",
+              "work": "\\((-3, 0) \\text{ and } (3, 0)\\)"
+            }
+          ],
+          "hint": "Set \\(y = 0\\) to find the \\(x\\)-intercepts, and remember \\(x\\)-intercepts have the form \\((x, 0)\\).",
+          "keyPoints": [
+            {
+              "text": "cuts the \\(x\\)-axis",
+              "note": "Points on the \\(x\\)-axis have \\(y = 0\\), so write them as \\((x, 0)\\), not \\((0, x)\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q19",
+          "type": "mc",
+          "stem": "The function \\(y = -x^2 - 3\\) is:",
+          "options": [
+            "concave down and vertically translated down 3 units",
+            "concave down and vertically translated up 3 units",
+            "concave up and vertically translated down 3 units",
+            "concave up and vertically translated up 3 units"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Check the sign of the coefficient of \\(x^2\\). Here \\(a = -1 < 0\\), so the parabola opens downwards (concave down).",
+              "work": "\\(a = -1 < 0 \\implies \\text{concave down}\\)"
+            },
+            {
+              "explain": "Check the constant term \\(c = -3\\). Subtracting \\(3\\) from \\(-x^2\\) shifts every point vertically down by \\(3\\) units.",
+              "work": "\\(c = -3 \\implies \\text{vertically translated down 3 units}\\)"
+            }
+          ],
+          "hint": "Check the sign in front of \\(x^2\\) for concavity, and the constant \\(-3\\) for the vertical shift.",
+          "keyPoints": [
+            {
+              "text": "\\(y = -x^2 - 3\\)",
+              "note": "The leading negative (\\(a = -1 < 0\\)) makes it concave down, and \\(-3\\) translates it down 3 units."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 45,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
         }
       ]
     },
@@ -3977,6 +4053,166 @@
               "work": "\\((1, -9)\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2019-y10-q43i",
+          "type": "mc",
+          "stem": "For the parabola \\(y = -(x + 2)(x - 4)\\), find the \\(x\\)-intercepts.",
+          "options": [
+            "\\(x = 2,\\ x = -4\\)",
+            "\\(x = -2,\\ x = -4\\)",
+            "\\(x = -2,\\ x = 4\\)",
+            "\\(x = 2,\\ x = 4\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "The \\(x\\)-intercepts occur where \\(y = 0\\). Set \\(y = 0\\) in the equation.",
+              "work": "\\(-(x + 2)(x - 4) = 0\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(-1\\) and apply the null factor law to each bracket.",
+              "work": "\\((x + 2)(x - 4) = 0\\)\n\n\\(x + 2 = 0 \\implies x = -2\\)\n\n\\(x - 4 = 0 \\implies x = 4\\)"
+            }
+          ],
+          "hint": "Set \\(y = 0\\) and set each linear factor equal to zero to find the \\(x\\)-intercepts.",
+          "keyPoints": [
+            {
+              "text": "\\(x\\)-intercepts",
+              "note": "Set \\(y = 0\\) and solve each factor: \\(x + 2 = 0\\) gives \\(x = -2\\), and \\(x - 4 = 0\\) gives \\(x = 4\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q43ii",
+          "type": "mc",
+          "stem": "For the parabola \\(y = -(x + 2)(x - 4)\\), find the \\(y\\)-intercept.",
+          "options": [
+            "\\(-8\\)",
+            "\\(-2\\)",
+            "\\(4\\)",
+            "\\(8\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "The \\(y\\)-intercept occurs where \\(x = 0\\). Substitute \\(x = 0\\) into the equation.",
+              "work": "\\(y = -(0 + 2)(0 - 4)\\)"
+            },
+            {
+              "explain": "Evaluate the product carefully: \\(2 \\times (-4) = -8\\), and the negative sign in front changes \\(-8\\) to \\(+8\\).",
+              "work": "\\(y = -(2)(-4) = -(-8) = 8\\)"
+            }
+          ],
+          "hint": "Substitute \\(x = 0\\) into \\(y = -(x + 2)(x - 4)\\) and watch the two negative signs.",
+          "keyPoints": [
+            {
+              "text": "\\(y\\)-intercept",
+              "note": "Substitute \\(x = 0\\) and keep the leading negative sign: \\(-(2)(-4) = +8\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q43iii",
+          "type": "mc",
+          "stem": "For the parabola \\(y = -(x + 2)(x - 4)\\), find the coordinates of the vertex.",
+          "options": [
+            "\\((1, 9)\\)",
+            "\\((1, -9)\\)",
+            "\\((-1, 9)\\)",
+            "\\((3, 5)\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "First find the \\(x\\)-intercepts by setting \\(y = 0\\).",
+              "work": "\\(-(x + 2)(x - 4) = 0 \\implies x = -2 \\text{ or } x = 4\\)"
+            },
+            {
+              "explain": "By symmetry, the \\(x\\)-coordinate of the vertex lies halfway between the two \\(x\\)-intercepts.",
+              "work": "\\(x_V = \\dfrac{-2 + 4}{2} = \\dfrac{2}{2} = 1\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 1\\) into \\(y = -(x + 2)(x - 4)\\) to find the \\(y\\)-coordinate of the vertex.",
+              "work": "\\(y_V = -(1 + 2)(1 - 4) = -(3)(-3) = 9\\)"
+            },
+            {
+              "explain": "Write the vertex as a coordinate pair.",
+              "work": "\\(\\text{Vertex} = (1, 9)\\)"
+            }
+          ],
+          "hint": "Find the midpoint of the two \\(x\\)-intercepts to get the vertex's \\(x\\)-coordinate, then substitute it back into the equation for \\(y\\).",
+          "keyPoints": [
+            {
+              "text": "coordinates of the vertex",
+              "note": "The vertex lies on the axis of symmetry midway between the \\(x\\)-intercepts: \\(x = \\dfrac{-2 + 4}{2} = 1\\), then substitute into \\(y\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q43iv",
+          "type": "review",
+          "manual": true,
+          "stem": "For the parabola \\(y = -(x + 2)(x - 4)\\), sketch the function.",
+          "answer": "A concave-down parabola with \\(x\\)-intercepts at \\((-2, 0)\\) and \\((4, 0)\\), \\(y\\)-intercept at \\((0, 8)\\), axis of symmetry \\(x = 1\\), and maximum turning point (vertex) at \\((1, 9)\\).",
+          "steps": [
+            {
+              "explain": "Find and plot the \\(x\\)-intercepts by setting \\(y = 0\\).",
+              "work": "\\(-(x + 2)(x - 4) = 0 \\implies x = -2 \\text{ or } x = 4\\)\n\n\\(\\text{Plot } (-2, 0) \\text{ and } (4, 0)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 285\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\">\n    \n    <defs>\n      <marker id=\"ar43\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n      </marker>\n    </defs>\n    <line x1=\"40\" y1=\"22\" x2=\"40\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"40\" y=\"230\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"middle\">−3</text><line x1=\"70\" y1=\"22\" x2=\"70\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"70\" y=\"230\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"middle\">−2</text><line x1=\"100\" y1=\"22\" x2=\"100\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"100\" y=\"230\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"middle\">−1</text><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"160\" y1=\"22\" x2=\"160\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"160\" y=\"230\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"middle\">1</text><line x1=\"190\" y1=\"22\" x2=\"190\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"190\" y=\"230\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"middle\">2</text><line x1=\"220\" y1=\"22\" x2=\"220\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"220\" y=\"230\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"middle\">3</text><line x1=\"250\" y1=\"22\" x2=\"250\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"250\" y=\"230\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"middle\">4</text><line x1=\"280\" y1=\"22\" x2=\"280\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"280\" y=\"230\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"middle\">5</text><line x1=\"25\" y1=\"249\" x2=\"315\" y2=\"249\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"122\" y=\"253\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"end\">−2</text><line x1=\"25\" y1=\"215\" x2=\"315\" y2=\"215\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"181\" x2=\"315\" y2=\"181\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"122\" y=\"185\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"end\">2</text><line x1=\"25\" y1=\"147\" x2=\"315\" y2=\"147\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"122\" y=\"151\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"end\">4</text><line x1=\"25\" y1=\"113\" x2=\"315\" y2=\"113\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"122\" y=\"117\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"end\">6</text><line x1=\"25\" y1=\"79\" x2=\"315\" y2=\"79\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"122\" y=\"83\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"end\">8</text><line x1=\"25\" y1=\"45\" x2=\"315\" y2=\"45\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"122\" y=\"49\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"end\">10</text>\n    <line x1=\"25\" y1=\"215\" x2=\"315\" y2=\"215\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar43)\" marker-end=\"url(#ar43)\"/>\n    <line x1=\"130\" y1=\"275\" x2=\"130\" y2=\"18\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar43)\" marker-end=\"url(#ar43)\"/>\n    <text x=\"323\" y=\"219\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">x</text>\n    <text x=\"130\" y=\"13\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">y</text>\n  \n    <circle cx=\"70\" cy=\"215\" r=\"5\" fill=\"#dc2626\"/>\n    <text x=\"66\" y=\"205\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">(−2, 0)</text>\n    <circle cx=\"250\" cy=\"215\" r=\"5\" fill=\"#dc2626\"/>\n    <text x=\"256\" y=\"205\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">(4, 0)</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Find the \\(y\\)-intercept (set \\(x = 0\\)), the axis of symmetry (midpoint of the \\(x\\)-intercepts), and the vertex (substitute \\(x = 1\\)), then plot them.",
+              "work": "\\(y\\text{-intercept: } y = -(0 + 2)(0 - 4) = 8 \\implies (0, 8)\\)\n\n\\(\\text{Axis of symmetry: } x = \\dfrac{-2 + 4}{2} = 1\\)\n\n\\(\\text{Vertex: } y = -(1 + 2)(1 - 4) = -(3)(-3) = 9 \\implies (1, 9)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 285\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\">\n    \n    <defs>\n      <marker id=\"ar43\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n      </marker>\n    </defs>\n    <line x1=\"40\" y1=\"22\" x2=\"40\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"40\" y=\"230\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"middle\">−3</text><line x1=\"70\" y1=\"22\" x2=\"70\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"70\" y=\"230\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"middle\">−2</text><line x1=\"100\" y1=\"22\" x2=\"100\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"100\" y=\"230\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"middle\">−1</text><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"160\" y1=\"22\" x2=\"160\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"160\" y=\"230\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"middle\">1</text><line x1=\"190\" y1=\"22\" x2=\"190\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"190\" y=\"230\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"middle\">2</text><line x1=\"220\" y1=\"22\" x2=\"220\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"220\" y=\"230\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"middle\">3</text><line x1=\"250\" y1=\"22\" x2=\"250\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"250\" y=\"230\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"middle\">4</text><line x1=\"280\" y1=\"22\" x2=\"280\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"280\" y=\"230\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"middle\">5</text><line x1=\"25\" y1=\"249\" x2=\"315\" y2=\"249\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"122\" y=\"253\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"end\">−2</text><line x1=\"25\" y1=\"215\" x2=\"315\" y2=\"215\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"181\" x2=\"315\" y2=\"181\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"122\" y=\"185\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"end\">2</text><line x1=\"25\" y1=\"147\" x2=\"315\" y2=\"147\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"122\" y=\"151\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"end\">4</text><line x1=\"25\" y1=\"113\" x2=\"315\" y2=\"113\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"122\" y=\"117\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"end\">6</text><line x1=\"25\" y1=\"79\" x2=\"315\" y2=\"79\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"122\" y=\"83\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"end\">8</text><line x1=\"25\" y1=\"45\" x2=\"315\" y2=\"45\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"122\" y=\"49\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"end\">10</text>\n    <line x1=\"25\" y1=\"215\" x2=\"315\" y2=\"215\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar43)\" marker-end=\"url(#ar43)\"/>\n    <line x1=\"130\" y1=\"275\" x2=\"130\" y2=\"18\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar43)\" marker-end=\"url(#ar43)\"/>\n    <text x=\"323\" y=\"219\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">x</text>\n    <text x=\"130\" y=\"13\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">y</text>\n  \n    <!-- Axis of symmetry x = 1 -->\n    <line x1=\"160\" y1=\"28\" x2=\"160\" y2=\"270\" stroke=\"#7c3aed\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/>\n    <text x=\"166\" y=\"266\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\" fill=\"#7c3aed\">x = 1</text>\n    <circle cx=\"70\" cy=\"215\" r=\"4.5\" fill=\"#dc2626\"/>\n    <text x=\"66\" y=\"205\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#dc2626\" text-anchor=\"middle\">(−2, 0)</text>\n    <circle cx=\"250\" cy=\"215\" r=\"4.5\" fill=\"#dc2626\"/>\n    <text x=\"256\" y=\"205\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#dc2626\" text-anchor=\"middle\">(4, 0)</text>\n    <!-- y-intercept (0, 8) -->\n    <circle cx=\"130\" cy=\"79\" r=\"5\" fill=\"#2563eb\"/>\n    <text x=\"120\" y=\"73\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"end\">(0, 8)</text>\n    <!-- Vertex (1, 9) -->\n    <circle cx=\"160\" cy=\"62\" r=\"5.5\" fill=\"#16a34a\"/>\n    <text x=\"170\" y=\"54\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\">Vertex (1, 9)</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Since the leading coefficient is \\(-1 < 0\\), draw a smooth concave-down parabola passing through \\((-2, 0)\\), \\((0, 8)\\), \\((1, 9)\\), and \\((4, 0)\\), and label all key features.",
+              "work": "\\(y = -(x + 2)(x - 4) = -x^2 + 2x + 8 \\text{ (concave down)}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 285\" width=\"100%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto\">\n    \n    <defs>\n      <marker id=\"ar43\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n      </marker>\n    </defs>\n    <line x1=\"40\" y1=\"22\" x2=\"40\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"40\" y=\"230\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"middle\">−3</text><line x1=\"70\" y1=\"22\" x2=\"70\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"70\" y=\"230\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"middle\">−2</text><line x1=\"100\" y1=\"22\" x2=\"100\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"100\" y=\"230\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"middle\">−1</text><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"160\" y1=\"22\" x2=\"160\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"160\" y=\"230\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"middle\">1</text><line x1=\"190\" y1=\"22\" x2=\"190\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"190\" y=\"230\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"middle\">2</text><line x1=\"220\" y1=\"22\" x2=\"220\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"220\" y=\"230\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"middle\">3</text><line x1=\"250\" y1=\"22\" x2=\"250\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"250\" y=\"230\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"middle\">4</text><line x1=\"280\" y1=\"22\" x2=\"280\" y2=\"275\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"280\" y=\"230\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"middle\">5</text><line x1=\"25\" y1=\"249\" x2=\"315\" y2=\"249\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"122\" y=\"253\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"end\">−2</text><line x1=\"25\" y1=\"215\" x2=\"315\" y2=\"215\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"181\" x2=\"315\" y2=\"181\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"122\" y=\"185\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"end\">2</text><line x1=\"25\" y1=\"147\" x2=\"315\" y2=\"147\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"122\" y=\"151\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"end\">4</text><line x1=\"25\" y1=\"113\" x2=\"315\" y2=\"113\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"122\" y=\"117\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"end\">6</text><line x1=\"25\" y1=\"79\" x2=\"315\" y2=\"79\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"122\" y=\"83\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"end\">8</text><line x1=\"25\" y1=\"45\" x2=\"315\" y2=\"45\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"122\" y=\"49\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#64748b\" text-anchor=\"end\">10</text>\n    <line x1=\"25\" y1=\"215\" x2=\"315\" y2=\"215\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar43)\" marker-end=\"url(#ar43)\"/>\n    <line x1=\"130\" y1=\"275\" x2=\"130\" y2=\"18\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar43)\" marker-end=\"url(#ar43)\"/>\n    <text x=\"323\" y=\"219\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">x</text>\n    <text x=\"130\" y=\"13\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">y</text>\n  \n    <line x1=\"160\" y1=\"28\" x2=\"160\" y2=\"270\" stroke=\"#7c3aed\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\"/>\n    <path d=\"M 53.5 276.2 L 56.2 265.7 L 58.8 255.4 L 61.5 245.3 L 64.2 235.5 L 66.8 226.0 L 69.5 216.8 L 72.1 207.8 L 74.8 199.1 L 77.5 190.7 L 80.1 182.5 L 82.8 174.6 L 85.5 167.0 L 88.1 159.6 L 90.8 152.5 L 93.4 145.7 L 96.1 139.1 L 98.8 132.8 L 101.4 126.8 L 104.1 121.1 L 106.8 115.6 L 109.4 110.3 L 112.1 105.4 L 114.7 100.7 L 117.4 96.3 L 120.1 92.1 L 122.7 88.2 L 125.4 84.6 L 128.1 81.3 L 130.7 78.2 L 133.4 75.4 L 136.0 72.8 L 138.7 70.6 L 141.4 68.6 L 144.0 66.8 L 146.7 65.3 L 149.3 64.1 L 152.0 63.2 L 154.7 62.5 L 157.3 62.1 L 160.0 62.0 L 162.7 62.1 L 165.3 62.5 L 168.0 63.2 L 170.7 64.1 L 173.3 65.3 L 176.0 66.8 L 178.6 68.6 L 181.3 70.6 L 184.0 72.8 L 186.6 75.4 L 189.3 78.2 L 192.0 81.3 L 194.6 84.6 L 197.3 88.2 L 199.9 92.1 L 202.6 96.3 L 205.3 100.7 L 207.9 105.4 L 210.6 110.3 L 213.3 115.6 L 215.9 121.1 L 218.6 126.8 L 221.2 132.8 L 223.9 139.1 L 226.6 145.7 L 229.2 152.5 L 231.9 159.6 L 234.5 167.0 L 237.2 174.6 L 239.9 182.5 L 242.5 190.7 L 245.2 199.1 L 247.9 207.8 L 250.5 216.8 L 253.2 226.0 L 255.9 235.5 L 258.5 245.3 L 261.2 255.4 L 263.8 265.7 L 266.5 276.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n    <circle cx=\"70\" cy=\"215\" r=\"4.5\" fill=\"#dc2626\"/>\n    <text x=\"62\" y=\"205\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"end\">(−2, 0)</text>\n    <circle cx=\"250\" cy=\"215\" r=\"4.5\" fill=\"#dc2626\"/>\n    <text x=\"258\" y=\"205\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">(4, 0)</text>\n    <circle cx=\"130\" cy=\"79\" r=\"4.5\" fill=\"#2563eb\"/>\n    <text x=\"120\" y=\"75\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"end\">(0, 8)</text>\n    <circle cx=\"160\" cy=\"62\" r=\"5\" fill=\"#16a34a\"/>\n    <text x=\"170\" y=\"52\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\">(1, 9)</text>\n    <text x=\"242\" y=\"130\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" fill=\"#1d4ed8\">y = −(x + 2)(x − 4)</text>\n  </svg>"
+              }
+            }
+          ],
+          "hint": "Find the \\(x\\)-intercepts, \\(y\\)-intercept, axis of symmetry, and vertex first, then join them with a smooth concave-down parabola.",
+          "keyPoints": [
+            {
+              "text": "sketch the function",
+              "note": "Label the \\(x\\)-intercepts \\((-2, 0)\\) and \\((4, 0)\\), \\(y\\)-intercept \\((0, 8)\\), and vertex \\((1, 9)\\) on a concave-down curve."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
         }
       ]
     },
@@ -6043,6 +6279,122 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 316 200\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><line x1=\"46\" y1=\"54\" x2=\"286\" y2=\"54\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"178\" y1=\"192\" x2=\"178\" y2=\"20\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"292\" y=\"58\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x</text><text x=\"186\" y=\"24\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">y</text><polyline points=\"80.1,16.6 83.4,29.7 86.7,42.1 90,54 93.3,65.3 96.6,76 99.9,86.2 103.2,95.7 106.5,104.7 109.8,113.1 113.1,120.9 116.4,128.2 119.7,134.9 123,140.9 126.3,146.4 129.6,151.4 132.9,155.7 136.2,159.5 139.5,162.7 142.8,165.3 146.1,167.3 149.4,168.8 152.7,169.6 156,169.9 159.3,169.6 162.6,168.8 165.9,167.3 169.2,165.3 172.5,162.7 175.8,159.5 179.1,155.7 182.4,151.4 185.7,146.4 189,140.9 192.3,134.9 195.6,128.2 198.9,120.9 202.2,113.1 205.5,104.7 208.8,95.7 212.1,86.2 215.4,76 218.7,65.3 222,54 225.3,42.1 228.6,29.7 231.9,16.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"90\" cy=\"54\" r=\"4\" fill=\"#2563eb\"/><text x=\"64\" y=\"42\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">(-4, 0)</text><circle cx=\"222\" cy=\"54\" r=\"4\" fill=\"#2563eb\"/><text x=\"248\" y=\"42\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">(2, 0)</text><circle cx=\"156\" cy=\"170\" r=\"4\" fill=\"#2563eb\"/><text x=\"114\" y=\"176\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">(-1, -18)</text></svg>"
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q58i",
+          "type": "mc",
+          "stem": "A stone is thrown upwards so that at any time \\(t\\) seconds after throwing, the height of the stone is \\(h = 100 + 10t - 5t^2\\) metres. Find the time at which the stone reaches its maximum height.",
+          "options": [
+            "\\(1\\text{ second}\\)",
+            "\\(2\\text{ seconds}\\)",
+            "\\(10\\text{ seconds}\\)",
+            "\\(5\\text{ seconds}\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Rewrite the quadratic in standard order \\(h = at^2 + bt + c\\) to identify \\(a\\), \\(b\\), and \\(c\\).",
+              "work": "\\(h = -5t^2 + 10t + 100 \\implies a = -5,\\ b = 10,\\ c = 100\\)"
+            },
+            {
+              "explain": "Since \\(a = -5 < 0\\), the parabola is concave down and attains its maximum at its vertex (axis of symmetry \\(t = -\\dfrac{b}{2a}\\)).",
+              "work": "\\(t = -\\dfrac{b}{2a} = -\\dfrac{10}{2(-5)} = -\\dfrac{10}{-10} = 1\\text{ second}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 365 245\" width=\"100%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto\">\n    <defs>\n      <marker id=\"ar58\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/>\n      </marker>\n    </defs>\n    <!-- Range highlight band on h-axis -->\n    <line x1=\"48\" y1=\"210\" x2=\"48\" y2=\"47.25\" stroke=\"#16a34a\" stroke-width=\"5\" stroke-opacity=\"0.5\"/>\n    <line x1=\"45\" y1=\"210\" x2=\"335\" y2=\"210\" stroke=\"#475569\" stroke-width=\"1.5\" marker-end=\"url(#ar58)\"/>\n    <line x1=\"55\" y1=\"220\" x2=\"55\" y2=\"18\" stroke=\"#475569\" stroke-width=\"1.5\" marker-end=\"url(#ar58)\"/>\n    <text x=\"342\" y=\"214\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">t</text>\n    <text x=\"55\" y=\"12\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">h</text>\n    <!-- Axis of symmetry t=1 -->\n    <line x1=\"99\" y1=\"47.25\" x2=\"99\" y2=\"210\" stroke=\"#7c3aed\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n    <line x1=\"55\" y1=\"47.25\" x2=\"99\" y2=\"47.25\" stroke=\"#16a34a\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n    <path d=\"M 55.0 55.0 L 59.1 53.6 L 63.2 52.4 L 67.3 51.3 L 71.4 50.3 L 75.5 49.5 L 79.6 48.8 L 83.7 48.2 L 87.8 47.8 L 91.8 47.5 L 95.9 47.3 L 100.0 47.3 L 104.1 47.4 L 108.2 47.6 L 112.3 48.0 L 116.4 48.5 L 120.5 49.1 L 124.6 49.9 L 128.7 50.8 L 132.8 51.8 L 136.9 53.0 L 141.0 54.3 L 145.1 55.7 L 149.2 57.3 L 153.3 59.0 L 157.3 60.9 L 161.4 62.9 L 165.5 65.0 L 169.6 67.2 L 173.7 69.6 L 177.8 72.1 L 181.9 74.8 L 186.0 77.6 L 190.1 80.5 L 194.2 83.5 L 198.3 86.7 L 202.4 90.0 L 206.5 93.5 L 210.6 97.1 L 214.7 100.8 L 218.8 104.7 L 222.8 108.7 L 226.9 112.8 L 231.0 117.0 L 235.1 121.4 L 239.2 126.0 L 243.3 130.6 L 247.4 135.4 L 251.5 140.4 L 255.6 145.4 L 259.7 150.6 L 263.8 156.0 L 267.9 161.4 L 272.0 167.0 L 276.1 172.8 L 280.2 178.6 L 284.3 184.6 L 288.4 190.8 L 292.4 197.1 L 296.5 203.5 L 300.6 210.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n    <!-- Key points -->\n    <circle cx=\"55\" cy=\"55\" r=\"4\" fill=\"#2563eb\"/>\n    <text x=\"42\" y=\"67\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#334155\" text-anchor=\"end\">100</text>\n    <circle cx=\"99\" cy=\"47.25\" r=\"5\" fill=\"#16a34a\"/>\n    <text x=\"109\" y=\"41.25\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\">Max (1, 105)</text>\n    <circle cx=\"300.633330578057\" cy=\"210\" r=\"4.5\" fill=\"#dc2626\"/>\n    <text x=\"300.633330578057\" y=\"228\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#dc2626\" text-anchor=\"middle\">Lands (h = 0)</text>\n    <text x=\"99\" y=\"226\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#7c3aed\" text-anchor=\"middle\">1</text>\n    <text x=\"42\" y=\"45.25\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"end\">105</text>\n    <text x=\"42\" y=\"214\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#15803d\" text-anchor=\"end\">0</text>\n  </svg>"
+              }
+            }
+          ],
+          "hint": "Identify \\(a = -5\\) and \\(b = 10\\) in \\(h = -5t^2 + 10t + 100\\), then use the axis of symmetry formula \\(t = -\\dfrac{b}{2a}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(h = 100 + 10t - 5t^2\\)",
+              "note": "Note the reverse order: \\(a = -5\\) (coefficient of \\(t^2\\)) and \\(b = 10\\); maximum occurs at \\(t = -\\dfrac{b}{2a}\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q58ii",
+          "type": "mc",
+          "stem": "A stone is thrown upwards so that at any time \\(t\\) seconds after throwing, the height of the stone is \\(h = 100 + 10t - 5t^2\\) metres. Find the maximum height reached.",
+          "options": [
+            "\\(100\\text{ m}\\)",
+            "\\(105\\text{ m}\\)",
+            "\\(115\\text{ m}\\)",
+            "\\(110\\text{ m}\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "First find the time \\(t\\) at which the maximum height occurs using the axis of symmetry \\(t = -\\dfrac{b}{2a}\\) with \\(a = -5\\) and \\(b = 10\\).",
+              "work": "\\(t = -\\dfrac{10}{2(-5)} = 1\\text{ second}\\)"
+            },
+            {
+              "explain": "Substitute \\(t = 1\\) into \\(h = 100 + 10t - 5t^2\\) to calculate the maximum height.",
+              "work": "\\(h = 100 + 10(1) - 5(1)^2 = 100 + 10 - 5 = 105\\text{ m}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 365 245\" width=\"100%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto\">\n    <defs>\n      <marker id=\"ar58\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/>\n      </marker>\n    </defs>\n    <!-- Range highlight band on h-axis -->\n    <line x1=\"48\" y1=\"210\" x2=\"48\" y2=\"47.25\" stroke=\"#16a34a\" stroke-width=\"5\" stroke-opacity=\"0.5\"/>\n    <line x1=\"45\" y1=\"210\" x2=\"335\" y2=\"210\" stroke=\"#475569\" stroke-width=\"1.5\" marker-end=\"url(#ar58)\"/>\n    <line x1=\"55\" y1=\"220\" x2=\"55\" y2=\"18\" stroke=\"#475569\" stroke-width=\"1.5\" marker-end=\"url(#ar58)\"/>\n    <text x=\"342\" y=\"214\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">t</text>\n    <text x=\"55\" y=\"12\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">h</text>\n    <!-- Axis of symmetry t=1 -->\n    <line x1=\"99\" y1=\"47.25\" x2=\"99\" y2=\"210\" stroke=\"#7c3aed\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n    <line x1=\"55\" y1=\"47.25\" x2=\"99\" y2=\"47.25\" stroke=\"#16a34a\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n    <path d=\"M 55.0 55.0 L 59.1 53.6 L 63.2 52.4 L 67.3 51.3 L 71.4 50.3 L 75.5 49.5 L 79.6 48.8 L 83.7 48.2 L 87.8 47.8 L 91.8 47.5 L 95.9 47.3 L 100.0 47.3 L 104.1 47.4 L 108.2 47.6 L 112.3 48.0 L 116.4 48.5 L 120.5 49.1 L 124.6 49.9 L 128.7 50.8 L 132.8 51.8 L 136.9 53.0 L 141.0 54.3 L 145.1 55.7 L 149.2 57.3 L 153.3 59.0 L 157.3 60.9 L 161.4 62.9 L 165.5 65.0 L 169.6 67.2 L 173.7 69.6 L 177.8 72.1 L 181.9 74.8 L 186.0 77.6 L 190.1 80.5 L 194.2 83.5 L 198.3 86.7 L 202.4 90.0 L 206.5 93.5 L 210.6 97.1 L 214.7 100.8 L 218.8 104.7 L 222.8 108.7 L 226.9 112.8 L 231.0 117.0 L 235.1 121.4 L 239.2 126.0 L 243.3 130.6 L 247.4 135.4 L 251.5 140.4 L 255.6 145.4 L 259.7 150.6 L 263.8 156.0 L 267.9 161.4 L 272.0 167.0 L 276.1 172.8 L 280.2 178.6 L 284.3 184.6 L 288.4 190.8 L 292.4 197.1 L 296.5 203.5 L 300.6 210.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n    <!-- Key points -->\n    <circle cx=\"55\" cy=\"55\" r=\"4\" fill=\"#2563eb\"/>\n    <text x=\"42\" y=\"67\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#334155\" text-anchor=\"end\">100</text>\n    <circle cx=\"99\" cy=\"47.25\" r=\"5\" fill=\"#16a34a\"/>\n    <text x=\"109\" y=\"41.25\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\">Max (1, 105)</text>\n    <circle cx=\"300.633330578057\" cy=\"210\" r=\"4.5\" fill=\"#dc2626\"/>\n    <text x=\"300.633330578057\" y=\"228\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#dc2626\" text-anchor=\"middle\">Lands (h = 0)</text>\n    <text x=\"99\" y=\"226\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#7c3aed\" text-anchor=\"middle\">1</text>\n    <text x=\"42\" y=\"45.25\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"end\">105</text>\n    <text x=\"42\" y=\"214\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#15803d\" text-anchor=\"end\">0</text>\n  </svg>"
+              }
+            }
+          ],
+          "hint": "Find the vertex time \\(t = -\\dfrac{b}{2a}\\), then substitute that value of \\(t\\) into \\(h = 100 + 10t - 5t^2\\).",
+          "keyPoints": [
+            {
+              "text": "maximum height reached",
+              "note": "Substitute the vertex time \\(t = 1\\) into \\(h = 100 + 10t - 5t^2\\) to get \\(105\\text{ m}\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q58iii",
+          "type": "review",
+          "manual": true,
+          "stem": "A stone is thrown upwards so that at any time \\(t\\) seconds after throwing, the height of the stone is \\(h = 100 + 10t - 5t^2\\) metres. Assuming the stone lands on the ground, state the range for this scenario and explain the limitations.",
+          "answer": "Range: \\([0, 105]\\) (or \\(0 \\le h \\le 105\\)). Limitations: the height \\(h\\) cannot be negative (\\(h \\ge 0\\)) because the stone stops when it hits the ground, and it cannot exceed the maximum turning point of \\(105\\text{ m}\\).",
+          "steps": [
+            {
+              "explain": "Determine the maximum height from the vertex of \\(h = -5t^2 + 10t + 100\\).",
+              "work": "\\(t = -\\dfrac{10}{2(-5)} = 1 \\implies h_{\\max} = 100 + 10(1) - 5(1)^2 = 105\\text{ m}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 365 245\" width=\"100%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto\">\n    <defs>\n      <marker id=\"ar58\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/>\n      </marker>\n    </defs>\n    <!-- Range highlight band on h-axis -->\n    <line x1=\"48\" y1=\"210\" x2=\"48\" y2=\"47.25\" stroke=\"#16a34a\" stroke-width=\"5\" stroke-opacity=\"0.5\"/>\n    <line x1=\"45\" y1=\"210\" x2=\"335\" y2=\"210\" stroke=\"#475569\" stroke-width=\"1.5\" marker-end=\"url(#ar58)\"/>\n    <line x1=\"55\" y1=\"220\" x2=\"55\" y2=\"18\" stroke=\"#475569\" stroke-width=\"1.5\" marker-end=\"url(#ar58)\"/>\n    <text x=\"342\" y=\"214\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">t</text>\n    <text x=\"55\" y=\"12\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">h</text>\n    <!-- Axis of symmetry t=1 -->\n    <line x1=\"99\" y1=\"47.25\" x2=\"99\" y2=\"210\" stroke=\"#7c3aed\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n    <line x1=\"55\" y1=\"47.25\" x2=\"99\" y2=\"47.25\" stroke=\"#16a34a\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n    <path d=\"M 55.0 55.0 L 59.1 53.6 L 63.2 52.4 L 67.3 51.3 L 71.4 50.3 L 75.5 49.5 L 79.6 48.8 L 83.7 48.2 L 87.8 47.8 L 91.8 47.5 L 95.9 47.3 L 100.0 47.3 L 104.1 47.4 L 108.2 47.6 L 112.3 48.0 L 116.4 48.5 L 120.5 49.1 L 124.6 49.9 L 128.7 50.8 L 132.8 51.8 L 136.9 53.0 L 141.0 54.3 L 145.1 55.7 L 149.2 57.3 L 153.3 59.0 L 157.3 60.9 L 161.4 62.9 L 165.5 65.0 L 169.6 67.2 L 173.7 69.6 L 177.8 72.1 L 181.9 74.8 L 186.0 77.6 L 190.1 80.5 L 194.2 83.5 L 198.3 86.7 L 202.4 90.0 L 206.5 93.5 L 210.6 97.1 L 214.7 100.8 L 218.8 104.7 L 222.8 108.7 L 226.9 112.8 L 231.0 117.0 L 235.1 121.4 L 239.2 126.0 L 243.3 130.6 L 247.4 135.4 L 251.5 140.4 L 255.6 145.4 L 259.7 150.6 L 263.8 156.0 L 267.9 161.4 L 272.0 167.0 L 276.1 172.8 L 280.2 178.6 L 284.3 184.6 L 288.4 190.8 L 292.4 197.1 L 296.5 203.5 L 300.6 210.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n    <!-- Key points -->\n    <circle cx=\"55\" cy=\"55\" r=\"4\" fill=\"#2563eb\"/>\n    <text x=\"42\" y=\"67\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#334155\" text-anchor=\"end\">100</text>\n    <circle cx=\"99\" cy=\"47.25\" r=\"5\" fill=\"#16a34a\"/>\n    <text x=\"109\" y=\"41.25\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\">Max (1, 105)</text>\n    <circle cx=\"300.633330578057\" cy=\"210\" r=\"4.5\" fill=\"#dc2626\"/>\n    <text x=\"300.633330578057\" y=\"228\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#dc2626\" text-anchor=\"middle\">Lands (h = 0)</text>\n    <text x=\"99\" y=\"226\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#7c3aed\" text-anchor=\"middle\">1</text>\n    <text x=\"42\" y=\"45.25\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"end\">105</text>\n    <text x=\"42\" y=\"214\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#15803d\" text-anchor=\"end\">0</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Determine the minimum height for the physical scenario: the stone starts at \\(h = 100\\text{ m}\\), rises to \\(105\\text{ m}\\), and then falls until it lands on the ground where \\(h = 0\\text{ m}\\).",
+              "work": "\\(\\text{Ground level: } h = 0\\text{ m}\\)\n\n\\(\\text{Range: } 0 \\le h \\le 105 \\quad \\text{(or } [0, 105]\\text{)}\\)"
+            },
+            {
+              "explain": "Explain the practical limitations: mathematically the parabola extends to \\(-\\infty\\), but physically height cannot be negative below ground level (and time \\(t \\ge 0\\)), so only heights between \\(0\\text{ m}\\) and \\(105\\text{ m}\\) are valid.",
+              "work": "\\(\\text{Limitations: } h \\ge 0 \\text{ (stone stops at ground) and } h \\le 105 \\text{ (maximum height).}\\)"
+            }
+          ],
+          "hint": "Identify both the lowest possible height (ground level, \\(h = 0\\)) and the highest possible height (the vertex, \\(h = 105\\)), then explain why values outside this interval are impossible physically.",
+          "keyPoints": [
+            {
+              "text": "lands on the ground",
+              "note": "Ground level means \\(h \\ge 0\\), so the practical range is \\([0, 105]\\) rather than \\((-\\infty, 105]\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
           }
         }
       ]

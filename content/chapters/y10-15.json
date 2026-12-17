@@ -2289,6 +2289,162 @@
               "work": "\\(50\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2019-y10-q3",
+          "type": "mc",
+          "stem": "What is the probability of throwing a number less than \\(1\\), in a single throw of one die?",
+          "options": [
+            "\\(0\\)",
+            "\\(\\dfrac{1}{5}\\)",
+            "\\(\\dfrac{1}{6}\\)",
+            "\\(1\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "List all possible outcomes in the sample space of a standard six-sided die.",
+              "work": "\\(S = \\{1, 2, 3, 4, 5, 6\\}\\)"
+            },
+            {
+              "explain": "Count how many outcomes are strictly less than \\(1\\). None of the faces show a number less than \\(1\\), so this is an impossible event.",
+              "work": "\\(\\text{Number of favourable outcomes} = 0\\)"
+            },
+            {
+              "explain": "Divide the number of favourable outcomes by the total number of outcomes.",
+              "work": "\\(P(\\text{less than } 1) = \\dfrac{0}{6} = 0\\)"
+            }
+          ],
+          "hint": "Check which numbers appear on a standard die and count how many of them are less than \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "number less than \\(1\\)",
+              "note": "A standard die has faces \\(1\\) to \\(6\\), so no outcome is less than \\(1\\) — an impossible event has probability \\(0\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 45,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q18",
+          "type": "mc",
+          "stem": "A letter is chosen from the word MATHEMATICS. The probability that the letter is neither M nor A is:",
+          "options": [
+            "\\(\\dfrac{2}{11}\\)",
+            "\\(\\dfrac{4}{11}\\)",
+            "\\(\\dfrac{7}{11}\\)",
+            "\\(\\dfrac{9}{11}\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Count the total number of letters in the word MATHEMATICS.",
+              "work": "\\(\\text{M, A, T, H, E, M, A, T, I, C, S} \\implies 11 \\text{ letters in total}\\)"
+            },
+            {
+              "explain": "Count how many letters are M or A: there are \\(2\\) Ms and \\(2\\) As, giving \\(4\\) letters.",
+              "work": "\\(n(\\text{M or A}) = 2 + 2 = 4\\)"
+            },
+            {
+              "explain": "Subtract from \\(11\\) to find the number of letters that are neither M nor A, then form the probability.",
+              "work": "\\(n(\\text{neither M nor A}) = 11 - 4 = 7\\)\n\n\\(P(\\text{neither M nor A}) = \\dfrac{7}{11}\\)"
+            }
+          ],
+          "hint": "Count all 11 letters in MATHEMATICS, count how many are M or A, and subtract from 11.",
+          "keyPoints": [
+            {
+              "text": "neither M nor A",
+              "note": "Count all 11 letters including repeats: 2 Ms and 2 As are excluded, leaving \\(11 - 4 = 7\\) letters."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q23",
+          "type": "mc",
+          "stem": "Ebony goes to a shop that sells vanilla, chocolate, strawberry and rainbow ice creams. She decides to buy two ice creams, each one a different flavour. How many different choices are possible?",
+          "options": [
+            "\\(4\\)",
+            "\\(8\\)",
+            "\\(12\\)",
+            "\\(6\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Label the four flavours as \\(V\\) (vanilla), \\(C\\) (chocolate), \\(S\\) (strawberry), and \\(R\\) (rainbow). Since she buys two ice creams of different flavours, the order in which she picks the two flavours does not create a different pair (e.g. \\(V\\) and \\(C\\) is the same pair as \\(C\\) and \\(V\\)).",
+              "work": "\\(\\text{Pairs starting with } V: (V, C),\\ (V, S),\\ (V, R)\\)\n\n\\(\\text{New pairs starting with } C: (C, S),\\ (C, R)\\)\n\n\\(\\text{New pair starting with } S: (S, R)\\)"
+            },
+            {
+              "explain": "Count the distinct pairs, or use the combination formula \\(\\dfrac{4 \\times 3}{2}\\) to divide out the \\(2\\) orderings of each pair.",
+              "work": "\\(\\text{Total choices} = 3 + 2 + 1 = 6\\)\n\n\\(\\text{Alternatively: } \\dfrac{4 \\times 3}{2} = 6\\)"
+            }
+          ],
+          "hint": "List all distinct pairs of two different flavours from vanilla, chocolate, strawberry, and rainbow without double-counting the same pair in reverse order.",
+          "keyPoints": [
+            {
+              "text": "two ice creams, each one a different flavour",
+              "note": "Order does not matter when choosing a pair of flavours: divide \\(4 \\times 3 = 12\\) by \\(2\\) to avoid counting each pair twice."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q28",
+          "type": "mc",
+          "stem": "Contestants win a prize by selecting a box. One box has a holiday, three boxes have cash prizes and the remainder have no prize. There are sixteen boxes. What is the probability of winning no prize?",
+          "options": [
+            "\\(\\dfrac{3}{4}\\)",
+            "\\(\\dfrac{1}{4}\\)",
+            "\\(\\dfrac{13}{16}\\)",
+            "\\(\\dfrac{11}{16}\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Find how many boxes have a prize by adding the holiday box and the cash prize boxes.",
+              "work": "\\(\\text{Prize boxes} = 1 + 3 = 4\\)"
+            },
+            {
+              "explain": "Subtract from the \\(16\\) total boxes to find how many boxes have no prize.",
+              "work": "\\(\\text{No-prize boxes} = 16 - 4 = 12\\)"
+            },
+            {
+              "explain": "Write the probability as a fraction and simplify by dividing numerator and denominator by \\(4\\).",
+              "work": "\\(P(\\text{no prize}) = \\dfrac{12}{16} = \\dfrac{3}{4}\\)"
+            }
+          ],
+          "hint": "Subtract the number of prize boxes (\\(1 + 3\\)) from \\(16\\), then divide by \\(16\\) and simplify the fraction.",
+          "keyPoints": [
+            {
+              "text": "winning no prize",
+              "note": "There are \\(1 + 3 = 4\\) prize boxes, leaving \\(16 - 4 = 12\\) no-prize boxes out of \\(16\\); simplify \\(\\dfrac{12}{16}\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
         }
       ]
     },

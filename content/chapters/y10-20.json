@@ -1110,6 +1110,160 @@
               "work": "\\(f^{-1}(x) = \\dfrac{x + 1}{4}\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2019-y10-q9",
+          "type": "mc",
+          "stem": "If \\(f(x) = x^2 - 2x\\), give an expression for \\(f(x + 2) - f(1)\\).",
+          "options": [
+            "\\(x^2 + 2x\\)",
+            "\\(x^2 + 6x - 1\\)",
+            "\\(x^2 + 2x + 1\\)",
+            "\\(x^2 + 2x - 8\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Substitute \\(x + 2\\) in place of every \\(x\\) in \\(f(x) = x^2 - 2x\\) and expand.",
+              "work": "\\(f(x + 2) = (x + 2)^2 - 2(x + 2)\\)\n\n\\(= (x^2 + 4x + 4) - (2x + 4)\\)\n\n\\(= x^2 + 2x\\)"
+            },
+            {
+              "explain": "Evaluate \\(f(1)\\) by substituting \\(x = 1\\) into \\(f(x) = x^2 - 2x\\).",
+              "work": "\\(f(1) = 1^2 - 2(1) = 1 - 2 = -1\\)"
+            },
+            {
+              "explain": "Subtract \\(f(1)\\) from \\(f(x + 2)\\), being careful when subtracting a negative number.",
+              "work": "\\(f(x + 2) - f(1) = (x^2 + 2x) - (-1) = x^2 + 2x + 1\\)"
+            }
+          ],
+          "hint": "Find \\(f(x + 2)\\) and \\(f(1)\\) separately first, then subtract \\(f(1)\\) from \\(f(x + 2)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(f(x + 2) - f(1)\\)",
+              "note": "Replace every \\(x\\) with \\((x + 2)\\) for \\(f(x + 2)\\), and watch the double negative when subtracting \\(f(1) = -1\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q17",
+          "type": "mc",
+          "stem": "Which graph does not represent a function?",
+          "options": [
+            "(A)",
+            "(B)",
+            "(C)",
+            "(D)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Apply the vertical line test: a graph represents a function if and only if every vertical line cuts the graph at most once.",
+              "work": "\\(\\text{Function} \\iff \\text{every vertical line intersects the graph at most once.}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 355\" width=\"100%\" height=\"auto\" style=\"max-width:460px;display:block;margin:0 auto\">\n    \n    <defs>\n      <marker id=\"ar17\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#64748b\"/>\n      </marker>\n    </defs>\n    \n    <text x=\"25\" y=\"30\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">(A)</text>\n    <line x1=\"37\" y1=\"98\" x2=\"193\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.2\" marker-start=\"url(#ar17)\" marker-end=\"url(#ar17)\"/>\n    <line x1=\"115\" y1=\"166\" x2=\"115\" y2=\"30\" stroke=\"#64748b\" stroke-width=\"1.2\" marker-start=\"url(#ar17)\" marker-end=\"url(#ar17)\"/>\n    <text x=\"199\" y=\"102\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" fill=\"#334155\">x</text>\n    <text x=\"115\" y=\"25\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" fill=\"#334155\" text-anchor=\"middle\">y</text>\n  \n    <path d=\"M 107.0 62.8 L 108.6 66.8 L 110.2 70.7 L 111.8 74.4 L 113.4 77.9 L 115.0 81.2 L 116.6 84.4 L 118.2 87.5 L 119.8 90.3 L 121.4 93.0 L 123.0 95.6 L 124.6 97.9 L 126.2 100.2 L 127.8 102.2 L 129.4 104.1 L 131.0 105.8 L 132.6 107.4 L 134.2 108.8 L 135.8 110.0 L 137.4 111.1 L 139.0 112.0 L 140.6 112.7 L 142.2 113.3 L 143.8 113.7 L 145.4 113.9 L 147.0 114.0 L 148.6 113.9 L 150.2 113.7 L 151.8 113.3 L 153.4 112.7 L 155.0 112.0 L 156.6 111.1 L 158.2 110.0 L 159.8 108.8 L 161.4 107.4 L 163.0 105.8 L 164.6 104.1 L 166.2 102.2 L 167.8 100.2 L 169.4 97.9 L 171.0 95.6 L 172.6 93.0 L 174.2 90.3 L 175.8 87.5 L 177.4 84.4 L 179.0 81.2 L 180.6 77.9 L 182.2 74.4 L 183.8 70.7 L 185.4 66.8 L 187.0 62.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n    \n    <text x=\"235\" y=\"30\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">(B)</text>\n    <line x1=\"247\" y1=\"98\" x2=\"403\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.2\" marker-start=\"url(#ar17)\" marker-end=\"url(#ar17)\"/>\n    <line x1=\"325\" y1=\"166\" x2=\"325\" y2=\"30\" stroke=\"#64748b\" stroke-width=\"1.2\" marker-start=\"url(#ar17)\" marker-end=\"url(#ar17)\"/>\n    <text x=\"409\" y=\"102\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" fill=\"#334155\">x</text>\n    <text x=\"325\" y=\"25\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" fill=\"#334155\" text-anchor=\"middle\">y</text>\n  \n    <path d=\"M 331.0 44.7 L 332.7 56.4 L 334.4 64.0 L 336.1 69.2 L 337.8 73.0 L 339.5 75.9 L 341.2 78.2 L 342.9 80.1 L 344.6 81.7 L 346.3 83.0 L 348.0 84.1 L 349.7 85.0 L 351.4 85.9 L 353.1 86.6 L 354.8 87.3 L 356.5 87.8 L 358.2 88.4 L 359.9 88.8 L 361.6 89.3 L 363.3 89.6 L 365.0 90.0 L 366.7 90.3 L 368.4 90.6 L 370.1 90.9 L 371.8 91.2 L 373.5 91.4 L 375.2 91.6 L 376.9 91.8 L 378.6 92.0 L 380.3 92.2 L 382.0 92.4 L 383.7 92.5 L 385.4 92.7 L 387.1 92.8 L 388.8 93.0 L 390.5 93.1 L 392.2 93.2 L 393.9 93.4 L 395.6 93.5 L 397.3 93.6 L 399.0 93.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n    <path d=\"M 251.0 102.3 L 252.7 102.4 L 254.4 102.5 L 256.1 102.6 L 257.8 102.8 L 259.5 102.9 L 261.2 103.0 L 262.9 103.2 L 264.6 103.3 L 266.3 103.5 L 268.0 103.6 L 269.7 103.8 L 271.4 104.0 L 273.1 104.2 L 274.8 104.4 L 276.5 104.6 L 278.2 104.8 L 279.9 105.1 L 281.6 105.4 L 283.3 105.7 L 285.0 106.0 L 286.7 106.4 L 288.4 106.7 L 290.1 107.2 L 291.8 107.6 L 293.5 108.2 L 295.2 108.7 L 296.9 109.4 L 298.6 110.1 L 300.3 111.0 L 302.0 111.9 L 303.7 113.0 L 305.4 114.3 L 307.1 115.9 L 308.8 117.8 L 310.5 120.1 L 312.2 123.0 L 313.9 126.8 L 315.6 132.0 L 317.3 139.6 L 319.0 151.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n    \n    <text x=\"25\" y=\"200\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">(C)</text>\n    <line x1=\"37\" y1=\"268\" x2=\"193\" y2=\"268\" stroke=\"#64748b\" stroke-width=\"1.2\" marker-start=\"url(#ar17)\" marker-end=\"url(#ar17)\"/>\n    <line x1=\"115\" y1=\"336\" x2=\"115\" y2=\"200\" stroke=\"#64748b\" stroke-width=\"1.2\" marker-start=\"url(#ar17)\" marker-end=\"url(#ar17)\"/>\n    <text x=\"199\" y=\"272\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" fill=\"#334155\">x</text>\n    <text x=\"115\" y=\"195\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" fill=\"#334155\" text-anchor=\"middle\">y</text>\n  \n    <path d=\"M 50.3 220.0 L 58.6 221.6 L 66.6 223.2 L 74.4 224.8 L 81.8 226.4 L 89.0 228.0 L 95.9 229.6 L 102.5 231.2 L 108.9 232.8 L 114.9 234.4 L 120.7 236.0 L 126.2 237.6 L 131.4 239.2 L 136.3 240.8 L 141.0 242.4 L 145.3 244.0 L 149.4 245.6 L 153.2 247.2 L 156.7 248.8 L 160.0 250.4 L 162.9 252.0 L 165.6 253.6 L 168.0 255.2 L 170.1 256.8 L 171.9 258.4 L 173.5 260.0 L 174.7 261.6 L 175.7 263.2 L 176.4 264.8 L 176.9 266.4 L 177.0 268.0 L 176.9 269.6 L 176.4 271.2 L 175.7 272.8 L 174.7 274.4 L 173.5 276.0 L 171.9 277.6 L 170.1 279.2 L 168.0 280.8 L 165.6 282.4 L 162.9 284.0 L 160.0 285.6 L 156.7 287.2 L 153.2 288.8 L 149.4 290.4 L 145.3 292.0 L 141.0 293.6 L 136.3 295.2 L 131.4 296.8 L 126.2 298.4 L 120.7 300.0 L 114.9 301.6 L 108.9 303.2 L 102.5 304.8 L 95.9 306.4 L 89.0 308.0 L 81.8 309.6 L 74.4 311.2 L 66.6 312.8 L 58.6 314.4 L 50.3 316.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n    \n    <text x=\"235\" y=\"200\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">(D)</text>\n    <line x1=\"247\" y1=\"268\" x2=\"403\" y2=\"268\" stroke=\"#64748b\" stroke-width=\"1.2\" marker-start=\"url(#ar17)\" marker-end=\"url(#ar17)\"/>\n    <line x1=\"325\" y1=\"336\" x2=\"325\" y2=\"200\" stroke=\"#64748b\" stroke-width=\"1.2\" marker-start=\"url(#ar17)\" marker-end=\"url(#ar17)\"/>\n    <text x=\"409\" y=\"272\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" fill=\"#334155\">x</text>\n    <text x=\"325\" y=\"195\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" fill=\"#334155\" text-anchor=\"middle\">y</text>\n  \n    <line x1=\"253\" y1=\"252\" x2=\"341\" y2=\"288\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n    <line x1=\"341\" y1=\"288\" x2=\"341\" y2=\"244\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/>\n    <line x1=\"345\" y1=\"244\" x2=\"397\" y2=\"244\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n    <circle cx=\"341\" cy=\"288\" r=\"3.8\" fill=\"#1e293b\"/>\n    <circle cx=\"341\" cy=\"244\" r=\"3.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  \n    <!-- Vertical line test on (C) -->\n    <line x1=\"135\" y1=\"205\" x2=\"135\" y2=\"332\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/>\n    <circle cx=\"135\" cy=\"240.4\" r=\"4.5\" fill=\"#dc2626\"/>\n    <circle cx=\"135\" cy=\"295.6\" r=\"4.5\" fill=\"#dc2626\"/>\n    <rect x=\"20\" y=\"335\" width=\"188\" height=\"18\" rx=\"4\" fill=\"#fee2e2\" fill-opacity=\"0.85\"/>\n    <text x=\"114\" y=\"348\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#b91c1c\" text-anchor=\"middle\">(C) Cuts twice → NOT a function</text>\n    <!-- Green check vertical line on (D) at jump -->\n    <line x1=\"341\" y1=\"205\" x2=\"341\" y2=\"332\" stroke=\"#16a34a\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n    <text x=\"341\" y=\"348\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#15803d\" text-anchor=\"middle\">(D) Open circle = 1 point ✓</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Check all four graphs:\n• (A) Parabola: every vertical line cuts once → function.\n• (B) Hyperbola: every vertical line cuts at most once → function.\n• (C) Sideways parabola: a vertical line in the region \\(x < \\text{vertex}\\) cuts the curve TWICE → NOT a function.\n• (D) Piecewise graph: at the jump, one endpoint is a closed dot and the other is an open circle, so even there a vertical line hits only ONE point → function.",
+              "work": "\\(\\text{Graph (C) fails the vertical line test.}\\)"
+            }
+          ],
+          "hint": "Use the vertical line test: check which graph can be crossed twice by a single vertical line.",
+          "keyPoints": [
+            {
+              "text": "does not represent a function",
+              "note": "Use the vertical line test: a graph fails if any vertical line cuts it more than once. In (D), an open circle does not count as an intersection."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 355\" width=\"100%\" height=\"auto\" style=\"max-width:460px;display:block;margin:0 auto\">\n    <defs>\n      <marker id=\"ar17\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#64748b\"/>\n      </marker>\n    </defs>\n    \n    <text x=\"25\" y=\"30\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">(A)</text>\n    <line x1=\"37\" y1=\"98\" x2=\"193\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.2\" marker-start=\"url(#ar17)\" marker-end=\"url(#ar17)\"/>\n    <line x1=\"115\" y1=\"166\" x2=\"115\" y2=\"30\" stroke=\"#64748b\" stroke-width=\"1.2\" marker-start=\"url(#ar17)\" marker-end=\"url(#ar17)\"/>\n    <text x=\"199\" y=\"102\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" fill=\"#334155\">x</text>\n    <text x=\"115\" y=\"25\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" fill=\"#334155\" text-anchor=\"middle\">y</text>\n  \n    <path d=\"M 107.0 62.8 L 108.6 66.8 L 110.2 70.7 L 111.8 74.4 L 113.4 77.9 L 115.0 81.2 L 116.6 84.4 L 118.2 87.5 L 119.8 90.3 L 121.4 93.0 L 123.0 95.6 L 124.6 97.9 L 126.2 100.2 L 127.8 102.2 L 129.4 104.1 L 131.0 105.8 L 132.6 107.4 L 134.2 108.8 L 135.8 110.0 L 137.4 111.1 L 139.0 112.0 L 140.6 112.7 L 142.2 113.3 L 143.8 113.7 L 145.4 113.9 L 147.0 114.0 L 148.6 113.9 L 150.2 113.7 L 151.8 113.3 L 153.4 112.7 L 155.0 112.0 L 156.6 111.1 L 158.2 110.0 L 159.8 108.8 L 161.4 107.4 L 163.0 105.8 L 164.6 104.1 L 166.2 102.2 L 167.8 100.2 L 169.4 97.9 L 171.0 95.6 L 172.6 93.0 L 174.2 90.3 L 175.8 87.5 L 177.4 84.4 L 179.0 81.2 L 180.6 77.9 L 182.2 74.4 L 183.8 70.7 L 185.4 66.8 L 187.0 62.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n    \n    <text x=\"235\" y=\"30\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">(B)</text>\n    <line x1=\"247\" y1=\"98\" x2=\"403\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.2\" marker-start=\"url(#ar17)\" marker-end=\"url(#ar17)\"/>\n    <line x1=\"325\" y1=\"166\" x2=\"325\" y2=\"30\" stroke=\"#64748b\" stroke-width=\"1.2\" marker-start=\"url(#ar17)\" marker-end=\"url(#ar17)\"/>\n    <text x=\"409\" y=\"102\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" fill=\"#334155\">x</text>\n    <text x=\"325\" y=\"25\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" fill=\"#334155\" text-anchor=\"middle\">y</text>\n  \n    <path d=\"M 331.0 44.7 L 332.7 56.4 L 334.4 64.0 L 336.1 69.2 L 337.8 73.0 L 339.5 75.9 L 341.2 78.2 L 342.9 80.1 L 344.6 81.7 L 346.3 83.0 L 348.0 84.1 L 349.7 85.0 L 351.4 85.9 L 353.1 86.6 L 354.8 87.3 L 356.5 87.8 L 358.2 88.4 L 359.9 88.8 L 361.6 89.3 L 363.3 89.6 L 365.0 90.0 L 366.7 90.3 L 368.4 90.6 L 370.1 90.9 L 371.8 91.2 L 373.5 91.4 L 375.2 91.6 L 376.9 91.8 L 378.6 92.0 L 380.3 92.2 L 382.0 92.4 L 383.7 92.5 L 385.4 92.7 L 387.1 92.8 L 388.8 93.0 L 390.5 93.1 L 392.2 93.2 L 393.9 93.4 L 395.6 93.5 L 397.3 93.6 L 399.0 93.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n    <path d=\"M 251.0 102.3 L 252.7 102.4 L 254.4 102.5 L 256.1 102.6 L 257.8 102.8 L 259.5 102.9 L 261.2 103.0 L 262.9 103.2 L 264.6 103.3 L 266.3 103.5 L 268.0 103.6 L 269.7 103.8 L 271.4 104.0 L 273.1 104.2 L 274.8 104.4 L 276.5 104.6 L 278.2 104.8 L 279.9 105.1 L 281.6 105.4 L 283.3 105.7 L 285.0 106.0 L 286.7 106.4 L 288.4 106.7 L 290.1 107.2 L 291.8 107.6 L 293.5 108.2 L 295.2 108.7 L 296.9 109.4 L 298.6 110.1 L 300.3 111.0 L 302.0 111.9 L 303.7 113.0 L 305.4 114.3 L 307.1 115.9 L 308.8 117.8 L 310.5 120.1 L 312.2 123.0 L 313.9 126.8 L 315.6 132.0 L 317.3 139.6 L 319.0 151.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n    \n    <text x=\"25\" y=\"200\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">(C)</text>\n    <line x1=\"37\" y1=\"268\" x2=\"193\" y2=\"268\" stroke=\"#64748b\" stroke-width=\"1.2\" marker-start=\"url(#ar17)\" marker-end=\"url(#ar17)\"/>\n    <line x1=\"115\" y1=\"336\" x2=\"115\" y2=\"200\" stroke=\"#64748b\" stroke-width=\"1.2\" marker-start=\"url(#ar17)\" marker-end=\"url(#ar17)\"/>\n    <text x=\"199\" y=\"272\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" fill=\"#334155\">x</text>\n    <text x=\"115\" y=\"195\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" fill=\"#334155\" text-anchor=\"middle\">y</text>\n  \n    <path d=\"M 50.3 220.0 L 58.6 221.6 L 66.6 223.2 L 74.4 224.8 L 81.8 226.4 L 89.0 228.0 L 95.9 229.6 L 102.5 231.2 L 108.9 232.8 L 114.9 234.4 L 120.7 236.0 L 126.2 237.6 L 131.4 239.2 L 136.3 240.8 L 141.0 242.4 L 145.3 244.0 L 149.4 245.6 L 153.2 247.2 L 156.7 248.8 L 160.0 250.4 L 162.9 252.0 L 165.6 253.6 L 168.0 255.2 L 170.1 256.8 L 171.9 258.4 L 173.5 260.0 L 174.7 261.6 L 175.7 263.2 L 176.4 264.8 L 176.9 266.4 L 177.0 268.0 L 176.9 269.6 L 176.4 271.2 L 175.7 272.8 L 174.7 274.4 L 173.5 276.0 L 171.9 277.6 L 170.1 279.2 L 168.0 280.8 L 165.6 282.4 L 162.9 284.0 L 160.0 285.6 L 156.7 287.2 L 153.2 288.8 L 149.4 290.4 L 145.3 292.0 L 141.0 293.6 L 136.3 295.2 L 131.4 296.8 L 126.2 298.4 L 120.7 300.0 L 114.9 301.6 L 108.9 303.2 L 102.5 304.8 L 95.9 306.4 L 89.0 308.0 L 81.8 309.6 L 74.4 311.2 L 66.6 312.8 L 58.6 314.4 L 50.3 316.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n    \n    <text x=\"235\" y=\"200\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">(D)</text>\n    <line x1=\"247\" y1=\"268\" x2=\"403\" y2=\"268\" stroke=\"#64748b\" stroke-width=\"1.2\" marker-start=\"url(#ar17)\" marker-end=\"url(#ar17)\"/>\n    <line x1=\"325\" y1=\"336\" x2=\"325\" y2=\"200\" stroke=\"#64748b\" stroke-width=\"1.2\" marker-start=\"url(#ar17)\" marker-end=\"url(#ar17)\"/>\n    <text x=\"409\" y=\"272\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" fill=\"#334155\">x</text>\n    <text x=\"325\" y=\"195\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" fill=\"#334155\" text-anchor=\"middle\">y</text>\n  \n    <line x1=\"253\" y1=\"252\" x2=\"341\" y2=\"288\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n    <line x1=\"341\" y1=\"288\" x2=\"341\" y2=\"244\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/>\n    <line x1=\"345\" y1=\"244\" x2=\"397\" y2=\"244\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n    <circle cx=\"341\" cy=\"288\" r=\"3.8\" fill=\"#1e293b\"/>\n    <circle cx=\"341\" cy=\"244\" r=\"3.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  </svg>"
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q41",
+          "type": "mc",
+          "stem": "Find \\(g(-a)\\) for the function \\(g(x) = x^2 - 3x\\).",
+          "options": [
+            "\\(a^2 + 3a\\)",
+            "\\(-a^2 + 3a\\)",
+            "\\(a^2 - 3a\\)",
+            "\\(-a^2 - 3a\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Substitute \\(-a\\) in place of every \\(x\\) in \\(g(x) = x^2 - 3x\\), using brackets around \\(-a\\).",
+              "work": "\\(g(-a) = (-a)^2 - 3(-a)\\)"
+            },
+            {
+              "explain": "Simplify both terms: squaring a negative gives a positive (\\((-a)^2 = a^2\\)), and subtracting a negative gives a positive (\\(-3(-a) = +3a\\)).",
+              "work": "\\(= a^2 + 3a\\)"
+            }
+          ],
+          "hint": "Replace every \\(x\\) with \\((-a)\\) in brackets, then simplify \\((-a)^2\\) and \\(-3(-a)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(g(-a)\\)",
+              "note": "Enclose \\(-a\\) in brackets: \\((-a)^2 = a^2\\) and \\(-3(-a) = +3a\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q42",
+          "type": "mc",
+          "stem": "Given that \\(P(x) = x^2 - 2x - 4\\), find the value of \\(P(\\sqrt{2})\\).",
+          "options": [
+            "\\(-2 + 2\\sqrt{2}\\)",
+            "\\(-2 - 2\\sqrt{2}\\)",
+            "\\(2 - 2\\sqrt{2}\\)",
+            "\\(-4\\sqrt{2}\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Substitute \\(x = \\sqrt{2}\\) into \\(P(x) = x^2 - 2x - 4\\).",
+              "work": "\\(P(\\sqrt{2}) = (\\sqrt{2})^2 - 2(\\sqrt{2}) - 4\\)"
+            },
+            {
+              "explain": "Evaluate \\((\\sqrt{2})^2 = 2\\) and collect the rational constant terms \\(2 - 4\\).",
+              "work": "\\(= 2 - 2\\sqrt{2} - 4\\)\n\n\\(= -2 - 2\\sqrt{2}\\)"
+            }
+          ],
+          "hint": "Substitute \\(x = \\sqrt{2}\\) into the polynomial, replace \\((\\sqrt{2})^2\\) with \\(2\\), and combine the constant terms.",
+          "keyPoints": [
+            {
+              "text": "\\(P(\\sqrt{2})\\)",
+              "note": "Use \\((\\sqrt{2})^2 = 2\\) and combine \\(2 - 4 = -2\\), keeping \\(-2\\sqrt{2}\\) separate."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
         }
       ]
     }

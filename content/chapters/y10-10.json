@@ -278,6 +278,90 @@
               "work": "\\(27\\,225 = 3^2 \\times 5^2 \\times 11^2\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2019-y10-q1",
+          "type": "mc",
+          "stem": "What is the value of \\(\\dfrac{2.4 + 3.6}{11.5 + 2.1}\\)? Answer correct to two decimal places.",
+          "options": [
+            "\\(0.44\\)",
+            "\\(2.62\\)",
+            "\\(2.66\\)",
+            "\\(4.81\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Evaluate the numerator and denominator separately first, because the fraction bar acts like grouping brackets around both.",
+              "work": "\\(\\text{Numerator} = 2.4 + 3.6 = 6\\)\n\n\\(\\text{Denominator} = 11.5 + 2.1 = 13.6\\)"
+            },
+            {
+              "explain": "Divide the numerator by the denominator.",
+              "work": "\\(\\dfrac{6}{13.6} = 0.441176\\ldots\\)"
+            },
+            {
+              "explain": "Round to two decimal places. Since the third decimal digit is \\(1\\) (less than \\(5\\)), round down.",
+              "work": "\\(0.441176\\ldots \\approx 0.44\\)"
+            }
+          ],
+          "hint": "Compute the sum in the numerator and the sum in the denominator separately before dividing, then round to 2 decimal places.",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{2.4 + 3.6}{11.5 + 2.1}\\)",
+              "note": "Treat the numerator and denominator as if each is in brackets: evaluate \\(6\\) and \\(13.6\\) before dividing."
+            },
+            {
+              "text": "two decimal places",
+              "note": "Check the third decimal digit (\\(1 < 5\\)), so keep the second decimal digit unchanged."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q4",
+          "type": "mc",
+          "stem": "Which one of the following fractions lies between \\(\\dfrac{1}{4}\\) and \\(\\dfrac{3}{4}\\)?",
+          "options": [
+            "\\(\\dfrac{3}{5}\\)",
+            "\\(\\dfrac{5}{6}\\)",
+            "\\(\\dfrac{8}{9}\\)",
+            "\\(\\dfrac{9}{8}\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Convert the boundary fractions \\(\\dfrac{1}{4}\\) and \\(\\dfrac{3}{4}\\) to decimals so all fractions can be compared easily.",
+              "work": "\\(\\dfrac{1}{4} = 0.25 \\quad \\text{and} \\quad \\dfrac{3}{4} = 0.75\\)"
+            },
+            {
+              "explain": "Convert each option to a decimal.",
+              "work": "\\(\\dfrac{3}{5} = 0.6\\)\n\n\\(\\dfrac{5}{6} = 0.833\\ldots\\)\n\n\\(\\dfrac{8}{9} = 0.888\\ldots\\)\n\n\\(\\dfrac{9}{8} = 1.125\\)"
+            },
+            {
+              "explain": "Identify which decimal lies strictly between \\(0.25\\) and \\(0.75\\). Only \\(0.6\\) satisfies \\(0.25 < 0.6 < 0.75\\).",
+              "work": "\\(\\dfrac{1}{4} < \\dfrac{3}{5} < \\dfrac{3}{4}\\)"
+            }
+          ],
+          "hint": "Convert \\(\\dfrac{1}{4}\\), \\(\\dfrac{3}{4}\\), and each option into decimals to compare their sizes.",
+          "keyPoints": [
+            {
+              "text": "between \\(\\dfrac{1}{4}\\) and \\(\\dfrac{3}{4}\\)",
+              "note": "Convert to decimals (\\(0.25\\) and \\(0.75\\)) to test which option lies strictly in between."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
         }
       ]
     },

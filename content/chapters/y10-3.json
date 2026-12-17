@@ -3363,6 +3363,118 @@
               "work": "\\(= (8 - 3 - 1)x^2 + (-12 + 15)x + (-6 + 7) = 4x^2 + 3x + 1\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2019-y10-q2",
+          "type": "mc",
+          "stem": "Simplify \\(8x + 3y - 4x - 7y\\).",
+          "options": [
+            "\\(4x + 10y\\)",
+            "\\(4x + 4y\\)",
+            "\\(4x - 10y\\)",
+            "\\(4x - 4y\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Group like terms together, keeping the sign directly in front of each term attached to it.",
+              "work": "\\((8x - 4x) + (3y - 7y)\\)"
+            },
+            {
+              "explain": "Combine the coefficients of \\(x\\) and the coefficients of \\(y\\) separately.",
+              "work": "\\(8x - 4x = 4x\\)\n\n\\(3y - 7y = -4y\\)"
+            },
+            {
+              "explain": "Write the simplified expression.",
+              "work": "\\(4x - 4y\\)"
+            }
+          ],
+          "hint": "Group the \\(x\\)-terms together and the \\(y\\)-terms together, paying careful attention to the minus signs.",
+          "keyPoints": [
+            {
+              "text": "\\(8x + 3y - 4x - 7y\\)",
+              "note": "Keep the sign in front of each term attached when grouping like terms: \\(3y - 7y = -4y\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q7",
+          "type": "mc",
+          "stem": "Expand \\(-2x(x - 1)\\).",
+          "options": [
+            "\\(-4x - 2\\)",
+            "\\(-4x + 2x\\)",
+            "\\(-2x^2 + 2\\)",
+            "\\(-2x^2 + 2x\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Apply the distributive law by multiplying \\(-2x\\) by each term inside the brackets.",
+              "work": "\\(-2x(x - 1) = (-2x)(x) + (-2x)(-1)\\)"
+            },
+            {
+              "explain": "Simplify each product carefully: \\(-2x \\times x = -2x^2\\) and a negative times a negative gives a positive (\\(-2x \\times (-1) = +2x\\)).",
+              "work": "\\(= -2x^2 + 2x\\)"
+            }
+          ],
+          "hint": "Multiply \\(-2x\\) by \\(x\\) and also multiply \\(-2x\\) by \\(-1\\), watching the negative signs.",
+          "keyPoints": [
+            {
+              "text": "\\(-2x(x - 1)\\)",
+              "note": "Multiply \\(-2x\\) by both terms inside the brackets; \\((-2x)(-1) = +2x\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 45,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q33",
+          "type": "mc",
+          "stem": "Expand \\((5k + 4)^2\\).",
+          "options": [
+            "\\(25k^2 + 16\\)",
+            "\\(25k^2 + 40k + 16\\)",
+            "\\(25k^2 + 20k + 16\\)",
+            "\\(10k^2 + 40k + 16\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Use the perfect square identity \\((a + b)^2 = a^2 + 2ab + b^2\\) with \\(a = 5k\\) and \\(b = 4\\).",
+              "work": "\\((5k + 4)^2 = (5k)^2 + 2(5k)(4) + 4^2\\)"
+            },
+            {
+              "explain": "Evaluate each term carefully: \\((5k)^2 = 25k^2\\), \\(2 \\times 5k \\times 4 = 40k\\), and \\(4^2 = 16\\).",
+              "work": "\\(= 25k^2 + 40k + 16\\)"
+            }
+          ],
+          "hint": "Apply \\((a + b)^2 = a^2 + 2ab + b^2\\) — do not forget the middle term \\(2ab\\).",
+          "keyPoints": [
+            {
+              "text": "\\((5k + 4)^2\\)",
+              "note": "Use \\((a + b)^2 = a^2 + 2ab + b^2\\): include the middle term \\(2(5k)(4) = 40k\\) and square \\(5\\) to get \\(25k^2\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
         }
       ]
     },
@@ -6194,6 +6306,162 @@
               "work": "\\(x > 4\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2019-y10-q21",
+          "type": "mc",
+          "stem": "Solve the equation \\(2x + 4 = 9\\).",
+          "options": [
+            "\\(x = \\dfrac{5}{2}\\)",
+            "\\(x = \\dfrac{13}{2}\\)",
+            "\\(x = 5\\)",
+            "\\(x = \\dfrac{2}{5}\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Subtract \\(4\\) from both sides of the equation to isolate the term containing \\(x\\).",
+              "work": "\\(2x + 4 - 4 = 9 - 4\\)\n\n\\(2x = 5\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\) to solve for \\(x\\).",
+              "work": "\\(x = \\dfrac{5}{2}\\)"
+            }
+          ],
+          "hint": "First subtract \\(4\\) from both sides, then divide both sides by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(2x + 4 = 9\\)",
+              "note": "Undo \\(+4\\) first (giving \\(2x = 5\\)), then divide both sides by \\(2\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q26",
+          "type": "mc",
+          "stem": "Solve the equation \\(5(a + 3) = 4(a + 4)\\).",
+          "options": [
+            "\\(a = -1\\)",
+            "\\(a = 7\\)",
+            "\\(a = 1\\)",
+            "\\(a = \\dfrac{1}{9}\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Expand the brackets on both sides of the equation.",
+              "work": "\\(5a + 15 = 4a + 16\\)"
+            },
+            {
+              "explain": "Subtract \\(4a\\) from both sides to collect the \\(a\\)-terms on the left.",
+              "work": "\\(5a - 4a + 15 = 16\\)\n\n\\(a + 15 = 16\\)"
+            },
+            {
+              "explain": "Subtract \\(15\\) from both sides to find \\(a\\).",
+              "work": "\\(a = 16 - 15 = 1\\)"
+            }
+          ],
+          "hint": "Expand both brackets first, then collect the \\(a\\)-terms on one side and the constants on the other.",
+          "keyPoints": [
+            {
+              "text": "\\(5(a + 3) = 4(a + 4)\\)",
+              "note": "Expand both sides completely (\\(5a + 15 = 4a + 16\\)) before collecting like terms."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q35",
+          "type": "mc",
+          "stem": "Solve by forming and then solving a linear equation: Three less than four times a certain number is equal to \\(21\\). Find the number.",
+          "options": [
+            "\\(4.5\\)",
+            "\\(7\\)",
+            "\\(6\\)",
+            "\\(8\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Let the unknown number be \\(x\\). Translate \"three less than four times a certain number\" into algebra: four times \\(x\\) is \\(4x\\), and three less than that is \\(4x - 3\\).",
+              "work": "\\(4x - 3 = 21\\)"
+            },
+            {
+              "explain": "Add \\(3\\) to both sides of the equation.",
+              "work": "\\(4x = 21 + 3\\)\n\n\\(4x = 24\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(4\\) to find the number.",
+              "work": "\\(x = \\dfrac{24}{4} = 6\\)"
+            }
+          ],
+          "hint": "Let \\(x\\) be the number, write \"three less than four times \\(x\\)\" as \\(4x - 3\\), set it equal to \\(21\\), and solve.",
+          "keyPoints": [
+            {
+              "text": "Three less than four times a certain number",
+              "note": "\"Three less than \\(4x\\)\" is \\(4x - 3\\) (not \\(3 - 4x\\))."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q47",
+          "type": "mc",
+          "stem": "Solve the inequation \\(12 - 7x \\ge -2x - 18\\).",
+          "options": [
+            "\\(x \\ge 6\\)",
+            "\\(x \\le -6\\)",
+            "\\(x \\le 6\\)",
+            "\\(x \\ge -6\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Add \\(2x\\) to both sides to collect the \\(x\\)-terms on the left.",
+              "work": "\\(12 - 7x + 2x \\ge -18\\)\n\n\\(12 - 5x \\ge -18\\)"
+            },
+            {
+              "explain": "Subtract \\(12\\) from both sides.",
+              "work": "\\(-5x \\ge -18 - 12\\)\n\n\\(-5x \\ge -30\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(-5\\). Because we are dividing by a NEGATIVE number, we MUST reverse the inequality sign from \\(\\ge\\) to \\(\\le\\).",
+              "work": "\\(x \\le \\dfrac{-30}{-5}\\)\n\n\\(x \\le 6\\)"
+            }
+          ],
+          "hint": "Collect \\(x\\)-terms on one side and constants on the other, and remember to reverse the inequality sign if you divide by a negative number.",
+          "keyPoints": [
+            {
+              "text": "\\(12 - 7x \\ge -2x - 18\\)",
+              "note": "Dividing both sides by \\(-5\\) reverses the inequality sign from \\(\\ge\\) to \\(\\le\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
         }
       ]
     },
@@ -11778,6 +12046,134 @@
               "work": "\\(x(y - 1) = y^2 + 2 \\implies x = \\dfrac{y^2 + 2}{y - 1}\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2019-y10-q25",
+          "type": "mc",
+          "stem": "Find the value of \\(y\\) in the formula \\(y = mx + b\\) if \\(m = -4\\), \\(x = 10\\) and \\(b = 6\\).",
+          "options": [
+            "\\(-46\\)",
+            "\\(-34\\)",
+            "\\(46\\)",
+            "\\(34\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Substitute \\(m = -4\\), \\(x = 10\\), and \\(b = 6\\) into the formula \\(y = mx + b\\).",
+              "work": "\\(y = (-4)(10) + 6\\)"
+            },
+            {
+              "explain": "Perform the multiplication first, then add \\(6\\).",
+              "work": "\\(y = -40 + 6 = -34\\)"
+            }
+          ],
+          "hint": "Substitute the given values into \\(y = mx + b\\) and multiply before adding.",
+          "keyPoints": [
+            {
+              "text": "\\(m = -4\\), \\(x = 10\\) and \\(b = 6\\)",
+              "note": "Multiply first (\\(-4 \\times 10 = -40\\)), then add \\(6\\) to move closer to zero: \\(-34\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 45,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q29i",
+          "type": "mc",
+          "stem": "The diagram below shows a proposed garden and lawn area. Find an equation for the area \\(A\\) of the lawn in terms of \\(x\\).",
+          "options": [
+            "\\(A = 20x^2\\)",
+            "\\(A = 14x^2\\)",
+            "\\(A = 14x\\)",
+            "\\(A = 26x^2\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Find the area of the entire outer rectangle (width \\(5x\\) and height \\(4x\\)) highlighted in blue.",
+              "work": "\\(A_{\\text{total}} = 5x \\times 4x = 20x^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 230\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <!-- Outer rectangle highlighted in blue -->\n    <rect x=\"50\" y=\"25\" width=\"200\" height=\"160\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n    <!-- Garden highlighted in red/amber -->\n    <rect x=\"50\" y=\"65\" width=\"80\" height=\"120\" fill=\"#fed7aa\" fill-opacity=\"0.7\" stroke=\"#ea580c\" stroke-width=\"2.2\"/>\n    <text x=\"90\" y=\"122\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#9a3412\" text-anchor=\"middle\">Garden</text>\n    <text x=\"90\" y=\"140\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#9a3412\" text-anchor=\"middle\">6<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan>²</text>\n    <text x=\"192\" y=\"102\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1d4ed8\" text-anchor=\"middle\">Lawn</text>\n    <text x=\"192\" y=\"120\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" text-anchor=\"middle\">20<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan>² − 6<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan>²</text>\n    <text x=\"90\" y=\"58\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#ea580c\" text-anchor=\"middle\">2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan></text>\n    <text x=\"138\" y=\"130\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#ea580c\">3<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan></text>\n    <text x=\"262\" y=\"110\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">4<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan></text>\n    <text x=\"150\" y=\"204\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">5<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan></text>\n    <text x=\"325\" y=\"96\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\" text-anchor=\"middle\">Total = 20x²</text>\n    <text x=\"325\" y=\"116\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#ea580c\" text-anchor=\"middle\">Garden = 6x²</text>\n    <text x=\"325\" y=\"136\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">Lawn = 14x²</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Find the area of the shaded rectangular garden (width \\(2x\\) and height \\(3x\\)) highlighted in orange.",
+              "work": "\\(A_{\\text{garden}} = 2x \\times 3x = 6x^2\\)"
+            },
+            {
+              "explain": "Subtract the garden area from the total area to obtain the area of the lawn.",
+              "work": "\\(A = A_{\\text{total}} - A_{\\text{garden}} = 20x^2 - 6x^2 = 14x^2\\)"
+            }
+          ],
+          "hint": "Subtract the area of the shaded garden (\\(2x \\times 3x\\)) from the area of the whole outer rectangle (\\(5x \\times 4x\\)).",
+          "keyPoints": [
+            {
+              "text": "area \\(A\\) of the lawn",
+              "note": "Subtract the garden rectangle (\\(2x \\times 3x = 6x^2\\)) from the full rectangle (\\(5x \\times 4x = 20x^2\\))."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\">\n    <!-- Outer rectangle (Lawn + Garden) -->\n    <rect x=\"50\" y=\"25\" width=\"200\" height=\"160\" fill=\"#f8fafc\" fill-opacity=\"0.15\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Shaded Garden -->\n    <rect x=\"50\" y=\"65\" width=\"80\" height=\"120\" fill=\"#94a3b8\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Right-angle marks -->\n    <polyline points=\"50,37 62,37 62,25\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <polyline points=\"238,25 238,37 250,37\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <polyline points=\"238,185 238,173 250,173\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <polyline points=\"50,173 62,173 62,185\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <!-- Labels -->\n    <text x=\"90\" y=\"130\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Garden</text>\n    <text x=\"192\" y=\"108\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Lawn</text>\n    <text x=\"90\" y=\"58\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan></text>\n    <text x=\"142\" y=\"130\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1e293b\">3<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan></text>\n    <text x=\"262\" y=\"110\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1e293b\">4<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan></text>\n    <text x=\"150\" y=\"204\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">5<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan></text>\n    <text x=\"315\" y=\"108\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" fill=\"#475569\" text-anchor=\"middle\">Not to scale</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q29ii",
+          "type": "mc",
+          "stem": "The diagram below shows a proposed garden and lawn area. Calculate the value of \\(x\\) required to provide a lawn area of \\(56\\) square metres.",
+          "options": [
+            "\\(x = 4\\text{ m}\\)",
+            "\\(x = \\pm 2\\text{ m}\\)",
+            "\\(x = 2\\text{ m}\\)",
+            "\\(x = 14\\text{ m}\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "First find the expression for the lawn area by subtracting the shaded garden (\\(2x \\times 3x = 6x^2\\)) from the total outer rectangle (\\(5x \\times 4x = 20x^2\\)).",
+              "work": "\\(A_{\\text{lawn}} = 20x^2 - 6x^2 = 14x^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 230\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <!-- Outer rectangle highlighted in blue -->\n    <rect x=\"50\" y=\"25\" width=\"200\" height=\"160\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n    <!-- Garden highlighted in red/amber -->\n    <rect x=\"50\" y=\"65\" width=\"80\" height=\"120\" fill=\"#fed7aa\" fill-opacity=\"0.7\" stroke=\"#ea580c\" stroke-width=\"2.2\"/>\n    <text x=\"90\" y=\"122\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#9a3412\" text-anchor=\"middle\">Garden</text>\n    <text x=\"90\" y=\"140\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#9a3412\" text-anchor=\"middle\">6<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan>²</text>\n    <text x=\"192\" y=\"102\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1d4ed8\" text-anchor=\"middle\">Lawn</text>\n    <text x=\"192\" y=\"120\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" text-anchor=\"middle\">20<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan>² − 6<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan>²</text>\n    <text x=\"90\" y=\"58\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#ea580c\" text-anchor=\"middle\">2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan></text>\n    <text x=\"138\" y=\"130\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#ea580c\">3<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan></text>\n    <text x=\"262\" y=\"110\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">4<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan></text>\n    <text x=\"150\" y=\"204\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">5<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan></text>\n    <text x=\"325\" y=\"96\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\" text-anchor=\"middle\">Total = 20x²</text>\n    <text x=\"325\" y=\"116\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#ea580c\" text-anchor=\"middle\">Garden = 6x²</text>\n    <text x=\"325\" y=\"136\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">Lawn = 14x²</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Set the lawn area equal to \\(56\\text{ m}^2\\) and divide both sides by \\(14\\).",
+              "work": "\\(14x^2 = 56\\)\n\n\\(x^2 = \\dfrac{56}{14} = 4\\)"
+            },
+            {
+              "explain": "Take the square root of both sides. Since \\(x\\) represents a physical length, \\(x > 0\\), so reject \\(-2\\).",
+              "work": "\\(x = \\pm 2\\)\n\n\\(\\text{Since } x > 0,\\ x = 2\\text{ m}\\)"
+            }
+          ],
+          "hint": "Form the lawn area formula \\(14x^2\\), set it equal to \\(56\\), solve for \\(x\\), and remember a length must be positive.",
+          "keyPoints": [
+            {
+              "text": "lawn area of \\(56\\) square metres",
+              "note": "Set \\(14x^2 = 56\\), divide by \\(14\\) to get \\(x^2 = 4\\), and take only the positive root since \\(x\\) is a length."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\">\n    <!-- Outer rectangle (Lawn + Garden) -->\n    <rect x=\"50\" y=\"25\" width=\"200\" height=\"160\" fill=\"#f8fafc\" fill-opacity=\"0.15\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Shaded Garden -->\n    <rect x=\"50\" y=\"65\" width=\"80\" height=\"120\" fill=\"#94a3b8\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Right-angle marks -->\n    <polyline points=\"50,37 62,37 62,25\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <polyline points=\"238,25 238,37 250,37\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <polyline points=\"238,185 238,173 250,173\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <polyline points=\"50,173 62,173 62,185\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <!-- Labels -->\n    <text x=\"90\" y=\"130\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Garden</text>\n    <text x=\"192\" y=\"108\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Lawn</text>\n    <text x=\"90\" y=\"58\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan></text>\n    <text x=\"142\" y=\"130\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1e293b\">3<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan></text>\n    <text x=\"262\" y=\"110\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1e293b\">4<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan></text>\n    <text x=\"150\" y=\"204\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">5<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan></text>\n    <text x=\"315\" y=\"108\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" fill=\"#475569\" text-anchor=\"middle\">Not to scale</text>\n  </svg>"
+          }
         }
       ]
     },
@@ -14593,6 +14989,42 @@
               "work": "\\((2^x - 1)(2^x + 1)\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2019-y10-q20",
+          "type": "mc",
+          "stem": "\\(9a^4 - 1\\) is:",
+          "options": [
+            "a perfect square",
+            "a cubic",
+            "the difference of two squares",
+            "not a function"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Check whether each term in \\(9a^4 - 1\\) is a perfect square.",
+              "work": "\\(9a^4 = (3a^2)^2 \\quad \\text{and} \\quad 1 = 1^2\\)"
+            },
+            {
+              "explain": "Because one perfect square is subtracted from another, the expression has the form \\(A^2 - B^2\\), which is the difference of two squares.",
+              "work": "\\(9a^4 - 1 = (3a^2)^2 - 1^2 = (3a^2 - 1)(3a^2 + 1)\\)"
+            }
+          ],
+          "hint": "Rewrite \\(9a^4\\) and \\(1\\) as squared expressions to recognise the algebraic pattern.",
+          "keyPoints": [
+            {
+              "text": "\\(9a^4 - 1\\)",
+              "note": "Rewrite as \\((3a^2)^2 - 1^2\\) to recognise the difference of two squares pattern \\(A^2 - B^2\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 45,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
         }
       ]
     },
@@ -18606,6 +19038,126 @@
               "work": "\\(\\dfrac{x - 4}{x(x - 1)(x + 1)}\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2019-y10-q8",
+          "type": "mc",
+          "stem": "Which of the following algebraic expressions is equivalent to \\(\\dfrac{1}{4} + \\dfrac{x}{8}\\)?",
+          "options": [
+            "\\(\\dfrac{1 + x}{8}\\)",
+            "\\(\\dfrac{2 + x}{8}\\)",
+            "\\(\\dfrac{1 + x}{12}\\)",
+            "\\(\\dfrac{8 + x}{32}\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator (LCD) of \\(4\\) and \\(8\\), which is \\(8\\).",
+              "work": "\\(\\text{LCD}(4, 8) = 8\\)"
+            },
+            {
+              "explain": "Rewrite \\(\\dfrac{1}{4}\\) with denominator \\(8\\) by multiplying numerator and denominator by \\(2\\).",
+              "work": "\\(\\dfrac{1}{4} = \\dfrac{1 \\times 2}{4 \\times 2} = \\dfrac{2}{8}\\)"
+            },
+            {
+              "explain": "Add the numerators over the common denominator \\(8\\).",
+              "work": "\\(\\dfrac{2}{8} + \\dfrac{x}{8} = \\dfrac{2 + x}{8}\\)"
+            }
+          ],
+          "hint": "Rewrite \\(\\dfrac{1}{4}\\) with a denominator of \\(8\\) before adding the numerators.",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{1}{4} + \\dfrac{x}{8}\\)",
+              "note": "Never add denominators; convert \\(\\dfrac{1}{4}\\) to \\(\\dfrac{2}{8}\\) first so both fractions share denominator \\(8\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q30",
+          "type": "mc",
+          "stem": "Factorise and simplify \\(\\dfrac{x^2 + 3x + 2}{x + 2}\\).",
+          "options": [
+            "\\(x + 2\\)",
+            "\\(x + 3\\)",
+            "\\(x^2 + 3x\\)",
+            "\\(x + 1\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Factorise the quadratic numerator \\(x^2 + 3x + 2\\) by finding two numbers that multiply to \\(2\\) and add to \\(3\\): those numbers are \\(1\\) and \\(2\\).",
+              "work": "\\(x^2 + 3x + 2 = (x + 1)(x + 2)\\)"
+            },
+            {
+              "explain": "Rewrite the fraction with the factorised numerator and cancel the common factor \\((x + 2)\\) (for \\(x \\neq -2\\)).",
+              "work": "\\(\\dfrac{(x + 1)(x + 2)}{x + 2} = x + 1\\)"
+            }
+          ],
+          "hint": "Factorise the quadratic in the numerator into two brackets, then cancel the common factor with the denominator.",
+          "keyPoints": [
+            {
+              "text": "Factorise and simplify",
+              "note": "Factorise \\(x^2 + 3x + 2 = (x + 1)(x + 2)\\) first; only common multiplied factors can be cancelled."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q34",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{2x + 1}{3} - \\dfrac{x - 5}{6} + \\dfrac{x + 4}{4}\\).",
+          "options": [
+            "\\(\\dfrac{9x + 6}{12}\\)",
+            "\\(\\dfrac{9x + 26}{12}\\)",
+            "\\(\\dfrac{3x + 2}{4}\\)",
+            "\\(\\dfrac{9x + 14}{12}\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator (LCD) of \\(3\\), \\(6\\), and \\(4\\), which is \\(12\\).",
+              "work": "\\(\\text{LCD}(3, 6, 4) = 12\\)"
+            },
+            {
+              "explain": "Convert each fraction to have denominator \\(12\\), placing brackets around every numerator.",
+              "work": "\\(\\dfrac{4(2x + 1)}{12} - \\dfrac{2(x - 5)}{12} + \\dfrac{3(x + 4)}{12}\\)\n\n\\(= \\dfrac{4(2x + 1) - 2(x - 5) + 3(x + 4)}{12}\\)"
+            },
+            {
+              "explain": "Expand the brackets in the numerator carefully — note that \\(-2(x - 5) = -2x + 10\\).",
+              "work": "\\(= \\dfrac{8x + 4 - 2x + 10 + 3x + 12}{12}\\)"
+            },
+            {
+              "explain": "Collect like terms in the numerator.",
+              "work": "\\(= \\dfrac{(8x - 2x + 3x) + (4 + 10 + 12)}{12} = \\dfrac{9x + 26}{12}\\)"
+            }
+          ],
+          "hint": "Put all three fractions over the common denominator \\(12\\), and use brackets when subtracting \\(2(x - 5)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{2x + 1}{3} - \\dfrac{x - 5}{6} + \\dfrac{x + 4}{4}\\)",
+              "note": "Use common denominator \\(12\\) and bracket the middle numerator so \\(-2(x - 5) = -2x + 10\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
         }
       ]
     },

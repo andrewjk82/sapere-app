@@ -3831,6 +3831,94 @@
               "work": "\\(9\\text{ am} + 4\\text{ hours} = 1\\text{ pm}\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2019-y10-q36",
+          "type": "mc",
+          "stem": "Solve by factorising: \\(5t^2 - 13t - 6 = 0\\).",
+          "options": [
+            "\\(t = \\dfrac{2}{5} \\text{ or } t = -3\\)",
+            "\\(t = -\\dfrac{2}{5} \\text{ or } t = -3\\)",
+            "\\(t = -\\dfrac{5}{2} \\text{ or } t = 3\\)",
+            "\\(t = -\\dfrac{2}{5} \\text{ or } t = 3\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "For the non-monic quadratic \\(5t^2 - 13t - 6 = 0\\), multiply \\(a \\times c = 5 \\times (-6) = -30\\). Find two numbers that multiply to \\(-30\\) and add to \\(b = -13\\): these are \\(-15\\) and \\(2\\).",
+              "work": "\\(a \\times c = 5 \\times (-6) = -30\\)\n\n\\((-15) \\times 2 = -30 \\quad \\text{and} \\quad -15 + 2 = -13\\)"
+            },
+            {
+              "explain": "Split the middle term \\(-13t\\) into \\(-15t + 2t\\) and factorise by grouping in pairs.",
+              "work": "\\(5t^2 - 15t + 2t - 6 = 0\\)\n\n\\(5t(t - 3) + 2(t - 3) = 0\\)\n\n\\((5t + 2)(t - 3) = 0\\)"
+            },
+            {
+              "explain": "Apply the null factor law by setting each factor equal to zero and solving for \\(t\\).",
+              "work": "\\(5t + 2 = 0 \\implies t = -\\dfrac{2}{5}\\)\n\n\\(t - 3 = 0 \\implies t = 3\\)"
+            }
+          ],
+          "hint": "Use the PSF (product-sum-factor) method for non-monic quadratics: find two numbers multiplying to \\(5 \\times (-6) = -30\\) and adding to \\(-13\\).",
+          "keyPoints": [
+            {
+              "text": "\\(5t^2 - 13t - 6 = 0\\)",
+              "note": "Split the middle term using product \\(ac = -30\\) and sum \\(b = -13\\) (namely \\(-15\\) and \\(2\\)), then group."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q37",
+          "type": "mc",
+          "stem": "Solve by forming and then solving a quadratic equation: Find a positive integer that, when increased by \\(30\\), is \\(12\\) less than its square.",
+          "options": [
+            "\\(7\\)",
+            "\\(6\\)",
+            "\\(8\\)",
+            "\\(9\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Let the positive integer be \\(n\\). Increasing \\(n\\) by \\(30\\) gives \\(n + 30\\), and \\(12\\) less than its square is \\(n^2 - 12\\). Equate the two expressions.",
+              "work": "\\(n + 30 = n^2 - 12\\)"
+            },
+            {
+              "explain": "Rearrange into standard quadratic form \\(an^2 + bn + c = 0\\) by moving all terms to the right-hand side.",
+              "work": "\\(0 = n^2 - n - 12 - 30\\)\n\n\\(n^2 - n - 42 = 0\\)"
+            },
+            {
+              "explain": "Factorise \\(n^2 - n - 42 = 0\\) using two numbers that multiply to \\(-42\\) and add to \\(-1\\) (namely \\(-7\\) and \\(6\\)).",
+              "work": "\\((n - 7)(n + 6) = 0\\)\n\n\\(n = 7 \\quad \\text{or} \\quad n = -6\\)"
+            },
+            {
+              "explain": "Since the question asks for a positive integer, reject \\(n = -6\\). Check \\(n = 7\\): \\(7 + 30 = 37\\) and \\(7^2 - 12 = 49 - 12 = 37\\).",
+              "work": "\\(n = 7\\)"
+            }
+          ],
+          "hint": "Let the integer be \\(n\\), translate the sentence into \\(n + 30 = n^2 - 12\\), rearrange to zero, factorise, and pick the positive root.",
+          "keyPoints": [
+            {
+              "text": "positive integer",
+              "note": "Reject the negative root when solving the quadratic because the answer must be positive."
+            },
+            {
+              "text": "\\(12\\) less than its square",
+              "note": "Translate as \\(n^2 - 12\\) (not \\(12 - n^2\\)), giving \\(n + 30 = n^2 - 12\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
         }
       ]
     },
@@ -4981,6 +5069,42 @@
               "work": "\\(x = \\dfrac{-7 \\pm \\sqrt{4y + 1}}{2}\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2019-y10-q10",
+          "type": "mc",
+          "stem": "The equation of the parabola \\(y = x^2 - 8x + 18\\) may be written in the form:",
+          "options": [
+            "\\(y = (x - 4)^2 + 34\\)",
+            "\\(y = (x + 4)^2 + 2\\)",
+            "\\(y = (x - 4)^2 + 2\\)",
+            "\\(y = (x - 4)^2 + 4\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "To complete the square on \\(x^2 - 8x + 18\\), take half the coefficient of \\(x\\) and square it: \\(\\left(\\dfrac{-8}{2}\\right)^2 = (-4)^2 = 16\\).",
+              "work": "\\(y = (x^2 - 8x + 16) - 16 + 18\\)"
+            },
+            {
+              "explain": "Factorise the perfect square trinomial \\(x^2 - 8x + 16 = (x - 4)^2\\) and combine the constants \\(-16 + 18\\).",
+              "work": "\\(y = (x - 4)^2 + 2\\)"
+            }
+          ],
+          "hint": "Complete the square by adding and subtracting \\(\\left(\\dfrac{-8}{2}\\right)^2 = 16\\).",
+          "keyPoints": [
+            {
+              "text": "\\(y = x^2 - 8x + 18\\)",
+              "note": "Complete the square using \\((x - 4)^2 - 16 + 18\\); remember to subtract \\(16\\), not add it."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
         }
       ]
     },
@@ -5707,6 +5831,86 @@
               "work": "\\(2, \\; -1, \\; 3\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2019-y10-q56",
+          "type": "mc",
+          "stem": "Find the discriminant of the quadratic \\(y = x^2 - 4x + 1\\).",
+          "options": [
+            "\\(20\\)",
+            "\\(-20\\)",
+            "\\(12\\)",
+            "\\(\\sqrt{12}\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Identify the coefficients \\(a\\), \\(b\\), and \\(c\\) in \\(y = ax^2 + bx + c\\).",
+              "work": "\\(a = 1,\\quad b = -4,\\quad c = 1\\)"
+            },
+            {
+              "explain": "Substitute \\(a\\), \\(b\\), and \\(c\\) into the discriminant formula \\(\\Delta = b^2 - 4ac\\).",
+              "work": "\\(\\Delta = (-4)^2 - 4(1)(1) = 16 - 4 = 12\\)"
+            }
+          ],
+          "hint": "Use the discriminant formula \\(\\Delta = b^2 - 4ac\\) with \\(a = 1\\), \\(b = -4\\), and \\(c = 1\\).",
+          "keyPoints": [
+            {
+              "text": "discriminant",
+              "note": "\\(\\Delta = b^2 - 4ac\\) (without the square root sign); bracket \\((-4)^2 = +16\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q57",
+          "type": "mc",
+          "stem": "From observation of the equation of the quadratic \\(y = x^2 - 4x + 1\\) and its discriminant (\\(\\Delta = 12\\)), determine whether each of the following four statements is True or False (in order):\n\n1. The roots are equal\n2. The function is concave up\n3. The function cuts the \\(y\\)-axis at \\(-1\\)\n4. The function cuts the \\(x\\)-axis at integers",
+          "options": [
+            "False, True, True, False",
+            "True, True, False, False",
+            "False, True, False, True",
+            "False, True, False, False"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Check Statement 1 (\"The roots are equal\"): Equal roots occur only when \\(\\Delta = 0\\). Here \\(\\Delta = (-4)^2 - 4(1)(1) = 12 > 0\\), so there are two distinct real roots.",
+              "work": "\\(\\Delta = 12 \\neq 0 \\implies \\text{Statement 1 is False.}\\)"
+            },
+            {
+              "explain": "Check Statement 2 (\"The function is concave up\"): The leading coefficient is \\(a = 1 > 0\\), so the parabola opens upwards.",
+              "work": "\\(a = 1 > 0 \\implies \\text{Statement 2 is True.}\\)"
+            },
+            {
+              "explain": "Check Statement 3 (\"The function cuts the \\(y\\)-axis at \\(-1\\)\"): Substitute \\(x = 0\\) to find the \\(y\\)-intercept.",
+              "work": "\\(y(0) = 0^2 - 4(0) + 1 = 1 \\neq -1 \\implies \\text{Statement 3 is False.}\\)"
+            },
+            {
+              "explain": "Check Statement 4 (\"The function cuts the \\(x\\)-axis at integers\"): Rational/integer roots require \\(\\Delta\\) to be a perfect square. Since \\(12\\) is not a perfect square, the roots \\(x = 2 \\pm \\sqrt{3}\\) are irrational.",
+              "work": "\\(\\Delta = 12 \\text{ is not a perfect square} \\implies \\text{Statement 4 is False.}\\)\n\n\\(\\text{Order: False, True, False, False}\\)"
+            }
+          ],
+          "hint": "Test each statement using \\(a = 1\\), \\(c = 1\\), and \\(\\Delta = 12\\): equal roots need \\(\\Delta = 0\\), concave up needs \\(a > 0\\), and rational/integer roots need \\(\\Delta\\) to be a perfect square.",
+          "keyPoints": [
+            {
+              "text": "discriminant (\\(\\Delta = 12\\))",
+              "note": "\\(\\Delta > 0\\) and not a perfect square means two distinct irrational roots (neither equal nor integers)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
         }
       ]
     },
