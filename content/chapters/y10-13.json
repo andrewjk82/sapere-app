@@ -5502,6 +5502,164 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 215\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <circle cx=\"135\" cy=\"108\" r=\"72\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <circle cx=\"242\" cy=\"122\" r=\"68\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    \n    <!-- Straight lines ABC and FED -->\n    <line x1=\"106\" y1=\"42\" x2=\"308\" y2=\"107\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <line x1=\"67\" y1=\"132\" x2=\"294\" y2=\"166\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <!-- Chords AF and CD -->\n    <line x1=\"106\" y1=\"42\" x2=\"67\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <line x1=\"308\" y1=\"107\" x2=\"294\" y2=\"166\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <!-- Dashed common chord BE -->\n    <line x1=\"196.9\" y1=\"71.2\" x2=\"185.3\" y2=\"159.5\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-dasharray=\"5 3\"/>\n    <!-- Vertex labels -->\n    <text x=\"98\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"197\" y=\"61\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">B</text>\n    <text x=\"318\" y=\"111\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"303\" y=\"177\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"180\" y=\"178\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">E</text>\n    <text x=\"54\" y=\"138\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">F</text>\n    \n  </svg>"
           }
+        },
+        {
+          "id": "scots2016-y10-pa-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "A cyclic quadrilateral has one angle measuring \\(63^\\circ\\) and another angle measuring \\(108^\\circ\\). Another angle in the cyclic quadrilateral is:",
+          "options": [
+            "\\(63^\\circ\\)",
+            "\\(108^\\circ\\)",
+            "\\(117^\\circ\\)",
+            "\\(122^\\circ\\)"
+          ],
+          "answer": 2,
+          "hint": "Opposite angles of a cyclic quadrilateral are supplementary (they add to \\(180^\\circ\\)).",
+          "keyPoints": [
+            {
+              "text": "cyclic quadrilateral",
+              "note": "Opposite angles in a cyclic quadrilateral sum to \\(180^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check whether \\(63^\\circ\\) and \\(108^\\circ\\) can be opposite each other: \\(63^\\circ + 108^\\circ = 171^\\circ \\neq 180^\\circ\\), so they must be adjacent angles.",
+              "work": "\\(63^\\circ + 108^\\circ = 171^\\circ \\neq 180^\\circ\\)"
+            },
+            {
+              "explain": "Find the two remaining angles by subtracting each from \\(180^\\circ\\).",
+              "work": "\\(180^\\circ - 63^\\circ = 117^\\circ, \\qquad 180^\\circ - 108^\\circ = 72^\\circ\\)"
+            },
+            {
+              "explain": "Match with the given options: \\(117^\\circ\\) is option (C).",
+              "work": "\\(117^\\circ\\)"
+            }
+          ]
+        },
+        {
+          "id": "scots2016-y10-pb-q3a",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "In the diagram below, \\(O\\) is the centre of the circle. Using the diagram in your answer booklet to show all working, express \\(x\\) in terms of \\(a\\) and \\(b\\), in simplest form.",
+          "options": [
+            "\\(x = 180^\\circ - a - b\\)",
+            "\\(x = 90^\\circ - a + b\\)",
+            "\\(x = a + b - 90^\\circ\\)",
+            "\\(x = 180^\\circ - a + b\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the Alternate Segment Theorem to transfer angle \\(x\\) to the angle between the tangent and the chord, and vertically opposite angles to move \\(a\\) into the bottom-left triangle.",
+          "keyPoints": [
+            {
+              "text": "express \\(x\\) in terms of \\(a\\) and \\(b\\)",
+              "note": "Move \\(x\\) by the Alternate Segment Theorem and \\(a\\) by vertically opposite angles into the bottom-left triangle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "By the Alternate Segment Theorem, the angle between the horizontal tangent and the chord equals the angle \\(x\\) in the alternate segment.",
+              "work": "\\(\\angle(\\text{tangent, chord}) = x\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 216\" width=\"100%\" style=\"max-width:350px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><circle cx=\"220\" cy=\"105\" r=\"76\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"40\" y1=\"181\" x2=\"315\" y2=\"181\" stroke=\"#9f1239\" stroke-width=\"2\"/><line x1=\"220\" y1=\"29\" x2=\"220\" y2=\"181\" stroke=\"#9f1239\" stroke-width=\"2\"/><line x1=\"220\" y1=\"29\" x2=\"155\" y2=\"66\" stroke=\"#9f1239\" stroke-width=\"1.9\"/><line x1=\"155\" y1=\"66\" x2=\"220\" y2=\"181\" stroke=\"#9f1239\" stroke-width=\"1.9\"/><line x1=\"55\" y1=\"181\" x2=\"220\" y2=\"105\" stroke=\"#9f1239\" stroke-width=\"1.9\"/><circle cx=\"220\" cy=\"105\" r=\"2.8\" fill=\"#1e293b\"/><text x=\"228\" y=\"109\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">O</text><text x=\"208\" y=\"54\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#2563eb\">x</text><text x=\"190\" y=\"114\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#16a34a\">a</text><text x=\"98\" y=\"176\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">b</text><polygon points=\"55,181 220,181 186,121\" fill=\"#fef08a\" fill-opacity=\"0.35\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"5,3\"/><text x=\"176\" y=\"138\" text-anchor=\"end\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#16a34a\">a</text><text x=\"204\" y=\"175\" text-anchor=\"end\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#2563eb\">x</text><text x=\"180\" y=\"204\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">x + a + b = 180° ⇒ x = 180° − a − b</text></svg>"
+              }
+            },
+            {
+              "explain": "By vertically opposite angles, the interior angle of the bottom-left triangle opposite \\(a\\) is also \\(a\\).",
+              "work": "\\(\\text{Angles of bottom-left triangle: } x,\\ a,\\ b\\)"
+            },
+            {
+              "explain": "Use the \\(180^\\circ\\) angle sum of that triangle and solve for \\(x\\).",
+              "work": "\\(x + a + b = 180^\\circ \\implies x = 180^\\circ - a - b\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 200\" width=\"100%\" style=\"max-width:350px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><circle cx=\"220\" cy=\"105\" r=\"76\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"40\" y1=\"181\" x2=\"315\" y2=\"181\" stroke=\"#9f1239\" stroke-width=\"2\"/><line x1=\"220\" y1=\"29\" x2=\"220\" y2=\"181\" stroke=\"#9f1239\" stroke-width=\"2\"/><line x1=\"220\" y1=\"29\" x2=\"155\" y2=\"66\" stroke=\"#9f1239\" stroke-width=\"1.9\"/><line x1=\"155\" y1=\"66\" x2=\"220\" y2=\"181\" stroke=\"#9f1239\" stroke-width=\"1.9\"/><line x1=\"55\" y1=\"181\" x2=\"220\" y2=\"105\" stroke=\"#9f1239\" stroke-width=\"1.9\"/><circle cx=\"220\" cy=\"105\" r=\"2.8\" fill=\"#1e293b\"/><text x=\"228\" y=\"109\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">O</text><text x=\"208\" y=\"54\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x</text><text x=\"190\" y=\"114\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">a</text><text x=\"98\" y=\"176\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">b</text></svg>"
+          }
+        },
+        {
+          "id": "scots2016-y10-pb-q3bi",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Find the values of the pronumerals \\(\\alpha\\) and \\(\\theta\\), with reasons.",
+          "options": [
+            "\\(\\alpha = 20^\\circ,\\ \\theta = 100^\\circ\\)",
+            "\\(\\alpha = 60^\\circ,\\ \\theta = 100^\\circ\\)",
+            "\\(\\alpha = 20^\\circ,\\ \\theta = 80^\\circ\\)",
+            "\\(\\alpha = 40^\\circ,\\ \\theta = 120^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Notice that \\(\\angle PQJ = 20^\\circ\\) and \\(\\angle PKJ = \\alpha\\) both stand on the same arc \\(PJ\\), then use the angle sum of \\(\\triangle GJK\\) and vertically opposite angles.",
+          "keyPoints": [
+            {
+              "text": "pronumerals \\(\\alpha\\) and \\(\\theta\\)",
+              "note": "Angles at the circumference standing on the same arc \\(PJ\\) are equal."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(\\alpha\\): \\(\\angle PKJ = \\alpha\\) and \\(\\angle PQJ = 20^\\circ\\) stand on the same arc \\(PJ\\), so they are equal.",
+              "work": "\\(\\alpha = 20^\\circ\\text{ (angles on same arc } PJ\\text{)}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 210\" width=\"100%\" style=\"max-width:330px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><circle cx=\"165\" cy=\"105\" r=\"76\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"155\" y1=\"30\" x2=\"96\" y2=\"136\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"155\" y1=\"30\" x2=\"233\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"96\" y1=\"136\" x2=\"206\" y2=\"41\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"206\" y1=\"41\" x2=\"233\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 155 30 A 76 76 0 0 1 206 41\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3.4\"/><text x=\"155\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">P</text><text x=\"214\" y=\"34\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">J</text><text x=\"84\" y=\"148\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">Q</text><text x=\"244\" y=\"148\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">K</text><text x=\"182\" y=\"92\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">G</text><text x=\"122\" y=\"114\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">20°</text><text x=\"166\" y=\"74\" font-size=\"13\" font-weight=\"700\" fill=\"#16a34a\">θ</text><text x=\"218\" y=\"118\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">α</text><polyline points=\"205,54 248,54 248,74\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"252\" y=\"84\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">60°</text><text x=\"165\" y=\"198\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">α = 20° (same arc PJ), θ = 180° − 60° − 20° = 100°</text></svg>"
+              }
+            },
+            {
+              "explain": "Find \\(\\angle JGK\\) in \\(\\triangle GJK\\) using the \\(180^\\circ\\) triangle angle sum.",
+              "work": "\\(\\angle JGK = 180^\\circ - 60^\\circ - 20^\\circ = 100^\\circ\\)"
+            },
+            {
+              "explain": "Use vertically opposite angles at \\(G\\) to find \\(\\theta\\).",
+              "work": "\\(\\theta = \\angle JGK = 100^\\circ\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 196\" width=\"100%\" style=\"max-width:330px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><circle cx=\"165\" cy=\"105\" r=\"76\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"155\" y1=\"30\" x2=\"96\" y2=\"136\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"155\" y1=\"30\" x2=\"233\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"96\" y1=\"136\" x2=\"206\" y2=\"41\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"206\" y1=\"41\" x2=\"233\" y2=\"139\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><text x=\"155\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">P</text><text x=\"214\" y=\"34\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">J</text><text x=\"84\" y=\"148\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">Q</text><text x=\"244\" y=\"148\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">K</text><text x=\"182\" y=\"92\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">G</text><text x=\"122\" y=\"114\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">20°</text><text x=\"166\" y=\"74\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">θ</text><text x=\"218\" y=\"118\" text-anchor=\"end\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">α</text><polyline points=\"205,54 248,54 248,74\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"252\" y=\"84\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">60°</text></svg>"
+          }
+        },
+        {
+          "id": "scots2016-y10-pb-q3bii",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Find the values of the pronumerals \\(\\alpha\\) and \\(\\beta\\), with reasons.",
+          "options": [
+            "\\(\\alpha = 50^\\circ,\\ \\beta = 130^\\circ\\)",
+            "\\(\\alpha = 130^\\circ,\\ \\beta = 50^\\circ\\)",
+            "\\(\\alpha = 65^\\circ,\\ \\beta = 115^\\circ\\)",
+            "\\(\\alpha = 50^\\circ,\\ \\beta = 50^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(ABCD\\) is a cyclic quadrilateral, so opposite angles add to \\(180^\\circ\\), and \\(\\alpha + \\beta = 180^\\circ\\) on the straight line.",
+          "keyPoints": [
+            {
+              "text": "pronumerals \\(\\alpha\\) and \\(\\beta\\)",
+              "note": "Opposite angles of a cyclic quadrilateral sum to \\(180^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(\\alpha\\): opposite angles of cyclic quadrilateral \\(ABCD\\) are supplementary.",
+              "work": "\\(\\alpha = 180^\\circ - 130^\\circ = 50^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 236\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><circle cx=\"165\" cy=\"100\" r=\"72\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"138,33 202,38 168,172 102,65\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><line x1=\"168\" y1=\"172\" x2=\"158\" y2=\"210\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><path d=\"M 157 154 A 21 21 0 0 1 173 151\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><path d=\"M 157 154 A 21 21 0 0 0 163 192\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"134\" y=\"23\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"210\" y=\"29\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"89\" y=\"64\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"180\" y=\"186\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"150\" y=\"56\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">130°</text><text x=\"166\" y=\"148\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">α</text><text x=\"148\" y=\"176\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">β</text><text x=\"165\" y=\"226\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">α = 180° − 130° = 50°,  β = 180° − 50° = 130°</text></svg>"
+              }
+            },
+            {
+              "explain": "Find \\(\\beta\\): \\(\\alpha\\) and \\(\\beta\\) lie on a straight line (or use exterior angle of a cyclic quadrilateral equals interior opposite angle).",
+              "work": "\\(\\beta = 180^\\circ - 50^\\circ = 130^\\circ\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><circle cx=\"165\" cy=\"100\" r=\"72\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"138,33 202,38 168,172 102,65\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><line x1=\"168\" y1=\"172\" x2=\"158\" y2=\"210\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><text x=\"134\" y=\"23\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"210\" y=\"29\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"89\" y=\"64\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"180\" y=\"186\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"150\" y=\"56\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">130°</text><text x=\"166\" y=\"148\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">α</text><text x=\"148\" y=\"176\" text-anchor=\"end\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">β</text></svg>"
+          }
         }
       ]
     },
@@ -5870,6 +6028,44 @@
           },
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 175\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\">\n    <circle cx=\"220\" cy=\"88\" r=\"64\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <!-- External point P(30, 108) -->\n    <!-- Upper secant through (162, 62) and (264, 42) -->\n    <line x1=\"30\" y1=\"108\" x2=\"262\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <!-- Lower secant through (167, 124) and (264, 134) -->\n    <line x1=\"30\" y1=\"108\" x2=\"264\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <text x=\"95\" y=\"76\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">6</text>\n    <text x=\"210\" y=\"47\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">x</text>\n    <text x=\"102\" y=\"130\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">4</text>\n    <text x=\"215\" y=\"121\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">8</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "scots2016-y10-pa-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The value of \\(x\\) in the diagram below is:",
+          "options": [
+            "\\(7.5\\)",
+            "\\(4\\)",
+            "\\(3.8\\)",
+            "\\(6\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the intersecting chords theorem: the products of the segments of each chord are equal (note the double ticks mean both halves of the horizontal chord equal \\(x\\)).",
+          "keyPoints": [
+            {
+              "text": "value of \\(x\\)",
+              "note": "Intersecting chords theorem: \\(a \\times b = c \\times d\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the intersecting chords theorem: both segments of the marked chord have length \\(x\\), and the segments of the other chord are \\(3\\) and \\(12\\).",
+              "work": "\\(x \\times x = 3 \\times 12\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 218\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><circle cx=\"160\" cy=\"105\" r=\"80\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"200\" y1=\"36\" x2=\"115\" y2=\"171\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"81\" y1=\"104\" x2=\"239\" y2=\"82\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"120\" y1=\"93\" x2=\"122\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"125\" y1=\"92\" x2=\"127\" y2=\"103\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"199\" y1=\"82\" x2=\"201\" y2=\"93\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"204\" y1=\"81\" x2=\"206\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"174\" y=\"64\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">3</text><text x=\"148\" y=\"138\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">12</text><text x=\"122\" y=\"88\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x</text><text x=\"202\" y=\"76\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x</text><text x=\"160\" y=\"206\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">x · x = 3 × 12 = 36 ⇒ x = 6</text></svg>"
+              }
+            },
+            {
+              "explain": "Simplify and take the positive square root (since \\(x\\) is a length).",
+              "work": "\\(x^2 = 36 \\implies x = 6\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><circle cx=\"160\" cy=\"105\" r=\"80\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"200\" y1=\"36\" x2=\"115\" y2=\"171\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"81\" y1=\"104\" x2=\"239\" y2=\"82\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"120\" y1=\"93\" x2=\"122\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"125\" y1=\"92\" x2=\"127\" y2=\"103\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"199\" y1=\"82\" x2=\"201\" y2=\"93\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"204\" y1=\"81\" x2=\"206\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"174\" y=\"64\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">3</text><text x=\"148\" y=\"138\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">12</text><text x=\"122\" y=\"88\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x</text></svg>"
           }
         }
       ]

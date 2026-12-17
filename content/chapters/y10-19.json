@@ -514,6 +514,38 @@
             "school": "North Sydney Boys High School",
             "year": 10
           }
+        },
+        {
+          "id": "scots2016-y10-pb-q2aii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "What is the exact value of \\(\\sin 300^\\circ\\)?",
+          "options": [
+            "\\(-\\dfrac{\\sqrt{3}}{2}\\)",
+            "\\(\\dfrac{\\sqrt{3}}{2}\\)",
+            "\\(-\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{1}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(300^\\circ\\) is in Quadrant 4 where sine is negative, with reference angle \\(360^\\circ - 300^\\circ = 60^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "exact value of \\(\\sin 300^\\circ\\)",
+              "note": "Quadrant 4: \\(\\sin(360^\\circ - 60^\\circ) = -\\sin 60^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate \\(300^\\circ\\) in Quadrant 4 (sine is negative) and find its reference angle.",
+              "work": "\\(\\sin 300^\\circ = -\\sin(360^\\circ - 300^\\circ) = -\\sin 60^\\circ\\)"
+            },
+            {
+              "explain": "Substitute the exact value \\(\\sin 60^\\circ = \\dfrac{\\sqrt{3}}{2}\\).",
+              "work": "\\(\\sin 300^\\circ = -\\dfrac{\\sqrt{3}}{2}\\)"
+            }
+          ]
         }
       ]
     },
@@ -1267,6 +1299,38 @@
             "school": "North Sydney Boys High School",
             "year": 10
           }
+        },
+        {
+          "id": "scots2016-y10-pb-q2aiii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Find all values of \\(\\theta\\), if \\(\\cos\\theta = \\dfrac{1}{\\sqrt{2}}\\) and \\(0^\\circ \\le \\theta \\le 360^\\circ\\).",
+          "options": [
+            "\\(45^\\circ,\\ 315^\\circ\\)",
+            "\\(45^\\circ,\\ 135^\\circ\\)",
+            "\\(45^\\circ,\\ 225^\\circ\\)",
+            "\\(135^\\circ,\\ 225^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Cosine is positive in Quadrants 1 and 4! Find the acute reference angle and also compute \\(360^\\circ - \\alpha\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\cos\\theta = \\dfrac{1}{\\sqrt{2}}\\)",
+              "note": "Reference angle is \\(45^\\circ\\); cosine is positive in Quadrants 1 and 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the acute reference angle from the exact ratio.",
+              "work": "\\(\\alpha = \\cos^{-1}\\!\\left(\\dfrac{1}{\\sqrt{2}}\\right) = 45^\\circ\\)"
+            },
+            {
+              "explain": "Cosine is positive in Quadrants 1 and 4, giving two solutions in \\(0^\\circ \\le \\theta \\le 360^\\circ\\).",
+              "work": "\\(\\theta = 45^\\circ \\quad \\text{and} \\quad \\theta = 360^\\circ - 45^\\circ = 315^\\circ\\)"
+            }
+          ]
         }
       ]
     }

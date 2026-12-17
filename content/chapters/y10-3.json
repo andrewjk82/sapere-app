@@ -12394,6 +12394,42 @@
             "school": "North Sydney Girls High School",
             "year": 10
           }
+        },
+        {
+          "id": "scots2016-y10-pb-q5fi",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Make \\(x\\) the subject of the equation: \\(a - x = b + dx\\)",
+          "options": [
+            "\\(x = \\dfrac{a - b}{d + 1}\\)",
+            "\\(x = \\dfrac{a - b}{d - 1}\\)",
+            "\\(x = \\dfrac{b - a}{d + 1}\\)",
+            "\\(x = \\dfrac{a + b}{d + 1}\\)"
+          ],
+          "answer": 0,
+          "hint": "Collect all terms containing \\(x\\) on one side, factor out \\(x\\), and divide by the resulting bracket.",
+          "keyPoints": [
+            {
+              "text": "Make \\(x\\) the subject",
+              "note": "Group \\(x\\) terms together, factorise \\(x(d + 1)\\), and divide."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Move \\(-x\\) to the right-hand side and \\(b\\) to the left-hand side.",
+              "work": "\\(a - b = dx + x\\)"
+            },
+            {
+              "explain": "Factor out \\(x\\) on the right-hand side.",
+              "work": "\\(a - b = x(d + 1)\\)"
+            },
+            {
+              "explain": "Divide both sides by \\((d + 1)\\).",
+              "work": "\\(x = \\dfrac{a - b}{d + 1}\\)"
+            }
+          ]
         }
       ]
     },
@@ -19486,6 +19522,42 @@
             "school": "North Sydney Boys High School",
             "year": 10
           }
+        },
+        {
+          "id": "scots2016-y10-pa-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "\\(\\dfrac{4}{x - 1} + \\dfrac{5}{2x - 3}\\) simplifies to",
+          "options": [
+            "\\(\\dfrac{-3x - 4}{(x - 1)(2x - 3)}\\)",
+            "\\(\\dfrac{13x - 17}{(2x - 3)(x - 1)}\\)",
+            "\\(\\dfrac{13x - 4}{(x - 1)(2x - 3)}\\)",
+            "\\(\\dfrac{13x - 13}{(2x - 3)(x - 1)}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the common denominator \\((x - 1)(2x - 3)\\), expand both numerators carefully, and collect like terms.",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{4}{x - 1} + \\dfrac{5}{2x - 3}\\)",
+              "note": "Cross-multiply over the common denominator \\((x - 1)(2x - 3)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite over the common denominator \\((x - 1)(2x - 3)\\).",
+              "work": "\\(\\dfrac{4(2x - 3) + 5(x - 1)}{(x - 1)(2x - 3)}\\)"
+            },
+            {
+              "explain": "Expand both brackets in the numerator.",
+              "work": "\\(\\dfrac{8x - 12 + 5x - 5}{(x - 1)(2x - 3)}\\)"
+            },
+            {
+              "explain": "Collect like terms: \\(8x + 5x = 13x\\) and \\(-12 - 5 = -17\\).",
+              "work": "\\(\\dfrac{13x - 17}{(2x - 3)(x - 1)}\\)"
+            }
+          ]
         }
       ]
     },

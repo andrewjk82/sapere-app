@@ -2545,6 +2545,113 @@
               "work": "\\(\\angle BAD = \\angle CAD\\)"
             }
           ]
+        },
+        {
+          "id": "scots2016-y10-pa-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The test that proves \\(\\triangle ABD \\equiv \\triangle CBD\\) is:",
+          "options": [
+            "RHS",
+            "SAS",
+            "AAS",
+            "SSS"
+          ],
+          "answer": 1,
+          "hint": "List the equal parts marked on the diagram plus any shared (common) side between the two triangles.",
+          "keyPoints": [
+            {
+              "text": "\\(\\triangle ABD \\equiv \\triangle CBD\\)",
+              "note": "Check the marked sides, the marked included angle, and the common side \\(BD\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the three pairs of equal elements: \\(AB = CB\\) (marked with double ticks), \\(\\angle ABD = \\angle CBD\\) (marked with dots, included between the two sides), and \\(BD = BD\\) (common side).",
+              "work": "\\(AB = CB,\\quad \\angle ABD = \\angle CBD,\\quad BD \\text{ is common}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 214\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"75,30 160,82 160,185\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"245,30 160,82 160,185\" fill=\"#dcfce7\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"75\" y1=\"30\" x2=\"160\" y2=\"185\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"245\" y1=\"30\" x2=\"160\" y2=\"185\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"160\" y1=\"82\" x2=\"160\" y2=\"185\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"160\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">common</text><line x1=\"112\" y1=\"108\" x2=\"122\" y2=\"103\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"115\" y1=\"114\" x2=\"125\" y2=\"109\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"208\" y1=\"108\" x2=\"198\" y2=\"103\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"205\" y1=\"114\" x2=\"195\" y2=\"109\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><circle cx=\"149\" cy=\"154\" r=\"3\" fill=\"#16a34a\"/><circle cx=\"171\" cy=\"154\" r=\"3\" fill=\"#16a34a\"/><text x=\"64\" y=\"28\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"256\" y=\"28\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"160\" y=\"72\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"160\" y=\"203\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text></svg>"
+              }
+            },
+            {
+              "explain": "Two sides and the included angle are equal, so the congruence test is SAS.",
+              "work": "\\(\\triangle ABD \\equiv \\triangle CBD \\text{ (SAS)}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 214\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"75,30 160,82 160,185\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"245,30 160,82 160,185\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"112\" y1=\"108\" x2=\"122\" y2=\"103\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"115\" y1=\"114\" x2=\"125\" y2=\"109\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"208\" y1=\"108\" x2=\"198\" y2=\"103\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"205\" y1=\"114\" x2=\"195\" y2=\"109\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><circle cx=\"149\" cy=\"154\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"171\" cy=\"154\" r=\"3\" fill=\"#0f172a\"/><text x=\"64\" y=\"28\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"256\" y=\"28\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"160\" y=\"72\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"160\" y=\"203\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text></svg>"
+          }
+        },
+        {
+          "id": "scots2016-y10-pb-q3ci",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 7,
+          "stem": "In parallelogram \\(ABCD\\) below, \\(P\\) is the midpoint of \\(BC\\). Both \\(DP\\) and \\(AB\\) are produced to meet at \\(Q\\). Prove, giving reasons, that \\(\\triangle PBQ \\equiv \\triangle PCD\\).",
+          "answer": "In \\(\\triangle PBQ\\) and \\(\\triangle PCD\\): \\(BP = CP\\) (given, \\(P\\) midpoint of \\(BC\\)); \\(\\angle QPB = \\angle DPC\\) (vertically opposite); \\(\\angle BQP = \\angle CDP\\) (alternate angles, \\(AQ \\parallel DC\\)). Therefore \\(\\triangle PBQ \\equiv \\triangle PCD\\) (AAS).",
+          "hint": "Use the midpoint \\(BP = CP\\), vertically opposite angles at \\(P\\), and alternate angles created by the parallel sides \\(AQ \\parallel DC\\) of the parallelogram.",
+          "keyPoints": [
+            {
+              "text": "Prove, giving reasons, that \\(\\triangle PBQ \\equiv \\triangle PCD\\)",
+              "note": "Match one side (\\(BP = CP\\)) and two angles (vertically opposite and alternate angles) to use AAS."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "State the equal sides from the midpoint condition.",
+              "work": "\\(BP = CP \\text{ (given, } P \\text{ is midpoint of } BC\\text{)}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 202\" width=\"100%\" style=\"max-width:330px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"85,175 215,175 250,105 120,105\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><line x1=\"120\" y1=\"105\" x2=\"155\" y2=\"35\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"215\" y1=\"175\" x2=\"155\" y2=\"35\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><polygon points=\"185,105 120,105 155,35\" fill=\"#bfdbfe\" fill-opacity=\"0.45\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><polygon points=\"185,105 250,105 215,175\" fill=\"#bbf7d0\" fill-opacity=\"0.45\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><line x1=\"152\" y1=\"99\" x2=\"152\" y2=\"111\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"218\" y1=\"99\" x2=\"218\" y2=\"111\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><polyline points=\"134,101 141,105 134,109\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"146,171 153,175 146,179\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"99,144 103,137 107,144\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><polyline points=\"229,144 233,137 237,144\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"74\" y=\"182\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"222\" y=\"190\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"108\" y=\"109\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"260\" y=\"109\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"191\" y=\"98\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">P</text><text x=\"155\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">Q</text></svg>"
+              }
+            },
+            {
+              "explain": "State the two pairs of equal angles using vertically opposite angles and parallel lines \\(AQ \\parallel DC\\).",
+              "work": "\\(\\angle QPB = \\angle DPC \\text{ (vert. opp.)},\\qquad \\angle BQP = \\angle CDP \\text{ (alt. angles, } AQ \\parallel DC\\text{)}\\)"
+            },
+            {
+              "explain": "Conclude congruence by AAS.",
+              "work": "\\(\\therefore \\triangle PBQ \\equiv \\triangle PCD \\text{ (AAS)}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 202\" width=\"100%\" style=\"max-width:330px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"85,175 215,175 250,105 120,105\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><line x1=\"120\" y1=\"105\" x2=\"155\" y2=\"35\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"215\" y1=\"175\" x2=\"155\" y2=\"35\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"152\" y1=\"99\" x2=\"152\" y2=\"111\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"218\" y1=\"99\" x2=\"218\" y2=\"111\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><polyline points=\"134,101 141,105 134,109\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"146,171 153,175 146,179\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"99,144 103,137 107,144\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><polyline points=\"229,144 233,137 237,144\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"74\" y=\"182\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"222\" y=\"190\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"108\" y=\"109\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"260\" y=\"109\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"191\" y=\"98\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">P</text><text x=\"155\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">Q</text></svg>"
+          }
+        },
+        {
+          "id": "scots2016-y10-pb-q3cii",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 7,
+          "stem": "In parallelogram \\(ABCD\\) below, \\(P\\) is the midpoint of \\(BC\\). Both \\(DP\\) and \\(AB\\) are produced to meet at \\(Q\\). Using \\(\\triangle PBQ \\equiv \\triangle PCD\\), prove that \\(AQ = 2AB\\).",
+          "answer": "\\(BQ = CD\\) (matching sides of congruent triangles \\(\\triangle PBQ \\equiv \\triangle PCD\\)). Also \\(CD = AB\\) (opposite sides of parallelogram \\(ABCD\\)). Hence \\(BQ = AB\\), so \\(AQ = AB + BQ = AB + AB = 2AB\\).",
+          "hint": "Link \\(BQ\\) to \\(CD\\) using the congruent triangles from part (i), and link \\(CD\\) to \\(AB\\) using opposite sides of a parallelogram.",
+          "keyPoints": [
+            {
+              "text": "prove that \\(AQ = 2AB\\)",
+              "note": "Show \\(BQ = CD = AB\\), then add \\(AQ = AB + BQ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use matching sides of congruent triangles \\(\\triangle PBQ \\equiv \\triangle PCD\\).",
+              "work": "\\(BQ = CD\\)"
+            },
+            {
+              "explain": "Use opposite sides of parallelogram \\(ABCD\\).",
+              "work": "\\(CD = AB \\implies BQ = AB\\)"
+            },
+            {
+              "explain": "Add segments along the straight line \\(ABQ\\).",
+              "work": "\\(AQ = AB + BQ = AB + AB = 2AB\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 202\" width=\"100%\" style=\"max-width:330px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"85,175 215,175 250,105 120,105\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><line x1=\"120\" y1=\"105\" x2=\"155\" y2=\"35\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"215\" y1=\"175\" x2=\"155\" y2=\"35\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"152\" y1=\"99\" x2=\"152\" y2=\"111\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"218\" y1=\"99\" x2=\"218\" y2=\"111\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><polyline points=\"134,101 141,105 134,109\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"146,171 153,175 146,179\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"99,144 103,137 107,144\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><polyline points=\"229,144 233,137 237,144\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"74\" y=\"182\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"222\" y=\"190\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"108\" y=\"109\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"260\" y=\"109\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"191\" y=\"98\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">P</text><text x=\"155\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">Q</text></svg>"
+          }
         }
       ]
     },

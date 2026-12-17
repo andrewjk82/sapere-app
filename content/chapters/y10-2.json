@@ -12944,6 +12944,42 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "scots2016-y10-pa-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The expanded form of \\(2\\sqrt{5}(5 - 3\\sqrt{2})\\) is:",
+          "options": [
+            "\\(2\\sqrt{25} - 6\\sqrt{10}\\)",
+            "\\(7\\sqrt{5} - 5\\sqrt{10}\\)",
+            "\\(10\\sqrt{5} - 6\\sqrt{10}\\)",
+            "\\(2\\sqrt{25} - 5\\sqrt{10}\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply the outside term \\(2\\sqrt{5}\\) by each term inside the brackets separately: multiply coefficients with coefficients and surds with surds.",
+          "keyPoints": [
+            {
+              "text": "\\(2\\sqrt{5}(5 - 3\\sqrt{2})\\)",
+              "note": "Multiply rational numbers together and surds together: \\(a\\sqrt{b} \\times c\\sqrt{d} = ac\\sqrt{bd}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the first term: multiply \\(2\\sqrt{5}\\) by \\(5\\) (note \\(5\\) is outside the square root).",
+              "work": "\\(2\\sqrt{5} \\times 5 = 10\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Multiply the second term: multiply \\(2\\sqrt{5}\\) by \\(-3\\sqrt{2}\\).",
+              "work": "\\(2\\sqrt{5} \\times (-3\\sqrt{2}) = -6\\sqrt{5 \\times 2} = -6\\sqrt{10}\\)"
+            },
+            {
+              "explain": "Combine the two terms.",
+              "work": "\\(2\\sqrt{5}(5 - 3\\sqrt{2}) = 10\\sqrt{5} - 6\\sqrt{10}\\)"
+            }
+          ]
         }
       ]
     },

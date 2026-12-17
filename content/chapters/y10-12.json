@@ -3641,6 +3641,152 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 178\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"90,30 90,155 300,155\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"90\" y=\"141\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 90 64 A 34 34 0 0 0 119 47\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"103\" y=\"54\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\">θ</text><text x=\"78\" y=\"98\" text-anchor=\"end\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">4.5 m</text><text x=\"208\" y=\"84\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">6.2 m</text></svg>"
           }
+        },
+        {
+          "id": "scots2016-y10-pa-q9",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The value of \\(x\\) in the diagram below is equal to:",
+          "options": [
+            "\\(\\dfrac{12}{\\cos 40^\\circ}\\)",
+            "\\(12\\cos 40^\\circ\\)",
+            "\\(\\dfrac{12}{\\sin 40^\\circ}\\)",
+            "\\(\\dfrac{12}{\\tan 40^\\circ}\\)"
+          ],
+          "answer": 1,
+          "hint": "Relative to \\(40^\\circ\\), \\(x\\) is the Adjacent side and \\(12\\) is the Hypotenuse, so use \\(\\cos 40^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "value of \\(x\\)",
+              "note": "Identify Adjacent (\\(x\\)) and Hypotenuse (\\(12\\)) relative to \\(40^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the cosine ratio in the right-angled triangle.",
+              "work": "\\(\\cos 40^\\circ = \\dfrac{\\text{Adj}}{\\text{Hyp}} = \\dfrac{x}{12}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 186\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"60,150 250,150 250,36\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"236\" y=\"136\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"150\" x2=\"250\" y2=\"36\" stroke=\"#dc2626\" stroke-width=\"3\"/><line x1=\"60\" y1=\"150\" x2=\"250\" y2=\"150\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M 98 150 A 38 38 0 0 0 92 130\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><text x=\"108\" y=\"142\" font-size=\"13\" font-weight=\"700\" fill=\"#16a34a\">40°</text><text x=\"142\" y=\"84\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">12 (Hyp)</text><text x=\"155\" y=\"172\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" font-weight=\"700\" fill=\"#2563eb\">x (Adj)</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply both sides by \\(12\\) to make \\(x\\) the subject.",
+              "work": "\\(x = 12\\cos 40^\\circ\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 186\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"60,150 250,150 250,36\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"236\" y=\"136\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 98 150 A 38 38 0 0 0 92 130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"108\" y=\"142\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">40°</text><text x=\"142\" y=\"84\" text-anchor=\"end\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">12</text><text x=\"155\" y=\"172\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x</text></svg>"
+          }
+        },
+        {
+          "id": "scots2016-y10-pa-q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "A yacht is sailed from A to B on a bearing of \\(196^\\circ\\). To sail from B directly back to A, the bearing would be:",
+          "options": [
+            "\\(016^\\circ\\)",
+            "\\(286^\\circ\\)",
+            "\\(074^\\circ\\)",
+            "\\(164^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "To find the reverse (back) bearing when the forward bearing is greater than \\(180^\\circ\\), subtract \\(180^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "bearing of \\(196^\\circ\\)",
+              "note": "Opposite directions differ by \\(180^\\circ\\): subtract \\(180^\\circ\\) since \\(196^\\circ > 180^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(180^\\circ\\) from \\(196^\\circ\\) to reverse the direction.",
+              "work": "\\(196^\\circ - 180^\\circ = 16^\\circ\\)"
+            },
+            {
+              "explain": "Write as a three-digit true bearing.",
+              "work": "\\(016^\\circ\\)"
+            }
+          ]
+        },
+        {
+          "id": "scots2016-y10-pb-q2bi",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "From a point \\(H\\) in Sydney Harbour, the angle of elevation to the top of a tower, point \\(C\\), is \\(40^\\circ\\). After sailing 320 metres further away from the base of the tower, point \\(T\\), to the point \\(S\\), the angle of elevation of the point \\(C\\) is found to be \\(20^\\circ\\). Find the length of \\(CH\\).",
+          "options": [
+            "\\(320\\text{ m}\\)",
+            "\\(160\\text{ m}\\)",
+            "\\(640\\text{ m}\\)",
+            "\\(206\\text{ m}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the exterior angle theorem on \\(\\triangle SHC\\) to find \\(\\angle SCH\\) — notice what type of triangle \\(\\triangle SHC\\) is!",
+          "keyPoints": [
+            {
+              "text": "angle of elevation to the top of a tower, point \\(C\\), is \\(40^\\circ\\)",
+              "note": "\\(\\angle CHT = 40^\\circ\\) is an exterior angle of \\(\\triangle SHC\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(\\angle SCH\\) using the exterior angle of \\(\\triangle SHC\\).",
+              "work": "\\(\\angle SCH = 40^\\circ - 20^\\circ = 20^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 192\" width=\"100%\" style=\"max-width:380px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><line x1=\"24\" y1=\"145\" x2=\"365\" y2=\"145\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"340\" y1=\"145\" x2=\"340\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><rect x=\"328\" y=\"133\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"32\" y1=\"145\" x2=\"340\" y2=\"34\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"195\" y1=\"145\" x2=\"340\" y2=\"34\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><path d=\"M 78 145 A 46 46 0 0 0 74 130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"86\" y=\"139\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">20°</text><path d=\"M 232 145 A 37 37 0 0 0 223 123\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"238\" y=\"139\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">40°</text><text x=\"32\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">S</text><text x=\"195\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">H</text><text x=\"340\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">T</text><text x=\"344\" y=\"26\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"114\" y=\"162\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">320 m</text><text x=\"195\" y=\"182\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#475569\">DIAGRAM NOT TO SCALE</text><text x=\"292\" y=\"64\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">∠SCH = 40° − 20° = 20°</text><text x=\"278\" y=\"102\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">CH = 320 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Since \\(\\angle CSH = \\angle SCH = 20^\\circ\\), \\(\\triangle SHC\\) is isosceles with \\(CH = SH\\).",
+              "work": "\\(CH = SH = 320\\text{ m}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 192\" width=\"100%\" style=\"max-width:380px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><line x1=\"24\" y1=\"145\" x2=\"365\" y2=\"145\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"340\" y1=\"145\" x2=\"340\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><rect x=\"328\" y=\"133\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"32\" y1=\"145\" x2=\"340\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"195\" y1=\"145\" x2=\"340\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 78 145 A 46 46 0 0 0 74 130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"86\" y=\"139\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">20°</text><path d=\"M 232 145 A 37 37 0 0 0 223 123\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"238\" y=\"139\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">40°</text><text x=\"32\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">S</text><text x=\"195\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">H</text><text x=\"340\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">T</text><text x=\"344\" y=\"26\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"114\" y=\"162\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">320 m</text><text x=\"195\" y=\"182\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#475569\">DIAGRAM NOT TO SCALE</text></svg>"
+          }
+        },
+        {
+          "id": "scots2016-y10-pb-q2bii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "From a point \\(H\\) in Sydney Harbour, the angle of elevation to the top of a tower, point \\(C\\), is \\(40^\\circ\\). After sailing 320 metres further away from the base of the tower, point \\(T\\), to the point \\(S\\), the angle of elevation of the point \\(C\\) is found to be \\(20^\\circ\\). Using \\(CH = 320\\text{ m}\\), find the height of the tower \\(CT\\), correct to the nearest metre.",
+          "options": [
+            "\\(206\\text{ m}\\)",
+            "\\(245\\text{ m}\\)",
+            "\\(269\\text{ m}\\)",
+            "\\(109\\text{ m}\\)"
+          ],
+          "answer": 0,
+          "hint": "In right-angled \\(\\triangle CHT\\), \\(CT\\) is Opposite to \\(40^\\circ\\) and \\(CH = 320\\text{ m}\\) is the Hypotenuse, so use \\(\\sin 40^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "height of the tower \\(CT\\), correct to the nearest metre",
+              "note": "In right \\(\\triangle CHT\\), \\(\\sin 40^\\circ = \\dfrac{CT}{CH}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the sine ratio in right-angled \\(\\triangle CHT\\).",
+              "work": "\\(\\sin 40^\\circ = \\dfrac{CT}{320}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 192\" width=\"100%\" style=\"max-width:380px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><line x1=\"24\" y1=\"145\" x2=\"365\" y2=\"145\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"340\" y1=\"145\" x2=\"340\" y2=\"34\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"328\" y=\"133\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"32\" y1=\"145\" x2=\"340\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"195\" y1=\"145\" x2=\"340\" y2=\"34\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><path d=\"M 78 145 A 46 46 0 0 0 74 130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"86\" y=\"139\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">20°</text><path d=\"M 232 145 A 37 37 0 0 0 223 123\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"238\" y=\"139\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">40°</text><text x=\"32\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">S</text><text x=\"195\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">H</text><text x=\"340\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">T</text><text x=\"344\" y=\"26\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"114\" y=\"162\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">320 m</text><text x=\"195\" y=\"182\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#475569\">DIAGRAM NOT TO SCALE</text><text x=\"255\" y=\"88\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">320 m</text><text x=\"352\" y=\"96\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">CT</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply by \\(320\\) and round to the nearest metre.",
+              "work": "\\(CT = 320\\sin 40^\\circ \\approx 205.69\\text{ m} \\approx 206\\text{ m}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 192\" width=\"100%\" style=\"max-width:380px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><line x1=\"24\" y1=\"145\" x2=\"365\" y2=\"145\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"340\" y1=\"145\" x2=\"340\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><rect x=\"328\" y=\"133\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"32\" y1=\"145\" x2=\"340\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"195\" y1=\"145\" x2=\"340\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 78 145 A 46 46 0 0 0 74 130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"86\" y=\"139\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">20°</text><path d=\"M 232 145 A 37 37 0 0 0 223 123\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"238\" y=\"139\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">40°</text><text x=\"32\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">S</text><text x=\"195\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">H</text><text x=\"340\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">T</text><text x=\"344\" y=\"26\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"114\" y=\"162\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">320 m</text><text x=\"195\" y=\"182\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#475569\">DIAGRAM NOT TO SCALE</text></svg>"
+          }
         }
       ]
     },
@@ -9403,6 +9549,86 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 204\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><line x1=\"66\" y1=\"190\" x2=\"210\" y2=\"58\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"5,4\"/><line x1=\"160\" y1=\"24\" x2=\"160\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"160\" y1=\"24\" x2=\"84\" y2=\"174\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"24\" x2=\"274\" y2=\"174\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polygon points=\"160,104 84,174 274,174\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"96,163 114,163 102,174\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"150\" y=\"26\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">I</text><text x=\"148\" y=\"106\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">O</text><text x=\"70\" y=\"178\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"280\" y=\"178\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"166\" y=\"68\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">h</text><text x=\"114\" y=\"138\" font-size=\"11\" fill=\"#1e293b\">45°</text><text x=\"228\" y=\"148\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">30°</text><text x=\"180\" y=\"192\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">100</text></svg>"
           }
+        },
+        {
+          "id": "scots2016-y10-pb-q2di",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "This triangular prism shaped box labelled \\(ABCDEF\\) needs a diagonal support, \\(AF\\), inserted as shown. Find the length \\(AF\\) of this support, to 2 decimal places.",
+          "options": [
+            "\\(47.93\\text{ cm}\\)",
+            "\\(26.40\\text{ cm}\\)",
+            "\\(43.08\\text{ cm}\\)",
+            "\\(45.18\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Apply Pythagoras’ theorem twice: first in the rectangular base \\(ABCD\\) to find \\(AC\\), then in the vertical right triangle \\(ACF\\) to find \\(AF\\).",
+          "keyPoints": [
+            {
+              "text": "length \\(AF\\) of this support, to 2 decimal places",
+              "note": "Use 3D Pythagoras: \\(AF^2 = AB^2 + BC^2 + CF^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the base diagonal \\(AC\\) in right-angled \\(\\triangle ABC\\).",
+              "work": "\\(AC^2 = 16^2 + 21^2 = 256 + 441 = 697 \\implies AC = \\sqrt{697}\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 218\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"60,155 135,190 260,165 260,63 185,28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"135\" y1=\"190\" x2=\"260\" y2=\"63\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"155\" x2=\"185\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"185\" y1=\"130\" x2=\"260\" y2=\"165\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"185\" y1=\"28\" x2=\"185\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><polyline points=\"248,159 248,147 260,153\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"60\" y1=\"155\" x2=\"260\" y2=\"63\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"60\" y1=\"155\" x2=\"260\" y2=\"165\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-dasharray=\"5,3\"/><line x1=\"260\" y1=\"165\" x2=\"260\" y2=\"63\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><text x=\"168\" y=\"156\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">AC = √697</text><text x=\"148\" y=\"96\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">AF ≈ 47.93 cm</text><text x=\"48\" y=\"158\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"135\" y=\"208\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"272\" y=\"172\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"174\" y=\"128\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"174\" y=\"28\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"270\" y=\"64\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">F</text><text x=\"86\" y=\"186\" text-anchor=\"end\" font-size=\"12\" fill=\"#1e293b\">16 cm</text><text x=\"212\" y=\"192\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">21 cm</text><text x=\"272\" y=\"118\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">40 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply Pythagoras’ theorem in vertical right-angled \\(\\triangle ACF\\).",
+              "work": "\\(AF^2 = AC^2 + CF^2 = 697 + 40^2 = 697 + 1600 = 2297\\)"
+            },
+            {
+              "explain": "Take the square root and round to 2 decimal places.",
+              "work": "\\(AF = \\sqrt{2297} \\approx 47.927\\text{ cm} \\approx 47.93\\text{ cm}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 218\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"60,155 135,190 260,165 260,63 185,28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"135\" y1=\"190\" x2=\"260\" y2=\"63\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"155\" x2=\"185\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"185\" y1=\"130\" x2=\"260\" y2=\"165\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"185\" y1=\"28\" x2=\"185\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><polyline points=\"248,159 248,147 260,153\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"60\" y1=\"155\" x2=\"260\" y2=\"63\" stroke=\"#06b6d4\" stroke-width=\"2.6\"/><text x=\"48\" y=\"158\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"135\" y=\"208\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"272\" y=\"172\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"174\" y=\"128\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"174\" y=\"28\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"270\" y=\"64\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">F</text><text x=\"86\" y=\"186\" text-anchor=\"end\" font-size=\"12\" fill=\"#1e293b\">16 cm</text><text x=\"212\" y=\"192\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">21 cm</text><text x=\"272\" y=\"118\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">40 cm</text></svg>"
+          }
+        },
+        {
+          "id": "scots2016-y10-pb-q2dii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "This triangular prism shaped box labelled \\(ABCDEF\\) needs a diagonal support, \\(AF\\), inserted as shown. Find the angle this support, \\(AF\\), makes with the base \\(ABCD\\), to the nearest degree.",
+          "options": [
+            "\\(57^\\circ\\)",
+            "\\(33^\\circ\\)",
+            "\\(62^\\circ\\)",
+            "\\(51^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "The angle between \\(AF\\) and the base \\(ABCD\\) is \\(\\angle FAC\\) inside right-angled \\(\\triangle ACF\\). Use \\(\\tan\\theta = \\dfrac{CF}{AC}\\) with the exact value \\(AC = \\sqrt{697}\\).",
+          "keyPoints": [
+            {
+              "text": "angle this support, \\(AF\\), makes with the base \\(ABCD\\)",
+              "note": "Project \\(F\\) vertically onto \\(C\\) in the base, so the required angle is \\(\\angle FAC\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the tangent ratio in right-angled \\(\\triangle ACF\\) using exact \\(AC = \\sqrt{697}\\) and \\(CF = 40\\).",
+              "work": "\\(\\tan(\\angle FAC) = \\dfrac{40}{\\sqrt{697}}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 218\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"60,155 135,190 260,165 260,63 185,28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"135\" y1=\"190\" x2=\"260\" y2=\"63\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"155\" x2=\"185\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"185\" y1=\"130\" x2=\"260\" y2=\"165\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"185\" y1=\"28\" x2=\"185\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><polyline points=\"248,159 248,147 260,153\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"60\" y1=\"155\" x2=\"260\" y2=\"63\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"60\" y1=\"155\" x2=\"260\" y2=\"165\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-dasharray=\"5,3\"/><line x1=\"260\" y1=\"165\" x2=\"260\" y2=\"63\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><path d=\"M 105 157 A 45 45 0 0 0 101 136\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><text x=\"116\" y=\"146\" font-size=\"13\" font-weight=\"700\" fill=\"#16a34a\">θ</text><text x=\"48\" y=\"158\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"135\" y=\"208\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"272\" y=\"172\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"174\" y=\"128\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"174\" y=\"28\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"270\" y=\"64\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">F</text><text x=\"86\" y=\"186\" text-anchor=\"end\" font-size=\"12\" fill=\"#1e293b\">16 cm</text><text x=\"212\" y=\"192\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">21 cm</text><text x=\"272\" y=\"118\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">40 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Evaluate inverse tangent and round to the nearest degree.",
+              "work": "\\(\\angle FAC = \\tan^{-1}\\!\\left(\\dfrac{40}{\\sqrt{697}}\\right) \\approx 56.57^\\circ \\approx 57^\\circ\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 218\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"60,155 135,190 260,165 260,63 185,28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"135\" y1=\"190\" x2=\"260\" y2=\"63\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"155\" x2=\"185\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"185\" y1=\"130\" x2=\"260\" y2=\"165\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"185\" y1=\"28\" x2=\"185\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><polyline points=\"248,159 248,147 260,153\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"60\" y1=\"155\" x2=\"260\" y2=\"63\" stroke=\"#06b6d4\" stroke-width=\"2.6\"/><text x=\"48\" y=\"158\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"135\" y=\"208\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"272\" y=\"172\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"174\" y=\"128\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"174\" y=\"28\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"270\" y=\"64\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">F</text><text x=\"86\" y=\"186\" text-anchor=\"end\" font-size=\"12\" fill=\"#1e293b\">16 cm</text><text x=\"212\" y=\"192\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">21 cm</text><text x=\"272\" y=\"118\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">40 cm</text></svg>"
+          }
         }
       ]
     },
@@ -13034,6 +13260,45 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 355 175\" width=\"100%\" style=\"max-width:355px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"55,150 145,42 315,132\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"86\" y=\"88\" text-anchor=\"end\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">8 cm</text><text x=\"242\" y=\"76\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">5 cm</text><text x=\"90\" y=\"140\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\">θ</text><text x=\"270\" y=\"128\" text-anchor=\"end\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">30°</text></svg>"
           }
+        },
+        {
+          "id": "scots2016-y10-pb-q2eiv",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "A ship sailed 140 nautical miles from port \\(P\\) to port \\(Q\\) on a bearing of \\(050^\\circ\\text{T}\\). It then sailed 260 nautical miles from port \\(Q\\) to port \\(R\\) on a bearing of \\(130^\\circ\\text{T}\\), with \\(\\angle PQR = 100^\\circ\\) and \\(PR \\approx 316\\) nautical miles. Find the bearing of port \\(R\\) from port \\(P\\), correct to the nearest degree.",
+          "options": [
+            "\\(104^\\circ\\text{T}\\)",
+            "\\(054^\\circ\\text{T}\\)",
+            "\\(126^\\circ\\text{T}\\)",
+            "\\(086^\\circ\\text{T}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the Sine Rule in \\(\\triangle PQR\\) to find \\(\\angle QPR\\), then add it to the initial bearing \\(050^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "bearing of port \\(R\\) from port \\(P\\)",
+              "note": "Find \\(\\angle QPR\\) using the Sine Rule, then add to \\(050^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the Sine Rule in \\(\\triangle PQR\\) to find \\(\\theta = \\angle QPR\\).",
+              "work": "\\(\\dfrac{\\sin\\theta}{260} = \\dfrac{\\sin 100^\\circ}{315.98}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 375 218\" width=\"100%\" style=\"max-width:375px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"68\" y1=\"175\" x2=\"68\" y2=\"55\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"68\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">N</text><line x1=\"160\" y1=\"138\" x2=\"160\" y2=\"20\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"160\" y=\"13\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">N</text><text x=\"160\" y=\"152\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">S</text><polygon points=\"68,145 160,68 325,198\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M 68 115 A 30 30 0 0 1 91 126\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"86\" y=\"108\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">50°</text><path d=\"M 160 40 A 28 28 0 0 1 182 85\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"192\" y=\"54\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">130°</text><text x=\"54\" y=\"150\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">P</text><text x=\"150\" y=\"64\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">Q</text><text x=\"336\" y=\"204\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">R</text><text x=\"90\" y=\"90\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">140 nm</text><text x=\"256\" y=\"122\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">260 nm</text><path d=\"M 91 126 A 30 30 0 0 1 98 151\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"112\" y=\"148\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">θ ≈ 54°</text><text x=\"195\" y=\"192\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#16a34a\">Bearing = 50° + 54° = 104°T</text></svg>"
+              }
+            },
+            {
+              "explain": "Solve for \\(\\sin\\theta\\) and apply inverse sine.",
+              "work": "\\(\\sin\\theta = \\dfrac{260\\sin 100^\\circ}{315.98} \\approx 0.8103 \\implies \\theta \\approx 54.1^\\circ \\approx 54^\\circ\\)"
+            },
+            {
+              "explain": "Add \\(\\theta\\) clockwise to the bearing of \\(Q\\) from \\(P\\) (\\(050^\\circ\\)).",
+              "work": "\\(\\text{Bearing of } R \\text{ from } P = 50^\\circ + 54^\\circ = 104^\\circ\\text{T}\\)"
+            }
+          ]
         }
       ]
     },
@@ -14526,6 +14791,66 @@
             {
               "explain": "Conclude that sine is positive while cosine and tangent are negative.",
               "work": "\\(\\sin\\theta > 0, \\quad \\cos\\theta < 0, \\quad \\tan\\theta < 0\\)"
+            }
+          ]
+        },
+        {
+          "id": "scots2016-y10-pa-q11",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The obtuse angle \\(\\theta\\) such that \\(\\cos\\theta = -\\cos 35^\\circ\\) is:",
+          "options": [
+            "\\(\\theta = 125^\\circ\\)",
+            "\\(\\theta = 135^\\circ\\)",
+            "\\(\\theta = 145^\\circ\\)",
+            "\\(\\theta = 155^\\circ\\)"
+          ],
+          "answer": 2,
+          "hint": "In Quadrant 2 (obtuse angles), \\(\\cos(180^\\circ - \\alpha) = -\\cos\\alpha\\).",
+          "keyPoints": [
+            {
+              "text": "obtuse angle",
+              "note": "Use the supplementary cosine identity \\(\\cos(180^\\circ - \\alpha) = -\\cos\\alpha\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the identity \\(\\cos(180^\\circ - 35^\\circ) = -\\cos 35^\\circ\\).",
+              "work": "\\(\\theta = 180^\\circ - 35^\\circ = 145^\\circ\\)"
+            }
+          ]
+        },
+        {
+          "id": "scots2016-y10-pb-q2ai",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Calculate \\(\\theta\\), to the nearest degree, for which \\(\\sin\\theta = 0.8631\\) and \\(90^\\circ \\le \\theta \\le 180^\\circ\\).",
+          "options": [
+            "\\(120^\\circ\\)",
+            "\\(60^\\circ\\)",
+            "\\(121^\\circ\\)",
+            "\\(150^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "First find the acute reference angle \\(\\alpha = \\sin^{-1}(0.8631)\\), then subtract it from \\(180^\\circ\\) for the obtuse Quadrant 2 angle.",
+          "keyPoints": [
+            {
+              "text": "\\(90^\\circ \\le \\theta \\le 180^\\circ\\)",
+              "note": "Quadrant 2 obtuse angle: \\(\\theta = 180^\\circ - \\alpha\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the acute reference angle \\(\\alpha\\).",
+              "work": "\\(\\alpha = \\sin^{-1}(0.8631) \\approx 59.67^\\circ\\)"
+            },
+            {
+              "explain": "Subtract from \\(180^\\circ\\) for the obtuse solution and round to the nearest degree.",
+              "work": "\\(\\theta = 180^\\circ - 59.67^\\circ \\approx 120.33^\\circ \\approx 120^\\circ\\)"
             }
           ]
         }
@@ -16892,6 +17217,107 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\">\n    <defs>\n      <marker id=\"ar6a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n      </marker>\n    </defs>\n    <!-- Compass axes at A -->\n    <line x1=\"245\" y1=\"150\" x2=\"245\" y2=\"18\" stroke=\"#475569\" stroke-width=\"1.3\" marker-start=\"url(#ar6a)\" marker-end=\"url(#ar6a)\"/>\n    <line x1=\"175\" y1=\"68\" x2=\"285\" y2=\"68\" stroke=\"#475569\" stroke-width=\"1.3\" marker-start=\"url(#ar6a)\" marker-end=\"url(#ar6a)\"/>\n    <text x=\"255\" y=\"26\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">N</text>\n    <!-- Mini compass at B -->\n    <line x1=\"190\" y1=\"179\" x2=\"190\" y2=\"125\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/>\n    <line x1=\"166\" y1=\"163\" x2=\"214\" y2=\"163\" stroke=\"#64748b\" stroke-width=\"1.1\"/>\n    <!-- Triangle ABC -->\n    <polygon points=\"245,68 190,163 92,127\" fill=\"none\" fill-opacity=\"0.28\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/>\n    <text x=\"255\" y=\"60\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"198\" y=\"181\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"78\" y=\"131\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"155\" y=\"88\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">15 km</text>\n    <text x=\"230\" y=\"130\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">10 km</text>\n    <text x=\"120\" y=\"131\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e293b\">θ</text>\n    \n  </svg>"
           }
+        },
+        {
+          "id": "scots2016-y10-pb-q2ei",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "A ship sailed 140 nautical miles from port \\(P\\) to port \\(Q\\) on a bearing of \\(050^\\circ\\text{T}\\). It then sailed 260 nautical miles from port \\(Q\\) to port \\(R\\) on a bearing of \\(130^\\circ\\text{T}\\). Draw a diagram to represent the above information, labelling angles and lengths.",
+          "answer": "Diagram with North lines at \\(P\\) and \\(Q\\), \\(PQ = 140\\text{ nm}\\) on bearing \\(050^\\circ\\text{T}\\), \\(QR = 260\\text{ nm}\\) on bearing \\(130^\\circ\\text{T}\\), and \\(PR\\) joined.",
+          "hint": "Draw a North arrow at \\(P\\), measure \\(50^\\circ\\) clockwise for \\(PQ = 140\\text{ nm}\\), draw a new North arrow at \\(Q\\), and measure \\(130^\\circ\\) clockwise for \\(QR = 260\\text{ nm}\\).",
+          "keyPoints": [
+            {
+              "text": "bearing of \\(050^\\circ\\text{T}\\)",
+              "note": "Measure \\(50^\\circ\\) clockwise from North at \\(P\\)."
+            },
+            {
+              "text": "bearing of \\(130^\\circ\\text{T}\\)",
+              "note": "Draw a parallel North line at \\(Q\\) and measure \\(130^\\circ\\) clockwise."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw North lines at \\(P\\) and \\(Q\\), mark \\(050^\\circ\\) clockwise at \\(P\\) with \\(PQ = 140\\text{ nm}\\), and \\(130^\\circ\\) clockwise at \\(Q\\) with \\(QR = 260\\text{ nm}\\).",
+              "work": "\\(PQ = 140\\text{ nm (}050^\\circ\\text{T)},\\qquad QR = 260\\text{ nm (}130^\\circ\\text{T)}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 375 218\" width=\"100%\" style=\"max-width:375px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"68\" y1=\"175\" x2=\"68\" y2=\"55\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"68\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">N</text><line x1=\"160\" y1=\"138\" x2=\"160\" y2=\"20\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"160\" y=\"13\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">N</text><text x=\"160\" y=\"152\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">S</text><polygon points=\"68,145 160,68 325,198\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M 68 115 A 30 30 0 0 1 91 126\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"86\" y=\"108\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">50°</text><path d=\"M 160 40 A 28 28 0 0 1 182 85\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"192\" y=\"54\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">130°</text><text x=\"54\" y=\"150\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">P</text><text x=\"150\" y=\"64\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">Q</text><text x=\"336\" y=\"204\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">R</text><text x=\"90\" y=\"90\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">140 nm</text><text x=\"256\" y=\"122\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">260 nm</text></svg>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "scots2016-y10-pb-q2eii",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "A ship sailed 140 nautical miles from port \\(P\\) to port \\(Q\\) on a bearing of \\(050^\\circ\\text{T}\\). It then sailed 260 nautical miles from port \\(Q\\) to port \\(R\\) on a bearing of \\(130^\\circ\\text{T}\\). Explain why \\(\\angle PQR = 100^\\circ\\).",
+          "answer": "Using the North-South line through \\(Q\\): \\(\\angle PQS = 50^\\circ\\) (alternate angles on parallel North lines) and \\(\\angle SQR = 180^\\circ - 130^\\circ = 50^\\circ\\) (straight line), so \\(\\angle PQR = 50^\\circ + 50^\\circ = 100^\\circ\\).",
+          "hint": "Extend the North line at \\(Q\\) straight down to South (\\(S\\)), and split \\(\\angle PQR\\) into \\(\\angle PQS + \\angle SQR\\).",
+          "keyPoints": [
+            {
+              "text": "Explain why \\(\\angle PQR = 100^\\circ\\)",
+              "note": "Split \\(\\angle PQR\\) along the North-South line at \\(Q\\) using alternate angles and a straight angle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(\\angle PQS\\): since the North-South lines at \\(P\\) and \\(Q\\) are parallel, \\(\\angle PQS = 50^\\circ\\) (alternate angles).",
+              "work": "\\(\\angle PQS = 50^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 375 218\" width=\"100%\" style=\"max-width:375px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"68\" y1=\"175\" x2=\"68\" y2=\"55\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"68\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">N</text><line x1=\"160\" y1=\"138\" x2=\"160\" y2=\"20\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"160\" y=\"13\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">N</text><text x=\"160\" y=\"152\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">S</text><polygon points=\"68,145 160,68 325,198\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M 68 115 A 30 30 0 0 1 91 126\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"86\" y=\"108\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">50°</text><path d=\"M 160 40 A 28 28 0 0 1 182 85\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"192\" y=\"54\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">130°</text><text x=\"54\" y=\"150\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">P</text><text x=\"150\" y=\"64\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">Q</text><text x=\"336\" y=\"204\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">R</text><text x=\"90\" y=\"90\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">140 nm</text><text x=\"256\" y=\"122\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">260 nm</text><path d=\"M 140 85 A 26 26 0 0 0 180 84\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"148\" y=\"104\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">50°</text><text x=\"172\" y=\"104\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">50°</text><text x=\"160\" y=\"128\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">∠PQR = 100°</text></svg>"
+              }
+            },
+            {
+              "explain": "Find \\(\\angle SQR\\): angles on the straight North-South line at \\(Q\\) sum to \\(180^\\circ\\).",
+              "work": "\\(\\angle SQR = 180^\\circ - 130^\\circ = 50^\\circ\\)"
+            },
+            {
+              "explain": "Add the two parts together.",
+              "work": "\\(\\angle PQR = 50^\\circ + 50^\\circ = 100^\\circ\\)"
+            }
+          ]
+        },
+        {
+          "id": "scots2016-y10-pb-q2eiii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "A ship sailed 140 nautical miles from port \\(P\\) to port \\(Q\\) on a bearing of \\(050^\\circ\\text{T}\\). It then sailed 260 nautical miles from port \\(Q\\) to port \\(R\\) on a bearing of \\(130^\\circ\\text{T}\\), so \\(\\angle PQR = 100^\\circ\\). Find the distance between ports \\(R\\) and \\(P\\), correct to the nearest nautical mile.",
+          "options": [
+            "316 nautical miles",
+            "273 nautical miles",
+            "295 nautical miles",
+            "342 nautical miles"
+          ],
+          "answer": 0,
+          "hint": "Use the Cosine Rule in \\(\\triangle PQR\\) with \\(PQ = 140\\), \\(QR = 260\\), and included angle \\(\\angle PQR = 100^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "distance between ports \\(R\\) and \\(P\\)",
+              "note": "Cosine Rule: \\(PR^2 = PQ^2 + QR^2 - 2(PQ)(QR)\\cos(\\angle PQR)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the Cosine Rule in \\(\\triangle PQR\\).",
+              "work": "\\(PR^2 = 140^2 + 260^2 - 2(140)(260)\\cos 100^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 375 218\" width=\"100%\" style=\"max-width:375px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"68\" y1=\"175\" x2=\"68\" y2=\"55\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"68\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">N</text><line x1=\"160\" y1=\"138\" x2=\"160\" y2=\"20\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"160\" y=\"13\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">N</text><text x=\"160\" y=\"152\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">S</text><polygon points=\"68,145 160,68 325,198\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M 68 115 A 30 30 0 0 1 91 126\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"86\" y=\"108\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">50°</text><path d=\"M 160 40 A 28 28 0 0 1 182 85\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"192\" y=\"54\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">130°</text><text x=\"54\" y=\"150\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">P</text><text x=\"150\" y=\"64\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">Q</text><text x=\"336\" y=\"204\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">R</text><text x=\"90\" y=\"90\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">140 nm</text><text x=\"256\" y=\"122\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">260 nm</text><line x1=\"68\" y1=\"145\" x2=\"325\" y2=\"198\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"195\" y=\"192\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">PR ≈ 316 nm</text><text x=\"160\" y=\"98\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">100°</text></svg>"
+              }
+            },
+            {
+              "explain": "Evaluate (remember \\(\\cos 100^\\circ\\) is negative, so the last term adds!).",
+              "work": "\\(PR^2 = 19600 + 67600 - 72800\\cos 100^\\circ \\approx 99841.59\\)"
+            },
+            {
+              "explain": "Take the square root and round to the nearest nautical mile.",
+              "work": "\\(PR = \\sqrt{99841.59} \\approx 315.98 \\approx 316\\text{ nautical miles}\\)"
+            }
+          ]
         }
       ]
     },
@@ -22272,6 +22698,44 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 195\" width=\"100%\" style=\"max-width:350px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"45,155 295,155 240,48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M 265 155 A 30 30 0 0 1 281 128\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"45\" cy=\"155\" r=\"2.6\" fill=\"#1e293b\"/><circle cx=\"295\" cy=\"155\" r=\"2.6\" fill=\"#1e293b\"/><circle cx=\"240\" cy=\"48\" r=\"2.6\" fill=\"#1e293b\"/><text x=\"240\" y=\"36\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"30\" y=\"160\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"312\" y=\"160\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"278\" y=\"98\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">7 cm</text><text x=\"170\" y=\"176\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">12 cm</text><text x=\"258\" y=\"140\" text-anchor=\"end\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">63°</text></svg>"
+          }
+        },
+        {
+          "id": "scots2016-y10-pb-q2c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Find the value of \\(x\\), correct to 1 decimal place, if the area of the triangle is \\(22\\text{ mm}^2\\).",
+          "options": [
+            "\\(5.7\\text{ mm}\\)",
+            "\\(2.9\\text{ mm}\\)",
+            "\\(4.8\\text{ mm}\\)",
+            "\\(6.4\\text{ mm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(A = 22\\), \\(a = x\\), \\(b = 12\\), and \\(C = 40^\\circ\\) into \\(A = \\dfrac{1}{2}ab\\sin C\\) and solve for \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "area of the triangle is \\(22\\text{ mm}^2\\)",
+              "note": "Use \\(A = \\dfrac{1}{2}ab\\sin C\\) and solve for \\(x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute the given values into \\(A = \\dfrac{1}{2}ab\\sin C\\).",
+              "work": "\\(22 = \\dfrac{1}{2} \\times 12 \\times x \\times \\sin 40^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 168\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"65,148 135,34 265,64\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><line x1=\"135\" y1=\"34\" x2=\"265\" y2=\"64\" stroke=\"#dc2626\" stroke-width=\"3\"/><line x1=\"65\" y1=\"148\" x2=\"265\" y2=\"64\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M 225 55 A 41 41 0 0 0 227 80\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><text x=\"218\" y=\"75\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#16a34a\">40°</text><text x=\"208\" y=\"38\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x mm</text><text x=\"190\" y=\"128\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">12 mm</text></svg>"
+              }
+            },
+            {
+              "explain": "Simplify \\(\\dfrac{1}{2} \\times 12 = 6\\) and divide both sides by \\(6\\sin 40^\\circ\\).",
+              "work": "\\(x = \\dfrac{22}{6\\sin 40^\\circ} \\approx 5.704\\text{ mm} \\approx 5.7\\text{ mm}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 168\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"65,148 135,34 265,64\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><path d=\"M 225 55 A 41 41 0 0 0 227 80\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"218\" y=\"75\" text-anchor=\"end\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">40°</text><text x=\"208\" y=\"38\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x mm</text><text x=\"190\" y=\"128\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">12 mm</text></svg>"
           }
         }
       ]

@@ -3327,6 +3327,38 @@
               "work": "\\(\\text{right } 3,\\text{ up } 2\\)"
             }
           ]
+        },
+        {
+          "id": "scots2016-y10-pa-q14",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The coordinates and type of turning point of \\(y = -(x + 2)^2 + 1\\) is:",
+          "options": [
+            "a minimum at \\((-2, -1)\\)",
+            "a maximum at \\((2, 1)\\)",
+            "a minimum at \\((2, 1)\\)",
+            "a maximum at \\((-2, 1)\\)"
+          ],
+          "answer": 3,
+          "hint": "Compare with \\(y = a(x - h)^2 + k\\): the vertex is \\((h, k)\\), and \\(a < 0\\) means concave down (a maximum).",
+          "keyPoints": [
+            {
+              "text": "\\(y = -(x + 2)^2 + 1\\)",
+              "note": "Rewrite \\((x + 2)\\) as \\((x - (-2))\\) to read \\(h = -2\\); the leading minus sign gives a maximum."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the vertex coordinates by comparing \\(y = -(x - (-2))^2 + 1\\) with \\(y = a(x - h)^2 + k\\).",
+              "work": "\\(\\text{Vertex} = (-2, 1)\\)"
+            },
+            {
+              "explain": "Check the sign of \\(a\\): since \\(a = -1 < 0\\), the parabola is concave down, so the turning point is a maximum.",
+              "work": "\\(\\text{Maximum at } (-2, 1)\\)"
+            }
+          ]
         }
       ]
     },
@@ -6727,6 +6759,46 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 210\" width=\"100%\" height=\"auto\" style=\"max-width:340px;display:block;margin:0 auto\">\n    <defs><marker id=\"arpb23\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/></marker></defs>\n    <line x1=\"25\" y1=\"185\" x2=\"285\" y2=\"185\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#arpb23)\"/>\n    <line x1=\"75\" y1=\"198\" x2=\"75\" y2=\"16\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#arpb23)\"/>\n    <path d=\"M 43.8 87.1 L 47.1 93.5 L 50.5 99.7 L 53.8 105.6 L 57.1 111.3 L 60.5 116.6 L 63.8 121.8 L 67.2 126.6 L 70.5 131.2 L 73.8 135.5 L 77.2 139.6 L 80.5 143.4 L 83.8 147.0 L 87.2 150.2 L 90.5 153.2 L 93.8 156.0 L 97.2 158.5 L 100.5 160.7 L 103.9 162.7 L 107.2 164.4 L 110.5 165.8 L 113.9 167.0 L 117.2 167.9 L 120.5 168.5 L 123.9 168.9 L 127.2 169.0 L 130.6 168.9 L 133.9 168.4 L 137.2 167.8 L 140.6 166.8 L 143.9 165.6 L 147.2 164.2 L 150.6 162.4 L 153.9 160.4 L 157.2 158.2 L 160.6 155.7 L 163.9 152.9 L 167.3 149.8 L 170.6 146.5 L 173.9 142.9 L 177.3 139.1 L 180.6 135.0 L 183.9 130.6 L 187.3 126.0 L 190.6 121.1 L 193.9 116.0 L 197.3 110.5 L 200.6 104.9 L 204.0 98.9 L 207.3 92.7 L 210.6 86.2 L 214.0 79.5 L 217.3 72.5 L 220.6 65.2 L 224.0 57.7 L 227.3 49.9 L 230.7 41.9 L 234.0 33.5 L 237.3 25.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.1\"/>\n    <circle cx=\"75\" cy=\"137\" r=\"3.5\" fill=\"#1e293b\"/>\n    <text x=\"66\" y=\"141\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#1e293b\" text-anchor=\"end\">3</text>\n    <circle cx=\"127\" cy=\"169\" r=\"3.5\" fill=\"#1e293b\"/>\n    <text x=\"127\" y=\"201\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#1e293b\" text-anchor=\"middle\">1</text>\n    <text x=\"66\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#1e293b\" text-anchor=\"end\">1</text>\n    <circle cx=\"179\" cy=\"137\" r=\"3.5\" fill=\"#1e293b\"/>\n    <text x=\"187\" y=\"141\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#1e293b\">(2, 3)</text>\n    <circle cx=\"231\" cy=\"41\" r=\"3.5\" fill=\"#1e293b\"/>\n    <text x=\"239\" y=\"45\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#1e293b\">(3, 9)</text>\n    <text x=\"291\" y=\"189\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">x</text>\n    <text x=\"75\" y=\"11\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">y</text>\n  </svg>"
           }
+        },
+        {
+          "id": "scots2016-y10-pb-q4b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "A parabola has \\(x\\)-intercepts of \\(-2\\) and \\(-4\\) and a \\(y\\)-intercept of \\(-8\\). Find its equation.",
+          "options": [
+            "\\(y = -(x + 2)(x + 4)\\)",
+            "\\(y = (x + 2)(x + 4)\\)",
+            "\\(y = -(x - 2)(x - 4)\\)",
+            "\\(y = -2(x + 2)(x + 4)\\)"
+          ],
+          "answer": 0,
+          "hint": "Start with factored form \\(y = a(x + 2)(x + 4)\\) and substitute the \\(y\\)-intercept \\((0, -8)\\) to find \\(a\\).",
+          "keyPoints": [
+            {
+              "text": "\\(x\\)-intercepts of \\(-2\\) and \\(-4\\)",
+              "note": "Write \\(y = a(x + 2)(x + 4)\\)."
+            },
+            {
+              "text": "\\(y\\)-intercept of \\(-8\\)",
+              "note": "Substitute \\(x = 0, y = -8\\) to solve for \\(a\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the parabola in factored form using its \\(x\\)-intercepts.",
+              "work": "\\(y = a(x + 2)(x + 4)\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 0\\) and \\(y = -8\\) to find \\(a\\).",
+              "work": "\\(-8 = a(0 + 2)(0 + 4) \\implies -8 = 8a \\implies a = -1\\)"
+            },
+            {
+              "explain": "Write the final equation.",
+              "work": "\\(y = -(x + 2)(x + 4)\\)"
+            }
+          ]
         }
       ]
     },
