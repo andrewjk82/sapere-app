@@ -3631,6 +3631,38 @@
               "work": "\\(-2p = 10 \\implies p = -5;\\qquad q = p - 2 = -5 - 2 = -7\\)"
             }
           ]
+        },
+        {
+          "id": "girr2020-y10-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Which of the following is NOT equivalent to \\(18a^2b^2\\)?",
+          "options": [
+            "\\(6ab \\times 3ab\\)",
+            "\\(11a^2b^2 + 7a^2b^2\\)",
+            "\\(2a^2 \\times (3b)^2\\)",
+            "\\((9ab)^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Evaluate each option carefully — remember \\((9ab)^2 = 9^2 a^2 b^2\\), NOT \\(18a^2b^2\\).",
+          "keyPoints": [
+            {
+              "text": "NOT equivalent to \\(18a^2b^2\\)",
+              "note": "Check each expression: \\((9ab)^2 = 81a^2b^2 \\ne 18a^2b^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate (A), (B), and (C): all equal \\(18a^2b^2\\).",
+              "work": "\\(6ab \\times 3ab = 18a^2b^2,\\quad 11a^2b^2 + 7a^2b^2 = 18a^2b^2,\\quad 2a^2 \\times 9b^2 = 18a^2b^2\\)"
+            },
+            {
+              "explain": "Evaluate (D): squaring \\(9\\) gives \\(81\\), not \\(18\\).",
+              "work": "\\((9ab)^2 = 81a^2b^2 \\ne 18a^2b^2\\)"
+            }
+          ]
         }
       ]
     },
@@ -6792,6 +6824,38 @@
             {
               "explain": "Divide both sides by \\(-1\\) and reverse the inequality sign.",
               "work": "\\(x < -2\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q21e",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Solve the inequality \\(1 - \\dfrac{x}{3} < 2\\).",
+          "options": [
+            "\\(x > -3\\)",
+            "\\(x < -3\\)",
+            "\\(x > 3\\)",
+            "\\(x < 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract \\(1\\) from both sides, then multiply by \\(-3\\) — remember to REVERSE the inequality sign!",
+          "keyPoints": [
+            {
+              "text": "\\(1 - \\dfrac{x}{3} < 2\\)",
+              "note": "Multiplying by \\(-3\\) reverses \\(<\\) to \\(>\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(1\\) from both sides.",
+              "work": "\\(-\\dfrac{x}{3} < 1\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(-3\\) and reverse the inequality sign.",
+              "work": "\\(x > -3\\)"
             }
           ]
         }
@@ -12716,6 +12780,38 @@
             {
               "explain": "Divide every term by \\(2\\).",
               "work": "\\(y = \\dfrac{3q - x}{2} = 1.5q - 0.5x\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q21i",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Make \\(b\\) the subject of the formula \\(m = \\sqrt{\\dfrac{a + b}{n}}\\).",
+          "options": [
+            "\\(b = m^2n - a\\)",
+            "\\(b = mn - a\\)",
+            "\\(b = m^2n + a\\)",
+            "\\(b = \\dfrac{m^2}{n} - a\\)"
+          ],
+          "answer": 0,
+          "hint": "Square both sides first to remove the square root, then multiply by \\(n\\), then subtract \\(a\\).",
+          "keyPoints": [
+            {
+              "text": "Make \\(b\\) the subject",
+              "note": "Undo operations in reverse order: square, \\(\\times n\\), \\(-a\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Square both sides to clear the square root.",
+              "work": "\\(m^2 = \\dfrac{a + b}{n}\\)"
+            },
+            {
+              "explain": "Multiply by \\(n\\) and subtract \\(a\\).",
+              "work": "\\(a + b = m^2n \\implies b = m^2n - a\\)"
             }
           ]
         }
@@ -19027,6 +19123,34 @@
               "work": "\\(x^2 - 12x + 36 = (x - 6)^2\\)"
             }
           ]
+        },
+        {
+          "id": "girr2020-y10-q21f",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Fully factorise \\(2mn - 3n + 6m - 9\\).",
+          "options": [
+            "\\((n + 3)(2m - 3)\\)",
+            "\\((n - 3)(2m + 3)\\)",
+            "\\((n + 3)(2m + 3)\\)",
+            "\\((2n + 3)(m - 3)\\)"
+          ],
+          "answer": 0,
+          "hint": "Group in pairs: \\(n(2m - 3) + 3(2m - 3)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(2mn - 3n + 6m - 9\\)",
+              "note": "Group into two pairs sharing the common bracket \\((2m - 3)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise by grouping in pairs.",
+              "work": "\\(n(2m - 3) + 3(2m - 3) = (n + 3)(2m - 3)\\)"
+            }
+          ]
         }
       ]
     },
@@ -20184,6 +20308,34 @@
             {
               "explain": "Cancel the common factors \\(4x\\) and \\((3x - 2)\\).",
               "work": "\\(\\dfrac{1}{(x + 1)(x + 3)}\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q21g",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Simplify \\(\\dfrac{x^2 + 3x + 2}{x + 2}\\).",
+          "options": [
+            "\\(x + 1\\)",
+            "\\(x + 2\\)",
+            "\\(x - 1\\)",
+            "\\(x + 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise the numerator \\(x^2 + 3x + 2 = (x + 2)(x + 1)\\) and cancel \\((x + 2)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{x^2 + 3x + 2}{x + 2}\\)",
+              "note": "Factorise top first, then cancel \\((x + 2)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the numerator and cancel the common factor \\((x + 2)\\).",
+              "work": "\\(\\dfrac{(x + 2)(x + 1)}{x + 2} = x + 1\\)"
             }
           ]
         }

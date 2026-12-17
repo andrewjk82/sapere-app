@@ -5831,6 +5831,38 @@
               "work": "\\(x - 3 = \\pm\\sqrt{6} \\implies x = 3 \\pm \\sqrt{6}\\)"
             }
           ]
+        },
+        {
+          "id": "girr2020-y10-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "If \\(16m^2 - 24m + P = (4m + Q)^2\\), then:",
+          "options": [
+            "\\(P = 9\\text{ and }Q = 3\\)",
+            "\\(P = 9\\text{ and }Q = -3\\)",
+            "\\(P = -9\\text{ and }Q = 3\\)",
+            "\\(P = -9\\text{ and }Q = -3\\)"
+          ],
+          "answer": 1,
+          "hint": "Expand \\((4m + Q)^2 = 16m^2 + 8Qm + Q^2\\) and equate the coefficients of \\(m\\) and the constant term.",
+          "keyPoints": [
+            {
+              "text": "\\(16m^2 - 24m + P = (4m + Q)^2\\)",
+              "note": "Match \\(8Q = -24\\) first, then find \\(P = Q^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the right-hand side.",
+              "work": "\\((4m + Q)^2 = 16m^2 + 8Qm + Q^2\\)"
+            },
+            {
+              "explain": "Equate coefficients of \\(m\\) and constants.",
+              "work": "\\(8Q = -24 \\implies Q = -3; \\qquad P = Q^2 = (-3)^2 = 9\\)"
+            }
+          ]
         }
       ]
     },

@@ -3136,6 +3136,34 @@
               "work": "\\(\\text{Median} = 55\\text{ kg}\\)"
             }
           ]
+        },
+        {
+          "id": "girr2020-y10-q21o",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Find the interquartile range for a set of data if 75% of the data are above \\(2.6\\) and 25% of the data are above \\(3.7\\).",
+          "options": [
+            "\\(1.1\\)",
+            "\\(6.3\\)",
+            "\\(0.55\\)",
+            "\\(2.6\\)"
+          ],
+          "answer": 0,
+          "hint": "75% above \\(2.6\\) means 25% are below \\(2.6\\) (so \\(Q_1 = 2.6\\)), and 25% above \\(3.7\\) means \\(Q_3 = 3.7\\). Then \\(\\text{IQR} = Q_3 - Q_1\\).",
+          "keyPoints": [
+            {
+              "text": "interquartile range",
+              "note": "\\(Q_1 = 2.6,\\ Q_3 = 3.7 \\implies \\text{IQR} = Q_3 - Q_1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify \\(Q_1 = 2.6\\) and \\(Q_3 = 3.7\\) and subtract.",
+              "work": "\\(\\text{IQR} = Q_3 - Q_1 = 3.7 - 2.6 = 1.1\\)"
+            }
+          ]
         }
       ]
     },
@@ -8746,6 +8774,66 @@
             {
               "explain": "Sum all 15 weights (or read \\(\\sum(f \\times x) = 831\\) and \\(\\sum f = 15\\) from the frequency table).",
               "work": "\\(\\bar{x} = \\dfrac{\\sum(f \\times x)}{\\sum f} = \\dfrac{831}{15} = 55.4\\text{ kg}\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q20",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The mean and standard deviation of a set of test scores are \\(m\\) and \\(s\\) respectively. If 4 marks are added to each score, what are the mean and standard deviation of the new set of scores?",
+          "options": [
+            "Mean \\(= m\\), Standard Deviation \\(= s\\)",
+            "Mean \\(= m + 4\\), Standard Deviation \\(= s\\)",
+            "Mean \\(= m\\), Standard Deviation \\(= s + 4\\)",
+            "Mean \\(= m + 4\\), Standard Deviation \\(= s + 4\\)"
+          ],
+          "answer": 1,
+          "hint": "Adding a constant to every score shifts the average up by 4, while the spread (distances between scores) does NOT change at all!",
+          "keyPoints": [
+            {
+              "text": "4 marks are added to each score",
+              "note": "Shifting all data by \\(+4\\) increases the mean by \\(4\\) and leaves the standard deviation unchanged."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Adding 4 shifts the centre (mean) by \\(+4\\) without changing the spread (standard deviation).",
+              "work": "\\(\\text{New mean} = m + 4, \\qquad \\text{New SD} = s\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q21n",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Find the population standard deviation for this set of scores (Score: 1, 2, 3, 4, 5 with Frequencies: 2, 5, 7, 4, 2 respectively). Give your answer correct to two decimal places.",
+          "options": [
+            "\\(1.12\\)",
+            "\\(1.15\\)",
+            "\\(1.25\\)",
+            "\\(3.00\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the mean \\(\\bar{x} = \\dfrac{60}{20} = 3\\), then compute \\(\\sigma = \\sqrt{\\dfrac{\\sum f(x - \\bar{x})^2}{n}}\\) with \\(n = 20\\).",
+          "keyPoints": [
+            {
+              "text": "correct to two decimal places",
+              "note": "\\(n = 20,\\ \\bar{x} = 3,\\ \\sum f(x - 3)^2 = 25 \\implies \\sigma = \\sqrt{1.25} \\approx 1.12\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(n = \\sum f\\) and mean \\(\\bar{x}\\).",
+              "work": "\\(n = 2 + 5 + 7 + 4 + 2 = 20; \\qquad \\bar{x} = \\dfrac{2(1) + 5(2) + 7(3) + 4(4) + 2(5)}{20} = \\dfrac{60}{20} = 3\\)"
+            },
+            {
+              "explain": "Compute the population variance and take the square root.",
+              "work": "\\(\\sigma = \\sqrt{\\dfrac{2(-2)^2 + 5(-1)^2 + 7(0)^2 + 4(1)^2 + 2(2)^2}{20}} = \\sqrt{\\dfrac{25}{20}} = \\sqrt{1.25} \\approx 1.12\\)"
             }
           ]
         }

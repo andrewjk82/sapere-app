@@ -764,6 +764,34 @@
               "work": "\\(\\sin 225^\\circ = -\\sin 45^\\circ = -\\dfrac{1}{\\sqrt{2}} = -\\dfrac{\\sqrt{2}}{2}\\)"
             }
           ]
+        },
+        {
+          "id": "girr2020-y10-q21l",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Find the exact value of \\(\\tan 150^\\circ\\).",
+          "options": [
+            "\\(-\\dfrac{1}{\\sqrt{3}}\\)",
+            "\\(\\dfrac{1}{\\sqrt{3}}\\)",
+            "\\(-\\sqrt{3}\\)",
+            "\\(-\\dfrac{1}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(150^\\circ\\) is in Quadrant 2 (where \\(\\tan\\) is negative) with reference angle \\(180^\\circ - 150^\\circ = 30^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\tan 150^\\circ\\)",
+              "note": "Quadrant 2: \\(-\\tan 30^\\circ = -\\dfrac{1}{\\sqrt{3}}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use Quadrant 2 reference angle \\(30^\\circ\\).",
+              "work": "\\(\\tan 150^\\circ = -\\tan(180^\\circ - 150^\\circ) = -\\tan 30^\\circ = -\\dfrac{1}{\\sqrt{3}}\\)"
+            }
+          ]
         }
       ]
     },
@@ -1760,6 +1788,34 @@
             {
               "explain": "Use reference angle \\(30^\\circ\\) in Quadrants 2 and 4 (where \\(\\tan\\theta < 0\\)).",
               "work": "\\(\\theta = 180^\\circ - 30^\\circ = 150^\\circ, \\qquad \\theta = 360^\\circ - 30^\\circ = 330^\\circ\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q22a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Solve this trigonometric equation for \\(0^\\circ \\le \\theta \\le 360^\\circ\\): \\(\\tan\\theta = -1\\).",
+          "options": [
+            "\\(135^\\circ,\\ 315^\\circ\\)",
+            "\\(45^\\circ,\\ 225^\\circ\\)",
+            "\\(135^\\circ,\\ 225^\\circ\\)",
+            "\\(45^\\circ,\\ 315^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Reference angle is \\(\\tan^{-1}(1) = 45^\\circ\\). Tangent is NEGATIVE in Quadrants 2 and 4.",
+          "keyPoints": [
+            {
+              "text": "\\(\\tan\\theta = -1\\)",
+              "note": "Q2: \\(180^\\circ - 45^\\circ = 135^\\circ\\); Q4: \\(360^\\circ - 45^\\circ = 315^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use reference angle \\(45^\\circ\\) in Quadrants 2 and 4.",
+              "work": "\\(\\theta = 180^\\circ - 45^\\circ = 135^\\circ, \\qquad \\theta = 360^\\circ - 45^\\circ = 315^\\circ\\)"
             }
           ]
         }

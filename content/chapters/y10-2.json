@@ -19561,6 +19561,38 @@
               "work": "\\(\\dfrac{2(\\sqrt{7} + \\sqrt{3})}{4} = \\dfrac{\\sqrt{7} + \\sqrt{3}}{2}\\)"
             }
           ]
+        },
+        {
+          "id": "girr2020-y10-q12",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "The simplest form of the expression \\(\\dfrac{1}{\\sqrt{2} - 1} - \\sqrt{2}\\) is:",
+          "options": [
+            "\\(1\\)",
+            "\\(\\sqrt{2}\\)",
+            "\\(\\sqrt{2} + 1\\)",
+            "\\(\\sqrt{2} - 1\\)"
+          ],
+          "answer": 0,
+          "hint": "Rationalise the denominator of \\(\\dfrac{1}{\\sqrt{2} - 1}\\) by multiplying top and bottom by \\(\\sqrt{2} + 1\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{1}{\\sqrt{2} - 1} - \\sqrt{2}\\)",
+              "note": "Multiply by conjugate \\(\\dfrac{\\sqrt{2} + 1}{\\sqrt{2} + 1}\\): denominator becomes \\(2 - 1 = 1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rationalise the denominator using the conjugate \\(\\sqrt{2} + 1\\).",
+              "work": "\\(\\dfrac{1}{\\sqrt{2} - 1} \\times \\dfrac{\\sqrt{2} + 1}{\\sqrt{2} + 1} = \\dfrac{\\sqrt{2} + 1}{2 - 1} = \\sqrt{2} + 1\\)"
+            },
+            {
+              "explain": "Subtract \\(\\sqrt{2}\\).",
+              "work": "\\((\\sqrt{2} + 1) - \\sqrt{2} = 1\\)"
+            }
+          ]
         }
       ]
     },

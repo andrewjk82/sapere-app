@@ -3957,6 +3957,34 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 330 162\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:320px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><line x1=\"65\" y1=\"142\" x2=\"265\" y2=\"142\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"255\" y1=\"34\" x2=\"255\" y2=\"142\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"65\" y1=\"142\" x2=\"255\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><rect x=\"243\" y=\"130\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><polygon points=\"36,136 68,136 64,146 42,146\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 248 26 Q 262 14 270 30 Q 258 34 248 26 Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"148\" y=\"76\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">75 m</text><text x=\"266\" y=\"92\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">d</text><text x=\"114\" y=\"135\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">60°</text></svg>"
           }
+        },
+        {
+          "id": "girr2020-y10-q21m",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "A yacht is sailed from \\(A\\) to \\(B\\) on a bearing of \\(196^\\circ\\). What would be the bearing to sail directly from \\(B\\) back to \\(A\\)?",
+          "options": [
+            "\\(016^\\circ\\text{T}\\)",
+            "\\(164^\\circ\\text{T}\\)",
+            "\\(344^\\circ\\text{T}\\)",
+            "\\(074^\\circ\\text{T}\\)"
+          ],
+          "answer": 0,
+          "hint": "To reverse a bearing greater than \\(180^\\circ\\), subtract \\(180^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "from \\(B\\) back to \\(A\\)",
+              "note": "Back-bearing: \\(196^\\circ - 180^\\circ = 016^\\circ\\text{T}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(180^\\circ\\) from \\(196^\\circ\\) to obtain the back-bearing.",
+              "work": "\\(196^\\circ - 180^\\circ = 016^\\circ\\text{T}\\)"
+            }
+          ]
         }
       ]
     },
@@ -14033,6 +14061,44 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 320 174\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:310px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"45,142 275,132 135,34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"140\" y=\"58\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">θ</text><text x=\"86\" y=\"132\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">20°</text><text x=\"216\" y=\"72\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">10 cm</text><text x=\"155\" y=\"158\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">25 cm</text></svg>"
           }
+        },
+        {
+          "id": "girr2020-y10-q22cii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "Point \\(P\\) is 30 km due west of \\(Q\\), and \\(R\\) is 12 km from \\(P\\) on a bearing of \\(070^\\circ\\) (with \\(RQ \\approx 19.17\\text{ km}\\)). Find the bearing of \\(R\\) from \\(Q\\) to the nearest degree.",
+          "options": [
+            "\\(282^\\circ\\text{T}\\)",
+            "\\(258^\\circ\\text{T}\\)",
+            "\\(012^\\circ\\text{T}\\)",
+            "\\(078^\\circ\\text{T}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the Sine Rule in \\(\\triangle RPQ\\) to find \\(\\angle PQR \\approx 12^\\circ\\). Since \\(P\\) is due west of \\(Q\\) (\\(270^\\circ\\)), add \\(12^\\circ\\) clockwise!",
+          "keyPoints": [
+            {
+              "text": "bearing of \\(R\\) from \\(Q\\)",
+              "note": "Find \\(\\angle PQR \\approx 12^\\circ\\), then add to due West (\\(270^\\circ\\)): \\(270^\\circ + 12^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the Sine Rule to find \\(\\angle PQR\\).",
+              "work": "\\(\\dfrac{\\sin\\angle PQR}{12} = \\dfrac{\\sin 20^\\circ}{19.17} \\implies \\sin\\angle PQR \\approx 0.2141 \\implies \\angle PQR \\approx 12^\\circ\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 320 164\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:310px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"58\" y1=\"132\" x2=\"58\" y2=\"34\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"58\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">N</text><line x1=\"58\" y1=\"132\" x2=\"276\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"58\" y1=\"132\" x2=\"148\" y2=\"92\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"148\" cy=\"92\" r=\"3\" fill=\"#1e293b\"/><line x1=\"148\" y1=\"92\" x2=\"276\" y2=\"132\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"5,3\"/><line x1=\"276\" y1=\"132\" x2=\"276\" y2=\"66\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\" marker-end=\"url(#arr)\"/><text x=\"276\" y=\"58\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\">N</text><text x=\"98\" y=\"126\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">20°</text><text x=\"234\" y=\"126\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">θ ≈ 12°</text><text x=\"50\" y=\"148\" text-anchor=\"end\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">P</text><text x=\"284\" y=\"148\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">Q</text><text x=\"154\" y=\"84\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">R</text><text x=\"72\" y=\"92\" font-size=\"11.5\" font-weight=\"600\">70°</text><text x=\"114\" y=\"118\" font-size=\"11.5\" font-weight=\"600\">12 km</text><text x=\"167\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\">30 km</text></svg>"
+              }
+            },
+            {
+              "explain": "Add \\(12^\\circ\\) clockwise from due West (\\(270^\\circ\\)) at \\(Q\\).",
+              "work": "\\(\\text{Bearing of } R \\text{ from } Q = 270^\\circ + 12^\\circ = 282^\\circ\\text{T}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 320 164\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:310px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"58\" y1=\"132\" x2=\"58\" y2=\"34\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"58\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">N</text><line x1=\"58\" y1=\"132\" x2=\"276\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"58\" y1=\"132\" x2=\"148\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"148\" cy=\"92\" r=\"3\" fill=\"#1e293b\"/><text x=\"50\" y=\"148\" text-anchor=\"end\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">P</text><text x=\"284\" y=\"148\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">Q</text><text x=\"154\" y=\"84\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">R</text><text x=\"72\" y=\"92\" font-size=\"11.5\" font-weight=\"600\">70°</text><text x=\"114\" y=\"118\" font-size=\"11.5\" font-weight=\"600\">12 km</text><text x=\"167\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\">30 km</text></svg>"
+          }
         }
       ]
     },
@@ -18358,6 +18424,82 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 310 198\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"155\" y1=\"172\" x2=\"155\" y2=\"112\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\" marker-end=\"url(#arr)\"/><line x1=\"228\" y1=\"108\" x2=\"228\" y2=\"48\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\" marker-end=\"url(#arr)\"/><line x1=\"68\" y1=\"66\" x2=\"68\" y2=\"18\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\" marker-end=\"url(#arr)\"/><text x=\"236\" y=\"54\" font-size=\"12\" font-weight=\"700\">N</text><text x=\"76\" y=\"24\" font-size=\"12\" font-weight=\"700\">N</text><polygon points=\"155,172 228,108 68,66\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"148\" y=\"186\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\">A</text><text x=\"238\" y=\"106\" font-size=\"13\" font-weight=\"700\">B</text><text x=\"56\" y=\"70\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\">C</text><text x=\"160\" y=\"152\" font-size=\"10.5\" font-weight=\"600\">63°</text><text x=\"242\" y=\"124\" font-size=\"11.5\" font-weight=\"600\">296°</text><text x=\"206\" y=\"154\" font-size=\"12\" font-weight=\"600\">50 km</text><text x=\"150\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\">130 km</text></svg>"
           }
+        },
+        {
+          "id": "girr2020-y10-q22bii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "The triangle shown has area \\(22\\sqrt{3}\\text{ cm}^2\\) (so \\(x = 11\\text{ cm}\\)). Hence find the exact value of \\(y\\).",
+          "options": [
+            "\\(\\sqrt{97}\\)",
+            "\\(\\sqrt{273}\\)",
+            "\\(\\sqrt{185}\\)",
+            "\\(9.85\\)"
+          ],
+          "answer": 0,
+          "hint": "Apply the Cosine Rule \\(y^2 = 8^2 + 11^2 - 2(8)(11)\\cos 60^\\circ\\) using exact \\(\\cos 60^\\circ = \\dfrac{1}{2}\\).",
+          "keyPoints": [
+            {
+              "text": "exact value of \\(y\\)",
+              "note": "Use exact \\(\\cos 60^\\circ = \\dfrac{1}{2}\\) and leave \\(y\\) in surd form."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the Cosine Rule with \\(8\\), \\(11\\), and included angle \\(60^\\circ\\).",
+              "work": "\\(y^2 = 8^2 + 11^2 - 2(8)(11)\\cos 60^\\circ = 64 + 121 - 176\\left(\\dfrac{1}{2}\\right)\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 310 172\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"62,140 258,140 112,32\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"62\" y1=\"140\" x2=\"112\" y2=\"32\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"112\" y1=\"32\" x2=\"258\" y2=\"140\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"62\" y1=\"140\" x2=\"258\" y2=\"140\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><text x=\"118\" y=\"64\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#16a34a\">60°</text><text x=\"76\" y=\"84\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">8 cm</text><text x=\"196\" y=\"76\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#2563eb\">x cm</text><text x=\"160\" y=\"158\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">y cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Simplify and take the square root.",
+              "work": "\\(y^2 = 185 - 88 = 97 \\implies y = \\sqrt{97}\\text{ cm}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 310 172\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"62,140 258,140 112,32\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"118\" y=\"64\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">60°</text><text x=\"76\" y=\"84\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">8 cm</text><text x=\"196\" y=\"76\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x cm</text><text x=\"160\" y=\"158\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">y cm</text></svg>"
+          }
+        },
+        {
+          "id": "girr2020-y10-q22ci",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "The diagram shows a point \\(P\\) which is 30 km due west of the point \\(Q\\). The point \\(R\\) is 12 km from \\(P\\) and has a bearing from \\(P\\) of \\(070^\\circ\\). Find the distance of \\(R\\) from \\(Q\\) to the nearest km.",
+          "options": [
+            "\\(19\\text{ km}\\)",
+            "\\(27\\text{ km}\\)",
+            "\\(32\\text{ km}\\)",
+            "\\(18\\text{ km}\\)"
+          ],
+          "answer": 0,
+          "hint": "Since \\(Q\\) is due east of \\(P\\) (\\(090^\\circ\\)), \\(\\angle RPQ = 90^\\circ - 70^\\circ = 20^\\circ\\). Apply the Cosine Rule in \\(\\triangle RPQ\\).",
+          "keyPoints": [
+            {
+              "text": "distance of \\(R\\) from \\(Q\\) to the nearest km",
+              "note": "\\(\\angle RPQ = 90^\\circ - 70^\\circ = 20^\\circ\\), then use the Cosine Rule."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the included angle \\(\\angle RPQ = 90^\\circ - 70^\\circ = 20^\\circ\\).",
+              "work": "\\(\\angle RPQ = 20^\\circ\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 320 164\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:310px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"58\" y1=\"132\" x2=\"58\" y2=\"34\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"58\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">N</text><line x1=\"58\" y1=\"132\" x2=\"276\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"58\" y1=\"132\" x2=\"148\" y2=\"92\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"148\" cy=\"92\" r=\"3\" fill=\"#1e293b\"/><line x1=\"148\" y1=\"92\" x2=\"276\" y2=\"132\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"5,3\"/><line x1=\"276\" y1=\"132\" x2=\"276\" y2=\"66\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\" marker-end=\"url(#arr)\"/><text x=\"276\" y=\"58\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\">N</text><text x=\"98\" y=\"126\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">20°</text><text x=\"234\" y=\"126\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">θ ≈ 12°</text><text x=\"50\" y=\"148\" text-anchor=\"end\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">P</text><text x=\"284\" y=\"148\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">Q</text><text x=\"154\" y=\"84\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">R</text><text x=\"72\" y=\"92\" font-size=\"11.5\" font-weight=\"600\">70°</text><text x=\"114\" y=\"118\" font-size=\"11.5\" font-weight=\"600\">12 km</text><text x=\"167\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\">30 km</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply the Cosine Rule in \\(\\triangle RPQ\\) and round to the nearest km.",
+              "work": "\\(RQ^2 = 12^2 + 30^2 - 2(12)(30)\\cos 20^\\circ \\approx 367.42 \\implies RQ \\approx 19.17 \\approx 19\\text{ km}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 320 164\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:310px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"58\" y1=\"132\" x2=\"58\" y2=\"34\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"58\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">N</text><line x1=\"58\" y1=\"132\" x2=\"276\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"58\" y1=\"132\" x2=\"148\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"148\" cy=\"92\" r=\"3\" fill=\"#1e293b\"/><text x=\"50\" y=\"148\" text-anchor=\"end\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">P</text><text x=\"284\" y=\"148\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">Q</text><text x=\"154\" y=\"84\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">R</text><text x=\"72\" y=\"92\" font-size=\"11.5\" font-weight=\"600\">70°</text><text x=\"114\" y=\"118\" font-size=\"11.5\" font-weight=\"600\">12 km</text><text x=\"167\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\">30 km</text></svg>"
+          }
         }
       ]
     },
@@ -19576,6 +19718,40 @@
           ],
           "figure": {
             "svg": "<svg viewBox=\"0 0 310 198\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"155\" y1=\"172\" x2=\"155\" y2=\"112\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\" marker-end=\"url(#arr)\"/><line x1=\"228\" y1=\"108\" x2=\"228\" y2=\"48\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\" marker-end=\"url(#arr)\"/><line x1=\"68\" y1=\"66\" x2=\"68\" y2=\"18\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\" marker-end=\"url(#arr)\"/><text x=\"236\" y=\"54\" font-size=\"12\" font-weight=\"700\">N</text><text x=\"76\" y=\"24\" font-size=\"12\" font-weight=\"700\">N</text><polygon points=\"155,172 228,108 68,66\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"148\" y=\"186\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\">A</text><text x=\"238\" y=\"106\" font-size=\"13\" font-weight=\"700\">B</text><text x=\"56\" y=\"70\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\">C</text><text x=\"160\" y=\"152\" font-size=\"10.5\" font-weight=\"600\">63°</text><text x=\"242\" y=\"124\" font-size=\"11.5\" font-weight=\"600\">296°</text><text x=\"206\" y=\"154\" font-size=\"12\" font-weight=\"600\">50 km</text><text x=\"150\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\">130 km</text></svg>"
+          }
+        },
+        {
+          "id": "girr2020-y10-q13",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The diagram shows a triangle with side lengths 8 m, 9 m and 10 m. Which expression is the correct value for \\(\\theta\\)?",
+          "options": [
+            "\\(\\cos^{-1}\\!\\left(\\dfrac{8^2 + 9^2 - 10^2}{2 \\times 8 \\times 9}\\right)\\)",
+            "\\(\\sin^{-1}\\!\\left(\\dfrac{9 \\times \\sin 10}{8}\\right)\\)",
+            "\\(\\sin^{-1}\\!\\left(\\dfrac{8 \\times \\sin 10}{9}\\right)\\)",
+            "\\(\\cos^{-1}\\!\\left(\\dfrac{10^2 + 9^2 - 8^2}{2 \\times 10 \\times 9}\\right)\\)"
+          ],
+          "answer": 0,
+          "hint": "In the Cosine Rule \\(\\cos\\theta = \\dfrac{a^2 + b^2 - c^2}{2ab}\\), the subtracted term \\(c^2\\) is ALWAYS the side OPPOSITE \\(\\theta\\) (which is \\(10\\)).",
+          "keyPoints": [
+            {
+              "text": "correct value for \\(\\theta\\)",
+              "note": "Side opposite \\(\\theta\\) is \\(10\\), so subtract \\(10^2\\) in the numerator."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the Cosine Rule for an angle with adjacent sides \\(8, 9\\) and opposite side \\(10\\).",
+              "work": "\\(\\cos\\theta = \\dfrac{8^2 + 9^2 - 10^2}{2 \\times 8 \\times 9} \\implies \\theta = \\cos^{-1}\\!\\left(\\dfrac{8^2 + 9^2 - 10^2}{2 \\times 8 \\times 9}\\right)\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 290 174\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:280px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"65,142 235,142 155,34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"65\" y1=\"142\" x2=\"155\" y2=\"34\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"65\" y1=\"142\" x2=\"235\" y2=\"142\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"155\" y1=\"34\" x2=\"235\" y2=\"142\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><text x=\"100\" y=\"80\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">8</text><text x=\"150\" y=\"160\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">9</text><text x=\"205\" y=\"80\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">10</text><text x=\"98\" y=\"134\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">θ</text></svg>"
+              }
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 290 174\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:280px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"65,142 235,142 155,34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"100\" y=\"80\" text-anchor=\"end\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">8</text><text x=\"150\" y=\"160\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">9</text><text x=\"205\" y=\"80\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">10</text><text x=\"98\" y=\"134\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">θ</text></svg>"
           }
         }
       ]
@@ -24044,6 +24220,44 @@
           ],
           "figure": {
             "svg": "<svg viewBox=\"0 0 320 166\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:310px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"75,30 125,134 275,126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"65\" y=\"30\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"284\" y=\"132\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"114\" y=\"146\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">C</text><text x=\"90\" y=\"92\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">4.3</text><text x=\"200\" y=\"150\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">5.8</text><text x=\"188\" y=\"68\" font-size=\"12.5\" fill=\"#475569\">8.4</text><text x=\"134\" y=\"122\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\">112°34′</text></svg>"
+          }
+        },
+        {
+          "id": "girr2020-y10-q22bi",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "The area of the triangle shown is \\(22\\sqrt{3}\\text{ cm}^2\\). Find the value of \\(x\\).",
+          "options": [
+            "\\(11\\)",
+            "\\(5.5\\)",
+            "\\(22\\)",
+            "\\(11\\sqrt{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Set \\(\\dfrac{1}{2}(8)(x)\\sin 60^\\circ = 22\\sqrt{3}\\) using exact \\(\\sin 60^\\circ = \\dfrac{\\sqrt{3}}{2}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(22\\sqrt{3}\\text{ cm}^2\\)",
+              "note": "\\(\\dfrac{1}{2}(8)(x)\\left(\\dfrac{\\sqrt{3}}{2}\\right) = 22\\sqrt{3} \\implies 2\\sqrt{3}\\,x = 22\\sqrt{3}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the triangle area formula with sides \\(8\\) and \\(x\\) and included angle \\(60^\\circ\\).",
+              "work": "\\(\\dfrac{1}{2} \\times 8 \\times x \\times \\sin 60^\\circ = 22\\sqrt{3}\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 310 172\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"62,140 258,140 112,32\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"62\" y1=\"140\" x2=\"112\" y2=\"32\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"112\" y1=\"32\" x2=\"258\" y2=\"140\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"62\" y1=\"140\" x2=\"258\" y2=\"140\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><text x=\"118\" y=\"64\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#16a34a\">60°</text><text x=\"76\" y=\"84\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">8 cm</text><text x=\"196\" y=\"76\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#2563eb\">x cm</text><text x=\"160\" y=\"158\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">y cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(\\sin 60^\\circ = \\dfrac{\\sqrt{3}}{2}\\) and solve for \\(x\\).",
+              "work": "\\(4x \\times \\dfrac{\\sqrt{3}}{2} = 22\\sqrt{3} \\implies 2\\sqrt{3}\\,x = 22\\sqrt{3} \\implies x = 11\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 310 172\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"62,140 258,140 112,32\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"118\" y=\"64\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">60°</text><text x=\"76\" y=\"84\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">8 cm</text><text x=\"196\" y=\"76\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x cm</text><text x=\"160\" y=\"158\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">y cm</text></svg>"
           }
         }
       ]

@@ -1892,6 +1892,62 @@
               "work": "\\(y^2 = x + 4 \\implies y = -\\sqrt{x + 4} \\implies f^{-1}(x) = -\\sqrt{x + 4}\\ (x \\ge -4)\\)"
             }
           ]
+        },
+        {
+          "id": "girr2020-y10-q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Which of the following does NOT represent a function?",
+          "options": [
+            "\\(y = 4 - x^2\\)",
+            "\\(x^2 + y^2 = 9\\)",
+            "\\(x + 2y - 8 = 0\\)",
+            "\\(y = 3^x\\)"
+          ],
+          "answer": 1,
+          "hint": "A circle \\(x^2 + y^2 = 9\\) fails the vertical line test because one \\(x\\)-value gives two \\(y\\)-values (\\(y = \\pm\\sqrt{9 - x^2}\\)).",
+          "keyPoints": [
+            {
+              "text": "NOT represent a function",
+              "note": "Circles (\\(y^2\\) term) fail the vertical line test."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Parabola, straight line, and exponential are all functions; the circle \\(x^2 + y^2 = 9\\) gives two \\(y\\)-values for \\(-3 < x < 3\\).",
+              "work": "\\(x^2 + y^2 = 9 \\text{ is NOT a function.}\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q23b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "State the domain and range for the function \\(f(x) = 4 - 2x^2\\).",
+          "options": [
+            "Domain: all real \\(x\\), Range: \\(y \\le 4\\)",
+            "Domain: all real \\(x\\), Range: \\(y \\ge 4\\)",
+            "Domain: \\(x \\le 4\\), Range: all real \\(y\\)",
+            "Domain: all real \\(x\\), Range: \\(y \\le -2\\)"
+          ],
+          "answer": 0,
+          "hint": "A polynomial is defined for all real \\(x\\). Since \\(-2x^2 \\le 0\\), the maximum value of \\(4 - 2x^2\\) is \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "\\(f(x) = 4 - 2x^2\\)",
+              "note": "Concave-down parabola with maximum \\(4\\) at \\(x = 0\\) \\(\\implies y \\le 4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Any real \\(x\\) is valid, and since \\(x^2 \\ge 0\\), \\(4 - 2x^2 \\le 4\\).",
+              "work": "\\(\\text{Domain: } x \\in \\mathbb{R}, \\qquad \\text{Range: } y \\le 4\\)"
+            }
+          ]
         }
       ]
     }

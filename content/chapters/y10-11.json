@@ -7696,6 +7696,122 @@
               }
             }
           ]
+        },
+        {
+          "id": "girr2020-y10-q9",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Which graph best represents \\(xy = 1\\)?",
+          "options": [
+            "Graph (A)",
+            "Graph (B)",
+            "Graph (C)",
+            "Graph (D)"
+          ],
+          "answer": 3,
+          "hint": "Rewrite as \\(y = \\dfrac{1}{x}\\): a rectangular hyperbola with positive numerator lies in Quadrants 1 and 3.",
+          "keyPoints": [
+            {
+              "text": "\\(xy = 1\\)",
+              "note": "\\(y = \\dfrac{1}{x}\\) has branches in Q1 (\\(x, y > 0\\)) and Q3 (\\(x, y < 0\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since \\(xy = 1 > 0\\), \\(x\\) and \\(y\\) have the same sign, placing the hyperbola branches in Quadrants 1 and 3: Graph (D).",
+              "work": "\\(y = \\dfrac{1}{x} \\implies \\text{Graph (D)}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 380 210\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:380px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><text x=\"28\" y=\"20\" font-size=\"11.5\" font-weight=\"700\">(A)</text><line x1=\"32\" y1=\"52\" x2=\"140\" y2=\"52\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-end=\"url(#arr)\"/><line x1=\"84\" y1=\"96\" x2=\"84\" y2=\"10\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-end=\"url(#arr)\"/><text x=\"144\" y=\"56\" font-size=\"10\" font-style=\"italic\">x</text><text x=\"76\" y=\"18\" font-size=\"10\" font-style=\"italic\">y</text><text x=\"216\" y=\"20\" font-size=\"11.5\" font-weight=\"700\">(B)</text><line x1=\"220\" y1=\"52\" x2=\"328\" y2=\"52\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-end=\"url(#arr)\"/><line x1=\"272\" y1=\"96\" x2=\"272\" y2=\"10\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-end=\"url(#arr)\"/><text x=\"332\" y=\"56\" font-size=\"10\" font-style=\"italic\">x</text><text x=\"264\" y=\"18\" font-size=\"10\" font-style=\"italic\">y</text><text x=\"28\" y=\"126\" font-size=\"11.5\" font-weight=\"700\">(C)</text><line x1=\"32\" y1=\"158\" x2=\"140\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-end=\"url(#arr)\"/><line x1=\"84\" y1=\"202\" x2=\"84\" y2=\"116\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-end=\"url(#arr)\"/><text x=\"144\" y=\"162\" font-size=\"10\" font-style=\"italic\">x</text><text x=\"76\" y=\"124\" font-size=\"10\" font-style=\"italic\">y</text><text x=\"216\" y=\"126\" font-size=\"11.5\" font-weight=\"700\">(D)</text><line x1=\"220\" y1=\"158\" x2=\"328\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-end=\"url(#arr)\"/><line x1=\"272\" y1=\"202\" x2=\"272\" y2=\"116\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-end=\"url(#arr)\"/><text x=\"332\" y=\"162\" font-size=\"10\" font-style=\"italic\">x</text><text x=\"264\" y=\"124\" font-size=\"10\" font-style=\"italic\">y</text><path d=\"M 38 56 Q 58 84 84 52 Q 108 18 134 46\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"236\" y1=\"88\" x2=\"308\" y2=\"16\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M 38 152 Q 74 150 78 122\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M 90 194 Q 94 166 130 164\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M 278 122 Q 282 150 318 152\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M 226 164 Q 262 166 266 194\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/></svg>"
+          }
+        },
+        {
+          "id": "girr2020-y10-q23ei",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "For the hyperbola \\(y = \\dfrac{-1}{x + 2} + 1\\), find the equations of the asymptotes.",
+          "options": [
+            "\\(x = -2\\text{ and }y = 1\\)",
+            "\\(x = 2\\text{ and }y = 1\\)",
+            "\\(x = -2\\text{ and }y = -1\\)",
+            "\\(x = 1\\text{ and }y = -2\\)"
+          ],
+          "answer": 0,
+          "hint": "The vertical asymptote occurs where the denominator is zero (\\(x + 2 = 0\\)), and the horizontal asymptote is the constant shift \\(y = 1\\).",
+          "keyPoints": [
+            {
+              "text": "equations of the asymptotes",
+              "note": "Set denominator \\(x + 2 = 0\\) for vertical asymptote; constant \\(+1\\) gives horizontal asymptote \\(y = 1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read off both asymptotes directly from the shifted hyperbola form.",
+              "work": "\\(\\text{Vertical: } x = -2, \\qquad \\text{Horizontal: } y = 1\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q23eii",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "For the hyperbola \\(y = \\dfrac{-1}{x + 2} + 1\\), find the \\(x\\) and \\(y\\) intercepts.",
+          "options": [
+            "\\(x\\)-intercept: \\((-1, 0)\\), \\(y\\)-intercept: \\((0, 0.5)\\)",
+            "\\(x\\)-intercept: \\((1, 0)\\), \\(y\\)-intercept: \\((0, 0.5)\\)",
+            "\\(x\\)-intercept: \\((-1, 0)\\), \\(y\\)-intercept: \\((0, 1.5)\\)",
+            "\\(x\\)-intercept: \\((-3, 0)\\), \\(y\\)-intercept: \\((0, -0.5)\\)"
+          ],
+          "answer": 0,
+          "hint": "Set \\(x = 0\\) for the \\(y\\)-intercept, and set \\(y = 0\\) to solve \\(\\dfrac{1}{x + 2} = 1\\) for the \\(x\\)-intercept.",
+          "keyPoints": [
+            {
+              "text": "\\(x\\) and \\(y\\) intercepts",
+              "note": "Set \\(x = 0\\) for \\(y\\)-int; set \\(y = 0\\) for \\(x\\)-int."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the \\(y\\)-intercept by setting \\(x = 0\\).",
+              "work": "\\(y = \\dfrac{-1}{2} + 1 = \\dfrac{1}{2} = 0.5 \\implies (0, 0.5)\\)"
+            },
+            {
+              "explain": "Find the \\(x\\)-intercept by setting \\(y = 0\\).",
+              "work": "\\(0 = \\dfrac{-1}{x + 2} + 1 \\implies \\dfrac{1}{x + 2} = 1 \\implies x + 2 = 1 \\implies x = -1 \\implies (-1, 0)\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q23eiii",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 7,
+          "stem": "Sketch the graph of \\(y = \\dfrac{-1}{x + 2} + 1\\) labelling the asymptotes and intercepts.",
+          "answer": "Hyperbola with dashed asymptotes \\(x = -2\\) and \\(y = 1\\), branches in the top-left and bottom-right relative to \\((-2, 1)\\) (since numerator is \\(-1 < 0\\)), passing through \\((-1, 0)\\) and \\((0, 0.5)\\).",
+          "hint": "Draw dashed asymptotes \\(x = -2\\) and \\(y = 1\\), plot intercepts \\((-1, 0)\\) and \\((0, 0.5)\\), and draw the two branches approaching both asymptotes.",
+          "keyPoints": [
+            {
+              "text": "Sketch the graph",
+              "note": "Asymptotes \\(x = -2, y = 1\\); intercepts \\((-1, 0)\\) and \\((0, 0.5)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw the dashed asymptotes and sketch both branches through the intercepts.",
+              "work": "\\(\\text{Asymptotes: } x = -2,\\ y = 1;\\ \\text{intercepts: } (-1, 0),\\ (0, 0.5)\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 310 200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"28\" y1=\"120\" x2=\"285\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"170\" y1=\"192\" x2=\"170\" y2=\"14\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"114\" y1=\"18\" x2=\"114\" y2=\"188\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"5,3\"/><line x1=\"30\" y1=\"92\" x2=\"282\" y2=\"92\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"5,3\"/><text x=\"108\" y=\"28\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">x = −2</text><text x=\"278\" y=\"86\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">y = 1</text><polyline points=\"35.6,82.0 37.8,81.7 40.1,81.4 42.3,81.1 44.6,80.7 46.8,80.3 49.0,79.9 51.3,79.5 53.5,79.0 55.8,78.5 58.0,78.0 60.2,77.4 62.5,76.8 64.7,76.1 67.0,75.3 69.2,74.5 71.4,73.6 73.7,72.6 75.9,71.4 78.2,70.1 80.4,68.7 82.6,67.0 84.9,65.1 87.1,62.8 89.4,60.2 91.6,57.0 93.8,53.1 96.1,48.2 98.3,42.0 100.6,33.7 102.8,22.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><polyline points=\"123.8,172.0 126.0,157.1 128.3,146.9 130.5,139.5 132.8,133.8 135.0,129.3 137.2,125.7 139.5,122.8 141.7,120.3 144.0,118.2 146.2,116.3 148.4,114.8 150.7,113.4 152.9,112.1 155.2,111.0 157.4,110.1 159.6,109.2 161.9,108.4 164.1,107.6 166.4,107.0 168.6,106.4 170.8,105.8 173.1,105.3 175.3,104.8 177.6,104.3 179.8,103.9 182.0,103.5 184.3,103.2 186.5,102.8 188.8,102.5 191.0,102.2 193.2,101.9 195.5,101.6 197.7,101.4 200.0,101.1 202.2,100.9 204.4,100.7 206.7,100.5 208.9,100.3 211.2,100.1 213.4,99.9 215.6,99.7 217.9,99.5 220.1,99.4 222.4,99.2 224.6,99.1 226.8,98.9 229.1,98.8 231.3,98.7 233.6,98.6 235.8,98.4 238.0,98.3 240.3,98.2 242.5,98.1 244.8,98.0 247.0,97.9 249.2,97.8 251.5,97.7 253.7,97.6 256.0,97.5 258.2,97.4 260.4,97.4 262.7,97.3 264.9,97.2 267.2,97.1 269.4,97.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><circle cx=\"142\" cy=\"120\" r=\"3.3\" fill=\"#16a34a\"/><text x=\"148\" y=\"136\" font-size=\"10\" font-weight=\"700\" fill=\"#16a34a\">(−1, 0)</text><circle cx=\"170\" cy=\"106\" r=\"3.3\" fill=\"#16a34a\"/><text x=\"178\" y=\"110\" font-size=\"10\" font-weight=\"700\" fill=\"#16a34a\">(0, 0.5)</text></svg>"
+              }
+            }
+          ]
         }
       ]
     },
@@ -10508,6 +10624,38 @@
             {
               "explain": "Find the matching \\(y = -\\dfrac{2}{x}\\) for each of the four \\(x\\)-values.",
               "work": "\\((1, -2),\\ (-1, 2),\\ (2, -1),\\ (-2, 1)\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q23d",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "For the parabola \\(y = x^2 - 1\\) and the line \\(y = mx - 4\\), determine the exact value(s) of the gradient, \\(m\\), so that the line is tangent to the parabola.",
+          "options": [
+            "\\(m = \\pm 2\\sqrt{3}\\)",
+            "\\(m = \\pm\\sqrt{12}\\text{ only } (+2\\sqrt{3})\\)",
+            "\\(m = \\pm 2\\sqrt{5}\\)",
+            "\\(m = \\pm\\sqrt{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Equate \\(x^2 - 1 = mx - 4\\) to get \\(x^2 - mx + 3 = 0\\). For tangency (one point of contact), set the discriminant \\(\\Delta = 0\\)!",
+          "keyPoints": [
+            {
+              "text": "line is tangent to the parabola",
+              "note": "Tangency means \\(\\Delta = b^2 - 4ac = 0\\) for \\(x^2 - mx + 3 = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Equate the two equations and rearrange to zero.",
+              "work": "\\(x^2 - 1 = mx - 4 \\implies x^2 - mx + 3 = 0\\)"
+            },
+            {
+              "explain": "Set the discriminant \\(\\Delta = 0\\) for tangency and solve for \\(m\\).",
+              "work": "\\((-m)^2 - 4(1)(3) = 0 \\implies m^2 = 12 \\implies m = \\pm\\sqrt{12} = \\pm 2\\sqrt{3}\\)"
             }
           ]
         }

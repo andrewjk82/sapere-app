@@ -3326,6 +3326,96 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 330 180\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:320px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"145,112 265,112 265,146 145,146\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><polygon points=\"68,42 188,42 265,112 145,112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><polygon points=\"68,42 145,112 145,146 68,76\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><text x=\"98\" y=\"130\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">15 cm</text><text x=\"205\" y=\"166\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">12 cm</text><text x=\"275\" y=\"134\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">4 cm</text></svg>"
           }
+        },
+        {
+          "id": "girr2020-y10-q21j",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Convert \\(0.0003\\text{ km}^2\\) to \\(\\text{cm}^2\\).",
+          "options": [
+            "\\(3\\,000\\,000\\text{ cm}^2\\)",
+            "\\(300\\,000\\text{ cm}^2\\)",
+            "\\(30\\,000\\text{ cm}^2\\)",
+            "\\(30\\,000\\,000\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(1\\text{ km} = 1000\\text{ m} = 100\\,000\\text{ cm} = 10^5\\text{ cm}\\), so \\(1\\text{ km}^2 = (10^5)^2 = 10^{10}\\text{ cm}^2\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(0.0003\\text{ km}^2\\) to \\(\\text{cm}^2\\)",
+              "note": "Multiply by \\(1000^2 \\times 100^2 = 10^{10}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply by \\(1000^2\\) (to \\(\\text{m}^2\\)) and then by \\(100^2\\) (to \\(\\text{cm}^2\\)).",
+              "work": "\\(0.0003 \\times 10^{10} = 3 \\times 10^6 = 3\\,000\\,000\\text{ cm}^2\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q21k",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "A cone has a radius of \\(10\\text{ cm}\\). It has a volume of \\(1000\\text{ cm}^3\\). Calculate the height of the cone correct to one decimal place.",
+          "options": [
+            "\\(9.5\\text{ cm}\\)",
+            "\\(3.2\\text{ cm}\\)",
+            "\\(30.0\\text{ cm}\\)",
+            "\\(10.6\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(V = 1000\\) and \\(r = 10\\) into \\(V = \\dfrac{1}{3}\\pi r^2 h\\) and solve for \\(h\\).",
+          "keyPoints": [
+            {
+              "text": "height of the cone correct to one decimal place",
+              "note": "\\(1000 = \\dfrac{1}{3}\\pi(10^2)h \\implies h = \\dfrac{30}{\\pi}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute into \\(V = \\dfrac{1}{3}\\pi r^2 h\\) and isolate \\(h\\).",
+              "work": "\\(1000 = \\dfrac{1}{3}\\pi(100)h \\implies h = \\dfrac{3000}{100\\pi} = \\dfrac{30}{\\pi} \\approx 9.549 \\approx 9.5\\text{ cm}\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q22dii",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "A hemisphere of radius \\(5\\text{ cm}\\) sits on a cone of height \\(10\\text{ cm}\\). Find the exact slant height of the cone, in surd form.",
+          "options": [
+            "\\(5\\sqrt{5}\\text{ cm}\\)",
+            "\\(\\sqrt{75}\\text{ cm}\\)",
+            "\\(5\\sqrt{3}\\text{ cm}\\)",
+            "\\(15\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use Pythagoras’ theorem with \\(r = 5\\) and \\(h = 10\\), then simplify \\(\\sqrt{125} = \\sqrt{25 \\times 5}\\).",
+          "keyPoints": [
+            {
+              "text": "exact slant height of the cone, in surd form",
+              "note": "\\(l = \\sqrt{10^2 + 5^2} = \\sqrt{125} = 5\\sqrt{5}\\text{ cm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply Pythagoras’ theorem and simplify the surd.",
+              "work": "\\(l = \\sqrt{10^2 + 5^2} = \\sqrt{125} = 5\\sqrt{5}\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 300 188\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:280px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><path d=\"M 105 72 A 50 50 0 0 1 205 72\" fill=\"#bfdbfe\" fill-opacity=\"0.45\" stroke=\"#2563eb\" stroke-width=\"1.9\"/><ellipse cx=\"155\" cy=\"72\" rx=\"50\" ry=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"105\" y1=\"72\" x2=\"155\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"205\" y1=\"72\" x2=\"155\" y2=\"172\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><line x1=\"155\" y1=\"72\" x2=\"205\" y2=\"72\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"155\" y1=\"72\" x2=\"155\" y2=\"172\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/><text x=\"180\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">r = 5</text><text x=\"184\" y=\"138\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">l = 5√5</text><line x1=\"88\" y1=\"74\" x2=\"88\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"80\" y=\"126\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\">10 cm</text><line x1=\"230\" y1=\"24\" x2=\"230\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"238\" y=\"102\" font-size=\"11.5\" font-weight=\"600\">15 cm</text></svg>"
+              }
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 300 188\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:280px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><path d=\"M 105 72 A 50 50 0 0 1 205 72\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><ellipse cx=\"155\" cy=\"72\" rx=\"50\" ry=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"105\" y1=\"72\" x2=\"155\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"205\" y1=\"72\" x2=\"155\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"88\" y1=\"74\" x2=\"88\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"80\" y=\"126\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\">10 cm</text><line x1=\"230\" y1=\"24\" x2=\"230\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"238\" y=\"102\" font-size=\"11.5\" font-weight=\"600\">15 cm</text></svg>"
+          }
         }
       ]
     },
@@ -4392,6 +4482,78 @@
           ],
           "figure": {
             "svg": "<svg viewBox=\"0 0 280 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:240px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"98\" y1=\"42\" x2=\"98\" y2=\"210\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"182\" y1=\"42\" x2=\"182\" y2=\"210\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><ellipse cx=\"140\" cy=\"42\" rx=\"42\" ry=\"11\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><ellipse cx=\"140\" cy=\"210\" rx=\"42\" ry=\"11\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"140\" cy=\"84\" r=\"42\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><circle cx=\"140\" cy=\"168\" r=\"42\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"140\" y1=\"18\" x2=\"140\" y2=\"38\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><line x1=\"142\" y1=\"24\" x2=\"180\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"161\" y=\"16\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">r</text><line x1=\"194\" y1=\"42\" x2=\"212\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><line x1=\"194\" y1=\"210\" x2=\"212\" y2=\"210\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><line x1=\"204\" y1=\"45\" x2=\"204\" y2=\"207\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"218\" y=\"130\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">4r</text></svg>"
+          }
+        },
+        {
+          "id": "girr2020-y10-q22di",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "A hemisphere sits on a cone and two height measurements are given as shown (cone height \\(10\\text{ cm}\\), total height \\(15\\text{ cm}\\)). Find the radius of the hemisphere.",
+          "options": [
+            "\\(5\\text{ cm}\\)",
+            "\\(10\\text{ cm}\\)",
+            "\\(7.5\\text{ cm}\\)",
+            "\\(2.5\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "The height of a hemisphere equals its radius! Subtract the cone height (\\(10\\text{ cm}\\)) from the total height (\\(15\\text{ cm}\\)).",
+          "keyPoints": [
+            {
+              "text": "radius of the hemisphere",
+              "note": "Hemisphere height \\(= r = 15 - 10 = 5\\text{ cm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract the cone height from the total height.",
+              "work": "\\(r = 15 - 10 = 5\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 300 188\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:280px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><path d=\"M 105 72 A 50 50 0 0 1 205 72\" fill=\"#bfdbfe\" fill-opacity=\"0.45\" stroke=\"#2563eb\" stroke-width=\"1.9\"/><ellipse cx=\"155\" cy=\"72\" rx=\"50\" ry=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"105\" y1=\"72\" x2=\"155\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"205\" y1=\"72\" x2=\"155\" y2=\"172\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><line x1=\"155\" y1=\"72\" x2=\"205\" y2=\"72\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"155\" y1=\"72\" x2=\"155\" y2=\"172\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/><text x=\"180\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">r = 5</text><text x=\"184\" y=\"138\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">l = 5√5</text><line x1=\"88\" y1=\"74\" x2=\"88\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"80\" y=\"126\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\">10 cm</text><line x1=\"230\" y1=\"24\" x2=\"230\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"238\" y=\"102\" font-size=\"11.5\" font-weight=\"600\">15 cm</text></svg>"
+              }
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 300 188\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:280px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><path d=\"M 105 72 A 50 50 0 0 1 205 72\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><ellipse cx=\"155\" cy=\"72\" rx=\"50\" ry=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"105\" y1=\"72\" x2=\"155\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"205\" y1=\"72\" x2=\"155\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"88\" y1=\"74\" x2=\"88\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"80\" y=\"126\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\">10 cm</text><line x1=\"230\" y1=\"24\" x2=\"230\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"238\" y=\"102\" font-size=\"11.5\" font-weight=\"600\">15 cm</text></svg>"
+          }
+        },
+        {
+          "id": "girr2020-y10-q22diii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "A hemisphere of radius \\(5\\text{ cm}\\) sits on a cone of height \\(10\\text{ cm}\\) (slant height \\(5\\sqrt{5}\\text{ cm}\\)). Find the surface area of the solid, correct to 1 decimal place.",
+          "options": [
+            "\\(332.7\\text{ cm}^2\\)",
+            "\\(411.2\\text{ cm}^2\\)",
+            "\\(489.8\\text{ cm}^2\\)",
+            "\\(254.2\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Only the OUTER surfaces count: curved hemisphere (\\(2\\pi r^2\\)) + curved cone (\\(\\pi r l\\)). Do NOT include the hidden interior circular join!",
+          "keyPoints": [
+            {
+              "text": "surface area of the solid, correct to 1 decimal place",
+              "note": "\\(SA = 2\\pi r^2 + \\pi r l\\) (no interior base circle)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the curved surface area of the hemisphere and the curved surface area of the cone.",
+              "work": "\\(SA = 2\\pi r^2 + \\pi r l = 2\\pi(5^2) + \\pi(5)(5\\sqrt{5}) = 50\\pi + 25\\sqrt{5}\\,\\pi\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 300 188\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:280px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><path d=\"M 105 72 A 50 50 0 0 1 205 72\" fill=\"#bfdbfe\" fill-opacity=\"0.45\" stroke=\"#2563eb\" stroke-width=\"1.9\"/><ellipse cx=\"155\" cy=\"72\" rx=\"50\" ry=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"105\" y1=\"72\" x2=\"155\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"205\" y1=\"72\" x2=\"155\" y2=\"172\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><line x1=\"155\" y1=\"72\" x2=\"205\" y2=\"72\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"155\" y1=\"72\" x2=\"155\" y2=\"172\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/><text x=\"180\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">r = 5</text><text x=\"184\" y=\"138\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">l = 5√5</text><line x1=\"88\" y1=\"74\" x2=\"88\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"80\" y=\"126\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\">10 cm</text><line x1=\"230\" y1=\"24\" x2=\"230\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"238\" y=\"102\" font-size=\"11.5\" font-weight=\"600\">15 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Evaluate and round to 1 decimal place.",
+              "work": "\\(SA \\approx 157.08 + 175.62 = 332.7\\text{ cm}^2\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 300 188\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:280px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><path d=\"M 105 72 A 50 50 0 0 1 205 72\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><ellipse cx=\"155\" cy=\"72\" rx=\"50\" ry=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"105\" y1=\"72\" x2=\"155\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"205\" y1=\"72\" x2=\"155\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"88\" y1=\"74\" x2=\"88\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"80\" y=\"126\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\">10 cm</text><line x1=\"230\" y1=\"24\" x2=\"230\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"238\" y=\"102\" font-size=\"11.5\" font-weight=\"600\">15 cm</text></svg>"
           }
         }
       ]

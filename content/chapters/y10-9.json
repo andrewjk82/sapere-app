@@ -4473,6 +4473,38 @@
               "work": "\\(4p^0 = 4 \\times p^0 = 4 \\times 1 = 4\\)"
             }
           ]
+        },
+        {
+          "id": "girr2020-y10-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "The exact value of \\(\\dfrac{3^{3x} \\times 8^x}{2^{3x} \\times 27^x}\\) is:",
+          "options": [
+            "\\(1\\)",
+            "\\(\\dfrac{3}{2}\\)",
+            "\\(\\dfrac{27}{8}\\)",
+            "\\(\\left(\\dfrac{3}{2}\\right)^{3x}\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite \\(8 = 2^3\\) and \\(27 = 3^3\\) so every factor has base \\(2\\) or \\(3\\), then cancel!",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{3^{3x} \\times 8^x}{2^{3x} \\times 27^x}\\)",
+              "note": "Convert \\(8^x = 2^{3x}\\) and \\(27^x = 3^{3x}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express \\(8\\) as \\(2^3\\) and \\(27\\) as \\(3^3\\).",
+              "work": "\\(\\dfrac{3^{3x} \\times (2^3)^x}{2^{3x} \\times (3^3)^x} = \\dfrac{3^{3x} \\times 2^{3x}}{2^{3x} \\times 3^{3x}}\\)"
+            },
+            {
+              "explain": "Cancel identical factors in numerator and denominator.",
+              "work": "\\(= 1\\)"
+            }
+          ]
         }
       ]
     },
@@ -6265,6 +6297,62 @@
               }
             }
           ]
+        },
+        {
+          "id": "girr2020-y10-q23ai",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "State the equation of the curve that would result if the curve \\(y = 2^x\\) was translated 2 units to the left.",
+          "options": [
+            "\\(y = 2^{x + 2}\\)",
+            "\\(y = 2^{x - 2}\\)",
+            "\\(y = 2^x + 2\\)",
+            "\\(y = 2^x - 2\\)"
+          ],
+          "answer": 0,
+          "hint": "Translating 2 units to the LEFT replaces \\(x\\) with \\(x + 2\\).",
+          "keyPoints": [
+            {
+              "text": "translated 2 units to the left",
+              "note": "Replace \\(x\\) with \\(x + 2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Replace \\(x\\) with \\(x + 2\\) to shift left by 2 units.",
+              "work": "\\(y = 2^{x + 2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q23aii",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "State the equation of the curve that would result if the curve \\(y = 2^x\\) was reflected in the \\(y\\)-axis and translated 2 units up.",
+          "options": [
+            "\\(y = 2^{-x} + 2\\)",
+            "\\(y = -2^x + 2\\)",
+            "\\(y = 2^{-x} - 2\\)",
+            "\\(y = 2^{x + 2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Reflecting in the \\(y\\)-axis replaces \\(x\\) with \\(-x\\), and translating 2 units up adds \\(+2\\) to the equation.",
+          "keyPoints": [
+            {
+              "text": "reflected in the \\(y\\)-axis and translated 2 units up",
+              "note": "Replace \\(x \\to -x\\), then add \\(2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply \\(x \\to -x\\) for \\(y\\)-axis reflection, then add \\(2\\) for the upward shift.",
+              "work": "\\(y = 2^x \\to y = 2^{-x} \\to y = 2^{-x} + 2\\)"
+            }
+          ]
         }
       ]
     },
@@ -7341,6 +7429,34 @@
             {
               "explain": "Equate the exponents and solve for \\(x\\).",
               "work": "\\(4x + 6 = 3x + 15 \\implies x = 9\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q21h",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Solve the exponential equation for \\(x\\): \\(11^{x - 5} = \\dfrac{1}{121}\\).",
+          "options": [
+            "\\(x = 3\\)",
+            "\\(x = 7\\)",
+            "\\(x = -3\\)",
+            "\\(x = 2\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(\\dfrac{1}{121} = 11^{-2}\\), then equate exponents: \\(x - 5 = -2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(11^{x - 5} = \\dfrac{1}{121}\\)",
+              "note": "Rewrite \\(\\dfrac{1}{121} = 11^{-2}\\) and equate indices."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express both sides with base \\(11\\) and equate exponents.",
+              "work": "\\(11^{x - 5} = 11^{-2} \\implies x - 5 = -2 \\implies x = 3\\)"
             }
           ]
         }

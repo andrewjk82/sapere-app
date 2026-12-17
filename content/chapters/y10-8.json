@@ -2828,6 +2828,41 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 186\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><rect x=\"95\" y=\"35\" width=\"130\" height=\"130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"95\" y1=\"135\" x2=\"125\" y2=\"35\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"125\" y1=\"35\" x2=\"225\" y2=\"65\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"89\" y1=\"150\" x2=\"101\" y2=\"150\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"29\" x2=\"110\" y2=\"41\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"219\" y1=\"50\" x2=\"231\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"84\" y=\"34\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"234\" y=\"34\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">C</text><text x=\"234\" y=\"172\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">D</text><text x=\"84\" y=\"172\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"84\" y=\"138\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">P</text><text x=\"128\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">Q</text><text x=\"236\" y=\"70\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">R</text></svg>"
           }
+        },
+        {
+          "id": "girr2020-y10-q14",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "The diagram shows four triangles labelled I, II, III and IV. Which statement is true?",
+          "options": [
+            "Triangle I is congruent to triangle II.",
+            "Triangle I is congruent to triangle IV and triangle II is congruent to triangle III.",
+            "Triangle I is congruent to triangle III.",
+            "Triangle I is congruent to triangle II and triangle III is congruent to triangle IV."
+          ],
+          "answer": 1,
+          "hint": "Compare the hypotenuse of each right triangle: II and III share the exact same hypotenuse and have equal ticked legs (RHS!). Follow the chain of equal legs to compare I and IV too.",
+          "keyPoints": [
+            {
+              "text": "four triangles labelled I, II, III and IV",
+              "note": "Use RHS: II and III share a hypotenuse and have equal ticked sides; their remaining legs are equal, which become the hypotenuses of I and IV!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Triangles II and III are both right-angled, share a common hypotenuse, and have equal marked legs, so \\(\\triangle\\text{II} \\equiv \\triangle\\text{III}\\) (RHS).",
+              "work": "\\(\\triangle\\text{II} \\equiv \\triangle\\text{III} \\text{ (RHS)}\\)"
+            },
+            {
+              "explain": "Therefore their other legs are equal — and those legs are the hypotenuses of right triangles I and IV! Since I and IV also have equal marked legs, \\(\\triangle\\text{I} \\equiv \\triangle\\text{IV}\\) (RHS).",
+              "work": "\\(\\triangle\\text{I} \\equiv \\triangle\\text{IV} \\text{ (RHS)}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 280 195\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:260px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <!-- O=(150,122), P0=(92,162), P1=(56,102), P2=(78,34), P3=(144,24), P4=(200,66) -->\n  <polygon points=\"150,122 92,162 56,102\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/>\n  <polygon points=\"150,122 56,102 78,34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/>\n  <polygon points=\"150,122 78,34 144,24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/>\n  <polygon points=\"150,122 144,24 200,66\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/>\n  <!-- Equal outer side ticks on P0-P1, P1-P2, P2-P3, P3-P4 -->\n  <line x1=\"69\" y1=\"136\" x2=\"79\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <line x1=\"62\" y1=\"67\" x2=\"72\" y2=\"70\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <line x1=\"110\" y1=\"24\" x2=\"112\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <line x1=\"176\" y1=\"40\" x2=\"168\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <!-- Right angle marks: I at P0, II at P1, III at P3, IV at P4 -->\n  <rect x=\"90\" y=\"148\" width=\"9\" height=\"9\" transform=\"rotate(-34 92 162)\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"58\" y=\"92\" width=\"9\" height=\"9\" transform=\"rotate(14 56 102)\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"135\" y=\"25\" width=\"9\" height=\"9\" transform=\"rotate(5 144 24)\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <rect x=\"188\" y=\"64\" width=\"9\" height=\"9\" transform=\"rotate(-40 200 66)\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <text x=\"102\" y=\"134\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">I</text>\n  <text x=\"92\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">II</text>\n  <text x=\"120\" y=\"64\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">III</text>\n  <text x=\"166\" y=\"76\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">IV</text>\n</svg>"
+          }
         }
       ]
     },
@@ -4417,6 +4452,44 @@
           ],
           "figure": {
             "svg": "<svg viewBox=\"0 0 330 180\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:320px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"125,36 55,148 285,148\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"189\" y1=\"81\" x2=\"147\" y2=\"148\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polyline points=\"84,96 91,91 92,100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"162,119 169,114 170,123\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"76\" y=\"88\" text-anchor=\"end\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">15</text><text x=\"156\" y=\"114\" text-anchor=\"end\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">9</text><text x=\"164\" y=\"54\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">b</text><text x=\"246\" y=\"108\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">15</text><text x=\"102\" y=\"166\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">10</text><text x=\"216\" y=\"166\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">c</text></svg>"
+          }
+        },
+        {
+          "id": "girr2020-y10-q15",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "What is the value of \\(x\\)?",
+          "options": [
+            "\\(8\\)",
+            "\\(9\\)",
+            "\\(14\\)",
+            "\\(18\\)"
+          ],
+          "answer": 2,
+          "hint": "The two right triangles are similar. Remember the base of the LARGE triangle is \\(9 + 12 = 21\\), NOT \\(12\\)!",
+          "keyPoints": [
+            {
+              "text": "value of \\(x\\)",
+              "note": "Set up \\(\\dfrac{x}{6} = \\dfrac{9 + 12}{9} = \\dfrac{21}{9}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match corresponding sides in the large and small similar right triangles (full base \\(= 9 + 12 = 21\\)).",
+              "work": "\\(\\dfrac{x}{6} = \\dfrac{9 + 12}{9} = \\dfrac{21}{9} = \\dfrac{7}{3}\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 300 174\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:290px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"45,140 255,140 255,36\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"135\" y1=\"140\" x2=\"135\" y2=\"95.4\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><rect x=\"125\" y=\"130\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"245\" y=\"130\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"255\" y1=\"36\" x2=\"255\" y2=\"140\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><text x=\"90\" y=\"158\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">9</text><text x=\"195\" y=\"158\" text-anchor=\"middle\" font-size=\"12.5\">12</text><text x=\"144\" y=\"122\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">6</text><text x=\"266\" y=\"92\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply both sides by \\(6\\).",
+              "work": "\\(x = 6 \\times \\dfrac{7}{3} = 14\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 300 174\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:290px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"45,140 255,140 255,36\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"135\" y1=\"140\" x2=\"135\" y2=\"95.4\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"125\" y=\"130\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"245\" y=\"130\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"90\" y=\"158\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">9</text><text x=\"195\" y=\"158\" text-anchor=\"middle\" font-size=\"12.5\">12</text><text x=\"144\" y=\"122\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">6</text><text x=\"266\" y=\"92\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x</text></svg>"
           }
         }
       ]
