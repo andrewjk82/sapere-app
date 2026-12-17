@@ -3177,6 +3177,155 @@
               "work": "\\(t = \\dfrac{37\\,500}{500} = 75\\text{ minutes (1 hour 15 minutes)}\\)"
             }
           ]
+        },
+        {
+          "id": "ebhs2007-y10-s2q6a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "A cone has a diameter of 12 cm and a height of 8 cm. Find the slant height \\(s\\).",
+          "options": [
+            "\\(10\\text{ cm}\\)",
+            "\\(14.4\\text{ cm}\\)",
+            "\\(6\\text{ cm}\\)",
+            "\\(20\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Halve the diameter first to get the radius \\(r = 6\\text{ cm}\\), then use Pythagoras’ theorem with \\(r = 6\\) and \\(h = 8\\).",
+          "keyPoints": [
+            {
+              "text": "diameter of 12 cm",
+              "note": "Radius \\(r = \\dfrac{12}{2} = 6\\text{ cm}\\), NOT \\(12\\text{ cm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the radius \\(r\\) by halving the diameter.",
+              "work": "\\(r = \\dfrac{12}{2} = 6\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 320 196\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><ellipse cx=\"160\" cy=\"140\" rx=\"68\" ry=\"20\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"92\" y1=\"140\" x2=\"160\" y2=\"28\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"228\" y1=\"140\" x2=\"160\" y2=\"28\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"28\" x2=\"160\" y2=\"140\" stroke=\"#2563eb\" stroke-width=\"2.3\" stroke-dasharray=\"4,3\"/><line x1=\"160\" y1=\"140\" x2=\"228\" y2=\"140\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><rect x=\"160\" y=\"130\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"196\" y=\"154\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#16a34a\">r = 6 cm</text><line x1=\"92\" y1=\"164\" x2=\"92\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"228\" y1=\"164\" x2=\"228\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"92\" y1=\"176\" x2=\"132\" y2=\"176\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"188\" y1=\"176\" x2=\"228\" y2=\"176\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"160\" y=\"180\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"600\">12 cm</text><text x=\"154\" y=\"106\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">8 cm</text><text x=\"204\" y=\"84\" font-size=\"13.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">s = 10 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply Pythagoras’ theorem to the right-angled triangle formed by \\(r = 6\\), \\(h = 8\\), and slant height \\(s\\).",
+              "work": "\\(s^2 = 6^2 + 8^2 = 36 + 64 = 100 \\implies s = 10\\text{ cm}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 320 196\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><ellipse cx=\"160\" cy=\"140\" rx=\"68\" ry=\"20\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"92\" y1=\"140\" x2=\"160\" y2=\"28\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"228\" y1=\"140\" x2=\"160\" y2=\"28\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"160\" y1=\"28\" x2=\"160\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"92\" y1=\"164\" x2=\"92\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"228\" y1=\"164\" x2=\"228\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"92\" y1=\"176\" x2=\"132\" y2=\"176\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"188\" y1=\"176\" x2=\"228\" y2=\"176\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"160\" y=\"180\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"600\">12 cm</text><text x=\"154\" y=\"106\" text-anchor=\"end\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">8 cm</text><text x=\"204\" y=\"84\" font-size=\"13.5\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">s</text></svg>"
+          }
+        },
+        {
+          "id": "ebhs2007-y10-s2q6b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "A cone has a diameter of 12 cm and a height of 8 cm (slant height \\(s = 10\\text{ cm}\\)). Find the total surface area of the cone, to two decimal places.",
+          "options": [
+            "\\(301.59\\text{ cm}^2\\)",
+            "\\(188.50\\text{ cm}^2\\)",
+            "\\(603.19\\text{ cm}^2\\)",
+            "\\(263.89\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Total surface area of a closed cone = circular base (\\(\\pi r^2\\)) + curved surface (\\(\\pi r s\\)) with \\(r = 6\\) and \\(s = 10\\).",
+          "keyPoints": [
+            {
+              "text": "total surface area of the cone",
+              "note": "Use \\(TSA = \\pi r^2 + \\pi r s\\) with \\(r = 6\\) and \\(s = 10\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the total surface area formula for a cone and substitute \\(r = 6\\) and \\(s = 10\\).",
+              "work": "\\(TSA = \\pi r^2 + \\pi r s = \\pi(6^2) + \\pi(6)(10)\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 320 196\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><ellipse cx=\"160\" cy=\"140\" rx=\"68\" ry=\"20\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"92\" y1=\"140\" x2=\"160\" y2=\"28\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"228\" y1=\"140\" x2=\"160\" y2=\"28\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"28\" x2=\"160\" y2=\"140\" stroke=\"#2563eb\" stroke-width=\"2.3\" stroke-dasharray=\"4,3\"/><line x1=\"160\" y1=\"140\" x2=\"228\" y2=\"140\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><rect x=\"160\" y=\"130\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"196\" y=\"154\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#16a34a\">r = 6 cm</text><line x1=\"92\" y1=\"164\" x2=\"92\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"228\" y1=\"164\" x2=\"228\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"92\" y1=\"176\" x2=\"132\" y2=\"176\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"188\" y1=\"176\" x2=\"228\" y2=\"176\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"160\" y=\"180\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"600\">12 cm</text><text x=\"154\" y=\"106\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">8 cm</text><text x=\"204\" y=\"84\" font-size=\"13.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">s = 10 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Combine the terms and evaluate to 2 decimal places.",
+              "work": "\\(TSA = 36\\pi + 60\\pi = 96\\pi \\approx 301.59\\text{ cm}^2\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 320 196\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><ellipse cx=\"160\" cy=\"140\" rx=\"68\" ry=\"20\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"92\" y1=\"140\" x2=\"160\" y2=\"28\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"228\" y1=\"140\" x2=\"160\" y2=\"28\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"160\" y1=\"28\" x2=\"160\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"92\" y1=\"164\" x2=\"92\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"228\" y1=\"164\" x2=\"228\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"92\" y1=\"176\" x2=\"132\" y2=\"176\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"188\" y1=\"176\" x2=\"228\" y2=\"176\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"160\" y=\"180\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"600\">12 cm</text><text x=\"154\" y=\"106\" text-anchor=\"end\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">8 cm</text><text x=\"204\" y=\"84\" font-size=\"13.5\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">s</text></svg>"
+          }
+        },
+        {
+          "id": "ebhs2007-y10-s2q6c",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "A cone has a diameter of 12 cm and a height of 8 cm. Find the volume of the cone, correct to 2 decimal places.",
+          "options": [
+            "\\(301.59\\text{ cm}^3\\)",
+            "\\(904.78\\text{ cm}^3\\)",
+            "\\(376.99\\text{ cm}^3\\)",
+            "\\(1206.37\\text{ cm}^3\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(V = \\dfrac{1}{3}\\pi r^2 h\\) with radius \\(r = 6\\text{ cm}\\) and perpendicular height \\(h = 8\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "volume of the cone",
+              "note": "Use \\(V = \\dfrac{1}{3}\\pi r^2 h\\) with \\(r = 6\\) and \\(h = 8\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(r = 6\\) and \\(h = 8\\) into the cone volume formula.",
+              "work": "\\(V = \\dfrac{1}{3}\\pi r^2 h = \\dfrac{1}{3} \\times \\pi \\times 6^2 \\times 8\\)"
+            },
+            {
+              "explain": "Simplify and round to 2 decimal places.",
+              "work": "\\(V = \\dfrac{1}{3} \\times \\pi \\times 288 = 96\\pi \\approx 301.59\\text{ cm}^3\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 320 196\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><ellipse cx=\"160\" cy=\"140\" rx=\"68\" ry=\"20\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"92\" y1=\"140\" x2=\"160\" y2=\"28\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"228\" y1=\"140\" x2=\"160\" y2=\"28\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"160\" y1=\"28\" x2=\"160\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"92\" y1=\"164\" x2=\"92\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"228\" y1=\"164\" x2=\"228\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"92\" y1=\"176\" x2=\"132\" y2=\"176\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"188\" y1=\"176\" x2=\"228\" y2=\"176\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"160\" y=\"180\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"600\">12 cm</text><text x=\"154\" y=\"106\" text-anchor=\"end\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">8 cm</text><text x=\"204\" y=\"84\" font-size=\"13.5\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">s</text></svg>"
+          }
+        },
+        {
+          "id": "ebhs2007-y10-s2q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Find the surface area of the box whose dimensions are shown in the figure below.",
+          "options": [
+            "\\(576\\text{ cm}^2\\)",
+            "\\(720\\text{ cm}^2\\)",
+            "\\(288\\text{ cm}^2\\)",
+            "\\(540\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "A rectangular prism has 3 pairs of identical faces: \\(SA = 2(lb + lh + bh)\\) with \\(15\\text{ cm}\\), \\(12\\text{ cm}\\), and \\(4\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "surface area of the box",
+              "note": "Use \\(SA = 2(lb + lh + bh)\\) — do not confuse with volume \\(lbh = 720\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area of each of the three distinct face pairs (top/bottom, front/back, left/right).",
+              "work": "\\(15 \\times 12 = 180,\\quad 15 \\times 4 = 60,\\quad 12 \\times 4 = 48\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 330 180\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:320px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"145,112 265,112 265,146 145,146\" fill=\"#fecaca\" fill-opacity=\"0.45\"/><polygon points=\"68,42 188,42 265,112 145,112\" fill=\"#bfdbfe\" fill-opacity=\"0.45\"/><polygon points=\"68,42 145,112 145,146 68,76\" fill=\"#bbf7d0\" fill-opacity=\"0.45\"/><polygon points=\"145,112 265,112 265,146 145,146\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><polygon points=\"68,42 188,42 265,112 145,112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><polygon points=\"68,42 145,112 145,146 68,76\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><text x=\"98\" y=\"130\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"700\" fill=\"#16a34a\">15 cm</text><text x=\"205\" y=\"166\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">12 cm</text><text x=\"275\" y=\"134\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">4 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Sum the three areas and double for all 6 faces.",
+              "work": "\\(SA = 2(180 + 60 + 48) = 2 \\times 288 = 576\\text{ cm}^2\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 330 180\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:320px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"145,112 265,112 265,146 145,146\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><polygon points=\"68,42 188,42 265,112 145,112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><polygon points=\"68,42 145,112 145,146 68,76\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><text x=\"98\" y=\"130\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">15 cm</text><text x=\"205\" y=\"166\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">12 cm</text><text x=\"275\" y=\"134\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">4 cm</text></svg>"
+          }
         }
       ]
     },
@@ -4140,6 +4289,110 @@
               "work": "\\(V = \\dfrac{4}{3}\\pi (3)^3 = \\dfrac{4}{3}\\pi (27) = 36\\pi\\text{ cm}^3\\)"
             }
           ]
+        },
+        {
+          "id": "ebhs2007-y10-s2q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Find the surface area of the following closed hemisphere, correct to 2 decimal places.",
+          "options": [
+            "\\(603.19\\text{ cm}^2\\)",
+            "\\(402.12\\text{ cm}^2\\)",
+            "\\(804.25\\text{ cm}^2\\)",
+            "\\(201.06\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "A CLOSED hemisphere includes both the curved half-sphere (\\(2\\pi r^2\\)) AND the flat circular top (\\(\\pi r^2\\)), giving \\(3\\pi r^2\\).",
+          "keyPoints": [
+            {
+              "text": "closed hemisphere",
+              "note": "Closed means include the flat circular lid: \\(SA = 2\\pi r^2 + \\pi r^2 = 3\\pi r^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Combine the curved surface area (half of \\(4\\pi r^2\\)) and the flat circular base (\\(\\pi r^2\\)).",
+              "work": "\\(SA = \\dfrac{1}{2}(4\\pi r^2) + \\pi r^2 = 3\\pi r^2\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><path d=\"M 80 68 A 80 80 0 0 0 240 68 Z\" fill=\"#bfdbfe\" fill-opacity=\"0.4\"/><ellipse cx=\"160\" cy=\"68\" rx=\"80\" ry=\"20\" fill=\"#fecaca\" fill-opacity=\"0.5\"/><path d=\"M 80 68 A 80 80 0 0 0 240 68\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><ellipse cx=\"160\" cy=\"68\" rx=\"80\" ry=\"20\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.9\"/><line x1=\"160\" y1=\"68\" x2=\"240\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-dasharray=\"3,2\"/><circle cx=\"160\" cy=\"68\" r=\"2.6\" fill=\"#1e293b\"/><text x=\"200\" y=\"62\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">8 cm</text><text x=\"160\" y=\"168\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">Curved (2πr²) + Top circle (πr²) = 3πr²</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(r = 8\\text{ cm}\\) and round to 2 decimal places.",
+              "work": "\\(SA = 3 \\times \\pi \\times 8^2 = 192\\pi \\approx 603.19\\text{ cm}^2\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 320 162\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><path d=\"M 80 68 A 80 80 0 0 0 240 68\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><ellipse cx=\"160\" cy=\"68\" rx=\"80\" ry=\"20\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"160\" y1=\"68\" x2=\"240\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-dasharray=\"3,2\"/><circle cx=\"160\" cy=\"68\" r=\"2.6\" fill=\"#1e293b\"/><text x=\"200\" y=\"62\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">8 cm</text></svg>"
+          }
+        },
+        {
+          "id": "ebhs2007-y10-s3q2a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Two solid spherical balls are inscribed in a cylinder which has a radius of \\(r\\text{ cm}\\) and a height of \\(4r\\text{ cm}\\), as shown in the following diagram. Find the volume of the cylinder in terms of \\(\\pi\\) and \\(r\\).",
+          "options": [
+            "\\(4\\pi r^3\\text{ cm}^3\\)",
+            "\\(2\\pi r^3\\text{ cm}^3\\)",
+            "\\(4\\pi r^2\\text{ cm}^3\\)",
+            "\\(\\dfrac{4}{3}\\pi r^3\\text{ cm}^3\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute radius \\(r\\) and height \\(h = 4r\\) into the cylinder volume formula \\(V = \\pi r^2 h\\).",
+          "keyPoints": [
+            {
+              "text": "volume of the cylinder in terms of \\(\\pi\\) and \\(r\\)",
+              "note": "Use \\(V = \\pi r^2 h\\) with \\(h = 4r\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(h = 4r\\) into \\(V_{\\text{cylinder}} = \\pi r^2 h\\).",
+              "work": "\\(V_{\\text{cylinder}} = \\pi r^2 (4r) = 4\\pi r^3\\text{ cm}^3\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 280 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:240px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><rect x=\"98\" y=\"42\" width=\"84\" height=\"168\" fill=\"#bfdbfe\" fill-opacity=\"0.35\"/><circle cx=\"140\" cy=\"84\" r=\"42\" fill=\"#fecaca\" fill-opacity=\"0.55\"/><circle cx=\"140\" cy=\"168\" r=\"42\" fill=\"#fecaca\" fill-opacity=\"0.55\"/><line x1=\"98\" y1=\"42\" x2=\"98\" y2=\"210\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"182\" y1=\"42\" x2=\"182\" y2=\"210\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><ellipse cx=\"140\" cy=\"42\" rx=\"42\" ry=\"11\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><ellipse cx=\"140\" cy=\"210\" rx=\"42\" ry=\"11\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"140\" cy=\"84\" r=\"42\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.7\"/><circle cx=\"140\" cy=\"168\" r=\"42\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.7\"/><line x1=\"140\" y1=\"18\" x2=\"140\" y2=\"38\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><line x1=\"142\" y1=\"24\" x2=\"180\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"161\" y=\"16\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">r</text><line x1=\"194\" y1=\"42\" x2=\"212\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><line x1=\"194\" y1=\"210\" x2=\"212\" y2=\"210\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><line x1=\"204\" y1=\"45\" x2=\"204\" y2=\"207\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"218\" y=\"130\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">4r</text></svg>"
+              }
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 280 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:240px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"98\" y1=\"42\" x2=\"98\" y2=\"210\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"182\" y1=\"42\" x2=\"182\" y2=\"210\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><ellipse cx=\"140\" cy=\"42\" rx=\"42\" ry=\"11\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><ellipse cx=\"140\" cy=\"210\" rx=\"42\" ry=\"11\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"140\" cy=\"84\" r=\"42\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><circle cx=\"140\" cy=\"168\" r=\"42\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"140\" y1=\"18\" x2=\"140\" y2=\"38\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><line x1=\"142\" y1=\"24\" x2=\"180\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"161\" y=\"16\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">r</text><line x1=\"194\" y1=\"42\" x2=\"212\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><line x1=\"194\" y1=\"210\" x2=\"212\" y2=\"210\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><line x1=\"204\" y1=\"45\" x2=\"204\" y2=\"207\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"218\" y=\"130\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">4r</text></svg>"
+          }
+        },
+        {
+          "id": "ebhs2007-y10-s3q2b",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 7,
+          "stem": "Two solid spherical balls are inscribed in a cylinder which has a radius of \\(r\\text{ cm}\\) and a height of \\(4r\\text{ cm}\\), as shown in the following diagram. Show that the volume of the unused space in the cylinder is equal to the volume of one ball.",
+          "answer": "\\(V_{\\text{cylinder}} = 4\\pi r^3\\), \\(V_{\\text{ball}} = \\dfrac{4}{3}\\pi r^3\\). Therefore \\(V_{\\text{unused}} = 4\\pi r^3 - 2\\left(\\dfrac{4}{3}\\pi r^3\\right) = 4\\pi r^3 - \\dfrac{8}{3}\\pi r^3 = \\dfrac{4}{3}\\pi r^3 = V_{\\text{ball}}\\).",
+          "hint": "Subtract the volume of TWO spheres (\\(2 \\times \\dfrac{4}{3}\\pi r^3\\)) from the cylinder volume (\\(4\\pi r^3\\)) and simplify.",
+          "keyPoints": [
+            {
+              "text": "volume of the unused space in the cylinder",
+              "note": "Compute \\(V_{\\text{cylinder}} - 2 V_{\\text{sphere}}\\) and show it equals \\(\\dfrac{4}{3}\\pi r^3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the volume of one spherical ball of radius \\(r\\) and double it for two balls.",
+              "work": "\\(V_{\\text{ball}} = \\dfrac{4}{3}\\pi r^3 \\implies V_{\\text{two balls}} = 2 \\times \\dfrac{4}{3}\\pi r^3 = \\dfrac{8}{3}\\pi r^3\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 280 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:240px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><rect x=\"98\" y=\"42\" width=\"84\" height=\"168\" fill=\"#bfdbfe\" fill-opacity=\"0.35\"/><circle cx=\"140\" cy=\"84\" r=\"42\" fill=\"#fecaca\" fill-opacity=\"0.55\"/><circle cx=\"140\" cy=\"168\" r=\"42\" fill=\"#fecaca\" fill-opacity=\"0.55\"/><line x1=\"98\" y1=\"42\" x2=\"98\" y2=\"210\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"182\" y1=\"42\" x2=\"182\" y2=\"210\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><ellipse cx=\"140\" cy=\"42\" rx=\"42\" ry=\"11\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><ellipse cx=\"140\" cy=\"210\" rx=\"42\" ry=\"11\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"140\" cy=\"84\" r=\"42\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.7\"/><circle cx=\"140\" cy=\"168\" r=\"42\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.7\"/><line x1=\"140\" y1=\"18\" x2=\"140\" y2=\"38\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><line x1=\"142\" y1=\"24\" x2=\"180\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"161\" y=\"16\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">r</text><line x1=\"194\" y1=\"42\" x2=\"212\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><line x1=\"194\" y1=\"210\" x2=\"212\" y2=\"210\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><line x1=\"204\" y1=\"45\" x2=\"204\" y2=\"207\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"218\" y=\"130\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">4r</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract the volume of the two balls from the cylinder volume \\(4\\pi r^3 = \\dfrac{12}{3}\\pi r^3\\).",
+              "work": "\\(V_{\\text{unused}} = 4\\pi r^3 - \\dfrac{8}{3}\\pi r^3 = \\dfrac{12 - 8}{3}\\pi r^3 = \\dfrac{4}{3}\\pi r^3 = V_{\\text{ball}}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 280 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:240px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"98\" y1=\"42\" x2=\"98\" y2=\"210\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"182\" y1=\"42\" x2=\"182\" y2=\"210\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><ellipse cx=\"140\" cy=\"42\" rx=\"42\" ry=\"11\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><ellipse cx=\"140\" cy=\"210\" rx=\"42\" ry=\"11\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"140\" cy=\"84\" r=\"42\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><circle cx=\"140\" cy=\"168\" r=\"42\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"140\" y1=\"18\" x2=\"140\" y2=\"38\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><line x1=\"142\" y1=\"24\" x2=\"180\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"161\" y=\"16\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">r</text><line x1=\"194\" y1=\"42\" x2=\"212\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><line x1=\"194\" y1=\"210\" x2=\"212\" y2=\"210\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><line x1=\"204\" y1=\"45\" x2=\"204\" y2=\"207\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"218\" y=\"130\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\">4r</text></svg>"
+          }
         }
       ]
     },
@@ -4773,6 +5026,42 @@
             {
               "explain": "Multiply \\(400\\text{ mL}\\) by \\(k^2\\).",
               "work": "\\(\\text{Paint} = 400 \\times \\dfrac{25}{16} = 25 \\times 25 = 625\\text{ mL}\\)"
+            }
+          ]
+        },
+        {
+          "id": "ebhs2007-y10-s2q12",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "The ratio of the volume of two similar prisms, A and B, is \\(27 : 8\\). If the surface area of prism A is \\(45\\text{ cm}^2\\), find the surface area of prism B.",
+          "options": [
+            "\\(20\\text{ cm}^2\\)",
+            "\\(30\\text{ cm}^2\\)",
+            "\\(13.3\\text{ cm}^2\\)",
+            "\\(101.25\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Take the cube root of the volume ratio \\(27 : 8\\) to get the length ratio \\(3 : 2\\), then SQUARE it to get the surface area ratio \\(9 : 4\\).",
+          "keyPoints": [
+            {
+              "text": "ratio of the volume of two similar prisms, A and B, is \\(27 : 8\\)",
+              "note": "Volume ratio \\(k^3 = 27 : 8 \\implies\\) length ratio \\(k = 3 : 2 \\implies\\) area ratio \\(k^2 = 9 : 4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Take the cube root of the volume ratio to find the side-length scale factor.",
+              "work": "\\(\\text{Length ratio} = \\sqrt[3]{27} : \\sqrt[3]{8} = 3 : 2\\)"
+            },
+            {
+              "explain": "Square the length ratio to obtain the surface area ratio.",
+              "work": "\\(\\text{Surface area ratio} = 3^2 : 2^2 = 9 : 4\\)"
+            },
+            {
+              "explain": "Use the ratio \\(9 : 4\\) with \\(SA_A = 45\\text{ cm}^2\\) to find \\(SA_B\\).",
+              "work": "\\(SA_B = 45 \\times \\dfrac{4}{9} = 20\\text{ cm}^2\\)"
             }
           ]
         }

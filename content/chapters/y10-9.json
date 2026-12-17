@@ -4445,6 +4445,34 @@
               "work": "\\(2^{(3x + 4) - (2 + x)} = 2^{3x + 4 - 2 - x} = 2^{2x + 2}\\)"
             }
           ]
+        },
+        {
+          "id": "ebhs2007-y10-s1q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The answer to \\(4p^0\\) is:",
+          "options": [
+            "\\(4p\\)",
+            "\\(4\\)",
+            "\\(41\\)",
+            "\\(4 + p\\)"
+          ],
+          "answer": 1,
+          "hint": "The zero power applies ONLY to \\(p\\), not to \\(4\\). Recall \\(p^0 = 1\\) (for \\(p \\ne 0\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(4p^0\\)",
+              "note": "Means \\(4 \\times p^0 = 4 \\times 1\\), NOT \\((4p)^0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the zero index law \\(p^0 = 1\\) to the variable \\(p\\) only.",
+              "work": "\\(4p^0 = 4 \\times p^0 = 4 \\times 1 = 4\\)"
+            }
+          ]
         }
       ]
     },
@@ -4925,6 +4953,38 @@
             {
               "explain": "Rewrite \\(216 = 2.16 \\times 10^2\\) and combine powers of \\(10\\).",
               "work": "\\(2.16 \\times 10^2 \\times 10^{-9} = 2.16 \\times 10^{-7}\\)"
+            }
+          ]
+        },
+        {
+          "id": "ebhs2007-y10-s1q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The answer to \\(\\dfrac{(3.2 \\times 10^4) \\times (1.5 \\times 10^2)}{2.4 \\times 10^3}\\) is:",
+          "options": [
+            "\\(2 \\times 10^3\\)",
+            "\\(4.8 \\times 10^3\\)",
+            "\\(2 \\times 10^9\\)",
+            "\\(4.8 \\times 10^9\\)"
+          ],
+          "answer": 0,
+          "hint": "Handle the decimal numbers and the powers of 10 separately: \\(\\dfrac{3.2 \\times 1.5}{2.4}\\) and \\(10^{4 + 2 - 3}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{(3.2 \\times 10^4) \\times (1.5 \\times 10^2)}{2.4 \\times 10^3}\\)",
+              "note": "Multiply/divide coefficients and use index laws on \\(10^4 \\times 10^2 \\div 10^3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the numerator coefficients and add their powers of 10.",
+              "work": "\\((3.2 \\times 1.5) \\times 10^{4 + 2} = 4.8 \\times 10^6\\)"
+            },
+            {
+              "explain": "Divide the coefficient by \\(2.4\\) and subtract the exponent \\(3\\).",
+              "work": "\\(\\dfrac{4.8}{2.4} \\times 10^{6 - 3} = 2 \\times 10^3\\)"
             }
           ]
         }

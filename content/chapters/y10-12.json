@@ -3843,6 +3843,44 @@
               "work": "\\(\\dfrac{5}{\\sin 55^\\circ} \\approx \\dfrac{5}{0.81915} \\approx 6.104 \\approx 6.1\\)"
             }
           ]
+        },
+        {
+          "id": "ebhs2007-y10-s1q11",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The value of \\(\\theta\\) accurate to the nearest degree is:",
+          "options": [
+            "\\(59^\\circ\\)",
+            "\\(47^\\circ\\)",
+            "\\(31^\\circ\\)",
+            "\\(62^\\circ\\)"
+          ],
+          "answer": 3,
+          "hint": "Relative to angle \\(\\theta\\) at the top-right vertex, \\(41.8\\text{ cm}\\) is Opposite and \\(21.8\\text{ cm}\\) is Adjacent. Use \\(\\tan\\theta = \\dfrac{\\text{Opp}}{\\text{Adj}}\\).",
+          "keyPoints": [
+            {
+              "text": "accurate to the nearest degree",
+              "note": "Use \\(\\tan\\theta = \\dfrac{41.8}{21.8}\\) and then \\(\\tan^{-1}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify Opposite (\\(41.8\\text{ cm}\\)) and Adjacent (\\(21.8\\text{ cm}\\)) relative to \\(\\theta\\).",
+              "work": "\\(\\tan\\theta = \\dfrac{41.8}{21.8} \\approx 1.91743\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 345 174\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:330px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"55,140 245,140 245,42\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"233\" y=\"128\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"55\" y1=\"140\" x2=\"245\" y2=\"140\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><line x1=\"245\" y1=\"42\" x2=\"245\" y2=\"140\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><text x=\"234\" y=\"68\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#16a34a\">θ</text><text x=\"150\" y=\"160\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">41.8 cm (Opp)</text><text x=\"255\" y=\"96\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">21.8 cm (Adj)</text></svg>"
+              }
+            },
+            {
+              "explain": "Take the inverse tangent and round to the nearest degree.",
+              "work": "\\(\\theta = \\tan^{-1}\\!\\left(\\dfrac{41.8}{21.8}\\right) \\approx 62.45^\\circ \\approx 62^\\circ\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 345 174\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:330px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"55,140 245,140 245,42\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"233\" y=\"128\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"234\" y=\"68\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">θ</text><text x=\"150\" y=\"160\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">41.8 cm</text><text x=\"255\" y=\"96\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">21.8 cm</text></svg>"
+          }
         }
       ]
     },
@@ -13659,6 +13697,116 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 174\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"160,34 55,152 265,152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"160\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">P</text><text x=\"42\" y=\"158\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">Q</text><text x=\"278\" y=\"158\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">R</text><text x=\"96\" y=\"88\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">40</text><text x=\"86\" y=\"144\" font-size=\"12\">24°</text><text x=\"234\" y=\"144\" text-anchor=\"end\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">43°</text></svg>"
           }
+        },
+        {
+          "id": "ebhs2007-y10-s3q5a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "From position \\(P\\), Taro finds that the angle of elevation of the top \\(A\\) of a tree \\(AB\\) is \\(10^\\circ\\). After walking 200 metres directly towards the tree to the point \\(Q\\), he finds that the angle of elevation of \\(A\\) is \\(25^\\circ\\). Find \\(\\angle QAP\\).",
+          "options": [
+            "\\(15^\\circ\\)",
+            "\\(35^\\circ\\)",
+            "\\(65^\\circ\\)",
+            "\\(155^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "In \\(\\triangle QAP\\), the \\(25^\\circ\\) angle at \\(Q\\) is an exterior angle, so it equals the sum of the two opposite interior angles \\(10^\\circ\\) and \\(\\angle QAP\\).",
+          "keyPoints": [
+            {
+              "text": "Find \\(\\angle QAP\\)",
+              "note": "Exterior angle of \\(\\triangle QAP\\): \\(25^\\circ = 10^\\circ + \\angle QAP\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the exterior angle theorem on \\(\\triangle QAP\\) (exterior angle \\(\\angle AQB = 25^\\circ\\)).",
+              "work": "\\(\\angle QAP + 10^\\circ = 25^\\circ \\implies \\angle QAP = 25^\\circ - 10^\\circ = 15^\\circ\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 345 178\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:340px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"45,146 45,38 310,146\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"45\" y1=\"38\" x2=\"168\" y2=\"146\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><rect x=\"45\" y=\"135\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"45\" y1=\"38\" x2=\"45\" y2=\"146\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><text x=\"118\" y=\"54\" font-size=\"11.5\" font-weight=\"700\" fill=\"#16a34a\">∠QAP = 15°</text><text x=\"34\" y=\"40\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"34\" y=\"160\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"168\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">Q</text><text x=\"316\" y=\"164\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">P</text><text x=\"148\" y=\"140\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">25°</text><text x=\"276\" y=\"141\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\" fill=\"#16a34a\">10°</text><text x=\"239\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\">200 m</text></svg>"
+              }
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 345 178\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:340px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"45,146 45,38 310,146\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"45\" y1=\"38\" x2=\"168\" y2=\"146\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"45\" y=\"135\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"34\" y=\"40\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"34\" y=\"160\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"168\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">Q</text><text x=\"316\" y=\"164\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">P</text><text x=\"148\" y=\"140\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\">25°</text><text x=\"276\" y=\"141\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\">10°</text><text x=\"239\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\">200 m</text></svg>"
+          }
+        },
+        {
+          "id": "ebhs2007-y10-s3q5b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "From position \\(P\\), Taro finds that the angle of elevation of the top \\(A\\) of a tree \\(AB\\) is \\(10^\\circ\\). After walking 200 metres directly towards the tree to the point \\(Q\\), he finds that the angle of elevation of \\(A\\) is \\(25^\\circ\\) (with \\(\\angle QAP = 15^\\circ\\)). Use the sine rule to calculate the length of \\(QA\\) to the nearest metre.",
+          "options": [
+            "\\(134\\text{ m}\\)",
+            "\\(298\\text{ m}\\)",
+            "\\(82\\text{ m}\\)",
+            "\\(148\\text{ m}\\)"
+          ],
+          "answer": 0,
+          "hint": "Apply the Sine Rule in \\(\\triangle QAP\\): pair side \\(QA\\) with its opposite angle \\(10^\\circ\\), and side \\(QP = 200\\text{ m}\\) with its opposite angle \\(15^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "Use the sine rule to calculate the length of \\(QA\\)",
+              "note": "\\(\\dfrac{QA}{\\sin 10^\\circ} = \\dfrac{200}{\\sin 15^\\circ}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the Sine Rule in \\(\\triangle QAP\\) using \\(QP = 200\\text{ m}\\) opposite \\(15^\\circ\\) and \\(QA\\) opposite \\(10^\\circ\\).",
+              "work": "\\(\\dfrac{QA}{\\sin 10^\\circ} = \\dfrac{200}{\\sin 15^\\circ}\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 345 178\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:340px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"45,146 45,38 310,146\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"45\" y1=\"38\" x2=\"168\" y2=\"146\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><rect x=\"45\" y=\"135\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"45\" y1=\"38\" x2=\"45\" y2=\"146\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><text x=\"118\" y=\"54\" font-size=\"11.5\" font-weight=\"700\" fill=\"#16a34a\">∠QAP = 15°</text><text x=\"34\" y=\"40\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"34\" y=\"160\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"168\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">Q</text><text x=\"316\" y=\"164\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">P</text><text x=\"148\" y=\"140\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">25°</text><text x=\"276\" y=\"141\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\" fill=\"#16a34a\">10°</text><text x=\"239\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\">200 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply by \\(\\sin 10^\\circ\\) and round to the nearest metre.",
+              "work": "\\(QA = \\dfrac{200\\sin 10^\\circ}{\\sin 15^\\circ} \\approx 134.19 \\approx 134\\text{ m}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 345 178\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:340px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"45,146 45,38 310,146\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"45\" y1=\"38\" x2=\"168\" y2=\"146\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"45\" y=\"135\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"34\" y=\"40\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"34\" y=\"160\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"168\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">Q</text><text x=\"316\" y=\"164\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">P</text><text x=\"148\" y=\"140\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\">25°</text><text x=\"276\" y=\"141\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\">10°</text><text x=\"239\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\">200 m</text></svg>"
+          }
+        },
+        {
+          "id": "ebhs2007-y10-s3q5c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "From position \\(P\\), Taro finds that the angle of elevation of the top \\(A\\) of a tree \\(AB\\) is \\(10^\\circ\\). After walking 200 metres directly towards the tree to the point \\(Q\\), he finds that the angle of elevation of \\(A\\) is \\(25^\\circ\\) (with \\(QA \\approx 134.19\\text{ m}\\)). Find the height of the tree \\(AB\\) to the nearest metre.",
+          "options": [
+            "\\(57\\text{ m}\\)",
+            "\\(122\\text{ m}\\)",
+            "\\(63\\text{ m}\\)",
+            "\\(23\\text{ m}\\)"
+          ],
+          "answer": 0,
+          "hint": "In right-angled \\(\\triangle ABQ\\), \\(AB\\) is Opposite to \\(25^\\circ\\) and \\(QA\\) is the Hypotenuse. Use \\(\\sin 25^\\circ = \\dfrac{AB}{QA}\\).",
+          "keyPoints": [
+            {
+              "text": "height of the tree \\(AB\\) to the nearest metre",
+              "note": "In right \\(\\triangle ABQ\\), \\(AB = QA\\sin 25^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the sine ratio in right-angled \\(\\triangle ABQ\\) with hypotenuse \\(QA \\approx 134.19\\text{ m}\\).",
+              "work": "\\(\\sin 25^\\circ = \\dfrac{AB}{QA} \\implies AB = QA\\sin 25^\\circ\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 345 178\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:340px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"45,146 45,38 310,146\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"45\" y1=\"38\" x2=\"168\" y2=\"146\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><rect x=\"45\" y=\"135\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"45\" y1=\"38\" x2=\"45\" y2=\"146\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><text x=\"118\" y=\"54\" font-size=\"11.5\" font-weight=\"700\" fill=\"#16a34a\">∠QAP = 15°</text><text x=\"34\" y=\"40\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"34\" y=\"160\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"168\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">Q</text><text x=\"316\" y=\"164\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">P</text><text x=\"148\" y=\"140\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">25°</text><text x=\"276\" y=\"141\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\" fill=\"#16a34a\">10°</text><text x=\"239\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\">200 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate \\(AB\\) and round to the nearest metre.",
+              "work": "\\(AB = 134.19 \\times \\sin 25^\\circ \\approx 56.71 \\approx 57\\text{ m}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 345 178\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:340px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"45,146 45,38 310,146\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"45\" y1=\"38\" x2=\"168\" y2=\"146\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"45\" y=\"135\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"34\" y=\"40\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"34\" y=\"160\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"168\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">Q</text><text x=\"316\" y=\"164\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">P</text><text x=\"148\" y=\"140\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\">25°</text><text x=\"276\" y=\"141\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\">10°</text><text x=\"239\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\">200 m</text></svg>"
+          }
         }
       ]
     },
@@ -15239,6 +15387,74 @@
             {
               "explain": "Apply the obtuse cosine identity \\(\\cos(180^\\circ - \\alpha) = -\\cos\\alpha\\).",
               "work": "\\(\\cos 150^\\circ = -\\cos 30^\\circ = -\\dfrac{\\sqrt{3}}{2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "ebhs2007-y10-s2q15a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "If \\(\\theta\\) is an angle between \\(0^\\circ\\) and \\(180^\\circ\\), find \\(\\theta\\) to the nearest degree if \\(\\sin\\theta = 0.5\\).",
+          "options": [
+            "\\(30^\\circ\\text{ or }150^\\circ\\)",
+            "\\(30^\\circ\\text{ only}\\)",
+            "\\(60^\\circ\\text{ or }120^\\circ\\)",
+            "\\(150^\\circ\\text{ only}\\)"
+          ],
+          "answer": 0,
+          "hint": "Sine is POSITIVE in both Quadrant 1 (acute) and Quadrant 2 (obtuse): find the acute angle \\(\\theta\\) and its supplement \\(180^\\circ - \\theta\\).",
+          "keyPoints": [
+            {
+              "text": "between \\(0^\\circ\\) and \\(180^\\circ\\)",
+              "note": "\\(\\sin\\theta > 0\\) has TWO solutions in \\((0^\\circ, 180^\\circ)\\): \\(\\alpha\\) and \\(180^\\circ - \\alpha\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the acute solution in Quadrant 1.",
+              "work": "\\(\\theta = \\sin^{-1}(0.5) = 30^\\circ\\)"
+            },
+            {
+              "explain": "Since \\(\\sin(180^\\circ - \\theta) = \\sin\\theta\\), find the obtuse solution in Quadrant 2.",
+              "work": "\\(\\theta = 180^\\circ - 30^\\circ = 150^\\circ\\)"
+            },
+            {
+              "explain": "State both solutions.",
+              "work": "\\(\\theta = 30^\\circ\\text{ or }150^\\circ\\)"
+            }
+          ]
+        },
+        {
+          "id": "ebhs2007-y10-s2q15b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "If \\(\\theta\\) is an angle between \\(0^\\circ\\) and \\(180^\\circ\\), find \\(\\theta\\) to the nearest degree if \\(\\cos\\theta = -0.5\\).",
+          "options": [
+            "\\(120^\\circ\\)",
+            "\\(60^\\circ\\)",
+            "\\(150^\\circ\\)",
+            "\\(60^\\circ\\text{ or }120^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Cosine is NEGATIVE only in Quadrant 2 (obtuse angles between \\(90^\\circ\\) and \\(180^\\circ\\)). Use \\(180^\\circ - \\cos^{-1}(0.5)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\cos\\theta = -0.5\\)",
+              "note": "Negative cosine in \\((0^\\circ, 180^\\circ)\\) gives a single obtuse angle: \\(180^\\circ - 60^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the related acute angle for \\(\\cos\\alpha = 0.5\\).",
+              "work": "\\(\\alpha = \\cos^{-1}(0.5) = 60^\\circ\\)"
+            },
+            {
+              "explain": "Since \\(\\cos\\theta < 0\\), \\(\\theta\\) lies in Quadrant 2 (obtuse).",
+              "work": "\\(\\theta = 180^\\circ - 60^\\circ = 120^\\circ\\)"
             }
           ]
         }
@@ -17808,6 +18024,44 @@
               "work": "\\(\\text{Bearing} = 140^\\circ + 107^\\circ 35' = 247^\\circ 35'\\text{T} \\approx 248^\\circ\\text{T}\\)"
             }
           ]
+        },
+        {
+          "id": "ebhs2007-y10-s2q16",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Find \\(x\\) in the following triangle, correct to one decimal place.",
+          "options": [
+            "\\(7.2\\text{ cm}\\)",
+            "\\(52.5\\text{ cm}\\)",
+            "\\(19.9\\text{ cm}\\)",
+            "\\(6.9\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "You know two sides (\\(9\\text{ cm}\\) and \\(12\\text{ cm}\\)) and the included angle (\\(37^\\circ\\)) — apply the Cosine Rule: \\(x^2 = a^2 + b^2 - 2ab\\cos C\\).",
+          "keyPoints": [
+            {
+              "text": "correct to one decimal place",
+              "note": "Use the Cosine Rule \\(x^2 = 9^2 + 12^2 - 2(9)(12)\\cos 37^\\circ\\), then take the square root."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the Cosine Rule with \\(a = 9\\), \\(b = 12\\), and included angle \\(C = 37^\\circ\\).",
+              "work": "\\(x^2 = 9^2 + 12^2 - 2(9)(12)\\cos 37^\\circ = 81 + 144 - 216\\cos 37^\\circ\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 300 178\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:290px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"62,144 238,144 192,42\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"62\" y1=\"144\" x2=\"192\" y2=\"42\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"62\" y1=\"144\" x2=\"238\" y2=\"144\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"192\" y1=\"42\" x2=\"238\" y2=\"144\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><path d=\"M 96 144 A 34 34 0 0 0 88 123\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><text x=\"102\" y=\"138\" font-size=\"12\" font-weight=\"700\" fill=\"#16a34a\">37°</text><text x=\"116\" y=\"84\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">9 cm</text><text x=\"150\" y=\"164\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">12 cm</text><text x=\"224\" y=\"88\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Evaluate \\(x^2\\), take the square root, and round to 1 decimal place.",
+              "work": "\\(x^2 \\approx 225 - 172.505 = 52.495 \\implies x = \\sqrt{52.495} \\approx 7.245 \\approx 7.2\\text{ cm}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 300 178\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:290px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"62,144 238,144 192,42\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M 96 144 A 34 34 0 0 0 88 123\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"102\" y=\"138\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">37°</text><text x=\"116\" y=\"84\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">9 cm</text><text x=\"150\" y=\"164\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">12 cm</text><text x=\"224\" y=\"88\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x cm</text></svg>"
+          }
         }
       ]
     },
@@ -23338,6 +23592,86 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 204\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"160,26 98,176 222,176\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><line x1=\"160\" y1=\"26\" x2=\"160\" y2=\"176\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"149\" y=\"165\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"125\" y1=\"102\" x2=\"135\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"127\" y1=\"107\" x2=\"137\" y2=\"103\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"195\" y1=\"102\" x2=\"185\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"193\" y1=\"107\" x2=\"183\" y2=\"103\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"129\" y1=\"171\" x2=\"129\" y2=\"181\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"191\" y1=\"171\" x2=\"191\" y2=\"181\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"160\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"86\" y=\"184\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"160\" y=\"194\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">M</text><text x=\"232\" y=\"184\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">C</text><text x=\"142\" y=\"68\" text-anchor=\"end\" font-size=\"11.5\">15°</text><text x=\"178\" y=\"68\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\">15°</text><text x=\"152\" y=\"122\" text-anchor=\"end\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">1</text><text x=\"200\" y=\"106\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">h</text><text x=\"191\" y=\"168\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x</text></svg>"
+          }
+        },
+        {
+          "id": "ebhs2007-y10-s3q4a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "For the following triangle \\(ABC\\), find the area of the triangle \\(ABC\\), correct to 2 decimal places.",
+          "options": [
+            "\\(211.43\\text{ cm}^2\\)",
+            "\\(422.86\\text{ cm}^2\\)",
+            "\\(144.63\\text{ cm}^2\\)",
+            "\\(112.50\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "The full included angle at \\(B\\) is \\(40^\\circ + 30^\\circ = 70^\\circ\\). Use \\(A = \\dfrac{1}{2}ab\\sin C\\) with \\(15\\text{ cm}\\) and \\(30\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "area of the triangle \\(ABC\\)",
+              "note": "Combine \\(\\angle ABC = 40^\\circ + 30^\\circ = 70^\\circ\\) and apply \\(A = \\dfrac{1}{2}ab\\sin C\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total included angle \\(\\angle ABC\\) between sides \\(15\\text{ cm}\\) and \\(30\\text{ cm}\\).",
+              "work": "\\(\\angle ABC = 40^\\circ + 30^\\circ = 70^\\circ\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 320 182\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:310px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"70,152 105,36 178,86\" fill=\"#bfdbfe\" fill-opacity=\"0.45\"/><polygon points=\"70,152 178,86 275,152\" fill=\"#bbf7d0\" fill-opacity=\"0.45\"/><polygon points=\"70,152 105,36 275,152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"70\" y1=\"152\" x2=\"178\" y2=\"86\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"98\" y=\"30\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"64\" y=\"168\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"282\" y=\"168\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">C</text><text x=\"78\" y=\"88\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">15 cm</text><text x=\"172\" y=\"170\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#16a34a\">30 cm</text><text x=\"150\" y=\"128\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x cm</text><text x=\"90\" y=\"120\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">40°</text><text x=\"108\" y=\"146\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">30°</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply the sine area formula \\(A = \\dfrac{1}{2}ab\\sin C\\) and round to 2 decimal places.",
+              "work": "\\(A = \\dfrac{1}{2} \\times 15 \\times 30 \\times \\sin 70^\\circ = 225\\sin 70^\\circ \\approx 211.43\\text{ cm}^2\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 320 182\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:310px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"70,152 105,36 275,152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"70\" y1=\"152\" x2=\"178\" y2=\"86\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><text x=\"98\" y=\"30\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"64\" y=\"168\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"282\" y=\"168\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">C</text><text x=\"78\" y=\"88\" text-anchor=\"end\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">15 cm</text><text x=\"172\" y=\"170\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">30 cm</text><text x=\"150\" y=\"128\" font-size=\"12\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x cm</text><text x=\"90\" y=\"120\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\">40°</text><text x=\"108\" y=\"146\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\">30°</text></svg>"
+          }
+        },
+        {
+          "id": "ebhs2007-y10-s3q4b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "For the following triangle \\(ABC\\) (area \\(= 225\\sin 70^\\circ \\approx 211.43\\text{ cm}^2\\)), find the value of \\(x\\), correct to 2 decimal places. (Hint: the sum of the areas of two smaller triangles is equal to the area of the large triangle.)",
+          "options": [
+            "\\(17.16\\text{ cm}\\)",
+            "\\(14.09\\text{ cm}\\)",
+            "\\(21.14\\text{ cm}\\)",
+            "\\(8.58\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Write the area of each smaller triangle using \\(\\dfrac{1}{2}ab\\sin C\\) with side \\(x\\): \\(\\dfrac{1}{2}(15)(x)\\sin 40^\\circ + \\dfrac{1}{2}(30)(x)\\sin 30^\\circ = 225\\sin 70^\\circ\\), then factor out \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "sum of the areas of two smaller triangles",
+              "note": "Set \\(\\dfrac{1}{2}(15)x\\sin 40^\\circ + \\dfrac{1}{2}(30)x\\sin 30^\\circ = \\dfrac{1}{2}(15)(30)\\sin 70^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Equate the sum of the areas of the two smaller shaded triangles to the total area of \\(\\triangle ABC\\).",
+              "work": "\\(\\dfrac{1}{2}(15)(x)\\sin 40^\\circ + \\dfrac{1}{2}(30)(x)\\sin 30^\\circ = \\dfrac{1}{2}(15)(30)\\sin 70^\\circ\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 320 182\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:310px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"70,152 105,36 178,86\" fill=\"#bfdbfe\" fill-opacity=\"0.45\"/><polygon points=\"70,152 178,86 275,152\" fill=\"#bbf7d0\" fill-opacity=\"0.45\"/><polygon points=\"70,152 105,36 275,152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"70\" y1=\"152\" x2=\"178\" y2=\"86\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"98\" y=\"30\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"64\" y=\"168\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"282\" y=\"168\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">C</text><text x=\"78\" y=\"88\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">15 cm</text><text x=\"172\" y=\"170\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#16a34a\">30 cm</text><text x=\"150\" y=\"128\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x cm</text><text x=\"90\" y=\"120\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">40°</text><text x=\"108\" y=\"146\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">30°</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply every term by \\(2\\) and factor out \\(x\\) on the left-hand side.",
+              "work": "\\(x(15\\sin 40^\\circ + 30\\sin 30^\\circ) = 450\\sin 70^\\circ\\)"
+            },
+            {
+              "explain": "Divide to isolate \\(x\\) and round to 2 decimal places.",
+              "work": "\\(x = \\dfrac{450\\sin 70^\\circ}{15\\sin 40^\\circ + 30\\sin 30^\\circ} = \\dfrac{422.8617\\ldots}{9.6418\\ldots + 15} \\approx 17.16\\text{ cm}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 320 182\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:310px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"70,152 105,36 275,152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"70\" y1=\"152\" x2=\"178\" y2=\"86\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><text x=\"98\" y=\"30\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"64\" y=\"168\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"282\" y=\"168\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">C</text><text x=\"78\" y=\"88\" text-anchor=\"end\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">15 cm</text><text x=\"172\" y=\"170\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">30 cm</text><text x=\"150\" y=\"128\" font-size=\"12\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x cm</text><text x=\"90\" y=\"120\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\">40°</text><text x=\"108\" y=\"146\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\">30°</text></svg>"
           }
         }
       ]

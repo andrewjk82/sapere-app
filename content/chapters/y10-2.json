@@ -13012,6 +13012,38 @@
               "work": "\\(2\\sqrt{5}(5 - 3\\sqrt{2}) = 10\\sqrt{5} - 6\\sqrt{10}\\)"
             }
           ]
+        },
+        {
+          "id": "ebhs2007-y10-s1q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "\\(-\\sqrt{5}\\left(3\\sqrt{10} - 2\\sqrt{20}\\right)\\) is equal to:",
+          "options": [
+            "\\(-3\\sqrt{50} + 10\\)",
+            "\\(-3\\sqrt{50} - 10\\)",
+            "\\(20 - 15\\sqrt{2}\\)",
+            "\\(-15\\sqrt{2} - 20\\)"
+          ],
+          "answer": 2,
+          "hint": "Expand carefully using \\(-\\sqrt{5} \\times (-2\\sqrt{20}) = +2\\sqrt{100}\\), then simplify both \\(\\sqrt{50}\\) and \\(\\sqrt{100}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(-\\sqrt{5}\\left(3\\sqrt{10} - 2\\sqrt{20}\\right)\\)",
+              "note": "Watch the double negative on the second term and simplify \\(\\sqrt{50} = 5\\sqrt{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the brackets by multiplying each term inside by \\(-\\sqrt{5}\\).",
+              "work": "\\(-3\\sqrt{5 \\times 10} + 2\\sqrt{5 \\times 20} = -3\\sqrt{50} + 2\\sqrt{100}\\)"
+            },
+            {
+              "explain": "Simplify \\(\\sqrt{50} = \\sqrt{25 \\times 2} = 5\\sqrt{2}\\) and \\(\\sqrt{100} = 10\\).",
+              "work": "\\(-3(5\\sqrt{2}) + 2(10) = -15\\sqrt{2} + 20 = 20 - 15\\sqrt{2}\\)"
+            }
+          ]
         }
       ]
     },

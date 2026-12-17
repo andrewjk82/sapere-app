@@ -4090,6 +4090,38 @@
               "work": "\\(2x + 1 = 0 \\implies x = -\\dfrac{1}{2},\\qquad x - 3 = 0 \\implies x = 3\\)"
             }
           ]
+        },
+        {
+          "id": "ebhs2007-y10-s1q14",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The solutions to \\((3x + 2)(5x - 4) = 0\\) are:",
+          "options": [
+            "\\(x = -2,\\ x = 4\\)",
+            "\\(x = \\dfrac{2}{3},\\ x = \\dfrac{4}{5}\\)",
+            "\\(x = -\\dfrac{2}{3},\\ x = \\dfrac{4}{5}\\)",
+            "\\(x = \\dfrac{2}{3},\\ x = -\\dfrac{4}{5}\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the Null Factor Law: set each bracket equal to \\(0\\) separately and solve each linear equation.",
+          "keyPoints": [
+            {
+              "text": "\\((3x + 2)(5x - 4) = 0\\)",
+              "note": "Set \\(3x + 2 = 0\\) and \\(5x - 4 = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the Null Factor Law to each factor.",
+              "work": "\\(3x + 2 = 0 \\quad \\text{or} \\quad 5x - 4 = 0\\)"
+            },
+            {
+              "explain": "Solve each linear equation for \\(x\\).",
+              "work": "\\(3x = -2 \\implies x = -\\dfrac{2}{3}; \\qquad 5x = 4 \\implies x = \\dfrac{4}{5}\\)"
+            }
+          ]
         }
       ]
     },
@@ -5603,6 +5635,42 @@
             {
               "explain": "Take square roots and solve for \\(x\\).",
               "work": "\\(x + 3 = \\pm\\sqrt{7} \\implies x = -3 \\pm \\sqrt{7}\\)"
+            }
+          ]
+        },
+        {
+          "id": "ebhs2007-y10-s2q1",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Solve: \\(x^2 + 4x - 6 = 0\\). Leave the answers in surd form.",
+          "options": [
+            "\\(x = -2 \\pm \\sqrt{10}\\)",
+            "\\(x = 2 \\pm \\sqrt{10}\\)",
+            "\\(x = -2 \\pm \\sqrt{2}\\)",
+            "\\(x = -4 \\pm \\sqrt{10}\\)"
+          ],
+          "answer": 0,
+          "hint": "Complete the square by adding \\((\\frac{4}{2})^2 = 4\\) to both sides of \\(x^2 + 4x = 6\\), or use the quadratic formula.",
+          "keyPoints": [
+            {
+              "text": "Leave the answers in surd form",
+              "note": "Complete the square: \\((x + 2)^2 = 10\\), then take \\(\\pm\\sqrt{10}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Move the constant term to the right-hand side.",
+              "work": "\\(x^2 + 4x = 6\\)"
+            },
+            {
+              "explain": "Add \\(\\left(\\dfrac{4}{2}\\right)^2 = 4\\) to both sides to complete the square.",
+              "work": "\\(x^2 + 4x + 4 = 6 + 4 \\implies (x + 2)^2 = 10\\)"
+            },
+            {
+              "explain": "Take the square root of both sides and subtract \\(2\\).",
+              "work": "\\(x + 2 = \\pm\\sqrt{10} \\implies x = -2 \\pm \\sqrt{10}\\)"
             }
           ]
         }

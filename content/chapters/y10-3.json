@@ -6758,6 +6758,42 @@
               "work": "\\(t > -\\dfrac{5}{4}\\)"
             }
           ]
+        },
+        {
+          "id": "ebhs2007-y10-s1q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The solution to the inequality \\(4(2 - x) > 16\\) is:",
+          "options": [
+            "\\(x > 2\\)",
+            "\\(x > -4\\)",
+            "\\(x < -2\\)",
+            "\\(x > -2\\)"
+          ],
+          "answer": 2,
+          "hint": "Divide both sides by \\(4\\) first, then subtract \\(2\\), and remember to REVERSE the inequality sign when dividing by \\(-1\\).",
+          "keyPoints": [
+            {
+              "text": "\\(4(2 - x) > 16\\)",
+              "note": "Dividing or multiplying by a negative number reverses \\(>\\) to \\(<\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide both sides by \\(4\\).",
+              "work": "\\(2 - x > 4\\)"
+            },
+            {
+              "explain": "Subtract \\(2\\) from both sides.",
+              "work": "\\(-x > 2\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(-1\\) and reverse the inequality sign.",
+              "work": "\\(x < -2\\)"
+            }
+          ]
         }
       ]
     },
@@ -12644,6 +12680,42 @@
             {
               "explain": "Divide both sides by \\((a + b)\\).",
               "work": "\\(x = \\dfrac{c}{a + b}\\)"
+            }
+          ]
+        },
+        {
+          "id": "ebhs2007-y10-s1q9",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Rearrange the formula \\(\\dfrac{x + 2y}{3} = q\\), so that \\(y\\) is the subject.",
+          "options": [
+            "\\(y = 3q - x\\)",
+            "\\(y = 3q - 0.5x\\)",
+            "\\(y = 1.5q - x\\)",
+            "\\(y = 1.5q - 0.5x\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply both sides by \\(3\\), subtract \\(x\\), then divide every term by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "so that \\(y\\) is the subject",
+              "note": "Isolate \\(y\\) step by step: \\(\\times 3\\), \\(-x\\), \\(\\div 2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides by \\(3\\) to clear the fraction.",
+              "work": "\\(x + 2y = 3q\\)"
+            },
+            {
+              "explain": "Subtract \\(x\\) from both sides.",
+              "work": "\\(2y = 3q - x\\)"
+            },
+            {
+              "explain": "Divide every term by \\(2\\).",
+              "work": "\\(y = \\dfrac{3q - x}{2} = 1.5q - 0.5x\\)"
             }
           ]
         }
@@ -19924,6 +19996,38 @@
             {
               "explain": "Cancel the common factor \\((x - 1)\\) (for \\(x \\neq 1\\)).",
               "work": "\\(\\dfrac{2x + 1}{x - 4}\\)"
+            }
+          ]
+        },
+        {
+          "id": "ebhs2007-y10-s1q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The expression \\(\\dfrac{2x}{5} - \\dfrac{3x}{4}\\) is simplified to:",
+          "options": [
+            "\\(-\\dfrac{x}{20}\\)",
+            "\\(-\\dfrac{x}{1}\\)",
+            "\\(-\\dfrac{7x}{20}\\)",
+            "\\(\\dfrac{6x^2}{20}\\)"
+          ],
+          "answer": 2,
+          "hint": "Rewrite both fractions with the lowest common denominator \\(20\\) before subtracting the numerators.",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{2x}{5} - \\dfrac{3x}{4}\\)",
+              "note": "LCD of \\(5\\) and \\(4\\) is \\(20\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert each fraction to have denominator \\(20\\).",
+              "work": "\\(\\dfrac{2x \\times 4}{5 \\times 4} - \\dfrac{3x \\times 5}{4 \\times 5} = \\dfrac{8x}{20} - \\dfrac{15x}{20}\\)"
+            },
+            {
+              "explain": "Subtract the numerators over the common denominator.",
+              "work": "\\(\\dfrac{8x - 15x}{20} = -\\dfrac{7x}{20}\\)"
             }
           ]
         }

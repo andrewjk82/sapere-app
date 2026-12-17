@@ -3046,6 +3046,96 @@
               "work": "\\(\\text{Median} = \\dfrac{32 + 34}{2} = 33\\text{ minutes}\\)"
             }
           ]
+        },
+        {
+          "id": "ebhs2007-y10-s3q1a",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "The following data shows the weight in kg of a group of students:\n55, 56, 57, 54, 53, 54, 59, 58, 56, 54, 56, 52, 55, 58, 54.\nDisplay the results in a frequency table (with columns Score, Freq, \\(f \\times x\\), and cf, plus \\(\\sum f\\) and \\(\\sum(f \\times x)\\)).",
+          "answer": "Score (Freq, \\(f \\times x\\), cf): 52 (1, 52, 1); 53 (1, 53, 2); 54 (4, 216, 6); 55 (2, 110, 8); 56 (3, 168, 11); 57 (1, 57, 12); 58 (2, 116, 14); 59 (1, 59, 15). Totals: \\(\\sum f = 15\\), \\(\\sum(f \\times x) = 831\\).",
+          "hint": "Tally each score from 52 to 59 (checking the frequencies add to 15), compute \\(f \\times x\\) for each row, and accumulate the running total for cf.",
+          "keyPoints": [
+            {
+              "text": "frequency table",
+              "note": "Verify \\(\\sum f = 15\\) matches the 15 data values, and build cf by adding each frequency."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Tally the frequency of each weight from 52 to 59.",
+              "work": "\\(52:1,\\ 53:1,\\ 54:4,\\ 55:2,\\ 56:3,\\ 57:1,\\ 58:2,\\ 59:1 \\implies \\sum f = 15\\)"
+            },
+            {
+              "explain": "Multiply each Score by its Frequency to get \\(f \\times x\\) and sum.",
+              "work": "\\(52 + 53 + 216 + 110 + 168 + 57 + 116 + 59 = 831\\)"
+            },
+            {
+              "explain": "Compute the cumulative frequency (cf) row by row.",
+              "work": "\\(\\text{cf: } 1,\\ 2,\\ 6,\\ 8,\\ 11,\\ 12,\\ 14,\\ 15\\)"
+            }
+          ]
+        },
+        {
+          "id": "ebhs2007-y10-s3q1c",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The following data shows the weight in kg of 15 students: 55, 56, 57, 54, 53, 54, 59, 58, 56, 54, 56, 52, 55, 58, 54. Use the frequency table to find the mode weight of the students.",
+          "options": [
+            "\\(54\\text{ kg}\\)",
+            "\\(56\\text{ kg}\\)",
+            "\\(55\\text{ kg}\\)",
+            "\\(58\\text{ kg}\\)"
+          ],
+          "answer": 0,
+          "hint": "The mode is the score with the highest frequency.",
+          "keyPoints": [
+            {
+              "text": "mode weight",
+              "note": "Find the weight that occurs most often (highest frequency = 4)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the score with the highest frequency in the table: \\(54\\) occurs \\(4\\) times (more than any other weight).",
+              "work": "\\(\\text{Mode} = 54\\text{ kg}\\)"
+            }
+          ]
+        },
+        {
+          "id": "ebhs2007-y10-s3q1d",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The following data shows the weight in kg of 15 students: 55, 56, 57, 54, 53, 54, 59, 58, 56, 54, 56, 52, 55, 58, 54. Use the frequency table to find the median weight of the students.",
+          "options": [
+            "\\(55\\text{ kg}\\)",
+            "\\(54\\text{ kg}\\)",
+            "\\(56\\text{ kg}\\)",
+            "\\(55.5\\text{ kg}\\)"
+          ],
+          "answer": 0,
+          "hint": "With \\(n = 15\\) scores, the median is the \\(\\dfrac{15 + 1}{2} = 8\\text{th}\\) score. Read off where \\(\\text{cf}\\) first reaches 8.",
+          "keyPoints": [
+            {
+              "text": "median weight",
+              "note": "For \\(n = 15\\), the median is the 8th ordered score."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate the median position for \\(n = 15\\) scores.",
+              "work": "\\(\\text{Position} = \\dfrac{15 + 1}{2} = 8\\text{th score}\\)"
+            },
+            {
+              "explain": "From cumulative frequencies (54 has cf = 6, 55 has cf = 8), the 7th and 8th scores are both 55.",
+              "work": "\\(\\text{Median} = 55\\text{ kg}\\)"
+            }
+          ]
         }
       ]
     },
@@ -8628,6 +8718,34 @@
             {
               "explain": "Divide the sum by \\(9\\).",
               "work": "\\(\\bar{x} = \\dfrac{29}{9} \\approx 3.22\\)"
+            }
+          ]
+        },
+        {
+          "id": "ebhs2007-y10-s3q1b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The following data shows the weight in kg of 15 students: 55, 56, 57, 54, 53, 54, 59, 58, 56, 54, 56, 52, 55, 58, 54. Use the frequency table to find the mean weight of the students.",
+          "options": [
+            "\\(55.4\\text{ kg}\\)",
+            "\\(55\\text{ kg}\\)",
+            "\\(54\\text{ kg}\\)",
+            "\\(55.8\\text{ kg}\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide the sum of all weights \\(\\sum(f \\times x) = 831\\) by the number of students \\(\\sum f = 15\\).",
+          "keyPoints": [
+            {
+              "text": "mean weight",
+              "note": "Use \\(\\bar{x} = \\dfrac{\\sum(f \\times x)}{\\sum f} = \\dfrac{831}{15}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Sum all 15 weights (or read \\(\\sum(f \\times x) = 831\\) and \\(\\sum f = 15\\) from the frequency table).",
+              "work": "\\(\\bar{x} = \\dfrac{\\sum(f \\times x)}{\\sum f} = \\dfrac{831}{15} = 55.4\\text{ kg}\\)"
             }
           ]
         }

@@ -1186,6 +1186,38 @@
               "work": "\\(S = (3, -2)\\)"
             }
           ]
+        },
+        {
+          "id": "ebhs2007-y10-s2q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The point \\((-1, 5)\\) is the midpoint of the segment \\(AB\\). If \\(A\\) has coordinates \\((w, v)\\) and \\(B\\) has coordinates \\((4, 7)\\), find \\(w\\) and \\(v\\).",
+          "options": [
+            "\\(w = -6,\\ v = 3\\)",
+            "\\(w = 1.5,\\ v = 6\\)",
+            "\\(w = -6,\\ v = -3\\)",
+            "\\(w = 2,\\ v = 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Set up two midpoint equations: \\(\\dfrac{w + 4}{2} = -1\\) and \\(\\dfrac{v + 7}{2} = 5\\).",
+          "keyPoints": [
+            {
+              "text": "\\((-1, 5)\\) is the midpoint",
+              "note": "Equate the average of \\(x\\)-coordinates to \\(-1\\) and the average of \\(y\\)-coordinates to \\(5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the \\(x\\)-coordinate of the midpoint to solve for \\(w\\).",
+              "work": "\\(\\dfrac{w + 4}{2} = -1 \\implies w + 4 = -2 \\implies w = -6\\)"
+            },
+            {
+              "explain": "Use the \\(y\\)-coordinate of the midpoint to solve for \\(v\\).",
+              "work": "\\(\\dfrac{v + 7}{2} = 5 \\implies v + 7 = 10 \\implies v = 3\\)"
+            }
+          ]
         }
       ]
     },
@@ -2379,6 +2411,38 @@
             {
               "explain": "Multiply by \\(m_{PR} = \\dfrac{1}{4}\\) to confirm perpendicularity.",
               "work": "\\(m_{QM} \\times m_{PR} = -4 \\times \\dfrac{1}{4} = -1 \\implies QM \\perp PR\\)"
+            }
+          ]
+        },
+        {
+          "id": "ebhs2007-y10-s1q12",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The gradient of the line parallel to \\(3x + 11y - 2 = 0\\) is:",
+          "options": [
+            "\\(\\dfrac{3}{11}\\)",
+            "\\(-\\dfrac{3}{11}\\)",
+            "\\(\\dfrac{11}{3}\\)",
+            "\\(-\\dfrac{11}{3}\\)"
+          ],
+          "answer": 1,
+          "hint": "Parallel lines have the SAME gradient. Rearrange \\(3x + 11y - 2 = 0\\) into \\(y = mx + b\\) to read off \\(m\\).",
+          "keyPoints": [
+            {
+              "text": "parallel to \\(3x + 11y - 2 = 0\\)",
+              "note": "Parallel lines share the exact same gradient \\(m\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rearrange the equation into gradient-intercept form \\(y = mx + b\\).",
+              "work": "\\(11y = -3x + 2 \\implies y = -\\dfrac{3}{11}x + \\dfrac{2}{11}\\)"
+            },
+            {
+              "explain": "Read off the gradient \\(m\\), which is the same for any parallel line.",
+              "work": "\\(m = -\\dfrac{3}{11}\\)"
             }
           ]
         }
@@ -6445,6 +6509,42 @@
             {
               "explain": "Substitute \\(x = -4\\) back to find \\(y\\).",
               "work": "\\(y = -4(-4) - 19 = 16 - 19 = -3\\)"
+            }
+          ]
+        },
+        {
+          "id": "ebhs2007-y10-s1q15",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The solution to the following pair of simultaneous equations is:\n\\(3x - y = 18\\)\n\\(4x + y = 10\\)",
+          "options": [
+            "\\((5, -3)\\)",
+            "\\((-3, 5)\\)",
+            "\\((4, -6)\\)",
+            "\\((4, 6)\\)"
+          ],
+          "answer": 2,
+          "hint": "Notice the \\(-y\\) and \\(+y\\) terms have opposite signs — add the two equations together to eliminate \\(y\\) immediately!",
+          "keyPoints": [
+            {
+              "text": "simultaneous equations",
+              "note": "Add the two equations to eliminate \\(y\\), then substitute \\(x\\) back to find \\(y\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the two equations to eliminate \\(y\\).",
+              "work": "\\((3x - y) + (4x + y) = 18 + 10 \\implies 7x = 28 \\implies x = 4\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 4\\) into \\(4x + y = 10\\) to find \\(y\\).",
+              "work": "\\(4(4) + y = 10 \\implies 16 + y = 10 \\implies y = -6\\)"
+            },
+            {
+              "explain": "Write the solution as an ordered pair \\((x, y)\\).",
+              "work": "\\((4, -6)\\)"
             }
           ]
         }

@@ -9618,6 +9618,38 @@
               "work": "\\(\\text{Loading} = 0.175 \\times 3692.3077 \\approx \\$646.15\\)"
             }
           ]
+        },
+        {
+          "id": "ebhs2007-y10-s2q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Yani borrowed $12 500 from the bank to buy a car. Simple interest is charged on the loan at a rate of 8.5% per annum over 5 years. How much interest did Yani pay?",
+          "options": [
+            "\\(\\$5312.50\\)",
+            "\\(\\$17812.50\\)",
+            "\\(\\$1062.50\\)",
+            "\\(\\$6295.71\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the simple interest formula \\(I = PRN\\) with \\(P = 12500\\), \\(R = 0.085\\), and \\(N = 5\\).",
+          "keyPoints": [
+            {
+              "text": "Simple interest",
+              "note": "Use \\(I = PRN\\) — the question asks only for the interest, not the total amount repaid."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(P = 12500\\), \\(R = 8.5\\% = 0.085\\), and \\(N = 5\\) into \\(I = PRN\\).",
+              "work": "\\(I = 12500 \\times 0.085 \\times 5\\)"
+            },
+            {
+              "explain": "Multiply to find the total interest paid.",
+              "work": "\\(I = \\$5312.50\\)"
+            }
+          ]
         }
       ]
     },
@@ -38054,6 +38086,38 @@
             {
               "explain": "Apply the declining-balance depreciation formula.",
               "work": "\\(S = 54000(1 - 0.20)^3 = 54000 \\times 0.512 = \\$27648\\)"
+            }
+          ]
+        },
+        {
+          "id": "ebhs2007-y10-s2q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "If the population of Uraniumgong is decreasing by 20% of its population every year. What would be the population in three years if it is now 7000?",
+          "options": [
+            "\\(3584\\)",
+            "\\(2800\\)",
+            "\\(4480\\)",
+            "\\(5600\\)"
+          ],
+          "answer": 0,
+          "hint": "A 20% decrease each year means multiplying by \\(1 - 0.20 = 0.80\\) three times: \\(7000 \\times 0.8^3\\).",
+          "keyPoints": [
+            {
+              "text": "decreasing by 20% of its population every year",
+              "note": "Compound decay: \\(P = P_0(1 - r)^n = 7000(0.8)^3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the compound depreciation/decay formula \\(P = P_0(1 - r)^n\\) with \\(P_0 = 7000\\), \\(r = 0.2\\), \\(n = 3\\).",
+              "work": "\\(P = 7000(1 - 0.2)^3 = 7000 \\times 0.8^3\\)"
+            },
+            {
+              "explain": "Calculate \\(0.8^3 = 0.512\\) and multiply by \\(7000\\).",
+              "work": "\\(P = 7000 \\times 0.512 = 3584\\)"
             }
           ]
         }

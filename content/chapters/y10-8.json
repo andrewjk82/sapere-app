@@ -2027,6 +2027,86 @@
               "work": "\\(\\text{Interior angle} = 180^\\circ - 24^\\circ = 156^\\circ\\)"
             }
           ]
+        },
+        {
+          "id": "ebhs2007-y10-s1q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "In the diagram shown the sum of the interior angles is equal to:",
+          "options": [
+            "\\(540\\)",
+            "\\(720\\)",
+            "\\(900\\)",
+            "\\(1080\\)"
+          ],
+          "answer": 1,
+          "hint": "Count the number of sides \\(n\\) of the polygon carefully, then substitute into \\(S = (n - 2) \\times 180^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "sum of the interior angles",
+              "note": "For an \\(n\\)-sided polygon, \\(S = (n - 2) \\times 180^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count the sides of the polygon: it has \\(n = 6\\) sides (a hexagon), which splits into \\(4\\) triangles from one vertex.",
+              "work": "\\(n = 6\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 320 192\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"105,30 205,30 262,74 235,140 158,176 56,90\" fill=\"#eff6ff\" fill-opacity=\"0.5\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"105\" y1=\"30\" x2=\"262\" y2=\"74\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-dasharray=\"5,3\"/><line x1=\"105\" y1=\"30\" x2=\"235\" y2=\"140\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-dasharray=\"5,3\"/><line x1=\"105\" y1=\"30\" x2=\"158\" y2=\"176\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-dasharray=\"5,3\"/><text x=\"155\" y=\"20\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">1</text><text x=\"242\" y=\"46\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">2</text><text x=\"260\" y=\"112\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">3</text><text x=\"204\" y=\"168\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">4</text><text x=\"98\" y=\"144\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">5</text><text x=\"70\" y=\"54\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">6</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply the polygon interior angle sum formula.",
+              "work": "\\(S = (6 - 2) \\times 180^\\circ = 4 \\times 180^\\circ = 720^\\circ\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 320 192\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:300px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"105,30 205,30 262,74 235,140 158,176 56,90\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>"
+          }
+        },
+        {
+          "id": "ebhs2007-y10-s1q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "The value of \\(x^\\circ\\) in the figure shown is:",
+          "options": [
+            "\\(45^\\circ\\)",
+            "\\(47.5^\\circ\\)",
+            "\\(85^\\circ\\)",
+            "\\(95^\\circ\\)"
+          ],
+          "answer": 1,
+          "hint": "First use the exterior angle theorem on the upper triangle to find the angle at the crossing vertex, then transfer it by vertically opposite angles into the lower isosceles triangle.",
+          "keyPoints": [
+            {
+              "text": "value of \\(x^\\circ\\)",
+              "note": "Find the upper interior angle via \\(135^\\circ - 50^\\circ\\), then use vertically opposite angles and the isosceles triangle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In the upper triangle, the exterior angle \\(135^\\circ\\) equals the sum of the two opposite interior angles.",
+              "work": "\\(\\text{Crossing angle} = 135^\\circ - 50^\\circ = 85^\\circ\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 320 184\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:310px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><line x1=\"68\" y1=\"112\" x2=\"292\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"135\" y1=\"166\" x2=\"162\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"162\" y1=\"24\" x2=\"238\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"82\" y1=\"112\" x2=\"135\" y2=\"166\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"113\" y1=\"106\" x2=\"113\" y2=\"118\" stroke=\"#dc2626\" stroke-width=\"1.7\"/><line x1=\"134\" y1=\"138\" x2=\"146\" y2=\"140\" stroke=\"#dc2626\" stroke-width=\"1.7\"/><polygon points=\"145,112 162,24 238,112\" fill=\"#bfdbfe\" fill-opacity=\"0.35\"/><polygon points=\"145,112 82,112 135,166\" fill=\"#fecaca\" fill-opacity=\"0.35\"/><text x=\"166\" y=\"104\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">85°</text><text x=\"122\" y=\"128\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">85°</text><text x=\"162\" y=\"54\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">50°</text><text x=\"242\" y=\"102\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">135°</text><text x=\"98\" y=\"128\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x°</text></svg>"
+              }
+            },
+            {
+              "explain": "By vertically opposite angles, the apex angle of the lower isosceles triangle is also \\(85^\\circ\\). The two equal tick marks mean both base angles equal \\(x^\\circ\\).",
+              "work": "\\(x + x + 85 = 180 \\implies 2x = 95\\)"
+            },
+            {
+              "explain": "Divide by \\(2\\) to find \\(x\\).",
+              "work": "\\(x = \\dfrac{95}{2} = 47.5^\\circ\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 320 184\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:310px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><line x1=\"68\" y1=\"112\" x2=\"292\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"135\" y1=\"166\" x2=\"162\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"162\" y1=\"24\" x2=\"238\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"82\" y1=\"112\" x2=\"135\" y2=\"166\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"113\" y1=\"106\" x2=\"113\" y2=\"118\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"134\" y1=\"138\" x2=\"146\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><text x=\"162\" y=\"54\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">50°</text><text x=\"242\" y=\"102\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">135°</text><text x=\"98\" y=\"128\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x°</text></svg>"
+          }
         }
       ]
     },
@@ -3519,6 +3599,44 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><line x1=\"48\" y1=\"162\" x2=\"262\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"48\" y1=\"162\" x2=\"132\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"132\" y1=\"34\" x2=\"152\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"152\" y1=\"162\" x2=\"224\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"132\" y1=\"34\" x2=\"224\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"224\" y1=\"78\" x2=\"262\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polyline points=\"86,98 94,92 94,102\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"184,119 192,114 191,124\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 134 162 A 18 18 0 0 1 149 144\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 206 70 A 18 18 0 0 0 212 92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 244 162 A 18 18 0 0 1 254 145\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><text x=\"38\" y=\"172\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">A</text><text x=\"152\" y=\"178\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">B</text><text x=\"272\" y=\"172\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">C</text><text x=\"234\" y=\"76\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">D</text><text x=\"132\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\">E</text><text x=\"78\" y=\"92\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">27</text><text x=\"134\" y=\"106\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">q</text><text x=\"182\" y=\"112\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">p</text><text x=\"252\" y=\"116\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">8</text></svg>"
           }
+        },
+        {
+          "id": "ebhs2007-y10-s2q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Find the value of the pronumeral \\(a\\) in the pair of similar triangles.",
+          "options": [
+            "\\(13\\dfrac{1}{11}\\)",
+            "\\(24\\dfrac{3}{4}\\)",
+            "\\(4\\dfrac{8}{9}\\)",
+            "\\(12\\dfrac{1}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Match sides opposite equal angles: \\(a\\) corresponds to \\(8\\) (opposite the single-arc angle), and \\(18\\) corresponds to \\(11\\) (opposite the double-arc angle).",
+          "keyPoints": [
+            {
+              "text": "similar triangles",
+              "note": "Set up the ratio of corresponding sides: \\(\\dfrac{a}{8} = \\dfrac{18}{11}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match corresponding sides using the marked angles: \\(a \\leftrightarrow 8\\) and \\(18 \\leftrightarrow 11\\).",
+              "work": "\\(\\dfrac{a}{8} = \\dfrac{18}{11}\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 330 174\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:320px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"118,32 228,32 68,142\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><polygon points=\"276,84 246,154 186,154\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><line x1=\"118\" y1=\"32\" x2=\"68\" y2=\"142\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"276\" y1=\"84\" x2=\"246\" y2=\"154\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"228\" y1=\"32\" x2=\"68\" y2=\"142\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"276\" y1=\"84\" x2=\"186\" y2=\"154\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><path d=\"M 134 32 A 16 16 0 0 1 112 46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><path d=\"M 139 32 A 21 21 0 0 1 110 50\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><path d=\"M 232 154 A 14 14 0 0 1 251 141\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><path d=\"M 227 154 A 19 19 0 0 1 253 136\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><path d=\"M 210 32 A 18 18 0 0 0 214 42\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><path d=\"M 204 154 A 18 18 0 0 0 200 144\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"84\" y=\"88\" text-anchor=\"end\" font-size=\"13.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">a</text><text x=\"158\" y=\"102\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">18</text><text x=\"220\" y=\"114\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">11</text><text x=\"272\" y=\"128\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">8</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply both sides by \\(8\\) and express as a mixed numeral.",
+              "work": "\\(a = \\dfrac{18 \\times 8}{11} = \\dfrac{144}{11} = 13\\dfrac{1}{11}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 330 174\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:320px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"118,32 228,32 68,142\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><polygon points=\"276,84 246,154 186,154\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><path d=\"M 134 32 A 16 16 0 0 1 112 46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><path d=\"M 139 32 A 21 21 0 0 1 110 50\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><path d=\"M 232 154 A 14 14 0 0 1 251 141\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><path d=\"M 227 154 A 19 19 0 0 1 253 136\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><path d=\"M 210 32 A 18 18 0 0 0 214 42\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><path d=\"M 204 154 A 18 18 0 0 0 200 144\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"84\" y=\"88\" text-anchor=\"end\" font-size=\"13.5\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">a</text><text x=\"158\" y=\"102\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">18</text><text x=\"220\" y=\"114\" text-anchor=\"end\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">11</text><text x=\"272\" y=\"128\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">8</text></svg>"
+          }
         }
       ]
     },
@@ -4257,6 +4375,48 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 198\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"70,38 245,38 95,168 165,168\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><polyline points=\"150,34 157,38 150,42\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"124,164 131,168 124,172\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"158\" y=\"28\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x + 5</text><text x=\"130\" y=\"186\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x + 2</text><text x=\"200\" y=\"96\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">2</text><text x=\"106\" y=\"144\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x</text></svg>"
+          }
+        },
+        {
+          "id": "ebhs2007-y10-s2q11",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Find the value of the pronumerals \\(b\\) and \\(c\\) in the figure below.",
+          "options": [
+            "\\(b = 10,\\ c = 15\\)",
+            "\\(b = 25,\\ c = 15\\)",
+            "\\(b = 10,\\ c = 6\\)",
+            "\\(b = 9,\\ c = 15\\)"
+          ],
+          "answer": 0,
+          "hint": "The parallel arrows make the smaller right triangle similar to the whole triangle with scale factor \\(\\dfrac{15}{9} = \\dfrac{5}{3}\\). Remember the full sides are \\(b + 15\\) and \\(c + 10\\)!",
+          "keyPoints": [
+            {
+              "text": "pronumerals \\(b\\) and \\(c\\)",
+              "note": "Use full side lengths in similar triangles: \\(\\dfrac{b + 15}{15} = \\dfrac{15}{9}\\) and \\(\\dfrac{c + 10}{c} = \\dfrac{15}{9}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Because the lines of lengths \\(15\\) and \\(9\\) are parallel, the small triangle is similar to the large triangle with ratio \\(\\dfrac{15}{9} = \\dfrac{5}{3}\\). Set up the proportion for \\(b\\).",
+              "work": "\\(\\dfrac{b + 15}{15} = \\dfrac{15}{9} = \\dfrac{5}{3} \\implies b + 15 = 25 \\implies b = 10\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 330 180\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:320px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"125,36 55,148 285,148\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"189\" y1=\"81\" x2=\"147\" y2=\"148\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><line x1=\"125\" y1=\"36\" x2=\"55\" y2=\"148\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><polygon points=\"189,81 147,148 285,148\" fill=\"#bfdbfe\" fill-opacity=\"0.35\"/><polyline points=\"84,96 91,91 92,100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"162,119 169,114 170,123\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"76\" y=\"88\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">15</text><text x=\"156\" y=\"114\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">9</text><text x=\"164\" y=\"54\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">b</text><text x=\"246\" y=\"108\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">15</text><text x=\"102\" y=\"166\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#16a34a\">10</text><text x=\"216\" y=\"166\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#16a34a\">c</text></svg>"
+              }
+            },
+            {
+              "explain": "Set up the proportion for the bottom side \\(c + 10\\) corresponding to \\(c\\).",
+              "work": "\\(\\dfrac{c + 10}{c} = \\dfrac{15}{9} = \\dfrac{5}{3} \\implies 3(c + 10) = 5c\\)"
+            },
+            {
+              "explain": "Solve for \\(c\\).",
+              "work": "\\(3c + 30 = 5c \\implies 2c = 30 \\implies c = 15\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 330 180\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:320px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"125,36 55,148 285,148\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"189\" y1=\"81\" x2=\"147\" y2=\"148\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polyline points=\"84,96 91,91 92,100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"162,119 169,114 170,123\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"76\" y=\"88\" text-anchor=\"end\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">15</text><text x=\"156\" y=\"114\" text-anchor=\"end\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">9</text><text x=\"164\" y=\"54\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">b</text><text x=\"246\" y=\"108\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">15</text><text x=\"102\" y=\"166\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">10</text><text x=\"216\" y=\"166\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">c</text></svg>"
           }
         }
       ]

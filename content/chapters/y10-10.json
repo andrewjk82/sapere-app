@@ -362,6 +362,42 @@
             "school": "Northern Beaches Christian School",
             "year": 10
           }
+        },
+        {
+          "id": "ebhs2007-y10-s1q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "What is \\(\\dfrac{6.2}{\\sqrt{7.29} + 5.1}\\) correct to 1 decimal place equal to?",
+          "options": [
+            "\\(0.5\\)",
+            "\\(0.8\\)",
+            "\\(6.0\\)",
+            "\\(7.4\\)"
+          ],
+          "answer": 1,
+          "hint": "Evaluate the entire denominator \\(\\sqrt{7.29} + 5.1\\) first before dividing \\(6.2\\) by it.",
+          "keyPoints": [
+            {
+              "text": "correct to 1 decimal place",
+              "note": "Calculate \\(\\sqrt{7.29} = 2.7\\), add \\(5.1\\), then divide and round to 1 d.p."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the square root in the denominator.",
+              "work": "\\(\\sqrt{7.29} = 2.7\\)"
+            },
+            {
+              "explain": "Add the two terms in the denominator.",
+              "work": "\\(2.7 + 5.1 = 7.8\\)"
+            },
+            {
+              "explain": "Divide \\(6.2\\) by \\(7.8\\) and round to 1 decimal place.",
+              "work": "\\(\\dfrac{6.2}{7.8} = 0.79487\\ldots \\approx 0.8\\)"
+            }
+          ]
         }
       ]
     },
@@ -704,6 +740,38 @@
             {
               "explain": "Bound \\(x_2\\) using \\(k > 0\\) and \\(a \\ge b\\): \\(x_2 = \\dfrac{b^2 - k}{a} < \\dfrac{b^2}{a} \\le b \\le a\\), so \\(x_2 + b < a + b\\), contradicting minimality. Hence \\(k\\) must be a perfect square.",
               "work": "\\(x_2 + b < a + b \\implies \\text{contradiction} \\implies k \\text{ is a square}\\)"
+            }
+          ]
+        },
+        {
+          "id": "ebhs2007-y10-s1q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Michelle’s car has a fuel economy of 8.5 L/100 km. Michelle’s fuel tank has a capacity of 55 L. The maximum distance that Michelle can travel on a full tank of fuel is:",
+          "options": [
+            "\\(467.5\\text{ km}\\)",
+            "\\(647\\text{ km}\\)",
+            "\\(15.45\\text{ km}\\)",
+            "\\(850\\text{ km}\\)"
+          ],
+          "answer": 1,
+          "hint": "Find how many 8.5 L blocks fit into 55 L (that is \\(55 \\div 8.5\\)), then multiply by 100 km.",
+          "keyPoints": [
+            {
+              "text": "fuel economy of 8.5 L/100 km",
+              "note": "Every \\(8.5\\text{ L}\\) gives \\(100\\text{ km}\\), so \\(\\text{Distance} = \\dfrac{55}{8.5} \\times 100\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find how many groups of \\(8.5\\text{ L}\\) are in a \\(55\\text{ L}\\) tank.",
+              "work": "\\(\\dfrac{55}{8.5} = 6.47058\\ldots\\)"
+            },
+            {
+              "explain": "Multiply by \\(100\\text{ km}\\) and round to the nearest kilometre.",
+              "work": "\\(6.47058\\ldots \\times 100 = 647.058\\ldots \\approx 647\\text{ km}\\)"
             }
           ]
         }
