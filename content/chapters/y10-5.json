@@ -5911,6 +5911,42 @@
             "school": "Northern Beaches Christian School",
             "year": 10
           }
+        },
+        {
+          "id": "nsbhs2006-y10-q2aiii",
+          "type": "mc",
+          "stem": "Solve the equation \\(3x^2 - 7x - 8 = 0\\).",
+          "options": [
+            "\\(x = \\dfrac{-7 \\pm \\sqrt{145}}{6}\\)",
+            "\\(x = \\dfrac{7 \\pm \\sqrt{47}}{6}\\)",
+            "\\(x = \\dfrac{7 \\pm \\sqrt{145}}{6}\\)",
+            "\\(x = \\dfrac{7 \\pm \\sqrt{145}}{3}\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Identify the coefficients \\(a = 3\\), \\(b = -7\\), and \\(c = -8\\) and write the quadratic formula.",
+              "work": "\\(x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\\)"
+            },
+            {
+              "explain": "Substitute \\(a = 3\\), \\(b = -7\\), and \\(c = -8\\), paying close attention to the negative signs.",
+              "work": "\\(x = \\dfrac{-(-7) \\pm \\sqrt{(-7)^2 - 4(3)(-8)}}{2(3)}\\)\n\n\\(x = \\dfrac{7 \\pm \\sqrt{49 + 96}}{6} = \\dfrac{7 \\pm \\sqrt{145}}{6}\\)"
+            }
+          ],
+          "hint": "Use the quadratic formula \\(x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\\) with \\(a = 3\\), \\(b = -7\\), and \\(c = -8\\).",
+          "keyPoints": [
+            {
+              "text": "\\(3x^2 - 7x - 8 = 0\\)",
+              "note": "In \\(b^2 - 4ac\\), \\(-4(3)(-8) = +96\\), giving \\(\\Delta = 49 + 96 = 145\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
         }
       ]
     },

@@ -6444,6 +6444,49 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 184\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><polygon points=\"74,154 234,154 234,54\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polyline points=\"222,154 222,142 234,142\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"108\" y=\"146\" font-size=\"12\" fill=\"#1e293b\">30°</text><text x=\"206\" y=\"84\" font-size=\"12\" fill=\"#1e293b\">60°</text><text x=\"246\" y=\"108\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x</text><text x=\"154\" y=\"172\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">y</text><text x=\"142\" y=\"96\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">z</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs2006-y10-q1g",
+          "type": "mc",
+          "stem": "If \\(\\tan \\alpha = \\dfrac{\\sqrt{5}}{8}\\), find the exact value of \\(\\sin \\alpha\\) (where \\(\\alpha\\) is acute).",
+          "options": [
+            "\\(\\dfrac{\\sqrt{5}}{\\sqrt{69}}\\)",
+            "\\(\\dfrac{8}{\\sqrt{69}}\\)",
+            "\\(\\dfrac{\\sqrt{5}}{\\sqrt{59}}\\)",
+            "\\(\\dfrac{5}{\\sqrt{69}}\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Draw a right-angled triangle with acute angle \\(\\alpha\\), opposite side \\(\\sqrt{5}\\), and adjacent side \\(8\\) so that \\(\\tan \\alpha = \\dfrac{\\text{Opp}}{\\text{Adj}} = \\dfrac{\\sqrt{5}}{8}\\).",
+              "work": "\\(\\text{Opp} = \\sqrt{5}, \\quad \\text{Adj} = 8\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\" width=\"100%\" height=\"auto\" style=\"max-width:340px;display:block;margin:0 auto\">\n    <polygon points=\"45,155 255,155 255,55\" fill=\"#dbeafe\" fill-opacity=\"0.3\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <polyline points=\"241,155 241,141 255,141\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <!-- Highlight hyp -->\n    <line x1=\"45\" y1=\"155\" x2=\"255\" y2=\"55\" stroke=\"#16a34a\" stroke-width=\"2.6\"/>\n    <!-- Angle arc at (45, 155) -->\n    <path d=\"M 80,155 A 35,35 0 0 0 76.6,139.9\" fill=\"#fef08a\" fill-opacity=\"0.6\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/>\n    <text x=\"92\" y=\"148\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" font-weight=\"700\" fill=\"#a16207\">α</text>\n    <text x=\"150\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" fill=\"#1d4ed8\" text-anchor=\"middle\">8</text>\n    <text x=\"272\" y=\"110\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" fill=\"#1d4ed8\">√5</text>\n    <text x=\"135\" y=\"95\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"end\">√69</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Use Pythagoras' theorem to find the hypotenuse.",
+              "work": "\\(\\text{Hyp} = \\sqrt{(\\sqrt{5})^2 + 8^2} = \\sqrt{5 + 64} = \\sqrt{69}\\)"
+            },
+            {
+              "explain": "Read off \\(\\sin \\alpha = \\dfrac{\\text{Opp}}{\\text{Hyp}}\\).",
+              "work": "\\(\\sin \\alpha = \\dfrac{\\sqrt{5}}{\\sqrt{69}}\\)"
+            }
+          ],
+          "hint": "Sketch a right triangle with opposite side \\(\\sqrt{5}\\) and adjacent side \\(8\\), find the hypotenuse by Pythagoras, then compute \\(\\sin \\alpha\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\tan \\alpha = \\dfrac{\\sqrt{5}}{8}\\)",
+              "note": "Label opposite \\(= \\sqrt{5}\\) and adjacent \\(= 8\\) on a right triangle, then find \\(\\text{Hyp} = \\sqrt{5 + 64} = \\sqrt{69}\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
         }
       ]
     },
@@ -12821,6 +12864,47 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 204\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><polygon points=\"44,154 282,154 198,38\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"198\" y1=\"38\" x2=\"188\" y2=\"154\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"108\" y=\"84\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">29</text><text x=\"78\" y=\"148\" font-size=\"11\" fill=\"#1e293b\">45°</text><text x=\"168\" y=\"76\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">60°</text><text x=\"158\" y=\"148\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">75°</text><text x=\"206\" y=\"78\" font-size=\"11\" fill=\"#1e293b\">25°</text><text x=\"242\" y=\"148\" font-size=\"11\" fill=\"#1e293b\">50°</text><line x1=\"44\" y1=\"170\" x2=\"104\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"128\" y1=\"170\" x2=\"188\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"116\" y=\"174\" font-size=\"12\" font-style=\"italic\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1e293b\">x</text><text x=\"164\" y=\"194\" font-size=\"11\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#64748b\">Diagram Not To Scale</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs2006-y10-q6ai",
+          "type": "review",
+          "manual": true,
+          "stem": "A hang glider left the top of Mt Anirudh (\\(A\\)) and flew \\(10\\text{ km}\\) on a bearing of \\(210^\\circ\\text{T}\\) to Mt Botica (\\(B\\)). From Mt Botica he flew on a bearing of \\(290^\\circ\\text{T}\\) to Mt Curtis (\\(C\\)) and then flew the \\(15\\text{ km}\\) back to Mt Anirudh. Show \\(\\theta = 41^\\circ 02'\\). (Hint: find the measure of \\(\\angle ABC\\) first, then use the sine rule.)",
+          "answer": "At \\(A\\), bearing \\(210^\\circ\\) is \\(30^\\circ\\) west of south, so by alternate angles the angle between north at \\(B\\) and \\(BA\\) is \\(30^\\circ\\). From \\(B\\) to \\(C\\), bearing \\(290^\\circ\\) is \\(360^\\circ - 290^\\circ = 70^\\circ\\) west of north. Thus \\(\\angle ABC = 70^\\circ + 30^\\circ = 100^\\circ\\). By the sine rule, \\(\\dfrac{\\sin \\theta}{10} = \\dfrac{\\sin 100^\\circ}{15} \\implies \\sin \\theta = \\dfrac{10 \\sin 100^\\circ}{15} \\approx 0.656538 \\implies \\theta = 41^\\circ 02'\\).",
+          "steps": [
+            {
+              "explain": "Find \\(\\angle ABC\\) using the parallel north-south lines at \\(A\\) and \\(B\\): bearing \\(210^\\circ\\) from \\(A\\) is \\(210^\\circ - 180^\\circ = 30^\\circ\\) west of south, so by alternate angles \\(\\angle NBA = 30^\\circ\\). Bearing \\(290^\\circ\\) from \\(B\\) is \\(360^\\circ - 290^\\circ = 70^\\circ\\) west of north, so \\(\\angle NBC = 70^\\circ\\).",
+              "work": "\\(\\angle ABC = 70^\\circ + 30^\\circ = 100^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\">\n    <defs>\n      <marker id=\"ar6a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n      </marker>\n    </defs>\n    <!-- Compass axes at A -->\n    <line x1=\"245\" y1=\"150\" x2=\"245\" y2=\"18\" stroke=\"#475569\" stroke-width=\"1.3\" marker-start=\"url(#ar6a)\" marker-end=\"url(#ar6a)\"/>\n    <line x1=\"175\" y1=\"68\" x2=\"285\" y2=\"68\" stroke=\"#475569\" stroke-width=\"1.3\" marker-start=\"url(#ar6a)\" marker-end=\"url(#ar6a)\"/>\n    <text x=\"255\" y=\"26\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">N</text>\n    <!-- Mini compass at B -->\n    <line x1=\"190\" y1=\"179\" x2=\"190\" y2=\"125\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/>\n    <line x1=\"166\" y1=\"163\" x2=\"214\" y2=\"163\" stroke=\"#64748b\" stroke-width=\"1.1\"/>\n    <!-- Triangle ABC -->\n    <polygon points=\"245,68 190,163 92,127\" fill=\"#dbeafe\" fill-opacity=\"0.28\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/>\n    <text x=\"255\" y=\"60\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"198\" y=\"181\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"78\" y=\"131\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"155\" y=\"88\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">15 km</text>\n    <text x=\"230\" y=\"130\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">10 km</text>\n    <text x=\"120\" y=\"131\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\" fill=\"#15803d\">θ</text>\n    \n      <text x=\"174\" y=\"143\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"end\">70°</text>\n      <text x=\"204\" y=\"141\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">30°</text>\n      <text x=\"190\" y=\"194\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\" text-anchor=\"middle\">∠ABC = 70° + 30° = 100°</text>\n    \n  </svg>"
+              }
+            },
+            {
+              "explain": "Apply the sine rule in \\(\\triangle ABC\\) pairing \\(\\theta\\) with opposite side \\(AB = 10\\text{ km}\\) and \\(\\angle ABC = 100^\\circ\\) with opposite side \\(AC = 15\\text{ km}\\).",
+              "work": "\\(\\dfrac{\\sin \\theta}{10} = \\dfrac{\\sin 100^\\circ}{15}\\)\n\n\\(\\sin \\theta = \\dfrac{10 \\sin 100^\\circ}{15} \\approx 0.656538\\)"
+            },
+            {
+              "explain": "Take the inverse sine and convert to degrees and minutes.",
+              "work": "\\(\\theta = \\sin^{-1}(0.656538) \\approx 41.036^\\circ = 41^\\circ 02'\\)"
+            }
+          ],
+          "hint": "Use parallel north lines at \\(A\\) and \\(B\\) to show \\(\\angle ABC = 70^\\circ + 30^\\circ = 100^\\circ\\), then apply the sine rule with sides \\(10\\text{ km}\\) and \\(15\\text{ km}\\).",
+          "keyPoints": [
+            {
+              "text": "Show \\(\\theta = 41^\\circ 02'\\)",
+              "note": "First establish \\(\\angle ABC = 100^\\circ\\) from the bearings \\(210^\\circ\\) and \\(290^\\circ\\), then solve \\(\\dfrac{\\sin \\theta}{10} = \\dfrac{\\sin 100^\\circ}{15}\\)."
+            }
+          ],
+          "difficulty": "hard",
+          "timeLimit": 150,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\">\n    <defs>\n      <marker id=\"ar6a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n      </marker>\n    </defs>\n    <!-- Compass axes at A -->\n    <line x1=\"245\" y1=\"150\" x2=\"245\" y2=\"18\" stroke=\"#475569\" stroke-width=\"1.3\" marker-start=\"url(#ar6a)\" marker-end=\"url(#ar6a)\"/>\n    <line x1=\"175\" y1=\"68\" x2=\"285\" y2=\"68\" stroke=\"#475569\" stroke-width=\"1.3\" marker-start=\"url(#ar6a)\" marker-end=\"url(#ar6a)\"/>\n    <text x=\"255\" y=\"26\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">N</text>\n    <!-- Mini compass at B -->\n    <line x1=\"190\" y1=\"179\" x2=\"190\" y2=\"125\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/>\n    <line x1=\"166\" y1=\"163\" x2=\"214\" y2=\"163\" stroke=\"#64748b\" stroke-width=\"1.1\"/>\n    <!-- Triangle ABC -->\n    <polygon points=\"245,68 190,163 92,127\" fill=\"none\" fill-opacity=\"0.28\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/>\n    <text x=\"255\" y=\"60\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"198\" y=\"181\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"78\" y=\"131\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"155\" y=\"88\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">15 km</text>\n    <text x=\"230\" y=\"130\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">10 km</text>\n    <text x=\"120\" y=\"131\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e293b\">θ</text>\n    \n  </svg>"
+          }
         }
       ]
     },
@@ -16632,6 +16716,52 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 222\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><polygon points=\"88,36 204,36 274,184 56,184\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"88\" y1=\"36\" x2=\"274\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"204\" y1=\"36\" x2=\"56\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"142,31 150,36 142,41\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"160,179 168,184 160,189\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"74\" y=\"36\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"210\" y=\"36\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"280\" y=\"190\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"42\" y=\"190\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"166\" y=\"88\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"276\" y=\"212\" font-size=\"11\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#64748b\">Diagram Not To Scale</text></svg>"
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q6aii",
+          "type": "mc",
+          "stem": "A hang glider left the top of Mt Anirudh (\\(A\\)) and flew \\(10\\text{ km}\\) on a bearing of \\(210^\\circ\\text{T}\\) to Mt Botica (\\(B\\)). From Mt Botica he flew on a bearing of \\(290^\\circ\\text{T}\\) to Mt Curtis (\\(C\\)) and then flew the \\(15\\text{ km}\\) back to Mt Anirudh (where \\(\\angle ABC = 100^\\circ\\) and \\(\\theta = 41^\\circ 02'\\)). Find the total distance travelled (to \\(1\\) decimal place).",
+          "options": [
+            "\\(34.6\\text{ km}\\)",
+            "\\(35.8\\text{ km}\\)",
+            "\\(25.0\\text{ km}\\)",
+            "\\(33.2\\text{ km}\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Find the third angle \\(\\angle CAB\\) using the angle sum of \\(\\triangle ABC\\).",
+              "work": "\\(\\angle CAB = 180^\\circ - 100^\\circ - 41^\\circ 02' = 38^\\circ 58'\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\">\n    <defs>\n      <marker id=\"ar6a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n      </marker>\n    </defs>\n    <!-- Compass axes at A -->\n    <line x1=\"245\" y1=\"150\" x2=\"245\" y2=\"18\" stroke=\"#475569\" stroke-width=\"1.3\" marker-start=\"url(#ar6a)\" marker-end=\"url(#ar6a)\"/>\n    <line x1=\"175\" y1=\"68\" x2=\"285\" y2=\"68\" stroke=\"#475569\" stroke-width=\"1.3\" marker-start=\"url(#ar6a)\" marker-end=\"url(#ar6a)\"/>\n    <text x=\"255\" y=\"26\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">N</text>\n    <!-- Mini compass at B -->\n    <line x1=\"190\" y1=\"179\" x2=\"190\" y2=\"125\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/>\n    <line x1=\"166\" y1=\"163\" x2=\"214\" y2=\"163\" stroke=\"#64748b\" stroke-width=\"1.1\"/>\n    <!-- Triangle ABC -->\n    <polygon points=\"245,68 190,163 92,127\" fill=\"#dbeafe\" fill-opacity=\"0.28\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/>\n    <text x=\"255\" y=\"60\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"198\" y=\"181\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"78\" y=\"131\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"155\" y=\"88\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">15 km</text>\n    <text x=\"230\" y=\"130\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">10 km</text>\n    <text x=\"120\" y=\"131\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\" fill=\"#15803d\">θ</text>\n    \n      <text x=\"174\" y=\"143\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"end\">70°</text>\n      <text x=\"204\" y=\"141\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">30°</text>\n      <text x=\"190\" y=\"194\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\" text-anchor=\"middle\">∠ABC = 70° + 30° = 100°</text>\n    \n  </svg>"
+              }
+            },
+            {
+              "explain": "Use the cosine rule (or sine rule) to calculate the missing leg \\(BC\\).",
+              "work": "\\(BC^2 = 15^2 + 10^2 - 2(15)(10)\\cos 38^\\circ 58'\\)\n\n\\(BC^2 = 225 + 100 - 300(0.77751) \\approx 91.747\\)\n\n\\(BC \\approx \\sqrt{91.747} \\approx 9.578\\text{ km}\\)"
+            },
+            {
+              "explain": "Add all three legs \\(AB + BC + CA\\) to find the total distance travelled.",
+              "work": "\\(\\text{Total distance} = 10 + 9.578 + 15 = 34.578 \\approx 34.6\\text{ km}\\)"
+            }
+          ],
+          "hint": "Find \\(\\angle CAB = 180^\\circ - 100^\\circ - 41^\\circ 02'\\), use the cosine rule (or sine rule) to find \\(BC\\), then add \\(10 + BC + 15\\).",
+          "keyPoints": [
+            {
+              "text": "total distance travelled",
+              "note": "Find \\(BC \\approx 9.58\\text{ km}\\) first, then remember to add all three legs: \\(10 + 9.58 + 15 = 34.6\\text{ km}\\)."
+            }
+          ],
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\">\n    <defs>\n      <marker id=\"ar6a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n      </marker>\n    </defs>\n    <!-- Compass axes at A -->\n    <line x1=\"245\" y1=\"150\" x2=\"245\" y2=\"18\" stroke=\"#475569\" stroke-width=\"1.3\" marker-start=\"url(#ar6a)\" marker-end=\"url(#ar6a)\"/>\n    <line x1=\"175\" y1=\"68\" x2=\"285\" y2=\"68\" stroke=\"#475569\" stroke-width=\"1.3\" marker-start=\"url(#ar6a)\" marker-end=\"url(#ar6a)\"/>\n    <text x=\"255\" y=\"26\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">N</text>\n    <!-- Mini compass at B -->\n    <line x1=\"190\" y1=\"179\" x2=\"190\" y2=\"125\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/>\n    <line x1=\"166\" y1=\"163\" x2=\"214\" y2=\"163\" stroke=\"#64748b\" stroke-width=\"1.1\"/>\n    <!-- Triangle ABC -->\n    <polygon points=\"245,68 190,163 92,127\" fill=\"none\" fill-opacity=\"0.28\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/>\n    <text x=\"255\" y=\"60\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"198\" y=\"181\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"78\" y=\"131\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"155\" y=\"88\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">15 km</text>\n    <text x=\"230\" y=\"130\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">10 km</text>\n    <text x=\"120\" y=\"131\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e293b\">θ</text>\n    \n  </svg>"
           }
         }
       ]

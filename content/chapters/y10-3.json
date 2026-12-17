@@ -3475,6 +3475,42 @@
             "school": "Northern Beaches Christian School",
             "year": 10
           }
+        },
+        {
+          "id": "nsbhs2006-y10-q1d",
+          "type": "mc",
+          "stem": "Expand and simplify \\((3x - 5)^2\\).",
+          "options": [
+            "\\(9x^2 - 25\\)",
+            "\\(9x^2 + 25\\)",
+            "\\(9x^2 - 15x + 25\\)",
+            "\\(9x^2 - 30x + 25\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Apply the perfect square expansion \\((a - b)^2 = a^2 - 2ab + b^2\\) with \\(a = 3x\\) and \\(b = 5\\).",
+              "work": "\\((3x - 5)^2 = (3x)^2 - 2(3x)(5) + 5^2\\)"
+            },
+            {
+              "explain": "Simplify each term: \\((3x)^2 = 9x^2\\), \\(-2(3x)(5) = -30x\\), and \\(5^2 = 25\\).",
+              "work": "\\(= 9x^2 - 30x + 25\\)"
+            }
+          ],
+          "hint": "Use \\((a - b)^2 = a^2 - 2ab + b^2\\) and make sure to include the middle term \\(-2(3x)(5)\\).",
+          "keyPoints": [
+            {
+              "text": "\\((3x - 5)^2\\)",
+              "note": "Expand as \\((3x)^2 - 2(3x)(5) + 5^2 = 9x^2 - 30x + 25\\); do not omit the middle term \\(-30x\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
         }
       ]
     },
@@ -6460,6 +6496,82 @@
           "meta": {
             "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
             "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q2ai",
+          "type": "mc",
+          "stem": "Solve the equation \\(3x + 7 = 12x - 8\\).",
+          "options": [
+            "\\(x = \\dfrac{5}{3}\\)",
+            "\\(x = \\dfrac{3}{5}\\)",
+            "\\(x = -\\dfrac{1}{9}\\)",
+            "\\(x = \\dfrac{1}{9}\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Subtract \\(3x\\) from both sides so the \\(x\\)-term stays positive on the right-hand side.",
+              "work": "\\(7 = 12x - 3x - 8\\)\n\n\\(7 = 9x - 8\\)"
+            },
+            {
+              "explain": "Add \\(8\\) to both sides, then divide by \\(9\\) and simplify the fraction.",
+              "work": "\\(15 = 9x\\)\n\n\\(x = \\dfrac{15}{9} = \\dfrac{5}{3}\\)"
+            }
+          ],
+          "hint": "Collect the \\(x\\)-terms on one side and constants on the other, then simplify the resulting fraction.",
+          "keyPoints": [
+            {
+              "text": "\\(3x + 7 = 12x - 8\\)",
+              "note": "Move \\(3x\\) right and \\(-8\\) left to get \\(15 = 9x\\), then simplify \\(\\dfrac{15}{9} = \\dfrac{5}{3}\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q2aii",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\dfrac{4x - 3}{2} - \\dfrac{x + 7}{5} = 4\\).",
+          "options": [
+            "\\(x = \\dfrac{41}{18}\\)",
+            "\\(x = \\dfrac{23}{6}\\)",
+            "\\(x = \\dfrac{19}{6}\\)",
+            "\\(x = \\dfrac{69}{22}\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Multiply every term on both sides by the lowest common denominator \\(10\\) to clear the fractions.",
+              "work": "\\(10 \\times \\dfrac{4x - 3}{2} - 10 \\times \\dfrac{x + 7}{5} = 10 \\times 4\\)\n\n\\(5(4x - 3) - 2(x + 7) = 40\\)"
+            },
+            {
+              "explain": "Expand the brackets carefully, noting \\(-2(x + 7) = -2x - 14\\), and collect like terms.",
+              "work": "\\(20x - 15 - 2x - 14 = 40\\)\n\n\\(18x - 29 = 40\\)"
+            },
+            {
+              "explain": "Add \\(29\\) to both sides, divide by \\(18\\), and simplify by dividing top and bottom by \\(3\\).",
+              "work": "\\(18x = 69\\)\n\n\\(x = \\dfrac{69}{18} = \\dfrac{23}{6}\\)"
+            }
+          ],
+          "hint": "Multiply the entire equation by \\(10\\) to clear the denominators, and remember to distribute \\(-2\\) across \\((x + 7)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{4x - 3}{2} - \\dfrac{x + 7}{5} = 4\\)",
+              "note": "Multiply every term (including \\(4\\)) by \\(10\\), and watch the sign: \\(-2(x + 7) = -2x - 14\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
             "year": 10
           }
         }
@@ -19156,6 +19268,46 @@
           "meta": {
             "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
             "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q2c",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{6x^2 - 11x - 35}{2x^2 - 7x} \\div \\dfrac{9x^2 - 25}{3x - 5}\\).",
+          "options": [
+            "\\(x\\)",
+            "\\(\\dfrac{1}{x}\\)",
+            "\\(\\dfrac{3x + 5}{x}\\)",
+            "\\(\\dfrac{1}{3x - 5}\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Convert division into multiplication by the reciprocal of the second fraction.",
+              "work": "\\(\\dfrac{6x^2 - 11x - 35}{2x^2 - 7x} \\times \\dfrac{3x - 5}{9x^2 - 25}\\)"
+            },
+            {
+              "explain": "Factorise every polynomial completely: for \\(6x^2 - 11x - 35\\), product \\(6(-35) = -210\\) and sum \\(-11\\) give \\(-21\\) and \\(10\\).",
+              "work": "\\(6x^2 - 11x - 35 = (3x + 5)(2x - 7)\\)\n\n\\(2x^2 - 7x = x(2x - 7)\\)\n\n\\(9x^2 - 25 = (3x - 5)(3x + 5)\\)"
+            },
+            {
+              "explain": "Substitute the factorised forms and cancel all common factors \\((2x - 7)\\), \\((3x + 5)\\), and \\((3x - 5)\\).",
+              "work": "\\(\\dfrac{(3x + 5)(2x - 7)}{x(2x - 7)} \\times \\dfrac{3x - 5}{(3x - 5)(3x + 5)} = \\dfrac{1}{x}\\)"
+            }
+          ],
+          "hint": "Flip the second fraction to multiply, factorise all quadratics completely, and cancel common factors.",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{6x^2 - 11x - 35}{2x^2 - 7x} \\div \\dfrac{9x^2 - 25}{3x - 5}\\)",
+              "note": "Multiply by the reciprocal, factorise \\(9x^2 - 25 = (3x - 5)(3x + 5)\\), and cancel matching brackets."
+            }
+          ],
+          "difficulty": "hard",
+          "timeLimit": 105,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
             "year": 10
           }
         }

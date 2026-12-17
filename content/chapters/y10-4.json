@@ -1015,6 +1015,81 @@
             "school": "Northern Beaches Christian School",
             "year": 10
           }
+        },
+        {
+          "id": "nsbhs2006-y10-q5c",
+          "type": "mc",
+          "stem": "In the diagram below, \\(\\triangle ABC\\) is right-angled at \\(C\\) (\\(\\angle ACB = 90^\\circ\\)), with \\(A(-4, 0)\\), \\(C(0, 8)\\), and \\(B\\) on the positive \\(x\\)-axis. Find \\(D\\), the midpoint of \\(AC\\).",
+          "options": [
+            "\\((2, 4)\\)",
+            "\\((-2, -4)\\)",
+            "\\((-4, 4)\\)",
+            "\\((-2, 4)\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Apply the midpoint formula \\(M = \\left(\\dfrac{x_1 + x_2}{2},\\ \\dfrac{y_1 + y_2}{2}\\right)\\) to \\(A(-4, 0)\\) and \\(C(0, 8)\\).",
+              "work": "\\(D = \\left(\\dfrac{-4 + 0}{2},\\ \\dfrac{0 + 8}{2}\\right) = (-2, 4)\\)"
+            }
+          ],
+          "hint": "Average the \\(x\\)-coordinates and average the \\(y\\)-coordinates of \\(A(-4, 0)\\) and \\(C(0, 8)\\).",
+          "keyPoints": [
+            {
+              "text": "midpoint of \\(AC\\)",
+              "note": "Use \\(\\left(\\dfrac{-4 + 0}{2},\\ \\dfrac{0 + 8}{2}\\right) = (-2, 4)\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 45,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 355 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <defs>\n      <marker id=\"ar5n\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n      </marker>\n    </defs>\n    <line x1=\"18\" y1=\"155\" x2=\"340\" y2=\"155\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar5n)\" marker-end=\"url(#ar5n)\"/>\n    <line x1=\"90\" y1=\"190\" x2=\"90\" y2=\"16\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar5n)\" marker-end=\"url(#ar5n)\"/>\n    <polygon points=\"34,155 90,43 314,155\" fill=\"#dbeafe\" fill-opacity=\"0.22\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/>\n    <!-- Right angle at C(0,8) between CA(-4,-8) and CB(16,-8) -->\n    <polyline points=\"84.6,53.7 95.4,59.1 100.7,48.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <text x=\"34\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">A(−4, 0)</text>\n    <text x=\"98\" y=\"171\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\">O</text>\n    <text x=\"100\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\">C(0, 8)</text>\n    <text x=\"314\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">B</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q8b",
+          "type": "mc",
+          "stem": "Find the locus of \\(P(x, y)\\) if \\(P\\) is equidistant from \\(A(1, 5)\\) and \\(B(6, 0)\\).",
+          "options": [
+            "\\(x - y = 1\\)",
+            "\\(x + y = 6\\)",
+            "\\(x - y = -1\\)",
+            "\\(x + y = 1\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Since \\(P(x, y)\\) is equidistant from \\(A(1, 5)\\) and \\(B(6, 0)\\), set \\(PA = PB\\), which is equivalent to \\(PA^2 = PB^2\\).",
+              "work": "\\((x - 1)^2 + (y - 5)^2 = (x - 6)^2 + (y - 0)^2\\)"
+            },
+            {
+              "explain": "Expand both sides and cancel \\(x^2\\) and \\(y^2\\) from both sides.",
+              "work": "\\(x^2 - 2x + 1 + y^2 - 10y + 25 = x^2 - 12x + 36 + y^2\\)\n\n\\(-2x - 10y + 26 = -12x + 36\\)"
+            },
+            {
+              "explain": "Collect like terms and divide by \\(10\\).",
+              "work": "\\(10x - 10y = 10\\)\n\n\\(x - y = 1\\)"
+            }
+          ],
+          "hint": "Set \\(PA^2 = PB^2\\) using the distance formula, expand both sides, cancel \\(x^2\\) and \\(y^2\\), and simplify.",
+          "keyPoints": [
+            {
+              "text": "equidistant from \\(A(1, 5)\\) and \\(B(6, 0)\\)",
+              "note": "Equate squared distances \\((x - 1)^2 + (y - 5)^2 = (x - 6)^2 + y^2\\) to find the perpendicular bisector."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
         }
       ]
     },
@@ -1908,6 +1983,44 @@
             "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
             "school": "Northern Beaches Christian School",
             "year": 10
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q5a",
+          "type": "review",
+          "manual": true,
+          "stem": "In the diagram below, \\(\\triangle ABC\\) is right-angled at \\(C\\) (\\(\\angle ACB = 90^\\circ\\)), with \\(A(-4, 0)\\), \\(C(0, 8)\\), and \\(B\\) on the positive \\(x\\)-axis. Prove that the coordinates of \\(B\\) must be \\((16, 0)\\).",
+          "answer": "Gradient of \\(AC\\) is \\(m_{AC} = \\dfrac{8 - 0}{0 - (-4)} = 2\\). Since \\(AC \\perp BC\\), \\(m_{BC} = -\\dfrac{1}{2}\\). Letting \\(B = (b, 0)\\), \\(\\dfrac{0 - 8}{b - 0} = -\\dfrac{1}{2} \\implies \\dfrac{-8}{b} = -\\dfrac{1}{2} \\implies b = 16\\). Hence \\(B = (16, 0)\\).",
+          "steps": [
+            {
+              "explain": "Find the gradient of line \\(AC\\) joining \\(A(-4, 0)\\) and \\(C(0, 8)\\).",
+              "work": "\\(m_{AC} = \\dfrac{8 - 0}{0 - (-4)} = \\dfrac{8}{4} = 2\\)"
+            },
+            {
+              "explain": "Because \\(\\angle ACB = 90^\\circ\\), \\(BC\\) is perpendicular to \\(AC\\), so the product of their gradients is \\(-1\\).",
+              "work": "\\(m_{BC} = -\\dfrac{1}{m_{AC}} = -\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Since \\(B\\) lies on the \\(x\\)-axis, write \\(B = (b, 0)\\) and equate the gradient of \\(BC\\) to \\(-\\dfrac{1}{2}\\).",
+              "work": "\\(\\dfrac{0 - 8}{b - 0} = -\\dfrac{1}{2} \\implies \\dfrac{-8}{b} = -\\dfrac{1}{2} \\implies b = 16\\)\n\n\\(\\therefore B = (16, 0)\\)"
+            }
+          ],
+          "hint": "Calculate the gradient of \\(AC\\), take its negative reciprocal to get the gradient of \\(BC\\), and solve for the \\(x\\)-intercept \\(B(b, 0)\\).",
+          "keyPoints": [
+            {
+              "text": "Prove that the coordinates of \\(B\\) must be \\((16, 0)\\)",
+              "note": "Use \\(m_{AC} = 2\\) and \\(m_{BC} = -\\dfrac{1}{2}\\) to find where \\(BC\\) meets the \\(x\\)-axis."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 355 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <defs>\n      <marker id=\"ar5n\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n      </marker>\n    </defs>\n    <line x1=\"18\" y1=\"155\" x2=\"340\" y2=\"155\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar5n)\" marker-end=\"url(#ar5n)\"/>\n    <line x1=\"90\" y1=\"190\" x2=\"90\" y2=\"16\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar5n)\" marker-end=\"url(#ar5n)\"/>\n    <polygon points=\"34,155 90,43 314,155\" fill=\"#dbeafe\" fill-opacity=\"0.22\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/>\n    <!-- Right angle at C(0,8) between CA(-4,-8) and CB(16,-8) -->\n    <polyline points=\"84.6,53.7 95.4,59.1 100.7,48.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <text x=\"34\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">A(−4, 0)</text>\n    <text x=\"98\" y=\"171\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\">O</text>\n    <text x=\"100\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\">C(0, 8)</text>\n    <text x=\"314\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">B</text>\n    \n  </svg>"
           }
         }
       ]
@@ -3435,6 +3548,205 @@
             "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
             "school": "Northern Beaches Christian School",
             "year": 10
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q5b",
+          "type": "mc",
+          "stem": "In the diagram below, \\(\\triangle ABC\\) is right-angled at \\(C\\) (\\(\\angle ACB = 90^\\circ\\)), with \\(A(-4, 0)\\), \\(C(0, 8)\\), and \\(B\\) on the positive \\(x\\)-axis. Find the equation of \\(AC\\).",
+          "options": [
+            "\\(y = 2x - 8\\)",
+            "\\(y = -2x + 8\\)",
+            "\\(y = 2x + 8\\)",
+            "\\(y = \\dfrac{1}{2}x + 8\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Calculate the gradient of \\(AC\\) through \\(A(-4, 0)\\) and \\(C(0, 8)\\).",
+              "work": "\\(m_{AC} = \\dfrac{8 - 0}{0 - (-4)} = \\dfrac{8}{4} = 2\\)"
+            },
+            {
+              "explain": "Since \\(C(0, 8)\\) is the \\(y\\)-intercept (\\(c = 8\\)), substitute \\(m = 2\\) and \\(c = 8\\) into \\(y = mx + c\\).",
+              "work": "\\(y = 2x + 8\\)"
+            }
+          ],
+          "hint": "Find the gradient between \\(A(-4, 0)\\) and \\(C(0, 8)\\), and use \\(C(0, 8)\\) as the \\(y\\)-intercept.",
+          "keyPoints": [
+            {
+              "text": "equation of \\(AC\\)",
+              "note": "Gradient \\(m = \\dfrac{8 - 0}{0 - (-4)} = 2\\) and \\(y\\)-intercept \\(c = 8\\) give \\(y = 2x + 8\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 355 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <defs>\n      <marker id=\"ar5n\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n      </marker>\n    </defs>\n    <line x1=\"18\" y1=\"155\" x2=\"340\" y2=\"155\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar5n)\" marker-end=\"url(#ar5n)\"/>\n    <line x1=\"90\" y1=\"190\" x2=\"90\" y2=\"16\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar5n)\" marker-end=\"url(#ar5n)\"/>\n    <polygon points=\"34,155 90,43 314,155\" fill=\"#dbeafe\" fill-opacity=\"0.22\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/>\n    <!-- Right angle at C(0,8) between CA(-4,-8) and CB(16,-8) -->\n    <polyline points=\"84.6,53.7 95.4,59.1 100.7,48.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <text x=\"34\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">A(−4, 0)</text>\n    <text x=\"98\" y=\"171\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\">O</text>\n    <text x=\"100\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\">C(0, 8)</text>\n    <text x=\"314\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">B</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q5d",
+          "type": "mc",
+          "stem": "In the diagram below, \\(\\triangle ABC\\) is right-angled at \\(C\\) (\\(\\angle ACB = 90^\\circ\\)), with \\(A(-4, 0)\\), \\(C(0, 8)\\), and \\(B\\) on the positive \\(x\\)-axis. Let \\(D\\) be the midpoint of \\(AC\\). Find the equation of the line through \\(D\\), drawn to \\(E\\) on \\(BC\\), parallel to \\(AB\\).",
+          "options": [
+            "\\(y = 4\\)",
+            "\\(x = -2\\)",
+            "\\(y = -2\\)",
+            "\\(y = 2x + 4\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Find the coordinates of \\(D\\), the midpoint of \\(A(-4, 0)\\) and \\(C(0, 8)\\).",
+              "work": "\\(D = \\left(\\dfrac{-4 + 0}{2},\\ \\dfrac{0 + 8}{2}\\right) = (-2, 4)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 355 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <defs>\n      <marker id=\"ar5n\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n      </marker>\n    </defs>\n    <line x1=\"18\" y1=\"155\" x2=\"340\" y2=\"155\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar5n)\" marker-end=\"url(#ar5n)\"/>\n    <line x1=\"90\" y1=\"190\" x2=\"90\" y2=\"16\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar5n)\" marker-end=\"url(#ar5n)\"/>\n    <polygon points=\"34,155 90,43 314,155\" fill=\"#dbeafe\" fill-opacity=\"0.22\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/>\n    <!-- Right angle at C(0,8) between CA(-4,-8) and CB(16,-8) -->\n    <polyline points=\"84.6,53.7 95.4,59.1 100.7,48.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <text x=\"34\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">A(−4, 0)</text>\n    <text x=\"98\" y=\"171\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\">O</text>\n    <text x=\"100\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\">C(0, 8)</text>\n    \n    \n      <line x1=\"62\" y1=\"99\" x2=\"202\" y2=\"99\" stroke=\"#16a34a\" stroke-width=\"2.4\"/>\n      <circle cx=\"62\" cy=\"99\" r=\"4\" fill=\"#16a34a\"/>\n      <circle cx=\"202\" cy=\"99\" r=\"4\" fill=\"#16a34a\"/>\n      <text x=\"54\" y=\"93\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"end\">D(−2, 4)</text>\n      <text x=\"210\" y=\"93\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#15803d\">E(8, 4)</text>\n      <text x=\"314\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\" text-anchor=\"middle\">B(16, 0)</text>\n    \n  </svg>"
+              }
+            },
+            {
+              "explain": "Since \\(AB\\) lies along the \\(x\\)-axis (horizontal), any line parallel to \\(AB\\) is horizontal with equation \\(y = k\\). Because it passes through \\(D(-2, 4)\\), its equation is \\(y = 4\\).",
+              "work": "\\(y = 4\\)"
+            }
+          ],
+          "hint": "Note that \\(AB\\) lies on the \\(x\\)-axis (a horizontal line), so a line parallel to \\(AB\\) through \\(D(-2, 4)\\) has constant \\(y\\)-value.",
+          "keyPoints": [
+            {
+              "text": "parallel to \\(AB\\)",
+              "note": "\\(AB\\) is horizontal (the \\(x\\)-axis), so the parallel line through \\(D(-2, 4)\\) is \\(y = 4\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 355 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <defs>\n      <marker id=\"ar5n\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n      </marker>\n    </defs>\n    <line x1=\"18\" y1=\"155\" x2=\"340\" y2=\"155\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar5n)\" marker-end=\"url(#ar5n)\"/>\n    <line x1=\"90\" y1=\"190\" x2=\"90\" y2=\"16\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar5n)\" marker-end=\"url(#ar5n)\"/>\n    <polygon points=\"34,155 90,43 314,155\" fill=\"#dbeafe\" fill-opacity=\"0.22\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/>\n    <!-- Right angle at C(0,8) between CA(-4,-8) and CB(16,-8) -->\n    <polyline points=\"84.6,53.7 95.4,59.1 100.7,48.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <text x=\"34\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">A(−4, 0)</text>\n    <text x=\"98\" y=\"171\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\">O</text>\n    <text x=\"100\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\">C(0, 8)</text>\n    <text x=\"314\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">B</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q5e",
+          "type": "mc",
+          "stem": "In the diagram below, \\(\\triangle ABC\\) is right-angled at \\(C\\) (\\(\\angle ACB = 90^\\circ\\)), with \\(A(-4, 0)\\), \\(C(0, 8)\\), and \\(B\\) on the positive \\(x\\)-axis. Let \\(D\\) be the midpoint of \\(AC\\), and let the line through \\(D\\) parallel to \\(AB\\) meet \\(BC\\) at \\(E\\). Find the coordinates of \\(E\\).",
+          "options": [
+            "\\((4, 4)\\)",
+            "\\((8, 4)\\)",
+            "\\((10, 4)\\)",
+            "\\((8, 6)\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Find the equation of \\(BC\\): since \\(m_{AC} = 2\\) and \\(AC \\perp BC\\), \\(m_{BC} = -\\dfrac{1}{2}\\), and \\(C(0, 8)\\) is the \\(y\\)-intercept.",
+              "work": "\\(\\text{Equation of } BC: y = -\\dfrac{1}{2}x + 8\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 355 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <defs>\n      <marker id=\"ar5n\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n      </marker>\n    </defs>\n    <line x1=\"18\" y1=\"155\" x2=\"340\" y2=\"155\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar5n)\" marker-end=\"url(#ar5n)\"/>\n    <line x1=\"90\" y1=\"190\" x2=\"90\" y2=\"16\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar5n)\" marker-end=\"url(#ar5n)\"/>\n    <polygon points=\"34,155 90,43 314,155\" fill=\"#dbeafe\" fill-opacity=\"0.22\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/>\n    <!-- Right angle at C(0,8) between CA(-4,-8) and CB(16,-8) -->\n    <polyline points=\"84.6,53.7 95.4,59.1 100.7,48.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <text x=\"34\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">A(−4, 0)</text>\n    <text x=\"98\" y=\"171\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\">O</text>\n    <text x=\"100\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\">C(0, 8)</text>\n    \n    \n      <line x1=\"62\" y1=\"99\" x2=\"202\" y2=\"99\" stroke=\"#16a34a\" stroke-width=\"2.4\"/>\n      <circle cx=\"62\" cy=\"99\" r=\"4\" fill=\"#16a34a\"/>\n      <circle cx=\"202\" cy=\"99\" r=\"4\" fill=\"#16a34a\"/>\n      <text x=\"54\" y=\"93\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"end\">D(−2, 4)</text>\n      <text x=\"210\" y=\"93\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#15803d\">E(8, 4)</text>\n      <text x=\"314\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\" text-anchor=\"middle\">B(16, 0)</text>\n    \n  </svg>"
+              }
+            },
+            {
+              "explain": "The line \\(DE\\) through \\(D(-2, 4)\\) parallel to the \\(x\\)-axis has equation \\(y = 4\\). Substitute \\(y = 4\\) into the equation of \\(BC\\) to find \\(x\\).",
+              "work": "\\(4 = -\\dfrac{1}{2}x + 8\\)\n\n\\(\\dfrac{1}{2}x = 4 \\implies x = 8\\)\n\n\\(\\therefore E = (8, 4)\\)"
+            }
+          ],
+          "hint": "Substitute \\(y = 4\\) (the equation of \\(DE\\)) into the equation of \\(BC\\) (\\(y = -\\dfrac{1}{2}x + 8\\)).",
+          "keyPoints": [
+            {
+              "text": "coordinates of \\(E\\)",
+              "note": "Point \\(E\\) is the intersection of \\(y = 4\\) and \\(y = -\\dfrac{1}{2}x + 8\\), which is also the midpoint of \\(BC\\): \\((8, 4)\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 355 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <defs>\n      <marker id=\"ar5n\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n      </marker>\n    </defs>\n    <line x1=\"18\" y1=\"155\" x2=\"340\" y2=\"155\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar5n)\" marker-end=\"url(#ar5n)\"/>\n    <line x1=\"90\" y1=\"190\" x2=\"90\" y2=\"16\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar5n)\" marker-end=\"url(#ar5n)\"/>\n    <polygon points=\"34,155 90,43 314,155\" fill=\"#dbeafe\" fill-opacity=\"0.22\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/>\n    <!-- Right angle at C(0,8) between CA(-4,-8) and CB(16,-8) -->\n    <polyline points=\"84.6,53.7 95.4,59.1 100.7,48.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <text x=\"34\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">A(−4, 0)</text>\n    <text x=\"98\" y=\"171\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\">O</text>\n    <text x=\"100\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\">C(0, 8)</text>\n    <text x=\"314\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">B</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q5f",
+          "type": "mc",
+          "stem": "In the diagram below, \\(\\triangle ABC\\) is right-angled at \\(C\\) (\\(\\angle ACB = 90^\\circ\\)), with \\(A(-4, 0)\\), \\(C(0, 8)\\), and \\(B\\) on the positive \\(x\\)-axis. Find the area of \\(\\triangle ABC\\).",
+          "options": [
+            "\\(64\\text{ sq units}\\)",
+            "\\(160\\text{ sq units}\\)",
+            "\\(80\\text{ sq units}\\)",
+            "\\(48\\text{ sq units}\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Find the coordinates of \\(B\\) from \\(m_{BC} = -\\dfrac{1}{2}\\) and \\(C(0, 8)\\): \\(B = (16, 0)\\). Then find the base \\(AB\\) along the \\(x\\)-axis and the perpendicular height \\(OC\\) along the \\(y\\)-axis.",
+              "work": "\\(\\text{Base } AB = 16 - (-4) = 20\\text{ units}\\)\n\n\\(\\text{Height } OC = 8\\text{ units}\\)"
+            },
+            {
+              "explain": "Substitute into the triangle area formula \\(A = \\dfrac{1}{2}bh\\).",
+              "work": "\\(\\text{Area} = \\dfrac{1}{2} \\times 20 \\times 8 = 80\\text{ sq units}\\)"
+            }
+          ],
+          "hint": "Use \\(AB\\) along the \\(x\\)-axis as the base (from \\(-4\\) to \\(16\\)) and \\(OC = 8\\) as the perpendicular height.",
+          "keyPoints": [
+            {
+              "text": "area of \\(\\triangle ABC\\)",
+              "note": "Base \\(AB = 16 - (-4) = 20\\) and height \\(OC = 8\\), so \\(A = \\dfrac{1}{2}(20)(8) = 80\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 355 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <defs>\n      <marker id=\"ar5n\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n      </marker>\n    </defs>\n    <line x1=\"18\" y1=\"155\" x2=\"340\" y2=\"155\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar5n)\" marker-end=\"url(#ar5n)\"/>\n    <line x1=\"90\" y1=\"190\" x2=\"90\" y2=\"16\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar5n)\" marker-end=\"url(#ar5n)\"/>\n    <polygon points=\"34,155 90,43 314,155\" fill=\"#dbeafe\" fill-opacity=\"0.22\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/>\n    <!-- Right angle at C(0,8) between CA(-4,-8) and CB(16,-8) -->\n    <polyline points=\"84.6,53.7 95.4,59.1 100.7,48.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <text x=\"34\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">A(−4, 0)</text>\n    <text x=\"98\" y=\"171\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\">O</text>\n    <text x=\"100\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\">C(0, 8)</text>\n    <text x=\"314\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">B</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q5g",
+          "type": "review",
+          "manual": true,
+          "stem": "In the diagram below, \\(\\triangle ABC\\) is right-angled at \\(C\\) (\\(\\angle ACB = 90^\\circ\\)), with \\(A(-4, 0)\\), \\(C(0, 8)\\), and \\(B\\) on the positive \\(x\\)-axis. Let \\(D\\) be the midpoint of \\(AC\\) and \\(E\\) be the point on \\(BC\\) such that \\(DE \\parallel AB\\). Find \\(DE : AB\\). What geometrical property does this demonstrate?",
+          "answer": "\\(DE = 8 - (-2) = 10\\) and \\(AB = 16 - (-4) = 20\\), so \\(DE : AB = 1 : 2\\). This demonstrates the midpoint theorem: the interval joining the midpoints of two sides of a triangle is parallel to the third side and half its length.",
+          "steps": [
+            {
+              "explain": "Compute the horizontal lengths \\(DE\\) (between \\(D(-2, 4)\\) and \\(E(8, 4)\\)) and \\(AB\\) (between \\(A(-4, 0)\\) and \\(B(16, 0)\\)).",
+              "work": "\\(DE = 8 - (-2) = 10\\)\n\n\\(AB = 16 - (-4) = 20\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 355 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <defs>\n      <marker id=\"ar5n\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n      </marker>\n    </defs>\n    <line x1=\"18\" y1=\"155\" x2=\"340\" y2=\"155\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar5n)\" marker-end=\"url(#ar5n)\"/>\n    <line x1=\"90\" y1=\"190\" x2=\"90\" y2=\"16\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar5n)\" marker-end=\"url(#ar5n)\"/>\n    <polygon points=\"34,155 90,43 314,155\" fill=\"#dbeafe\" fill-opacity=\"0.22\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/>\n    <!-- Right angle at C(0,8) between CA(-4,-8) and CB(16,-8) -->\n    <polyline points=\"84.6,53.7 95.4,59.1 100.7,48.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <text x=\"34\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">A(−4, 0)</text>\n    <text x=\"98\" y=\"171\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\">O</text>\n    <text x=\"100\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\">C(0, 8)</text>\n    \n    \n      <line x1=\"62\" y1=\"99\" x2=\"202\" y2=\"99\" stroke=\"#16a34a\" stroke-width=\"2.4\"/>\n      <circle cx=\"62\" cy=\"99\" r=\"4\" fill=\"#16a34a\"/>\n      <circle cx=\"202\" cy=\"99\" r=\"4\" fill=\"#16a34a\"/>\n      <text x=\"54\" y=\"93\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"end\">D(−2, 4)</text>\n      <text x=\"210\" y=\"93\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#15803d\">E(8, 4)</text>\n      <text x=\"314\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\" text-anchor=\"middle\">B(16, 0)</text>\n    \n  </svg>"
+              }
+            },
+            {
+              "explain": "Simplify the ratio \\(DE : AB\\) and state the geometrical theorem it illustrates.",
+              "work": "\\(DE : AB = 10 : 20 = 1 : 2\\)\n\n\\(\\text{Property: The interval joining the midpoints of two sides of a triangle is half the length of (and parallel to) the third side.}\\)"
+            }
+          ],
+          "hint": "Find the lengths of horizontal segments \\(DE\\) and \\(AB\\), simplify the ratio, and name the midpoint theorem for triangles.",
+          "keyPoints": [
+            {
+              "text": "What geometrical property does this demonstrate?",
+              "note": "State the midpoint theorem: the segment joining the midpoints of two sides of a triangle is parallel to the third side and half its length."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 355 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <defs>\n      <marker id=\"ar5n\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n      </marker>\n    </defs>\n    <line x1=\"18\" y1=\"155\" x2=\"340\" y2=\"155\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar5n)\" marker-end=\"url(#ar5n)\"/>\n    <line x1=\"90\" y1=\"190\" x2=\"90\" y2=\"16\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar5n)\" marker-end=\"url(#ar5n)\"/>\n    <polygon points=\"34,155 90,43 314,155\" fill=\"#dbeafe\" fill-opacity=\"0.22\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/>\n    <!-- Right angle at C(0,8) between CA(-4,-8) and CB(16,-8) -->\n    <polyline points=\"84.6,53.7 95.4,59.1 100.7,48.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <text x=\"34\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">A(−4, 0)</text>\n    <text x=\"98\" y=\"171\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\">O</text>\n    <text x=\"100\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\">C(0, 8)</text>\n    <text x=\"314\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">B</text>\n    \n  </svg>"
           }
         }
       ]
@@ -5071,6 +5383,46 @@
               "work": "-5y = 23 \\Rightarrow y = -\\frac{23}{5} = -4\\frac{3}{5}"
             }
           ]
+        },
+        {
+          "id": "nsbhs2006-y10-q2b",
+          "type": "mc",
+          "stem": "Solve simultaneously for \\(a\\) and \\(b\\): \\(3a = 2b + 4\\) and \\(7b = 3a + 1\\).",
+          "options": [
+            "\\(a = 2,\\ b = 1\\)",
+            "\\(a = 1,\\ b = 2\\)",
+            "\\(a = 2,\\ b = -1\\)",
+            "\\(a = \\dfrac{4}{3},\\ b = 0\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Notice that \\(3a\\) appears in both equations. Substitute \\(3a = 2b + 4\\) directly into the second equation \\(7b = 3a + 1\\).",
+              "work": "\\(7b = (2b + 4) + 1\\)\n\n\\(7b = 2b + 5\\)"
+            },
+            {
+              "explain": "Solve for \\(b\\) by subtracting \\(2b\\) from both sides and dividing by \\(5\\).",
+              "work": "\\(5b = 5 \\implies b = 1\\)"
+            },
+            {
+              "explain": "Substitute \\(b = 1\\) back into \\(3a = 2b + 4\\) to find \\(a\\).",
+              "work": "\\(3a = 2(1) + 4 = 6 \\implies a = 2\\)"
+            }
+          ],
+          "hint": "Substitute \\(3a = 2b + 4\\) directly into \\(7b = 3a + 1\\) to solve for \\(b\\) first.",
+          "keyPoints": [
+            {
+              "text": "\\(3a = 2b + 4\\) and \\(7b = 3a + 1\\)",
+              "note": "Replace \\(3a\\) in the second equation with \\((2b + 4)\\) to eliminate \\(a\\) in one step."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
         }
       ]
     },

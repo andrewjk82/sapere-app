@@ -27763,6 +27763,42 @@
               "work": "\\(R \\approx 9.26\\% \\approx 9.3\\%\\)"
             }
           ]
+        },
+        {
+          "id": "nsbhs2006-y10-q1b",
+          "type": "mc",
+          "stem": "Find the value of an investment of \\(\\$6000\\) at \\(5.2\\%\\) p.a., compounding quarterly, for \\(3\\) years.",
+          "options": [
+            "\\(\\$6985.56\\)",
+            "\\(\\$7005.91\\)",
+            "\\(\\$6936.00\\)",
+            "\\(\\$1005.91\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Because interest compounds quarterly (\\(4\\) times per year), divide the annual rate by \\(4\\) and multiply the number of years by \\(4\\).",
+              "work": "\\(r = \\dfrac{5.2\\%}{4} = 1.3\\% = 0.013\\)\n\n\\(n = 3 \\times 4 = 12 \\text{ quarters}\\)"
+            },
+            {
+              "explain": "Substitute \\(P = 6000\\), \\(r = 0.013\\), and \\(n = 12\\) into the compound interest formula \\(A = P(1 + r)^n\\).",
+              "work": "\\(A = 6000(1 + 0.013)^{12} = 6000 \\times 1.013^{12}\\)\n\n\\(A \\approx 6000 \\times 1.1676518 = \\$7005.91\\)"
+            }
+          ],
+          "hint": "Convert the annual interest rate to a quarterly rate (divide by \\(4\\)) and the \\(3\\) years into quarters (multiply by \\(4\\)), then use \\(A = P(1 + r)^n\\).",
+          "keyPoints": [
+            {
+              "text": "compounding quarterly",
+              "note": "Divide the annual rate by \\(4\\) (\\(1.3\\%\\)) and multiply \\(3\\) years by \\(4\\) (\\(12\\) compounding periods)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
         }
       ]
     },
@@ -43223,6 +43259,122 @@
           ],
           "answer": 0,
           "solution": "The correct answer is \\(\\$413.33\\)."
+        },
+        {
+          "id": "nsbhs2006-y10-q1fi",
+          "type": "mc",
+          "stem": "A plasma television costing \\(\\$4990\\) is offered for sale at \\(10\\%\\) deposit, followed by \\(24\\) monthly payments of \\(\\$235.78\\). Find the total cost of the television to the customer who buys it on terms.",
+          "options": [
+            "\\(\\$5658.72\\)",
+            "\\(\\$6157.72\\)",
+            "\\(\\$5489.00\\)",
+            "\\(\\$6157.20\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Calculate the \\(10\\%\\) deposit on \\(\\$4990\\).",
+              "work": "\\(\\text{Deposit} = 10\\% \\times \\$4990 = 0.10 \\times 4990 = \\$499\\)"
+            },
+            {
+              "explain": "Calculate the total of the \\(24\\) monthly payments.",
+              "work": "\\(\\text{Total repayments} = 24 \\times \\$235.78 = \\$5658.72\\)"
+            },
+            {
+              "explain": "Add the deposit and total repayments to find the total cost on terms.",
+              "work": "\\(\\text{Total cost} = \\$499 + \\$5658.72 = \\$6157.72\\)"
+            }
+          ],
+          "hint": "Add the \\(10\\%\\) deposit to the total of all \\(24\\) monthly payments.",
+          "keyPoints": [
+            {
+              "text": "total cost",
+              "note": "Total cost on terms \\(= \\text{Deposit} + (\\text{number of payments} \\times \\text{monthly payment})\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q1fii",
+          "type": "mc",
+          "stem": "A plasma television costing \\(\\$4990\\) is offered for sale at \\(10\\%\\) deposit, followed by \\(24\\) monthly payments of \\(\\$235.78\\). Find the total amount of interest paid.",
+          "options": [
+            "\\(\\$668.72\\)",
+            "\\(\\$1666.72\\)",
+            "\\(\\$1167.72\\)",
+            "\\(\\$583.86\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "First calculate the total cost paid on terms (\\(10\\%\\) deposit plus \\(24\\) monthly payments).",
+              "work": "\\(\\text{Deposit} = 0.10 \\times 4990 = \\$499\\)\n\n\\(\\text{Total cost} = 499 + 24 \\times 235.78 = 499 + 5658.72 = \\$6157.72\\)"
+            },
+            {
+              "explain": "Subtract the original cash price (\\(\\$4990\\)) from the total cost on terms to find the total interest paid.",
+              "work": "\\(\\text{Total interest} = \\$6157.72 - \\$4990 = \\$1167.72\\)"
+            }
+          ],
+          "hint": "Find the total cost on terms first, then subtract the cash price \\(\\$4990\\) to get the total interest paid.",
+          "keyPoints": [
+            {
+              "text": "total amount of interest paid",
+              "note": "Interest \\(= \\text{Total cost on terms} - \\text{Cash price}\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q1fiii",
+          "type": "mc",
+          "stem": "A plasma television costing \\(\\$4990\\) is offered for sale at \\(10\\%\\) deposit, followed by \\(24\\) monthly payments of \\(\\$235.78\\). Find the annual interest rate to the nearest per cent.",
+          "options": [
+            "\\(12\\%\\)",
+            "\\(26\\%\\)",
+            "\\(11\\%\\)",
+            "\\(13\\%\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Calculate the deposit and the balance borrowed (principal \\(P\\)).",
+              "work": "\\(\\text{Deposit} = 10\\% \\times 4990 = \\$499\\)\n\n\\(P = \\text{Balance owed} = 4990 - 499 = \\$4491\\)"
+            },
+            {
+              "explain": "Find the total interest paid over \\(24\\) months (\\(2\\) years) and the interest paid per year.",
+              "work": "\\(\\text{Total cost} = 499 + 24 \\times 235.78 = \\$6157.72\\)\n\n\\(\\text{Total interest} = 6157.72 - 4990 = \\$1167.72\\)\n\n\\(\\text{Annual interest} = \\dfrac{1167.72}{2} = \\$583.86\\)"
+            },
+            {
+              "explain": "Express the annual interest as a percentage of the balance borrowed (\\(\\$4491\\)) and round to the nearest per cent.",
+              "work": "\\(r = \\dfrac{583.86}{4491} \\times 100\\% = 13.00067\\% \\approx 13\\%\\)"
+            }
+          ],
+          "hint": "Interest is charged on the balance owed after the deposit (\\(\\$4491\\)) over \\(2\\) years. Divide the annual interest by \\(\\$4491\\) and multiply by \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "annual interest rate",
+              "note": "Use the balance owed (\\(P = \\$4990 - \\$499 = \\$4491\\)) and \\(T = 2\\) years in \\(I = PRT\\)."
+            }
+          ],
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
         }
       ]
     }

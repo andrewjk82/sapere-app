@@ -4277,6 +4277,42 @@
             "school": "Northern Beaches Christian School",
             "year": 10
           }
+        },
+        {
+          "id": "nsbhs2006-y10-q1i",
+          "type": "mc",
+          "stem": "\\(2^n + 2^n =\\)",
+          "options": [
+            "\\(4^n\\)",
+            "\\(4^{2n}\\)",
+            "\\(2^{n^2}\\)",
+            "\\(2^{n + 1}\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Combine the two identical terms: adding a term to itself is multiplying it by \\(2\\).",
+              "work": "\\(2^n + 2^n = 2 \\times 2^n = 2^1 \\times 2^n\\)"
+            },
+            {
+              "explain": "Apply the index multiplication law \\(a^m \\times a^n = a^{m + n}\\).",
+              "work": "\\(2^1 \\times 2^n = 2^{n + 1}\\)"
+            }
+          ],
+          "hint": "Rewrite \\(2^n + 2^n\\) as \\(2 \\times 2^n\\), then add the exponents.",
+          "keyPoints": [
+            {
+              "text": "\\(2^n + 2^n =\\)",
+              "note": "Collect like terms: \\(2^n + 2^n = 2 \\cdot 2^n = 2^{n + 1}\\) (never add bases to get \\(4^n\\))."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 45,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
         }
       ]
     },
@@ -4659,6 +4695,46 @@
               "work": "\\(4000\\)"
             }
           ]
+        },
+        {
+          "id": "nsbhs2006-y10-q1a",
+          "type": "mc",
+          "stem": "Evaluate to \\(3\\) significant figures: \\(\\dfrac{\\sqrt{5.7 + 2.3^4}}{3.6 \\times 10^{-5}}\\).",
+          "options": [
+            "\\(161\\,000\\)",
+            "\\(161\\,217\\)",
+            "\\(162\\,000\\)",
+            "\\(16\\,100\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "First evaluate the power inside the square root: \\(2.3^4\\), then add \\(5.7\\).",
+              "work": "\\(2.3^4 = 27.9841\\)\n\n\\(5.7 + 27.9841 = 33.6841\\)"
+            },
+            {
+              "explain": "Take the square root of \\(33.6841\\), then divide by \\(3.6 \\times 10^{-5}\\).",
+              "work": "\\(\\sqrt{33.6841} \\approx 5.8038005\\)\n\n\\(\\dfrac{5.8038005}{3.6 \\times 10^{-5}} \\approx 161\\,216.68\\)"
+            },
+            {
+              "explain": "Round \\(161\\,216.68\\) to \\(3\\) significant figures: the first three significant digits are \\(1, 6, 1\\) and the fourth digit is \\(2 < 5\\), so keep \\(161\\) and replace the remaining whole-number digits with zeros.",
+              "work": "\\(161\\,216.68 \\approx 161\\,000\\)"
+            }
+          ],
+          "hint": "Compute the numerator inside the square root first, divide by \\(3.6 \\times 10^{-5}\\), then round to 3 significant figures.",
+          "keyPoints": [
+            {
+              "text": "\\(3\\) significant figures",
+              "note": "Keep the first three non-zero digits (\\(1, 6, 1\\)) and pad the remaining place values with zeros: \\(161\\,000\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
         }
       ]
     },
@@ -5649,6 +5725,36 @@
             "school": "Northern Beaches Christian School",
             "year": 10
           }
+        },
+        {
+          "id": "nsbhs2006-y10-q8di",
+          "type": "review",
+          "manual": true,
+          "stem": "Sketch the graph of \\(y = 2^x\\), showing intercepts and any asymptotes.",
+          "answer": "An increasing exponential curve passing through the \\(y\\)-intercept \\((0, 1)\\) (and \\((1, 2)\\)), approaching the horizontal asymptote \\(y = 0\\) (the \\(x\\)-axis) as \\(x \\to -\\infty\\), with no \\(x\\)-intercept.",
+          "steps": [
+            {
+              "explain": "Find the \\(y\\)-intercept by substituting \\(x = 0\\), and note the horizontal asymptote as \\(x \\to -\\infty\\).",
+              "work": "\\(x = 0 \\implies y = 2^0 = 1 \\implies y\\text{-intercept } (0, 1)\\)\n\n\\(\\text{As } x \\to -\\infty,\\ 2^x \\to 0^+ \\implies \\text{horizontal asymptote } y = 0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 205\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\">\n    <defs><marker id=\"ar8d1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/></marker></defs>\n    <line x1=\"25\" y1=\"175\" x2=\"310\" y2=\"175\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/>\n    <line x1=\"165\" y1=\"196\" x2=\"165\" y2=\"16\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#ar8d1)\"/>\n    <path d=\"M 30.6 172.8 L 34.9 172.7 L 39.1 172.5 L 43.4 172.3 L 47.7 172.1 L 51.9 171.9 L 56.2 171.7 L 60.5 171.4 L 64.8 171.2 L 69.0 170.9 L 73.3 170.6 L 77.6 170.3 L 81.8 169.9 L 86.1 169.6 L 90.4 169.2 L 94.6 168.7 L 98.9 168.3 L 103.2 167.8 L 107.5 167.3 L 111.7 166.7 L 116.0 166.1 L 120.3 165.4 L 124.5 164.7 L 128.8 164.0 L 133.1 163.2 L 137.3 162.3 L 141.6 161.4 L 145.9 160.4 L 150.2 159.3 L 154.4 158.2 L 158.7 157.0 L 163.0 155.7 L 167.2 154.2 L 171.5 152.7 L 175.8 151.1 L 180.0 149.4 L 184.3 147.5 L 188.6 145.5 L 192.9 143.3 L 197.1 141.0 L 201.4 138.5 L 205.7 135.9 L 209.9 133.0 L 214.2 129.9 L 218.5 126.7 L 222.8 123.1 L 227.0 119.3 L 231.3 115.3 L 235.6 110.9 L 239.8 106.2 L 244.1 101.2 L 248.4 95.8 L 252.6 90.0 L 256.9 83.8 L 261.2 77.2 L 265.4 70.0 L 269.7 62.4 L 274.0 54.2 L 278.3 45.3 L 282.5 35.9 L 286.8 25.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n    <circle cx=\"165\" cy=\"155\" r=\"4.5\" fill=\"#16a34a\"/>\n    <text x=\"157\" y=\"147\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"end\">(0, 1)</text>\n    <text x=\"80\" y=\"192\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">Asymptote y = 0</text>\n    <text x=\"225\" y=\"42\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\">y = 2ˣ</text>\n    <text x=\"318\" y=\"179\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">x</text>\n    <text x=\"165\" y=\"11\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">y</text>\n  </svg>"
+              }
+            }
+          ],
+          "hint": "Mark the \\(y\\)-intercept \\((0, 1)\\) and the horizontal asymptote \\(y = 0\\), then draw the smoothly rising exponential curve.",
+          "keyPoints": [
+            {
+              "text": "\\(y = 2^x\\)",
+              "note": "Always label \\((0, 1)\\) and the horizontal asymptote \\(y = 0\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
         }
       ]
     },
@@ -6563,6 +6669,42 @@
               "work": "\\(P = \\sqrt{3^2 + 2^2 + 12} + (17 + 12\\sqrt{2})(17 - 12\\sqrt{2}) = \\sqrt{25} + 1 = 6\\)"
             }
           ]
+        },
+        {
+          "id": "nsbhs2006-y10-q2aiv",
+          "type": "mc",
+          "stem": "Solve the equation \\(2^{5x} = 8^{x + 4}\\).",
+          "options": [
+            "\\(x = 2\\)",
+            "\\(x = 4\\)",
+            "\\(x = 3\\)",
+            "\\(x = 6\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Express both sides with the common base \\(2\\) using \\(8 = 2^3\\).",
+              "work": "\\(2^{5x} = (2^3)^{x + 4}\\)\n\n\\(2^{5x} = 2^{3(x + 4)} = 2^{3x + 12}\\)"
+            },
+            {
+              "explain": "Since the bases are equal, equate the exponents and solve the resulting linear equation.",
+              "work": "\\(5x = 3x + 12\\)\n\n\\(2x = 12 \\implies x = 6\\)"
+            }
+          ],
+          "hint": "Rewrite \\(8\\) as \\(2^3\\) so both sides have base \\(2\\), then equate the exponents.",
+          "keyPoints": [
+            {
+              "text": "\\(2^{5x} = 8^{x + 4}\\)",
+              "note": "Rewrite \\(8 = 2^3\\) and distribute the \\(3\\): \\((2^3)^{x + 4} = 2^{3x + 12}\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
         }
       ]
     }

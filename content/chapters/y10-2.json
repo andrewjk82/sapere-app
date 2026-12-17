@@ -19297,6 +19297,46 @@
             "school": "Northern Beaches Christian School",
             "year": 10
           }
+        },
+        {
+          "id": "nsbhs2006-y10-q1c",
+          "type": "mc",
+          "stem": "Rationalise the denominator: \\(\\dfrac{\\sqrt{3}}{5 + 2\\sqrt{3}}\\).",
+          "options": [
+            "\\(\\dfrac{5\\sqrt{3} + 6}{13}\\)",
+            "\\(\\dfrac{5\\sqrt{3} - 6}{37}\\)",
+            "\\(\\dfrac{5\\sqrt{3} - 6}{13}\\)",
+            "\\(\\dfrac{5\\sqrt{3} - 2\\sqrt{3}}{13}\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Multiply numerator and denominator by the conjugate of \\(5 + 2\\sqrt{3}\\), which is \\(5 - 2\\sqrt{3}\\).",
+              "work": "\\(\\dfrac{\\sqrt{3}}{5 + 2\\sqrt{3}} \\times \\dfrac{5 - 2\\sqrt{3}}{5 - 2\\sqrt{3}}\\)"
+            },
+            {
+              "explain": "Expand the numerator using \\(\\sqrt{3} \\times \\sqrt{3} = 3\\), and expand the denominator using the difference of two squares \\((a + b)(a - b) = a^2 - b^2\\).",
+              "work": "\\(\\text{Numerator} = \\sqrt{3}(5 - 2\\sqrt{3}) = 5\\sqrt{3} - 2(3) = 5\\sqrt{3} - 6\\)\n\n\\(\\text{Denominator} = 5^2 - (2\\sqrt{3})^2 = 25 - 4(3) = 25 - 12 = 13\\)"
+            },
+            {
+              "explain": "Write the simplified fraction.",
+              "work": "\\(\\dfrac{5\\sqrt{3} - 6}{13}\\)"
+            }
+          ],
+          "hint": "Multiply top and bottom by the conjugate \\(5 - 2\\sqrt{3}\\) and use \\((a + b)(a - b) = a^2 - b^2\\) on the denominator.",
+          "keyPoints": [
+            {
+              "text": "Rationalise the denominator",
+              "note": "Multiply top and bottom by the conjugate \\(5 - 2\\sqrt{3}\\); note \\((2\\sqrt{3})^2 = 4 \\times 3 = 12\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
         }
       ]
     },

@@ -1264,6 +1264,211 @@
             "school": "Northern Beaches Christian School",
             "year": 10
           }
+        },
+        {
+          "id": "nsbhs2006-y10-q9ci",
+          "type": "mc",
+          "stem": "For the function \\(f(x) = 3x - 8\\), find \\(f(6)\\).",
+          "options": [
+            "\\(26\\)",
+            "\\(18\\)",
+            "\\(10\\)",
+            "\\(14\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Substitute \\(x = 6\\) into \\(f(x) = 3x - 8\\).",
+              "work": "\\(f(6) = 3(6) - 8 = 18 - 8 = 10\\)"
+            }
+          ],
+          "hint": "Replace \\(x\\) with \\(6\\) in \\(3x - 8\\) and simplify.",
+          "keyPoints": [
+            {
+              "text": "\\(f(6)\\)",
+              "note": "Substitute \\(x = 6\\): \\(3(6) - 8 = 10\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 45,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q9cii",
+          "type": "mc",
+          "stem": "For the function \\(f(x) = 3x - 8\\), find \\(f(m + 2)\\).",
+          "options": [
+            "\\(3m - 6\\)",
+            "\\(3m + 2\\)",
+            "\\(3m - 10\\)",
+            "\\(3m - 2\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Substitute \\((m + 2)\\) in place of \\(x\\) in \\(f(x) = 3x - 8\\), using brackets.",
+              "work": "\\(f(m + 2) = 3(m + 2) - 8\\)"
+            },
+            {
+              "explain": "Expand the brackets and collect the constant terms.",
+              "work": "\\(= 3m + 6 - 8 = 3m - 2\\)"
+            }
+          ],
+          "hint": "Substitute \\((m + 2)\\) for \\(x\\) in brackets, expand \\(3(m + 2)\\), then subtract \\(8\\).",
+          "keyPoints": [
+            {
+              "text": "\\(f(m + 2)\\)",
+              "note": "Multiply BOTH \\(m\\) and \\(2\\) by \\(3\\): \\(3m + 6 - 8 = 3m - 2\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q9ciii",
+          "type": "mc",
+          "stem": "For the function \\(f(x) = 3x - 8\\), find the value of \\(k\\) if \\(f(k^2) = 4\\).",
+          "options": [
+            "\\(k = \\pm 2\\)",
+            "\\(k = 2\\)",
+            "\\(k = \\pm 4\\)",
+            "\\(k = \\pm \\dfrac{2}{\\sqrt{3}}\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Substitute \\(k^2\\) for \\(x\\) in \\(f(x) = 3x - 8\\) and set equal to \\(4\\).",
+              "work": "\\(f(k^2) = 3k^2 - 8 = 4\\)"
+            },
+            {
+              "explain": "Add \\(8\\) to both sides, divide by \\(3\\), and take both the positive and negative square roots.",
+              "work": "\\(3k^2 = 12\\)\n\n\\(k^2 = 4 \\implies k = \\pm 2\\)"
+            }
+          ],
+          "hint": "Form the equation \\(3k^2 - 8 = 4\\), solve for \\(k^2\\), and remember BOTH \\(+\\) and \\(-\\) square roots.",
+          "keyPoints": [
+            {
+              "text": "\\(f(k^2) = 4\\)",
+              "note": "Solving \\(k^2 = 4\\) gives TWO solutions: \\(k = \\pm 2\\) (do not forget \\(-2\\))."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q9d",
+          "type": "mc",
+          "stem": "If \\(f(x) = \\dfrac{2}{x + 3}\\), find its inverse function \\(f^{-1}(x)\\).",
+          "options": [
+            "\\(f^{-1}(x) = \\dfrac{x + 3}{2}\\)",
+            "\\(f^{-1}(x) = \\dfrac{2}{x} - 3\\)",
+            "\\(f^{-1}(x) = \\dfrac{2}{x} + 3\\)",
+            "\\(f^{-1}(x) = \\dfrac{2}{x - 3}\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Write \\(y = \\dfrac{2}{x + 3}\\), then swap \\(x\\) and \\(y\\) to form the equation for the inverse function.",
+              "work": "\\(x = \\dfrac{2}{y + 3}\\)"
+            },
+            {
+              "explain": "Make \\(y\\) the subject: multiply both sides by \\((y + 3)\\), divide by \\(x\\), and subtract \\(3\\).",
+              "work": "\\(x(y + 3) = 2\\)\n\n\\(y + 3 = \\dfrac{2}{x}\\)\n\n\\(y = \\dfrac{2}{x} - 3\\)\n\n\\(\\therefore f^{-1}(x) = \\dfrac{2}{x} - 3\\)"
+            }
+          ],
+          "hint": "Swap \\(x\\) and \\(y\\) in \\(y = \\dfrac{2}{x + 3}\\), then rearrange to make \\(y\\) the subject.",
+          "keyPoints": [
+            {
+              "text": "inverse function \\(f^{-1}(x)\\)",
+              "note": "Swap \\(x\\) and \\(y\\) (\\(x = \\dfrac{2}{y + 3}\\)), then solve for \\(y\\) to get \\(\\dfrac{2}{x} - 3\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q9ei",
+          "type": "review",
+          "manual": true,
+          "stem": "If \\(f(x) = 8 - x\\), show that \\(f^{-1}(x) = 8 - x\\).",
+          "answer": "Let \\(y = 8 - x\\). Swapping \\(x\\) and \\(y\\) for the inverse gives \\(x = 8 - y\\). Rearranging for \\(y\\) gives \\(y = 8 - x\\), so \\(f^{-1}(x) = 8 - x\\).",
+          "steps": [
+            {
+              "explain": "Write \\(y = f(x) = 8 - x\\), then interchange \\(x\\) and \\(y\\) to obtain the inverse relation.",
+              "work": "\\(y = 8 - x \\xrightarrow{\\text{swap } x, y} x = 8 - y\\)"
+            },
+            {
+              "explain": "Solve for \\(y\\) by adding \\(y\\) and subtracting \\(x\\) on both sides.",
+              "work": "\\(y = 8 - x \\implies f^{-1}(x) = 8 - x\\)"
+            }
+          ],
+          "hint": "Swap \\(x\\) and \\(y\\) in \\(y = 8 - x\\) and solve for \\(y\\).",
+          "keyPoints": [
+            {
+              "text": "show that \\(f^{-1}(x) = 8 - x\\)",
+              "note": "Swap \\(x\\) and \\(y\\) to get \\(x = 8 - y\\), then rearrange back to \\(y = 8 - x\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q9eii",
+          "type": "review",
+          "manual": true,
+          "stem": "If \\(f(x) = 8 - x\\), by sketching \\(y = f(x)\\) and \\(y = x\\) on the same axes, explain why \\(f(x) = f^{-1}(x)\\).",
+          "answer": "The graph of \\(y = f^{-1}(x)\\) is the reflection of \\(y = f(x)\\) in the line \\(y = x\\). The line \\(y = 8 - x\\) has gradient \\(-1\\) and \\(y = x\\) has gradient \\(1\\), so \\(m_1 m_2 = (-1)(1) = -1\\), meaning \\(y = 8 - x\\) is perpendicular to \\(y = x\\) (meeting at \\((4, 4)\\)). Reflecting a line perpendicular to \\(y = x\\) across \\(y = x\\) maps it onto itself, so \\(f(x) = f^{-1}(x)\\).",
+          "steps": [
+            {
+              "explain": "Sketch \\(y = 8 - x\\) (intercepts \\((0, 8)\\) and \\((8, 0)\\), gradient \\(-1\\)) and \\(y = x\\) (through origin, gradient \\(1\\)) on the same axes. They intersect at \\((4, 4)\\).",
+              "work": "\\(m_{y = x} = 1, \\quad m_{y = 8 - x} = -1 \\implies m_1 m_2 = -1 \\text{ (perpendicular)}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\">\n    <defs><marker id=\"ar9e\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/></marker></defs>\n    <line x1=\"25\" y1=\"195\" x2=\"310\" y2=\"195\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#ar9e)\"/>\n    <line x1=\"75\" y1=\"222\" x2=\"75\" y2=\"18\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#ar9e)\"/>\n    <!-- Line y = x -->\n    <line x1=\"42\" y1=\"220.5\" x2=\"284\" y2=\"33.5\" stroke=\"#dc2626\" stroke-width=\"1.9\" stroke-dasharray=\"6 4\"/>\n    <!-- Line y = 8 - x -->\n    <line x1=\"42\" y1=\"33.5\" x2=\"284\" y2=\"220.5\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n    <!-- Intersection (4, 4) with right-angle mark -->\n    <circle cx=\"163\" cy=\"127\" r=\"4.5\" fill=\"#16a34a\"/>\n    <text x=\"175\" y=\"131\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\">(4, 4) ⊥</text>\n    <text x=\"66\" y=\"63\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"end\">8</text>\n    <text x=\"251\" y=\"212\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">8</text>\n    <text x=\"262\" y=\"42.5\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">y = x</text>\n    <text x=\"114.6\" y=\"69.19999999999999\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">y = 8 − x</text>\n    <text x=\"318\" y=\"199\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">x</text>\n    <text x=\"75\" y=\"12\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">y</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Connect the geometry to inverse functions: the graph of \\(y = f^{-1}(x)\\) is always the reflection of \\(y = f(x)\\) in the line \\(y = x\\). Because \\(y = 8 - x\\) is perpendicular to \\(y = x\\), it is symmetric about \\(y = x\\) and reflects onto itself.",
+              "work": "\\(\\text{Reflection of } y = 8 - x \\text{ in } y = x \\text{ is } y = 8 - x \\implies f(x) = f^{-1}(x).\\)"
+            }
+          ],
+          "hint": "Draw both lines on the same axes, check the product of their gradients, and recall how the graph of \\(f^{-1}(x)\\) relates to \\(f(x)\\) across \\(y = x\\).",
+          "keyPoints": [
+            {
+              "text": "explain why \\(f(x) = f^{-1}(x)\\)",
+              "note": "Because \\(y = 8 - x\\) is perpendicular to \\(y = x\\) (gradients \\(-1\\) and \\(1\\)), reflecting it in \\(y = x\\) maps the line onto itself."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
         }
       ]
     }

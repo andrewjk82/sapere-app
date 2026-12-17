@@ -3238,6 +3238,48 @@
             "school": "Northern Beaches Christian School",
             "year": 10
           }
+        },
+        {
+          "id": "nsbhs2006-y10-q5h",
+          "type": "mc",
+          "stem": "In the diagram below, \\(\\triangle ABC\\) is right-angled at \\(C\\) (\\(\\angle ACB = 90^\\circ\\)), with \\(A(-4, 0)\\), \\(C(0, 8)\\), and \\(B\\) on the positive \\(x\\)-axis. If \\(AB\\) is a tangent to a circle with centre \\(C\\), find the equation of the circle.",
+          "options": [
+            "\\(x^2 + (y + 8)^2 = 64\\)",
+            "\\(x^2 + (y - 8)^2 = 8\\)",
+            "\\((x - 8)^2 + y^2 = 64\\)",
+            "\\(x^2 + (y - 8)^2 = 64\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Since \\(AB\\) lies on the \\(x\\)-axis and is tangent to the circle with centre \\(C(0, 8)\\), the radius is the perpendicular distance from \\(C(0, 8)\\) to the \\(x\\)-axis, which is \\(OC = 8\\).",
+              "work": "\\(\\text{Centre } (h, k) = (0, 8), \\quad r = 8\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 355 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <defs>\n      <marker id=\"ar5n\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n      </marker>\n    </defs>\n    <line x1=\"18\" y1=\"155\" x2=\"340\" y2=\"155\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar5n)\" marker-end=\"url(#ar5n)\"/>\n    <line x1=\"90\" y1=\"190\" x2=\"90\" y2=\"16\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar5n)\" marker-end=\"url(#ar5n)\"/>\n    <polygon points=\"34,155 90,43 314,155\" fill=\"#dbeafe\" fill-opacity=\"0.22\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/>\n    <!-- Right angle at C(0,8) between CA(-4,-8) and CB(16,-8) -->\n    <polyline points=\"84.6,53.7 95.4,59.1 100.7,48.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <text x=\"34\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">A(−4, 0)</text>\n    <text x=\"98\" y=\"171\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\">O</text>\n    <text x=\"100\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\">C(0, 8)</text>\n    \n    \n      <circle cx=\"90\" cy=\"43\" r=\"112\" fill=\"#dbeafe\" fill-opacity=\"0.2\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/>\n      <line x1=\"90\" y1=\"43\" x2=\"90\" y2=\"155\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n      <text x=\"98\" y=\"99\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">r = 8</text>\n    \n  </svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(h = 0\\), \\(k = 8\\), and \\(r = 8\\) into the standard circle equation \\((x - h)^2 + (y - k)^2 = r^2\\).",
+              "work": "\\((x - 0)^2 + (y - 8)^2 = 8^2\\)\n\n\\(x^2 + (y - 8)^2 = 64\\)"
+            }
+          ],
+          "hint": "Because \\(AB\\) is the \\(x\\)-axis, the perpendicular distance from centre \\(C(0, 8)\\) to the tangent \\(AB\\) is the radius \\(r = 8\\).",
+          "keyPoints": [
+            {
+              "text": "tangent to a circle with centre \\(C\\)",
+              "note": "Radius equals perpendicular distance from \\(C(0, 8)\\) to the \\(x\\)-axis (\\(r = 8\\)), giving \\(x^2 + (y - 8)^2 = 64\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 355 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <defs>\n      <marker id=\"ar5n\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n      </marker>\n    </defs>\n    <line x1=\"18\" y1=\"155\" x2=\"340\" y2=\"155\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar5n)\" marker-end=\"url(#ar5n)\"/>\n    <line x1=\"90\" y1=\"190\" x2=\"90\" y2=\"16\" stroke=\"#334155\" stroke-width=\"1.5\" marker-start=\"url(#ar5n)\" marker-end=\"url(#ar5n)\"/>\n    <polygon points=\"34,155 90,43 314,155\" fill=\"#dbeafe\" fill-opacity=\"0.22\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/>\n    <!-- Right angle at C(0,8) between CA(-4,-8) and CB(16,-8) -->\n    <polyline points=\"84.6,53.7 95.4,59.1 100.7,48.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    <text x=\"34\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">A(−4, 0)</text>\n    <text x=\"98\" y=\"171\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\">O</text>\n    <text x=\"100\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\">C(0, 8)</text>\n    <text x=\"314\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">B</text>\n    \n  </svg>"
+          }
         }
       ]
     },
@@ -6843,6 +6885,40 @@
             "school": "Northern Beaches Christian School",
             "year": 10
           }
+        },
+        {
+          "id": "nsbhs2006-y10-q8dii",
+          "type": "review",
+          "manual": true,
+          "stem": "Sketch the graph of \\(y = \\dfrac{1}{x + 3}\\), showing intercepts and any asymptotes.",
+          "answer": "A rectangular hyperbola shifted \\(3\\) units left, with vertical asymptote \\(x = -3\\), horizontal asymptote \\(y = 0\\), \\(y\\)-intercept \\(\\left(0, \\dfrac{1}{3}\\right)\\), no \\(x\\)-intercept, and branches in the top-right and bottom-left regions relative to \\((-3, 0)\\).",
+          "steps": [
+            {
+              "explain": "Find both asymptotes and the \\(y\\)-intercept.",
+              "work": "\\(\\text{Vertical asymptote: } x + 3 = 0 \\implies x = -3\\)\n\n\\(\\text{Horizontal asymptote: } y = 0\\)\n\n\\(y\\text{-intercept: } x = 0 \\implies y = \\dfrac{1}{3} \\implies \\left(0, \\dfrac{1}{3}\\right)\\)"
+            },
+            {
+              "explain": "Draw both dashed asymptotes and sketch the two smooth hyperbola branches (positive for \\(x > -3\\), negative for \\(x < -3\\)).",
+              "work": "\\(x > -3 \\implies y > 0; \\quad x < -3 \\implies y < 0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 225\" width=\"100%\" height=\"auto\" style=\"max-width:370px;display:block;margin:0 auto\">\n    <defs><marker id=\"ar8d2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/></marker></defs>\n    <line x1=\"20\" y1=\"115\" x2=\"320\" y2=\"115\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"5 3\"/>\n    <line x1=\"109\" y1=\"215\" x2=\"109\" y2=\"18\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/>\n    <line x1=\"205\" y1=\"215\" x2=\"205\" y2=\"18\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#ar8d2)\"/>\n    <path d=\"M 119.2 27.5 L 123.0 51.1 L 126.8 64.6 L 130.6 73.5 L 134.3 79.6 L 138.1 84.2 L 141.9 87.8 L 145.7 90.6 L 149.4 92.8 L 153.2 94.7 L 157.0 96.3 L 160.8 97.7 L 164.6 98.9 L 168.3 99.9 L 172.1 100.8 L 175.9 101.6 L 179.7 102.3 L 183.4 103.0 L 187.2 103.5 L 191.0 104.1 L 194.8 104.6 L 198.5 105.0 L 202.3 105.4 L 206.1 105.8 L 209.9 106.1 L 213.6 106.4 L 217.4 106.7 L 221.2 107.0 L 225.0 107.3 L 228.7 107.5 L 232.5 107.7 L 236.3 108.0 L 240.1 108.2 L 243.8 108.4 L 247.6 108.5 L 251.4 108.7 L 255.2 108.9 L 259.0 109.0 L 262.7 109.2 L 266.5 109.3 L 270.3 109.4 L 274.1 109.6 L 277.8 109.7 L 281.6 109.8 L 285.4 109.9 L 289.2 110.0 L 292.9 110.1 L 296.7 110.2 L 300.5 110.3 L 304.3 110.4 L 308.0 110.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n    <path d=\"M 25.8 125.8 L 27.3 126.0 L 28.7 126.2 L 30.2 126.4 L 31.6 126.6 L 33.1 126.8 L 34.6 127.0 L 36.0 127.3 L 37.5 127.5 L 38.9 127.8 L 40.4 128.1 L 41.9 128.3 L 43.3 128.6 L 44.8 128.9 L 46.2 129.3 L 47.7 129.6 L 49.1 130.0 L 50.6 130.3 L 52.1 130.7 L 53.5 131.2 L 55.0 131.6 L 56.4 132.0 L 57.9 132.5 L 59.4 133.1 L 60.8 133.6 L 62.3 134.2 L 63.7 134.8 L 65.2 135.5 L 66.7 136.2 L 68.1 136.9 L 69.6 137.7 L 71.0 138.6 L 72.5 139.5 L 74.0 140.6 L 75.4 141.7 L 76.9 142.9 L 78.3 144.2 L 79.8 145.7 L 81.2 147.3 L 82.7 149.1 L 84.2 151.1 L 85.6 153.3 L 87.1 155.9 L 88.5 158.8 L 90.0 162.2 L 91.5 166.1 L 92.9 170.7 L 94.4 176.3 L 95.8 183.1 L 97.3 191.6 L 98.8 202.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n    <circle cx=\"205\" cy=\"105.66666666666667\" r=\"4.5\" fill=\"#16a34a\"/>\n    <text x=\"215\" y=\"97.66666666666667\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\">(0, ⅓)</text>\n    <text x=\"103\" y=\"132\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"end\">x = −3</text>\n    <text x=\"326\" y=\"119\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">x</text>\n    <text x=\"205\" y=\"12\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">y</text>\n  </svg>"
+              }
+            }
+          ],
+          "hint": "Find the vertical asymptote (where \\(x + 3 = 0\\)), the horizontal asymptote (\\(y = 0\\)), and the \\(y\\)-intercept \\(\\left(0, \\dfrac{1}{3}\\right)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(y = \\dfrac{1}{x + 3}\\)",
+              "note": "Vertical asymptote is \\(x = -3\\) (shifted LEFT 3 units), horizontal asymptote is \\(y = 0\\), and \\(y\\)-intercept is \\(\\dfrac{1}{3}\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
         }
       ]
     },
@@ -9324,6 +9400,80 @@
               "work": "\\((2x + 3)(x - 1) = 0 \\implies x = -\\dfrac{3}{2} \\text{ or } x = 1\\)"
             }
           ]
+        },
+        {
+          "id": "nsbhs2006-y10-q8ci",
+          "type": "mc",
+          "stem": "Consider the equations \\(y = x^2\\) and \\(y = 8x - 7\\). Find the two points of intersection algebraically.",
+          "options": [
+            "\\((-1, 1)\\) and \\((-7, 49)\\)",
+            "\\((1, 1)\\) and \\((7, 49)\\)",
+            "\\((1, 1)\\) and \\((7, 14)\\)",
+            "\\((1, 7)\\) and \\((7, 49)\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Equate the two expressions for \\(y\\) and rearrange into standard quadratic form.",
+              "work": "\\(x^2 = 8x - 7\\)\n\n\\(x^2 - 8x + 7 = 0\\)"
+            },
+            {
+              "explain": "Factorise the quadratic and solve for \\(x\\).",
+              "work": "\\((x - 1)(x - 7) = 0 \\implies x = 1 \\text{ or } x = 7\\)"
+            },
+            {
+              "explain": "Substitute each \\(x\\)-value into \\(y = x^2\\) (and check in \\(y = 8x - 7\\)) to find the corresponding \\(y\\)-coordinates.",
+              "work": "\\(x = 1 \\implies y = 1^2 = 1 \\implies (1, 1)\\)\n\n\\(x = 7 \\implies y = 7^2 = 49 \\implies (7, 49)\\)"
+            }
+          ],
+          "hint": "Set \\(x^2 = 8x - 7\\), rearrange to zero, factorise, and substitute both \\(x\\)-values back to get the \\(y\\)-coordinates.",
+          "keyPoints": [
+            {
+              "text": "points of intersection",
+              "note": "Solve \\(x^2 - 8x + 7 = 0\\) for \\(x = 1, 7\\), then find both \\(y\\)-values to give coordinate pairs \\((1, 1)\\) and \\((7, 49)\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q8cii",
+          "type": "review",
+          "manual": true,
+          "stem": "Consider the equations \\(y = x^2\\) and \\(y = 8x - 7\\). Show your solution (the points of intersection) graphically on a number plane.",
+          "answer": "A sketch showing the upward parabola \\(y = x^2\\) (vertex at the origin) and the straight line \\(y = 8x - 7\\) (\\(y\\)-intercept \\((0, -7)\\), gradient \\(8\\)) intersecting at the two labelled points \\((1, 1)\\) and \\((7, 49)\\).",
+          "steps": [
+            {
+              "explain": "Find the points of intersection algebraically first: \\(x^2 = 8x - 7 \\implies (x - 1)(x - 7) = 0\\), giving \\((1, 1)\\) and \\((7, 49)\\).",
+              "work": "\\(\\text{Intersections: } (1, 1) \\text{ and } (7, 49)\\)"
+            },
+            {
+              "explain": "Sketch the parabola \\(y = x^2\\) (vertex at \\((0, 0)\\)) and the line \\(y = 8x - 7\\) (\\(y\\)-intercept \\(-7\\)), clearly marking both intersection points \\((1, 1)\\) and \\((7, 49)\\).",
+              "work": "\\(y = x^2 \\text{ meets } y = 8x - 7 \\text{ at } (1, 1) \\text{ and } (7, 49)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 355 240\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\">\n    <defs><marker id=\"ar8c\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/></marker></defs>\n    <line x1=\"20\" y1=\"195\" x2=\"335\" y2=\"195\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#ar8c)\"/>\n    <line x1=\"115\" y1=\"230\" x2=\"115\" y2=\"16\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#ar8c)\"/>\n    <path d=\"M 19.0 147.0 L 23.6 151.5 L 28.3 155.8 L 32.9 159.9 L 37.6 163.8 L 42.2 167.4 L 46.8 170.8 L 51.5 174.0 L 56.1 176.9 L 60.8 179.7 L 65.4 182.2 L 70.0 184.5 L 74.7 186.5 L 79.3 188.4 L 84.0 190.0 L 88.6 191.4 L 93.2 192.5 L 97.9 193.5 L 102.5 194.2 L 107.2 194.7 L 111.8 194.9 L 116.4 195.0 L 121.1 194.8 L 125.7 194.4 L 130.4 193.8 L 135.0 192.9 L 139.6 191.8 L 144.3 190.5 L 148.9 189.0 L 153.6 187.3 L 158.2 185.3 L 162.8 183.1 L 167.5 180.7 L 172.1 178.0 L 176.8 175.1 L 181.4 172.0 L 186.0 168.7 L 190.7 165.2 L 195.3 161.4 L 200.0 157.4 L 204.6 153.2 L 209.2 148.7 L 213.9 144.1 L 218.5 139.2 L 223.2 134.1 L 227.8 128.7 L 232.4 123.2 L 237.1 117.4 L 241.7 111.4 L 246.4 105.1 L 251.0 98.7 L 255.6 92.0 L 260.3 85.1 L 264.9 77.9 L 269.6 70.6 L 274.2 63.0 L 278.8 55.2 L 283.5 47.2 L 288.1 38.9 L 292.8 30.4 L 297.4 21.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n    <line x1=\"103\" y1=\"228\" x2=\"307\" y2=\"24\" stroke=\"#ea580c\" stroke-width=\"2.2\"/>\n    <circle cx=\"139\" cy=\"192\" r=\"4.5\" fill=\"#16a34a\"/>\n    <text x=\"151\" y=\"186\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\">(1, 1)</text>\n    <circle cx=\"283\" cy=\"48\" r=\"4.5\" fill=\"#16a34a\"/>\n    <text x=\"273\" y=\"40\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"end\">(7, 49)</text>\n    <text x=\"107\" y=\"220\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#ea580c\" text-anchor=\"end\">−7</text>\n    <text x=\"342\" y=\"199\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">x</text>\n    <text x=\"115\" y=\"11\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">y</text>\n  </svg>"
+              }
+            }
+          ],
+          "hint": "Draw \\(y = x^2\\) and \\(y = 8x - 7\\) on the same axes and mark their two intersection points \\((1, 1)\\) and \\((7, 49)\\).",
+          "keyPoints": [
+            {
+              "text": "graphically on a number plane",
+              "note": "Plot both \\(y = x^2\\) and \\(y = 8x - 7\\) and label the two intersection points \\((1, 1)\\) and \\((7, 49)\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
         }
       ]
     },
@@ -11009,6 +11159,40 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    \n    <!-- Axes -->\n    <line x1=\"25\" y1=\"125\" x2=\"235\" y2=\"125\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"110\" y1=\"195\" x2=\"110\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Line y = 2x: (-1.5,-3)->(72.5,185) to (2.5,5)->(172.5,25) -->\n    <line x1=\"72\" y1=\"185\" x2=\"173\" y2=\"25\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <!-- Line x + y = 2: (-2,4)->(60,45) to (4,-2)->(210,165) -->\n    <line x1=\"55\" y1=\"41\" x2=\"215\" y2=\"169\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"165\" y=\"92\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"14\">A</text>\n    <text x=\"124\" y=\"152\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"14\">B</text>\n    <text x=\"72\" y=\"102\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"14\">C</text>\n    <text x=\"120\" y=\"48\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"14\">D</text>\n    <text x=\"178\" y=\"30\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">y = 2x</text>\n    <text x=\"196\" y=\"184\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">x + y = 2</text>\n    <text x=\"238\" y=\"129\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">x</text>\n    <text x=\"102\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">y</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q2d",
+          "type": "review",
+          "manual": true,
+          "stem": "Sketch on a number plane the region represented by \\(y > 5x - 4\\) and \\(x < 6\\).",
+          "answer": "The open region strictly to the left of the dashed vertical line \\(x = 6\\) and strictly above the dashed line \\(y = 5x - 4\\) (which passes through \\((0, -4)\\), \\((0.8, 0)\\), and meets \\(x = 6\\) at the open point \\((6, 26)\\)).",
+          "steps": [
+            {
+              "explain": "Draw both boundary lines as DASHED lines because both inequalities are strict (\\(>\\) and \\(<\\)): the vertical line \\(x = 6\\), and the line \\(y = 5x - 4\\) with \\(y\\)-intercept \\((0, -4)\\) and \\(x\\)-intercept \\(\\left(\\dfrac{4}{5}, 0\\right)\\).",
+              "work": "\\(y = 5x - 4: \\text{ intercepts } (0, -4) \\text{ and } (0.8, 0)\\)\n\n\\(\\text{Intersection with } x = 6: y = 5(6) - 4 = 26 \\implies \\text{open circle at } (6, 26)\\)"
+            },
+            {
+              "explain": "Test the origin \\((0, 0)\\) in both inequalities: \\(0 > 5(0) - 4 \\implies 0 > -4\\) (True) and \\(0 < 6\\) (True). Shade the region containing \\((0, 0)\\) — above \\(y = 5x - 4\\) and to the left of \\(x = 6\\).",
+              "work": "\\(\\text{Test } (0, 0):\\ 0 > -4 \\text{ (True) and } 0 < 6 \\text{ (True)}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\">\n    <defs>\n      <marker id=\"ar2d\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/>\n      </marker>\n    </defs>\n    <!-- Shaded feasible region: left of x=6 and above y=5x-4 -->\n    <polygon points=\"27.80000000000001,20 239,20 239,52 75.8,239 27.80000000000001,239\" fill=\"#3b82f6\" fill-opacity=\"0.22\"/>\n    <!-- Axes -->\n    <line x1=\"25\" y1=\"195\" x2=\"315\" y2=\"195\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#ar2d)\"/>\n    <line x1=\"95\" y1=\"240\" x2=\"95\" y2=\"18\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#ar2d)\"/>\n    <text x=\"323\" y=\"199\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">x</text>\n    <text x=\"95\" y=\"12\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">y</text>\n    <!-- Dashed line y = 5x - 4 -->\n    <line x1=\"75.8\" y1=\"239\" x2=\"253.39999999999998\" y2=\"35.5\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n    <!-- Dashed line x = 6 -->\n    <line x1=\"239\" y1=\"20\" x2=\"239\" y2=\"235\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n    <!-- Open circle at intersection (6, 26) -->\n    <circle cx=\"239\" cy=\"52\" r=\"4.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <text x=\"247\" y=\"56\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">(6, 26)</text>\n    <text x=\"245\" y=\"212\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">6</text>\n    <text x=\"86\" y=\"221\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#2563eb\" text-anchor=\"end\">−4</text>\n    <text x=\"120.2\" y=\"209\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#2563eb\">0.8</text>\n    <text x=\"143\" y=\"85\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" text-anchor=\"middle\">y &gt; 5x − 4</text>\n    <text x=\"143\" y=\"102\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" text-anchor=\"middle\">and x &lt; 6</text>\n  </svg>"
+              }
+            }
+          ],
+          "hint": "Draw both boundary lines dashed (strict inequalities), find their intersection \\((6, 26)\\), and test \\((0, 0)\\) to decide which region to shade.",
+          "keyPoints": [
+            {
+              "text": "\\(y > 5x - 4\\) and \\(x < 6\\)",
+              "note": "Strict inequalities use dashed boundary lines and an open circle at the intersection \\((6, 26)\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
           }
         }
       ]

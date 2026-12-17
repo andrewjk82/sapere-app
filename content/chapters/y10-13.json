@@ -5331,6 +5331,177 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 206\" width=\"100%\" style=\"max-width:330px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><circle cx=\"156\" cy=\"104\" r=\"76\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"82,126 100,50 216,58 166,180 226,134\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"82\" y1=\"126\" x2=\"156\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"156\" y1=\"104\" x2=\"226\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 118,52 A 18,18 0 0,1 96,68\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"112\" y=\"76\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">105°</text><path d=\"M 176,156 A 24,24 0 0,1 186,164\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"186\" y=\"156\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">30°</text><path d=\"M 136,110 A 21,21 0 0,0 175,112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"156\" cy=\"104\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"156\" y=\"96\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">O</text><text x=\"68\" y=\"132\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"86\" y=\"48\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"222\" y=\"56\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"234\" y=\"140\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"166\" y=\"196\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">B</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs2006-y10-q4ai",
+          "type": "mc",
+          "stem": "Find the value of the pronumeral \\(\\theta\\) in the diagram below. (No reasons required.)",
+          "options": [
+            "\\(70^\\circ\\)",
+            "\\(55^\\circ\\)",
+            "\\(40^\\circ\\)",
+            "\\(110^\\circ\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "By the alternate segment theorem, the angle between the tangent and the chord (\\(70^\\circ\\)) equals the angle subtended by that chord in the alternate segment (the left base angle of the triangle).",
+              "work": "\\(\\text{Left base angle} = 70^\\circ \\text{ (alternate segment theorem)}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" width=\"100%\" height=\"auto\" style=\"max-width:330px;display:block;margin:0 auto\">\n    <circle cx=\"150\" cy=\"105\" r=\"68\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <!-- Tangent line -->\n    <line x1=\"40\" y1=\"173\" x2=\"265\" y2=\"173\" stroke=\"#ea580c\" stroke-width=\"2.2\"/>\n    <!-- Triangle -->\n    <polygon points=\"150.0,173.0 193.7,52.9 83.0,116.8\" fill=\"#dbeafe\" fill-opacity=\"0.3\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"144.0\" y1=\"88.6\" x2=\"138.0\" y2=\"78.2\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"138.8\" y1=\"91.6\" x2=\"132.8\" y2=\"81.2\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n    <line x1=\"178.5\" y1=\"112.2\" x2=\"167.2\" y2=\"108.1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"176.5\" y1=\"117.8\" x2=\"165.2\" y2=\"113.7\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n    <!-- 70 deg arc between right tangent and BT -->\n    <path d=\"M 176.0,173 A 26,26 0 0 0 158.9,148.6\" fill=\"#fed7aa\" fill-opacity=\"0.6\" stroke=\"#ea580c\" stroke-width=\"1.5\"/>\n    <text x=\"192.0\" y=\"163.0\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#ea580c\">70°</text>\n    <!-- theta at T -->\n    <text x=\"169.7\" y=\"86.9\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">θ = 40°</text>\n    \n      <text x=\"107.0\" y=\"122.8\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">70°</text>\n      <text x=\"144.0\" y=\"153.0\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">70°</text>\n    \n  </svg>"
+              }
+            },
+            {
+              "explain": "The double tick marks show the triangle is isosceles, so both base angles are equal to \\(70^\\circ\\). Use the angle sum of a triangle (\\(180^\\circ\\)) to find \\(\\theta\\).",
+              "work": "\\(\\theta = 180^\\circ - 70^\\circ - 70^\\circ = 40^\\circ\\)"
+            }
+          ],
+          "hint": "Use the alternate segment theorem to transfer \\(70^\\circ\\) into the triangle, then use the equal sides (isosceles triangle).",
+          "keyPoints": [
+            {
+              "text": "value of the pronumeral \\(\\theta\\)",
+              "note": "Alternate segment theorem gives a base angle of \\(70^\\circ\\); the isosceles triangle then gives \\(\\theta = 180^\\circ - 140^\\circ = 40^\\circ\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" width=\"100%\" height=\"auto\" style=\"max-width:330px;display:block;margin:0 auto\">\n    <circle cx=\"150\" cy=\"105\" r=\"68\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <!-- Tangent line -->\n    <line x1=\"40\" y1=\"173\" x2=\"265\" y2=\"173\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <!-- Triangle -->\n    <polygon points=\"150.0,173.0 193.7,52.9 83.0,116.8\" fill=\"none\" fill-opacity=\"0.3\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"144.0\" y1=\"88.6\" x2=\"138.0\" y2=\"78.2\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"138.8\" y1=\"91.6\" x2=\"132.8\" y2=\"81.2\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"178.5\" y1=\"112.2\" x2=\"167.2\" y2=\"108.1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"176.5\" y1=\"117.8\" x2=\"165.2\" y2=\"113.7\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <!-- 70 deg arc between right tangent and BT -->\n    <path d=\"M 176.0,173 A 26,26 0 0 0 158.9,148.6\" fill=\"#fed7aa\" fill-opacity=\"0.6\" stroke=\"#ea580c\" stroke-width=\"1.5\"/>\n    <text x=\"192.0\" y=\"163.0\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">70°</text>\n    <!-- theta at T -->\n    <text x=\"169.7\" y=\"86.9\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">θ</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q4aii",
+          "type": "mc",
+          "stem": "Find the value of the pronumeral \\(\\theta\\) in the diagram below (Centre \\(O\\)). (No reasons required.)",
+          "options": [
+            "\\(75^\\circ\\)",
+            "\\(30^\\circ\\)",
+            "\\(150^\\circ\\)",
+            "\\(105^\\circ\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "The angle \\(\\theta\\) at the circumference subtends the MAJOR arc, so it corresponds to the REFLEX angle at the centre \\(O\\) (not the \\(150^\\circ\\) angle). Find the reflex angle at \\(O\\).",
+              "work": "\\(\\text{Reflex angle at } O = 360^\\circ - 150^\\circ = 210^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 205\" width=\"100%\" height=\"auto\" style=\"max-width:320px;display:block;margin:0 auto\">\n    <circle cx=\"140\" cy=\"105\" r=\"68\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <!-- Radii OA, OB and chords PA, PB -->\n    <polyline points=\"78.4,76.3 140,105 207.7,99.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <polyline points=\"78.4,76.3 134.1,37.3 207.7,99.1\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n    <circle cx=\"140\" cy=\"105\" r=\"3.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"140\" y=\"122\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">O</text>\n    <!-- 150 deg label above O -->\n    <text x=\"142\" y=\"95\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">150°</text>\n    \n      <path d=\"M 120.1,95.7 A 22,22 0 1 0 161.9,103.1\" fill=\"#fee2e2\" fill-opacity=\"0.5\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n      <text x=\"140\" y=\"143\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">Reflex = 210°</text>\n    \n    <text x=\"136.1\" y=\"63.3\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">θ = 105°</text>\n    <text x=\"140\" y=\"195\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" fill=\"#334155\" text-anchor=\"middle\">Centre O</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "The angle at the circumference is half the angle at the centre subtending the same arc.",
+              "work": "\\(\\theta = \\dfrac{210^\\circ}{2} = 105^\\circ\\)"
+            }
+          ],
+          "hint": "Find the reflex angle at centre \\(O\\) (\\(360^\\circ - 150^\\circ\\)), then halve it because \\(\\theta\\) subtends the major arc.",
+          "keyPoints": [
+            {
+              "text": "Centre \\(O\\)",
+              "note": "\\(\\theta\\) faces the major arc, so halve the REFLEX angle \\(360^\\circ - 150^\\circ = 210^\\circ\\) to get \\(105^\\circ\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 205\" width=\"100%\" height=\"auto\" style=\"max-width:320px;display:block;margin:0 auto\">\n    <circle cx=\"140\" cy=\"105\" r=\"68\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <!-- Radii OA, OB and chords PA, PB -->\n    <polyline points=\"78.4,76.3 140,105 207.7,99.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <polyline points=\"78.4,76.3 134.1,37.3 207.7,99.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <circle cx=\"140\" cy=\"105\" r=\"3.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"140\" y=\"122\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">O</text>\n    <!-- 150 deg label above O -->\n    <text x=\"142\" y=\"95\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">150°</text>\n    \n    <text x=\"136.1\" y=\"63.3\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">θ</text>\n    <text x=\"140\" y=\"195\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" fill=\"#334155\" text-anchor=\"middle\">Centre O</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q4aiii",
+          "type": "mc",
+          "stem": "Find the value of the pronumeral \\(\\theta\\) in the diagram below. (No reasons required.)",
+          "options": [
+            "\\(94^\\circ\\)",
+            "\\(86^\\circ\\)",
+            "\\(56^\\circ\\)",
+            "\\(124^\\circ\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Angles subtended by the same arc at the circumference are equal, so the bottom-left angle equals \\(56^\\circ\\).",
+              "work": "\\(\\text{Bottom-left angle} = 56^\\circ \\text{ (angles in the same segment)}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 195\" width=\"100%\" height=\"auto\" style=\"max-width:320px;display:block;margin:0 auto\">\n    <circle cx=\"140\" cy=\"100\" r=\"68\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <line x1=\"106.0\" y1=\"41.1\" x2=\"179.0\" y2=\"44.3\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <line x1=\"84.3\" y1=\"139.0\" x2=\"179.0\" y2=\"155.7\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <line x1=\"106.0\" y1=\"41.1\" x2=\"179.0\" y2=\"155.7\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <line x1=\"179.0\" y1=\"44.3\" x2=\"84.3\" y2=\"139.0\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <text x=\"120.0\" y=\"63.1\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">56°</text>\n    <text x=\"155.0\" y=\"143.7\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">30°</text>\n    <text x=\"135\" y=\"128\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">θ = 94°</text>\n    <text x=\"106.3\" y=\"135.0\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">56°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Use the angle sum of the lower triangle (\\(180^\\circ\\)) to find \\(\\theta\\).",
+              "work": "\\(\\theta = 180^\\circ - 56^\\circ - 30^\\circ = 94^\\circ\\)"
+            }
+          ],
+          "hint": "Use angles in the same segment to find the bottom-left angle of the lower triangle, then use angle sum of a triangle.",
+          "keyPoints": [
+            {
+              "text": "value of the pronumeral \\(\\theta\\)",
+              "note": "Angles in the same segment give \\(56^\\circ\\) at the bottom-left vertex, so \\(\\theta = 180^\\circ - 56^\\circ - 30^\\circ = 94^\\circ\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 195\" width=\"100%\" height=\"auto\" style=\"max-width:320px;display:block;margin:0 auto\">\n    <circle cx=\"140\" cy=\"100\" r=\"68\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <line x1=\"106.0\" y1=\"41.1\" x2=\"179.0\" y2=\"44.3\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <line x1=\"84.3\" y1=\"139.0\" x2=\"179.0\" y2=\"155.7\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <line x1=\"106.0\" y1=\"41.1\" x2=\"179.0\" y2=\"155.7\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"179.0\" y1=\"44.3\" x2=\"84.3\" y2=\"139.0\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"120.0\" y=\"63.1\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">56°</text>\n    <text x=\"155.0\" y=\"143.7\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">30°</text>\n    <text x=\"135\" y=\"128\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">θ</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q4b",
+          "type": "review",
+          "manual": true,
+          "stem": "In the diagram below, two circles intersect at \\(B\\) and \\(E\\), with straight lines \\(ABC\\) and \\(FED\\). Prove \\(\\angle AFE + \\angle CDE = 180^\\circ\\).",
+          "answer": "Join common chord \\(BE\\). Let \\(\\angle AFE = x\\). In cyclic quadrilateral \\(ABEF\\), the exterior angle \\(\\angle EBC\\) equals the interior opposite angle \\(\\angle AFE\\), so \\(\\angle EBC = x\\). In cyclic quadrilateral \\(BCDE\\), opposite angles are supplementary, so \\(\\angle CDE = 180^\\circ - \\angle EBC = 180^\\circ - x\\). Therefore \\(\\angle AFE + \\angle CDE = x + (180^\\circ - x) = 180^\\circ\\).",
+          "steps": [
+            {
+              "explain": "Join the common chord \\(BE\\) (shown dashed in red) to form two cyclic quadrilaterals: \\(ABEF\\) in the left circle and \\(BCDE\\) in the right circle. Let \\(\\angle AFE = x\\).",
+              "work": "\\(\\text{Join } BE. \\text{ Let } \\angle AFE = x.\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 215\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <circle cx=\"135\" cy=\"108\" r=\"72\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <circle cx=\"242\" cy=\"122\" r=\"68\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    \n      <polygon points=\"106,42 196.9,71.2 185.3,159.5 67,132\" fill=\"#dbeafe\" fill-opacity=\"0.35\"/>\n      <polygon points=\"196.9,71.2 308,107 294,166 185.3,159.5\" fill=\"#dcfce7\" fill-opacity=\"0.35\"/>\n    \n    <!-- Straight lines ABC and FED -->\n    <line x1=\"106\" y1=\"42\" x2=\"308\" y2=\"107\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <line x1=\"67\" y1=\"132\" x2=\"294\" y2=\"166\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <!-- Chords AF and CD -->\n    <line x1=\"106\" y1=\"42\" x2=\"67\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <line x1=\"308\" y1=\"107\" x2=\"294\" y2=\"166\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <!-- Dashed common chord BE -->\n    <line x1=\"196.9\" y1=\"71.2\" x2=\"185.3\" y2=\"159.5\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"5 3\"/>\n    <!-- Vertex labels -->\n    <text x=\"98\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"197\" y=\"61\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">B</text>\n    <text x=\"318\" y=\"111\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"303\" y=\"177\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"180\" y=\"178\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">E</text>\n    <text x=\"54\" y=\"138\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">F</text>\n    \n      <text x=\"86\" y=\"128\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\">x</text>\n      <text x=\"210\" y=\"92\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\">x</text>\n      <text x=\"255\" y=\"154\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\">180° − x</text>\n    \n  </svg>"
+              }
+            },
+            {
+              "explain": "Because \\(ABC\\) is a straight line and \\(ABEF\\) is a cyclic quadrilateral, the exterior angle \\(\\angle EBC\\) equals the interior opposite angle \\(\\angle AFE\\).",
+              "work": "\\(\\angle EBC = \\angle AFE = x \\quad \\text{(exterior angle of cyclic quadrilateral } ABEF\\text{)}\\)"
+            },
+            {
+              "explain": "In cyclic quadrilateral \\(BCDE\\), opposite angles sum to \\(180^\\circ\\).",
+              "work": "\\(\\angle CDE + \\angle EBC = 180^\\circ \\quad \\text{(opposite angles of cyclic quadrilateral } BCDE\\text{)}\\)\n\n\\(\\angle CDE = 180^\\circ - x\\)"
+            },
+            {
+              "explain": "Add \\(\\angle AFE\\) and \\(\\angle CDE\\) to complete the proof.",
+              "work": "\\(\\angle AFE + \\angle CDE = x + (180^\\circ - x) = 180^\\circ\\)"
+            }
+          ],
+          "hint": "Use the common chord \\(BE\\) to split the diagram into two cyclic quadrilaterals (\\(ABEF\\) and \\(BCDE\\)), let \\(\\angle AFE = x\\), and chase the angle across \\(B\\).",
+          "keyPoints": [
+            {
+              "text": "Prove \\(\\angle AFE + \\angle CDE = 180^\\circ\\)",
+              "note": "Use exterior angle of cyclic quad \\(ABEF\\) (\\(\\angle EBC = x\\)) then opposite angles of cyclic quad \\(BCDE\\) (\\(\\angle CDE = 180^\\circ - x\\))."
+            }
+          ],
+          "difficulty": "hard",
+          "timeLimit": 150,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 215\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <circle cx=\"135\" cy=\"108\" r=\"72\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <circle cx=\"242\" cy=\"122\" r=\"68\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    \n    <!-- Straight lines ABC and FED -->\n    <line x1=\"106\" y1=\"42\" x2=\"308\" y2=\"107\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <line x1=\"67\" y1=\"132\" x2=\"294\" y2=\"166\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <!-- Chords AF and CD -->\n    <line x1=\"106\" y1=\"42\" x2=\"67\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <line x1=\"308\" y1=\"107\" x2=\"294\" y2=\"166\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <!-- Dashed common chord BE -->\n    <line x1=\"196.9\" y1=\"71.2\" x2=\"185.3\" y2=\"159.5\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-dasharray=\"5 3\"/>\n    <!-- Vertex labels -->\n    <text x=\"98\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"197\" y=\"61\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">B</text>\n    <text x=\"318\" y=\"111\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"303\" y=\"177\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"180\" y=\"178\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">E</text>\n    <text x=\"54\" y=\"138\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">F</text>\n    \n  </svg>"
+          }
         }
       ]
     },
@@ -5657,6 +5828,48 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 195\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <circle cx=\"110\" cy=\"98\" r=\"76\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <!-- Chord 1: top-left (72,32) to bottom-right (158,156) -->\n    <!-- Chord 2: bottom-left (48,142) to top-right (182,74) -->\n    <!-- Intersection approx (118, 106) -->\n    <line x1=\"72\" y1=\"32\" x2=\"158\" y2=\"156\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"48\" y1=\"142\" x2=\"182\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"72\" y1=\"32\" x2=\"182\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"48\" y1=\"142\" x2=\"158\" y2=\"156\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <text x=\"130\" y=\"48\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >5</text>\n    <text x=\"84\" y=\"78\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >4</text>\n    <text x=\"154\" y=\"100\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >2</text>\n    <text x=\"76\" y=\"118\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >5</text>\n    <text x=\"102\" y=\"168\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >x</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q4aiv",
+          "type": "mc",
+          "stem": "Find the value of the pronumeral \\(x\\) in the diagram below. (No reasons required.)",
+          "options": [
+            "\\(5.33\\)",
+            "\\(2\\)",
+            "\\(8\\)",
+            "\\(6\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Apply the intersecting secants theorem (external part \\(\\times\\) whole secant is equal for both secants from the same external point).",
+              "work": "\\(6(6 + x) = 4(4 + 8)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 175\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\">\n    <circle cx=\"220\" cy=\"88\" r=\"64\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <!-- External point P(30, 108) -->\n    <!-- Upper secant through (162, 62) and (264, 42) -->\n    <line x1=\"30\" y1=\"108\" x2=\"262\" y2=\"40\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n    <!-- Lower secant through (167, 124) and (264, 134) -->\n    <line x1=\"30\" y1=\"108\" x2=\"264\" y2=\"134\" stroke=\"#ea580c\" stroke-width=\"2.2\"/>\n    <text x=\"95\" y=\"76\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">6</text>\n    <text x=\"210\" y=\"47\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">x = 2</text>\n    <text x=\"102\" y=\"130\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#ea580c\" text-anchor=\"middle\">4</text>\n    <text x=\"215\" y=\"121\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#ea580c\" text-anchor=\"middle\">8</text>\n    <text x=\"165\" y=\"168\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">6(6 + x) = 4(4 + 8) = 48 ⇒ x = 2</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Simplify the right-hand side and solve for \\(x\\).",
+              "work": "\\(6(6 + x) = 4 \\times 12 = 48\\)\n\n\\(6 + x = \\dfrac{48}{6} = 8\\)\n\n\\(x = 8 - 6 = 2\\)"
+            }
+          ],
+          "hint": "Use the secant-secant theorem: (outside segment) \\(\\times\\) (entire secant) is the same for both lines.",
+          "keyPoints": [
+            {
+              "text": "value of the pronumeral \\(x\\)",
+              "note": "Multiply outside by WHOLE secant: \\(6(6 + x) = 4(4 + 8)\\), NOT \\(6x = 4 \\times 8\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 175\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\">\n    <circle cx=\"220\" cy=\"88\" r=\"64\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <!-- External point P(30, 108) -->\n    <!-- Upper secant through (162, 62) and (264, 42) -->\n    <line x1=\"30\" y1=\"108\" x2=\"262\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <!-- Lower secant through (167, 124) and (264, 134) -->\n    <line x1=\"30\" y1=\"108\" x2=\"264\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <text x=\"95\" y=\"76\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">6</text>\n    <text x=\"210\" y=\"47\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">x</text>\n    <text x=\"102\" y=\"130\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">4</text>\n    <text x=\"215\" y=\"121\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">8</text>\n    \n  </svg>"
           }
         }
       ]

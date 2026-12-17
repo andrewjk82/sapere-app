@@ -4213,6 +4213,147 @@
             "school": "Northern Beaches Christian School",
             "year": 10
           }
+        },
+        {
+          "id": "nsbhs2006-y10-q8ai",
+          "type": "mc",
+          "stem": "A ball is thrown up in the air from a balcony on a building and follows the path represented by the equation \\(h = (4 + t)(8 - t)\\), where \\(h\\) is the height above the ground in metres and \\(t\\) is the time travelled in seconds. How high was the balcony when the ball was initially thrown (i.e. when \\(t = 0\\))?",
+          "options": [
+            "\\(12\\text{ m}\\)",
+            "\\(32\\text{ m}\\)",
+            "\\(36\\text{ m}\\)",
+            "\\(4\\text{ m}\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Substitute \\(t = 0\\) into the height equation \\(h = (4 + t)(8 - t)\\).",
+              "work": "\\(h = (4 + 0)(8 - 0) = 4 \\times 8 = 32\\text{ m}\\)"
+            }
+          ],
+          "hint": "Substitute \\(t = 0\\) directly into \\(h = (4 + t)(8 - t)\\).",
+          "keyPoints": [
+            {
+              "text": "when \\(t = 0\\)",
+              "note": "Evaluate \\(h(0) = (4)(8) = 32\\text{ m}\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 45,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q8aii",
+          "type": "review",
+          "manual": true,
+          "stem": "A ball is thrown up in the air from a balcony on a building and follows the path represented by the equation \\(h = (4 + t)(8 - t)\\). Sketch the parabola showing the \\(t\\) and \\(h\\) intercepts and the axis of symmetry.",
+          "answer": "A concave-down parabola with \\(t\\)-intercepts at \\((-4, 0)\\) and \\((8, 0)\\), \\(h\\)-intercept at \\((0, 32)\\), axis of symmetry \\(t = 2\\), and vertex at \\((2, 36)\\).",
+          "steps": [
+            {
+              "explain": "Find the \\(t\\)-intercepts (set \\(h = 0\\)), the \\(h\\)-intercept (set \\(t = 0\\)), the axis of symmetry (midway between the \\(t\\)-intercepts), and the vertex.",
+              "work": "\\(t\\text{-intercepts: } (4 + t)(8 - t) = 0 \\implies t = -4 \\text{ and } t = 8\\)\n\n\\(h\\text{-intercept: } h(0) = (4)(8) = 32\\)\n\n\\(\\text{Axis of symmetry: } t = \\dfrac{-4 + 8}{2} = 2\\)\n\n\\(\\text{Vertex: } h(2) = (4 + 2)(8 - 2) = 6 \\times 6 = 36 \\implies (2, 36)\\)"
+            },
+            {
+              "explain": "Draw the concave-down parabola (since expanding gives \\(-t^2 + 4t + 32\\)) through all labelled intercepts and vertex, with the dashed axis of symmetry \\(t = 2\\).",
+              "work": "\\(h = -t^2 + 4t + 32 \\text{ (concave down)}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\">\n    <defs><marker id=\"ar8a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/></marker></defs>\n    <line x1=\"25\" y1=\"195\" x2=\"318\" y2=\"195\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#ar8a)\"/>\n    <line x1=\"125\" y1=\"218\" x2=\"125\" y2=\"16\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#ar8a)\"/>\n    <line x1=\"165\" y1=\"43.79999999999998\" x2=\"165\" y2=\"195\" stroke=\"#7c3aed\" stroke-width=\"1.4\" stroke-dasharray=\"5 3\"/>\n    <path d=\"M 39.0 210.5 L 43.2 199.6 L 47.4 189.0 L 51.6 178.8 L 55.8 169.0 L 60.0 159.6 L 64.2 150.5 L 68.4 141.8 L 72.6 133.4 L 76.8 125.5 L 81.0 117.9 L 85.2 110.7 L 89.4 103.8 L 93.6 97.3 L 97.8 91.2 L 102.0 85.5 L 106.2 80.1 L 110.4 75.1 L 114.6 70.5 L 118.8 66.2 L 123.0 62.3 L 127.2 58.8 L 131.4 55.7 L 135.6 52.9 L 139.8 50.5 L 144.0 48.4 L 148.2 46.8 L 152.4 45.5 L 156.6 44.5 L 160.8 44.0 L 165.0 43.8 L 169.2 44.0 L 173.4 44.5 L 177.6 45.5 L 181.8 46.8 L 186.0 48.4 L 190.2 50.5 L 194.4 52.9 L 198.6 55.7 L 202.8 58.8 L 207.0 62.3 L 211.2 66.2 L 215.4 70.5 L 219.6 75.1 L 223.8 80.1 L 228.0 85.5 L 232.2 91.2 L 236.4 97.3 L 240.6 103.8 L 244.8 110.7 L 249.0 117.9 L 253.2 125.5 L 257.4 133.4 L 261.6 141.8 L 265.8 150.5 L 270.0 159.6 L 274.2 169.0 L 278.4 178.8 L 282.6 189.0 L 286.8 199.6 L 291.0 210.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n    <circle cx=\"45\" cy=\"195\" r=\"4\" fill=\"#dc2626\"/>\n    <text x=\"45\" y=\"213\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">−4</text>\n    <circle cx=\"285\" cy=\"195\" r=\"4\" fill=\"#dc2626\"/>\n    <text x=\"285\" y=\"213\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">8</text>\n    <circle cx=\"125\" cy=\"60.599999999999994\" r=\"4\" fill=\"#2563eb\"/>\n    <text x=\"116\" y=\"64.6\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"end\">32</text>\n    <circle cx=\"165\" cy=\"43.79999999999998\" r=\"5\" fill=\"#16a34a\"/>\n    <text x=\"175\" y=\"37.79999999999998\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\">(2, 36)</text>\n    <text x=\"165\" y=\"213\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#7c3aed\" text-anchor=\"middle\">t = 2</text>\n    <text x=\"326\" y=\"199\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">t</text>\n    <text x=\"125\" y=\"11\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">h</text>\n  </svg>"
+              }
+            }
+          ],
+          "hint": "Find the \\(t\\)-intercepts (\\(-4\\) and \\(8\\)), \\(h\\)-intercept (\\(32\\)), axis of symmetry (\\(t = 2\\)), and vertex \\((2, 36)\\), then sketch the concave-down parabola.",
+          "keyPoints": [
+            {
+              "text": "showing the \\(t\\) and \\(h\\) intercepts and the axis of symmetry",
+              "note": "Label \\(t = -4, 8\\), \\(h = 32\\), dashed line \\(t = 2\\), and vertex \\((2, 36)\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q8aiii",
+          "type": "mc",
+          "stem": "A ball is thrown up in the air from a balcony on a building and follows the path represented by the equation \\(h = (4 + t)(8 - t)\\), where \\(h\\) is height in metres and \\(t\\) is time in seconds. How high and at what time was the ball at its highest point?",
+          "options": [
+            "\\(32\\text{ m}\\) at \\(t = 2\\text{ s}\\)",
+            "\\(36\\text{ m}\\) at \\(t = 4\\text{ s}\\)",
+            "\\(36\\text{ m}\\) at \\(t = 2\\text{ s}\\)",
+            "\\(40\\text{ m}\\) at \\(t = 2\\text{ s}\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Find the \\(t\\)-intercepts by setting \\(h = 0\\), then average them to find the time \\(t\\) of the vertex.",
+              "work": "\\(t = -4 \\text{ and } t = 8 \\implies t_{\\text{max}} = \\dfrac{-4 + 8}{2} = 2\\text{ s}\\)"
+            },
+            {
+              "explain": "Substitute \\(t = 2\\) into \\(h = (4 + t)(8 - t)\\) to calculate the maximum height.",
+              "work": "\\(h(2) = (4 + 2)(8 - 2) = 6 \\times 6 = 36\\text{ m}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\">\n    <defs><marker id=\"ar8a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/></marker></defs>\n    <line x1=\"25\" y1=\"195\" x2=\"318\" y2=\"195\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#ar8a)\"/>\n    <line x1=\"125\" y1=\"218\" x2=\"125\" y2=\"16\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#ar8a)\"/>\n    <line x1=\"165\" y1=\"43.79999999999998\" x2=\"165\" y2=\"195\" stroke=\"#7c3aed\" stroke-width=\"1.4\" stroke-dasharray=\"5 3\"/>\n    <path d=\"M 39.0 210.5 L 43.2 199.6 L 47.4 189.0 L 51.6 178.8 L 55.8 169.0 L 60.0 159.6 L 64.2 150.5 L 68.4 141.8 L 72.6 133.4 L 76.8 125.5 L 81.0 117.9 L 85.2 110.7 L 89.4 103.8 L 93.6 97.3 L 97.8 91.2 L 102.0 85.5 L 106.2 80.1 L 110.4 75.1 L 114.6 70.5 L 118.8 66.2 L 123.0 62.3 L 127.2 58.8 L 131.4 55.7 L 135.6 52.9 L 139.8 50.5 L 144.0 48.4 L 148.2 46.8 L 152.4 45.5 L 156.6 44.5 L 160.8 44.0 L 165.0 43.8 L 169.2 44.0 L 173.4 44.5 L 177.6 45.5 L 181.8 46.8 L 186.0 48.4 L 190.2 50.5 L 194.4 52.9 L 198.6 55.7 L 202.8 58.8 L 207.0 62.3 L 211.2 66.2 L 215.4 70.5 L 219.6 75.1 L 223.8 80.1 L 228.0 85.5 L 232.2 91.2 L 236.4 97.3 L 240.6 103.8 L 244.8 110.7 L 249.0 117.9 L 253.2 125.5 L 257.4 133.4 L 261.6 141.8 L 265.8 150.5 L 270.0 159.6 L 274.2 169.0 L 278.4 178.8 L 282.6 189.0 L 286.8 199.6 L 291.0 210.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n    <circle cx=\"45\" cy=\"195\" r=\"4\" fill=\"#dc2626\"/>\n    <text x=\"45\" y=\"213\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">−4</text>\n    <circle cx=\"285\" cy=\"195\" r=\"4\" fill=\"#dc2626\"/>\n    <text x=\"285\" y=\"213\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">8</text>\n    <circle cx=\"125\" cy=\"60.599999999999994\" r=\"4\" fill=\"#2563eb\"/>\n    <text x=\"116\" y=\"64.6\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"end\">32</text>\n    <circle cx=\"165\" cy=\"43.79999999999998\" r=\"5\" fill=\"#16a34a\"/>\n    <text x=\"175\" y=\"37.79999999999998\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\">(2, 36)</text>\n    <text x=\"165\" y=\"213\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#7c3aed\" text-anchor=\"middle\">t = 2</text>\n    <text x=\"326\" y=\"199\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">t</text>\n    <text x=\"125\" y=\"11\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">h</text>\n  </svg>"
+              }
+            }
+          ],
+          "hint": "Average the two \\(t\\)-intercepts (\\(-4\\) and \\(8\\)) to find the vertex time, then substitute into \\(h\\).",
+          "keyPoints": [
+            {
+              "text": "highest point",
+              "note": "Vertex occurs at \\(t = \\dfrac{-4 + 8}{2} = 2\\text{ s}\\), giving \\(h = (6)(6) = 36\\text{ m}\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q8aiv",
+          "type": "mc",
+          "stem": "A ball is thrown up in the air from a balcony on a building and follows the path represented by the equation \\(h = (4 + t)(8 - t)\\), where \\(h\\) is height in metres and \\(t\\) is time in seconds. At what time did the ball hit the ground?",
+          "options": [
+            "\\(4\\text{ seconds}\\)",
+            "\\(2\\text{ seconds}\\)",
+            "\\(12\\text{ seconds}\\)",
+            "\\(8\\text{ seconds}\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "The ball hits the ground when its height \\(h = 0\\). Set \\((4 + t)(8 - t) = 0\\) and solve for \\(t\\).",
+              "work": "\\((4 + t)(8 - t) = 0 \\implies t = -4 \\text{ or } t = 8\\)"
+            },
+            {
+              "explain": "Since time after throwing must be positive (\\(t > 0\\)), reject \\(t = -4\\).",
+              "work": "\\(t = 8\\text{ seconds}\\)"
+            }
+          ],
+          "hint": "Set \\(h = 0\\) and choose the positive value of \\(t\\).",
+          "keyPoints": [
+            {
+              "text": "hit the ground",
+              "note": "Ground level means \\(h = 0\\); reject \\(t = -4\\) since \\(t > 0\\), leaving \\(t = 8\\text{ s}\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 45,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
         }
       ]
     },

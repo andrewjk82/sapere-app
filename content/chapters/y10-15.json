@@ -10685,6 +10685,122 @@
               "work": "\\(P(\\text{different}) = \\dfrac{15}{56} + \\dfrac{15}{56} = \\dfrac{30}{56} = \\dfrac{15}{28}\\)"
             }
           ]
+        },
+        {
+          "id": "nsbhs2006-y10-q1e",
+          "type": "mc",
+          "stem": "Two cards are dealt from a standard pack of playing cards. What is the probability of not getting a king, queen or jack?",
+          "options": [
+            "\\(\\dfrac{10}{17}\\)",
+            "\\(\\dfrac{100}{169}\\)",
+            "\\(\\dfrac{7}{17}\\)",
+            "\\(\\dfrac{40}{52}\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Count the non-picture cards in a standard \\(52\\)-card deck: there are \\(4\\) kings, \\(4\\) queens, and \\(4\\) jacks (\\(12\\) picture cards), leaving \\(52 - 12 = 40\\) other cards.",
+              "work": "\\(\\text{Non-(K, Q, J) cards} = 52 - 12 = 40\\)"
+            },
+            {
+              "explain": "Dealing two cards is sampling WITHOUT replacement. Multiply the probability that the first card is not K/Q/J by the probability that the second card is also not K/Q/J.",
+              "work": "\\(P(\\text{neither is K, Q, or J}) = \\dfrac{40}{52} \\times \\dfrac{39}{51}\\)"
+            },
+            {
+              "explain": "Simplify the fractions before multiplying: \\(\\dfrac{40}{52} = \\dfrac{10}{13}\\) and \\(\\dfrac{39}{51} = \\dfrac{13}{17}\\), then cancel \\(13\\).",
+              "work": "\\(= \\dfrac{10}{13} \\times \\dfrac{13}{17} = \\dfrac{10}{17}\\)"
+            }
+          ],
+          "hint": "There are \\(40\\) cards that are not K, Q, or J out of \\(52\\). Since cards are dealt without replacement, multiply \\(\\dfrac{40}{52} \\times \\dfrac{39}{51}\\).",
+          "keyPoints": [
+            {
+              "text": "Two cards are dealt",
+              "note": "Dealing cards is without replacement, so the second probability has denominator \\(51\\) and numerator \\(39\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q3di",
+          "type": "mc",
+          "stem": "A bag contains \\(6\\) black and \\(8\\) white balls. If \\(2\\) balls are drawn out, find the probability they are both the same colour.",
+          "options": [
+            "\\(\\dfrac{43}{91}\\)",
+            "\\(\\dfrac{25}{49}\\)",
+            "\\(\\dfrac{48}{91}\\)",
+            "\\(\\dfrac{15}{91}\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "There are \\(6 + 8 = 14\\) balls in total, and drawing \\(2\\) balls is without replacement. \"Both the same colour\" means either both black (\\(BB\\)) OR both white (\\(WW\\)).",
+              "work": "\\(P(\\text{same colour}) = P(BB) + P(WW)\\)"
+            },
+            {
+              "explain": "Calculate \\(P(BB)\\) and \\(P(WW)\\) separately.",
+              "work": "\\(P(BB) = \\dfrac{6}{14} \\times \\dfrac{5}{13} = \\dfrac{30}{182}\\)\n\n\\(P(WW) = \\dfrac{8}{14} \\times \\dfrac{7}{13} = \\dfrac{56}{182}\\)"
+            },
+            {
+              "explain": "Add the two probabilities and simplify by dividing top and bottom by \\(2\\).",
+              "work": "\\(P(\\text{same colour}) = \\dfrac{30}{182} + \\dfrac{56}{182} = \\dfrac{86}{182} = \\dfrac{43}{91}\\)"
+            }
+          ],
+          "hint": "Add the probability of drawing two black balls and the probability of drawing two white balls (without replacement).",
+          "keyPoints": [
+            {
+              "text": "both the same colour",
+              "note": "Compute \\(P(BB) + P(WW)\\) without replacement: denominator drops from \\(14\\) to \\(13\\) on the second draw."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q3dii",
+          "type": "mc",
+          "stem": "A bag contains \\(6\\) black and \\(8\\) white balls. If \\(2\\) balls are drawn out, find the probability that at least one is black.",
+          "options": [
+            "\\(\\dfrac{4}{13}\\)",
+            "\\(\\dfrac{9}{13}\\)",
+            "\\(\\dfrac{33}{49}\\)",
+            "\\(\\dfrac{43}{91}\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Use the complementary event: the complement of \"at least one black\" is \"no black balls\" (i.e. both balls are white, \\(WW\\)).",
+              "work": "\\(P(\\text{at least one black}) = 1 - P(WW)\\)"
+            },
+            {
+              "explain": "Calculate \\(P(WW)\\) without replacement and subtract from \\(1\\).",
+              "work": "\\(P(WW) = \\dfrac{8}{14} \\times \\dfrac{7}{13} = \\dfrac{56}{182} = \\dfrac{4}{13}\\)\n\n\\(P(\\text{at least one black}) = 1 - \\dfrac{4}{13} = \\dfrac{9}{13}\\)"
+            }
+          ],
+          "hint": "Use the complement rule: \\(P(\\text{at least one black}) = 1 - P(\\text{both white})\\).",
+          "keyPoints": [
+            {
+              "text": "at least one is black",
+              "note": "Whenever you see \"at least one\", use the complement: \\(1 - P(\\text{none}) = 1 - P(WW)\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
         }
       ]
     }

@@ -478,6 +478,42 @@
               "work": "\\(= 4 - 4\\cos^2 A\\)"
             }
           ]
+        },
+        {
+          "id": "nsbhs2006-y10-q1h",
+          "type": "mc",
+          "stem": "Find the exact value of \\(\\cos 225^\\circ\\).",
+          "options": [
+            "\\(\\dfrac{1}{\\sqrt{2}}\\)",
+            "\\(-\\dfrac{1}{\\sqrt{2}}\\)",
+            "\\(-\\dfrac{\\sqrt{3}}{2}\\)",
+            "\\(-\\dfrac{1}{2}\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Locate \\(225^\\circ\\) on the unit circle: it lies in Quadrant 3 (\\(180^\\circ < 225^\\circ < 270^\\circ\\)), where cosine is NEGATIVE.",
+              "work": "\\(225^\\circ = 180^\\circ + 45^\\circ \\text{ (Quadrant 3, so } \\cos < 0\\text{)}\\)"
+            },
+            {
+              "explain": "Use the related acute angle \\(45^\\circ\\) and the exact value \\(\\cos 45^\\circ = \\dfrac{1}{\\sqrt{2}}\\).",
+              "work": "\\(\\cos 225^\\circ = -\\cos 45^\\circ = -\\dfrac{1}{\\sqrt{2}}\\)"
+            }
+          ],
+          "hint": "Write \\(225^\\circ = 180^\\circ + 45^\\circ\\), check the sign of cosine in Quadrant 3, and use \\(\\cos 45^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\cos 225^\\circ\\)",
+              "note": "\\(225^\\circ\\) is in Quadrant 3 (\\(180^\\circ + 45^\\circ\\)), where cosine is negative."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
         }
       ]
     },
@@ -741,6 +777,74 @@
               }
             }
           ]
+        },
+        {
+          "id": "nsbhs2006-y10-q6bi",
+          "type": "review",
+          "manual": true,
+          "stem": "Sketch the curve \\(y = 3\\sin 4\\theta\\) for \\(0^\\circ \\le \\theta \\le 180^\\circ\\).",
+          "answer": "A sine wave with amplitude \\(3\\) (range \\([-3, 3]\\)) and period \\(\\dfrac{360^\\circ}{4} = 90^\\circ\\), completing \\(2\\) full cycles over \\(0^\\circ \\le \\theta \\le 180^\\circ\\), starting at \\((0^\\circ, 0)\\) with maxima of \\(3\\) at \\(22.5^\\circ, 112.5^\\circ\\) and minima of \\(-3\\) at \\(67.5^\\circ, 157.5^\\circ\\).",
+          "steps": [
+            {
+              "explain": "Identify the amplitude and period of \\(y = a\\sin(n\\theta)\\): here \\(a = 3\\) and \\(n = 4\\).",
+              "work": "\\(\\text{Amplitude} = 3 \\implies \\text{range } [-3, 3]\\)\n\n\\(\\text{Period} = \\dfrac{360^\\circ}{4} = 90^\\circ \\implies 2 \\text{ full cycles in } [0^\\circ, 180^\\circ]\\)"
+            },
+            {
+              "explain": "Plot the key points every quarter-period (\\(22.5^\\circ\\)) and draw a smooth sine curve across \\(0^\\circ \\le \\theta \\le 180^\\circ\\).",
+              "work": "\\((0^\\circ, 0),\\ (22.5^\\circ, 3),\\ (45^\\circ, 0),\\ (67.5^\\circ, -3),\\ (90^\\circ, 0),\\ \\ldots,\\ (180^\\circ, 0)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 375 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <defs><marker id=\"ar6b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/></marker></defs>\n    <line x1=\"35\" y1=\"105\" x2=\"358\" y2=\"105\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#ar6b)\"/>\n    <line x1=\"45\" y1=\"185\" x2=\"45\" y2=\"18\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#ar6b)\"/>\n    <path d=\"M 45.0 105.0 L 48.3 95.8 L 51.6 86.8 L 54.9 78.2 L 58.2 70.0 L 61.5 62.6 L 64.8 56.0 L 68.1 50.3 L 71.4 45.7 L 74.7 42.2 L 78.0 40.0 L 81.3 39.0 L 84.6 39.4 L 87.9 41.0 L 91.2 43.8 L 94.5 47.8 L 97.8 53.0 L 101.1 59.2 L 104.4 66.2 L 107.7 74.0 L 111.0 82.4 L 114.3 91.3 L 117.6 100.4 L 120.9 109.6 L 124.2 118.7 L 127.5 127.6 L 130.8 136.0 L 134.1 143.8 L 137.4 150.8 L 140.7 157.0 L 144.0 162.2 L 147.3 166.2 L 150.6 169.0 L 153.9 170.6 L 157.2 171.0 L 160.5 170.0 L 163.8 167.8 L 167.1 164.3 L 170.4 159.7 L 173.7 154.0 L 177.0 147.4 L 180.3 140.0 L 183.6 131.8 L 186.9 123.2 L 190.2 114.2 L 193.5 105.0 L 196.8 95.8 L 200.1 86.8 L 203.4 78.2 L 206.7 70.0 L 210.0 62.6 L 213.3 56.0 L 216.6 50.3 L 219.9 45.7 L 223.2 42.2 L 226.5 40.0 L 229.8 39.0 L 233.1 39.4 L 236.4 41.0 L 239.7 43.8 L 243.0 47.8 L 246.3 53.0 L 249.6 59.2 L 252.9 66.2 L 256.2 74.0 L 259.5 82.4 L 262.8 91.3 L 266.1 100.4 L 269.4 109.6 L 272.7 118.7 L 276.0 127.6 L 279.3 136.0 L 282.6 143.8 L 285.9 150.8 L 289.2 157.0 L 292.5 162.2 L 295.8 166.2 L 299.1 169.0 L 302.4 170.6 L 305.7 171.0 L 309.0 170.0 L 312.3 167.8 L 315.6 164.3 L 318.9 159.7 L 322.2 154.0 L 325.5 147.4 L 328.8 140.0 L 332.1 131.8 L 335.4 123.2 L 338.7 114.2 L 342.0 105.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n    <text x=\"36\" y=\"43\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">3</text>\n    <text x=\"36\" y=\"175\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">−3</text>\n    <text x=\"193.5\" y=\"122\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">90°</text>\n    <text x=\"342\" y=\"122\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">180°</text>\n    <text x=\"364\" y=\"109\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">θ</text>\n    <text x=\"45\" y=\"12\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">y</text>\n    <text x=\"200\" y=\"25\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1d4ed8\" text-anchor=\"middle\">y = 3 sin 4θ (amp = 3, period = 90°)</text>\n  </svg>"
+              }
+            }
+          ],
+          "hint": "Determine the amplitude (\\(3\\)) and period (\\(\\dfrac{360^\\circ}{4} = 90^\\circ\\)), so two complete sine waves fit between \\(0^\\circ\\) and \\(180^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "\\(y = 3\\sin 4\\theta\\)",
+              "note": "Amplitude is \\(3\\) and period is \\(\\dfrac{360^\\circ}{4} = 90^\\circ\\), giving 2 full cycles in \\([0^\\circ, 180^\\circ]\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q6bii",
+          "type": "review",
+          "manual": true,
+          "stem": "Sketch the curve \\(y = 2 - 3\\sin 4\\theta\\) for \\(0^\\circ \\le \\theta \\le 180^\\circ\\).",
+          "answer": "An inverted sine wave (reflected in the horizontal axis) shifted up \\(2\\) units: midline \\(y = 2\\), amplitude \\(3\\), range \\([-1, 5]\\), period \\(90^\\circ\\) (2 full cycles in \\([0^\\circ, 180^\\circ]\\)), starting at \\((0^\\circ, 2)\\) going downwards first to minima of \\(-1\\) at \\(22.5^\\circ, 112.5^\\circ\\) and maxima of \\(5\\) at \\(67.5^\\circ, 157.5^\\circ\\).",
+          "steps": [
+            {
+              "explain": "Identify the transformations from \\(y = 3\\sin 4\\theta\\): the minus sign reflects the wave vertically (so it goes DOWN first from the midline), and \\(+2\\) shifts the midline up to \\(y = 2\\).",
+              "work": "\\(\\text{Midline: } y = 2, \\quad \\text{Amplitude: } 3\\)\n\n\\(\\text{Max} = 2 + 3 = 5, \\quad \\text{Min} = 2 - 3 = -1, \\quad \\text{Period} = 90^\\circ\\)"
+            },
+            {
+              "explain": "Plot the key points at quarter-period intervals (\\(22.5^\\circ\\)) and draw \\(2\\) complete inverted cycles over \\(0^\\circ \\le \\theta \\le 180^\\circ\\).",
+              "work": "\\((0^\\circ, 2),\\ (22.5^\\circ, -1),\\ (45^\\circ, 2),\\ (67.5^\\circ, 5),\\ (90^\\circ, 2),\\ \\ldots,\\ (180^\\circ, 2)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 375 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <defs><marker id=\"ar6b2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/></marker></defs>\n    <line x1=\"35\" y1=\"152\" x2=\"358\" y2=\"152\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#ar6b2)\"/>\n    <line x1=\"45\" y1=\"188\" x2=\"45\" y2=\"18\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#ar6b2)\"/>\n    <!-- Midline y = 2 -->\n    <line x1=\"45\" y1=\"108\" x2=\"342\" y2=\"108\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"5 3\"/>\n    <path d=\"M 45.0 108.0 L 48.3 117.2 L 51.6 126.2 L 54.9 134.8 L 58.2 143.0 L 61.5 150.4 L 64.8 157.0 L 68.1 162.7 L 71.4 167.3 L 74.7 170.8 L 78.0 173.0 L 81.3 174.0 L 84.6 173.6 L 87.9 172.0 L 91.2 169.2 L 94.5 165.2 L 97.8 160.0 L 101.1 153.8 L 104.4 146.8 L 107.7 139.0 L 111.0 130.6 L 114.3 121.7 L 117.6 112.6 L 120.9 103.4 L 124.2 94.3 L 127.5 85.4 L 130.8 77.0 L 134.1 69.2 L 137.4 62.2 L 140.7 56.0 L 144.0 50.8 L 147.3 46.8 L 150.6 44.0 L 153.9 42.4 L 157.2 42.0 L 160.5 43.0 L 163.8 45.2 L 167.1 48.7 L 170.4 53.3 L 173.7 59.0 L 177.0 65.6 L 180.3 73.0 L 183.6 81.2 L 186.9 89.8 L 190.2 98.8 L 193.5 108.0 L 196.8 117.2 L 200.1 126.2 L 203.4 134.8 L 206.7 143.0 L 210.0 150.4 L 213.3 157.0 L 216.6 162.7 L 219.9 167.3 L 223.2 170.8 L 226.5 173.0 L 229.8 174.0 L 233.1 173.6 L 236.4 172.0 L 239.7 169.2 L 243.0 165.2 L 246.3 160.0 L 249.6 153.8 L 252.9 146.8 L 256.2 139.0 L 259.5 130.6 L 262.8 121.7 L 266.1 112.6 L 269.4 103.4 L 272.7 94.3 L 276.0 85.4 L 279.3 77.0 L 282.6 69.2 L 285.9 62.2 L 289.2 56.0 L 292.5 50.8 L 295.8 46.8 L 299.1 44.0 L 302.4 42.4 L 305.7 42.0 L 309.0 43.0 L 312.3 45.2 L 315.6 48.7 L 318.9 53.3 L 322.2 59.0 L 325.5 65.6 L 328.8 73.0 L 332.1 81.2 L 335.4 89.8 L 338.7 98.8 L 342.0 108.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.4\"/>\n    <text x=\"36\" y=\"46\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">5</text>\n    <text x=\"36\" y=\"112\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#64748b\" text-anchor=\"end\">2</text>\n    <text x=\"36\" y=\"178\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">−1</text>\n    <text x=\"193.5\" y=\"168\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">90°</text>\n    <text x=\"342\" y=\"168\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">180°</text>\n    <text x=\"364\" y=\"156\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">θ</text>\n    <text x=\"45\" y=\"12\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">y</text>\n    <text x=\"200\" y=\"25\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">y = 2 − 3 sin 4θ (midline y = 2, range [−1, 5])</text>\n  </svg>"
+              }
+            }
+          ],
+          "hint": "Draw the dashed midline \\(y = 2\\), mark the maximum \\(5\\) and minimum \\(-1\\), and invert the sine wave so it goes down first from \\((0^\\circ, 2)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(y = 2 - 3\\sin 4\\theta\\)",
+              "note": "Midline shifts to \\(y = 2\\) (range \\([-1, 5]\\)) and the negative sign makes the wave go DOWN first."
+            }
+          ],
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
         }
       ]
     },
@@ -1127,6 +1231,42 @@
               "work": "\\(A = 0^\\circ, \\; 180^\\circ, \\; 360^\\circ\\)"
             }
           ]
+        },
+        {
+          "id": "nsbhs2006-y10-q6c",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\cos \\alpha = \\dfrac{-1}{2}\\) for \\(0^\\circ \\le \\alpha \\le 360^\\circ\\).",
+          "options": [
+            "\\(\\alpha = 60^\\circ,\\ 300^\\circ\\)",
+            "\\(\\alpha = 120^\\circ,\\ 240^\\circ\\)",
+            "\\(\\alpha = 150^\\circ,\\ 210^\\circ\\)",
+            "\\(\\alpha = 120^\\circ,\\ 300^\\circ\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Find the related acute angle where \\(\\cos \\alpha = \\dfrac{1}{2}\\): this is \\(60^\\circ\\).",
+              "work": "\\(\\text{Related acute angle} = \\cos^{-1}\\left(\\dfrac{1}{2}\\right) = 60^\\circ\\)"
+            },
+            {
+              "explain": "Since \\(\\cos \\alpha\\) is NEGATIVE, \\(\\alpha\\) lies in Quadrant 2 (\\(180^\\circ - 60^\\circ\\)) and Quadrant 3 (\\(180^\\circ + 60^\\circ\\)).",
+              "work": "\\(\\text{Quadrant 2: } \\alpha = 180^\\circ - 60^\\circ = 120^\\circ\\)\n\n\\(\\text{Quadrant 3: } \\alpha = 180^\\circ + 60^\\circ = 240^\\circ\\)"
+            }
+          ],
+          "hint": "Find the acute reference angle for \\(\\cos \\theta = \\dfrac{1}{2}\\) (\\(60^\\circ\\)), then place it in the two quadrants where cosine is negative (Q2 and Q3).",
+          "keyPoints": [
+            {
+              "text": "\\(\\cos \\alpha = \\dfrac{-1}{2}\\)",
+              "note": "Cosine is negative in Quadrants 2 and 3, giving \\(180^\\circ - 60^\\circ = 120^\\circ\\) and \\(180^\\circ + 60^\\circ = 240^\\circ\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
         }
       ]
     }

@@ -639,6 +639,40 @@
               }
             }
           ]
+        },
+        {
+          "id": "nsbhs2006-y10-q8diii",
+          "type": "review",
+          "manual": true,
+          "stem": "Sketch the graph of \\(y = (x - 2)^3\\), showing intercepts and any asymptotes.",
+          "answer": "A cubic curve shifted \\(2\\) units right from \\(y = x^3\\), with a horizontal point of inflection and \\(x\\)-intercept at \\((2, 0)\\), \\(y\\)-intercept at \\((0, -8)\\), and no asymptotes.",
+          "steps": [
+            {
+              "explain": "Find the \\(x\\)-intercept (horizontal point of inflection) and the \\(y\\)-intercept.",
+              "work": "\\(x\\text{-intercept: } (x - 2)^3 = 0 \\implies x = 2 \\implies (2, 0)\\)\n\n\\(y\\text{-intercept: } y = (0 - 2)^3 = -8 \\implies (0, -8)\\)"
+            },
+            {
+              "explain": "Draw the increasing cubic shape flattening horizontally at \\((2, 0)\\) and passing through \\((0, -8)\\). Note that polynomials have no asymptotes.",
+              "work": "\\(\\text{Point of inflection at } (2, 0),\\ \\text{no asymptotes}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 225\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\">\n    <defs><marker id=\"ar8d3\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/></marker></defs>\n    <line x1=\"25\" y1=\"110\" x2=\"315\" y2=\"110\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#ar8d3)\"/>\n    <line x1=\"115\" y1=\"215\" x2=\"115\" y2=\"16\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#ar8d3)\"/>\n    <path d=\"M 104.0 206.8 L 107.3 197.4 L 110.7 188.5 L 114.0 180.3 L 117.3 172.7 L 120.7 165.7 L 124.0 159.2 L 127.4 153.2 L 130.7 147.7 L 134.0 142.7 L 137.4 138.2 L 140.7 134.1 L 144.0 130.5 L 147.4 127.2 L 150.7 124.3 L 154.1 121.7 L 157.4 119.5 L 160.7 117.5 L 164.1 115.9 L 167.4 114.5 L 170.7 113.4 L 174.1 112.4 L 177.4 111.7 L 180.7 111.1 L 184.1 110.7 L 187.4 110.4 L 190.8 110.2 L 194.1 110.1 L 197.4 110.0 L 200.8 110.0 L 204.1 110.0 L 207.4 110.0 L 210.8 110.0 L 214.1 109.9 L 217.4 109.7 L 220.8 109.4 L 224.1 109.1 L 227.5 108.5 L 230.8 107.9 L 234.1 107.0 L 237.5 105.9 L 240.8 104.6 L 244.1 103.1 L 247.5 101.2 L 250.8 99.1 L 254.2 96.6 L 257.5 93.9 L 260.8 90.7 L 264.2 87.2 L 267.5 83.2 L 270.8 78.9 L 274.2 74.0 L 277.5 68.7 L 280.8 62.9 L 284.2 56.6 L 287.5 49.8 L 290.9 42.3 L 294.2 34.3 L 297.5 25.7 L 300.9 16.5 L 304.2 6.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n    <circle cx=\"203\" cy=\"110\" r=\"4.5\" fill=\"#16a34a\"/>\n    <text x=\"203\" y=\"128\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">(2, 0)</text>\n    <circle cx=\"115\" cy=\"178\" r=\"4.5\" fill=\"#dc2626\"/>\n    <text x=\"106\" y=\"182\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"end\">(0, −8)</text>\n    <text x=\"215\" y=\"42\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1d4ed8\" text-anchor=\"middle\">y = (x − 2)³</text>\n    <text x=\"323\" y=\"114\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">x</text>\n    <text x=\"115\" y=\"11\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">y</text>\n  </svg>"
+              }
+            }
+          ],
+          "hint": "Shift the basic cubic \\(y = x^3\\) two units right to \\((2, 0)\\), find the \\(y\\)-intercept \\((0, -8)\\), and show the flat inflection at \\((2, 0)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(y = (x - 2)^3\\)",
+              "note": "Horizontal point of inflection at \\((2, 0)\\) and \\(y\\)-intercept \\((-2)^3 = -8\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
         }
       ]
     },
