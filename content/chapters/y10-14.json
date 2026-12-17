@@ -4211,6 +4211,112 @@
               "work": "\\(2\\log_a b - \\log_a c = 2(3.4) - 4.7 = 6.8 - 4.7 = 2.1\\)"
             }
           ]
+        },
+        {
+          "id": "manly2023-y10-mc4",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "\\(\\log_{10} x = -3\\) in index form is:",
+          "options": [
+            "\\(10^{-3} = x\\)",
+            "\\(10^x = -3\\)",
+            "\\((-3)^{10} = x\\)",
+            "\\(x^{-3} = 10\\)"
+          ],
+          "answer": 0,
+          "hint": "Recall \\(\\log_b a = c \\iff b^c = a\\) with base \\(b = 10\\), exponent \\(c = -3\\), and result \\(a = x\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_{10} x = -3\\)",
+              "note": "Base 10 raised to power \\(-3\\) equals \\(x\\): \\(10^{-3} = x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert directly from logarithmic to exponential (index) form.",
+              "work": "\\(\\log_{10} x = -3 \\iff 10^{-3} = x\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-mc10",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "If \\(\\log_a 5 = x\\) and \\(\\log_a 6 = y\\), then \\(\\log_a\\left(\\dfrac{5}{6}\\right)\\) simplifies to:",
+          "options": [
+            "\\(x + y\\)",
+            "\\(x - y\\)",
+            "\\(xy\\)",
+            "\\(\\dfrac{x}{y}\\)"
+          ],
+          "answer": 1,
+          "hint": "Apply the quotient law of logarithms: \\(\\log_a\\left(\\dfrac{M}{N}\\right) = \\log_a M - \\log_a N\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_a\\left(\\dfrac{5}{6}\\right)\\)",
+              "note": "Log of a quotient equals difference of logs: \\(\\log_a 5 - \\log_a 6\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the quotient law of logarithms.",
+              "work": "\\(\\log_a\\left(\\dfrac{5}{6}\\right) = \\log_a 5 - \\log_a 6 = x - y\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b1q6",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "Show \\(\\log_5\\left(\\dfrac{1}{125}\\right) + \\log_2 8 = 0\\) (show all working).",
+          "answer": "Write \\(\\dfrac{1}{125} = 5^{-3}\\) and \\(8 = 2^3\\). Then \\(\\text{LHS} = \\log_5(5^{-3}) + \\log_2(2^3) = -3 + 3 = 0 = \\text{RHS}\\).",
+          "hint": "Rewrite \\(\\dfrac{1}{125}\\) as a power of 5 and \\(8\\) as a power of 2.",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_5\\left(\\dfrac{1}{125}\\right) + \\log_2 8 = 0\\)",
+              "note": "\\(\\dfrac{1}{125} = 5^{-3}\\) and \\(8 = 2^3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express each argument as a power of its base and evaluate.",
+              "work": "\\(\\text{LHS} = \\log_5(5^{-3}) + \\log_2(2^3) = -3 + 3 = 0 = \\text{RHS}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b2q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Simplify \\(3\\log_a 2 + 4\\log_a 4\\).",
+          "options": [
+            "\\(11\\log_a 2\\)",
+            "\\(7\\log_a 6\\)",
+            "\\(12\\log_a 8\\)",
+            "\\(7\\log_a 2\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(4 = 2^2\\) so \\(4\\log_a 4 = 4\\log_a(2^2) = 8\\log_a 2\\), then add \\(3\\log_a 2 + 8\\log_a 2\\) (also equals \\(\\log_a 2048\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(3\\log_a 2 + 4\\log_a 4\\)",
+              "note": "Rewrite \\(\\log_a 4 = 2\\log_a 2\\) to combine like log terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express \\(\\log_a 4 = \\log_a(2^2) = 2\\log_a 2\\) and collect like terms.",
+              "work": "\\(3\\log_a 2 + 4(2\\log_a 2) = 3\\log_a 2 + 8\\log_a 2 = 11\\log_a 2\\ (= \\log_a 2048)\\)"
+            }
+          ]
         }
       ]
     },
@@ -6125,6 +6231,119 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"42\" y1=\"112\" x2=\"295\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><line x1=\"80\" y1=\"170\" x2=\"80\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><text x=\"302\" y=\"116\" font-size=\"12\" font-style=\"italic\">x</text><text x=\"70\" y=\"24\" text-anchor=\"end\" font-size=\"12\" font-style=\"italic\">y</text><polyline points=\"90.1,172.6 94.7,157.6 99.3,146.7 103.9,138.2 108.5,131.1 113.1,125.2 117.7,119.9 122.3,115.3 126.9,111.2 131.5,107.5 136.1,104.0 140.7,100.9 145.3,98.0 149.9,95.2 154.5,92.7 159.1,90.3 163.7,88.0 168.3,85.9 172.9,83.8 177.5,81.9 182.1,80.1 186.7,78.3 191.3,76.6 195.9,75.0 200.5,73.4 205.1,71.9 209.7,70.5 214.3,69.1 218.9,67.7 223.5,66.4 228.1,65.2 232.7,63.9 237.3,62.8 241.9,61.6 246.5,60.5 251.1,59.4 255.7,58.3 260.3,57.3 264.9,56.3 269.5,55.3 274.1,54.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.1\"/><line x1=\"80\" y1=\"68\" x2=\"218\" y2=\"68\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"218\" y1=\"68\" x2=\"218\" y2=\"112\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><text x=\"72\" y=\"72\" text-anchor=\"end\" font-size=\"12\">1</text><text x=\"132\" y=\"128\" font-size=\"12\">1</text><text x=\"218\" y=\"128\" text-anchor=\"middle\" font-size=\"12\">3</text><text x=\"230\" y=\"59.2\" font-size=\"12\" font-style=\"italic\">y = log₃ x</text></svg>"
           }
+        },
+        {
+          "id": "manly2023-y10-b4q4a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Consider the logarithmic function \\(y = \\log_{10}(x - 1) + 1\\). State the permissible \\(x\\)-values (domain) and the permissible \\(y\\)-values (range).",
+          "options": [
+            "Domain: \\(x > 1\\), Range: all real \\(y\\)",
+            "Domain: \\(x \\ge 1\\), Range: all real \\(y\\)",
+            "Domain: \\(x > 0\\), Range: \\(y > 1\\)",
+            "Domain: all real \\(x\\), Range: \\(y > 1\\)"
+          ],
+          "answer": 0,
+          "hint": "The argument of a logarithm must be STRICTLY POSITIVE: \\(x - 1 > 0\\). A log function outputs all real numbers.",
+          "keyPoints": [
+            {
+              "text": "\\(y = \\log_{10}(x - 1) + 1\\)",
+              "note": "Require \\(x - 1 > 0 \\implies x > 1\\); range of any log graph is all real \\(y\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Require \\(x - 1 > 0\\) for the logarithm to be defined.",
+              "work": "\\(\\text{Domain: } x > 1, \\qquad \\text{Range: } y \\in \\mathbb{R}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b4q4b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Consider the logarithmic function \\(y = \\log_{10}(x - 1) + 1\\). State the equation of the asymptote.",
+          "options": [
+            "\\(x = 1\\)",
+            "\\(y = 1\\)",
+            "\\(x = -1\\)",
+            "\\(x = 0\\)"
+          ],
+          "answer": 0,
+          "hint": "The vertical asymptote occurs at the boundary where the log argument equals zero: \\(x - 1 = 0\\).",
+          "keyPoints": [
+            {
+              "text": "equation of the asymptote",
+              "note": "Set \\(x - 1 = 0\\) to get vertical asymptote \\(x = 1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set the argument of the logarithm equal to zero.",
+              "work": "\\(x - 1 = 0 \\implies x = 1\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b4q4c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Consider the logarithmic function \\(y = \\log_{10}(x - 1) + 1\\). Determine the \\(x\\)-intercept.",
+          "options": [
+            "\\(x = 1.1\\)",
+            "\\(x = 2\\)",
+            "\\(x = 11\\)",
+            "\\(x = 0.1\\)"
+          ],
+          "answer": 0,
+          "hint": "Set \\(y = 0\\) so \\(\\log_{10}(x - 1) = -1\\), then convert to exponential form: \\(x - 1 = 10^{-1} = 0.1\\).",
+          "keyPoints": [
+            {
+              "text": "\\(x\\)-intercept",
+              "note": "\\(\\log_{10}(x - 1) = -1 \\implies x - 1 = 0.1 \\implies x = 1.1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set \\(y = 0\\) and isolate the logarithm.",
+              "work": "\\(\\log_{10}(x - 1) + 1 = 0 \\implies \\log_{10}(x - 1) = -1\\)"
+            },
+            {
+              "explain": "Convert to index form and solve for \\(x\\).",
+              "work": "\\(x - 1 = 10^{-1} = 0.1 \\implies x = 1.1\\text{ (i.e. }(1.1, 0)\\text{)}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b4q4d",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 7,
+          "stem": "Sketch the graph of \\(y = \\log_{10}(x - 1) + 1\\), labelling all relevant features.",
+          "answer": "Increasing logarithmic curve to the right of the vertical asymptote \\(x = 1\\) (dashed), crossing the \\(x\\)-axis at \\((1.1, 0)\\) and passing through \\((2, 1)\\) and \\((11, 2)\\).",
+          "hint": "Draw dashed vertical asymptote \\(x = 1\\), plot the \\(x\\)-intercept \\((1.1, 0)\\) and a second key point \\((2, 1)\\), and sketch an increasing log curve.",
+          "keyPoints": [
+            {
+              "text": "\\(y = \\log_{10}(x - 1) + 1\\)",
+              "note": "Vertical asymptote \\(x = 1\\), \\(x\\)-int \\((1.1, 0)\\), passes through \\((2, 1)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw the vertical asymptote \\(x = 1\\) and plot \\((1.1, 0)\\) and \\((2, 1)\\).",
+              "work": "\\(\\text{Asymptote: } x = 1;\\ x\\text{-int: } (1.1, 0);\\ \\text{point: } (2, 1)\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 300 190\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:290px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"30\" y1=\"112\" x2=\"275\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"75\" y1=\"182\" x2=\"75\" y2=\"14\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"103\" y1=\"18\" x2=\"103\" y2=\"180\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"5,3\"/><text x=\"109\" y=\"28\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">x = 1</text><polyline points=\"103.6,131.6 105.8,112.0 108.0,104.9 110.3,100.4 112.5,97.1 114.8,94.5 117.0,92.4 119.2,90.6 121.5,89.1 123.7,87.7 126.0,86.4 128.2,85.3 130.4,84.2 132.7,83.3 134.9,82.4 137.2,81.6 139.4,80.8 141.6,80.1 143.9,79.4 146.1,78.7 148.4,78.1 150.6,77.5 152.8,77.0 155.1,76.5 157.3,75.9 159.6,75.5 161.8,75.0 164.0,74.5 166.3,74.1 168.5,73.7 170.8,73.3 173.0,72.9 175.2,72.5 177.5,72.1 179.7,71.7 182.0,71.4 184.2,71.1 186.4,70.7 188.7,70.4 190.9,70.1 193.2,69.8 195.4,69.5 197.6,69.2 199.9,68.9 202.1,68.6 204.4,68.4 206.6,68.1 208.8,67.8 211.1,67.6 213.3,67.3 215.6,67.1 217.8,66.8 220.0,66.6 222.3,66.4 224.5,66.2 226.8,65.9 229.0,65.7 231.2,65.5 233.5,65.3 235.7,65.1 238.0,64.9 240.2,64.7 242.4,64.5 244.7,64.3 246.9,64.1 249.2,63.9 251.4,63.7 253.6,63.5 255.9,63.4 258.1,63.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.3\"/><circle cx=\"105.80000000000001\" cy=\"112\" r=\"3.2\" fill=\"#16a34a\"/><text x=\"113.80000000000001\" y=\"126\" font-size=\"10\" font-weight=\"700\" fill=\"#16a34a\">(1.1, 0)</text><circle cx=\"131\" cy=\"84\" r=\"3.4\" fill=\"#dc2626\"/><text x=\"139\" y=\"80\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">(2, 1)</text></svg>"
+              }
+            }
+          ]
         }
       ]
     },

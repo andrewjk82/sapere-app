@@ -5988,6 +5988,97 @@
               "work": "\\(P(\\text{only one}) = \\dfrac{13}{22}\\)"
             }
           ]
+        },
+        {
+          "id": "manly2023-y10-mc2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The shaded region of which of the following Venn diagrams describes the set \\(A' \\cap B\\)?",
+          "options": [
+            "Diagram A",
+            "Diagram B",
+            "Diagram C",
+            "Diagram D"
+          ],
+          "answer": 0,
+          "hint": "\\(A' \\cap B\\) means \"NOT in \\(A\\), AND in \\(B\\)\" — that is, the part of circle \\(B\\) that does NOT overlap with \\(A\\).",
+          "keyPoints": [
+            {
+              "text": "\\(A' \\cap B\\)",
+              "note": "Elements inside \\(B\\) only (outside \\(A\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Shade the region inside \\(B\\) that lies outside \\(A\\): Diagram A.",
+              "work": "\\(A' \\cap B = B \\setminus A \\implies \\text{Diagram A}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 380 210\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:380px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs>\n    <clipPath id=\"v2_a\"><circle cx=\"52\" cy=\"52\" r=\"26\"/></clipPath>\n    <clipPath id=\"v2_b\"><circle cx=\"80\" cy=\"52\" r=\"26\"/></clipPath>\n    <mask id=\"m_notA\"><rect x=\"0\" y=\"0\" width=\"140\" height=\"90\" fill=\"white\"/><circle cx=\"52\" cy=\"52\" r=\"26\" fill=\"black\"/></mask>\n    <mask id=\"m_notB\"><rect x=\"0\" y=\"0\" width=\"140\" height=\"90\" fill=\"white\"/><circle cx=\"80\" cy=\"52\" r=\"26\" fill=\"black\"/></mask>\n    <mask id=\"m_notAB\"><rect x=\"0\" y=\"0\" width=\"140\" height=\"90\" fill=\"white\"/><circle cx=\"52\" cy=\"52\" r=\"26\" clip-path=\"url(#v2_b)\" fill=\"black\"/></mask>\n  </defs><g transform=\"translate(28,6)\">\n    <text x=\"-18\" y=\"84\" font-size=\"12\" font-weight=\"700\">A.</text>\n    <rect x=\"6\" y=\"8\" width=\"120\" height=\"78\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <circle cx=\"80\" cy=\"52\" r=\"26\" fill=\"#94a3b8\" fill-opacity=\"0.7\" mask=\"url(#m_notA)\"/>\n    <circle cx=\"52\" cy=\"52\" r=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <circle cx=\"80\" cy=\"52\" r=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"46\" y=\"21\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\">A</text>\n    <text x=\"86\" y=\"21\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\">B</text>\n  </g><g transform=\"translate(222,6)\">\n    <text x=\"-18\" y=\"84\" font-size=\"12\" font-weight=\"700\">B.</text>\n    <rect x=\"6\" y=\"8\" width=\"120\" height=\"78\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <circle cx=\"80\" cy=\"52\" r=\"26\" fill=\"#94a3b8\" fill-opacity=\"0.7\"/>\n    <circle cx=\"52\" cy=\"52\" r=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <circle cx=\"80\" cy=\"52\" r=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"46\" y=\"21\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\">A</text>\n    <text x=\"86\" y=\"21\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\">B</text>\n  </g><g transform=\"translate(28,108)\">\n    <text x=\"-18\" y=\"84\" font-size=\"12\" font-weight=\"700\">C.</text>\n    <rect x=\"6\" y=\"8\" width=\"120\" height=\"78\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <circle cx=\"52\" cy=\"52\" r=\"26\" fill=\"#94a3b8\" fill-opacity=\"0.7\" mask=\"url(#m_notB)\"/>\n    <circle cx=\"52\" cy=\"52\" r=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <circle cx=\"80\" cy=\"52\" r=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"46\" y=\"21\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\">A</text>\n    <text x=\"86\" y=\"21\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\">B</text>\n  </g><g transform=\"translate(222,108)\">\n    <text x=\"-18\" y=\"84\" font-size=\"12\" font-weight=\"700\">D.</text>\n    <rect x=\"6\" y=\"8\" width=\"120\" height=\"78\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <rect x=\"6\" y=\"8\" width=\"120\" height=\"78\" fill=\"#94a3b8\" fill-opacity=\"0.7\" mask=\"url(#m_notAB)\"/>\n    <circle cx=\"52\" cy=\"52\" r=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <circle cx=\"80\" cy=\"52\" r=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"46\" y=\"21\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\">A</text>\n    <text x=\"86\" y=\"21\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\">B</text>\n  </g></svg>"
+          }
+        },
+        {
+          "id": "manly2023-y10-b1q5a",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "A class has 25 students. 14 of them study Art and 12 study Music. 5 students study neither Art nor Music. Complete the Venn diagram to represent the above information.",
+          "answer": "Inside Art only: \\(8\\); Intersection (Art and Music): \\(6\\); Inside Music only: \\(6\\); Outside both (neither): \\(5\\). (Check: \\(8 + 6 + 6 + 5 = 25\\).)",
+          "hint": "First subtract the 5 students studying neither from 25 to get \\(n(A \\cup M) = 20\\), then find the overlap \\(14 + 12 - 20 = 6\\).",
+          "keyPoints": [
+            {
+              "text": "Complete the Venn diagram",
+              "note": "Overlap \\(= 14 + 12 - (25 - 5) = 6\\); Art only \\(= 8\\), Music only \\(= 6\\), Neither \\(= 5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the number of students studying at least one subject and the overlap.",
+              "work": "\\(n(A \\cup M) = 25 - 5 = 20 \\implies n(A \\cap M) = 14 + 12 - 20 = 6\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 280 168\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:270px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><rect x=\"20\" y=\"14\" width=\"240\" height=\"142\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><circle cx=\"110\" cy=\"88\" r=\"52\" fill=\"#bfdbfe\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><circle cx=\"170\" cy=\"88\" r=\"52\" fill=\"#bbf7d0\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><text x=\"96\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">Art</text><text x=\"184\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">Music</text><text x=\"86\" y=\"94\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#2563eb\">8</text><text x=\"140\" y=\"94\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\">6</text><text x=\"194\" y=\"94\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#16a34a\">6</text><text x=\"38\" y=\"146\" font-size=\"13.5\" font-weight=\"700\">5</text></svg>"
+              }
+            },
+            {
+              "explain": "Find Art only and Music only.",
+              "work": "\\(\\text{Art only} = 14 - 6 = 8, \\qquad \\text{Music only} = 12 - 6 = 6, \\qquad \\text{Neither} = 5\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 280 168\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:270px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><rect x=\"20\" y=\"14\" width=\"240\" height=\"142\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><circle cx=\"110\" cy=\"88\" r=\"52\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><circle cx=\"170\" cy=\"88\" r=\"52\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><text x=\"96\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">Art</text><text x=\"184\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">Music</text></svg>"
+          }
+        },
+        {
+          "id": "manly2023-y10-b1q7b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Two identical biased coins are tossed at the same time, with \\(P(\\text{both tails}) = 0.36\\). Find the probability that at least one coin lands on heads.",
+          "options": [
+            "\\(0.64\\)",
+            "\\(0.48\\)",
+            "\\(0.84\\)",
+            "\\(0.16\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the complement rule: \"at least one head\" is the complement of \"both tails\"!",
+          "keyPoints": [
+            {
+              "text": "at least one coin lands on heads",
+              "note": "\\(P(\\text{at least one H}) = 1 - P(TT) = 1 - 0.36\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(P(TT) = 0.36\\) from \\(1\\).",
+              "work": "\\(P(\\text{at least one H}) = 1 - 0.36 = 0.64\\)"
+            }
+          ]
         }
       ]
     },
@@ -7956,6 +8047,34 @@
               "work": "\\(P(\\text{wins 3rd}) = \\dfrac{2}{198} = \\dfrac{1}{99}\\)"
             }
           ]
+        },
+        {
+          "id": "manly2023-y10-mc7",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "At Inner City High School, 300 senior students were surveyed about wearing school uniform:\nIn favour: Year 10 = 50, Year 11 = 55, Year 12 = 25 (Total 130)\nNot in favour: Year 10 = 70, Year 11 = 35, Year 12 = 25 (Total 130)\nUncertain: Year 10 = 20, Year 11 = 10, Year 12 = 10 (Total 40).\nWhat is the probability that a student chosen at random from this school is in Year 10, given that they are in favour of the uniform?",
+          "options": [
+            "\\(\\dfrac{1}{6}\\)",
+            "\\(\\dfrac{5}{13}\\)",
+            "\\(\\dfrac{5}{14}\\)",
+            "\\(\\dfrac{5}{27}\\)"
+          ],
+          "answer": 1,
+          "hint": "\"Given that they are in favour\" restricts the sample space to the 130 students in favour. How many of those 130 are in Year 10?",
+          "keyPoints": [
+            {
+              "text": "given that they are in favour",
+              "note": "Denominator is 130 (In favour), numerator is 50 (Year 10 & In favour)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use conditional probability restricted to the \"In favour\" row (total 130).",
+              "work": "\\(P(\\text{Year 10} \\mid \\text{In favour}) = \\dfrac{50}{130} = \\dfrac{5}{13}\\)"
+            }
+          ]
         }
       ]
     },
@@ -9338,6 +9457,73 @@
               "work": "\\(\\text{Ways} = 1(1) + 1(2) + 2(1) + 1(1) + 1(1) = 7 \\implies P = \\dfrac{7}{1296}\\)"
             }
           ]
+        },
+        {
+          "id": "manly2023-y10-b1q7a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Two identical biased coins are tossed at the same time. The probability of tossing 2 heads is \\(0.16\\). Find the probability that both coins land on tails.",
+          "options": [
+            "\\(0.36\\)",
+            "\\(0.84\\)",
+            "\\(0.64\\)",
+            "\\(0.60\\)"
+          ],
+          "answer": 0,
+          "hint": "Since the two coins are identical and independent, \\(P(H)^2 = 0.16 \\implies P(H) = 0.4\\). Then \\(P(T) = 1 - 0.4 = 0.6\\), so find \\(P(TT) = P(T)^2\\)!",
+          "keyPoints": [
+            {
+              "text": "probability of tossing 2 heads is \\(0.16\\)",
+              "note": "\\(P(H) = \\sqrt{0.16} = 0.4 \\implies P(T) = 0.6 \\implies P(TT) = 0.6^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the single-coin probability of Heads and Tails.",
+              "work": "\\(P(H)^2 = 0.16 \\implies P(H) = 0.4 \\implies P(T) = 1 - 0.4 = 0.6\\)"
+            },
+            {
+              "explain": "Square \\(P(T)\\) to find the probability of two Tails.",
+              "work": "\\(P(TT) = 0.6 \\times 0.6 = 0.36\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b3q6",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "Use the Venn diagram below (with 11 in \\(A\\) only, 1 in \\(A \\cap B\\), 2 in \\(B\\) only, and \\(x\\) outside both) to determine the value of \\(x\\) so that events \\(A\\) and \\(B\\) are independent.",
+          "options": [
+            "\\(22\\)",
+            "\\(36\\)",
+            "\\(14\\)",
+            "\\(18\\)"
+          ],
+          "answer": 0,
+          "hint": "Total elements \\(= 14 + x\\). For independence, \\(P(A \\cap B) = P(A) \\times P(B)\\), so \\(\\dfrac{1}{14 + x} = \\dfrac{12}{14 + x} \\times \\dfrac{3}{14 + x}\\)!",
+          "keyPoints": [
+            {
+              "text": "events \\(A\\) and \\(B\\) are independent",
+              "note": "\\(\\dfrac{1}{14 + x} = \\dfrac{12}{14 + x} \\times \\dfrac{3}{14 + x} \\implies 14 + x = 36\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(P(A)\\), \\(P(B)\\), and \\(P(A \\cap B)\\) in terms of total \\(14 + x\\) and apply \\(P(A \\cap B) = P(A)P(B)\\).",
+              "work": "\\(\\dfrac{1}{14 + x} = \\dfrac{12}{14 + x} \\times \\dfrac{3}{14 + x} = \\dfrac{36}{(14 + x)^2}\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\((14 + x)^2\\) and solve for \\(x\\).",
+              "work": "\\(14 + x = 36 \\implies x = 22\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 240 150\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:230px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <rect x=\"20\" y=\"14\" width=\"200\" height=\"122\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n  <circle cx=\"96\" cy=\"76\" r=\"40\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <circle cx=\"144\" cy=\"76\" r=\"40\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <text x=\"90\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">A</text>\n  <text x=\"150\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">B</text>\n  <text x=\"78\" y=\"81\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\">11</text>\n  <text x=\"120\" y=\"81\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\">1</text>\n  <text x=\"162\" y=\"81\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\">2</text>\n  <text x=\"36\" y=\"126\" font-size=\"13.5\" font-style=\"italic\" font-weight=\"700\">x</text>\n</svg>"
+          }
         }
       ]
     },
@@ -12486,6 +12672,100 @@
               "work": "\\(P(\\text{same colour}) = 4 \\times \\dfrac{10}{40} \\times \\dfrac{9}{39} = \\dfrac{9}{39}\\)"
             }
           ]
+        },
+        {
+          "id": "manly2023-y10-b1q5b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "A class has 25 students, of whom 14 study Art. Two students are chosen at random from the class. Find the probability that both students chosen study Art.",
+          "options": [
+            "\\(\\dfrac{91}{300}\\)",
+            "\\(\\dfrac{196}{625}\\)",
+            "\\(\\dfrac{14}{25}\\)",
+            "\\(\\dfrac{7}{25}\\)"
+          ],
+          "answer": 0,
+          "hint": "Two different students are chosen WITHOUT replacement: \\(\\dfrac{14}{25} \\times \\dfrac{13}{24}\\).",
+          "keyPoints": [
+            {
+              "text": "both students chosen study Art",
+              "note": "Without replacement: \\(\\dfrac{14}{25} \\times \\dfrac{13}{24}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the probabilities without replacement and simplify.",
+              "work": "\\(P(\\text{both Art}) = \\dfrac{14}{25} \\times \\dfrac{13}{24} = \\dfrac{182}{600} = \\dfrac{91}{300}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b2q3a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Two marbles are drawn, without replacement, from a bag containing 3 blue marbles, 2 red marbles and 1 yellow marble. Find the probability that a blue marble followed by a yellow marble are drawn.",
+          "options": [
+            "\\(\\dfrac{1}{10}\\)",
+            "\\(\\dfrac{1}{12}\\)",
+            "\\(\\dfrac{1}{5}\\)",
+            "\\(\\dfrac{1}{6}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the branch probabilities without replacement: \\(P(B) = \\dfrac{3}{6}\\), then \\(P(Y \\mid B) = \\dfrac{1}{5}\\).",
+          "keyPoints": [
+            {
+              "text": "blue marble followed by a yellow marble",
+              "note": "Without replacement: \\(\\dfrac{3}{6} \\times \\dfrac{1}{5}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply along the \\(B \\to Y\\) branch of the tree.",
+              "work": "\\(P(BY) = \\dfrac{3}{6} \\times \\dfrac{1}{5} = \\dfrac{3}{30} = \\dfrac{1}{10}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 300 195\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:290px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <!-- Root (30,98) -> B(130,36), R(130,98), Y(130,160) -->\n  <line x1=\"30\" y1=\"98\" x2=\"122\" y2=\"38\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"30\" y1=\"98\" x2=\"122\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"30\" y1=\"98\" x2=\"122\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <text x=\"68\" y=\"58\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\">3/6</text>\n  <text x=\"132\" y=\"42\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\">B</text>\n  <text x=\"132\" y=\"102\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\">R</text>\n  <text x=\"132\" y=\"162\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\">Y</text>\n  <!-- Second stage from B, R, Y -->\n  <line x1=\"142\" y1=\"38\" x2=\"232\" y2=\"16\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"16\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"20\" font-size=\"11.5\" font-weight=\"600\">B</text><line x1=\"142\" y1=\"38\" x2=\"232\" y2=\"38\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"38\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"42\" font-size=\"11.5\" font-weight=\"600\">R</text><line x1=\"142\" y1=\"38\" x2=\"232\" y2=\"60\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"60\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"64\" font-size=\"11.5\" font-weight=\"600\">Y</text><line x1=\"142\" y1=\"98\" x2=\"232\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"76\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"80\" font-size=\"11.5\" font-weight=\"600\">B</text><line x1=\"142\" y1=\"98\" x2=\"232\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"98\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"102\" font-size=\"11.5\" font-weight=\"600\">R</text><line x1=\"142\" y1=\"98\" x2=\"232\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"120\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"124\" font-size=\"11.5\" font-weight=\"600\">Y</text><line x1=\"142\" y1=\"158\" x2=\"232\" y2=\"136\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"136\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"140\" font-size=\"11.5\" font-weight=\"600\">B</text><line x1=\"142\" y1=\"158\" x2=\"232\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"158\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"162\" font-size=\"11.5\" font-weight=\"600\">R</text><line x1=\"142\" y1=\"158\" x2=\"232\" y2=\"180\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"180\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"184\" font-size=\"11.5\" font-weight=\"600\">Y</text>\n</svg>"
+          }
+        },
+        {
+          "id": "manly2023-y10-b2q3b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Two marbles are drawn, without replacement, from a bag containing 3 blue marbles, 2 red marbles and 1 yellow marble. Find the probability that the two marbles are different colours.",
+          "options": [
+            "\\(\\dfrac{11}{15}\\)",
+            "\\(\\dfrac{4}{15}\\)",
+            "\\(\\dfrac{11}{18}\\)",
+            "\\(\\dfrac{2}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the complement! Only \\(BB\\) and \\(RR\\) give the same colour (\\(YY\\) is impossible with only 1 yellow marble). Compute \\(1 - [P(BB) + P(RR)]\\).",
+          "keyPoints": [
+            {
+              "text": "different colours",
+              "note": "Complement: \\(1 - P(BB) - P(RR) = 1 - \\dfrac{6}{30} - \\dfrac{2}{30}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the probability of drawing two marbles of the same colour (\\(BB\\) or \\(RR\\); \\(P(YY) = 0\\)).",
+              "work": "\\(P(\\text{same}) = \\dfrac{3}{6}\\times\\dfrac{2}{5} + \\dfrac{2}{6}\\times\\dfrac{1}{5} = \\dfrac{6}{30} + \\dfrac{2}{30} = \\dfrac{8}{30} = \\dfrac{4}{15}\\)"
+            },
+            {
+              "explain": "Subtract from 1 for different colours.",
+              "work": "\\(P(\\text{different}) = 1 - \\dfrac{4}{15} = \\dfrac{11}{15}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 300 195\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:290px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <!-- Root (30,98) -> B(130,36), R(130,98), Y(130,160) -->\n  <line x1=\"30\" y1=\"98\" x2=\"122\" y2=\"38\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"30\" y1=\"98\" x2=\"122\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"30\" y1=\"98\" x2=\"122\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <text x=\"68\" y=\"58\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\">3/6</text>\n  <text x=\"132\" y=\"42\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\">B</text>\n  <text x=\"132\" y=\"102\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\">R</text>\n  <text x=\"132\" y=\"162\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\">Y</text>\n  <!-- Second stage from B, R, Y -->\n  <line x1=\"142\" y1=\"38\" x2=\"232\" y2=\"16\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"16\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"20\" font-size=\"11.5\" font-weight=\"600\">B</text><line x1=\"142\" y1=\"38\" x2=\"232\" y2=\"38\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"38\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"42\" font-size=\"11.5\" font-weight=\"600\">R</text><line x1=\"142\" y1=\"38\" x2=\"232\" y2=\"60\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"60\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"64\" font-size=\"11.5\" font-weight=\"600\">Y</text><line x1=\"142\" y1=\"98\" x2=\"232\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"76\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"80\" font-size=\"11.5\" font-weight=\"600\">B</text><line x1=\"142\" y1=\"98\" x2=\"232\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"98\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"102\" font-size=\"11.5\" font-weight=\"600\">R</text><line x1=\"142\" y1=\"98\" x2=\"232\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"120\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"124\" font-size=\"11.5\" font-weight=\"600\">Y</text><line x1=\"142\" y1=\"158\" x2=\"232\" y2=\"136\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"136\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"140\" font-size=\"11.5\" font-weight=\"600\">B</text><line x1=\"142\" y1=\"158\" x2=\"232\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"158\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"162\" font-size=\"11.5\" font-weight=\"600\">R</text><line x1=\"142\" y1=\"158\" x2=\"232\" y2=\"180\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"180\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"184\" font-size=\"11.5\" font-weight=\"600\">Y</text>\n</svg>"
+          }
         }
       ]
     }

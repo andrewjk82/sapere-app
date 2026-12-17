@@ -1026,6 +1026,34 @@
               "work": "\\(2(x - 3)(x^2 + 3x + 9)\\)"
             }
           ]
+        },
+        {
+          "id": "manly2023-y10-mc1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Compared to the graph of \\(y = x^3\\), the graph of \\(y = x^3 + 5\\) is translated:",
+          "options": [
+            "5 units down",
+            "5 units up",
+            "5 units left",
+            "5 units right"
+          ],
+          "answer": 1,
+          "hint": "Adding \\(+5\\) outside the function increases every \\(y\\)-value by 5 (vertical shift upwards).",
+          "keyPoints": [
+            {
+              "text": "\\(y = x^3 + 5\\)",
+              "note": "Adding \\(+5\\) shifts the graph 5 units up."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Adding a positive constant \\(+5\\) translates the curve 5 units upwards.",
+              "work": "\\(y = x^3 + 5 \\implies \\text{5 units up}\\)"
+            }
+          ]
         }
       ]
     },

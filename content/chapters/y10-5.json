@@ -4218,6 +4218,66 @@
               "work": "\\(3y(y + 5) = 0 \\implies y = 0\\text{ or }y = -5\\)"
             }
           ]
+        },
+        {
+          "id": "manly2023-y10-mc6",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The solutions to \\(x^2 - 10x + 9 = 0\\) are:",
+          "options": [
+            "\\(x = -3\\text{ or }x = 3\\)",
+            "\\(x = -1\\text{ or }x = 9\\)",
+            "\\(x = -1\\text{ or }x = -9\\)",
+            "\\(x = 1\\text{ or }x = 9\\)"
+          ],
+          "answer": 3,
+          "hint": "Find two numbers that multiply to \\(+9\\) and add to \\(-10\\): \\(-1\\) and \\(-9\\).",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 - 10x + 9 = 0\\)",
+              "note": "Factorises to \\((x - 1)(x - 9) = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise and apply the Null Factor Law.",
+              "work": "\\((x - 1)(x - 9) = 0 \\implies x = 1\\text{ or }x = 9\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b1q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Solve by factorisation: \\(6x^2 - 7x - 5 = 0\\).",
+          "options": [
+            "\\(x = -\\dfrac{1}{2}\\text{ or }x = \\dfrac{5}{3}\\)",
+            "\\(x = \\dfrac{1}{2}\\text{ or }x = -\\dfrac{5}{3}\\)",
+            "\\(x = -\\dfrac{5}{2}\\text{ or }x = \\dfrac{1}{3}\\)",
+            "\\(x = \\dfrac{5}{6}\\text{ or }x = -1\\)"
+          ],
+          "answer": 0,
+          "hint": "Find two numbers multiplying to \\(6 \\times (-5) = -30\\) and adding to \\(-7\\): \\(-10\\) and \\(+3\\). Split the middle term and factorise by grouping.",
+          "keyPoints": [
+            {
+              "text": "\\(6x^2 - 7x - 5 = 0\\)",
+              "note": "Split \\(-7x = -10x + 3x\\) to factorise as \\((2x + 1)(3x - 5) = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split the middle term using \\(-10\\) and \\(+3\\), then factorise by grouping.",
+              "work": "\\(6x^2 - 10x + 3x - 5 = 0 \\implies 2x(3x - 5) + 1(3x - 5) = 0 \\implies (2x + 1)(3x - 5) = 0\\)"
+            },
+            {
+              "explain": "Apply the Null Factor Law.",
+              "work": "\\(x = -\\dfrac{1}{2}\\text{ or }x = \\dfrac{5}{3}\\)"
+            }
+          ]
         }
       ]
     },
@@ -5863,6 +5923,38 @@
               "work": "\\(8Q = -24 \\implies Q = -3; \\qquad P = Q^2 = (-3)^2 = 9\\)"
             }
           ]
+        },
+        {
+          "id": "manly2023-y10-b3q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Solve by completing the square: \\(x^2 - 6x - 10 = 0\\).",
+          "options": [
+            "\\(x = 3 \\pm \\sqrt{19}\\)",
+            "\\(x = -3 \\pm \\sqrt{19}\\)",
+            "\\(x = 3 \\pm \\sqrt{10}\\)",
+            "\\(x = 6 \\pm \\sqrt{19}\\)"
+          ],
+          "answer": 0,
+          "hint": "Move \\(-10\\) to the right-hand side, then add \\((-6 \\div 2)^2 = 9\\) to both sides.",
+          "keyPoints": [
+            {
+              "text": "by completing the square",
+              "note": "\\(x^2 - 6x + 9 = 10 + 9 \\implies (x - 3)^2 = 19\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Move \\(-10\\) to the right-hand side and add \\(3^2 = 9\\) to both sides.",
+              "work": "\\(x^2 - 6x + 9 = 10 + 9 \\implies (x - 3)^2 = 19\\)"
+            },
+            {
+              "explain": "Take \\(\\pm\\sqrt{19}\\) and add 3.",
+              "work": "\\(x = 3 \\pm \\sqrt{19}\\)"
+            }
+          ]
         }
       ]
     },
@@ -6981,6 +7073,74 @@
             {
               "explain": "Substitute \\(\\Delta = 0\\) into the quadratic formula.",
               "work": "\\(x = \\dfrac{-b \\pm 0}{2a} = -\\dfrac{b}{2a} \\implies \\text{equal and rational roots}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b2q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Solve \\(3a^2 - 2a - 4 = 0\\). Answer in simplest exact form.",
+          "options": [
+            "\\(a = \\dfrac{1 \\pm \\sqrt{13}}{3}\\)",
+            "\\(a = \\dfrac{-1 \\pm \\sqrt{13}}{3}\\)",
+            "\\(a = \\dfrac{2 \\pm \\sqrt{52}}{3}\\)",
+            "\\(a = \\dfrac{1 \\pm \\sqrt{11}}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the quadratic formula with \\(A = 3, B = -2, C = -4\\), simplify \\(\\sqrt{52} = 2\\sqrt{13}\\), and cancel the common factor \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "simplest exact form",
+              "note": "Simplify \\(\\sqrt{52} = 2\\sqrt{13}\\) and divide top and bottom by \\(2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the quadratic formula.",
+              "work": "\\(a = \\dfrac{2 \\pm \\sqrt{(-2)^2 - 4(3)(-4)}}{2(3)} = \\dfrac{2 \\pm \\sqrt{4 + 48}}{6} = \\dfrac{2 \\pm \\sqrt{52}}{6}\\)"
+            },
+            {
+              "explain": "Simplify \\(\\sqrt{52} = 2\\sqrt{13}\\) and divide numerator and denominator by 2.",
+              "work": "\\(a = \\dfrac{2 \\pm 2\\sqrt{13}}{6} = \\dfrac{1 \\pm \\sqrt{13}}{3}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b4q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "A rectangle has an area of \\(80\\text{ m}^2\\). If the length is 6 metres more than the breadth, find the length and breadth correct to 1 decimal place by forming an equation and solving it.",
+          "options": [
+            "Breadth \\(= 6.4\\text{ m}\\), length \\(= 12.4\\text{ m}\\)",
+            "Breadth \\(= 6.0\\text{ m}\\), length \\(= 12.0\\text{ m}\\)",
+            "Breadth \\(= 7.4\\text{ m}\\), length \\(= 13.4\\text{ m}\\)",
+            "Breadth \\(= 5.4\\text{ m}\\), length \\(= 11.4\\text{ m}\\)"
+          ],
+          "answer": 0,
+          "hint": "Let breadth be \\(b\\), so length is \\(b + 6\\). Solve \\(b(b + 6) = 80 \\implies b^2 + 6b - 80 = 0\\) using the quadratic formula (taking \\(b > 0\\)).",
+          "keyPoints": [
+            {
+              "text": "length is 6 metres more than the breadth",
+              "note": "Form \\(b(b + 6) = 80 \\implies b^2 + 6b - 80 = 0\\) and take the positive root."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let breadth \\(= b\\) and length \\(= b + 6\\), then set area equal to 80.",
+              "work": "\\(b(b + 6) = 80 \\implies b^2 + 6b - 80 = 0\\)"
+            },
+            {
+              "explain": "Apply the quadratic formula and reject the negative root since \\(b > 0\\).",
+              "work": "\\(b = \\dfrac{-6 + \\sqrt{6^2 - 4(1)(-80)}}{2} = \\dfrac{-6 + \\sqrt{356}}{2} \\approx 6.43 \\approx 6.4\\text{ m}\\)"
+            },
+            {
+              "explain": "Add 6 to find the length.",
+              "work": "\\(\\text{Length} = 6.43 + 6 \\approx 12.4\\text{ m}\\)"
             }
           ]
         }

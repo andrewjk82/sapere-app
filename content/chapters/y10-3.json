@@ -3719,6 +3719,34 @@
               "work": "\\(\\alpha^2 + \\beta^2 + \\gamma^2 = (\\alpha + \\beta + \\gamma)^2 - 2(\\alpha\\beta + \\alpha\\gamma + \\beta\\gamma)\\)"
             }
           ]
+        },
+        {
+          "id": "manly2023-y10-mc5",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The expansion of \\((2m - 3)(3m + 5)\\) is:",
+          "options": [
+            "\\(6m^2 + m + 8\\)",
+            "\\(6m^2 - m - 15\\)",
+            "\\(6m^2 - 19m - 15\\)",
+            "\\(6m^2 + m - 15\\)"
+          ],
+          "answer": 3,
+          "hint": "Use FOIL: \\(2m(3m) + 2m(5) - 3(3m) - 3(5)\\), then collect the middle \\(m\\)-terms.",
+          "keyPoints": [
+            {
+              "text": "\\((2m - 3)(3m + 5)\\)",
+              "note": "Middle term: \\(10m - 9m = +m\\); constant: \\(-15\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand using FOIL and collect like terms.",
+              "work": "\\(6m^2 + 10m - 9m - 15 = 6m^2 + m - 15\\)"
+            }
+          ]
         }
       ]
     },
@@ -12900,6 +12928,66 @@
             {
               "explain": "Divide by \\(4n\\) to find \\(\\dfrac{m}{n}\\).",
               "work": "\\(\\dfrac{m}{n} = -\\dfrac{6}{4} = -\\dfrac{3}{2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b3q4a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Rearrange the formula \\(x = \\dfrac{a + bx}{c}\\) to make \\(x\\) the subject.",
+          "options": [
+            "\\(x = \\dfrac{a}{c - b}\\)",
+            "\\(x = \\dfrac{a}{b - c}\\)",
+            "\\(x = \\dfrac{ac}{c - b}\\)",
+            "\\(x = \\dfrac{a}{c + b}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply by \\(c\\), move \\(bx\\) to the left-hand side, factor out \\(x\\), and divide by \\((c - b)\\).",
+          "keyPoints": [
+            {
+              "text": "make \\(x\\) the subject",
+              "note": "\\(cx = a + bx \\implies x(c - b) = a\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides by \\(c\\) and collect \\(x\\) terms on the left.",
+              "work": "\\(cx = a + bx \\implies cx - bx = a\\)"
+            },
+            {
+              "explain": "Factor out \\(x\\) and divide by \\((c - b)\\).",
+              "work": "\\(x(c - b) = a \\implies x = \\dfrac{a}{c - b}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b3q4b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "For the rearranged formula \\(x = \\dfrac{a}{c - b}\\), state the restriction on the variables so that the formula is defined.",
+          "options": [
+            "\\(c \\ne b\\)",
+            "\\(c \\ne -b\\)",
+            "\\(a \\ne 0\\)",
+            "\\(b \\ne 0\\)"
+          ],
+          "answer": 0,
+          "hint": "Division by zero is undefined: the denominator \\(c - b\\) cannot equal zero.",
+          "keyPoints": [
+            {
+              "text": "restriction on the variables",
+              "note": "Denominator cannot be zero: \\(c - b \\ne 0 \\implies c \\ne b\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set the denominator non-zero.",
+              "work": "\\(c - b \\ne 0 \\implies c \\ne b\\)"
             }
           ]
         }

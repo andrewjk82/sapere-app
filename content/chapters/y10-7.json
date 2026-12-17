@@ -5103,6 +5103,41 @@
               }
             }
           ]
+        },
+        {
+          "id": "manly2023-y10-mc8",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The curve shown on the number plane below has equation \\(y = x^2 - 3x - 4\\). The points of intersection of the curve with the axes are labelled \\(S(s, 0)\\), \\(T(t, 0)\\) and \\(V(0, v)\\). What are the values of \\(s, t\\) and \\(v\\)?",
+          "options": [
+            "\\(s = -1,\\ t = 4\\text{ and }v = -6.25\\)",
+            "\\(s = -3,\\ t = 4\\text{ and }v = -4\\)",
+            "\\(s = -1,\\ t = 4\\text{ and }v = -4\\)",
+            "\\(s = -4,\\ t = 1\\text{ and }v = -6.25\\)"
+          ],
+          "answer": 2,
+          "hint": "Factorise \\(x^2 - 3x - 4 = (x - 4)(x + 1)\\) for the \\(x\\)-intercepts \\(s, t\\), and set \\(x = 0\\) for the \\(y\\)-intercept \\(v\\) (note \\(V\\) is the \\(y\\)-intercept, not the vertex!).",
+          "keyPoints": [
+            {
+              "text": "points of intersection of the curve with the axes",
+              "note": "\\(V(0, v)\\) is the \\(y\\)-intercept (\\(v = -4\\)), NOT the turning point!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(s\\) and \\(t\\) by setting \\(y = 0\\) and factorising.",
+              "work": "\\(x^2 - 3x - 4 = (x - 4)(x + 1) = 0 \\implies s = -1,\\ t = 4\\)"
+            },
+            {
+              "explain": "Find \\(v\\) by setting \\(x = 0\\).",
+              "work": "\\(v = 0^2 - 3(0) - 4 = -4\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 290 195\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:280px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"30\" y1=\"84\" x2=\"265\" y2=\"84\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"96\" y1=\"186\" x2=\"96\" y2=\"16\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"272\" y=\"88\" font-size=\"12\" font-style=\"italic\">x</text><text x=\"96\" y=\"11\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\">y</text><polyline points=\"43.9,18.5 46.2,25.4 48.4,32.1 50.6,38.7 52.9,45.1 55.1,51.3 57.4,57.4 59.6,63.3 61.8,69.1 64.1,74.6 66.3,80.1 68.6,85.3 70.8,90.4 73.0,95.3 75.3,100.0 77.5,104.6 79.8,109.0 82.0,113.3 84.2,117.3 86.5,121.2 88.7,125.0 91.0,128.6 93.2,132.0 95.4,135.2 97.7,138.3 99.9,141.2 102.2,144.0 104.4,146.5 106.6,148.9 108.9,151.2 111.1,153.3 113.4,155.2 115.6,156.9 117.8,158.5 120.1,159.9 122.3,161.2 124.6,162.3 126.8,163.2 129.0,163.9 131.3,164.5 133.5,164.9 135.8,165.2 138.0,165.3 140.2,165.2 142.5,164.9 144.7,164.5 147.0,163.9 149.2,163.2 151.4,162.3 153.7,161.2 155.9,159.9 158.2,158.5 160.4,156.9 162.6,155.2 164.9,153.3 167.1,151.2 169.4,148.9 171.6,146.5 173.8,144.0 176.1,141.2 178.3,138.3 180.6,135.2 182.8,132.0 185.0,128.6 187.3,125.0 189.5,121.2 191.8,117.3 194.0,113.2 196.2,109.0 198.5,104.6 200.7,100.0 203.0,95.3 205.2,90.4 207.4,85.3 209.7,80.1 211.9,74.6 214.2,69.1 216.4,63.3 218.6,57.4 220.9,51.3 223.1,45.1 225.4,38.7 227.6,32.1 229.8,25.4 232.1,18.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"62\" y=\"100\" text-anchor=\"end\" font-size=\"11\" font-style=\"italic\">S(s, 0)</text><text x=\"214\" y=\"100\" font-size=\"11\" font-style=\"italic\">T(t, 0)</text><text x=\"104\" y=\"140\" font-size=\"11\" font-style=\"italic\">V(0, v)</text></svg>"
+          }
         }
       ]
     },
@@ -7770,6 +7805,59 @@
               "work": "\\(\\text{Vertex } (1, 1),\\ y\\text{-int } (0, 1.25)\\)",
               "figure": {
                 "svg": "<svg viewBox=\"0 0 290 185\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:280px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"30\" y1=\"152\" x2=\"265\" y2=\"152\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><line x1=\"115\" y1=\"176\" x2=\"115\" y2=\"14\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><polyline points=\"53.8,81.0 56.5,83.6 59.2,86.2 62.0,88.7 64.7,91.1 67.4,93.4 70.1,95.7 72.8,97.9 75.6,100.0 78.3,102.0 81.0,104.0 83.7,105.9 86.4,107.7 89.2,109.4 91.9,111.1 94.6,112.6 97.3,114.1 100.0,115.6 102.8,116.9 105.5,118.2 108.2,119.4 110.9,120.5 113.6,121.5 116.4,122.5 119.1,123.4 121.8,124.2 124.5,124.9 127.2,125.5 130.0,126.1 132.7,126.6 135.4,127.0 138.1,127.4 140.8,127.7 143.6,127.8 146.3,128.0 149.0,128.0 151.7,128.0 154.4,127.8 157.2,127.7 159.9,127.4 162.6,127.0 165.3,126.6 168.0,126.1 170.8,125.5 173.5,124.9 176.2,124.2 178.9,123.4 181.6,122.5 184.4,121.5 187.1,120.5 189.8,119.4 192.5,118.2 195.2,116.9 198.0,115.6 200.7,114.1 203.4,112.6 206.1,111.1 208.8,109.4 211.6,107.7 214.3,105.9 217.0,104.0 219.7,102.0 222.4,100.0 225.2,97.9 227.9,95.7 230.6,93.4 233.3,91.1 236.0,88.7 238.8,86.2 241.5,83.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.3\"/><circle cx=\"149\" cy=\"128\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"157\" y=\"140\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">V(1, 1)</text><circle cx=\"115\" cy=\"122\" r=\"3.3\" fill=\"#16a34a\"/><text x=\"108\" y=\"126\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">1.25</text></svg>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b3q1a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Find the coordinates of the vertex of \\(y = 2(x - 3)^2 - 8\\).",
+          "options": [
+            "\\((3, -8)\\)",
+            "\\((-3, -8)\\)",
+            "\\((3, 8)\\)",
+            "\\((6, -8)\\)"
+          ],
+          "answer": 0,
+          "hint": "Compare directly with vertex form \\(y = a(x - h)^2 + k\\): vertex is \\((h, k)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(y = 2(x - 3)^2 - 8\\)",
+              "note": "Read \\(h = 3\\) and \\(k = -8\\) from vertex form."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify \\((h, k) = (3, -8)\\) from \\(y = a(x - h)^2 + k\\).",
+              "work": "\\(\\text{Vertex } = (3, -8)\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b3q1b",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 7,
+          "stem": "Sketch the curve \\(y = 2(x - 3)^2 - 8\\), showing the vertex and all intercepts.",
+          "answer": "Concave-up parabola with vertex \\((3, -8)\\), \\(x\\)-intercepts \\((1, 0)\\) and \\((5, 0)\\), and \\(y\\)-intercept \\((0, 10)\\).",
+          "hint": "Set \\(x = 0\\) for the \\(y\\)-intercept (\\(10\\)), and solve \\(2(x - 3)^2 = 8 \\implies (x - 3)^2 = 4\\) for the \\(x\\)-intercepts (\\(1\\) and \\(5\\)).",
+          "keyPoints": [
+            {
+              "text": "showing the vertex and all intercepts",
+              "note": "Vertex \\((3, -8)\\), \\(x\\)-ints \\(1, 5\\), \\(y\\)-int \\(10\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the \\(y\\)-intercept and \\(x\\)-intercepts.",
+              "work": "\\(x = 0 \\implies y = 2(9) - 8 = 10; \\qquad 2(x - 3)^2 = 8 \\implies x - 3 = \\pm 2 \\implies x = 1,\\ 5\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 290 195\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:280px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"30\" y1=\"104\" x2=\"265\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"75\" y1=\"186\" x2=\"75\" y2=\"14\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><polyline points=\"72.0,8.6 75.0,19.0 78.0,29.0 81.0,38.7 84.0,48.1 87.0,57.1 90.0,65.8 93.0,74.1 96.0,82.1 99.0,89.7 102.0,97.0 105.0,104.0 108.0,110.6 111.0,116.9 114.0,122.9 117.0,128.5 120.0,133.8 123.0,138.7 126.0,143.3 129.0,147.5 132.0,151.4 135.0,155.0 138.0,158.2 141.0,161.1 144.0,163.7 147.0,165.9 150.0,167.8 153.0,169.3 156.0,170.5 159.0,171.3 162.0,171.8 165.0,172.0 168.0,171.8 171.0,171.3 174.0,170.5 177.0,169.3 180.0,167.7 183.0,165.9 186.0,163.7 189.0,161.1 192.0,158.2 195.0,155.0 198.0,151.4 201.0,147.5 204.0,143.3 207.0,138.7 210.0,133.8 213.0,128.5 216.0,122.9 219.0,116.9 222.0,110.6 225.0,104.0 228.0,97.0 231.0,89.7 234.0,82.1 237.0,74.1 240.0,65.8 243.0,57.1 246.0,48.1 249.0,38.7 252.0,29.0 255.0,19.0 258.0,8.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.3\"/><circle cx=\"165\" cy=\"172\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"165\" y=\"187\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">(3, −8)</text><circle cx=\"105\" cy=\"104\" r=\"3.2\" fill=\"#16a34a\"/><text x=\"99\" y=\"120\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"700\" fill=\"#16a34a\">1</text><circle cx=\"225\" cy=\"104\" r=\"3.2\" fill=\"#16a34a\"/><text x=\"231\" y=\"120\" font-size=\"10.5\" font-weight=\"700\" fill=\"#16a34a\">5</text><circle cx=\"75\" cy=\"19\" r=\"3.2\" fill=\"#16a34a\"/><text x=\"68\" y=\"23\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"700\" fill=\"#16a34a\">10</text></svg>"
               }
             }
           ]

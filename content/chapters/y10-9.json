@@ -5537,6 +5537,28 @@
               "work": "\\(3^{-6 + \\frac{1}{4} - 2} = 3^{-7\\frac{3}{4}} = 3^{-\\frac{31}{4}}\\)"
             }
           ]
+        },
+        {
+          "id": "manly2023-y10-b3q3a",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "Show that \\(8\\sqrt{2} = 2^{\\frac{7}{2}}\\).",
+          "answer": "\\(8\\sqrt{2} = 2^3 \\times 2^{\\frac{1}{2}} = 2^{3 + \\frac{1}{2}} = 2^{\\frac{7}{2}}\\).",
+          "hint": "Write \\(8 = 2^3\\) and \\(\\sqrt{2} = 2^{\\frac{1}{2}}\\), then add the exponents.",
+          "keyPoints": [
+            {
+              "text": "\\(8\\sqrt{2} = 2^{\\frac{7}{2}}\\)",
+              "note": "Use \\(8 = 2^3\\), \\(\\sqrt{2} = 2^{1/2}\\), and \\(a^m \\cdot a^n = a^{m+n}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert both factors to base 2 and add exponents.",
+              "work": "\\(8\\sqrt{2} = 2^3 \\times 2^{\\frac{1}{2}} = 2^{3 + \\frac{1}{2}} = 2^{\\frac{7}{2}}\\)"
+            }
+          ]
         }
       ]
     },
@@ -6383,6 +6405,59 @@
             {
               "explain": "Apply \\(x \\to -x\\) for \\(y\\)-axis reflection, then add \\(2\\) for the upward shift.",
               "work": "\\(y = 2^x \\to y = 2^{-x} \\to y = 2^{-x} + 2\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b2q5a",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "Sketch \\(y = 2^x + 1\\) on the number plane, showing the asymptote and \\(y\\)-intercept.",
+          "answer": "Increasing exponential curve with horizontal asymptote \\(y = 1\\) (dashed), \\(y\\)-intercept \\((0, 2)\\), and no \\(x\\)-intercept (lies entirely above \\(y = 1\\)).",
+          "hint": "Shift \\(y = 2^x\\) up by 1 unit: horizontal asymptote moves to \\(y = 1\\) and \\(y\\)-intercept moves to \\((0, 2)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(y = 2^x + 1\\)",
+              "note": "Horizontal asymptote \\(y = 1\\), \\(y\\)-intercept \\((0, 2)\\), increasing."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw horizontal asymptote \\(y = 1\\), plot \\((0, 2)\\), and sketch the increasing exponential curve.",
+              "work": "\\(x = 0 \\implies y = 2^0 + 1 = 2; \\qquad x \\to -\\infty \\implies y \\to 1^+\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 290 185\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:280px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"30\" y1=\"150\" x2=\"265\" y2=\"150\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"135\" y1=\"176\" x2=\"135\" y2=\"14\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"32\" y1=\"126\" x2=\"262\" y2=\"126\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"5,3\"/><text x=\"256\" y=\"120\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">y = 1</text><polyline points=\"39.0,123.0 41.6,122.8 44.1,122.6 46.7,122.5 49.2,122.3 51.8,122.0 54.4,121.8 56.9,121.6 59.5,121.3 62.0,121.1 64.6,120.8 67.2,120.5 69.7,120.2 72.3,119.8 74.8,119.5 77.4,119.1 80.0,118.7 82.5,118.3 85.1,117.9 87.6,117.4 90.2,116.9 92.8,116.4 95.3,115.8 97.9,115.3 100.4,114.6 103.0,114.0 105.6,113.3 108.1,112.6 110.7,111.8 113.2,111.0 115.8,110.2 118.4,109.3 120.9,108.3 123.5,107.3 126.0,106.2 128.6,105.1 131.2,103.9 133.7,102.7 136.3,101.3 138.8,99.9 141.4,98.4 144.0,96.9 146.5,95.2 149.1,93.4 151.6,91.6 154.2,89.6 156.8,87.5 159.3,85.4 161.9,83.0 164.4,80.6 167.0,78.0 169.6,75.3 172.1,72.4 174.7,69.3 177.2,66.1 179.8,62.7 182.4,59.1 184.9,55.2 187.5,51.2 190.0,46.9 192.6,42.4 195.2,37.7 197.7,32.6 200.3,27.3 202.8,21.7 205.4,15.7 208.0,9.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.3\"/><circle cx=\"135\" cy=\"102\" r=\"3.4\" fill=\"#16a34a\"/><text x=\"126\" y=\"98\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"700\" fill=\"#16a34a\">(0, 2)</text></svg>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b2q5b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "As the values of \\(x\\) approach negative infinity, what value does \\(y = 2^x + 1\\) approach?",
+          "options": [
+            "\\(1\\)",
+            "\\(0\\)",
+            "\\(-1\\)",
+            "\\(2\\)"
+          ],
+          "answer": 0,
+          "hint": "As \\(x \\to -\\infty\\), \\(2^x \\to 0\\), so \\(2^x + 1 \\to 0 + 1\\).",
+          "keyPoints": [
+            {
+              "text": "approach negative infinity",
+              "note": "As \\(x \\to -\\infty\\), \\(2^x \\to 0\\), so \\(y \\to 1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the limiting behaviour as \\(x \\to -\\infty\\).",
+              "work": "\\(2^x \\to 0 \\implies y = 2^x + 1 \\to 1\\)"
             }
           ]
         }
@@ -7545,6 +7620,38 @@
             {
               "explain": "Rewrite with base 2 and equate exponents.",
               "work": "\\((2^4)^x = 2^{-7} \\implies 4x = -7 \\implies x = -\\dfrac{7}{4}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b3q3b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Using \\(8\\sqrt{2} = 2^{\\frac{7}{2}}\\), solve \\(4^{x + 1} = \\dfrac{1}{8\\sqrt{2}}\\).",
+          "options": [
+            "\\(x = -\\dfrac{11}{4}\\)",
+            "\\(x = -\\dfrac{7}{4}\\)",
+            "\\(x = -\\dfrac{9}{4}\\)",
+            "\\(x = \\dfrac{3}{4}\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite \\(4^{x + 1} = 2^{2(x + 1)}\\) and \\(\\dfrac{1}{8\\sqrt{2}} = 2^{-\\frac{7}{2}}\\), then equate the exponents!",
+          "keyPoints": [
+            {
+              "text": "\\(4^{x + 1} = \\dfrac{1}{8\\sqrt{2}}\\)",
+              "note": "Equate exponents in base 2: \\(2x + 2 = -\\dfrac{7}{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express both sides with base 2.",
+              "work": "\\((2^2)^{x + 1} = 2^{-\\frac{7}{2}} \\implies 2^{2x + 2} = 2^{-\\frac{7}{2}}\\)"
+            },
+            {
+              "explain": "Equate exponents and solve for \\(x\\).",
+              "work": "\\(2x + 2 = -\\dfrac{7}{2} \\implies 2x = -\\dfrac{11}{2} \\implies x = -\\dfrac{11}{4}\\)"
             }
           ]
         }
