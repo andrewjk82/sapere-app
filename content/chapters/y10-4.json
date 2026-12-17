@@ -2099,6 +2099,42 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 225\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\">\n    <defs><marker id=\"ar19\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/></marker></defs>\n    <line x1=\"65\" y1=\"185\" x2=\"320\" y2=\"185\" stroke=\"#334155\" stroke-width=\"1.5\" marker-end=\"url(#ar19)\"/>\n    <line x1=\"65\" y1=\"185\" x2=\"65\" y2=\"16\" stroke=\"#334155\" stroke-width=\"1.5\" marker-end=\"url(#ar19)\"/>\n    <line x1=\"111\" y1=\"185\" x2=\"111\" y2=\"190\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"111\" y=\"203\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><line x1=\"157\" y1=\"185\" x2=\"157\" y2=\"190\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"157\" y=\"203\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><line x1=\"203\" y1=\"185\" x2=\"203\" y2=\"190\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"203\" y=\"203\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><line x1=\"249\" y1=\"185\" x2=\"249\" y2=\"190\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"249\" y=\"203\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><line x1=\"295\" y1=\"185\" x2=\"295\" y2=\"190\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"295\" y=\"203\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><line x1=\"60\" y1=\"147\" x2=\"65\" y2=\"147\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"54\" y=\"151\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#1e293b\" text-anchor=\"end\">2</text><line x1=\"60\" y1=\"109\" x2=\"65\" y2=\"109\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"54\" y=\"113\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#1e293b\" text-anchor=\"end\">4</text><line x1=\"60\" y1=\"71\" x2=\"65\" y2=\"71\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"54\" y=\"75\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#1e293b\" text-anchor=\"end\">6</text><line x1=\"60\" y1=\"33\" x2=\"65\" y2=\"33\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"54\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#1e293b\" text-anchor=\"end\">8</text>\n    <text x=\"58\" y=\"198\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"end\">0</text>\n    <text x=\"190\" y=\"220\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" fill=\"#1e293b\" text-anchor=\"middle\">time (s)</text>\n    <text x=\"36\" y=\"105\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\" transform=\"rotate(-90 36 105)\">distance (m)</text>\n    <polyline points=\"65,185 157,147 203,147 249,52 295,185\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.1\" stroke-linejoin=\"round\"/>\n    \n    <text x=\"157\" y=\"139\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">P</text>\n    <text x=\"197\" y=\"139\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Q</text>\n    <text x=\"249\" y=\"44\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">R</text>\n  </svg>"
           }
+        },
+        {
+          "id": "pymble2021-y10-q15",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "What is the value of \\(y\\), if the gradient of the line passing through the points \\((-3, 5)\\) and \\((2, y)\\) is \\(-1\\)?",
+          "options": [
+            "\\(3\\)",
+            "\\(0\\)",
+            "\\(-1\\)",
+            "\\(-3\\)"
+          ],
+          "answer": 1,
+          "hint": "Set up the gradient formula \\(m = \\dfrac{y_2 - y_1}{x_2 - x_1} = -1\\) and solve for \\(y\\).",
+          "keyPoints": [
+            {
+              "text": "gradient of the line",
+              "note": "Use \\(m = \\dfrac{y_2 - y_1}{x_2 - x_1}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute the points into the gradient formula: Let \\((x_1, y_1) = (-3, 5)\\), \\((x_2, y_2) = (2, y)\\), and \\(m = -1\\).",
+              "work": "\\(\\dfrac{y - 5}{2 - (-3)} = -1\\)"
+            },
+            {
+              "explain": "Simplify the denominator: Note that \\(2 - (-3) = 2 + 3 = 5\\).",
+              "work": "\\(\\dfrac{y - 5}{5} = -1\\)"
+            },
+            {
+              "explain": "Solve for \\(y\\): Multiply both sides by \\(5\\), then add \\(5\\) to both sides.",
+              "work": "\\(y - 5 = -5 \\implies y = 0\\)"
+            }
+          ]
         }
       ]
     },
@@ -3903,6 +3939,124 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 136\" width=\"100%\" height=\"auto\" style=\"max-width:480px;display:block;margin:0 auto\">\n    <defs><marker id=\"ar20\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"4.5\" markerHeight=\"4.5\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/></marker></defs>\n    \n    <text x=\"50\" y=\"14\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">A</text>\n    <line x1=\"22\" y1=\"110\" x2=\"108\" y2=\"110\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#ar20)\"/>\n    <line x1=\"22\" y1=\"118\" x2=\"22\" y2=\"28\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#ar20)\"/>\n    <text x=\"22\" y=\"24\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\" fill=\"#1e293b\" text-anchor=\"middle\">S</text>\n    <text x=\"114\" y=\"114\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\" fill=\"#1e293b\">N</text>\n    <text x=\"18\" y=\"58\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10\" fill=\"#1e293b\" text-anchor=\"end\">50</text>\n    <text x=\"22\" y=\"126\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#1e293b\" text-anchor=\"middle\">0</text>\n    <text x=\"52\" y=\"126\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#1e293b\" text-anchor=\"middle\">600</text>\n    <text x=\"84\" y=\"126\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#1e293b\" text-anchor=\"middle\">1200</text>\n    <path d=\"M 22,55 L 52,55 Q 54,104 84,110\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  \n    \n    <text x=\"160\" y=\"14\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">B</text>\n    <line x1=\"132\" y1=\"110\" x2=\"218\" y2=\"110\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#ar20)\"/>\n    <line x1=\"132\" y1=\"118\" x2=\"132\" y2=\"28\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#ar20)\"/>\n    <text x=\"132\" y=\"24\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\" fill=\"#1e293b\" text-anchor=\"middle\">S</text>\n    <text x=\"224\" y=\"114\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\" fill=\"#1e293b\">N</text>\n    <text x=\"128\" y=\"58\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10\" fill=\"#1e293b\" text-anchor=\"end\">50</text>\n    <text x=\"132\" y=\"126\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#1e293b\" text-anchor=\"middle\">0</text>\n    <text x=\"162\" y=\"126\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#1e293b\" text-anchor=\"middle\">600</text>\n    <text x=\"194\" y=\"126\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#1e293b\" text-anchor=\"middle\">1200</text>\n    <path d=\"M 132,55 L 162,55 Q 190,58 194,110\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  \n    \n    <text x=\"270\" y=\"14\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">C</text>\n    <line x1=\"242\" y1=\"110\" x2=\"328\" y2=\"110\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#ar20)\"/>\n    <line x1=\"242\" y1=\"118\" x2=\"242\" y2=\"28\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#ar20)\"/>\n    <text x=\"242\" y=\"24\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\" fill=\"#1e293b\" text-anchor=\"middle\">S</text>\n    <text x=\"334\" y=\"114\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\" fill=\"#1e293b\">N</text>\n    <text x=\"238\" y=\"58\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10\" fill=\"#1e293b\" text-anchor=\"end\">50</text>\n    <text x=\"242\" y=\"126\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#1e293b\" text-anchor=\"middle\">0</text>\n    <text x=\"272\" y=\"126\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#1e293b\" text-anchor=\"middle\">600</text>\n    <text x=\"304\" y=\"126\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#1e293b\" text-anchor=\"middle\">1200</text>\n    <polyline points=\"242,55 272,55 304,110\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  \n    \n    <text x=\"380\" y=\"14\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">D</text>\n    <line x1=\"352\" y1=\"110\" x2=\"438\" y2=\"110\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#ar20)\"/>\n    <line x1=\"352\" y1=\"118\" x2=\"352\" y2=\"28\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#ar20)\"/>\n    <text x=\"352\" y=\"24\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\" fill=\"#1e293b\" text-anchor=\"middle\">S</text>\n    <text x=\"444\" y=\"114\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\" fill=\"#1e293b\">N</text>\n    <text x=\"348\" y=\"58\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10\" fill=\"#1e293b\" text-anchor=\"end\">50</text>\n    <text x=\"352\" y=\"126\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#1e293b\" text-anchor=\"middle\">0</text>\n    <text x=\"382\" y=\"126\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#1e293b\" text-anchor=\"middle\">600</text>\n    <text x=\"414\" y=\"126\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#1e293b\" text-anchor=\"middle\">1200</text>\n    <line x1=\"352\" y1=\"55\" x2=\"414\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  \n  </svg>"
           }
+        },
+        {
+          "id": "pymble2021-y10-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Which of the following lines is parallel to the line \\(y = -2x + 5\\)?",
+          "options": [
+            "\\(y = 2x - 5\\)",
+            "\\(y = -2x - 5\\)",
+            "\\(y = \\dfrac{1}{2}x + 5\\)",
+            "\\(y = -\\dfrac{1}{2}x + 5\\)"
+          ],
+          "answer": 1,
+          "hint": "Parallel lines have the exact same gradient (the coefficient of \\(x\\) in \\(y = mx + c\\)).",
+          "keyPoints": [
+            {
+              "text": "parallel",
+              "note": "Parallel lines have equal gradients (m₁ = m₂)."
+            },
+            {
+              "text": "\\(y = -2x + 5\\)",
+              "note": "In gradient-intercept form \\(y = mx + c\\), the gradient is \\(m = -2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the gradient of the given line: Compare \\(y = -2x + 5\\) with the gradient-intercept form \\(y = mx + c\\).",
+              "work": "\\(m = -2\\)"
+            },
+            {
+              "explain": "Recall the condition for parallel lines: Two lines are parallel if and only if they have the same gradient \\(m\\).",
+              "work": "\\(m_{\\text{parallel}} = -2\\)"
+            },
+            {
+              "explain": "Check the gradient of each option: Option (A) has \\(m = 2\\), option (B) has \\(m = -2\\), option (C) has \\(m = \\dfrac{1}{2}\\), and option (D) has \\(m = -\\dfrac{1}{2}\\). Only option (B) has gradient \\(-2\\).",
+              "work": "\\(y = -2x - 5\\)"
+            }
+          ]
+        },
+        {
+          "id": "pymble2021-y10-q17",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Which graph represents the equation \\(y = \\dfrac{2}{3}x + 2\\)?",
+          "options": [
+            "Graph (A)",
+            "Graph (B)",
+            "Graph (C)",
+            "Graph (D)"
+          ],
+          "answer": 0,
+          "hint": "Check the \\(y\\)-intercept (\\(c = 2\\)) and the gradient (\\(m = \\dfrac{2}{3}\\), positive so sloping upwards from left to right).",
+          "keyPoints": [
+            {
+              "text": "\\(y = \\dfrac{2}{3}x + 2\\)",
+              "note": "Gradient \\(m = \\dfrac{2}{3}\\) (up 2 for every 3 right) and \\(y\\)-intercept \\(c = 2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the \\(y\\)-intercept: Set \\(x = 0\\) to get \\(y = 2\\), so the line crosses the \\(y\\)-axis at \\((0, 2)\\). This eliminates graphs (C) and (D).",
+              "work": "\\(x = 0 \\implies y = 2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 165\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><text x=\"46\" y=\"28\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">(A)</text><line x1=\"60\" y1=\"36\" x2=\"60\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"60\" y=\"120\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">-3</text><line x1=\"80\" y1=\"36\" x2=\"80\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"80\" y=\"120\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">-2</text><line x1=\"100\" y1=\"36\" x2=\"100\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"100\" y=\"120\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">-1</text><line x1=\"120\" y1=\"36\" x2=\"120\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><line x1=\"140\" y1=\"36\" x2=\"140\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"140\" y=\"120\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">1</text><line x1=\"160\" y1=\"36\" x2=\"160\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"160\" y=\"120\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">2</text><line x1=\"180\" y1=\"36\" x2=\"180\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">3</text><line x1=\"60\" y1=\"144\" x2=\"180\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"115\" y=\"147\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">-2</text><line x1=\"60\" y1=\"126\" x2=\"180\" y2=\"126\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"115\" y=\"129\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">-1</text><line x1=\"60\" y1=\"108\" x2=\"180\" y2=\"108\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><line x1=\"60\" y1=\"90\" x2=\"180\" y2=\"90\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"115\" y=\"93\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">1</text><line x1=\"60\" y1=\"72\" x2=\"180\" y2=\"72\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"115\" y=\"75\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">2</text><line x1=\"60\" y1=\"54\" x2=\"180\" y2=\"54\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"115\" y=\"57\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">3</text><line x1=\"60\" y1=\"36\" x2=\"180\" y2=\"36\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"115\" y=\"39\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">4</text><line x1=\"52\" y1=\"108\" x2=\"190\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"120\" y1=\"152\" x2=\"120\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"195\" y=\"111\" font-size=\"10\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"120\" y=\"22\" text-anchor=\"middle\" font-size=\"10\" font-style=\"italic\" fill=\"#1e293b\">y</text><line x1=\"60\" y1=\"108\" x2=\"180\" y2=\"36\" stroke=\"#dc2626\" stroke-width=\"2.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><circle cx=\"120\" cy=\"72\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"60\" cy=\"108\" r=\"4\" fill=\"#16a34a\"/><line x1=\"60\" y1=\"108\" x2=\"120\" y2=\"108\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"4,2\"/><line x1=\"120\" y1=\"108\" x2=\"120\" y2=\"72\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"4,2\"/><text x=\"90\" y=\"130\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#2563eb\">run = 3</text><text x=\"144\" y=\"93\" font-size=\"10\" font-weight=\"700\" fill=\"#2563eb\">rise = 2</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the \\(x\\)-intercept and check gradient sign: The gradient \\(m = \\dfrac{2}{3} > 0\\), so the line slopes upwards from left to right. Setting \\(y = 0\\) gives \\(\\dfrac{2}{3}x = -2 \\implies x = -3\\).",
+              "work": "\\(y = 0 \\implies x = -3 \\implies \\text{passes through } (-3, 0) \\text{ and } (0, 2)\\)"
+            },
+            {
+              "explain": "Match the graph: Graph (A) passes through \\((-3, 0)\\) and \\((0, 2)\\) with positive gradient \\(\\dfrac{2}{3}\\).",
+              "work": "\\(\\text{Graph (A)}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 325\" width=\"100%\" style=\"max-width:420px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><text x=\"31\" y=\"28\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">(A)</text><line x1=\"45\" y1=\"36\" x2=\"45\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"45\" y=\"120\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">-3</text><line x1=\"65\" y1=\"36\" x2=\"65\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"65\" y=\"120\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">-2</text><line x1=\"85\" y1=\"36\" x2=\"85\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"85\" y=\"120\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">-1</text><line x1=\"105\" y1=\"36\" x2=\"105\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><line x1=\"125\" y1=\"36\" x2=\"125\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"125\" y=\"120\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">1</text><line x1=\"145\" y1=\"36\" x2=\"145\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"145\" y=\"120\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">2</text><line x1=\"165\" y1=\"36\" x2=\"165\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"165\" y=\"120\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">3</text><line x1=\"45\" y1=\"144\" x2=\"165\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"100\" y=\"147\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">-2</text><line x1=\"45\" y1=\"126\" x2=\"165\" y2=\"126\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"100\" y=\"129\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">-1</text><line x1=\"45\" y1=\"108\" x2=\"165\" y2=\"108\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><line x1=\"45\" y1=\"90\" x2=\"165\" y2=\"90\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"100\" y=\"93\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">1</text><line x1=\"45\" y1=\"72\" x2=\"165\" y2=\"72\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"100\" y=\"75\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">2</text><line x1=\"45\" y1=\"54\" x2=\"165\" y2=\"54\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"100\" y=\"57\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">3</text><line x1=\"45\" y1=\"36\" x2=\"165\" y2=\"36\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"100\" y=\"39\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">4</text><line x1=\"37\" y1=\"108\" x2=\"175\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"105\" y1=\"152\" x2=\"105\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"180\" y=\"111\" font-size=\"10\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"105\" y=\"22\" text-anchor=\"middle\" font-size=\"10\" font-style=\"italic\" fill=\"#1e293b\">y</text><line x1=\"45\" y1=\"108\" x2=\"165\" y2=\"36\" stroke=\"#0f172a\" stroke-width=\"1.9\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"241\" y=\"28\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">(B)</text><line x1=\"255\" y1=\"36\" x2=\"255\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"255\" y=\"120\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">-3</text><line x1=\"275\" y1=\"36\" x2=\"275\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"275\" y=\"120\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">-2</text><line x1=\"295\" y1=\"36\" x2=\"295\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"295\" y=\"120\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">-1</text><line x1=\"315\" y1=\"36\" x2=\"315\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><line x1=\"335\" y1=\"36\" x2=\"335\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"335\" y=\"120\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">1</text><line x1=\"355\" y1=\"36\" x2=\"355\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"355\" y=\"120\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">2</text><line x1=\"375\" y1=\"36\" x2=\"375\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"375\" y=\"120\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">3</text><line x1=\"255\" y1=\"144\" x2=\"375\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"310\" y=\"147\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">-2</text><line x1=\"255\" y1=\"126\" x2=\"375\" y2=\"126\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"310\" y=\"129\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">-1</text><line x1=\"255\" y1=\"108\" x2=\"375\" y2=\"108\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><line x1=\"255\" y1=\"90\" x2=\"375\" y2=\"90\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"310\" y=\"93\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">1</text><line x1=\"255\" y1=\"72\" x2=\"375\" y2=\"72\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"310\" y=\"75\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">2</text><line x1=\"255\" y1=\"54\" x2=\"375\" y2=\"54\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"310\" y=\"57\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">3</text><line x1=\"255\" y1=\"36\" x2=\"375\" y2=\"36\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"310\" y=\"39\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">4</text><line x1=\"247\" y1=\"108\" x2=\"385\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"315\" y1=\"152\" x2=\"315\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"390\" y=\"111\" font-size=\"10\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"315\" y=\"22\" text-anchor=\"middle\" font-size=\"10\" font-style=\"italic\" fill=\"#1e293b\">y</text><line x1=\"255\" y1=\"36\" x2=\"375\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.9\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"31\" y=\"190\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">(C)</text><line x1=\"45\" y1=\"198\" x2=\"45\" y2=\"306\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"45\" y=\"264\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">-3</text><line x1=\"65\" y1=\"198\" x2=\"65\" y2=\"306\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"65\" y=\"264\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">-2</text><line x1=\"85\" y1=\"198\" x2=\"85\" y2=\"306\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"85\" y=\"264\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">-1</text><line x1=\"105\" y1=\"198\" x2=\"105\" y2=\"306\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><line x1=\"125\" y1=\"198\" x2=\"125\" y2=\"306\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"125\" y=\"264\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">1</text><line x1=\"145\" y1=\"198\" x2=\"145\" y2=\"306\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"145\" y=\"264\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">2</text><line x1=\"165\" y1=\"198\" x2=\"165\" y2=\"306\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"165\" y=\"264\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">3</text><line x1=\"45\" y1=\"306\" x2=\"165\" y2=\"306\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"100\" y=\"309\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">-3</text><line x1=\"45\" y1=\"288\" x2=\"165\" y2=\"288\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"100\" y=\"291\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">-2</text><line x1=\"45\" y1=\"270\" x2=\"165\" y2=\"270\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"100\" y=\"273\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">-1</text><line x1=\"45\" y1=\"252\" x2=\"165\" y2=\"252\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><line x1=\"45\" y1=\"234\" x2=\"165\" y2=\"234\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"100\" y=\"237\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">1</text><line x1=\"45\" y1=\"216\" x2=\"165\" y2=\"216\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"100\" y=\"219\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">2</text><line x1=\"45\" y1=\"198\" x2=\"165\" y2=\"198\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"100\" y=\"201\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">3</text><line x1=\"37\" y1=\"252\" x2=\"175\" y2=\"252\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"105\" y1=\"314\" x2=\"105\" y2=\"188\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"180\" y=\"255\" font-size=\"10\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"105\" y=\"184\" text-anchor=\"middle\" font-size=\"10\" font-style=\"italic\" fill=\"#1e293b\">y</text><line x1=\"45\" y1=\"252\" x2=\"135\" y2=\"306\" stroke=\"#0f172a\" stroke-width=\"1.9\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"241\" y=\"186\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">(D)</text><line x1=\"255\" y1=\"194\" x2=\"255\" y2=\"302\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"255\" y=\"278\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">-3</text><line x1=\"275\" y1=\"194\" x2=\"275\" y2=\"302\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"275\" y=\"278\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">-2</text><line x1=\"295\" y1=\"194\" x2=\"295\" y2=\"302\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"295\" y=\"278\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">-1</text><line x1=\"315\" y1=\"194\" x2=\"315\" y2=\"302\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><line x1=\"335\" y1=\"194\" x2=\"335\" y2=\"302\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"335\" y=\"278\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">1</text><line x1=\"355\" y1=\"194\" x2=\"355\" y2=\"302\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"355\" y=\"278\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">2</text><line x1=\"375\" y1=\"194\" x2=\"375\" y2=\"302\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"375\" y=\"278\" text-anchor=\"middle\" font-size=\"9\" fill=\"#475569\">3</text><line x1=\"255\" y1=\"302\" x2=\"375\" y2=\"302\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"310\" y=\"305\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">-2</text><line x1=\"255\" y1=\"284\" x2=\"375\" y2=\"284\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"310\" y=\"287\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">-1</text><line x1=\"255\" y1=\"266\" x2=\"375\" y2=\"266\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><line x1=\"255\" y1=\"248\" x2=\"375\" y2=\"248\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"310\" y=\"251\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">1</text><line x1=\"255\" y1=\"230\" x2=\"375\" y2=\"230\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"310\" y=\"233\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">2</text><line x1=\"255\" y1=\"212\" x2=\"375\" y2=\"212\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"310\" y=\"215\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">3</text><line x1=\"255\" y1=\"194\" x2=\"375\" y2=\"194\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"310\" y=\"197\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">4</text><line x1=\"247\" y1=\"266\" x2=\"385\" y2=\"266\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"315\" y1=\"310\" x2=\"315\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"390\" y=\"269\" font-size=\"10\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"315\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" font-style=\"italic\" fill=\"#1e293b\">y</text><line x1=\"303\" y1=\"309.2\" x2=\"375\" y2=\"266\" stroke=\"#0f172a\" stroke-width=\"1.9\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/></svg>"
+          }
+        },
+        {
+          "id": "pymble2021-y10-q23",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Two lines have equations \\(y = 5x - 7\\) and \\(y = -5x - 7\\). Which of the following sentences is **not** true?",
+          "options": [
+            "Both lines have a \\(y\\)-intercept of \\(-7\\).",
+            "The lines have a point of intersection at \\((0, -7)\\).",
+            "The lines have different gradients.",
+            "The lines have the same gradient."
+          ],
+          "answer": 3,
+          "hint": "Compare the gradients (\\(m_1 = 5\\) and \\(m_2 = -5\\)) and the \\(y\\)-intercepts (both \\(-7\\)).",
+          "keyPoints": [
+            {
+              "text": "not",
+              "note": "Look for the FALSE statement among the four options."
+            },
+            {
+              "text": "\\(y = 5x - 7\\) and \\(y = -5x - 7\\)",
+              "note": "Their gradients are 5 and −5 (different), while both have y-intercept −7."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compare the gradients and \\(y\\)-intercepts: For \\(y = 5x - 7\\), \\(m_1 = 5\\) and \\(c_1 = -7\\). For \\(y = -5x - 7\\), \\(m_2 = -5\\) and \\(c_2 = -7\\).",
+              "work": "\\(m_1 = 5 \\neq -5 = m_2,\\qquad c_1 = c_2 = -7\\)"
+            },
+            {
+              "explain": "Evaluate each statement: (A) True — both have \\(y\\)-intercept \\(-7\\). (B) True — since both pass through \\((0, -7)\\), that is their intersection point. (C) True — \\(5 \\neq -5\\). (D) False — their gradients are \\(5\\) and \\(-5\\), not the same.",
+              "work": "\\(\\text{Statement (D) is not true}\\)"
+            }
+          ]
         }
       ]
     },
@@ -5578,6 +5732,116 @@
             "school": "North Sydney Boys High School",
             "year": 10
           }
+        },
+        {
+          "id": "pymble2021-y10-q12",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The solution to a pair of simultaneous equations is shown below. In which line does the first mistake occur?",
+          "options": [
+            "Line 1",
+            "Line 2",
+            "Line 3",
+            "Line 4"
+          ],
+          "answer": 3,
+          "hint": "Check each algebraic line one by one: doubling equation ①, adding ② + ③, dividing by 11, and substituting \\(x = 6\\) back into ①.",
+          "keyPoints": [
+            {
+              "text": "first mistake",
+              "note": "Verify every single line from Line 1 downwards until you find an arithmetic error."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check Lines 1, 2, and 3: Line 1: \\(2(3x + y) = 2(20) \\Rightarrow 6x + 2y = 40\\) (correct). Line 2: \\((5x - 2y) + (6x + 2y) = 26 + 40 \\Rightarrow 11x = 66\\) (correct). Line 3: \\(x = \\dfrac{66}{11} = 6\\) (correct).",
+              "work": "\\(x = 6 \\text{ (Lines 1–3 are all correct)}\\)"
+            },
+            {
+              "explain": "Check Line 4: Substituting \\(x = 6\\) into equation ① (\\(3x + y = 20\\)) should give \\(3(6) + y = 20\\), i.e. \\(18 + y = 20\\), NOT \\(30 + y = 20\\) (the student mistakenly multiplied \\(5 \\times 6 = 30\\)).",
+              "work": "\\(3(6) + y = 20 \\implies 18 + y = 20 \\implies y = 2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 265\" width=\"100%\" style=\"max-width:400px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><rect x=\"14\" y=\"10\" width=\"372\" height=\"224\" rx=\"6\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><text x=\"34\" y=\"34\" font-size=\"13\" font-family=\"Georgia,serif\" font-weight=\"400\" fill=\"#1e293b\">3x + y = 20 ........ ①</text><line x1=\"22\" y1=\"43\" x2=\"378\" y2=\"43\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><text x=\"34\" y=\"61\" font-size=\"13\" font-family=\"Georgia,serif\" font-weight=\"400\" fill=\"#1e293b\">5x − 2y = 26 ...... ②</text><line x1=\"22\" y1=\"70\" x2=\"378\" y2=\"70\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><text x=\"34\" y=\"88\" font-size=\"13\" font-family=\"Georgia,serif\" font-weight=\"400\" fill=\"#1e293b\">6x + 2y = 40 ...... ③   ① × 2</text><text x=\"366\" y=\"88\" text-anchor=\"end\" font-size=\"12\" font-weight=\"500\" fill=\"#475569\">Line 1</text><line x1=\"22\" y1=\"97\" x2=\"378\" y2=\"97\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><text x=\"34\" y=\"115\" font-size=\"13\" font-family=\"Georgia,serif\" font-weight=\"400\" fill=\"#1e293b\">11x = 66 ........ ④   ② + ③</text><text x=\"366\" y=\"115\" text-anchor=\"end\" font-size=\"12\" font-weight=\"500\" fill=\"#475569\">Line 2</text><line x1=\"22\" y1=\"124\" x2=\"378\" y2=\"124\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><text x=\"34\" y=\"142\" font-size=\"13\" font-family=\"Georgia,serif\" font-weight=\"400\" fill=\"#1e293b\">x = 6 ............. ⑤</text><text x=\"366\" y=\"142\" text-anchor=\"end\" font-size=\"12\" font-weight=\"500\" fill=\"#475569\">Line 3</text><line x1=\"22\" y1=\"151\" x2=\"378\" y2=\"151\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><rect x=\"20\" y=\"153\" width=\"360\" height=\"24\" rx=\"4\" fill=\"#fee2e2\" fill-opacity=\"0.7\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><text x=\"34\" y=\"169\" font-size=\"13\" font-family=\"Georgia,serif\" font-weight=\"700\" fill=\"#b91c1c\">30 + y = 20   Sub ⑤ in ①</text><text x=\"366\" y=\"169\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#b91c1c\">Line 4</text><line x1=\"22\" y1=\"178\" x2=\"378\" y2=\"178\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><text x=\"34\" y=\"196\" font-size=\"13\" font-family=\"Georgia,serif\" font-weight=\"400\" fill=\"#1e293b\">y = −10</text><line x1=\"22\" y1=\"205\" x2=\"378\" y2=\"205\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><text x=\"34\" y=\"223\" font-size=\"13\" font-family=\"Georgia,serif\" font-weight=\"400\" fill=\"#1e293b\">Solution (6, −10)</text><text x=\"200\" y=\"252\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">Error: 3(6) = 18, NOT 30! Should be 18 + y = 20 → y = 2</text></svg>"
+              }
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 244\" width=\"100%\" style=\"max-width:400px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><rect x=\"14\" y=\"10\" width=\"372\" height=\"224\" rx=\"6\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><text x=\"34\" y=\"34\" font-size=\"13\" font-family=\"Georgia,serif\" font-weight=\"400\" fill=\"#1e293b\">3x + y = 20 ........ ①</text><line x1=\"22\" y1=\"43\" x2=\"378\" y2=\"43\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><text x=\"34\" y=\"61\" font-size=\"13\" font-family=\"Georgia,serif\" font-weight=\"400\" fill=\"#1e293b\">5x − 2y = 26 ...... ②</text><line x1=\"22\" y1=\"70\" x2=\"378\" y2=\"70\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><text x=\"34\" y=\"88\" font-size=\"13\" font-family=\"Georgia,serif\" font-weight=\"400\" fill=\"#1e293b\">6x + 2y = 40 ...... ③   ① × 2</text><text x=\"366\" y=\"88\" text-anchor=\"end\" font-size=\"12\" font-weight=\"500\" fill=\"#475569\">Line 1</text><line x1=\"22\" y1=\"97\" x2=\"378\" y2=\"97\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><text x=\"34\" y=\"115\" font-size=\"13\" font-family=\"Georgia,serif\" font-weight=\"400\" fill=\"#1e293b\">11x = 66 ........ ④   ② + ③</text><text x=\"366\" y=\"115\" text-anchor=\"end\" font-size=\"12\" font-weight=\"500\" fill=\"#475569\">Line 2</text><line x1=\"22\" y1=\"124\" x2=\"378\" y2=\"124\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><text x=\"34\" y=\"142\" font-size=\"13\" font-family=\"Georgia,serif\" font-weight=\"400\" fill=\"#1e293b\">x = 6 ............. ⑤</text><text x=\"366\" y=\"142\" text-anchor=\"end\" font-size=\"12\" font-weight=\"500\" fill=\"#475569\">Line 3</text><line x1=\"22\" y1=\"151\" x2=\"378\" y2=\"151\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><text x=\"34\" y=\"169\" font-size=\"13\" font-family=\"Georgia,serif\" font-weight=\"400\" fill=\"#1e293b\">30 + y = 20   Sub ⑤ in ①</text><text x=\"366\" y=\"169\" text-anchor=\"end\" font-size=\"12\" font-weight=\"500\" fill=\"#475569\">Line 4</text><line x1=\"22\" y1=\"178\" x2=\"378\" y2=\"178\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><text x=\"34\" y=\"196\" font-size=\"13\" font-family=\"Georgia,serif\" font-weight=\"400\" fill=\"#1e293b\">y = −10</text><line x1=\"22\" y1=\"205\" x2=\"378\" y2=\"205\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><text x=\"34\" y=\"223\" font-size=\"13\" font-family=\"Georgia,serif\" font-weight=\"400\" fill=\"#1e293b\">Solution (6, −10)</text></svg>"
+          }
+        },
+        {
+          "id": "pymble2021-y10-q21",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "What is the solution to the pair of simultaneous equations \\(5x + 7y - 3 = 0\\) and \\(y = 7 - 4x\\)?",
+          "options": [
+            "\\(x = -2,\\ y = -1\\)",
+            "\\(x = 2,\\ y = -1\\)",
+            "\\(x = -1,\\ y = 2\\)",
+            "\\(x = 1,\\ y = 3\\)"
+          ],
+          "answer": 1,
+          "hint": "Substitute \\(y = 7 - 4x\\) directly into \\(5x + 7y - 3 = 0\\) to solve for \\(x\\), then find \\(y\\).",
+          "keyPoints": [
+            {
+              "text": "\\(y = 7 - 4x\\)",
+              "note": "Since y is already the subject, substitution is the quickest method."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(y = 7 - 4x\\) into the first equation: Replace \\(y\\) with \\((7 - 4x)\\) inside \\(5x + 7y - 3 = 0\\).",
+              "work": "\\(5x + 7(7 - 4x) - 3 = 0\\)"
+            },
+            {
+              "explain": "Expand and collect like terms: Expand \\(7(7 - 4x) = 49 - 28x\\) and combine terms.",
+              "work": "\\(5x + 49 - 28x - 3 = 0 \\implies -23x + 46 = 0\\)"
+            },
+            {
+              "explain": "Solve for \\(x\\): Add \\(23x\\) to both sides and divide by \\(23\\).",
+              "work": "\\(23x = 46 \\implies x = 2\\)"
+            },
+            {
+              "explain": "Find \\(y\\): Substitute \\(x = 2\\) into \\(y = 7 - 4x\\).",
+              "work": "\\(y = 7 - 4(2) = 7 - 8 = -1\\)"
+            }
+          ]
+        },
+        {
+          "id": "pymble2021-y10-q39",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "When solving \\(5x - 3y = 8\\) and \\(2x + y = 4\\) by elimination, the first line after eliminating \\(y\\) would be which of the following?",
+          "options": [
+            "\\(7x - 2y = 12\\)",
+            "\\(7x = 12\\)",
+            "\\(x = 4\\)",
+            "\\(11x = 20\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply the second equation by \\(3\\) so the \\(y\\) coefficients are \\(-3\\) and \\(+3\\), then add the two equations together.",
+          "keyPoints": [
+            {
+              "text": "eliminating \\(y\\)",
+              "note": "Make the coefficients of y equal and opposite (−3y and +3y), then add."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the second equation by 3: Multiply every term of \\(2x + y = 4\\) by \\(3\\) to match the \\(-3y\\) in the first equation.",
+              "work": "\\(3(2x + y) = 3(4) \\implies 6x + 3y = 12\\)"
+            },
+            {
+              "explain": "Add the two equations to eliminate \\(y\\): Add \\(5x - 3y = 8\\) and \\(6x + 3y = 12\\) term by term.",
+              "work": "\\((5x + 6x) + (-3y + 3y) = 8 + 12 \\implies 11x = 20\\)"
+            }
+          ]
         }
       ]
     },

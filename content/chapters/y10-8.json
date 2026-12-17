@@ -3034,6 +3034,138 @@
               "work": "\\(7.5\\text{ cm}\\)"
             }
           ]
+        },
+        {
+          "id": "pymble2021-y10-q30",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Which of the following statements is true?",
+          "options": [
+            "Only triangles I and II are similar?",
+            "Only triangles II and III are similar?",
+            "All three triangles are similar?",
+            "None of the triangles are similar?"
+          ],
+          "answer": 2,
+          "hint": "Calculate all three interior angles in each triangle. Triangles with identical sets of angles are similar (equiangular / AAA).",
+          "keyPoints": [
+            {
+              "text": "statements is true",
+              "note": "Find the missing angles of triangles I, II, and III and compare them."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find all angles in Triangle I: Triangle I is isosceles (two equal sides marked) with apex angle \\(40^\\circ\\). The two base angles are equal:",
+              "work": "\\(\\text{Base angles} = \\dfrac{180^\\circ - 40^\\circ}{2} = 70^\\circ \\implies (40^\\circ, 70^\\circ, 70^\\circ)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 168\" width=\"100%\" style=\"max-width:400px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><text x=\"385\" y=\"22\" text-anchor=\"end\" font-size=\"11\" fill=\"#475569\">Not to Scale</text><polygon points=\"70,26 24,134 116,134\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"42\" y1=\"77\" x2=\"52\" y2=\"83\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"98\" y1=\"77\" x2=\"88\" y2=\"83\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 59 52 A 28 28 0 0 0 81 52\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"70\" y=\"65\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">40°</text><text x=\"44\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">70°</text><text x=\"96\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">70°</text><text x=\"70\" y=\"154\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">I</text><polygon points=\"148,26 240,26 194,134\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M 172 26 A 24 24 0 0 1 158 49\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><path d=\"M 216 26 A 24 24 0 0 0 230 49\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"166\" y=\"42\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">70°</text><text x=\"222\" y=\"42\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">70°</text><text x=\"194\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">40°</text><text x=\"194\" y=\"154\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">II</text><polygon points=\"272,46 272,118 362,82\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M 272 70 A 24 24 0 0 0 294 55\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><path d=\"M 336 71 A 28 28 0 0 0 336 93\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"285\" y=\"64\" font-size=\"11\" fill=\"#1e293b\">70°</text><text x=\"334\" y=\"86\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">40°</text><text x=\"285\" y=\"106\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">70°</text><text x=\"305\" y=\"154\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">III</text></svg>"
+              }
+            },
+            {
+              "explain": "Find all angles in Triangle II: Two angles are \\(70^\\circ\\) and \\(70^\\circ\\), so the third angle is \\(180^\\circ - 70^\\circ - 70^\\circ = 40^\\circ\\).",
+              "work": "\\(\\text{Triangle II angles: } (40^\\circ, 70^\\circ, 70^\\circ)\\)"
+            },
+            {
+              "explain": "Find all angles in Triangle III and conclude: Two angles are \\(70^\\circ\\) and \\(40^\\circ\\), so the third angle is \\(180^\\circ - 70^\\circ - 40^\\circ = 70^\\circ\\). All three triangles are equiangular, so all three are similar.",
+              "work": "\\(\\text{Triangle III angles: } (40^\\circ, 70^\\circ, 70^\\circ) \\implies \\text{All three are similar}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 168\" width=\"100%\" style=\"max-width:400px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><text x=\"385\" y=\"22\" text-anchor=\"end\" font-size=\"11\" fill=\"#475569\">Not to Scale</text><polygon points=\"70,26 24,134 116,134\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"42\" y1=\"77\" x2=\"52\" y2=\"83\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"98\" y1=\"77\" x2=\"88\" y2=\"83\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 59 52 A 28 28 0 0 0 81 52\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"70\" y=\"65\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">40°</text><text x=\"70\" y=\"154\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">I</text><polygon points=\"148,26 240,26 194,134\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M 172 26 A 24 24 0 0 1 158 49\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><path d=\"M 216 26 A 24 24 0 0 0 230 49\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"166\" y=\"42\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">70°</text><text x=\"222\" y=\"42\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">70°</text><text x=\"194\" y=\"154\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">II</text><polygon points=\"272,46 272,118 362,82\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M 272 70 A 24 24 0 0 0 294 55\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><path d=\"M 336 71 A 28 28 0 0 0 336 93\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"285\" y=\"64\" font-size=\"11\" fill=\"#1e293b\">70°</text><text x=\"334\" y=\"86\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">40°</text><text x=\"305\" y=\"154\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">III</text></svg>"
+          }
+        },
+        {
+          "id": "pymble2021-y10-q35",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Two similar triangles have areas in the ratio \\(4 : 9\\). If one side of the smaller triangle is 12 cm long, what is the length of the matching side in the larger triangle?",
+          "options": [
+            "18 cm",
+            "27 cm",
+            "108 cm",
+            "729 cm"
+          ],
+          "answer": 0,
+          "hint": "The ratio of areas of similar figures is \\(k^2\\). Take the square root of \\(4 : 9\\) first to get the side-length ratio!",
+          "keyPoints": [
+            {
+              "text": "areas in the ratio \\(4 : 9\\)",
+              "note": "Area ratio equals the square of the side ratio, so take square roots: \\(\\sqrt{4} : \\sqrt{9} = 2 : 3\\)."
+            },
+            {
+              "text": "12 cm",
+              "note": "Multiply the smaller side by the linear scale factor \\(\\dfrac{3}{2}\\) (not \\(\\dfrac{9}{4}\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the ratio of corresponding sides: For similar shapes, if the ratio of areas is \\(a^2 : b^2 = 4 : 9\\), then the ratio of matching side lengths is \\(\\sqrt{4} : \\sqrt{9}\\).",
+              "work": "\\(\\text{Side ratio} = \\sqrt{4} : \\sqrt{9} = 2 : 3\\)"
+            },
+            {
+              "explain": "Set up the proportion for the matching side \\(x\\): The smaller side is \\(12\\text{ cm}\\), corresponding to \\(2\\) parts.",
+              "work": "\\(\\dfrac{x}{12} = \\dfrac{3}{2}\\)"
+            },
+            {
+              "explain": "Solve for \\(x\\): Multiply both sides by \\(12\\).",
+              "work": "\\(x = 12 \\times \\dfrac{3}{2} = 18\\text{ cm}\\)"
+            }
+          ]
+        },
+        {
+          "id": "pymble2021-y10-q43",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "A model yacht has two triangular sails. These triangles are similar to each other. Some dimensions of the sails, in centimetres, are shown on the diagram. What is the total area of both sails?",
+          "options": [
+            "\\(24\\text{ cm}^2\\)",
+            "\\(27\\text{ cm}^2\\)",
+            "\\(60\\text{ cm}^2\\)",
+            "\\(97\\text{ cm}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Find the scale factor by comparing the two hypotenuses (\\(15\\) and \\(5\\)), find the area of each right-angled triangle, and add them together.",
+          "keyPoints": [
+            {
+              "text": "similar to each other",
+              "note": "Compare the matching hypotenuses: scale factor \\(k = \\dfrac{15}{5} = 3\\)."
+            },
+            {
+              "text": "total area of both sails",
+              "note": "Add the area of the small sail and the area of the large sail."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area of the smaller sail: The smaller sail is a right-angled triangle with base \\(3\\text{ cm}\\) and height \\(4\\text{ cm}\\).",
+              "work": "\\(\\text{Area}_{\\text{small}} = \\dfrac{1}{2} \\times 3 \\times 4 = 6\\text{ cm}^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 365 198\" width=\"100%\" style=\"max-width:365px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><text x=\"24\" y=\"28\" font-size=\"11\" fill=\"#475569\">Not to</text><text x=\"24\" y=\"42\" font-size=\"11\" fill=\"#475569\">Scale</text><rect x=\"148\" y=\"24\" width=\"6\" height=\"142\" fill=\"#475569\"/><polygon points=\"62,166 254,166 238,184 78,184\" fill=\"#64748b\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polygon points=\"144,156 144,62 92,156\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><rect x=\"135\" y=\"147\" width=\"9\" height=\"9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polygon points=\"158,156 158,28 246,156\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><rect x=\"158\" y=\"147\" width=\"9\" height=\"9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"108\" y=\"114\" text-anchor=\"end\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">5</text><text x=\"138\" y=\"120\" text-anchor=\"end\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">4</text><text x=\"118\" y=\"152\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">3</text><text x=\"214\" y=\"88\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\">15</text><text x=\"166\" y=\"102\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">12</text><text x=\"202\" y=\"152\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">9</text><text x=\"262\" y=\"54\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">k = 15/5 = 3</text><text x=\"262\" y=\"72\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">Small = 6 cm²</text><text x=\"262\" y=\"90\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">Large = 54 cm²</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the linear scale factor: The hypotenuse of the smaller sail is \\(5\\text{ cm}\\) and the matching hypotenuse of the larger sail is \\(15\\text{ cm}\\).",
+              "work": "\\(k = \\dfrac{15}{5} = 3\\)"
+            },
+            {
+              "explain": "Find the area of the larger sail: Either multiply the base and height by \\(3\\) (giving \\(9\\text{ cm}\\) and \\(12\\text{ cm}\\)) or multiply the smaller area by \\(k^2 = 3^2 = 9\\).",
+              "work": "\\(\\text{Area}_{\\text{large}} = \\dfrac{1}{2} \\times 9 \\times 12 = 54\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Add both areas together: Combine the two sail areas.",
+              "work": "\\(\\text{Total area} = 6 + 54 = 60\\text{ cm}^2\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 198\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><text x=\"24\" y=\"28\" font-size=\"11\" fill=\"#475569\">Not to</text><text x=\"24\" y=\"42\" font-size=\"11\" fill=\"#475569\">Scale</text><rect x=\"148\" y=\"24\" width=\"6\" height=\"142\" fill=\"#475569\"/><polygon points=\"62,166 254,166 238,184 78,184\" fill=\"#64748b\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polygon points=\"144,156 144,62 92,156\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect x=\"135\" y=\"147\" width=\"9\" height=\"9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polygon points=\"158,156 158,28 246,156\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect x=\"158\" y=\"147\" width=\"9\" height=\"9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"108\" y=\"114\" text-anchor=\"end\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">5</text><text x=\"138\" y=\"120\" text-anchor=\"end\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">4</text><text x=\"118\" y=\"152\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">3</text><text x=\"214\" y=\"88\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">15</text></svg>"
+          }
         }
       ]
     },
@@ -3604,6 +3736,94 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 222\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><polygon points=\"88,36 204,36 274,184 56,184\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"88\" y1=\"36\" x2=\"274\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"204\" y1=\"36\" x2=\"56\" y2=\"184\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"142,31 150,36 142,41\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"160,179 168,184 160,189\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"74\" y=\"36\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"210\" y=\"36\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"280\" y=\"190\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"42\" y=\"190\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"166\" y=\"88\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"276\" y=\"212\" font-size=\"11\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#64748b\">Diagram Not To Scale</text></svg>"
+          }
+        },
+        {
+          "id": "pymble2021-y10-q40",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "Which of the following gives the Similarity Test that proves \\(\\triangle ABE\\) is similar to \\(\\triangle ACD\\) and the correct value of \\(x\\)?",
+          "options": [
+            "Equiangular; \\(x = 3.75\\)",
+            "Equiangular; \\(x = 6.25\\)",
+            "Two pairs of corresponding sides in the same ratio and included angle equal; \\(x = 3.75\\)",
+            "Two pairs of corresponding sides in the same ratio and included angle equal; \\(x = 6.25\\)"
+          ],
+          "answer": 1,
+          "hint": "The parallel arrows on \\(EB\\) and \\(DC\\) give equal corresponding angles (Equiangular). Notice that \\(AB = 10 - x\\), not \\(x\\)!",
+          "keyPoints": [
+            {
+              "text": "Similarity Test",
+              "note": "Parallel lines EB ∥ DC create equal corresponding angles, proving similarity by Equiangular (AAA)."
+            },
+            {
+              "text": "value of \\(x\\)",
+              "note": "Careful: \\(x\\) is the length of \\(BC\\), while the side of \\(\\triangle ABE\\) is \\(AB = 10 - x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Determine the Similarity Test: Since \\(EB \\parallel DC\\) (marked with parallel arrows), corresponding angles are equal: \\(\\angle AEB = \\angle ADC\\) and \\(\\angle ABE = \\angle ACD\\), and \\(\\angle A\\) is common. Thus \\(\\triangle ABE \\sim \\triangle ACD\\) because they are Equiangular.",
+              "work": "\\(\\triangle ABE \\sim \\triangle ACD \\text{ (Equiangular)}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 405 212\" width=\"100%\" style=\"max-width:400px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><polygon points=\"180,32 52,182 152,182\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"132\" y1=\"88\" x2=\"169.5\" y2=\"88\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><line x1=\"52\" y1=\"182\" x2=\"152\" y2=\"182\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><line x1=\"180\" y1=\"32\" x2=\"169.5\" y2=\"88\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><polyline points=\"145,84 152,88 145,92\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><polyline points=\"96,178 103,182 96,186\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"182\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"38\" y=\"186\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"160\" y=\"196\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"118\" y=\"90\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"180\" y=\"90\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"150\" y=\"104\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">3</text><text x=\"102\" y=\"198\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">8</text><line x1=\"196\" y1=\"88\" x2=\"178\" y2=\"182\" stroke=\"#475569\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"195\" y=\"140\" font-size=\"13\" font-style=\"italic\" font-weight=\"600\" fill=\"#1e293b\">x</text><line x1=\"234\" y1=\"34\" x2=\"206\" y2=\"182\" stroke=\"#475569\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"228\" y=\"114\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">10</text><text x=\"275\" y=\"68\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">AB = 10 − x</text><text x=\"275\" y=\"86\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">EB ∥ DC ⇒ Equiangular</text></svg>"
+              }
+            },
+            {
+              "explain": "Set up the ratio of corresponding sides: In \\(\\triangle ABE\\) and \\(\\triangle ACD\\), side \\(AB\\) corresponds to \\(AC = 10\\), and side \\(EB = 3\\) corresponds to \\(DC = 8\\).",
+              "work": "\\(\\dfrac{AB}{AC} = \\dfrac{EB}{DC} \\implies \\dfrac{AB}{10} = \\dfrac{3}{8}\\)"
+            },
+            {
+              "explain": "Find \\(AB\\) first: Multiply both sides by \\(10\\).",
+              "work": "\\(AB = \\dfrac{3 \\times 10}{8} = \\dfrac{30}{8} = 3.75\\)"
+            },
+            {
+              "explain": "Subtract from \\(AC = 10\\) to find \\(x = BC\\): Since \\(AB + BC = AC\\), we have \\(x = 10 - AB\\).",
+              "work": "\\(x = 10 - 3.75 = 6.25\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 212\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><polygon points=\"180,32 52,182 152,182\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"132\" y1=\"88\" x2=\"169.5\" y2=\"88\" stroke=\"#1e293b\" stroke-width=\"2\"/><polyline points=\"145,84 152,88 145,92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"96,178 103,182 96,186\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"182\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"38\" y=\"186\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"160\" y=\"196\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"118\" y=\"90\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"180\" y=\"90\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"150\" y=\"104\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">3</text><text x=\"102\" y=\"198\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">8</text><line x1=\"196\" y1=\"88\" x2=\"178\" y2=\"182\" stroke=\"#475569\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"195\" y=\"140\" font-size=\"13\" font-style=\"italic\" font-weight=\"600\" fill=\"#1e293b\">x</text><line x1=\"234\" y1=\"34\" x2=\"206\" y2=\"182\" stroke=\"#475569\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"228\" y=\"114\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">10</text></svg>"
+          }
+        },
+        {
+          "id": "pymble2021-y10-q44",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The diagram shows a 3 metre tall tree which casts a shadow of 2.7 metres and a lighthouse which casts a shadow of 54 metres at the same time of the day. Which equation can be used to find the height of the lighthouse?",
+          "options": [
+            "\\(\\dfrac{h}{3} = \\dfrac{2.7}{51.3}\\)",
+            "\\(\\dfrac{h}{3} = \\dfrac{51.3}{2.7}\\)",
+            "\\(\\dfrac{h}{3} = \\dfrac{2.7}{54}\\)",
+            "\\(\\dfrac{h}{3} = \\dfrac{54}{2.7}\\)"
+          ],
+          "answer": 3,
+          "hint": "The ratio of the lighthouse’s height to the tree’s height must equal the ratio of the lighthouse’s FULL shadow (\\(54\\text{ m}\\)) to the tree’s shadow (\\(2.7\\text{ m}\\)).",
+          "keyPoints": [
+            {
+              "text": "shadow of 54 metres",
+              "note": "Notice 2.7 + 51.3 = 54 m is the full base of the large similar right triangle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two similar right triangles: The sun’s rays make the same angle with the ground, so the small right triangle (tree: height \\(3\\text{ m}\\), shadow \\(2.7\\text{ m}\\)) is similar to the large right triangle (lighthouse: height \\(h\\), total shadow \\(2.7 + 51.3 = 54\\text{ m}\\)).",
+              "work": "\\(\\text{Large shadow} = 2.7 + 51.3 = 54\\text{ m}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 232\" width=\"100%\" style=\"max-width:380px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"20\" y1=\"156\" x2=\"345\" y2=\"156\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"305\" cy=\"24\" r=\"10\" fill=\"#fde047\" stroke=\"#ca8a04\" stroke-width=\"1.4\"/><polygon points=\"287,156 293,82 317,82 323,156\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"289\" y=\"74\" width=\"32\" height=\"8\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"295\" y=\"64\" width=\"20\" height=\"10\" fill=\"#fef08a\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polygon points=\"293,64 305,54 317,64\" fill=\"#64748b\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"122\" y1=\"156\" x2=\"122\" y2=\"140\" stroke=\"#78350f\" stroke-width=\"3.2\"/><circle cx=\"122\" cy=\"131\" r=\"10\" fill=\"#86efac\" stroke=\"#166534\" stroke-width=\"1.4\"/><line x1=\"30\" y1=\"156\" x2=\"305\" y2=\"54\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><polygon points=\"30,156 122,156 122,122\" fill=\"#bfdbfe\" fill-opacity=\"0.45\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"305\" y1=\"54\" x2=\"305\" y2=\"156\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"5,3\"/><text x=\"137\" y=\"144\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#2563eb\">3 m</text><line x1=\"342\" y1=\"56\" x2=\"342\" y2=\"154\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"352\" y=\"110\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">h</text><line x1=\"32\" y1=\"172\" x2=\"120\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"124\" y1=\"172\" x2=\"303\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"76\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#2563eb\">2.7 m</text><text x=\"214\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">51.3 m</text><line x1=\"32\" y1=\"204\" x2=\"303\" y2=\"204\" stroke=\"#dc2626\" stroke-width=\"1.8\" marker-start=\"url(#arr-r)\" marker-end=\"url(#arr-r)\"/><text x=\"168\" y=\"220\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">Total shadow = 2.7 + 51.3 = 54 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the ratio of corresponding sides: Match large height over small height with large shadow over small shadow.",
+              "work": "\\(\\dfrac{h}{3} = \\dfrac{54}{2.7}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 200\" width=\"100%\" style=\"max-width:380px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"20\" y1=\"156\" x2=\"345\" y2=\"156\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"305\" cy=\"24\" r=\"10\" fill=\"#fde047\" stroke=\"#ca8a04\" stroke-width=\"1.4\"/><polygon points=\"287,156 293,82 317,82 323,156\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"289\" y=\"74\" width=\"32\" height=\"8\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"295\" y=\"64\" width=\"20\" height=\"10\" fill=\"#fef08a\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polygon points=\"293,64 305,54 317,64\" fill=\"#64748b\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"122\" y1=\"156\" x2=\"122\" y2=\"140\" stroke=\"#78350f\" stroke-width=\"3.2\"/><circle cx=\"122\" cy=\"131\" r=\"10\" fill=\"#86efac\" stroke=\"#166534\" stroke-width=\"1.4\"/><line x1=\"30\" y1=\"156\" x2=\"305\" y2=\"54\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"137\" y=\"144\" font-size=\"12\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">3 m</text><line x1=\"342\" y1=\"56\" x2=\"342\" y2=\"154\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"352\" y=\"110\" font-size=\"13\" font-style=\"italic\" font-weight=\"600\" fill=\"#1e293b\">h</text><line x1=\"32\" y1=\"172\" x2=\"120\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"124\" y1=\"172\" x2=\"303\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"76\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">2.7 m</text><text x=\"214\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">51.3 m</text></svg>"
           }
         }
       ]

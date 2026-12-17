@@ -3962,6 +3962,42 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 195\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <!-- Combined Pool + Deck rectangle -->\n    <rect x=\"75\" y=\"34\" width=\"195\" height=\"135\" fill=\"none\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Pool inner rectangle at top-left -->\n    <rect x=\"75\" y=\"34\" width=\"130\" height=\"90\" fill=\"none\" fill-opacity=\"0.65\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Dimension lines for Pool -->\n    <line x1=\"75\" y1=\"22\" x2=\"205\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"75\" y1=\"17\" x2=\"75\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"205\" y1=\"17\" x2=\"205\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"140\" y=\"15\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 6) m</text>\n    <line x1=\"63\" y1=\"34\" x2=\"63\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"34\" x2=\"68\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"124\" x2=\"68\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"54\" y=\"83\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"end\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 4) m</text>\n    <text x=\"140\" y=\"83\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Pool</text>\n    <text x=\"235\" y=\"152\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Deck</text>\n    <rect x=\"285\" y=\"92\" width=\"84\" height=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1\"/>\n    <text x=\"327\" y=\"107\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">NOT TO SCALE</text>\n    \n  </svg>"
           }
+        },
+        {
+          "id": "pymble2021-y10-q16",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Which of the following are solutions to \\(6a^2 + 17a - 3 = 0\\)?",
+          "options": [
+            "\\(a = -3\\) and \\(a = \\dfrac{1}{6}\\)",
+            "\\(a = \\dfrac{-1}{6}\\) and \\(a = 3\\)",
+            "\\(a = 3\\) and \\(a = 2\\dfrac{5}{6}\\)",
+            "\\(a = 6\\) and \\(a = 12\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise the non-monic quadratic by finding two numbers that multiply to \\(6 \\times (-3) = -18\\) and add to \\(17\\).",
+          "keyPoints": [
+            {
+              "text": "\\(6a^2 + 17a - 3 = 0\\)",
+              "note": "Find two numbers whose product is 6 × (−3) = −18 and sum is 17: namely 18 and −1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split the middle term: We need two numbers that multiply to \\(6 \\times (-3) = -18\\) and add to \\(17\\). These are \\(18\\) and \\(-1\\).",
+              "work": "\\(6a^2 + 18a - a - 3 = 0\\)"
+            },
+            {
+              "explain": "Factorise by grouping: Factor \\(6a\\) from the first pair and \\(-1\\) from the second pair.",
+              "work": "\\(6a(a + 3) - 1(a + 3) = 0 \\implies (6a - 1)(a + 3) = 0\\)"
+            },
+            {
+              "explain": "Apply the Null Factor Law: Set each factor equal to zero and solve for \\(a\\).",
+              "work": "\\(6a - 1 = 0 \\implies a = \\dfrac{1}{6}, \\qquad a + 3 = 0 \\implies a = -3\\)"
+            }
+          ]
         }
       ]
     },
@@ -6031,6 +6067,50 @@
             "school": "North Sydney Boys High School",
             "year": 10
           }
+        },
+        {
+          "id": "pymble2021-y10-q25",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Which of the following is an exact solution to the equation \\(x^2 + 2x - 5 = 0\\)?",
+          "options": [
+            "\\(-1 + \\sqrt{24}\\)",
+            "\\(-1 + \\sqrt{6}\\)",
+            "\\(\\dfrac{2 + \\sqrt{-16}}{2}\\)",
+            "\\(\\dfrac{2 + \\sqrt{24}}{2}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the quadratic formula \\(x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\\) with \\(a = 1\\), \\(b = 2\\), \\(c = -5\\) and simplify the surd \\(\\sqrt{24}\\).",
+          "keyPoints": [
+            {
+              "text": "exact solution",
+              "note": "Leave the answer in simplified surd form using the quadratic formula or completing the square."
+            },
+            {
+              "text": "\\(x^2 + 2x - 5 = 0\\)",
+              "note": "Here \\(a = 1\\), \\(b = 2\\), and \\(c = -5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute into the quadratic formula: With \\(a = 1\\), \\(b = 2\\), and \\(c = -5\\):",
+              "work": "\\(x = \\dfrac{-2 \\pm \\sqrt{2^2 - 4(1)(-5)}}{2(1)}\\)"
+            },
+            {
+              "explain": "Simplify the discriminant: Compute \\(2^2 - 4(1)(-5) = 4 + 20 = 24\\).",
+              "work": "\\(x = \\dfrac{-2 \\pm \\sqrt{24}}{2}\\)"
+            },
+            {
+              "explain": "Simplify the surd and divide by 2: Since \\(\\sqrt{24} = \\sqrt{4 \\times 6} = 2\\sqrt{6}\\), divide both terms in the numerator by \\(2\\).",
+              "work": "\\(x = \\dfrac{-2 \\pm 2\\sqrt{6}}{2} = -1 \\pm \\sqrt{6}\\)"
+            },
+            {
+              "explain": "Match the option: One exact solution is \\(-1 + \\sqrt{6}\\), which is option (B).",
+              "work": "\\(x = -1 + \\sqrt{6}\\)"
+            }
+          ]
         }
       ]
     },

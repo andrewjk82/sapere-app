@@ -9462,6 +9462,130 @@
             }
           ],
           "hint": "Write the decimal over \\(10\\), then simplify."
+        },
+        {
+          "id": "pymble2021-y10-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Which of the following is the value of the simple interest earned on $850 for 9 months at 8% p.a.?",
+          "options": [
+            "$51",
+            "$612",
+            "$510",
+            "$6120"
+          ],
+          "answer": 0,
+          "hint": "Use \\(I = Prn\\), making sure to convert 9 months into years (\\(\\dfrac{9}{12}\\) years) to match the annual rate.",
+          "keyPoints": [
+            {
+              "text": "simple interest",
+              "note": "Use the simple interest formula I = P × r × n."
+            },
+            {
+              "text": "9 months",
+              "note": "Convert months to years by dividing by 12 so the time unit matches p.a."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify \\(P\\), \\(r\\), and \\(n\\): The principal is \\(P = 850\\), the annual rate is \\(r = 8\\% = 0.08\\), and the time in years is \\(n = \\dfrac{9}{12} = 0.75\\).",
+              "work": "\\(P = 850,\\quad r = 0.08,\\quad n = \\dfrac{9}{12}\\)"
+            },
+            {
+              "explain": "Substitute into \\(I = Prn\\): Multiply the principal, annual interest rate, and time in years.",
+              "work": "\\(I = 850 \\times 0.08 \\times \\dfrac{9}{12}\\)"
+            },
+            {
+              "explain": "Evaluate: First compute \\(850 \\times 0.08 = 68\\), then multiply by \\(\\dfrac{3}{4}\\).",
+              "work": "\\(I = 68 \\times \\dfrac{3}{4} = 51\\)"
+            }
+          ]
+        },
+        {
+          "id": "pymble2021-y10-q14",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "What is the annual simple interest rate when $561 interest is earned on $2200 over 3 years?",
+          "options": [
+            "$561",
+            "8.5%",
+            "25.5%",
+            "5.61%"
+          ],
+          "answer": 1,
+          "hint": "Substitute \\(I = 561\\), \\(P = 2200\\), and \\(n = 3\\) into \\(I = Prn\\) and solve for \\(r\\), then convert to a percentage.",
+          "keyPoints": [
+            {
+              "text": "annual simple interest rate",
+              "note": "Rearrange I = Prn to r = I / (Pn) and multiply by 100%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute into \\(I = Prn\\): We are given \\(I = 561\\), \\(P = 2200\\), and \\(n = 3\\).",
+              "work": "\\(561 = 2200 \\times r \\times 3\\)"
+            },
+            {
+              "explain": "Solve for \\(r\\): Multiply \\(2200 \\times 3 = 6600\\), then divide \\(561\\) by \\(6600\\).",
+              "work": "\\(r = \\dfrac{561}{6600} = 0.085\\)"
+            },
+            {
+              "explain": "Convert to a percentage: Multiply the decimal by \\(100\\%\\).",
+              "work": "\\(0.085 \\times 100\\% = 8.5\\%\\)"
+            }
+          ]
+        },
+        {
+          "id": "pymble2021-y10-q36",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The cash price for a computer is $1990. The computer could be bought on terms for 20% deposit and $36 per week for one year. What is the saving if it is bought for cash?",
+          "options": [
+            "$118",
+            "$280",
+            "$398",
+            "$1872"
+          ],
+          "answer": 1,
+          "hint": "Calculate the total cost on terms (20% of \\(\\$1990\\) plus \\(36 \\times 52\\) weeks), then subtract the \\(\\$1990\\) cash price.",
+          "keyPoints": [
+            {
+              "text": "20% deposit",
+              "note": "Deposit = 0.20 × $1990 = $398."
+            },
+            {
+              "text": "$36 per week for one year",
+              "note": "There are 52 weeks in one year."
+            },
+            {
+              "text": "saving if it is bought for cash",
+              "note": "Saving = Total terms price − Cash price."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the 20% deposit: Find \\(20\\%\\) of \\(\\$1990\\).",
+              "work": "\\(\\text{Deposit} = 0.20 \\times 1990 = 398\\)"
+            },
+            {
+              "explain": "Calculate the total weekly repayments: There are \\(52\\) weeks in one year.",
+              "work": "\\(\\text{Repayments} = 36 \\times 52 = 1872\\)"
+            },
+            {
+              "explain": "Find the total price on terms: Add the deposit and the weekly repayments.",
+              "work": "\\(\\text{Total on terms} = 398 + 1872 = 2270\\)"
+            },
+            {
+              "explain": "Calculate the saving by paying cash: Subtract the cash price (\\(\\$1990\\)) from the terms price (\\(\\$2270\\)).",
+              "work": "\\(\\text{Saving} = 2270 - 1990 = 280\\)"
+            }
+          ]
         }
       ]
     },
@@ -27799,6 +27923,170 @@
             "school": "North Sydney Boys High School",
             "year": 10
           }
+        },
+        {
+          "id": "pymble2021-y10-q13",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "What is the future value of $3500 invested at 5% p.a. interest compounding annually for 5 years?",
+          "options": [
+            "$4256",
+            "$4466",
+            "$4690",
+            "$4920"
+          ],
+          "answer": 1,
+          "hint": "Use the compound interest formula \\(A = P(1 + r)^n\\) with \\(P = 3500\\), \\(r = 0.05\\), and \\(n = 5\\).",
+          "keyPoints": [
+            {
+              "text": "future value",
+              "note": "Future value A is the total amount including both principal and interest."
+            },
+            {
+              "text": "compounding annually",
+              "note": "Use \\(A = P(1 + r)^n\\) with annual rate \\(r = 0.05\\) and \\(n = 5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the compound interest formula: With \\(P = 3500\\), \\(r = 5\\% = 0.05\\), and \\(n = 5\\) years:",
+              "work": "\\(A = P(1 + r)^n = 3500(1 + 0.05)^5\\)"
+            },
+            {
+              "explain": "Evaluate the power: Calculate \\(1.05^5 \\approx 1.27628156\\).",
+              "work": "\\(A = 3500 \\times 1.05^5 \\approx 3500 \\times 1.27628156\\)"
+            },
+            {
+              "explain": "Multiply and match the option: This gives \\(4466.99\\), which matches option (B) $4466 (truncated to the whole dollar).",
+              "work": "\\(A \\approx 4466.99 \\to \\text{Option (B) } \\$4466\\)"
+            }
+          ]
+        },
+        {
+          "id": "pymble2021-y10-q38",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "A sum of $7000 is invested for 3 years at the rate of 5.75% p.a., compounded quarterly. The interest paid on this investment, to the nearest dollar, is which of the following?",
+          "options": [
+            "$1208",
+            "$1308",
+            "$8208",
+            "$8308"
+          ],
+          "answer": 1,
+          "hint": "Convert the rate and time to quarterly periods (\\(r = \\dfrac{5.75\\%}{4}\\), \\(n = 3 \\times 4 = 12\\)), find the final amount \\(A\\), and then SUBTRACT the $7000 principal to get the interest!",
+          "keyPoints": [
+            {
+              "text": "compounded quarterly",
+              "note": "Divide annual rate by 4 and multiply years by 4 (\\(n = 12\\) quarters)."
+            },
+            {
+              "text": "interest paid",
+              "note": "Interest I = A − P (do not forget to subtract the $7000 principal!)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the quarterly rate and number of periods: Quarterly means \\(4\\) compounding periods per year.",
+              "work": "\\(r = \\dfrac{0.0575}{4} = 0.014375,\\qquad n = 3 \\times 4 = 12\\)"
+            },
+            {
+              "explain": "Calculate the final amount \\(A\\): Substitute into \\(A = P(1 + r)^n\\).",
+              "work": "\\(A = 7000(1 + 0.014375)^{12} = 7000(1.014375)^{12} \\approx 8307.70\\)"
+            },
+            {
+              "explain": "Subtract the principal to find the interest paid: The question asks for the interest paid, not the final amount.",
+              "work": "\\(I = A - P \\approx 8307.70 - 7000 = 1307.70 \\approx \\$1308\\)"
+            }
+          ]
+        },
+        {
+          "id": "pymble2021-y10-q41",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "Ming invests $10 000 for 5 years, compounding monthly, resulting in a final amount of $12 250. Which one of the following is the percentage interest rate per compounding term?",
+          "options": [
+            "0.137%",
+            "0.339%",
+            "1.71%",
+            "3.39%"
+          ],
+          "answer": 1,
+          "hint": "Use \\(A = P(1 + r)^n\\) with \\(n = 5 \\times 12 = 60\\) months and solve for the monthly rate \\(r\\) by taking the 60th root.",
+          "keyPoints": [
+            {
+              "text": "5 years, compounding monthly",
+              "note": "Total compounding periods \\(n = 5 \\times 12 = 60\\) months."
+            },
+            {
+              "text": "percentage interest rate per compounding term",
+              "note": "Solve for r (the monthly rate) directly, then multiply by 100%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute into the compound interest formula: With \\(A = 12250\\), \\(P = 10000\\), and \\(n = 5 \\times 12 = 60\\) compounding terms:",
+              "work": "\\(12250 = 10000(1 + r)^{60}\\)"
+            },
+            {
+              "explain": "Divide both sides by 10 000: Isolate \\((1 + r)^{60}\\).",
+              "work": "\\((1 + r)^{60} = \\dfrac{12250}{10000} = 1.225\\)"
+            },
+            {
+              "explain": "Take the 60th root of both sides: Raise both sides to the power \\(\\dfrac{1}{60}\\).",
+              "work": "\\(1 + r = 1.225^{\\frac{1}{60}} \\approx 1.0033883\\)"
+            },
+            {
+              "explain": "Subtract 1 and convert to a percentage: Find \\(r\\) as a decimal, then multiply by \\(100\\%\\).",
+              "work": "\\(r \\approx 0.0033883 \\approx 0.339\\%\\)"
+            }
+          ]
+        },
+        {
+          "id": "pymble2021-y10-q42",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "What is the amount that must be invested at 4.8% p.a. interest compounding monthly to have $4500 at the end of 3 years?",
+          "options": [
+            "$3897.61",
+            "3909.57",
+            "$832.16",
+            "$3899.84"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(A = 4500\\), monthly rate \\(r = \\dfrac{0.048}{12} = 0.004\\), and \\(n = 3 \\times 12 = 36\\) into \\(A = P(1 + r)^n\\) and solve for \\(P\\).",
+          "keyPoints": [
+            {
+              "text": "4.8% p.a. interest compounding monthly",
+              "note": "Monthly rate \\(r = \\dfrac{4.8\\%}{12} = 0.4\\% = 0.004\\); \\(n = 3 \\times 12 = 36\\) months."
+            },
+            {
+              "text": "have $4500 at the end of 3 years",
+              "note": "$4500 is the future value A; we need to find the principal P."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the monthly rate and total periods: Divide the annual rate by \\(12\\) and multiply the years by \\(12\\).",
+              "work": "\\(r = \\dfrac{0.048}{12} = 0.004,\\qquad n = 3 \\times 12 = 36\\)"
+            },
+            {
+              "explain": "Set up the compound interest equation: We know \\(A = 4500\\) and need \\(P\\).",
+              "work": "\\(4500 = P(1 + 0.004)^{36} = P(1.004)^{36}\\)"
+            },
+            {
+              "explain": "Solve for \\(P\\): Divide \\(4500\\) by \\((1.004)^{36} \\approx 1.1545525\\).",
+              "work": "\\(P = \\dfrac{4500}{(1.004)^{36}} \\approx \\$3897.61\\)"
+            }
+          ]
         }
       ]
     },
@@ -37634,6 +37922,46 @@
             {
               "explain": "Round to the nearest \\(10\\) cents.",
               "work": "\\(\\$951.90\\)"
+            }
+          ]
+        },
+        {
+          "id": "pymble2021-y10-q18",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Roula paid $37 250 for a new van for her courier service and depreciated it at 28% p.a. What was the depreciated value of the van after two years?",
+          "options": [
+            "$16 390",
+            "$17 939.60",
+            "$19 310.40",
+            "$20 860"
+          ],
+          "answer": 2,
+          "hint": "Use the declining-balance depreciation formula \\(S = V_0(1 - r)^n\\) with \\(V_0 = 37250\\), \\(r = 0.28\\), and \\(n = 2\\).",
+          "keyPoints": [
+            {
+              "text": "depreciated it at 28% p.a.",
+              "note": "Each year the van retains 100% − 28% = 72% (0.72) of its previous value."
+            },
+            {
+              "text": "after two years",
+              "note": "Multiply by 0.72² (compound depreciation)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the compound depreciation formula: With initial value \\(V_0 = 37250\\), rate \\(r = 28\\% = 0.28\\), and \\(n = 2\\) years:",
+              "work": "\\(S = V_0(1 - r)^n = 37250(1 - 0.28)^2\\)"
+            },
+            {
+              "explain": "Evaluate \\((1 - 0.28)^2\\): First compute \\(1 - 0.28 = 0.72\\), then square it: \\(0.72^2 = 0.5184\\).",
+              "work": "\\(S = 37250 \\times 0.72^2 = 37250 \\times 0.5184\\)"
+            },
+            {
+              "explain": "Multiply to find the depreciated value: Compute \\(37250 \\times 0.5184\\).",
+              "work": "\\(S = 19310.40\\)"
             }
           ]
         }

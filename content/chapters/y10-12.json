@@ -3554,6 +3554,93 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 218\" width=\"100%\" style=\"max-width:380px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><line x1=\"20\" y1=\"194\" x2=\"340\" y2=\"194\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"50\" y=\"82\" width=\"60\" height=\"112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"96\" y=\"114\" width=\"14\" height=\"22\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"80\" y=\"100\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">A</text><rect x=\"240\" y=\"28\" width=\"60\" height=\"166\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"270\" y=\"44\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">B</text><line x1=\"110\" y1=\"28\" x2=\"240\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><line x1=\"110\" y1=\"82\" x2=\"240\" y2=\"28\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"110\" y1=\"125\" x2=\"240\" y2=\"28\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"110\" y1=\"125\" x2=\"240\" y2=\"125\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"110\" y1=\"125\" x2=\"240\" y2=\"194\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"110\" y1=\"30\" x2=\"110\" y2=\"80\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"98\" y=\"60\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">z</text><text x=\"200\" y=\"40\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">12°</text><text x=\"138\" y=\"118\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">36°</text><text x=\"142\" y=\"138\" font-size=\"11\" font-weight=\"400\" fill=\"#1e293b\">25°</text><text x=\"248\" y=\"84\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x</text><text x=\"248\" y=\"164\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">y</text><text x=\"175\" y=\"210\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">25 m</text></svg>"
           }
+        },
+        {
+          "id": "pymble2021-y10-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "The diagram shows three towns P, Q, and R. \\(\\angle PRQ = 46^\\circ\\) and \\(\\angle RQP = 42^\\circ\\). The bearing from P to Q is \\(160^\\circ\\). What is the bearing of R from P?",
+          "options": [
+            "\\(072^\\circ\\)",
+            "\\(206^\\circ\\)",
+            "\\(248^\\circ\\)",
+            "\\(252^\\circ\\)"
+          ],
+          "answer": 3,
+          "hint": "First find \\(\\angle RPQ\\) using the angle sum of \\(\\triangle PQR\\), then add it clockwise to the bearing of Q from P.",
+          "keyPoints": [
+            {
+              "text": "\\(\\angle PRQ = 46^\\circ\\) and \\(\\angle RQP = 42^\\circ\\)",
+              "note": "Use the 180° angle sum of triangle PQR to find the interior angle at P."
+            },
+            {
+              "text": "bearing from P to Q is \\(160^\\circ\\)",
+              "note": "True bearings are measured clockwise from North at P."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(\\angle RPQ\\) in \\(\\triangle PQR\\): The interior angles of any triangle add to \\(180^\\circ\\). Subtract \\(46^\\circ\\) and \\(42^\\circ\\) from \\(180^\\circ\\).",
+              "work": "\\(\\angle RPQ = 180^\\circ - 46^\\circ - 42^\\circ = 92^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 250\" width=\"100%\" style=\"max-width:380px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"70\" y1=\"175\" x2=\"70\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.8\" marker-end=\"url(#arr)\"/><text x=\"70\" y=\"98\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">N</text><line x1=\"220\" y1=\"95\" x2=\"220\" y2=\"28\" stroke=\"#1e293b\" stroke-width=\"1.8\" marker-end=\"url(#arr)\"/><text x=\"220\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">N</text><line x1=\"330\" y1=\"225\" x2=\"330\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.8\" marker-end=\"url(#arr)\"/><text x=\"330\" y=\"148\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">N</text><polygon points=\"220,95 70,175 330,225\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M 220 67 A 28 28 0 0 1 238 116\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 235 113 A 24 24 0 0 1 199 106\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"208\" y=\"130\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">∠RPQ = 92°</text><path d=\"M 96 161 A 29 29 0 0 1 99 181\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"115\" y=\"177\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\">46°</text><path d=\"M 304 220 A 26 26 0 0 1 313 205\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"286\" y=\"206\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\">42°</text><text x=\"231\" y=\"92\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">P</text><text x=\"54\" y=\"180\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">R</text><text x=\"340\" y=\"230\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">Q</text></svg>"
+              }
+            },
+            {
+              "explain": "Add clockwise from North at P to reach PR: Moving clockwise from the North line at P, we turn \\(160^\\circ\\) to reach ray PQ, and then turn a further \\(92^\\circ\\) through \\(\\angle RPQ\\) to reach ray PR.",
+              "work": "\\(\\text{Bearing of R from P} = 160^\\circ + 92^\\circ = 252^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 250\" width=\"100%\" style=\"max-width:380px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"70\" y1=\"175\" x2=\"70\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.8\" marker-end=\"url(#arr)\"/><text x=\"70\" y=\"98\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">N</text><line x1=\"220\" y1=\"95\" x2=\"220\" y2=\"28\" stroke=\"#1e293b\" stroke-width=\"1.8\" marker-end=\"url(#arr)\"/><text x=\"220\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">N</text><line x1=\"330\" y1=\"225\" x2=\"330\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.8\" marker-end=\"url(#arr)\"/><text x=\"330\" y=\"148\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">N</text><polygon points=\"220,95 70,175 330,225\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M 220 67 A 28 28 0 0 1 238 116\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><text x=\"255\" y=\"84\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">160°</text><path d=\"M 235 113 A 24 24 0 0 1 199 106\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"208\" y=\"128\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">92°</text><path d=\"M 220 55 A 40 40 0 1 1 185 114\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-dasharray=\"5,3\"/><text x=\"282\" y=\"114\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">160° + 92° = 252°</text><path d=\"M 96 161 A 29 29 0 0 1 99 181\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"115\" y=\"177\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"400\">46°</text><path d=\"M 304 220 A 26 26 0 0 1 313 205\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"286\" y=\"206\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"400\">42°</text><text x=\"231\" y=\"92\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">P</text><text x=\"54\" y=\"180\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">R</text><text x=\"340\" y=\"230\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">Q</text></svg>"
+              }
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 250\" width=\"100%\" style=\"max-width:380px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"70\" y1=\"175\" x2=\"70\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.8\" marker-end=\"url(#arr)\"/><text x=\"70\" y=\"98\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">N</text><line x1=\"220\" y1=\"95\" x2=\"220\" y2=\"28\" stroke=\"#1e293b\" stroke-width=\"1.8\" marker-end=\"url(#arr)\"/><text x=\"220\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">N</text><line x1=\"330\" y1=\"225\" x2=\"330\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.8\" marker-end=\"url(#arr)\"/><text x=\"330\" y=\"148\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">N</text><polygon points=\"220,95 70,175 330,225\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M 220 67 A 28 28 0 0 1 238 116\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 96 161 A 29 29 0 0 1 99 181\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"115\" y=\"177\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"400\">46°</text><path d=\"M 304 220 A 26 26 0 0 1 313 205\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"286\" y=\"206\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"400\">42°</text><text x=\"231\" y=\"92\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">P</text><text x=\"54\" y=\"180\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">R</text><text x=\"340\" y=\"230\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">Q</text></svg>"
+          }
+        },
+        {
+          "id": "pymble2021-y10-q29",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The size of angle \\(\\theta\\) in this diagram (correct to the nearest minute) is equal to which of the given answers?",
+          "options": [
+            "\\(43^\\circ 27'\\)",
+            "\\(43^\\circ 28'\\)",
+            "\\(46^\\circ 32'\\)",
+            "\\(46^\\circ 33'\\)"
+          ],
+          "answer": 1,
+          "hint": "Relative to angle \\(\\theta\\), \\(4.5\\text{ m}\\) is the Adjacent side and \\(6.2\\text{ m}\\) is the Hypotenuse, so use \\(\\cos\\theta\\).",
+          "keyPoints": [
+            {
+              "text": "correct to the nearest minute",
+              "note": "Remember 1° = 60′; round up if the seconds are 30″ or more."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Choose the correct trigonometric ratio: Relative to \\(\\theta\\), the side of length \\(4.5\\text{ m}\\) is Adjacent and the side of length \\(6.2\\text{ m}\\) (opposite the right angle) is the Hypotenuse. Use cosine.",
+              "work": "\\(\\cos\\theta = \\dfrac{\\text{Adj}}{\\text{Hyp}} = \\dfrac{4.5}{6.2}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 178\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"90,30 90,155 300,155\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"90\" y=\"141\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"90\" y1=\"30\" x2=\"90\" y2=\"155\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"90\" y1=\"30\" x2=\"300\" y2=\"155\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M 90 64 A 34 34 0 0 0 119 47\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><text x=\"103\" y=\"54\" font-size=\"14\" font-weight=\"700\" fill=\"#16a34a\">θ</text><text x=\"78\" y=\"98\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">4.5 m (Adj)</text><text x=\"208\" y=\"84\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">6.2 m (Hyp)</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply inverse cosine: Use a calculator to evaluate \\(\\cos^{-1}\\!\\left(\\dfrac{4.5}{6.2}\\right)\\).",
+              "work": "\\(\\theta = \\cos^{-1}\\!\\left(\\dfrac{4.5}{6.2}\\right) \\approx 43.4668^\\circ\\)"
+            },
+            {
+              "explain": "Convert to degrees and minutes: Multiply the decimal part \\(0.4668\\) by \\(60\\): \\(0.4668 \\times 60 \\approx 28.01'\\). To the nearest minute, this is \\(43^\\circ 28'\\).",
+              "work": "\\(\\theta \\approx 43^\\circ 28'\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 178\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"90,30 90,155 300,155\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"90\" y=\"141\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 90 64 A 34 34 0 0 0 119 47\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"103\" y=\"54\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\">θ</text><text x=\"78\" y=\"98\" text-anchor=\"end\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">4.5 m</text><text x=\"208\" y=\"84\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">6.2 m</text></svg>"
+          }
         }
       ]
     },
@@ -12905,6 +12992,48 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\">\n    <defs>\n      <marker id=\"ar6a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n      </marker>\n    </defs>\n    <!-- Compass axes at A -->\n    <line x1=\"245\" y1=\"150\" x2=\"245\" y2=\"18\" stroke=\"#475569\" stroke-width=\"1.3\" marker-start=\"url(#ar6a)\" marker-end=\"url(#ar6a)\"/>\n    <line x1=\"175\" y1=\"68\" x2=\"285\" y2=\"68\" stroke=\"#475569\" stroke-width=\"1.3\" marker-start=\"url(#ar6a)\" marker-end=\"url(#ar6a)\"/>\n    <text x=\"255\" y=\"26\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">N</text>\n    <!-- Mini compass at B -->\n    <line x1=\"190\" y1=\"179\" x2=\"190\" y2=\"125\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/>\n    <line x1=\"166\" y1=\"163\" x2=\"214\" y2=\"163\" stroke=\"#64748b\" stroke-width=\"1.1\"/>\n    <!-- Triangle ABC -->\n    <polygon points=\"245,68 190,163 92,127\" fill=\"none\" fill-opacity=\"0.28\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/>\n    <text x=\"255\" y=\"60\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"198\" y=\"181\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"78\" y=\"131\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"155\" y=\"88\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">15 km</text>\n    <text x=\"230\" y=\"130\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">10 km</text>\n    <text x=\"120\" y=\"131\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e293b\">θ</text>\n    \n  </svg>"
           }
+        },
+        {
+          "id": "pymble2021-y10-q11",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "What is the value of \\(\\sin\\theta\\)?",
+          "options": [
+            "\\(\\dfrac{5}{16}\\)",
+            "\\(\\dfrac{4}{5}\\)",
+            "\\(\\dfrac{5}{8}\\)",
+            "\\(\\dfrac{5}{4}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the Sine Rule pairing \\(\\theta\\) with its opposite side \\(5\\text{ cm}\\) and \\(30^\\circ\\) with its opposite side \\(8\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\sin\\theta\\)",
+              "note": "Pair each angle with the side directly opposite it using the Sine Rule."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the Sine Rule: The side opposite \\(\\theta\\) is \\(5\\text{ cm}\\), and the side opposite \\(30^\\circ\\) is \\(8\\text{ cm}\\).",
+              "work": "\\(\\dfrac{\\sin\\theta}{5} = \\dfrac{\\sin 30^\\circ}{8}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 355 175\" width=\"100%\" style=\"max-width:355px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"55,150 145,42 315,132\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"55\" y1=\"150\" x2=\"145\" y2=\"42\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"145\" y1=\"42\" x2=\"315\" y2=\"132\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M 80 148 A 25 25 0 0 0 71 131\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><path d=\"M 284 134 A 31 31 0 0 1 288 118\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><text x=\"86\" y=\"88\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">8 cm</text><text x=\"242\" y=\"76\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">5 cm</text><text x=\"90\" y=\"140\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\">θ</text><text x=\"270\" y=\"128\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">30°</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute the exact value of \\(\\sin 30^\\circ\\): Recall that \\(\\sin 30^\\circ = \\dfrac{1}{2}\\). Multiply both sides by \\(5\\).",
+              "work": "\\(\\sin\\theta = \\dfrac{5 \\times \\sin 30^\\circ}{8} = \\dfrac{5 \\times \\dfrac{1}{2}}{8}\\)"
+            },
+            {
+              "explain": "Simplify the fraction: Dividing \\(\\dfrac{5}{2}\\) by \\(8\\) gives \\(\\dfrac{5}{16}\\).",
+              "work": "\\(\\sin\\theta = \\dfrac{5}{16}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 355 175\" width=\"100%\" style=\"max-width:355px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"55,150 145,42 315,132\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"86\" y=\"88\" text-anchor=\"end\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">8 cm</text><text x=\"242\" y=\"76\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">5 cm</text><text x=\"90\" y=\"140\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\">θ</text><text x=\"270\" y=\"128\" text-anchor=\"end\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">30°</text></svg>"
+          }
         }
       ]
     },
@@ -17868,6 +17997,44 @@
               "work": "\\(= -\\dfrac{1}{5}\\)"
             }
           ]
+        },
+        {
+          "id": "pymble2021-y10-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Which of the following would be used to determine the size of the largest angle?",
+          "options": [
+            "\\(\\cos\\theta = \\dfrac{5^2 + 10^2 - 7^2}{2 \\times 5 \\times 10}\\)",
+            "\\(\\cos\\theta = \\dfrac{5^2 + 7^2 - 10^2}{2 \\times 5 \\times 7}\\)",
+            "\\(\\cos\\theta = \\dfrac{7^2 + 10^2 - 5^2}{2 \\times 7 \\times 10}\\)",
+            "\\(\\cos\\theta = \\dfrac{5^2 + 7^2 - 10^2}{2 \\times 5 \\times 10}\\)"
+          ],
+          "answer": 1,
+          "hint": "The largest angle in a triangle is always opposite the longest side (\\(10\\text{ cm}\\)). In \\(\\cos C = \\dfrac{a^2 + b^2 - c^2}{2ab}\\), \\(c\\) is the side opposite the angle.",
+          "keyPoints": [
+            {
+              "text": "largest angle",
+              "note": "The largest angle is always opposite the longest side (10 cm)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the side opposite the largest angle: The three side lengths are \\(5\\text{ cm}\\), \\(7\\text{ cm}\\), and \\(10\\text{ cm}\\). The largest angle \\(\\theta\\) is opposite the longest side \\(c = 10\\text{ cm}\\), while the two adjacent sides are \\(a = 5\\text{ cm}\\) and \\(b = 7\\text{ cm}\\).",
+              "work": "\\(a = 5,\\quad b = 7,\\quad c = 10\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 185\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"70,35 95,130 290,155\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"70\" y1=\"35\" x2=\"290\" y2=\"155\" stroke=\"#dc2626\" stroke-width=\"3\"/><line x1=\"70\" y1=\"35\" x2=\"95\" y2=\"130\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"95\" y1=\"130\" x2=\"290\" y2=\"155\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><path d=\"M 89 108 A 23 23 0 0 1 118 133\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"114\" y=\"114\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\">θ</text><text x=\"64\" y=\"94\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">5 cm</text><text x=\"190\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">7 cm</text><text x=\"198\" y=\"84\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">10 cm (longest)</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply the cosine rule for an angle: Substitute \\(a = 5\\), \\(b = 7\\), and \\(c = 10\\) into \\(\\cos\\theta = \\dfrac{a^2 + b^2 - c^2}{2ab}\\).",
+              "work": "\\(\\cos\\theta = \\dfrac{5^2 + 7^2 - 10^2}{2 \\times 5 \\times 7}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 185\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"70,35 95,130 290,155\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"64\" y=\"94\" text-anchor=\"end\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">5 cm</text><text x=\"190\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">7 cm</text><text x=\"198\" y=\"84\" text-anchor=\"start\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">10 cm</text></svg>"
+          }
         }
       ]
     },
@@ -22064,6 +22231,48 @@
               "work": "\\(\\sin(\\angle BAC) = \\dfrac{17}{18} \\implies \\angle BAC = 70^\\circ 49' \\text{ or } 109^\\circ 11'\\)"
             }
           ]
+        },
+        {
+          "id": "pymble2021-y10-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Which of the following is used to calculate the area of triangle ABC?",
+          "options": [
+            "\\(42\\cos 63^\\circ\\)",
+            "\\(84\\cos 63^\\circ\\)",
+            "\\(42\\sin 63^\\circ\\)",
+            "\\(84\\sin 63^\\circ\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the trigonometric area formula \\(A = \\dfrac{1}{2}ab\\sin C\\), where \\(a\\) and \\(b\\) are the two sides enclosing angle \\(C\\).",
+          "keyPoints": [
+            {
+              "text": "area of triangle ABC",
+              "note": "Area = ½ ab sin C (uses sine, not cosine!)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two sides and included angle: In \\(\\triangle ABC\\), the two given sides are \\(a = BC = 12\\text{ cm}\\) and \\(b = AC = 7\\text{ cm}\\), and the included angle between them is \\(C = 63^\\circ\\).",
+              "work": "\\(a = 12,\\quad b = 7,\\quad C = 63^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 195\" width=\"100%\" style=\"max-width:350px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"45,155 295,155 240,48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"240\" y1=\"48\" x2=\"295\" y2=\"155\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"45\" y1=\"155\" x2=\"295\" y2=\"155\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M 265 155 A 30 30 0 0 1 281 128\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><circle cx=\"45\" cy=\"155\" r=\"2.6\" fill=\"#1e293b\"/><circle cx=\"295\" cy=\"155\" r=\"2.6\" fill=\"#1e293b\"/><circle cx=\"240\" cy=\"48\" r=\"2.6\" fill=\"#1e293b\"/><text x=\"240\" y=\"36\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"30\" y=\"160\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"312\" y=\"160\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"278\" y=\"98\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">7 cm (b)</text><text x=\"170\" y=\"176\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">12 cm (a)</text><text x=\"258\" y=\"140\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">63°</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute into the area formula: Apply \\(A = \\dfrac{1}{2}ab\\sin C\\).",
+              "work": "\\(A = \\dfrac{1}{2} \\times 12 \\times 7 \\times \\sin 63^\\circ\\)"
+            },
+            {
+              "explain": "Simplify the numerical coefficient: Compute \\(\\dfrac{1}{2} \\times 12 \\times 7 = 6 \\times 7 = 42\\).",
+              "work": "\\(A = 42\\sin 63^\\circ\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 195\" width=\"100%\" style=\"max-width:350px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"45,155 295,155 240,48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M 265 155 A 30 30 0 0 1 281 128\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"45\" cy=\"155\" r=\"2.6\" fill=\"#1e293b\"/><circle cx=\"295\" cy=\"155\" r=\"2.6\" fill=\"#1e293b\"/><circle cx=\"240\" cy=\"48\" r=\"2.6\" fill=\"#1e293b\"/><text x=\"240\" y=\"36\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"30\" y=\"160\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"312\" y=\"160\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"278\" y=\"98\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">7 cm</text><text x=\"170\" y=\"176\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">12 cm</text><text x=\"258\" y=\"140\" text-anchor=\"end\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">63°</text></svg>"
+          }
         }
       ]
     },
