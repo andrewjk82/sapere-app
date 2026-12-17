@@ -12286,6 +12286,114 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\">\n    <!-- Outer rectangle (Lawn + Garden) -->\n    <rect x=\"50\" y=\"25\" width=\"200\" height=\"160\" fill=\"#f8fafc\" fill-opacity=\"0.15\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Shaded Garden -->\n    <rect x=\"50\" y=\"65\" width=\"80\" height=\"120\" fill=\"#94a3b8\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Right-angle marks -->\n    <polyline points=\"50,37 62,37 62,25\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <polyline points=\"238,25 238,37 250,37\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <polyline points=\"238,185 238,173 250,173\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <polyline points=\"50,173 62,173 62,185\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <!-- Labels -->\n    <text x=\"90\" y=\"130\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Garden</text>\n    <text x=\"192\" y=\"108\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Lawn</text>\n    <text x=\"90\" y=\"58\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan></text>\n    <text x=\"142\" y=\"130\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1e293b\">3<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan></text>\n    <text x=\"262\" y=\"110\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1e293b\">4<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan></text>\n    <text x=\"150\" y=\"204\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">5<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan></text>\n    <text x=\"315\" y=\"108\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" fill=\"#475569\" text-anchor=\"middle\">Not to scale</text>\n  </svg>"
           }
+        },
+        {
+          "id": "nsghs2002-y10-pa-q23",
+          "type": "mc",
+          "stem": "If \\(P = \\dfrac{2ab + h^2}{2}\\), then:",
+          "options": [
+            "\\(h^2 = 2P - 2ab\\)",
+            "\\(h = 2ab - 2P\\)",
+            "\\(h = 2\\sqrt{ab - P}\\)",
+            "\\(h = 2\\sqrt{P - ab}\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Multiply both sides by \\(2\\) to clear the denominator.",
+              "work": "\\(2P = 2ab + h^2\\)"
+            },
+            {
+              "explain": "Subtract \\(2ab\\) from both sides to isolate \\(h^2\\).",
+              "work": "\\(h^2 = 2P - 2ab\\)"
+            }
+          ],
+          "hint": "Multiply both sides by \\(2\\) first, then subtract \\(2ab\\) from both sides.",
+          "keyPoints": [
+            {
+              "text": "\\(P = \\dfrac{2ab + h^2}{2}\\)",
+              "note": "Multiply by \\(2\\) to get \\(2P = 2ab + h^2\\), then subtract \\(2ab\\): \\(h^2 = 2P - 2ab\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsghs2002-y10-pa-q24",
+          "type": "mc",
+          "stem": "If the formula \\(P = \\pi R(R + k)\\) is transformed so that \\(k\\) is the subject, then:",
+          "options": [
+            "\\(k = \\dfrac{P}{\\pi}\\)",
+            "\\(k = P - \\pi R - R\\)",
+            "\\(k = \\dfrac{P}{\\pi R^2}\\)",
+            "\\(k = \\dfrac{P}{\\pi R} - R\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Divide both sides by \\(\\pi R\\) to isolate the bracket \\((R + k)\\).",
+              "work": "\\(\\dfrac{P}{\\pi R} = R + k\\)"
+            },
+            {
+              "explain": "Subtract \\(R\\) from both sides to make \\(k\\) the subject.",
+              "work": "\\(k = \\dfrac{P}{\\pi R} - R\\)"
+            }
+          ],
+          "hint": "Divide both sides by \\(\\pi R\\) first, then subtract \\(R\\).",
+          "keyPoints": [
+            {
+              "text": "\\(k\\) is the subject",
+              "note": "Undo multiplication by \\(\\pi R\\) first (\\(\\dfrac{P}{\\pi R} = R + k\\)), then subtract \\(R\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsghs2002-y10-pa-q25",
+          "type": "mc",
+          "stem": "Which one of the following can be used to find \\(x\\) from the formula \\(c = \\dfrac{\\sqrt{x}}{d}\\)?",
+          "options": [
+            "\\(x = c^2 d\\)",
+            "\\(x = \\sqrt{cd}\\)",
+            "\\(x = cd^2\\)",
+            "\\(x = c^2 d^2\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Multiply both sides by \\(d\\) to isolate \\(\\sqrt{x}\\).",
+              "work": "\\(\\sqrt{x} = cd\\)"
+            },
+            {
+              "explain": "Square both sides to solve for \\(x\\), squaring BOTH \\(c\\) and \\(d\\).",
+              "work": "\\(x = (cd)^2 = c^2 d^2\\)"
+            }
+          ],
+          "hint": "Multiply both sides by \\(d\\), then square both sides (remembering to square BOTH \\(c\\) and \\(d\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(c = \\dfrac{\\sqrt{x}}{d}\\)",
+              "note": "First get \\(\\sqrt{x} = cd\\), then square the entire right-hand side: \\((cd)^2 = c^2 d^2\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          }
         }
       ]
     },
@@ -15135,6 +15243,74 @@
           "meta": {
             "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
             "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsghs2002-y10-pb-q3i",
+          "type": "mc",
+          "stem": "Factorise: \\(x^2 - 6x + 9\\).",
+          "options": [
+            "\\((x + 3)^2\\)",
+            "\\((x - 3)^2\\)",
+            "\\((x - 3)(x + 3)\\)",
+            "\\((x - 9)(x + 1)\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Find two numbers that multiply to \\(+9\\) and add to \\(-6\\): both numbers are \\(-3\\). This is a perfect square trinomial.",
+              "work": "\\(x^2 - 6x + 9 = (x - 3)(x - 3) = (x - 3)^2\\)"
+            }
+          ],
+          "hint": "Recognise the perfect square pattern \\(a^2 - 2ab + b^2 = (a - b)^2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 - 6x + 9\\)",
+              "note": "Half of \\(-6\\) is \\(-3\\) and \\((-3)^2 = 9\\), so it factors as the perfect square \\((x - 3)^2\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 45,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsghs2002-y10-pb-q3ii",
+          "type": "mc",
+          "stem": "Factorise \\(x^2 - 6x + 9 - y^2\\).",
+          "options": [
+            "\\((x - 3 - y)^2\\)",
+            "\\((x + 3 - y)(x + 3 + y)\\)",
+            "\\((x - 3 - y)(x - 3 + y)\\)",
+            "\\((x - 3)(x - 3 - y^2)\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Group the first three terms and factorise them as a perfect square: \\(x^2 - 6x + 9 = (x - 3)^2\\).",
+              "work": "\\(x^2 - 6x + 9 - y^2 = (x - 3)^2 - y^2\\)"
+            },
+            {
+              "explain": "Now apply the difference of two squares \\(A^2 - B^2 = (A - B)(A + B)\\) with \\(A = x - 3\\) and \\(B = y\\).",
+              "work": "\\(= (x - 3 - y)(x - 3 + y)\\)"
+            }
+          ],
+          "hint": "Rewrite \\(x^2 - 6x + 9\\) as \\((x - 3)^2\\), then factorise \\((x - 3)^2 - y^2\\) as a difference of two squares.",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 - 6x + 9 - y^2\\)",
+              "note": "Group as \\((x - 3)^2 - y^2\\) and use \\(A^2 - B^2 = (A - B)(A + B)\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
             "year": 10
           }
         }

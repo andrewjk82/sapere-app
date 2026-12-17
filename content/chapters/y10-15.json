@@ -2445,6 +2445,295 @@
             "school": "Northern Beaches Christian School",
             "year": 10
           }
+        },
+        {
+          "id": "nsghs2002-y10-pa-q1",
+          "type": "mc",
+          "stem": "The probability of selecting a ten of spades from a deck of \\(52\\) well-shuffled cards is:",
+          "options": [
+            "\\(\\dfrac{1}{52}\\)",
+            "\\(\\dfrac{3}{52}\\)",
+            "\\(\\dfrac{12}{52}\\)",
+            "\\(\\dfrac{51}{52}\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "A standard deck of \\(52\\) playing cards contains exactly \\(1\\) ten of spades.",
+              "work": "\\(P(\\text{ten of spades}) = \\dfrac{1}{52}\\)"
+            }
+          ],
+          "hint": "Count how many \"ten of spades\" cards exist in a standard \\(52\\)-card deck.",
+          "keyPoints": [
+            {
+              "text": "ten of spades",
+              "note": "There is only \\(1\\) specific card matching both rank (ten) and suit (spades) out of \\(52\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 45,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsghs2002-y10-pa-q2",
+          "type": "mc",
+          "stem": "When a card is drawn at random from a full pack of \\(52\\) cards, the probability of drawing a spade is:",
+          "options": [
+            "\\(\\dfrac{1}{4}\\)",
+            "\\(\\dfrac{1}{13}\\)",
+            "\\(\\dfrac{1}{52}\\)",
+            "\\(\\dfrac{1}{2}\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "A standard deck has \\(4\\) equal suits of \\(13\\) cards each, so there are \\(13\\) spades out of \\(52\\) cards.",
+              "work": "\\(P(\\text{spade}) = \\dfrac{13}{52} = \\dfrac{1}{4}\\)"
+            }
+          ],
+          "hint": "Divide the number of spades (\\(13\\)) by the total number of cards (\\(52\\)) and simplify.",
+          "keyPoints": [
+            {
+              "text": "drawing a spade",
+              "note": "There are \\(13\\) spades in \\(52\\) cards, and \\(\\dfrac{13}{52} = \\dfrac{1}{4}\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 45,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsghs2002-y10-pa-q5",
+          "type": "mc",
+          "stem": "Assuming that, in a very large sample of women who have only two children, the probability of having a girl is the same as the probability of having a boy, what is the probability that a mother in this group has one girl and one boy?",
+          "options": [
+            "\\(\\dfrac{1}{4}\\)",
+            "\\(\\dfrac{1}{3}\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{3}{4}\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "List all \\(4\\) equally likely ordered outcomes for two children (first child, second child).",
+              "work": "\\(S = \\{GG,\\ GB,\\ BG,\\ BB\\}\\ \\implies 4 \\text{ equally likely outcomes}\\)"
+            },
+            {
+              "explain": "Count the outcomes with one girl and one boy: \\(GB\\) and \\(BG\\) (\\(2\\) outcomes), then divide by \\(4\\).",
+              "work": "\\(P(\\text{1 girl and 1 boy}) = \\dfrac{2}{4} = \\dfrac{1}{2}\\)"
+            }
+          ],
+          "hint": "List all 4 equally likely outcomes \\(GG, GB, BG, BB\\) and count how many have one girl and one boy.",
+          "keyPoints": [
+            {
+              "text": "one girl and one boy",
+              "note": "Both \\(GB\\) and \\(BG\\) count, giving \\(2\\) out of \\(4\\) equally likely outcomes (\\(\\dfrac{1}{2}\\))."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsghs2002-y10-pa-q6",
+          "type": "mc",
+          "stem": "Three fair coins are to be tossed and the outcome observed. What is the probability that the outcome will be \\(2\\) heads and \\(1\\) tail?",
+          "options": [
+            "\\(\\dfrac{1}{8}\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{3}{8}\\)",
+            "\\(\\dfrac{2}{3}\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "List all \\(2^3 = 8\\) equally likely outcomes when tossing \\(3\\) fair coins.",
+              "work": "\\(S = \\{HHH,\\ HHT,\\ HTH,\\ THH,\\ HTT,\\ THT,\\ TTH,\\ TTT\\}\\)"
+            },
+            {
+              "explain": "Identify the outcomes with exactly \\(2\\) heads and \\(1\\) tail: \\(HHT\\), \\(HTH\\), and \\(THH\\) (\\(3\\) outcomes).",
+              "work": "\\(P(\\text{2 heads and 1 tail}) = \\dfrac{3}{8}\\)"
+            }
+          ],
+          "hint": "List all \\(8\\) outcomes for 3 coin tosses and count those with exactly two Hs and one T.",
+          "keyPoints": [
+            {
+              "text": "\\(2\\) heads and \\(1\\) tail",
+              "note": "The single tail can land in any of \\(3\\) positions (\\(HHT, HTH, THH\\)), giving \\(\\dfrac{3}{8}\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsghs2002-y10-pa-q7",
+          "type": "mc",
+          "stem": "A pair of unbiased dice is thrown. What is the probability that the sum of the numbers uppermost is \\(10\\)?",
+          "options": [
+            "\\(\\dfrac{1}{36}\\)",
+            "\\(\\dfrac{2}{36}\\)",
+            "\\(\\dfrac{3}{36}\\)",
+            "\\(\\dfrac{10}{36}\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "A pair of dice has \\(6 \\times 6 = 36\\) equally likely ordered outcomes \\((d_1, d_2)\\).",
+              "work": "\\(n(S) = 6 \\times 6 = 36\\)"
+            },
+            {
+              "explain": "List all ordered pairs whose sum is \\(10\\): \\((4, 6)\\), \\((5, 5)\\), and \\((6, 4)\\) — \\(3\\) outcomes.",
+              "work": "\\(P(\\text{sum} = 10) = \\dfrac{3}{36}\\)"
+            }
+          ],
+          "hint": "Count all ordered pairs \\((d_1, d_2)\\) from \\(1\\) to \\(6\\) that add to \\(10\\), remembering \\((4, 6)\\) and \\((6, 4)\\) are distinct.",
+          "keyPoints": [
+            {
+              "text": "sum of the numbers uppermost is \\(10\\)",
+              "note": "Three ordered pairs sum to \\(10\\): \\((4, 6)\\), \\((5, 5)\\), and \\((6, 4)\\), out of \\(36\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsghs2002-y10-pb-q4i",
+          "type": "mc",
+          "stem": "Three coins are tossed \\(300\\) times and the number of heads obtained at each trial is recorded in the table. Calculate the experimental probability of obtaining one head.",
+          "options": [
+            "\\(\\dfrac{1}{10}\\)",
+            "\\(\\dfrac{2}{5}\\)",
+            "\\(\\dfrac{3}{8}\\)",
+            "\\(\\dfrac{59}{150}\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Read the frequency for \\(1\\) head from the table: \\(118\\) out of \\(300\\) trials.",
+              "work": "\\(P(\\text{1 head}) = \\dfrac{118}{300}\\)"
+            },
+            {
+              "explain": "Simplify the fraction by dividing numerator and denominator by \\(2\\).",
+              "work": "\\(= \\dfrac{59}{150}\\)"
+            }
+          ],
+          "hint": "Read the frequency for \\(1\\) head from the table, divide by \\(300\\), and simplify.",
+          "keyPoints": [
+            {
+              "text": "experimental probability of obtaining one head",
+              "note": "Use the table frequency (\\(118\\) out of \\(300\\)), not the theoretical probability \\(\\dfrac{3}{8}\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 168\" width=\"100%\" height=\"auto\" style=\"max-width:320px;display:block;margin:0 auto\">\n    <rect x=\"20\" y=\"10\" width=\"240\" height=\"148\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.5\"/>\n    <rect x=\"20\" y=\"10\" width=\"240\" height=\"36\" fill=\"#e2e8f0\" fill-opacity=\"0.45\"/>\n    <line x1=\"160\" y1=\"10\" x2=\"160\" y2=\"158\" stroke=\"#334155\" stroke-width=\"1.3\"/>\n    <text x=\"90\" y=\"33\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Number of heads</text>\n    <text x=\"210\" y=\"33\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">f</text>\n  <line x1=\"20\" y1=\"46\" x2=\"260\" y2=\"46\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"90\" y=\"65\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><text x=\"210\" y=\"65\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">30</text><line x1=\"20\" y1=\"74\" x2=\"260\" y2=\"74\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"90\" y=\"93\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"210\" y=\"93\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">118</text><line x1=\"20\" y1=\"102\" x2=\"260\" y2=\"102\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"90\" y=\"121\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"210\" y=\"121\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">120</text><line x1=\"20\" y1=\"130\" x2=\"260\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"90\" y=\"149\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"210\" y=\"149\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">32</text></svg>"
+          }
+        },
+        {
+          "id": "nsghs2002-y10-pb-q4ii",
+          "type": "mc",
+          "stem": "Three coins are tossed \\(300\\) times and the number of heads obtained at each trial is recorded in the table. Calculate the experimental probability of obtaining one tail.",
+          "options": [
+            "\\(\\dfrac{2}{5}\\)",
+            "\\(\\dfrac{59}{150}\\)",
+            "\\(\\dfrac{1}{10}\\)",
+            "\\(\\dfrac{8}{75}\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "When tossing \\(3\\) coins, obtaining \\(1\\) tail is the exact same event as obtaining \\(2\\) heads (since \\(1 + 2 = 3\\)).",
+              "work": "\\(\\text{1 tail (out of 3 coins)} \\iff \\text{2 heads}\\)"
+            },
+            {
+              "explain": "Read the frequency for \\(2\\) heads from the table (\\(120\\)), divide by \\(300\\), and simplify.",
+              "work": "\\(P(\\text{1 tail}) = P(\\text{2 heads}) = \\dfrac{120}{300} = \\dfrac{2}{5}\\)"
+            }
+          ],
+          "hint": "Out of \\(3\\) coins, getting \\(1\\) tail is the same as getting \\(2\\) heads — read the frequency for \\(2\\) heads.",
+          "keyPoints": [
+            {
+              "text": "one tail",
+              "note": "With \\(3\\) coins, \\(1\\) tail means \\(2\\) heads, which occurred \\(120\\) times out of \\(300\\): \\(\\dfrac{120}{300} = \\dfrac{2}{5}\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 168\" width=\"100%\" height=\"auto\" style=\"max-width:320px;display:block;margin:0 auto\">\n    <rect x=\"20\" y=\"10\" width=\"240\" height=\"148\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.5\"/>\n    <rect x=\"20\" y=\"10\" width=\"240\" height=\"36\" fill=\"#e2e8f0\" fill-opacity=\"0.45\"/>\n    <line x1=\"160\" y1=\"10\" x2=\"160\" y2=\"158\" stroke=\"#334155\" stroke-width=\"1.3\"/>\n    <text x=\"90\" y=\"33\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Number of heads</text>\n    <text x=\"210\" y=\"33\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">f</text>\n  <line x1=\"20\" y1=\"46\" x2=\"260\" y2=\"46\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"90\" y=\"65\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><text x=\"210\" y=\"65\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">30</text><line x1=\"20\" y1=\"74\" x2=\"260\" y2=\"74\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"90\" y=\"93\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"210\" y=\"93\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">118</text><line x1=\"20\" y1=\"102\" x2=\"260\" y2=\"102\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"90\" y=\"121\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"210\" y=\"121\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">120</text><line x1=\"20\" y1=\"130\" x2=\"260\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"90\" y=\"149\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"210\" y=\"149\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">32</text></svg>"
+          }
+        },
+        {
+          "id": "nsghs2002-y10-pb-q4iii",
+          "type": "mc",
+          "stem": "Three coins are tossed \\(300\\) times and the number of heads obtained at each trial is recorded in the table. Calculate the experimental probability of obtaining at least one head.",
+          "options": [
+            "\\(\\dfrac{1}{10}\\)",
+            "\\(\\dfrac{9}{10}\\)",
+            "\\(\\dfrac{151}{300}\\)",
+            "\\(\\dfrac{7}{8}\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Use the complement: \"at least one head\" is everything except \\(0\\) heads. From the table, \\(0\\) heads occurred \\(30\\) times out of \\(300\\).",
+              "work": "\\(P(\\text{at least 1 head}) = 1 - P(\\text{0 heads}) = 1 - \\dfrac{30}{300}\\)"
+            },
+            {
+              "explain": "Simplify \\(1 - \\dfrac{1}{10}\\) (or directly sum \\(\\dfrac{118 + 120 + 32}{300} = \\dfrac{270}{300}\\)).",
+              "work": "\\(= 1 - \\dfrac{1}{10} = \\dfrac{9}{10}\\)"
+            }
+          ],
+          "hint": "Either subtract \\(P(\\text{0 heads}) = \\dfrac{30}{300}\\) from \\(1\\), or add the frequencies for \\(1\\), \\(2\\), and \\(3\\) heads.",
+          "keyPoints": [
+            {
+              "text": "at least one head",
+              "note": "Use the complement: \\(1 - \\dfrac{30}{300} = \\dfrac{270}{300} = \\dfrac{9}{10}\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 168\" width=\"100%\" height=\"auto\" style=\"max-width:320px;display:block;margin:0 auto\">\n    <rect x=\"20\" y=\"10\" width=\"240\" height=\"148\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.5\"/>\n    <rect x=\"20\" y=\"10\" width=\"240\" height=\"36\" fill=\"#e2e8f0\" fill-opacity=\"0.45\"/>\n    <line x1=\"160\" y1=\"10\" x2=\"160\" y2=\"158\" stroke=\"#334155\" stroke-width=\"1.3\"/>\n    <text x=\"90\" y=\"33\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Number of heads</text>\n    <text x=\"210\" y=\"33\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">f</text>\n  <line x1=\"20\" y1=\"46\" x2=\"260\" y2=\"46\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"90\" y=\"65\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><text x=\"210\" y=\"65\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">30</text><line x1=\"20\" y1=\"74\" x2=\"260\" y2=\"74\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"90\" y=\"93\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"210\" y=\"93\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">118</text><line x1=\"20\" y1=\"102\" x2=\"260\" y2=\"102\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"90\" y=\"121\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"210\" y=\"121\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">120</text><line x1=\"20\" y1=\"130\" x2=\"260\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"90\" y=\"149\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"210\" y=\"149\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">32</text></svg>"
+          }
         }
       ]
     },
@@ -5318,6 +5607,78 @@
               "work": "\\(\\dfrac{1}{6}\\)"
             }
           ]
+        },
+        {
+          "id": "nsghs2002-y10-pa-q3",
+          "type": "mc",
+          "stem": "A card is drawn at random from a standard pack of \\(52\\) playing cards. What is the probability of drawing a red card or an ace?",
+          "options": [
+            "\\(\\dfrac{2}{52}\\)",
+            "\\(\\dfrac{26}{52}\\)",
+            "\\(\\dfrac{28}{52}\\)",
+            "\\(\\dfrac{30}{52}\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Use the addition rule \\(P(R \\cup A) = P(R) + P(A) - P(R \\cap A)\\) because \\(2\\) aces (ace of hearts and ace of diamonds) are ALSO red cards.",
+              "work": "\\(n(\\text{red}) = 26, \\quad n(\\text{ace}) = 4, \\quad n(\\text{red ace}) = 2\\)\n\n\\(n(\\text{red or ace}) = 26 + 4 - 2 = 28\\)"
+            },
+            {
+              "explain": "Divide by \\(52\\) to find the probability.",
+              "work": "\\(P(\\text{red or ace}) = \\dfrac{28}{52}\\)"
+            }
+          ],
+          "hint": "Add the \\(26\\) red cards and \\(4\\) aces, then subtract the \\(2\\) red aces so you do not count them twice.",
+          "keyPoints": [
+            {
+              "text": "a red card or an ace",
+              "note": "Subtract the overlap (\\(2\\) red aces): \\(26 + 4 - 2 = 28\\) cards out of \\(52\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsghs2002-y10-pa-q4",
+          "type": "mc",
+          "stem": "A card is drawn at random from a standard pack of \\(52\\) playing cards. What is the probability of drawing neither a red card nor an ace?",
+          "options": [
+            "\\(\\dfrac{22}{52}\\)",
+            "\\(\\dfrac{24}{52}\\)",
+            "\\(\\dfrac{26}{52}\\)",
+            "\\(\\dfrac{48}{52}\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "First count how many cards ARE a red card or an ace: \\(26\\) red cards plus \\(2\\) black aces (ace of spades and ace of clubs) \\(= 28\\) cards.",
+              "work": "\\(n(\\text{red or ace}) = 26 + 4 - 2 = 28\\)"
+            },
+            {
+              "explain": "Subtract from \\(52\\) using the complementary event rule.",
+              "work": "\\(n(\\text{neither red nor ace}) = 52 - 28 = 24\\)\n\n\\(P(\\text{neither red nor ace}) = \\dfrac{24}{52}\\)"
+            }
+          ],
+          "hint": "Use the complement: subtract the number of cards that are red or an ace (\\(28\\)) from \\(52\\).",
+          "keyPoints": [
+            {
+              "text": "neither a red card nor an ace",
+              "note": "These are the \\(26\\) black cards minus the \\(2\\) black aces \\(= 24\\) cards out of \\(52\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          }
         }
       ]
     },
@@ -8277,6 +8638,81 @@
               "work": "\\(0.94\\)"
             }
           ]
+        },
+        {
+          "id": "nsghs2002-y10-pa-q8",
+          "type": "mc",
+          "stem": "In a game called cross-lotto, players arrange in a row \\(6\\) digits chosen (with replacement) from \\(\\{0, 1, 2, 3, 4, 5, 6, 7, 8, 9\\}\\). To decide the winner, six digits are drawn from a barrel (with replacement). What is the probability of a single entry being correct?",
+          "options": [
+            "\\(\\dfrac{1}{60}\\)",
+            "\\(\\dfrac{1}{10^6}\\)",
+            "\\(\\dfrac{1}{6^{10}}\\)",
+            "neither A, nor B, nor C"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "There are \\(10\\) digits from \\(0\\) to \\(9\\). Because each of the \\(6\\) digits is drawn with replacement, each draw is independent with probability \\(\\dfrac{1}{10}\\) of matching the player's digit in that position.",
+              "work": "\\(P(\\text{1 digit matches}) = \\dfrac{1}{10}\\)"
+            },
+            {
+              "explain": "Multiply the probabilities across all \\(6\\) independent positions.",
+              "work": "\\(P(\\text{all 6 match}) = \\left(\\dfrac{1}{10}\\right)^6 = \\dfrac{1}{10^6}\\)"
+            }
+          ],
+          "hint": "Each of the \\(6\\) positions has \\(10\\) independent choices, so multiply \\(\\dfrac{1}{10}\\) by itself \\(6\\) times.",
+          "keyPoints": [
+            {
+              "text": "\\(6\\) digits chosen (with replacement)",
+              "note": "There are \\(10\\) choices for each of the \\(6\\) positions, giving \\(10^6\\) possible rows and probability \\(\\dfrac{1}{10^6}\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsghs2002-y10-pa-q10",
+          "type": "mc",
+          "stem": "\\(X\\) and \\(Y\\) are independent events of the sample space \\(S\\) (each with non-zero probability). Which one of the following diagrams best illustrates the relationship between \\(X\\), \\(Y\\), and \\(S\\)?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Two events \\(X\\) and \\(Y\\) with non-zero probabilities are independent if \\(P(X \\cap Y) = P(X) \\times P(Y) > 0\\). This means \\(X\\) and \\(Y\\) MUST overlap so that both events can occur together.",
+              "work": "\\(P(X \\cap Y) = P(X) \\cdot P(Y) > 0 \\implies X \\cap Y \\neq \\emptyset\\)"
+            },
+            {
+              "explain": "Check the four Venn diagrams:\n• A and C show one event completely inside the other (subset).\n• D shows disjoint circles (\\(X \\cap Y = \\emptyset\\)), which represents MUTUALLY EXCLUSIVE events (NOT independent events!).\n• B shows two overlapping circles, which is the only diagram that can represent two independent events.",
+              "work": "\\(\\text{Diagram B (overlapping circles) illustrates independent events.}\\)"
+            }
+          ],
+          "hint": "Recall that independent events with non-zero probabilities satisfy \\(P(X \\cap Y) = P(X)P(Y) > 0\\) — do not confuse independent with mutually exclusive!",
+          "keyPoints": [
+            {
+              "text": "independent events",
+              "note": "Independent events must overlap (\\(P(X \\cap Y) = P(X)P(Y) > 0\\)); disjoint circles (D) show mutually exclusive events, not independent ones."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 225\" width=\"100%\" height=\"auto\" style=\"max-width:440px;display:block;margin:0 auto\">\n    \n    <text x=\"10\" y=\"22\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <rect x=\"26\" y=\"12\" width=\"150\" height=\"92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"162\" y=\"28\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">S</text>\n    \n      <circle cx=\"96\" cy=\"58\" r=\"34\" fill=\"#dbeafe\" fill-opacity=\"0.2\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <circle cx=\"102\" cy=\"60\" r=\"15\" fill=\"#fde68a\" fill-opacity=\"0.3\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <text x=\"72\" y=\"42\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">X</text>\n      <text x=\"102\" y=\"64\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Y</text>\n    \n  \n    \n    <text x=\"208\" y=\"22\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <rect x=\"224\" y=\"12\" width=\"150\" height=\"92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"360\" y=\"28\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">S</text>\n    \n      <circle cx=\"294\" cy=\"58\" r=\"34\" fill=\"#fde68a\" fill-opacity=\"0.2\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <circle cx=\"304\" cy=\"56\" r=\"14\" fill=\"#dbeafe\" fill-opacity=\"0.3\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <text x=\"272\" y=\"45\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Y</text>\n      <text x=\"304\" y=\"60\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">X</text>\n    \n  \n    \n    <text x=\"10\" y=\"132\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <rect x=\"26\" y=\"122\" width=\"150\" height=\"92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"162\" y=\"138\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">S</text>\n    \n      <circle cx=\"84\" cy=\"168\" r=\"32\" fill=\"#dbeafe\" fill-opacity=\"0.25\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <circle cx=\"122\" cy=\"170\" r=\"18\" fill=\"#fde68a\" fill-opacity=\"0.3\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <text x=\"64\" y=\"150\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">X</text>\n      <text x=\"128\" y=\"174\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Y</text>\n    \n  \n    \n    <text x=\"208\" y=\"132\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <rect x=\"224\" y=\"122\" width=\"150\" height=\"92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"360\" y=\"138\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">S</text>\n    \n      <circle cx=\"256\" cy=\"172\" r=\"15\" fill=\"#dbeafe\" fill-opacity=\"0.25\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <circle cx=\"320\" cy=\"168\" r=\"32\" fill=\"#fde68a\" fill-opacity=\"0.25\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <text x=\"256\" y=\"176\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">X</text>\n      <text x=\"296\" y=\"148\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Y</text>\n    \n  \n  </svg>"
+          }
         }
       ]
     },
@@ -10799,6 +11235,216 @@
           "meta": {
             "source": "North Sydney Boys High School 2006 Year 10 Yearly",
             "school": "North Sydney Boys High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsghs2002-y10-pa-q9",
+          "type": "mc",
+          "stem": "Two counters are drawn from a bag containing \\(2\\) purple, \\(3\\) blue, and \\(5\\) black counters. The probability of drawing two counters of the same colour is:",
+          "options": [
+            "\\(\\dfrac{14}{45}\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{19}{50}\\)",
+            "\\(\\dfrac{1}{45}\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "There are \\(2 + 3 + 5 = 10\\) counters in total. Drawing two counters is without replacement, so sum the probabilities of \\((\\text{purple, purple})\\), \\((\\text{blue, blue})\\), and \\((\\text{black, black})\\).",
+              "work": "\\(P(\\text{same colour}) = \\dfrac{2}{10} \\times \\dfrac{1}{9} + \\dfrac{3}{10} \\times \\dfrac{2}{9} + \\dfrac{5}{10} \\times \\dfrac{4}{9}\\)"
+            },
+            {
+              "explain": "Evaluate each term over the common denominator \\(90\\), sum, and simplify.",
+              "work": "\\(= \\dfrac{2 + 6 + 20}{90} = \\dfrac{28}{90} = \\dfrac{14}{45}\\)"
+            }
+          ],
+          "hint": "Add the probabilities of drawing two purple, two blue, or two black counters without replacement.",
+          "keyPoints": [
+            {
+              "text": "two counters of the same colour",
+              "note": "Without replacement: \\(\\dfrac{2}{10}\\cdot\\dfrac{1}{9} + \\dfrac{3}{10}\\cdot\\dfrac{2}{9} + \\dfrac{5}{10}\\cdot\\dfrac{4}{9} = \\dfrac{28}{90} = \\dfrac{14}{45}\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsghs2002-y10-pb-q5i",
+          "type": "review",
+          "manual": true,
+          "stem": "A bag containing \\(3\\) green marbles and \\(2\\) pink marbles has two marbles drawn from it at random without replacement. Draw a tree diagram to represent this information and showing all possible outcomes.",
+          "answer": "A two-stage probability tree without replacement: 1st draw has branches \\(G\\) (\\(\\dfrac{3}{5}\\)) and \\(P\\) (\\(\\dfrac{2}{5}\\)). From \\(G\\), 2nd draw has \\(G\\) (\\(\\dfrac{2}{4}\\)) and \\(P\\) (\\(\\dfrac{2}{4}\\)); from \\(P\\), 2nd draw has \\(G\\) (\\(\\dfrac{3}{4}\\)) and \\(P\\) (\\(\\dfrac{1}{4}\\)). Outcomes: \\(GG\\) (\\(\\dfrac{6}{20}\\)), \\(GP\\) (\\(\\dfrac{6}{20}\\)), \\(PG\\) (\\(\\dfrac{6}{20}\\)), \\(PP\\) (\\(\\dfrac{2}{20}\\)).",
+          "steps": [
+            {
+              "explain": "Draw the first stage with \\(5\\) marbles total: \\(P(G) = \\dfrac{3}{5}\\) and \\(P(P) = \\dfrac{2}{5}\\). Because sampling is WITHOUT replacement, only \\(4\\) marbles remain for the second draw.",
+              "work": "\\(\\text{After } G: 2G,\\ 2P \\text{ left}; \\qquad \\text{After } P: 3G,\\ 1P \\text{ left}\\)"
+            },
+            {
+              "explain": "Draw the second-stage branches with probabilities out of \\(4\\), and list all four outcomes \\(GG, GP, PG, PP\\) along with their product probabilities.",
+              "work": "\\(P(GG) = \\dfrac{6}{20},\\ P(GP) = \\dfrac{6}{20},\\ P(PG) = \\dfrac{6}{20},\\ P(PP) = \\dfrac{2}{20}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 215\" width=\"100%\" height=\"auto\" style=\"max-width:440px;display:block;margin:0 auto\">\n    <!-- 1st draw branches from (28, 108) to (155, 58) G and (155, 158) P -->\n    <line x1=\"28\" y1=\"108\" x2=\"150\" y2=\"58\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n    <line x1=\"28\" y1=\"108\" x2=\"150\" y2=\"158\" stroke=\"#db2777\" stroke-width=\"2\"/>\n    <text x=\"84\" y=\"74\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">3/5</text>\n    <text x=\"84\" y=\"150\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#be185d\" text-anchor=\"middle\">2/5</text>\n    <text x=\"160\" y=\"62\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\">G</text>\n    <text x=\"160\" y=\"162\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#be185d\">P</text>\n    <!-- 2nd draw from G(175, 58) -->\n    <line x1=\"178\" y1=\"58\" x2=\"290\" y2=\"30\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n    <line x1=\"178\" y1=\"58\" x2=\"290\" y2=\"86\" stroke=\"#db2777\" stroke-width=\"1.8\"/>\n    <text x=\"234\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">2/4</text>\n    <text x=\"234\" y=\"84\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#be185d\" text-anchor=\"middle\">2/4</text>\n    <!-- 2nd draw from P(175, 158) -->\n    <line x1=\"178\" y1=\"158\" x2=\"290\" y2=\"130\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n    <line x1=\"178\" y1=\"158\" x2=\"290\" y2=\"186\" stroke=\"#db2777\" stroke-width=\"1.8\"/>\n    <text x=\"234\" y=\"137\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">3/4</text>\n    <text x=\"234\" y=\"184\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#be185d\" text-anchor=\"middle\">1/4</text>\n    <!-- Outcomes -->\n    <text x=\"302\" y=\"34\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">G  →  GG (6/20)</text>\n    <text x=\"302\" y=\"90\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">P  →  GP (6/20)</text>\n    <text x=\"302\" y=\"134\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">G  →  PG (6/20)</text>\n    <text x=\"302\" y=\"190\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">P  →  PP (2/20)</text>\n  </svg>"
+              }
+            }
+          ],
+          "hint": "Make two stages: probabilities out of \\(5\\) on the first draw, and out of \\(4\\) on the second draw (decreasing the count of whichever colour was drawn first).",
+          "keyPoints": [
+            {
+              "text": "without replacement",
+              "note": "On the second draw, total marbles drop from \\(5\\) to \\(4\\), and the count of the first-drawn colour decreases by \\(1\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsghs2002-y10-pb-q5iia",
+          "type": "mc",
+          "stem": "A bag containing \\(3\\) green marbles and \\(2\\) pink marbles has two marbles drawn from it at random without replacement. Find the probability of obtaining \\(2\\) pink marbles.",
+          "options": [
+            "\\(\\dfrac{4}{25}\\)",
+            "\\(\\dfrac{1}{5}\\)",
+            "\\(\\dfrac{1}{10}\\)",
+            "\\(\\dfrac{3}{10}\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Multiply along the \\(P \\to P\\) branch of the without-replacement tree diagram.",
+              "work": "\\(P(PP) = \\dfrac{2}{5} \\times \\dfrac{1}{4} = \\dfrac{2}{20} = \\dfrac{1}{10}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 215\" width=\"100%\" height=\"auto\" style=\"max-width:440px;display:block;margin:0 auto\">\n    <!-- 1st draw branches from (28, 108) to (155, 58) G and (155, 158) P -->\n    <line x1=\"28\" y1=\"108\" x2=\"150\" y2=\"58\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n    <line x1=\"28\" y1=\"108\" x2=\"150\" y2=\"158\" stroke=\"#db2777\" stroke-width=\"2\"/>\n    <text x=\"84\" y=\"74\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">3/5</text>\n    <text x=\"84\" y=\"150\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#be185d\" text-anchor=\"middle\">2/5</text>\n    <text x=\"160\" y=\"62\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\">G</text>\n    <text x=\"160\" y=\"162\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#be185d\">P</text>\n    <!-- 2nd draw from G(175, 58) -->\n    <line x1=\"178\" y1=\"58\" x2=\"290\" y2=\"30\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n    <line x1=\"178\" y1=\"58\" x2=\"290\" y2=\"86\" stroke=\"#db2777\" stroke-width=\"1.8\"/>\n    <text x=\"234\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">2/4</text>\n    <text x=\"234\" y=\"84\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#be185d\" text-anchor=\"middle\">2/4</text>\n    <!-- 2nd draw from P(175, 158) -->\n    <line x1=\"178\" y1=\"158\" x2=\"290\" y2=\"130\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n    <line x1=\"178\" y1=\"158\" x2=\"290\" y2=\"186\" stroke=\"#db2777\" stroke-width=\"1.8\"/>\n    <text x=\"234\" y=\"137\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">3/4</text>\n    <text x=\"234\" y=\"184\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#be185d\" text-anchor=\"middle\">1/4</text>\n    <!-- Outcomes -->\n    <text x=\"302\" y=\"34\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">G  →  GG (6/20)</text>\n    <text x=\"302\" y=\"90\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">P  →  GP (6/20)</text>\n    <text x=\"302\" y=\"134\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">G  →  PG (6/20)</text>\n    <text x=\"302\" y=\"190\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">P  →  PP (2/20)</text>\n  </svg>"
+              }
+            }
+          ],
+          "hint": "Multiply \\(P(\\text{1st pink}) = \\dfrac{2}{5}\\) by \\(P(\\text{2nd pink} \\mid \\text{1st pink}) = \\dfrac{1}{4}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(2\\) pink marbles",
+              "note": "Without replacement: \\(\\dfrac{2}{5} \\times \\dfrac{1}{4} = \\dfrac{2}{20} = \\dfrac{1}{10}\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsghs2002-y10-pb-q5iib",
+          "type": "mc",
+          "stem": "A bag containing \\(3\\) green marbles and \\(2\\) pink marbles has two marbles drawn from it at random without replacement. Find the probability of obtaining a green marble followed by a pink marble.",
+          "options": [
+            "\\(\\dfrac{3}{5}\\)",
+            "\\(\\dfrac{6}{25}\\)",
+            "\\(\\dfrac{1}{10}\\)",
+            "\\(\\dfrac{3}{10}\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "\"Green followed by pink\" specifies the exact order \\(G\\) first, then \\(P\\) second. Multiply along the \\(G \\to P\\) branch.",
+              "work": "\\(P(GP) = \\dfrac{3}{5} \\times \\dfrac{2}{4} = \\dfrac{6}{20} = \\dfrac{3}{10}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 215\" width=\"100%\" height=\"auto\" style=\"max-width:440px;display:block;margin:0 auto\">\n    <!-- 1st draw branches from (28, 108) to (155, 58) G and (155, 158) P -->\n    <line x1=\"28\" y1=\"108\" x2=\"150\" y2=\"58\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n    <line x1=\"28\" y1=\"108\" x2=\"150\" y2=\"158\" stroke=\"#db2777\" stroke-width=\"2\"/>\n    <text x=\"84\" y=\"74\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">3/5</text>\n    <text x=\"84\" y=\"150\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#be185d\" text-anchor=\"middle\">2/5</text>\n    <text x=\"160\" y=\"62\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\">G</text>\n    <text x=\"160\" y=\"162\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#be185d\">P</text>\n    <!-- 2nd draw from G(175, 58) -->\n    <line x1=\"178\" y1=\"58\" x2=\"290\" y2=\"30\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n    <line x1=\"178\" y1=\"58\" x2=\"290\" y2=\"86\" stroke=\"#db2777\" stroke-width=\"1.8\"/>\n    <text x=\"234\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">2/4</text>\n    <text x=\"234\" y=\"84\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#be185d\" text-anchor=\"middle\">2/4</text>\n    <!-- 2nd draw from P(175, 158) -->\n    <line x1=\"178\" y1=\"158\" x2=\"290\" y2=\"130\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n    <line x1=\"178\" y1=\"158\" x2=\"290\" y2=\"186\" stroke=\"#db2777\" stroke-width=\"1.8\"/>\n    <text x=\"234\" y=\"137\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">3/4</text>\n    <text x=\"234\" y=\"184\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#be185d\" text-anchor=\"middle\">1/4</text>\n    <!-- Outcomes -->\n    <text x=\"302\" y=\"34\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">G  →  GG (6/20)</text>\n    <text x=\"302\" y=\"90\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">P  →  GP (6/20)</text>\n    <text x=\"302\" y=\"134\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">G  →  PG (6/20)</text>\n    <text x=\"302\" y=\"190\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">P  →  PP (2/20)</text>\n  </svg>"
+              }
+            }
+          ],
+          "hint": "Follow the single ordered branch \\(G \\to P\\): \\(\\dfrac{3}{5} \\times \\dfrac{2}{4}\\).",
+          "keyPoints": [
+            {
+              "text": "green marble followed by a pink marble",
+              "note": "\"Followed by\" means order matters: only count \\(GP\\), giving \\(\\dfrac{3}{5} \\times \\dfrac{2}{4} = \\dfrac{3}{10}\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsghs2002-y10-pb-q5iic",
+          "type": "mc",
+          "stem": "A bag containing \\(3\\) green marbles and \\(2\\) pink marbles has two marbles drawn from it at random without replacement. Find the probability of obtaining no pink marbles.",
+          "options": [
+            "\\(\\dfrac{3}{10}\\)",
+            "\\(\\dfrac{9}{25}\\)",
+            "\\(\\dfrac{9}{10}\\)",
+            "\\(\\dfrac{3}{5}\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Obtaining no pink marbles means BOTH marbles drawn must be green (\\(GG\\)). Multiply along the \\(G \\to G\\) branch.",
+              "work": "\\(P(\\text{no pink}) = P(GG) = \\dfrac{3}{5} \\times \\dfrac{2}{4} = \\dfrac{6}{20} = \\dfrac{3}{10}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 215\" width=\"100%\" height=\"auto\" style=\"max-width:440px;display:block;margin:0 auto\">\n    <!-- 1st draw branches from (28, 108) to (155, 58) G and (155, 158) P -->\n    <line x1=\"28\" y1=\"108\" x2=\"150\" y2=\"58\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n    <line x1=\"28\" y1=\"108\" x2=\"150\" y2=\"158\" stroke=\"#db2777\" stroke-width=\"2\"/>\n    <text x=\"84\" y=\"74\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">3/5</text>\n    <text x=\"84\" y=\"150\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#be185d\" text-anchor=\"middle\">2/5</text>\n    <text x=\"160\" y=\"62\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\">G</text>\n    <text x=\"160\" y=\"162\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#be185d\">P</text>\n    <!-- 2nd draw from G(175, 58) -->\n    <line x1=\"178\" y1=\"58\" x2=\"290\" y2=\"30\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n    <line x1=\"178\" y1=\"58\" x2=\"290\" y2=\"86\" stroke=\"#db2777\" stroke-width=\"1.8\"/>\n    <text x=\"234\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">2/4</text>\n    <text x=\"234\" y=\"84\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#be185d\" text-anchor=\"middle\">2/4</text>\n    <!-- 2nd draw from P(175, 158) -->\n    <line x1=\"178\" y1=\"158\" x2=\"290\" y2=\"130\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n    <line x1=\"178\" y1=\"158\" x2=\"290\" y2=\"186\" stroke=\"#db2777\" stroke-width=\"1.8\"/>\n    <text x=\"234\" y=\"137\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">3/4</text>\n    <text x=\"234\" y=\"184\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#be185d\" text-anchor=\"middle\">1/4</text>\n    <!-- Outcomes -->\n    <text x=\"302\" y=\"34\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">G  →  GG (6/20)</text>\n    <text x=\"302\" y=\"90\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">P  →  GP (6/20)</text>\n    <text x=\"302\" y=\"134\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">G  →  PG (6/20)</text>\n    <text x=\"302\" y=\"190\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">P  →  PP (2/20)</text>\n  </svg>"
+              }
+            }
+          ],
+          "hint": "\"No pink marbles\" means both marbles are green — multiply along the \\(G \\to G\\) branch.",
+          "keyPoints": [
+            {
+              "text": "no pink marbles",
+              "note": "No pink means \\(GG\\): \\(\\dfrac{3}{5} \\times \\dfrac{2}{4} = \\dfrac{6}{20} = \\dfrac{3}{10}\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsghs2002-y10-pb-q5iid",
+          "type": "mc",
+          "stem": "A bag containing \\(3\\) green marbles and \\(2\\) pink marbles has two marbles drawn from it at random without replacement. Find the probability of obtaining a green and a pink marble.",
+          "options": [
+            "\\(\\dfrac{3}{10}\\)",
+            "\\(\\dfrac{3}{5}\\)",
+            "\\(\\dfrac{12}{25}\\)",
+            "\\(\\dfrac{2}{5}\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "\"A green and a pink marble\" (in EITHER order) includes both \\(GP\\) and \\(PG\\). Add the probabilities of both branches.",
+              "work": "\\(P(GP) = \\dfrac{3}{5} \\times \\dfrac{2}{4} = \\dfrac{6}{20}\\)\n\n\\(P(PG) = \\dfrac{2}{5} \\times \\dfrac{3}{4} = \\dfrac{6}{20}\\)\n\n\\(P(\\text{one green and one pink}) = \\dfrac{6}{20} + \\dfrac{6}{20} = \\dfrac{12}{20} = \\dfrac{3}{5}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 215\" width=\"100%\" height=\"auto\" style=\"max-width:440px;display:block;margin:0 auto\">\n    <!-- 1st draw branches from (28, 108) to (155, 58) G and (155, 158) P -->\n    <line x1=\"28\" y1=\"108\" x2=\"150\" y2=\"58\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n    <line x1=\"28\" y1=\"108\" x2=\"150\" y2=\"158\" stroke=\"#db2777\" stroke-width=\"2\"/>\n    <text x=\"84\" y=\"74\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">3/5</text>\n    <text x=\"84\" y=\"150\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#be185d\" text-anchor=\"middle\">2/5</text>\n    <text x=\"160\" y=\"62\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\">G</text>\n    <text x=\"160\" y=\"162\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#be185d\">P</text>\n    <!-- 2nd draw from G(175, 58) -->\n    <line x1=\"178\" y1=\"58\" x2=\"290\" y2=\"30\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n    <line x1=\"178\" y1=\"58\" x2=\"290\" y2=\"86\" stroke=\"#db2777\" stroke-width=\"1.8\"/>\n    <text x=\"234\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">2/4</text>\n    <text x=\"234\" y=\"84\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#be185d\" text-anchor=\"middle\">2/4</text>\n    <!-- 2nd draw from P(175, 158) -->\n    <line x1=\"178\" y1=\"158\" x2=\"290\" y2=\"130\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n    <line x1=\"178\" y1=\"158\" x2=\"290\" y2=\"186\" stroke=\"#db2777\" stroke-width=\"1.8\"/>\n    <text x=\"234\" y=\"137\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">3/4</text>\n    <text x=\"234\" y=\"184\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#be185d\" text-anchor=\"middle\">1/4</text>\n    <!-- Outcomes -->\n    <text x=\"302\" y=\"34\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">G  →  GG (6/20)</text>\n    <text x=\"302\" y=\"90\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">P  →  GP (6/20)</text>\n    <text x=\"302\" y=\"134\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">G  →  PG (6/20)</text>\n    <text x=\"302\" y=\"190\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">P  →  PP (2/20)</text>\n  </svg>"
+              }
+            }
+          ],
+          "hint": "Order is not specified here, so add the probabilities of BOTH \\(GP\\) and \\(PG\\).",
+          "keyPoints": [
+            {
+              "text": "a green and a pink marble",
+              "note": "Include BOTH orders (\\(GP\\) and \\(PG\\)): \\(\\dfrac{6}{20} + \\dfrac{6}{20} = \\dfrac{12}{20} = \\dfrac{3}{5}\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
             "year": 10
           }
         }

@@ -6919,6 +6919,84 @@
             "school": "North Sydney Boys High School",
             "year": 10
           }
+        },
+        {
+          "id": "nsghs2002-y10-pa-q14",
+          "type": "mc",
+          "stem": "Which one of the following graphs could represent the relationship between \\(x\\) and \\(y\\), where \\(xy = k\\) and \\(k\\) is a constant?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Rewrite \\(xy = k\\) as \\(y = \\dfrac{k}{x}\\). This is the equation of a rectangular hyperbola with the \\(x\\)- and \\(y\\)-axes as asymptotes.",
+              "work": "\\(xy = k \\iff y = \\dfrac{k}{x} \\text{ (rectangular hyperbola)}\\)"
+            },
+            {
+              "explain": "Graph B shows the two opposite branches of a rectangular hyperbola approaching both axes asymptotically.",
+              "work": "\\(\\text{Correct graph: B}\\)"
+            }
+          ],
+          "hint": "Rearrange \\(xy = k\\) to \\(y = \\dfrac{k}{x}\\) and recognise the shape of a rectangular hyperbola.",
+          "keyPoints": [
+            {
+              "text": "\\(xy = k\\)",
+              "note": "\\(y = \\dfrac{k}{x}\\) is a rectangular hyperbola with two branches approaching the axes (Graph B)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 45,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 235\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\">\n    <defs><marker id=\"ar14\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/></marker></defs>\n    \n    <text x=\"20\" y=\"22\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <line x1=\"31\" y1=\"66\" x2=\"141\" y2=\"66\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#ar14)\"/>\n    <line x1=\"86\" y1=\"114\" x2=\"86\" y2=\"18\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#ar14)\"/>\n    <text x=\"146\" y=\"70\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\" fill=\"#334155\">x</text>\n    <text x=\"86\" y=\"14\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\" fill=\"#334155\" text-anchor=\"middle\">y</text>\n    <line x1=\"42\" y1=\"74\" x2=\"128\" y2=\"28\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  \n    \n    <text x=\"190\" y=\"22\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <line x1=\"201\" y1=\"66\" x2=\"311\" y2=\"66\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#ar14)\"/>\n    <line x1=\"256\" y1=\"114\" x2=\"256\" y2=\"18\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#ar14)\"/>\n    <text x=\"316\" y=\"70\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\" fill=\"#334155\">x</text>\n    <text x=\"256\" y=\"14\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\" fill=\"#334155\" text-anchor=\"middle\">y</text>\n    <path d=\"M 212,24 Q 256,108 300,24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  \n    \n    <text x=\"20\" y=\"134\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <line x1=\"31\" y1=\"178\" x2=\"141\" y2=\"178\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#ar14)\"/>\n    <line x1=\"86\" y1=\"226\" x2=\"86\" y2=\"130\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#ar14)\"/>\n    <text x=\"146\" y=\"182\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\" fill=\"#334155\">x</text>\n    <text x=\"86\" y=\"126\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\" fill=\"#334155\" text-anchor=\"middle\">y</text>\n    <path d=\"M 92,134 Q 95,172 136,174\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 36,182 Q 77,184 80,222\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  \n    \n    <text x=\"190\" y=\"134\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <line x1=\"201\" y1=\"178\" x2=\"311\" y2=\"178\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#ar14)\"/>\n    <line x1=\"256\" y1=\"226\" x2=\"256\" y2=\"130\" stroke=\"#475569\" stroke-width=\"1.3\" marker-end=\"url(#ar14)\"/>\n    <text x=\"316\" y=\"182\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\" fill=\"#334155\">x</text>\n    <text x=\"256\" y=\"126\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\" fill=\"#334155\" text-anchor=\"middle\">y</text>\n    <line x1=\"218\" y1=\"216\" x2=\"294\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  \n  </svg>"
+          }
+        },
+        {
+          "id": "nsghs2002-y10-pb-q2i",
+          "type": "mc",
+          "stem": "By completing a table of values or otherwise, determine the equation for the graph shown below.",
+          "options": [
+            "\\(y = \\dfrac{4}{x}\\)",
+            "\\(y = 8 - x\\)",
+            "\\(xy = 8\\)",
+            "\\(y = 8x\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Read the plotted points from the graph: \\((1, 8),\\ (2, 4),\\ (4, 2),\\ (8, 1)\\).",
+              "work": "\\(1 \\times 8 = 8, \\quad 2 \\times 4 = 8, \\quad 4 \\times 2 = 8, \\quad 8 \\times 1 = 8\\)"
+            },
+            {
+              "explain": "Since the product \\(xy\\) is constantly \\(8\\) (and the curve is a rectangular hyperbola), the equation is \\(xy = 8\\) (or \\(y = \\dfrac{8}{x}\\)).",
+              "work": "\\(xy = 8\\)"
+            }
+          ],
+          "hint": "List the coordinates \\((1, 8), (2, 4), (4, 2), (8, 1)\\) and check the product \\(x \\times y\\) for each point.",
+          "keyPoints": [
+            {
+              "text": "determine the equation",
+              "note": "Every marked point has \\(xy = 8\\), so the hyperbola has equation \\(xy = 8\\) (equivalently \\(y = \\dfrac{8}{x}\\))."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 205\" width=\"100%\" height=\"auto\" style=\"max-width:330px;display:block;margin:0 auto\">\n    <defs><marker id=\"arpb21\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/></marker></defs>\n    <line x1=\"35\" y1=\"180\" x2=\"270\" y2=\"180\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#arpb21)\"/>\n    <line x1=\"45\" y1=\"190\" x2=\"45\" y2=\"16\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#arpb21)\"/>\n    <path d=\"M 65.4 20.0 L 69.3 45.9 L 73.3 64.6 L 77.2 78.7 L 81.1 89.7 L 85.1 98.6 L 89.0 105.8 L 93.0 111.9 L 96.9 117.1 L 100.8 121.5 L 104.8 125.4 L 108.7 128.8 L 112.6 131.7 L 116.6 134.4 L 120.5 136.8 L 124.4 138.9 L 128.4 140.9 L 132.3 142.6 L 136.2 144.2 L 140.2 145.7 L 144.1 147.1 L 148.1 148.3 L 152.0 149.5 L 155.9 150.6 L 159.9 151.6 L 163.8 152.5 L 167.7 153.4 L 171.7 154.2 L 175.6 155.0 L 179.5 155.7 L 183.5 156.4 L 187.4 157.1 L 191.4 157.7 L 195.3 158.3 L 199.2 158.8 L 203.2 159.4 L 207.1 159.9 L 211.0 160.3 L 215.0 160.8 L 218.9 161.2 L 222.8 161.6 L 226.8 162.0 L 230.7 162.4 L 234.6 162.8 L 238.6 163.1 L 242.5 163.5 L 246.5 163.8 L 250.4 164.1 L 254.3 164.4 L 258.3 164.7 L 262.2 165.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.1\"/>\n    <circle cx=\"69\" cy=\"44\" r=\"3.5\" fill=\"#1e293b\"/>\n      <text x=\"69\" y=\"196\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">1</text>\n      <text x=\"37\" y=\"48\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"end\">8</text><circle cx=\"93\" cy=\"112\" r=\"3.5\" fill=\"#1e293b\"/>\n      <text x=\"93\" y=\"196\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">2</text>\n      <text x=\"37\" y=\"116\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"end\">4</text><circle cx=\"141\" cy=\"146\" r=\"3.5\" fill=\"#1e293b\"/>\n      <text x=\"141\" y=\"196\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">4</text>\n      <text x=\"37\" y=\"150\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"end\">2</text><circle cx=\"237\" cy=\"163\" r=\"3.5\" fill=\"#1e293b\"/>\n      <text x=\"237\" y=\"196\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">8</text>\n      <text x=\"37\" y=\"167\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"end\">1</text>\n    <text x=\"276\" y=\"184\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">x</text>\n    <text x=\"45\" y=\"11\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">y</text>\n  </svg>"
+          }
         }
       ]
     },

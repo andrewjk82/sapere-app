@@ -5755,6 +5755,45 @@
             "school": "North Sydney Boys High School",
             "year": 10
           }
+        },
+        {
+          "id": "nsghs2002-y10-pb-q2ii",
+          "type": "mc",
+          "stem": "By completing a table of values or otherwise, determine the equation for the graph shown below.",
+          "options": [
+            "\\(y = 2 \\cdot 3^x\\)",
+            "\\(y = 3x + 3\\)",
+            "\\(y = 2^x + 2\\)",
+            "\\(y = 3 \\cdot 2^x\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Read the three labelled points on the exponential curve: \\(\\left(-1, \\dfrac{3}{2}\\right)\\), \\((0, 3)\\), and \\((1, 6)\\).",
+              "work": "\\(x = -1 \\to \\dfrac{3}{2}, \\quad x = 0 \\to 3, \\quad x = 1 \\to 6\\)"
+            },
+            {
+              "explain": "Notice that each time \\(x\\) increases by \\(1\\), \\(y\\) DOUBLES (ratio \\(\\dfrac{6}{3} = 2\\)), so the base is \\(2\\). Since the \\(y\\)-intercept at \\(x = 0\\) is \\(3\\), the equation is \\(y = 3 \\cdot 2^x\\).",
+              "work": "\\(y = a \\cdot b^x: \\quad a = y(0) = 3,\\ b = \\dfrac{6}{3} = 2 \\implies y = 3 \\cdot 2^x\\)"
+            }
+          ],
+          "hint": "For an exponential \\(y = a \\cdot b^x\\), \\(a\\) is the \\(y\\)-intercept (at \\(x = 0\\)) and \\(b\\) is the multiplying factor as \\(x\\) increases by \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "determine the equation",
+              "note": "\\(y\\)-intercept is \\(3\\) and \\(y\\) doubles when \\(x\\) increases by \\(1\\), giving \\(y = 3 \\cdot 2^x\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 200\" width=\"100%\" height=\"auto\" style=\"max-width:330px;display:block;margin:0 auto\">\n    <defs><marker id=\"arpb22\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/></marker></defs>\n    <line x1=\"20\" y1=\"175\" x2=\"270\" y2=\"175\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#arpb22)\"/>\n    <line x1=\"130\" y1=\"190\" x2=\"130\" y2=\"16\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#arpb22)\"/>\n    <path d=\"M 26.0 153.2 L 29.8 152.3 L 33.5 151.4 L 37.3 150.4 L 41.1 149.4 L 44.8 148.4 L 48.6 147.3 L 52.4 146.2 L 56.2 145.0 L 59.9 143.7 L 63.7 142.5 L 67.5 141.1 L 71.2 139.7 L 75.0 138.3 L 78.8 136.8 L 82.5 135.2 L 86.3 133.6 L 90.1 131.9 L 93.9 130.1 L 97.6 128.3 L 101.4 126.3 L 105.2 124.4 L 108.9 122.3 L 112.7 120.1 L 116.5 117.9 L 120.2 115.5 L 124.0 113.1 L 127.8 110.5 L 131.6 107.9 L 135.3 105.1 L 139.1 102.3 L 142.9 99.3 L 146.6 96.2 L 150.4 93.0 L 154.2 89.6 L 157.9 86.1 L 161.7 82.4 L 165.5 78.6 L 169.3 74.7 L 173.0 70.6 L 176.8 66.3 L 180.6 61.8 L 184.3 57.2 L 188.1 52.4 L 191.9 47.3 L 195.6 42.1 L 199.4 36.6 L 203.2 31.0 L 207.0 25.0 L 210.7 18.9 L 214.5 12.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.1\"/>\n    <circle cx=\"65\" cy=\"142\" r=\"3.5\" fill=\"#1e293b\"/>\n    <text x=\"65\" y=\"191\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">−1</text>\n    <text x=\"122\" y=\"146\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"end\">1½</text>\n    <circle cx=\"130\" cy=\"109\" r=\"3.5\" fill=\"#1e293b\"/>\n    <text x=\"122\" y=\"113\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"end\">3</text>\n    <circle cx=\"195\" cy=\"43\" r=\"3.5\" fill=\"#1e293b\"/>\n    <text x=\"195\" y=\"191\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">1</text>\n    <text x=\"122\" y=\"47\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"end\">6</text>\n    <text x=\"276\" y=\"179\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">x</text>\n    <text x=\"130\" y=\"11\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">y</text>\n  </svg>"
+          }
         }
       ]
     },

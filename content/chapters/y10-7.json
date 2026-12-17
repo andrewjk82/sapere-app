@@ -6537,6 +6537,88 @@
             "school": "Northern Beaches Christian School",
             "year": 10
           }
+        },
+        {
+          "id": "nsghs2002-y10-pa-q22",
+          "type": "mc",
+          "stem": "For \\(1 \\le x \\le 6\\), \\(x\\) an integer, the function whose rule is illustrated in the table is \\(y =\\)",
+          "options": [
+            "\\(3x^2\\)",
+            "\\(x^2 + 6x - 5\\)",
+            "\\(x^3 + 2x - 1\\)",
+            "\\(3x^2 - 1\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Test \\(x = 1\\) (\\(y = 2\\)) in all four options: A gives \\(3\\) (no), B gives \\(2\\), C gives \\(2\\), D gives \\(2\\).",
+              "work": "\\(x = 1: \\text{ A} = 3,\\ \\text{B} = 2,\\ \\text{C} = 2,\\ \\text{D} = 2\\)"
+            },
+            {
+              "explain": "Test \\(x = 2\\) (\\(y = 11\\)) in B, C, and D, then verify \\(x = 3\\) (\\(y = 26\\)) and \\(x = 6\\) (\\(y = 107\\)) in D.",
+              "work": "\\(x = 2: \\text{ B} = 4 + 12 - 5 = 11,\\ \\text{C} = 8 + 4 - 1 = 11,\\ \\text{D} = 3(4) - 1 = 11\\)\n\n\\(x = 3: \\text{ B} = 22 \\neq 26,\\ \\text{C} = 32 \\neq 26,\\ \\text{D} = 3(9) - 1 = 26 \\checkmark\\)\n\n\\(x = 6: \\text{ D} = 3(36) - 1 = 107 \\checkmark\\)"
+            }
+          ],
+          "hint": "Substitute \\(x = 1, 2, 3\\) from the table into each option to eliminate the wrong rules.",
+          "keyPoints": [
+            {
+              "text": "function whose rule is illustrated",
+              "note": "Testing \\(x = 3\\) (\\(y = 26\\)) separates \\(3x^2 - 1\\) from the other options that also match \\(x = 1, 2\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 294 72\" width=\"100%\" height=\"auto\" style=\"max-width:340px;display:block;margin:0 auto\"><rect x=\"14\" y=\"10\" width=\"266\" height=\"52\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.4\"/><line x1=\"14\" y1=\"36\" x2=\"280\" y2=\"36\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"52\" y1=\"10\" x2=\"52\" y2=\"62\" stroke=\"#334155\" stroke-width=\"1.1\"/><line x1=\"90\" y1=\"10\" x2=\"90\" y2=\"62\" stroke=\"#334155\" stroke-width=\"1.1\"/><line x1=\"128\" y1=\"10\" x2=\"128\" y2=\"62\" stroke=\"#334155\" stroke-width=\"1.1\"/><line x1=\"166\" y1=\"10\" x2=\"166\" y2=\"62\" stroke=\"#334155\" stroke-width=\"1.1\"/><line x1=\"204\" y1=\"10\" x2=\"204\" y2=\"62\" stroke=\"#334155\" stroke-width=\"1.1\"/><line x1=\"242\" y1=\"10\" x2=\"242\" y2=\"62\" stroke=\"#334155\" stroke-width=\"1.1\"/><text x=\"33\" y=\"28\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">x</text><text x=\"33\" y=\"54\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#1e293b\" text-anchor=\"middle\">y</text><text x=\"71\" y=\"28\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"71\" y=\"54\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"109\" y=\"28\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"109\" y=\"54\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">11</text><text x=\"147\" y=\"28\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"147\" y=\"54\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">26</text><text x=\"185\" y=\"28\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"185\" y=\"54\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">47</text><text x=\"223\" y=\"28\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"223\" y=\"54\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">74</text><text x=\"261\" y=\"28\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"261\" y=\"54\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">107</text></svg>"
+          }
+        },
+        {
+          "id": "nsghs2002-y10-pb-q2iii",
+          "type": "mc",
+          "stem": "By completing a table of values or otherwise, determine the equation for the parabola shown below.",
+          "options": [
+            "\\(y = 2(x - 1)^2 + 1\\)",
+            "\\(y = (x - 1)^2 + 1\\)",
+            "\\(y = 2(x + 1)^2 + 1\\)",
+            "\\(y = (x - 1)^2 + 3\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Read the vertex from the graph: the minimum turning point is at \\((h, k) = (1, 1)\\), so the parabola has vertex form \\(y = a(x - 1)^2 + 1\\).",
+              "work": "\\(y = a(x - 1)^2 + 1\\)"
+            },
+            {
+              "explain": "Substitute another point on the parabola, such as \\((0, 3)\\) (or \\((2, 3)\\)), to find the stretch factor \\(a\\).",
+              "work": "\\(3 = a(0 - 1)^2 + 1 \\implies 3 = a + 1 \\implies a = 2\\)"
+            },
+            {
+              "explain": "Verify with \\((3, 9)\\): \\(2(3 - 1)^2 + 1 = 2(4) + 1 = 9\\). Thus \\(y = 2(x - 1)^2 + 1\\) (or expanded: \\(y = 2x^2 - 4x + 3\\)).",
+              "work": "\\(y = 2(x - 1)^2 + 1 = 2x^2 - 4x + 3\\)"
+            }
+          ],
+          "hint": "Use vertex form \\(y = a(x - h)^2 + k\\) with vertex \\((1, 1)\\), then substitute \\((0, 3)\\) to solve for \\(a\\).",
+          "keyPoints": [
+            {
+              "text": "equation for the parabola",
+              "note": "With vertex \\((1, 1)\\), write \\(y = a(x - 1)^2 + 1\\) and substitute \\((0, 3)\\) to get \\(a = 2\\)."
+            }
+          ],
+          "difficulty": "hard",
+          "timeLimit": 90,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 210\" width=\"100%\" height=\"auto\" style=\"max-width:340px;display:block;margin:0 auto\">\n    <defs><marker id=\"arpb23\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/></marker></defs>\n    <line x1=\"25\" y1=\"185\" x2=\"285\" y2=\"185\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#arpb23)\"/>\n    <line x1=\"75\" y1=\"198\" x2=\"75\" y2=\"16\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#arpb23)\"/>\n    <path d=\"M 43.8 87.1 L 47.1 93.5 L 50.5 99.7 L 53.8 105.6 L 57.1 111.3 L 60.5 116.6 L 63.8 121.8 L 67.2 126.6 L 70.5 131.2 L 73.8 135.5 L 77.2 139.6 L 80.5 143.4 L 83.8 147.0 L 87.2 150.2 L 90.5 153.2 L 93.8 156.0 L 97.2 158.5 L 100.5 160.7 L 103.9 162.7 L 107.2 164.4 L 110.5 165.8 L 113.9 167.0 L 117.2 167.9 L 120.5 168.5 L 123.9 168.9 L 127.2 169.0 L 130.6 168.9 L 133.9 168.4 L 137.2 167.8 L 140.6 166.8 L 143.9 165.6 L 147.2 164.2 L 150.6 162.4 L 153.9 160.4 L 157.2 158.2 L 160.6 155.7 L 163.9 152.9 L 167.3 149.8 L 170.6 146.5 L 173.9 142.9 L 177.3 139.1 L 180.6 135.0 L 183.9 130.6 L 187.3 126.0 L 190.6 121.1 L 193.9 116.0 L 197.3 110.5 L 200.6 104.9 L 204.0 98.9 L 207.3 92.7 L 210.6 86.2 L 214.0 79.5 L 217.3 72.5 L 220.6 65.2 L 224.0 57.7 L 227.3 49.9 L 230.7 41.9 L 234.0 33.5 L 237.3 25.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.1\"/>\n    <circle cx=\"75\" cy=\"137\" r=\"3.5\" fill=\"#1e293b\"/>\n    <text x=\"66\" y=\"141\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#1e293b\" text-anchor=\"end\">3</text>\n    <circle cx=\"127\" cy=\"169\" r=\"3.5\" fill=\"#1e293b\"/>\n    <text x=\"127\" y=\"201\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#1e293b\" text-anchor=\"middle\">1</text>\n    <text x=\"66\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#1e293b\" text-anchor=\"end\">1</text>\n    <circle cx=\"179\" cy=\"137\" r=\"3.5\" fill=\"#1e293b\"/>\n    <text x=\"187\" y=\"141\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#1e293b\">(2, 3)</text>\n    <circle cx=\"231\" cy=\"41\" r=\"3.5\" fill=\"#1e293b\"/>\n    <text x=\"239\" y=\"45\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#1e293b\">(3, 9)</text>\n    <text x=\"291\" y=\"189\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">x</text>\n    <text x=\"75\" y=\"11\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">y</text>\n  </svg>"
+          }
         }
       ]
     },
