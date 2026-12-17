@@ -3533,6 +3533,76 @@
               "work": "\\(15\\text{ men}\\)"
             }
           ]
+        },
+        {
+          "id": "merewether2022-y10-pd-q8a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The diameter of a balloon (\\(D\\text{ mm}\\)) varies inversely with the thickness of the rubber (\\(x\\text{ mm}\\)). The diameter of the balloon is \\(80\\text{ mm}\\) when the rubber is \\(2\\text{ mm}\\) thick. Find the equation relating \\(D\\) and \\(x\\).",
+          "options": [
+            "\\(D = 40x\\)",
+            "\\(D = \\dfrac{40}{x}\\)",
+            "\\(D = \\dfrac{80}{x}\\)",
+            "\\(D = \\dfrac{160}{x}\\)"
+          ],
+          "answer": 3,
+          "hint": "Inverse variation has the form \\(D = \\dfrac{k}{x}\\); substitute \\(D = 80\\) and \\(x = 2\\) to find \\(k\\).",
+          "keyPoints": [
+            {
+              "text": "varies inversely",
+              "note": "Use \\(D = \\dfrac{k}{x}\\), so \\(k = Dx = 80 \\times 2 = 160\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the inverse variation model \\(D = \\dfrac{k}{x}\\).",
+              "work": "\\(D = \\dfrac{k}{x}\\)"
+            },
+            {
+              "explain": "Substitute \\(D = 80\\) and \\(x = 2\\) to solve for \\(k\\).",
+              "work": "\\(80 = \\dfrac{k}{2} \\implies k = 160\\)"
+            },
+            {
+              "explain": "Write the final equation relating \\(D\\) and \\(x\\).",
+              "work": "\\(D = \\dfrac{160}{x}\\)"
+            }
+          ]
+        },
+        {
+          "id": "merewether2022-y10-pd-q8b",
+          "type": "review",
+          "manual": true,
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "For the balloon equation \\(D = \\dfrac{160}{x}\\), complete the table of values for \\(x = 0.8, 2, 3.2\\) and graph the relationship between diameter \\(D\\) and thickness \\(x\\) from \\(x = 0.8\\) to \\(x = 3.2\\).",
+          "answer": "Table values: \\(x = 0.8 \\implies D = 200\\); \\(x = 2 \\implies D = 80\\); \\(x = 3.2 \\implies D = 50\\). Smooth decreasing hyperbolic curve joining \\((0.8, 200)\\), \\((2, 80)\\), and \\((3.2, 50)\\).",
+          "hint": "Divide \\(160\\) by each \\(x\\)-value (\\(0.8, 2, 3.2\\)), plot the three points on the grid, and join them with a smooth decreasing curve.",
+          "keyPoints": [
+            {
+              "text": "table of values",
+              "note": "Evaluate \\(D = \\dfrac{160}{0.8} = 200\\), \\(\\dfrac{160}{2} = 80\\), \\(\\dfrac{160}{3.2} = 50\\) and join with a smooth curve (not straight segments)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute each \\(x\\)-value into \\(D = \\dfrac{160}{x}\\) to complete the table.",
+              "work": "\\(D(0.8) = 200, \\quad D(2) = 80, \\quad D(3.2) = 50\\)"
+            },
+            {
+              "explain": "Plot the three points \\((0.8, 200)\\), \\((2, 80)\\), and \\((3.2, 50)\\) on the axes.",
+              "work": "\\((0.8, 200), \\; (2, 80), \\; (3.2, 50)\\)"
+            },
+            {
+              "explain": "Join the points with a smooth decreasing hyperbolic curve from \\(x = 0.8\\) to \\(x = 3.2\\).",
+              "work": "\\(D = \\dfrac{160}{x}, \\; 0.8 \\le x \\le 3.2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 346 214\" width=\"100%\" style=\"max-width:360px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><line x1=\"84.5\" y1=\"24\" x2=\"84.5\" y2=\"190\" stroke=\"#94a3b8\" stroke-width=\"0.6\" stroke-opacity=\"0.45\"/><text x=\"84.5\" y=\"206\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">0.5</text><line x1=\"117\" y1=\"24\" x2=\"117\" y2=\"190\" stroke=\"#94a3b8\" stroke-width=\"0.6\" stroke-opacity=\"0.45\"/><text x=\"117\" y=\"206\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">1</text><line x1=\"149.5\" y1=\"24\" x2=\"149.5\" y2=\"190\" stroke=\"#94a3b8\" stroke-width=\"0.6\" stroke-opacity=\"0.45\"/><text x=\"149.5\" y=\"206\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">1.5</text><line x1=\"182\" y1=\"24\" x2=\"182\" y2=\"190\" stroke=\"#94a3b8\" stroke-width=\"0.6\" stroke-opacity=\"0.45\"/><text x=\"182\" y=\"206\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">2</text><line x1=\"214.5\" y1=\"24\" x2=\"214.5\" y2=\"190\" stroke=\"#94a3b8\" stroke-width=\"0.6\" stroke-opacity=\"0.45\"/><text x=\"214.5\" y=\"206\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">2.5</text><line x1=\"247\" y1=\"24\" x2=\"247\" y2=\"190\" stroke=\"#94a3b8\" stroke-width=\"0.6\" stroke-opacity=\"0.45\"/><text x=\"247\" y=\"206\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">3</text><line x1=\"279.5\" y1=\"24\" x2=\"279.5\" y2=\"190\" stroke=\"#94a3b8\" stroke-width=\"0.6\" stroke-opacity=\"0.45\"/><text x=\"279.5\" y=\"206\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">3.5</text><line x1=\"312\" y1=\"24\" x2=\"312\" y2=\"190\" stroke=\"#94a3b8\" stroke-width=\"0.6\" stroke-opacity=\"0.45\"/><text x=\"312\" y=\"206\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">4</text><line x1=\"52\" y1=\"170\" x2=\"312\" y2=\"170\" stroke=\"#94a3b8\" stroke-width=\"0.6\" stroke-opacity=\"0.45\"/><text x=\"44\" y=\"174\" font-size=\"10\" text-anchor=\"end\" fill=\"#1e293b\">25</text><line x1=\"52\" y1=\"150\" x2=\"312\" y2=\"150\" stroke=\"#94a3b8\" stroke-width=\"0.6\" stroke-opacity=\"0.45\"/><text x=\"44\" y=\"154\" font-size=\"10\" text-anchor=\"end\" fill=\"#1e293b\">50</text><line x1=\"52\" y1=\"130\" x2=\"312\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"0.6\" stroke-opacity=\"0.45\"/><text x=\"44\" y=\"134\" font-size=\"10\" text-anchor=\"end\" fill=\"#1e293b\">75</text><line x1=\"52\" y1=\"110\" x2=\"312\" y2=\"110\" stroke=\"#94a3b8\" stroke-width=\"0.6\" stroke-opacity=\"0.45\"/><text x=\"44\" y=\"114\" font-size=\"10\" text-anchor=\"end\" fill=\"#1e293b\">100</text><line x1=\"52\" y1=\"90\" x2=\"312\" y2=\"90\" stroke=\"#94a3b8\" stroke-width=\"0.6\" stroke-opacity=\"0.45\"/><text x=\"44\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#1e293b\">125</text><line x1=\"52\" y1=\"70\" x2=\"312\" y2=\"70\" stroke=\"#94a3b8\" stroke-width=\"0.6\" stroke-opacity=\"0.45\"/><text x=\"44\" y=\"74\" font-size=\"10\" text-anchor=\"end\" fill=\"#1e293b\">150</text><line x1=\"52\" y1=\"50\" x2=\"312\" y2=\"50\" stroke=\"#94a3b8\" stroke-width=\"0.6\" stroke-opacity=\"0.45\"/><text x=\"44\" y=\"54\" font-size=\"10\" text-anchor=\"end\" fill=\"#1e293b\">175</text><line x1=\"52\" y1=\"30\" x2=\"312\" y2=\"30\" stroke=\"#94a3b8\" stroke-width=\"0.6\" stroke-opacity=\"0.45\"/><text x=\"44\" y=\"34\" font-size=\"10\" text-anchor=\"end\" fill=\"#1e293b\">200</text><line x1=\"52\" y1=\"190\" x2=\"322\" y2=\"190\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"52\" y1=\"190\" x2=\"52\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"328\" y=\"194\" font-size=\"11\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x</text><text x=\"44\" y=\"16\" font-size=\"11\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><polyline points=\"104,30 110.5,47.8 117,62 123.5,73.6 130,83.3 136.5,91.5 143,98.6 149.5,104.7 156,110 162.5,114.7 169,118.9 175.5,122.6 182,126 188.5,129 195,131.8 201.5,134.3 208,136.7 214.5,138.8 221,140.8 227.5,142.6 234,144.3 240.5,145.9 247,147.3 253.5,148.7 260,150\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"104\" cy=\"30\" r=\"4\" fill=\"#dc2626\"/><text x=\"114\" y=\"24\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">(0.8, 200)</text><circle cx=\"182\" cy=\"126\" r=\"4\" fill=\"#dc2626\"/><text x=\"192\" y=\"120\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">(2, 80)</text><circle cx=\"260\" cy=\"150\" r=\"4\" fill=\"#dc2626\"/><text x=\"270\" y=\"144\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">(3.2, 50)</text></svg>"
+              }
+            }
+          ]
         }
       ]
     },

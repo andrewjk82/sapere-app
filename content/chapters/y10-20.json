@@ -1002,6 +1002,114 @@
               "work": "\\(h^{-1}(x) = \\dfrac{3x - 1}{4}\\)"
             }
           ]
+        },
+        {
+          "id": "merewether2022-y10-pd-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "State the domain and range for \\(y = \\sqrt{x + 2}\\).",
+          "options": [
+            "Domain: \\(x \\ge -2\\); Range: \\(y \\ge 0\\)",
+            "Domain: \\(x \\ge 2\\); Range: \\(y \\ge 0\\)",
+            "Domain: \\(x \\ge -2\\); Range: \\(y \\ge 2\\)",
+            "Domain: all real \\(x\\); Range: \\(y \\ge 0\\)"
+          ],
+          "answer": 0,
+          "hint": "Require the expression inside the square root to be \\(\\ge 0\\), and note that the principal square root is always \\(\\ge 0\\).",
+          "keyPoints": [
+            {
+              "text": "domain and range",
+              "note": "\\(x + 2 \\ge 0 \\implies x \\ge -2\\), and \\(\\sqrt{\\cdot} \\ge 0 \\implies y \\ge 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set the expression under the square root greater than or equal to zero.",
+              "work": "\\(x + 2 \\ge 0 \\implies x \\ge -2\\)"
+            },
+            {
+              "explain": "Since \\(\\sqrt{x + 2}\\) is the non-negative square root, \\(y\\) starts at \\(0\\) and increases without bound.",
+              "work": "\\(y \\ge 0\\)"
+            },
+            {
+              "explain": "State both domain and range.",
+              "work": "\\(\\text{Domain: } x \\ge -2, \\quad \\text{Range: } y \\ge 0\\)"
+            }
+          ]
+        },
+        {
+          "id": "merewether2022-y10-pd-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "If \\(f(x) = -2x^3 + x^2 - 6\\), find \\(f(-3)\\).",
+          "options": [
+            "\\(-51\\)",
+            "\\(57\\)",
+            "\\(39\\)",
+            "\\(-69\\)"
+          ],
+          "answer": 1,
+          "hint": "Substitute \\(x = -3\\) carefully using brackets: \\((-3)^3 = -27\\) and \\((-3)^2 = +9\\).",
+          "keyPoints": [
+            {
+              "text": "\\(f(-3)\\)",
+              "note": "Watch the double negative in \\(-2(-27) = +54\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = -3\\) into \\(f(x) = -2x^3 + x^2 - 6\\).",
+              "work": "\\(f(-3) = -2(-3)^3 + (-3)^2 - 6\\)"
+            },
+            {
+              "explain": "Evaluate the powers: \\((-3)^3 = -27\\) and \\((-3)^2 = 9\\).",
+              "work": "\\(= -2(-27) + 9 - 6\\)"
+            },
+            {
+              "explain": "Multiply and simplify.",
+              "work": "\\(= 54 + 9 - 6 = 57\\)"
+            }
+          ]
+        },
+        {
+          "id": "merewether2022-y10-pd-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find the inverse function \\(f^{-1}(x)\\) of \\(y = 4x - 1\\).",
+          "options": [
+            "\\(f^{-1}(x) = \\dfrac{x - 1}{4}\\)",
+            "\\(f^{-1}(x) = 4x + 1\\)",
+            "\\(f^{-1}(x) = \\dfrac{x + 1}{4}\\)",
+            "\\(f^{-1}(x) = \\dfrac{1}{4x - 1}\\)"
+          ],
+          "answer": 2,
+          "hint": "Swap \\(x\\) and \\(y\\) to get \\(x = 4y - 1\\), then solve for \\(y\\).",
+          "keyPoints": [
+            {
+              "text": "inverse function",
+              "note": "Interchange \\(x\\) and \\(y\\), add \\(1\\), and divide by \\(4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Swap \\(x\\) and \\(y\\) in \\(y = 4x - 1\\).",
+              "work": "\\(x = 4y - 1\\)"
+            },
+            {
+              "explain": "Add \\(1\\) to both sides, then divide by \\(4\\).",
+              "work": "\\(4y = x + 1 \\implies y = \\dfrac{x + 1}{4}\\)"
+            },
+            {
+              "explain": "Write using inverse function notation.",
+              "work": "\\(f^{-1}(x) = \\dfrac{x + 1}{4}\\)"
+            }
+          ]
         }
       ]
     }

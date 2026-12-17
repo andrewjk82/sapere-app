@@ -3795,6 +3795,42 @@
               "work": "\\(x = 4 \\quad \\text{or} \\quad x = 9\\)"
             }
           ]
+        },
+        {
+          "id": "merewether2022-y10-pc-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The height of the water level in a cave is determined by the tides. At any time, \\(t\\), in hours after \\(9\\text{ am}\\), the height, \\(h(t)\\), in metres, can be modelled by the function \\(h(t) = t^2 - 12t + 32\\), \\(0 \\le t \\le 12\\). At what time does the water level in the cave first reach \\(0\\) metres?",
+          "options": [
+            "\\(9\\text{ am}\\)",
+            "\\(4\\text{ am}\\)",
+            "\\(5\\text{ pm}\\)",
+            "\\(1\\text{ pm}\\)"
+          ],
+          "answer": 3,
+          "hint": "Solve \\(t^2 - 12t + 32 = 0\\) by factorising, take the smaller value of \\(t\\), and add \\(t\\) hours to \\(9\\text{ am}\\).",
+          "keyPoints": [
+            {
+              "text": "first reach \\(0\\) metres",
+              "note": "Factorise \\((t - 4)(t - 8) = 0\\); the FIRST time is \\(t = 4\\) hours after \\(9\\text{ am}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set \\(h(t) = 0\\) and factorise the quadratic.",
+              "work": "\\(t^2 - 12t + 32 = 0 \\implies (t - 4)(t - 8) = 0\\)"
+            },
+            {
+              "explain": "Solve for \\(t\\) and select the earlier time.",
+              "work": "\\(t = 4 \\text{ or } t = 8 \\implies \\text{first at } t = 4\\text{ hours}\\)"
+            },
+            {
+              "explain": "Add \\(4\\) hours to \\(9\\text{ am}\\).",
+              "work": "\\(9\\text{ am} + 4\\text{ hours} = 1\\text{ pm}\\)"
+            }
+          ]
         }
       ]
     },
