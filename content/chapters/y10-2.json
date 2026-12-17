@@ -6461,6 +6461,38 @@
             "school": "Northern Beaches Christian School",
             "year": 10
           }
+        },
+        {
+          "id": "sbh2004-y10-sb-c",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Simplify \\(\\sqrt{150} - \\sqrt{54}\\)",
+          "options": [
+            "\\(2\\sqrt{6}\\)",
+            "\\(8\\sqrt{6}\\)",
+            "\\(4\\sqrt{6}\\)",
+            "\\(\\sqrt{96}\\)"
+          ],
+          "answer": 0,
+          "hint": "Simplify each surd using the largest square factor (\\(25\\) and \\(9\\)) so both have \\(\\sqrt{6}\\), then subtract.",
+          "keyPoints": [
+            {
+              "text": "\\(\\sqrt{150} - \\sqrt{54}\\)",
+              "note": "Write \\(150 = 25 \\times 6\\) and \\(54 = 9 \\times 6\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify each surd separately.",
+              "work": "\\(\\sqrt{150} = \\sqrt{25 \\times 6} = 5\\sqrt{6},\\qquad \\sqrt{54} = \\sqrt{9 \\times 6} = 3\\sqrt{6}\\)"
+            },
+            {
+              "explain": "Subtract the like surds.",
+              "work": "\\(5\\sqrt{6} - 3\\sqrt{6} = 2\\sqrt{6}\\)"
+            }
+          ]
         }
       ]
     },
@@ -19373,6 +19405,38 @@
             "school": "North Sydney Boys High School",
             "year": 10
           }
+        },
+        {
+          "id": "sbh2004-y10-sa-i",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Express \\(\\dfrac{4}{\\sqrt{3} - 1}\\) with a rational denominator in simplest form.",
+          "options": [
+            "\\(2\\sqrt{3} + 2\\)",
+            "\\(2\\sqrt{3} - 2\\)",
+            "\\(4\\sqrt{3} + 4\\)",
+            "\\(\\sqrt{3} + 1\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply numerator and denominator by the conjugate \\(\\sqrt{3} + 1\\), then simplify.",
+          "keyPoints": [
+            {
+              "text": "rational denominator",
+              "note": "Multiply top and bottom by the conjugate \\(\\sqrt{3} + 1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply numerator and denominator by the conjugate \\(\\sqrt{3} + 1\\).",
+              "work": "\\(\\dfrac{4}{\\sqrt{3} - 1} \\times \\dfrac{\\sqrt{3} + 1}{\\sqrt{3} + 1} = \\dfrac{4(\\sqrt{3} + 1)}{(\\sqrt{3})^2 - 1^2}\\)"
+            },
+            {
+              "explain": "Evaluate the denominator \\(3 - 1 = 2\\) and simplify.",
+              "work": "\\(\\dfrac{4(\\sqrt{3} + 1)}{2} = 2(\\sqrt{3} + 1) = 2\\sqrt{3} + 2\\)"
+            }
+          ]
         }
       ]
     },

@@ -4325,6 +4325,67 @@
               "work": "\\(m_{\\perp} = -\\dfrac{1}{\\dfrac{3}{4}} = -\\dfrac{4}{3}\\)"
             }
           ]
+        },
+        {
+          "id": "sbh2004-y10-sa-j",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Write down the slope of the line \\(3x + 2y - 7 = 0\\).",
+          "options": [
+            "\\(-\\dfrac{3}{2}\\)",
+            "\\(\\dfrac{3}{2}\\)",
+            "\\(-\\dfrac{2}{3}\\)",
+            "\\(-3\\)"
+          ],
+          "answer": 0,
+          "hint": "Rearrange \\(3x + 2y - 7 = 0\\) into \\(y = mx + c\\) and read the coefficient \\(m\\).",
+          "keyPoints": [
+            {
+              "text": "slope of the line \\(3x + 2y - 7 = 0\\)",
+              "note": "Make \\(y\\) the subject to read \\(m\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rearrange to make \\(y\\) the subject.",
+              "work": "\\(2y = -3x + 7 \\implies y = -\\dfrac{3}{2}x + \\dfrac{7}{2}\\)"
+            },
+            {
+              "explain": "Read the slope (gradient) \\(m\\).",
+              "work": "\\(m = -\\dfrac{3}{2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "sbh2004-y10-sa-m",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "Sketch \\(2x - 3y + 12 = 0\\) on the number plane.",
+          "answer": "Straight line passing through \\(x\\)-intercept \\((-6, 0)\\) and \\(y\\)-intercept \\((0, 4)\\), with gradient \\(\\dfrac{2}{3}\\).",
+          "hint": "Find the \\(x\\)-intercept (set \\(y = 0\\)) and the \\(y\\)-intercept (set \\(x = 0\\)), plot both points, and draw the line through them.",
+          "keyPoints": [
+            {
+              "text": "Sketch \\(2x - 3y + 12 = 0\\)",
+              "note": "Find both intercepts: \\(y = 0 \\implies x = -6\\), and \\(x = 0 \\implies y = 4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the \\(x\\)-intercept by setting \\(y = 0\\).",
+              "work": "\\(2x + 12 = 0 \\implies x = -6 \\implies (-6, 0)\\)"
+            },
+            {
+              "explain": "Find the \\(y\\)-intercept by setting \\(x = 0\\), then join the two intercepts.",
+              "work": "\\(-3y + 12 = 0 \\implies y = 4 \\implies (0, 4)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 210\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"25\" y1=\"145\" x2=\"315\" y2=\"145\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"200\" y1=\"196\" x2=\"200\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"322\" y=\"149\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"200\" y=\"12\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">y</text><line x1=\"41.599999999999994\" y1=\"162.6\" x2=\"277\" y2=\"5.740000000000009\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"68\" cy=\"145\" r=\"4\" fill=\"#dc2626\"/><text x=\"68\" y=\"164\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">(−6, 0)</text><circle cx=\"200\" cy=\"57\" r=\"4\" fill=\"#16a34a\"/><text x=\"210\" y=\"71\" font-size=\"11.5\" font-weight=\"700\" fill=\"#16a34a\">(0, 4)</text></svg>"
+              }
+            }
+          ]
         }
       ]
     },
@@ -5147,6 +5208,42 @@
             {
               "explain": "Move all terms to the right-hand side so the \\(x\\) coefficient is positive.",
               "work": "\\(3x - 4y + 20 = 0\\)"
+            }
+          ]
+        },
+        {
+          "id": "sbh2004-y10-sb-d",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Find the equation of the line, in general form, through \\((-4, 6)\\) and passing through \\(-8\\) on the \\(y\\)-axis.",
+          "options": [
+            "\\(7x + 2y + 16 = 0\\)",
+            "\\(7x - 2y - 16 = 0\\)",
+            "\\(2x + 7y + 16 = 0\\)",
+            "\\(7x + 2y - 16 = 0\\)"
+          ],
+          "answer": 0,
+          "hint": "The second point is \\((0, -8)\\). Find the gradient \\(m\\), write \\(y = mx - 8\\), then clear fractions and rearrange to \\(Ax + By + C = 0\\).",
+          "keyPoints": [
+            {
+              "text": "general form",
+              "note": "General form is \\(Ax + By + C = 0\\) with integer coefficients and \\(A > 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the gradient using \\((-4, 6)\\) and \\((0, -8)\\).",
+              "work": "\\(m = \\dfrac{-8 - 6}{0 - (-4)} = \\dfrac{-14}{4} = -\\dfrac{7}{2}\\)"
+            },
+            {
+              "explain": "Write the gradient-intercept form using \\(y\\)-intercept \\(-8\\).",
+              "work": "\\(y = -\\dfrac{7}{2}x - 8\\)"
+            },
+            {
+              "explain": "Multiply by \\(2\\) and move all terms to the left-hand side.",
+              "work": "\\(2y = -7x - 16 \\implies 7x + 2y + 16 = 0\\)"
             }
           ]
         }
@@ -6138,6 +6235,42 @@
             {
               "explain": "Add the two equations to eliminate \\(y\\): Add \\(5x - 3y = 8\\) and \\(6x + 3y = 12\\) term by term.",
               "work": "\\((5x + 6x) + (-3y + 3y) = 8 + 12 \\implies 11x = 20\\)"
+            }
+          ]
+        },
+        {
+          "id": "sbh2004-y10-sb-f",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Solve the following pair of equations: \\(4x + y + 19 = 0\\) and \\(2x + 3y + 17 = 0\\).",
+          "options": [
+            "\\(x = -4,\\ y = -3\\)",
+            "\\(x = 4,\\ y = -3\\)",
+            "\\(x = -4,\\ y = 3\\)",
+            "\\(x = -3,\\ y = -4\\)"
+          ],
+          "answer": 0,
+          "hint": "Make \\(y\\) the subject of the first equation (\\(y = -4x - 19\\)) and substitute into the second equation.",
+          "keyPoints": [
+            {
+              "text": "\\(4x + y + 19 = 0\\)",
+              "note": "Rearrange to \\(y = -4x - 19\\) and substitute into the second equation."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express \\(y\\) in terms of \\(x\\) from the first equation.",
+              "work": "\\(y = -4x - 19\\)"
+            },
+            {
+              "explain": "Substitute into \\(2x + 3y + 17 = 0\\) and solve for \\(x\\).",
+              "work": "\\(2x + 3(-4x - 19) + 17 = 0 \\implies 2x - 12x - 57 + 17 = 0 \\implies -10x = 40 \\implies x = -4\\)"
+            },
+            {
+              "explain": "Substitute \\(x = -4\\) back to find \\(y\\).",
+              "work": "\\(y = -4(-4) - 19 = 16 - 19 = -3\\)"
             }
           ]
         }

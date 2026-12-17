@@ -4030,6 +4030,38 @@
               "work": "\\(x = 0 \\quad \\text{or} \\quad 2x - 5 = 0 \\implies x = \\dfrac{5}{2}\\)"
             }
           ]
+        },
+        {
+          "id": "sbh2004-y10-sc-e",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Solve \\(u^2 + u = 56\\)",
+          "options": [
+            "\\(u = -8\\) or \\(u = 7\\)",
+            "\\(u = 8\\) or \\(u = -7\\)",
+            "\\(u = 8\\) or \\(u = 7\\)",
+            "\\(u = -8\\) or \\(u = -7\\)"
+          ],
+          "answer": 0,
+          "hint": "Move \\(56\\) to the left-hand side to get \\(u^2 + u - 56 = 0\\), then factorise.",
+          "keyPoints": [
+            {
+              "text": "\\(u^2 + u = 56\\)",
+              "note": "Rearrange to \\(u^2 + u - 56 = 0\\) before factorising."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(56\\) from both sides and factorise.",
+              "work": "\\(u^2 + u - 56 = 0 \\implies (u + 8)(u - 7) = 0\\)"
+            },
+            {
+              "explain": "Apply the Null Factor Law.",
+              "work": "\\(u = -8 \\quad \\text{or} \\quad u = 7\\)"
+            }
+          ]
         }
       ]
     },
@@ -4776,6 +4808,82 @@
               "work": "\\(P = 2(12 + 7) = 2 \\times 19 = 38\\text{ cm}\\)"
             }
           ]
+        },
+        {
+          "id": "sbh2004-y10-se-b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "A painting is 18 cm by 12 cm. It is to be surrounded by a border of uniform width whose area is equal to that of the painting. Find the width of the border.",
+          "options": [
+            "\\(3\\text{ cm}\\)",
+            "\\(6\\text{ cm}\\)",
+            "\\(4\\text{ cm}\\)",
+            "\\(2\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Let the border width be \\(w\\) cm. The outer rectangle has dimensions \\((18 + 2w) \\times (12 + 2w)\\) and its total area is TWICE the painting’s area (\\(2 \\times 216 = 432\\text{ cm}^2\\)).",
+          "keyPoints": [
+            {
+              "text": "border of uniform width",
+              "note": "A border of width \\(w\\) on all four sides adds \\(2w\\) to both length and width."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the total area (painting + border) equal to twice the painting’s area.",
+              "work": "\\((18 + 2w)(12 + 2w) = 2 \\times (18 \\times 12) = 432\\)"
+            },
+            {
+              "explain": "Expand and simplify the quadratic equation.",
+              "work": "\\(216 + 60w + 4w^2 = 432 \\implies 4w^2 + 60w - 216 = 0 \\implies w^2 + 15w - 54 = 0\\)"
+            },
+            {
+              "explain": "Factorise and take the positive root.",
+              "work": "\\((w + 18)(w - 3) = 0 \\implies w = 3\\text{ cm (since } w > 0\\text{)}\\)"
+            }
+          ]
+        },
+        {
+          "id": "sbh2004-y10-se-c",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "Solve \\(\\dfrac{k + 10}{k - 5} - \\dfrac{10}{k} = \\dfrac{11}{6}\\)",
+          "options": [
+            "\\(k = 15\\) or \\(k = -4\\)",
+            "\\(k = -15\\) or \\(k = 4\\)",
+            "\\(k = 12\\) or \\(k = -5\\)",
+            "\\(k = 10\\) or \\(k = -6\\)"
+          ],
+          "answer": 0,
+          "hint": "Combine the left-hand fractions over \\(k(k - 5)\\), cross-multiply with \\(\\dfrac{11}{6}\\), simplify to a quadratic, and factorise.",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{k + 10}{k - 5} - \\dfrac{10}{k} = \\dfrac{11}{6}\\)",
+              "note": "Combine over \\(k(k - 5)\\) first: notice the \\(10k\\) terms cancel!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Combine the two fractions on the left-hand side.",
+              "work": "\\(\\dfrac{k(k + 10) - 10(k - 5)}{k(k - 5)} = \\dfrac{k^2 + 10k - 10k + 50}{k^2 - 5k} = \\dfrac{k^2 + 50}{k^2 - 5k}\\)"
+            },
+            {
+              "explain": "Equate to \\(\\dfrac{11}{6}\\) and cross-multiply.",
+              "work": "\\(6(k^2 + 50) = 11(k^2 - 5k) \\implies 6k^2 + 300 = 11k^2 - 55k\\)"
+            },
+            {
+              "explain": "Rearrange, divide by \\(5\\), and factorise.",
+              "work": "\\(5k^2 - 55k - 300 = 0 \\implies k^2 - 11k - 60 = 0 \\implies (k - 15)(k + 4) = 0\\)"
+            },
+            {
+              "explain": "State both valid solutions (neither makes a denominator zero).",
+              "work": "\\(k = 15 \\quad \\text{or} \\quad k = -4\\)"
+            }
+          ]
         }
       ]
     },
@@ -5435,6 +5543,38 @@
             {
               "explain": "Verify the resulting perfect square.",
               "work": "\\(x^2 - 6x + 9 = (x - 3)^2\\)"
+            }
+          ]
+        },
+        {
+          "id": "sbh2004-y10-sd-g",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Use the Completing the Square technique to solve \\(x^2 + 6x + 2 = 0\\). Leave your answers as surds in simplest form.",
+          "options": [
+            "\\(x = -3 \\pm \\sqrt{7}\\)",
+            "\\(x = 3 \\pm \\sqrt{7}\\)",
+            "\\(x = -3 \\pm \\sqrt{11}\\)",
+            "\\(x = -6 \\pm \\sqrt{7}\\)"
+          ],
+          "answer": 0,
+          "hint": "Move \\(2\\) to the right-hand side, add \\(3^2 = 9\\) to both sides, factorise \\((x + 3)^2 = 7\\), and take square roots.",
+          "keyPoints": [
+            {
+              "text": "Completing the Square",
+              "note": "Add \\(\\left(\\dfrac{6}{2}\\right)^2 = 9\\) to both sides of \\(x^2 + 6x = -2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Move \\(2\\) to the right-hand side and add \\(3^2 = 9\\) to both sides.",
+              "work": "\\(x^2 + 6x + 9 = -2 + 9 \\implies (x + 3)^2 = 7\\)"
+            },
+            {
+              "explain": "Take square roots and solve for \\(x\\).",
+              "work": "\\(x + 3 = \\pm\\sqrt{7} \\implies x = -3 \\pm \\sqrt{7}\\)"
             }
           ]
         }
@@ -6349,6 +6489,38 @@
             {
               "explain": "Recall the discriminant cases: \\(\\Delta > 0\\) gives 2 distinct real solutions, \\(\\Delta = 0\\) gives 1 repeated solution, and \\(\\Delta < 0\\) gives no real solutions.",
               "work": "\\(b^2 - 4ac > 0\\)"
+            }
+          ]
+        },
+        {
+          "id": "sbh2004-y10-sc-j",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Use the quadratic formula to solve \\(2x^2 + 6x - 11 = 0\\). Leave your answers correct to 1 decimal place.",
+          "options": [
+            "\\(x = 1.3\\) or \\(x = -4.3\\)",
+            "\\(x = 4.3\\) or \\(x = -1.3\\)",
+            "\\(x = 1.8\\) or \\(x = -4.8\\)",
+            "\\(x = 1.2\\) or \\(x = -4.2\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(a = 2\\), \\(b = 6\\), \\(c = -11\\) into \\(x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(2x^2 + 6x - 11 = 0\\)",
+              "note": "Here \\(a = 2, b = 6, c = -11\\) so \\(\\Delta = 36 + 88 = 124\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(a = 2, b = 6, c = -11\\) into the quadratic formula.",
+              "work": "\\(x = \\dfrac{-6 \\pm \\sqrt{6^2 - 4(2)(-11)}}{2(2)} = \\dfrac{-6 \\pm \\sqrt{36 + 88}}{4} = \\dfrac{-6 \\pm \\sqrt{124}}{4}\\)"
+            },
+            {
+              "explain": "Evaluate both roots and round to 1 decimal place.",
+              "work": "\\(x \\approx \\dfrac{-6 + 11.1355}{4} \\approx 1.3,\\qquad x \\approx \\dfrac{-6 - 11.1355}{4} \\approx -4.3\\)"
             }
           ]
         }

@@ -8857,6 +8857,66 @@
             "school": "Penrith Selective High School",
             "year": 10
           }
+        },
+        {
+          "id": "sbh2004-y10-sc-ci",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "A bin contains 4 white and 3 red marbles. A marble is withdrawn, the colour noted and then replaced. A second marble is withdrawn and the colour noted. Find the probability that both are white.",
+          "options": [
+            "\\(\\dfrac{16}{49}\\)",
+            "\\(\\dfrac{2}{7}\\)",
+            "\\(\\dfrac{12}{49}\\)",
+            "\\(\\dfrac{8}{49}\\)"
+          ],
+          "answer": 0,
+          "hint": "Because the marble is replaced, the two draws are independent with \\(P(W) = \\dfrac{4}{7}\\) each time.",
+          "keyPoints": [
+            {
+              "text": "then replaced",
+              "note": "Independent draws: \\(P(W, W) = \\dfrac{4}{7} \\times \\dfrac{4}{7}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "There are \\(4 + 3 = 7\\) marbles and the first marble is replaced, so \\(P(W) = \\dfrac{4}{7}\\) on both draws.",
+              "work": "\\(P(W, W) = \\dfrac{4}{7} \\times \\dfrac{4}{7} = \\dfrac{16}{49}\\)"
+            }
+          ]
+        },
+        {
+          "id": "sbh2004-y10-sc-cii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "A bin contains 4 white and 3 red marbles. A marble is withdrawn, the colour noted and then replaced. A second marble is withdrawn and the colour noted. Find the probability that at least one is white.",
+          "options": [
+            "\\(\\dfrac{40}{49}\\)",
+            "\\(\\dfrac{33}{49}\\)",
+            "\\(\\dfrac{9}{49}\\)",
+            "\\(\\dfrac{24}{49}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the complement: \\(P(\\text{at least one white}) = 1 - P(\\text{both red})\\).",
+          "keyPoints": [
+            {
+              "text": "at least one is white",
+              "note": "Use the complement rule: \\(1 - P(R, R)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the probability that neither marble is white (both red).",
+              "work": "\\(P(R, R) = \\dfrac{3}{7} \\times \\dfrac{3}{7} = \\dfrac{9}{49}\\)"
+            },
+            {
+              "explain": "Subtract from \\(1\\).",
+              "work": "\\(P(\\text{at least one white}) = 1 - \\dfrac{9}{49} = \\dfrac{40}{49}\\)"
+            }
+          ]
         }
       ]
     },
@@ -11699,6 +11759,143 @@
             "school": "Penrith Selective High School",
             "year": 10
           }
+        },
+        {
+          "id": "sbh2004-y10-sb-gi",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "Three cards labelled 4, 5 and 6 are placed in a hat. The cards are withdrawn, one at a time, and placed on a table to form a 3 digit number. Draw a tree diagram to illustrate all the possible outcomes.",
+          "answer": "Tree diagram with 3 first-stage branches (4, 5, 6), 2 second-stage branches each, and 1 third-stage branch each, giving 6 outcomes: 456, 465, 546, 564, 645, 654.",
+          "hint": "Because the cards are NOT replaced, there are \\(3\\) choices for the 1st digit, \\(2\\) remaining choices for the 2nd digit, and \\(1\\) choice for the 3rd digit (\\(3 \\times 2 \\times 1 = 6\\) outcomes).",
+          "keyPoints": [
+            {
+              "text": "withdrawn, one at a time",
+              "note": "Sampling without replacement gives \\(3 \\times 2 \\times 1 = 6\\) equally likely outcomes."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw 3 branches for the 1st card (4, 5, 6), 2 remaining branches for the 2nd card, and 1 branch for the 3rd card.",
+              "work": "\\(\\text{Outcomes: } 456,\\ 465,\\ 546,\\ 564,\\ 645,\\ 654\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 210\" width=\"100%\" style=\"max-width:390px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><text x=\"85\" y=\"18\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\">1st</text><text x=\"175\" y=\"18\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\">2nd</text><text x=\"265\" y=\"18\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\">3rd</text><text x=\"340\" y=\"18\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">Outcome</text><line x1=\"25\" y1=\"112\" x2=\"76\" y2=\"52\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"85\" y=\"56\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">4</text><line x1=\"25\" y1=\"112\" x2=\"76\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"85\" y=\"116\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">5</text><line x1=\"25\" y1=\"112\" x2=\"76\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"85\" y=\"176\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">6</text><line x1=\"95\" y1=\"52\" x2=\"165\" y2=\"38\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"175\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">5</text><line x1=\"185\" y1=\"38\" x2=\"255\" y2=\"38\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"265\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">6</text><text x=\"340\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">456</text><line x1=\"95\" y1=\"52\" x2=\"165\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"175\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">6</text><line x1=\"185\" y1=\"68\" x2=\"255\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"265\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">5</text><text x=\"340\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">465</text><line x1=\"95\" y1=\"112\" x2=\"165\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"175\" y=\"102\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">4</text><line x1=\"185\" y1=\"98\" x2=\"255\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"265\" y=\"102\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">6</text><text x=\"340\" y=\"102\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">546</text><line x1=\"95\" y1=\"112\" x2=\"165\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"175\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">6</text><line x1=\"185\" y1=\"128\" x2=\"255\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"265\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">4</text><text x=\"340\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">564</text><line x1=\"95\" y1=\"172\" x2=\"165\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"175\" y=\"162\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">4</text><line x1=\"185\" y1=\"158\" x2=\"255\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"265\" y=\"162\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">5</text><text x=\"340\" y=\"162\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">645</text><line x1=\"95\" y1=\"172\" x2=\"165\" y2=\"188\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"175\" y=\"192\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">5</text><line x1=\"185\" y1=\"188\" x2=\"255\" y2=\"188\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"265\" y=\"192\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">4</text><text x=\"340\" y=\"192\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">654</text></svg>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "sbh2004-y10-sb-gii-a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Three cards labelled 4, 5 and 6 are withdrawn one at a time without replacement to form a 3 digit number. Find the probability that the 3 digit number is 546.",
+          "options": [
+            "\\(\\dfrac{1}{6}\\)",
+            "\\(\\dfrac{1}{3}\\)",
+            "\\(\\dfrac{1}{27}\\)",
+            "\\(\\dfrac{1}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Count how many of the 6 equally likely outcomes equal 546.",
+          "keyPoints": [
+            {
+              "text": "3 digit number is 546",
+              "note": "Exactly 1 of the 6 outcomes is 546."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "There are 6 equally likely 3-digit numbers (456, 465, 546, 564, 645, 654), and exactly 1 is 546.",
+              "work": "\\(P(546) = \\dfrac{1}{6}\\)"
+            }
+          ]
+        },
+        {
+          "id": "sbh2004-y10-sb-gii-b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Three cards labelled 4, 5 and 6 are withdrawn one at a time without replacement to form a 3 digit number. Find the probability that the 3 digit number is greater than 400.",
+          "options": [
+            "\\(1\\)",
+            "\\(\\dfrac{5}{6}\\)",
+            "\\(\\dfrac{2}{3}\\)",
+            "\\(\\dfrac{1}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "What is the smallest possible 3-digit number you can make from 4, 5, and 6?",
+          "keyPoints": [
+            {
+              "text": "greater than 400",
+              "note": "The smallest outcome is 456, so all 6 outcomes exceed 400."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Every possible outcome (456, 465, 546, 564, 645, 654) is greater than 400, so the event is certain.",
+              "work": "\\(P(> 400) = \\dfrac{6}{6} = 1\\)"
+            }
+          ]
+        },
+        {
+          "id": "sbh2004-y10-sb-gii-c",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Three cards labelled 4, 5 and 6 are withdrawn one at a time without replacement to form a 3 digit number. Find the probability that the 3 digit number is even.",
+          "options": [
+            "\\(\\dfrac{2}{3}\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{1}{3}\\)",
+            "\\(\\dfrac{5}{6}\\)"
+          ],
+          "answer": 0,
+          "hint": "A number is even if its last digit is 4 or 6. Count how many of the 6 outcomes end in 4 or 6.",
+          "keyPoints": [
+            {
+              "text": "even",
+              "note": "4 of the 6 outcomes end in an even digit (4 or 6)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List the even outcomes: 456, 546, 564, 654 (4 out of 6 outcomes).",
+              "work": "\\(P(\\text{even}) = \\dfrac{4}{6} = \\dfrac{2}{3}\\)"
+            }
+          ]
+        },
+        {
+          "id": "sbh2004-y10-sb-gii-d",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Three cards labelled 4, 5 and 6 are withdrawn one at a time without replacement to form a 3 digit number. Find the probability that the 3 digit number is divisible by 3.",
+          "options": [
+            "\\(1\\)",
+            "\\(\\dfrac{1}{3}\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{2}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "A number is divisible by 3 if the sum of its digits is divisible by 3. Check \\(4 + 5 + 6\\)!",
+          "keyPoints": [
+            {
+              "text": "divisible by 3",
+              "note": "The digit sum \\(4 + 5 + 6 = 15\\) is always divisible by 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Every outcome uses the digits 4, 5, and 6, whose sum is \\(4 + 5 + 6 = 15\\) (a multiple of 3). Hence all 6 numbers are divisible by 3.",
+              "work": "\\(P(\\text{divisible by } 3) = \\dfrac{6}{6} = 1\\)"
+            }
+          ]
         }
       ]
     }

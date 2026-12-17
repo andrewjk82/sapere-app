@@ -9586,6 +9586,38 @@
               "work": "\\(\\text{Saving} = 2270 - 1990 = 280\\)"
             }
           ]
+        },
+        {
+          "id": "sbh2004-y10-sc-g",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Robin earns $48 000 pa. Holiday loading is calculated as \\(17\\dfrac{1}{2}\\%\\) of 4 weeks pay. What is the value of Robin’s holiday loading? (Assume 1 year = 52 weeks)",
+          "options": [
+            "$646.15",
+            "$3692.31",
+            "$161.54",
+            "$8400.00"
+          ],
+          "answer": 0,
+          "hint": "First find 4 weeks pay: \\(\\dfrac{48000}{52} \\times 4\\), then multiply by \\(17.5\\% = 0.175\\).",
+          "keyPoints": [
+            {
+              "text": "\\(17\\dfrac{1}{2}\\%\\) of 4 weeks pay",
+              "note": "Compute \\(0.175 \\times 4 \\times \\dfrac{48000}{52}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate 4 weeks pay.",
+              "work": "\\(\\text{4 weeks pay} = \\dfrac{48000}{52} \\times 4 \\approx \\$3692.3077\\)"
+            },
+            {
+              "explain": "Find \\(17.5\\%\\) of 4 weeks pay and round to the nearest cent.",
+              "work": "\\(\\text{Loading} = 0.175 \\times 3692.3077 \\approx \\$646.15\\)"
+            }
+          ]
         }
       ]
     },
@@ -28087,6 +28119,38 @@
               "work": "\\(P = \\dfrac{4500}{(1.004)^{36}} \\approx \\$3897.61\\)"
             }
           ]
+        },
+        {
+          "id": "sbh2004-y10-sc-f",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Find the interest on $7200 over 4 years at 6% pa, compounded annually. Leave your answer correct to the nearest dollar.",
+          "options": [
+            "$1890",
+            "$9090",
+            "$1728",
+            "$1889"
+          ],
+          "answer": 0,
+          "hint": "Calculate the final amount \\(A = 7200(1.06)^4\\), then subtract the principal \\(7200\\) to get the interest.",
+          "keyPoints": [
+            {
+              "text": "interest on $7200",
+              "note": "Compound interest \\(I = A - P = P(1 + r)^n - P\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the final value \\(A\\) using \\(A = P(1 + r)^n\\).",
+              "work": "\\(A = 7200(1.06)^4 \\approx 9089.83\\)"
+            },
+            {
+              "explain": "Subtract the principal to find the interest and round to the nearest dollar.",
+              "work": "\\(I = 9089.83 - 7200 = 1889.83 \\approx \\$1890\\)"
+            }
+          ]
         }
       ]
     },
@@ -40150,20 +40214,24 @@
           "solution": "3",
           "steps": [
             {
-              "explain": "Define x and y as the volumes of the 8% extract and 18% extract. Write the total volume equation.",
-              "work": "\\(x + y = 50\\)"
+              "explain": "Use the effective annual rate formula, where \\(r\\) is the nominal rate as a decimal and \\(n\\) the number of compounding periods per year.",
+              "work": "\\(\\text{EAR} = \\left(1 + \\dfrac{r}{n}\\right)^{n} - 1,\\quad r = 0.0635\\)"
             },
             {
-              "explain": "Set up the chemical substance balance equation based on concentration levels.",
-              "work": "\\(\\frac{8}{100}x + \\frac{18}{100}y = \\frac{14.00}{100} \\times 50 \\implies 8x + 18y = 700.0\\)"
+              "explain": "Daily compounding: \\(n = 365\\).",
+              "work": "\\(\\text{EAR}_{\\text{daily}} = \\left(1 + \\dfrac{0.0635}{365}\\right)^{365} - 1 = 6.55536\\%\\)"
             },
             {
-              "explain": "Substitute y to eliminate variables and isolate x.",
-              "work": "\\(8x + 18(50 - x) = 700.0\\)"
+              "explain": "Quarterly compounding: \\(n = 4\\).",
+              "work": "\\(\\text{EAR}_{\\text{quarterly}} = \\left(1 + \\dfrac{0.0635}{4}\\right)^{4} - 1 = 6.50282\\%\\)"
             },
             {
-              "explain": "Solve for x to find the volume of the first chemical solution.",
-              "work": "\\((8 - 18)x = -200.0 \\implies x = 20\\)"
+              "explain": "Subtract the quarterly EAR from the daily EAR and round to four decimal places.",
+              "work": "\\(6.55536\\% - 6.50282\\% = 0.0525\\%\\)"
+            },
+            {
+              "explain": "Why not the others? \\(6.3500\\%\\) is just the nominal rate, not a difference, and the remaining options come from rounding the EARs too early or using the wrong number of periods.",
+              "work": "\\(0.0525\\%\\)"
             }
           ],
           "xp": 3,
@@ -40176,13 +40244,14 @@
               "text": "as a percentage",
               "note": "Multiply the decimal or fraction by 100% to express it as a percentage."
             }
-          ]
+          ],
+          "hint": "Effective annual rate \\(= \\left(1 + \\dfrac{r}{n}\\right)^{n} - 1\\). Work out both EARs with the calculator, subtract, and only round at the end."
         },
         {
           "id": "y10-1f-high-q47",
           "type": "mc",
           "difficulty": "hard",
-          "stem": "HelixMining evaluates financing rates for a electric shipping vessel. The lender quotes a nominal rate of \\(6.70\\%\\) p.a. Find the difference between the Effective Annual Rate (EAR) when compounded daily (365 days) and the EAR when compounded quarterly. Express your answer as a percentage, correct to four decimal places.",
+          "stem": "HelixMining evaluates financing rates for an electric shipping vessel. The lender quotes a nominal rate of \\(6.70\\%\\) p.a. Find the difference between the Effective Annual Rate (EAR) when compounded daily (365 days) and the EAR when compounded quarterly. Express your answer as a percentage, correct to four decimal places.",
           "options": [
             "\\(6.7000\\%\\)",
             "\\(0.0675\\%\\)",
@@ -40193,20 +40262,24 @@
           "solution": "2",
           "steps": [
             {
-              "explain": "Define x and y as the volumes of the 12% paint and 32% paint. Write the total volume equation.",
-              "work": "\\(x + y = 200\\)"
+              "explain": "Use the effective annual rate formula, where \\(r\\) is the nominal rate as a decimal and \\(n\\) the number of compounding periods per year.",
+              "work": "\\(\\text{EAR} = \\left(1 + \\dfrac{r}{n}\\right)^{n} - 1,\\quad r = 0.0670\\)"
             },
             {
-              "explain": "Set up the chemical substance balance equation based on concentration levels.",
-              "work": "\\(\\frac{12}{100}x + \\frac{32}{100}y = \\frac{20.00}{100} \\times 200 \\implies 12x + 32y = 4000.0\\)"
+              "explain": "Daily compounding: \\(n = 365\\).",
+              "work": "\\(\\text{EAR}_{\\text{daily}} = \\left(1 + \\dfrac{0.0670}{365}\\right)^{365} - 1 = 6.92889\\%\\)"
             },
             {
-              "explain": "Substitute y to eliminate variables and isolate x.",
-              "work": "\\(12x + 32(200 - x) = 4000.0\\)"
+              "explain": "Quarterly compounding: \\(n = 4\\).",
+              "work": "\\(\\text{EAR}_{\\text{quarterly}} = \\left(1 + \\dfrac{0.0670}{4}\\right)^{4} - 1 = 6.87023\\%\\)"
             },
             {
-              "explain": "Solve for x to find the volume of the first chemical solution.",
-              "work": "\\((12 - 32)x = -2400.0 \\implies x = 120\\)"
+              "explain": "Subtract the quarterly EAR from the daily EAR and round to four decimal places.",
+              "work": "\\(6.92889\\% - 6.87023\\% = 0.0587\\%\\)"
+            },
+            {
+              "explain": "Why not the others? \\(6.7000\\%\\) is just the nominal rate, not a difference, and the remaining options come from rounding the EARs too early or using the wrong number of periods.",
+              "work": "\\(0.0587\\%\\)"
             }
           ],
           "xp": 3,
@@ -40219,7 +40292,8 @@
               "text": "as a percentage",
               "note": "Multiply the decimal or fraction by 100% to express it as a percentage."
             }
-          ]
+          ],
+          "hint": "Effective annual rate \\(= \\left(1 + \\dfrac{r}{n}\\right)^{n} - 1\\). Work out both EARs with the calculator, subtract, and only round at the end."
         },
         {
           "id": "y10-1f-high-q48",
@@ -40236,20 +40310,24 @@
           "solution": "0",
           "steps": [
             {
-              "explain": "Define x and y as the volumes of the 10% syrup and 40% syrup. Write the total volume equation.",
-              "work": "\\(x + y = 90\\)"
+              "explain": "Use the effective annual rate formula, where \\(r\\) is the nominal rate as a decimal and \\(n\\) the number of compounding periods per year.",
+              "work": "\\(\\text{EAR} = \\left(1 + \\dfrac{r}{n}\\right)^{n} - 1,\\quad r = 0.0705\\)"
             },
             {
-              "explain": "Set up the chemical substance balance equation based on concentration levels.",
-              "work": "\\(\\frac{10}{100}x + \\frac{40}{100}y = \\frac{25.00}{100} \\times 90 \\implies 10x + 40y = 2250.0\\)"
+              "explain": "Daily compounding: \\(n = 365\\).",
+              "work": "\\(\\text{EAR}_{\\text{daily}} = \\left(1 + \\dfrac{0.0705}{365}\\right)^{365} - 1 = 7.30373\\%\\)"
             },
             {
-              "explain": "Substitute y to eliminate variables and isolate x.",
-              "work": "\\(10x + 40(90 - x) = 2250.0\\)"
+              "explain": "Quarterly compounding: \\(n = 4\\).",
+              "work": "\\(\\text{EAR}_{\\text{quarterly}} = \\left(1 + \\dfrac{0.0705}{4}\\right)^{4} - 1 = 7.23858\\%\\)"
             },
             {
-              "explain": "Solve for x to find the volume of the first chemical solution.",
-              "work": "\\((10 - 40)x = -1350.0 \\implies x = 45\\)"
+              "explain": "Subtract the quarterly EAR from the daily EAR and round to four decimal places.",
+              "work": "\\(7.30373\\% - 7.23858\\% = 0.0651\\%\\)"
+            },
+            {
+              "explain": "Why not the others? \\(7.0500\\%\\) is just the nominal rate, not a difference, and the remaining options come from rounding the EARs too early or using the wrong number of periods.",
+              "work": "\\(0.0651\\%\\)"
             }
           ],
           "xp": 3,
@@ -40262,7 +40340,8 @@
               "text": "as a percentage",
               "note": "Multiply the decimal or fraction by 100% to express it as a percentage."
             }
-          ]
+          ],
+          "hint": "Effective annual rate \\(= \\left(1 + \\dfrac{r}{n}\\right)^{n} - 1\\). Work out both EARs with the calculator, subtract, and only round at the end."
         },
         {
           "id": "y10-1f-high-q49",
@@ -40279,20 +40358,24 @@
           "solution": "3",
           "steps": [
             {
-              "explain": "Define x and y as the volumes of the 25% dye and 75% dye. Write the total volume equation.",
-              "work": "\\(x + y = 110\\)"
+              "explain": "Use the effective annual rate formula, where \\(r\\) is the nominal rate as a decimal and \\(n\\) the number of compounding periods per year.",
+              "work": "\\(\\text{EAR} = \\left(1 + \\dfrac{r}{n}\\right)^{n} - 1,\\quad r = 0.0740\\)"
             },
             {
-              "explain": "Set up the chemical substance balance equation based on concentration levels.",
-              "work": "\\(\\frac{25}{100}x + \\frac{75}{100}y = \\frac{47.73}{100} \\times 110 \\implies 25x + 75y = 5250.3\\)"
+              "explain": "Daily compounding: \\(n = 365\\).",
+              "work": "\\(\\text{EAR}_{\\text{daily}} = \\left(1 + \\dfrac{0.0740}{365}\\right)^{365} - 1 = 7.67987\\%\\)"
             },
             {
-              "explain": "Substitute y to eliminate variables and isolate x.",
-              "work": "\\(25x + 75(110 - x) = 5250.3\\)"
+              "explain": "Quarterly compounding: \\(n = 4\\).",
+              "work": "\\(\\text{EAR}_{\\text{quarterly}} = \\left(1 + \\dfrac{0.0740}{4}\\right)^{4} - 1 = 7.60789\\%\\)"
             },
             {
-              "explain": "Solve for x to find the volume of the first chemical solution.",
-              "work": "\\((25 - 75)x = -2999.7 \\implies x = 60\\)"
+              "explain": "Subtract the quarterly EAR from the daily EAR and round to four decimal places.",
+              "work": "\\(7.67987\\% - 7.60789\\% = 0.0720\\%\\)"
+            },
+            {
+              "explain": "Why not the others? \\(7.4000\\%\\) is just the nominal rate, not a difference, and the remaining options come from rounding the EARs too early or using the wrong number of periods.",
+              "work": "\\(0.0720\\%\\)"
             }
           ],
           "xp": 3,
@@ -40305,7 +40388,8 @@
               "text": "as a percentage",
               "note": "Multiply the decimal or fraction by 100% to express it as a percentage."
             }
-          ]
+          ],
+          "hint": "Effective annual rate \\(= \\left(1 + \\dfrac{r}{n}\\right)^{n} - 1\\). Work out both EARs with the calculator, subtract, and only round at the end."
         },
         {
           "id": "y10-1f-high-q50",

@@ -1995,6 +1995,38 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 248\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><line x1=\"54\" y1=\"84\" x2=\"258\" y2=\"36\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"72\" y1=\"158\" x2=\"272\" y2=\"102\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"86\" y1=\"210\" x2=\"286\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"126\" y1=\"18\" x2=\"148\" y2=\"242\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"34\" x2=\"278\" y2=\"186\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"172\" y1=\"56\" x2=\"202\" y2=\"122\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"198,113 207,110 211,119\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><polyline points=\"72,74 82,78 75,85\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"78,73 88,77 81,84\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"104,200 114,204 107,211\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"110,199 120,203 113,210\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"108\" y=\"42\" font-size=\"11\" fill=\"#1e293b\">44°</text><text x=\"106\" y=\"84\" font-size=\"11\" fill=\"#1e293b\">78°</text><text x=\"150\" y=\"76\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">f</text><text x=\"180\" y=\"100\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">e</text><text x=\"164\" y=\"128\" font-size=\"11\" fill=\"#1e293b\">64°</text><text x=\"132\" y=\"190\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">a</text><text x=\"132\" y=\"216\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">b</text><text x=\"256\" y=\"160\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">d</text><text x=\"272\" y=\"182\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">c</text></svg>"
           }
+        },
+        {
+          "id": "sbh2004-y10-sa-o",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Find the size of each internal angle in a regular 15 sided polygon.",
+          "options": [
+            "\\(156^\\circ\\)",
+            "\\(24^\\circ\\)",
+            "\\(150^\\circ\\)",
+            "\\(160^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(\\dfrac{(n - 2) \\times 180^\\circ}{n}\\) or find each exterior angle \\(\\dfrac{360^\\circ}{15}\\) and subtract from \\(180^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "regular 15 sided polygon",
+              "note": "Exterior angle \\(= \\dfrac{360^\\circ}{15} = 24^\\circ\\); interior angle \\(= 180^\\circ - 24^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the size of each exterior angle of a regular 15-sided polygon.",
+              "work": "\\(\\text{Exterior angle} = \\dfrac{360^\\circ}{15} = 24^\\circ\\)"
+            },
+            {
+              "explain": "Subtract from \\(180^\\circ\\) to get each interior angle.",
+              "work": "\\(\\text{Interior angle} = 180^\\circ - 24^\\circ = 156^\\circ\\)"
+            }
+          ]
         }
       ]
     },
@@ -3273,6 +3305,120 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 198\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><text x=\"24\" y=\"28\" font-size=\"11\" fill=\"#475569\">Not to</text><text x=\"24\" y=\"42\" font-size=\"11\" fill=\"#475569\">Scale</text><rect x=\"148\" y=\"24\" width=\"6\" height=\"142\" fill=\"#475569\"/><polygon points=\"62,166 254,166 238,184 78,184\" fill=\"#64748b\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polygon points=\"144,156 144,62 92,156\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect x=\"135\" y=\"147\" width=\"9\" height=\"9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polygon points=\"158,156 158,28 246,156\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect x=\"158\" y=\"147\" width=\"9\" height=\"9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"108\" y=\"114\" text-anchor=\"end\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">5</text><text x=\"138\" y=\"120\" text-anchor=\"end\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">4</text><text x=\"118\" y=\"152\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">3</text><text x=\"214\" y=\"88\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">15</text></svg>"
           }
+        },
+        {
+          "id": "sbh2004-y10-se-ei",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 150,
+          "xp": 10,
+          "stem": "In \\(\\triangle ABC\\), the points \\(D\\), \\(E\\) and \\(F\\) are on sides \\(BC\\), \\(CA\\) and \\(AB\\) respectively, such that \\(\\angle AFE = \\angle BFD\\), \\(\\angle BDF = \\angle CDE\\) and \\(\\angle CED = \\angle AEF\\). Prove that \\(\\angle BDF = \\angle BAC\\).",
+          "answer": "Let \\(\\angle AFE = \\angle BFD = \\alpha\\), \\(\\angle BDF = \\angle CDE = \\beta\\), and \\(\\angle CED = \\angle AEF = \\gamma\\). Summing the interior angles of \\(\\triangle AFE\\), \\(\\triangle BDF\\), and \\(\\triangle CDE\\) gives \\((\\angle A + \\angle B + \\angle C) + 2(\\alpha + \\beta + \\gamma) = 540^\\circ\\). Since \\(\\angle A + \\angle B + \\angle C = 180^\\circ\\), \\(\\alpha + \\beta + \\gamma = 180^\\circ\\). In \\(\\triangle AFE\\), \\(\\angle BAC + \\alpha + \\gamma = 180^\\circ = \\alpha + \\beta + \\gamma\\), so \\(\\angle BAC = \\beta = \\angle BDF\\).",
+          "hint": "Let the three pairs of equal angles be \\(\\alpha, \\beta, \\gamma\\), sum the angles of all three corner triangles \\(\\triangle AFE, \\triangle BDF, \\triangle CDE\\) to prove \\(\\alpha + \\beta + \\gamma = 180^\\circ\\), then compare with \\(\\triangle AFE\\).",
+          "keyPoints": [
+            {
+              "text": "Prove that \\(\\angle BDF = \\angle BAC\\)",
+              "note": "Name the equal pairs \\(\\alpha, \\beta, \\gamma\\) and show \\(\\alpha + \\beta + \\gamma = 180^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(\\angle AFE = \\angle BFD = \\alpha\\), \\(\\angle BDF = \\angle CDE = \\beta\\), and \\(\\angle CED = \\angle AEF = \\gamma\\). Sum the interior angles of \\(\\triangle AFE\\), \\(\\triangle BDF\\), and \\(\\triangle CDE\\).",
+              "work": "\\((\\angle A + \\alpha + \\gamma) + (\\angle B + \\alpha + \\beta) + (\\angle C + \\beta + \\gamma) = 3 \\times 180^\\circ = 540^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 188\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"145,28 42,162 296,162\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><polygon points=\"106,79 108,162 186,64\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><polygon points=\"42,162 108,162 106,79\" fill=\"#bfdbfe\" fill-opacity=\"0.45\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><text x=\"145\" y=\"52\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">∠A</text><text x=\"95\" y=\"154\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">∠A</text><text x=\"145\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"30\" y=\"168\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"308\" y=\"168\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"108\" y=\"178\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"196\" y=\"60\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"94\" y=\"76\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">F</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(\\angle A + \\angle B + \\angle C = 180^\\circ\\) and simplify.",
+              "work": "\\(180^\\circ + 2(\\alpha + \\beta + \\gamma) = 540^\\circ \\implies \\alpha + \\beta + \\gamma = 180^\\circ\\)"
+            },
+            {
+              "explain": "Compare with the angle sum of \\(\\triangle AFE\\): \\(\\angle BAC + \\alpha + \\gamma = 180^\\circ\\).",
+              "work": "\\(\\angle BAC + \\alpha + \\gamma = \\alpha + \\beta + \\gamma \\implies \\angle BAC = \\beta = \\angle BDF\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 188\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"145,28 42,162 296,162\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><polygon points=\"106,79 108,162 186,64\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><text x=\"145\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"30\" y=\"168\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"308\" y=\"168\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"108\" y=\"178\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"196\" y=\"60\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"94\" y=\"76\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">F</text></svg>"
+          }
+        },
+        {
+          "id": "sbh2004-y10-se-eii",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 7,
+          "stem": "In \\(\\triangle ABC\\), points \\(D, E, F\\) lie on \\(BC, CA, AB\\) with \\(\\angle BDF = \\angle BAC\\). If \\(AB = 5\\), \\(BC = 8\\) and \\(CA = 7\\), show that \\(\\dfrac{BD}{BF} = \\dfrac{5}{8}\\).",
+          "answer": "In \\(\\triangle BDF\\) and \\(\\triangle BAC\\): \\(\\angle B\\) is common and \\(\\angle BDF = \\angle BAC\\) (proved in part i), so \\(\\triangle BDF \\sim \\triangle BAC\\) (equiangular). Therefore matching sides are in proportion: \\(\\dfrac{BD}{BA} = \\dfrac{BF}{BC} \\implies \\dfrac{BD}{BF} = \\dfrac{BA}{BC} = \\dfrac{5}{8}\\).",
+          "hint": "Prove \\(\\triangle BDF \\sim \\triangle BAC\\) using the common angle \\(\\angle B\\) and \\(\\angle BDF = \\angle BAC\\), then write the ratio of corresponding sides.",
+          "keyPoints": [
+            {
+              "text": "show that \\(\\dfrac{BD}{BF} = \\dfrac{5}{8}\\)",
+              "note": "Show \\(\\triangle BDF \\sim \\triangle BAC\\) (equiangular) and rearrange \\(\\dfrac{BD}{BA} = \\dfrac{BF}{BC}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Prove similarity: in \\(\\triangle BDF\\) and \\(\\triangle BAC\\), \\(\\angle B\\) is common and \\(\\angle BDF = \\angle BAC\\), so \\(\\triangle BDF \\sim \\triangle BAC\\) (equiangular).",
+              "work": "\\(\\triangle BDF \\sim \\triangle BAC\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 188\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"145,28 42,162 296,162\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><polygon points=\"106,79 108,162 186,64\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><polygon points=\"42,162 108,162 106,79\" fill=\"#bfdbfe\" fill-opacity=\"0.45\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><text x=\"145\" y=\"52\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">∠A</text><text x=\"95\" y=\"154\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">∠A</text><text x=\"145\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"30\" y=\"168\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"308\" y=\"168\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"108\" y=\"178\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"196\" y=\"60\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"94\" y=\"76\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">F</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the ratio of corresponding sides and substitute \\(BA = 5\\), \\(BC = 8\\).",
+              "work": "\\(\\dfrac{BD}{BA} = \\dfrac{BF}{BC} \\implies \\dfrac{BD}{BF} = \\dfrac{BA}{BC} = \\dfrac{5}{8}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 188\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"145,28 42,162 296,162\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><polygon points=\"106,79 108,162 186,64\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><text x=\"145\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"30\" y=\"168\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"308\" y=\"168\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"108\" y=\"178\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"196\" y=\"60\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"94\" y=\"76\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">F</text></svg>"
+          }
+        },
+        {
+          "id": "sbh2004-y10-se-eiii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "In \\(\\triangle ABC\\), points \\(D, E, F\\) lie on \\(BC, CA, AB\\) with \\(\\angle AFE = \\angle BFD\\), \\(\\angle BDF = \\angle CDE\\), \\(\\angle CED = \\angle AEF\\), \\(AB = 5\\), \\(BC = 8\\), and \\(CA = 7\\). Find the length of \\(BD\\).",
+          "options": [
+            "\\(2.5\\)",
+            "\\(3\\)",
+            "\\(4\\)",
+            "\\(2\\)"
+          ],
+          "answer": 0,
+          "hint": "Let \\(BD = 5t\\) and \\(BF = 8t\\) (from part ii). Use the other two similar corner triangles \\(\\triangle AFE \\sim \\triangle ACB\\) and \\(\\triangle CDE \\sim \\triangle CAB\\) to express \\(AE\\) and \\(CE\\) in terms of \\(t\\), then use \\(AE + CE = 7\\)!",
+          "keyPoints": [
+            {
+              "text": "length of \\(BD\\)",
+              "note": "Set \\(BD = 5t, BF = 8t\\) and express \\(AE + CE = 7\\) using \\(\\triangle AFE \\sim \\triangle ACB\\) and \\(\\triangle CDE \\sim \\triangle CAB\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "From part (ii), let \\(BD = 5t\\) and \\(BF = 8t\\). Then \\(AF = 5 - 8t\\) and \\(CD = 8 - 5t\\).",
+              "work": "\\(AF = 5 - 8t,\\qquad CD = 8 - 5t\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 188\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"145,28 42,162 296,162\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><polygon points=\"106,79 108,162 186,64\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><polygon points=\"42,162 108,162 106,79\" fill=\"#bfdbfe\" fill-opacity=\"0.45\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><text x=\"145\" y=\"52\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">∠A</text><text x=\"95\" y=\"154\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">∠A</text><text x=\"145\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"30\" y=\"168\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"308\" y=\"168\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"108\" y=\"178\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"196\" y=\"60\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"94\" y=\"76\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">F</text></svg>"
+              }
+            },
+            {
+              "explain": "By the same angle-chasing as part (i), \\(\\triangle AFE \\sim \\triangle ACB\\) and \\(\\triangle CDE \\sim \\triangle CAB\\). Express \\(AE\\) and \\(CE\\) in terms of \\(t\\).",
+              "work": "\\(AE = \\dfrac{AB}{AC} \\cdot AF = \\dfrac{5}{7}(5 - 8t),\\qquad CE = \\dfrac{BC}{AC} \\cdot CD = \\dfrac{8}{7}(8 - 5t)\\)"
+            },
+            {
+              "explain": "Use \\(AE + CE = AC = 7\\) and solve for \\(t\\).",
+              "work": "\\(\\dfrac{5(5 - 8t) + 8(8 - 5t)}{7} = 7 \\implies 25 - 40t + 64 - 40t = 49 \\implies 80t = 40 \\implies t = \\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Substitute \\(t = \\dfrac{1}{2}\\) into \\(BD = 5t\\).",
+              "work": "\\(BD = 5 \\times \\dfrac{1}{2} = 2.5\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 188\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"145,28 42,162 296,162\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><polygon points=\"106,79 108,162 186,64\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><text x=\"145\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"30\" y=\"168\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"308\" y=\"168\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"108\" y=\"178\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"196\" y=\"60\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"94\" y=\"76\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">F</text></svg>"
+          }
         }
       ]
     },
@@ -3931,6 +4077,44 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 200\" width=\"100%\" style=\"max-width:380px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"20\" y1=\"156\" x2=\"345\" y2=\"156\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"305\" cy=\"24\" r=\"10\" fill=\"#fde047\" stroke=\"#ca8a04\" stroke-width=\"1.4\"/><polygon points=\"287,156 293,82 317,82 323,156\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"289\" y=\"74\" width=\"32\" height=\"8\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"295\" y=\"64\" width=\"20\" height=\"10\" fill=\"#fef08a\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><polygon points=\"293,64 305,54 317,64\" fill=\"#64748b\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"122\" y1=\"156\" x2=\"122\" y2=\"140\" stroke=\"#78350f\" stroke-width=\"3.2\"/><circle cx=\"122\" cy=\"131\" r=\"10\" fill=\"#86efac\" stroke=\"#166534\" stroke-width=\"1.4\"/><line x1=\"30\" y1=\"156\" x2=\"305\" y2=\"54\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"137\" y=\"144\" font-size=\"12\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">3 m</text><line x1=\"342\" y1=\"56\" x2=\"342\" y2=\"154\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"352\" y=\"110\" font-size=\"13\" font-style=\"italic\" font-weight=\"600\" fill=\"#1e293b\">h</text><line x1=\"32\" y1=\"172\" x2=\"120\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"124\" y1=\"172\" x2=\"303\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"76\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">2.7 m</text><text x=\"214\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">51.3 m</text></svg>"
+          }
+        },
+        {
+          "id": "sbh2004-y10-sc-b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Find \\(x\\), giving reasons.",
+          "options": [
+            "\\(x = 22\\)",
+            "\\(x = 6\\)",
+            "\\(x = 25\\)",
+            "\\(x = 18\\)"
+          ],
+          "answer": 0,
+          "hint": "The parallel arrows make the small and large triangles equiangular (similar). Compare \\(x\\) with \\(16\\), and the FULL side \\(24 + 9 = 33\\) with \\(24\\).",
+          "keyPoints": [
+            {
+              "text": "Find \\(x\\), giving reasons",
+              "note": "Parallel lines give similar triangles (equiangular), so \\(\\dfrac{x}{16} = \\dfrac{24 + 9}{24}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Because the two marked sides are parallel, corresponding angles are equal and the apex angle is common, so the small and large triangles are similar (equiangular).",
+              "work": "\\(\\dfrac{x}{16} = \\dfrac{24 + 9}{24} = \\dfrac{33}{24}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 198\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"290,70 60,32 98,162\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><line x1=\"123\" y1=\"42\" x2=\"150\" y2=\"137\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"60\" y1=\"32\" x2=\"98\" y2=\"162\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><polyline points=\"72,88 78,80 84,88\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"130,88 136,80 142,88\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"66\" y=\"106\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#2563eb\">x</text><text x=\"128\" y=\"102\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">16</text><text x=\"128\" y=\"164\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#1e293b\">9</text><text x=\"232\" y=\"122\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">24</text><text x=\"175\" y=\"186\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">x / 16 = (24 + 9) / 24 = 33 / 24 ⇒ x = 22</text></svg>"
+              }
+            },
+            {
+              "explain": "Simplify \\(\\dfrac{33}{24} = \\dfrac{11}{8}\\) and multiply by \\(16\\).",
+              "work": "\\(x = 16 \\times \\dfrac{11}{8} = 22\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 178\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"290,70 60,32 98,162\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><line x1=\"123\" y1=\"42\" x2=\"150\" y2=\"137\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><polyline points=\"72,88 78,80 84,88\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"130,88 136,80 142,88\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"66\" y=\"106\" text-anchor=\"end\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x</text><text x=\"128\" y=\"102\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">16</text><text x=\"128\" y=\"164\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#1e293b\">9</text><text x=\"232\" y=\"122\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">24</text></svg>"
           }
         }
       ]

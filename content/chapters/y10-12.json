@@ -3787,6 +3787,34 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 192\" width=\"100%\" style=\"max-width:380px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><line x1=\"24\" y1=\"145\" x2=\"365\" y2=\"145\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"340\" y1=\"145\" x2=\"340\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><rect x=\"328\" y=\"133\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"32\" y1=\"145\" x2=\"340\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"195\" y1=\"145\" x2=\"340\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 78 145 A 46 46 0 0 0 74 130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"86\" y=\"139\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">20°</text><path d=\"M 232 145 A 37 37 0 0 0 223 123\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"238\" y=\"139\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">40°</text><text x=\"32\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">S</text><text x=\"195\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">H</text><text x=\"340\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">T</text><text x=\"344\" y=\"26\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"114\" y=\"162\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">320 m</text><text x=\"195\" y=\"182\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#475569\">DIAGRAM NOT TO SCALE</text></svg>"
           }
+        },
+        {
+          "id": "sbh2004-y10-sa-g",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "If \\(\\cos\\theta = 0.7\\) and \\(\\theta\\) is acute, find \\(\\theta\\) correct to the nearest degree.",
+          "options": [
+            "\\(46^\\circ\\)",
+            "\\(45^\\circ\\)",
+            "\\(44^\\circ\\)",
+            "\\(55^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Use inverse cosine \\(\\cos^{-1}(0.7)\\) on a calculator in degree mode and round to the nearest whole degree.",
+          "keyPoints": [
+            {
+              "text": "\\(\\cos\\theta = 0.7\\)",
+              "note": "Evaluate \\(\\theta = \\cos^{-1}(0.7)\\) in degrees."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply inverse cosine and round to the nearest degree.",
+              "work": "\\(\\theta = \\cos^{-1}(0.7) \\approx 45.57^\\circ \\approx 46^\\circ\\)"
+            }
+          ]
         }
       ]
     },
@@ -6720,6 +6748,34 @@
             "school": "North Sydney Boys High School",
             "year": 10
           }
+        },
+        {
+          "id": "sbh2004-y10-sc-ai",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Write down the exact value of \\(\\tan 60^\\circ\\).",
+          "options": [
+            "\\(\\sqrt{3}\\)",
+            "\\(\\dfrac{1}{\\sqrt{3}}\\)",
+            "\\(\\dfrac{\\sqrt{3}}{2}\\)",
+            "\\(\\dfrac{1}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the \\(30^\\circ\\text{–}60^\\circ\\text{–}90^\\circ\\) special triangle (sides \\(1, \\sqrt{3}, 2\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(\\tan 60^\\circ\\)",
+              "note": "Opposite \\(60^\\circ\\) is \\(\\sqrt{3}\\), adjacent is \\(1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "From the \\(30^\\circ\\text{–}60^\\circ\\text{–}90^\\circ\\) exact triangle:",
+              "work": "\\(\\tan 60^\\circ = \\dfrac{\\sqrt{3}}{1} = \\sqrt{3}\\)"
+            }
+          ]
         }
       ]
     },
@@ -9629,6 +9685,100 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 218\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"60,155 135,190 260,165 260,63 185,28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"135\" y1=\"190\" x2=\"260\" y2=\"63\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"155\" x2=\"185\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"185\" y1=\"130\" x2=\"260\" y2=\"165\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"185\" y1=\"28\" x2=\"185\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><polyline points=\"248,159 248,147 260,153\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"60\" y1=\"155\" x2=\"260\" y2=\"63\" stroke=\"#06b6d4\" stroke-width=\"2.6\"/><text x=\"48\" y=\"158\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"135\" y=\"208\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"272\" y=\"172\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"174\" y=\"128\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"174\" y=\"28\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"270\" y=\"64\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">F</text><text x=\"86\" y=\"186\" text-anchor=\"end\" font-size=\"12\" fill=\"#1e293b\">16 cm</text><text x=\"212\" y=\"192\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">21 cm</text><text x=\"272\" y=\"118\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">40 cm</text></svg>"
           }
+        },
+        {
+          "id": "sbh2004-y10-se-di",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 7,
+          "stem": "A building is in the shape of a square prism with base edges \\(l\\) metres and height \\(h\\) metres. It stands on level ground (\\(AB = BC = l\\)). A base diagonal \\(AC\\) is produced to a point \\(K\\). From \\(K\\) it is found that the angles of elevation of \\(F\\) and \\(G\\) are \\(30^\\circ\\) and \\(45^\\circ\\) respectively. Show that \\(BK = h\\sqrt{3}\\) metres.",
+          "answer": "In vertical right-angled \\(\\triangle FBK\\), \\(FB = h\\) and \\(\\angle FKB = 30^\\circ\\). Hence \\(\\tan 30^\\circ = \\dfrac{h}{BK} \\implies \\dfrac{1}{\\sqrt{3}} = \\dfrac{h}{BK} \\implies BK = h\\sqrt{3}\\) metres.",
+          "hint": "Look at the vertical right-angled triangle \\(\\triangle FBK\\) where \\(FB = h\\) and the angle of elevation at \\(K\\) is \\(30^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "Show that \\(BK = h\\sqrt{3}\\) metres",
+              "note": "Use \\(\\tan 30^\\circ = \\dfrac{FB}{BK} = \\dfrac{1}{\\sqrt{3}}\\) in right \\(\\triangle FBK\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In vertical right-angled \\(\\triangle FBK\\), \\(FB = h\\) and \\(\\angle FKB = 30^\\circ\\). Apply the tangent ratio.",
+              "work": "\\(\\tan 30^\\circ = \\dfrac{FB}{BK} \\implies \\dfrac{1}{\\sqrt{3}} = \\dfrac{h}{BK} \\implies BK = h\\sqrt{3}\\text{ m}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 182\" width=\"100%\" style=\"max-width:360px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><rect x=\"60\" y=\"72\" width=\"120\" height=\"80\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"60,72 112,22 232,22 180,72\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"180,72 232,22 232,102 180,152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"112\" y1=\"22\" x2=\"112\" y2=\"102\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"60\" y1=\"152\" x2=\"112\" y2=\"102\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"112\" y1=\"102\" x2=\"232\" y2=\"102\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><text x=\"48\" y=\"158\" text-anchor=\"end\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"184\" y=\"168\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"242\" y=\"106\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"104\" y=\"98\" text-anchor=\"end\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"48\" y=\"72\" text-anchor=\"end\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"188\" y=\"84\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">F</text><text x=\"240\" y=\"20\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">G</text><text x=\"112\" y=\"14\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">H</text><text x=\"120\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">l</text><text x=\"216\" y=\"138\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">l</text><text x=\"46\" y=\"116\" text-anchor=\"end\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">h</text><line x1=\"60\" y1=\"152\" x2=\"325\" y2=\"75\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"5,3\"/><line x1=\"180\" y1=\"152\" x2=\"325\" y2=\"75\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"232\" y1=\"22\" x2=\"325\" y2=\"75\" stroke=\"#16a34a\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><line x1=\"180\" y1=\"72\" x2=\"325\" y2=\"75\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><circle cx=\"325\" cy=\"75\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"334\" y=\"79\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">K</text><text x=\"275\" y=\"132\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">BK = h√3</text><text x=\"280\" y=\"84\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">CK = h</text></svg>"
+              }
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 182\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><rect x=\"60\" y=\"72\" width=\"120\" height=\"80\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"60,72 112,22 232,22 180,72\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"180,72 232,22 232,102 180,152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"112\" y1=\"22\" x2=\"112\" y2=\"102\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"60\" y1=\"152\" x2=\"112\" y2=\"102\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"112\" y1=\"102\" x2=\"232\" y2=\"102\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><text x=\"48\" y=\"158\" text-anchor=\"end\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"184\" y=\"168\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"242\" y=\"106\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"104\" y=\"98\" text-anchor=\"end\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"48\" y=\"72\" text-anchor=\"end\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"188\" y=\"84\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">F</text><text x=\"240\" y=\"20\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">G</text><text x=\"112\" y=\"14\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">H</text><text x=\"120\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">l</text><text x=\"216\" y=\"138\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">l</text><text x=\"46\" y=\"116\" text-anchor=\"end\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">h</text></svg>"
+          }
+        },
+        {
+          "id": "sbh2004-y10-se-dii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 150,
+          "xp": 10,
+          "stem": "A building is in the shape of a square prism with base edges \\(l\\) metres and height \\(h\\) metres (\\(AB = BC = l\\)). Base diagonal \\(AC\\) is produced to \\(K\\), from which the angles of elevation of \\(F\\) and \\(G\\) are \\(30^\\circ\\) and \\(45^\\circ\\) respectively, and \\(BK = h\\sqrt{3}\\). Hence, or otherwise, show that \\(2h^2 = l^2 + \\sqrt{2}hl\\).",
+          "answer": "In right \\(\\triangle GCK\\), \\(\\tan 45^\\circ = \\dfrac{h}{CK} \\implies CK = h\\). Since \\(AC\\) is a diagonal of square \\(ABCD\\), \\(\\angle BCA = 45^\\circ\\), so \\(\\angle BCK = 180^\\circ - 45^\\circ = 135^\\circ\\). By the Cosine Rule in \\(\\triangle BCK\\): \\((h\\sqrt{3})^2 = l^2 + h^2 - 2lh\\cos 135^\\circ \\implies 3h^2 = l^2 + h^2 + \\sqrt{2}hl \\implies 2h^2 = l^2 + \\sqrt{2}hl\\).",
+          "hint": "Find \\(CK = h\\) from \\(\\triangle GCK\\), note \\(\\angle BCK = 135^\\circ\\) on straight line \\(ACK\\), and apply the Cosine Rule to horizontal \\(\\triangle BCK\\).",
+          "keyPoints": [
+            {
+              "text": "show that \\(2h^2 = l^2 + \\sqrt{2}hl\\)",
+              "note": "Apply the Cosine Rule to \\(\\triangle BCK\\) with \\(BC = l\\), \\(CK = h\\), \\(BK = h\\sqrt{3}\\), and \\(\\angle BCK = 135^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In vertical right-angled \\(\\triangle GCK\\), \\(\\angle GKC = 45^\\circ\\), so \\(CK = h\\).",
+              "work": "\\(\\tan 45^\\circ = \\dfrac{h}{CK} \\implies CK = h\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 182\" width=\"100%\" style=\"max-width:360px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><rect x=\"60\" y=\"72\" width=\"120\" height=\"80\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"60,72 112,22 232,22 180,72\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"180,72 232,22 232,102 180,152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"112\" y1=\"22\" x2=\"112\" y2=\"102\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"60\" y1=\"152\" x2=\"112\" y2=\"102\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"112\" y1=\"102\" x2=\"232\" y2=\"102\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><text x=\"48\" y=\"158\" text-anchor=\"end\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"184\" y=\"168\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"242\" y=\"106\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"104\" y=\"98\" text-anchor=\"end\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"48\" y=\"72\" text-anchor=\"end\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"188\" y=\"84\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">F</text><text x=\"240\" y=\"20\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">G</text><text x=\"112\" y=\"14\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">H</text><text x=\"120\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">l</text><text x=\"216\" y=\"138\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">l</text><text x=\"46\" y=\"116\" text-anchor=\"end\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">h</text><line x1=\"60\" y1=\"152\" x2=\"325\" y2=\"75\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"5,3\"/><line x1=\"180\" y1=\"152\" x2=\"325\" y2=\"75\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"232\" y1=\"22\" x2=\"325\" y2=\"75\" stroke=\"#16a34a\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><line x1=\"180\" y1=\"72\" x2=\"325\" y2=\"75\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><circle cx=\"325\" cy=\"75\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"334\" y=\"79\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">K</text><text x=\"275\" y=\"132\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">BK = h√3</text><text x=\"280\" y=\"84\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">CK = h</text></svg>"
+              }
+            },
+            {
+              "explain": "Since \\(AC\\) is a diagonal of square \\(ABCD\\), \\(\\angle BCA = 45^\\circ\\), giving \\(\\angle BCK = 180^\\circ - 45^\\circ = 135^\\circ\\). Apply the Cosine Rule to \\(\\triangle BCK\\).",
+              "work": "\\((h\\sqrt{3})^2 = l^2 + h^2 - 2lh\\cos 135^\\circ = l^2 + h^2 - 2lh\\left(-\\dfrac{1}{\\sqrt{2}}\\right)\\)"
+            },
+            {
+              "explain": "Simplify \\(3h^2 = l^2 + h^2 + \\sqrt{2}hl\\) by subtracting \\(h^2\\) from both sides.",
+              "work": "\\(2h^2 = l^2 + \\sqrt{2}hl\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 182\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><rect x=\"60\" y=\"72\" width=\"120\" height=\"80\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"60,72 112,22 232,22 180,72\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"180,72 232,22 232,102 180,152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"112\" y1=\"22\" x2=\"112\" y2=\"102\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"60\" y1=\"152\" x2=\"112\" y2=\"102\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"112\" y1=\"102\" x2=\"232\" y2=\"102\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><text x=\"48\" y=\"158\" text-anchor=\"end\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"184\" y=\"168\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"242\" y=\"106\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"104\" y=\"98\" text-anchor=\"end\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"48\" y=\"72\" text-anchor=\"end\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">E</text><text x=\"188\" y=\"84\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">F</text><text x=\"240\" y=\"20\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">G</text><text x=\"112\" y=\"14\" text-anchor=\"middle\" font-size=\"12.5\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">H</text><text x=\"120\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">l</text><text x=\"216\" y=\"138\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">l</text><text x=\"46\" y=\"116\" text-anchor=\"end\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">h</text></svg>"
+          }
+        },
+        {
+          "id": "sbh2004-y10-se-diii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 150,
+          "xp": 10,
+          "stem": "Using \\(2h^2 = l^2 + \\sqrt{2}hl\\) for the square prism with positive dimensions \\(h\\) and \\(l\\), hence, or otherwise, prove that \\(\\dfrac{h}{l} = \\dfrac{\\sqrt{2} + \\sqrt{10}}{4}\\).",
+          "answer": "Divide \\(2h^2 - \\sqrt{2}hl - l^2 = 0\\) by \\(l^2\\) to get \\(2\\left(\\dfrac{h}{l}\\right)^2 - \\sqrt{2}\\left(\\dfrac{h}{l}\\right) - 1 = 0\\). By the quadratic formula, \\(\\dfrac{h}{l} = \\dfrac{\\sqrt{2} \\pm \\sqrt{2 + 8}}{4} = \\dfrac{\\sqrt{2} \\pm \\sqrt{10}}{4}\\). Since \\(\\dfrac{h}{l} > 0\\), \\(\\dfrac{h}{l} = \\dfrac{\\sqrt{2} + \\sqrt{10}}{4}\\).",
+          "hint": "Rearrange to \\(2h^2 - \\sqrt{2}hl - l^2 = 0\\), divide through by \\(l^2\\), and solve the quadratic for \\(\\dfrac{h}{l} > 0\\).",
+          "keyPoints": [
+            {
+              "text": "prove that \\(\\dfrac{h}{l} = \\dfrac{\\sqrt{2} + \\sqrt{10}}{4}\\)",
+              "note": "Divide by \\(l^2\\) to form a quadratic in \\(\\dfrac{h}{l}\\) and reject the negative root."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rearrange and divide every term by \\(l^2\\).",
+              "work": "\\(2\\left(\\dfrac{h}{l}\\right)^2 - \\sqrt{2}\\left(\\dfrac{h}{l}\\right) - 1 = 0\\)"
+            },
+            {
+              "explain": "Apply the quadratic formula with \\(a = 2, b = -\\sqrt{2}, c = -1\\).",
+              "work": "\\(\\dfrac{h}{l} = \\dfrac{\\sqrt{2} \\pm \\sqrt{(-\\sqrt{2})^2 - 4(2)(-1)}}{2(2)} = \\dfrac{\\sqrt{2} \\pm \\sqrt{10}}{4}\\)"
+            },
+            {
+              "explain": "Since \\(h > 0\\) and \\(l > 0\\), reject the negative root \\(\\dfrac{\\sqrt{2} - \\sqrt{10}}{4} < 0\\).",
+              "work": "\\(\\dfrac{h}{l} = \\dfrac{\\sqrt{2} + \\sqrt{10}}{4}\\)"
+            }
+          ]
         }
       ]
     },
@@ -13299,6 +13449,48 @@
               "work": "\\(\\text{Bearing of } R \\text{ from } P = 50^\\circ + 54^\\circ = 104^\\circ\\text{T}\\)"
             }
           ]
+        },
+        {
+          "id": "sbh2004-y10-sd-c",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "The points \\(A\\), \\(B\\) and \\(C\\) lie on a horizontal line and \\(D\\) lies directly below \\(C\\). The angles of depression of \\(D\\) from \\(A\\) and \\(B\\) are \\(34^\\circ\\) and \\(62^\\circ\\) respectively. \\(AB = 75.4\\text{ m}\\). Find the height of \\(C\\) above \\(D\\), in metres, correct to 1 decimal place.",
+          "options": [
+            "\\(79.3\\text{ m}\\)",
+            "\\(89.8\\text{ m}\\)",
+            "\\(62.4\\text{ m}\\)",
+            "\\(42.2\\text{ m}\\)"
+          ],
+          "answer": 0,
+          "hint": "Find \\(\\angle ADB = 62^\\circ - 34^\\circ = 28^\\circ\\), use the Sine Rule in \\(\\triangle ABD\\) to find \\(BD\\), then use \\(\\sin 62^\\circ = \\dfrac{CD}{BD}\\) in right \\(\\triangle BCD\\).",
+          "keyPoints": [
+            {
+              "text": "angles of depression of \\(D\\) from \\(A\\) and \\(B\\) are \\(34^\\circ\\) and \\(62^\\circ\\)",
+              "note": "\\(\\angle CAD = 34^\\circ\\), \\(\\angle CBD = 62^\\circ\\), so \\(\\angle ADB = 28^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(\\angle ADB\\) using the exterior angle \\(\\angle CBD = 62^\\circ\\) of \\(\\triangle ABD\\).",
+              "work": "\\(\\angle ADB = 62^\\circ - 34^\\circ = 28^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 365 190\" width=\"100%\" style=\"max-width:365px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><line x1=\"42\" y1=\"42\" x2=\"310\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"310\" y1=\"42\" x2=\"310\" y2=\"162\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><rect x=\"298\" y=\"42\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"42\" y1=\"42\" x2=\"310\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"158\" y1=\"42\" x2=\"310\" y2=\"162\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><text x=\"42\" y=\"32\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"158\" y=\"32\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"310\" y=\"32\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"314\" y=\"178\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D</text><text x=\"100\" y=\"32\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">75.4 m</text><text x=\"92\" y=\"58\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">34°</text><text x=\"200\" y=\"60\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">62°</text><text x=\"240\" y=\"114\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">BD ≈ 89.81 m</text><text x=\"322\" y=\"108\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">CD</text></svg>"
+              }
+            },
+            {
+              "explain": "Use the Sine Rule in \\(\\triangle ABD\\) to find \\(BD\\).",
+              "work": "\\(\\dfrac{BD}{\\sin 34^\\circ} = \\dfrac{75.4}{\\sin 28^\\circ} \\implies BD = \\dfrac{75.4\\sin 34^\\circ}{\\sin 28^\\circ} \\approx 89.810\\text{ m}\\)"
+            },
+            {
+              "explain": "In right-angled \\(\\triangle BCD\\), find \\(CD = BD\\sin 62^\\circ\\).",
+              "work": "\\(CD = 89.810 \\times \\sin 62^\\circ \\approx 79.297 \\approx 79.3\\text{ m}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 365 190\" width=\"100%\" style=\"max-width:365px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><line x1=\"42\" y1=\"42\" x2=\"310\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"310\" y1=\"42\" x2=\"310\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><rect x=\"298\" y=\"42\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"42\" y1=\"42\" x2=\"310\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"158\" y1=\"42\" x2=\"310\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><text x=\"42\" y=\"32\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"158\" y=\"32\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"310\" y=\"32\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"314\" y=\"178\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D</text></svg>"
+          }
         }
       ]
     },
@@ -14851,6 +15043,34 @@
             {
               "explain": "Subtract from \\(180^\\circ\\) for the obtuse solution and round to the nearest degree.",
               "work": "\\(\\theta = 180^\\circ - 59.67^\\circ \\approx 120.33^\\circ \\approx 120^\\circ\\)"
+            }
+          ]
+        },
+        {
+          "id": "sbh2004-y10-sc-aii",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Write down the exact value of \\(\\cos 150^\\circ\\).",
+          "options": [
+            "\\(-\\dfrac{\\sqrt{3}}{2}\\)",
+            "\\(\\dfrac{\\sqrt{3}}{2}\\)",
+            "\\(-\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{1}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(150^\\circ\\) is in Quadrant 2 (cosine is negative), with reference angle \\(180^\\circ - 150^\\circ = 30^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\cos 150^\\circ\\)",
+              "note": "Use \\(\\cos(180^\\circ - 30^\\circ) = -\\cos 30^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the obtuse cosine identity \\(\\cos(180^\\circ - \\alpha) = -\\cos\\alpha\\).",
+              "work": "\\(\\cos 150^\\circ = -\\cos 30^\\circ = -\\dfrac{\\sqrt{3}}{2}\\)"
             }
           ]
         }
@@ -18460,6 +18680,44 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 185\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"70,35 95,130 290,155\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"64\" y=\"94\" text-anchor=\"end\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">5 cm</text><text x=\"190\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">7 cm</text><text x=\"198\" y=\"84\" text-anchor=\"start\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">10 cm</text></svg>"
+          }
+        },
+        {
+          "id": "sbh2004-y10-sc-d",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Use the Cosine rule to find the value of \\(\\theta\\), correct to the nearest minute.",
+          "options": [
+            "\\(82^\\circ 49'\\)",
+            "\\(82^\\circ 48'\\)",
+            "\\(41^\\circ 25'\\)",
+            "\\(55^\\circ 46'\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(\\theta\\) is opposite the side of length \\(6\\). Substitute \\(a = 4\\), \\(b = 5\\), \\(c = 6\\) into \\(\\cos\\theta = \\dfrac{a^2 + b^2 - c^2}{2ab}\\).",
+          "keyPoints": [
+            {
+              "text": "Cosine rule",
+              "note": "Use \\(\\cos\\theta = \\dfrac{4^2 + 5^2 - 6^2}{2 \\times 4 \\times 5}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(a = 4\\), \\(b = 5\\), and opposite side \\(c = 6\\) into the cosine rule.",
+              "work": "\\(\\cos\\theta = \\dfrac{4^2 + 5^2 - 6^2}{2 \\times 4 \\times 5} = \\dfrac{16 + 25 - 36}{40} = \\dfrac{5}{40} = 0.125\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"65,42 280,50 135,148\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"65\" y1=\"42\" x2=\"280\" y2=\"50\" stroke=\"#dc2626\" stroke-width=\"3\"/><line x1=\"65\" y1=\"42\" x2=\"135\" y2=\"148\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"135\" y1=\"148\" x2=\"280\" y2=\"50\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><path d=\"M 120 125 A 28 28 0 0 1 158 132\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"172\" y=\"34\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">6</text><text x=\"86\" y=\"106\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">4</text><text x=\"218\" y=\"114\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">5</text><text x=\"140\" y=\"122\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\">θ</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply inverse cosine and convert to degrees and minutes.",
+              "work": "\\(\\theta = \\cos^{-1}(0.125) \\approx 82.819^\\circ = 82^\\circ 49'\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"65,42 280,50 135,148\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M 120 125 A 28 28 0 0 1 158 132\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"172\" y=\"34\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">6</text><text x=\"86\" y=\"106\" text-anchor=\"end\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">4</text><text x=\"218\" y=\"114\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">5</text><text x=\"140\" y=\"122\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\">θ</text></svg>"
           }
         }
       ]
@@ -22736,6 +22994,44 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 168\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"65,148 135,34 265,64\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><path d=\"M 225 55 A 41 41 0 0 0 227 80\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"218\" y=\"75\" text-anchor=\"end\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">40°</text><text x=\"208\" y=\"38\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x mm</text><text x=\"190\" y=\"128\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"500\" fill=\"#1e293b\">12 mm</text></svg>"
+          }
+        },
+        {
+          "id": "sbh2004-y10-sd-b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Find the exact area of the triangle below.",
+          "options": [
+            "\\(40\\sqrt{2}\\text{ m}^2\\)",
+            "\\(80\\sqrt{2}\\text{ m}^2\\)",
+            "\\(40\\sqrt{3}\\text{ m}^2\\)",
+            "\\(40\\text{ m}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(A = \\dfrac{1}{2}ab\\sin C\\) and the exact value \\(\\sin 135^\\circ = \\sin 45^\\circ = \\dfrac{1}{\\sqrt{2}} = \\dfrac{\\sqrt{2}}{2}\\).",
+          "keyPoints": [
+            {
+              "text": "exact area",
+              "note": "Use \\(\\sin 135^\\circ = \\dfrac{\\sqrt{2}}{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(a = 16\\), \\(b = 10\\), and \\(C = 135^\\circ\\) into \\(A = \\dfrac{1}{2}ab\\sin C\\).",
+              "work": "\\(A = \\dfrac{1}{2} \\times 16 \\times 10 \\times \\sin 135^\\circ = 80\\sin 135^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 160\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"55,142 182,42 288,82\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"55\" y1=\"142\" x2=\"182\" y2=\"42\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"182\" y1=\"42\" x2=\"288\" y2=\"82\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M 162 58 A 26 26 0 0 0 206 51\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"184\" y=\"76\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">135°</text><text x=\"104\" y=\"86\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">16 m</text><text x=\"242\" y=\"54\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">10 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(\\sin 135^\\circ = \\sin 45^\\circ = \\dfrac{\\sqrt{2}}{2}\\) and simplify.",
+              "work": "\\(A = 80 \\times \\dfrac{\\sqrt{2}}{2} = 40\\sqrt{2}\\text{ m}^2\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 160\" width=\"100%\" style=\"max-width:340px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><polygon points=\"55,142 182,42 288,82\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M 162 58 A 26 26 0 0 0 206 51\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"184\" y=\"76\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">135°</text><text x=\"104\" y=\"86\" text-anchor=\"end\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">16 m</text><text x=\"242\" y=\"54\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">10 m</text></svg>"
           }
         }
       ]

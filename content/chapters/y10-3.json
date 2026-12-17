@@ -3511,6 +3511,66 @@
             "school": "North Sydney Boys High School",
             "year": 10
           }
+        },
+        {
+          "id": "sbh2004-y10-sa-bi",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Expand and then simplify: \\((2x - 1)(2x + 1)\\)",
+          "options": [
+            "\\(4x^2 - 1\\)",
+            "\\(4x^2 + 1\\)",
+            "\\(4x^2 - 4x - 1\\)",
+            "\\(2x^2 - 1\\)"
+          ],
+          "answer": 0,
+          "hint": "Recognise the difference of two squares pattern: \\((a - b)(a + b) = a^2 - b^2\\).",
+          "keyPoints": [
+            {
+              "text": "\\((2x - 1)(2x + 1)\\)",
+              "note": "Difference of two squares: \\((2x)^2 - 1^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply \\((a - b)(a + b) = a^2 - b^2\\) with \\(a = 2x\\) and \\(b = 1\\).",
+              "work": "\\((2x)^2 - 1^2 = 4x^2 - 1\\)"
+            }
+          ]
+        },
+        {
+          "id": "sbh2004-y10-sa-bii",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Expand and then simplify: \\((3y - 1)(y + 4)\\)",
+          "options": [
+            "\\(3y^2 + 11y - 4\\)",
+            "\\(3y^2 + 13y - 4\\)",
+            "\\(3y^2 - 11y - 4\\)",
+            "\\(3y^2 + 11y + 4\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand all four products (FOIL) and collect the middle \\(y\\) terms.",
+          "keyPoints": [
+            {
+              "text": "\\((3y - 1)(y + 4)\\)",
+              "note": "Multiply each term in the first bracket by each term in the second."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand using FOIL.",
+              "work": "\\(3y(y) + 3y(4) - 1(y) - 1(4) = 3y^2 + 12y - y - 4\\)"
+            },
+            {
+              "explain": "Collect like terms \\(12y - y = 11y\\).",
+              "work": "\\(3y^2 + 11y - 4\\)"
+            }
+          ]
         }
       ]
     },
@@ -6574,6 +6634,38 @@
             "school": "North Sydney Boys High School",
             "year": 10
           }
+        },
+        {
+          "id": "sbh2004-y10-sa-c",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Solve \\(11 - 4x = -x\\)",
+          "options": [
+            "\\(x = \\dfrac{11}{3}\\)",
+            "\\(x = -\\dfrac{11}{3}\\)",
+            "\\(x = \\dfrac{11}{5}\\)",
+            "\\(x = \\dfrac{3}{11}\\)"
+          ],
+          "answer": 0,
+          "hint": "Add \\(4x\\) to both sides to collect all \\(x\\) terms on the right, then divide by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "\\(11 - 4x = -x\\)",
+              "note": "Add \\(4x\\) to both sides: \\(11 = 3x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add \\(4x\\) to both sides.",
+              "work": "\\(11 = -x + 4x \\implies 11 = 3x\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\).",
+              "work": "\\(x = \\dfrac{11}{3}\\)"
+            }
+          ]
         }
       ]
     },
@@ -12428,6 +12520,38 @@
             {
               "explain": "Divide both sides by \\((d + 1)\\).",
               "work": "\\(x = \\dfrac{a - b}{d + 1}\\)"
+            }
+          ]
+        },
+        {
+          "id": "sbh2004-y10-sa-l",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "If \\(ax + bx = c\\), make \\(x\\) the subject of the formula.",
+          "options": [
+            "\\(x = \\dfrac{c}{a + b}\\)",
+            "\\(x = \\dfrac{a + b}{c}\\)",
+            "\\(x = c - a - b\\)",
+            "\\(x = \\dfrac{c}{ab}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factor out \\(x\\) on the left-hand side, then divide both sides by \\((a + b)\\).",
+          "keyPoints": [
+            {
+              "text": "make \\(x\\) the subject",
+              "note": "Factorise \\(x(a + b) = c\\), then divide by \\((a + b)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor \\(x\\) out of the left-hand side.",
+              "work": "\\(x(a + b) = c\\)"
+            },
+            {
+              "explain": "Divide both sides by \\((a + b)\\).",
+              "work": "\\(x = \\dfrac{c}{a + b}\\)"
             }
           ]
         }
@@ -18531,6 +18655,66 @@
               "work": "\\(x^{-4}(3 - x^2)\\)"
             }
           ]
+        },
+        {
+          "id": "sbh2004-y10-sa-ki",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Factorise the following: \\(x^2 + 3x - 10\\)",
+          "options": [
+            "\\((x + 5)(x - 2)\\)",
+            "\\((x - 5)(x + 2)\\)",
+            "\\((x + 10)(x - 1)\\)",
+            "\\((x - 5)(x - 2)\\)"
+          ],
+          "answer": 0,
+          "hint": "Find two numbers that multiply to \\(-10\\) and add to \\(+3\\).",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 + 3x - 10\\)",
+              "note": "Product \\(-10\\), sum \\(+3\\) gives \\(+5\\) and \\(-2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find two integers whose product is \\(-10\\) and sum is \\(3\\): \\(5\\) and \\(-2\\).",
+              "work": "\\(x^2 + 3x - 10 = (x + 5)(x - 2)\\)"
+            }
+          ]
+        },
+        {
+          "id": "sbh2004-y10-sa-kii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Factorise the following: \\(y^3 - y^2 - y + 1\\)",
+          "options": [
+            "\\((y - 1)^2(y + 1)\\)",
+            "\\((y - 1)(y^2 + 1)\\)",
+            "\\((y + 1)^2(y - 1)\\)",
+            "\\((y - 1)^3\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise in pairs by grouping, then factorise the difference of two squares \\(y^2 - 1\\) completely!",
+          "keyPoints": [
+            {
+              "text": "\\(y^3 - y^2 - y + 1\\)",
+              "note": "Group in pairs, then factor \\(y^2 - 1 = (y - 1)(y + 1)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise in pairs by grouping.",
+              "work": "\\(y^2(y - 1) - 1(y - 1) = (y^2 - 1)(y - 1)\\)"
+            },
+            {
+              "explain": "Factorise the difference of two squares \\(y^2 - 1 = (y - 1)(y + 1)\\).",
+              "work": "\\((y - 1)(y + 1)(y - 1) = (y - 1)^2(y + 1)\\)"
+            }
+          ]
         }
       ]
     },
@@ -19556,6 +19740,38 @@
             {
               "explain": "Collect like terms: \\(8x + 5x = 13x\\) and \\(-12 - 5 = -17\\).",
               "work": "\\(\\dfrac{13x - 17}{(2x - 3)(x - 1)}\\)"
+            }
+          ]
+        },
+        {
+          "id": "sbh2004-y10-sb-b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Simplify \\(\\dfrac{4ab - 16a}{8a}\\)",
+          "options": [
+            "\\(\\dfrac{b - 4}{2}\\)",
+            "\\(\\dfrac{b - 16}{2}\\)",
+            "\\(b - 2\\)",
+            "\\(\\dfrac{b - 4}{8}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factor out the common factor \\(4a\\) from the numerator first, then cancel with \\(8a\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{4ab - 16a}{8a}\\)",
+              "note": "Factor \\(4a\\) out of the numerator before cancelling."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the numerator by taking out \\(4a\\).",
+              "work": "\\(\\dfrac{4a(b - 4)}{8a}\\)"
+            },
+            {
+              "explain": "Cancel the common factor \\(4a\\).",
+              "work": "\\(\\dfrac{b - 4}{2}\\)"
             }
           ]
         }
