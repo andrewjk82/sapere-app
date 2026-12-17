@@ -3627,6 +3627,42 @@
               "work": "\\(x = 3 + 3\\sqrt{2}\\)"
             }
           ]
+        },
+        {
+          "id": "penrith2024-y10-s2-q2",
+          "type": "mc",
+          "stem": "Solve for \\(x\\): \\(\\log_{10} 2 + \\log_{10} 5 + \\log_{10} x - \\log_{10} 3 = 2\\).",
+          "options": [
+            "\\(x = 30\\)",
+            "\\(x = 3\\)",
+            "\\(x = 6\\)",
+            "\\(x = 300\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Combine all logarithms on the left-hand side into a single logarithm using \\(\\log a + \\log b = \\log(ab)\\) and \\(\\log a - \\log b = \\log\\left(\\dfrac{a}{b}\\right)\\).",
+              "work": "\\(\\log_{10}\\left(\\dfrac{2 \\times 5 \\times x}{3}\\right) = 2\\)\n\n\\(\\log_{10}\\left(\\dfrac{10x}{3}\\right) = 2\\)"
+            },
+            {
+              "explain": "Convert from logarithmic form to exponential form (\\(\\log_{10} N = 2 \\iff N = 10^2 = 100\\)) and solve for \\(x\\).",
+              "work": "\\(\\dfrac{10x}{3} = 10^2 = 100\\)\n\n\\(10x = 300 \\implies x = 30\\)"
+            }
+          ],
+          "hint": "Combine the left-hand side into a single base-\\(10\\) logarithm, then rewrite \\(\\log_{10}(\\dots) = 2\\) as \\(10^2 = 100\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_{10} 2 + \\log_{10} 5 + \\log_{10} x - \\log_{10} 3 = 2\\)",
+              "note": "Combine into \\(\\log_{10}\\left(\\dfrac{10x}{3}\\right) = 2\\), then set \\(\\dfrac{10x}{3} = 10^2 = 100\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
+          }
         }
       ]
     },
@@ -6511,6 +6547,78 @@
             "school": "Abbotsleigh",
             "grade": "10",
             "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2024-y10-s5-q2a",
+          "type": "mc",
+          "stem": "Jacinta is a seismologist calculating the energy released by an earthquake in Indonesia with a Richter magnitude of \\(5.3\\). She uses the formula \\(\\log_{10} E = 11.8 + 1.5M\\), where \\(E\\) is the energy in kJ released and \\(M\\) is the Richter magnitude. Calculate the energy released by the \\(5.3\\) magnitude earthquake in scientific notation correct to \\(3\\) significant figures.",
+          "options": [
+            "\\(5.62 \\times 10^{18}\\text{ kJ}\\)",
+            "\\(1.98 \\times 10^{19}\\text{ kJ}\\)",
+            "\\(5.62 \\times 10^{19}\\text{ kJ}\\)",
+            "\\(5.63 \\times 10^{19}\\text{ kJ}\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Substitute \\(M = 5.3\\) into \\(\\log_{10} E = 11.8 + 1.5M\\).",
+              "work": "\\(\\log_{10} E = 11.8 + 1.5(5.3) = 11.8 + 7.95 = 19.75\\)"
+            },
+            {
+              "explain": "Convert from logarithmic to exponential form and round to \\(3\\) significant figures.",
+              "work": "\\(E = 10^{19.75} = 5.62341\\ldots \\times 10^{19} \\approx 5.62 \\times 10^{19}\\text{ kJ}\\)"
+            }
+          ],
+          "hint": "Substitute \\(M = 5.3\\) to find \\(\\log_{10} E = 19.75\\), then compute \\(E = 10^{19.75}\\) to \\(3\\) significant figures.",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_{10} E = 11.8 + 1.5M\\)",
+              "note": "After finding \\(\\log_{10} E = 19.75\\), undo \\(\\log_{10}\\) with \\(E = 10^{19.75} \\approx 5.62 \\times 10^{19}\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "penrith2024-y10-s5-q2b",
+          "type": "mc",
+          "stem": "An earthquake has Richter magnitude \\(M = 5.3\\), with energy \\(\\log_{10} E = 11.8 + 1.5M\\) (in kJ) and intensity relation \\(M = \\log_{10}\\left(\\dfrac{I}{I_0}\\right)\\). Another earthquake \\(4\\) times as intense as this earthquake has been forecasted. Calculate the Richter magnitude of this earthquake (to \\(2\\) decimal places), and hence find the energy release (to \\(3\\) significant figures).",
+          "options": [
+            "\\(M \\approx 21.20,\\ E \\approx 3.98 \\times 10^{43}\\text{ kJ}\\)",
+            "\\(M \\approx 5.90,\\ E \\approx 2.25 \\times 10^{20}\\text{ kJ}\\)",
+            "\\(M \\approx 5.90,\\ E \\approx 1.12 \\times 10^{20}\\text{ kJ}\\)",
+            "\\(M \\approx 5.90,\\ E \\approx 4.50 \\times 10^{20}\\text{ kJ}\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Find the new Richter magnitude \\(M_{\\text{new}}\\) when intensity is multiplied by \\(4\\): \\(I_{\\text{new}} = 4I\\), where \\(\\dfrac{I}{I_0} = 10^{5.3}\\).",
+              "work": "\\(M_{\\text{new}} = \\log_{10}\\left(\\dfrac{4I}{I_0}\\right) = \\log_{10} 4 + \\log_{10}\\left(\\dfrac{I}{I_0}\\right)\\)\n\n\\(= \\log_{10} 4 + 5.3 \\approx 0.60206 + 5.3 = 5.90206 \\approx 5.90\\)"
+            },
+            {
+              "explain": "Substitute the unrounded \\(M_{\\text{new}} = 5.3 + \\log_{10} 4\\) into \\(\\log_{10} E = 11.8 + 1.5M_{\\text{new}}\\) to find the energy release.",
+              "work": "\\(\\log_{10} E = 11.8 + 1.5(5.90206) = 20.65309\\)\n\n\\(E = 10^{20.65309} \\approx 4.50 \\times 10^{20}\\text{ kJ}\\)"
+            }
+          ],
+          "hint": "Use \\(\\log_{10}\\left(\\dfrac{4I}{I_0}\\right) = \\log_{10} 4 + 5.3\\) to find the new magnitude, then substitute it into \\(\\log_{10} E = 11.8 + 1.5M\\).",
+          "keyPoints": [
+            {
+              "text": "\\(4\\) times as intense",
+              "note": "Multiplying intensity by \\(4\\) ADDS \\(\\log_{10} 4 \\approx 0.602\\) to the Richter magnitude (it does NOT multiply \\(5.3\\) by \\(4\\))."
+            }
+          ],
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
           }
         }
       ]

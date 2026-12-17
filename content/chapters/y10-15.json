@@ -5679,6 +5679,43 @@
             "school": "North Sydney Girls High School",
             "year": 10
           }
+        },
+        {
+          "id": "penrith2024-y10-s1-q2",
+          "type": "review",
+          "manual": true,
+          "stem": "In the Venn diagram below, shade in the region that is \\(C \\cap (T \\cup H)\\).",
+          "answer": "Shade the two overlapping parts inside circle \\(C\\) that also lie inside \\(T\\) or \\(H\\) (i.e. \\((C \\cap T) \\cup (C \\cap H)\\), everything in \\(C\\) except the \"C only\" outer crescent).",
+          "steps": [
+            {
+              "explain": "First identify \\(T \\cup H\\): everything inside circle \\(T\\), circle \\(H\\), or both.",
+              "work": "\\(T \\cup H = \\text{all regions inside } T \\text{ or } H\\)"
+            },
+            {
+              "explain": "Now take the intersection with \\(C\\): keep ONLY the parts of \\(T \\cup H\\) that also lie inside circle \\(C\\). This shades the three interior pieces of \\(C\\) that overlap \\(T\\), \\(H\\), or both (leaving only \"C only\" unshaded).",
+              "work": "\\(C \\cap (T \\cup H) = (C \\cap T) \\cup (C \\cap H)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 225\" width=\"100%\" height=\"auto\" style=\"max-width:350px;display:block;margin:0 auto\">\n    <defs>\n      <clipPath id=\"clipC\"><circle cx=\"116\" cy=\"140\" r=\"56\"/></clipPath>\n    </defs>\n    <rect x=\"20\" y=\"12\" width=\"260\" height=\"202\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    \n      <g clip-path=\"url(#clipC)\">\n        <circle cx=\"150\" cy=\"82\" r=\"56\" fill=\"#3b82f6\" fill-opacity=\"0.45\"/>\n        <circle cx=\"184\" cy=\"140\" r=\"56\" fill=\"#3b82f6\" fill-opacity=\"0.45\"/>\n      </g>\n    \n    <circle cx=\"150\" cy=\"82\" r=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <circle cx=\"116\" cy=\"140\" r=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <circle cx=\"184\" cy=\"140\" r=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"150\" y=\"48\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">T</text>\n    <text x=\"84\" y=\"168\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">C</text>\n    <text x=\"216\" y=\"168\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">H</text>\n  </svg>"
+              }
+            }
+          ],
+          "hint": "First picture the union \\(T \\cup H\\), then keep only the portion of it that is ALSO inside circle \\(C\\).",
+          "keyPoints": [
+            {
+              "text": "\\(C \\cap (T \\cup H)\\)",
+              "note": "Intersection with \\(C\\) means every shaded point must be inside \\(C\\) AND inside at least one of \\(T\\) or \\(H\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 225\" width=\"100%\" height=\"auto\" style=\"max-width:350px;display:block;margin:0 auto\">\n    <defs>\n      <clipPath id=\"clipC\"><circle cx=\"116\" cy=\"140\" r=\"56\"/></clipPath>\n    </defs>\n    <rect x=\"20\" y=\"12\" width=\"260\" height=\"202\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    \n    <circle cx=\"150\" cy=\"82\" r=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <circle cx=\"116\" cy=\"140\" r=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <circle cx=\"184\" cy=\"140\" r=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"150\" y=\"48\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">T</text>\n    <text x=\"84\" y=\"168\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">C</text>\n    <text x=\"216\" y=\"168\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">H</text>\n  </svg>"
+          }
         }
       ]
     },
@@ -7547,6 +7584,42 @@
               "work": "\\(= 0.9\\)"
             }
           ]
+        },
+        {
+          "id": "penrith2024-y10-s4-q2a",
+          "type": "mc",
+          "stem": "In a survey, \\(55\\%\\) of the respondents liked to watch movies (\\(M\\)), \\(32\\%\\) liked to play sport (\\(S\\)), and \\(30\\%\\) liked neither. Find the probability of choosing a respondent who liked to play sport, given that they also liked to watch movies.",
+          "options": [
+            "\\(\\dfrac{17}{100}\\)",
+            "\\(\\dfrac{17}{32}\\)",
+            "\\(\\dfrac{17}{55}\\)",
+            "\\(\\dfrac{32}{55}\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Since \\(30\\%\\) like neither, \\(100\\% - 30\\% = 70\\%\\) like movies or sport (or both). Use the addition rule to find \\(P(M \\cap S)\\).",
+              "work": "\\(P(M \\cup S) = 1 - 0.30 = 0.70\\)\n\n\\(P(M \\cap S) = P(M) + P(S) - P(M \\cup S) = 0.55 + 0.32 - 0.70 = 0.17\\)"
+            },
+            {
+              "explain": "Apply the conditional probability formula \\(P(S \\mid M) = \\dfrac{P(S \\cap M)}{P(M)}\\).",
+              "work": "\\(P(S \\mid M) = \\dfrac{0.17}{0.55} = \\dfrac{17}{55}\\)"
+            }
+          ],
+          "hint": "First find \\(P(M \\cup S) = 1 - 0.30 = 0.70\\) and \\(P(M \\cap S)\\), then divide \\(P(M \\cap S)\\) by \\(P(M)\\).",
+          "keyPoints": [
+            {
+              "text": "given that they also liked to watch movies",
+              "note": "Conditional probability \\(P(S \\mid M) = \\dfrac{P(S \\cap M)}{P(M)} = \\dfrac{0.17}{0.55} = \\dfrac{17}{55}\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
+          }
         }
       ]
     },
@@ -8712,6 +8785,77 @@
           },
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 225\" width=\"100%\" height=\"auto\" style=\"max-width:440px;display:block;margin:0 auto\">\n    \n    <text x=\"10\" y=\"22\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <rect x=\"26\" y=\"12\" width=\"150\" height=\"92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"162\" y=\"28\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">S</text>\n    \n      <circle cx=\"96\" cy=\"58\" r=\"34\" fill=\"#dbeafe\" fill-opacity=\"0.2\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <circle cx=\"102\" cy=\"60\" r=\"15\" fill=\"#fde68a\" fill-opacity=\"0.3\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <text x=\"72\" y=\"42\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">X</text>\n      <text x=\"102\" y=\"64\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Y</text>\n    \n  \n    \n    <text x=\"208\" y=\"22\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <rect x=\"224\" y=\"12\" width=\"150\" height=\"92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"360\" y=\"28\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">S</text>\n    \n      <circle cx=\"294\" cy=\"58\" r=\"34\" fill=\"#fde68a\" fill-opacity=\"0.2\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <circle cx=\"304\" cy=\"56\" r=\"14\" fill=\"#dbeafe\" fill-opacity=\"0.3\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <text x=\"272\" y=\"45\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Y</text>\n      <text x=\"304\" y=\"60\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">X</text>\n    \n  \n    \n    <text x=\"10\" y=\"132\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <rect x=\"26\" y=\"122\" width=\"150\" height=\"92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"162\" y=\"138\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">S</text>\n    \n      <circle cx=\"84\" cy=\"168\" r=\"32\" fill=\"#dbeafe\" fill-opacity=\"0.25\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <circle cx=\"122\" cy=\"170\" r=\"18\" fill=\"#fde68a\" fill-opacity=\"0.3\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <text x=\"64\" y=\"150\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">X</text>\n      <text x=\"128\" y=\"174\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Y</text>\n    \n  \n    \n    <text x=\"208\" y=\"132\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <rect x=\"224\" y=\"122\" width=\"150\" height=\"92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"360\" y=\"138\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">S</text>\n    \n      <circle cx=\"256\" cy=\"172\" r=\"15\" fill=\"#dbeafe\" fill-opacity=\"0.25\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <circle cx=\"320\" cy=\"168\" r=\"32\" fill=\"#fde68a\" fill-opacity=\"0.25\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <text x=\"256\" y=\"176\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">X</text>\n      <text x=\"296\" y=\"148\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Y</text>\n    \n  \n  </svg>"
+          }
+        },
+        {
+          "id": "penrith2024-y10-s2-q5",
+          "type": "mc",
+          "stem": "For \\(2\\) independent events \\(A\\) and \\(B\\), we are given that \\(P(B) = 40\\%\\) and \\(P(A \\cup B) = 67\\%\\). Find \\(P(A \\cap B)\\).",
+          "options": [
+            "\\(27\\%\\)",
+            "\\(10.8\\%\\)",
+            "\\(45\\%\\)",
+            "\\(18\\%\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Use the addition rule \\(P(A \\cup B) = P(A) + P(B) - P(A \\cap B)\\) together with the independence condition \\(P(A \\cap B) = P(A) \\cdot P(B)\\).",
+              "work": "\\(0.67 = P(A) + 0.40 - 0.40 P(A)\\)"
+            },
+            {
+              "explain": "Solve for \\(P(A)\\): combine \\(P(A) - 0.40 P(A) = 0.60 P(A)\\) and subtract \\(0.40\\) from both sides.",
+              "work": "\\(0.60 P(A) = 0.67 - 0.40 = 0.27\\)\n\n\\(P(A) = \\dfrac{0.27}{0.60} = 0.45\\)"
+            },
+            {
+              "explain": "Now compute \\(P(A \\cap B) = P(A) \\cdot P(B)\\).",
+              "work": "\\(P(A \\cap B) = 0.45 \\times 0.40 = 0.18 = 18\\%\\)"
+            }
+          ],
+          "hint": "Substitute \\(P(A \\cap B) = P(A) \\times 0.40\\) into \\(P(A \\cup B) = P(A) + P(B) - P(A \\cap B)\\) to find \\(P(A)\\) first.",
+          "keyPoints": [
+            {
+              "text": "independent events",
+              "note": "Replace \\(P(A \\cap B)\\) with \\(0.4 P(A)\\) in the union formula to solve for \\(P(A) = 0.45\\), then find \\(P(A \\cap B) = 0.18\\)."
+            }
+          ],
+          "difficulty": "hard",
+          "timeLimit": 105,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "penrith2024-y10-s4-q2b",
+          "type": "review",
+          "manual": true,
+          "stem": "In a survey, \\(55\\%\\) of the respondents liked to watch movies (\\(M\\)), \\(32\\%\\) liked to play sport (\\(S\\)), and \\(30\\%\\) liked neither. Are the events \\(M\\) and \\(S\\) independent of each other? Justify your answer.",
+          "answer": "No, \\(M\\) and \\(S\\) are NOT independent. \\(P(M) \\times P(S) = 0.55 \\times 0.32 = 0.176\\), whereas \\(P(M \\cap S) = 0.17\\) (equivalently, \\(P(S \\mid M) = \\dfrac{17}{55} \\approx 0.309 \\neq P(S) = 0.32\\)). Since \\(P(M \\cap S) \\neq P(M)P(S)\\), the events are not independent.",
+          "steps": [
+            {
+              "explain": "Test the mathematical definition of independence: \\(P(M \\cap S) = P(M) \\times P(S)\\) (or equivalently \\(P(S \\mid M) = P(S)\\)).",
+              "work": "\\(P(M \\cap S) = 0.17\\)\n\n\\(P(M) \\times P(S) = 0.55 \\times 0.32 = 0.176\\)"
+            },
+            {
+              "explain": "Because \\(0.17 \\neq 0.176\\), the events are NOT independent.",
+              "work": "\\(P(M \\cap S) \\neq P(M) \\cdot P(S) \\implies M \\text{ and } S \\text{ are not independent.}\\)"
+            }
+          ],
+          "hint": "Compare \\(P(M \\cap S) = 0.17\\) with \\(P(M) \\times P(S) = 0.55 \\times 0.32\\) (or compare \\(P(S \\mid M)\\) with \\(P(S)\\)).",
+          "keyPoints": [
+            {
+              "text": "independent of each other",
+              "note": "Check \\(P(M \\cap S) = P(M)P(S)\\): \\(0.17 \\neq 0.176\\), so they are NOT independent."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
           }
         }
       ]
@@ -11445,6 +11589,114 @@
           "meta": {
             "source": "North Sydney Girls High School 2002 Year 10 Term 4",
             "school": "North Sydney Girls High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "penrith2024-y10-s3-q2a",
+          "type": "review",
+          "manual": true,
+          "stem": "At the Penrith High School Annual Summer Carnival, a game involves picking coloured balls from \\(3\\) bags. If a green ball is chosen, the player moves on to the next bag; if a blue ball is chosen, the game ends. To win, the player must choose a green ball from all three bags. Bag 1 has \\(2\\) green, \\(3\\) blue; Bag 2 has \\(2\\) green, \\(4\\) blue; Bag 3 has \\(2\\) green, \\(5\\) blue. Complete the probability tree diagram below to represent the events.",
+          "answer": "Bag 1: Blue \\(\\dfrac{3}{5}\\), Green \\(\\dfrac{2}{5}\\). From Bag 1 Green → Bag 2: Blue \\(\\dfrac{4}{6}\\) (\\(\\dfrac{2}{3}\\)), Green \\(\\dfrac{2}{6}\\) (\\(\\dfrac{1}{3}\\)). From Bag 2 Green → Bag 3: Blue \\(\\dfrac{5}{7}\\), Green \\(\\dfrac{2}{7}\\).",
+          "steps": [
+            {
+              "explain": "Fill in the missing probability for Bag 1 Green (\\(\\dfrac{2}{5}\\)), both probabilities for Bag 2 (out of \\(6\\) balls: Blue \\(\\dfrac{4}{6}\\), Green \\(\\dfrac{2}{6}\\)), and add the Bag 3 branches from Bag 2 Green (out of \\(7\\) balls: Blue \\(\\dfrac{5}{7}\\), Green \\(\\dfrac{2}{7}\\)). Do not branch from Blue because the game ends.",
+              "work": "\\(\\text{Bag 1: } B = \\dfrac{3}{5},\\ G = \\dfrac{2}{5}; \\quad \\text{Bag 2: } B = \\dfrac{4}{6},\\ G = \\dfrac{2}{6}; \\quad \\text{Bag 3: } B = \\dfrac{5}{7},\\ G = \\dfrac{2}{7}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 215\" width=\"100%\" height=\"auto\" style=\"max-width:430px;display:block;margin:0 auto\">\n    <text x=\"95\" y=\"20\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Bag 1</text>\n    <text x=\"205\" y=\"20\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Bag 2</text>\n    <text x=\"320\" y=\"20\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Bag 3</text>\n    <!-- Bag 1 -->\n    <line x1=\"24\" y1=\"82\" x2=\"82\" y2=\"44\" stroke=\"#2563eb\" stroke-width=\"1.7\"/>\n    <line x1=\"24\" y1=\"82\" x2=\"82\" y2=\"120\" stroke=\"#16a34a\" stroke-width=\"2.2\"/>\n    <text x=\"46\" y=\"52\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">3</text><line x1=\"40\" y1=\"56\" x2=\"52\" y2=\"56\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><text x=\"46\" y=\"67\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">5</text>\n    <text x=\"46\" y=\"106\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">2</text><line x1=\"40\" y1=\"110\" x2=\"52\" y2=\"110\" stroke=\"#15803d\" stroke-width=\"1.2\"/><text x=\"46\" y=\"121\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">5</text>\n    <text x=\"88\" y=\"48\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" fill=\"#1d4ed8\">Blue (end)</text>\n    <text x=\"88\" y=\"124\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\">Green</text>\n    <!-- Bag 2 -->\n    <line x1=\"132\" y1=\"120\" x2=\"192\" y2=\"82\" stroke=\"#2563eb\" stroke-width=\"1.7\"/>\n    <line x1=\"132\" y1=\"120\" x2=\"192\" y2=\"158\" stroke=\"#16a34a\" stroke-width=\"2.2\"/>\n    <text x=\"156\" y=\"90\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">4</text><line x1=\"150\" y1=\"94\" x2=\"162\" y2=\"94\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><text x=\"156\" y=\"105\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">6</text>\n    <text x=\"156\" y=\"144\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">2</text><line x1=\"150\" y1=\"148\" x2=\"162\" y2=\"148\" stroke=\"#15803d\" stroke-width=\"1.2\"/><text x=\"156\" y=\"159\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">6</text>\n    <text x=\"198\" y=\"86\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" fill=\"#1d4ed8\">Blue (end)</text>\n    <text x=\"198\" y=\"162\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\">Green</text>\n    <!-- Bag 3 -->\n    <line x1=\"242\" y1=\"158\" x2=\"305\" y2=\"122\" stroke=\"#2563eb\" stroke-width=\"1.7\"/>\n    <line x1=\"242\" y1=\"158\" x2=\"305\" y2=\"194\" stroke=\"#16a34a\" stroke-width=\"2.2\"/>\n    <text x=\"268\" y=\"130\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">5</text><line x1=\"262\" y1=\"134\" x2=\"274\" y2=\"134\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><text x=\"268\" y=\"145\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">7</text>\n    <text x=\"268\" y=\"182\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">2</text><line x1=\"262\" y1=\"186\" x2=\"274\" y2=\"186\" stroke=\"#15803d\" stroke-width=\"1.2\"/><text x=\"268\" y=\"197\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">7</text>\n    <text x=\"312\" y=\"126\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" fill=\"#1d4ed8\">Blue (end)</text>\n    <text x=\"312\" y=\"198\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\">Green (WIN)</text>\n  </svg>"
+              }
+            }
+          ],
+          "hint": "Only branch forward from \"Green\" at each bag, using total balls \\(5\\), \\(6\\), and \\(7\\) respectively.",
+          "keyPoints": [
+            {
+              "text": "Complete the probability tree diagram",
+              "note": "Branch only from Green (Blue ends the game) with probabilities \\(\\dfrac{2}{5}\\), \\(\\dfrac{2}{6}\\), and \\(\\dfrac{2}{7}\\) along the winning path."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 185\" width=\"100%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto\">\n    <text x=\"108\" y=\"22\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Bag 1</text>\n    <text x=\"208\" y=\"22\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Bag 2</text>\n    <text x=\"308\" y=\"22\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Bag 3</text>\n    <!-- Bag 1 -->\n    <line x1=\"35\" y1=\"88\" x2=\"90\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"35\" y1=\"88\" x2=\"90\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"52\" y=\"60\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">3</text>\n    <line x1=\"46\" y1=\"64\" x2=\"58\" y2=\"64\" stroke=\"#1e293b\" stroke-width=\"1.1\"/>\n    <text x=\"52\" y=\"75\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">5</text>\n    <text x=\"96\" y=\"52\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12.5\" fill=\"#1e293b\">Blue</text>\n    <text x=\"96\" y=\"132\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12.5\" fill=\"#1e293b\">Green</text>\n    <!-- Bag 2 partial -->\n    <line x1=\"142\" y1=\"128\" x2=\"195\" y2=\"88\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"142\" y1=\"128\" x2=\"195\" y2=\"168\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"201\" y=\"92\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12.5\" fill=\"#1e293b\">Blue</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "penrith2024-y10-s3-q2b",
+          "type": "mc",
+          "stem": "In a carnival game, a player picks one ball from each of \\(3\\) bags in turn and wins by picking a green ball from all three bags. Bag 1 has \\(2\\) green and \\(3\\) blue; Bag 2 has \\(2\\) green and \\(4\\) blue; Bag 3 has \\(2\\) green and \\(5\\) blue. Find the probability of winning the game in simplest fraction form.",
+          "options": [
+            "\\(\\dfrac{8}{210}\\)",
+            "\\(\\dfrac{2}{35}\\)",
+            "\\(\\dfrac{4}{105}\\)",
+            "\\(\\dfrac{6}{18}\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Multiply the probability of picking a green ball from each of the three independent bags.",
+              "work": "\\(P(\\text{win}) = \\dfrac{2}{5} \\times \\dfrac{2}{6} \\times \\dfrac{2}{7}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 215\" width=\"100%\" height=\"auto\" style=\"max-width:430px;display:block;margin:0 auto\">\n    <text x=\"95\" y=\"20\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Bag 1</text>\n    <text x=\"205\" y=\"20\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Bag 2</text>\n    <text x=\"320\" y=\"20\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Bag 3</text>\n    <!-- Bag 1 -->\n    <line x1=\"24\" y1=\"82\" x2=\"82\" y2=\"44\" stroke=\"#2563eb\" stroke-width=\"1.7\"/>\n    <line x1=\"24\" y1=\"82\" x2=\"82\" y2=\"120\" stroke=\"#16a34a\" stroke-width=\"2.2\"/>\n    <text x=\"46\" y=\"52\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">3</text><line x1=\"40\" y1=\"56\" x2=\"52\" y2=\"56\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><text x=\"46\" y=\"67\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">5</text>\n    <text x=\"46\" y=\"106\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">2</text><line x1=\"40\" y1=\"110\" x2=\"52\" y2=\"110\" stroke=\"#15803d\" stroke-width=\"1.2\"/><text x=\"46\" y=\"121\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">5</text>\n    <text x=\"88\" y=\"48\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" fill=\"#1d4ed8\">Blue (end)</text>\n    <text x=\"88\" y=\"124\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\">Green</text>\n    <!-- Bag 2 -->\n    <line x1=\"132\" y1=\"120\" x2=\"192\" y2=\"82\" stroke=\"#2563eb\" stroke-width=\"1.7\"/>\n    <line x1=\"132\" y1=\"120\" x2=\"192\" y2=\"158\" stroke=\"#16a34a\" stroke-width=\"2.2\"/>\n    <text x=\"156\" y=\"90\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">4</text><line x1=\"150\" y1=\"94\" x2=\"162\" y2=\"94\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><text x=\"156\" y=\"105\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">6</text>\n    <text x=\"156\" y=\"144\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">2</text><line x1=\"150\" y1=\"148\" x2=\"162\" y2=\"148\" stroke=\"#15803d\" stroke-width=\"1.2\"/><text x=\"156\" y=\"159\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">6</text>\n    <text x=\"198\" y=\"86\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" fill=\"#1d4ed8\">Blue (end)</text>\n    <text x=\"198\" y=\"162\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\">Green</text>\n    <!-- Bag 3 -->\n    <line x1=\"242\" y1=\"158\" x2=\"305\" y2=\"122\" stroke=\"#2563eb\" stroke-width=\"1.7\"/>\n    <line x1=\"242\" y1=\"158\" x2=\"305\" y2=\"194\" stroke=\"#16a34a\" stroke-width=\"2.2\"/>\n    <text x=\"268\" y=\"130\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">5</text><line x1=\"262\" y1=\"134\" x2=\"274\" y2=\"134\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><text x=\"268\" y=\"145\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">7</text>\n    <text x=\"268\" y=\"182\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">2</text><line x1=\"262\" y1=\"186\" x2=\"274\" y2=\"186\" stroke=\"#15803d\" stroke-width=\"1.2\"/><text x=\"268\" y=\"197\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">7</text>\n    <text x=\"312\" y=\"126\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" fill=\"#1d4ed8\">Blue (end)</text>\n    <text x=\"312\" y=\"198\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\">Green (WIN)</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Multiply numerators and denominators, then simplify by dividing by \\(2\\).",
+              "work": "\\(= \\dfrac{8}{210} = \\dfrac{4}{105}\\)"
+            }
+          ],
+          "hint": "Multiply the green-ball probabilities from Bag 1, Bag 2, and Bag 3, then simplify the fraction.",
+          "keyPoints": [
+            {
+              "text": "simplest fraction form",
+              "note": "Multiply \\(\\dfrac{2}{5} \\times \\dfrac{2}{6} \\times \\dfrac{2}{7} = \\dfrac{8}{210}\\) and simplify to \\(\\dfrac{4}{105}\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "penrith2024-y10-s3-q2c",
+          "type": "mc",
+          "stem": "In a carnival game, Bag 1 has \\(2\\) green and \\(3\\) blue balls; Bag 2 has \\(2\\) green and \\(4\\) blue; Bag 3 has \\(2\\) green and \\(5\\) blue. A player wins Round 1 by picking a green ball from all \\(3\\) bags. To win the jackpot, the player must also win a second round, where the balls from the first round are NOT replaced. Find the probability of picking \\(3\\) green balls in the second round, and hence the probability of winning the jackpot.",
+          "options": [
+            "Round 2: \\(\\dfrac{4}{105}\\); Jackpot: \\(\\dfrac{16}{11025}\\)",
+            "Round 2: \\(\\dfrac{1}{120}\\); Jackpot: \\(\\dfrac{1}{120}\\)",
+            "Round 2: \\(\\dfrac{1}{60}\\); Jackpot: \\(\\dfrac{1}{1575}\\)",
+            "Round 2: \\(\\dfrac{1}{120}\\); Jackpot: \\(\\dfrac{1}{3150}\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "After winning Round 1 without replacement, \\(1\\) green ball has been removed from EVERY bag:\n• Bag 1 now has \\(1\\) green, \\(3\\) blue (\\(4\\) total)\n• Bag 2 now has \\(1\\) green, \\(4\\) blue (\\(5\\) total)\n• Bag 3 now has \\(1\\) green, \\(5\\) blue (\\(6\\) total)",
+              "work": "\\(P(\\text{win Round 2} \\mid \\text{won Round 1}) = \\dfrac{1}{4} \\times \\dfrac{1}{5} \\times \\dfrac{1}{6} = \\dfrac{1}{120}\\)"
+            },
+            {
+              "explain": "Multiply \\(P(\\text{win Round 1}) = \\dfrac{4}{105}\\) by \\(P(\\text{win Round 2} \\mid \\text{won Round 1}) = \\dfrac{1}{120}\\) to find the jackpot probability.",
+              "work": "\\(P(\\text{jackpot}) = \\dfrac{4}{105} \\times \\dfrac{1}{120} = \\dfrac{1}{105 \\times 30} = \\dfrac{1}{3150}\\)"
+            }
+          ],
+          "hint": "Remove 1 green ball from each bag for Round 2 (giving \\(\\dfrac{1}{4} \\times \\dfrac{1}{5} \\times \\dfrac{1}{6}\\)), then multiply by Round 1's win probability \\(\\dfrac{4}{105}\\).",
+          "keyPoints": [
+            {
+              "text": "NOT replaced",
+              "note": "Each bag loses 1 green ball for Round 2: \\(P(\\text{Round 2}) = \\dfrac{1}{4}\\cdot\\dfrac{1}{5}\\cdot\\dfrac{1}{6} = \\dfrac{1}{120}\\), and \\(P(\\text{jackpot}) = \\dfrac{4}{105} \\times \\dfrac{1}{120} = \\dfrac{1}{3150}\\)."
+            }
+          ],
+          "difficulty": "hard",
+          "timeLimit": 105,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
             "year": 10
           }
         }

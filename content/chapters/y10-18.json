@@ -3907,6 +3907,195 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 92\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"15\" y=\"10\" width=\"270\" height=\"24\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <rect x=\"15\" y=\"34\" width=\"270\" height=\"24\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <rect x=\"15\" y=\"58\" width=\"270\" height=\"24\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"145\" y1=\"10\" x2=\"145\" y2=\"82\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"215\" y1=\"10\" x2=\"215\" y2=\"82\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"180\" y=\"27\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">Test 1</text>\n    <text x=\"250\" y=\"27\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">Test 2</text>\n    <text x=\"24\" y=\"51\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">Mean</text>\n    <text x=\"180\" y=\"51\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">60</text>\n    <text x=\"250\" y=\"51\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">68</text>\n    <text x=\"24\" y=\"75\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\">Standard deviation</text>\n    <text x=\"180\" y=\"75\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">6</text>\n    <text x=\"250\" y=\"75\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"12\">10</text>\n  </svg>"
           }
+        },
+        {
+          "id": "penrith2024-y10-s1-q3",
+          "type": "review",
+          "manual": true,
+          "stem": "Carlisle scores \\(60\\) on his Music test and \\(58\\) on his Economics test. The class results of both tests are normally distributed, with the means and standard deviations as shown. Carlisle claims that he performed better in Music. Is he correct? Justify your answer with appropriate calculation.",
+          "answer": "No, Carlisle is incorrect. His \\(z\\)-score in Music is \\(z_{\\text{Music}} = \\dfrac{60 - 59}{5} = 0.2\\), whereas his \\(z\\)-score in Economics is \\(z_{\\text{Econ}} = \\dfrac{58 - 55}{7.5} = 0.4\\). Because \\(0.4 > 0.2\\), he performed better relative to the class in Economics.",
+          "steps": [
+            {
+              "explain": "Calculate Carlisle's \\(z\\)-score for each subject using \\(z = \\dfrac{x - \\bar{x}}{s}\\).",
+              "work": "\\(z_{\\text{Music}} = \\dfrac{60 - 59}{5} = \\dfrac{1}{5} = 0.2\\)\n\n\\(z_{\\text{Economics}} = \\dfrac{58 - 55}{7.5} = \\dfrac{3}{7.5} = 0.4\\)"
+            },
+            {
+              "explain": "Compare the two \\(z\\)-scores: even though his raw score in Music (\\(60\\)) is higher, his \\(z\\)-score in Economics (\\(0.4\\)) is higher than in Music (\\(0.2\\)), so he performed better in Economics. Therefore Carlisle is NOT correct.",
+              "work": "\\(z_{\\text{Economics}} = 0.4 > z_{\\text{Music}} = 0.2 \\implies \\text{Carlisle is incorrect.}\\)"
+            }
+          ],
+          "hint": "Compute the \\(z\\)-score \\(z = \\dfrac{x - \\bar{x}}{s}\\) for both Music and Economics and compare them.",
+          "keyPoints": [
+            {
+              "text": "Justify your answer with appropriate calculation",
+              "note": "Compare \\(z\\)-scores, not raw scores: \\(z_{\\text{Music}} = 0.2\\) vs \\(z_{\\text{Econ}} = 0.4\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 108\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\">\n    <rect x=\"12\" y=\"10\" width=\"306\" height=\"86\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.4\"/>\n    <rect x=\"12\" y=\"10\" width=\"306\" height=\"28\" fill=\"#e2e8f0\" fill-opacity=\"0.5\"/>\n    <line x1=\"12\" y1=\"38\" x2=\"318\" y2=\"38\" stroke=\"#334155\" stroke-width=\"1.2\"/>\n    <line x1=\"12\" y1=\"67\" x2=\"318\" y2=\"67\" stroke=\"#94a3b8\" stroke-width=\"1\"/>\n    <line x1=\"112\" y1=\"10\" x2=\"112\" y2=\"96\" stroke=\"#334155\" stroke-width=\"1.2\"/>\n    <line x1=\"190\" y1=\"10\" x2=\"190\" y2=\"96\" stroke=\"#334155\" stroke-width=\"1.2\"/>\n    <text x=\"62\" y=\"29\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Subject</text>\n    <text x=\"151\" y=\"29\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Mean</text>\n    <text x=\"254\" y=\"29\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Standard Deviation</text>\n    <text x=\"24\" y=\"57\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12.5\" fill=\"#1e293b\">Music</text>\n    <text x=\"151\" y=\"57\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">59</text>\n    <text x=\"254\" y=\"57\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">5</text>\n    <text x=\"24\" y=\"86\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12.5\" fill=\"#1e293b\">Economics</text>\n    <text x=\"151\" y=\"86\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">55</text>\n    <text x=\"254\" y=\"86\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">7.5</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "penrith2024-y10-s2-q4a",
+          "type": "review",
+          "manual": true,
+          "stem": "The final examination results of \\(600\\) students are normally distributed, with a mean of \\(63\\) and standard deviation of \\(6\\). Complete the scale of the bell curve using the information above.",
+          "answer": "From left to right at \\(-3\\sigma, -2\\sigma, -1\\sigma, \\mu, +1\\sigma, +2\\sigma, +3\\sigma\\): \\(45,\\ 51,\\ 57,\\ 63,\\ 69,\\ 75,\\ 81\\).",
+          "steps": [
+            {
+              "explain": "Each tick mark on the normal bell curve is separated by one standard deviation (\\(\\sigma = 6\\)). Subtract \\(6\\) repeatedly moving left from \\(63\\), and add \\(6\\) repeatedly moving right.",
+              "work": "\\(63 - 6 = 57,\\quad 57 - 6 = 51,\\quad 51 - 6 = 45\\)\n\n\\(63 + 6 = 69,\\quad 69 + 6 = 75,\\quad 75 + 6 = 81\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 172\" width=\"100%\" height=\"auto\" style=\"max-width:420px;display:block;margin:0 auto\">\n    <defs><marker id=\"arnorm\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/></marker></defs>\n    \n    <line x1=\"22\" y1=\"135\" x2=\"358\" y2=\"135\" stroke=\"#334155\" stroke-width=\"1.4\" marker-start=\"url(#arnorm)\" marker-end=\"url(#arnorm)\"/>\n    <path d=\"M 38.2 134.6 L 42.0 134.4 L 45.8 134.3 L 49.6 134.1 L 53.4 133.8 L 57.2 133.5 L 61.0 133.1 L 64.8 132.6 L 68.6 132.0 L 72.4 131.3 L 76.2 130.4 L 79.9 129.4 L 83.7 128.2 L 87.5 126.8 L 91.3 125.2 L 95.1 123.3 L 98.9 121.2 L 102.7 118.8 L 106.5 116.1 L 110.3 113.2 L 114.1 109.9 L 117.9 106.3 L 121.7 102.5 L 125.5 98.3 L 129.3 94.0 L 133.1 89.4 L 136.9 84.7 L 140.7 79.9 L 144.5 75.0 L 148.3 70.1 L 152.1 65.3 L 155.8 60.6 L 159.6 56.2 L 163.4 52.1 L 167.2 48.3 L 171.0 45.0 L 174.8 42.2 L 178.6 40.0 L 182.4 38.3 L 186.2 37.3 L 190.0 37.0 L 193.8 37.3 L 197.6 38.3 L 201.4 40.0 L 205.2 42.2 L 209.0 45.0 L 212.8 48.3 L 216.6 52.1 L 220.4 56.2 L 224.2 60.6 L 228.0 65.3 L 231.7 70.1 L 235.5 75.0 L 239.3 79.9 L 243.1 84.7 L 246.9 89.4 L 250.7 94.0 L 254.5 98.3 L 258.3 102.5 L 262.1 106.3 L 265.9 109.9 L 269.7 113.2 L 273.5 116.1 L 277.3 118.8 L 281.1 121.2 L 284.9 123.3 L 288.7 125.2 L 292.5 126.8 L 296.3 128.2 L 300.1 129.4 L 303.9 130.4 L 307.6 131.3 L 311.4 132.0 L 315.2 132.6 L 319.0 133.1 L 322.8 133.5 L 326.6 133.8 L 330.4 134.1 L 334.2 134.3 L 338.0 134.4 L 341.8 134.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"52\" y1=\"129\" x2=\"52\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"52\" y=\"158\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">45</text><line x1=\"98\" y1=\"129\" x2=\"98\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"98\" y=\"158\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">51</text><line x1=\"144\" y1=\"129\" x2=\"144\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"144\" y=\"158\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">57</text><line x1=\"190\" y1=\"129\" x2=\"190\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"190\" y=\"158\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">63</text><line x1=\"236\" y1=\"129\" x2=\"236\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"236\" y=\"158\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">69</text><line x1=\"282\" y1=\"129\" x2=\"282\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"282\" y=\"158\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">75</text><line x1=\"328\" y1=\"129\" x2=\"328\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"328\" y=\"158\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">81</text>\n    \n  </svg>"
+              }
+            }
+          ],
+          "hint": "Add and subtract the standard deviation (\\(6\\)) three times from the mean (\\(63\\)) to label all six remaining tick marks.",
+          "keyPoints": [
+            {
+              "text": "mean of \\(63\\) and standard deviation of \\(6\\)",
+              "note": "Step by \\(\\pm 6\\) from \\(63\\) to fill in \\(45, 51, 57, 63, 69, 75, 81\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 172\" width=\"100%\" height=\"auto\" style=\"max-width:420px;display:block;margin:0 auto\">\n    <defs><marker id=\"arnorm\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/></marker></defs>\n    \n    <line x1=\"22\" y1=\"135\" x2=\"358\" y2=\"135\" stroke=\"#334155\" stroke-width=\"1.4\" marker-start=\"url(#arnorm)\" marker-end=\"url(#arnorm)\"/>\n    <path d=\"M 38.2 134.6 L 42.0 134.4 L 45.8 134.3 L 49.6 134.1 L 53.4 133.8 L 57.2 133.5 L 61.0 133.1 L 64.8 132.6 L 68.6 132.0 L 72.4 131.3 L 76.2 130.4 L 79.9 129.4 L 83.7 128.2 L 87.5 126.8 L 91.3 125.2 L 95.1 123.3 L 98.9 121.2 L 102.7 118.8 L 106.5 116.1 L 110.3 113.2 L 114.1 109.9 L 117.9 106.3 L 121.7 102.5 L 125.5 98.3 L 129.3 94.0 L 133.1 89.4 L 136.9 84.7 L 140.7 79.9 L 144.5 75.0 L 148.3 70.1 L 152.1 65.3 L 155.8 60.6 L 159.6 56.2 L 163.4 52.1 L 167.2 48.3 L 171.0 45.0 L 174.8 42.2 L 178.6 40.0 L 182.4 38.3 L 186.2 37.3 L 190.0 37.0 L 193.8 37.3 L 197.6 38.3 L 201.4 40.0 L 205.2 42.2 L 209.0 45.0 L 212.8 48.3 L 216.6 52.1 L 220.4 56.2 L 224.2 60.6 L 228.0 65.3 L 231.7 70.1 L 235.5 75.0 L 239.3 79.9 L 243.1 84.7 L 246.9 89.4 L 250.7 94.0 L 254.5 98.3 L 258.3 102.5 L 262.1 106.3 L 265.9 109.9 L 269.7 113.2 L 273.5 116.1 L 277.3 118.8 L 281.1 121.2 L 284.9 123.3 L 288.7 125.2 L 292.5 126.8 L 296.3 128.2 L 300.1 129.4 L 303.9 130.4 L 307.6 131.3 L 311.4 132.0 L 315.2 132.6 L 319.0 133.1 L 322.8 133.5 L 326.6 133.8 L 330.4 134.1 L 334.2 134.3 L 338.0 134.4 L 341.8 134.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"52\" y1=\"129\" x2=\"52\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"98\" y1=\"129\" x2=\"98\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"144\" y1=\"129\" x2=\"144\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"190\" y1=\"129\" x2=\"190\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"190\" y=\"158\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">63</text><line x1=\"236\" y1=\"129\" x2=\"236\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"282\" y1=\"129\" x2=\"282\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"328\" y1=\"129\" x2=\"328\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "penrith2024-y10-s2-q4b",
+          "type": "mc",
+          "stem": "The final examination results of \\(600\\) students are normally distributed, with a mean of \\(63\\) and standard deviation of \\(6\\). Using the empirical rule, find the number of students who scored more than \\(57\\).",
+          "options": [
+            "\\(408\\)",
+            "\\(96\\)",
+            "\\(504\\)",
+            "\\(585\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Find the \\(z\\)-score for \\(57\\): \\(57 = 63 - 6\\), which is \\(1\\) standard deviation BELOW the mean (\\(z = -1\\)).",
+              "work": "\\(z = \\dfrac{57 - 63}{6} = -1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 172\" width=\"100%\" height=\"auto\" style=\"max-width:420px;display:block;margin:0 auto\">\n    <defs><marker id=\"arnorm\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/></marker></defs>\n    <path d=\"M 144.0,135 L 144.0,75.6 L 148.0,70.5 L 151.9,65.4 L 155.9,60.6 L 159.8,56.0 L 163.8,51.7 L 167.7,47.8 L 171.7,44.5 L 175.6,41.7 L 179.6,39.5 L 183.6,38.0 L 187.5,37.1 L 191.5,37.1 L 195.4,37.7 L 199.4,39.0 L 203.3,41.0 L 207.3,43.7 L 211.3,46.9 L 215.2,50.7 L 219.2,54.8 L 223.1,59.4 L 227.1,64.2 L 231.0,69.2 L 235.0,74.3 L 238.9,79.4 L 242.9,84.4 L 246.9,89.3 L 250.8,94.1 L 254.8,98.6 L 258.7,102.9 L 262.7,106.9 L 266.6,110.5 L 270.6,113.9 L 274.5,116.9 L 278.5,119.6 L 282.5,122.0 L 286.4,124.1 L 290.4,125.9 L 294.3,127.5 L 298.3,128.9 L 302.2,130.0 L 306.2,131.0 L 310.2,131.8 L 314.1,132.4 L 318.1,133.0 L 322.0,133.4 L 326.0,133.8 L 329.9,134.0 L 333.9,134.3 L 337.8,134.4 L 341.8,134.6 L 341.8,135 Z\" fill=\"#3b82f6\" fill-opacity=\"0.32\"/>\n    <line x1=\"22\" y1=\"135\" x2=\"358\" y2=\"135\" stroke=\"#334155\" stroke-width=\"1.4\" marker-start=\"url(#arnorm)\" marker-end=\"url(#arnorm)\"/>\n    <path d=\"M 38.2 134.6 L 42.0 134.4 L 45.8 134.3 L 49.6 134.1 L 53.4 133.8 L 57.2 133.5 L 61.0 133.1 L 64.8 132.6 L 68.6 132.0 L 72.4 131.3 L 76.2 130.4 L 79.9 129.4 L 83.7 128.2 L 87.5 126.8 L 91.3 125.2 L 95.1 123.3 L 98.9 121.2 L 102.7 118.8 L 106.5 116.1 L 110.3 113.2 L 114.1 109.9 L 117.9 106.3 L 121.7 102.5 L 125.5 98.3 L 129.3 94.0 L 133.1 89.4 L 136.9 84.7 L 140.7 79.9 L 144.5 75.0 L 148.3 70.1 L 152.1 65.3 L 155.8 60.6 L 159.6 56.2 L 163.4 52.1 L 167.2 48.3 L 171.0 45.0 L 174.8 42.2 L 178.6 40.0 L 182.4 38.3 L 186.2 37.3 L 190.0 37.0 L 193.8 37.3 L 197.6 38.3 L 201.4 40.0 L 205.2 42.2 L 209.0 45.0 L 212.8 48.3 L 216.6 52.1 L 220.4 56.2 L 224.2 60.6 L 228.0 65.3 L 231.7 70.1 L 235.5 75.0 L 239.3 79.9 L 243.1 84.7 L 246.9 89.4 L 250.7 94.0 L 254.5 98.3 L 258.3 102.5 L 262.1 106.3 L 265.9 109.9 L 269.7 113.2 L 273.5 116.1 L 277.3 118.8 L 281.1 121.2 L 284.9 123.3 L 288.7 125.2 L 292.5 126.8 L 296.3 128.2 L 300.1 129.4 L 303.9 130.4 L 307.6 131.3 L 311.4 132.0 L 315.2 132.6 L 319.0 133.1 L 322.8 133.5 L 326.6 133.8 L 330.4 134.1 L 334.2 134.3 L 338.0 134.4 L 341.8 134.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"52\" y1=\"129\" x2=\"52\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"52\" y=\"158\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">45</text><line x1=\"98\" y1=\"129\" x2=\"98\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"98\" y=\"158\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">51</text><line x1=\"144\" y1=\"129\" x2=\"144\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"144\" y=\"158\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">57</text><line x1=\"190\" y1=\"129\" x2=\"190\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"190\" y=\"158\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">63</text><line x1=\"236\" y1=\"129\" x2=\"236\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"236\" y=\"158\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">69</text><line x1=\"282\" y1=\"129\" x2=\"282\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"282\" y=\"158\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">75</text><line x1=\"328\" y1=\"129\" x2=\"328\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"328\" y=\"158\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">81</text>\n    <text x=\"202\" y=\"114\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\" text-anchor=\"middle\">84% (504)</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "By the empirical rule, \\(68\\%\\) of scores lie within \\(\\pm 1\\) SD (so \\(34\\%\\) lie between \\(57\\) and \\(63\\)), and \\(50\\%\\) lie above the mean \\(63\\). Add these to get the percentage above \\(57\\).",
+              "work": "\\(P(X > 57) = 34\\% + 50\\% = 84\\%\\)"
+            },
+            {
+              "explain": "Multiply \\(84\\%\\) by \\(600\\) students.",
+              "work": "\\(\\text{Number of students} = 0.84 \\times 600 = 504\\)"
+            }
+          ],
+          "hint": "Note that \\(57\\) is \\(1\\) standard deviation below the mean (\\(63 - 6\\)), so \\(34\\% + 50\\% = 84\\%\\) of students scored above \\(57\\).",
+          "keyPoints": [
+            {
+              "text": "scored more than \\(57\\)",
+              "note": "\\(57 = \\mu - \\sigma\\), so \\(34\\% + 50\\% = 84\\%\\) of \\(600\\) students \\(= 504\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 172\" width=\"100%\" height=\"auto\" style=\"max-width:420px;display:block;margin:0 auto\">\n    <defs><marker id=\"arnorm\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/></marker></defs>\n    \n    <line x1=\"22\" y1=\"135\" x2=\"358\" y2=\"135\" stroke=\"#334155\" stroke-width=\"1.4\" marker-start=\"url(#arnorm)\" marker-end=\"url(#arnorm)\"/>\n    <path d=\"M 38.2 134.6 L 42.0 134.4 L 45.8 134.3 L 49.6 134.1 L 53.4 133.8 L 57.2 133.5 L 61.0 133.1 L 64.8 132.6 L 68.6 132.0 L 72.4 131.3 L 76.2 130.4 L 79.9 129.4 L 83.7 128.2 L 87.5 126.8 L 91.3 125.2 L 95.1 123.3 L 98.9 121.2 L 102.7 118.8 L 106.5 116.1 L 110.3 113.2 L 114.1 109.9 L 117.9 106.3 L 121.7 102.5 L 125.5 98.3 L 129.3 94.0 L 133.1 89.4 L 136.9 84.7 L 140.7 79.9 L 144.5 75.0 L 148.3 70.1 L 152.1 65.3 L 155.8 60.6 L 159.6 56.2 L 163.4 52.1 L 167.2 48.3 L 171.0 45.0 L 174.8 42.2 L 178.6 40.0 L 182.4 38.3 L 186.2 37.3 L 190.0 37.0 L 193.8 37.3 L 197.6 38.3 L 201.4 40.0 L 205.2 42.2 L 209.0 45.0 L 212.8 48.3 L 216.6 52.1 L 220.4 56.2 L 224.2 60.6 L 228.0 65.3 L 231.7 70.1 L 235.5 75.0 L 239.3 79.9 L 243.1 84.7 L 246.9 89.4 L 250.7 94.0 L 254.5 98.3 L 258.3 102.5 L 262.1 106.3 L 265.9 109.9 L 269.7 113.2 L 273.5 116.1 L 277.3 118.8 L 281.1 121.2 L 284.9 123.3 L 288.7 125.2 L 292.5 126.8 L 296.3 128.2 L 300.1 129.4 L 303.9 130.4 L 307.6 131.3 L 311.4 132.0 L 315.2 132.6 L 319.0 133.1 L 322.8 133.5 L 326.6 133.8 L 330.4 134.1 L 334.2 134.3 L 338.0 134.4 L 341.8 134.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"52\" y1=\"129\" x2=\"52\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"98\" y1=\"129\" x2=\"98\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"144\" y1=\"129\" x2=\"144\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"190\" y1=\"129\" x2=\"190\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"190\" y=\"158\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">63</text><line x1=\"236\" y1=\"129\" x2=\"236\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"282\" y1=\"129\" x2=\"282\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"328\" y1=\"129\" x2=\"328\" y2=\"141\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "penrith2024-y10-s4-q4",
+          "type": "mc",
+          "stem": "A packet of \"Healthy Choice\" cereal is labelled as having a mass of \\(500\\text{ g}\\). However, the machine that fills the packets actually follows a normal distribution with a mean of \\(510\\text{ g}\\) and a standard deviation of \\(5\\text{ g}\\). What percentage of packets will have a mass greater than \\(500\\text{ g}\\)?",
+          "options": [
+            "\\(97.5\\%\\)",
+            "\\(95\\%\\)",
+            "\\(84\\%\\)",
+            "\\(2.5\\%\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Calculate the \\(z\\)-score for \\(500\\text{ g}\\).",
+              "work": "\\(z = \\dfrac{500 - 510}{5} = \\dfrac{-10}{5} = -2\\)"
+            },
+            {
+              "explain": "By the empirical rule, \\(95\\%\\) of packets lie within \\(\\pm 2\\) SD of the mean, so \\(47.5\\%\\) lie between \\(500\\text{ g}\\) and \\(510\\text{ g}\\), and \\(50\\%\\) lie above the mean \\(510\\text{ g}\\).",
+              "work": "\\(P(X > 500) = 47.5\\% + 50\\% = 97.5\\%\\)"
+            }
+          ],
+          "hint": "Find how many standard deviations \\(500\\text{ g}\\) is below the mean \\(510\\text{ g}\\), then use the empirical rule (\\(95\\%\\) within \\(\\pm 2\\sigma\\)).",
+          "keyPoints": [
+            {
+              "text": "greater than \\(500\\text{ g}\\)",
+              "note": "\\(500 = \\mu - 2\\sigma\\), so only the left tail (\\(2.5\\%\\)) is below \\(500\\text{ g}\\), leaving \\(100\\% - 2.5\\% = 97.5\\%\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "penrith2024-y10-s5-q1",
+          "type": "mc",
+          "stem": "A set of scores is normally distributed. Out of \\(2000\\) scores, only \\(3\\) of the scores are greater than \\(28\\). The standard deviation of the data set is \\(2\\). What is the mean of the scores?",
+          "options": [
+            "\\(24\\)",
+            "\\(22\\)",
+            "\\(26\\)",
+            "\\(34\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Express the proportion of scores greater than \\(28\\) as a percentage.",
+              "work": "\\(\\dfrac{3}{2000} = 0.0015 = 0.15\\%\\)"
+            },
+            {
+              "explain": "By the empirical rule, \\(99.7\\%\\) of scores lie within \\(\\pm 3\\sigma\\) of the mean, leaving \\(0.3\\%\\) in the two tails combined — i.e., \\(0.15\\%\\) in the upper tail above \\(\\mu + 3\\sigma\\).",
+              "work": "\\(\\mu + 3\\sigma = 28\\)"
+            },
+            {
+              "explain": "Substitute \\(\\sigma = 2\\) and solve for the mean \\(\\mu\\).",
+              "work": "\\(\\mu + 3(2) = 28 \\implies \\mu + 6 = 28 \\implies \\mu = 22\\)"
+            }
+          ],
+          "hint": "Convert \\(\\dfrac{3}{2000}\\) to a percentage (\\(0.15\\%\\)) and match it to the upper tail above \\(\\mu + 3\\sigma\\) in the empirical rule.",
+          "keyPoints": [
+            {
+              "text": "only \\(3\\) of the scores are greater than \\(28\\)",
+              "note": "\\(\\dfrac{3}{2000} = 0.15\\%\\) is the upper tail above \\(\\mu + 3\\sigma\\), so \\(\\mu + 3(2) = 28 \\implies \\mu = 22\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
+          }
         }
       ]
     },
@@ -12154,6 +12343,84 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 326 204\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><line x1=\"46\" y1=\"178\" x2=\"306\" y2=\"178\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"46\" y1=\"178\" x2=\"46\" y2=\"14\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"312\" y=\"182\" font-size=\"11\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x</text><text x=\"54\" y=\"22\" font-size=\"11\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">y</text><line x1=\"76\" y1=\"174\" x2=\"76\" y2=\"182\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"76\" y=\"194\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">1</text><line x1=\"42\" y1=\"158\" x2=\"50\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"36\" y=\"162\" font-size=\"10\" text-anchor=\"end\" fill=\"#1e293b\">1</text><line x1=\"106\" y1=\"174\" x2=\"106\" y2=\"182\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"106\" y=\"194\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">2</text><line x1=\"42\" y1=\"138\" x2=\"50\" y2=\"138\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"36\" y=\"142\" font-size=\"10\" text-anchor=\"end\" fill=\"#1e293b\">2</text><line x1=\"136\" y1=\"174\" x2=\"136\" y2=\"182\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"136\" y=\"194\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">3</text><line x1=\"42\" y1=\"118\" x2=\"50\" y2=\"118\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"36\" y=\"122\" font-size=\"10\" text-anchor=\"end\" fill=\"#1e293b\">3</text><line x1=\"166\" y1=\"174\" x2=\"166\" y2=\"182\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"166\" y=\"194\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">4</text><line x1=\"42\" y1=\"98\" x2=\"50\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"36\" y=\"102\" font-size=\"10\" text-anchor=\"end\" fill=\"#1e293b\">4</text><line x1=\"196\" y1=\"174\" x2=\"196\" y2=\"182\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"196\" y=\"194\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">5</text><line x1=\"42\" y1=\"78\" x2=\"50\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"36\" y=\"82\" font-size=\"10\" text-anchor=\"end\" fill=\"#1e293b\">5</text><line x1=\"226\" y1=\"174\" x2=\"226\" y2=\"182\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"226\" y=\"194\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">6</text><line x1=\"42\" y1=\"58\" x2=\"50\" y2=\"58\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"36\" y=\"62\" font-size=\"10\" text-anchor=\"end\" fill=\"#1e293b\">6</text><line x1=\"256\" y1=\"174\" x2=\"256\" y2=\"182\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"256\" y=\"194\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">7</text><line x1=\"42\" y1=\"38\" x2=\"50\" y2=\"38\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"36\" y=\"42\" font-size=\"10\" text-anchor=\"end\" fill=\"#1e293b\">7</text><line x1=\"286\" y1=\"174\" x2=\"286\" y2=\"182\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"286\" y=\"194\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e293b\">8</text><line x1=\"42\" y1=\"18\" x2=\"50\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"36\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#1e293b\">8</text><text x=\"34\" y=\"194\" font-size=\"10\" font-style=\"italic\" fill=\"#1e293b\">O</text><circle cx=\"73.0\" cy=\"54.0\" r=\"4\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><circle cx=\"79.0\" cy=\"70.0\" r=\"4\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><circle cx=\"94.0\" cy=\"82.0\" r=\"4\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><circle cx=\"112.0\" cy=\"76.0\" r=\"4\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><circle cx=\"115.0\" cy=\"96.0\" r=\"4\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><circle cx=\"115.0\" cy=\"116.0\" r=\"4\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><circle cx=\"145.0\" cy=\"96.0\" r=\"4\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><circle cx=\"172.0\" cy=\"118.0\" r=\"4\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><circle cx=\"175.0\" cy=\"138.0\" r=\"4\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><circle cx=\"187.0\" cy=\"158.0\" r=\"4\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><circle cx=\"196.0\" cy=\"102.0\" r=\"4\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><circle cx=\"202.0\" cy=\"146.0\" r=\"4\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><circle cx=\"208.0\" cy=\"132.0\" r=\"4\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><circle cx=\"220.0\" cy=\"154.0\" r=\"4\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><circle cx=\"250.0\" cy=\"158.0\" r=\"4\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.1\"/></svg>"
           }
+        },
+        {
+          "id": "penrith2024-y10-s1-q1",
+          "type": "mc",
+          "stem": "Describe the correlation of the scatterplot below.",
+          "options": [
+            "Weak positive correlation",
+            "Strong positive correlation",
+            "Weak negative correlation",
+            "Strong negative correlation"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Observe the overall direction of the points from left to right: as \\(x\\) increases, \\(y\\) generally decreases, so the correlation is NEGATIVE.",
+              "work": "\\(\\text{Overall trend slopes downwards} \\implies \\text{negative correlation}\\)"
+            },
+            {
+              "explain": "Observe how tightly the points cluster around a straight line: the points are widely scattered rather than tightly packed, so the correlation is WEAK.",
+              "work": "\\(\\text{Widely scattered downward trend} \\implies \\text{Weak negative correlation}\\)"
+            }
+          ],
+          "hint": "Check two features: whether the cloud of points trends upwards or downwards from left to right, and how tightly clustered the points are.",
+          "keyPoints": [
+            {
+              "text": "correlation of the scatterplot",
+              "note": "Downward slope = negative; wide scatter = weak → Weak negative correlation."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 45,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 230\" width=\"100%\" height=\"auto\" style=\"max-width:330px;display:block;margin:0 auto\">\n    <defs><marker id=\"arp1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/></marker></defs>\n    <line x1=\"45\" y1=\"205\" x2=\"265\" y2=\"205\" stroke=\"#475569\" stroke-width=\"1.6\" marker-end=\"url(#arp1)\"/>\n    <line x1=\"45\" y1=\"205\" x2=\"45\" y2=\"20\" stroke=\"#475569\" stroke-width=\"1.6\" marker-end=\"url(#arp1)\"/>\n    <text x=\"260\" y=\"222\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#1e293b\">x</text>\n    <text x=\"32\" y=\"28\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#1e293b\">y</text>\n    <circle cx=\"62\" cy=\"66\" r=\"4\" fill=\"#475569\"/><circle cx=\"82\" cy=\"46\" r=\"4\" fill=\"#475569\"/><circle cx=\"98\" cy=\"34\" r=\"4\" fill=\"#475569\"/><circle cx=\"60\" cy=\"98\" r=\"4\" fill=\"#475569\"/><circle cx=\"88\" cy=\"86\" r=\"4\" fill=\"#475569\"/><circle cx=\"116\" cy=\"84\" r=\"4\" fill=\"#475569\"/><circle cx=\"130\" cy=\"56\" r=\"4\" fill=\"#475569\"/><circle cx=\"156\" cy=\"68\" r=\"4\" fill=\"#475569\"/><circle cx=\"186\" cy=\"74\" r=\"4\" fill=\"#475569\"/><circle cx=\"92\" cy=\"122\" r=\"4\" fill=\"#475569\"/><circle cx=\"126\" cy=\"108\" r=\"4\" fill=\"#475569\"/><circle cx=\"142\" cy=\"114\" r=\"4\" fill=\"#475569\"/><circle cx=\"156\" cy=\"94\" r=\"4\" fill=\"#475569\"/><circle cx=\"182\" cy=\"96\" r=\"4\" fill=\"#475569\"/><circle cx=\"200\" cy=\"112\" r=\"4\" fill=\"#475569\"/><circle cx=\"224\" cy=\"122\" r=\"4\" fill=\"#475569\"/><circle cx=\"88\" cy=\"152\" r=\"4\" fill=\"#475569\"/><circle cx=\"116\" cy=\"148\" r=\"4\" fill=\"#475569\"/><circle cx=\"136\" cy=\"142\" r=\"4\" fill=\"#475569\"/><circle cx=\"164\" cy=\"140\" r=\"4\" fill=\"#475569\"/><circle cx=\"188\" cy=\"140\" r=\"4\" fill=\"#475569\"/><circle cx=\"208\" cy=\"154\" r=\"4\" fill=\"#475569\"/><circle cx=\"136\" cy=\"166\" r=\"4\" fill=\"#475569\"/><circle cx=\"172\" cy=\"162\" r=\"4\" fill=\"#475569\"/><circle cx=\"168\" cy=\"182\" r=\"4\" fill=\"#475569\"/><circle cx=\"192\" cy=\"188\" r=\"4\" fill=\"#475569\"/>\n  </svg>"
+          }
+        },
+        {
+          "id": "penrith2024-y10-s4-q1a",
+          "type": "mc",
+          "stem": "Henry works at a database company that collects information on advertising spending and total revenue of Big Tech companies in the Greater Sydney area (shown in the table). Calculate Pearson's Correlation Coefficient (to \\(3\\) decimal places) and describe the linear correlation between the amount spent on advertising and total revenue.",
+          "options": [
+            "\\(r = 0.901\\), strong positive linear correlation",
+            "\\(r = 0.812\\), moderate positive linear correlation",
+            "\\(r = -0.901\\), strong negative linear correlation",
+            "\\(r = 0.451\\), weak positive linear correlation"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Enter the \\(8\\) pairs \\((x, y)\\) into calculator linear regression mode (STAT \\(A + Bx\\)) with \\(x = \\text{Advertising Spend}\\) and \\(y = \\text{Total Revenue}\\).",
+              "work": "\\(n = 8,\\quad \\bar{x} = 25.475,\\quad \\bar{y} = 83.375\\)\n\n\\(r = 0.901357\\ldots \\approx 0.901\\)"
+            },
+            {
+              "explain": "Interpret \\(r \\approx 0.901\\): since \\(r\\) is positive and very close to \\(1\\) (\\(r > 0.75\\)), there is a strong positive linear correlation.",
+              "work": "\\(r = 0.901 \\implies \\text{strong positive linear correlation}\\)"
+            }
+          ],
+          "hint": "Enter the 8 \\((x, y)\\) pairs into your calculator's linear regression mode to obtain \\(r\\), then classify its sign and strength.",
+          "keyPoints": [
+            {
+              "text": "Pearson's Correlation Coefficient",
+              "note": "\\(r \\approx 0.901\\) is positive and close to \\(1\\), indicating a strong positive linear correlation."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 254\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\">\n    <rect x=\"12\" y=\"10\" width=\"336\" height=\"234\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.4\"/>\n    <rect x=\"12\" y=\"10\" width=\"336\" height=\"42\" fill=\"#e2e8f0\" fill-opacity=\"0.5\"/>\n    <line x1=\"92\" y1=\"10\" x2=\"92\" y2=\"244\" stroke=\"#334155\" stroke-width=\"1.2\"/>\n    <line x1=\"224\" y1=\"10\" x2=\"224\" y2=\"244\" stroke=\"#334155\" stroke-width=\"1.2\"/>\n    <text x=\"52\" y=\"35\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Company</text>\n    <text x=\"158\" y=\"27\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Advertising Spend</text>\n    <text x=\"158\" y=\"43\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">($ '000)</text>\n    <text x=\"286\" y=\"27\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Total Revenue</text>\n    <text x=\"286\" y=\"43\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">($ '000)</text>\n  <line x1=\"12\" y1=\"52\" x2=\"348\" y2=\"52\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"52\" y=\"68\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"158\" y=\"68\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">14.5</text><text x=\"286\" y=\"68\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">59</text><line x1=\"12\" y1=\"76\" x2=\"348\" y2=\"76\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"52\" y=\"92\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"158\" y=\"92\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">19</text><text x=\"286\" y=\"92\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">64</text><line x1=\"12\" y1=\"100\" x2=\"348\" y2=\"100\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"52\" y=\"116\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"158\" y=\"116\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">22.4</text><text x=\"286\" y=\"116\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">89</text><line x1=\"12\" y1=\"124\" x2=\"348\" y2=\"124\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"52\" y=\"140\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"158\" y=\"140\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">28.9</text><text x=\"286\" y=\"140\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">86</text><line x1=\"12\" y1=\"148\" x2=\"348\" y2=\"148\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"52\" y=\"164\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"158\" y=\"164\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">30</text><text x=\"286\" y=\"164\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">94</text><line x1=\"12\" y1=\"172\" x2=\"348\" y2=\"172\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"52\" y=\"188\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"158\" y=\"188\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">32</text><text x=\"286\" y=\"188\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">104</text><line x1=\"12\" y1=\"196\" x2=\"348\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"52\" y=\"212\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"158\" y=\"212\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">29</text><text x=\"286\" y=\"212\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">89</text><line x1=\"12\" y1=\"220\" x2=\"348\" y2=\"220\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"52\" y=\"236\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><text x=\"158\" y=\"236\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">28</text><text x=\"286\" y=\"236\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">82</text></svg>"
+          }
         }
       ]
     },
@@ -13185,6 +13452,75 @@
               "work": "\\(31.5^\\circ\\text{C}\\)"
             }
           ]
+        },
+        {
+          "id": "penrith2024-y10-s4-q1b",
+          "type": "mc",
+          "stem": "Using the advertising spending and total revenue data in the table below, Isaac (CEO of Ferrarin Tech) wants to know what his company's revenue would be if he spends \\(\\$25\\,000\\) in advertising. By calculating the equation of the least squares regression line, predict the revenue correct to the nearest thousand dollars.",
+          "options": [
+            "\\(\\$78\\,000\\)",
+            "\\(\\$82\\,000\\)",
+            "\\(\\$85\\,000\\)",
+            "\\(\\$89\\,000\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Use calculator linear regression mode on the \\(8\\) data pairs (in thousands of dollars) to obtain the least squares regression line \\(y = bx + a\\).",
+              "work": "\\(b = 2.1991\\ldots \\approx 2.20, \\quad a = 27.3528\\ldots \\approx 27.35\\)\n\n\\(y = 2.20x + 27.35\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 25\\) (representing \\(\\$25\\,000\\)) into the regression equation and round to the nearest thousand dollars.",
+              "work": "\\(y = 2.1991(25) + 27.3528 = 82.3304 \\text{ (thousand dollars)}\\)\n\n\\(\\text{Predicted revenue} \\approx \\$82\\,000\\)"
+            }
+          ],
+          "hint": "Find the least squares line \\(y = bx + a\\) from your calculator, substitute \\(x = 25\\) (since the table is in \\(\\$\\)'000), and round to the nearest whole thousand.",
+          "keyPoints": [
+            {
+              "text": "\\(\\$25\\,000\\) in advertising",
+              "note": "Because the table is in thousands, substitute \\(x = 25\\) (not \\(25000\\)) into \\(y = 2.20x + 27.35\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 254\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\">\n    <rect x=\"12\" y=\"10\" width=\"336\" height=\"234\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.4\"/>\n    <rect x=\"12\" y=\"10\" width=\"336\" height=\"42\" fill=\"#e2e8f0\" fill-opacity=\"0.5\"/>\n    <line x1=\"92\" y1=\"10\" x2=\"92\" y2=\"244\" stroke=\"#334155\" stroke-width=\"1.2\"/>\n    <line x1=\"224\" y1=\"10\" x2=\"224\" y2=\"244\" stroke=\"#334155\" stroke-width=\"1.2\"/>\n    <text x=\"52\" y=\"35\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Company</text>\n    <text x=\"158\" y=\"27\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Advertising Spend</text>\n    <text x=\"158\" y=\"43\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">($ '000)</text>\n    <text x=\"286\" y=\"27\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Total Revenue</text>\n    <text x=\"286\" y=\"43\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">($ '000)</text>\n  <line x1=\"12\" y1=\"52\" x2=\"348\" y2=\"52\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"52\" y=\"68\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"158\" y=\"68\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">14.5</text><text x=\"286\" y=\"68\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">59</text><line x1=\"12\" y1=\"76\" x2=\"348\" y2=\"76\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"52\" y=\"92\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"158\" y=\"92\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">19</text><text x=\"286\" y=\"92\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">64</text><line x1=\"12\" y1=\"100\" x2=\"348\" y2=\"100\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"52\" y=\"116\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"158\" y=\"116\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">22.4</text><text x=\"286\" y=\"116\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">89</text><line x1=\"12\" y1=\"124\" x2=\"348\" y2=\"124\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"52\" y=\"140\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"158\" y=\"140\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">28.9</text><text x=\"286\" y=\"140\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">86</text><line x1=\"12\" y1=\"148\" x2=\"348\" y2=\"148\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"52\" y=\"164\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"158\" y=\"164\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">30</text><text x=\"286\" y=\"164\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">94</text><line x1=\"12\" y1=\"172\" x2=\"348\" y2=\"172\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"52\" y=\"188\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"158\" y=\"188\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">32</text><text x=\"286\" y=\"188\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">104</text><line x1=\"12\" y1=\"196\" x2=\"348\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"52\" y=\"212\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"158\" y=\"212\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">29</text><text x=\"286\" y=\"212\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">89</text><line x1=\"12\" y1=\"220\" x2=\"348\" y2=\"220\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"52\" y=\"236\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><text x=\"158\" y=\"236\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">28</text><text x=\"286\" y=\"236\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">82</text></svg>"
+          }
+        },
+        {
+          "id": "penrith2024-y10-s4-q1c",
+          "type": "review",
+          "manual": true,
+          "stem": "Using the advertising spending and total revenue data in the table below, Isaac used the least squares regression line (\\(r \\approx 0.901\\)) to predict revenue for an advertising spend of \\(\\$25\\,000\\). Is the prediction likely to be accurate? Justify your answer.",
+          "answer": "Yes, the prediction is likely to be reasonably accurate because: (1) there is a strong positive linear correlation (\\(r \\approx 0.901\\)), and (2) \\(\\$25\\,000\\) lies inside the observed data range (\\(\\$14\\,500\\) to \\(\\$32\\,000\\)), so the prediction uses interpolation rather than extrapolation.",
+          "steps": [
+            {
+              "explain": "Check the two criteria for reliability of a regression prediction:\n1. Strength of linear correlation: \\(r \\approx 0.901\\) is strong.\n2. Interpolation vs extrapolation: \\(x = 25\\) lies well within the given range \\([14.5, 32]\\), so it is interpolation.",
+              "work": "\\(r \\approx 0.901 \\text{ (strong)} \\quad \\text{and} \\quad 14.5 \\le 25 \\le 32 \\text{ (interpolation)} \\implies \\text{Yes, likely accurate.}\\)"
+            }
+          ],
+          "hint": "Evaluate BOTH the strength of \\(r\\) and whether \\(\\$25\\,000\\) is inside the data range (interpolation) or outside (extrapolation).",
+          "keyPoints": [
+            {
+              "text": "likely to be accurate",
+              "note": "Mention both key reasons: strong correlation (\\(r \\approx 0.901\\)) AND interpolation (\\(25\\) is within \\([14.5, 32]\\))."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 254\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\">\n    <rect x=\"12\" y=\"10\" width=\"336\" height=\"234\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.4\"/>\n    <rect x=\"12\" y=\"10\" width=\"336\" height=\"42\" fill=\"#e2e8f0\" fill-opacity=\"0.5\"/>\n    <line x1=\"92\" y1=\"10\" x2=\"92\" y2=\"244\" stroke=\"#334155\" stroke-width=\"1.2\"/>\n    <line x1=\"224\" y1=\"10\" x2=\"224\" y2=\"244\" stroke=\"#334155\" stroke-width=\"1.2\"/>\n    <text x=\"52\" y=\"35\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Company</text>\n    <text x=\"158\" y=\"27\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Advertising Spend</text>\n    <text x=\"158\" y=\"43\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">($ '000)</text>\n    <text x=\"286\" y=\"27\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Total Revenue</text>\n    <text x=\"286\" y=\"43\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">($ '000)</text>\n  <line x1=\"12\" y1=\"52\" x2=\"348\" y2=\"52\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"52\" y=\"68\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"158\" y=\"68\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">14.5</text><text x=\"286\" y=\"68\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">59</text><line x1=\"12\" y1=\"76\" x2=\"348\" y2=\"76\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"52\" y=\"92\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"158\" y=\"92\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">19</text><text x=\"286\" y=\"92\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">64</text><line x1=\"12\" y1=\"100\" x2=\"348\" y2=\"100\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"52\" y=\"116\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"158\" y=\"116\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">22.4</text><text x=\"286\" y=\"116\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">89</text><line x1=\"12\" y1=\"124\" x2=\"348\" y2=\"124\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"52\" y=\"140\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"158\" y=\"140\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">28.9</text><text x=\"286\" y=\"140\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">86</text><line x1=\"12\" y1=\"148\" x2=\"348\" y2=\"148\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"52\" y=\"164\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"158\" y=\"164\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">30</text><text x=\"286\" y=\"164\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">94</text><line x1=\"12\" y1=\"172\" x2=\"348\" y2=\"172\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"52\" y=\"188\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"158\" y=\"188\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">32</text><text x=\"286\" y=\"188\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">104</text><line x1=\"12\" y1=\"196\" x2=\"348\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"52\" y=\"212\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"158\" y=\"212\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">29</text><text x=\"286\" y=\"212\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">89</text><line x1=\"12\" y1=\"220\" x2=\"348\" y2=\"220\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"52\" y=\"236\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><text x=\"158\" y=\"236\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">28</text><text x=\"286\" y=\"236\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">82</text></svg>"
+          }
         }
       ]
     }

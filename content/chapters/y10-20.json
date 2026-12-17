@@ -1469,6 +1469,82 @@
             "school": "North Sydney Boys High School",
             "year": 10
           }
+        },
+        {
+          "id": "penrith2024-y10-s1-q5a",
+          "type": "mc",
+          "stem": "Given the function \\(f(x) = 7x^2 - 2x + 1\\), find \\(f(5)\\).",
+          "options": [
+            "\\(166\\)",
+            "\\(186\\)",
+            "\\(1216\\)",
+            "\\(176\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Substitute \\(x = 5\\) into \\(f(x) = 7x^2 - 2x + 1\\).",
+              "work": "\\(f(5) = 7(5)^2 - 2(5) + 1\\)"
+            },
+            {
+              "explain": "Square \\(5\\) first (\\(5^2 = 25\\)), then multiply and combine.",
+              "work": "\\(= 7(25) - 10 + 1 = 175 - 10 + 1 = 166\\)"
+            }
+          ],
+          "hint": "Substitute \\(x = 5\\) and remember to square \\(5\\) BEFORE multiplying by \\(7\\).",
+          "keyPoints": [
+            {
+              "text": "\\(f(5)\\)",
+              "note": "Evaluate \\(5^2 = 25\\) first, then \\(7(25) - 10 + 1 = 166\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 45,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "penrith2024-y10-s1-q5b",
+          "type": "mc",
+          "stem": "Given the function \\(f(x) = 7x^2 - 2x + 1\\), find \\(f(3x - 4)\\).",
+          "options": [
+            "\\(63x^2 - 174x + 105\\)",
+            "\\(63x^2 - 174x + 121\\)",
+            "\\(63x^2 - 6x + 121\\)",
+            "\\(21x^2 - 174x + 121\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Replace every \\(x\\) in \\(f(x) = 7x^2 - 2x + 1\\) with \\((3x - 4)\\).",
+              "work": "\\(f(3x - 4) = 7(3x - 4)^2 - 2(3x - 4) + 1\\)"
+            },
+            {
+              "explain": "Expand \\((3x - 4)^2 = 9x^2 - 24x + 16\\) first, then distribute \\(7\\) and \\(-2\\).",
+              "work": "\\(= 7(9x^2 - 24x + 16) - (6x - 8) + 1\\)\n\n\\(= 63x^2 - 168x + 112 - 6x + 8 + 1\\)"
+            },
+            {
+              "explain": "Collect like terms.",
+              "work": "\\(= 63x^2 - 174x + 121\\)"
+            }
+          ],
+          "hint": "Substitute \\((3x - 4)\\) for every \\(x\\), expand \\((3x - 4)^2\\) completely before multiplying by \\(7\\), and watch the sign on \\(-2(-4) = +8\\).",
+          "keyPoints": [
+            {
+              "text": "\\(f(3x - 4)\\)",
+              "note": "Expand \\((3x - 4)^2 = 9x^2 - 24x + 16\\) first, then multiply by \\(7\\) and add \\(-6x + 8 + 1\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
+          }
         }
       ]
     }
