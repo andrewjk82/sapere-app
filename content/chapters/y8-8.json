@@ -6083,6 +6083,359 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pa-q2",
+          "type": "mc",
+          "stem": "A triangle with sides \\(3\\text{ cm}\\), \\(4\\text{ cm}\\) and \\(5\\text{ cm}\\) is:",
+          "options": [
+            "Equilateral",
+            "Right-angled",
+            "Isosceles",
+            "Obtuse-angled"
+          ],
+          "answer": 1,
+          "hint": "Test Pythagoras’ theorem: \\(3^2 + 4^2 = 9 + 16 = 25 = 5^2\\), so it is a right-angled triangle!",
+          "keyPoints": [
+            {
+              "text": "3\\text{ cm}\\), \\(4\\text{ cm}\\) and \\(5\\text{ cm}",
+              "note": "3² + 4² = 5² (9 + 16 = 25) proves it is right-angled."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check if any two sides are equal: \\(3, 4, 5\\) are all different, so it is scalene (not equilateral or isosceles).",
+              "work": "3 \\ne 4 \\ne 5"
+            },
+            {
+              "explain": "Test Pythagoras’ converse using the two shorter sides \\(3\\) and \\(4\\).",
+              "work": "3^2 + 4^2 = 9 + 16 = 25"
+            },
+            {
+              "explain": "Square the longest side \\(5\\).",
+              "work": "5^2 = 25"
+            },
+            {
+              "explain": "Since \\(3^2 + 4^2 = 5^2\\), the triangle is right-angled.",
+              "work": "\\text{Right-angled}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pc-q9",
+          "type": "mc",
+          "stem": "A ship leaves port \\(P\\) and travels \\(15\\text{ km}\\) East and then \\(7\\text{ km}\\) North. Use Pythagoras’ rule to find how far the ship is from the port, to the nearest kilometre.",
+          "options": [
+            "\\(16\\text{ km}\\)",
+            "\\(17\\text{ km}\\)",
+            "\\(22\\text{ km}\\)",
+            "\\(13\\text{ km}\\)"
+          ],
+          "answer": 1,
+          "hint": "East and North meet at \\(90^\\circ\\), so \\(d = \\sqrt{15^2 + 7^2} = \\sqrt{225 + 49} = \\sqrt{274} \\approx 16.55\\text{ km}\\).",
+          "keyPoints": [
+            {
+              "text": "15\\text{ km}\\) East and then \\(7\\text{ km}\\) North",
+              "note": "d = \\(\\sqrt{15^2 + 7^2} = \\sqrt{274} \\approx 16.55 \\approx 17\\text{ km}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "East and North are perpendicular, forming a right-angled triangle with legs \\(15\\text{ km}\\) and \\(7\\text{ km}\\).",
+              "work": "d^2 = 15^2 + 7^2"
+            },
+            {
+              "explain": "Evaluate the squares and add: \\(225 + 49 = 274\\).",
+              "work": "d^2 = 225 + 49 = 274"
+            },
+            {
+              "explain": "Take the positive square root of \\(274\\).",
+              "work": "d = \\sqrt{274} \\approx 16.553"
+            },
+            {
+              "explain": "Round to the nearest kilometre.",
+              "work": "17\\text{ km}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q22",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) in the right-angled triangle shown below (legs \\(5\\text{ cm}\\) and \\(12\\text{ cm}\\)).",
+          "options": [
+            "\\(13\\text{ cm}\\)",
+            "\\(17\\text{ cm}\\)",
+            "\\(10.9\\text{ cm}\\)",
+            "\\(169\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Since \\(x\\) is the hypotenuse, add squares: \\(x^2 = 5^2 + 12^2 = 25 + 144 = 169\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 110\" width=\"210\" height=\"110\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"52,22 52,88 175,88\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"52,76 64,76 64,88\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <line x1=\"52\" y1=\"22\" x2=\"175\" y2=\"88\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <text x=\"30\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">5 cm</text>\n  <text x=\"114\" y=\"105\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">12 cm</text>\n  <text x=\"124\" y=\"48\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#1e293b\">x</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "value of \\(x\\)",
+              "note": "5–12–13 Pythagorean triad: x = \\(\\sqrt{25 + 144} = 13\\text{ cm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two legs \\(5\\text{ cm}\\) (blue) and \\(12\\text{ cm}\\) (green), with hypotenuse \\(x\\) (red).",
+              "work": "x^2 = 5^2 + 12^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 110\" width=\"210\" height=\"110\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"52,22 52,88 175,88\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"52,76 64,76 64,88\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <line x1=\"52\" y1=\"22\" x2=\"175\" y2=\"88\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n  <text x=\"30\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">5 cm</text>\n  <text x=\"114\" y=\"105\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">12 cm</text>\n  <text x=\"124\" y=\"48\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#dc2626\">x</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Square both legs and add: \\(25 + 144 = 169\\).",
+              "work": "x^2 = 169"
+            },
+            {
+              "explain": "Take the positive square root of \\(169\\).",
+              "work": "x = \\sqrt{169} = 13"
+            },
+            {
+              "explain": "Include centimetre units.",
+              "work": "13\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pa-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Name the hypotenuse of the right-angled triangle \\(XYZ\\).",
+          "options": [
+            "\\(XY\\)",
+            "\\(YZ\\)",
+            "\\(XZ\\)",
+            "\\(Y\\)"
+          ],
+          "answer": 2,
+          "hint": "The hypotenuse is always the longest side, located directly opposite the right angle.",
+          "keyPoints": [
+            {
+              "text": "hypotenuse",
+              "note": "Find the side directly across from the 90-degree angle at Y."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate the right-angle symbol at vertex Y.",
+              "work": "\\angle XYZ = 90^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 130\" width=\"230\" height=\"130\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"45,25 45,105 185,105\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polyline points=\"45,91 59,91 59,105\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <line x1=\"45\" y1=\"25\" x2=\"185\" y2=\"105\" stroke=\"#dc2626\" stroke-width=\"4\"/>\n    <text x=\"28\" y=\"28\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >X</text>\n    <text x=\"28\" y=\"112\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >Y</text>\n    <text x=\"192\" y=\"112\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >Z</text>\n    <text x=\"122\" y=\"56\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"13\">Hypotenuse</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Identify the two shorter sides meeting at the right angle: XY and YZ.",
+              "work": "\\text{Legs: } XY, \\; YZ"
+            },
+            {
+              "explain": "Identify the side opposite vertex Y, highlighted in red.",
+              "work": "\\text{Opposite side} = XZ"
+            },
+            {
+              "explain": "Therefore, the hypotenuse is side XZ.",
+              "work": "XZ"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 130\" width=\"230\" height=\"130\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"45,25 45,105 185,105\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polyline points=\"45,91 59,91 59,105\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    \n    <text x=\"28\" y=\"28\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >X</text>\n    <text x=\"28\" y=\"112\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >Y</text>\n    <text x=\"192\" y=\"112\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >Z</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs97-y8-t4-pb-q3a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Which equation shows Pythagoras' Theorem for the right-angled triangle shown?",
+          "options": [
+            "\\(a^2 = b^2 + c^2\\)",
+            "\\(b^2 = a^2 + c^2\\)",
+            "\\(c = a + b\\)",
+            "\\(c^2 = a^2 + b^2\\)"
+          ],
+          "answer": 3,
+          "hint": "The square of the hypotenuse (the side opposite the right angle) equals the sum of the squares of the other two sides.",
+          "keyPoints": [
+            {
+              "text": "Pythagoras' Theorem",
+              "note": "Side c is opposite the right angle, so c squared stands alone on one side."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate the right angle and identify the side opposite it, highlighted in red.",
+              "work": "\\text{Hypotenuse} = c",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 140\" width=\"220\" height=\"140\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"50,25 50,115 185,115\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polyline points=\"50,101 64,101 64,115\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"50\" y1=\"25\" x2=\"185\" y2=\"115\" stroke=\"#dc2626\" stroke-width=\"3.8\"/>\n    <text x=\"34\" y=\"75\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\">a</text>\n    <text x=\"112\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\">b</text>\n    <text x=\"124\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">c</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Identify the two shorter sides meeting at the right angle.",
+              "work": "\\text{Shorter sides: } a, \\; b"
+            },
+            {
+              "explain": "Apply Pythagoras' Theorem: hypotenuse squared equals the sum of the squares of the legs.",
+              "work": "c^2 = a^2 + b^2"
+            },
+            {
+              "explain": "Select the matching equation.",
+              "work": "c^2 = a^2 + b^2"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 140\" width=\"220\" height=\"140\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"50,25 50,115 185,115\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polyline points=\"50,101 64,101 64,115\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    \n    <text x=\"34\" y=\"75\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >a</text>\n    <text x=\"112\" y=\"134\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >b</text>\n    <text x=\"124\" y=\"62\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >c</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs97-y8-t4-pb-q3b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Use Pythagoras' Theorem to find a value for \\(x\\) to \\(1\\) decimal place.",
+          "options": [
+            "\\(20.6\\text{ m}\\)",
+            "\\(29.0\\text{ m}\\)",
+            "\\(9.3\\text{ m}\\)",
+            "\\(20.5\\text{ m}\\)"
+          ],
+          "answer": 0,
+          "hint": "Since x is the hypotenuse opposite the right angle, add the squares of 16 and 13, then take the square root.",
+          "keyPoints": [
+            {
+              "text": "value for \\(x\\)",
+              "note": "Calculate the square root of (16 squared + 13 squared)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify x as the hypotenuse (red) and 16 m, 13 m as the two legs (blue).",
+              "work": "x^2 = 16^2 + 13^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 160\" width=\"230\" height=\"160\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"55,20 55,130 185,130\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polyline points=\"55,116 69,116 69,130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"55\" y1=\"20\" x2=\"185\" y2=\"130\" stroke=\"#dc2626\" stroke-width=\"3.5\"/>\n    <text x=\"16\" y=\"80\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\">16 m</text>\n    <text x=\"106\" y=\"150\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\">13 m</text>\n    <text x=\"126\" y=\"68\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">x</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Square both legs and add them together.",
+              "work": "x^2 = 256 + 169 = 425"
+            },
+            {
+              "explain": "Take the positive square root of 425.",
+              "work": "x = \\sqrt{425} \\approx 20.6155"
+            },
+            {
+              "explain": "Round to 1 decimal place with units.",
+              "work": "20.6\\text{ m}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 160\" width=\"230\" height=\"160\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"55,20 55,130 185,130\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polyline points=\"55,116 69,116 69,130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    \n    <text x=\"16\" y=\"80\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >16 m</text>\n    <text x=\"106\" y=\"150\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >13 m</text>\n    <text x=\"126\" y=\"68\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >x</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs97-y8-t4-pb-q3d",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find \\(x\\) correct to \\(1\\) decimal place.",
+          "options": [
+            "\\(14.2\\text{ cm}\\)",
+            "\\(18.4\\text{ cm}\\)",
+            "\\(10.3\\text{ cm}\\)",
+            "\\(7.5\\text{ cm}\\)"
+          ],
+          "answer": 2,
+          "hint": "Draw a horizontal line across the trapezium from the top of the 11 cm side to form a right-angled triangle at the top.",
+          "keyPoints": [
+            {
+              "text": "Find \\(x\\)",
+              "note": "The top right-angled triangle has legs 9 cm and (16 - 11) = 5 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw a horizontal dashed line to create a right-angled triangle at the top.",
+              "work": "\\text{Base} = 9\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 185\" width=\"220\" height=\"185\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"55,65 145,25 145,155 55,155\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polyline points=\"55,141 69,141 69,155\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <polyline points=\"131,155 131,141 145,141\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"55\" y1=\"65\" x2=\"145\" y2=\"65\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-dasharray=\"5,4\"/>\n            <polyline points=\"133,65 133,53 145,53\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n            <line x1=\"55\" y1=\"65\" x2=\"145\" y2=\"25\" stroke=\"#dc2626\" stroke-width=\"3.5\"/>\n            <text x=\"152\" y=\"50\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"13\">5 cm</text>\n            <text x=\"88\" y=\"82\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"13\">9 cm</text>\n    <text x=\"10\" y=\"115\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >11 cm</text>\n    <text x=\"153\" y=\"96\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >16 cm</text>\n    <text x=\"86\" y=\"174\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >9 cm</text>\n    <text x=\"92\" y=\"38\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">x</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Find the vertical leg of the top triangle by subtracting 11 cm from 16 cm.",
+              "work": "16 - 11 = 5\\text{ cm}"
+            },
+            {
+              "explain": "Apply Pythagoras' Theorem to find the hypotenuse x.",
+              "work": "x^2 = 9^2 + 5^2 = 81 + 25 = 106"
+            },
+            {
+              "explain": "Take the square root and round to 1 decimal place.",
+              "work": "x = \\sqrt{106} \\approx 10.3\\text{ cm}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 185\" width=\"220\" height=\"185\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"55,65 145,25 145,155 55,155\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polyline points=\"55,141 69,141 69,155\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <polyline points=\"131,155 131,141 145,141\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    \n    <text x=\"10\" y=\"115\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >11 cm</text>\n    <text x=\"153\" y=\"96\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >16 cm</text>\n    <text x=\"86\" y=\"174\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >9 cm</text>\n    <text x=\"92\" y=\"38\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >x</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs94-y8-t4-pa-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Calculate the length of the hypotenuse correct to one decimal place.",
+          "options": [
+            "\\(2.8\\text{ cm}\\)",
+            "\\(4.0\\text{ cm}\\)",
+            "\\(5.8\\text{ cm}\\)",
+            "\\(8.0\\text{ cm}\\)"
+          ],
+          "answer": 2,
+          "hint": "Apply Pythagoras' Theorem: square the two legs (5 cm and 3 cm), add them, and take the square root.",
+          "keyPoints": [
+            {
+              "text": "hypotenuse",
+              "note": "Use c squared = 5 squared + 3 squared."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two legs (blue: 5 cm and 3 cm) and the hypotenuse (red: c).",
+              "work": "c^2 = 5^2 + 3^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 140\" width=\"230\" height=\"140\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"35,115 150,30 195,90\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polyline points=\"140,38 148,48 158,41\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"35\" y1=\"115\" x2=\"195\" y2=\"90\" stroke=\"#dc2626\" stroke-width=\"3.6\"/>\n    <text x=\"68\" y=\"60\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\">5 cm</text>\n    <text x=\"176\" y=\"56\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\">3 cm</text>\n    <text x=\"115\" y=\"122\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">c</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Square both legs and add the results.",
+              "work": "c^2 = 25 + 9 = 34"
+            },
+            {
+              "explain": "Take the positive square root of 34.",
+              "work": "c = \\sqrt{34} \\approx 5.8309"
+            },
+            {
+              "explain": "Round to one decimal place with units.",
+              "work": "5.8\\text{ cm}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 140\" width=\"230\" height=\"140\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"35,115 150,30 195,90\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polyline points=\"140,38 148,48 158,41\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    \n    <text x=\"68\" y=\"60\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >5 cm</text>\n    <text x=\"176\" y=\"56\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >3 cm</text>\n    \n  </svg>"
+          }
         }
       ]
     },
@@ -8906,6 +9259,143 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pa-q10",
+          "type": "mc",
+          "stem": "Use Pythagoras’ theorem to find the exact value of \\(h\\) in the right-angled triangle below (hypotenuse \\(11\\), base \\(4\\)).",
+          "options": [
+            "\\(\\sqrt{137}\\)",
+            "\\(\\sqrt{105}\\)",
+            "\\(7\\)",
+            "\\(15\\)"
+          ],
+          "answer": 1,
+          "hint": "Since \\(11\\) is the hypotenuse, subtract squares: \\(h^2 = 11^2 - 4^2 = 121 - 16 = 105\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 125\" width=\"190\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"62,20 62,102 128,102\" fill=\"none\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"62,90 74,90 74,102\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"62\" y1=\"20\" x2=\"128\" y2=\"102\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <text x=\"48\" y=\"66\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#1e293b\">h</text>\n  <text x=\"95\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">4</text>\n  <text x=\"110\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">11</text>\n</svg>"
+          },
+          "keyPoints": [
+            {
+              "text": "value of \\(h\\)",
+              "note": "h² = 11² − 4² = 121 − 16 = 105 → h = \\(\\sqrt{105}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the hypotenuse \\(11\\) (red) opposite the right angle and leg \\(4\\) (green).",
+              "work": "h^2 + 4^2 = 11^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 125\" width=\"190\" height=\"125\" style=\"max-width:100%;height:auto\">\n  <polygon points=\"62,20 62,102 128,102\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polyline points=\"62,90 74,90 74,102\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <line x1=\"62\" y1=\"20\" x2=\"128\" y2=\"102\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n  <text x=\"48\" y=\"66\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" font-style=\"italic\" fill=\"#2563eb\">h</text>\n  <text x=\"95\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#16a34a\">4</text>\n  <text x=\"110\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">11</text>\n</svg>"
+              }
+            },
+            {
+              "explain": "Rearrange for the shorter leg \\(h\\) (blue).",
+              "work": "h^2 = 11^2 - 4^2"
+            },
+            {
+              "explain": "Evaluate \\(121 - 16 = 105\\).",
+              "work": "h^2 = 105"
+            },
+            {
+              "explain": "Take the positive square root to keep the exact surd form.",
+              "work": "h = \\sqrt{105}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pb-q3c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Use Pythagoras' Theorem to find a value for \\(y\\) to \\(1\\) decimal place.",
+          "options": [
+            "\\(29.6\\text{ cm}\\)",
+            "\\(11.0\\text{ cm}\\)",
+            "\\(10.9\\text{ cm}\\)",
+            "\\(11.4\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "Here 22.3 cm is the hypotenuse, so subtract 19.4 squared from 22.3 squared before taking the square root.",
+          "keyPoints": [
+            {
+              "text": "value for \\(y\\)",
+              "note": "Finding a shorter side requires subtraction: y squared = 22.3 squared - 19.4 squared."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify 22.3 cm as the hypotenuse (green) and y as a shorter side (red).",
+              "work": "y^2 + 19.4^2 = 22.3^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 165\" width=\"240\" height=\"165\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"55,30 185,30 55,145\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polyline points=\"55,44 69,44 69,30\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"55\" y1=\"30\" x2=\"55\" y2=\"145\" stroke=\"#dc2626\" stroke-width=\"3.5\"/>\n    <text x=\"96\" y=\"22\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\">19.4 cm</text>\n    <text x=\"36\" y=\"92\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">y</text>\n    <text x=\"126\" y=\"102\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#16a34a\">22.3 cm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Rearrange to subtract 19.4 squared from 22.3 squared.",
+              "work": "y^2 = 22.3^2 - 19.4^2 = 497.29 - 376.36"
+            },
+            {
+              "explain": "Evaluate the difference and take the square root.",
+              "work": "y = \\sqrt{120.93} \\approx 10.9968"
+            },
+            {
+              "explain": "Round 10.9968 to 1 decimal place.",
+              "work": "11.0\\text{ cm}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 165\" width=\"240\" height=\"165\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"55,30 185,30 55,145\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <polyline points=\"55,44 69,44 69,30\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    \n    <text x=\"96\" y=\"22\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >19.4 cm</text>\n    <text x=\"36\" y=\"92\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >y</text>\n    <text x=\"126\" y=\"102\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >22.3 cm</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs94-y8-t4-pa-q11",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Pythagoras' Theorem can be used to calculate the height \\(h\\) of this television screen (diagonal \\(34\\text{ cm}\\), width \\(27\\text{ cm}\\)). Find the height to the nearest centimetre.",
+          "options": [
+            "\\(7\\text{ cm}\\)",
+            "\\(14\\text{ cm}\\)",
+            "\\(21\\text{ cm}\\)",
+            "\\(43\\text{ cm}\\)"
+          ],
+          "answer": 2,
+          "hint": "The diagonal 34 cm is the hypotenuse, so subtract 27 squared from 34 squared before taking the square root.",
+          "keyPoints": [
+            {
+              "text": "height \\(h\\)",
+              "note": "Calculate the square root of (34 squared - 27 squared)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the diagonal 34 cm (blue) as the hypotenuse and h (red) as a shorter side.",
+              "work": "h^2 + 27^2 = 34^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 145\" width=\"230\" height=\"145\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"30\" y=\"20\" width=\"160\" height=\"105\" rx=\"8\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <rect x=\"42\" y=\"30\" width=\"136\" height=\"85\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"42\" y1=\"115\" x2=\"178\" y2=\"30\" stroke=\"#2563eb\" stroke-width=\"3\"/>\n    <polyline points=\"166,115 166,103 178,103\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"178\" y1=\"30\" x2=\"178\" y2=\"115\" stroke=\"#dc2626\" stroke-width=\"3.5\"/>\n    <text x=\"84\" y=\"68\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">34 cm</text>\n    <text x=\"94\" y=\"110\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">27 cm</text>\n    <text x=\"142\" y=\"82\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\" font-size=\"12\">h cm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Rearrange to solve for h squared.",
+              "work": "h^2 = 34^2 - 27^2 = 1156 - 729 = 427"
+            },
+            {
+              "explain": "Take the positive square root of 427.",
+              "work": "h = \\sqrt{427} \\approx 20.664"
+            },
+            {
+              "explain": "Round to the nearest centimetre.",
+              "work": "21\\text{ cm}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 145\" width=\"230\" height=\"145\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"30\" y=\"20\" width=\"160\" height=\"105\" rx=\"8\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <rect x=\"42\" y=\"30\" width=\"136\" height=\"85\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"42\" y1=\"115\" x2=\"178\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <polyline points=\"166,115 166,103 178,103\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    \n    <text x=\"84\" y=\"68\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">34 cm</text>\n    <text x=\"94\" y=\"110\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">27 cm</text>\n    <text x=\"142\" y=\"82\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">h cm</text>\n  </svg>"
+          }
         }
       ]
     },

@@ -126,6 +126,8 @@ export default function SpecialProgressPanel({ student }) {
   const volume = recentVolume(weeks);
   const alerts = buildAlerts(weeks, { examLabel });
   const latest = weeks[0]; const previous = weeks[1];
+  const at = Math.max(0, ...Object.values(student.specialWeekly).flatMap((w) => Object.values(w || {}).map((d) => Date.parse(d?.at) || 0)));
+  const arrived = at ? new Date(at).toLocaleString('en-AU', { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' }) : '';
   const latestPct = pct(latest.marks, latest.total);
   const change = previous ? latestPct - pct(previous.marks, previous.total) : null;
 
@@ -133,7 +135,7 @@ export default function SpecialProgressPanel({ student }) {
     <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
       <div style={CARD}>
         <h3 style={HEADING}>Special tests progress</h3>
-        <p style={NOTE}>Results arrive once a week, after the week has ended and the student opens the app.</p>
+        <p style={NOTE}>Results arrive as soon as a test is submitted.{arrived ? ` Last one: ${arrived}.` : ''}</p>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: 10 }}>
           <Tile
             label={`Week of ${shortWeek(latest.weekId)}`}
@@ -165,7 +167,7 @@ export default function SpecialProgressPanel({ student }) {
           ))}
         </div>
         <TrendChart series={series} examIds={examIds} />
-        {series.length === 1 && <p style={{ ...NOTE, margin: '6px 0 0' }}>One week so far — the line appears from the second week.</p>}
+        {series.length === 1 && <p style={{ ...NOTE, margin: '6px 0 0' }}>One week so far. Each point is a whole week, so this week's tests move this point; the line appears from the second week.</p>}
       </div>
 
       {selective.map((s) => <WeakSpots key={s.title} {...s} />)}

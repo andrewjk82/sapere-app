@@ -88,6 +88,15 @@ export const getPastPaper = async (id) => {
   return entry ? fetchJson(`/content/${entry.file}`) : null;
 };
 
+/** Papers with questions on a topic, most questions first: [[paperId, count]]. */
+let paperTopicsCache = null;
+export const getPapersOnTopic = async (topicId) => {
+  if (!paperTopicsCache) paperTopicsCache = getManifest()
+    .then((m) => (m.paperTopics ? fetchJson(`/content/${m.paperTopics}`) : {}))
+    .catch((e) => { paperTopicsCache = null; throw e; });
+  return (await paperTopicsCache)[topicId] || [];
+};
+
 // ---------- legacy shape adapter (shared with api/content.js) ----------------------------------
 import { toLegacy } from '../../content/legacy.js';
 export { toLegacy };

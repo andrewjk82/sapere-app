@@ -4164,7 +4164,7 @@
             "source": "Abbotsleigh 2025 4U Trials & Solutions",
             "school": "Abbotsleigh"
           },
-          "answer": "Sample answer: Assume n is odd, so n=2k+1 for some integer k. Then n²=4k²+4k+1=2(2k²+2k)+1, which is odd. Thus the contrapositive is true, and therefore n² even implies n even.",
+          "answer": "Contrapositive: if \\(k\\) is even, then \\(k^2-14k\\) is even. Let \\(k=2m\\), where \\(m\\) is an integer. Then \\(k^2-14k=(2m)^2-14(2m)=4m^2-28m=2(2m^2-14m)\\). Since \\(2m^2-14m\\) is an integer, \\(k^2-14k\\) is even. The contrapositive is true, so if \\(k^2-14k\\) is odd, then \\(k\\) is odd.",
           "manual": true,
           "keyPoints": [
             {

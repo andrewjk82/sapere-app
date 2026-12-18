@@ -9462,6 +9462,222 @@
             }
           ],
           "hint": "Write the decimal over \\(10\\), then simplify."
+        },
+        {
+          "id": "pymble2021-y10-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Which of the following is the value of the simple interest earned on $850 for 9 months at 8% p.a.?",
+          "options": [
+            "$51",
+            "$612",
+            "$510",
+            "$6120"
+          ],
+          "answer": 0,
+          "hint": "Use \\(I = Prn\\), making sure to convert 9 months into years (\\(\\dfrac{9}{12}\\) years) to match the annual rate.",
+          "keyPoints": [
+            {
+              "text": "simple interest",
+              "note": "Use the simple interest formula I = P × r × n."
+            },
+            {
+              "text": "9 months",
+              "note": "Convert months to years by dividing by 12 so the time unit matches p.a."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify \\(P\\), \\(r\\), and \\(n\\): The principal is \\(P = 850\\), the annual rate is \\(r = 8\\% = 0.08\\), and the time in years is \\(n = \\dfrac{9}{12} = 0.75\\).",
+              "work": "\\(P = 850,\\quad r = 0.08,\\quad n = \\dfrac{9}{12}\\)"
+            },
+            {
+              "explain": "Substitute into \\(I = Prn\\): Multiply the principal, annual interest rate, and time in years.",
+              "work": "\\(I = 850 \\times 0.08 \\times \\dfrac{9}{12}\\)"
+            },
+            {
+              "explain": "Evaluate: First compute \\(850 \\times 0.08 = 68\\), then multiply by \\(\\dfrac{3}{4}\\).",
+              "work": "\\(I = 68 \\times \\dfrac{3}{4} = 51\\)"
+            }
+          ]
+        },
+        {
+          "id": "pymble2021-y10-q14",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "What is the annual simple interest rate when $561 interest is earned on $2200 over 3 years?",
+          "options": [
+            "$561",
+            "8.5%",
+            "25.5%",
+            "5.61%"
+          ],
+          "answer": 1,
+          "hint": "Substitute \\(I = 561\\), \\(P = 2200\\), and \\(n = 3\\) into \\(I = Prn\\) and solve for \\(r\\), then convert to a percentage.",
+          "keyPoints": [
+            {
+              "text": "annual simple interest rate",
+              "note": "Rearrange I = Prn to r = I / (Pn) and multiply by 100%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute into \\(I = Prn\\): We are given \\(I = 561\\), \\(P = 2200\\), and \\(n = 3\\).",
+              "work": "\\(561 = 2200 \\times r \\times 3\\)"
+            },
+            {
+              "explain": "Solve for \\(r\\): Multiply \\(2200 \\times 3 = 6600\\), then divide \\(561\\) by \\(6600\\).",
+              "work": "\\(r = \\dfrac{561}{6600} = 0.085\\)"
+            },
+            {
+              "explain": "Convert to a percentage: Multiply the decimal by \\(100\\%\\).",
+              "work": "\\(0.085 \\times 100\\% = 8.5\\%\\)"
+            }
+          ]
+        },
+        {
+          "id": "pymble2021-y10-q36",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The cash price for a computer is $1990. The computer could be bought on terms for 20% deposit and $36 per week for one year. What is the saving if it is bought for cash?",
+          "options": [
+            "$118",
+            "$280",
+            "$398",
+            "$1872"
+          ],
+          "answer": 1,
+          "hint": "Calculate the total cost on terms (20% of \\(\\$1990\\) plus \\(36 \\times 52\\) weeks), then subtract the \\(\\$1990\\) cash price.",
+          "keyPoints": [
+            {
+              "text": "20% deposit",
+              "note": "Deposit = 0.20 × $1990 = $398."
+            },
+            {
+              "text": "$36 per week for one year",
+              "note": "There are 52 weeks in one year."
+            },
+            {
+              "text": "saving if it is bought for cash",
+              "note": "Saving = Total terms price − Cash price."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the 20% deposit: Find \\(20\\%\\) of \\(\\$1990\\).",
+              "work": "\\(\\text{Deposit} = 0.20 \\times 1990 = 398\\)"
+            },
+            {
+              "explain": "Calculate the total weekly repayments: There are \\(52\\) weeks in one year.",
+              "work": "\\(\\text{Repayments} = 36 \\times 52 = 1872\\)"
+            },
+            {
+              "explain": "Find the total price on terms: Add the deposit and the weekly repayments.",
+              "work": "\\(\\text{Total on terms} = 398 + 1872 = 2270\\)"
+            },
+            {
+              "explain": "Calculate the saving by paying cash: Subtract the cash price (\\(\\$1990\\)) from the terms price (\\(\\$2270\\)).",
+              "work": "\\(\\text{Saving} = 2270 - 1990 = 280\\)"
+            }
+          ]
+        },
+        {
+          "id": "sbh2004-y10-sc-g",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Robin earns $48 000 pa. Holiday loading is calculated as \\(17\\dfrac{1}{2}\\%\\) of 4 weeks pay. What is the value of Robin’s holiday loading? (Assume 1 year = 52 weeks)",
+          "options": [
+            "$646.15",
+            "$3692.31",
+            "$161.54",
+            "$8400.00"
+          ],
+          "answer": 0,
+          "hint": "First find 4 weeks pay: \\(\\dfrac{48000}{52} \\times 4\\), then multiply by \\(17.5\\% = 0.175\\).",
+          "keyPoints": [
+            {
+              "text": "\\(17\\dfrac{1}{2}\\%\\) of 4 weeks pay",
+              "note": "Compute \\(0.175 \\times 4 \\times \\dfrac{48000}{52}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate 4 weeks pay.",
+              "work": "\\(\\text{4 weeks pay} = \\dfrac{48000}{52} \\times 4 \\approx \\$3692.3077\\)"
+            },
+            {
+              "explain": "Find \\(17.5\\%\\) of 4 weeks pay and round to the nearest cent.",
+              "work": "\\(\\text{Loading} = 0.175 \\times 3692.3077 \\approx \\$646.15\\)"
+            }
+          ]
+        },
+        {
+          "id": "ebhs2007-y10-s2q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Yani borrowed $12 500 from the bank to buy a car. Simple interest is charged on the loan at a rate of 8.5% per annum over 5 years. How much interest did Yani pay?",
+          "options": [
+            "\\(\\$5312.50\\)",
+            "\\(\\$17812.50\\)",
+            "\\(\\$1062.50\\)",
+            "\\(\\$6295.71\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the simple interest formula \\(I = PRN\\) with \\(P = 12500\\), \\(R = 0.085\\), and \\(N = 5\\).",
+          "keyPoints": [
+            {
+              "text": "Simple interest",
+              "note": "Use \\(I = PRN\\) — the question asks only for the interest, not the total amount repaid."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(P = 12500\\), \\(R = 8.5\\% = 0.085\\), and \\(N = 5\\) into \\(I = PRN\\).",
+              "work": "\\(I = 12500 \\times 0.085 \\times 5\\)"
+            },
+            {
+              "explain": "Multiply to find the total interest paid.",
+              "work": "\\(I = \\$5312.50\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q25",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Using the 2005 tax bracket where taxable income from $21601 to $58000 is taxed at $2652 + 30 cents for each $1 over $21600, how much tax is payable on a taxable income of $25 682?",
+          "options": [
+            "\\(\\$2652\\)",
+            "\\(\\$3876.60\\)",
+            "\\(\\$12347.40\\)",
+            "\\(\\$13572\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the excess over \\(\\$21600\\) (\\(25682 - 21600 = 4082\\)), multiply by \\(0.30\\), and add \\(\\$2652\\).",
+          "keyPoints": [
+            {
+              "text": "taxable income of $25 682",
+              "note": "\\(2652 + 0.30(25682 - 21600)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the base tax plus 30% of the excess over $21600.",
+              "work": "\\(\\text{Tax} = 2652 + 0.30(25682 - 21600) = 2652 + 1224.60 = \\$3876.60\\)"
+            }
+          ]
         }
       ]
     },
@@ -14985,6 +15201,34 @@
           ],
           "answer": 0,
           "solution": "The correct answer is \\(0.012\\%\\)."
+        },
+        {
+          "id": "jr2005-y10-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Decreasing 250 by 30% gives:",
+          "options": [
+            "\\(75\\)",
+            "\\(175\\)",
+            "\\(249.70\\)",
+            "\\(325\\)"
+          ],
+          "answer": 1,
+          "hint": "Decreasing by 30% leaves 70% of 250: multiply \\(250 \\times 0.70\\).",
+          "keyPoints": [
+            {
+              "text": "Decreasing 250 by 30%",
+              "note": "\\(250 \\times (1 - 0.30) = 250 \\times 0.70\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply by \\(0.70\\) (or subtract \\(30\\%\\) of \\(250 = 75\\)).",
+              "work": "\\(250 \\times 0.70 = 175\\)"
+            }
+          ]
         }
       ]
     },
@@ -27683,6 +27927,318 @@
           ],
           "answer": 0,
           "solution": "The correct answer is \\(\\$83,695.11\\)."
+        },
+        {
+          "id": "girr2019-y10-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Theo invested \\(\\$3000\\) for a period of \\(2\\) years to earn compound interest of \\(8\\%\\) per annum. The amount of INTEREST that Theo will earn is:",
+          "options": [
+            "\\(\\$499.20\\)",
+            "\\(\\$480.00\\)",
+            "\\(\\$3480.00\\)",
+            "\\(\\$3499.20\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(A = P(1 + r)^n\\) to find the final amount first, then subtract the original \\(\\$3000\\) principal to find the interest earned.",
+          "keyPoints": [
+            {
+              "text": "amount of INTEREST",
+              "note": "Interest equals final amount \\(A\\) minus principal \\(P\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the compound interest formula for final amount \\(A\\).",
+              "work": "\\(A = P(1 + r)^n\\)"
+            },
+            {
+              "explain": "Substitute \\(P = 3000\\), \\(r = 0.08\\), and \\(n = 2\\).",
+              "work": "\\(A = 3000(1.08)^2 = 3000(1.1664) = 3499.20\\)"
+            },
+            {
+              "explain": "Subtract the original principal to obtain the interest earned.",
+              "work": "\\(I = 3499.20 - 3000 = 499.20\\)"
+            },
+            {
+              "explain": "State the compound interest earned.",
+              "work": "\\(499.20\\text{ dollars}\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2004-y10-q22",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Joe buys a \\(\\$4500\\) T.V. on terms with \\(10\\%\\) deposit and \\(24\\) equal monthly instalments of \\(\\$200\\). What is the simple interest rate per annum, correct to \\(1\\) decimal place?",
+          "options": [
+            "\\(9.9\\)",
+            "\\(9.3\\)",
+            "\\(8.8\\)",
+            "\\(9.4\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the balance owed after the \\(10\\%\\) deposit (\\(P = \\$4050\\)), find the total interest paid over \\(2\\) years (\\(I = 24 \\times 200 - 4050\\)), then solve \\(I = PRN\\) for \\(R\\).",
+          "keyPoints": [
+            {
+              "text": "simple interest rate per annum",
+              "note": "Calculate interest on the financed balance \\(P = \\$4050\\) over \\(N = 2\\text{ years}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the \\(10\\%\\) deposit and subtract it from \\(\\$4500\\) to find the principal borrowed.",
+              "work": "\\(\\text{Deposit} = 0.10 \\times 4500 = \\$450, \\quad P = 4500 - 450 = \\$4050\\)"
+            },
+            {
+              "explain": "Calculate the total paid in instalments and subtract \\(P\\) to find the interest \\(I\\).",
+              "work": "\\(\\text{Instalments} = 24 \\times 200 = \\$4800 \\implies I = 4800 - 4050 = \\$750\\)"
+            },
+            {
+              "explain": "Substitute \\(I = 750\\), \\(P = 4050\\), and \\(N = 2\\text{ years}\\) into \\(I = PRN\\).",
+              "work": "\\(750 = 4050 \\times R \\times 2 \\implies R = \\dfrac{750}{8100} \\approx 0.09259\\)"
+            },
+            {
+              "explain": "Convert to a percentage and round to \\(1\\) decimal place (note: original paper printed option A as \\(8.3\\) instead of \\(9.3\\)).",
+              "work": "\\(R \\approx 9.26\\% \\approx 9.3\\%\\)"
+            }
+          ]
+        },
+        {
+          "id": "nsbhs2006-y10-q1b",
+          "type": "mc",
+          "stem": "Find the value of an investment of \\(\\$6000\\) at \\(5.2\\%\\) p.a., compounding quarterly, for \\(3\\) years.",
+          "options": [
+            "\\(\\$6985.56\\)",
+            "\\(\\$7005.91\\)",
+            "\\(\\$6936.00\\)",
+            "\\(\\$1005.91\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Because interest compounds quarterly (\\(4\\) times per year), divide the annual rate by \\(4\\) and multiply the number of years by \\(4\\).",
+              "work": "\\(r = \\dfrac{5.2\\%}{4} = 1.3\\% = 0.013\\)\n\n\\(n = 3 \\times 4 = 12 \\text{ quarters}\\)"
+            },
+            {
+              "explain": "Substitute \\(P = 6000\\), \\(r = 0.013\\), and \\(n = 12\\) into the compound interest formula \\(A = P(1 + r)^n\\).",
+              "work": "\\(A = 6000(1 + 0.013)^{12} = 6000 \\times 1.013^{12}\\)\n\n\\(A \\approx 6000 \\times 1.1676518 = \\$7005.91\\)"
+            }
+          ],
+          "hint": "Convert the annual interest rate to a quarterly rate (divide by \\(4\\)) and the \\(3\\) years into quarters (multiply by \\(4\\)), then use \\(A = P(1 + r)^n\\).",
+          "keyPoints": [
+            {
+              "text": "compounding quarterly",
+              "note": "Divide the annual rate by \\(4\\) (\\(1.3\\%\\)) and multiply \\(3\\) years by \\(4\\) (\\(12\\) compounding periods)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "pymble2021-y10-q13",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "What is the future value of $3500 invested at 5% p.a. interest compounding annually for 5 years?",
+          "options": [
+            "$4256",
+            "$4466",
+            "$4690",
+            "$4920"
+          ],
+          "answer": 1,
+          "hint": "Use the compound interest formula \\(A = P(1 + r)^n\\) with \\(P = 3500\\), \\(r = 0.05\\), and \\(n = 5\\).",
+          "keyPoints": [
+            {
+              "text": "future value",
+              "note": "Future value A is the total amount including both principal and interest."
+            },
+            {
+              "text": "compounding annually",
+              "note": "Use \\(A = P(1 + r)^n\\) with annual rate \\(r = 0.05\\) and \\(n = 5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the compound interest formula: With \\(P = 3500\\), \\(r = 5\\% = 0.05\\), and \\(n = 5\\) years:",
+              "work": "\\(A = P(1 + r)^n = 3500(1 + 0.05)^5\\)"
+            },
+            {
+              "explain": "Evaluate the power: Calculate \\(1.05^5 \\approx 1.27628156\\).",
+              "work": "\\(A = 3500 \\times 1.05^5 \\approx 3500 \\times 1.27628156\\)"
+            },
+            {
+              "explain": "Multiply and match the option: This gives \\(4466.99\\), which matches option (B) $4466 (truncated to the whole dollar).",
+              "work": "\\(A \\approx 4466.99 \\to \\text{Option (B) } \\$4466\\)"
+            }
+          ]
+        },
+        {
+          "id": "pymble2021-y10-q38",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "A sum of $7000 is invested for 3 years at the rate of 5.75% p.a., compounded quarterly. The interest paid on this investment, to the nearest dollar, is which of the following?",
+          "options": [
+            "$1208",
+            "$1308",
+            "$8208",
+            "$8308"
+          ],
+          "answer": 1,
+          "hint": "Convert the rate and time to quarterly periods (\\(r = \\dfrac{5.75\\%}{4}\\), \\(n = 3 \\times 4 = 12\\)), find the final amount \\(A\\), and then SUBTRACT the $7000 principal to get the interest!",
+          "keyPoints": [
+            {
+              "text": "compounded quarterly",
+              "note": "Divide annual rate by 4 and multiply years by 4 (\\(n = 12\\) quarters)."
+            },
+            {
+              "text": "interest paid",
+              "note": "Interest I = A − P (do not forget to subtract the $7000 principal!)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the quarterly rate and number of periods: Quarterly means \\(4\\) compounding periods per year.",
+              "work": "\\(r = \\dfrac{0.0575}{4} = 0.014375,\\qquad n = 3 \\times 4 = 12\\)"
+            },
+            {
+              "explain": "Calculate the final amount \\(A\\): Substitute into \\(A = P(1 + r)^n\\).",
+              "work": "\\(A = 7000(1 + 0.014375)^{12} = 7000(1.014375)^{12} \\approx 8307.70\\)"
+            },
+            {
+              "explain": "Subtract the principal to find the interest paid: The question asks for the interest paid, not the final amount.",
+              "work": "\\(I = A - P \\approx 8307.70 - 7000 = 1307.70 \\approx \\$1308\\)"
+            }
+          ]
+        },
+        {
+          "id": "pymble2021-y10-q41",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "Ming invests $10 000 for 5 years, compounding monthly, resulting in a final amount of $12 250. Which one of the following is the percentage interest rate per compounding term?",
+          "options": [
+            "0.137%",
+            "0.339%",
+            "1.71%",
+            "3.39%"
+          ],
+          "answer": 1,
+          "hint": "Use \\(A = P(1 + r)^n\\) with \\(n = 5 \\times 12 = 60\\) months and solve for the monthly rate \\(r\\) by taking the 60th root.",
+          "keyPoints": [
+            {
+              "text": "5 years, compounding monthly",
+              "note": "Total compounding periods \\(n = 5 \\times 12 = 60\\) months."
+            },
+            {
+              "text": "percentage interest rate per compounding term",
+              "note": "Solve for r (the monthly rate) directly, then multiply by 100%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute into the compound interest formula: With \\(A = 12250\\), \\(P = 10000\\), and \\(n = 5 \\times 12 = 60\\) compounding terms:",
+              "work": "\\(12250 = 10000(1 + r)^{60}\\)"
+            },
+            {
+              "explain": "Divide both sides by 10 000: Isolate \\((1 + r)^{60}\\).",
+              "work": "\\((1 + r)^{60} = \\dfrac{12250}{10000} = 1.225\\)"
+            },
+            {
+              "explain": "Take the 60th root of both sides: Raise both sides to the power \\(\\dfrac{1}{60}\\).",
+              "work": "\\(1 + r = 1.225^{\\frac{1}{60}} \\approx 1.0033883\\)"
+            },
+            {
+              "explain": "Subtract 1 and convert to a percentage: Find \\(r\\) as a decimal, then multiply by \\(100\\%\\).",
+              "work": "\\(r \\approx 0.0033883 \\approx 0.339\\%\\)"
+            }
+          ]
+        },
+        {
+          "id": "pymble2021-y10-q42",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "What is the amount that must be invested at 4.8% p.a. interest compounding monthly to have $4500 at the end of 3 years?",
+          "options": [
+            "$3897.61",
+            "3909.57",
+            "$832.16",
+            "$3899.84"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(A = 4500\\), monthly rate \\(r = \\dfrac{0.048}{12} = 0.004\\), and \\(n = 3 \\times 12 = 36\\) into \\(A = P(1 + r)^n\\) and solve for \\(P\\).",
+          "keyPoints": [
+            {
+              "text": "4.8% p.a. interest compounding monthly",
+              "note": "Monthly rate \\(r = \\dfrac{4.8\\%}{12} = 0.4\\% = 0.004\\); \\(n = 3 \\times 12 = 36\\) months."
+            },
+            {
+              "text": "have $4500 at the end of 3 years",
+              "note": "$4500 is the future value A; we need to find the principal P."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the monthly rate and total periods: Divide the annual rate by \\(12\\) and multiply the years by \\(12\\).",
+              "work": "\\(r = \\dfrac{0.048}{12} = 0.004,\\qquad n = 3 \\times 12 = 36\\)"
+            },
+            {
+              "explain": "Set up the compound interest equation: We know \\(A = 4500\\) and need \\(P\\).",
+              "work": "\\(4500 = P(1 + 0.004)^{36} = P(1.004)^{36}\\)"
+            },
+            {
+              "explain": "Solve for \\(P\\): Divide \\(4500\\) by \\((1.004)^{36} \\approx 1.1545525\\).",
+              "work": "\\(P = \\dfrac{4500}{(1.004)^{36}} \\approx \\$3897.61\\)"
+            }
+          ]
+        },
+        {
+          "id": "sbh2004-y10-sc-f",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Find the interest on $7200 over 4 years at 6% pa, compounded annually. Leave your answer correct to the nearest dollar.",
+          "options": [
+            "$1890",
+            "$9090",
+            "$1728",
+            "$1889"
+          ],
+          "answer": 0,
+          "hint": "Calculate the final amount \\(A = 7200(1.06)^4\\), then subtract the principal \\(7200\\) to get the interest.",
+          "keyPoints": [
+            {
+              "text": "interest on $7200",
+              "note": "Compound interest \\(I = A - P = P(1 + r)^n - P\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the final value \\(A\\) using \\(A = P(1 + r)^n\\).",
+              "work": "\\(A = 7200(1.06)^4 \\approx 9089.83\\)"
+            },
+            {
+              "explain": "Subtract the principal to find the interest and round to the nearest dollar.",
+              "work": "\\(I = 9089.83 - 7200 = 1889.83 \\approx \\$1890\\)"
+            }
+          ]
         }
       ]
     },
@@ -37484,6 +38040,142 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jr2004-y10-q31f",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Sam buys a computer system for \\(\\$1550\\). If the computer system depreciates at a rate of \\(15\\%\\) per annum, calculate its value after \\(3\\) years, to the nearest \\(10\\) cents.",
+          "options": [
+            "\\(\\$852.50\\)",
+            "\\(\\$951.90\\)",
+            "\\(\\$1085.00\\)",
+            "\\(\\$952.00\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the declining-balance depreciation formula \\(S = V_0(1 - r)^n\\) with \\(V_0 = 1550\\), \\(r = 0.15\\), and \\(n = 3\\).",
+          "keyPoints": [
+            {
+              "text": "depreciates at a rate of \\(15\\%\\) per annum",
+              "note": "Multiply by \\(1 - 0.15 = 0.85\\) three times."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the compound depreciation formula \\(S = V_0(1 - r)^n\\).",
+              "work": "\\(S = 1550(1 - 0.15)^3 = 1550(0.85)^3\\)"
+            },
+            {
+              "explain": "Evaluate \\(0.85^3 = 0.614125\\) and multiply by \\(1550\\).",
+              "work": "\\(S = 1550 \\times 0.614125 = 951.89375\\)"
+            },
+            {
+              "explain": "Round to the nearest \\(10\\) cents.",
+              "work": "\\(\\$951.90\\)"
+            }
+          ]
+        },
+        {
+          "id": "pymble2021-y10-q18",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Roula paid $37 250 for a new van for her courier service and depreciated it at 28% p.a. What was the depreciated value of the van after two years?",
+          "options": [
+            "$16 390",
+            "$17 939.60",
+            "$19 310.40",
+            "$20 860"
+          ],
+          "answer": 2,
+          "hint": "Use the declining-balance depreciation formula \\(S = V_0(1 - r)^n\\) with \\(V_0 = 37250\\), \\(r = 0.28\\), and \\(n = 2\\).",
+          "keyPoints": [
+            {
+              "text": "depreciated it at 28% p.a.",
+              "note": "Each year the van retains 100% − 28% = 72% (0.72) of its previous value."
+            },
+            {
+              "text": "after two years",
+              "note": "Multiply by 0.72² (compound depreciation)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the compound depreciation formula: With initial value \\(V_0 = 37250\\), rate \\(r = 28\\% = 0.28\\), and \\(n = 2\\) years:",
+              "work": "\\(S = V_0(1 - r)^n = 37250(1 - 0.28)^2\\)"
+            },
+            {
+              "explain": "Evaluate \\((1 - 0.28)^2\\): First compute \\(1 - 0.28 = 0.72\\), then square it: \\(0.72^2 = 0.5184\\).",
+              "work": "\\(S = 37250 \\times 0.72^2 = 37250 \\times 0.5184\\)"
+            },
+            {
+              "explain": "Multiply to find the depreciated value: Compute \\(37250 \\times 0.5184\\).",
+              "work": "\\(S = 19310.40\\)"
+            }
+          ]
+        },
+        {
+          "id": "bhhs2011-y10-q2b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "If I buy a car for $54000 now and keep it for three years, what will its value be at the end of this period if it has depreciated at 20% p.a.?",
+          "options": [
+            "$27648",
+            "$21600",
+            "$34560",
+            "$26352"
+          ],
+          "answer": 0,
+          "hint": "Use compound depreciation \\(S = V_0(1 - r)^n\\) with \\(V_0 = 54000\\), \\(r = 0.20\\), and \\(n = 3\\).",
+          "keyPoints": [
+            {
+              "text": "depreciated at 20% p.a.",
+              "note": "Each year the car retains \\(80\\% = 0.8\\) of its value: \\(54000 \\times 0.8^3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the declining-balance depreciation formula.",
+              "work": "\\(S = 54000(1 - 0.20)^3 = 54000 \\times 0.512 = \\$27648\\)"
+            }
+          ]
+        },
+        {
+          "id": "ebhs2007-y10-s2q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "If the population of Uraniumgong is decreasing by 20% of its population every year. What would be the population in three years if it is now 7000?",
+          "options": [
+            "\\(3584\\)",
+            "\\(2800\\)",
+            "\\(4480\\)",
+            "\\(5600\\)"
+          ],
+          "answer": 0,
+          "hint": "A 20% decrease each year means multiplying by \\(1 - 0.20 = 0.80\\) three times: \\(7000 \\times 0.8^3\\).",
+          "keyPoints": [
+            {
+              "text": "decreasing by 20% of its population every year",
+              "note": "Compound decay: \\(P = P_0(1 - r)^n = 7000(0.8)^3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the compound depreciation/decay formula \\(P = P_0(1 - r)^n\\) with \\(P_0 = 7000\\), \\(r = 0.2\\), \\(n = 3\\).",
+              "work": "\\(P = 7000(1 - 0.2)^3 = 7000 \\times 0.8^3\\)"
+            },
+            {
+              "explain": "Calculate \\(0.8^3 = 0.512\\) and multiply by \\(7000\\).",
+              "work": "\\(P = 7000 \\times 0.512 = 3584\\)"
+            }
+          ]
         }
       ]
     },
@@ -39670,20 +40362,24 @@
           "solution": "3",
           "steps": [
             {
-              "explain": "Define x and y as the volumes of the 8% extract and 18% extract. Write the total volume equation.",
-              "work": "\\(x + y = 50\\)"
+              "explain": "Use the effective annual rate formula, where \\(r\\) is the nominal rate as a decimal and \\(n\\) the number of compounding periods per year.",
+              "work": "\\(\\text{EAR} = \\left(1 + \\dfrac{r}{n}\\right)^{n} - 1,\\quad r = 0.0635\\)"
             },
             {
-              "explain": "Set up the chemical substance balance equation based on concentration levels.",
-              "work": "\\(\\frac{8}{100}x + \\frac{18}{100}y = \\frac{14.00}{100} \\times 50 \\implies 8x + 18y = 700.0\\)"
+              "explain": "Daily compounding: \\(n = 365\\).",
+              "work": "\\(\\text{EAR}_{\\text{daily}} = \\left(1 + \\dfrac{0.0635}{365}\\right)^{365} - 1 = 6.55536\\%\\)"
             },
             {
-              "explain": "Substitute y to eliminate variables and isolate x.",
-              "work": "\\(8x + 18(50 - x) = 700.0\\)"
+              "explain": "Quarterly compounding: \\(n = 4\\).",
+              "work": "\\(\\text{EAR}_{\\text{quarterly}} = \\left(1 + \\dfrac{0.0635}{4}\\right)^{4} - 1 = 6.50282\\%\\)"
             },
             {
-              "explain": "Solve for x to find the volume of the first chemical solution.",
-              "work": "\\((8 - 18)x = -200.0 \\implies x = 20\\)"
+              "explain": "Subtract the quarterly EAR from the daily EAR and round to four decimal places.",
+              "work": "\\(6.55536\\% - 6.50282\\% = 0.0525\\%\\)"
+            },
+            {
+              "explain": "Why not the others? \\(6.3500\\%\\) is just the nominal rate, not a difference, and the remaining options come from rounding the EARs too early or using the wrong number of periods.",
+              "work": "\\(0.0525\\%\\)"
             }
           ],
           "xp": 3,
@@ -39696,13 +40392,14 @@
               "text": "as a percentage",
               "note": "Multiply the decimal or fraction by 100% to express it as a percentage."
             }
-          ]
+          ],
+          "hint": "Effective annual rate \\(= \\left(1 + \\dfrac{r}{n}\\right)^{n} - 1\\). Work out both EARs with the calculator, subtract, and only round at the end."
         },
         {
           "id": "y10-1f-high-q47",
           "type": "mc",
           "difficulty": "hard",
-          "stem": "HelixMining evaluates financing rates for a electric shipping vessel. The lender quotes a nominal rate of \\(6.70\\%\\) p.a. Find the difference between the Effective Annual Rate (EAR) when compounded daily (365 days) and the EAR when compounded quarterly. Express your answer as a percentage, correct to four decimal places.",
+          "stem": "HelixMining evaluates financing rates for an electric shipping vessel. The lender quotes a nominal rate of \\(6.70\\%\\) p.a. Find the difference between the Effective Annual Rate (EAR) when compounded daily (365 days) and the EAR when compounded quarterly. Express your answer as a percentage, correct to four decimal places.",
           "options": [
             "\\(6.7000\\%\\)",
             "\\(0.0675\\%\\)",
@@ -39713,20 +40410,24 @@
           "solution": "2",
           "steps": [
             {
-              "explain": "Define x and y as the volumes of the 12% paint and 32% paint. Write the total volume equation.",
-              "work": "\\(x + y = 200\\)"
+              "explain": "Use the effective annual rate formula, where \\(r\\) is the nominal rate as a decimal and \\(n\\) the number of compounding periods per year.",
+              "work": "\\(\\text{EAR} = \\left(1 + \\dfrac{r}{n}\\right)^{n} - 1,\\quad r = 0.0670\\)"
             },
             {
-              "explain": "Set up the chemical substance balance equation based on concentration levels.",
-              "work": "\\(\\frac{12}{100}x + \\frac{32}{100}y = \\frac{20.00}{100} \\times 200 \\implies 12x + 32y = 4000.0\\)"
+              "explain": "Daily compounding: \\(n = 365\\).",
+              "work": "\\(\\text{EAR}_{\\text{daily}} = \\left(1 + \\dfrac{0.0670}{365}\\right)^{365} - 1 = 6.92889\\%\\)"
             },
             {
-              "explain": "Substitute y to eliminate variables and isolate x.",
-              "work": "\\(12x + 32(200 - x) = 4000.0\\)"
+              "explain": "Quarterly compounding: \\(n = 4\\).",
+              "work": "\\(\\text{EAR}_{\\text{quarterly}} = \\left(1 + \\dfrac{0.0670}{4}\\right)^{4} - 1 = 6.87023\\%\\)"
             },
             {
-              "explain": "Solve for x to find the volume of the first chemical solution.",
-              "work": "\\((12 - 32)x = -2400.0 \\implies x = 120\\)"
+              "explain": "Subtract the quarterly EAR from the daily EAR and round to four decimal places.",
+              "work": "\\(6.92889\\% - 6.87023\\% = 0.0587\\%\\)"
+            },
+            {
+              "explain": "Why not the others? \\(6.7000\\%\\) is just the nominal rate, not a difference, and the remaining options come from rounding the EARs too early or using the wrong number of periods.",
+              "work": "\\(0.0587\\%\\)"
             }
           ],
           "xp": 3,
@@ -39739,7 +40440,8 @@
               "text": "as a percentage",
               "note": "Multiply the decimal or fraction by 100% to express it as a percentage."
             }
-          ]
+          ],
+          "hint": "Effective annual rate \\(= \\left(1 + \\dfrac{r}{n}\\right)^{n} - 1\\). Work out both EARs with the calculator, subtract, and only round at the end."
         },
         {
           "id": "y10-1f-high-q48",
@@ -39756,20 +40458,24 @@
           "solution": "0",
           "steps": [
             {
-              "explain": "Define x and y as the volumes of the 10% syrup and 40% syrup. Write the total volume equation.",
-              "work": "\\(x + y = 90\\)"
+              "explain": "Use the effective annual rate formula, where \\(r\\) is the nominal rate as a decimal and \\(n\\) the number of compounding periods per year.",
+              "work": "\\(\\text{EAR} = \\left(1 + \\dfrac{r}{n}\\right)^{n} - 1,\\quad r = 0.0705\\)"
             },
             {
-              "explain": "Set up the chemical substance balance equation based on concentration levels.",
-              "work": "\\(\\frac{10}{100}x + \\frac{40}{100}y = \\frac{25.00}{100} \\times 90 \\implies 10x + 40y = 2250.0\\)"
+              "explain": "Daily compounding: \\(n = 365\\).",
+              "work": "\\(\\text{EAR}_{\\text{daily}} = \\left(1 + \\dfrac{0.0705}{365}\\right)^{365} - 1 = 7.30373\\%\\)"
             },
             {
-              "explain": "Substitute y to eliminate variables and isolate x.",
-              "work": "\\(10x + 40(90 - x) = 2250.0\\)"
+              "explain": "Quarterly compounding: \\(n = 4\\).",
+              "work": "\\(\\text{EAR}_{\\text{quarterly}} = \\left(1 + \\dfrac{0.0705}{4}\\right)^{4} - 1 = 7.23858\\%\\)"
             },
             {
-              "explain": "Solve for x to find the volume of the first chemical solution.",
-              "work": "\\((10 - 40)x = -1350.0 \\implies x = 45\\)"
+              "explain": "Subtract the quarterly EAR from the daily EAR and round to four decimal places.",
+              "work": "\\(7.30373\\% - 7.23858\\% = 0.0651\\%\\)"
+            },
+            {
+              "explain": "Why not the others? \\(7.0500\\%\\) is just the nominal rate, not a difference, and the remaining options come from rounding the EARs too early or using the wrong number of periods.",
+              "work": "\\(0.0651\\%\\)"
             }
           ],
           "xp": 3,
@@ -39782,7 +40488,8 @@
               "text": "as a percentage",
               "note": "Multiply the decimal or fraction by 100% to express it as a percentage."
             }
-          ]
+          ],
+          "hint": "Effective annual rate \\(= \\left(1 + \\dfrac{r}{n}\\right)^{n} - 1\\). Work out both EARs with the calculator, subtract, and only round at the end."
         },
         {
           "id": "y10-1f-high-q49",
@@ -39799,20 +40506,24 @@
           "solution": "3",
           "steps": [
             {
-              "explain": "Define x and y as the volumes of the 25% dye and 75% dye. Write the total volume equation.",
-              "work": "\\(x + y = 110\\)"
+              "explain": "Use the effective annual rate formula, where \\(r\\) is the nominal rate as a decimal and \\(n\\) the number of compounding periods per year.",
+              "work": "\\(\\text{EAR} = \\left(1 + \\dfrac{r}{n}\\right)^{n} - 1,\\quad r = 0.0740\\)"
             },
             {
-              "explain": "Set up the chemical substance balance equation based on concentration levels.",
-              "work": "\\(\\frac{25}{100}x + \\frac{75}{100}y = \\frac{47.73}{100} \\times 110 \\implies 25x + 75y = 5250.3\\)"
+              "explain": "Daily compounding: \\(n = 365\\).",
+              "work": "\\(\\text{EAR}_{\\text{daily}} = \\left(1 + \\dfrac{0.0740}{365}\\right)^{365} - 1 = 7.67987\\%\\)"
             },
             {
-              "explain": "Substitute y to eliminate variables and isolate x.",
-              "work": "\\(25x + 75(110 - x) = 5250.3\\)"
+              "explain": "Quarterly compounding: \\(n = 4\\).",
+              "work": "\\(\\text{EAR}_{\\text{quarterly}} = \\left(1 + \\dfrac{0.0740}{4}\\right)^{4} - 1 = 7.60789\\%\\)"
             },
             {
-              "explain": "Solve for x to find the volume of the first chemical solution.",
-              "work": "\\((25 - 75)x = -2999.7 \\implies x = 60\\)"
+              "explain": "Subtract the quarterly EAR from the daily EAR and round to four decimal places.",
+              "work": "\\(7.67987\\% - 7.60789\\% = 0.0720\\%\\)"
+            },
+            {
+              "explain": "Why not the others? \\(7.4000\\%\\) is just the nominal rate, not a difference, and the remaining options come from rounding the EARs too early or using the wrong number of periods.",
+              "work": "\\(0.0720\\%\\)"
             }
           ],
           "xp": 3,
@@ -39825,7 +40536,8 @@
               "text": "as a percentage",
               "note": "Multiply the decimal or fraction by 100% to express it as a percentage."
             }
-          ]
+          ],
+          "hint": "Effective annual rate \\(= \\left(1 + \\dfrac{r}{n}\\right)^{n} - 1\\). Work out both EARs with the calculator, subtract, and only round at the end."
         },
         {
           "id": "y10-1f-high-q50",
@@ -43107,6 +43819,122 @@
           ],
           "answer": 0,
           "solution": "The correct answer is \\(\\$413.33\\)."
+        },
+        {
+          "id": "nsbhs2006-y10-q1fi",
+          "type": "mc",
+          "stem": "A plasma television costing \\(\\$4990\\) is offered for sale at \\(10\\%\\) deposit, followed by \\(24\\) monthly payments of \\(\\$235.78\\). Find the total cost of the television to the customer who buys it on terms.",
+          "options": [
+            "\\(\\$5658.72\\)",
+            "\\(\\$6157.72\\)",
+            "\\(\\$5489.00\\)",
+            "\\(\\$6157.20\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Calculate the \\(10\\%\\) deposit on \\(\\$4990\\).",
+              "work": "\\(\\text{Deposit} = 10\\% \\times \\$4990 = 0.10 \\times 4990 = \\$499\\)"
+            },
+            {
+              "explain": "Calculate the total of the \\(24\\) monthly payments.",
+              "work": "\\(\\text{Total repayments} = 24 \\times \\$235.78 = \\$5658.72\\)"
+            },
+            {
+              "explain": "Add the deposit and total repayments to find the total cost on terms.",
+              "work": "\\(\\text{Total cost} = \\$499 + \\$5658.72 = \\$6157.72\\)"
+            }
+          ],
+          "hint": "Add the \\(10\\%\\) deposit to the total of all \\(24\\) monthly payments.",
+          "keyPoints": [
+            {
+              "text": "total cost",
+              "note": "Total cost on terms \\(= \\text{Deposit} + (\\text{number of payments} \\times \\text{monthly payment})\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q1fii",
+          "type": "mc",
+          "stem": "A plasma television costing \\(\\$4990\\) is offered for sale at \\(10\\%\\) deposit, followed by \\(24\\) monthly payments of \\(\\$235.78\\). Find the total amount of interest paid.",
+          "options": [
+            "\\(\\$668.72\\)",
+            "\\(\\$1666.72\\)",
+            "\\(\\$1167.72\\)",
+            "\\(\\$583.86\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "First calculate the total cost paid on terms (\\(10\\%\\) deposit plus \\(24\\) monthly payments).",
+              "work": "\\(\\text{Deposit} = 0.10 \\times 4990 = \\$499\\)\n\n\\(\\text{Total cost} = 499 + 24 \\times 235.78 = 499 + 5658.72 = \\$6157.72\\)"
+            },
+            {
+              "explain": "Subtract the original cash price (\\(\\$4990\\)) from the total cost on terms to find the total interest paid.",
+              "work": "\\(\\text{Total interest} = \\$6157.72 - \\$4990 = \\$1167.72\\)"
+            }
+          ],
+          "hint": "Find the total cost on terms first, then subtract the cash price \\(\\$4990\\) to get the total interest paid.",
+          "keyPoints": [
+            {
+              "text": "total amount of interest paid",
+              "note": "Interest \\(= \\text{Total cost on terms} - \\text{Cash price}\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q1fiii",
+          "type": "mc",
+          "stem": "A plasma television costing \\(\\$4990\\) is offered for sale at \\(10\\%\\) deposit, followed by \\(24\\) monthly payments of \\(\\$235.78\\). Find the annual interest rate to the nearest per cent.",
+          "options": [
+            "\\(12\\%\\)",
+            "\\(26\\%\\)",
+            "\\(11\\%\\)",
+            "\\(13\\%\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Calculate the deposit and the balance borrowed (principal \\(P\\)).",
+              "work": "\\(\\text{Deposit} = 10\\% \\times 4990 = \\$499\\)\n\n\\(P = \\text{Balance owed} = 4990 - 499 = \\$4491\\)"
+            },
+            {
+              "explain": "Find the total interest paid over \\(24\\) months (\\(2\\) years) and the interest paid per year.",
+              "work": "\\(\\text{Total cost} = 499 + 24 \\times 235.78 = \\$6157.72\\)\n\n\\(\\text{Total interest} = 6157.72 - 4990 = \\$1167.72\\)\n\n\\(\\text{Annual interest} = \\dfrac{1167.72}{2} = \\$583.86\\)"
+            },
+            {
+              "explain": "Express the annual interest as a percentage of the balance borrowed (\\(\\$4491\\)) and round to the nearest per cent.",
+              "work": "\\(r = \\dfrac{583.86}{4491} \\times 100\\% = 13.00067\\% \\approx 13\\%\\)"
+            }
+          ],
+          "hint": "Interest is charged on the balance owed after the deposit (\\(\\$4491\\)) over \\(2\\) years. Divide the annual interest by \\(\\$4491\\) and multiply by \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "annual interest rate",
+              "note": "Use the balance owed (\\(P = \\$4990 - \\$499 = \\$4491\\)) and \\(T = 2\\) years in \\(I = PRT\\)."
+            }
+          ],
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
         }
       ]
     }

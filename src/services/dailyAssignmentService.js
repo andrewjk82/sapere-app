@@ -923,27 +923,41 @@ const extraRoundExcludeIds = (uid, dateKey) => [
   ...extraRoundSeenToday(uid, dateKey),
 ].map(String);
 
-export const buildExtraRound = async ({ uid, studentProfile, questionCount = 10, sessionIds = [] }) => {
+// `used` collects every id looked at; `accept` can refuse more questions than the usual checks do.
+const drawFromPool = async ({ uid, studentProfile, questionCount, used, accept = () => true }) => {
   const { pickExtraRoundPoolIds } = await import("./practicePoolService");
-  const dateKey = getDateKey();
   const targets = buildDailyTargets(studentProfile);
   const years = new Set(targets.assignedYears.map(getYearNumber));
   const isPrimary = targets.assignedYears.some((y) => getYearNumber(y) < 5);
   const usable = (d) => Boolean(d) && d.isActive !== false && Boolean(d.year) && years.has(getYearNumber(d.year))
     && canGrade(d) && (!isPrimary || (Array.isArray(d.options) && d.options.length >= 2));
 
-  const used = new Set([...extraRoundExcludeIds(uid, dateKey), ...sessionIds.map(String)]);
   const questions = [];
   for (let round = 0; round < 4 && questions.length < questionCount; round += 1) {
     const ids = await pickExtraRoundPoolIds(uid, { excludeIds: [...used], count: questionCount - questions.length + 5 });
     if (ids.length === 0) break;
     ids.forEach((id) => used.add(String(id)));
     const docs = await fetchQuestionsByIds(ids);
-    docs.filter(usable).slice(0, questionCount - questions.length).forEach((d) => {
-      questions.push(correctQuestionAnswer(slimQuestion(d)));
-    });
+    docs.filter(usable).map((d) => correctQuestionAnswer(slimQuestion(d))).filter(accept)
+      .slice(0, questionCount - questions.length).forEach((q) => questions.push(q));
   }
   addGeneratedQuestions(targets, questions, used, questionCount);
+  return questions;
+};
+
+// One Daily Practice set to keep on the device for offline mode (offlineSetsService).
+export const buildOfflineSet = async ({ uid, studentProfile, questionCount, excludeIds = [], accept }) => {
+  const { ensurePracticePool } = await import("./practicePoolService");
+  const sync = await readQuestionsSyncMeta();
+  await ensurePracticePool(uid, studentProfile, sync.membershipVersion ?? (sync.version || 0));
+  const used = new Set([...extraRoundExcludeIds(uid, getDateKey()), ...excludeIds.map(String)]);
+  return shuffle((await drawFromPool({ uid, studentProfile, questionCount, used, accept })).filter(accept));
+};
+
+export const buildExtraRound = async ({ uid, studentProfile, questionCount = 10, sessionIds = [] }) => {
+  const dateKey = getDateKey();
+  const used = new Set([...extraRoundExcludeIds(uid, dateKey), ...sessionIds.map(String)]);
+  const questions = await drawFromPool({ uid, studentProfile, questionCount, used });
 
   localCache.set(extraRoundSeenKey(uid), {
     date: dateKey,

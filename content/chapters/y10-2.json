@@ -3878,6 +3878,65 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nbcs2019-y10-q31",
+          "type": "review",
+          "manual": true,
+          "stem": "Define rational numbers and give an example.",
+          "answer": "A rational number is any number that can be written as a fraction \\(\\dfrac{a}{b}\\) where \\(a\\) and \\(b\\) are integers and \\(b \\neq 0\\). Examples include \\(\\dfrac{3}{4}\\), \\(-5\\), \\(0.25\\), or \\(0.\\dot{3}\\).",
+          "steps": [
+            {
+              "explain": "State the precise mathematical definition of a rational number.",
+              "work": "\\(\\text{A rational number is any number that can be expressed as } \\dfrac{a}{b},\\ \\text{where } a, b \\in \\mathbb{Z} \\text{ and } b \\neq 0.\\)"
+            },
+            {
+              "explain": "Give a clear valid example (any integer, fraction of integers, terminating decimal, or recurring decimal is acceptable).",
+              "work": "\\(\\text{Example: } \\dfrac{3}{4} \\text{ (or } 5 = \\dfrac{5}{1},\\ 0.5 = \\dfrac{1}{2},\\ -2 = \\dfrac{-2}{1}\\text{)}\\)"
+            }
+          ],
+          "hint": "Think about how a rational number can be written using integers in a fraction, and provide one concrete example.",
+          "keyPoints": [
+            {
+              "text": "Define rational numbers",
+              "note": "A rational number can be written as \\(\\dfrac{a}{b}\\) with integers \\(a, b\\) and \\(b \\neq 0\\) (e.g. \\(\\dfrac{3}{4}\\))."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "jr2005-y10-q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "If \\(\\sqrt{x + 1} = 3\\), then \\((x + 1)^2\\) equals:",
+          "options": [
+            "\\(3\\)",
+            "\\(9\\)",
+            "\\(27\\)",
+            "\\(81\\)"
+          ],
+          "answer": 3,
+          "hint": "Square both sides once to get \\(x + 1 = 9\\), then square AGAIN to get \\((x + 1)^2\\)!",
+          "keyPoints": [
+            {
+              "text": "\\((x + 1)^2\\)",
+              "note": "\\(\\sqrt{x + 1} = 3 \\implies x + 1 = 9 \\implies (x + 1)^2 = 9^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Square twice.",
+              "work": "\\(\\sqrt{x + 1} = 3 \\implies x + 1 = 9 \\implies (x + 1)^2 = 9^2 = 81\\)"
+            }
+          ]
         }
       ]
     },
@@ -6322,6 +6381,174 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hurlstone2019-y10-q9",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(\\sqrt{45} - 2\\sqrt{5}\\).",
+          "options": [
+            "\\(\\sqrt{5}\\)",
+            "\\(\\sqrt{35}\\)",
+            "\\(7\\sqrt{5}\\)",
+            "\\(4\\sqrt{10}\\)"
+          ],
+          "answer": 0,
+          "hint": "Simplify \\(\\sqrt{45}\\) by factoring out the largest square factor (\\(9\\)) so both terms have \\(\\sqrt{5}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\sqrt{45} - 2\\sqrt{5}\\)",
+              "note": "\\(\\sqrt{45} = \\sqrt{9 \\times 5} = 3\\sqrt{5}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(45\\) as \\(9 \\times 5\\) and simplify \\(\\sqrt{45}\\).",
+              "work": "\\(\\sqrt{45} = \\sqrt{9 \\times 5} = 3\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Substitute \\(3\\sqrt{5}\\) back into the expression.",
+              "work": "\\(3\\sqrt{5} - 2\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Subtract the coefficients of the like surds.",
+              "work": "\\((3 - 2)\\sqrt{5} = \\sqrt{5}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify the expression: \\(\\sqrt{8x + 24} + \\sqrt{18x + 54}\\), where \\(x \\ge -3\\).",
+          "options": [
+            "\\(\\sqrt{26x + 78}\\)",
+            "\\(5\\sqrt{x + 3}\\)",
+            "\\(5\\sqrt{2x + 6}\\)",
+            "\\(6\\sqrt{2x + 6}\\)"
+          ],
+          "answer": 2,
+          "hint": "Factor out the largest perfect square inside each square root: \\(4\\) from \\(8x + 24\\) and \\(9\\) from \\(18x + 54\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\sqrt{8x + 24} + \\sqrt{18x + 54}\\)",
+              "note": "Both radicands share the factor \\((2x + 6)\\): \\(8x + 24 = 4(2x + 6)\\) and \\(18x + 54 = 9(2x + 6)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out \\(4\\) from the first radicand and \\(9\\) from the second radicand.",
+              "work": "\\(\\sqrt{4(2x + 6)} + \\sqrt{9(2x + 6)}\\)"
+            },
+            {
+              "explain": "Take the square roots of \\(4\\) and \\(9\\) outside the radical signs (valid since \\(x \\ge -3 \\implies 2x + 6 \\ge 0\\)).",
+              "work": "\\(= 2\\sqrt{2x + 6} + 3\\sqrt{2x + 6}\\)"
+            },
+            {
+              "explain": "Add the coefficients of the like surds.",
+              "work": "\\(= 5\\sqrt{2x + 6}\\)"
+            }
+          ]
+        },
+        {
+          "id": "nbcs2019-y10-q38",
+          "type": "mc",
+          "stem": "Simplify fully: \\(\\sqrt{45} + \\sqrt{80} - \\sqrt{125}\\).",
+          "options": [
+            "\\(12\\sqrt{5}\\)",
+            "\\(2\\sqrt{5}\\)",
+            "\\(\\sqrt{0}\\)",
+            "\\(4\\sqrt{5}\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Simplify each surd by extracting the largest perfect square factor from each radicand.",
+              "work": "\\(\\sqrt{45} = \\sqrt{9 \\times 5} = 3\\sqrt{5}\\)\n\n\\(\\sqrt{80} = \\sqrt{16 \\times 5} = 4\\sqrt{5}\\)\n\n\\(\\sqrt{125} = \\sqrt{25 \\times 5} = 5\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Combine the like surds by adding and subtracting their coefficients.",
+              "work": "\\(3\\sqrt{5} + 4\\sqrt{5} - 5\\sqrt{5} = (3 + 4 - 5)\\sqrt{5} = 2\\sqrt{5}\\)"
+            }
+          ],
+          "hint": "Factor out the largest square number (\\(9\\), \\(16\\), and \\(25\\)) from each square root so they all become multiples of \\(\\sqrt{5}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\sqrt{45} + \\sqrt{80} - \\sqrt{125}\\)",
+              "note": "Simplify each surd into a multiple of \\(\\sqrt{5}\\) first; never add or subtract numbers inside separate roots."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "sbh2004-y10-sb-c",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Simplify \\(\\sqrt{150} - \\sqrt{54}\\)",
+          "options": [
+            "\\(2\\sqrt{6}\\)",
+            "\\(8\\sqrt{6}\\)",
+            "\\(4\\sqrt{6}\\)",
+            "\\(\\sqrt{96}\\)"
+          ],
+          "answer": 0,
+          "hint": "Simplify each surd using the largest square factor (\\(25\\) and \\(9\\)) so both have \\(\\sqrt{6}\\), then subtract.",
+          "keyPoints": [
+            {
+              "text": "\\(\\sqrt{150} - \\sqrt{54}\\)",
+              "note": "Write \\(150 = 25 \\times 6\\) and \\(54 = 9 \\times 6\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify each surd separately.",
+              "work": "\\(\\sqrt{150} = \\sqrt{25 \\times 6} = 5\\sqrt{6},\\qquad \\sqrt{54} = \\sqrt{9 \\times 6} = 3\\sqrt{6}\\)"
+            },
+            {
+              "explain": "Subtract the like surds.",
+              "work": "\\(5\\sqrt{6} - 3\\sqrt{6} = 2\\sqrt{6}\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "When \\(2 + \\dfrac{3}{\\sqrt{5}}\\) is simplified to a single fraction, then the numerator becomes:",
+          "options": [
+            "\\(2 + 3\\sqrt{5}\\)",
+            "\\(2\\sqrt{5} + 3\\)",
+            "\\(6\\)",
+            "\\(5\\sqrt{5}\\)"
+          ],
+          "answer": 1,
+          "hint": "Rewrite \\(2\\) with denominator \\(\\sqrt{5}\\): \\(2 = \\dfrac{2\\sqrt{5}}{\\sqrt{5}}\\), then add the numerators.",
+          "keyPoints": [
+            {
+              "text": "single fraction",
+              "note": "\\(2 + \\dfrac{3}{\\sqrt{5}} = \\dfrac{2\\sqrt{5} + 3}{\\sqrt{5}}\\)"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Combine over the common denominator \\(\\sqrt{5}\\).",
+              "work": "\\(\\dfrac{2\\sqrt{5}}{\\sqrt{5}} + \\dfrac{3}{\\sqrt{5}} = \\dfrac{2\\sqrt{5} + 3}{\\sqrt{5}}\\)"
+            }
+          ]
         }
       ]
     },
@@ -12805,6 +13032,74 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "scots2016-y10-pa-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The expanded form of \\(2\\sqrt{5}(5 - 3\\sqrt{2})\\) is:",
+          "options": [
+            "\\(2\\sqrt{25} - 6\\sqrt{10}\\)",
+            "\\(7\\sqrt{5} - 5\\sqrt{10}\\)",
+            "\\(10\\sqrt{5} - 6\\sqrt{10}\\)",
+            "\\(2\\sqrt{25} - 5\\sqrt{10}\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply the outside term \\(2\\sqrt{5}\\) by each term inside the brackets separately: multiply coefficients with coefficients and surds with surds.",
+          "keyPoints": [
+            {
+              "text": "\\(2\\sqrt{5}(5 - 3\\sqrt{2})\\)",
+              "note": "Multiply rational numbers together and surds together: \\(a\\sqrt{b} \\times c\\sqrt{d} = ac\\sqrt{bd}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the first term: multiply \\(2\\sqrt{5}\\) by \\(5\\) (note \\(5\\) is outside the square root).",
+              "work": "\\(2\\sqrt{5} \\times 5 = 10\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Multiply the second term: multiply \\(2\\sqrt{5}\\) by \\(-3\\sqrt{2}\\).",
+              "work": "\\(2\\sqrt{5} \\times (-3\\sqrt{2}) = -6\\sqrt{5 \\times 2} = -6\\sqrt{10}\\)"
+            },
+            {
+              "explain": "Combine the two terms.",
+              "work": "\\(2\\sqrt{5}(5 - 3\\sqrt{2}) = 10\\sqrt{5} - 6\\sqrt{10}\\)"
+            }
+          ]
+        },
+        {
+          "id": "ebhs2007-y10-s1q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "\\(-\\sqrt{5}\\left(3\\sqrt{10} - 2\\sqrt{20}\\right)\\) is equal to:",
+          "options": [
+            "\\(-3\\sqrt{50} + 10\\)",
+            "\\(-3\\sqrt{50} - 10\\)",
+            "\\(20 - 15\\sqrt{2}\\)",
+            "\\(-15\\sqrt{2} - 20\\)"
+          ],
+          "answer": 2,
+          "hint": "Expand carefully using \\(-\\sqrt{5} \\times (-2\\sqrt{20}) = +2\\sqrt{100}\\), then simplify both \\(\\sqrt{50}\\) and \\(\\sqrt{100}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(-\\sqrt{5}\\left(3\\sqrt{10} - 2\\sqrt{20}\\right)\\)",
+              "note": "Watch the double negative on the second term and simplify \\(\\sqrt{50} = 5\\sqrt{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the brackets by multiplying each term inside by \\(-\\sqrt{5}\\).",
+              "work": "\\(-3\\sqrt{5 \\times 10} + 2\\sqrt{5 \\times 20} = -3\\sqrt{50} + 2\\sqrt{100}\\)"
+            },
+            {
+              "explain": "Simplify \\(\\sqrt{50} = \\sqrt{25 \\times 2} = 5\\sqrt{2}\\) and \\(\\sqrt{100} = 10\\).",
+              "work": "\\(-3(5\\sqrt{2}) + 2(10) = -15\\sqrt{2} + 20 = 20 - 15\\sqrt{2}\\)"
+            }
+          ]
         }
       ]
     },
@@ -15427,6 +15722,186 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girr2019-y10-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Expand and simplify \\((\\sqrt{5} - 1)^2\\).",
+          "options": [
+            "\\(4\\)",
+            "\\(6 - 2\\sqrt{5}\\)",
+            "\\(6\\)",
+            "\\(6 - \\sqrt{10}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the perfect square identity \\((a - b)^2 = a^2 - 2ab + b^2\\) with \\(a = \\sqrt{5}\\) and \\(b = 1\\).",
+          "keyPoints": [
+            {
+              "text": "\\((\\sqrt{5} - 1)^2\\)",
+              "note": "Do not forget the middle term \\(-2\\sqrt{5}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the binomial expansion \\((a - b)^2 = a^2 - 2ab + b^2\\).",
+              "work": "\\((\\sqrt{5})^2 - 2(\\sqrt{5})(1) + 1^2\\)"
+            },
+            {
+              "explain": "Evaluate each term: \\((\\sqrt{5})^2 = 5\\) and \\(1^2 = 1\\).",
+              "work": "\\(5 - 2\\sqrt{5} + 1\\)"
+            },
+            {
+              "explain": "Combine the rational constant terms \\(5 + 1 = 6\\).",
+              "work": "\\(6 - 2\\sqrt{5}\\)"
+            },
+            {
+              "explain": "State the simplified surd expression.",
+              "work": "\\(6 - 2\\sqrt{5}\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Which of the following is the expansion of \\((4 + \\sqrt{10})^2\\)?",
+          "options": [
+            "\\(26\\)",
+            "\\(26 + 4\\sqrt{10}\\)",
+            "\\(116 + 4\\sqrt{10}\\)",
+            "\\(26 + 8\\sqrt{10}\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the perfect square identity \\((a + b)^2 = a^2 + 2ab + b^2\\) — do not forget the middle term \\(2ab\\)!",
+          "keyPoints": [
+            {
+              "text": "expansion of \\((4 + \\sqrt{10})^2\\)",
+              "note": "\\((a + b)^2 = a^2 + 2ab + b^2\\) with \\(a = 4\\) and \\(b = \\sqrt{10}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply \\((a + b)^2 = a^2 + 2ab + b^2\\) with \\(a = 4\\) and \\(b = \\sqrt{10}\\).",
+              "work": "\\((4 + \\sqrt{10})^2 = 4^2 + 2(4)(\\sqrt{10}) + (\\sqrt{10})^2\\)"
+            },
+            {
+              "explain": "Evaluate each term: \\(4^2 = 16\\), \\(2(4)\\sqrt{10} = 8\\sqrt{10}\\), and \\((\\sqrt{10})^2 = 10\\).",
+              "work": "\\(= 16 + 8\\sqrt{10} + 10\\)"
+            },
+            {
+              "explain": "Combine the rational terms \\(16 + 10 = 26\\).",
+              "work": "\\(= 26 + 8\\sqrt{10}\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2004-y10-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Expand and simplify \\((2\\sqrt{3} - 3\\sqrt{5})^2\\).",
+          "options": [
+            "\\(57 - 6\\sqrt{15}\\)",
+            "\\(57 - 12\\sqrt{15}\\)",
+            "\\(-33 - 6\\sqrt{15}\\)",
+            "\\(-33 - 12\\sqrt{15}\\)"
+          ],
+          "answer": 1,
+          "hint": "Apply \\((a - b)^2 = a^2 - 2ab + b^2\\) with \\(a = 2\\sqrt{3}\\) and \\(b = 3\\sqrt{5}\\).",
+          "keyPoints": [
+            {
+              "text": "\\((2\\sqrt{3} - 3\\sqrt{5})^2\\)",
+              "note": "Remember \\((2\\sqrt{3})^2 = 12\\), \\((3\\sqrt{5})^2 = 45\\), and the middle term is \\(-2(2\\sqrt{3})(3\\sqrt{5}) = -12\\sqrt{15}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the perfect square expansion \\((a - b)^2 = a^2 - 2ab + b^2\\).",
+              "work": "\\((2\\sqrt{3})^2 - 2(2\\sqrt{3})(3\\sqrt{5}) + (3\\sqrt{5})^2\\)"
+            },
+            {
+              "explain": "Evaluate each term: \\(4(3) = 12\\), \\(-12\\sqrt{15}\\), and \\(9(5) = 45\\).",
+              "work": "\\(= 12 - 12\\sqrt{15} + 45\\)"
+            },
+            {
+              "explain": "Add the rational terms \\(12 + 45 = 57\\).",
+              "work": "\\(= 57 - 12\\sqrt{15}\\)"
+            }
+          ]
+        },
+        {
+          "id": "nbcs2019-y10-q39",
+          "type": "mc",
+          "stem": "Simplify fully: \\((3 - \\sqrt{7})(3 + \\sqrt{7})\\).",
+          "options": [
+            "\\(16\\)",
+            "\\(9 - 7\\sqrt{7}\\)",
+            "\\(2\\)",
+            "\\(9 - 49\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Recognise the difference of two squares pattern \\((a - b)(a + b) = a^2 - b^2\\) with \\(a = 3\\) and \\(b = \\sqrt{7}\\).",
+              "work": "\\((3 - \\sqrt{7})(3 + \\sqrt{7}) = 3^2 - (\\sqrt{7})^2\\)"
+            },
+            {
+              "explain": "Evaluate \\(3^2 = 9\\) and \\((\\sqrt{7})^2 = 7\\), then subtract.",
+              "work": "\\(= 9 - 7 = 2\\)"
+            }
+          ],
+          "hint": "Use the difference of two squares identity \\((a - b)(a + b) = a^2 - b^2\\).",
+          "keyPoints": [
+            {
+              "text": "\\((3 - \\sqrt{7})(3 + \\sqrt{7})\\)",
+              "note": "Conjugate surds follow \\((a - b)(a + b) = a^2 - b^2\\), and \\((\\sqrt{7})^2 = 7\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "bhhs2011-y10-q1d",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Find integers \\(a\\) and \\(b\\) such that \\((5 + \\sqrt{3})^2 = a + b\\sqrt{3}\\).",
+          "options": [
+            "\\(a = 28,\\ b = 10\\)",
+            "\\(a = 28,\\ b = 5\\)",
+            "\\(a = 25,\\ b = 3\\)",
+            "\\(a = 22,\\ b = 10\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand using \\((x + y)^2 = x^2 + 2xy + y^2\\) and equate rational and surd parts.",
+          "keyPoints": [
+            {
+              "text": "\\((5 + \\sqrt{3})^2 = a + b\\sqrt{3}\\)",
+              "note": "Expand \\(5^2 + 2(5)\\sqrt{3} + (\\sqrt{3})^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the perfect square.",
+              "work": "\\((5 + \\sqrt{3})^2 = 25 + 10\\sqrt{3} + 3 = 28 + 10\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Equate rational and irrational parts.",
+              "work": "\\(a = 28,\\qquad b = 10\\)"
+            }
+          ]
         }
       ]
     },
@@ -18826,6 +19301,354 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hurlstone2019-y10-q36",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Rationalise the denominator of \\(\\dfrac{\\sqrt{3}}{\\sqrt{3} - 2}\\).",
+          "options": [
+            "\\(3 + 2\\sqrt{3}\\)",
+            "\\(-3 + 2\\sqrt{3}\\)",
+            "\\(\\dfrac{3 + 2\\sqrt{3}}{7}\\)",
+            "\\(-3 - 2\\sqrt{3}\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply numerator and denominator by the conjugate \\(\\sqrt{3} + 2\\), and watch the negative denominator \\(3 - 4 = -1\\).",
+          "keyPoints": [
+            {
+              "text": "Rationalise the denominator",
+              "note": "Multiply top and bottom by \\(\\sqrt{3} + 2\\); the denominator becomes \\((\\sqrt{3})^2 - 2^2 = -1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply numerator and denominator by the conjugate of \\(\\sqrt{3} - 2\\), which is \\(\\sqrt{3} + 2\\).",
+              "work": "\\(\\dfrac{\\sqrt{3}}{\\sqrt{3} - 2} \\times \\dfrac{\\sqrt{3} + 2}{\\sqrt{3} + 2}\\)"
+            },
+            {
+              "explain": "Expand the numerator and apply difference of two squares to the denominator.",
+              "work": "\\(= \\dfrac{3 + 2\\sqrt{3}}{(\\sqrt{3})^2 - 2^2} = \\dfrac{3 + 2\\sqrt{3}}{3 - 4}\\)"
+            },
+            {
+              "explain": "Divide both terms in the numerator by \\(-1\\).",
+              "work": "\\(= \\dfrac{3 + 2\\sqrt{3}}{-1} = -3 - 2\\sqrt{3}\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2004-y10-q31c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "If \\(3\\sqrt{5} - \\dfrac{1}{\\sqrt{5} - 2} = x + y\\sqrt{5}\\), find the values of \\(x\\) and \\(y\\).",
+          "options": [
+            "\\(x = 2, \\; y = 2\\)",
+            "\\(x = -2, \\; y = 2\\)",
+            "\\(x = -2, \\; y = 4\\)",
+            "\\(x = 2, \\; y = -2\\)"
+          ],
+          "answer": 1,
+          "hint": "Rationalise \\(\\dfrac{1}{\\sqrt{5} - 2}\\) by multiplying top and bottom by \\(\\sqrt{5} + 2\\), then subtract from \\(3\\sqrt{5}\\) and equate rational and irrational parts.",
+          "keyPoints": [
+            {
+              "text": "values of \\(x\\) and \\(y\\)",
+              "note": "Be careful to distribute the minus sign to BOTH terms of \\(\\sqrt{5} + 2\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rationalise the denominator of \\(\\dfrac{1}{\\sqrt{5} - 2}\\) using its conjugate \\(\\sqrt{5} + 2\\).",
+              "work": "\\(\\dfrac{1}{\\sqrt{5} - 2} \\times \\dfrac{\\sqrt{5} + 2}{\\sqrt{5} + 2} = \\dfrac{\\sqrt{5} + 2}{5 - 4} = \\sqrt{5} + 2\\)"
+            },
+            {
+              "explain": "Substitute back and distribute the minus sign carefully.",
+              "work": "\\(3\\sqrt{5} - (\\sqrt{5} + 2) = 3\\sqrt{5} - \\sqrt{5} - 2 = -2 + 2\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Equate rational and \\(\\sqrt{5}\\) coefficients with \\(x + y\\sqrt{5}\\).",
+              "work": "\\(x = -2, \\quad y = 2\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q18a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(\\dfrac{\\sqrt{27} + \\sqrt{45}}{\\sqrt{5} + \\sqrt{1}}\\), rationalising the denominator.",
+          "options": [
+            "\\(\\dfrac{3\\sqrt{15} + 3\\sqrt{3} + 3\\sqrt{5} + 15}{4}\\)",
+            "\\(\\dfrac{3\\sqrt{15} - 3\\sqrt{3} - 3\\sqrt{5} + 15}{4}\\)",
+            "\\(\\dfrac{3\\sqrt{15} - 3\\sqrt{3} - 3\\sqrt{5} + 15}{6}\\)",
+            "\\(3\\sqrt{3} + 3\\)"
+          ],
+          "answer": 1,
+          "hint": "Simplify \\(\\sqrt{27} = 3\\sqrt{3}\\), \\(\\sqrt{45} = 3\\sqrt{5}\\), and \\(\\sqrt{1} = 1\\) first, then multiply top and bottom by \\(\\sqrt{5} - 1\\).",
+          "keyPoints": [
+            {
+              "text": "rationalising the denominator",
+              "note": "Multiply numerator and denominator by the conjugate \\(\\sqrt{5} - 1\\); denominator becomes \\(5 - 1 = 4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify each surd in the numerator and denominator.",
+              "work": "\\(\\dfrac{3\\sqrt{3} + 3\\sqrt{5}}{\\sqrt{5} + 1}\\)"
+            },
+            {
+              "explain": "Multiply numerator and denominator by the conjugate \\(\\sqrt{5} - 1\\).",
+              "work": "\\(= \\dfrac{(3\\sqrt{3} + 3\\sqrt{5})(\\sqrt{5} - 1)}{(\\sqrt{5} + 1)(\\sqrt{5} - 1)}\\)"
+            },
+            {
+              "explain": "Expand the numerator and simplify the denominator \\(5 - 1 = 4\\).",
+              "work": "\\(= \\dfrac{3\\sqrt{15} - 3\\sqrt{3} + 15 - 3\\sqrt{5}}{4}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q19",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify the following expression: \\(\\dfrac{\\sqrt{11 + 6\\sqrt{2}} - \\sqrt{11 - 6\\sqrt{2}}}{\\sqrt{6 - 4\\sqrt{2}}} + \\sqrt{27 - 10\\sqrt{2}}\\).",
+          "options": [
+            "\\(7 + \\sqrt{2}\\)",
+            "\\(7 - \\sqrt{2}\\)",
+            "\\(5 + \\sqrt{2}\\)",
+            "\\(3 + 2\\sqrt{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Denest each nested square root by writing each radicand as a perfect square: \\(11 \\pm 6\\sqrt{2} = (3 \\pm \\sqrt{2})^2\\), \\(6 - 4\\sqrt{2} = (2 - \\sqrt{2})^2\\), and \\(27 - 10\\sqrt{2} = (5 - \\sqrt{2})^2\\).",
+          "keyPoints": [
+            {
+              "text": "Simplify the following expression",
+              "note": "Write each nested radical as \\(\\sqrt{(a \\pm b\\sqrt{2})^2} = a \\pm b\\sqrt{2}\\) (ensuring the result is positive!)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Denest the numerator radicals: \\(11 \\pm 6\\sqrt{2} = 9 + 2 \\pm 2(3)(\\sqrt{2}) = (3 \\pm \\sqrt{2})^2\\).",
+              "work": "\\(\\sqrt{11 + 6\\sqrt{2}} - \\sqrt{11 - 6\\sqrt{2}} = (3 + \\sqrt{2}) - (3 - \\sqrt{2}) = 2\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Denest the denominator radical: \\(6 - 4\\sqrt{2} = 4 + 2 - 2(2)(\\sqrt{2}) = (2 - \\sqrt{2})^2\\) (note \\(2 > \\sqrt{2}\\)).",
+              "work": "\\(\\sqrt{6 - 4\\sqrt{2}} = 2 - \\sqrt{2}\\)"
+            },
+            {
+              "explain": "Rationalise the fraction \\(\\dfrac{2\\sqrt{2}}{2 - \\sqrt{2}}\\) using conjugate \\(2 + \\sqrt{2}\\).",
+              "work": "\\(\\dfrac{2\\sqrt{2}(2 + \\sqrt{2})}{4 - 2} = \\dfrac{4\\sqrt{2} + 4}{2} = 2 + 2\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Denest \\(\\sqrt{27 - 10\\sqrt{2}} = \\sqrt{(5 - \\sqrt{2})^2} = 5 - \\sqrt{2}\\) and add both parts.",
+              "work": "\\((2 + 2\\sqrt{2}) + (5 - \\sqrt{2}) = 7 + \\sqrt{2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "nbcs2019-y10-q40",
+          "type": "mc",
+          "stem": "Rewrite this fraction with a rational denominator: \\(\\dfrac{3\\sqrt{7}}{\\sqrt{2}}\\).",
+          "options": [
+            "\\(\\dfrac{3\\sqrt{7}}{2}\\)",
+            "\\(\\dfrac{6\\sqrt{7}}{2}\\)",
+            "\\(\\dfrac{3\\sqrt{14}}{4}\\)",
+            "\\(\\dfrac{3\\sqrt{14}}{2}\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Multiply both the numerator and the denominator by \\(\\sqrt{2}\\) so the denominator becomes a rational integer without changing the fraction's value.",
+              "work": "\\(\\dfrac{3\\sqrt{7}}{\\sqrt{2}} \\times \\dfrac{\\sqrt{2}}{\\sqrt{2}} = \\dfrac{3\\sqrt{7 \\times 2}}{(\\sqrt{2})^2}\\)"
+            },
+            {
+              "explain": "Simplify the numerator using \\(\\sqrt{7} \\times \\sqrt{2} = \\sqrt{14}\\) and the denominator using \\((\\sqrt{2})^2 = 2\\).",
+              "work": "\\(= \\dfrac{3\\sqrt{14}}{2}\\)"
+            }
+          ],
+          "hint": "Multiply top and bottom by \\(\\sqrt{2}\\), using \\(\\sqrt{a} \\times \\sqrt{b} = \\sqrt{ab}\\) and \\((\\sqrt{2})^2 = 2\\).",
+          "keyPoints": [
+            {
+              "text": "rational denominator",
+              "note": "Multiply numerator and denominator by \\(\\sqrt{2}\\) so the denominator becomes \\(2\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q1c",
+          "type": "mc",
+          "stem": "Rationalise the denominator: \\(\\dfrac{\\sqrt{3}}{5 + 2\\sqrt{3}}\\).",
+          "options": [
+            "\\(\\dfrac{5\\sqrt{3} + 6}{13}\\)",
+            "\\(\\dfrac{5\\sqrt{3} - 6}{37}\\)",
+            "\\(\\dfrac{5\\sqrt{3} - 6}{13}\\)",
+            "\\(\\dfrac{5\\sqrt{3} - 2\\sqrt{3}}{13}\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Multiply numerator and denominator by the conjugate of \\(5 + 2\\sqrt{3}\\), which is \\(5 - 2\\sqrt{3}\\).",
+              "work": "\\(\\dfrac{\\sqrt{3}}{5 + 2\\sqrt{3}} \\times \\dfrac{5 - 2\\sqrt{3}}{5 - 2\\sqrt{3}}\\)"
+            },
+            {
+              "explain": "Expand the numerator using \\(\\sqrt{3} \\times \\sqrt{3} = 3\\), and expand the denominator using the difference of two squares \\((a + b)(a - b) = a^2 - b^2\\).",
+              "work": "\\(\\text{Numerator} = \\sqrt{3}(5 - 2\\sqrt{3}) = 5\\sqrt{3} - 2(3) = 5\\sqrt{3} - 6\\)\n\n\\(\\text{Denominator} = 5^2 - (2\\sqrt{3})^2 = 25 - 4(3) = 25 - 12 = 13\\)"
+            },
+            {
+              "explain": "Write the simplified fraction.",
+              "work": "\\(\\dfrac{5\\sqrt{3} - 6}{13}\\)"
+            }
+          ],
+          "hint": "Multiply top and bottom by the conjugate \\(5 - 2\\sqrt{3}\\) and use \\((a + b)(a - b) = a^2 - b^2\\) on the denominator.",
+          "keyPoints": [
+            {
+              "text": "Rationalise the denominator",
+              "note": "Multiply top and bottom by the conjugate \\(5 - 2\\sqrt{3}\\); note \\((2\\sqrt{3})^2 = 4 \\times 3 = 12\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "sbh2004-y10-sa-i",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Express \\(\\dfrac{4}{\\sqrt{3} - 1}\\) with a rational denominator in simplest form.",
+          "options": [
+            "\\(2\\sqrt{3} + 2\\)",
+            "\\(2\\sqrt{3} - 2\\)",
+            "\\(4\\sqrt{3} + 4\\)",
+            "\\(\\sqrt{3} + 1\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply numerator and denominator by the conjugate \\(\\sqrt{3} + 1\\), then simplify.",
+          "keyPoints": [
+            {
+              "text": "rational denominator",
+              "note": "Multiply top and bottom by the conjugate \\(\\sqrt{3} + 1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply numerator and denominator by the conjugate \\(\\sqrt{3} + 1\\).",
+              "work": "\\(\\dfrac{4}{\\sqrt{3} - 1} \\times \\dfrac{\\sqrt{3} + 1}{\\sqrt{3} + 1} = \\dfrac{4(\\sqrt{3} + 1)}{(\\sqrt{3})^2 - 1^2}\\)"
+            },
+            {
+              "explain": "Evaluate the denominator \\(3 - 1 = 2\\) and simplify.",
+              "work": "\\(\\dfrac{4(\\sqrt{3} + 1)}{2} = 2(\\sqrt{3} + 1) = 2\\sqrt{3} + 2\\)"
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q1j",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Express \\(\\dfrac{1}{\\sqrt{3}}\\) with a rational denominator.",
+          "options": [
+            "\\(\\dfrac{\\sqrt{3}}{3}\\)",
+            "\\(\\dfrac{3}{\\sqrt{3}}\\)",
+            "\\(\\sqrt{3}\\)",
+            "\\(\\dfrac{1}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply both numerator and denominator by \\(\\sqrt{3}\\).",
+          "keyPoints": [
+            {
+              "text": "rational denominator",
+              "note": "Multiply top and bottom by \\(\\sqrt{3}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply numerator and denominator by \\(\\sqrt{3}\\).",
+              "work": "\\(\\dfrac{1}{\\sqrt{3}} \\times \\dfrac{\\sqrt{3}}{\\sqrt{3}} = \\dfrac{\\sqrt{3}}{3}\\)"
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q2c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Write the fraction \\(\\dfrac{2}{\\sqrt{7} - \\sqrt{3}}\\) with a rational denominator, in simplest form.",
+          "options": [
+            "\\(\\dfrac{\\sqrt{7} + \\sqrt{3}}{2}\\)",
+            "\\(\\dfrac{\\sqrt{7} - \\sqrt{3}}{2}\\)",
+            "\\(2(\\sqrt{7} + \\sqrt{3})\\)",
+            "\\(\\dfrac{\\sqrt{7} + \\sqrt{3}}{4}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply numerator and denominator by the conjugate \\(\\sqrt{7} + \\sqrt{3}\\), then simplify the factor of \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "rational denominator, in simplest form",
+              "note": "Multiply by \\(\\dfrac{\\sqrt{7} + \\sqrt{3}}{\\sqrt{7} + \\sqrt{3}}\\) and simplify."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply numerator and denominator by the conjugate \\(\\sqrt{7} + \\sqrt{3}\\).",
+              "work": "\\(\\dfrac{2}{\\sqrt{7} - \\sqrt{3}} \\times \\dfrac{\\sqrt{7} + \\sqrt{3}}{\\sqrt{7} + \\sqrt{3}} = \\dfrac{2(\\sqrt{7} + \\sqrt{3})}{7 - 3}\\)"
+            },
+            {
+              "explain": "Simplify \\(\\dfrac{2}{4} = \\dfrac{1}{2}\\).",
+              "work": "\\(\\dfrac{2(\\sqrt{7} + \\sqrt{3})}{4} = \\dfrac{\\sqrt{7} + \\sqrt{3}}{2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q12",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "The simplest form of the expression \\(\\dfrac{1}{\\sqrt{2} - 1} - \\sqrt{2}\\) is:",
+          "options": [
+            "\\(1\\)",
+            "\\(\\sqrt{2}\\)",
+            "\\(\\sqrt{2} + 1\\)",
+            "\\(\\sqrt{2} - 1\\)"
+          ],
+          "answer": 0,
+          "hint": "Rationalise the denominator of \\(\\dfrac{1}{\\sqrt{2} - 1}\\) by multiplying top and bottom by \\(\\sqrt{2} + 1\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{1}{\\sqrt{2} - 1} - \\sqrt{2}\\)",
+              "note": "Multiply by conjugate \\(\\dfrac{\\sqrt{2} + 1}{\\sqrt{2} + 1}\\): denominator becomes \\(2 - 1 = 1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rationalise the denominator using the conjugate \\(\\sqrt{2} + 1\\).",
+              "work": "\\(\\dfrac{1}{\\sqrt{2} - 1} \\times \\dfrac{\\sqrt{2} + 1}{\\sqrt{2} + 1} = \\dfrac{\\sqrt{2} + 1}{2 - 1} = \\sqrt{2} + 1\\)"
+            },
+            {
+              "explain": "Subtract \\(\\sqrt{2}\\).",
+              "work": "\\((\\sqrt{2} + 1) - \\sqrt{2} = 1\\)"
+            }
+          ]
         }
       ]
     },

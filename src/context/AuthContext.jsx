@@ -1,4 +1,5 @@
 import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
+import { stopOffline } from '../utils/offlineAccess';
 import { forgetDriveToken } from '../services/googleDriveNotes';
 import {
   onAuthStateChanged,
@@ -119,6 +120,7 @@ export const AuthProvider = ({ children }) => {
 
   const logout = () => {
     forgetDriveToken();   // a Google Drive token must not outlive the account that connected it
+    stopOffline();        // the next person on this device must not see this student's offline sets
     return signOut(auth);
   };
 

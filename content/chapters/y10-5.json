@@ -3485,6 +3485,799 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "ebhs06-y10-t4-q06b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\((x - 5)(x + 2) = 0\\) for \\(x\\).",
+          "options": [
+            "\\(x = -5\\) or \\(x = 2\\)",
+            "\\(x = 5\\) or \\(x = 2\\)",
+            "\\(x = 5\\) or \\(x = -2\\)",
+            "\\(x = -5\\) or \\(x = -2\\)"
+          ],
+          "answer": 2,
+          "hint": "Apply the Null Factor Law: set each factor equal to 0 and solve separately.",
+          "keyPoints": [
+            {
+              "text": "\\((x - 5)(x + 2) = 0\\)",
+              "note": "Either x - 5 = 0 or x + 2 = 0."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the Null Factor Law since the product of the two factors is zero.",
+              "work": "x - 5 = 0 \\quad \\text{or} \\quad x + 2 = 0"
+            },
+            {
+              "explain": "Solve the first linear equation by adding 5 to both sides.",
+              "work": "x = 5"
+            },
+            {
+              "explain": "Solve the second linear equation by subtracting 2 from both sides.",
+              "work": "x = -2"
+            },
+            {
+              "explain": "State both solutions together.",
+              "work": "x = 5 \\text{ or } x = -2"
+            }
+          ]
+        },
+        {
+          "id": "ebhs06-y10-t4-q06c",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(x^2 - 7x + 12 = 0\\) for \\(x\\).",
+          "options": [
+            "\\(x = -3\\) or \\(x = -4\\)",
+            "\\(x = 2\\) or \\(x = 6\\)",
+            "\\(x = -3\\) or \\(x = 4\\)",
+            "\\(x = 3\\) or \\(x = 4\\)"
+          ],
+          "answer": 3,
+          "hint": "Find two numbers that multiply to +12 and add to -7 (namely -3 and -4), then factorise.",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 - 7x + 12 = 0\\)",
+              "note": "Factorise into (x - 3)(x - 4) = 0."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find two numbers whose product is +12 and whose sum is -7: -3 and -4.",
+              "work": "(-3)(-4) = 12, \\quad -3 + (-4) = -7"
+            },
+            {
+              "explain": "Write the quadratic in factorised form.",
+              "work": "(x - 3)(x - 4) = 0"
+            },
+            {
+              "explain": "Apply the Null Factor Law to each factor.",
+              "work": "x - 3 = 0 \\text{ or } x - 4 = 0"
+            },
+            {
+              "explain": "State both solutions.",
+              "work": "x = 3 \\text{ or } x = 4"
+            }
+          ]
+        },
+        {
+          "id": "fortst2020-y10-t2-sa-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(x^2 = 4x\\).",
+          "options": [
+            "\\(x = 0\\) or \\(x = 4\\)",
+            "\\(x = 4\\) only",
+            "\\(x = 2\\) or \\(x = -2\\)",
+            "\\(x = 0\\) or \\(x = -4\\)"
+          ],
+          "answer": 0,
+          "hint": "Never divide both sides by \\(x\\) (that loses the solution \\(x = 0\\)). Move \\(4x\\) to the left-hand side and factorise.",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 = 4x\\)",
+              "note": "Rearrange to \\(x^2 - 4x = 0\\) and factor out \\(x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(4x\\) from both sides so the right-hand side equals zero.",
+              "work": "\\(x^2 - 4x = 0\\)"
+            },
+            {
+              "explain": "Factor out the common factor \\(x\\).",
+              "work": "\\(x(x - 4) = 0\\)"
+            },
+            {
+              "explain": "Apply the Null Factor Law to each factor.",
+              "work": "\\(x = 0 \\quad \\text{or} \\quad x - 4 = 0\\)"
+            },
+            {
+              "explain": "State both solutions.",
+              "work": "\\(x = 0 \\text{ or } x = 4\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q24d",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Quadrilateral \\(ABCD\\) has a perimeter of \\(64\\text{ cm}\\) with right angles at \\(B\\) and \\(C\\), \\(AB = 6\\text{ cm}\\), and \\(BC = 8\\text{ cm}\\). Find the lengths of \\(AD\\) and \\(CD\\).",
+          "options": [
+            "\\(AD = 26\\text{ cm}\\) and \\(CD = 24\\text{ cm}\\)",
+            "\\(AD = 25\\text{ cm}\\) and \\(CD = 25\\text{ cm}\\)",
+            "\\(AD = 28\\text{ cm}\\) and \\(CD = 22\\text{ cm}\\)",
+            "\\(AD = 30\\text{ cm}\\) and \\(CD = 20\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Find \\(AC = 10\\text{ cm}\\) using Pythagoras in \\(\\triangle ABC\\), express \\(AD = 50 - CD\\) from the perimeter, then apply Pythagoras in \\(\\triangle ACD\\).",
+          "keyPoints": [
+            {
+              "text": "perimeter of \\(64\\text{ cm}\\)",
+              "note": "Since \\(AB + BC = 14\\), \\(AD + CD = 50\\), and \\(AC = \\sqrt{6^2 + 8^2} = 10\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use Pythagoras' Theorem in right-angled \\(\\triangle ABC\\) to find diagonal \\(AC\\) (blue).",
+              "work": "\\(AC = \\sqrt{6^2 + 8^2} = \\sqrt{100} = 10\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 205\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"55,68 88,28 148,74 134,185\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"55\" y1=\"68\" x2=\"148\" y2=\"74\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-dasharray=\"4,3\"/>\n    <polyline points=\"81,36 89,43 96,34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polyline points=\"136,74 135,86 147,87\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"38\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"84\" y=\"20\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"156\" y=\"78\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"130\" y=\"200\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"56\" y=\"44\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">6</text>\n    <text x=\"122\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">8</text>\n    <text x=\"95\" y=\"65\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">10</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Use the perimeter \\(64\\text{ cm}\\) to express \\(AD\\) in terms of \\(CD\\) (let \\(CD = y\\)).",
+              "work": "\\(AD = 64 - 6 - 8 - y = 50 - y\\)"
+            },
+            {
+              "explain": "Apply Pythagoras' Theorem in right-angled \\(\\triangle ACD\\) (right angle at \\(C\\)).",
+              "work": "\\((50 - y)^2 = y^2 + 10^2 \\Rightarrow 2500 - 100y + y^2 = y^2 + 100\\)"
+            },
+            {
+              "explain": "Solve for \\(y = CD\\) and then find \\(AD = 50 - 24\\).",
+              "work": "\\(100y = 2400 \\Rightarrow CD = 24\\text{ cm}, \\quad AD = 26\\text{ cm}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 205\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"55,68 88,28 148,74 134,185\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"55\" y1=\"68\" x2=\"148\" y2=\"74\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/>\n    <polyline points=\"81,36 89,43 96,34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polyline points=\"136,74 135,86 147,87\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"38\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"84\" y=\"20\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"156\" y=\"78\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"130\" y=\"200\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"56\" y=\"44\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">6</text>\n    <text x=\"122\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">8</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "hurlstone2019-y10-q17",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Which of the following represents the solutions to the equation \\((2x - 8)(x + 3) = 0\\)?",
+          "options": [
+            "\\(x = 4, \\; x = -3\\)",
+            "\\(x = -8, \\; x = 3\\)",
+            "\\(x = 4, \\; x = 3\\)",
+            "\\(x = 8, \\; x = -3\\)"
+          ],
+          "answer": 0,
+          "hint": "Apply the Null Factor Law: set each factor equal to \\(0\\) and solve both linear equations.",
+          "keyPoints": [
+            {
+              "text": "\\((2x - 8)(x + 3) = 0\\)",
+              "note": "Set \\(2x - 8 = 0\\) and \\(x + 3 = 0\\) separately."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the Null Factor Law so that at least one factor equals zero.",
+              "work": "\\(2x - 8 = 0 \\quad \\text{or} \\quad x + 3 = 0\\)"
+            },
+            {
+              "explain": "Solve the first linear equation for \\(x\\).",
+              "work": "\\(2x = 8 \\implies x = 4\\)"
+            },
+            {
+              "explain": "Solve the second linear equation for \\(x\\).",
+              "work": "\\(x = -3\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q49",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve the equation \\(x^2 = 9x\\).",
+          "options": [
+            "\\(x = 0\\) or \\(x = 9\\)",
+            "\\(x = 9\\)",
+            "\\(x = \\pm 3\\)",
+            "\\(x = 0\\) or \\(x = -9\\)"
+          ],
+          "answer": 0,
+          "hint": "Move \\(9x\\) to the left-hand side and factor out \\(x\\) — never divide both sides by \\(x\\) or you will lose the solution \\(x = 0\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 = 9x\\)",
+              "note": "Always rearrange to \\(= 0\\) and factorise: \\(x(x - 9) = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(9x\\) from both sides so the right-hand side is zero.",
+              "work": "\\(x^2 - 9x = 0\\)"
+            },
+            {
+              "explain": "Factor out the common factor \\(x\\).",
+              "work": "\\(x(x - 9) = 0\\)"
+            },
+            {
+              "explain": "Apply the Null Factor Law to obtain both solutions.",
+              "work": "\\(x = 0 \\quad \\text{or} \\quad x = 9\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q53a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(4x^2 - 20x + 25 = 0\\), giving your answer(s) in simplest exact form.",
+          "options": [
+            "\\(x = \\dfrac{5}{2}\\)",
+            "\\(x = -\\dfrac{5}{2}\\)",
+            "\\(x = \\pm\\dfrac{5}{2}\\)",
+            "\\(x = \\dfrac{5}{4}\\)"
+          ],
+          "answer": 0,
+          "hint": "Recognise \\(4x^2 - 20x + 25\\) as a perfect square \\((2x - 5)^2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(4x^2 - 20x + 25 = 0\\)",
+              "note": "\\((2x)^2 - 2(2x)(5) + 5^2 = (2x - 5)^2 = 0\\), giving one repeated root."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise the left-hand side as a perfect square trinomial: \\((2x)^2 - 2(2x)(5) + 5^2\\).",
+              "work": "\\((2x - 5)^2 = 0\\)"
+            },
+            {
+              "explain": "Set the repeated factor equal to zero.",
+              "work": "\\(2x - 5 = 0\\)"
+            },
+            {
+              "explain": "Solve for \\(x\\) in simplest exact form.",
+              "work": "\\(2x = 5 \\implies x = \\dfrac{5}{2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2004-y10-q32ai",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(2x^2 - 26x + 72 = 0\\).",
+          "options": [
+            "\\(x = -4\\) or \\(x = -9\\)",
+            "\\(x = 3\\) or \\(x = 12\\)",
+            "\\(x = 6\\) or \\(x = 6\\)",
+            "\\(x = 4\\) or \\(x = 9\\)"
+          ],
+          "answer": 3,
+          "hint": "Divide both sides by \\(2\\) first to get a monic quadratic \\(x^2 - 13x + 36 = 0\\), then factorise.",
+          "keyPoints": [
+            {
+              "text": "\\(2x^2 - 26x + 72 = 0\\)",
+              "note": "Divide by \\(2\\) first: \\(x^2 - 13x + 36 = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide every term by \\(2\\) to simplify the quadratic equation.",
+              "work": "\\(x^2 - 13x + 36 = 0\\)"
+            },
+            {
+              "explain": "Factorise using two numbers that multiply to \\(36\\) and add to \\(-13\\): \\(-4\\) and \\(-9\\).",
+              "work": "\\((x - 4)(x - 9) = 0\\)"
+            },
+            {
+              "explain": "Apply the Null Factor Law.",
+              "work": "\\(x = 4 \\quad \\text{or} \\quad x = 9\\)"
+            }
+          ]
+        },
+        {
+          "id": "merewether2022-y10-pc-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The height of the water level in a cave is determined by the tides. At any time, \\(t\\), in hours after \\(9\\text{ am}\\), the height, \\(h(t)\\), in metres, can be modelled by the function \\(h(t) = t^2 - 12t + 32\\), \\(0 \\le t \\le 12\\). At what time does the water level in the cave first reach \\(0\\) metres?",
+          "options": [
+            "\\(9\\text{ am}\\)",
+            "\\(4\\text{ am}\\)",
+            "\\(5\\text{ pm}\\)",
+            "\\(1\\text{ pm}\\)"
+          ],
+          "answer": 3,
+          "hint": "Solve \\(t^2 - 12t + 32 = 0\\) by factorising, take the smaller value of \\(t\\), and add \\(t\\) hours to \\(9\\text{ am}\\).",
+          "keyPoints": [
+            {
+              "text": "first reach \\(0\\) metres",
+              "note": "Factorise \\((t - 4)(t - 8) = 0\\); the FIRST time is \\(t = 4\\) hours after \\(9\\text{ am}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set \\(h(t) = 0\\) and factorise the quadratic.",
+              "work": "\\(t^2 - 12t + 32 = 0 \\implies (t - 4)(t - 8) = 0\\)"
+            },
+            {
+              "explain": "Solve for \\(t\\) and select the earlier time.",
+              "work": "\\(t = 4 \\text{ or } t = 8 \\implies \\text{first at } t = 4\\text{ hours}\\)"
+            },
+            {
+              "explain": "Add \\(4\\) hours to \\(9\\text{ am}\\).",
+              "work": "\\(9\\text{ am} + 4\\text{ hours} = 1\\text{ pm}\\)"
+            }
+          ]
+        },
+        {
+          "id": "nbcs2019-y10-q36",
+          "type": "mc",
+          "stem": "Solve by factorising: \\(5t^2 - 13t - 6 = 0\\).",
+          "options": [
+            "\\(t = \\dfrac{2}{5} \\text{ or } t = -3\\)",
+            "\\(t = -\\dfrac{2}{5} \\text{ or } t = -3\\)",
+            "\\(t = -\\dfrac{5}{2} \\text{ or } t = 3\\)",
+            "\\(t = -\\dfrac{2}{5} \\text{ or } t = 3\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "For the non-monic quadratic \\(5t^2 - 13t - 6 = 0\\), multiply \\(a \\times c = 5 \\times (-6) = -30\\). Find two numbers that multiply to \\(-30\\) and add to \\(b = -13\\): these are \\(-15\\) and \\(2\\).",
+              "work": "\\(a \\times c = 5 \\times (-6) = -30\\)\n\n\\((-15) \\times 2 = -30 \\quad \\text{and} \\quad -15 + 2 = -13\\)"
+            },
+            {
+              "explain": "Split the middle term \\(-13t\\) into \\(-15t + 2t\\) and factorise by grouping in pairs.",
+              "work": "\\(5t^2 - 15t + 2t - 6 = 0\\)\n\n\\(5t(t - 3) + 2(t - 3) = 0\\)\n\n\\((5t + 2)(t - 3) = 0\\)"
+            },
+            {
+              "explain": "Apply the null factor law by setting each factor equal to zero and solving for \\(t\\).",
+              "work": "\\(5t + 2 = 0 \\implies t = -\\dfrac{2}{5}\\)\n\n\\(t - 3 = 0 \\implies t = 3\\)"
+            }
+          ],
+          "hint": "Use the PSF (product-sum-factor) method for non-monic quadratics: find two numbers multiplying to \\(5 \\times (-6) = -30\\) and adding to \\(-13\\).",
+          "keyPoints": [
+            {
+              "text": "\\(5t^2 - 13t - 6 = 0\\)",
+              "note": "Split the middle term using product \\(ac = -30\\) and sum \\(b = -13\\) (namely \\(-15\\) and \\(2\\)), then group."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q37",
+          "type": "mc",
+          "stem": "Solve by forming and then solving a quadratic equation: Find a positive integer that, when increased by \\(30\\), is \\(12\\) less than its square.",
+          "options": [
+            "\\(7\\)",
+            "\\(6\\)",
+            "\\(8\\)",
+            "\\(9\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Let the positive integer be \\(n\\). Increasing \\(n\\) by \\(30\\) gives \\(n + 30\\), and \\(12\\) less than its square is \\(n^2 - 12\\). Equate the two expressions.",
+              "work": "\\(n + 30 = n^2 - 12\\)"
+            },
+            {
+              "explain": "Rearrange into standard quadratic form \\(an^2 + bn + c = 0\\) by moving all terms to the right-hand side.",
+              "work": "\\(0 = n^2 - n - 12 - 30\\)\n\n\\(n^2 - n - 42 = 0\\)"
+            },
+            {
+              "explain": "Factorise \\(n^2 - n - 42 = 0\\) using two numbers that multiply to \\(-42\\) and add to \\(-1\\) (namely \\(-7\\) and \\(6\\)).",
+              "work": "\\((n - 7)(n + 6) = 0\\)\n\n\\(n = 7 \\quad \\text{or} \\quad n = -6\\)"
+            },
+            {
+              "explain": "Since the question asks for a positive integer, reject \\(n = -6\\). Check \\(n = 7\\): \\(7 + 30 = 37\\) and \\(7^2 - 12 = 49 - 12 = 37\\).",
+              "work": "\\(n = 7\\)"
+            }
+          ],
+          "hint": "Let the integer be \\(n\\), translate the sentence into \\(n + 30 = n^2 - 12\\), rearrange to zero, factorise, and pick the positive root.",
+          "keyPoints": [
+            {
+              "text": "positive integer",
+              "note": "Reject the negative root when solving the quadratic because the answer must be positive."
+            },
+            {
+              "text": "\\(12\\) less than its square",
+              "note": "Translate as \\(n^2 - 12\\) (not \\(12 - n^2\\)), giving \\(n + 30 = n^2 - 12\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "penrith2024-y10-s5-q3b",
+          "type": "mc",
+          "stem": "Elena's rectangular pool has dimensions \\((2x + 6)\\text{ m}\\) by \\((2x + 4)\\text{ m}\\), and the area of the surrounding deck is \\(A = 5x^2 + 25x + 30\\). If the area of the deck is \\(100\\text{ m}^2\\), find the value of \\(x\\).",
+          "options": [
+            "\\(x = 2\\)",
+            "\\(x = 7\\)",
+            "\\(x = 2 \\text{ or } x = -7\\)",
+            "\\(x = 5\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Set the deck area equal to \\(100\\) and rearrange into standard quadratic form.",
+              "work": "\\(5x^2 + 25x + 30 = 100\\)\n\n\\(5x^2 + 25x - 70 = 0\\)"
+            },
+            {
+              "explain": "Divide every term by \\(5\\) to make the quadratic monic, then factorise.",
+              "work": "\\(x^2 + 5x - 14 = 0\\)\n\n\\((x + 7)(x - 2) = 0 \\implies x = 2 \\text{ or } x = -7\\)"
+            },
+            {
+              "explain": "Check physical dimensions: the pool breadth \\(2x + 4\\) must be positive (\\(x > -2\\)). Substituting \\(x = -7\\) gives \\(2(-7) + 4 = -10 < 0\\) (impossible), so reject \\(x = -7\\).",
+              "work": "\\(\\text{Since } 2x + 4 > 0 \\implies x > -2,\\ \\therefore x = 2\\)"
+            }
+          ],
+          "hint": "Set \\(5x^2 + 25x + 30 = 100\\), divide through by \\(5\\), factorise, and reject the root that makes the pool dimensions negative.",
+          "keyPoints": [
+            {
+              "text": "area of the deck is \\(100\\text{ m}^2\\)",
+              "note": "Solve \\(x^2 + 5x - 14 = 0\\) for \\(x = 2, -7\\), then reject \\(x = -7\\) since lengths must be positive."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 195\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <!-- Combined Pool + Deck rectangle -->\n    <rect x=\"75\" y=\"34\" width=\"195\" height=\"135\" fill=\"none\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Pool inner rectangle at top-left -->\n    <rect x=\"75\" y=\"34\" width=\"130\" height=\"90\" fill=\"none\" fill-opacity=\"0.65\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Dimension lines for Pool -->\n    <line x1=\"75\" y1=\"22\" x2=\"205\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"75\" y1=\"17\" x2=\"75\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"205\" y1=\"17\" x2=\"205\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"140\" y=\"15\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 6) m</text>\n    <line x1=\"63\" y1=\"34\" x2=\"63\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"34\" x2=\"68\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"124\" x2=\"68\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"54\" y=\"83\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"end\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 4) m</text>\n    <text x=\"140\" y=\"83\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Pool</text>\n    <text x=\"235\" y=\"152\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Deck</text>\n    <rect x=\"285\" y=\"92\" width=\"84\" height=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1\"/>\n    <text x=\"327\" y=\"107\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">NOT TO SCALE</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "pymble2021-y10-q16",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Which of the following are solutions to \\(6a^2 + 17a - 3 = 0\\)?",
+          "options": [
+            "\\(a = -3\\) and \\(a = \\dfrac{1}{6}\\)",
+            "\\(a = \\dfrac{-1}{6}\\) and \\(a = 3\\)",
+            "\\(a = 3\\) and \\(a = 2\\dfrac{5}{6}\\)",
+            "\\(a = 6\\) and \\(a = 12\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise the non-monic quadratic by finding two numbers that multiply to \\(6 \\times (-3) = -18\\) and add to \\(17\\).",
+          "keyPoints": [
+            {
+              "text": "\\(6a^2 + 17a - 3 = 0\\)",
+              "note": "Find two numbers whose product is 6 × (−3) = −18 and sum is 17: namely 18 and −1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split the middle term: We need two numbers that multiply to \\(6 \\times (-3) = -18\\) and add to \\(17\\). These are \\(18\\) and \\(-1\\).",
+              "work": "\\(6a^2 + 18a - a - 3 = 0\\)"
+            },
+            {
+              "explain": "Factorise by grouping: Factor \\(6a\\) from the first pair and \\(-1\\) from the second pair.",
+              "work": "\\(6a(a + 3) - 1(a + 3) = 0 \\implies (6a - 1)(a + 3) = 0\\)"
+            },
+            {
+              "explain": "Apply the Null Factor Law: Set each factor equal to zero and solve for \\(a\\).",
+              "work": "\\(6a - 1 = 0 \\implies a = \\dfrac{1}{6}, \\qquad a + 3 = 0 \\implies a = -3\\)"
+            }
+          ]
+        },
+        {
+          "id": "scots2016-y10-pb-q1ci",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Solve, leaving answers as exact values where necessary: \\(2x^2 - 5x = 0\\)",
+          "options": [
+            "\\(x = 0\\) or \\(x = \\dfrac{5}{2}\\)",
+            "\\(x = \\dfrac{5}{2}\\) only",
+            "\\(x = 0\\) or \\(x = -\\dfrac{5}{2}\\)",
+            "\\(x = 0\\) or \\(x = \\dfrac{2}{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factor out the common factor \\(x\\) — never divide both sides by \\(x\\) or you will lose the solution \\(x = 0\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(2x^2 - 5x = 0\\)",
+              "note": "Take out the common factor \\(x\\) and apply the Null Factor Law."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out \\(x\\) from both terms.",
+              "work": "\\(x(2x - 5) = 0\\)"
+            },
+            {
+              "explain": "Apply the Null Factor Law to both factors.",
+              "work": "\\(x = 0 \\quad \\text{or} \\quad 2x - 5 = 0 \\implies x = \\dfrac{5}{2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "sbh2004-y10-sc-e",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Solve \\(u^2 + u = 56\\)",
+          "options": [
+            "\\(u = -8\\) or \\(u = 7\\)",
+            "\\(u = 8\\) or \\(u = -7\\)",
+            "\\(u = 8\\) or \\(u = 7\\)",
+            "\\(u = -8\\) or \\(u = -7\\)"
+          ],
+          "answer": 0,
+          "hint": "Move \\(56\\) to the left-hand side to get \\(u^2 + u - 56 = 0\\), then factorise.",
+          "keyPoints": [
+            {
+              "text": "\\(u^2 + u = 56\\)",
+              "note": "Rearrange to \\(u^2 + u - 56 = 0\\) before factorising."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(56\\) from both sides and factorise.",
+              "work": "\\(u^2 + u - 56 = 0 \\implies (u + 8)(u - 7) = 0\\)"
+            },
+            {
+              "explain": "Apply the Null Factor Law.",
+              "work": "\\(u = -8 \\quad \\text{or} \\quad u = 7\\)"
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q1d",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Solve \\((2x + 1)(x - 3) = 0\\).",
+          "options": [
+            "\\(x = -\\dfrac{1}{2}\\) or \\(x = 3\\)",
+            "\\(x = \\dfrac{1}{2}\\) or \\(x = -3\\)",
+            "\\(x = -1\\) or \\(x = 3\\)",
+            "\\(x = -2\\) or \\(x = 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Apply the Null Factor Law: set each bracket equal to zero.",
+          "keyPoints": [
+            {
+              "text": "\\((2x + 1)(x - 3) = 0\\)",
+              "note": "Set \\(2x + 1 = 0\\) and \\(x - 3 = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the Null Factor Law.",
+              "work": "\\(2x + 1 = 0 \\implies x = -\\dfrac{1}{2},\\qquad x - 3 = 0 \\implies x = 3\\)"
+            }
+          ]
+        },
+        {
+          "id": "ebhs2007-y10-s1q14",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The solutions to \\((3x + 2)(5x - 4) = 0\\) are:",
+          "options": [
+            "\\(x = -2,\\ x = 4\\)",
+            "\\(x = \\dfrac{2}{3},\\ x = \\dfrac{4}{5}\\)",
+            "\\(x = -\\dfrac{2}{3},\\ x = \\dfrac{4}{5}\\)",
+            "\\(x = \\dfrac{2}{3},\\ x = -\\dfrac{4}{5}\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the Null Factor Law: set each bracket equal to \\(0\\) separately and solve each linear equation.",
+          "keyPoints": [
+            {
+              "text": "\\((3x + 2)(5x - 4) = 0\\)",
+              "note": "Set \\(3x + 2 = 0\\) and \\(5x - 4 = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the Null Factor Law to each factor.",
+              "work": "\\(3x + 2 = 0 \\quad \\text{or} \\quad 5x - 4 = 0\\)"
+            },
+            {
+              "explain": "Solve each linear equation for \\(x\\).",
+              "work": "\\(3x = -2 \\implies x = -\\dfrac{2}{3}; \\qquad 5x = 4 \\implies x = \\dfrac{4}{5}\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-a3a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Solve the following equation by factorising: \\(x^2 - 5x - 14 = 0\\)",
+          "options": [
+            "\\(x = 7\\text{ or }x = -2\\)",
+            "\\(x = -7\\text{ or }x = 2\\)",
+            "\\(x = 7\\text{ or }x = 2\\)",
+            "\\(x = 14\\text{ or }x = -1\\)"
+          ],
+          "answer": 0,
+          "hint": "Find two numbers that multiply to \\(-14\\) and add to \\(-5\\), then apply the Null Factor Law.",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 - 5x - 14 = 0\\)",
+              "note": "\\((-7)(2) = -14\\) and \\(-7 + 2 = -5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the monic quadratic.",
+              "work": "\\((x - 7)(x + 2) = 0\\)"
+            },
+            {
+              "explain": "Apply the Null Factor Law.",
+              "work": "\\(x - 7 = 0 \\implies x = 7 \\quad \\text{or} \\quad x + 2 = 0 \\implies x = -2\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-a3b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Solve the following equation by factorising: \\(6x^2 + 11x - 10 = 0\\)",
+          "options": [
+            "\\(x = \\dfrac{2}{3}\\text{ or }x = -\\dfrac{5}{2}\\)",
+            "\\(x = -\\dfrac{2}{3}\\text{ or }x = \\dfrac{5}{2}\\)",
+            "\\(x = \\dfrac{5}{3}\\text{ or }x = -1\\)",
+            "\\(x = \\dfrac{3}{2}\\text{ or }x = -\\dfrac{2}{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Find two numbers that multiply to \\(6 \\times (-10) = -60\\) and add to \\(11\\): \\(+15\\) and \\(-4\\). Split the middle term and group.",
+          "keyPoints": [
+            {
+              "text": "\\(6x^2 + 11x - 10 = 0\\)",
+              "note": "Split \\(11x = 15x - 4x\\) and factorise by grouping."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split the middle term using \\(15\\) and \\(-4\\) and group in pairs.",
+              "work": "\\(6x^2 + 15x - 4x - 10 = 0 \\implies 3x(2x + 5) - 2(2x + 5) = 0\\)"
+            },
+            {
+              "explain": "Factor out \\((2x + 5)\\) and solve each factor.",
+              "work": "\\((3x - 2)(2x + 5) = 0 \\implies x = \\dfrac{2}{3}\\text{ or }x = -\\dfrac{5}{2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-a3c",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Solve the following equation by factorising: \\(3y^2 = -15y\\)",
+          "options": [
+            "\\(y = 0\\text{ or }y = -5\\)",
+            "\\(y = -5\\text{ only}\\)",
+            "\\(y = 0\\text{ or }y = 5\\)",
+            "\\(y = 3\\text{ or }y = -5\\)"
+          ],
+          "answer": 0,
+          "hint": "NEVER divide both sides by \\(y\\) (you would lose \\(y = 0\\))! Move \\(-15y\\) to the left side and factor out \\(3y\\).",
+          "keyPoints": [
+            {
+              "text": "\\(3y^2 = -15y\\)",
+              "note": "Move all terms to one side first so \\(y = 0\\) is not lost."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add \\(15y\\) to both sides so the right-hand side is zero.",
+              "work": "\\(3y^2 + 15y = 0\\)"
+            },
+            {
+              "explain": "Factor out \\(3y\\) and apply the Null Factor Law.",
+              "work": "\\(3y(y + 5) = 0 \\implies y = 0\\text{ or }y = -5\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-mc6",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The solutions to \\(x^2 - 10x + 9 = 0\\) are:",
+          "options": [
+            "\\(x = -3\\text{ or }x = 3\\)",
+            "\\(x = -1\\text{ or }x = 9\\)",
+            "\\(x = -1\\text{ or }x = -9\\)",
+            "\\(x = 1\\text{ or }x = 9\\)"
+          ],
+          "answer": 3,
+          "hint": "Find two numbers that multiply to \\(+9\\) and add to \\(-10\\): \\(-1\\) and \\(-9\\).",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 - 10x + 9 = 0\\)",
+              "note": "Factorises to \\((x - 1)(x - 9) = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise and apply the Null Factor Law.",
+              "work": "\\((x - 1)(x - 9) = 0 \\implies x = 1\\text{ or }x = 9\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b1q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Solve by factorisation: \\(6x^2 - 7x - 5 = 0\\).",
+          "options": [
+            "\\(x = -\\dfrac{1}{2}\\text{ or }x = \\dfrac{5}{3}\\)",
+            "\\(x = \\dfrac{1}{2}\\text{ or }x = -\\dfrac{5}{3}\\)",
+            "\\(x = -\\dfrac{5}{2}\\text{ or }x = \\dfrac{1}{3}\\)",
+            "\\(x = \\dfrac{5}{6}\\text{ or }x = -1\\)"
+          ],
+          "answer": 0,
+          "hint": "Find two numbers multiplying to \\(6 \\times (-5) = -30\\) and adding to \\(-7\\): \\(-10\\) and \\(+3\\). Split the middle term and factorise by grouping.",
+          "keyPoints": [
+            {
+              "text": "\\(6x^2 - 7x - 5 = 0\\)",
+              "note": "Split \\(-7x = -10x + 3x\\) to factorise as \\((2x + 1)(3x - 5) = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split the middle term using \\(-10\\) and \\(+3\\), then factorise by grouping.",
+              "work": "\\(6x^2 - 10x + 3x - 5 = 0 \\implies 2x(3x - 5) + 1(3x - 5) = 0 \\implies (2x + 1)(3x - 5) = 0\\)"
+            },
+            {
+              "explain": "Apply the Null Factor Law.",
+              "work": "\\(x = -\\dfrac{1}{2}\\text{ or }x = \\dfrac{5}{3}\\)"
+            }
+          ]
         }
       ]
     },
@@ -3806,6 +4599,533 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "ebhs06-y10-t4-q06e",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(x + 1 = \\frac{6}{x}\\) for \\(x\\).",
+          "options": [
+            "\\(x = -2\\) or \\(x = 3\\)",
+            "\\(x = 2\\) or \\(x = -3\\)",
+            "\\(x = 6\\) or \\(x = -1\\)",
+            "\\(x = 2\\) or \\(x = 3\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply both sides by x to clear the fraction, rearrange into standard quadratic form, and factorise.",
+          "keyPoints": [
+            {
+              "text": "\\(x + 1 = \\frac{6}{x}\\)",
+              "note": "Multiplying by x gives x squared + x - 6 = 0."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term by x (noting x cannot be 0) to eliminate the denominator.",
+              "work": "x^2 + x = 6"
+            },
+            {
+              "explain": "Subtract 6 from both sides to write in standard quadratic form.",
+              "work": "x^2 + x - 6 = 0"
+            },
+            {
+              "explain": "Factorise the quadratic: 3 × (-2) = -6 and 3 + (-2) = +1.",
+              "work": "(x + 3)(x - 2) = 0"
+            },
+            {
+              "explain": "Apply the Null Factor Law to solve for x.",
+              "work": "x = 2 \\text{ or } x = -3"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q24a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(3x - \\dfrac{4}{x} = 4\\).",
+          "options": [
+            "\\(x = \\dfrac{2}{3}\\) or \\(x = -2\\)",
+            "\\(x = -\\dfrac{2}{3}\\) or \\(x = 2\\)",
+            "\\(x = 4\\) or \\(x = -\\dfrac{1}{3}\\)",
+            "\\(x = 2\\) or \\(x = -2\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply every term by \\(x\\) to clear the fraction, move all terms to one side, and factorise the resulting non-monic quadratic.",
+          "keyPoints": [
+            {
+              "text": "\\(3x - \\dfrac{4}{x} = 4\\)",
+              "note": "Multiply through by \\(x\\) to get \\(3x^2 - 4x - 4 = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term by \\(x\\) (noting \\(x \\neq 0\\)).",
+              "work": "\\(3x^2 - 4 = 4x\\)"
+            },
+            {
+              "explain": "Rearrange into standard quadratic form.",
+              "work": "\\(3x^2 - 4x - 4 = 0\\)"
+            },
+            {
+              "explain": "Factorise the non-monic quadratic (product \\(-12\\), sum \\(-4\\): \\(-6\\) and \\(+2\\)).",
+              "work": "\\((3x + 2)(x - 2) = 0\\)"
+            },
+            {
+              "explain": "Apply the Null Factor Law to solve for \\(x\\).",
+              "work": "\\(x = -\\dfrac{2}{3} \\text{ or } x = 2\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q25g",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve for \\(x\\): \\(2x^3 - 3 = -9\\). Give your answer correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(x = 1.44\\)",
+            "\\(x = -1.82\\)",
+            "\\(x = -1.50\\)",
+            "\\(x = -1.44\\)"
+          ],
+          "answer": 3,
+          "hint": "Add \\(3\\) to both sides, divide by \\(2\\) to get \\(x^3 = -3\\), then take the cube root.",
+          "keyPoints": [
+            {
+              "text": "\\(2x^3 - 3 = -9\\)",
+              "note": "The cube root of a negative number is negative."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add \\(3\\) to both sides of the equation.",
+              "work": "\\(2x^3 = -9 + 3 = -6\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\).",
+              "work": "\\(x^3 = -3\\)"
+            },
+            {
+              "explain": "Take the cube root of both sides.",
+              "work": "\\(x = \\sqrt[3]{-3} \\approx -1.4422\\)"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places.",
+              "work": "\\(x = -1.44\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q53b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find the values of \\(x\\) that would solve the equation \\(x^4 - 13x^2 + 36 = 0\\) by substituting \\(u\\) for \\(x^2\\).",
+          "options": [
+            "\\(x = 2, \\; 3\\)",
+            "\\(x = \\pm 2, \\; \\pm 3\\)",
+            "\\(x = 4, \\; 9\\)",
+            "\\(x = \\pm 4, \\; \\pm 9\\)"
+          ],
+          "answer": 1,
+          "hint": "Let \\(u = x^2\\) to solve \\(u^2 - 13u + 36 = 0\\) first, then take both positive and negative square roots of each value of \\(u\\).",
+          "keyPoints": [
+            {
+              "text": "substituting \\(u\\) for \\(x^2\\)",
+              "note": "Once you find \\(u = 4\\) and \\(u = 9\\), remember \\(x^2 = u\\) gives \\(\\pm\\) solutions!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(u = x^2\\) (so \\(x^4 = u^2\\)) to form a quadratic equation in \\(u\\).",
+              "work": "\\(u^2 - 13u + 36 = 0\\)"
+            },
+            {
+              "explain": "Factorise the quadratic in \\(u\\) (two numbers multiplying to \\(36\\) and adding to \\(-13\\) are \\(-4\\) and \\(-9\\)).",
+              "work": "\\((u - 4)(u - 9) = 0 \\implies u = 4 \\text{ or } u = 9\\)"
+            },
+            {
+              "explain": "Substitute \\(x^2\\) back for \\(u\\) and solve both equations.",
+              "work": "\\(x^2 = 4 \\implies x = \\pm 2, \\quad x^2 = 9 \\implies x = \\pm 3\\)"
+            },
+            {
+              "explain": "List all four real solutions.",
+              "work": "\\(x = -3, \\; -2, \\; 2, \\; 3\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q8c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve for \\(x\\): \\(\\dfrac{6}{x} - \\dfrac{6}{x + 1} = 1\\).",
+          "options": [
+            "\\(x = 3\\) or \\(x = -2\\)",
+            "\\(x = -6\\) or \\(x = 1\\)",
+            "\\(x = -3\\) or \\(x = 2\\)",
+            "\\(x = 2\\) only"
+          ],
+          "answer": 2,
+          "hint": "Multiply both sides by \\(x(x + 1)\\) (with \\(x \\ne 0, -1\\)) to form a quadratic equation, then factorise.",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{6}{x} - \\dfrac{6}{x + 1} = 1\\)",
+              "note": "Clearing denominators gives \\(6(x + 1) - 6x = x(x + 1)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term by \\(x(x + 1)\\) (noting \\(x \\ne 0, -1\\)).",
+              "work": "\\(6(x + 1) - 6x = x(x + 1)\\)"
+            },
+            {
+              "explain": "Expand both sides and rearrange to standard quadratic form.",
+              "work": "\\(6x + 6 - 6x = x^2 + x \\implies x^2 + x - 6 = 0\\)"
+            },
+            {
+              "explain": "Factorise and solve using the Null Factor Law.",
+              "work": "\\((x + 3)(x - 2) = 0 \\implies x = -3 \\text{ or } x = 2\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q9",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve for \\(x\\): \\(\\dfrac{2x}{x - 3} - \\dfrac{3}{x + 1} = \\dfrac{12}{x^2 - 2x - 3}\\).",
+          "options": [
+            "\\(x = \\dfrac{3}{2}\\) or \\(x = -1\\)",
+            "\\(x = -1\\)",
+            "\\(x = \\dfrac{3}{2}\\) or \\(x = 3\\)",
+            "\\(x = \\dfrac{3}{2}\\)"
+          ],
+          "answer": 3,
+          "hint": "Factorise \\(x^2 - 2x - 3 = (x - 3)(x + 1)\\) first, solve the resulting quadratic, and CHECK for extraneous roots that make a denominator zero!",
+          "keyPoints": [
+            {
+              "text": "Solve for \\(x\\)",
+              "note": "Always check domain restrictions \\(x \\ne 3, -1\\) — \\(x = -1\\) is extraneous!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the right-hand denominator: \\(x^2 - 2x - 3 = (x - 3)(x + 1)\\), so \\(x \\ne 3\\) and \\(x \\ne -1\\).",
+              "work": "\\(\\dfrac{2x}{x - 3} - \\dfrac{3}{x + 1} = \\dfrac{12}{(x - 3)(x + 1)}\\)"
+            },
+            {
+              "explain": "Multiply every term by \\((x - 3)(x + 1)\\) and expand.",
+              "work": "\\(2x(x + 1) - 3(x - 3) = 12 \\implies 2x^2 + 2x - 3x + 9 = 12\\)"
+            },
+            {
+              "explain": "Rearrange and factorise the quadratic equation.",
+              "work": "\\(2x^2 - x - 3 = 0 \\implies (2x - 3)(x + 1) = 0 \\implies x = \\dfrac{3}{2} \\text{ or } x = -1\\)"
+            },
+            {
+              "explain": "Reject the extraneous solution \\(x = -1\\) (since it makes \\(x + 1 = 0\\) in the denominator).",
+              "work": "\\(x = \\dfrac{3}{2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "penrith2024-y10-s5-q3a",
+          "type": "review",
+          "manual": true,
+          "stem": "Elena is designing a new rectangular pool surrounded by a deck on two sides. The pool has length \\((2x + 6)\\text{ m}\\) and breadth \\((2x + 4)\\text{ m}\\). The length and breadth of the combined pool and deck are \\(50\\%\\) more than the length and breadth of the pool. Show that the area of the deck in terms of \\(x\\) is given as \\(A = 5x^2 + 25x + 30\\).",
+          "answer": "Combined length \\(= 1.5(2x + 6) = 3x + 9\\) and combined breadth \\(= 1.5(2x + 4) = 3x + 6\\). Deck area \\(A = (3x + 9)(3x + 6) - (2x + 6)(2x + 4) = (9x^2 + 45x + 54) - (4x^2 + 20x + 24) = 5x^2 + 25x + 30\\).",
+          "steps": [
+            {
+              "explain": "Increase both the pool's length and breadth by \\(50\\%\\) (multiply each by \\(1.5 = \\dfrac{3}{2}\\)) to find the combined outer dimensions.",
+              "work": "\\(\\text{Combined length} = \\dfrac{3}{2}(2x + 6) = 3x + 9\\)\n\n\\(\\text{Combined breadth} = \\dfrac{3}{2}(2x + 4) = 3x + 6\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 195\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <!-- Combined Pool + Deck rectangle -->\n    <rect x=\"75\" y=\"34\" width=\"195\" height=\"135\" fill=\"#fed7aa\" fill-opacity=\"0.45\" stroke=\"#ea580c\" stroke-width=\"2.2\"/>\n    <!-- Pool inner rectangle at top-left -->\n    <rect x=\"75\" y=\"34\" width=\"130\" height=\"90\" fill=\"#dbeafe\" fill-opacity=\"0.65\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <!-- Dimension lines for Pool -->\n    <line x1=\"75\" y1=\"22\" x2=\"205\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"75\" y1=\"17\" x2=\"75\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"205\" y1=\"17\" x2=\"205\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"140\" y=\"15\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 6) m</text>\n    <line x1=\"63\" y1=\"34\" x2=\"63\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"34\" x2=\"68\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"124\" x2=\"68\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"54\" y=\"83\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"end\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 4) m</text>\n    <text x=\"140\" y=\"83\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Pool</text>\n    <text x=\"235\" y=\"152\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Deck</text>\n    <rect x=\"285\" y=\"92\" width=\"84\" height=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1\"/>\n    <text x=\"327\" y=\"107\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">NOT TO SCALE</text>\n    \n      <text x=\"172\" y=\"186\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#ea580c\" text-anchor=\"middle\">Combined: (3x + 9) m × (3x + 6) m</text>\n    \n  </svg>"
+              }
+            },
+            {
+              "explain": "Subtract the pool area from the combined area, expanding both quadratics carefully.",
+              "work": "\\(A = (3x + 9)(3x + 6) - (2x + 6)(2x + 4)\\)\n\n\\(= (9x^2 + 18x + 27x + 54) - (4x^2 + 8x + 12x + 24)\\)\n\n\\(= (9x^2 + 45x + 54) - (4x^2 + 20x + 24)\\)"
+            },
+            {
+              "explain": "Collect like terms to arrive at the required expression.",
+              "work": "\\(A = (9x^2 - 4x^2) + (45x - 20x) + (54 - 24) = 5x^2 + 25x + 30\\)"
+            }
+          ],
+          "hint": "Multiply both pool dimensions by \\(1.5\\) for the combined dimensions, then subtract the pool area from the combined area.",
+          "keyPoints": [
+            {
+              "text": "\\(50\\%\\) more",
+              "note": "Increasing by \\(50\\%\\) multiplies each dimension by \\(1.5\\), giving \\((3x + 9)\\) and \\((3x + 6)\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 105,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 195\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <!-- Combined Pool + Deck rectangle -->\n    <rect x=\"75\" y=\"34\" width=\"195\" height=\"135\" fill=\"none\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Pool inner rectangle at top-left -->\n    <rect x=\"75\" y=\"34\" width=\"130\" height=\"90\" fill=\"none\" fill-opacity=\"0.65\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Dimension lines for Pool -->\n    <line x1=\"75\" y1=\"22\" x2=\"205\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"75\" y1=\"17\" x2=\"75\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"205\" y1=\"17\" x2=\"205\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"140\" y=\"15\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 6) m</text>\n    <line x1=\"63\" y1=\"34\" x2=\"63\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"34\" x2=\"68\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"124\" x2=\"68\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"54\" y=\"83\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"end\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 4) m</text>\n    <text x=\"140\" y=\"83\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Pool</text>\n    <text x=\"235\" y=\"152\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Deck</text>\n    <rect x=\"285\" y=\"92\" width=\"84\" height=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1\"/>\n    <text x=\"327\" y=\"107\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">NOT TO SCALE</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "scots2016-y10-pb-q1cii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Solve, leaving answers as exact values where necessary: \\(\\dfrac{2x - 1}{5} = \\dfrac{1}{3x + 2}\\)",
+          "options": [
+            "\\(x = 1\\) or \\(x = -\\dfrac{7}{6}\\)",
+            "\\(x = -1\\) or \\(x = \\dfrac{7}{6}\\)",
+            "\\(x = 1\\) or \\(x = \\dfrac{7}{6}\\)",
+            "\\(x = -1\\) or \\(x = -\\dfrac{7}{6}\\)"
+          ],
+          "answer": 0,
+          "hint": "Cross-multiply to clear the denominators, rearrange into standard quadratic form \\(ax^2 + bx + c = 0\\), and factorise.",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{2x - 1}{5} = \\dfrac{1}{3x + 2}\\)",
+              "note": "Cross-multiply to get \\((2x - 1)(3x + 2) = 5\\), then rearrange to \\(= 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Cross-multiply to clear both fractions.",
+              "work": "\\((2x - 1)(3x + 2) = 5\\)"
+            },
+            {
+              "explain": "Expand the left-hand side and subtract \\(5\\) from both sides.",
+              "work": "\\(6x^2 + 4x - 3x - 2 = 5 \\implies 6x^2 + x - 7 = 0\\)"
+            },
+            {
+              "explain": "Factorise the quadratic (product \\(-42\\), sum \\(+1\\) gives \\(+7\\) and \\(-6\\)).",
+              "work": "\\(6x^2 - 6x + 7x - 7 = 0 \\implies (x - 1)(6x + 7) = 0\\)"
+            },
+            {
+              "explain": "Apply the Null Factor Law.",
+              "work": "\\(x = 1 \\quad \\text{or} \\quad x = -\\dfrac{7}{6}\\)"
+            }
+          ]
+        },
+        {
+          "id": "scots2016-y10-pb-q1ciii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "Solve, leaving answers as exact values where necessary: \\((x^2 - 2x)^2 - 11(x^2 - 2x) + 24 = 0\\)",
+          "options": [
+            "\\(x = -2, -1, 3, 4\\)",
+            "\\(x = 3, 8\\)",
+            "\\(x = -4, -3, 1, 2\\)",
+            "\\(x = -1, 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Use substitution! Let \\(u = x^2 - 2x\\) to solve the quadratic in \\(u\\) first, then solve each resulting quadratic in \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "\\((x^2 - 2x)^2 - 11(x^2 - 2x) + 24 = 0\\)",
+              "note": "Let \\(u = x^2 - 2x\\) to reduce to \\(u^2 - 11u + 24 = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(u = x^2 - 2x\\) to form a quadratic in \\(u\\).",
+              "work": "\\(u^2 - 11u + 24 = 0\\)"
+            },
+            {
+              "explain": "Factorise and solve for \\(u\\).",
+              "work": "\\((u - 3)(u - 8) = 0 \\implies u = 3 \\text{ or } u = 8\\)"
+            },
+            {
+              "explain": "Solve \\(x^2 - 2x = 3\\).",
+              "work": "\\(x^2 - 2x - 3 = 0 \\implies (x - 3)(x + 1) = 0 \\implies x = 3,\\ x = -1\\)"
+            },
+            {
+              "explain": "Solve \\(x^2 - 2x = 8\\) and list all four solutions.",
+              "work": "\\(x^2 - 2x - 8 = 0 \\implies (x - 4)(x + 2) = 0 \\implies x = 4,\\ x = -2\\)"
+            }
+          ]
+        },
+        {
+          "id": "scots2016-y10-pb-q4ci",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "The length of a rectangle is 5 cm greater than the breadth. If the area of the rectangle is \\(84\\text{ cm}^2\\), find the dimensions of the rectangle.",
+          "options": [
+            "length \\(12\\text{ cm}\\), breadth \\(7\\text{ cm}\\)",
+            "length \\(14\\text{ cm}\\), breadth \\(6\\text{ cm}\\)",
+            "length \\(12\\text{ cm}\\), breadth \\(5\\text{ cm}\\)",
+            "length \\(11\\text{ cm}\\), breadth \\(6\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Let the breadth be \\(x\\) cm, so the length is \\((x + 5)\\) cm. Solve \\(x(x + 5) = 84\\) and reject the negative solution.",
+          "keyPoints": [
+            {
+              "text": "5 cm greater than the breadth",
+              "note": "Let breadth \\(= x\\) and length \\(= x + 5\\)."
+            },
+            {
+              "text": "area of the rectangle is \\(84\\text{ cm}^2\\)",
+              "note": "Form the quadratic \\(x(x + 5) = 84\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the area equation with breadth \\(x\\) and length \\(x + 5\\).",
+              "work": "\\(x(x + 5) = 84 \\implies x^2 + 5x - 84 = 0\\)"
+            },
+            {
+              "explain": "Factorise the quadratic (\\(12 \\times (-7) = -84\\) and \\(12 - 7 = 5\\)).",
+              "work": "\\((x + 12)(x - 7) = 0 \\implies x = -12 \\text{ or } x = 7\\)"
+            },
+            {
+              "explain": "Since length must be positive, \\(x = 7\\text{ cm}\\), so length \\(= 7 + 5 = 12\\text{ cm}\\).",
+              "work": "\\(\\text{Breadth} = 7\\text{ cm},\\qquad \\text{Length} = 12\\text{ cm}\\)"
+            }
+          ]
+        },
+        {
+          "id": "scots2016-y10-pb-q4cii",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The length of a rectangle is 5 cm greater than the breadth, and its area is \\(84\\text{ cm}^2\\) (giving dimensions \\(12\\text{ cm} \\times 7\\text{ cm}\\)). Find the perimeter of the rectangle.",
+          "options": [
+            "\\(38\\text{ cm}\\)",
+            "\\(19\\text{ cm}\\)",
+            "\\(42\\text{ cm}\\)",
+            "\\(34\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(P = 2(\\text{length} + \\text{breadth})\\).",
+          "keyPoints": [
+            {
+              "text": "perimeter of the rectangle",
+              "note": "Perimeter \\(P = 2(l + b)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute length \\(12\\text{ cm}\\) and breadth \\(7\\text{ cm}\\) into \\(P = 2(l + b)\\).",
+              "work": "\\(P = 2(12 + 7) = 2 \\times 19 = 38\\text{ cm}\\)"
+            }
+          ]
+        },
+        {
+          "id": "sbh2004-y10-se-b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "A painting is 18 cm by 12 cm. It is to be surrounded by a border of uniform width whose area is equal to that of the painting. Find the width of the border.",
+          "options": [
+            "\\(3\\text{ cm}\\)",
+            "\\(6\\text{ cm}\\)",
+            "\\(4\\text{ cm}\\)",
+            "\\(2\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Let the border width be \\(w\\) cm. The outer rectangle has dimensions \\((18 + 2w) \\times (12 + 2w)\\) and its total area is TWICE the painting’s area (\\(2 \\times 216 = 432\\text{ cm}^2\\)).",
+          "keyPoints": [
+            {
+              "text": "border of uniform width",
+              "note": "A border of width \\(w\\) on all four sides adds \\(2w\\) to both length and width."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the total area (painting + border) equal to twice the painting’s area.",
+              "work": "\\((18 + 2w)(12 + 2w) = 2 \\times (18 \\times 12) = 432\\)"
+            },
+            {
+              "explain": "Expand and simplify the quadratic equation.",
+              "work": "\\(216 + 60w + 4w^2 = 432 \\implies 4w^2 + 60w - 216 = 0 \\implies w^2 + 15w - 54 = 0\\)"
+            },
+            {
+              "explain": "Factorise and take the positive root.",
+              "work": "\\((w + 18)(w - 3) = 0 \\implies w = 3\\text{ cm (since } w > 0\\text{)}\\)"
+            }
+          ]
+        },
+        {
+          "id": "sbh2004-y10-se-c",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "Solve \\(\\dfrac{k + 10}{k - 5} - \\dfrac{10}{k} = \\dfrac{11}{6}\\)",
+          "options": [
+            "\\(k = 15\\) or \\(k = -4\\)",
+            "\\(k = -15\\) or \\(k = 4\\)",
+            "\\(k = 12\\) or \\(k = -5\\)",
+            "\\(k = 10\\) or \\(k = -6\\)"
+          ],
+          "answer": 0,
+          "hint": "Combine the left-hand fractions over \\(k(k - 5)\\), cross-multiply with \\(\\dfrac{11}{6}\\), simplify to a quadratic, and factorise.",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{k + 10}{k - 5} - \\dfrac{10}{k} = \\dfrac{11}{6}\\)",
+              "note": "Combine over \\(k(k - 5)\\) first: notice the \\(10k\\) terms cancel!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Combine the two fractions on the left-hand side.",
+              "work": "\\(\\dfrac{k(k + 10) - 10(k - 5)}{k(k - 5)} = \\dfrac{k^2 + 10k - 10k + 50}{k^2 - 5k} = \\dfrac{k^2 + 50}{k^2 - 5k}\\)"
+            },
+            {
+              "explain": "Equate to \\(\\dfrac{11}{6}\\) and cross-multiply.",
+              "work": "\\(6(k^2 + 50) = 11(k^2 - 5k) \\implies 6k^2 + 300 = 11k^2 - 55k\\)"
+            },
+            {
+              "explain": "Rearrange, divide by \\(5\\), and factorise.",
+              "work": "\\(5k^2 - 55k - 300 = 0 \\implies k^2 - 11k - 60 = 0 \\implies (k - 15)(k + 4) = 0\\)"
+            },
+            {
+              "explain": "State both valid solutions (neither makes a denominator zero).",
+              "work": "\\(k = 15 \\quad \\text{or} \\quad k = -4\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-d2a",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 7,
+          "stem": "A gift box is made from a rectangular piece of cardboard that is three times as long as it is wide. From each corner of the cardboard, 5 cm squares are cut and the ends are then folded up to make the box. Letting the original width be \\(x\\text{ cm}\\), show the volume of the box is given by the formula \\(V = 15x^2 - 200x + 500\\).",
+          "answer": "Original cardboard is \\(x\\) by \\(3x\\). Cutting \\(5\\text{ cm}\\) squares from each corner gives box height \\(5\\), width \\(x - 10\\), and length \\(3x - 10\\). Thus \\(V = 5(3x - 10)(x - 10) = 5(3x^2 - 40x + 100) = 15x^2 - 200x + 500\\).",
+          "hint": "Cutting a \\(5\\text{ cm}\\) square from BOTH ends reduces each dimension by \\(2 \\times 5 = 10\\text{ cm}\\), and the height is \\(5\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(V = 15x^2 - 200x + 500\\)",
+              "note": "Multiply height \\(5\\) by \\((3x - 10)(x - 10)\\) and expand."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the three dimensions of the folded box in terms of \\(x\\).",
+              "work": "\\(\\text{Height} = 5,\\quad \\text{Width} = x - 10,\\quad \\text{Length} = 3x - 10\\)"
+            },
+            {
+              "explain": "Multiply the three dimensions and expand.",
+              "work": "\\(V = 5(3x - 10)(x - 10) = 5(3x^2 - 40x + 100) = 15x^2 - 200x + 500\\)"
+            }
+          ]
         }
       ]
     },
@@ -4172,6 +5492,469 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "ebhs06-y10-t4-q06a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\((x - 7)^2 = 8\\) for \\(x\\) (leave your answer in simplest surd form).",
+          "options": [
+            "\\(x = 7 \\pm 4\\sqrt{2}\\)",
+            "\\(x = 7 \\pm 2\\sqrt{2}\\)",
+            "\\(x = -7 \\pm 2\\sqrt{2}\\)",
+            "\\(x = 7 + 2\\sqrt{2}\\) only"
+          ],
+          "answer": 1,
+          "hint": "Take the positive and negative square roots of both sides first, simplify root 8 = 2 root 2, then add 7.",
+          "keyPoints": [
+            {
+              "text": "\\((x - 7)^2 = 8\\)",
+              "note": "Remember both plus and minus roots, and simplify \\(\\sqrt{8} = 2\\sqrt{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Take the positive and negative square roots of both sides.",
+              "work": "x - 7 = \\pm\\sqrt{8}"
+            },
+            {
+              "explain": "Simplify the surd root 8 = root(4 × 2) = 2 root 2.",
+              "work": "\\sqrt{8} = \\sqrt{4 \\times 2} = 2\\sqrt{2}"
+            },
+            {
+              "explain": "Add 7 to both sides to isolate x.",
+              "work": "x = 7 \\pm 2\\sqrt{2}"
+            },
+            {
+              "explain": "State the exact solutions in simplest surd form.",
+              "work": "x = 7 \\pm 2\\sqrt{2}"
+            }
+          ]
+        },
+        {
+          "id": "fortst2020-y10-t2-sa-q3b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(2g^2 - 3g - 4 = 0\\) by completing the square. Leave your answer in exact form.",
+          "options": [
+            "\\(g = \\dfrac{-3 \\pm \\sqrt{41}}{4}\\)",
+            "\\(g = \\dfrac{3 \\pm \\sqrt{23}}{4}\\)",
+            "\\(g = \\dfrac{3 \\pm \\sqrt{41}}{4}\\)",
+            "\\(g = \\dfrac{3 \\pm \\sqrt{41}}{2}\\)"
+          ],
+          "answer": 2,
+          "hint": "Divide every term by \\(2\\) first to make the equation monic, then add \\(\\left(\\dfrac{3}{4}\\right)^2 = \\dfrac{9}{16}\\) to both sides.",
+          "keyPoints": [
+            {
+              "text": "completing the square",
+              "note": "Divide by \\(2\\) first so the coefficient of \\(g^2\\) is \\(1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide the entire equation by \\(2\\) and move the constant term to the right-hand side.",
+              "work": "\\(g^2 - \\dfrac{3}{2}g = 2\\)"
+            },
+            {
+              "explain": "Halve the coefficient of \\(g\\) to get \\(-\\dfrac{3}{4}\\), square it to get \\(\\dfrac{9}{16}\\), and add to both sides.",
+              "work": "\\(g^2 - \\dfrac{3}{2}g + \\dfrac{9}{16} = 2 + \\dfrac{9}{16} = \\dfrac{41}{16}\\)"
+            },
+            {
+              "explain": "Write the left-hand side as a perfect square and take square roots of both sides.",
+              "work": "\\(\\left(g - \\dfrac{3}{4}\\right)^2 = \\dfrac{41}{16} \\Rightarrow g - \\dfrac{3}{4} = \\pm\\dfrac{\\sqrt{41}}{4}\\)"
+            },
+            {
+              "explain": "Add \\(\\dfrac{3}{4}\\) to both sides to isolate \\(g\\).",
+              "work": "\\(g = \\dfrac{3 \\pm \\sqrt{41}}{4}\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q24b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(x^2 + 7x - 3 = 0\\) by the method of completing the square.",
+          "options": [
+            "\\(x = \\dfrac{7 \\pm \\sqrt{61}}{2}\\)",
+            "\\(x = \\dfrac{-7 \\pm \\sqrt{37}}{2}\\)",
+            "\\(x = \\dfrac{-7 \\pm \\sqrt{61}}{2}\\)",
+            "\\(x = \\dfrac{-7 \\pm \\sqrt{61}}{4}\\)"
+          ],
+          "answer": 2,
+          "hint": "Move \\(-3\\) to the right-hand side, then add \\(\\left(\\dfrac{7}{2}\\right)^2 = \\dfrac{49}{4}\\) to both sides.",
+          "keyPoints": [
+            {
+              "text": "completing the square",
+              "note": "Add \\(\\dfrac{49}{4}\\) to both sides to form \\(\\left(x + \\dfrac{7}{2}\\right)^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Move the constant term \\(-3\\) to the right-hand side.",
+              "work": "\\(x^2 + 7x = 3\\)"
+            },
+            {
+              "explain": "Halve \\(7\\) to get \\(\\dfrac{7}{2}\\), square it to get \\(\\dfrac{49}{4}\\), and add to both sides.",
+              "work": "\\(x^2 + 7x + \\dfrac{49}{4} = 3 + \\dfrac{49}{4} = \\dfrac{61}{4}\\)"
+            },
+            {
+              "explain": "Factorise the left-hand side as a perfect square and take square roots.",
+              "work": "\\(\\left(x + \\dfrac{7}{2}\\right)^2 = \\dfrac{61}{4} \\Rightarrow x + \\dfrac{7}{2} = \\pm\\dfrac{\\sqrt{61}}{2}\\)"
+            },
+            {
+              "explain": "Subtract \\(\\dfrac{7}{2}\\) from both sides.",
+              "work": "\\(x = \\dfrac{-7 \\pm \\sqrt{61}}{2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q19",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Which of the following represents the solution to the equation \\((x + 5)^2 = 3\\)?",
+          "options": [
+            "\\(x = 5 + \\sqrt{3}\\)",
+            "\\(x = -5 \\pm 3\\)",
+            "\\(x = -5 \\pm \\sqrt{3}\\)",
+            "\\(x = 5 \\pm \\sqrt{3}\\)"
+          ],
+          "answer": 2,
+          "hint": "Take the positive and negative square root of both sides first, then subtract \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "\\((x + 5)^2 = 3\\)",
+              "note": "Remember the \\(\\pm\\) sign when taking the square root of \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Take the square root of both sides, including both positive and negative roots.",
+              "work": "\\(x + 5 = \\pm\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Subtract \\(5\\) from both sides to isolate \\(x\\).",
+              "work": "\\(x = -5 \\pm \\sqrt{3}\\)"
+            },
+            {
+              "explain": "State the exact solutions.",
+              "work": "\\(x = -5 \\pm \\sqrt{3}\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q54",
+          "type": "review",
+          "manual": true,
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "Mary factorised the quadratic equation \\(x^2 - 4x - 7 = 0\\) by completing the square, but there are at least two mistakes in her solution: Line 1: \\(x^2 - 4x - 7 = 0\\); Line 2: \\(x^2 - 4x = 7\\); Line 3: \\(x^2 - 4x + 4 = 7 + 4\\); Line 4: \\((x - 4)^2 = 11\\); Line 5: \\(x - 4 = \\sqrt{11}\\); Line 6: \\(x = -4 + \\sqrt{11}\\). Identify the lines with mistakes, then write the correct solution.",
+          "answer": "Mistakes occur on Line 4 (\\(x^2 - 4x + 4 = (x - 2)^2\\), not \\((x - 4)^2\\)), Line 5 (missing \\(\\pm\\) when taking the square root), and Line 6 (adding \\(2\\), not subtracting \\(4\\)). Correct solution: \\(x^2 - 4x + 4 = 11 \\implies (x - 2)^2 = 11 \\implies x - 2 = \\pm\\sqrt{11} \\implies x = 2 \\pm \\sqrt{11}\\).",
+          "hint": "Check each line from Line 4 onwards: how does \\(x^2 - 4x + 4\\) factorise, what symbol is needed when taking a square root, and what happens when moving \\(-2\\) to the right-hand side?",
+          "keyPoints": [
+            {
+              "text": "completing the square",
+              "note": "Check Line 4 (\\((x - 2)^2\\)), Line 5 (\\(\\pm\\sqrt{11}\\)), and Line 6 (\\(x = 2 \\pm \\sqrt{11}\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Verify Lines 1–3: moving \\(-7\\) to the right and adding \\(\\left(\\dfrac{-4}{2}\\right)^2 = 4\\) to both sides is correct.",
+              "work": "\\(x^2 - 4x + 4 = 7 + 4 = 11\\)"
+            },
+            {
+              "explain": "Spot Mistake 1 (Line 4): \\(x^2 - 4x + 4\\) factorises to \\((x - 2)^2\\), NOT \\((x - 4)^2\\).",
+              "work": "\\((x - 2)^2 = 11\\)"
+            },
+            {
+              "explain": "Spot Mistake 2 (Line 5): taking the square root requires BOTH positive and negative roots (\\(\\pm\\)).",
+              "work": "\\(x - 2 = \\pm\\sqrt{11}\\)"
+            },
+            {
+              "explain": "Spot Mistake 3 (Line 6): add \\(2\\) to both sides (Mary subtracted \\(4\\) instead of adding).",
+              "work": "\\(x = 2 \\pm \\sqrt{11}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q3b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Make \\(x\\) the subject of the formula \\(y = x^2 + 7x + 12\\).",
+          "options": [
+            "\\(x = \\dfrac{-7 \\pm \\sqrt{4y + 1}}{2}\\)",
+            "\\(x = \\dfrac{7 \\pm \\sqrt{4y + 1}}{2}\\)",
+            "\\(x = \\dfrac{-7 \\pm \\sqrt{4y - 1}}{2}\\)",
+            "\\(x = -\\dfrac{7}{2} \\pm \\sqrt{y + 12}\\)"
+          ],
+          "answer": 0,
+          "hint": "Complete the square on \\(x^2 + 7x + 12\\) (or rearrange to \\(x^2 + 7x + (12 - y) = 0\\) and apply the quadratic formula).",
+          "keyPoints": [
+            {
+              "text": "\\(y = x^2 + 7x + 12\\)",
+              "note": "Use the quadratic formula on \\(x^2 + 7x + (12 - y) = 0\\) with \\(a = 1, b = 7, c = 12 - y\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rearrange into standard quadratic form in \\(x\\).",
+              "work": "\\(x^2 + 7x + (12 - y) = 0\\)"
+            },
+            {
+              "explain": "Apply the quadratic formula with \\(a = 1, b = 7, c = 12 - y\\).",
+              "work": "\\(x = \\dfrac{-7 \\pm \\sqrt{7^2 - 4(1)(12 - y)}}{2(1)}\\)"
+            },
+            {
+              "explain": "Simplify the discriminant: \\(49 - 48 + 4y = 4y + 1\\).",
+              "work": "\\(x = \\dfrac{-7 \\pm \\sqrt{4y + 1}}{2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "nbcs2019-y10-q10",
+          "type": "mc",
+          "stem": "The equation of the parabola \\(y = x^2 - 8x + 18\\) may be written in the form:",
+          "options": [
+            "\\(y = (x - 4)^2 + 34\\)",
+            "\\(y = (x + 4)^2 + 2\\)",
+            "\\(y = (x - 4)^2 + 2\\)",
+            "\\(y = (x - 4)^2 + 4\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "To complete the square on \\(x^2 - 8x + 18\\), take half the coefficient of \\(x\\) and square it: \\(\\left(\\dfrac{-8}{2}\\right)^2 = (-4)^2 = 16\\).",
+              "work": "\\(y = (x^2 - 8x + 16) - 16 + 18\\)"
+            },
+            {
+              "explain": "Factorise the perfect square trinomial \\(x^2 - 8x + 16 = (x - 4)^2\\) and combine the constants \\(-16 + 18\\).",
+              "work": "\\(y = (x - 4)^2 + 2\\)"
+            }
+          ],
+          "hint": "Complete the square by adding and subtracting \\(\\left(\\dfrac{-8}{2}\\right)^2 = 16\\).",
+          "keyPoints": [
+            {
+              "text": "\\(y = x^2 - 8x + 18\\)",
+              "note": "Complete the square using \\((x - 4)^2 - 16 + 18\\); remember to subtract \\(16\\), not add it."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "scots2016-y10-pa-q12",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The term that needs to be added to make \\(x^2 - 6x\\) a perfect square is:",
+          "options": [
+            "\\(-9\\)",
+            "\\(9\\)",
+            "\\(3\\)",
+            "\\(-3\\)"
+          ],
+          "answer": 1,
+          "hint": "Take half the coefficient of \\(x\\) and square it: \\(\\left(\\dfrac{-6}{2}\\right)^2\\).",
+          "keyPoints": [
+            {
+              "text": "perfect square",
+              "note": "To complete the square for \\(x^2 + bx\\), add \\(\\left(\\dfrac{b}{2}\\right)^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Halve the coefficient of \\(x\\) (which is \\(-6\\)) and square the result.",
+              "work": "\\(\\left(\\dfrac{-6}{2}\\right)^2 = (-3)^2 = 9\\)"
+            },
+            {
+              "explain": "Verify the resulting perfect square.",
+              "work": "\\(x^2 - 6x + 9 = (x - 3)^2\\)"
+            }
+          ]
+        },
+        {
+          "id": "sbh2004-y10-sd-g",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Use the Completing the Square technique to solve \\(x^2 + 6x + 2 = 0\\). Leave your answers as surds in simplest form.",
+          "options": [
+            "\\(x = -3 \\pm \\sqrt{7}\\)",
+            "\\(x = 3 \\pm \\sqrt{7}\\)",
+            "\\(x = -3 \\pm \\sqrt{11}\\)",
+            "\\(x = -6 \\pm \\sqrt{7}\\)"
+          ],
+          "answer": 0,
+          "hint": "Move \\(2\\) to the right-hand side, add \\(3^2 = 9\\) to both sides, factorise \\((x + 3)^2 = 7\\), and take square roots.",
+          "keyPoints": [
+            {
+              "text": "Completing the Square",
+              "note": "Add \\(\\left(\\dfrac{6}{2}\\right)^2 = 9\\) to both sides of \\(x^2 + 6x = -2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Move \\(2\\) to the right-hand side and add \\(3^2 = 9\\) to both sides.",
+              "work": "\\(x^2 + 6x + 9 = -2 + 9 \\implies (x + 3)^2 = 7\\)"
+            },
+            {
+              "explain": "Take square roots and solve for \\(x\\).",
+              "work": "\\(x + 3 = \\pm\\sqrt{7} \\implies x = -3 \\pm \\sqrt{7}\\)"
+            }
+          ]
+        },
+        {
+          "id": "ebhs2007-y10-s2q1",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Solve: \\(x^2 + 4x - 6 = 0\\). Leave the answers in surd form.",
+          "options": [
+            "\\(x = -2 \\pm \\sqrt{10}\\)",
+            "\\(x = 2 \\pm \\sqrt{10}\\)",
+            "\\(x = -2 \\pm \\sqrt{2}\\)",
+            "\\(x = -4 \\pm \\sqrt{10}\\)"
+          ],
+          "answer": 0,
+          "hint": "Complete the square by adding \\((\\frac{4}{2})^2 = 4\\) to both sides of \\(x^2 + 4x = 6\\), or use the quadratic formula.",
+          "keyPoints": [
+            {
+              "text": "Leave the answers in surd form",
+              "note": "Complete the square: \\((x + 2)^2 = 10\\), then take \\(\\pm\\sqrt{10}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Move the constant term to the right-hand side.",
+              "work": "\\(x^2 + 4x = 6\\)"
+            },
+            {
+              "explain": "Add \\(\\left(\\dfrac{4}{2}\\right)^2 = 4\\) to both sides to complete the square.",
+              "work": "\\(x^2 + 4x + 4 = 6 + 4 \\implies (x + 2)^2 = 10\\)"
+            },
+            {
+              "explain": "Take the square root of both sides and subtract \\(2\\).",
+              "work": "\\(x + 2 = \\pm\\sqrt{10} \\implies x = -2 \\pm \\sqrt{10}\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-a4",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Solve the equation \\(x^2 - 6x + 3 = 0\\) by completing the square. Leave your answer in surd form.",
+          "options": [
+            "\\(x = 3 \\pm \\sqrt{6}\\)",
+            "\\(x = -3 \\pm \\sqrt{6}\\)",
+            "\\(x = 3 \\pm \\sqrt{12}\\)",
+            "\\(x = 6 \\pm \\sqrt{6}\\)"
+          ],
+          "answer": 0,
+          "hint": "Move \\(+3\\) to the right-hand side, then add \\((-6 \\div 2)^2 = 9\\) to both sides.",
+          "keyPoints": [
+            {
+              "text": "by completing the square",
+              "note": "Add \\((-3)^2 = 9\\) to both sides of \\(x^2 - 6x = -3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(3\\) from both sides.",
+              "work": "\\(x^2 - 6x = -3\\)"
+            },
+            {
+              "explain": "Add \\(\\left(\\dfrac{-6}{2}\\right)^2 = 9\\) to both sides and write the left side as a perfect square.",
+              "work": "\\(x^2 - 6x + 9 = -3 + 9 \\implies (x - 3)^2 = 6\\)"
+            },
+            {
+              "explain": "Take \\(\\pm\\sqrt{6}\\) and add \\(3\\).",
+              "work": "\\(x - 3 = \\pm\\sqrt{6} \\implies x = 3 \\pm \\sqrt{6}\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "If \\(16m^2 - 24m + P = (4m + Q)^2\\), then:",
+          "options": [
+            "\\(P = 9\\text{ and }Q = 3\\)",
+            "\\(P = 9\\text{ and }Q = -3\\)",
+            "\\(P = -9\\text{ and }Q = 3\\)",
+            "\\(P = -9\\text{ and }Q = -3\\)"
+          ],
+          "answer": 1,
+          "hint": "Expand \\((4m + Q)^2 = 16m^2 + 8Qm + Q^2\\) and equate the coefficients of \\(m\\) and the constant term.",
+          "keyPoints": [
+            {
+              "text": "\\(16m^2 - 24m + P = (4m + Q)^2\\)",
+              "note": "Match \\(8Q = -24\\) first, then find \\(P = Q^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the right-hand side.",
+              "work": "\\((4m + Q)^2 = 16m^2 + 8Qm + Q^2\\)"
+            },
+            {
+              "explain": "Equate coefficients of \\(m\\) and constants.",
+              "work": "\\(8Q = -24 \\implies Q = -3; \\qquad P = Q^2 = (-3)^2 = 9\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b3q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Solve by completing the square: \\(x^2 - 6x - 10 = 0\\).",
+          "options": [
+            "\\(x = 3 \\pm \\sqrt{19}\\)",
+            "\\(x = -3 \\pm \\sqrt{19}\\)",
+            "\\(x = 3 \\pm \\sqrt{10}\\)",
+            "\\(x = 6 \\pm \\sqrt{19}\\)"
+          ],
+          "answer": 0,
+          "hint": "Move \\(-10\\) to the right-hand side, then add \\((-6 \\div 2)^2 = 9\\) to both sides.",
+          "keyPoints": [
+            {
+              "text": "by completing the square",
+              "note": "\\(x^2 - 6x + 9 = 10 + 9 \\implies (x - 3)^2 = 19\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Move \\(-10\\) to the right-hand side and add \\(3^2 = 9\\) to both sides.",
+              "work": "\\(x^2 - 6x + 9 = 10 + 9 \\implies (x - 3)^2 = 19\\)"
+            },
+            {
+              "explain": "Take \\(\\pm\\sqrt{19}\\) and add 3.",
+              "work": "\\(x = 3 \\pm \\sqrt{19}\\)"
+            }
+          ]
         }
       ]
     },
@@ -4662,6 +6445,704 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "ebhs06-y10-t4-q06d",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(3x^2 - 7x - 8 = 0\\) for \\(x\\) (leave your answer in surd form).",
+          "options": [
+            "\\(x = \\frac{7 \\pm \\sqrt{145}}{6}\\)",
+            "\\(x = \\frac{-7 \\pm \\sqrt{145}}{6}\\)",
+            "\\(x = \\frac{7 \\pm \\sqrt{47}}{6}\\)",
+            "\\(x = \\frac{7 \\pm \\sqrt{145}}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the quadratic formula with a = 3, b = -7, and c = -8.",
+          "keyPoints": [
+            {
+              "text": "\\(3x^2 - 7x - 8 = 0\\)",
+              "note": "Discriminant = (-7) squared - 4(3)(-8) = 49 + 96 = 145."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the quadratic coefficients: a = 3, b = -7, and c = -8.",
+              "work": "a = 3, \\quad b = -7, \\quad c = -8"
+            },
+            {
+              "explain": "Substitute into the quadratic formula x = (-b ± sqrt(b squared - 4ac)) / (2a).",
+              "work": "x = \\frac{-(-7) \\pm \\sqrt{(-7)^2 - 4(3)(-8)}}{2(3)}"
+            },
+            {
+              "explain": "Evaluate the discriminant: 49 + 96 = 145.",
+              "work": "x = \\frac{7 \\pm \\sqrt{49 + 96}}{6}"
+            },
+            {
+              "explain": "Simplify to the final exact surd form.",
+              "work": "x = \\frac{7 \\pm \\sqrt{145}}{6}"
+            }
+          ]
+        },
+        {
+          "id": "fortst2020-y10-t2-sa-q3a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(2x^2 + 8x + 5 = 0\\) by using the quadratic formula. Give your answer correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(x = 0.78\\) or \\(x = 3.22\\)",
+            "\\(x = -0.78\\) or \\(x = -3.22\\)",
+            "\\(x = -0.55\\) or \\(x = -3.45\\)",
+            "\\(x = -1.55\\) or \\(x = -6.45\\)"
+          ],
+          "answer": 1,
+          "hint": "Substitute \\(a = 2\\), \\(b = 8\\), and \\(c = 5\\) into \\(x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\\).",
+          "keyPoints": [
+            {
+              "text": "quadratic formula",
+              "note": "Here \\(a = 2\\), \\(b = 8\\), and \\(c = 5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the coefficients \\(a = 2\\), \\(b = 8\\), and \\(c = 5\\).",
+              "work": "\\(a = 2, \\quad b = 8, \\quad c = 5\\)"
+            },
+            {
+              "explain": "Substitute into the quadratic formula.",
+              "work": "\\(x = \\dfrac{-8 \\pm \\sqrt{8^2 - 4(2)(5)}}{2(2)}\\)"
+            },
+            {
+              "explain": "Evaluate the discriminant \\(64 - 40 = 24\\).",
+              "work": "\\(x = \\dfrac{-8 \\pm \\sqrt{24}}{4}\\)"
+            },
+            {
+              "explain": "Compute both decimal values and round to \\(2\\) decimal places.",
+              "work": "\\(x \\approx -0.78 \\text{ or } x \\approx -3.22\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2020-y10-t2-sa-q5",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Find the exact values of \\(k\\) for which the equation \\(x^2 - 3kx + (4 - 2k) = 0\\) has one real solution.",
+          "options": [
+            "\\(k = \\dfrac{-4 \\pm 4\\sqrt{10}}{9}\\)",
+            "\\(k = \\dfrac{4 \\pm 4\\sqrt{10}}{9}\\)",
+            "\\(k = \\dfrac{-8 \\pm 4\\sqrt{10}}{9}\\)",
+            "\\(k = \\dfrac{-4 \\pm 2\\sqrt{10}}{9}\\)"
+          ],
+          "answer": 0,
+          "hint": "A quadratic equation has exactly one real solution when its discriminant equals zero (\\(\\Delta = b^2 - 4ac = 0\\)).",
+          "keyPoints": [
+            {
+              "text": "one real solution",
+              "note": "Set the discriminant \\(b^2 - 4ac = 0\\) with \\(a = 1\\), \\(b = -3k\\), \\(c = 4 - 2k\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set the discriminant \\(\\Delta = b^2 - 4ac\\) equal to zero.",
+              "work": "\\((-3k)^2 - 4(1)(4 - 2k) = 0\\)"
+            },
+            {
+              "explain": "Expand and rearrange into a quadratic equation in \\(k\\).",
+              "work": "\\(9k^2 + 8k - 16 = 0\\)"
+            },
+            {
+              "explain": "Apply the quadratic formula to solve for \\(k\\).",
+              "work": "\\(k = \\dfrac{-8 \\pm \\sqrt{8^2 - 4(9)(-16)}}{2(9)} = \\dfrac{-8 \\pm \\sqrt{640}}{18}\\)"
+            },
+            {
+              "explain": "Simplify \\(\\sqrt{640} = 8\\sqrt{10}\\) and divide numerator and denominator by \\(2\\).",
+              "work": "\\(k = \\dfrac{-8 \\pm 8\\sqrt{10}}{18} = \\dfrac{-4 \\pm 4\\sqrt{10}}{9}\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(3x^2 - 5x - 1 = 0\\).",
+          "options": [
+            "\\(x = \\dfrac{-5 \\pm \\sqrt{13}}{6}\\)",
+            "\\(x = \\dfrac{5 \\pm \\sqrt{37}}{6}\\)",
+            "\\(x = \\dfrac{-5 \\pm \\sqrt{37}}{6}\\)",
+            "\\(x = \\dfrac{5 \\pm \\sqrt{13}}{6}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the quadratic formula with \\(a = 3\\), \\(b = -5\\), and \\(c = -1\\).",
+          "keyPoints": [
+            {
+              "text": "\\(3x^2 - 5x - 1 = 0\\)",
+              "note": "Watch the signs: \\(-b = +5\\) and \\(-4ac = +12\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify \\(a = 3\\), \\(b = -5\\), and \\(c = -1\\).",
+              "work": "\\(a = 3, \\quad b = -5, \\quad c = -1\\)"
+            },
+            {
+              "explain": "Substitute into the quadratic formula.",
+              "work": "\\(x = \\dfrac{-(-5) \\pm \\sqrt{(-5)^2 - 4(3)(-1)}}{2(3)}\\)"
+            },
+            {
+              "explain": "Evaluate the discriminant \\(25 + 12 = 37\\).",
+              "work": "\\(x = \\dfrac{5 \\pm \\sqrt{25 + 12}}{6}\\)"
+            },
+            {
+              "explain": "Write the final exact solutions.",
+              "work": "\\(x = \\dfrac{5 \\pm \\sqrt{37}}{6}\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q24c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Use the quadratic formula to solve \\(15x^2 + 3x - 9 = 0\\) correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(x = -0.68\\) or \\(x = 0.88\\)",
+            "\\(x = 0.78\\) or \\(x = -0.98\\)",
+            "\\(x = 0.61\\) or \\(x = -0.81\\)",
+            "\\(x = 0.68\\) or \\(x = -0.88\\)"
+          ],
+          "answer": 3,
+          "hint": "Divide by \\(3\\) first to simplify to \\(5x^2 + x - 3 = 0\\), then apply the quadratic formula.",
+          "keyPoints": [
+            {
+              "text": "\\(15x^2 + 3x - 9 = 0\\)",
+              "note": "Dividing by \\(3\\) gives smaller coefficients \\(a = 5, b = 1, c = -3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide every term by the common factor \\(3\\).",
+              "work": "\\(5x^2 + x - 3 = 0\\)"
+            },
+            {
+              "explain": "Substitute \\(a = 5\\), \\(b = 1\\), and \\(c = -3\\) into the quadratic formula.",
+              "work": "\\(x = \\dfrac{-1 \\pm \\sqrt{1^2 - 4(5)(-3)}}{2(5)}\\)"
+            },
+            {
+              "explain": "Simplify the discriminant \\(1 + 60 = 61\\).",
+              "work": "\\(x = \\dfrac{-1 \\pm \\sqrt{61}}{10}\\)"
+            },
+            {
+              "explain": "Compute both decimal solutions to \\(2\\) decimal places.",
+              "work": "\\(x \\approx 0.68 \\text{ or } x \\approx -0.88\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q20",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The quadratic formula gives the solutions to equations of the form \\(ax^2 + bx + c = 0\\). In order to solve \\(3 - x + 2x^2 = 0\\) using the quadratic formula, which of the following represent the respective values for \\(a, b\\) and \\(c\\)?",
+          "options": [
+            "\\(3, \\; -1\\) and \\(2\\)",
+            "\\(2, \\; 1\\) and \\(3\\)",
+            "\\(2, \\; -x\\) and \\(3\\)",
+            "\\(2, \\; -1\\) and \\(3\\)"
+          ],
+          "answer": 3,
+          "hint": "Reorder the terms in descending powers of \\(x\\) first: \\(ax^2 + bx + c = 0\\).",
+          "keyPoints": [
+            {
+              "text": "\\(3 - x + 2x^2 = 0\\)",
+              "note": "\\(a\\) is always the coefficient of \\(x^2\\), \\(b\\) of \\(x\\), and \\(c\\) is the constant."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the equation in standard descending order \\(ax^2 + bx + c = 0\\).",
+              "work": "\\(2x^2 - x + 3 = 0\\)"
+            },
+            {
+              "explain": "Match the coefficients term by term: \\(2x^2 + (-1)x + 3 = 0\\).",
+              "work": "\\(a = 2, \\quad b = -1, \\quad c = 3\\)"
+            },
+            {
+              "explain": "State the values of \\(a, b\\) and \\(c\\) in order.",
+              "work": "\\(2, \\; -1, \\; 3\\)"
+            }
+          ]
+        },
+        {
+          "id": "nbcs2019-y10-q56",
+          "type": "mc",
+          "stem": "Find the discriminant of the quadratic \\(y = x^2 - 4x + 1\\).",
+          "options": [
+            "\\(20\\)",
+            "\\(-20\\)",
+            "\\(12\\)",
+            "\\(\\sqrt{12}\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Identify the coefficients \\(a\\), \\(b\\), and \\(c\\) in \\(y = ax^2 + bx + c\\).",
+              "work": "\\(a = 1,\\quad b = -4,\\quad c = 1\\)"
+            },
+            {
+              "explain": "Substitute \\(a\\), \\(b\\), and \\(c\\) into the discriminant formula \\(\\Delta = b^2 - 4ac\\).",
+              "work": "\\(\\Delta = (-4)^2 - 4(1)(1) = 16 - 4 = 12\\)"
+            }
+          ],
+          "hint": "Use the discriminant formula \\(\\Delta = b^2 - 4ac\\) with \\(a = 1\\), \\(b = -4\\), and \\(c = 1\\).",
+          "keyPoints": [
+            {
+              "text": "discriminant",
+              "note": "\\(\\Delta = b^2 - 4ac\\) (without the square root sign); bracket \\((-4)^2 = +16\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q57",
+          "type": "mc",
+          "stem": "From observation of the equation of the quadratic \\(y = x^2 - 4x + 1\\) and its discriminant (\\(\\Delta = 12\\)), determine whether each of the following four statements is True or False (in order):\n\n1. The roots are equal\n2. The function is concave up\n3. The function cuts the \\(y\\)-axis at \\(-1\\)\n4. The function cuts the \\(x\\)-axis at integers",
+          "options": [
+            "False, True, True, False",
+            "True, True, False, False",
+            "False, True, False, True",
+            "False, True, False, False"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Check Statement 1 (\"The roots are equal\"): Equal roots occur only when \\(\\Delta = 0\\). Here \\(\\Delta = (-4)^2 - 4(1)(1) = 12 > 0\\), so there are two distinct real roots.",
+              "work": "\\(\\Delta = 12 \\neq 0 \\implies \\text{Statement 1 is False.}\\)"
+            },
+            {
+              "explain": "Check Statement 2 (\"The function is concave up\"): The leading coefficient is \\(a = 1 > 0\\), so the parabola opens upwards.",
+              "work": "\\(a = 1 > 0 \\implies \\text{Statement 2 is True.}\\)"
+            },
+            {
+              "explain": "Check Statement 3 (\"The function cuts the \\(y\\)-axis at \\(-1\\)\"): Substitute \\(x = 0\\) to find the \\(y\\)-intercept.",
+              "work": "\\(y(0) = 0^2 - 4(0) + 1 = 1 \\neq -1 \\implies \\text{Statement 3 is False.}\\)"
+            },
+            {
+              "explain": "Check Statement 4 (\"The function cuts the \\(x\\)-axis at integers\"): Rational/integer roots require \\(\\Delta\\) to be a perfect square. Since \\(12\\) is not a perfect square, the roots \\(x = 2 \\pm \\sqrt{3}\\) are irrational.",
+              "work": "\\(\\Delta = 12 \\text{ is not a perfect square} \\implies \\text{Statement 4 is False.}\\)\n\n\\(\\text{Order: False, True, False, False}\\)"
+            }
+          ],
+          "hint": "Test each statement using \\(a = 1\\), \\(c = 1\\), and \\(\\Delta = 12\\): equal roots need \\(\\Delta = 0\\), concave up needs \\(a > 0\\), and rational/integer roots need \\(\\Delta\\) to be a perfect square.",
+          "keyPoints": [
+            {
+              "text": "discriminant (\\(\\Delta = 12\\))",
+              "note": "\\(\\Delta > 0\\) and not a perfect square means two distinct irrational roots (neither equal nor integers)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q2aiii",
+          "type": "mc",
+          "stem": "Solve the equation \\(3x^2 - 7x - 8 = 0\\).",
+          "options": [
+            "\\(x = \\dfrac{-7 \\pm \\sqrt{145}}{6}\\)",
+            "\\(x = \\dfrac{7 \\pm \\sqrt{47}}{6}\\)",
+            "\\(x = \\dfrac{7 \\pm \\sqrt{145}}{6}\\)",
+            "\\(x = \\dfrac{7 \\pm \\sqrt{145}}{3}\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Identify the coefficients \\(a = 3\\), \\(b = -7\\), and \\(c = -8\\) and write the quadratic formula.",
+              "work": "\\(x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\\)"
+            },
+            {
+              "explain": "Substitute \\(a = 3\\), \\(b = -7\\), and \\(c = -8\\), paying close attention to the negative signs.",
+              "work": "\\(x = \\dfrac{-(-7) \\pm \\sqrt{(-7)^2 - 4(3)(-8)}}{2(3)}\\)\n\n\\(x = \\dfrac{7 \\pm \\sqrt{49 + 96}}{6} = \\dfrac{7 \\pm \\sqrt{145}}{6}\\)"
+            }
+          ],
+          "hint": "Use the quadratic formula \\(x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\\) with \\(a = 3\\), \\(b = -7\\), and \\(c = -8\\).",
+          "keyPoints": [
+            {
+              "text": "\\(3x^2 - 7x - 8 = 0\\)",
+              "note": "In \\(b^2 - 4ac\\), \\(-4(3)(-8) = +96\\), giving \\(\\Delta = 49 + 96 = 145\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "pymble2021-y10-q25",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Which of the following is an exact solution to the equation \\(x^2 + 2x - 5 = 0\\)?",
+          "options": [
+            "\\(-1 + \\sqrt{24}\\)",
+            "\\(-1 + \\sqrt{6}\\)",
+            "\\(\\dfrac{2 + \\sqrt{-16}}{2}\\)",
+            "\\(\\dfrac{2 + \\sqrt{24}}{2}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the quadratic formula \\(x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\\) with \\(a = 1\\), \\(b = 2\\), \\(c = -5\\) and simplify the surd \\(\\sqrt{24}\\).",
+          "keyPoints": [
+            {
+              "text": "exact solution",
+              "note": "Leave the answer in simplified surd form using the quadratic formula or completing the square."
+            },
+            {
+              "text": "\\(x^2 + 2x - 5 = 0\\)",
+              "note": "Here \\(a = 1\\), \\(b = 2\\), and \\(c = -5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute into the quadratic formula: With \\(a = 1\\), \\(b = 2\\), and \\(c = -5\\):",
+              "work": "\\(x = \\dfrac{-2 \\pm \\sqrt{2^2 - 4(1)(-5)}}{2(1)}\\)"
+            },
+            {
+              "explain": "Simplify the discriminant: Compute \\(2^2 - 4(1)(-5) = 4 + 20 = 24\\).",
+              "work": "\\(x = \\dfrac{-2 \\pm \\sqrt{24}}{2}\\)"
+            },
+            {
+              "explain": "Simplify the surd and divide by 2: Since \\(\\sqrt{24} = \\sqrt{4 \\times 6} = 2\\sqrt{6}\\), divide both terms in the numerator by \\(2\\).",
+              "work": "\\(x = \\dfrac{-2 \\pm 2\\sqrt{6}}{2} = -1 \\pm \\sqrt{6}\\)"
+            },
+            {
+              "explain": "Match the option: One exact solution is \\(-1 + \\sqrt{6}\\), which is option (B).",
+              "work": "\\(x = -1 + \\sqrt{6}\\)"
+            }
+          ]
+        },
+        {
+          "id": "scots2016-y10-pa-q13",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "If \\(ax^2 + bx + c\\) has exactly two solutions, then:",
+          "options": [
+            "\\(b^2 - 4ac = 0\\)",
+            "\\(b^2 - 4ac \\le 0\\)",
+            "\\(b^2 - 4ac < 0\\)",
+            "\\(b^2 - 4ac > 0\\)"
+          ],
+          "answer": 3,
+          "hint": "The discriminant \\(\\Delta = b^2 - 4ac\\) must be strictly positive for two distinct real solutions.",
+          "keyPoints": [
+            {
+              "text": "exactly two solutions",
+              "note": "Two distinct real roots occur when the discriminant \\(\\Delta = b^2 - 4ac > 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the discriminant cases: \\(\\Delta > 0\\) gives 2 distinct real solutions, \\(\\Delta = 0\\) gives 1 repeated solution, and \\(\\Delta < 0\\) gives no real solutions.",
+              "work": "\\(b^2 - 4ac > 0\\)"
+            }
+          ]
+        },
+        {
+          "id": "sbh2004-y10-sc-j",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Use the quadratic formula to solve \\(2x^2 + 6x - 11 = 0\\). Leave your answers correct to 1 decimal place.",
+          "options": [
+            "\\(x = 1.3\\) or \\(x = -4.3\\)",
+            "\\(x = 4.3\\) or \\(x = -1.3\\)",
+            "\\(x = 1.8\\) or \\(x = -4.8\\)",
+            "\\(x = 1.2\\) or \\(x = -4.2\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(a = 2\\), \\(b = 6\\), \\(c = -11\\) into \\(x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(2x^2 + 6x - 11 = 0\\)",
+              "note": "Here \\(a = 2, b = 6, c = -11\\) so \\(\\Delta = 36 + 88 = 124\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(a = 2, b = 6, c = -11\\) into the quadratic formula.",
+              "work": "\\(x = \\dfrac{-6 \\pm \\sqrt{6^2 - 4(2)(-11)}}{2(2)} = \\dfrac{-6 \\pm \\sqrt{36 + 88}}{4} = \\dfrac{-6 \\pm \\sqrt{124}}{4}\\)"
+            },
+            {
+              "explain": "Evaluate both roots and round to 1 decimal place.",
+              "work": "\\(x \\approx \\dfrac{-6 + 11.1355}{4} \\approx 1.3,\\qquad x \\approx \\dfrac{-6 - 11.1355}{4} \\approx -4.3\\)"
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q3b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Solve \\(x^2 - 3x - 2 = 0\\) by the quadratic formula.",
+          "options": [
+            "\\(x = \\dfrac{3 \\pm \\sqrt{17}}{2}\\)",
+            "\\(x = \\dfrac{-3 \\pm \\sqrt{17}}{2}\\)",
+            "\\(x = \\dfrac{3 \\pm \\sqrt{1}}{2}\\)",
+            "\\(x = \\dfrac{3 \\pm \\sqrt{13}}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(a = 1, b = -3, c = -2\\) into \\(x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 - 3x - 2 = 0\\)",
+              "note": "Here \\(a = 1, b = -3, c = -2\\) so \\(\\Delta = (-3)^2 - 4(1)(-2) = 17\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute into the quadratic formula and simplify.",
+              "work": "\\(x = \\dfrac{-(-3) \\pm \\sqrt{(-3)^2 - 4(1)(-2)}}{2(1)} = \\dfrac{3 \\pm \\sqrt{9 + 8}}{2} = \\dfrac{3 \\pm \\sqrt{17}}{2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-a5",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Solve the equation \\(2x^2 + 4x - 5 = 0\\) by using the quadratic formula. Leave your answer in simplest exact form.",
+          "options": [
+            "\\(x = \\dfrac{-2 \\pm \\sqrt{14}}{2}\\)",
+            "\\(x = \\dfrac{-4 \\pm \\sqrt{56}}{2}\\)",
+            "\\(x = \\dfrac{2 \\pm \\sqrt{14}}{2}\\)",
+            "\\(x = -2 \\pm \\sqrt{14}\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(a = 2, b = 4, c = -5\\) into \\(x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\\), simplify \\(\\sqrt{56} = 2\\sqrt{14}\\), and divide top and bottom by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "simplest exact form",
+              "note": "Simplify \\(\\sqrt{56} = 2\\sqrt{14}\\) and cancel the common factor \\(2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(a = 2, b = 4, c = -5\\) into the quadratic formula.",
+              "work": "\\(x = \\dfrac{-4 \\pm \\sqrt{4^2 - 4(2)(-5)}}{2(2)} = \\dfrac{-4 \\pm \\sqrt{16 + 40}}{4} = \\dfrac{-4 \\pm \\sqrt{56}}{4}\\)"
+            },
+            {
+              "explain": "Simplify \\(\\sqrt{56} = \\sqrt{4 \\times 14} = 2\\sqrt{14}\\) and divide numerator and denominator by \\(2\\).",
+              "work": "\\(x = \\dfrac{-4 \\pm 2\\sqrt{14}}{4} = \\dfrac{-2 \\pm \\sqrt{14}}{2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-a6a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Find the discriminant of the quadratic expression \\(3x^2 - 6x + 2\\).",
+          "options": [
+            "\\(12\\)",
+            "\\(60\\)",
+            "\\(-12\\)",
+            "\\(36\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(\\Delta = b^2 - 4ac\\) with \\(a = 3, b = -6, c = 2\\).",
+          "keyPoints": [
+            {
+              "text": "discriminant",
+              "note": "\\(\\Delta = b^2 - 4ac\\) with \\(a = 3, b = -6, c = 2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(a = 3, b = -6, c = 2\\) into \\(\\Delta = b^2 - 4ac\\).",
+              "work": "\\(\\Delta = (-6)^2 - 4(3)(2) = 36 - 24 = 12\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-a6b",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "Given that the discriminant of \\(3x^2 - 6x + 2\\) is \\(\\Delta = 12\\), explain what this tells you about the graph of \\(y = 3x^2 - 6x + 2\\).",
+          "answer": "Since \\(\\Delta = 12 > 0\\), the parabola cuts the \\(x\\)-axis at two distinct points (it has two distinct real \\(x\\)-intercepts, which are irrational since \\(12\\) is not a perfect square).",
+          "hint": "Connect the sign of \\(\\Delta\\) (positive, zero, or negative) to the number of \\(x\\)-intercepts of the parabola.",
+          "keyPoints": [
+            {
+              "text": "graph of \\(y = 3x^2 - 6x + 2\\)",
+              "note": "\\(\\Delta > 0\\) means 2 distinct \\(x\\)-intercepts; \\(\\Delta = 0\\) means 1 (touches); \\(\\Delta < 0\\) means none."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Interpret \\(\\Delta = 12 > 0\\) geometrically.",
+              "work": "\\(\\Delta = 12 > 0 \\implies \\text{the parabola crosses the } x\\text{-axis at two distinct (irrational) points.}\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-d2b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "A gift box is made from a rectangular piece of cardboard of width \\(x\\text{ cm}\\) and length \\(3x\\text{ cm}\\) by cutting 5 cm squares from each corner, giving volume \\(V = 15x^2 - 200x + 500\\). Find the length and width of the box if its volume is \\(4340\\text{ cm}^3\\).",
+          "options": [
+            "Length \\(= 62\\text{ cm}\\), width \\(= 14\\text{ cm}\\)",
+            "Length \\(= 72\\text{ cm}\\), width \\(= 24\\text{ cm}\\)",
+            "Length \\(= 52\\text{ cm}\\), width \\(= 14\\text{ cm}\\)",
+            "Length \\(= 62\\text{ cm}\\), width \\(= 24\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Solve \\(15x^2 - 200x + 500 = 4340\\) for \\(x > 10\\), then remember the box dimensions are \\(3x - 10\\) and \\(x - 10\\) (NOT \\(3x\\) and \\(x\\))!",
+          "keyPoints": [
+            {
+              "text": "length and width of the box",
+              "note": "After finding \\(x = 24\\), subtract \\(10\\text{ cm}\\) from \\(3x\\) and \\(x\\) to get the folded box dimensions."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set \\(V = 4340\\), rearrange to zero, and divide by \\(5\\).",
+              "work": "\\(15x^2 - 200x + 500 = 4340 \\implies 15x^2 - 200x - 3840 = 0 \\implies 3x^2 - 40x - 768 = 0\\)"
+            },
+            {
+              "explain": "Apply the quadratic formula and reject the negative root (\\(x > 10\\)).",
+              "work": "\\(x = \\dfrac{40 \\pm \\sqrt{1600 + 9216}}{6} = \\dfrac{40 \\pm 104}{6} \\implies x = 24\\text{ (reject } -\\dfrac{32}{3}\\text{)}\\)"
+            },
+            {
+              "explain": "Calculate the length and width of the folded box.",
+              "work": "\\(\\text{Length} = 3(24) - 10 = 62\\text{ cm}, \\qquad \\text{Width} = 24 - 10 = 14\\text{ cm}\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q26",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The quadratic formula is given by \\(x = \\dfrac{-b \\pm \\sqrt{\\Delta}}{2a}\\), where \\(\\Delta = b^2 - 4ac\\) (with rational coefficients \\(a, b, c\\)). What type of roots occur when \\(\\Delta = 0\\)?",
+          "options": [
+            "Equal and rational roots",
+            "Unequal and rational roots",
+            "Equal and irrational roots",
+            "Unequal and irrational roots"
+          ],
+          "answer": 0,
+          "hint": "When \\(\\Delta = 0\\), \\(\\pm\\sqrt{0} = 0\\), leaving a single repeated root \\(x = -\\dfrac{b}{2a}\\).",
+          "keyPoints": [
+            {
+              "text": "when \\(\\Delta = 0\\)",
+              "note": "\\(\\Delta = 0 \\implies x = -\\dfrac{b}{2a}\\) (two equal rational roots)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(\\Delta = 0\\) into the quadratic formula.",
+              "work": "\\(x = \\dfrac{-b \\pm 0}{2a} = -\\dfrac{b}{2a} \\implies \\text{equal and rational roots}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b2q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Solve \\(3a^2 - 2a - 4 = 0\\). Answer in simplest exact form.",
+          "options": [
+            "\\(a = \\dfrac{1 \\pm \\sqrt{13}}{3}\\)",
+            "\\(a = \\dfrac{-1 \\pm \\sqrt{13}}{3}\\)",
+            "\\(a = \\dfrac{2 \\pm \\sqrt{52}}{3}\\)",
+            "\\(a = \\dfrac{1 \\pm \\sqrt{11}}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the quadratic formula with \\(A = 3, B = -2, C = -4\\), simplify \\(\\sqrt{52} = 2\\sqrt{13}\\), and cancel the common factor \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "simplest exact form",
+              "note": "Simplify \\(\\sqrt{52} = 2\\sqrt{13}\\) and divide top and bottom by \\(2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the quadratic formula.",
+              "work": "\\(a = \\dfrac{2 \\pm \\sqrt{(-2)^2 - 4(3)(-4)}}{2(3)} = \\dfrac{2 \\pm \\sqrt{4 + 48}}{6} = \\dfrac{2 \\pm \\sqrt{52}}{6}\\)"
+            },
+            {
+              "explain": "Simplify \\(\\sqrt{52} = 2\\sqrt{13}\\) and divide numerator and denominator by 2.",
+              "work": "\\(a = \\dfrac{2 \\pm 2\\sqrt{13}}{6} = \\dfrac{1 \\pm \\sqrt{13}}{3}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b4q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "A rectangle has an area of \\(80\\text{ m}^2\\). If the length is 6 metres more than the breadth, find the length and breadth correct to 1 decimal place by forming an equation and solving it.",
+          "options": [
+            "Breadth \\(= 6.4\\text{ m}\\), length \\(= 12.4\\text{ m}\\)",
+            "Breadth \\(= 6.0\\text{ m}\\), length \\(= 12.0\\text{ m}\\)",
+            "Breadth \\(= 7.4\\text{ m}\\), length \\(= 13.4\\text{ m}\\)",
+            "Breadth \\(= 5.4\\text{ m}\\), length \\(= 11.4\\text{ m}\\)"
+          ],
+          "answer": 0,
+          "hint": "Let breadth be \\(b\\), so length is \\(b + 6\\). Solve \\(b(b + 6) = 80 \\implies b^2 + 6b - 80 = 0\\) using the quadratic formula (taking \\(b > 0\\)).",
+          "keyPoints": [
+            {
+              "text": "length is 6 metres more than the breadth",
+              "note": "Form \\(b(b + 6) = 80 \\implies b^2 + 6b - 80 = 0\\) and take the positive root."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let breadth \\(= b\\) and length \\(= b + 6\\), then set area equal to 80.",
+              "work": "\\(b(b + 6) = 80 \\implies b^2 + 6b - 80 = 0\\)"
+            },
+            {
+              "explain": "Apply the quadratic formula and reject the negative root since \\(b > 0\\).",
+              "work": "\\(b = \\dfrac{-6 + \\sqrt{6^2 - 4(1)(-80)}}{2} = \\dfrac{-6 + \\sqrt{356}}{2} \\approx 6.43 \\approx 6.4\\text{ m}\\)"
+            },
+            {
+              "explain": "Add 6 to find the length.",
+              "work": "\\(\\text{Length} = 6.43 + 6 \\approx 12.4\\text{ m}\\)"
+            }
+          ]
         }
       ]
     },

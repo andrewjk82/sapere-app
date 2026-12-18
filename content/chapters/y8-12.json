@@ -7425,6 +7425,52 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pb-q9",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Which \\(2\\) triangles are congruent?",
+          "options": [
+            "\\(A\\) and \\(B\\)",
+            "\\(A\\) and \\(C\\)",
+            "\\(B\\) and \\(C\\)",
+            "None of them"
+          ],
+          "answer": 1,
+          "hint": "Congruent shapes have the exact same shape AND the exact same size.",
+          "keyPoints": [
+            {
+              "text": "congruent",
+              "note": "Compare both the shape and size of triangles A, B, and C."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that congruent figures are identical in both shape and size.",
+              "work": "\\text{Same shape and same size}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 120\" width=\"310\" height=\"120\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"20,95 45,35 88,95\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2.2\"/>\n    <text x=\"44\" y=\"80\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#15803d\">A</text>\n    <polygon points=\"108,105 142,22 200,105\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"143\" y=\"82\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >B</text>\n    <polygon points=\"222,95 247,35 290,95\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2.2\"/>\n    <text x=\"246\" y=\"80\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#15803d\">C</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Compare triangle B with A and C: B is noticeably larger, so it is not congruent to A or C.",
+              "work": "B \\text{ is larger}"
+            },
+            {
+              "explain": "Compare triangle A and triangle C (highlighted in green): they match exactly in shape and dimensions.",
+              "work": "\\triangle A \\equiv \\triangle C"
+            },
+            {
+              "explain": "State the congruent pair.",
+              "work": "A \\text{ and } C"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 120\" width=\"310\" height=\"120\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"20,95 45,35 88,95\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"44\" y=\"80\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >A</text>\n    <polygon points=\"108,105 142,22 200,105\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"143\" y=\"82\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >B</text>\n    <polygon points=\"222,95 247,35 290,95\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"246\" y=\"80\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >C</text>\n  </svg>"
+          }
         }
       ]
     },

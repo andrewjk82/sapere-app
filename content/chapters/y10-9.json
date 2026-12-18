@@ -3945,6 +3945,566 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hurlstone2019-y10-q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(\\dfrac{28u^5 y^2}{8u^2 y^2}\\).",
+          "options": [
+            "\\(7u^3\\)",
+            "\\(\\dfrac{7u^3}{2}\\)",
+            "\\(\\dfrac{7u^3 y}{2}\\)",
+            "\\(7u^3 y\\)"
+          ],
+          "answer": 1,
+          "hint": "Simplify the numerical fraction \\(\\dfrac{28}{8}\\) by dividing by \\(4\\), and subtract indices of matching bases.",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{28u^5 y^2}{8u^2 y^2}\\)",
+              "note": "Cancel \\(y^2\\) completely (\\(y^{2-2} = y^0 = 1\\)) and simplify \\(\\dfrac{28}{8} = \\dfrac{7}{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify the numerical coefficients by dividing numerator and denominator by \\(4\\).",
+              "work": "\\(\\dfrac{28}{8} = \\dfrac{7}{2}\\)"
+            },
+            {
+              "explain": "Apply the quotient index law \\(\\dfrac{a^m}{a^n} = a^{m-n}\\) to both \\(u\\) and \\(y\\).",
+              "work": "\\(\\dfrac{u^5}{u^2} = u^{5-2} = u^3, \\quad \\dfrac{y^2}{y^2} = y^0 = 1\\)"
+            },
+            {
+              "explain": "Combine the simplified parts.",
+              "work": "\\(\\dfrac{7u^3}{2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "hurlstone2019-y10-q30",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Write \\(10w^{-4}\\) using a positive power.",
+          "options": [
+            "\\(\\dfrac{1}{10w^4}\\)",
+            "\\(\\dfrac{10}{w^4}\\)",
+            "\\(-10w^4\\)",
+            "\\(\\dfrac{w^4}{10}\\)"
+          ],
+          "answer": 1,
+          "hint": "The negative exponent \\(-4\\) applies ONLY to \\(w\\), not to the coefficient \\(10\\).",
+          "keyPoints": [
+            {
+              "text": "\\(10w^{-4}\\)",
+              "note": "Keep \\(10\\) in the numerator and move \\(w^{-4}\\) to the denominator as \\(w^4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Notice that the exponent \\(-4\\) acts only on \\(w\\), while \\(10\\) has an exponent of \\(1\\).",
+              "work": "\\(10w^{-4} = 10 \\times w^{-4}\\)"
+            },
+            {
+              "explain": "Apply the negative index law \\(a^{-n} = \\dfrac{1}{a^n}\\) to \\(w^{-4}\\).",
+              "work": "\\(= 10 \\times \\dfrac{1}{w^4}\\)"
+            },
+            {
+              "explain": "Write as a single fraction with a positive power.",
+              "work": "\\(= \\dfrac{10}{w^4}\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2004-y10-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "\\(3^3 \\times 3^4 =\\)",
+          "options": [
+            "\\(9^{12}\\)",
+            "\\(3^7\\)",
+            "\\(9^7\\)",
+            "\\(3^{12}\\)"
+          ],
+          "answer": 1,
+          "hint": "When multiplying powers with the same base, keep the base and add the indices.",
+          "keyPoints": [
+            {
+              "text": "\\(3^3 \\times 3^4 =\\)",
+              "note": "Use \\(a^m \\times a^n = a^{m+n}\\): keep the base \\(3\\), do not multiply \\(3 \\times 3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the index law \\(a^m \\times a^n = a^{m+n}\\) with base \\(3\\).",
+              "work": "\\(3^3 \\times 3^4 = 3^{3+4}\\)"
+            },
+            {
+              "explain": "Add the exponents \\(3 + 4 = 7\\).",
+              "work": "\\(= 3^7\\)"
+            },
+            {
+              "explain": "State the simplified power.",
+              "work": "\\(3^7\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q18b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(\\dfrac{3x^3 y^2 + z^{-2}}{11x^9 + yz^4}\\) using positive indices.",
+          "options": [
+            "\\(\\dfrac{3x^3 y^2 + 1}{z^2(11x^9 + yz^4)}\\)",
+            "\\(\\dfrac{3y + 1}{11x^6 z^6}\\)",
+            "\\(\\dfrac{3x^3 y^2 z^2 + 1}{z^2(11x^9 + yz^4)}\\)",
+            "\\(\\dfrac{3x^3 y^2}{11x^9 + yz^6}\\)"
+          ],
+          "answer": 2,
+          "hint": "Since there is a plus sign in both numerator and denominator, you cannot cancel terms individually; multiply top and bottom by \\(z^2\\) to eliminate \\(z^{-2}\\).",
+          "keyPoints": [
+            {
+              "text": "positive indices",
+              "note": "Multiply the ENTIRE numerator and denominator by \\(z^2\\) so \\(z^{-2} \\cdot z^2 = 1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Notice the expression has addition in both numerator and denominator, so we clear the negative index \\(z^{-2} = \\dfrac{1}{z^2}\\) by multiplying top and bottom by \\(z^2\\).",
+              "work": "\\(\\dfrac{(3x^3 y^2 + z^{-2}) \\cdot z^2}{(11x^9 + yz^4) \\cdot z^2}\\)"
+            },
+            {
+              "explain": "Distribute \\(z^2\\) across the numerator using \\(z^{-2} \\cdot z^2 = z^0 = 1\\).",
+              "work": "\\(= \\dfrac{3x^3 y^2 z^2 + 1}{z^2(11x^9 + yz^4)}\\)"
+            },
+            {
+              "explain": "Confirm all indices are positive and no further common factors exist.",
+              "work": "\\(\\dfrac{3x^3 y^2 z^2 + 1}{z^2(11x^9 + yz^4)}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q18c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(\\left(\\dfrac{2x^{-3}y^7 z^2 w^{-5}}{4x^{-1}y^3 z^{-4}w^2}\\right)^{-2} \\times \\left(\\dfrac{4x^{-1}y^3 z^{-4}w^2}{2x^{-3}y^7 z^2 w^{-5}}\\right)^{-2}\\).",
+          "options": [
+            "\\(0\\)",
+            "\\(\\dfrac{1}{4}\\)",
+            "\\(\\left(\\dfrac{y^4 z^6}{2x^2 w^7}\\right)^{-4}\\)",
+            "\\(1\\)"
+          ],
+          "answer": 3,
+          "hint": "Look closely at the two fractions inside the brackets: the second fraction is the exact reciprocal of the first!",
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Use \\(A^{-2} \\times (A^{-1})^{-2} = A^{-2} \\times A^2 = A^0 = 1\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(A = \\dfrac{2x^{-3}y^7 z^2 w^{-5}}{4x^{-1}y^3 z^{-4}w^2}\\). Notice the second bracket is the exact reciprocal \\(\\dfrac{1}{A} = A^{-1}\\).",
+              "work": "\\(A^{-2} \\times \\left(\\dfrac{1}{A}\\right)^{-2}\\)"
+            },
+            {
+              "explain": "Apply the index law \\((A^{-1})^{-2} = A^{(-1)(-2)} = A^2\\).",
+              "work": "\\(= A^{-2} \\times A^2\\)"
+            },
+            {
+              "explain": "Add the exponents: \\(-2 + 2 = 0\\), and any non-zero expression to the power \\(0\\) equals \\(1\\).",
+              "work": "\\(= A^0 = 1\\)"
+            }
+          ]
+        },
+        {
+          "id": "nbcs2019-y10-q27",
+          "type": "mc",
+          "stem": "Evaluate \\(3^2 \\times (4 + 1^0) + 1\\).",
+          "options": [
+            "\\(37\\)",
+            "\\(54\\)",
+            "\\(45\\)",
+            "\\(46\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Follow the order of operations (BODMAS/PEMDAS). First evaluate the powers: \\(3^2 = 9\\) and \\(1^0 = 1\\) (any non-zero number to the power of \\(0\\) is \\(1\\)).",
+              "work": "\\(3^2 \\times (4 + 1^0) + 1 = 9 \\times (4 + 1) + 1\\)"
+            },
+            {
+              "explain": "Simplify inside the brackets.",
+              "work": "\\(= 9 \\times 5 + 1\\)"
+            },
+            {
+              "explain": "Multiply first, then add \\(1\\).",
+              "work": "\\(= 45 + 1 = 46\\)"
+            }
+          ],
+          "hint": "Remember that \\(1^0 = 1\\) (not \\(0\\)), evaluate inside the brackets, then multiply before adding \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "\\(3^2 \\times (4 + 1^0) + 1\\)",
+              "note": "Zero index law gives \\(1^0 = 1\\); evaluate brackets first, then multiply before adding \\(1\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q32",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{(2a^3b^2)^2 \\times 16a^7b}{(2a^2b)^5}\\).",
+          "options": [
+            "\\(2a^3\\)",
+            "\\(2a^3b\\)",
+            "\\(\\dfrac{2a^3}{b}\\)",
+            "\\(4a^3\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Expand the powers of products in the numerator and denominator using \\((xy)^n = x^n y^n\\) and \\((a^m)^n = a^{mn}\\).",
+              "work": "\\((2a^3b^2)^2 = 2^2 a^{3 \\times 2} b^{2 \\times 2} = 4a^6b^4\\)\n\n\\((2a^2b)^5 = 2^5 a^{2 \\times 5} b^5 = 32a^{10}b^5\\)"
+            },
+            {
+              "explain": "Multiply the terms in the numerator by multiplying coefficients and adding indices of like bases.",
+              "work": "\\(4a^6b^4 \\times 16a^7b = 64 a^{6 + 7} b^{4 + 1} = 64a^{13}b^5\\)"
+            },
+            {
+              "explain": "Divide the numerator by the denominator: divide coefficients and subtract indices of like bases.",
+              "work": "\\(\\dfrac{64a^{13}b^5}{32a^{10}b^5} = \\dfrac{64}{32} a^{13 - 10} b^{5 - 5} = 2a^3 b^0 = 2a^3\\)"
+            }
+          ],
+          "hint": "First apply the power-of-a-power rule to both brackets, then combine the numerator before dividing by the denominator.",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{(2a^3b^2)^2 \\times 16a^7b}{(2a^2b)^5}\\)",
+              "note": "Raise the coefficients inside brackets too (\\(2^2 = 4\\), \\(2^5 = 32\\)), then add indices when multiplying and subtract when dividing."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q53",
+          "type": "mc",
+          "stem": "Expand \\(\\left(\\dfrac{a^3}{3b}\\right)^4\\).",
+          "options": [
+            "\\(\\dfrac{a^{12}}{12b^4}\\)",
+            "\\(\\dfrac{a^7}{81b^4}\\)",
+            "\\(\\dfrac{a^{12}}{3b^4}\\)",
+            "\\(\\dfrac{a^{12}}{81b^4}\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Raise every factor in the numerator and denominator to the power of \\(4\\) using \\(\\left(\\dfrac{x}{y}\\right)^n = \\dfrac{x^n}{y^n}\\) and \\((a^m)^n = a^{mn}\\).",
+              "work": "\\(\\left(\\dfrac{a^3}{3b}\\right)^4 = \\dfrac{(a^3)^4}{3^4 b^4}\\)"
+            },
+            {
+              "explain": "Evaluate \\((a^3)^4 = a^{3 \\times 4} = a^{12}\\) and \\(3^4 = 3 \\times 3 \\times 3 \\times 3 = 81\\).",
+              "work": "\\(= \\dfrac{a^{12}}{81b^4}\\)"
+            }
+          ],
+          "hint": "Apply the outer power \\(4\\) to \\(a^3\\), \\(3\\), and \\(b\\), multiplying the index of \\(a\\) and evaluating \\(3^4\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\left(\\dfrac{a^3}{3b}\\right)^4\\)",
+              "note": "Raise every factor to the 4th power: \\(3^4 = 81\\) (not \\(12\\)) and \\((a^3)^4 = a^{12}\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q54",
+          "type": "mc",
+          "stem": "Write as a fraction without a negative index: \\((3a^4)^{-2}\\).",
+          "options": [
+            "\\(\\dfrac{1}{9a^8}\\)",
+            "\\(\\dfrac{3}{a^8}\\)",
+            "\\(-\\dfrac{1}{9a^8}\\)",
+            "\\(\\dfrac{1}{6a^8}\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Use the negative index law \\(x^{-n} = \\dfrac{1}{x^n}\\) on the entire bracketed base \\(3a^4\\).",
+              "work": "\\((3a^4)^{-2} = \\dfrac{1}{(3a^4)^2}\\)"
+            },
+            {
+              "explain": "Square both factors in the denominator: \\(3^2 = 9\\) and \\((a^4)^2 = a^8\\).",
+              "work": "\\(= \\dfrac{1}{9a^8}\\)"
+            }
+          ],
+          "hint": "Move the entire bracket to the denominator with a positive power of \\(2\\), then square both \\(3\\) and \\(a^4\\).",
+          "keyPoints": [
+            {
+              "text": "\\((3a^4)^{-2}\\)",
+              "note": "A negative index gives a reciprocal, not a negative sign; because \\(3\\) is inside the brackets, \\(3^2 = 9\\) goes in the denominator."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q1i",
+          "type": "mc",
+          "stem": "\\(2^n + 2^n =\\)",
+          "options": [
+            "\\(4^n\\)",
+            "\\(4^{2n}\\)",
+            "\\(2^{n^2}\\)",
+            "\\(2^{n + 1}\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Combine the two identical terms: adding a term to itself is multiplying it by \\(2\\).",
+              "work": "\\(2^n + 2^n = 2 \\times 2^n = 2^1 \\times 2^n\\)"
+            },
+            {
+              "explain": "Apply the index multiplication law \\(a^m \\times a^n = a^{m + n}\\).",
+              "work": "\\(2^1 \\times 2^n = 2^{n + 1}\\)"
+            }
+          ],
+          "hint": "Rewrite \\(2^n + 2^n\\) as \\(2 \\times 2^n\\), then add the exponents.",
+          "keyPoints": [
+            {
+              "text": "\\(2^n + 2^n =\\)",
+              "note": "Collect like terms: \\(2^n + 2^n = 2 \\cdot 2^n = 2^{n + 1}\\) (never add bases to get \\(4^n\\))."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 45,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "pymble2021-y10-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "What is the solution to the equation \\(2x^3 + 128 = 0\\)?",
+          "options": [
+            "\\(-8\\)",
+            "\\(-4\\)",
+            "\\(4\\)",
+            "\\(8\\)"
+          ],
+          "answer": 1,
+          "hint": "Isolate \\(x^3\\) first by subtracting 128 and dividing by 2, then take the cube root.",
+          "keyPoints": [
+            {
+              "text": "\\(2x^3 + 128 = 0\\)",
+              "note": "Isolate x³ first, then take the cube root (remember the cube root of a negative number is negative)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract 128 from both sides: Move the constant term to the right-hand side.",
+              "work": "\\(2x^3 = -128\\)"
+            },
+            {
+              "explain": "Divide both sides by 2: Isolate \\(x^3\\).",
+              "work": "\\(x^3 = \\dfrac{-128}{2} = -64\\)"
+            },
+            {
+              "explain": "Take the cube root of both sides: Since \\((-4)^3 = (-4) \\times (-4) \\times (-4) = -64\\), the unique real solution is \\(x = -4\\).",
+              "work": "\\(x = \\sqrt[3]{-64} = -4\\)"
+            }
+          ]
+        },
+        {
+          "id": "scots2016-y10-pa-q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "The simplified form of \\(\\dfrac{(6xy^3)^2}{3x^3y^2 \\times 4x^4y^0}\\) is:",
+          "options": [
+            "\\(\\dfrac{3y^4}{x^5}\\)",
+            "\\(\\dfrac{3y^3}{x^{10}}\\)",
+            "\\(\\dfrac{y^4}{2x^6}\\)",
+            "\\(\\dfrac{y^6}{2x^6}\\)"
+          ],
+          "answer": 0,
+          "hint": "Square every factor in the numerator first, simplify the denominator using \\(y^0 = 1\\) and adding indices, then cancel common factors.",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{(6xy^3)^2}{3x^3y^2 \\times 4x^4y^0}\\)",
+              "note": "Remember \\((ab)^2 = a^2b^2\\) and \\(y^0 = 1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the numerator by squaring \\(6\\), \\(x\\), and \\(y^3\\).",
+              "work": "\\((6xy^3)^2 = 36x^2y^6\\)"
+            },
+            {
+              "explain": "Simplify the denominator using \\(y^0 = 1\\) and \\(x^3 \\times x^4 = x^7\\).",
+              "work": "\\(3x^3y^2 \\times 4x^4y^0 = 12x^7y^2\\)"
+            },
+            {
+              "explain": "Divide numerator by denominator: cancel \\(\\dfrac{36}{12} = 3\\) and subtract indices.",
+              "work": "\\(\\dfrac{36x^2y^6}{12x^7y^2} = 3x^{2 - 7}y^{6 - 2} = 3x^{-5}y^4 = \\dfrac{3y^4}{x^5}\\)"
+            }
+          ]
+        },
+        {
+          "id": "scots2016-y10-pa-q20",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Simplify \\(\\dfrac{27^x}{3^{x - 1}}\\)",
+          "options": [
+            "\\(9\\)",
+            "\\(-9\\)",
+            "\\(3^{2x - 1}\\)",
+            "\\(3^{2x + 1}\\)"
+          ],
+          "answer": 3,
+          "hint": "Rewrite \\(27\\) as \\(3^3\\), then subtract the bottom exponent \\((x - 1)\\) from the top exponent \\(3x\\) — watch the double negative!",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{27^x}{3^{x - 1}}\\)",
+              "note": "Convert to base \\(3\\): \\(27^x = (3^3)^x = 3^{3x}\\), then subtract \\((x - 1)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(27\\) as a power of \\(3\\).",
+              "work": "\\(\\dfrac{(3^3)^x}{3^{x - 1}} = \\dfrac{3^{3x}}{3^{x - 1}}\\)"
+            },
+            {
+              "explain": "Subtract the exponents carefully using brackets around \\((x - 1)\\).",
+              "work": "\\(3^{3x - (x - 1)} = 3^{3x - x + 1} = 3^{2x + 1}\\)"
+            }
+          ]
+        },
+        {
+          "id": "bhhs2011-y10-q1a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Simplify \\(\\dfrac{2^{3x + 4}}{2^{2 + x}}\\).",
+          "options": [
+            "\\(2^{2x + 2}\\)",
+            "\\(2^{4x + 6}\\)",
+            "\\(2^{2x + 6}\\)",
+            "\\(2^{3x + 2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract the entire bottom exponent \\((2 + x)\\) from the top exponent \\((3x + 4)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{2^{3x + 4}}{2^{2 + x}}\\)",
+              "note": "Use brackets when subtracting indices: \\((3x + 4) - (2 + x)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract the exponents with the same base \\(2\\).",
+              "work": "\\(2^{(3x + 4) - (2 + x)} = 2^{3x + 4 - 2 - x} = 2^{2x + 2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "ebhs2007-y10-s1q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The answer to \\(4p^0\\) is:",
+          "options": [
+            "\\(4p\\)",
+            "\\(4\\)",
+            "\\(41\\)",
+            "\\(4 + p\\)"
+          ],
+          "answer": 1,
+          "hint": "The zero power applies ONLY to \\(p\\), not to \\(4\\). Recall \\(p^0 = 1\\) (for \\(p \\ne 0\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(4p^0\\)",
+              "note": "Means \\(4 \\times p^0 = 4 \\times 1\\), NOT \\((4p)^0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the zero index law \\(p^0 = 1\\) to the variable \\(p\\) only.",
+              "work": "\\(4p^0 = 4 \\times p^0 = 4 \\times 1 = 4\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "The exact value of \\(\\dfrac{3^{3x} \\times 8^x}{2^{3x} \\times 27^x}\\) is:",
+          "options": [
+            "\\(1\\)",
+            "\\(\\dfrac{3}{2}\\)",
+            "\\(\\dfrac{27}{8}\\)",
+            "\\(\\left(\\dfrac{3}{2}\\right)^{3x}\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite \\(8 = 2^3\\) and \\(27 = 3^3\\) so every factor has base \\(2\\) or \\(3\\), then cancel!",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{3^{3x} \\times 8^x}{2^{3x} \\times 27^x}\\)",
+              "note": "Convert \\(8^x = 2^{3x}\\) and \\(27^x = 3^{3x}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express \\(8\\) as \\(2^3\\) and \\(27\\) as \\(3^3\\).",
+              "work": "\\(\\dfrac{3^{3x} \\times (2^3)^x}{2^{3x} \\times (3^3)^x} = \\dfrac{3^{3x} \\times 2^{3x}}{2^{3x} \\times 3^{3x}}\\)"
+            },
+            {
+              "explain": "Cancel identical factors in numerator and denominator.",
+              "work": "\\(= 1\\)"
+            }
+          ]
         }
       ]
     },
@@ -4255,6 +4815,210 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hurlstone2019-y10-q33",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Evaluate \\((2.7 \\times 10^5) - (5 \\times 10^3)\\), giving your answer in scientific notation.",
+          "options": [
+            "\\(2.65 \\times 10^5\\)",
+            "\\(2.2 \\times 10^5\\)",
+            "\\(2.65 \\times 10^3\\)",
+            "\\(-2.3 \\times 10^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert both terms to ordinary numbers (or to the same power of \\(10\\)), subtract, and write back in scientific notation.",
+          "keyPoints": [
+            {
+              "text": "scientific notation",
+              "note": "Rewrite \\(5 \\times 10^3 = 0.05 \\times 10^5\\) so both terms have the same power of \\(10\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert both numbers to ordinary form.",
+              "work": "\\(2.7 \\times 10^5 = 270\\,000, \\quad 5 \\times 10^3 = 5000\\)"
+            },
+            {
+              "explain": "Subtract the two numbers.",
+              "work": "\\(270\\,000 - 5000 = 265\\,000\\)"
+            },
+            {
+              "explain": "Convert \\(265\\,000\\) back into scientific notation.",
+              "work": "\\(2.65 \\times 10^5\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2004-y10-q16",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The number \\(4047\\) rounded to \\(2\\) significant figures is:",
+          "options": [
+            "\\(4100\\)",
+            "\\(4050\\)",
+            "\\(4040\\)",
+            "\\(4000\\)"
+          ],
+          "answer": 3,
+          "hint": "Count the first two significant digits (\\(4\\) and \\(0\\)); look at the third digit (\\(4 < 5\\)), so round down.",
+          "keyPoints": [
+            {
+              "text": "\\(2\\) significant figures",
+              "note": "The first two significant figures are \\(4\\) and \\(0\\); since the next digit is \\(4\\), do not round up."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the first two significant figures of \\(4047\\): \\(4\\) (thousands) and \\(0\\) (hundreds).",
+              "work": "\\(4\\underline{0}47\\)"
+            },
+            {
+              "explain": "Inspect the third digit (\\(4\\)): since \\(4 < 5\\), the second digit stays \\(0\\).",
+              "work": "\\(4 < 5 \\implies \\text{round down}\\)"
+            },
+            {
+              "explain": "Replace the remaining digits with zeros to preserve place value.",
+              "work": "\\(4000\\)"
+            }
+          ]
+        },
+        {
+          "id": "nsbhs2006-y10-q1a",
+          "type": "mc",
+          "stem": "Evaluate to \\(3\\) significant figures: \\(\\dfrac{\\sqrt{5.7 + 2.3^4}}{3.6 \\times 10^{-5}}\\).",
+          "options": [
+            "\\(161\\,000\\)",
+            "\\(161\\,217\\)",
+            "\\(162\\,000\\)",
+            "\\(16\\,100\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "First evaluate the power inside the square root: \\(2.3^4\\), then add \\(5.7\\).",
+              "work": "\\(2.3^4 = 27.9841\\)\n\n\\(5.7 + 27.9841 = 33.6841\\)"
+            },
+            {
+              "explain": "Take the square root of \\(33.6841\\), then divide by \\(3.6 \\times 10^{-5}\\).",
+              "work": "\\(\\sqrt{33.6841} \\approx 5.8038005\\)\n\n\\(\\dfrac{5.8038005}{3.6 \\times 10^{-5}} \\approx 161\\,216.68\\)"
+            },
+            {
+              "explain": "Round \\(161\\,216.68\\) to \\(3\\) significant figures: the first three significant digits are \\(1, 6, 1\\) and the fourth digit is \\(2 < 5\\), so keep \\(161\\) and replace the remaining whole-number digits with zeros.",
+              "work": "\\(161\\,216.68 \\approx 161\\,000\\)"
+            }
+          ],
+          "hint": "Compute the numerator inside the square root first, divide by \\(3.6 \\times 10^{-5}\\), then round to 3 significant figures.",
+          "keyPoints": [
+            {
+              "text": "\\(3\\) significant figures",
+              "note": "Keep the first three non-zero digits (\\(1, 6, 1\\)) and pad the remaining place values with zeros: \\(161\\,000\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "sbh2004-y10-sa-d",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Write \\(16.97\\) correct to 1 decimal place.",
+          "options": [
+            "\\(17.0\\)",
+            "\\(16.9\\)",
+            "\\(17\\)",
+            "\\(16.0\\)"
+          ],
+          "answer": 0,
+          "hint": "The second decimal digit is \\(7 \\ge 5\\), so the tenths digit \\(9\\) rounds up to \\(10\\), carrying \\(1\\) to the units place — keep the trailing \\(.0\\)!",
+          "keyPoints": [
+            {
+              "text": "correct to 1 decimal place",
+              "note": "Rounding \\(16.97\\) up carries into the units column, giving \\(17.0\\) (keep one decimal place)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Look at the hundredths digit (\\(7 \\ge 5\\)): round \\(16.9\\) up by \\(0.1\\).",
+              "work": "\\(16.9 + 0.1 = 17.0\\)"
+            }
+          ]
+        },
+        {
+          "id": "bhhs2011-y10-q1c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Give the following in scientific notation: \\((6 \\times 10^{-3})^3\\)",
+          "options": [
+            "\\(2.16 \\times 10^{-7}\\)",
+            "\\(2.16 \\times 10^{-9}\\)",
+            "\\(216 \\times 10^{-9}\\)",
+            "\\(1.8 \\times 10^{-8}\\)"
+          ],
+          "answer": 0,
+          "hint": "Cube BOTH \\(6\\) (getting \\(216\\)) and \\(10^{-3}\\) (getting \\(10^{-9}\\)), then rewrite \\(216 = 2.16 \\times 10^2\\).",
+          "keyPoints": [
+            {
+              "text": "scientific notation",
+              "note": "Cube both factors: \\(6^3 \\times 10^{-9} = 216 \\times 10^{-9} = 2.16 \\times 10^{-7}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Cube both factors inside the bracket.",
+              "work": "\\(6^3 \\times (10^{-3})^3 = 216 \\times 10^{-9}\\)"
+            },
+            {
+              "explain": "Rewrite \\(216 = 2.16 \\times 10^2\\) and combine powers of \\(10\\).",
+              "work": "\\(2.16 \\times 10^2 \\times 10^{-9} = 2.16 \\times 10^{-7}\\)"
+            }
+          ]
+        },
+        {
+          "id": "ebhs2007-y10-s1q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The answer to \\(\\dfrac{(3.2 \\times 10^4) \\times (1.5 \\times 10^2)}{2.4 \\times 10^3}\\) is:",
+          "options": [
+            "\\(2 \\times 10^3\\)",
+            "\\(4.8 \\times 10^3\\)",
+            "\\(2 \\times 10^9\\)",
+            "\\(4.8 \\times 10^9\\)"
+          ],
+          "answer": 0,
+          "hint": "Handle the decimal numbers and the powers of 10 separately: \\(\\dfrac{3.2 \\times 1.5}{2.4}\\) and \\(10^{4 + 2 - 3}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{(3.2 \\times 10^4) \\times (1.5 \\times 10^2)}{2.4 \\times 10^3}\\)",
+              "note": "Multiply/divide coefficients and use index laws on \\(10^4 \\times 10^2 \\div 10^3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the numerator coefficients and add their powers of 10.",
+              "work": "\\((3.2 \\times 1.5) \\times 10^{4 + 2} = 4.8 \\times 10^6\\)"
+            },
+            {
+              "explain": "Divide the coefficient by \\(2.4\\) and subtract the exponent \\(3\\).",
+              "work": "\\(\\dfrac{4.8}{2.4} \\times 10^{6 - 3} = 2 \\times 10^3\\)"
+            }
+          ]
         }
       ]
     },
@@ -4633,6 +5397,168 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hurlstone2019-y10-q37",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(\\left(\\dfrac{8a^{-6}}{b^{18}}\\right)^{\\frac{2}{3}}\\), expressing your answer with positive indices.",
+          "options": [
+            "\\(\\dfrac{4}{a^4 b^{12}}\\)",
+            "\\(\\dfrac{4a^4}{b^{12}}\\)",
+            "\\(\\dfrac{16}{a^4 b^{12}}\\)",
+            "\\(\\dfrac{4}{a^9 b^{27}}\\)"
+          ],
+          "answer": 0,
+          "hint": "Raise each factor inside the brackets to the power \\(\\dfrac{2}{3}\\) (note \\(8^{\\frac{2}{3}} = (\\sqrt[3]{8})^2 = 4\\)), then move any negative power to the denominator.",
+          "keyPoints": [
+            {
+              "text": "positive indices",
+              "note": "Multiply each exponent by \\(\\dfrac{2}{3}\\), and evaluate \\(8^{\\frac{2}{3}} = 4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the power \\(\\dfrac{2}{3}\\) to every factor in the numerator and denominator.",
+              "work": "\\(\\dfrac{8^{\\frac{2}{3}} \\cdot a^{-6 \\times \\frac{2}{3}}}{b^{18 \\times \\frac{2}{3}}}\\)"
+            },
+            {
+              "explain": "Evaluate \\(8^{\\frac{2}{3}} = (\\sqrt[3]{8})^2 = 2^2 = 4\\) and simplify the exponents.",
+              "work": "\\(= \\dfrac{4a^{-4}}{b^{12}}\\)"
+            },
+            {
+              "explain": "Move \\(a^{-4}\\) to the denominator so all indices are positive.",
+              "work": "\\(= \\dfrac{4}{a^4 b^{12}}\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2004-y10-q15",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(\\left(\\dfrac{2}{3}\\right)^{-2} \\times 27^{-\\frac{1}{3}}\\).",
+          "options": [
+            "\\(\\dfrac{4}{3}\\)",
+            "\\(4\\)",
+            "\\(\\dfrac{3}{4}\\)",
+            "\\(\\dfrac{4}{9}\\)"
+          ],
+          "answer": 2,
+          "hint": "Flip the fraction for the negative exponent \\(\\left(\\dfrac{2}{3}\\right)^{-2} = \\left(\\dfrac{3}{2}\\right)^2\\) and write \\(27^{-\\frac{1}{3}} = \\dfrac{1}{\\sqrt[3]{27}}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\left(\\dfrac{2}{3}\\right)^{-2} \\times 27^{-\\frac{1}{3}}\\)",
+              "note": "\\(\\left(\\dfrac{a}{b}\\right)^{-n} = \\left(\\dfrac{b}{a}\\right)^n\\) and \\(27^{\\frac{1}{3}} = 3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the first factor by inverting the fraction and squaring.",
+              "work": "\\(\\left(\\dfrac{2}{3}\\right)^{-2} = \\left(\\dfrac{3}{2}\\right)^2 = \\dfrac{9}{4}\\)"
+            },
+            {
+              "explain": "Evaluate the second factor using \\(27^{\\frac{1}{3}} = \\sqrt[3]{27} = 3\\).",
+              "work": "\\(27^{-\\frac{1}{3}} = \\dfrac{1}{27^{\\frac{1}{3}}} = \\dfrac{1}{3}\\)"
+            },
+            {
+              "explain": "Multiply the two fractions and simplify.",
+              "work": "\\(\\dfrac{9}{4} \\times \\dfrac{1}{3} = \\dfrac{9}{12} = \\dfrac{3}{4}\\)"
+            }
+          ]
+        },
+        {
+          "id": "nbcs2019-y10-q55",
+          "type": "mc",
+          "stem": "Rewrite this expression, using surds instead of fractional indices: \\(3x^{\\frac{3}{2}}\\).",
+          "options": [
+            "\\(\\sqrt{(3x)^3}\\)",
+            "\\(3\\sqrt{x^3}\\)",
+            "\\(3\\sqrt[3]{x^2}\\)",
+            "\\(\\sqrt[3]{3x^2}\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Note that the fractional index \\(\\dfrac{3}{2}\\) applies only to \\(x\\), not to the coefficient \\(3\\).",
+              "work": "\\(3x^{\\frac{3}{2}} = 3 \\times x^{\\frac{3}{2}}\\)"
+            },
+            {
+              "explain": "Use the fractional index law \\(x^{\\frac{m}{n}} = \\sqrt[n]{x^m}\\): the denominator \\(2\\) gives a square root and the numerator \\(3\\) gives the power \\(x^3\\).",
+              "work": "\\(3x^{\\frac{3}{2}} = 3\\sqrt{x^3}\\)"
+            }
+          ],
+          "hint": "Use \\(x^{\\frac{m}{n}} = \\sqrt[n]{x^m}\\), keeping the coefficient \\(3\\) outside the square root.",
+          "keyPoints": [
+            {
+              "text": "\\(3x^{\\frac{3}{2}}\\)",
+              "note": "The index applies only to \\(x\\), so \\(3\\) stays outside the square root: \\(3\\sqrt{x^3}\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "jr2005-y10-q32aii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "Simplify \\(\\dfrac{(3^{-2})^3 \\times 12^{\\frac{1}{4}}}{9\\sqrt{2}}\\).",
+          "options": [
+            "\\(3^{-\\frac{31}{4}}\\)",
+            "\\(3^{-\\frac{29}{4}}\\)",
+            "\\(3^{-\\frac{23}{4}}\\)",
+            "\\(3^{-\\frac{31}{4}} \\times 2^{\\frac{1}{4}}\\)"
+          ],
+          "answer": 0,
+          "hint": "Write every number in prime bases 2 and 3: \\(12^{1/4} = (2^2 \\times 3)^{1/4} = 2^{1/2} \\times 3^{1/4}\\), \\(9 = 3^2\\), and \\(\\sqrt{2} = 2^{1/2}\\) — notice the \\(2^{1/2}\\) factors cancel!",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{(3^{-2})^3 \\times 12^{\\frac{1}{4}}}{9\\sqrt{2}}\\)",
+              "note": "\\(12^{1/4} = 2^{1/2} \\cdot 3^{1/4}\\), so \\(2^{1/2}\\) cancels \\(\\sqrt{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite every factor in prime bases 2 and 3.",
+              "work": "\\(\\dfrac{3^{-6} \\times (2^2 \\times 3)^{\\frac{1}{4}}}{3^2 \\times 2^{\\frac{1}{2}}} = \\dfrac{3^{-6} \\times 2^{\\frac{1}{2}} \\times 3^{\\frac{1}{4}}}{3^2 \\times 2^{\\frac{1}{2}}}\\)"
+            },
+            {
+              "explain": "Cancel \\(2^{\\frac{1}{2}}\\) and combine the powers of 3.",
+              "work": "\\(3^{-6 + \\frac{1}{4} - 2} = 3^{-7\\frac{3}{4}} = 3^{-\\frac{31}{4}}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b3q3a",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "Show that \\(8\\sqrt{2} = 2^{\\frac{7}{2}}\\).",
+          "answer": "\\(8\\sqrt{2} = 2^3 \\times 2^{\\frac{1}{2}} = 2^{3 + \\frac{1}{2}} = 2^{\\frac{7}{2}}\\).",
+          "hint": "Write \\(8 = 2^3\\) and \\(\\sqrt{2} = 2^{\\frac{1}{2}}\\), then add the exponents.",
+          "keyPoints": [
+            {
+              "text": "\\(8\\sqrt{2} = 2^{\\frac{7}{2}}\\)",
+              "note": "Use \\(8 = 2^3\\), \\(\\sqrt{2} = 2^{1/2}\\), and \\(a^m \\cdot a^n = a^{m+n}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert both factors to base 2 and add exponents.",
+              "work": "\\(8\\sqrt{2} = 2^3 \\times 2^{\\frac{1}{2}} = 2^{3 + \\frac{1}{2}} = 2^{\\frac{7}{2}}\\)"
+            }
+          ]
         }
       ]
     },
@@ -4917,6 +5843,623 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "fortst2020-y10-t2-sb-q4ii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "State the transformations that need to be applied to the graph of \\(y = 2^x\\) to obtain the graph of \\(y = -2^{x - 3}\\).",
+          "options": [
+            "Reflected in the \\(y\\)-axis and translated \\(3\\) units to the right",
+            "Reflected in the \\(x\\)-axis and translated \\(3\\) units to the right",
+            "Reflected in the \\(x\\)-axis and translated \\(3\\) units to the left",
+            "Reflected in the \\(x\\)-axis and translated \\(3\\) units down"
+          ],
+          "answer": 1,
+          "hint": "The negative sign in front of \\(2^{x - 3}\\) negates all \\(y\\)-values (reflection in the \\(x\\)-axis), while \\(x - 3\\) in the exponent shifts horizontally.",
+          "keyPoints": [
+            {
+              "text": "\\(y = -2^{x - 3}\\)",
+              "note": "Minus outside reflects in the \\(x\\)-axis; \\(x - 3\\) shifts right by \\(3\\) units."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compare \\(y = -2^{x - 3}\\) with the base exponential curve \\(y = 2^x\\).",
+              "work": "\\(y = 2^x \\rightarrow y = -2^{x - 3}\\)"
+            },
+            {
+              "explain": "The negative sign outside changes \\(y\\) to \\(-y\\), reflecting the graph in the \\(x\\)-axis.",
+              "work": "\\(y = -2^x \\text{ (reflection in } x\\text{-axis)}\\)"
+            },
+            {
+              "explain": "Replacing \\(x\\) by \\(x - 3\\) shifts every point \\(3\\) units to the right.",
+              "work": "\\(y = -2^{x - 3} \\text{ (right } 3 \\text{ units)}\\)"
+            },
+            {
+              "explain": "Combine both transformations.",
+              "work": "\\(\\text{Reflected in } x\\text{-axis, translated } 3 \\text{ units right}\\)"
+            }
+          ]
+        },
+        {
+          "id": "merewether2022-y10-pd-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The graph of \\(y = -2^x\\) has a \\(y\\)-intercept with coordinates:",
+          "options": [
+            "\\((0, 2)\\)",
+            "\\((2, 0)\\)",
+            "\\((-1, 0)\\)",
+            "\\((0, -1)\\)"
+          ],
+          "answer": 3,
+          "hint": "Set \\(x = 0\\) in \\(y = -2^x\\), remembering that \\(-2^0 = -(2^0) = -1\\).",
+          "keyPoints": [
+            {
+              "text": "\\(y = -2^x\\)",
+              "note": "The exponent applies only to \\(2\\), so \\(-2^0 = -1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = 0\\) into \\(y = -2^x\\).",
+              "work": "\\(y = -(2^0)\\)"
+            },
+            {
+              "explain": "Evaluate \\(2^0 = 1\\) and apply the negative sign.",
+              "work": "\\(y = -1\\)"
+            },
+            {
+              "explain": "Write the \\(y\\)-intercept as coordinates.",
+              "work": "\\((0, -1)\\)"
+            }
+          ]
+        },
+        {
+          "id": "merewether2022-y10-pd-q7a",
+          "type": "review",
+          "manual": true,
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "Sketch the function \\(y = 3^{-x}\\), showing all important features.",
+          "answer": "An exponential decay curve above the \\(x\\)-axis with horizontal asymptote \\(y = 0\\), \\(y\\)-intercept at \\((0, 1)\\), passing through \\((-1, 3)\\) and \\(\\left(1, \\dfrac{1}{3}\\right)\\).",
+          "hint": "Evaluate \\(y = 3^{-x}\\) at \\(x = -1, 0, 1\\) and remember that as \\(x \\to \\infty\\), \\(y \\to 0^+\\) (horizontal asymptote \\(y = 0\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(y = 3^{-x}\\)",
+              "note": "Exponential decay: \\(y\\)-intercept \\((0, 1)\\), horizontal asymptote \\(y = 0\\), passes through \\((-1, 3)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find key points: at \\(x = -1\\), \\(y = 3^1 = 3\\); at \\(x = 0\\), \\(y = 1\\); at \\(x = 1\\), \\(y = \\dfrac{1}{3}\\).",
+              "work": "\\((-1, 3), \\quad (0, 1), \\quad \\left(1, \\dfrac{1}{3}\\right)\\)"
+            },
+            {
+              "explain": "Identify the horizontal asymptote: as \\(x \\to \\infty\\), \\(3^{-x} \\to 0^+\\).",
+              "work": "\\(\\text{Horizontal asymptote: } y = 0\\)"
+            },
+            {
+              "explain": "Sketch the smooth decreasing exponential curve with all key features labelled.",
+              "work": "\\(y = 3^{-x}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 188\" width=\"100%\" style=\"max-width:340px;height:auto;display:block;margin:8px auto;\" font-family=\"system-ui,-apple-system,sans-serif\"><line x1=\"28\" y1=\"158\" x2=\"296\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"160\" y1=\"180\" x2=\"160\" y2=\"20\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"302\" y=\"162\" font-size=\"11\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x</text><text x=\"168\" y=\"26\" font-size=\"11\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">y</text><polyline points=\"103.8,31.7 108.3,44.8 112.8,56.6 117.3,67.1 121.8,76.6 126.3,85.1 130.8,92.6 135.3,99.4 139.8,105.5 144.3,111 148.8,115.9 153.3,120.3 157.8,124.2 162.3,127.7 166.8,130.9 171.3,133.7 175.8,136.2 180.3,138.5 184.8,140.5 189.3,142.3 193.8,144 198.3,145.4 202.8,146.7 207.3,147.9 211.8,149 216.3,149.9 220.8,150.7 225.3,151.5 229.8,152.2 234.3,152.8 238.8,153.3 243.3,153.8 247.8,154.2 252.3,154.6 256.8,155 261.3,155.3 265.8,155.6 270.3,155.8 274.8,156.1 279.3,156.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"115\" cy=\"62\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"127\" y=\"56\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">(−1, 3)</text><circle cx=\"160\" cy=\"126\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"172\" y=\"120\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">(0, 1)</text><circle cx=\"205\" cy=\"147\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"217\" y=\"141\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">(1, 1/3)</text><text x=\"242\" y=\"142\" font-size=\"10\" font-weight=\"700\" fill=\"#16a34a\">Asymptote y = 0</text></svg>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "nbcs2019-y10-q12",
+          "type": "mc",
+          "stem": "The graph given by \\(y = 2^{x - 2} + 1\\) would be:",
+          "options": [
+            "a circle",
+            "a hyperbola",
+            "an exponential",
+            "a parabola"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Identify where the variable \\(x\\) appears in the equation \\(y = 2^{x - 2} + 1\\).",
+              "work": "\\(y = 2^{x - 2} + 1 \\text{ has the variable } x \\text{ in the exponent (power).}\\)"
+            },
+            {
+              "explain": "Compare with standard graph families: a circle has \\(x^2 + y^2 = r^2\\), a hyperbola has \\(x\\) in the denominator (\\(y = \\dfrac{k}{x}\\)), a parabola has \\(x^2\\), and an exponential has \\(x\\) in the index.",
+              "work": "\\(y = a^{x - h} + k \\text{ is an exponential graph.}\\)"
+            }
+          ],
+          "hint": "Look at where the variable \\(x\\) is located in \\(y = 2^{x - 2} + 1\\).",
+          "keyPoints": [
+            {
+              "text": "\\(y = 2^{x - 2} + 1\\)",
+              "note": "Because the variable \\(x\\) sits in the exponent (index), this is an exponential function."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 45,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q46",
+          "type": "mc",
+          "stem": "Write down the new equation for the function \\(y = 2^x\\) when it is translated down \\(3\\) units.",
+          "options": [
+            "\\(y = 2^{x - 3}\\)",
+            "\\(y = 2^x - 3\\)",
+            "\\(y = 2^x + 3\\)",
+            "\\(y = 2^{x + 3}\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "A vertical translation down by \\(k\\) units subtracts \\(k\\) from the output \\(y\\) (outside the exponent).",
+              "work": "\\(y = f(x) - k\\)"
+            },
+            {
+              "explain": "Substitute \\(f(x) = 2^x\\) and \\(k = 3\\).",
+              "work": "\\(y = 2^x - 3\\)"
+            }
+          ],
+          "hint": "Translating a graph vertically down subtracts \\(3\\) from the whole function \\(2^x\\), not from \\(x\\) inside the exponent.",
+          "keyPoints": [
+            {
+              "text": "translated down \\(3\\) units",
+              "note": "Subtract \\(3\\) outside the exponent (\\(y = 2^x - 3\\)); subtracting inside the exponent shifts right instead."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 45,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q60",
+          "type": "review",
+          "manual": true,
+          "stem": "For the function \\(f(x) = 3^x\\), state what happens as \\(x\\) approaches \\(\\infty\\) and \\(-\\infty\\). Explain why the function is always greater than zero.",
+          "answer": "As \\(x \\to \\infty\\), \\(f(x) \\to \\infty\\). As \\(x \\to -\\infty\\), \\(f(x) \\to 0\\) (from above, approaching the horizontal asymptote \\(y = 0\\)). The function is always greater than zero because raising the positive base \\(3\\) to any real power (positive, zero, or negative) always yields a strictly positive number — negative exponents produce positive fractions \\(3^{-n} = \\dfrac{1}{3^n} > 0\\), never zero or a negative value.",
+          "steps": [
+            {
+              "explain": "Examine the behaviour as \\(x \\to \\infty\\): multiplying \\(3\\) by itself more and more times makes \\(3^x\\) grow without bound.",
+              "work": "\\(\\text{As } x \\to \\infty,\\ f(x) = 3^x \\to \\infty\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 355 235\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\">\n    <defs>\n      <marker id=\"ar60\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n        <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/>\n      </marker>\n    </defs>\n    <!-- Horizontal asymptote y = 0 -->\n    <line x1=\"28\" y1=\"195\" x2=\"325\" y2=\"195\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n    <line x1=\"180\" y1=\"222\" x2=\"180\" y2=\"18\" stroke=\"#475569\" stroke-width=\"1.4\" marker-start=\"url(#ar60)\" marker-end=\"url(#ar60)\"/>\n    <text x=\"333\" y=\"199\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">x</text>\n    <text x=\"180\" y=\"12\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">y</text>\n    <path d=\"M 40.5 194.4 L 43.9 194.4 L 47.3 194.3 L 50.6 194.3 L 54.0 194.2 L 57.4 194.1 L 60.8 194.1 L 64.1 194.0 L 67.5 193.9 L 70.9 193.8 L 74.3 193.7 L 77.6 193.6 L 81.0 193.5 L 84.4 193.4 L 87.8 193.2 L 91.1 193.1 L 94.5 192.9 L 97.9 192.7 L 101.3 192.5 L 104.6 192.3 L 108.0 192.1 L 111.4 191.8 L 114.7 191.5 L 118.1 191.2 L 121.5 190.9 L 124.9 190.6 L 128.3 190.2 L 131.6 189.8 L 135.0 189.3 L 138.4 188.8 L 141.8 188.3 L 145.1 187.7 L 148.5 187.1 L 151.9 186.4 L 155.3 185.7 L 158.6 184.9 L 162.0 184.0 L 165.4 183.1 L 168.8 182.1 L 172.1 181.0 L 175.5 179.8 L 178.9 178.5 L 182.3 177.0 L 185.6 175.5 L 189.0 173.8 L 192.4 172.0 L 195.8 170.0 L 199.1 167.9 L 202.5 165.6 L 205.9 163.0 L 209.3 160.3 L 212.6 157.3 L 216.0 154.1 L 219.4 150.5 L 222.8 146.7 L 226.1 142.6 L 229.5 138.1 L 232.9 133.2 L 236.2 127.9 L 239.6 122.1 L 243.0 115.9 L 246.4 109.1 L 249.8 101.7 L 253.1 93.7 L 256.5 85.0 L 259.9 75.5 L 263.3 65.2 L 266.6 54.1 L 270.0 42.0 L 273.4 28.9 L 276.8 14.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n    <circle cx=\"180\" cy=\"178\" r=\"4.5\" fill=\"#2563eb\"/>\n    <text x=\"172\" y=\"170\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\" text-anchor=\"end\">(0, 1)</text>\n    <circle cx=\"225\" cy=\"144\" r=\"4\" fill=\"#2563eb\"/>\n    <text x=\"233\" y=\"148\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1d4ed8\">(1, 3)</text>\n    <text x=\"85\" y=\"182\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">x → −∞, f(x) → 0⁺</text>\n    <text x=\"85\" y=\"212\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10.5\" fill=\"#dc2626\" text-anchor=\"middle\">Asymptote y = 0</text>\n    <text x=\"278\" y=\"42\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">x → ∞, f(x) → ∞</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Examine the behaviour as \\(x \\to -\\infty\\): negative exponents give reciprocals \\(3^{-k} = \\dfrac{1}{3^k}\\). As \\(k\\) becomes very large, \\(\\dfrac{1}{3^k}\\) gets closer and closer to \\(0\\) from above (horizontal asymptote \\(y = 0\\)).",
+              "work": "\\(\\text{As } x \\to -\\infty,\\ f(x) = 3^x = \\dfrac{1}{3^{|x|}} \\to 0^+\\)"
+            },
+            {
+              "explain": "Explain why \\(3^x > 0\\) for all real \\(x\\): for \\(x > 0\\), \\(3^x > 1 > 0\\); for \\(x = 0\\), \\(3^0 = 1 > 0\\); for \\(x < 0\\), \\(3^x = \\dfrac{1}{3^{|x|}} > 0\\) because a positive number divided by a positive number is always strictly positive and never \\(0\\).",
+              "work": "\\(3^x > 0 \\text{ for all } x \\in \\mathbb{R} \\quad \\text{(range: } (0, \\infty)\\text{)}\\)"
+            }
+          ],
+          "hint": "Check what happens to \\(3^x\\) for very large positive \\(x\\) and very large negative \\(x\\) (using \\(3^{-n} = \\dfrac{1}{3^n}\\)), and explain why a positive base raised to any real power can never be \\(0\\) or negative.",
+          "keyPoints": [
+            {
+              "text": "always greater than zero",
+              "note": "A negative exponent gives a positive reciprocal \\(3^{-n} = \\dfrac{1}{3^n} > 0\\), so \\(3^x\\) approaches \\(0\\) as \\(x \\to -\\infty\\) without ever reaching \\(0\\) or becoming negative."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsbhs2006-y10-q8di",
+          "type": "review",
+          "manual": true,
+          "stem": "Sketch the graph of \\(y = 2^x\\), showing intercepts and any asymptotes.",
+          "answer": "An increasing exponential curve passing through the \\(y\\)-intercept \\((0, 1)\\) (and \\((1, 2)\\)), approaching the horizontal asymptote \\(y = 0\\) (the \\(x\\)-axis) as \\(x \\to -\\infty\\), with no \\(x\\)-intercept.",
+          "steps": [
+            {
+              "explain": "Find the \\(y\\)-intercept by substituting \\(x = 0\\), and note the horizontal asymptote as \\(x \\to -\\infty\\).",
+              "work": "\\(x = 0 \\implies y = 2^0 = 1 \\implies y\\text{-intercept } (0, 1)\\)\n\n\\(\\text{As } x \\to -\\infty,\\ 2^x \\to 0^+ \\implies \\text{horizontal asymptote } y = 0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 205\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\">\n    <defs><marker id=\"ar8d1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/></marker></defs>\n    <line x1=\"25\" y1=\"175\" x2=\"310\" y2=\"175\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/>\n    <line x1=\"165\" y1=\"196\" x2=\"165\" y2=\"16\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#ar8d1)\"/>\n    <path d=\"M 30.6 172.8 L 34.9 172.7 L 39.1 172.5 L 43.4 172.3 L 47.7 172.1 L 51.9 171.9 L 56.2 171.7 L 60.5 171.4 L 64.8 171.2 L 69.0 170.9 L 73.3 170.6 L 77.6 170.3 L 81.8 169.9 L 86.1 169.6 L 90.4 169.2 L 94.6 168.7 L 98.9 168.3 L 103.2 167.8 L 107.5 167.3 L 111.7 166.7 L 116.0 166.1 L 120.3 165.4 L 124.5 164.7 L 128.8 164.0 L 133.1 163.2 L 137.3 162.3 L 141.6 161.4 L 145.9 160.4 L 150.2 159.3 L 154.4 158.2 L 158.7 157.0 L 163.0 155.7 L 167.2 154.2 L 171.5 152.7 L 175.8 151.1 L 180.0 149.4 L 184.3 147.5 L 188.6 145.5 L 192.9 143.3 L 197.1 141.0 L 201.4 138.5 L 205.7 135.9 L 209.9 133.0 L 214.2 129.9 L 218.5 126.7 L 222.8 123.1 L 227.0 119.3 L 231.3 115.3 L 235.6 110.9 L 239.8 106.2 L 244.1 101.2 L 248.4 95.8 L 252.6 90.0 L 256.9 83.8 L 261.2 77.2 L 265.4 70.0 L 269.7 62.4 L 274.0 54.2 L 278.3 45.3 L 282.5 35.9 L 286.8 25.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n    <circle cx=\"165\" cy=\"155\" r=\"4.5\" fill=\"#16a34a\"/>\n    <text x=\"157\" y=\"147\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"end\">(0, 1)</text>\n    <text x=\"80\" y=\"192\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">Asymptote y = 0</text>\n    <text x=\"225\" y=\"42\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\">y = 2ˣ</text>\n    <text x=\"318\" y=\"179\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">x</text>\n    <text x=\"165\" y=\"11\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">y</text>\n  </svg>"
+              }
+            }
+          ],
+          "hint": "Mark the \\(y\\)-intercept \\((0, 1)\\) and the horizontal asymptote \\(y = 0\\), then draw the smoothly rising exponential curve.",
+          "keyPoints": [
+            {
+              "text": "\\(y = 2^x\\)",
+              "note": "Always label \\((0, 1)\\) and the horizontal asymptote \\(y = 0\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nsghs2002-y10-pb-q2ii",
+          "type": "mc",
+          "stem": "By completing a table of values or otherwise, determine the equation for the graph shown below.",
+          "options": [
+            "\\(y = 2 \\cdot 3^x\\)",
+            "\\(y = 3x + 3\\)",
+            "\\(y = 2^x + 2\\)",
+            "\\(y = 3 \\cdot 2^x\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Read the three labelled points on the exponential curve: \\(\\left(-1, \\dfrac{3}{2}\\right)\\), \\((0, 3)\\), and \\((1, 6)\\).",
+              "work": "\\(x = -1 \\to \\dfrac{3}{2}, \\quad x = 0 \\to 3, \\quad x = 1 \\to 6\\)"
+            },
+            {
+              "explain": "Notice that each time \\(x\\) increases by \\(1\\), \\(y\\) DOUBLES (ratio \\(\\dfrac{6}{3} = 2\\)), so the base is \\(2\\). Since the \\(y\\)-intercept at \\(x = 0\\) is \\(3\\), the equation is \\(y = 3 \\cdot 2^x\\).",
+              "work": "\\(y = a \\cdot b^x: \\quad a = y(0) = 3,\\ b = \\dfrac{6}{3} = 2 \\implies y = 3 \\cdot 2^x\\)"
+            }
+          ],
+          "hint": "For an exponential \\(y = a \\cdot b^x\\), \\(a\\) is the \\(y\\)-intercept (at \\(x = 0\\)) and \\(b\\) is the multiplying factor as \\(x\\) increases by \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "determine the equation",
+              "note": "\\(y\\)-intercept is \\(3\\) and \\(y\\) doubles when \\(x\\) increases by \\(1\\), giving \\(y = 3 \\cdot 2^x\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Girls High School 2002 Year 10 Term 4",
+            "school": "North Sydney Girls High School",
+            "year": 10
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 200\" width=\"100%\" height=\"auto\" style=\"max-width:330px;display:block;margin:0 auto\">\n    <defs><marker id=\"arpb22\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/></marker></defs>\n    <line x1=\"20\" y1=\"175\" x2=\"270\" y2=\"175\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#arpb22)\"/>\n    <line x1=\"130\" y1=\"190\" x2=\"130\" y2=\"16\" stroke=\"#475569\" stroke-width=\"1.4\" marker-end=\"url(#arpb22)\"/>\n    <path d=\"M 26.0 153.2 L 29.8 152.3 L 33.5 151.4 L 37.3 150.4 L 41.1 149.4 L 44.8 148.4 L 48.6 147.3 L 52.4 146.2 L 56.2 145.0 L 59.9 143.7 L 63.7 142.5 L 67.5 141.1 L 71.2 139.7 L 75.0 138.3 L 78.8 136.8 L 82.5 135.2 L 86.3 133.6 L 90.1 131.9 L 93.9 130.1 L 97.6 128.3 L 101.4 126.3 L 105.2 124.4 L 108.9 122.3 L 112.7 120.1 L 116.5 117.9 L 120.2 115.5 L 124.0 113.1 L 127.8 110.5 L 131.6 107.9 L 135.3 105.1 L 139.1 102.3 L 142.9 99.3 L 146.6 96.2 L 150.4 93.0 L 154.2 89.6 L 157.9 86.1 L 161.7 82.4 L 165.5 78.6 L 169.3 74.7 L 173.0 70.6 L 176.8 66.3 L 180.6 61.8 L 184.3 57.2 L 188.1 52.4 L 191.9 47.3 L 195.6 42.1 L 199.4 36.6 L 203.2 31.0 L 207.0 25.0 L 210.7 18.9 L 214.5 12.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.1\"/>\n    <circle cx=\"65\" cy=\"142\" r=\"3.5\" fill=\"#1e293b\"/>\n    <text x=\"65\" y=\"191\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">−1</text>\n    <text x=\"122\" y=\"146\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"end\">1½</text>\n    <circle cx=\"130\" cy=\"109\" r=\"3.5\" fill=\"#1e293b\"/>\n    <text x=\"122\" y=\"113\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"end\">3</text>\n    <circle cx=\"195\" cy=\"43\" r=\"3.5\" fill=\"#1e293b\"/>\n    <text x=\"195\" y=\"191\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">1</text>\n    <text x=\"122\" y=\"47\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"end\">6</text>\n    <text x=\"276\" y=\"179\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">x</text>\n    <text x=\"130\" y=\"11\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">y</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "penrith2024-y10-s2-q3",
+          "type": "mc",
+          "stem": "Find the equation of the function \\(f(x) = 3^x\\) after it has been horizontally translated to the left by \\(4\\) units and vertically translated down by \\(1\\) unit.",
+          "options": [
+            "\\(y = 3^{x - 4} - 1\\)",
+            "\\(y = 3^{x + 4} - 1\\)",
+            "\\(y = 3^{x + 4} + 1\\)",
+            "\\(y = 3^{x - 1} - 4\\)"
+          ],
+          "answer": 1,
+          "steps": [
+            {
+              "explain": "Translating horizontally to the LEFT by \\(4\\) units replaces \\(x\\) with \\(x + 4\\).",
+              "work": "\\(f(x + 4) = 3^{x + 4}\\)"
+            },
+            {
+              "explain": "Translating vertically DOWN by \\(1\\) unit subtracts \\(1\\) from the entire expression.",
+              "work": "\\(y = 3^{x + 4} - 1\\)"
+            }
+          ],
+          "hint": "Left by \\(4\\) replaces \\(x\\) with \\(x + 4\\), and down by \\(1\\) subtracts \\(1\\) outside the power.",
+          "keyPoints": [
+            {
+              "text": "left by \\(4\\) units and vertically translated down by \\(1\\) unit",
+              "note": "Horizontal shift LEFT 4 uses \\(x + 4\\) (opposite sign), and DOWN 1 subtracts \\(1\\): \\(y = 3^{x + 4} - 1\\)."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "pymble2021-y10-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Which of the following could describe the graph shown?",
+          "options": [
+            "\\(y = 2^x - 7\\)",
+            "\\(y = 2^x - 8\\)",
+            "\\(y = -7 - 2^x\\)",
+            "\\(y = 8 - 2^x\\)"
+          ],
+          "answer": 1,
+          "hint": "Identify the horizontal asymptote as \\(x \\to -\\infty\\), and check the \\(y\\)-intercept \\((0, -7)\\) and \\(x\\)-intercept \\((3, 0)\\).",
+          "keyPoints": [
+            {
+              "text": "graph shown",
+              "note": "Check the horizontal asymptote \\(y = -8\\), the \\(y\\)-intercept \\((0, -7)\\), and the \\(x\\)-intercept \\((3, 0)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the horizontal asymptote and direction: As \\(x \\to -\\infty\\), the curve flattens out just above \\(y = -8\\), and as \\(x\\) increases, \\(y\\) increases rapidly. This matches \\(y = 2^x - 8\\).",
+              "work": "\\(\\text{Horizontal asymptote: } y = -8\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 375 275\" width=\"100%\" style=\"max-width:375px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"50\" y1=\"40\" x2=\"50\" y2=\"250\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"50\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">−4</text><line x1=\"85\" y1=\"40\" x2=\"85\" y2=\"250\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"85\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">−3</text><line x1=\"120\" y1=\"40\" x2=\"120\" y2=\"250\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"120\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">−2</text><line x1=\"155\" y1=\"40\" x2=\"155\" y2=\"250\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"155\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">−1</text><line x1=\"190\" y1=\"40\" x2=\"190\" y2=\"250\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><line x1=\"225\" y1=\"40\" x2=\"225\" y2=\"250\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"225\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">1</text><line x1=\"260\" y1=\"40\" x2=\"260\" y2=\"250\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"260\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">2</text><line x1=\"295\" y1=\"40\" x2=\"295\" y2=\"250\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"295\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">3</text><line x1=\"330\" y1=\"40\" x2=\"330\" y2=\"250\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"330\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">4</text><line x1=\"50\" y1=\"250\" x2=\"330\" y2=\"250\" stroke=\"#cbd5e1\" stroke-width=\"0.85\"/><text x=\"182\" y=\"254\" text-anchor=\"end\" font-size=\"11\" fill=\"#334155\">−10</text><line x1=\"50\" y1=\"235\" x2=\"330\" y2=\"235\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"50\" y1=\"220\" x2=\"330\" y2=\"220\" stroke=\"#cbd5e1\" stroke-width=\"0.85\"/><text x=\"182\" y=\"224\" text-anchor=\"end\" font-size=\"11\" fill=\"#334155\">−8</text><line x1=\"50\" y1=\"205\" x2=\"330\" y2=\"205\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"50\" y1=\"190\" x2=\"330\" y2=\"190\" stroke=\"#cbd5e1\" stroke-width=\"0.85\"/><text x=\"182\" y=\"194\" text-anchor=\"end\" font-size=\"11\" fill=\"#334155\">−6</text><line x1=\"50\" y1=\"175\" x2=\"330\" y2=\"175\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"50\" y1=\"160\" x2=\"330\" y2=\"160\" stroke=\"#cbd5e1\" stroke-width=\"0.85\"/><text x=\"182\" y=\"164\" text-anchor=\"end\" font-size=\"11\" fill=\"#334155\">−4</text><line x1=\"50\" y1=\"145\" x2=\"330\" y2=\"145\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"50\" y1=\"130\" x2=\"330\" y2=\"130\" stroke=\"#cbd5e1\" stroke-width=\"0.85\"/><text x=\"182\" y=\"134\" text-anchor=\"end\" font-size=\"11\" fill=\"#334155\">−2</text><line x1=\"50\" y1=\"115\" x2=\"330\" y2=\"115\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"50\" y1=\"100\" x2=\"330\" y2=\"100\" stroke=\"#cbd5e1\" stroke-width=\"0.85\"/><line x1=\"50\" y1=\"85\" x2=\"330\" y2=\"85\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"50\" y1=\"70\" x2=\"330\" y2=\"70\" stroke=\"#cbd5e1\" stroke-width=\"0.85\"/><text x=\"182\" y=\"74\" text-anchor=\"end\" font-size=\"11\" fill=\"#334155\">2</text><line x1=\"50\" y1=\"55\" x2=\"330\" y2=\"55\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"50\" y1=\"40\" x2=\"330\" y2=\"40\" stroke=\"#cbd5e1\" stroke-width=\"0.85\"/><text x=\"182\" y=\"44\" text-anchor=\"end\" font-size=\"11\" fill=\"#334155\">4</text><line x1=\"36\" y1=\"100\" x2=\"346\" y2=\"100\" stroke=\"#1e293b\" stroke-width=\"1.5\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"190\" y1=\"262\" x2=\"190\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.5\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"354\" y=\"104\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"190\" y=\"18\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">y</text><polyline points=\"43.0,219.2 46.5,219.1 50.0,219.1 53.5,219.0 57.0,218.9 60.5,218.8 64.0,218.8 67.5,218.7 71.0,218.6 74.5,218.5 78.0,218.4 81.5,218.3 85.0,218.1 88.5,218.0 92.0,217.8 95.5,217.7 99.0,217.5 102.5,217.3 106.0,217.2 109.5,217.0 113.0,216.7 116.5,216.5 120.0,216.3 123.5,216.0 127.0,215.7 130.5,215.4 134.0,215.1 137.5,214.7 141.0,214.3 144.5,213.9 148.0,213.5 151.5,213.0 155.0,212.5 158.5,212.0 162.0,211.4 165.5,210.8 169.0,210.1 172.5,209.4 176.0,208.6 179.5,207.8 183.0,206.9 186.5,206.0 190.0,205.0 193.5,203.9 197.0,202.8 200.5,201.5 204.0,200.2 207.5,198.8 211.0,197.3 214.5,195.6 218.0,193.9 221.5,192.0 225.0,190.0 228.5,187.8 232.0,185.5 235.5,183.1 239.0,180.4 242.5,177.6 246.0,174.5 249.5,171.3 253.0,167.8 256.5,164.0 260.0,160.0 263.5,155.7 267.0,151.1 270.5,146.1 274.0,140.8 277.5,135.1 281.0,129.1 284.5,122.5 288.0,115.5 291.5,108.0 295.0,100.0 298.5,91.4 302.0,82.2 305.5,72.3 309.0,61.7 312.5,50.3 316.0,38.1\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><line x1=\"50\" y1=\"220\" x2=\"330\" y2=\"220\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/><text x=\"115\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">asymptote y = −8</text><circle cx=\"190\" cy=\"205\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"232\" y=\"210\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">(0, −7)</text><circle cx=\"295\" cy=\"100\" r=\"4.5\" fill=\"#16a34a\"/><text x=\"315\" y=\"88\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">(3, 0)</text></svg>"
+              }
+            },
+            {
+              "explain": "Verify with the \\(y\\)-intercept: Substitute \\(x = 0\\) into \\(y = 2^x - 8\\).",
+              "work": "\\(y = 2^0 - 8 = 1 - 8 = -7\\)"
+            },
+            {
+              "explain": "Verify with the \\(x\\)-intercept: Substitute \\(x = 3\\) into \\(y = 2^x - 8\\).",
+              "work": "\\(y = 2^3 - 8 = 8 - 8 = 0\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 375 275\" width=\"100%\" style=\"max-width:375px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"50\" y1=\"40\" x2=\"50\" y2=\"250\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"50\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">−4</text><line x1=\"85\" y1=\"40\" x2=\"85\" y2=\"250\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"85\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">−3</text><line x1=\"120\" y1=\"40\" x2=\"120\" y2=\"250\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"120\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">−2</text><line x1=\"155\" y1=\"40\" x2=\"155\" y2=\"250\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"155\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">−1</text><line x1=\"190\" y1=\"40\" x2=\"190\" y2=\"250\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><line x1=\"225\" y1=\"40\" x2=\"225\" y2=\"250\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"225\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">1</text><line x1=\"260\" y1=\"40\" x2=\"260\" y2=\"250\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"260\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">2</text><line x1=\"295\" y1=\"40\" x2=\"295\" y2=\"250\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"295\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">3</text><line x1=\"330\" y1=\"40\" x2=\"330\" y2=\"250\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><text x=\"330\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">4</text><line x1=\"50\" y1=\"250\" x2=\"330\" y2=\"250\" stroke=\"#cbd5e1\" stroke-width=\"0.85\"/><text x=\"182\" y=\"254\" text-anchor=\"end\" font-size=\"11\" fill=\"#334155\">−10</text><line x1=\"50\" y1=\"235\" x2=\"330\" y2=\"235\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"50\" y1=\"220\" x2=\"330\" y2=\"220\" stroke=\"#cbd5e1\" stroke-width=\"0.85\"/><text x=\"182\" y=\"224\" text-anchor=\"end\" font-size=\"11\" fill=\"#334155\">−8</text><line x1=\"50\" y1=\"205\" x2=\"330\" y2=\"205\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"50\" y1=\"190\" x2=\"330\" y2=\"190\" stroke=\"#cbd5e1\" stroke-width=\"0.85\"/><text x=\"182\" y=\"194\" text-anchor=\"end\" font-size=\"11\" fill=\"#334155\">−6</text><line x1=\"50\" y1=\"175\" x2=\"330\" y2=\"175\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"50\" y1=\"160\" x2=\"330\" y2=\"160\" stroke=\"#cbd5e1\" stroke-width=\"0.85\"/><text x=\"182\" y=\"164\" text-anchor=\"end\" font-size=\"11\" fill=\"#334155\">−4</text><line x1=\"50\" y1=\"145\" x2=\"330\" y2=\"145\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"50\" y1=\"130\" x2=\"330\" y2=\"130\" stroke=\"#cbd5e1\" stroke-width=\"0.85\"/><text x=\"182\" y=\"134\" text-anchor=\"end\" font-size=\"11\" fill=\"#334155\">−2</text><line x1=\"50\" y1=\"115\" x2=\"330\" y2=\"115\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"50\" y1=\"100\" x2=\"330\" y2=\"100\" stroke=\"#cbd5e1\" stroke-width=\"0.85\"/><line x1=\"50\" y1=\"85\" x2=\"330\" y2=\"85\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"50\" y1=\"70\" x2=\"330\" y2=\"70\" stroke=\"#cbd5e1\" stroke-width=\"0.85\"/><text x=\"182\" y=\"74\" text-anchor=\"end\" font-size=\"11\" fill=\"#334155\">2</text><line x1=\"50\" y1=\"55\" x2=\"330\" y2=\"55\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"50\" y1=\"40\" x2=\"330\" y2=\"40\" stroke=\"#cbd5e1\" stroke-width=\"0.85\"/><text x=\"182\" y=\"44\" text-anchor=\"end\" font-size=\"11\" fill=\"#334155\">4</text><line x1=\"36\" y1=\"100\" x2=\"346\" y2=\"100\" stroke=\"#1e293b\" stroke-width=\"1.5\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"190\" y1=\"262\" x2=\"190\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.5\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"354\" y=\"104\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"190\" y=\"18\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">y</text><polyline points=\"43.0,219.2 46.5,219.1 50.0,219.1 53.5,219.0 57.0,218.9 60.5,218.8 64.0,218.8 67.5,218.7 71.0,218.6 74.5,218.5 78.0,218.4 81.5,218.3 85.0,218.1 88.5,218.0 92.0,217.8 95.5,217.7 99.0,217.5 102.5,217.3 106.0,217.2 109.5,217.0 113.0,216.7 116.5,216.5 120.0,216.3 123.5,216.0 127.0,215.7 130.5,215.4 134.0,215.1 137.5,214.7 141.0,214.3 144.5,213.9 148.0,213.5 151.5,213.0 155.0,212.5 158.5,212.0 162.0,211.4 165.5,210.8 169.0,210.1 172.5,209.4 176.0,208.6 179.5,207.8 183.0,206.9 186.5,206.0 190.0,205.0 193.5,203.9 197.0,202.8 200.5,201.5 204.0,200.2 207.5,198.8 211.0,197.3 214.5,195.6 218.0,193.9 221.5,192.0 225.0,190.0 228.5,187.8 232.0,185.5 235.5,183.1 239.0,180.4 242.5,177.6 246.0,174.5 249.5,171.3 253.0,167.8 256.5,164.0 260.0,160.0 263.5,155.7 267.0,151.1 270.5,146.1 274.0,140.8 277.5,135.1 281.0,129.1 284.5,122.5 288.0,115.5 291.5,108.0 295.0,100.0 298.5,91.4 302.0,82.2 305.5,72.3 309.0,61.7 312.5,50.3 316.0,38.1\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\"/></svg>"
+          }
+        },
+        {
+          "id": "scots2016-y10-pa-q19",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Which graph best represents \\(y = 2^x\\)?",
+          "options": [
+            "Graph A",
+            "Graph B",
+            "Graph C",
+            "Graph D"
+          ],
+          "answer": 0,
+          "hint": "Test key points of \\(y = 2^x\\): at \\(x = 0\\), \\(y = 2^0 = 1\\); at \\(x = 1\\), \\(y = 2\\); at \\(x = 2\\), \\(y = 4\\).",
+          "keyPoints": [
+            {
+              "text": "\\(y = 2^x\\)",
+              "note": "Exponential growth passing through \\((0, 1)\\), \\((1, 2)\\), and \\((2, 4)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate key points on \\(y = 2^x\\): \\((0, 1)\\), \\((1, 2)\\), and \\((2, 4)\\).",
+              "work": "\\(2^0 = 1,\\quad 2^1 = 2,\\quad 2^2 = 4\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 155\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><text x=\"12\" y=\"140\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">A.</text><line x1=\"46\" y1=\"130\" x2=\"181\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><line x1=\"46\" y1=\"130\" x2=\"46\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"187\" y=\"134\" font-size=\"11\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"46\" y=\"17\" text-anchor=\"middle\" font-size=\"11\" font-style=\"italic\" fill=\"#1e293b\">y</text><line x1=\"70\" y1=\"127\" x2=\"70\" y2=\"133\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"70\" y=\"144\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">1</text><line x1=\"94\" y1=\"127\" x2=\"94\" y2=\"133\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"94\" y=\"144\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">2</text><line x1=\"118\" y1=\"127\" x2=\"118\" y2=\"133\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"118\" y=\"144\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">3</text><line x1=\"142\" y1=\"127\" x2=\"142\" y2=\"133\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"142\" y=\"144\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">4</text><line x1=\"166\" y1=\"127\" x2=\"166\" y2=\"133\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"166\" y=\"144\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">5</text><line x1=\"43\" y1=\"114\" x2=\"49\" y2=\"114\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"39\" y=\"117\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">1</text><line x1=\"43\" y1=\"98\" x2=\"49\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"39\" y=\"101\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">2</text><line x1=\"43\" y1=\"82\" x2=\"49\" y2=\"82\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"39\" y=\"85\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">3</text><line x1=\"43\" y1=\"66\" x2=\"49\" y2=\"66\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"39\" y=\"69\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">4</text><line x1=\"43\" y1=\"50\" x2=\"49\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"39\" y=\"53\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">5</text><line x1=\"43\" y1=\"34\" x2=\"49\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"39\" y=\"37\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">6</text><polyline points=\"46.0,114.0 48.4,112.9 50.8,111.6 53.2,110.3 55.6,108.9 58.0,107.4 60.4,105.7 62.8,104.0 65.2,102.1 67.6,100.1 70.0,98.0 72.4,95.7 74.8,93.2 77.2,90.6 79.6,87.8 82.0,84.7 84.4,81.5 86.8,78.0 89.2,74.3 91.6,70.3 94.0,66.0 96.4,61.4 98.8,56.5 101.2,51.2 103.6,45.6 106.0,39.5 108.4,33.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"46\" cy=\"114\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"54\" y=\"118\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">(0, 1)</text><circle cx=\"70\" cy=\"98\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"78\" y=\"102\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">(1, 2)</text><circle cx=\"94\" cy=\"66\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"102\" y=\"70\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">(2, 4)</text></svg>"
+              }
+            },
+            {
+              "explain": "Match with the four graphs: Graph B passes through \\((0, 0)\\), Graph C is decreasing, and Graph D is a concave-down parabola. Only Graph A starts at \\((0, 1)\\) and doubles every unit.",
+              "work": "\\(\\text{Graph A}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 290\" width=\"100%\" style=\"max-width:420px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><text x=\"12\" y=\"136\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">A.</text><line x1=\"46\" y1=\"126\" x2=\"181\" y2=\"126\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><line x1=\"46\" y1=\"126\" x2=\"46\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"187\" y=\"130\" font-size=\"11\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"46\" y=\"13\" text-anchor=\"middle\" font-size=\"11\" font-style=\"italic\" fill=\"#1e293b\">y</text><line x1=\"70\" y1=\"123\" x2=\"70\" y2=\"129\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"70\" y=\"140\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">1</text><line x1=\"94\" y1=\"123\" x2=\"94\" y2=\"129\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"94\" y=\"140\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">2</text><line x1=\"118\" y1=\"123\" x2=\"118\" y2=\"129\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"118\" y=\"140\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">3</text><line x1=\"142\" y1=\"123\" x2=\"142\" y2=\"129\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"142\" y=\"140\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">4</text><line x1=\"166\" y1=\"123\" x2=\"166\" y2=\"129\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"166\" y=\"140\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">5</text><line x1=\"43\" y1=\"110\" x2=\"49\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"39\" y=\"113\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">1</text><line x1=\"43\" y1=\"94\" x2=\"49\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"39\" y=\"97\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">2</text><line x1=\"43\" y1=\"78\" x2=\"49\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"39\" y=\"81\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">3</text><line x1=\"43\" y1=\"62\" x2=\"49\" y2=\"62\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"39\" y=\"65\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">4</text><line x1=\"43\" y1=\"46\" x2=\"49\" y2=\"46\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"39\" y=\"49\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">5</text><line x1=\"43\" y1=\"30\" x2=\"49\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"39\" y=\"33\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">6</text><polyline points=\"46.0,110.0 48.4,108.9 50.8,107.6 53.2,106.3 55.6,104.9 58.0,103.4 60.4,101.7 62.8,100.0 65.2,98.1 67.6,96.1 70.0,94.0 72.4,91.7 74.8,89.2 77.2,86.6 79.6,83.8 82.0,80.7 84.4,77.5 86.8,74.0 89.2,70.3 91.6,66.3 94.0,62.0 96.4,57.4 98.8,52.5 101.2,47.2 103.6,41.6 106.0,35.5 108.4,29.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"212\" y=\"136\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">B.</text><line x1=\"246\" y1=\"126\" x2=\"381\" y2=\"126\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><line x1=\"246\" y1=\"126\" x2=\"246\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"387\" y=\"130\" font-size=\"11\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"246\" y=\"13\" text-anchor=\"middle\" font-size=\"11\" font-style=\"italic\" fill=\"#1e293b\">y</text><line x1=\"270\" y1=\"123\" x2=\"270\" y2=\"129\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"270\" y=\"140\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">1</text><line x1=\"294\" y1=\"123\" x2=\"294\" y2=\"129\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"294\" y=\"140\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">2</text><line x1=\"318\" y1=\"123\" x2=\"318\" y2=\"129\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"318\" y=\"140\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">3</text><line x1=\"342\" y1=\"123\" x2=\"342\" y2=\"129\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"342\" y=\"140\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">4</text><line x1=\"366\" y1=\"123\" x2=\"366\" y2=\"129\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"366\" y=\"140\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">5</text><line x1=\"243\" y1=\"110\" x2=\"249\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"239\" y=\"113\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">1</text><line x1=\"243\" y1=\"94\" x2=\"249\" y2=\"94\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"239\" y=\"97\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">2</text><line x1=\"243\" y1=\"78\" x2=\"249\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"239\" y=\"81\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">3</text><line x1=\"243\" y1=\"62\" x2=\"249\" y2=\"62\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"239\" y=\"65\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">4</text><line x1=\"243\" y1=\"46\" x2=\"249\" y2=\"46\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"239\" y=\"49\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">5</text><line x1=\"243\" y1=\"30\" x2=\"249\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"239\" y=\"33\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">6</text><polyline points=\"246.0,126.0 248.4,126.0 250.8,125.9 253.2,125.6 255.6,125.0 258.0,124.0 260.4,122.5 262.8,120.5 265.2,117.8 267.6,114.3 270.0,110.0 272.4,104.7 274.8,98.4 277.2,90.8 279.6,82.1 282.0,72.0 284.4,60.5 286.8,47.4 289.2,32.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"12\" y=\"276\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">C.</text><line x1=\"46\" y1=\"266\" x2=\"181\" y2=\"266\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><line x1=\"46\" y1=\"266\" x2=\"46\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"187\" y=\"270\" font-size=\"11\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"46\" y=\"153\" text-anchor=\"middle\" font-size=\"11\" font-style=\"italic\" fill=\"#1e293b\">y</text><line x1=\"70\" y1=\"263\" x2=\"70\" y2=\"269\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"70\" y=\"280\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">1</text><line x1=\"94\" y1=\"263\" x2=\"94\" y2=\"269\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"94\" y=\"280\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">2</text><line x1=\"118\" y1=\"263\" x2=\"118\" y2=\"269\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"118\" y=\"280\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">3</text><line x1=\"142\" y1=\"263\" x2=\"142\" y2=\"269\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"142\" y=\"280\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">4</text><line x1=\"166\" y1=\"263\" x2=\"166\" y2=\"269\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"166\" y=\"280\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">5</text><line x1=\"43\" y1=\"250\" x2=\"49\" y2=\"250\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"39\" y=\"253\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">1</text><line x1=\"43\" y1=\"234\" x2=\"49\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"39\" y=\"237\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">2</text><line x1=\"43\" y1=\"218\" x2=\"49\" y2=\"218\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"39\" y=\"221\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">3</text><line x1=\"43\" y1=\"202\" x2=\"49\" y2=\"202\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"39\" y=\"205\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">4</text><line x1=\"43\" y1=\"186\" x2=\"49\" y2=\"186\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"39\" y=\"189\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">5</text><line x1=\"43\" y1=\"170\" x2=\"49\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"39\" y=\"173\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">6</text><polyline points=\"49.8,166.0 52.2,204.5 54.6,221.6 57.0,231.2 59.4,237.4 61.8,241.8 64.2,244.9 66.6,247.4 69.0,249.3 71.4,250.9 73.8,252.2 76.2,253.3 78.6,254.2 81.0,255.0 83.4,255.7 85.8,256.4 88.2,256.9 90.6,257.4 93.0,257.8 95.4,258.2 97.8,258.6 100.2,258.9 102.6,259.2 105.0,259.5 107.4,259.8 109.8,260.0 112.2,260.2 114.6,260.4 117.0,260.6 119.4,260.8 121.8,260.9 124.2,261.1 126.6,261.2 129.0,261.4 131.4,261.5 133.8,261.6 136.2,261.7 138.6,261.9 141.0,262.0 143.4,262.1 145.8,262.2 148.2,262.2 150.6,262.3 153.0,262.4 155.4,262.5 157.8,262.6 160.2,262.6 162.6,262.7 165.0,262.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"212\" y=\"276\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">D.</text><line x1=\"246\" y1=\"266\" x2=\"381\" y2=\"266\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><line x1=\"246\" y1=\"266\" x2=\"246\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"387\" y=\"270\" font-size=\"11\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"246\" y=\"153\" text-anchor=\"middle\" font-size=\"11\" font-style=\"italic\" fill=\"#1e293b\">y</text><line x1=\"270\" y1=\"263\" x2=\"270\" y2=\"269\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"270\" y=\"280\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">1</text><line x1=\"294\" y1=\"263\" x2=\"294\" y2=\"269\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"294\" y=\"280\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">2</text><line x1=\"318\" y1=\"263\" x2=\"318\" y2=\"269\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"318\" y=\"280\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">3</text><line x1=\"342\" y1=\"263\" x2=\"342\" y2=\"269\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"342\" y=\"280\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">4</text><line x1=\"366\" y1=\"263\" x2=\"366\" y2=\"269\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"366\" y=\"280\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">5</text><line x1=\"243\" y1=\"250\" x2=\"249\" y2=\"250\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"239\" y=\"253\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">1</text><line x1=\"243\" y1=\"234\" x2=\"249\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"239\" y=\"237\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">2</text><line x1=\"243\" y1=\"218\" x2=\"249\" y2=\"218\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"239\" y=\"221\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">3</text><line x1=\"243\" y1=\"202\" x2=\"249\" y2=\"202\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"239\" y=\"205\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">4</text><line x1=\"243\" y1=\"186\" x2=\"249\" y2=\"186\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"239\" y=\"189\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">5</text><line x1=\"243\" y1=\"170\" x2=\"249\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"239\" y=\"173\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#475569\">6</text><polyline points=\"246.0,266.0 248.4,258.2 250.8,250.6 253.2,243.4 255.6,236.6 258.0,230.0 260.4,223.8 262.8,217.8 265.2,212.2 267.6,207.0 270.0,202.0 272.4,197.4 274.8,193.0 277.2,189.0 279.6,185.4 282.0,182.0 284.4,179.0 286.8,176.2 289.2,173.8 291.6,171.8 294.0,170.0 296.4,168.6 298.8,167.4 301.2,166.6 303.6,166.2 306.0,166.0 308.4,166.2 310.8,166.6 313.2,167.4 315.6,168.6 318.0,170.0 320.4,171.8 322.8,173.8 325.2,176.2 327.6,179.0 330.0,182.0 332.4,185.4 334.8,189.0 337.2,193.0 339.6,197.4 342.0,202.0 344.4,207.0 346.8,212.2 349.2,217.8 351.6,223.8 354.0,230.0 356.4,236.6 358.8,243.4 361.2,250.6 363.6,258.2 366.0,266.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/></svg>"
+          }
+        },
+        {
+          "id": "sbh2004-y10-sb-iiii",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "Sketch \\(y = 2^x\\) on the number plane.",
+          "answer": "Increasing exponential curve with horizontal asymptote \\(y = 0\\), \\(y\\)-intercept \\((0, 1)\\), and passing through \\((1, 2)\\) and \\((2, 4)\\).",
+          "hint": "Plot \\((0, 1)\\), \\((1, 2)\\), and \\((-1, 0.5)\\) and show the curve approaching the negative \\(x\\)-axis asymptotically.",
+          "keyPoints": [
+            {
+              "text": "Sketch \\(y = 2^x\\)",
+              "note": "Horizontal asymptote \\(y = 0\\), \\(y\\)-intercept \\((0, 1)\\), and point \\((1, 2)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Plot key points \\((0, 1)\\) and \\((1, 2)\\) with horizontal asymptote \\(y = 0\\).",
+              "work": "\\(x = 0 \\implies y = 1;\\qquad x = 1 \\implies y = 2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"25\" y1=\"165\" x2=\"295\" y2=\"165\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"150\" y1=\"190\" x2=\"150\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"302\" y=\"169\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"150\" y=\"12\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">y</text><polyline points=\"34.8,162.4 38.4,162.2 42.0,162.0 45.6,161.8 49.2,161.6 52.8,161.3 56.4,161.0 60.0,160.8 63.6,160.5 67.2,160.1 70.8,159.8 74.4,159.4 78.0,159.0 81.6,158.6 85.2,158.1 88.8,157.6 92.4,157.1 96.0,156.5 99.6,155.9 103.2,155.3 106.8,154.6 110.4,153.8 114.0,153.0 117.6,152.1 121.2,151.2 124.8,150.2 128.4,149.2 132.0,148.0 135.6,146.8 139.2,145.5 142.8,144.1 146.4,142.6 150.0,141.0 153.6,139.3 157.2,137.4 160.8,135.5 164.4,133.3 168.0,131.1 171.6,128.6 175.2,126.0 178.8,123.2 182.4,120.2 186.0,117.0 189.6,113.6 193.2,109.9 196.8,105.9 200.4,101.7 204.0,97.1 207.6,92.2 211.2,87.0 214.8,81.4 218.4,75.4 222.0,69.0 225.6,62.1 229.2,54.7 232.8,46.8 236.4,38.3 240.0,29.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"150\" cy=\"141\" r=\"3.6\" fill=\"#dc2626\"/><text x=\"142\" y=\"135\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">(0, 1)</text><circle cx=\"186\" cy=\"117\" r=\"3.6\" fill=\"#16a34a\"/><text x=\"194\" y=\"121\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">(1, 2)</text></svg>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q2fi",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Complete the table of values for \\(y = 2^{-x}\\) at \\(x = -2, -1, 0, 1, 2\\).",
+          "options": [
+            "\\(4,\\ 2,\\ 1,\\ \\dfrac{1}{2},\\ \\dfrac{1}{4}\\)",
+            "\\(\\dfrac{1}{4},\\ \\dfrac{1}{2},\\ 1,\\ 2,\\ 4\\)",
+            "\\(-4,\\ -2,\\ 0,\\ 2,\\ 4\\)",
+            "\\(4,\\ 2,\\ 0,\\ \\dfrac{1}{2},\\ \\dfrac{1}{4}\\)"
+          ],
+          "answer": 0,
+          "hint": "Remember \\(2^{-(-2)} = 2^2 = 4\\), \\(2^0 = 1\\), and \\(2^{-1} = \\dfrac{1}{2}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(y = 2^{-x}\\)",
+              "note": "Use \\(2^{-x} = \\left(\\dfrac{1}{2}\\right)^x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate \\(y = 2^{-x}\\) for each integer \\(x\\) from \\(-2\\) to \\(2\\).",
+              "work": "\\(x = -2: 4,\\quad x = -1: 2,\\quad x = 0: 1,\\quad x = 1: \\dfrac{1}{2},\\quad x = 2: \\dfrac{1}{4}\\)"
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q2fii",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "Hence sketch the graph of \\(y = 2^{-x}\\).",
+          "answer": "Decreasing exponential curve with horizontal asymptote \\(y = 0\\), \\(y\\)-intercept \\((0, 1)\\), passing through \\((-2, 4)\\), \\((-1, 2)\\), \\((1, \\dfrac{1}{2})\\), and \\((2, \\dfrac{1}{4})\\).",
+          "hint": "Plot the 5 points from the table and draw a smooth decreasing curve approaching the positive \\(x\\)-axis asymptotically.",
+          "keyPoints": [
+            {
+              "text": "sketch the graph of \\(y = 2^{-x}\\)",
+              "note": "Exponential decay passing through \\((0, 1)\\) with horizontal asymptote \\(y = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Plot \\((-2, 4), (-1, 2), (0, 1), (1, \\dfrac{1}{2})\\) and draw the smooth decaying curve above \\(y = 0\\).",
+              "work": "\\(y = 2^{-x} > 0,\\quad \\text{asymptote } y = 0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 195\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"25\" y1=\"165\" x2=\"295\" y2=\"165\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"160\" y1=\"188\" x2=\"160\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"302\" y=\"169\" font-size=\"12\" font-style=\"italic\">x</text><text x=\"160\" y=\"12\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\">y</text><polyline points=\"61.0,22.3 65.4,31.9 69.8,40.8 74.2,49.1 78.6,56.8 83.0,64.1 87.4,70.8 91.8,77.2 96.2,83.0 100.6,88.5 105.0,93.6 109.4,98.4 113.8,102.9 118.2,107.0 122.6,110.9 127.0,114.5 131.4,117.9 135.8,121.1 140.2,124.0 144.6,126.8 149.0,129.3 153.4,131.7 157.8,133.9 162.2,136.0 166.6,138.0 171.0,139.8 175.4,141.5 179.8,143.0 184.2,144.5 188.6,145.9 193.0,147.2 197.4,148.4 201.8,149.5 206.2,150.5 210.6,151.5 215.0,152.4 219.4,153.2 223.8,154.0 228.2,154.8 232.6,155.4 237.0,156.1 241.4,156.7 245.8,157.2 250.2,157.8 254.6,158.2 259.0,158.7 263.4,159.1 267.8,159.5 272.2,159.9 276.6,160.2 281.0,160.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"72\" cy=\"45\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"80\" y=\"49\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">(−2, 4)</text><circle cx=\"160\" cy=\"135\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"168\" y=\"131\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">(0, 1)</text><circle cx=\"204\" cy=\"150\" r=\"3.5\" fill=\"#16a34a\"/><text x=\"210\" y=\"144\" font-size=\"10.5\" font-weight=\"700\" fill=\"#16a34a\">(1, ½)</text></svg>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-c4a",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 7,
+          "stem": "Sketch the graph of \\(y = 2^{-x} - 1\\), showing intercepts with axes and asymptotes (if any).",
+          "answer": "Decreasing exponential curve with horizontal asymptote \\(y = -1\\) and passing through the origin \\((0, 0)\\) (both \\(x\\)- and \\(y\\)-intercept).",
+          "hint": "Shift the decreasing exponential \\(y = 2^{-x}\\) down by 1 unit: the horizontal asymptote moves to \\(y = -1\\) and \\((0, 1)\\) moves to \\((0, 0)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(y = 2^{-x} - 1\\)",
+              "note": "Horizontal asymptote \\(y = -1\\); intercept at \\((0, 0)\\); decreasing as \\(x\\) increases."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the horizontal asymptote \\(y = -1\\) and the intercept \\((0, 0)\\), then sketch the decreasing curve.",
+              "work": "\\(x = 0 \\implies y = 2^0 - 1 = 0; \\quad x \\to \\infty \\implies y \\to -1^+\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 300 190\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:290px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"30\" y1=\"126\" x2=\"275\" y2=\"126\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"150\" y1=\"180\" x2=\"150\" y2=\"16\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"30\" y1=\"150\" x2=\"275\" y2=\"150\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"5,3\"/><text x=\"268\" y=\"164\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">y = −1</text><polyline points=\"76.4,31.8 79.6,39.7 82.8,47.1 86.0,54.0 89.2,60.4 92.4,66.4 95.6,72.0 98.8,77.2 102.0,82.1 105.2,86.7 108.4,90.9 111.6,94.9 114.8,98.6 118.0,102.0 121.2,105.2 124.4,108.2 127.6,111.0 130.8,113.6 134.0,116.1 137.2,118.3 140.4,120.5 143.6,122.4 146.8,124.3 150.0,126.0 153.2,127.6 156.4,129.1 159.6,130.5 162.8,131.8 166.0,133.0 169.2,134.2 172.4,135.2 175.6,136.2 178.8,137.1 182.0,138.0 185.2,138.8 188.4,139.6 191.6,140.3 194.8,140.9 198.0,141.5 201.2,142.1 204.4,142.6 207.6,143.1 210.8,143.6 214.0,144.0 217.2,144.4 220.4,144.8 223.6,145.1 226.8,145.5 230.0,145.8 233.2,146.0 236.4,146.3 239.6,146.6 242.8,146.8 246.0,147.0 249.2,147.2 252.4,147.4 255.6,147.6 258.8,147.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.3\"/><circle cx=\"150\" cy=\"126\" r=\"3.5\" fill=\"#16a34a\"/><text x=\"158\" y=\"118\" font-size=\"10.5\" font-weight=\"700\" fill=\"#16a34a\">(0, 0)</text></svg>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q23ai",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "State the equation of the curve that would result if the curve \\(y = 2^x\\) was translated 2 units to the left.",
+          "options": [
+            "\\(y = 2^{x + 2}\\)",
+            "\\(y = 2^{x - 2}\\)",
+            "\\(y = 2^x + 2\\)",
+            "\\(y = 2^x - 2\\)"
+          ],
+          "answer": 0,
+          "hint": "Translating 2 units to the LEFT replaces \\(x\\) with \\(x + 2\\).",
+          "keyPoints": [
+            {
+              "text": "translated 2 units to the left",
+              "note": "Replace \\(x\\) with \\(x + 2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Replace \\(x\\) with \\(x + 2\\) to shift left by 2 units.",
+              "work": "\\(y = 2^{x + 2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q23aii",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "State the equation of the curve that would result if the curve \\(y = 2^x\\) was reflected in the \\(y\\)-axis and translated 2 units up.",
+          "options": [
+            "\\(y = 2^{-x} + 2\\)",
+            "\\(y = -2^x + 2\\)",
+            "\\(y = 2^{-x} - 2\\)",
+            "\\(y = 2^{x + 2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Reflecting in the \\(y\\)-axis replaces \\(x\\) with \\(-x\\), and translating 2 units up adds \\(+2\\) to the equation.",
+          "keyPoints": [
+            {
+              "text": "reflected in the \\(y\\)-axis and translated 2 units up",
+              "note": "Replace \\(x \\to -x\\), then add \\(2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply \\(x \\to -x\\) for \\(y\\)-axis reflection, then add \\(2\\) for the upward shift.",
+              "work": "\\(y = 2^x \\to y = 2^{-x} \\to y = 2^{-x} + 2\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b2q5a",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "Sketch \\(y = 2^x + 1\\) on the number plane, showing the asymptote and \\(y\\)-intercept.",
+          "answer": "Increasing exponential curve with horizontal asymptote \\(y = 1\\) (dashed), \\(y\\)-intercept \\((0, 2)\\), and no \\(x\\)-intercept (lies entirely above \\(y = 1\\)).",
+          "hint": "Shift \\(y = 2^x\\) up by 1 unit: horizontal asymptote moves to \\(y = 1\\) and \\(y\\)-intercept moves to \\((0, 2)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(y = 2^x + 1\\)",
+              "note": "Horizontal asymptote \\(y = 1\\), \\(y\\)-intercept \\((0, 2)\\), increasing."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw horizontal asymptote \\(y = 1\\), plot \\((0, 2)\\), and sketch the increasing exponential curve.",
+              "work": "\\(x = 0 \\implies y = 2^0 + 1 = 2; \\qquad x \\to -\\infty \\implies y \\to 1^+\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 290 185\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:280px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"30\" y1=\"150\" x2=\"265\" y2=\"150\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"135\" y1=\"176\" x2=\"135\" y2=\"14\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"32\" y1=\"126\" x2=\"262\" y2=\"126\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"5,3\"/><text x=\"256\" y=\"120\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">y = 1</text><polyline points=\"39.0,123.0 41.6,122.8 44.1,122.6 46.7,122.5 49.2,122.3 51.8,122.0 54.4,121.8 56.9,121.6 59.5,121.3 62.0,121.1 64.6,120.8 67.2,120.5 69.7,120.2 72.3,119.8 74.8,119.5 77.4,119.1 80.0,118.7 82.5,118.3 85.1,117.9 87.6,117.4 90.2,116.9 92.8,116.4 95.3,115.8 97.9,115.3 100.4,114.6 103.0,114.0 105.6,113.3 108.1,112.6 110.7,111.8 113.2,111.0 115.8,110.2 118.4,109.3 120.9,108.3 123.5,107.3 126.0,106.2 128.6,105.1 131.2,103.9 133.7,102.7 136.3,101.3 138.8,99.9 141.4,98.4 144.0,96.9 146.5,95.2 149.1,93.4 151.6,91.6 154.2,89.6 156.8,87.5 159.3,85.4 161.9,83.0 164.4,80.6 167.0,78.0 169.6,75.3 172.1,72.4 174.7,69.3 177.2,66.1 179.8,62.7 182.4,59.1 184.9,55.2 187.5,51.2 190.0,46.9 192.6,42.4 195.2,37.7 197.7,32.6 200.3,27.3 202.8,21.7 205.4,15.7 208.0,9.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.3\"/><circle cx=\"135\" cy=\"102\" r=\"3.4\" fill=\"#16a34a\"/><text x=\"126\" y=\"98\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"700\" fill=\"#16a34a\">(0, 2)</text></svg>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b2q5b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "As the values of \\(x\\) approach negative infinity, what value does \\(y = 2^x + 1\\) approach?",
+          "options": [
+            "\\(1\\)",
+            "\\(0\\)",
+            "\\(-1\\)",
+            "\\(2\\)"
+          ],
+          "answer": 0,
+          "hint": "As \\(x \\to -\\infty\\), \\(2^x \\to 0\\), so \\(2^x + 1 \\to 0 + 1\\).",
+          "keyPoints": [
+            {
+              "text": "approach negative infinity",
+              "note": "As \\(x \\to -\\infty\\), \\(2^x \\to 0\\), so \\(y \\to 1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the limiting behaviour as \\(x \\to -\\infty\\).",
+              "work": "\\(2^x \\to 0 \\implies y = 2^x + 1 \\to 1\\)"
+            }
+          ]
         }
       ]
     },
@@ -5595,6 +7138,522 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "fortst2020-y10-t2-sb-q8a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A single bacterium divides into three every second, so that one cell becomes \\(3\\) in the first second and in the next second three cells become \\(9\\) and so on. Write the rule for the number of bacteria, \\(N\\), after \\(t\\) seconds.",
+          "options": [
+            "\\(N = 3t\\)",
+            "\\(N = 3^t\\)",
+            "\\(N = t^3\\)",
+            "\\(N = 3^{t - 1}\\)"
+          ],
+          "answer": 1,
+          "hint": "Check the pattern: at \\(t = 0\\), \\(N = 1\\); at \\(t = 1\\), \\(N = 3\\); at \\(t = 2\\), \\(N = 9 = 3^2\\).",
+          "keyPoints": [
+            {
+              "text": "rule for the number of bacteria",
+              "note": "Multiplying by \\(3\\) every second is exponential growth with base \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List the number of bacteria at \\(t = 0, 1, 2, 3\\) seconds.",
+              "work": "\\(t = 0: 1, \\quad t = 1: 3, \\quad t = 2: 9, \\quad t = 3: 27\\)"
+            },
+            {
+              "explain": "Express each count as a power of \\(3\\).",
+              "work": "\\(3^0, \\quad 3^1, \\quad 3^2, \\quad 3^3\\)"
+            },
+            {
+              "explain": "Generalise the exponential rule for \\(t\\) seconds.",
+              "work": "\\(N = 3^t\\)"
+            },
+            {
+              "explain": "Select \\(N = 3^t\\).",
+              "work": "\\(N = 3^t\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2020-y10-t2-sb-q8b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A single bacterium divides into three every second (so \\(N = 3^t\\)). How many bacteria will there be after \\(10\\) seconds?",
+          "options": [
+            "\\(30\\)",
+            "\\(19683\\)",
+            "\\(59049\\)",
+            "\\(177147\\)"
+          ],
+          "answer": 2,
+          "hint": "Substitute \\(t = 10\\) into the exponential formula \\(N = 3^t\\) and evaluate \\(3^{10}\\).",
+          "keyPoints": [
+            {
+              "text": "after \\(10\\) seconds",
+              "note": "Evaluate \\(N = 3^{10}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the bacterial growth formula \\(N = 3^t\\).",
+              "work": "\\(N = 3^t\\)"
+            },
+            {
+              "explain": "Substitute \\(t = 10\\) into the formula.",
+              "work": "\\(N = 3^{10}\\)"
+            },
+            {
+              "explain": "Evaluate \\(3^{10} = (3^5)^2 = 243^2\\).",
+              "work": "\\(3^{10} = 59049\\)"
+            },
+            {
+              "explain": "State the number of bacteria.",
+              "work": "\\(59049\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2020-y10-t2-sb-q8c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A single bacterium divides into three every second (so \\(N = 3^t\\)). Find how long it takes for the population to exceed \\(6000\\), correct to the nearest second.",
+          "options": [
+            "\\(7\\text{ seconds}\\)",
+            "\\(9\\text{ seconds}\\)",
+            "\\(6\\text{ seconds}\\)",
+            "\\(8\\text{ seconds}\\)"
+          ],
+          "answer": 3,
+          "hint": "Test consecutive integer powers of \\(3\\) (e.g., \\(3^7\\) and \\(3^8\\)) to see when \\(3^t\\) first exceeds \\(6000\\).",
+          "keyPoints": [
+            {
+              "text": "exceed \\(6000\\)",
+              "note": "Compare \\(3^7 = 2187\\) and \\(3^8 = 6561\\) against \\(6000\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the inequality for the population exceeding \\(6000\\).",
+              "work": "\\(3^t > 6000\\)"
+            },
+            {
+              "explain": "Test \\(t = 7\\): \\(3^7 = 2187\\), which is still less than \\(6000\\).",
+              "work": "\\(3^7 = 2187 < 6000\\)"
+            },
+            {
+              "explain": "Test \\(t = 8\\): \\(3^8 = 6561\\), which exceeds \\(6000\\) (exact value \\(t = \\dfrac{\\ln 6000}{\\ln 3} \\approx 7.92\\)).",
+              "work": "\\(3^8 = 6561 > 6000\\)"
+            },
+            {
+              "explain": "Round \\(7.92\\) to the nearest second.",
+              "work": "\\(8\\text{ seconds}\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q21a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve for \\(x\\): \\(8^x = 4\\).",
+          "options": [
+            "\\(x = \\dfrac{2}{3}\\)",
+            "\\(x = \\dfrac{1}{2}\\)",
+            "\\(x = \\dfrac{3}{2}\\)",
+            "\\(x = 2\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite both \\(8\\) and \\(4\\) as powers of base \\(2\\), then equate the exponents.",
+          "keyPoints": [
+            {
+              "text": "\\(8^x = 4\\)",
+              "note": "Write \\(8 = 2^3\\) and \\(4 = 2^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express both sides using the common base \\(2\\).",
+              "work": "\\((2^3)^x = 2^2\\)"
+            },
+            {
+              "explain": "Apply the power-of-a-power index law on the left-hand side.",
+              "work": "\\(2^{3x} = 2^2\\)"
+            },
+            {
+              "explain": "Equate the exponents since the bases are equal.",
+              "work": "\\(3x = 2\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\).",
+              "work": "\\(x = \\dfrac{2}{3}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q8b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve for \\(x\\): \\(4^{x+1} = 8^{x-1}\\).",
+          "options": [
+            "\\(x = 3\\)",
+            "\\(x = 5\\)",
+            "\\(x = -5\\)",
+            "\\(x = 1\\)"
+          ],
+          "answer": 1,
+          "hint": "Rewrite both \\(4\\) and \\(8\\) as powers of base \\(2\\) (\\(4 = 2^2\\) and \\(8 = 2^3\\)), then equate the exponents.",
+          "keyPoints": [
+            {
+              "text": "\\(4^{x+1} = 8^{x-1}\\)",
+              "note": "Convert both sides to base \\(2\\): \\((2^2)^{x+1} = (2^3)^{x-1}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express both bases as powers of \\(2\\).",
+              "work": "\\((2^2)^{x+1} = (2^3)^{x-1}\\)"
+            },
+            {
+              "explain": "Multiply the exponents on each side.",
+              "work": "\\(2^{2x+2} = 2^{3x-3}\\)"
+            },
+            {
+              "explain": "Equate the exponents and solve for \\(x\\).",
+              "work": "\\(2x + 2 = 3x - 3 \\implies x = 5\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q21",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Determine the exact value of \\(P\\), given \\(x\\) and \\(y\\) are the unique positive integer solutions to \\(8^{x-1} \\times 16^{y+1} = 2^{18}\\) and \\(27^{2x} \\div 9^{3y-1} = 3^8\\), where \\(P = \\sqrt{x^2 + y^2 + 12} + \\mu(17 - 12\\sqrt{2})\\) and \\(\\mu = \\dfrac{3 + 2\\sqrt{2}}{3 - 2\\sqrt{2}}\\).",
+          "options": [
+            "\\(5\\)",
+            "\\(7\\)",
+            "\\(6\\)",
+            "\\(18\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert the first equation to base \\(2\\) and the second to base \\(3\\) to get a simple linear system for \\(x\\) and \\(y\\), then rationalise \\(\\mu\\) and notice \\(\\mu(17 - 12\\sqrt{2}) = 1\\)!",
+          "keyPoints": [
+            {
+              "text": "exact value of \\(P\\)",
+              "note": "Base \\(2\\) gives \\(3x + 4y = 17\\), base \\(3\\) gives \\(x - y = 1\\), and \\(\\mu = 17 + 12\\sqrt{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(8^{x-1} \\times 16^{y+1} = 2^{18}\\) to base \\(2\\) and equate exponents.",
+              "work": "\\(3(x - 1) + 4(y + 1) = 18 \\implies 3x + 4y = 17\\)"
+            },
+            {
+              "explain": "Convert \\(27^{2x} \\div 9^{3y-1} = 3^8\\) to base \\(3\\) and equate exponents.",
+              "work": "\\(6x - 2(3y - 1) = 8 \\implies 6x - 6y = 6 \\implies x - y = 1\\)"
+            },
+            {
+              "explain": "Substitute \\(x = y + 1\\) into \\(3x + 4y = 17\\) to find \\(x = 3\\) and \\(y = 2\\).",
+              "work": "\\(3(y + 1) + 4y = 17 \\implies 7y = 14 \\implies y = 2, \\; x = 3\\)"
+            },
+            {
+              "explain": "Rationalise \\(\\mu = \\dfrac{(3 + 2\\sqrt{2})^2}{9 - 8} = 17 + 12\\sqrt{2}\\), then evaluate \\(P\\) (noting \\((17 + 12\\sqrt{2})(17 - 12\\sqrt{2}) = 289 - 288 = 1\\)).",
+              "work": "\\(P = \\sqrt{3^2 + 2^2 + 12} + (17 + 12\\sqrt{2})(17 - 12\\sqrt{2}) = \\sqrt{25} + 1 = 6\\)"
+            }
+          ]
+        },
+        {
+          "id": "nsbhs2006-y10-q2aiv",
+          "type": "mc",
+          "stem": "Solve the equation \\(2^{5x} = 8^{x + 4}\\).",
+          "options": [
+            "\\(x = 2\\)",
+            "\\(x = 4\\)",
+            "\\(x = 3\\)",
+            "\\(x = 6\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Express both sides with the common base \\(2\\) using \\(8 = 2^3\\).",
+              "work": "\\(2^{5x} = (2^3)^{x + 4}\\)\n\n\\(2^{5x} = 2^{3(x + 4)} = 2^{3x + 12}\\)"
+            },
+            {
+              "explain": "Since the bases are equal, equate the exponents and solve the resulting linear equation.",
+              "work": "\\(5x = 3x + 12\\)\n\n\\(2x = 12 \\implies x = 6\\)"
+            }
+          ],
+          "hint": "Rewrite \\(8\\) as \\(2^3\\) so both sides have base \\(2\\), then equate the exponents.",
+          "keyPoints": [
+            {
+              "text": "\\(2^{5x} = 8^{x + 4}\\)",
+              "note": "Rewrite \\(8 = 2^3\\) and distribute the \\(3\\): \\((2^3)^{x + 4} = 2^{3x + 12}\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "North Sydney Boys High School 2006 Year 10 Yearly",
+            "school": "North Sydney Boys High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "scots2016-y10-pb-q5ai",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Solve the following: \\(2^{x + 1} = 16\\)",
+          "options": [
+            "\\(x = 3\\)",
+            "\\(x = 4\\)",
+            "\\(x = 5\\)",
+            "\\(x = 7\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite \\(16\\) as a power of \\(2\\) (\\(16 = 2^4\\)) and equate the exponents.",
+          "keyPoints": [
+            {
+              "text": "\\(2^{x + 1} = 16\\)",
+              "note": "Express \\(16\\) as \\(2^4\\), then equate indices."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write both sides with base \\(2\\).",
+              "work": "\\(2^{x + 1} = 2^4\\)"
+            },
+            {
+              "explain": "Equate the exponents and solve for \\(x\\).",
+              "work": "\\(x + 1 = 4 \\implies x = 3\\)"
+            }
+          ]
+        },
+        {
+          "id": "sbh2004-y10-sa-h",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Find \\(n\\) if \\(3^n = \\dfrac{1}{81}\\).",
+          "options": [
+            "\\(n = -4\\)",
+            "\\(n = 4\\)",
+            "\\(n = -3\\)",
+            "\\(n = -27\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(81\\) as \\(3^4\\), then use \\(\\dfrac{1}{a^m} = a^{-m}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(3^n = \\dfrac{1}{81}\\)",
+              "note": "Rewrite \\(\\dfrac{1}{81} = \\dfrac{1}{3^4} = 3^{-4}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express \\(\\dfrac{1}{81}\\) as a power of \\(3\\).",
+              "work": "\\(3^n = \\dfrac{1}{3^4} = 3^{-4}\\)"
+            },
+            {
+              "explain": "Equate the exponents.",
+              "work": "\\(n = -4\\)"
+            }
+          ]
+        },
+        {
+          "id": "sbh2004-y10-sd-e",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Solve for \\(x\\): \\(2 \\times 2^{2x} = 4^x + 64\\)",
+          "options": [
+            "\\(x = 3\\)",
+            "\\(x = 6\\)",
+            "\\(x = 2\\)",
+            "\\(x = 4\\)"
+          ],
+          "answer": 0,
+          "hint": "Notice that \\(2^{2x} = (2^2)^x = 4^x\\)! Collect like \\(4^x\\) terms on the left-hand side.",
+          "keyPoints": [
+            {
+              "text": "\\(2 \\times 2^{2x} = 4^x + 64\\)",
+              "note": "Rewrite \\(2^{2x} = 4^x\\) so \\(2(4^x) - 4^x = 64\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(2^{2x}\\) as \\((2^2)^x = 4^x\\).",
+              "work": "\\(2 \\cdot 4^x = 4^x + 64\\)"
+            },
+            {
+              "explain": "Subtract \\(4^x\\) from both sides and solve.",
+              "work": "\\(4^x = 64 = 4^3 \\implies x = 3\\)"
+            }
+          ]
+        },
+        {
+          "id": "bhhs2011-y10-q6c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Solve for \\(x\\): \\(4^{2x + 3} = 8^{x + 5}\\)",
+          "options": [
+            "\\(x = 9\\)",
+            "\\(x = 3\\)",
+            "\\(x = 2\\)",
+            "\\(x = 6\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert both bases to base \\(2\\) (\\(4 = 2^2\\), \\(8 = 2^3\\)), multiply the exponents, and equate them.",
+          "keyPoints": [
+            {
+              "text": "\\(4^{2x + 3} = 8^{x + 5}\\)",
+              "note": "Rewrite as \\((2^2)^{2x + 3} = (2^3)^{x + 5}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express both sides with base \\(2\\).",
+              "work": "\\((2^2)^{2x + 3} = (2^3)^{x + 5} \\implies 2^{4x + 6} = 2^{3x + 15}\\)"
+            },
+            {
+              "explain": "Equate the exponents and solve for \\(x\\).",
+              "work": "\\(4x + 6 = 3x + 15 \\implies x = 9\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q21h",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Solve the exponential equation for \\(x\\): \\(11^{x - 5} = \\dfrac{1}{121}\\).",
+          "options": [
+            "\\(x = 3\\)",
+            "\\(x = 7\\)",
+            "\\(x = -3\\)",
+            "\\(x = 2\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(\\dfrac{1}{121} = 11^{-2}\\), then equate exponents: \\(x - 5 = -2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(11^{x - 5} = \\dfrac{1}{121}\\)",
+              "note": "Rewrite \\(\\dfrac{1}{121} = 11^{-2}\\) and equate indices."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express both sides with base \\(11\\) and equate exponents.",
+              "work": "\\(11^{x - 5} = 11^{-2} \\implies x - 5 = -2 \\implies x = 3\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q21",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "If \\(4^{x + y} = 8\\), then \\(x + y\\) equals:",
+          "options": [
+            "\\(\\dfrac{3}{2}\\)",
+            "\\(2\\)",
+            "\\(3\\)",
+            "\\(4\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite both 4 and 8 as powers of 2: \\((2^2)^{x + y} = 2^3\\).",
+          "keyPoints": [
+            {
+              "text": "\\(4^{x + y} = 8\\)",
+              "note": "Convert to base 2: \\(2^{2(x + y)} = 2^3 \\implies 2(x + y) = 3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express both sides with base 2 and equate exponents.",
+              "work": "\\(2^{2(x + y)} = 2^3 \\implies 2(x + y) = 3 \\implies x + y = \\dfrac{3}{2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q32ai",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Solve for \\(x\\): \\(16^x = \\dfrac{1}{128}\\).",
+          "options": [
+            "\\(x = -\\dfrac{7}{4}\\)",
+            "\\(x = \\dfrac{7}{4}\\)",
+            "\\(x = -\\dfrac{4}{7}\\)",
+            "\\(x = -8\\)"
+          ],
+          "answer": 0,
+          "hint": "Express both 16 and \\(\\dfrac{1}{128}\\) as powers of 2: \\(16 = 2^4\\) and \\(128 = 2^7\\).",
+          "keyPoints": [
+            {
+              "text": "\\(16^x = \\dfrac{1}{128}\\)",
+              "note": "\\(2^{4x} = 2^{-7} \\implies 4x = -7\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite with base 2 and equate exponents.",
+              "work": "\\((2^4)^x = 2^{-7} \\implies 4x = -7 \\implies x = -\\dfrac{7}{4}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b3q3b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Using \\(8\\sqrt{2} = 2^{\\frac{7}{2}}\\), solve \\(4^{x + 1} = \\dfrac{1}{8\\sqrt{2}}\\).",
+          "options": [
+            "\\(x = -\\dfrac{11}{4}\\)",
+            "\\(x = -\\dfrac{7}{4}\\)",
+            "\\(x = -\\dfrac{9}{4}\\)",
+            "\\(x = \\dfrac{3}{4}\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite \\(4^{x + 1} = 2^{2(x + 1)}\\) and \\(\\dfrac{1}{8\\sqrt{2}} = 2^{-\\frac{7}{2}}\\), then equate the exponents!",
+          "keyPoints": [
+            {
+              "text": "\\(4^{x + 1} = \\dfrac{1}{8\\sqrt{2}}\\)",
+              "note": "Equate exponents in base 2: \\(2x + 2 = -\\dfrac{7}{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express both sides with base 2.",
+              "work": "\\((2^2)^{x + 1} = 2^{-\\frac{7}{2}} \\implies 2^{2x + 2} = 2^{-\\frac{7}{2}}\\)"
+            },
+            {
+              "explain": "Equate exponents and solve for \\(x\\).",
+              "work": "\\(2x + 2 = -\\dfrac{7}{2} \\implies 2x = -\\dfrac{11}{2} \\implies x = -\\dfrac{11}{4}\\)"
+            }
+          ]
         }
       ]
     }

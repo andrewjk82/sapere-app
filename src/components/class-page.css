@@ -430,6 +430,8 @@
 .cls-pp-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
 .cls-pp-courses { display: flex; flex-wrap: wrap; gap: 6px; margin-left: auto; }
 .cls-pp-courses button { padding: 6px 12px; font-size: 0.8rem; }
+.cls-hw-lessons { margin: 0 0 12px; }
+.cls-tq { display: grid; gap: 6px; margin: 0 0 14px; }
 .cls-pp-list { max-height: 44vh; overflow-y: auto; display: grid; gap: 6px; padding: 2px; }
 .cls-pp-row {
   display: flex; align-items: center; gap: 12px; width: 100%; min-height: 52px; border: 2px solid transparent; border-radius: 16px; background: #fff; padding: 8px 12px; cursor: pointer;
@@ -466,3 +468,5 @@
 .cls-pm-score small { color: #a32020; }
 .cls-pm-foot { position: sticky; bottom: -22px; display: flex; align-items: center; gap: 14px; margin: 16px -4px 0; padding: 12px 4px; background: #fffaf2; color: #4a2f2a; }
 .cls-pm-foot > span { margin-right: auto; }
+.cls-pm-q--marks { display: grid; align-content: center; justify-items: center; min-height: 54px; }
+.cls-pm-q--marks small { font-weight: 700; font-size: 0.78rem; opacity: 0.8; }

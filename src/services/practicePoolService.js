@@ -32,6 +32,8 @@ import {
   runTransaction,
   FieldPath,
   arrayUnion,
+  arrayRemove,
+  updateDoc,
   increment,
   serverTimestamp,
 } from 'firebase/firestore';
@@ -556,6 +558,39 @@ export const queueExtraRoundDone = (batch, uid, results) => {
     };
   });
   if (fields.length > 0) batch.update(poolRef(uid), ...fields);
+};
+
+// ─── offline sets ────────────────────────────────────────────────────────────
+
+// A question kept on a device for offline mode is marked as shown, so Daily Practice does not give it as well. Accuracy
+// is not touched: nothing has been answered. Returns what was marked ({ id, chapterId }), to be handed back if the set
+// is thrown away unused; a question that was already marked is not in it, so it stays marked.
+export const reservePoolIds = async (uid, questions) => {
+  const data = _poolCache.get(uid)?.data;
+  const fresh = (questions || []).map((q) => ({ id: String(q.id), chapterId: q.chapterId })).filter(({ id, chapterId }) => {
+    const pool = data?.chapter_pools?.[chapterId];
+    return pool && (pool.ids || []).map(String).includes(id) && !(pool.done || []).map(String).includes(id);
+  });
+  await changeDone(uid, fresh, true);
+  return fresh;
+};
+export const releasePoolIds = (uid, reserved) => changeDone(uid, reserved, false);
+
+const changeDone = async (uid, rows, done) => {
+  const byChapter = {};
+  (rows || []).forEach(({ id, chapterId }) => { (byChapter[chapterId] ||= []).push(String(id)); });
+  const chapters = Object.entries(byChapter);
+  if (chapters.length === 0) return;
+  const change = done ? arrayUnion : arrayRemove;
+  await updateDoc(poolRef(uid), ...chapters.flatMap(([cid, ids]) => [new FieldPath('chapter_pools', cid, 'done'), change(...ids)]));
+  const pools = _poolCache.get(uid)?.data?.chapter_pools;
+  if (!pools) return;
+  chapters.forEach(([cid, ids]) => {
+    if (!pools[cid]) return;
+    const now = new Set((pools[cid].done || []).map(String));
+    ids.forEach((id) => (done ? now.add(id) : now.delete(id)));
+    pools[cid] = { ...pools[cid], done: [...now] };
+  });
 };
 
 // ─── update pool after quiz ──────────────────────────────────────────────────

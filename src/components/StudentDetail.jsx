@@ -20,6 +20,7 @@ import {
   LayoutGrid,
   Settings as SettingsIcon,
   Route,
+  Crosshair,
 } from "lucide-react";
 import { db, auth } from "../firebase/config";
 import {
@@ -68,10 +69,12 @@ import ChallengeDetailModal from "./studentDetail/ChallengeDetailModal";
 import ExtraRoundsPanel from "./challenge/ExtraRoundsPanel";
 import BasicCalculationPanel from "./studentDetail/BasicCalculationPanel";
 import DailyPracticeSettings from "./studentDetail/DailyPracticeSettings";
+import OfflineModeSettings from "./studentDetail/OfflineModeSettings";
 import ChallengeAnalyticsPanel from "./studentDetail/ChallengeAnalyticsPanel";
 import ChallengePerformanceHero from "./studentDetail/ChallengePerformanceHero";
 import CollapsibleSection from "./studentDetail/CollapsibleSection";
 import LearningOverview from "./studentDetail/LearningOverview";
+import WeakPoints from "./studentDetail/WeakPoints";
 import TermResultsCard from "./studentDetail/TermResultsCard";
 import QuickSwitches from "./studentDetail/QuickSwitches";
 import HomeworkTab from "./studentDetail/HomeworkTab";
@@ -152,6 +155,7 @@ const curriculumSyncFields = [
   "chapterDates",
   "dailyPracticeConfig",
   "dailyQuestionCount",
+  "offlineMode",
   "calculationEnabled",
   "calcQuestionCount",
   "showHscGraph",
@@ -168,6 +172,7 @@ const curriculumSyncFields = [
   "term2ExamDate",
   "term3ExamDate",
   "term4ExamDate",
+  "examScope",
   "pathDeadlines",
   "pathStarts",
   "pathStages",
@@ -1842,6 +1847,17 @@ const StudentDetail = ({ studentId, onBack }) => {
 
           </div>
         );
+      case "weak":
+        return (
+          <WeakPoints
+            student={student}
+            accountUid={challengeResultsUid}
+            sessions={progressSessions}
+            practice={dailyPracticeStats}
+            calculation={calculationStats}
+            onGoTab={setActiveTab}
+          />
+        );
       case "curriculum":
         return (
           <ProgressTab
@@ -1896,6 +1912,7 @@ const StudentDetail = ({ studentId, onBack }) => {
         return (
           <div style={{ display: "grid", gap: "24px" }}>
             <QuickSwitches student={student} onUpdateSetting={handleUpdateCurriculumSetting} />
+            <OfflineModeSettings student={student} accountUid={challengeResultsUid} onUpdateSetting={handleUpdateCurriculumSetting} />
             {/* DAILY PRACTICE SETTINGS - Accordion Design */}
             <CollapsibleSection
               title="Daily practice settings"
@@ -2125,6 +2142,7 @@ const StudentDetail = ({ studentId, onBack }) => {
       <nav className="sd-tabs" aria-label="Student sections">
         {[
           ["overview", LayoutGrid, "Overview"],
+          ["weak", Crosshair, "Weak points"],
           ["curriculum", BookOpen, "Progress"],
           ["path", Route, "Learning path"],
           ["challenge", Trophy, "Practice"],

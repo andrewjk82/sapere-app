@@ -15,6 +15,21 @@ firebase.initializeApp({
 // Retrieve an instance of Firebase Messaging so that it can handle background messages.
 const messaging = firebase.messaging();
 
+// Offline mode. Only devices where the teacher turned it on register this file as `?offline=1` (src/utils/offlineAccess.js);
+// on every other device there is no fetch handler at all. It answers page opens only, and only after the network has
+// failed: the app's scripts, data and API calls always go straight to the network.
+if (new URL(self.location.href).searchParams.get('offline') === '1') {
+  self.addEventListener('fetch', (event) => {
+    const { request } = event;
+    if (request.mode !== 'navigate' || new URL(request.url).pathname.startsWith('/api/')) return;
+    event.respondWith(fetch(request).catch(async (err) => {
+      const page = await caches.match('/offline.html', { cacheName: 'sapere-offline' });
+      if (page) return page;
+      throw err;
+    }));
+  });
+}
+
 self.addEventListener('install', () => {
   self.skipWaiting();
 });

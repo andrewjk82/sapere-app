@@ -133,3 +133,22 @@
   .dash-split.has-todo .todo-addbtn { margin-top: 10px; flex: none; }
   .dash-split.has-todo .todo-add { flex: none; max-height: 45%; overflow-y: auto; }
 }
+
+/* Bingo text fits its cell at any column width: sizes follow the board's own width, and a long word is only broken as a last resort. */
+.bingo-board { container-type: inline-size; }
+.bingo-cell b { font-size: clamp(0.72rem, 4.2cqw, 0.95rem); overflow-wrap: break-word; }
+.bingo-cell small { font-size: clamp(0.62rem, 3.3cqw, 0.78rem); }
+.dash-split__main .bingo-cell b { font-size: clamp(0.72rem, 4.2cqw, 1.1rem); }
+.dash-split__main .bingo-cell small { font-size: clamp(0.62rem, 3.3cqw, 0.85rem); }
+.dash-split__main .bingo-cell svg { width: clamp(24px, 8.5cqw, 36px); height: clamp(24px, 8.5cqw, 36px); }
+
+/* Tablets and small laptops (1100-1439px): the three columns share the width, and the side cards grow with their content
+   instead of being cut to the height of the board. */
+@media (min-width: 1100px) and (max-width: 1439px) {
+  .dash-split.has-todo { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.4fr) minmax(0, 0.8fr); column-gap: 20px !important; padding-inline: 20px; }
+  .dash-split__side { contain: none; margin-top: 70px; margin-bottom: 0; grid-auto-rows: auto; }
+  .dash-split__side > * { height: auto !important; }
+}
+
+/* A to-do row is never shorter than its own text; when they do not all fit, the list scrolls. */
+.dash-split.has-todo .todo-list { grid-auto-rows: minmax(min-content, 1fr); }

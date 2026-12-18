@@ -58,6 +58,7 @@ export default function PracticeHistory({ dailyPracticeStats, calculationStats, 
                     <button type="button" className="sd-row-main" onClick={() => onSelect(s)}>
                       <span className="sd-row-date">{fmt(s.id)}</span>
                       <span className={`sd-tag ${kind === "calc" ? "sd-tag--a" : "sd-tag--p"}`}>{kind === "calc" ? "Calculation" : "Challenge"}</span>
+                      {s.offline && <span className="sd-tag sd-tag--p">Offline</span>}
                       {s.abandoned && <span className="sd-tag sd-tag--r">Abandoned</span>}
                       {!s.completed && !s.abandoned && <span className="sd-tag sd-tag--a">In progress</span>}
                       <span className={`sd-row-score${p !== null && p < 60 ? " sd-down" : p !== null && p >= 85 ? " sd-up" : ""}`}>{s.score ?? 0}/{s.total ?? 0}</span>

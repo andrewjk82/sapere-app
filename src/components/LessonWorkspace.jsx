@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { useBodyScrollLock } from '../utils/useBodyScrollLock';
 import { createPortal } from 'react-dom';
 import { FileUp, X, Loader2, FileText, BookOpen, ChevronLeft, ChevronRight, NotebookPen } from 'lucide-react';
 import { doc, getDoc } from 'firebase/firestore';
@@ -202,6 +203,7 @@ const PdfPicker = ({ student, state, currentTopicId, covered, onPickTopic, onUpl
  * student and lesson date. All of it stays on this device. A group class shares one of each.
  */
 const LessonWorkspace = ({ session, students: profiles = [], sessions = [], onClose }) => {
+  useBodyScrollLock();
   const students = (session.isGroupedClass ? session.groupStudents : [session])
     .map((s) => ({ id: s.studentId, name: s.studentName, email: s.studentEmail }))
     .filter((s) => s.id);

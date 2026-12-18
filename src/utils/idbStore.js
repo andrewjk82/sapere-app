@@ -74,6 +74,28 @@ export const idbSet = async (key, value) => {
   }
 };
 
+/** Read, change and write back in one transaction, so another tab's change in between is not lost. Resolves to the new value, or null when it failed. */
+export const idbUpdate = async (key, change) => {
+  try {
+    const db = await openDB();
+    return await new Promise((resolve, reject) => {
+      const tx = db.transaction(STORE, 'readwrite');
+      const store = tx.objectStore(STORE);
+      let next = null;
+      const req = store.get(key);
+      req.onsuccess = () => {
+        next = change(req.result ?? null);
+        if (next !== null && next !== undefined) store.put(next, key);
+      };
+      tx.oncomplete = () => resolve(next);
+      tx.onerror = () => reject(tx.error);
+      tx.onabort = () => reject(tx.error || new Error('tx aborted'));
+    });
+  } catch {
+    return null;
+  }
+};
+
 export const idbDel = async (key) => {
   try {
     const db = await openDB();

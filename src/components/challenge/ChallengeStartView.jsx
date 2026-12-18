@@ -564,6 +564,7 @@ const ChallengeStartView = ({
       const isCalc = s.statCollection === 'calc_stats' || s.challengeType === 'calc';
       if (isCalc) return;
       if (!s.completed && s.completed !== undefined) return;
+      if (s.noStreak) return;                 // done offline and sent more than a week later
       const date = s.date || (s.timestamp ? localDateKey(new Date(s.timestamp)) : null);
       if (date) days.add(date);
     });

@@ -143,6 +143,13 @@ const Leaf = ({ q, picked, onPick, review, label }) => {
       <Options q={q} picked={picked} review={review} onPick={onPick} />
       {review && (
         <>
+          {/* Teacher-marked questions (Show that, Sketch…) have no options: show the model answer instead. */}
+          {!q.options?.length && typeof q.answer === 'string' && q.answer.trim() && (
+            <div style={{ marginTop: 10, padding: '10px 12px', borderRadius: 12, background: '#ecfdf5', border: '1px solid #a7f3d0' }}>
+              <div style={{ fontWeight: 900, color: C.ink, fontSize: '0.88rem', marginBottom: 4 }}>Answer</div>
+              <MathView align="left" content={q.answer} style={{ fontWeight: 700, color: C.ink }} />
+            </div>
+          )}
           {wrong && <Tips q={q} />}
           <Steps q={q} />
         </>

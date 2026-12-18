@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useBodyScrollLock } from '../../utils/useBodyScrollLock';
 import { createPortal } from 'react-dom';
 import { ArrowLeft, CheckCircle2, FileText, Images, Loader2, PenLine, X } from 'lucide-react';
 import WorkingOutCanvas from '../WorkingOutCanvas';
@@ -41,6 +42,7 @@ const lessonStoreUid = (studentId) => `lesson-${studentId}`;
  * teacher's notes stay on the teacher's device; "Done together" calls onDone.
  */
 const HomeworkRedo = ({ item, user, profile, onClose, teacher = null }) => {
+  useBodyScrollLock();
   const storeKey = teacher ? lessonStoreUid(teacher.studentId) : storeUid(user?.uid);
   const pdfProfile = teacher ? teacher.studentProfile : profile;
   const canvasRef = useRef(null);

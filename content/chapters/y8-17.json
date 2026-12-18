@@ -3614,6 +3614,124 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pa-q9",
+          "type": "mc",
+          "stem": "The surface area \\(A\\) of a cube is given by the formula \\(A = 6s^2\\), where \\(s\\) is the length of one side. Find \\(A\\) when \\(s = 3\\).",
+          "options": [
+            "\\(54\\)",
+            "\\(36\\)",
+            "\\(324\\)",
+            "\\(3969\\)"
+          ],
+          "answer": 0,
+          "hint": "Square \\(s = 3\\) FIRST (\\(3^2 = 9\\)), then multiply by \\(6\\): \\(6 \\times 9 = 54\\) (do not do \\((6 \\times 3)^2\\)!).",
+          "keyPoints": [
+            {
+              "text": "A = 6s^2",
+              "note": "Evaluate 3² = 9 first, then 6 × 9 = 54."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(s = 3\\) into \\(A = 6s^2\\).",
+              "work": "A = 6 \\times 3^2"
+            },
+            {
+              "explain": "Evaluate the exponent first according to BODMAS.",
+              "work": "3^2 = 9"
+            },
+            {
+              "explain": "Multiply \\(6 \\times 9\\).",
+              "work": "A = 6 \\times 9 = 54"
+            },
+            {
+              "explain": "State the surface area.",
+              "work": "54"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q29",
+          "type": "mc",
+          "stem": "If \\(x = \\sqrt{2y}\\), find \\(x\\) when \\(y = 0.32\\).",
+          "options": [
+            "\\(x = 0.64\\)",
+            "\\(x = 0.08\\)",
+            "\\(x = 8\\)",
+            "\\(x = 0.8\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply \\(2 \\times 0.32 = 0.64\\) first, then take \\(\\sqrt{0.64} = 0.8\\).",
+          "keyPoints": [
+            {
+              "text": "x = \\sqrt{2y}",
+              "note": "2(0.32) = 0.64, and \\(\\sqrt{0.64} = 0.8\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(y = 0.32\\) into \\(x = \\sqrt{2y}\\).",
+              "work": "x = \\sqrt{2 \\times 0.32}"
+            },
+            {
+              "explain": "Multiply inside the square root: \\(2 \\times 0.32 = 0.64\\).",
+              "work": "x = \\sqrt{0.64}"
+            },
+            {
+              "explain": "Take the positive square root since \\(0.8^2 = 0.64\\).",
+              "work": "x = 0.8"
+            },
+            {
+              "explain": "Check: \\(0.8 \\times 0.8 = 0.64\\).",
+              "work": "x = 0.8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs94-y8-t4-pb-q12",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "If \\(C = \\frac{5}{9}(F - 32)\\), find \\(C\\) when \\(F = 86\\).",
+          "options": [
+            "\\(30\\)",
+            "\\(54\\)",
+            "\\(27\\)",
+            "\\(35\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute F = 86 inside the brackets first (86 - 32 = 54), then multiply by 5/9.",
+          "keyPoints": [
+            {
+              "text": "\\(F = 86\\)",
+              "note": "Evaluate 86 - 32 = 54 inside the brackets first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute F = 86 into the temperature conversion formula.",
+              "work": "C = \\frac{5}{9}(86 - 32)"
+            },
+            {
+              "explain": "Subtract inside the brackets first.",
+              "work": "86 - 32 = 54"
+            },
+            {
+              "explain": "Divide 54 by 9, then multiply by 5.",
+              "work": "C = \\frac{5}{9} \\times 54 = 5 \\times 6 = 30"
+            },
+            {
+              "explain": "State the value of C.",
+              "work": "30"
+            }
+          ]
         }
       ]
     },
@@ -11743,6 +11861,324 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pa-q3",
+          "type": "mc",
+          "stem": "The simplest expression for \\(2 - (2 - x)\\) is:",
+          "options": [
+            "\\(2 - 2 - x\\)",
+            "\\(-x\\)",
+            "\\(x\\)",
+            "\\(2 - 2 + x\\)"
+          ],
+          "answer": 2,
+          "hint": "Distribute the minus sign across BOTH terms in the bracket: \\(2 - 2 + x = x\\).",
+          "keyPoints": [
+            {
+              "text": "2 - (2 - x)",
+              "note": "−(−x) becomes +x, and 2 − 2 = 0, leaving x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(-1\\) to both terms inside \\((2 - x)\\).",
+              "work": "2 - 2 - (-x)"
+            },
+            {
+              "explain": "Rewrite \\(-(-x)\\) as \\(+x\\).",
+              "work": "2 - 2 + x"
+            },
+            {
+              "explain": "Simplify the constants: \\(2 - 2 = 0\\).",
+              "work": "0 + x"
+            },
+            {
+              "explain": "State the simplest expression.",
+              "work": "x"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q9",
+          "type": "mc",
+          "stem": "Factorise \\(3a - 9b\\).",
+          "options": [
+            "\\(3(a - 9b)\\)",
+            "\\(3a(1 - 3b)\\)",
+            "\\(9(a - b)\\)",
+            "\\(3(a - 3b)\\)"
+          ],
+          "answer": 3,
+          "hint": "The highest common factor of \\(3a\\) and \\(9b\\) is \\(3\\). Divide each term by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "3a - 9b",
+              "note": "Factor out HCF = 3 → 3(a − 3b)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(3\\) and \\(9\\), which is \\(3\\).",
+              "work": "\\text{HCF}(3, 9) = 3"
+            },
+            {
+              "explain": "Divide each term by \\(3\\).",
+              "work": "\\frac{3a}{3} = a, \\quad \\frac{-9b}{3} = -3b"
+            },
+            {
+              "explain": "Write the factorised form.",
+              "work": "3(a - 3b)"
+            },
+            {
+              "explain": "Check by expanding: \\(3(a) - 3(3b) = 3a - 9b\\).",
+              "work": "3(a - 3b)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pa-q25",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Expand \\(5(a + 2)\\).",
+          "options": [
+            "\\(5a + 10\\)",
+            "\\(5a + 2\\)",
+            "\\(5a + 7\\)",
+            "\\(10a\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply 5 by every term inside the brackets.",
+          "keyPoints": [
+            {
+              "text": "\\(5(a + 2)\\)",
+              "note": "Use the distributive law: 5 times a, plus 5 times 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the distributive law to multiply 5 by both terms inside the brackets.",
+              "work": "5 \\times a + 5 \\times 2"
+            },
+            {
+              "explain": "Compute the first term.",
+              "work": "5 \\times a = 5a"
+            },
+            {
+              "explain": "Compute the second term.",
+              "work": "5 \\times 2 = 10"
+            },
+            {
+              "explain": "Combine the two terms for the expanded form.",
+              "work": "5a + 10"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pa-q26",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Factorise \\(16w + 8\\).",
+          "options": [
+            "\\(4(4w + 2)\\)",
+            "\\(8(2w + 1)\\)",
+            "\\(8(2w + 8)\\)",
+            "\\(16(w + 2)\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the highest common factor of 16w and 8, and place it outside the brackets.",
+          "keyPoints": [
+            {
+              "text": "\\(16w + 8\\)",
+              "note": "The HCF of 16 and 8 is 8; remember 8 divided by 8 is 1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of 16w and 8.",
+              "work": "\\text{HCF}(16w, 8) = 8"
+            },
+            {
+              "explain": "Divide each term by the common factor 8.",
+              "work": "\\frac{16w}{8} = 2w, \\quad \\frac{8}{8} = 1"
+            },
+            {
+              "explain": "Write 8 outside the brackets with the quotients inside.",
+              "work": "8(2w + 1)"
+            },
+            {
+              "explain": "Check by mentally expanding: 8(2w + 1) = 16w + 8.",
+              "work": "8(2w + 1)"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pa-q34",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Expand \\(-2(3y - 5)\\).",
+          "options": [
+            "\\(-6y - 10\\)",
+            "\\(-6y + 10\\)",
+            "\\(-6y - 5\\)",
+            "\\(6y + 10\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply -2 by both 3y and -5, being careful that negative times negative is positive.",
+          "keyPoints": [
+            {
+              "text": "\\(-2(3y - 5)\\)",
+              "note": "Watch the sign: (-2) times (-5) gives +10."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute -2 to each term inside the brackets.",
+              "work": "(-2)(3y) + (-2)(-5)"
+            },
+            {
+              "explain": "Multiply -2 by 3y.",
+              "work": "(-2)(3y) = -6y"
+            },
+            {
+              "explain": "Multiply -2 by -5 (negative times negative gives positive).",
+              "work": "(-2)(-5) = +10"
+            },
+            {
+              "explain": "Combine the two terms.",
+              "work": "-6y + 10"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pa-q35",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Factorise \\(15ab - 5a\\).",
+          "options": [
+            "\\(5a(3b - 5)\\)",
+            "\\(5(3ab - a)\\)",
+            "\\(5a(3b - 1)\\)",
+            "\\(5a(3b)\\)"
+          ],
+          "answer": 2,
+          "hint": "Take out the highest common factor of both terms, including both the number 5 and the letter a.",
+          "keyPoints": [
+            {
+              "text": "\\(15ab - 5a\\)",
+              "note": "The HCF is 5a; dividing -5a by 5a leaves -1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of 15ab and 5a.",
+              "work": "\\text{HCF}(15ab, 5a) = 5a"
+            },
+            {
+              "explain": "Divide the first term by 5a.",
+              "work": "\\frac{15ab}{5a} = 3b"
+            },
+            {
+              "explain": "Divide the second term by 5a.",
+              "work": "\\frac{-5a}{5a} = -1"
+            },
+            {
+              "explain": "Write the fully factorised expression.",
+              "work": "5a(3b - 1)"
+            }
+          ]
+        },
+        {
+          "id": "khs94-y8-t4-pa-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(2(x + 5) - 4\\).",
+          "options": [
+            "\\(8x\\)",
+            "\\(2x + 6\\)",
+            "\\(2x + 1\\)",
+            "\\(2x + 3\\)"
+          ],
+          "answer": 1,
+          "hint": "Expand the brackets first by multiplying 2 by both x and 5, then subtract 4.",
+          "keyPoints": [
+            {
+              "text": "\\(2(x + 5) - 4\\)",
+              "note": "Expand 2(x + 5) = 2x + 10 before subtracting 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the brackets using the distributive law.",
+              "work": "2(x + 5) = 2x + 10"
+            },
+            {
+              "explain": "Rewrite the full expression with the expanded form.",
+              "work": "2x + 10 - 4"
+            },
+            {
+              "explain": "Collect the constant like terms (10 minus 4).",
+              "work": "10 - 4 = 6"
+            },
+            {
+              "explain": "State the simplified expression.",
+              "work": "2x + 6"
+            }
+          ]
+        },
+        {
+          "id": "khs20-y8-t4b-rp-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Expand and simplify \\(3(x - 4) + 2x\\).",
+          "options": [
+            "\\(5x - 4\\)",
+            "\\(x - 12\\)",
+            "\\(5x - 12\\)",
+            "\\(6x - 12\\)"
+          ],
+          "answer": 2,
+          "hint": "Expand 3(x - 4) first to get 3x - 12, then collect the like x terms (3x + 2x).",
+          "keyPoints": [
+            {
+              "text": "\\(3(x - 4) + 2x\\)",
+              "note": "Distribute 3 across both x and -4 before adding 2x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the brackets by multiplying 3 by x and 3 by -4.",
+              "work": "3(x - 4) = 3x - 12"
+            },
+            {
+              "explain": "Rewrite the full expression with +2x.",
+              "work": "3x - 12 + 2x"
+            },
+            {
+              "explain": "Collect the like x terms (3x + 2x).",
+              "work": "(3x + 2x) - 12 = 5x - 12"
+            },
+            {
+              "explain": "State the simplified expression.",
+              "work": "5x - 12"
+            }
+          ]
         }
       ]
     },

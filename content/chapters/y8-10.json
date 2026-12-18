@@ -3644,6 +3644,166 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pa-q38",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify the rate \\(\\$30 / 3\\text{ hrs}\\).",
+          "options": [
+            "\\(\\$90 / \\text{hr}\\)",
+            "\\(\\$10 / \\text{hr}\\)",
+            "\\(\\$15 / \\text{hr}\\)",
+            "\\(\\$3 / \\text{hr}\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide the dollar amount by the number of hours to find the rate for 1 hour.",
+          "keyPoints": [
+            {
+              "text": "\\(\\$30 / 3\\text{ hrs}\\)",
+              "note": "Divide 30 by 3 to get the hourly rate."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "To simplify a rate, find the amount per 1 unit of time (1 hour).",
+              "work": "\\frac{30}{3}"
+            },
+            {
+              "explain": "Divide 30 by 3.",
+              "work": "30 \\div 3 = 10"
+            },
+            {
+              "explain": "Attach the unit rate label in dollars per hour.",
+              "work": "10\\text{ dollars/hr}"
+            },
+            {
+              "explain": "State the simplified rate.",
+              "work": "10\\text{ dollars/hr}"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q11a3",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Write the rate \\(\\$6 / 3\\text{ kg}\\) of apples in simplest form.",
+          "options": [
+            "\\(\\$2 / \\text{kg}\\)",
+            "\\(\\$3 / \\text{kg}\\)",
+            "\\(\\$18 / \\text{kg}\\)",
+            "\\(\\$0.50 / \\text{kg}\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide the total cost (6 dollars) by the mass (3 kg) to find the price per 1 kg.",
+          "keyPoints": [
+            {
+              "text": "\\(\\$6 / 3\\text{ kg}\\)",
+              "note": "Divide 6 by 3 to get the cost for 1 kg."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the division to find the unit rate per kilogram.",
+              "work": "\\frac{6}{3}"
+            },
+            {
+              "explain": "Divide the cost of 6 dollars by the mass of 3 kg.",
+              "work": "6 \\div 3 = 2"
+            },
+            {
+              "explain": "Attach the rate units in dollars per kilogram.",
+              "work": "2\\text{ dollars/kg}"
+            },
+            {
+              "explain": "State the simplified rate.",
+              "work": "2\\text{ dollars/kg}"
+            }
+          ]
+        },
+        {
+          "id": "khs94-y8-t4-pa-q24",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "At a busy airport which never closes, a plane arrives every \\(6\\text{ minutes}\\). How many planes arrive each day?",
+          "options": [
+            "\\(10\\)",
+            "\\(140\\)",
+            "\\(8640\\)",
+            "\\(240\\)"
+          ],
+          "answer": 3,
+          "hint": "Find how many planes arrive in 1 hour (60 ÷ 6 = 10), then multiply by 24 hours in a day.",
+          "keyPoints": [
+            {
+              "text": "every \\(6\\text{ minutes}\\)",
+              "note": "10 planes per hour × 24 hours = 240 planes per day."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the number of planes arriving in 1 hour (60 minutes).",
+              "work": "\\frac{60}{6} = 10\\text{ planes per hour}"
+            },
+            {
+              "explain": "Recall there are 24 hours in 1 full day.",
+              "work": "1\\text{ day} = 24\\text{ hours}"
+            },
+            {
+              "explain": "Multiply 10 planes per hour by 24 hours.",
+              "work": "10 \\times 24 = 240"
+            },
+            {
+              "explain": "State the total number of planes per day.",
+              "work": "240"
+            }
+          ]
+        },
+        {
+          "id": "khs20-y8-t4b-rp-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Justin wants to buy \\(10\\) packets of noodles. He has three options: Option A: \\(1\\) pack is \\(\\$1.10\\); Option B: \\(5\\) pack costs \\(\\$4.50\\); Option C: \\(10\\) pack costs \\(\\$8.50\\). Which option is the best value for money?",
+          "options": [
+            "Option C (\\(\\$8.50\\) for \\(10\\) packs, or \\(\\$0.85\\) per pack)",
+            "Option A (\\(\\$11.00\\) for \\(10\\) packs, or \\(\\$1.10\\) per pack)",
+            "Option B (\\(\\$9.00\\) for \\(10\\) packs, or \\(\\$0.90\\) per pack)",
+            "Options B and C are equal value"
+          ],
+          "answer": 0,
+          "hint": "Compare the total cost of buying 10 packs under each option (or divide to find the cost per 1 pack).",
+          "keyPoints": [
+            {
+              "text": "best value for money",
+              "note": "Option A = 11.00, Option B = 9.00, Option C = 8.50 for 10 packs."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the cost of 10 packs using Option A (10 × 1.10).",
+              "work": "10 \\times 1.10 = 11.00"
+            },
+            {
+              "explain": "Calculate the cost of 10 packs using Option B (2 × 4.50).",
+              "work": "2 \\times 4.50 = 9.00"
+            },
+            {
+              "explain": "Compare with Option C, which costs 8.50 for 10 packs (0.85 per pack).",
+              "work": "8.50 < 9.00 < 11.00"
+            },
+            {
+              "explain": "Conclude that Option C is the cheapest and best value for money.",
+              "work": "\\text{Option C}"
+            }
+          ]
         }
       ]
     },
@@ -8786,6 +8946,336 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q26",
+          "type": "mc",
+          "stem": "Write \\(220\\text{ km}\\) in \\(4\\text{ hours}\\) as a rate in simplest form.",
+          "options": [
+            "\\(55\\text{ km/h}\\)",
+            "\\(110\\text{ km/h}\\)",
+            "\\(45\\text{ km/h}\\)",
+            "\\(880\\text{ km/h}\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide \\(220\\text{ km}\\) by \\(4\\text{ hours}\\) to get kilometres per \\(1\\text{ hour}\\).",
+          "keyPoints": [
+            {
+              "text": "220\\text{ km}\\) in \\(4\\text{ hours}",
+              "note": "220 ÷ 4 = 55 km/h."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide total distance by total time.",
+              "work": "\\frac{220}{4} = 55"
+            },
+            {
+              "explain": "Halve \\(220\\) twice: \\(220 \\div 2 = 110\\), then \\(110 \\div 2 = 55\\).",
+              "work": "55"
+            },
+            {
+              "explain": "Attach the compound rate unit \\(\\text{km/h}\\).",
+              "work": "55\\text{ km/h}"
+            },
+            {
+              "explain": "State the simplest rate.",
+              "work": "55\\text{ km/h}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q27",
+          "type": "mc",
+          "stem": "A racing car travelled \\(280\\text{ km}\\) from 9 a.m. to 11 a.m. What was its average speed?",
+          "options": [
+            "\\(280\\text{ km/h}\\)",
+            "\\(140\\text{ km/h}\\)",
+            "\\(70\\text{ km/h}\\)",
+            "\\(560\\text{ km/h}\\)"
+          ],
+          "answer": 1,
+          "hint": "From 9 a.m. to 11 a.m. is \\(2\\text{ hours}\\), so divide \\(280\\text{ km} \\div 2\\text{ hours}\\).",
+          "keyPoints": [
+            {
+              "text": "9 a.m. to 11 a.m.",
+              "note": "Time = 2 hours; Speed = 280 ÷ 2 = 140 km/h."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the elapsed time from 9 a.m. to 11 a.m.",
+              "work": "11 - 9 = 2\\text{ hours}"
+            },
+            {
+              "explain": "Apply \\(\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}\\).",
+              "work": "S = \\frac{280}{2}"
+            },
+            {
+              "explain": "Evaluate \\(280 \\div 2 = 140\\).",
+              "work": "140"
+            },
+            {
+              "explain": "Include kilometres per hour units for the average speed.",
+              "work": "140\\text{ km/h}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pb-q13a1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A car travels \\(600\\text{ km}\\) in \\(8\\text{ hours}\\). What is its average speed?",
+          "options": [
+            "\\(60\\text{ km/h}\\)",
+            "\\(80\\text{ km/h}\\)",
+            "\\(70\\text{ km/h}\\)",
+            "\\(75\\text{ km/h}\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the speed formula: Speed = Distance ÷ Time.",
+          "keyPoints": [
+            {
+              "text": "\\(600\\text{ km}\\) in \\(8\\text{ hours}\\)",
+              "note": "Divide 600 by 8."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the average speed formula.",
+              "work": "S = \\frac{D}{T}"
+            },
+            {
+              "explain": "Substitute D = 600 km and T = 8 hours.",
+              "work": "S = \\frac{600}{8}"
+            },
+            {
+              "explain": "Divide 600 by 8.",
+              "work": "600 \\div 8 = 75"
+            },
+            {
+              "explain": "State the average speed with units.",
+              "work": "75\\text{ km/h}"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q13a2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A car travels \\(600\\text{ km}\\) in \\(8\\text{ hours}\\). At this same average speed, how far would it travel in \\(10\\text{ hours}\\)?",
+          "options": [
+            "\\(750\\text{ km}\\)",
+            "\\(680\\text{ km}\\)",
+            "\\(800\\text{ km}\\)",
+            "\\(720\\text{ km}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the average speed (75 km/h) by the new time (10 hours).",
+          "keyPoints": [
+            {
+              "text": "\\(10\\text{ hours}\\)",
+              "note": "Distance = Speed × Time = 75 × 10."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the average speed found from 600 km in 8 hours.",
+              "work": "S = \\frac{600}{8} = 75\\text{ km/h}"
+            },
+            {
+              "explain": "Write the distance formula.",
+              "work": "D = S \\times T"
+            },
+            {
+              "explain": "Substitute S = 75 and T = 10.",
+              "work": "D = 75 \\times 10 = 750"
+            },
+            {
+              "explain": "State the total distance in kilometres.",
+              "work": "750\\text{ km}"
+            }
+          ]
+        },
+        {
+          "id": "khs94-y8-t4-pa-q12",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A car travels at a speed of \\(60\\text{ km/hr}\\). In \\(20\\text{ minutes}\\) it will travel:",
+          "options": [
+            "\\(3\\text{ km}\\)",
+            "\\(15\\text{ km}\\)",
+            "\\(1200\\text{ km}\\)",
+            "\\(20\\text{ km}\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert 20 minutes into a fraction of an hour (20/60 = 1/3 hour), then multiply by 60 km/hr.",
+          "keyPoints": [
+            {
+              "text": "\\(20\\text{ minutes}\\)",
+              "note": "20 minutes is 1/3 of an hour."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert 20 minutes into hours by dividing by 60.",
+              "work": "T = \\frac{20}{60} = \\frac{1}{3}\\text{ hour}"
+            },
+            {
+              "explain": "Write the distance formula: Distance = Speed × Time.",
+              "work": "D = S \\times T"
+            },
+            {
+              "explain": "Substitute S = 60 and T = 1/3.",
+              "work": "D = 60 \\times \\frac{1}{3} = 20"
+            },
+            {
+              "explain": "State the distance in kilometres.",
+              "work": "20\\text{ km}"
+            }
+          ]
+        },
+        {
+          "id": "khs94-y8-t4-pb-q17",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A train travels at an average speed of \\(120\\text{ km/hr}\\). How long will it take to travel \\(160\\text{ km}\\)?",
+          "options": [
+            "\\(1\\text{ hr } 33\\text{ mins}\\)",
+            "\\(1\\text{ hr } 20\\text{ mins}\\)",
+            "\\(1\\text{ hr } 40\\text{ mins}\\)",
+            "\\(1\\text{ hr } 15\\text{ mins}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use Time = Distance ÷ Speed = 160/120 hours, then convert the fraction of an hour to minutes.",
+          "keyPoints": [
+            {
+              "text": "\\(120\\text{ km/hr}\\)",
+              "note": "160 / 120 = 4/3 hours = 1 hour and 1/3 of 60 minutes."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the time formula: Time = Distance divided by Speed.",
+              "work": "T = \\frac{160}{120}"
+            },
+            {
+              "explain": "Simplify the fraction by dividing numerator and denominator by 40.",
+              "work": "T = \\frac{4}{3} = 1\\frac{1}{3}\\text{ hours}"
+            },
+            {
+              "explain": "Convert 1/3 of an hour into minutes by multiplying by 60.",
+              "work": "\\frac{1}{3} \\times 60 = 20\\text{ minutes}"
+            },
+            {
+              "explain": "Combine hours and minutes.",
+              "work": "1\\text{ hr } 20\\text{ mins}"
+            }
+          ]
+        },
+        {
+          "id": "khs94-y8-t4-pc-q1a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "This travel graph shows the journeys of a goods train and a faster passenger train from Sydney to Katoomba (\\(90\\text{ km}\\)). What was the average speed of the passenger train for the trip?",
+          "options": [
+            "\\(30\\text{ km/hr}\\)",
+            "\\(15\\text{ km/hr}\\)",
+            "\\(20\\text{ km/hr}\\)",
+            "\\(45\\text{ km/hr}\\)"
+          ],
+          "answer": 0,
+          "hint": "Read the passenger train's total distance (90 km) and total time (1 pm to 4 pm = 3 hours), then divide distance by time.",
+          "keyPoints": [
+            {
+              "text": "average speed of the passenger train",
+              "note": "Passenger train travels 90 km in 3 hours (1 pm to 4 pm)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the steeper straight line (highlighted in blue) as the faster passenger train.",
+              "work": "\\text{Starts 1 pm (0 km), arrives 4 pm (90 km)}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325 206\" width=\"325\" height=\"206\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <text x=\"175\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\">TRAVEL GRAPHS OF TWO TRAINS</text>\n    <line x1=\"55\" y1=\"31\" x2=\"55\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"55\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">Noon</text><line x1=\"95\" y1=\"31\" x2=\"95\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"95\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1pm</text><line x1=\"135\" y1=\"31\" x2=\"135\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"135\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">2pm</text><line x1=\"175\" y1=\"31\" x2=\"175\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"175\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">3pm</text><line x1=\"215\" y1=\"31\" x2=\"215\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"215\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">4pm</text><line x1=\"255\" y1=\"31\" x2=\"255\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"255\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">5pm</text><line x1=\"295\" y1=\"31\" x2=\"295\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"295\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">6pm</text><line x1=\"55\" y1=\"143\" x2=\"295\" y2=\"143\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"147\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">20</text><line x1=\"55\" y1=\"111\" x2=\"295\" y2=\"111\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"115\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">40</text><line x1=\"55\" y1=\"79\" x2=\"295\" y2=\"79\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"83\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">60</text><line x1=\"55\" y1=\"47\" x2=\"295\" y2=\"47\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"51\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">80</text>\n    <line x1=\"55\" y1=\"31\" x2=\"295\" y2=\"31\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/>\n    <text x=\"48\" y=\"34\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#334155\" text-anchor=\"end\">90</text>\n    <line x1=\"55\" y1=\"25\" x2=\"55\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"55\" y1=\"175\" x2=\"295\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- Goods train: (0,0)-(2,40)-(3,40)-(6,90) -->\n    <polyline points=\"55,175 135,111 175,111 295,31\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <!-- Passenger train: (1,0)-(4,90) -->\n    <line x1=\"95\" y1=\"175\" x2=\"215\" y2=\"31\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"95\" y1=\"175\" x2=\"215\" y2=\"31\" stroke=\"#2563eb\" stroke-width=\"3.6\"/>\n    <text x=\"15\" y=\"105\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" transform=\"rotate(-90 15 105)\" text-anchor=\"middle\">Distance (km)</text>\n    <text x=\"175\" y=\"203\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Time</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Calculate the total travel time for the passenger train.",
+              "work": "T = 4 - 1 = 3\\text{ hours}"
+            },
+            {
+              "explain": "Divide the total distance (90 km) by the total time (3 hours).",
+              "work": "S = \\frac{90}{3} = 30"
+            },
+            {
+              "explain": "State the average speed with units.",
+              "work": "30\\text{ km/hr}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325 206\" width=\"325\" height=\"206\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <text x=\"175\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\">TRAVEL GRAPHS OF TWO TRAINS</text>\n    <line x1=\"55\" y1=\"31\" x2=\"55\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"55\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">Noon</text><line x1=\"95\" y1=\"31\" x2=\"95\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"95\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1pm</text><line x1=\"135\" y1=\"31\" x2=\"135\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"135\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">2pm</text><line x1=\"175\" y1=\"31\" x2=\"175\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"175\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">3pm</text><line x1=\"215\" y1=\"31\" x2=\"215\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"215\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">4pm</text><line x1=\"255\" y1=\"31\" x2=\"255\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"255\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">5pm</text><line x1=\"295\" y1=\"31\" x2=\"295\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"295\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">6pm</text><line x1=\"55\" y1=\"143\" x2=\"295\" y2=\"143\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"147\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">20</text><line x1=\"55\" y1=\"111\" x2=\"295\" y2=\"111\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"115\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">40</text><line x1=\"55\" y1=\"79\" x2=\"295\" y2=\"79\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"83\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">60</text><line x1=\"55\" y1=\"47\" x2=\"295\" y2=\"47\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"51\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">80</text>\n    <line x1=\"55\" y1=\"31\" x2=\"295\" y2=\"31\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/>\n    <text x=\"48\" y=\"34\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#334155\" text-anchor=\"end\">90</text>\n    <line x1=\"55\" y1=\"25\" x2=\"55\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"55\" y1=\"175\" x2=\"295\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- Goods train: (0,0)-(2,40)-(3,40)-(6,90) -->\n    <polyline points=\"55,175 135,111 175,111 295,31\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <!-- Passenger train: (1,0)-(4,90) -->\n    <line x1=\"95\" y1=\"175\" x2=\"215\" y2=\"31\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    \n    <text x=\"15\" y=\"105\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" transform=\"rotate(-90 15 105)\" text-anchor=\"middle\">Distance (km)</text>\n    <text x=\"175\" y=\"203\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Time</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs94-y8-t4-pc-q1b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "From the travel graph of the two trains, how far did the passenger train travel between \\(2\\text{ pm}\\) and \\(2:30\\text{ pm}\\)?",
+          "options": [
+            "\\(30\\text{ km}\\)",
+            "\\(15\\text{ km}\\)",
+            "\\(10\\text{ km}\\)",
+            "\\(20\\text{ km}\\)"
+          ],
+          "answer": 1,
+          "hint": "The passenger train travels at a constant 30 km/hr, so in half an hour (2 pm to 2:30 pm) it travels half of 30 km.",
+          "keyPoints": [
+            {
+              "text": "\\(2\\text{ pm}\\) and \\(2:30\\text{ pm}\\)",
+              "note": "At 2 pm it is at 30 km; at 2:30 pm it is at 45 km."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the passenger train's position at 2 pm and 2:30 pm (red segment).",
+              "work": "\\text{At 2 pm: } 30\\text{ km}, \\quad \\text{At 2:30 pm: } 45\\text{ km}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325 206\" width=\"325\" height=\"206\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <text x=\"175\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\">TRAVEL GRAPHS OF TWO TRAINS</text>\n    <line x1=\"55\" y1=\"31\" x2=\"55\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"55\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">Noon</text><line x1=\"95\" y1=\"31\" x2=\"95\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"95\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1pm</text><line x1=\"135\" y1=\"31\" x2=\"135\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"135\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">2pm</text><line x1=\"175\" y1=\"31\" x2=\"175\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"175\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">3pm</text><line x1=\"215\" y1=\"31\" x2=\"215\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"215\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">4pm</text><line x1=\"255\" y1=\"31\" x2=\"255\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"255\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">5pm</text><line x1=\"295\" y1=\"31\" x2=\"295\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"295\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">6pm</text><line x1=\"55\" y1=\"143\" x2=\"295\" y2=\"143\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"147\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">20</text><line x1=\"55\" y1=\"111\" x2=\"295\" y2=\"111\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"115\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">40</text><line x1=\"55\" y1=\"79\" x2=\"295\" y2=\"79\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"83\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">60</text><line x1=\"55\" y1=\"47\" x2=\"295\" y2=\"47\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"51\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">80</text>\n    <line x1=\"55\" y1=\"31\" x2=\"295\" y2=\"31\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/>\n    <text x=\"48\" y=\"34\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#334155\" text-anchor=\"end\">90</text>\n    <line x1=\"55\" y1=\"25\" x2=\"55\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"55\" y1=\"175\" x2=\"295\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- Goods train: (0,0)-(2,40)-(3,40)-(6,90) -->\n    <polyline points=\"55,175 135,111 175,111 295,31\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <!-- Passenger train: (1,0)-(4,90) -->\n    <line x1=\"95\" y1=\"175\" x2=\"215\" y2=\"31\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"135\" y1=\"127\" x2=\"155\" y2=\"103\" stroke=\"#dc2626\" stroke-width=\"3.8\"/>\n             <circle cx=\"135\" cy=\"127\" r=\"4\" fill=\"#dc2626\"/>\n             <circle cx=\"155\" cy=\"103\" r=\"4\" fill=\"#dc2626\"/>\n    <text x=\"15\" y=\"105\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" transform=\"rotate(-90 15 105)\" text-anchor=\"middle\">Distance (km)</text>\n    <text x=\"175\" y=\"203\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Time</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Find the time interval between 2 pm and 2:30 pm.",
+              "work": "T = 0.5\\text{ hours}"
+            },
+            {
+              "explain": "Subtract the distances (or multiply 30 km/hr by 0.5 hr).",
+              "work": "45 - 30 = 15\\text{ km}"
+            },
+            {
+              "explain": "State the distance travelled.",
+              "work": "15\\text{ km}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325 206\" width=\"325\" height=\"206\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <text x=\"175\" y=\"16\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\">TRAVEL GRAPHS OF TWO TRAINS</text>\n    <line x1=\"55\" y1=\"31\" x2=\"55\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"55\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">Noon</text><line x1=\"95\" y1=\"31\" x2=\"95\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"95\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1pm</text><line x1=\"135\" y1=\"31\" x2=\"135\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"135\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">2pm</text><line x1=\"175\" y1=\"31\" x2=\"175\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"175\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">3pm</text><line x1=\"215\" y1=\"31\" x2=\"215\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"215\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">4pm</text><line x1=\"255\" y1=\"31\" x2=\"255\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"255\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">5pm</text><line x1=\"295\" y1=\"31\" x2=\"295\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"295\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">6pm</text><line x1=\"55\" y1=\"143\" x2=\"295\" y2=\"143\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"147\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">20</text><line x1=\"55\" y1=\"111\" x2=\"295\" y2=\"111\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"115\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">40</text><line x1=\"55\" y1=\"79\" x2=\"295\" y2=\"79\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"83\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">60</text><line x1=\"55\" y1=\"47\" x2=\"295\" y2=\"47\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"48\" y=\"51\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">80</text>\n    <line x1=\"55\" y1=\"31\" x2=\"295\" y2=\"31\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/>\n    <text x=\"48\" y=\"34\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#334155\" text-anchor=\"end\">90</text>\n    <line x1=\"55\" y1=\"25\" x2=\"55\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"55\" y1=\"175\" x2=\"295\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <!-- Goods train: (0,0)-(2,40)-(3,40)-(6,90) -->\n    <polyline points=\"55,175 135,111 175,111 295,31\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <!-- Passenger train: (1,0)-(4,90) -->\n    <line x1=\"95\" y1=\"175\" x2=\"215\" y2=\"31\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    \n    <text x=\"15\" y=\"105\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" transform=\"rotate(-90 15 105)\" text-anchor=\"middle\">Distance (km)</text>\n    <text x=\"175\" y=\"203\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Time</text>\n  </svg>"
+          }
         }
       ]
     },
@@ -14959,6 +15449,284 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q5",
+          "type": "mc",
+          "stem": "Express \\(24 : 72\\) as a simple ratio.",
+          "options": [
+            "\\(1 : 4\\)",
+            "\\(2 : 6\\)",
+            "\\(3 : 1\\)",
+            "\\(1 : 3\\)"
+          ],
+          "answer": 3,
+          "hint": "Since \\(24 \\times 3 = 72\\), divide both sides by \\(24\\).",
+          "keyPoints": [
+            {
+              "text": "24 : 72",
+              "note": "HCF(24, 72) = 24 → 1 : 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check if \\(24\\) divides evenly into \\(72\\): \\(24 \\times 3 = 72\\).",
+              "work": "\\text{HCF}(24, 72) = 24"
+            },
+            {
+              "explain": "Divide both sides of the ratio by \\(24\\).",
+              "work": "24 \\div 24 : 72 \\div 24"
+            },
+            {
+              "explain": "Evaluate each division.",
+              "work": "1 : 3"
+            },
+            {
+              "explain": "State the simplest ratio.",
+              "work": "1 : 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q16",
+          "type": "mc",
+          "stem": "Express \\(200\\text{ kg} : 1\\text{ tonne}\\) in simplest form.",
+          "options": [
+            "\\(2 : 1\\)",
+            "\\(1 : 50\\)",
+            "\\(1 : 5\\)",
+            "\\(200 : 1\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert \\(1\\text{ tonne} = 1000\\text{ kg}\\) first, then simplify \\(200 : 1000\\) by dividing by \\(200\\).",
+          "keyPoints": [
+            {
+              "text": "1\\text{ tonne}",
+              "note": "1 tonne = 1000 kg; 200 : 1000 simplifies to 1 : 5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(1\\text{ tonne}\\) to kilograms.",
+              "work": "1\\text{ tonne} = 1000\\text{ kg}"
+            },
+            {
+              "explain": "Write the ratio in matching units.",
+              "work": "200 : 1000"
+            },
+            {
+              "explain": "Divide both sides by \\(200\\).",
+              "work": "200 \\div 200 : 1000 \\div 200 = 1 : 5"
+            },
+            {
+              "explain": "State the simplest ratio.",
+              "work": "1 : 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pa-q37",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify the ratio \\(10 : 2\\).",
+          "options": [
+            "\\(5 : 1\\)",
+            "\\(1 : 5\\)",
+            "\\(2 : 1\\)",
+            "\\(8 : 1\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide both parts of the ratio by their highest common factor, 2.",
+          "keyPoints": [
+            {
+              "text": "\\(10 : 2\\)",
+              "note": "Divide both numbers by 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the highest common factor of 10 and 2.",
+              "work": "\\text{HCF}(10, 2) = 2"
+            },
+            {
+              "explain": "Divide the first term by 2.",
+              "work": "10 \\div 2 = 5"
+            },
+            {
+              "explain": "Divide the second term by 2.",
+              "work": "2 \\div 2 = 1"
+            },
+            {
+              "explain": "Write the simplified ratio in order.",
+              "work": "5 : 1"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pa-q39",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify the ratio \\(16 : 12 : 8\\).",
+          "options": [
+            "\\(8 : 6 : 4\\)",
+            "\\(4 : 3 : 1\\)",
+            "\\(4 : 3 : 2\\)",
+            "\\(2 : 3 : 4\\)"
+          ],
+          "answer": 2,
+          "hint": "Divide all three numbers in the ratio by their highest common factor, 4.",
+          "keyPoints": [
+            {
+              "text": "\\(16 : 12 : 8\\)",
+              "note": "The HCF of 16, 12, and 8 is 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of 16, 12, and 8.",
+              "work": "\\text{HCF}(16, 12, 8) = 4"
+            },
+            {
+              "explain": "Divide each part of the ratio by 4.",
+              "work": "16 \\div 4 = 4, \\quad 12 \\div 4 = 3, \\quad 8 \\div 4 = 2"
+            },
+            {
+              "explain": "Check that 4, 3, and 2 have no common factor other than 1.",
+              "work": "\\text{HCF}(4, 3, 2) = 1"
+            },
+            {
+              "explain": "Write the simplified ratio.",
+              "work": "4 : 3 : 2"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q11a1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Write the ratio \\(50\\text{ mm} : 2\\text{ cm}\\) in simplest form.",
+          "options": [
+            "\\(25 : 1\\)",
+            "\\(5 : 1\\)",
+            "\\(5 : 2\\)",
+            "\\(2 : 5\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert both quantities to the same unit (millimetres) before simplifying.",
+          "keyPoints": [
+            {
+              "text": "\\(50\\text{ mm} : 2\\text{ cm}\\)",
+              "note": "Convert 2 cm to 20 mm first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert 2 cm into millimetres using 1 cm = 10 mm.",
+              "work": "2\\text{ cm} = 20\\text{ mm}"
+            },
+            {
+              "explain": "Rewrite the ratio with matching units.",
+              "work": "50 : 20"
+            },
+            {
+              "explain": "Divide both parts by their highest common factor, 10.",
+              "work": "50 \\div 10 : 20 \\div 10 = 5 : 2"
+            },
+            {
+              "explain": "State the simplified ratio.",
+              "work": "5 : 2"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q11a2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Write the ratio \\(2\\text{ hours} : 1\\text{ day}\\) in simplest form.",
+          "options": [
+            "\\(2 : 1\\)",
+            "\\(1 : 6\\)",
+            "\\(1 : 24\\)",
+            "\\(1 : 12\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert 1 day to 24 hours so both quantities are in hours, then divide by 2.",
+          "keyPoints": [
+            {
+              "text": "\\(2\\text{ hours} : 1\\text{ day}\\)",
+              "note": "Use 1 day = 24 hours."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert 1 day into hours.",
+              "work": "1\\text{ day} = 24\\text{ hours}"
+            },
+            {
+              "explain": "Rewrite the ratio in hours.",
+              "work": "2 : 24"
+            },
+            {
+              "explain": "Divide both parts by their highest common factor, 2.",
+              "work": "2 \\div 2 : 24 \\div 2 = 1 : 12"
+            },
+            {
+              "explain": "State the simplified ratio.",
+              "work": "1 : 12"
+            }
+          ]
+        },
+        {
+          "id": "khs94-y8-t4-pa-q31",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify the ratio \\(45\\text{ minutes} : 1\\frac{1}{2}\\text{ hours}\\).",
+          "options": [
+            "\\(2 : 1\\)",
+            "\\(1 : 3\\)",
+            "\\(1 : 2\\)",
+            "\\(1 : 4\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert 1.5 hours to 90 minutes so both quantities are in minutes, then divide by 45.",
+          "keyPoints": [
+            {
+              "text": "\\(45\\text{ minutes} : 1\\frac{1}{2}\\text{ hours}\\)",
+              "note": "1.5 hours = 90 minutes."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert 1.5 hours into minutes (1.5 × 60).",
+              "work": "1.5 \\times 60 = 90\\text{ minutes}"
+            },
+            {
+              "explain": "Rewrite the ratio in matching units (minutes).",
+              "work": "45 : 90"
+            },
+            {
+              "explain": "Divide both parts by their highest common factor, 45.",
+              "work": "45 \\div 45 : 90 \\div 45 = 1 : 2"
+            },
+            {
+              "explain": "State the simplified ratio.",
+              "work": "1 : 2"
+            }
+          ]
         }
       ]
     },
@@ -20703,6 +21471,428 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pa-q13",
+          "type": "mc",
+          "stem": "On a scale drawing, \\(5\\text{ mm}\\) represents an actual length of \\(100\\text{ mm}\\). What is the scale used?",
+          "options": [
+            "\\(1 : 20\\)",
+            "\\(1 : 5\\)",
+            "\\(1 : 100\\)",
+            "\\(1 : 500\\)"
+          ],
+          "answer": 0,
+          "hint": "Write the ratio \\(5 : 100\\) and divide both sides by \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "5\\text{ mm}\\) represents an actual length of \\(100\\text{ mm}",
+              "note": "5 : 100 simplifies by ÷ 5 to 1 : 20."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Confirm both measurements are in the same unit (\\(\\text{mm}\\)) and write the ratio.",
+              "work": "5 : 100"
+            },
+            {
+              "explain": "Divide both sides by \\(5\\) so the first term is \\(1\\).",
+              "work": "5 \\div 5 : 100 \\div 5"
+            },
+            {
+              "explain": "Evaluate \\(100 \\div 5 = 20\\).",
+              "work": "1 : 20"
+            },
+            {
+              "explain": "State the scale ratio.",
+              "work": "1 : 20"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q15",
+          "type": "mc",
+          "stem": "If \\(12 : 21 = 4 : x\\), what is the value of \\(x\\)?",
+          "options": [
+            "\\(x = 9\\)",
+            "\\(x = 7\\)",
+            "\\(x = 13\\)",
+            "\\(x = 63\\)"
+          ],
+          "answer": 1,
+          "hint": "To go from \\(12\\) to \\(4\\), you divide by \\(3\\), so divide \\(21\\) by \\(3\\) as well!",
+          "keyPoints": [
+            {
+              "text": "12 : 21 = 4 : x",
+              "note": "12 ÷ 3 = 4, so x = 21 ÷ 3 = 7."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the scale factor from \\(12\\) to \\(4\\).",
+              "work": "12 \\div 3 = 4"
+            },
+            {
+              "explain": "Apply the same division by \\(3\\) to \\(21\\).",
+              "work": "x = 21 \\div 3"
+            },
+            {
+              "explain": "Evaluate \\(21 \\div 3 = 7\\).",
+              "work": "x = 7"
+            },
+            {
+              "explain": "Check: both \\(12 : 21\\) and \\(4 : 7\\) are equivalent ratios.",
+              "work": "x = 7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pb-q11b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Divide \\(\\$143\\) in the ratio \\(5 : 6\\).",
+          "options": [
+            "\\(\\$55\\) and \\(\\$88\\)",
+            "\\(\\$65\\) and \\(\\$78\\)",
+            "\\(\\$60\\) and \\(\\$83\\)",
+            "\\(\\$70\\) and \\(\\$73\\)"
+          ],
+          "answer": 1,
+          "hint": "Add the ratio parts (5 + 6 = 11), find the value of 1 part, then multiply by 5 and by 6.",
+          "keyPoints": [
+            {
+              "text": "ratio \\(5 : 6\\)",
+              "note": "Total parts = 11, so 1 part = 143 / 11 = 13."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of equal parts in the ratio.",
+              "work": "5 + 6 = 11\\text{ parts}"
+            },
+            {
+              "explain": "Divide 143 by 11 to find the value of 1 part.",
+              "work": "1\\text{ part} = \\frac{143}{11} = 13"
+            },
+            {
+              "explain": "Calculate the two shares by multiplying by 5 and by 6.",
+              "work": "5 \\times 13 = 65, \\quad 6 \\times 13 = 78"
+            },
+            {
+              "explain": "Check that the shares sum to 143: 65 + 78 = 143.",
+              "work": "65 \\text{ and } 78"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q11c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In a small town the ratio of children to adults is \\(3 : 4\\). There are \\(84\\) children. How many adults are there?",
+          "options": [
+            "\\(63\\)",
+            "\\(108\\)",
+            "\\(112\\)",
+            "\\(120\\)"
+          ],
+          "answer": 2,
+          "hint": "Since 3 parts correspond to 84 children, divide 84 by 3 to find 1 part, then multiply by 4.",
+          "keyPoints": [
+            {
+              "text": "\\(3 : 4\\)",
+              "note": "3 parts = 84 children, so 1 part = 28."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match the children part of the ratio (3 parts) to 84 children.",
+              "work": "3\\text{ parts} = 84"
+            },
+            {
+              "explain": "Divide 84 by 3 to find the value of 1 part.",
+              "work": "1\\text{ part} = \\frac{84}{3} = 28"
+            },
+            {
+              "explain": "Multiply 1 part by 4 to find the number of adults.",
+              "work": "4 \\times 28 = 112"
+            },
+            {
+              "explain": "State the number of adults.",
+              "work": "112"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q11d",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Three men invest \\(\\$5400\\) in the ratio \\(3 : 2 : 1\\). They make a profit of \\(10\\%\\) on the investment and divide it between them in the ratio of their investments. How much profit will each receive?",
+          "options": [
+            "\\(\\$2700, \\$1800, \\$900\\)",
+            "\\(\\$300, \\$150, \\$90\\)",
+            "\\(\\$240, \\$180, \\$120\\)",
+            "\\(\\$270, \\$180, \\$90\\)"
+          ],
+          "answer": 3,
+          "hint": "First calculate the total profit (10% of 5400 = 540 dollars), then divide 540 in the ratio 3 : 2 : 1.",
+          "keyPoints": [
+            {
+              "text": "profit of \\(10\\%\\)",
+              "note": "Total profit is 10% of \\(\\$5400\\) = \\(\\$540\\), shared across 3 + 2 + 1 = 6 parts."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the total profit: 10% of 5400 dollars.",
+              "work": "0.10 \\times 5400 = 540"
+            },
+            {
+              "explain": "Add the parts of the ratio 3 : 2 : 1.",
+              "work": "3 + 2 + 1 = 6\\text{ parts}"
+            },
+            {
+              "explain": "Divide the total profit by 6 to find 1 part.",
+              "work": "1\\text{ part} = \\frac{540}{6} = 90"
+            },
+            {
+              "explain": "Multiply 1 part by 3, 2, and 1 to get each man's profit in dollars.",
+              "work": "270, \\; 180, \\; 90"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pb-q12a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "A rectangular field is drawn to scale so that a drawn length of \\(6\\text{ cm}\\) represents an actual length of \\(6\\text{ m}\\). What scale has been used (with units of measurement)?",
+          "options": [
+            "\\(1\\text{ cm} : 1\\text{ m}\\)",
+            "\\(1\\text{ cm} : 6\\text{ m}\\)",
+            "\\(6\\text{ cm} : 1\\text{ m}\\)",
+            "\\(1\\text{ m} : 1\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Write the drawn length to actual length as a ratio and divide both sides by 6.",
+          "keyPoints": [
+            {
+              "text": "\\(6\\text{ cm}\\) represents an actual length of \\(6\\text{ m}\\)",
+              "note": "Simplify 6 cm : 6 m by dividing both sides by 6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the scale directly from the diagram: drawn length to actual length.",
+              "work": "6\\text{ cm} : 6\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 130\" width=\"260\" height=\"130\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"55\" y=\"32\" width=\"160\" height=\"67\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"122\" y=\"22\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\">6 m</text>\n    <text x=\"106\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\" fill=\"#475569\">(drawn: 6 cm)</text>\n    <text x=\"34\" y=\"70\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">w</text>\n    <text x=\"5\" y=\"88\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">(2.5 cm)</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Divide both numbers by 6 to express the scale per 1 cm.",
+              "work": "\\frac{6}{6}\\text{ cm} : \\frac{6}{6}\\text{ m}"
+            },
+            {
+              "explain": "Simplify both sides keeping their units.",
+              "work": "1\\text{ cm} : 1\\text{ m}"
+            },
+            {
+              "explain": "State the scale with units.",
+              "work": "1\\text{ cm} : 1\\text{ m}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 130\" width=\"260\" height=\"130\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"55\" y=\"32\" width=\"160\" height=\"67\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"122\" y=\"22\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >6 m</text>\n    <text x=\"106\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\" fill=\"#475569\">(drawn: 6 cm)</text>\n    <text x=\"34\" y=\"70\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >w</text>\n    <text x=\"5\" y=\"88\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">(2.5 cm)</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs97-y8-t4-pb-q12b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify the scale \\(1\\text{ cm} : 1\\text{ m}\\) to a unitless ratio.",
+          "options": [
+            "\\(1 : 10\\)",
+            "\\(1 : 100\\)",
+            "\\(1 : 1000\\)",
+            "\\(1 : 600\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert 1 metre into centimetres (100 cm) so both sides have the same unit.",
+          "keyPoints": [
+            {
+              "text": "\\(1\\text{ cm} : 1\\text{ m}\\)",
+              "note": "1 m = 100 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that 1 metre equals 100 centimetres.",
+              "work": "1\\text{ m} = 100\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 130\" width=\"260\" height=\"130\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"55\" y=\"32\" width=\"160\" height=\"67\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"122\" y=\"22\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\">6 m</text>\n    <text x=\"106\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\" fill=\"#475569\">(drawn: 6 cm)</text>\n    <text x=\"34\" y=\"70\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">w</text>\n    <text x=\"5\" y=\"88\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">(2.5 cm)</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Replace 1 m with 100 cm in the scale.",
+              "work": "1\\text{ cm} : 100\\text{ cm}"
+            },
+            {
+              "explain": "Drop the matching units to write a pure ratio.",
+              "work": "1 : 100"
+            },
+            {
+              "explain": "State the simplified scale ratio.",
+              "work": "1 : 100"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 130\" width=\"260\" height=\"130\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"55\" y=\"32\" width=\"160\" height=\"67\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"122\" y=\"22\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >6 m</text>\n    <text x=\"106\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\" fill=\"#475569\">(drawn: 6 cm)</text>\n    <text x=\"34\" y=\"70\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >w</text>\n    <text x=\"5\" y=\"88\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">(2.5 cm)</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs97-y8-t4-pb-q12c",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Using the scale \\(1\\text{ cm} : 1\\text{ m}\\), if the width \\(w\\) measures \\(2.5\\text{ cm}\\) on the scale drawing, what is the actual width of the field in metres?",
+          "options": [
+            "\\(25\\text{ m}\\)",
+            "\\(5\\text{ m}\\)",
+            "\\(2.5\\text{ m}\\)",
+            "\\(1.5\\text{ m}\\)"
+          ],
+          "answer": 2,
+          "hint": "Since every 1 cm on the drawing represents 1 m in reality, multiply 2.5 by 1 m.",
+          "keyPoints": [
+            {
+              "text": "\\(2.5\\text{ cm}\\)",
+              "note": "At a scale of 1 cm : 1 m, 2.5 cm represents 2.5 m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the scale: 1 cm on the drawing equals 1 m in real life.",
+              "work": "1\\text{ cm} \\rightarrow 1\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 130\" width=\"260\" height=\"130\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"55\" y=\"32\" width=\"160\" height=\"67\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"122\" y=\"22\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\">6 m</text>\n    <text x=\"106\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\" fill=\"#475569\">(drawn: 6 cm)</text>\n    <text x=\"34\" y=\"70\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#dc2626\">w</text>\n    <text x=\"5\" y=\"88\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">(2.5 cm)</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Identify the drawn width of the field on the scale diagram.",
+              "work": "w_1 = 2.5\\text{ cm}"
+            },
+            {
+              "explain": "Multiply by the scale factor (1 m per cm).",
+              "work": "w = 2.5 \\times 1 = 2.5\\text{ m}"
+            },
+            {
+              "explain": "State the actual width in metres.",
+              "work": "2.5\\text{ m}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 130\" width=\"260\" height=\"130\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"55\" y=\"32\" width=\"160\" height=\"67\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <text x=\"122\" y=\"22\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >6 m</text>\n    <text x=\"106\" y=\"52\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\" fill=\"#475569\">(drawn: 6 cm)</text>\n    <text x=\"34\" y=\"70\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" >w</text>\n    <text x=\"5\" y=\"88\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"11\" fill=\"#475569\">(2.5 cm)</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs94-y8-t4-pa-q16",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "The bus (\\(10\\text{ m}\\)) and the plane are drawn to the same scale. What is the best estimate for the length of the plane?",
+          "options": [
+            "\\(50\\text{ m}\\)",
+            "\\(100\\text{ m}\\)",
+            "\\(140\\text{ m}\\)",
+            "\\(70\\text{ m}\\)"
+          ],
+          "answer": 3,
+          "hint": "Estimate how many bus lengths fit end-to-end along the length of the aeroplane, then multiply by 10 m.",
+          "keyPoints": [
+            {
+              "text": "same scale",
+              "note": "About 7 bus lengths fit along the plane, giving 7 × 10 m = 70 m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the 10 m bus (highlighted in blue) as a visual measuring unit.",
+              "work": "1\\text{ bus} = 10\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 130\" width=\"320\" height=\"130\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <!-- Bus: width 36px = 10 m -->\n    <rect x=\"25\" y=\"24\" width=\"36\" height=\"16\" rx=\"2\" fill=\"#2563eb\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <circle cx=\"33\" cy=\"42\" r=\"3\" fill=\"#1e293b\"/>\n    <circle cx=\"53\" cy=\"42\" r=\"3\" fill=\"#1e293b\"/>\n    <text x=\"43\" y=\"17\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\">10 m</text>\n    <!-- Plane: width 252px (7 * 36px = 70 m) -->\n    <path d=\"M 25,95 Q 35,84 55,84 L 245,84 L 270,62 L 277,62 L 266,88 L 277,95 L 250,102 L 45,102 Q 25,102 25,95 Z\" fill=\"#fee2e2\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <line x1=\"25\" y1=\"115\" x2=\"277\" y2=\"115\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n            <text x=\"151\" y=\"127\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\" fill=\"#dc2626\">≈ 7 × 10 m = 70 m</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Compare the length of the plane to the length of the bus: about 7 buses fit along the plane.",
+              "work": "\\text{Plane length} \\approx 7 \\text{ bus lengths}"
+            },
+            {
+              "explain": "Multiply 7 by 10 m to estimate the plane's length.",
+              "work": "7 \\times 10 = 70\\text{ m}"
+            },
+            {
+              "explain": "Select 70 m as the best estimate.",
+              "work": "70\\text{ m}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 130\" width=\"320\" height=\"130\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <!-- Bus: width 36px = 10 m -->\n    <rect x=\"25\" y=\"24\" width=\"36\" height=\"16\" rx=\"2\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <circle cx=\"33\" cy=\"42\" r=\"3\" fill=\"#1e293b\"/>\n    <circle cx=\"53\" cy=\"42\" r=\"3\" fill=\"#1e293b\"/>\n    <text x=\"43\" y=\"17\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\">10 m</text>\n    <!-- Plane: width 252px (7 * 36px = 70 m) -->\n    <path d=\"M 25,95 Q 35,84 55,84 L 245,84 L 270,62 L 277,62 L 266,88 L 277,95 L 250,102 L 45,102 Q 25,102 25,95 Z\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs94-y8-t4-pb-q16",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In a school the ratio of boys to girls is \\(6 : 5\\). If there are \\(720\\) boys, how many girls are there?",
+          "options": [
+            "\\(600\\)",
+            "\\(864\\)",
+            "\\(550\\)",
+            "\\(660\\)"
+          ],
+          "answer": 0,
+          "hint": "Since 6 parts represent 720 boys, divide 720 by 6 to find 1 part, then multiply by 5.",
+          "keyPoints": [
+            {
+              "text": "\\(6 : 5\\)",
+              "note": "6 parts = 720 boys, so 1 part = 120 students."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Equate the 6 parts for boys to 720 students.",
+              "work": "6\\text{ parts} = 720"
+            },
+            {
+              "explain": "Divide 720 by 6 to find the value of 1 part.",
+              "work": "1\\text{ part} = \\frac{720}{6} = 120"
+            },
+            {
+              "explain": "Multiply 1 part by 5 to find the number of girls.",
+              "work": "5 \\times 120 = 600"
+            },
+            {
+              "explain": "State the number of girls.",
+              "work": "600"
+            }
+          ]
         }
       ]
     },

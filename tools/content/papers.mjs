@@ -142,15 +142,36 @@ export const PAPERS = [
   ['abbots2023y10', 'Abbotsleigh', 2023, 10, 'Task 4 (Extension)'],
   ['baulko-y10-2020', 'Baulkham Hills High School', 2020, 10, 'Yearly'],
   ['bhhs2010-y10', 'Baulkham Hills High School', 2010, 10, 'Yearly'],
+  ['bhhs2011-y10', 'Baulkham Hills High School', 2011, 10, 'Yearly'],
   ['cgs-y10-2024', 'Canberra Grammar School', 2024, 10, 'Yearly'],
+  ['ebhs2007-y10', "Epping Boys' High School", 2007, 10, 'Yearly'],
+  ['fortst2020-y10-t2', 'Fort Street High School', 2020, 10, 'Task 2'],
+  ['fortst2021-y10-t2', 'Fort Street High School', 2021, 10, 'Task 2'],
   ['fortst2023y10', 'Fort Street High School', 2023, 10, 'Task 2'],
+  ['girr2019-y10', 'Girraween High School', 2019, 10, 'Yearly'],
+  ['girr2020-y10', 'Girraween High School', 2020, 10, 'Yearly'],
+  ['hghs2021-y10', 'Hornsby Girls High School', 2021, 10, 'Term 4 Assessment'],
+  ['hurlstone2019-y10', 'Hurlstone Agricultural High School', 2019, 10, 'Yearly'],
+  ['jr2004-y10', 'James Ruse Agricultural High School', 2004, 10, 'Yearly'],
+  ['jr2005-y10', 'James Ruse Agricultural High School', 2005, 10, 'Yearly'],
   ['jr2012', 'James Ruse Agricultural High School', 2012, 10, 'Yearly'],
   ['jr2013', 'James Ruse Agricultural High School', 2013, 10, 'Yearly'],
   ['jrhy2008', 'James Ruse Agricultural High School', 2008, 10, 'Half-Yearly'],
   ['killara2023-y10-t4a', 'Killara High School', 2023, 10, 'Task 4A'],
+  ['manly2017-y10', 'NBSC Manly Campus', 2017, 10, 'Yearly'],
+  ['manly2023-y10', 'NBSC Manly Campus', 2023, 10, 'Assessment Task 3'],
+  ['merewether2022-y10', 'Merewether High School', 2022, 10, 'Semester 2 Examination'],
+  ['nbcs2019-y10', 'Northern Beaches Christian School', 2019, 10, 'Yearly'],
   ['nbsc2021y10', 'NBSC Manly Campus', 2021, 10, 'Task 4'],
+  ['nsbhs2006-y10', 'North Sydney Boys High School', 2006, 10, 'Yearly'],
+  ['nsghs2002-y10', 'North Sydney Girls High School', 2002, 10, 'Term 4 Examination'],
+  ['penrith2024-y10', 'Penrith Selective High School', 2024, 10, 'Task 4'],
+  ['pymble2021-y10', "Pymble Ladies' College", 2021, 10, 'Yearly'],
+  ['sbh2004-y10', 'Sydney Boys High School', 2004, 10, 'Yearly'],
   ['sbh2019-y10', 'Sydney Boys High School', 2019, 10, 'Half-Yearly'],
+  ['scots2016-y10', 'The Scots College', 2016, 10, 'Yearly'],
   ['sghs2011', 'Sydney Girls High School', 2011, 10, 'Yearly'],
+  ['sgs2015-y10', 'Sydney Grammar School', 2015, 10, 'Yearly'],
   ['sth2013', 'Sydney Technical High School', 2013, 10, 'Yearly'],
   ['wghs2015-y10', 'Willoughby Girls High School', 2015, 10, 'Yearly'],
   // Year 9
@@ -266,4 +287,42 @@ export const buildPapers = (entries) => {
   });
   out.sort((a, b) => a.grade - b.grade || natural(a.school, b.school) || (b.year || 0) - (a.year || 0) || natural(a.title, b.title));
   return { papers: out };
+};
+
+const ROMAN = ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x'];
+// Some imports number sub-parts 11c1, 11c2 where the paper prints (c)(i), (c)(ii).
+const printed = (label) => label.replace(/^(\d+[a-z])(\d+)$/, (all, a, n) => (ROMAN[n - 1] ? a + ROMAN[n - 1] : all));
+const isPartOf = (whole, part) => part !== whole && part.startsWith(whole) && !/\d/.test(part[whole.length]);
+
+/**
+ * Marks exactly as printed on the paper (tools/content/paper-marks.json: { paperId: { '11ai': 2, … } }), put on the questions as a
+ * fifth value, plus `total`. A part the bank does not have becomes a row with the id '~<label>' so the total stays the
+ * paper's own. When a bank question cannot be given its printed marks the paper is returned unchanged with the reason.
+ */
+export const applyMarks = (paper, table) => {
+  if (!table) return { paper };
+  const used = new Set();
+  const qs = [];
+  // Papers whose numbers restart in each section name the section too: 'pa:12iii'.
+  const seen = paper.qs.map((r) => printed(r[1]));
+  const repeats = new Set(seen).size !== seen.length;
+  const find = (label, section) => {
+    const whole = section ? `${section}:${label}` : label;
+    return table[whole] ? [whole] : Object.keys(table).filter((l) => isPartOf(whole, l) && !paper.qs.some((r) => r[2] === section && (section ? `${section}:` : '') + printed(r[1]) === l));
+  };
+  for (const row of paper.qs) {
+    const label = printed(row[1]);
+    let parts = find(label, row[2]);
+    if (!parts.length && row[2] && !repeats) parts = table[label] ? [label] : Object.keys(table).filter((l) => isPartOf(label, l) && !seen.includes(l));
+    if (!parts.length || parts.some((l) => used.has(l))) return { paper, problem: `${paper.id}: no printed marks for ${row[2] ? `${row[2]}:` : ''}${row[1]}` };
+    parts.forEach((l) => used.add(l));
+    qs.push([...row.slice(0, 4), parts.reduce((n, l) => n + table[l], 0)]);
+  }
+  for (const [key, marks] of Object.entries(table)) {
+    if (used.has(key)) continue;
+    const [label, section = ''] = key.split(':').reverse();
+    qs.push([`~${key}`, label, section, '', marks]);
+  }
+  qs.sort((a, b) => natural(a[2], b[2]) || natural(a[1], b[1]));
+  return { paper: { ...paper, qs, total: Object.values(table).reduce((n, m) => n + m, 0) } };
 };
