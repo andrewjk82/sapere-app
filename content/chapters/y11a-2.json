@@ -4633,6 +4633,63 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girraween2020-y11a-q6d",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "(d) Expand and simplify: \\((\\sqrt{5}-3)(2\\sqrt{5}+4)\\)",
+          "options": [
+            "\\(-2-2\\sqrt{5}\\)",
+            "\\(-2+2\\sqrt{5}\\)",
+            "\\(22-2\\sqrt{5}\\)",
+            "\\(-2-10\\sqrt{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply every term in the first bracket by every term in the second (FOIL). Remember \\(\\sqrt{5}\\times\\sqrt{5}=5\\).",
+          "steps": [
+            {
+              "explain": "Expand with FOIL: first, outer, inner, last.",
+              "work": "\\[\\begin{aligned}(\\sqrt{5}-3)(2\\sqrt{5}+4)&=\\textcolor{#dc2626}{\\sqrt{5}\\times2\\sqrt{5}}\\textcolor{#2563eb}{+\\sqrt{5}\\times4}\\textcolor{#047857}{-3\\times2\\sqrt{5}}\\textcolor{#d97706}{-3\\times4}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Simplify each product. \\(\\sqrt{5}\\times2\\sqrt{5}=2\\times5=10\\).",
+              "work": "\\[\\begin{aligned}&=\\textcolor{#dc2626}{10}\\textcolor{#2563eb}{+4\\sqrt{5}}\\textcolor{#047857}{-6\\sqrt{5}}\\textcolor{#d97706}{-12}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Collect the whole numbers and the surd terms separately.",
+              "work": "\\[\\begin{aligned}&=(10-12)+(4\\sqrt{5}-6\\sqrt{5})\\end{aligned}\\]"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\[\\begin{aligned}&=-2-2\\sqrt{5}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Why not the others? \\(-2+2\\sqrt{5}\\) has the sign of the surd wrong (\\(4\\sqrt{5}-6\\sqrt{5}=-2\\sqrt{5}\\)). \\(22-2\\sqrt{5}\\) uses \\(-3\\times4=+12\\). \\(-2-10\\sqrt{5}\\) adds the surd coefficients instead of subtracting.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Expand and simplify",
+              "note": "Use FOIL; a surd times itself gives the whole number."
+            }
+          ],
+          "timeLimit": 75,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2020 Year 11 Mathematics (Advanced) Yearly Examination",
+            "school": "Girraween High School",
+            "grade": "11",
+            "question": 6,
+            "marks": 2,
+            "origin": "teacher",
+            "part": "d"
+          }
         }
       ]
     },
@@ -9019,6 +9076,55 @@
             "school": "North Sydney Boys High School",
             "grade": "12",
             "origin": "teacher"
+          }
+        },
+        {
+          "id": "girraween2020-y11a-q6f",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "(f) Show that \\(\\dfrac{2}{6-3\\sqrt{3}}-\\dfrac{1}{2\\sqrt{3}+3}\\) is rational.",
+          "answer": "Rationalise each denominator: \\(\\dfrac{2}{6-3\\sqrt{3}}=\\dfrac{4+2\\sqrt{3}}{3}\\) and \\(\\dfrac{1}{2\\sqrt{3}+3}=\\dfrac{2\\sqrt{3}-3}{3}\\). Their difference is \\(\\dfrac{4+2\\sqrt{3}-2\\sqrt{3}+3}{3}=\\dfrac{7}{3}\\), a fraction of two integers, so it is rational.",
+          "solution": "Rationalise each denominator: \\(\\dfrac{2}{6-3\\sqrt{3}}=\\dfrac{4+2\\sqrt{3}}{3}\\) and \\(\\dfrac{1}{2\\sqrt{3}+3}=\\dfrac{2\\sqrt{3}-3}{3}\\). Their difference is \\(\\dfrac{4+2\\sqrt{3}-2\\sqrt{3}+3}{3}=\\dfrac{7}{3}\\), a fraction of two integers, so it is rational.",
+          "hint": "Rationalise each fraction by multiplying by the conjugate of its denominator. If the surd parts cancel, the answer is a plain fraction.",
+          "steps": [
+            {
+              "explain": "Rationalise the first fraction. The conjugate of <span style=\"color:#dc2626;font-weight:700\">\\(6-3\\sqrt{3}\\)</span> is <span style=\"color:#2563eb;font-weight:700\">\\(6+3\\sqrt{3}\\)</span>.",
+              "work": "\\[\\begin{aligned}\\dfrac{2}{6-3\\sqrt{3}}&=\\dfrac{2}{6-3\\sqrt{3}}\\times\\dfrac{6+3\\sqrt{3}}{6+3\\sqrt{3}}\\\\ &=\\dfrac{12+6\\sqrt{3}}{36-27}=\\dfrac{12+6\\sqrt{3}}{9}=\\dfrac{4+2\\sqrt{3}}{3}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Rationalise the second fraction. The conjugate of <span style=\"color:#dc2626;font-weight:700\">\\(2\\sqrt{3}+3\\)</span> is <span style=\"color:#2563eb;font-weight:700\">\\(2\\sqrt{3}-3\\)</span>.",
+              "work": "\\[\\begin{aligned}\\dfrac{1}{2\\sqrt{3}+3}&=\\dfrac{1}{2\\sqrt{3}+3}\\times\\dfrac{2\\sqrt{3}-3}{2\\sqrt{3}-3}\\\\ &=\\dfrac{2\\sqrt{3}-3}{12-9}=\\dfrac{2\\sqrt{3}-3}{3}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Subtract. Both fractions now have denominator 3. Be careful with the minus sign in front of the second bracket.",
+              "work": "\\[\\begin{aligned}\\dfrac{4+2\\sqrt{3}}{3}-\\dfrac{2\\sqrt{3}-3}{3}&=\\dfrac{4+2\\sqrt{3}-2\\sqrt{3}+3}{3}\\end{aligned}\\]"
+            },
+            {
+              "explain": "The \\(\\sqrt{3}\\) terms cancel completely.",
+              "work": "\\[\\begin{aligned}&=\\dfrac{7}{3}\\end{aligned}\\]"
+            },
+            {
+              "explain": "\\(\\dfrac{7}{3}\\) is a ratio of two integers, so the expression is <span style=\"color:#047857;font-weight:700\">rational</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Rationalise both denominators; the surds should cancel."
+            }
+          ],
+          "manual": true,
+          "timeLimit": 240,
+          "xp": 2,
+          "meta": {
+            "source": "Girraween High School 2020 Year 11 Mathematics (Advanced) Yearly Examination",
+            "school": "Girraween High School",
+            "grade": "11",
+            "question": 6,
+            "marks": 3,
+            "origin": "teacher",
+            "part": "f"
           }
         }
       ]

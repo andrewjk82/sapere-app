@@ -5730,6 +5730,67 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girraween2020-y11a-q7ai",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "(a) Solve: (i) \\(\\dfrac{a}{7}-4=\\dfrac{a}{2}+11\\)",
+          "options": [
+            "\\(a=42\\)",
+            "\\(a=-42\\)",
+            "\\(a=-3\\)",
+            "\\(a=14\\)"
+          ],
+          "answer": 1,
+          "hint": "Get rid of the fractions by multiplying every term by the lowest common multiple of the denominators (14). Then collect the \\(a\\) terms on one side.",
+          "steps": [
+            {
+              "explain": "The denominators are \\(7\\) and \\(2\\), so multiply <span style=\"color:#dc2626;font-weight:700\">every term</span> (including the whole numbers) by their LCM, \\(14\\).",
+              "work": "\\[\\begin{aligned}14\\left(\\dfrac{a}{7}\\right)-14(4)&=14\\left(\\dfrac{a}{2}\\right)+14(11)\\end{aligned}\\]"
+            },
+            {
+              "explain": "Simplify each term.",
+              "work": "\\[\\begin{aligned}2a-56&=7a+154\\end{aligned}\\]"
+            },
+            {
+              "explain": "Collect the \\(a\\) terms on one side (subtract \\(7a\\)) and the numbers on the other (add \\(56\\)).",
+              "work": "\\[\\begin{aligned}2a-7a&=154+56\\\\ -5a&=210\\end{aligned}\\]"
+            },
+            {
+              "explain": "Divide both sides by \\(-5\\).",
+              "work": "\\[\\begin{aligned}a&=\\dfrac{210}{-5}=-42\\end{aligned}\\]"
+            },
+            {
+              "explain": "Check: left side \\(\\dfrac{-42}{7}-4=-6-4=-10\\); right side \\(\\dfrac{-42}{2}+11=-21+11=-10\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others? \\(a=42\\) loses the negative sign when dividing by \\(-5\\). \\(a=-3\\) comes from multiplying only the \\(a\\) terms by 14 and not the numbers \\(-4\\) and \\(11\\). \\(a=14\\) is not a solution: left side \\(2-4=-2\\), right side \\(7+11=18\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Clear fractions by multiplying every term by the LCM."
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2020 Year 11 Mathematics (Advanced) Yearly Examination",
+            "school": "Girraween High School",
+            "grade": "11",
+            "question": 7,
+            "marks": 2,
+            "origin": "teacher",
+            "part": "a(i)"
+          }
         }
       ]
     },
@@ -8482,6 +8543,59 @@
             "school": "Knox Grammar School",
             "grade": "11",
             "origin": "teacher"
+          }
+        },
+        {
+          "id": "girraween2020-y11a-q8bi",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "(b) Consider the function \\(y=-x^2+2x+8\\).<br>(i) Find the value of the discriminant.",
+          "options": [
+            "\\(-28\\)",
+            "\\(36\\)",
+            "\\(28\\)",
+            "\\(6\\)"
+          ],
+          "answer": 1,
+          "hint": "The discriminant of \\(ax^2+bx+c\\) is \\(\\Delta=b^2-4ac\\). Read \\(a,b,c\\) carefully with their signs.",
+          "steps": [
+            {
+              "explain": "Read the coefficients of \\(y=-x^2+2x+8\\).",
+              "work": "\\[\\begin{aligned}\\textcolor{#dc2626}{a=-1},\\quad \\textcolor{#2563eb}{b=2},\\quad \\textcolor{#047857}{c=8}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Substitute into \\(\\Delta=b^2-4ac\\). Bracket every negative number.",
+              "work": "\\[\\begin{aligned}\\Delta&=(\\textcolor{#2563eb}{2})^2-4(\\textcolor{#dc2626}{-1})(\\textcolor{#047857}{8})\\end{aligned}\\]"
+            },
+            {
+              "explain": "Calculate: \\(-4\\times(-1)\\times8=+32\\).",
+              "work": "\\[\\begin{aligned}\\Delta&=4+32\\\\ &=36\\end{aligned}\\]"
+            },
+            {
+              "explain": "Why not the others? \\(-28\\) ignores the negative \\(a\\) (uses \\(a=1\\): \\(4-32\\)). \\(28\\) arises from \\(32-4\\). \\(6\\) is \\(\\sqrt{36}\\), the square root of the discriminant, not the discriminant itself.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "discriminant",
+              "note": "Delta = b squared minus 4ac; watch the sign of a."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2020 Year 11 Mathematics (Advanced) Yearly Examination",
+            "school": "Girraween High School",
+            "grade": "11",
+            "question": 8,
+            "marks": 1,
+            "origin": "teacher",
+            "part": "b(i)"
           }
         }
       ]

@@ -16484,6 +16484,121 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girraween2020-y11a-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What type of relation is shown by the graph on the right?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 250\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"125.0\" x2=\"273.8\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"278.0,125.0 271.6,127.7 271.6,122.3\" fill=\"#1e293b\"/><line x1=\"122.3\" y1=\"232.0\" x2=\"122.3\" y2=\"14.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"122.3,10.0 125.0,16.4 119.6,16.4\" fill=\"#1e293b\"/><text x=\"278.0\" y=\"140.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"132.3\" y=\"12.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"242.8,213.4 234.5,211.2 226.5,209.0 218.7,206.8 211.1,204.6 203.7,202.3 196.5,200.1 189.6,197.9 182.8,195.7 176.2,193.5 169.9,191.3 163.7,189.1 157.8,186.9 152.1,184.7 146.5,182.5 141.2,180.2 136.1,178.0 131.2,175.8 126.6,173.6 122.1,171.4 117.8,169.2 113.7,167.0 109.9,164.8 106.2,162.6 102.8,160.4 99.6,158.1 96.6,155.9 93.8,153.7 91.1,151.5 88.8,149.3 86.6,147.1 84.6,144.9 82.8,142.7 81.3,140.5 79.9,138.3 78.8,136.0 77.8,133.8 77.1,131.6 76.6,129.4 76.3,127.2 76.2,125.0 76.3,122.8 76.6,120.6 77.1,118.4 77.8,116.2 78.8,114.0 79.9,111.7 81.3,109.5 82.8,107.3 84.6,105.1 86.6,102.9 88.8,100.7 91.1,98.5 93.8,96.3 96.6,94.1 99.6,91.9 102.8,89.6 106.2,87.4 109.9,85.2 113.7,83.0 117.8,80.8 122.1,78.6 126.6,76.4 131.2,74.2 136.1,72.0 141.2,69.8 146.5,67.5 152.1,65.3 157.8,63.1 163.7,60.9 169.9,58.7 176.2,56.5 182.8,54.3 189.6,52.1 196.5,49.9 203.7,47.7 211.1,45.4 218.7,43.2 226.5,41.0 234.5,38.8 242.8,36.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"76.2\" y1=\"125.0\" x2=\"76.2\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"0\" stroke-linecap=\"round\"/><line x1=\"168.5\" y1=\"125.0\" x2=\"168.5\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"0\" stroke-linecap=\"round\"/><line x1=\"76.2\" y1=\"121.0\" x2=\"76.2\" y2=\"129.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"63.2\" y=\"142.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"118.3\" y1=\"78.5\" x2=\"126.3\" y2=\"78.5\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"110.3\" y=\"71.5\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"118.3\" y1=\"171.5\" x2=\"126.3\" y2=\"171.5\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"110.3\" y=\"189.5\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text></svg>"
+          },
+          "options": [
+            "One-to-one",
+            "Many-to-one",
+            "One-to-many",
+            "Many-to-many"
+          ],
+          "answer": 2,
+          "hint": "Pick a value of \\(x\\) and count how many \\(y\\)-values the graph gives for it. Then pick a value of \\(y\\) and count how many \\(x\\)-values give it.",
+          "steps": [
+            {
+              "explain": "Read the graph. It is a <span style=\"color:#2563eb;font-weight:700\">sideways parabola</span> opening to the right with its vertex at \\((-1,0)\\); its equation can be written \\(x=y^2-1\\).",
+              "work": "\\[\\begin{aligned}x&=y^2-1\\end{aligned}\\]"
+            },
+            {
+              "explain": "Test <span style=\"color:#dc2626;font-weight:700\">one input</span> (a vertical line). Draw the vertical line \\(x=1\\): it meets the curve at <span style=\"color:#dc2626;font-weight:700\">two points</span>, \\((1,\\sqrt{2})\\) and \\((1,-\\sqrt{2})\\). So one value of \\(x\\) gives <span style=\"color:#dc2626;font-weight:700\">two</span> values of \\(y\\).",
+              "work": "\\[\\begin{aligned}x=1\\ \\Rightarrow\\ y=\\pm\\sqrt{2}\\end{aligned}\\]",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 250\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"125.0\" x2=\"273.8\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"278.0,125.0 271.6,127.7 271.6,122.3\" fill=\"#1e293b\"/><line x1=\"122.3\" y1=\"232.0\" x2=\"122.3\" y2=\"14.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"122.3,10.0 125.0,16.4 119.6,16.4\" fill=\"#1e293b\"/><text x=\"278.0\" y=\"140.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"132.3\" y=\"12.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"242.8,213.4 234.5,211.2 226.5,209.0 218.7,206.8 211.1,204.6 203.7,202.3 196.5,200.1 189.6,197.9 182.8,195.7 176.2,193.5 169.9,191.3 163.7,189.1 157.8,186.9 152.1,184.7 146.5,182.5 141.2,180.2 136.1,178.0 131.2,175.8 126.6,173.6 122.1,171.4 117.8,169.2 113.7,167.0 109.9,164.8 106.2,162.6 102.8,160.4 99.6,158.1 96.6,155.9 93.8,153.7 91.1,151.5 88.8,149.3 86.6,147.1 84.6,144.9 82.8,142.7 81.3,140.5 79.9,138.3 78.8,136.0 77.8,133.8 77.1,131.6 76.6,129.4 76.3,127.2 76.2,125.0 76.3,122.8 76.6,120.6 77.1,118.4 77.8,116.2 78.8,114.0 79.9,111.7 81.3,109.5 82.8,107.3 84.6,105.1 86.6,102.9 88.8,100.7 91.1,98.5 93.8,96.3 96.6,94.1 99.6,91.9 102.8,89.6 106.2,87.4 109.9,85.2 113.7,83.0 117.8,80.8 122.1,78.6 126.6,76.4 131.2,74.2 136.1,72.0 141.2,69.8 146.5,67.5 152.1,65.3 157.8,63.1 163.7,60.9 169.9,58.7 176.2,56.5 182.8,54.3 189.6,52.1 196.5,49.9 203.7,47.7 211.1,45.4 218.7,43.2 226.5,41.0 234.5,38.8 242.8,36.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"76.2\" y1=\"125.0\" x2=\"76.2\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"0\" stroke-linecap=\"round\"/><line x1=\"168.5\" y1=\"125.0\" x2=\"168.5\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"0\" stroke-linecap=\"round\"/><line x1=\"76.2\" y1=\"121.0\" x2=\"76.2\" y2=\"129.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"63.2\" y=\"142.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"118.3\" y1=\"78.5\" x2=\"126.3\" y2=\"78.5\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"110.3\" y=\"71.5\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"118.3\" y1=\"171.5\" x2=\"126.3\" y2=\"171.5\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"110.3\" y=\"189.5\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"168.5\" y1=\"225.0\" x2=\"168.5\" y2=\"25.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><circle cx=\"168.5\" cy=\"59.2\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"168.5\" cy=\"190.8\" r=\"5\" fill=\"#dc2626\"/><text x=\"178.5\" y=\"79.2\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, √2)</text><text x=\"178.5\" y=\"180.8\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, −√2)</text><text x=\"174.5\" y=\"229.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 1</text></svg>"
+              }
+            },
+            {
+              "explain": "Test <span style=\"color:#047857;font-weight:700\">one output</span> (a horizontal line). Any horizontal line \\(y=k\\) meets the curve at <span style=\"color:#047857;font-weight:700\">exactly one point</span>, at \\(x=k^2-1\\). So one value of \\(y\\) comes from only one \\(x\\).",
+              "work": "\\[\\begin{aligned}y=k\\ \\Rightarrow\\ x=k^2-1\\ (\\text{one value})\\end{aligned}\\]"
+            },
+            {
+              "explain": "A relation is called <span style=\"color:#2563eb;font-weight:700\">one-to-many</span> when one \\(x\\) can give several \\(y\\) values, and each \\(y\\) comes from only one \\(x\\). That is exactly what we found.",
+              "work": "\\[\\begin{aligned}\\text{one }x\\ \\to\\ \\text{many }y\\end{aligned}\\]"
+            },
+            {
+              "explain": "Why not the others? One-to-one needs every vertical line to cut the curve at most once; \\(x=1\\) cuts it twice. Many-to-one needs two different \\(x\\)-values giving the same \\(y\\) (a horizontal line cutting twice); every horizontal line cuts once. Many-to-many needs both to fail; the horizontal test passes.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "relation",
+              "note": "Test with a vertical line (one x) and a horizontal line (one y)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2020 Year 11 Mathematics (Advanced) Yearly Examination",
+            "school": "Girraween High School",
+            "grade": "11",
+            "question": 1,
+            "marks": 1,
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "girraween2020-y11a-q8biv",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "(b) Consider the function \\(y=-x^2+2x+8\\).<br>(iv) State the domain and the range.",
+          "options": [
+            "\\(\\text{domain: all real }x;\\ \\text{range: }y\\le 9\\)",
+            "\\(\\text{domain: }-2\\le x\\le4;\\ \\text{range: }y\\le9\\)",
+            "\\(\\text{domain: all real }x;\\ \\text{range: }y\\ge9\\)",
+            "\\(\\text{domain: }x\\le9;\\ \\text{range: all real }y\\)"
+          ],
+          "answer": 0,
+          "hint": "Domain = all the \\(x\\) values you may use; range = all the \\(y\\) values the graph reaches. For a downward parabola the range is bounded above by the vertex.",
+          "steps": [
+            {
+              "explain": "Domain. A polynomial can be evaluated for <span style=\"color:#2563eb;font-weight:700\">every real \\(x\\)</span>, so there is no restriction.",
+              "work": "\\[\\begin{aligned}\\text{domain: all real }x\\end{aligned}\\]"
+            },
+            {
+              "explain": "Range. The parabola opens downwards, so its highest point is the vertex \\((1,9)\\). The graph goes down forever on both sides, so every \\(y\\) up to \\(9\\) is reached.",
+              "work": "\\[\\begin{aligned}y\\le\\textcolor{#047857}{9}\\end{aligned}\\]"
+            },
+            {
+              "explain": "The \\(y\\)-values are therefore all real numbers less than or equal to \\(9\\).",
+              "work": "\\[\\begin{aligned}\\text{range: }y\\le9\\end{aligned}\\]"
+            },
+            {
+              "explain": "Why not the others? B limits \\(x\\) to the span between the intercepts, which is where \\(y\\ge0\\), not the domain. C has the inequality the wrong way (that would be an upward parabola with minimum 9). D mixes up domain and range.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain and the range",
+              "note": "Domain = x values, range = y values (read off the vertex)."
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2020 Year 11 Mathematics (Advanced) Yearly Examination",
+            "school": "Girraween High School",
+            "grade": "11",
+            "question": 8,
+            "marks": 2,
+            "origin": "teacher",
+            "part": "b(iv)"
+          }
         }
       ]
     },
@@ -21749,6 +21864,58 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girraween2020-y11a-q8biii",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "(b) Consider the function \\(y=-x^2+2x+8\\).<br>(iii) Sketch the graph, showing all the intercepts.",
+          "answer": "Downward parabola (\\(a<0\\)). x-intercepts \\((-2,0)\\) and \\((4,0)\\) (from \\(-(x-4)(x+2)=0\\)); y-intercept \\((0,8)\\); vertex (maximum) \\((1,9)\\) on the axis of symmetry \\(x=1\\).",
+          "solution": "Downward parabola (\\(a<0\\)). x-intercepts \\((-2,0)\\) and \\((4,0)\\) (from \\(-(x-4)(x+2)=0\\)); y-intercept \\((0,8)\\); vertex (maximum) \\((1,9)\\) on the axis of symmetry \\(x=1\\).",
+          "hint": "Find the shape (sign of \\(a\\)), the y-intercept (\\(x=0\\)), the x-intercepts (\\(y=0\\), factorise) and the vertex.",
+          "steps": [
+            {
+              "explain": "Shape: \\(a=-1<0\\), so the parabola opens <span style=\"color:#2563eb;font-weight:700\">downwards</span> (a maximum).",
+              "work": "\\[\\begin{aligned}a=-1<0\\end{aligned}\\]"
+            },
+            {
+              "explain": "y-intercept: put <span style=\"color:#047857;font-weight:700\">\\(x=0\\)</span>.",
+              "work": "\\[\\begin{aligned}y&=-0+0+8=\\textcolor{#047857}{8}\\ \\Rightarrow\\ (0,8)\\end{aligned}\\]"
+            },
+            {
+              "explain": "x-intercepts: put <span style=\"color:#dc2626;font-weight:700\">\\(y=0\\)</span> and factorise. Take out \\(-1\\) first.",
+              "work": "\\[\\begin{aligned}-x^2+2x+8&=0\\\\ x^2-2x-8&=0\\\\ (x-4)(x+2)&=0\\\\ x&=\\textcolor{#dc2626}{4,\\ -2}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Vertex from part (ii): \\((1,9)\\), on the axis of symmetry \\(x=1\\) (halfway between the x-intercepts).",
+              "work": "\\[\\begin{aligned}(1,9)\\end{aligned}\\]"
+            },
+            {
+              "explain": "Draw a smooth downward curve through all four marked points and label them.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 290\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"224.5\" x2=\"303.8\" y2=\"224.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"308.0,224.5 301.6,227.3 301.6,221.8\" fill=\"#1e293b\"/><line x1=\"133.6\" y1=\"270.0\" x2=\"133.6\" y2=\"16.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"133.6,12.0 136.3,18.4 130.9,18.4\" fill=\"#1e293b\"/><text x=\"308.0\" y=\"239.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"143.6\" y=\"14.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"165.0\" y1=\"262.4\" x2=\"165.0\" y2=\"25.7\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"29.7\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 1</text><polyline points=\"57.7,275.2 59.1,269.5 60.5,263.9 61.9,258.3 63.3,252.8 64.7,247.4 66.1,242.1 67.5,236.8 68.9,231.6 70.3,226.5 71.7,221.5 73.1,216.5 74.4,211.7 75.8,206.8 77.2,202.1 78.6,197.5 80.0,192.9 81.4,188.4 82.8,183.9 84.2,179.5 85.6,175.3 87.0,171.0 88.4,166.9 89.8,162.8 91.2,158.9 92.6,154.9 93.9,151.1 95.3,147.3 96.7,143.6 98.1,140.0 99.5,136.5 100.9,133.0 102.3,129.6 103.7,126.3 105.1,123.0 106.5,119.9 107.9,116.8 109.3,113.8 110.7,110.8 112.1,107.9 113.5,105.1 114.8,102.4 116.2,99.8 117.6,97.2 119.0,94.7 120.4,92.3 121.8,89.9 123.2,87.7 124.6,85.5 126.0,83.3 127.4,81.3 128.8,79.3 130.2,77.4 131.6,75.6 133.0,73.8 134.4,72.1 135.7,70.5 137.1,69.0 138.5,67.6 139.9,66.2 141.3,64.9 142.7,63.6 144.1,62.5 145.5,61.4 146.9,60.4 148.3,59.5 149.7,58.6 151.1,57.8 152.5,57.1 153.9,56.5 155.2,55.9 156.6,55.4 158.0,55.0 159.4,54.7 160.8,54.4 162.2,54.2 163.6,54.1 165.0,54.1 166.4,54.1 167.8,54.2 169.2,54.4 170.6,54.7 172.0,55.0 173.4,55.4 174.8,55.9 176.1,56.5 177.5,57.1 178.9,57.8 180.3,58.6 181.7,59.5 183.1,60.4 184.5,61.4 185.9,62.5 187.3,63.6 188.7,64.9 190.1,66.2 191.5,67.6 192.9,69.0 194.3,70.5 195.6,72.1 197.0,73.8 198.4,75.6 199.8,77.4 201.2,79.3 202.6,81.3 204.0,83.3 205.4,85.5 206.8,87.7 208.2,89.9 209.6,92.3 211.0,94.7 212.4,97.2 213.8,99.8 215.2,102.4 216.5,105.1 217.9,107.9 219.3,110.8 220.7,113.8 222.1,116.8 223.5,119.9 224.9,123.0 226.3,126.3 227.7,129.6 229.1,133.0 230.5,136.5 231.9,140.0 233.3,143.6 234.7,147.3 236.1,151.1 237.4,154.9 238.8,158.9 240.2,162.8 241.6,166.9 243.0,171.0 244.4,175.3 245.8,179.5 247.2,183.9 248.6,188.4 250.0,192.9 251.4,197.5 252.8,202.1 254.2,206.8 255.6,211.7 256.9,216.5 258.3,221.5 259.7,226.5 261.1,231.6 262.5,236.8 263.9,242.1 265.3,247.4 266.7,252.8 268.1,258.3 269.5,263.9 270.9,269.5 272.3,275.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"70.8\" cy=\"224.5\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"259.2\" cy=\"224.5\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"133.6\" cy=\"73.0\" r=\"5\" fill=\"#047857\"/><circle cx=\"165.0\" cy=\"54.1\" r=\"5.5\" fill=\"#2563eb\"/><text x=\"174.0\" y=\"42.1\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, 9)</text><text x=\"124.6\" y=\"65.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 8)</text><text x=\"64.8\" y=\"244.5\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−2, 0)</text><text x=\"267.2\" y=\"244.5\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(4, 0)</text></svg>"
+              }
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Sketch the graph",
+              "note": "Mark the intercepts and vertex, then join them with a smooth parabola."
+            }
+          ],
+          "manual": true,
+          "timeLimit": 300,
+          "xp": 2,
+          "meta": {
+            "source": "Girraween High School 2020 Year 11 Mathematics (Advanced) Yearly Examination",
+            "school": "Girraween High School",
+            "grade": "11",
+            "question": 8,
+            "marks": 2,
+            "origin": "teacher",
+            "part": "b(iii)"
+          }
         }
       ]
     },
@@ -22856,6 +23023,63 @@
             "school": "Killara High School",
             "grade": "11",
             "origin": "teacher"
+          }
+        },
+        {
+          "id": "girraween2020-y11a-q8bii",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "(b) Consider the function \\(y=-x^2+2x+8\\).<br>(ii) Find the coordinates of the vertex.",
+          "options": [
+            "\\((-1,5)\\)",
+            "\\((1,9)\\)",
+            "\\((2,8)\\)",
+            "\\((9,1)\\)"
+          ],
+          "answer": 1,
+          "hint": "The axis of symmetry is \\(x=-\\dfrac{b}{2a}\\). The vertex is on that line: substitute this \\(x\\) into the function to find \\(y\\).",
+          "steps": [
+            {
+              "explain": "Axis of symmetry: \\(x=-\\dfrac{b}{2a}\\) with \\(a=-1\\) and \\(b=2\\).",
+              "work": "\\[\\begin{aligned}x&=-\\dfrac{2}{2(-1)}=-\\dfrac{2}{-2}=\\textcolor{#dc2626}{1}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Substitute \\(x=1\\) into the function to find the \\(y\\)-coordinate.",
+              "work": "\\[\\begin{aligned}y&=-(1)^2+2(1)+8\\\\ &=-1+2+8=\\textcolor{#2563eb}{9}\\end{aligned}\\]"
+            },
+            {
+              "explain": "The vertex is the maximum point of the parabola (it opens downwards because \\(a<0\\)).",
+              "work": "\\[\\begin{aligned}\\text{vertex}=(1,9)\\end{aligned}\\]"
+            },
+            {
+              "explain": "Check by symmetry: the \\(x\\)-intercepts are \\(-2\\) and \\(4\\); the midpoint is \\(\\dfrac{-2+4}{2}=1\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others? \\((-1,5)\\) uses \\(x=\\dfrac{b}{2a}=-1\\) (missing the negative). \\((2,8)\\) is the point with \\(x=2\\) on the curve, not the vertex. \\((9,1)\\) swaps the coordinates.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "vertex",
+              "note": "Use the axis of symmetry formula, then find y."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2020 Year 11 Mathematics (Advanced) Yearly Examination",
+            "school": "Girraween High School",
+            "grade": "11",
+            "question": 8,
+            "marks": 1,
+            "origin": "teacher",
+            "part": "b(ii)"
           }
         }
       ]

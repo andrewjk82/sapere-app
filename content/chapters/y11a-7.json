@@ -1827,6 +1827,66 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girraween2020-y11a-q9di",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "(d) The points \\(A(10,2)\\) and \\(B(2,8)\\) are given.<br>(i) Find the gradient, length and midpoint \\(M\\) of the interval joining \\(A(10,2)\\) and \\(B(2,8)\\).",
+          "options": [
+            "\\(m=-\\dfrac{3}{4},\\ \\text{length }10,\\ M(6,5)\\)",
+            "\\(m=\\dfrac{4}{3},\\ \\text{length }10,\\ M(6,5)\\)",
+            "\\(m=-\\dfrac{3}{4},\\ \\text{length }14,\\ M(6,5)\\)",
+            "\\(m=-\\dfrac{3}{4},\\ \\text{length }10,\\ M(4,3)\\)"
+          ],
+          "answer": 0,
+          "hint": "Three formulas for two points \\((x_1,y_1)\\), \\((x_2,y_2)\\): gradient \\(\\dfrac{y_2-y_1}{x_2-x_1}\\); length \\(\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\); midpoint = average of the coordinates.",
+          "steps": [
+            {
+              "explain": "Label the points: <span style=\"color:#dc2626;font-weight:700\">\\(A(10,2)\\)</span> and <span style=\"color:#2563eb;font-weight:700\">\\(B(2,8)\\)</span>.",
+              "work": "\\[\\begin{aligned}(x_1,y_1)&=(10,2),\\quad(x_2,y_2)=(2,8)\\end{aligned}\\]",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 320\" width=\"100%\" style=\"max-width:350px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"197.3\" y1=\"233.0\" x2=\"78.2\" y2=\"160.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"197.3\" cy=\"233.0\" r=\"4.6\" fill=\"#1e293b\"/><text x=\"207.3\" y=\"253.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A(10, 2)</text><circle cx=\"78.2\" cy=\"160.0\" r=\"4.6\" fill=\"#1e293b\"/><text x=\"67.2\" y=\"152.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B(2, 8)</text></svg>"
+              }
+            },
+            {
+              "explain": "Gradient: rise over run.",
+              "work": "\\[\\begin{aligned}m&=\\dfrac{8-2}{2-10}=\\dfrac{6}{-8}=\\textcolor{#047857}{-\\dfrac{3}{4}}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Length (distance formula).",
+              "work": "\\[\\begin{aligned}AB&=\\sqrt{(2-10)^2+(8-2)^2}=\\sqrt{64+36}=\\sqrt{100}=\\textcolor{#047857}{10}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Midpoint: average the \\(x\\)-coordinates and average the \\(y\\)-coordinates.",
+              "work": "\\[\\begin{aligned}M&=\\left(\\dfrac{10+2}{2},\\ \\dfrac{2+8}{2}\\right)=\\textcolor{#047857}{(6,5)}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Why not the others? B uses \\(\\dfrac{\\text{run}}{\\text{rise}}\\) for the gradient. C gets the length by adding the changes \\(8+6=14\\) instead of using Pythagoras. D averages the wrong numbers (\\(\\dfrac{10-2}{2}\\) etc.).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "gradient, length and midpoint",
+              "note": "Three formulas: gradient, distance and midpoint."
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2020 Year 11 Mathematics (Advanced) Yearly Examination",
+            "school": "Girraween High School",
+            "grade": "11",
+            "question": 9,
+            "marks": 3,
+            "origin": "teacher",
+            "part": "d(i)"
+          }
         }
       ]
     },
@@ -4296,6 +4356,68 @@
             "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
             "school": "Loreto Kirribilli",
             "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "girraween2020-y11a-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is the slope of the line \\(l\\) shown on the right?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 260\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"198.8\" x2=\"307.8\" y2=\"198.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"312.0,198.8 305.6,201.5 305.6,196.0\" fill=\"#1e293b\"/><line x1=\"68.8\" y1=\"240.0\" x2=\"68.8\" y2=\"16.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"68.8,12.0 71.5,18.4 66.0,18.4\" fill=\"#1e293b\"/><text x=\"312.0\" y=\"213.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"78.8\" y=\"14.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"55.4\" y1=\"43.9\" x2=\"178.4\" y2=\"218.6\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"91.2\" y=\"53.9\" font-size=\"16\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">l</text><path d=\"M152.0,176.2 A26,26 0 0 0 139.0,198.8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"131.7\" y=\"186.5\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><text x=\"56.8\" y=\"213.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{1}{\\sqrt{3}}\\)",
+            "\\(-\\dfrac{1}{\\sqrt{3}}\\)",
+            "\\(\\sqrt{3}\\)",
+            "\\(-\\sqrt{3}\\)"
+          ],
+          "answer": 3,
+          "hint": "The slope is \\(m=\\tan\\theta\\), where \\(\\theta\\) is the angle measured anticlockwise from the positive x-axis. The marked \\(60^\\circ\\) is not that angle: find \\(\\theta\\) first.",
+          "steps": [
+            {
+              "explain": "Read the figure: the line <span style=\"color:#2563eb;font-weight:700\">\\(l\\)</span> falls from left to right and makes a <span style=\"color:#2563eb;font-weight:700\">\\(60^\\circ\\)</span> angle with the x-axis on the side towards the origin.",
+              "work": "\\[\\begin{aligned}\\text{marked angle}=60^\\circ\\end{aligned}\\]",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 260\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"198.8\" x2=\"307.8\" y2=\"198.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"312.0,198.8 305.6,201.5 305.6,196.0\" fill=\"#1e293b\"/><line x1=\"68.8\" y1=\"240.0\" x2=\"68.8\" y2=\"16.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"68.8,12.0 71.5,18.4 66.0,18.4\" fill=\"#1e293b\"/><text x=\"312.0\" y=\"213.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"78.8\" y=\"14.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"55.4\" y1=\"43.9\" x2=\"178.4\" y2=\"218.6\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"91.2\" y=\"53.9\" font-size=\"16\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">l</text><path d=\"M152.0,176.2 A26,26 0 0 0 139.0,198.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><text x=\"131.7\" y=\"186.5\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><text x=\"56.8\" y=\"213.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><path d=\"M185.0,198.8 A20,20 0 0 0 155.0,181.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"199.0\" y=\"170.8\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">120°</text><line x1=\"111.5\" y1=\"198.8\" x2=\"111.5\" y2=\"119.4\" stroke=\"#047857\" stroke-width=\"2.6\" stroke-dasharray=\"5 3\" stroke-linecap=\"round\"/><line x1=\"111.5\" y1=\"198.8\" x2=\"165.0\" y2=\"198.8\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"138.3\" y=\"215.8\" font-size=\"12\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">run = 1</text><text x=\"103.5\" y=\"163.1\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">rise = √3</text></svg>"
+              }
+            },
+            {
+              "explain": "The angle of inclination \\(\\theta\\) is measured from the <span style=\"color:#dc2626;font-weight:700\">positive x-axis</span> anticlockwise up to the line. The marked \\(60^\\circ\\) and \\(\\theta\\) lie on a straight line, so they add to \\(180^\\circ\\).",
+              "work": "\\[\\begin{aligned}\\theta&=180^\\circ-60^\\circ=120^\\circ\\end{aligned}\\]"
+            },
+            {
+              "explain": "Slope \\(=\\tan\\theta\\). Use the related acute angle: in the second quadrant tangent is negative.",
+              "work": "\\[\\begin{aligned}m&=\\tan120^\\circ\\\\ &=-\\tan60^\\circ\\\\ &=-\\sqrt{3}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Check with the triangle: going <span style=\"color:#047857;font-weight:700\">\\(1\\)</span> across the line falls <span style=\"color:#047857;font-weight:700\">\\(\\sqrt{3}\\)</span> (since \\(\\tan60^\\circ=\\dfrac{\\sqrt{3}}{1}\\)), and the line goes down as \\(x\\) increases, so the slope is negative.",
+              "work": "\\[\\begin{aligned}m&=\\dfrac{-\\sqrt{3}}{1}=-\\sqrt{3}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Why not the others? \\(\\dfrac{1}{\\sqrt{3}}\\) and \\(-\\dfrac{1}{\\sqrt{3}}\\) are \\(\\tan30^\\circ\\) (a \\(30^\\circ\\) angle, not \\(60^\\circ\\)). \\(\\sqrt{3}\\) is \\(\\tan60^\\circ\\) but the line goes downhill, so the slope must be negative.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "slope of the line",
+              "note": "Slope = tan of the inclination angle measured from the positive x-axis."
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2020 Year 11 Mathematics (Advanced) Yearly Examination",
+            "school": "Girraween High School",
+            "grade": "11",
+            "question": 5,
+            "marks": 1,
             "origin": "teacher"
           }
         }
@@ -10624,6 +10746,186 @@
             "school": "Knox Grammar School",
             "grade": "11",
             "origin": "teacher"
+          }
+        },
+        {
+          "id": "girraween2020-y11a-q9dii",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "(d) The points \\(A(10,2)\\) and \\(B(2,8)\\) are given.<br>(ii) Show that the perpendicular bisector of the interval \\(AB\\) has equation \\(4x-3y-9=0\\).",
+          "answer": "Gradient of \\(AB=-\\dfrac{3}{4}\\), so a perpendicular line has gradient \\(\\dfrac{4}{3}\\). The perpendicular bisector passes through the midpoint \\(M(6,5)\\): \\(y-5=\\dfrac{4}{3}(x-6)\\), so \\(3y-15=4x-24\\), which gives \\(4x-3y-9=0\\).",
+          "solution": "Gradient of \\(AB=-\\dfrac{3}{4}\\), so a perpendicular line has gradient \\(\\dfrac{4}{3}\\). The perpendicular bisector passes through the midpoint \\(M(6,5)\\): \\(y-5=\\dfrac{4}{3}(x-6)\\), so \\(3y-15=4x-24\\), which gives \\(4x-3y-9=0\\).",
+          "hint": "A perpendicular bisector goes through the MIDPOINT of the interval at right angles. Perpendicular gradients multiply to \\(-1\\).",
+          "steps": [
+            {
+              "explain": "Use the results of (i): gradient of <span style=\"color:#dc2626;font-weight:700\">\\(AB\\)</span> is <span style=\"color:#dc2626;font-weight:700\">\\(-\\dfrac{3}{4}\\)</span> and the midpoint is <span style=\"color:#2563eb;font-weight:700\">\\(M(6,5)\\)</span>.",
+              "work": "\\[\\begin{aligned}m_{AB}&=-\\dfrac{3}{4},\\qquad M=(6,5)\\end{aligned}\\]",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 320\" width=\"100%\" style=\"max-width:350px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"197.3\" y1=\"233.0\" x2=\"78.2\" y2=\"160.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"197.3\" cy=\"233.0\" r=\"4.6\" fill=\"#1e293b\"/><text x=\"207.3\" y=\"253.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A(10, 2)</text><circle cx=\"78.2\" cy=\"160.0\" r=\"4.6\" fill=\"#1e293b\"/><text x=\"67.2\" y=\"152.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B(2, 8)</text><circle cx=\"137.8\" cy=\"196.5\" r=\"4.6\" fill=\"#1e293b\"/><text x=\"154.8\" y=\"201.5\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M(6, 5)</text></svg>"
+              }
+            },
+            {
+              "explain": "The perpendicular gradient is the negative reciprocal: \\(m_1m_2=-1\\).",
+              "work": "\\[\\begin{aligned}m_\\perp&=-\\dfrac{1}{-\\frac{3}{4}}=\\dfrac{4}{3}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Write the line through <span style=\"color:#2563eb;font-weight:700\">M</span> with gradient <span style=\"color:#047857;font-weight:700\">\\(\\dfrac{4}{3}\\)</span>.",
+              "work": "\\[\\begin{aligned}y-5&=\\dfrac{4}{3}(x-6)\\end{aligned}\\]"
+            },
+            {
+              "explain": "Multiply by \\(3\\) to clear the fraction.",
+              "work": "\\[\\begin{aligned}3y-15&=4(x-6)\\\\ 3y-15&=4x-24\\end{aligned}\\]"
+            },
+            {
+              "explain": "Move everything to one side.",
+              "work": "\\[\\begin{aligned}0&=4x-3y-24+15\\\\ 4x-3y-9&=0\\end{aligned}\\]"
+            },
+            {
+              "explain": "This is the required equation.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Perpendicular gradient through the midpoint."
+            }
+          ],
+          "manual": true,
+          "timeLimit": 240,
+          "xp": 2,
+          "meta": {
+            "source": "Girraween High School 2020 Year 11 Mathematics (Advanced) Yearly Examination",
+            "school": "Girraween High School",
+            "grade": "11",
+            "question": 9,
+            "marks": 2,
+            "origin": "teacher",
+            "part": "d(ii)"
+          }
+        },
+        {
+          "id": "girraween2020-y11a-q9diii",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "(d) The points \\(A(10,2)\\) and \\(B(2,8)\\) are given.<br>(iii) Find the point \\(C\\) where the perpendicular bisector meets the line \\(x-y+2=0\\).",
+          "options": [
+            "\\((3,1)\\)",
+            "\\((15,17)\\)",
+            "\\((17,15)\\)",
+            "\\((-15,-13)\\)"
+          ],
+          "answer": 1,
+          "hint": "Two lines meet where both equations hold: solve them as simultaneous equations. The second line gives \\(y=x+2\\) directly.",
+          "steps": [
+            {
+              "explain": "Write the two lines.",
+              "work": "\\[\\begin{aligned}4x-3y-9&=0\\qquad\\ldots(1)\\\\ x-y+2&=0\\qquad\\ldots(2)\\end{aligned}\\]"
+            },
+            {
+              "explain": "Rearrange (2) to make \\(y\\) the subject.",
+              "work": "\\[\\begin{aligned}y&=x+2\\end{aligned}\\]"
+            },
+            {
+              "explain": "Substitute into (1).",
+              "work": "\\[\\begin{aligned}4x-3(x+2)-9&=0\\\\ 4x-3x-6-9&=0\\\\ x&=15\\end{aligned}\\]"
+            },
+            {
+              "explain": "Find \\(y\\) from \\(y=x+2\\).",
+              "work": "\\[\\begin{aligned}y&=15+2=17\\end{aligned}\\]"
+            },
+            {
+              "explain": "Check in (1): \\(4(15)-3(17)-9=60-51-9=0\\ \\checkmark\\).",
+              "work": "\\[\\begin{aligned}C&=(15,17)\\end{aligned}\\]",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 320\" width=\"100%\" style=\"max-width:350px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"81.1\" y1=\"258.2\" x2=\"280.8\" y2=\"40.7\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"30.5\" y1=\"247.7\" x2=\"280.8\" y2=\"43.1\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"197.3\" y1=\"233.0\" x2=\"78.2\" y2=\"160.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"197.3\" cy=\"233.0\" r=\"4.6\" fill=\"#1e293b\"/><text x=\"207.3\" y=\"253.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A(10, 2)</text><circle cx=\"78.2\" cy=\"160.0\" r=\"4.6\" fill=\"#1e293b\"/><text x=\"67.2\" y=\"152.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B(2, 8)</text><circle cx=\"137.8\" cy=\"196.5\" r=\"4.6\" fill=\"#1e293b\"/><text x=\"154.8\" y=\"201.5\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M(6, 5)</text><circle cx=\"271.9\" cy=\"50.4\" r=\"4.6\" fill=\"#1e293b\"/><text x=\"260.9\" y=\"42.4\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C(15, 17)</text><line x1=\"8.0\" y1=\"16.0\" x2=\"34.0\" y2=\"16.0\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"20.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4x − 3y − 9 = 0</text><line x1=\"8.0\" y1=\"36.0\" x2=\"34.0\" y2=\"36.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"40.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x − y + 2 = 0</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others? \\((3,1)\\) comes from using \\(y=x-2\\) (a sign slip). \\((17,15)\\) swaps the coordinates. \\((-15,-13)\\) is a sign error throughout.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "where the perpendicular bisector meets",
+              "note": "Solve the two line equations simultaneously."
+            }
+          ],
+          "timeLimit": 105,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2020 Year 11 Mathematics (Advanced) Yearly Examination",
+            "school": "Girraween High School",
+            "grade": "11",
+            "question": 9,
+            "marks": 2,
+            "origin": "teacher",
+            "part": "d(iii)"
+          }
+        },
+        {
+          "id": "girraween2020-y11a-q9div",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "(d) Let \\(A(10,2)\\) and \\(B(2,8)\\) be two points, \\(M\\) the midpoint of \\(AB\\), and \\(C\\) the point where the perpendicular bisector of \\(AB\\) meets the line \\(x-y+2=0\\).<br>(iv) Find the length of \\(CM\\) and hence find the area of \\(\\triangle ABC\\).",
+          "options": [
+            "\\(CM=15,\\ \\text{area}=75\\text{ units}^2\\)",
+            "\\(CM=15,\\ \\text{area}=150\\text{ units}^2\\)",
+            "\\(CM=\\sqrt{250},\\ \\text{area}\\approx79.1\\text{ units}^2\\)",
+            "\\(CM=12,\\ \\text{area}=60\\text{ units}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(CM\\) is the distance between \\(C(15,17)\\) and \\(M(6,5)\\). Since the perpendicular bisector is perpendicular to \\(AB\\), \\(CM\\) is the height of the triangle when \\(AB\\) is the base.",
+          "steps": [
+            {
+              "explain": "Distance formula for <span style=\"color:#047857;font-weight:700\">CM</span> with \\(C(15,17)\\), \\(M(6,5)\\).",
+              "work": "\\[\\begin{aligned}CM&=\\sqrt{(15-6)^2+(17-5)^2}\\\\ &=\\sqrt{81+144}=\\sqrt{225}=\\textcolor{#047857}{15}\\end{aligned}\\]",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 320\" width=\"100%\" style=\"max-width:350px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"81.1\" y1=\"258.2\" x2=\"280.8\" y2=\"40.7\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"30.5\" y1=\"247.7\" x2=\"280.8\" y2=\"43.1\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"197.3\" y1=\"233.0\" x2=\"78.2\" y2=\"160.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"271.9\" y1=\"50.4\" x2=\"197.3\" y2=\"233.0\" stroke=\"#d97706\" stroke-width=\"2.2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><line x1=\"271.9\" y1=\"50.4\" x2=\"78.2\" y2=\"160.0\" stroke=\"#d97706\" stroke-width=\"2.2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><line x1=\"271.9\" y1=\"50.4\" x2=\"137.8\" y2=\"196.5\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polyline points=\"144.3,200.5 149.2,195.2 142.7,191.2\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><circle cx=\"197.3\" cy=\"233.0\" r=\"4.6\" fill=\"#1e293b\"/><text x=\"207.3\" y=\"253.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A(10, 2)</text><circle cx=\"78.2\" cy=\"160.0\" r=\"4.6\" fill=\"#1e293b\"/><text x=\"67.2\" y=\"152.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B(2, 8)</text><circle cx=\"137.8\" cy=\"196.5\" r=\"4.6\" fill=\"#1e293b\"/><text x=\"154.8\" y=\"201.5\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M(6, 5)</text><circle cx=\"271.9\" cy=\"50.4\" r=\"4.6\" fill=\"#1e293b\"/><text x=\"260.9\" y=\"42.4\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C(15, 17)</text><line x1=\"8.0\" y1=\"16.0\" x2=\"34.0\" y2=\"16.0\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"20.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4x − 3y − 9 = 0</text><line x1=\"8.0\" y1=\"36.0\" x2=\"34.0\" y2=\"36.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"40.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x − y + 2 = 0</text></svg>"
+              }
+            },
+            {
+              "explain": "\\(CM\\) is perpendicular to \\(AB\\) (it lies on the perpendicular bisector), so <span style=\"color:#dc2626;font-weight:700\">\\(CM\\)</span> is the height and <span style=\"color:#2563eb;font-weight:700\">\\(AB=10\\)</span> is the base.",
+              "work": "\\[\\begin{aligned}\\text{base}=AB=10,\\quad\\text{height}=CM=15\\end{aligned}\\]"
+            },
+            {
+              "explain": "Area of a triangle \\(=\\dfrac{1}{2}\\times\\text{base}\\times\\text{height}\\).",
+              "work": "\\[\\begin{aligned}\\text{Area}&=\\dfrac{1}{2}\\times10\\times15=75\\end{aligned}\\]"
+            },
+            {
+              "explain": "The area is 75 square units.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others? B leaves out the \\(\\dfrac{1}{2}\\). C uses \\(CA=\\sqrt{250}\\) (a slant side, not the perpendicular height). D has a wrong \\(CM\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "area",
+              "note": "Area = one half base times height; CM is the perpendicular height."
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2020 Year 11 Mathematics (Advanced) Yearly Examination",
+            "school": "Girraween High School",
+            "grade": "11",
+            "question": 9,
+            "marks": 3,
+            "origin": "teacher",
+            "part": "d(iv)"
           }
         }
       ]

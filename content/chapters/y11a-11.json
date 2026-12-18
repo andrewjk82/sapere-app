@@ -5074,6 +5074,63 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girraween2020-y11a-q6c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "(c) Express \\(475^\\circ\\) in radians. Leave your answers in terms of \\(\\pi\\).",
+          "options": [
+            "\\(\\dfrac{95\\pi}{36}\\)",
+            "\\(\\dfrac{95\\pi}{18}\\)",
+            "\\(\\dfrac{95\\pi}{72}\\)",
+            "\\(\\dfrac{36\\pi}{95}\\)"
+          ],
+          "answer": 0,
+          "hint": "To convert degrees to radians multiply by \\(\\dfrac{\\pi}{180}\\), then simplify the fraction.",
+          "steps": [
+            {
+              "explain": "Use <span style=\"color:#2563eb;font-weight:700\">\\(180^\\circ=\\pi\\)</span> radians, so \\(1^\\circ=\\dfrac{\\pi}{180}\\).",
+              "work": "\\[\\begin{aligned}475^\\circ&=475\\times\\dfrac{\\pi}{180}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Simplify \\(\\dfrac{475}{180}\\) by dividing top and bottom by their common factor \\(5\\).",
+              "work": "\\[\\begin{aligned}\\dfrac{475}{180}&=\\dfrac{475\\div5}{180\\div5}=\\dfrac{95}{36}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Write the answer.",
+              "work": "\\[\\begin{aligned}475^\\circ&=\\dfrac{95\\pi}{36}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Check: \\(475^\\circ=360^\\circ+115^\\circ\\), and \\(\\dfrac{115\\pi}{180}=\\dfrac{23\\pi}{36}\\); adding one full turn \\(2\\pi=\\dfrac{72\\pi}{36}\\) gives \\(\\dfrac{95\\pi}{36}\\).",
+              "work": "\\[\\begin{aligned}\\dfrac{72\\pi}{36}+\\dfrac{23\\pi}{36}&=\\dfrac{95\\pi}{36}\\ \\checkmark\\end{aligned}\\]"
+            },
+            {
+              "explain": "Why not the others? \\(\\dfrac{95\\pi}{18}\\) is double the answer. \\(\\dfrac{95\\pi}{72}\\) divides by \\(360\\) instead of \\(180\\). \\(\\dfrac{36\\pi}{95}\\) has the fraction upside down.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Express",
+              "note": "Degrees to radians: multiply by pi over 180, then simplify."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2020 Year 11 Mathematics (Advanced) Yearly Examination",
+            "school": "Girraween High School",
+            "grade": "11",
+            "question": 6,
+            "marks": 1,
+            "origin": "teacher",
+            "part": "c"
+          }
         }
       ]
     },
@@ -6107,6 +6164,63 @@
             "school": "Presbyterian Ladies' College Sydney",
             "grade": "12",
             "origin": "teacher"
+          }
+        },
+        {
+          "id": "girraween2020-y11a-q9c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "(c) Solve \\(2\\cos x-\\sqrt{3}=0\\) for \\(0\\le x\\le2\\pi\\).",
+          "options": [
+            "\\(x=\\dfrac{\\pi}{6},\\ \\dfrac{11\\pi}{6}\\)",
+            "\\(x=\\dfrac{\\pi}{6},\\ \\dfrac{5\\pi}{6}\\)",
+            "\\(x=\\dfrac{\\pi}{3},\\ \\dfrac{5\\pi}{3}\\)",
+            "\\(x=\\dfrac{\\pi}{3},\\ \\dfrac{2\\pi}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Make \\(\\cos x\\) the subject. Find the acute angle from the exact value, then use the quadrants where cosine is positive (1st and 4th).",
+          "steps": [
+            {
+              "explain": "Isolate \\(\\cos x\\).",
+              "work": "\\[\\begin{aligned}2\\cos x&=\\sqrt{3}\\\\ \\cos x&=\\dfrac{\\sqrt{3}}{2}\\end{aligned}\\]"
+            },
+            {
+              "explain": "The acute angle with \\(\\cos\\alpha=\\dfrac{\\sqrt{3}}{2}\\) is <span style=\"color:#2563eb;font-weight:700\">\\(\\alpha=\\dfrac{\\pi}{6}\\)</span> (\\(30^\\circ\\)).",
+              "work": "\\[\\begin{aligned}\\alpha&=\\dfrac{\\pi}{6}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Cosine is <span style=\"color:#047857;font-weight:700\">positive</span> in the <span style=\"color:#047857;font-weight:700\">1st</span> and <span style=\"color:#047857;font-weight:700\">4th</span> quadrants (ASTC: \"All\" and \"Cos\").",
+              "work": "\\[\\begin{aligned}\\text{1st quadrant: }x&=\\dfrac{\\pi}{6}\\\\ \\text{4th quadrant: }x&=2\\pi-\\dfrac{\\pi}{6}=\\dfrac{11\\pi}{6}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Both are in the range \\(0\\le x\\le2\\pi\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others? \\(\\dfrac{5\\pi}{6}\\) is in the 2nd quadrant, where cosine is negative. \\(\\dfrac{\\pi}{3}\\) has \\(\\cos=\\dfrac{1}{2}\\), not \\(\\dfrac{\\sqrt{3}}{2}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Isolate cos x, find the acute angle, choose the correct quadrants."
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2020 Year 11 Mathematics (Advanced) Yearly Examination",
+            "school": "Girraween High School",
+            "grade": "11",
+            "question": 9,
+            "marks": 2,
+            "origin": "teacher",
+            "part": "c"
           }
         }
       ]
@@ -9828,6 +9942,132 @@
             "school": "Loreto Kirribilli",
             "grade": "12",
             "origin": "teacher"
+          }
+        },
+        {
+          "id": "girraween2020-y11a-q12bi",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "(b) The diagram shows a sector \\(AOB\\). The length \\(OA\\) is 6 cm and \\(\\angle AOB=\\dfrac{5\\pi}{12}\\). The points \\(C\\) and \\(D\\) lie on \\(OA\\) and \\(OB\\) respectively, and \\(OC=OD\\).<br>(i) Find the exact area of sector \\(AOB\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 310\" width=\"100%\" style=\"max-width:320px;height:auto\" font-family=\"system-ui,sans-serif\"><path d=\"M36,255 L264.0,255.0 A228,228 0 0 0 95.0,34.8 Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.6\"/><line x1=\"176.6\" y1=\"255.0\" x2=\"72.4\" y2=\"119.2\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M76.0,255.0 A40,40 0 0 0 46.4,216.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"102.0\" y=\"212.8\" font-size=\"11.7\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5π</text><line x1=\"93.5\" y1=\"214.8\" x2=\"110.5\" y2=\"214.8\" stroke=\"#dc2626\" stroke-width=\"1.1\"/><text x=\"102.0\" y=\"225.0\" font-size=\"11.7\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><circle cx=\"36.0\" cy=\"255.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"24.0\" y=\"275.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"264.0\" cy=\"255.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"276.0\" y=\"275.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"95.0\" cy=\"34.8\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"91.0\" y=\"26.8\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"176.6\" cy=\"255.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"176.6\" y=\"278.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"72.4\" cy=\"119.2\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"58.4\" y=\"123.2\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><line x1=\"106.3\" y1=\"249.0\" x2=\"106.3\" y2=\"261.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"48.4\" y1=\"185.5\" x2=\"60.0\" y2=\"188.6\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"36.0\" y1=\"293.0\" x2=\"264.0\" y2=\"293.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"36.0\" y1=\"288.0\" x2=\"36.0\" y2=\"298.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"264.0\" y1=\"288.0\" x2=\"264.0\" y2=\"298.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"310.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 cm</text></svg>"
+          },
+          "options": [
+            "\\(15\\pi\\ \\text{cm}^2\\)",
+            "\\(\\dfrac{15\\pi}{2}\\ \\text{cm}^2\\)",
+            "\\(\\dfrac{5\\pi}{4}\\ \\text{cm}^2\\)",
+            "\\(\\dfrac{15\\pi}{4}\\ \\text{cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Area of a sector (radians): \\(A=\\dfrac{1}{2}r^2\\theta\\). Use \\(r=6\\) and \\(\\theta=\\dfrac{5\\pi}{12}\\) and leave the answer in terms of \\(\\pi\\).",
+          "steps": [
+            {
+              "explain": "Radius <span style=\"color:#047857;font-weight:700\">\\(r=6\\)</span> and angle <span style=\"color:#dc2626;font-weight:700\">\\(\\theta=\\dfrac{5\\pi}{12}\\)</span> (radians).",
+              "work": "\\[\\begin{aligned}r=6,\\quad\\theta=\\dfrac{5\\pi}{12}\\end{aligned}\\]",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 310\" width=\"100%\" style=\"max-width:320px;height:auto\" font-family=\"system-ui,sans-serif\"><path d=\"M36,255 L264.0,255.0 A228,228 0 0 0 95.0,34.8 Z\" fill=\"#047857\" fill-opacity=\"0.22\"/><path d=\"M36,255 L264.0,255.0 A228,228 0 0 0 95.0,34.8 Z\" fill=\"none\" stroke=\"#047857\" stroke-width=\"2.6\"/><line x1=\"176.6\" y1=\"255.0\" x2=\"72.4\" y2=\"119.2\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M76.0,255.0 A40,40 0 0 0 46.4,216.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"102.0\" y=\"212.8\" font-size=\"11.7\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5π</text><line x1=\"93.5\" y1=\"214.8\" x2=\"110.5\" y2=\"214.8\" stroke=\"#dc2626\" stroke-width=\"1.1\"/><text x=\"102.0\" y=\"225.0\" font-size=\"11.7\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><circle cx=\"36.0\" cy=\"255.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"24.0\" y=\"275.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"264.0\" cy=\"255.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"276.0\" y=\"275.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"95.0\" cy=\"34.8\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"91.0\" y=\"26.8\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"176.6\" cy=\"255.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"176.6\" y=\"278.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"72.4\" cy=\"119.2\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"58.4\" y=\"123.2\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><line x1=\"106.3\" y1=\"249.0\" x2=\"106.3\" y2=\"261.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"48.4\" y1=\"185.5\" x2=\"60.0\" y2=\"188.6\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"36.0\" y1=\"293.0\" x2=\"264.0\" y2=\"293.0\" stroke=\"#047857\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"36.0\" y1=\"288.0\" x2=\"36.0\" y2=\"298.0\" stroke=\"#047857\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"264.0\" y1=\"288.0\" x2=\"264.0\" y2=\"298.0\" stroke=\"#047857\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"310.0\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Use \\(A=\\dfrac{1}{2}r^2\\theta\\).",
+              "work": "\\[\\begin{aligned}A&=\\dfrac{1}{2}\\times6^2\\times\\dfrac{5\\pi}{12}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Simplify: \\(\\dfrac{1}{2}\\times36=18\\), then \\(18\\times\\dfrac{5\\pi}{12}=\\dfrac{90\\pi}{12}\\).",
+              "work": "\\[\\begin{aligned}A&=18\\times\\dfrac{5\\pi}{12}=\\dfrac{90\\pi}{12}=\\dfrac{15\\pi}{2}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Why not the others? \\(15\\pi\\) leaves out the \\(\\dfrac{1}{2}\\). \\(\\dfrac{5\\pi}{4}\\) forgets to square the radius (\\(\\dfrac{1}{2}\\times6\\times\\dfrac{5\\pi}{12}\\)). \\(\\dfrac{15\\pi}{4}\\) halves twice.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact area",
+              "note": "A = one half r squared theta, with theta in radians."
+            }
+          ],
+          "timeLimit": 75,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2020 Year 11 Mathematics (Advanced) Yearly Examination",
+            "school": "Girraween High School",
+            "grade": "11",
+            "question": 12,
+            "marks": 1,
+            "origin": "teacher",
+            "part": "b(i)"
+          }
+        },
+        {
+          "id": "girraween2020-y11a-q12bii",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "(b) The diagram shows a sector \\(AOB\\). The length \\(OA\\) is 6 cm and \\(\\angle AOB=\\dfrac{5\\pi}{12}\\). The points \\(C\\) and \\(D\\) lie on \\(OA\\) and \\(OB\\) respectively, and \\(OC=OD\\).<br>(ii) If the area of \\(\\triangle COD\\) is half the area of sector \\(AOB\\), find the length of \\(OC\\) correct to two decimal places.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 310\" width=\"100%\" style=\"max-width:320px;height:auto\" font-family=\"system-ui,sans-serif\"><path d=\"M36,255 L264.0,255.0 A228,228 0 0 0 95.0,34.8 Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.6\"/><line x1=\"176.6\" y1=\"255.0\" x2=\"72.4\" y2=\"119.2\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M76.0,255.0 A40,40 0 0 0 46.4,216.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"102.0\" y=\"212.8\" font-size=\"11.7\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5π</text><line x1=\"93.5\" y1=\"214.8\" x2=\"110.5\" y2=\"214.8\" stroke=\"#dc2626\" stroke-width=\"1.1\"/><text x=\"102.0\" y=\"225.0\" font-size=\"11.7\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><circle cx=\"36.0\" cy=\"255.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"24.0\" y=\"275.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"264.0\" cy=\"255.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"276.0\" y=\"275.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"95.0\" cy=\"34.8\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"91.0\" y=\"26.8\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"176.6\" cy=\"255.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"176.6\" y=\"278.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"72.4\" cy=\"119.2\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"58.4\" y=\"123.2\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><line x1=\"106.3\" y1=\"249.0\" x2=\"106.3\" y2=\"261.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"48.4\" y1=\"185.5\" x2=\"60.0\" y2=\"188.6\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"36.0\" y1=\"293.0\" x2=\"264.0\" y2=\"293.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"36.0\" y1=\"288.0\" x2=\"36.0\" y2=\"298.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"264.0\" y1=\"288.0\" x2=\"264.0\" y2=\"298.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"310.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 cm</text></svg>"
+          },
+          "options": [
+            "\\(3.49\\ \\text{cm}\\)",
+            "\\(4.85\\ \\text{cm}\\)",
+            "\\(4.94\\ \\text{cm}\\)",
+            "\\(6.98\\ \\text{cm}\\)"
+          ],
+          "answer": 2,
+          "hint": "Let \\(OC=OD=x\\). Triangle area \\(=\\dfrac{1}{2}x^2\\sin\\theta\\). Set it equal to half the sector area from part (i) and solve for \\(x\\).",
+          "steps": [
+            {
+              "explain": "Let <span style=\"color:#2563eb;font-weight:700\">\\(OC=OD=x\\)</span>. \\(\\triangle COD\\) has two sides \\(x\\) enclosing the angle \\(\\theta=\\dfrac{5\\pi}{12}\\).",
+              "work": "\\[\\begin{aligned}\\text{Area}_{\\triangle}&=\\dfrac{1}{2}\\,x\\cdot x\\,\\sin\\dfrac{5\\pi}{12}\\end{aligned}\\]",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 310\" width=\"100%\" style=\"max-width:320px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"36,255 176.6,255.0 72.4,119.2\" fill=\"#2563eb\" fill-opacity=\"0.25\"/><path d=\"M36,255 L264.0,255.0 A228,228 0 0 0 95.0,34.8 Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.6\"/><line x1=\"176.6\" y1=\"255.0\" x2=\"72.4\" y2=\"119.2\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M76.0,255.0 A40,40 0 0 0 46.4,216.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"102.0\" y=\"212.8\" font-size=\"11.7\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5π</text><line x1=\"93.5\" y1=\"214.8\" x2=\"110.5\" y2=\"214.8\" stroke=\"#dc2626\" stroke-width=\"1.1\"/><text x=\"102.0\" y=\"225.0\" font-size=\"11.7\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><circle cx=\"36.0\" cy=\"255.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"24.0\" y=\"275.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"264.0\" cy=\"255.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"276.0\" y=\"275.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"95.0\" cy=\"34.8\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"91.0\" y=\"26.8\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"176.6\" cy=\"255.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"176.6\" y=\"278.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"72.4\" cy=\"119.2\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"58.4\" y=\"123.2\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><line x1=\"106.3\" y1=\"249.0\" x2=\"106.3\" y2=\"261.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"48.4\" y1=\"185.5\" x2=\"60.0\" y2=\"188.6\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"36.0\" y1=\"293.0\" x2=\"264.0\" y2=\"293.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"36.0\" y1=\"288.0\" x2=\"36.0\" y2=\"298.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"264.0\" y1=\"288.0\" x2=\"264.0\" y2=\"298.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"310.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 cm</text><text x=\"122.3\" y=\"245.0\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"30.2\" y=\"191.1\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text></svg>"
+              }
+            },
+            {
+              "explain": "Half the sector area: sector area is <span style=\"color:#047857;font-weight:700\">\\(\\dfrac{15\\pi}{2}\\)</span> from (i).",
+              "work": "\\[\\begin{aligned}\\dfrac{1}{2}\\times\\dfrac{15\\pi}{2}&=\\dfrac{15\\pi}{4}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Set the triangle area equal to this.",
+              "work": "\\[\\begin{aligned}\\dfrac{1}{2}x^2\\sin\\dfrac{5\\pi}{12}&=\\dfrac{15\\pi}{4}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Solve for \\(x^2\\): multiply by \\(2\\) and divide by \\(\\sin\\dfrac{5\\pi}{12}\\approx0.96593\\) (calculator in radian mode).",
+              "work": "\\[\\begin{aligned}x^2&=\\dfrac{15\\pi}{2\\sin\\dfrac{5\\pi}{12}}\\\\ &\\approx\\dfrac{23.5619}{0.96593}\\approx24.393\\end{aligned}\\]"
+            },
+            {
+              "explain": "Take the square root and round to 2 decimal places.",
+              "work": "\\[\\begin{aligned}x&\\approx\\sqrt{24.393}\\approx\\textcolor{#047857}{4.94}\\text{ cm}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Why not the others? \\(3.49\\) forgets the \\(\\dfrac{1}{2}\\) in the triangle area. \\(4.85\\) leaves out \\(\\sin\\dfrac{5\\pi}{12}\\). \\(6.98\\) uses the whole sector area instead of half.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "length of \\(OC\\)",
+              "note": "Equate the triangle area to half the sector area, then solve."
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 2,
+          "meta": {
+            "source": "Girraween High School 2020 Year 11 Mathematics (Advanced) Yearly Examination",
+            "school": "Girraween High School",
+            "grade": "11",
+            "question": 12,
+            "marks": 3,
+            "origin": "teacher",
+            "part": "b(ii)"
           }
         }
       ]

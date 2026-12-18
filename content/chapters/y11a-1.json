@@ -8939,6 +8939,169 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girraween2020-y11a-q8ai",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "(a) (i) Expand \\(\\left(x-\\dfrac{1}{x}\\right)^2\\).",
+          "options": [
+            "\\(x^2+\\dfrac{1}{x^2}\\)",
+            "\\(x^2-\\dfrac{1}{x^2}\\)",
+            "\\(x^2-2+\\dfrac{1}{x^2}\\)",
+            "\\(x^2-\\dfrac{2}{x}+\\dfrac{1}{x^2}\\)"
+          ],
+          "answer": 2,
+          "hint": "Use \\((a-b)^2=a^2-2ab+b^2\\) with \\(a=x\\) and \\(b=\\dfrac{1}{x}\\). Do not forget the middle term.",
+          "steps": [
+            {
+              "explain": "Write the pattern: \\((a-b)^2=a^2-2ab+b^2\\), with <span style=\"color:#dc2626;font-weight:700\">\\(a=x\\)</span> and <span style=\"color:#2563eb;font-weight:700\">\\(b=\\dfrac{1}{x}\\)</span>.",
+              "work": "\\[\\begin{aligned}\\left(x-\\dfrac{1}{x}\\right)^2&=\\textcolor{#dc2626}{x^2}-2\\times\\textcolor{#dc2626}{x}\\times\\textcolor{#2563eb}{\\dfrac{1}{x}}+\\left(\\textcolor{#2563eb}{\\dfrac{1}{x}}\\right)^2\\end{aligned}\\]"
+            },
+            {
+              "explain": "Simplify the middle term: \\(x\\times\\dfrac{1}{x}=1\\), so \\(-2\\times1=-2\\).",
+              "work": "\\[\\begin{aligned}&=x^2-2+\\dfrac{1}{x^2}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Square the last term: \\(\\left(\\dfrac{1}{x}\\right)^2=\\dfrac{1}{x^2}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others? A leaves out the middle term \\(-2\\). B is \\(\\left(x-\\dfrac{1}{x}\\right)\\left(x+\\dfrac{1}{x}\\right)\\), not a square. D gives the middle term as \\(-\\dfrac{2}{x}\\), but \\(2\\times x\\times\\dfrac{1}{x}=2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Expand",
+              "note": "Perfect square: first squared, minus twice the product, plus last squared."
+            }
+          ],
+          "timeLimit": 75,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2020 Year 11 Mathematics (Advanced) Yearly Examination",
+            "school": "Girraween High School",
+            "grade": "11",
+            "question": 8,
+            "marks": 1,
+            "origin": "teacher",
+            "part": "a(i)"
+          }
+        },
+        {
+          "id": "girraween2020-y11a-q8aii",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "(a) (ii) Show that \\(x-\\dfrac{1}{x}=2\\sqrt{11}\\), given that \\(x=\\sqrt{11}+2\\sqrt{3}\\).",
+          "answer": "\\(\\dfrac{1}{x}=\\dfrac{1}{\\sqrt{11}+2\\sqrt{3}}\\times\\dfrac{\\sqrt{11}-2\\sqrt{3}}{\\sqrt{11}-2\\sqrt{3}}=\\dfrac{\\sqrt{11}-2\\sqrt{3}}{11-12}=2\\sqrt{3}-\\sqrt{11}\\). Then \\(x-\\dfrac{1}{x}=(\\sqrt{11}+2\\sqrt{3})-(2\\sqrt{3}-\\sqrt{11})=2\\sqrt{11}\\).",
+          "solution": "\\(\\dfrac{1}{x}=\\dfrac{1}{\\sqrt{11}+2\\sqrt{3}}\\times\\dfrac{\\sqrt{11}-2\\sqrt{3}}{\\sqrt{11}-2\\sqrt{3}}=\\dfrac{\\sqrt{11}-2\\sqrt{3}}{11-12}=2\\sqrt{3}-\\sqrt{11}\\). Then \\(x-\\dfrac{1}{x}=(\\sqrt{11}+2\\sqrt{3})-(2\\sqrt{3}-\\sqrt{11})=2\\sqrt{11}\\).",
+          "hint": "First find \\(\\dfrac{1}{x}\\) by rationalising the denominator (multiply by the conjugate). Then subtract carefully.",
+          "steps": [
+            {
+              "explain": "Write <span style=\"color:#2563eb;font-weight:700\">\\(\\dfrac{1}{x}\\)</span> using the given value of <span style=\"color:#2563eb;font-weight:700\">\\(x\\)</span>.",
+              "work": "\\[\\begin{aligned}\\dfrac{1}{x}&=\\dfrac{1}{\\sqrt{11}+2\\sqrt{3}}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Rationalise the denominator by multiplying top and bottom by the <span style=\"color:#dc2626;font-weight:700\">conjugate</span> \\(\\sqrt{11}-2\\sqrt{3}\\).",
+              "work": "\\[\\begin{aligned}\\dfrac{1}{x}&=\\dfrac{1}{\\sqrt{11}+2\\sqrt{3}}\\times\\dfrac{\\sqrt{11}-2\\sqrt{3}}{\\sqrt{11}-2\\sqrt{3}}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Denominator: \\((a+b)(a-b)=a^2-b^2\\), so \\((\\sqrt{11})^2-(2\\sqrt{3})^2=11-4\\times3=11-12=-1\\).",
+              "work": "\\[\\begin{aligned}\\dfrac{1}{x}&=\\dfrac{\\sqrt{11}-2\\sqrt{3}}{-1}=2\\sqrt{3}-\\sqrt{11}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Substitute into <span style=\"color:#047857;font-weight:700\">\\(x-\\dfrac{1}{x}\\)</span>, putting the second bracket in brackets because of the minus sign.",
+              "work": "\\[\\begin{aligned}x-\\dfrac{1}{x}&=(\\sqrt{11}+2\\sqrt{3})-(2\\sqrt{3}-\\sqrt{11})\\end{aligned}\\]"
+            },
+            {
+              "explain": "Remove the brackets: \\(-(2\\sqrt{3}-\\sqrt{11})=-2\\sqrt{3}+\\sqrt{11}\\). The \\(2\\sqrt{3}\\) terms cancel.",
+              "work": "\\[\\begin{aligned}&=\\sqrt{11}+2\\sqrt{3}-2\\sqrt{3}+\\sqrt{11}\\\\ &=2\\sqrt{11}\\end{aligned}\\]"
+            },
+            {
+              "explain": "This is the required result.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Rationalise 1/x; then subtract, taking care with the minus sign."
+            }
+          ],
+          "manual": true,
+          "timeLimit": 240,
+          "xp": 2,
+          "meta": {
+            "source": "Girraween High School 2020 Year 11 Mathematics (Advanced) Yearly Examination",
+            "school": "Girraween High School",
+            "grade": "11",
+            "question": 8,
+            "marks": 2,
+            "origin": "teacher",
+            "part": "a(ii)"
+          }
+        },
+        {
+          "id": "girraween2020-y11a-q8aiii",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "(a) (iii) Use the answer in (i) and (ii) to find the value of \\(x^2+\\dfrac{1}{x^2}\\).",
+          "options": [
+            "\\(42\\)",
+            "\\(46\\)",
+            "\\(44\\)",
+            "\\(48\\)"
+          ],
+          "answer": 1,
+          "hint": "From (i): \\(\\left(x-\\dfrac{1}{x}\\right)^2=x^2-2+\\dfrac{1}{x^2}\\). From (ii) you know the value of \\(x-\\dfrac{1}{x}\\). Rearrange to isolate \\(x^2+\\dfrac{1}{x^2}\\).",
+          "steps": [
+            {
+              "explain": "From (i), <span style=\"color:#2563eb;font-weight:700\">expanding the square</span> gives",
+              "work": "\\[\\begin{aligned}\\left(x-\\dfrac{1}{x}\\right)^2&=x^2-2+\\dfrac{1}{x^2}\\end{aligned}\\]"
+            },
+            {
+              "explain": "From (ii), \\(x-\\dfrac{1}{x}=2\\sqrt{11}\\). Square it: <span style=\"color:#047857;font-weight:700\">\\((2\\sqrt{11})^2=4\\times11=44\\)</span>.",
+              "work": "\\[\\begin{aligned}\\left(x-\\dfrac{1}{x}\\right)^2&=(2\\sqrt{11})^2=44\\end{aligned}\\]"
+            },
+            {
+              "explain": "Put the two together.",
+              "work": "\\[\\begin{aligned}x^2-2+\\dfrac{1}{x^2}&=44\\end{aligned}\\]"
+            },
+            {
+              "explain": "Add \\(2\\) to both sides.",
+              "work": "\\[\\begin{aligned}x^2+\\dfrac{1}{x^2}&=44+2=46\\end{aligned}\\]"
+            },
+            {
+              "explain": "Why not the others? 44 forgets to add the 2 back. 42 subtracts instead of adding. 48 adds 4 (the square of 2) instead of 2.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the answer in (i) and (ii)",
+              "note": "Link the expansion from (i) with the value from (ii)."
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2020 Year 11 Mathematics (Advanced) Yearly Examination",
+            "school": "Girraween High School",
+            "grade": "11",
+            "question": 8,
+            "marks": 2,
+            "origin": "teacher",
+            "part": "a(iii)"
+          }
         }
       ]
     },
@@ -17749,6 +17912,67 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girraween2020-y11a-q6b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "(b) Factorise fully: \\(3x^2-7x-6\\)",
+          "options": [
+            "\\((3x-2)(x+3)\\)",
+            "\\((3x+2)(x-3)\\)",
+            "\\((3x+3)(x-2)\\)",
+            "\\((x+2)(3x-3)\\)"
+          ],
+          "answer": 1,
+          "hint": "For \\(ax^2+bx+c\\) with \\(a\\ne1\\), find two numbers that multiply to \\(ac\\) and add to \\(b\\), split the middle term, then factorise by grouping.",
+          "steps": [
+            {
+              "explain": "Find \\(ac\\) and \\(b\\): \\(a=3\\), \\(b=-7\\), \\(c=-6\\).",
+              "work": "\\[\\begin{aligned}ac&=3\\times(-6)=\\textcolor{#dc2626}{-18}\\\\ b&=\\textcolor{#2563eb}{-7}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Find two numbers with product \\(-18\\) and sum \\(-7\\): they are \\(-9\\) and \\(+2\\).",
+              "work": "\\[\\begin{aligned}(-9)\\times2&=-18\\ \\checkmark\\\\ -9+2&=-7\\ \\checkmark\\end{aligned}\\]"
+            },
+            {
+              "explain": "Split the middle term using them.",
+              "work": "\\[\\begin{aligned}3x^2-7x-6&=3x^2\\textcolor{#dc2626}{-9x}\\textcolor{#2563eb}{+2x}-6\\end{aligned}\\]"
+            },
+            {
+              "explain": "Group in pairs and take out the common factor of each pair.",
+              "work": "\\[\\begin{aligned}&=3x(x-3)+2(x-3)\\end{aligned}\\]"
+            },
+            {
+              "explain": "Now \\((x-3)\\) is common to both groups.",
+              "work": "\\[\\begin{aligned}&=(3x+2)(x-3)\\end{aligned}\\]"
+            },
+            {
+              "explain": "Why not the others? Expand each to check. \\((3x-2)(x+3)=3x^2+7x-6\\) (wrong sign on \\(x\\)). \\((3x+3)(x-2)=3x^2-3x-6\\). \\((x+2)(3x-3)=3x^2+3x-6\\). Only \\((3x+2)(x-3)=3x^2-9x+2x-6=3x^2-7x-6\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Factorise fully",
+              "note": "Use the ac-method, then check by expanding."
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2020 Year 11 Mathematics (Advanced) Yearly Examination",
+            "school": "Girraween High School",
+            "grade": "11",
+            "question": 6,
+            "marks": 2,
+            "origin": "teacher",
+            "part": "b"
+          }
         }
       ]
     },
@@ -22329,6 +22553,120 @@
             "school": "Loreto Kirribilli",
             "grade": "12",
             "origin": "teacher"
+          }
+        },
+        {
+          "id": "girraween2020-y11a-q6ei",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "(e) Simplify: (i) \\(\\dfrac{x^2+5x+6}{x^2-16}\\div\\dfrac{x+3}{x-4}\\)",
+          "options": [
+            "\\(\\dfrac{x+2}{x+4}\\)",
+            "\\(\\dfrac{x+2}{x-4}\\)",
+            "\\(\\dfrac{x+3}{x+4}\\)",
+            "\\(\\dfrac{(x+2)(x+3)^2}{(x+4)(x-4)^2}\\)"
+          ],
+          "answer": 0,
+          "hint": "To divide by a fraction, multiply by its reciprocal. Factorise everything first, then cancel common factors.",
+          "steps": [
+            {
+              "explain": "Change the division to a multiplication by the <span style=\"color:#2563eb;font-weight:700\">reciprocal</span>.",
+              "work": "\\[\\begin{aligned}\\dfrac{x^2+5x+6}{x^2-16}\\div\\dfrac{x+3}{x-4}&=\\dfrac{x^2+5x+6}{x^2-16}\\times\\textcolor{#2563eb}{\\dfrac{x-4}{x+3}}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Factorise the quadratics: <span style=\"color:#dc2626;font-weight:700\">\\(x^2+5x+6=(x+2)(x+3)\\)</span> and <span style=\"color:#047857;font-weight:700\">\\(x^2-16=(x-4)(x+4)\\)</span> (difference of two squares).",
+              "work": "\\[\\begin{aligned}&=\\dfrac{(x+2)(x+3)}{(x-4)(x+4)}\\times\\dfrac{x-4}{x+3}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Cancel the common factors \\((x+3)\\) and \\((x-4)\\).",
+              "work": "\\[\\begin{aligned}&=\\dfrac{(x+2)\\cancel{(x+3)}}{\\cancel{(x-4)}(x+4)}\\times\\dfrac{\\cancel{x-4}}{\\cancel{x+3}}\\end{aligned}\\]"
+            },
+            {
+              "explain": "What is left.",
+              "work": "\\[\\begin{aligned}&=\\dfrac{x+2}{x+4}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Why not the others? B cancels the wrong factor, leaving \\(x-4\\) on the bottom. C cancels \\((x+2)\\) in error. D forgets to flip the second fraction, so it multiplies by \\(\\dfrac{x+3}{x-4}\\) and nothing cancels.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Reciprocal, factorise, cancel."
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2020 Year 11 Mathematics (Advanced) Yearly Examination",
+            "school": "Girraween High School",
+            "grade": "11",
+            "question": 6,
+            "marks": 2,
+            "origin": "teacher",
+            "part": "e(i)"
+          }
+        },
+        {
+          "id": "girraween2020-y11a-q6eii",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "(e) Simplify: (ii) \\(\\dfrac{1}{x-y}+\\dfrac{2x-y}{x^2-y^2}\\)",
+          "options": [
+            "\\(\\dfrac{3x}{x^2-y^2}\\)",
+            "\\(\\dfrac{2x-y+1}{x^2-y^2}\\)",
+            "\\(\\dfrac{3x}{x-y}\\)",
+            "\\(\\dfrac{2y-x}{x^2-y^2}\\)"
+          ],
+          "answer": 0,
+          "hint": "You can only add fractions with the same denominator. Factorise \\(x^2-y^2\\) first: the first fraction needs to be multiplied to match it.",
+          "steps": [
+            {
+              "explain": "Factorise the second denominator (difference of two squares).",
+              "work": "\\[\\begin{aligned}x^2-y^2&=\\textcolor{#dc2626}{(x-y)(x+y)}\\end{aligned}\\]"
+            },
+            {
+              "explain": "The first denominator is only \\((x-y)\\), so multiply its top and bottom by <span style=\"color:#2563eb;font-weight:700\">\\((x+y)\\)</span> to get the common denominator.",
+              "work": "\\[\\begin{aligned}\\dfrac{1}{x-y}&=\\dfrac{1\\times\\textcolor{#2563eb}{(x+y)}}{(x-y)\\times\\textcolor{#2563eb}{(x+y)}}=\\dfrac{x+y}{x^2-y^2}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Add the numerators over the common denominator.",
+              "work": "\\[\\begin{aligned}\\dfrac{x+y}{x^2-y^2}+\\dfrac{2x-y}{x^2-y^2}&=\\dfrac{(x+y)+(2x-y)}{x^2-y^2}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Simplify the top: the \\(y\\) terms cancel.",
+              "work": "\\[\\begin{aligned}&=\\dfrac{3x}{x^2-y^2}\\end{aligned}\\]"
+            },
+            {
+              "explain": "Why not the others? B adds the tops \\(1+(2x-y)\\) without matching denominators. C wrongly cancels \\((x+y)\\) from the second fraction only. D subtracts the second numerator instead of adding.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Common denominator first, then add the numerators."
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2020 Year 11 Mathematics (Advanced) Yearly Examination",
+            "school": "Girraween High School",
+            "grade": "11",
+            "question": 6,
+            "marks": 3,
+            "origin": "teacher",
+            "part": "e(ii)"
           }
         }
       ]
