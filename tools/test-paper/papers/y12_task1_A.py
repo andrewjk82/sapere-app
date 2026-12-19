@@ -63,6 +63,8 @@ def _steps(q, written=False):
     for st in q.get('steps', []):
         ex, w = _fix(st['explain']), _fix(st.get('work', '')).replace('\n', '<br>')
         w = re.sub(r'(<br>\s*)*<svg.*?</svg>', '', w, flags=re.S)            # bank step graphs render badly here
+        if w.strip() and '\\(' not in w and '\\[' not in w:                   # bare LaTeX work line
+            w = '<br>'.join(f'\\({ln}\\)' if ln.strip() else '' for ln in w.split('<br>'))
         if written:
             if _OPT.search(re.sub(r'<[^>]+>', '', ex + ' ' + w)):
                 continue

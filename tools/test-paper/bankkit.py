@@ -17,12 +17,16 @@ def fix(s):
     s = (s or '').replace('&#8203;', '').replace('\u200b', '')
     s = re.sub(r'\\\\(?=[A-Za-z()\[\]])', r'\\', s)
     s = re.sub(r'</?span[^>]*>', '', s)                          # styled answer spans inside maths
+    s = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', s)                    # markdown bold in bank steps
+    # money amounts ("$100,000", "$12.50") are not maths delimiters
+    segs = re.split(r'(\\\(.*?\\\))', s, flags=re.S)
+    s = ''.join(x if k % 2 else re.sub(r'(?<!\\)\$(?=\d{1,3}(?:,\d{3})+|\d+\.\d\d\b)', '&#36;', x) for k, x in enumerate(segs))
     s = re.sub(r'\$\$(.+?)\$\$', r'\\(\1\\)', s, flags=re.S)
     s = re.sub(r'(?<!\\)\$(.+?)(?<!\\)\$', r'\\(\1\\)', s, flags=re.S)
     # maths written in bare parentheses, e.g. "total (9\times7=63)": wrap it (only outside existing \( \) segments)
     segs = re.split(r'(\\\(.*?\\\))', s, flags=re.S)
     for k in range(0, len(segs), 2):
-        segs[k] = re.sub(r'(?<!\\)\(([^()]*\\[a-zA-Z][^()]*)\)', r'\\(\1\\)', segs[k])
+        segs[k] = re.sub(r'(?<!\\)(?<!\\left)\(([^()]*\\[a-zA-Z][^()]*)(?<!\\right)\)', r'\\(\1\\)', segs[k])
     return ''.join(segs)
 
 
@@ -53,13 +57,16 @@ def options(q):
     return [fix(o if isinstance(o, str) else o.get('text', '')) for o in q['options']]
 
 
-_OPT = re.compile(r'(?i)\boptions?\b|why not the others|correct choice')
+_OPT = re.compile(r'(?i)\boptions?\b|why not the others|correct choice|^\s*mistakes?\b|common (?:error|mistake)')
 
 
 def steps(q, written=False):
     out = []
     for st in q.get('steps', []):
-        ex, w = fix(st['explain']), fix(st.get('work', '')).replace('\n', '<br>')
+        w0 = re.sub(r'\\\\(?=[A-Za-z()\[\]])', r'\\', st.get('work', '') or '')
+        if w0.strip() and not re.search(r'\\\(|\\\[|\$|<svg', w0):   # bare LaTeX: wrap each line BEFORE fix() wraps inner (...) groups
+            w0 = '\n'.join(f'\\({ln}\\)' if ln.strip() else '' for ln in w0.split('\n'))
+        ex, w = fix(st['explain']), fix(w0).replace('\n', '<br>')
         w = re.sub(r'(<br>\s*)*<svg.*?</svg>', '', w, flags=re.S)
         if '\\(' in w or '\\[' in w:                                    # prose + maths: a literal "\n" outside the maths is a line break
             segs = re.split(r'(\\\(.*?\\\)|\\\[.*?\\\])', w, flags=re.S)
