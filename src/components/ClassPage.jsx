@@ -179,6 +179,11 @@ function NotePad({ unit, onClose }) {
 }
 
 export function PapersEditor({ unit }) {
+  if (papersDiffer(unit)) return <p className="cls-muted">Papers differ by student in this lesson. Change them in Students → this group’s card (tick per student).</p>;
+  return <PapersEditorForm unit={unit} />;
+}
+
+function PapersEditorForm({ unit }) {
   const saved = unit.sessions[0]?.papersCovered;
   const savedJson = JSON.stringify(Array.isArray(saved) ? saved : []);
   const [rows, setRows] = useState(() => (Array.isArray(saved) && saved.length ? saved : [{ title: '', detail: '' }]));
@@ -265,7 +270,20 @@ function ReportsCard({ studentId, studentName, reports, reviews, onOpen }) {
 // Every paper the group has worked through in class, newest lesson first. Built from the history already loaded.
 const PAPER_LESSONS_SHOWN = 5;
 // eslint-disable-next-line react-refresh/only-export-components
-export const papersOf = (u) => u.sessions.find((s) => Array.isArray(s.papersCovered) && s.papersCovered.length)?.papersCovered || [];
+export const papersOf = (u) => {
+  // Union over the lesson's students (they can differ when papers were given per student from the Students tab).
+  const seen = new Set();
+  return u.sessions.flatMap((s) => (Array.isArray(s.papersCovered) ? s.papersCovered : [])).filter((p) => {
+    const k = `${String(p.title || '').toLowerCase().replace(/[^a-z0-9]+/g, '')}|${p.detail || ''}`;
+    return seen.has(k) ? false : (seen.add(k), true);
+  });
+};
+// Papers differ between the students of this lesson: the one shared list cannot be edited without overwriting that.
+// eslint-disable-next-line react-refresh/only-export-components
+export const papersDiffer = (u) => {
+  const sig = (s) => JSON.stringify((Array.isArray(s.papersCovered) ? s.papersCovered : []).map((p) => `${p.title}|${p.detail || ''}`).sort());
+  return u.sessions.length > 1 && new Set(u.sessions.map(sig)).size > 1;
+};
 
 function PaperRecord({ lessons }) {
   const [all, setAll] = useState(false);

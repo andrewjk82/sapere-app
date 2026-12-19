@@ -30,3 +30,6 @@ export const PAPER_LIBRARY = [
 
 /** Same paper whatever the spacing, case, ".pdf" or underscores. */
 export const paperKey = (name) => String(name || '').toLowerCase().replace(/\.(pdf|docx?)$/, '').replace(/[^a-z0-9]+/g, '');
+
+/** 'Y9_Ch1_...' / 'Y10 Algebra' -> '9' / '10'; anything else (or Y0) -> '0' (other). */
+export const paperYear = (name) => { const m = /^Y(\d{1,2})(?=[_\s])/i.exec(String(name || '')); return m && Number(m[1]) ? String(Number(m[1])) : '0'; };
