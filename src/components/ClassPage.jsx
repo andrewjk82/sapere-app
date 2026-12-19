@@ -111,7 +111,8 @@ const dailyState = (item, calcEnabled) => {
 };
 
 // Writes the same fields to every session doc of a lesson (one per student in a group).
-const writeToUnit = (unit, fields) => {
+// eslint-disable-next-line react-refresh/only-export-components
+export const writeToUnit = (unit, fields) => {
   const batch = writeBatch(db);
   unit.sessions.forEach((s) => batch.update(doc(db, 'sessions', s.id), { ...fields, classUpdatedAt: serverTimestamp() }));
   return batch.commit();

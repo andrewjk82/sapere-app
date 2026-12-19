@@ -2,7 +2,8 @@ import { useEffect, useMemo, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { Users } from 'lucide-react';
 import { subscribeScheduleSessions, subscribeSessionHistory } from '../../services/teacherSessions';
-import { PapersEditor, toUnits, papersOf, shortDate } from '../ClassPage';
+import { PapersEditor, toUnits, papersOf, shortDate, writeToUnit } from '../ClassPage';
+import { PAPER_LIBRARY, paperKey } from '../../data/paperLibrary';
 import '../class-page.css';
 
 // Group cards at the top of the student list: every class (sessions sharing a groupId) with 2+ students, and
@@ -10,6 +11,67 @@ import '../class-page.css';
 // (`papersCovered`, written by Class → Papers covered); this only reads the group's lessons and writes the same field.
 const sid = (s) => s?.studentId || s?.groupStudents?.[0]?.studentId || '';
 const WEEKDAY = (d) => new Date(`${d}T12:00:00`).toLocaleDateString('en-AU', { weekday: 'long' });
+
+
+// Pick papers from the library to give the group. A paper already in any lesson's "Papers covered" counts as given, so it is
+// marked and hidden by default; giving one adds it to the group's latest lesson (the same field Class → Papers covered uses).
+function PaperLibrary({ past }) {
+  const [query, setQuery] = useState('');
+  const [hideGiven, setHideGiven] = useState(true);
+  const [picked, setPicked] = useState([]);
+  const [state, setState] = useState('idle');
+  const target = past[0] || null;
+  const given = useMemo(() => {
+    const map = new Map();
+    past.forEach((u) => papersOf(u).forEach((p) => { const k = paperKey(p.title); if (!map.has(k) || (u.date || '') > map.get(k)) map.set(k, u.date); }));
+    return map;
+  }, [past]);
+  const q = paperKey(query);
+  const rows = PAPER_LIBRARY.filter((n) => (!q || paperKey(n).includes(q)) && (!hideGiven || !given.has(paperKey(n))));
+  const givenCount = PAPER_LIBRARY.filter((n) => given.has(paperKey(n))).length;
+  const give = async () => {
+    if (!target || !picked.length) return;
+    setState('saving');
+    try {
+      const have = papersOf(target);
+      await writeToUnit(target, { papersCovered: [...have, ...picked.map((title) => ({ title, detail: '' }))] });
+      setPicked([]); setState('saved');
+    } catch { setState('error'); }
+  };
+  return (
+    <>
+      <p className="cls-modal-label">Give papers · {givenCount} of {PAPER_LIBRARY.length} already given</p>
+      <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search the library (e.g. Ch13, Hard35, Finance)" aria-label="Search papers"
+        style={{ width: '100%', padding: '8px 10px', borderRadius: 10, border: '1px solid #d9d7ee', marginBottom: 6 }} />
+      <label className="cls-muted" style={{ display: 'flex', gap: 6, alignItems: 'center', marginBottom: 6 }}>
+        <input type="checkbox" checked={hideGiven} onChange={(e) => setHideGiven(e.target.checked)} /> Hide papers already given
+      </label>
+      <div style={{ maxHeight: 220, overflowY: 'auto', display: 'grid', gap: 4 }}>
+        {rows.length === 0 && <p className="cls-muted">No papers match.</p>}
+        {rows.map((n) => {
+          const when = given.get(paperKey(n));
+          const on = picked.includes(n);
+          return (
+            <button key={n} type="button" className={`cls-pp-row${on ? ' is-on' : ''}`} aria-pressed={on} disabled={Boolean(when)}
+              onClick={() => setPicked((l) => (on ? l.filter((x) => x !== n) : [...l, n]))}>
+              <span className="cls-pp-check" aria-hidden="true">{on || when ? '✓' : ''}</span>
+              <span className="cls-pp-name">{n}</span>
+              {when && <span className="cls-pp-given">Given {shortDate(when)}</span>}
+            </button>
+          );
+        })}
+      </div>
+      <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginTop: 8 }}>
+        <button type="button" className="cls-save" disabled={!picked.length || !target || state === 'saving'} onClick={give}>
+          {state === 'saving' ? 'Saving…' : `Give ${picked.length || ''} to this group`.replace('  ', ' ')}
+        </button>
+        <span className="cls-muted" role="status">
+          {!target ? 'No lesson yet to record it on.' : state === 'saved' ? `Saved on ${shortDate(target.date)}.` : state === 'error' ? 'Not saved — try again.' : target ? `Recorded on ${shortDate(target.date)}.` : ''}
+        </span>
+      </div>
+    </>
+  );
+}
 
 function GroupModal({ group, onClose, onSelectStudent }) {
   const [lessons, setLessons] = useState(null);
@@ -36,6 +98,7 @@ function GroupModal({ group, onClose, onSelectStudent }) {
             <button key={m.id} type="button" className="cls-act" onClick={() => { onClose(); onSelectStudent(m.id); }}>{m.name}</button>
           ))}
         </div>
+        {lessons && <PaperLibrary past={past} />}
         <p className="cls-modal-label">Papers done{total ? ` · ${total}` : ''}</p>
         {failed ? <p className="cls-muted">Couldn’t load lessons. Close and open this card again.</p>
           : !lessons ? <p className="cls-muted">Loading…</p>
