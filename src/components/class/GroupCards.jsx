@@ -11,6 +11,7 @@ import '../class-page.css';
 // Group cards at the top of the student list: every class (sessions sharing a groupId) with 2+ students, and
 // one place to see and edit all the papers it has worked through. The papers stay on each lesson's session docs
 // (`papersCovered`, written by Class → Papers covered); this only reads the group's lessons and writes the same field.
+const AV_COLOURS = ['#7c5cd6', '#e0752c', '#1f9d8f', '#d6456f', '#3b82c4', '#a3a02c'];
 const sid = (s) => s?.studentId || s?.groupStudents?.[0]?.studentId || '';
 // Names of the students who have this paper in the lesson, when not all of them do.
 const whoGot = (u, p, members) => {
@@ -96,38 +97,39 @@ function PaperLibrary({ past, years, members }) {
       </div>
       <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search the library (e.g. Ch13, Hard35, Finance)" aria-label="Search papers"
         style={{ width: '100%', padding: '8px 10px', borderRadius: 10, border: '1px solid #d9d7ee', marginBottom: 6 }} />
-      <label className="cls-muted" style={{ display: 'flex', gap: 6, alignItems: 'center', marginBottom: 6 }}>
+      <label className="cls-muted" style={{ display: 'inline-flex', gap: 8, alignItems: 'center', margin: '0 0 6px', cursor: 'pointer' }}>
         <input type="checkbox" checked={hideGiven} onChange={(e) => setHideGiven(e.target.checked)} /> Hide papers given to everyone
       </label>
-      <div style={{ maxHeight: 260, overflow: 'auto' }}>
-        <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.85rem' }}>
-          <thead>
-            <tr style={{ position: 'sticky', top: 0, background: '#fff' }}>
-              <th style={{ textAlign: 'left', padding: '4px 6px' }} />
-              <th scope="col" style={{ padding: '4px 6px', color: '#8b8aa3', fontWeight: 700 }}>All</th>
-              {members.map((m) => <th key={m.id} scope="col" title={m.name} style={{ padding: '4px 6px', color: '#8b8aa3', fontWeight: 700, maxWidth: 64, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{m.name}</th>)}
-            </tr>
-          </thead>
-          <tbody>
-            {rows.length === 0 && <tr><td colSpan={members.length + 2} className="cls-muted" style={{ padding: 8 }}>No papers match.</td></tr>}
-            {rows.map((n) => (
-              <tr key={n} style={{ borderTop: '1px solid #eeecf8' }}>
-                <td style={{ padding: '5px 6px', wordBreak: 'break-word' }}>{n}</td>
-                <td style={{ textAlign: 'center' }}>
-                  <input type="checkbox" aria-label={`${n}: everyone`} checked={everyone(n)} disabled={state === 'saving'}
-                    onChange={(e) => apply(members.map((m) => ({ id: m.id, name: n, on: e.target.checked })))} />
-                </td>
-                {members.map((m) => (
-                  <td key={m.id} style={{ textAlign: 'center' }} title={has(n, m.id) ? `Given ${shortDate(given.get(paperKey(n)).get(m.id))}` : ''}>
-                    <input type="checkbox" aria-label={`${n}: ${m.name}`} checked={has(n, m.id)} disabled={state === 'saving'}
-                      onChange={(e) => apply([{ id: m.id, name: n, on: e.target.checked }])} />
-                  </td>
-                ))}
-              </tr>
-            ))}
-          </tbody>
-        </table>
+      <div style={{ maxHeight: 300, overflowY: 'auto' }} role="list">
+        {rows.length === 0 && <p className="cls-muted" style={{ padding: 8 }}>No papers match.</p>}
+        {rows.map((n) => (
+          <div key={n} role="listitem" style={{ display: 'flex', alignItems: 'center', gap: 10, padding: '8px 2px', borderTop: '1px solid #eeecf8' }}>
+            <span style={{ flex: 1, minWidth: 0, fontWeight: 700, fontSize: '0.85rem', lineHeight: 1.25, wordBreak: 'break-word' }}>{n}</span>
+            <span style={{ display: 'flex', gap: 5, flex: 'none' }}>
+              {members.map((m, k) => {
+                const on = has(n, m.id);
+                const colour = AV_COLOURS[k % AV_COLOURS.length];
+                return (
+                  <button key={m.id} type="button" disabled={state === 'saving'} aria-pressed={on} aria-label={`${n}: ${m.name}`}
+                    title={on ? `${m.name} · given ${shortDate(given.get(paperKey(n)).get(m.id))}` : `Give to ${m.name}`}
+                    onClick={() => apply([{ id: m.id, name: n, on: !on }])}
+                    style={{ width: 32, height: 32, borderRadius: '50%', border: 0, cursor: 'pointer', fontWeight: 800, fontSize: '0.75rem', display: 'grid', placeItems: 'center',
+                      color: on ? '#fff' : '#b9b2c6', background: on ? colour : '#fff', boxShadow: on ? 'none' : 'inset 0 0 0 2px #ddd5e8' }}>
+                    {m.name.slice(0, 1).toUpperCase()}
+                  </button>
+                );
+              })}
+            </span>
+            <button type="button" className="cls-link" disabled={state === 'saving'} style={{ flex: 'none', width: 34, textAlign: 'center' }}
+              onClick={() => apply(members.map((m) => ({ id: m.id, name: n, on: !everyone(n) })))}>
+              {everyone(n) ? '✓ all' : 'all'}
+            </button>
+          </div>
+        ))}
       </div>
+      <p className="cls-muted" style={{ margin: '8px 0 0' }}>
+        {members.map((m, k) => <span key={m.id} style={{ marginRight: 10, whiteSpace: 'nowrap' }}><b style={{ color: AV_COLOURS[k % AV_COLOURS.length] }}>{m.name.slice(0, 1).toUpperCase()}</b> {m.name}</span>)}
+      </p>
       <p className="cls-muted" role="status" style={{ marginTop: 6 }}>
         {state === 'saving' ? 'Saving…' : state === 'error' ? 'Not saved — try again.' : state === 'saved' ? 'Saved.' : 'Tick a student to give them a paper; untick to take it back.'}
         {noLesson.length > 0 && ` No lesson yet for ${noLesson.join(', ')}.`}
