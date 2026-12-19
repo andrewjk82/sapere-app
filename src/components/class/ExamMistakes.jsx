@@ -4,7 +4,8 @@ import { collection, documentId, query, where } from 'firebase/firestore';
 import { db } from '../../firebase/config';
 import { subscribeLive } from '../../services/liveQueries';
 import { getQuestionsByIds } from '../../services/contentLoader';
-import { examMistakes, markReviewed } from '../../utils/examMistakes';
+import { examMistakes, markReviewed, readReviewed, reviewedWith } from '../../utils/examMistakes';
+import { pushExamReviewed, flushExamReviewed, syncOldExamReviewed } from '../../services/examReviewService';
 import { useSplitLayout } from '../../utils/useSplitLayout';
 import { SplitPanes, SplitLayoutToggle } from '../SplitPanes';
 import WorkingOutCanvas from '../WorkingOutCanvas';
@@ -13,17 +14,28 @@ import HighlightLayer from './HighlightLayer';
 import './exam-mistakes.css';
 
 const EXAM_NAME = { 'sch-oc': 'OC', 'sch-selective': 'Selective', 'sch-acer': 'Scholarship' };
+const ZOOM_KEY = 'sapere:exmZoom';
+const ZOOM_MIN = 0.85;
+const ZOOM_MAX = 2.2;
+const readZoom = () => { try { const v = Number(localStorage.getItem(ZOOM_KEY)); return v >= ZOOM_MIN && v <= ZOOM_MAX ? v : 1.3; } catch { return 1.3; } };
 const weekText = (w) => new Date(`${w}T12:00:00`).toLocaleDateString('en-AU', { day: 'numeric', month: 'short' });
 
 // Items: { id: questionId, who: [{ id, name }] } plus examId + weekId (exam mistakes) or title + when (past papers).
 // Full screen: one missed question at a time, question on the left, notepad on the right.
-export function ReviewPage({ items, onDone, onClose }) {
+export function ReviewPage({ items, onDone, onClose, readOnly = false }) {
   const { layout, canChoose, setLayoutChoice, split, setSplit } = useSplitLayout();
   const [index, setIndex] = useState(0);
   const [showAnswer, setShowAnswer] = useState(false);
   const [pane, setPane] = useState('question');
   const [loaded, setLoaded] = useState({ id: '', question: null });
   const [highlighting, setHighlighting] = useState(false);
+  const [zoom, setZoom] = useState(readZoom);
+  // Highlights are pixel positions, so a size change clears them (they would no longer sit on the words).
+  const changeZoom = (step) => { setMarks({}); setZoom((z) => {
+    const next = Math.round(Math.max(ZOOM_MIN, Math.min(ZOOM_MAX, z + step)) * 100) / 100;
+    try { localStorage.setItem(ZOOM_KEY, String(next)); } catch { /* not saved */ }
+    return next;
+  }); };
   const [marks, setMarks] = useState({}); // { questionId: strokes } — kept only while this page is open
   const item = items[Math.min(index, items.length - 1)];
   const strokes = (item && marks[item.id]) || [];
@@ -43,7 +55,7 @@ export function ReviewPage({ items, onDone, onClose }) {
     <div className="exm-question">
       {!ready ? <p className="exm-muted">Loading…</p> : loaded.question ? (
         <HighlightLayer key={item.id} active={highlighting} strokes={strokes} onChange={setStrokes}>
-          <div className="exm-zoom">
+          <div className="exm-zoom" style={{ zoom }}>
             <QuestionBody key={`${item.id}:${showAnswer}`} q={loaded.question} review={showAnswer} />
           </div>
         </HighlightLayer>
@@ -63,20 +75,22 @@ export function ReviewPage({ items, onDone, onClose }) {
         {item && (
           <div className="exm-title">
             <b>{Math.min(index, items.length - 1) + 1} / {items.length} · {item.title || EXAM_NAME[item.examId] || item.examId}</b>
-            <span>Missed by {item.who.map((w) => w.name).join(', ')} · {item.when || `week of ${weekText(item.weekId)}`}</span>
+            <span>{readOnly ? 'Missed' : `Missed by ${item.who.map((w) => w.name).join(', ')}`} · {item.when || `week of ${weekText(item.weekId)}`}</span>
           </div>
         )}
         {canChoose && <SplitLayoutToggle layout={layout} onChange={setLayoutChoice} />}
         {layout === 'tabs' && <button type="button" className="exm-btn" onClick={() => setPane(pane === 'question' ? 'note' : 'question')}>{pane === 'question' ? 'Notes' : 'Question'}</button>}
         {item && (
           <>
+            <button type="button" className="exm-btn" aria-label="Smaller text" disabled={zoom <= ZOOM_MIN} onClick={() => changeZoom(-0.15)}>A−</button>
+            <button type="button" className="exm-btn" aria-label="Larger text" disabled={zoom >= ZOOM_MAX} onClick={() => changeZoom(0.15)}>A+</button>
             <button type="button" className={`exm-btn${highlighting ? ' exm-btn--hl' : ''}`} aria-pressed={highlighting} onClick={() => setHighlighting((v) => !v)}>🖍 Highlight</button>
             {strokes.length > 0 && <button type="button" className="exm-btn" onClick={() => setStrokes(strokes.slice(0, -1))}>Undo</button>}
             {strokes.length > 0 && <button type="button" className="exm-btn" onClick={() => setStrokes([])}>Clear</button>}
             <button type="button" className="exm-btn" disabled={index === 0} onClick={() => go(-1)}>‹ Prev</button>
             <button type="button" className="exm-btn" disabled={index >= items.length - 1} onClick={() => go(1)}>Next ›</button>
             <button type="button" className="exm-btn exm-btn--primary" onClick={() => setShowAnswer((v) => !v)}>{showAnswer ? 'Hide answer' : 'Show answer'}</button>
-            <button type="button" className="exm-btn exm-btn--done" onClick={() => { onDone(item); setShowAnswer(false); }}>✓ Reviewed</button>
+            {!readOnly && <button type="button" className="exm-btn exm-btn--done" onClick={() => { onDone(item); setShowAnswer(false); }}>✓ Reviewed</button>}
           </>
         )}
       </header>
@@ -108,17 +122,27 @@ export default function ExamMistakesButton({ students }) {
   }, [ids]);
 
   const items = useMemo(
-    () => examMistakes(students.map((s) => ({ id: s.id, name: s.name, specialWeekly: profiles[s.id]?.specialWeekly }))),
+    () => examMistakes(students.map((s) => ({ id: s.id, name: s.name, specialWeekly: profiles[s.id]?.specialWeekly })), (id) => reviewedWith(id, profiles[id])),
     // eslint-disable-next-line react-hooks/exhaustive-deps -- ids stands for students; reviewedTick re-reads this device's list
     [ids, profiles, reviewedTick],
   );
-  const done = (item) => { item.who.forEach((w) => markReviewed(w.id, item.id)); setReviewedTick((n) => n + 1); };
+  const done = (item) => {
+    item.who.forEach((w) => { markReviewed(w.id, item.id); pushExamReviewed(w.id, [item.id]); });
+    setReviewedTick((n) => n + 1);
+  };
+  // Marks made on this device before they were shared with students: copy them to the profiles once.
+  useEffect(() => {
+    ids.split(',').filter(Boolean).forEach((id) => {
+      if (profiles[id] === undefined) return;
+      syncOldExamReviewed(id, readReviewed(id), profiles[id]?.examReviewed);
+    });
+  }, [ids, profiles]);
 
   if (!items.length && !open) return null;
   return (
     <>
       <button type="button" className="exm-open" onClick={() => setOpen(true)}>Review exam mistakes ({items.length})</button>
-      {open && <ReviewPage items={items} onDone={done} onClose={() => setOpen(false)} />}
+      {open && <ReviewPage items={items} onDone={done} onClose={() => { setOpen(false); flushExamReviewed(); }} />}
     </>
   );
 }

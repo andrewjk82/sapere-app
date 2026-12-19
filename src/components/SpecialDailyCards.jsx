@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { Award, Target } from 'lucide-react';
+import { Award, ClipboardList, Target } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { takePlanStart } from '../utils/planStart';
 import { getTopicQuestions } from '../services/contentLoader';
@@ -8,6 +8,8 @@ import { DAILY_SET_QUESTIONS, DAILY_SET_TOPIC, HUB_PAGES, OPEN_DAILY_SET_KEY, da
 import { isTestable } from '../utils/scholarshipTest';
 import ScholarshipTest from './ScholarshipTest';
 import HubItem from './challenge/HubItem';
+import { ReviewPage } from './class/ExamMistakes';
+import { examMistakes, reviewedWith } from '../utils/examMistakes';
 
 /**
  * Extra Daily Study cards for students with OC / Selective / Scholarship switched on: one set per exam, from the
@@ -31,6 +33,13 @@ const SpecialDailyCards = ({ profile }) => {
   const openId = opened.id;
   const setOpenId = (id) => setOpened({ id, auto: false });
   const [, setTick] = useState(0);
+  const [reviewing, setReviewing] = useState(false);
+  // The questions missed in exam practice, as the teacher sees them; the teacher's ✓ Reviewed hides them here (next load).
+  const sid = profile?.id || uid;
+  const mistakes = useMemo(
+    () => examMistakes([{ id: sid, name: 'You', specialWeekly: profile?.specialWeekly }], (id) => reviewedWith(id, profile)),
+    [sid, profile],
+  );
 
   useEffect(() => {
     const refresh = () => setTick((n) => n + 1);
@@ -63,6 +72,17 @@ const SpecialDailyCards = ({ profile }) => {
           />
         );
       })}
+      {mistakes.length > 0 && (
+        <HubItem
+          id="special:mistakes"
+          icon={ClipboardList}
+          title="Exam mistakes"
+          sub={`${mistakes.length} to review`}
+          text="Questions you missed in exam practice. Your teacher goes through them with you, and each one disappears once it has been reviewed."
+          actions={[{ label: `Review (${mistakes.length})`, onClick: () => setReviewing(true) }]}
+        />
+      )}
+      {reviewing && <ReviewPage items={mistakes} readOnly onDone={() => {}} onClose={() => setReviewing(false)} />}
       {plan && createPortal(
         <div style={{ position: 'fixed', inset: 0, zIndex: 2100, background: '#f6f1ff', overflowY: 'auto', padding: '16px 12px 40px' }}>
           <ScholarshipTest
