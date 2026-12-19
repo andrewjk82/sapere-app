@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, lazy, Suspense } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Search, Filter, Plus, MoreVertical, Mail, BookOpen, AlertCircle, CheckCircle, Trophy, RefreshCw, UserPlus, BellRing, RotateCcw } from 'lucide-react';
 import { studentService } from '../services/studentService';
@@ -8,6 +8,8 @@ import { useAdminFeed } from '../context/AdminFeedContext';
 import useLiveDoc from '../hooks/useLiveDoc';
 import Face from './hero/Face';
 import StudentProfileModal from './StudentProfileModal';
+
+const GroupCards = lazy(() => import('./class/GroupCards'));
 
 const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStudent }) => {
   const [isRefreshing, setIsRefreshing] = useState(false);
@@ -289,6 +291,8 @@ const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStuden
           <span>Filters</span>
         </button>
       </div>
+
+      <Suspense fallback={null}><GroupCards students={students} onSelectStudent={onSelectStudent} /></Suspense>
 
       <div className="student-list-grid">
         {filteredStudents.length > 0 ? (

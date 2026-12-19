@@ -62,7 +62,8 @@ const firstName = (n = '') => String(n).trim().split(/\s+/)[0] || 'Student';
 
 // Same rule as the Schedule grid: only sessions created as one class (same groupId) are a group.
 const unitKey = (s) => (s.groupId ? `${s.groupId}|${s.date}|${s.startTime}|${s.endTime}` : s.id);
-const toUnits = (sessions) => {
+// eslint-disable-next-line react-refresh/only-export-components -- shared with the group cards (class/GroupCards.jsx)
+export const toUnits = (sessions) => {
   const map = new Map();
   sessions.forEach((s) => {
     const k = unitKey(s);
@@ -77,7 +78,8 @@ const LastNote = ({ lessonKey }) => {
   return note.text ? <p className="cls-note cls-note--mine">{note.text}</p> : null;
 };
 
-const shortDate = (key) => (key ? new Date(`${key}T12:00:00`).toLocaleDateString('en-AU', { weekday: 'short', day: 'numeric', month: 'short' }) : '');
+// eslint-disable-next-line react-refresh/only-export-components
+export const shortDate = (key) => (key ? new Date(`${key}T12:00:00`).toLocaleDateString('en-AU', { weekday: 'short', day: 'numeric', month: 'short' }) : '');
 const relative = (key) => {
   const n = Math.round((new Date(`${key}T12:00:00`) - new Date(`${dateKey(new Date())}T12:00:00`)) / 86400000);
   if (n === 0) return 'today';
@@ -175,7 +177,7 @@ function NotePad({ unit, onClose }) {
   );
 }
 
-function PapersEditor({ unit }) {
+export function PapersEditor({ unit }) {
   const saved = unit.sessions[0]?.papersCovered;
   const savedJson = JSON.stringify(Array.isArray(saved) ? saved : []);
   const [rows, setRows] = useState(() => (Array.isArray(saved) && saved.length ? saved : [{ title: '', detail: '' }]));
@@ -261,7 +263,8 @@ function ReportsCard({ studentId, studentName, reports, reviews, onOpen }) {
 
 // Every paper the group has worked through in class, newest lesson first. Built from the history already loaded.
 const PAPER_LESSONS_SHOWN = 5;
-const papersOf = (u) => u.sessions.find((s) => Array.isArray(s.papersCovered) && s.papersCovered.length)?.papersCovered || [];
+// eslint-disable-next-line react-refresh/only-export-components
+export const papersOf = (u) => u.sessions.find((s) => Array.isArray(s.papersCovered) && s.papersCovered.length)?.papersCovered || [];
 
 function PaperRecord({ lessons }) {
   const [all, setAll] = useState(false);
