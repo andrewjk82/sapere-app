@@ -1,7 +1,8 @@
 import Face from './hero/Face';
 import React, { useEffect, useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Plus, Search, Users, Clock, CheckCircle2, GraduationCap, X, Calendar, Star, Bell, ChevronRight, PlayCircle, Target, AlertTriangle, TrendingUp, ArrowRight, PenLine, Zap, Calculator, Award, MessageCircle } from 'lucide-react';
+import { Plus, Search, Users, Clock, CheckCircle2, GraduationCap, X, Calendar, Star, Bell, ChevronRight, PlayCircle, Target, AlertTriangle, TrendingUp, ArrowRight, PenLine, Zap, Calculator, Award, MessageCircle, Video } from 'lucide-react';
+import { meetLinkOf } from '../utils/meetLink';
 import StatCard from './StatCard';
 import StudentRow from './StudentRow';
 import { useAuth } from '../context/AuthContext';
@@ -639,6 +640,18 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
                 }}
               >
                 <div style={{ position: 'absolute', top: '-15px', right: '-15px', opacity: 0.12 }}><Calendar size={120} /></div>
+                {meetLinkOf(profile?.meetLink) && (
+                  <a
+                    href={meetLinkOf(profile?.meetLink)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={(e) => e.stopPropagation()}
+                    onKeyDown={(e) => e.stopPropagation()}
+                    style={{ position: 'absolute', top: 12, right: 14, zIndex: 1, display: 'inline-flex', alignItems: 'center', gap: 6, minHeight: 36, padding: '0 14px', borderRadius: 999, background: 'white', color: '#4f46e5', fontSize: '0.8rem', fontWeight: 900, textDecoration: 'none' }}
+                  >
+                    <Video size={15} /> Join lesson
+                  </a>
+                )}
                 <label style={{ display: 'block', fontSize: '0.65rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.12em', color: 'rgba(255,255,255,0.7)', marginBottom: '4px' }}>Next Lesson</label>
                 {nextLesson ? (
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '2px' }}>
