@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { collection, documentId, query, where } from 'firebase/firestore';
 import { db } from '../../firebase/config';
@@ -12,6 +12,28 @@ import WorkingOutCanvas from '../WorkingOutCanvas';
 import { QuestionBody } from '../ScholarshipTest';
 import HighlightLayer from './HighlightLayer';
 import './exam-mistakes.css';
+
+// Scales text AND boxes together. CSS `zoom` left rem-sized text unchanged in some browsers (only the boxes grew), so the
+// content is laid out at 1/scale of the width and scaled with a transform; the outer box takes the scaled height.
+function ScaledBox({ scale, children }) {
+  const inner = useRef(null);
+  const [height, setHeight] = useState(null);
+  useEffect(() => {
+    const el = inner.current;
+    if (!el) return undefined;
+    const measure = () => setHeight(Math.ceil(el.offsetHeight * scale));
+    measure();
+    if (typeof ResizeObserver === 'undefined') return undefined;
+    const ro = new ResizeObserver(measure);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [scale]);
+  return (
+    <div style={{ height: height ?? 'auto', overflow: 'hidden' }}>
+      <div ref={inner} style={{ width: `${100 / scale}%`, transform: `scale(${scale})`, transformOrigin: '0 0' }}>{children}</div>
+    </div>
+  );
+}
 
 const EXAM_NAME = { 'sch-oc': 'OC', 'sch-selective': 'Selective', 'sch-acer': 'Scholarship' };
 const ZOOM_KEY = 'sapere:exmZoom';
@@ -55,9 +77,9 @@ export function ReviewPage({ items, onDone, onClose, readOnly = false }) {
     <div className="exm-question">
       {!ready ? <p className="exm-muted">Loading…</p> : loaded.question ? (
         <HighlightLayer key={item.id} active={highlighting} strokes={strokes} onChange={setStrokes}>
-          <div className="exm-zoom" style={{ zoom }}>
+          <ScaledBox scale={zoom}>
             <QuestionBody key={`${item.id}:${showAnswer}`} q={loaded.question} review={showAnswer} />
-          </div>
+          </ScaledBox>
         </HighlightLayer>
       ) : <p className="exm-muted">This question is no longer in the question bank ({item.id}).</p>}
     </div>
