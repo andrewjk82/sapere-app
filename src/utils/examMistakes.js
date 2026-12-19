@@ -1,5 +1,6 @@
 // Missed OC / Selective / Scholarship questions of the students in a lesson, from `specialWeekly` on their profile
-// (utils/specialWeekly). Oldest first. "Reviewed together" is remembered on the teacher's device only (no writes).
+// (utils/specialWeekly). Oldest first. "Reviewed together" is remembered on the teacher's device and on the student's profile
+// (`examReviewed`, written by services/examReviewService) so the student's own list hides it too.
 import { weeksForTeacher } from './specialWeekly';
 
 const doneKey = (studentId) => `sapere:examReviewed:v1:${studentId}`;
@@ -11,6 +12,9 @@ export const markReviewed = (studentId, questionId) => {
   set.add(String(questionId));
   try { localStorage.setItem(doneKey(studentId), JSON.stringify([...set])); } catch { /* storage full: it shows again */ }
 };
+
+/** Reviewed ids of a student: this device's marks plus the profile's `examReviewed`. */
+export const reviewedWith = (studentId, profile) => new Set([...readReviewed(studentId), ...((profile && profile.examReviewed) || []).map(String)]);
 
 /** students: [{ id, name, specialWeekly }] → [{ id: questionId, weekId, examId, who: [{ id, name }] }], oldest first. */
 export const examMistakes = (students, reviewedOf = readReviewed) => {

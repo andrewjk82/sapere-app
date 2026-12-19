@@ -62,7 +62,8 @@ const firstName = (n = '') => String(n).trim().split(/\s+/)[0] || 'Student';
 
 // Same rule as the Schedule grid: only sessions created as one class (same groupId) are a group.
 const unitKey = (s) => (s.groupId ? `${s.groupId}|${s.date}|${s.startTime}|${s.endTime}` : s.id);
-const toUnits = (sessions) => {
+// eslint-disable-next-line react-refresh/only-export-components -- shared with the group cards (class/GroupCards.jsx)
+export const toUnits = (sessions) => {
   const map = new Map();
   sessions.forEach((s) => {
     const k = unitKey(s);
@@ -77,7 +78,8 @@ const LastNote = ({ lessonKey }) => {
   return note.text ? <p className="cls-note cls-note--mine">{note.text}</p> : null;
 };
 
-const shortDate = (key) => (key ? new Date(`${key}T12:00:00`).toLocaleDateString('en-AU', { weekday: 'short', day: 'numeric', month: 'short' }) : '');
+// eslint-disable-next-line react-refresh/only-export-components
+export const shortDate = (key) => (key ? new Date(`${key}T12:00:00`).toLocaleDateString('en-AU', { weekday: 'short', day: 'numeric', month: 'short' }) : '');
 const relative = (key) => {
   const n = Math.round((new Date(`${key}T12:00:00`) - new Date(`${dateKey(new Date())}T12:00:00`)) / 86400000);
   if (n === 0) return 'today';
@@ -109,7 +111,8 @@ const dailyState = (item, calcEnabled) => {
 };
 
 // Writes the same fields to every session doc of a lesson (one per student in a group).
-const writeToUnit = (unit, fields) => {
+// eslint-disable-next-line react-refresh/only-export-components
+export const writeToUnit = (unit, fields) => {
   const batch = writeBatch(db);
   unit.sessions.forEach((s) => batch.update(doc(db, 'sessions', s.id), { ...fields, classUpdatedAt: serverTimestamp() }));
   return batch.commit();
@@ -175,7 +178,12 @@ function NotePad({ unit, onClose }) {
   );
 }
 
-function PapersEditor({ unit }) {
+export function PapersEditor({ unit }) {
+  if (papersDiffer(unit)) return <p className="cls-muted">Papers differ by student in this lesson. Change them in Students → this group’s card (tick per student).</p>;
+  return <PapersEditorForm unit={unit} />;
+}
+
+function PapersEditorForm({ unit }) {
   const saved = unit.sessions[0]?.papersCovered;
   const savedJson = JSON.stringify(Array.isArray(saved) ? saved : []);
   const [rows, setRows] = useState(() => (Array.isArray(saved) && saved.length ? saved : [{ title: '', detail: '' }]));
@@ -261,7 +269,21 @@ function ReportsCard({ studentId, studentName, reports, reviews, onOpen }) {
 
 // Every paper the group has worked through in class, newest lesson first. Built from the history already loaded.
 const PAPER_LESSONS_SHOWN = 5;
-const papersOf = (u) => u.sessions.find((s) => Array.isArray(s.papersCovered) && s.papersCovered.length)?.papersCovered || [];
+// eslint-disable-next-line react-refresh/only-export-components
+export const papersOf = (u) => {
+  // Union over the lesson's students (they can differ when papers were given per student from the Students tab).
+  const seen = new Set();
+  return u.sessions.flatMap((s) => (Array.isArray(s.papersCovered) ? s.papersCovered : [])).filter((p) => {
+    const k = `${String(p.title || '').toLowerCase().replace(/[^a-z0-9]+/g, '')}|${p.detail || ''}`;
+    return seen.has(k) ? false : (seen.add(k), true);
+  });
+};
+// Papers differ between the students of this lesson: the one shared list cannot be edited without overwriting that.
+// eslint-disable-next-line react-refresh/only-export-components
+export const papersDiffer = (u) => {
+  const sig = (s) => JSON.stringify((Array.isArray(s.papersCovered) ? s.papersCovered : []).map((p) => `${p.title}|${p.detail || ''}`).sort());
+  return u.sessions.length > 1 && new Set(u.sessions.map(sig)).size > 1;
+};
 
 function PaperRecord({ lessons }) {
   const [all, setAll] = useState(false);

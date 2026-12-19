@@ -260,6 +260,14 @@ to be repeated; no one has to ask. (The class marking screen scores a paper from
 
 Adding more questions to a paper that already has marks: run `npm run content:paper-marks` again; it reports labels with no mark.
 
+## New group papers → add the file name to the paper library (2026-12-19)
+
+Standing rule, never needs to be repeated. Whenever you create a paper / worksheet / question set the teacher will give a
+group (test papers, "Hard35", "Common Mistakes" sets, ...), add its NAS file name (no extension) in the same task:
+`npm run papers:add -- "<file name>" ...`. That list (`src/data/paperLibrary.js`) feeds the "Give papers" picker on the
+Students-tab group cards, which marks a paper "Given" once it is in any lesson's `papersCovered`. The teacher uploads the file
+to the NAS under exactly that name. Never include solution files.
+
 ## Test papers (시험지) — standard Secret Study format (2026-11-22)
 
 When the user asks for a test paper for any year ("Y8 시험지 만들어줘"), follow
