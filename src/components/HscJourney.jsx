@@ -721,7 +721,7 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
                       NSW HSC School Rankings
                     </div>
                     <div style={{ fontSize: '0.76rem', color: '#8b7aa7', fontWeight: 600, marginTop: '2px' }}>
-                      2025 · Overall Band 6 success rate
+                      2026 · Overall Band 6 success rate
                     </div>
                   </div>
                   <button

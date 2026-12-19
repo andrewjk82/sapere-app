@@ -183,7 +183,7 @@ const HscTab = ({
               <option value="Extension 2">Mathematics Extension 2</option>
             </select>
           </label>
-          <label>School rank (NSW 2025)<span className="sd-readonly">{modForm.schoolSubjectRank ? `#${modForm.schoolSubjectRank}` : "Auto from school"}</span></label>
+          <label>School rank (NSW 2026)<span className="sd-readonly">{modForm.schoolSubjectRank ? `#${modForm.schoolSubjectRank}` : "Auto from school"}</span></label>
           <label>Internal rank<input type="number" min="1" placeholder="e.g. 3" value={modForm.internalRank} onChange={(e) => setModForm((f) => ({ ...f, internalRank: e.target.value }))} /></label>
           <label>Total in cohort<input type="number" min="1" placeholder="e.g. 25" value={modForm.internalTotal} onChange={(e) => setModForm((f) => ({ ...f, internalTotal: e.target.value }))} /></label>
           <div className="sd-full sd-form-acts">
