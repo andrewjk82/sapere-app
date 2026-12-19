@@ -208,6 +208,8 @@ types); then count questions per type and rewrite any type with more than 3. For
 bank questions of under-used types when the bank offers a choice, and say in the delivery note if the bank itself is
 repetitive.
 
+**File names (2026-12-19, user request):** name every paper `Y9 Ch02 Pythagoras and Surds - 1 Bank Questions.pdf` (also `- 2 New Hard`, `- 3 Common Mistakes`, `- 4 Multi-step`): year, zero-padded chapter number, topic name, then the paper number. Never use cryptic names like `Hard35_Verbatim`. `output/rename_y9_files.py` renames older files to this scheme.
+
 **Answer-key sheet (2026-11-22, user request, every paper from now on):** the LAST page of every paper is a single
 one-page "Answer Key" — question numbers and final answers only (no working), in 2 columns, small enough to fit on
 one page — so it can be handed to students on its own. Build scripts add it after "Answers & Worked Solutions".
