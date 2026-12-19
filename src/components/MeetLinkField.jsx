@@ -4,7 +4,7 @@ import { db } from '../firebase/config';
 import { meetLinkOf } from '../utils/meetLink';
 
 // Teacher field for the Google Meet link of one student, or of every member of a group.
-export default function MeetLinkField({ uids }) {
+export default function MeetLinkField({ uids, label }) {
   const key = uids.join(',');
   const [value, setValue] = useState('');
   const [accounts, setAccounts] = useState(null);
@@ -45,7 +45,7 @@ export default function MeetLinkField({ uids }) {
   const noAccount = accounts && accounts.length === 0;
   return (
     <div style={{ display: 'grid', gap: 6 }}>
-      <label style={{ fontSize: 12, fontWeight: 800, color: '#64748b' }}>Google Meet link{uids.length > 1 ? ' (everyone in this group)' : ''}</label>
+      <label style={{ fontSize: 12, fontWeight: 800, color: '#64748b' }}>{label || (uids.length > 1 ? 'Own Meet link for this group (blank = default link)' : 'Own Meet link (blank = default link)')}</label>
       <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
         <input
           type="url"

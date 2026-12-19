@@ -247,8 +247,7 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
     setActiveTab?.('Curriculum');
   };
 
-  const nextLesson = useMemo(() => {
-    const now = new Date();
+  const lessons = useMemo(() => {
     const getTime = (s) => {
       try {
         if (!s.date || !s.startTime) return 0;
@@ -264,9 +263,17 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
         return new Date(y, m - 1, d, hours, minutes).getTime();
       } catch (e) { return 0; }
     };
-    const sorted = [...studentSessions].sort((a, b) => getTime(a) - getTime(b));
-    return sorted.find(s => getTime(s) > now.getTime());
+    return studentSessions.map((s) => ({ s, at: getTime(s) })).sort((a, b) => a.at - b.at);
   }, [studentSessions]);
+  const nextLesson = useMemo(() => lessons.find((l) => l.at > Date.now())?.s, [lessons]);
+  // Join button: only for a lesson the teacher marked online. It stays up for 3 hours after the start time,
+  // because by then `nextLesson` has already moved on to the following lesson.
+  const joinLink = (() => {
+    const now = Date.now();
+    const live = lessons.find((l) => l.s.online === true && l.s.attendance !== 'cancelled' && l.at <= now && now - l.at < 3 * 60 * 60 * 1000);
+    const lesson = live?.s || (nextLesson?.online === true && nextLesson.attendance !== 'cancelled' ? nextLesson : null);
+    return meetLinkOf(lesson?.meetLink);
+  })();
 
   // Consecutive Daily Practice streak ending today (or yesterday if today
   // is still open). Computed from the Mon→Sun week bars we already load.
@@ -640,9 +647,9 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
                 }}
               >
                 <div style={{ position: 'absolute', top: '-15px', right: '-15px', opacity: 0.12 }}><Calendar size={120} /></div>
-                {meetLinkOf(profile?.meetLink) && (
+                {joinLink && (
                   <a
-                    href={meetLinkOf(profile?.meetLink)}
+                    href={joinLink}
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={(e) => e.stopPropagation()}
