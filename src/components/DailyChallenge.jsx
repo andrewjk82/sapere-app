@@ -2850,7 +2850,8 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
             key={`history-review-${selectedChallenge.id}`}
             questions={selectedChallenge.questions}
             userAnswers={selectedChallenge.userAnswers || []}
-            answerResults={selectedChallenge.answerResults || []}
+            // The pictures of the working out live in their own docs and arrive after the record.
+            answerResults={(selectedChallenge.answerResults || []).map((r, i) => (r && workingOutByIdx[i] ? { ...r, ...workingOutByIdx[i] } : r))}
             startIdx={0}
             isMobile={isMobile}
             isTabletLayout={isTabletCanvasLayout}
